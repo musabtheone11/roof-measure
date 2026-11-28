@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "repository": "musabtheone11/roof-measure",
+  "workflow": "roof-monitor.yml",
+  "executionProfile": "deterministic-monitoring",
+  "generatedAt": "2026-11-28T18:45:43.557Z",
+  "sourceRevision": "898618b3448f8288dcb6791b0741b2e5731fdb25",
+  "run": {
+    "id": "46177456574",
+    "attempt": 1,
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46177456574",
+    "pipelineResult": "success",
+    "startedAt": "2026-11-28T18:44:12.000Z"
+  },
+  "reportArtifact": {
+    "name": "roof-cloud-reports-46177456574-1",
+    "available": true,
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46177456574#artifacts"
+  },
+  "evaluation": {
+    "status": "review-required",
+    "attempted": 12,
+    "diagnosticPasses": 9,
+    "traceFailures": 0,
+    "generatedCustomerPDFs": 12,
+    "pdfChecked": 12,
+    "pdfFailed": 0,
+    "browserResult": "success",
+    "productionReleaseApproved": false,
+    "fieldAccuracyValidated": false
+  },
+  "modelRequests": 0,
+  "productionReleaseApproved": false,
+  "fieldAccuracyValidated": false,
+  "scope": "Generated synthetic reports, unchanged tracer, independent analytic comparison and PDF readback only. No model inference, implemented fixes or production approval."
+}
