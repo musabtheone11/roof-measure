@@ -24,7 +24,7 @@ export const ALLOWANCE_RECOVERY_MODELS=Object.freeze(['free/drex-v2.0','free/gem
 export const ALLOWANCE_ROSTER_MODELS=Object.freeze(MODEL_CATALOG.filter(model=>model.billingTier==='free-allowance').map(model=>model.id));
 export function cloudModelProfile(mode){
   const allowanceQualification=mode==='allowance-qualification',allowanceRoster=mode==='allowance-roster',allowanceWork=mode==='allowance-work',allowanceRecovery=mode==='allowance-recovery';
-  return {allowanceQualification,allowanceRoster,allowanceWork,allowanceRecovery,fleetMode:allowanceQualification||allowanceRoster||allowanceRecovery||mode==='all-models',designMode:mode==='all-models'};
+  return {allowanceQualification,allowanceRoster,allowanceWork,allowanceRecovery,fleetMode:allowanceQualification||allowanceRoster||allowanceRecovery||mode==='all-models',designMode:mode==='all-models',...(mode==='deterministic-monitoring'?{monitorOnly:true}:{})};
 }
 export function monitoringDecision(metrics,reviews,pdfReview,browserStatus='not-run',fleet=null) {
   const reasons=[];
@@ -60,12 +60,14 @@ function directoryZip(directory) {
 export async function runCloudCycle({stateDir,outputDir,seed,count=12,sourceRevision,apiKey=process.env.APINEX_API_KEY,paidAllowed=false,browserStatus='not-run',
   casesRunner=runCloudCases,requestRole=requestOrganizationRole,checkpoint=async()=>{},now=Date.now,
   fleetMode=false,fleetRunner=runModelFleet,catalogAuditor=auditModelCatalog,
-  designMode=false,designRunner=runDesignFleet,designReviewer=reviewDesignConcepts,allowanceQualification=false,allowanceRoster=false,allowanceWork=false,allowanceRecovery=false,caseWorkRunner=runCaseWorkQueue,casePacketBuilder=buildCloudCaseWorkPackets,casePlanBuilder=buildCaseWorkPlan,calculateAllowance=false,maxCaseWorkItems=8}={}) {
+  designMode=false,designRunner=runDesignFleet,designReviewer=reviewDesignConcepts,allowanceQualification=false,allowanceRoster=false,allowanceWork=false,allowanceRecovery=false,caseWorkRunner=runCaseWorkQueue,casePacketBuilder=buildCloudCaseWorkPackets,casePlanBuilder=buildCaseWorkPlan,calculateAllowance=false,maxCaseWorkItems=8,monitorOnly=false,caseWorkRequestLimit=48}={}) {
   if(!stateDir||!outputDir||!sourceRevision||!Number.isSafeInteger(seed))throw new Error('Explicit cloud state/output/seed/revision required');
   if(!Number.isInteger(maxCaseWorkItems)||maxCaseWorkItems<1||maxCaseWorkItems>8)throw new Error('Case-work item limit must be 1..8');
+  if(typeof monitorOnly!=='boolean'||!Number.isInteger(caseWorkRequestLimit)||caseWorkRequestLimit<0||caseWorkRequestLimit>48)throw new Error('Monitor flag and case-work request limit must be bounded');
+  if(monitorOnly){allowanceQualification=false;allowanceRoster=false;allowanceWork=false;allowanceRecovery=false;fleetMode=false;designMode=false;}
   const allowanceOnly=allowanceQualification||allowanceRoster||allowanceWork||allowanceRecovery,allowanceRequestLimit=allowanceRoster||allowanceWork?48:6;
   if(allowanceOnly){fleetMode=!allowanceWork;designMode=false;}
-  const executionProfile=allowanceRecovery?'allowance-recovery':allowanceWork?'allowance-work':allowanceRoster?'allowance-roster':allowanceQualification?'allowance-qualification':fleetMode?(designMode?'all-models':'text-fleet'):'two-role';
+  const executionProfile=monitorOnly?'deterministic-monitoring':allowanceRecovery?'allowance-recovery':allowanceWork?'allowance-work':allowanceRoster?'allowance-roster':allowanceQualification?'allowance-qualification':fleetMode?(designMode?'all-models':'text-fleet'):'two-role';
   outputDir=resolve(outputDir);stateDir=resolve(stateDir);mkdirSync(outputDir,{recursive:true,mode:0o700});
   const generated=await casesRunner({outputDir,seed,count,sourceRevision});
   // Build split pass counts from independently verified case records, never
@@ -121,7 +123,7 @@ export async function runCloudCycle({stateDir,outputDir,seed,count=12,sourceRevi
       if(!store)throw new Error('CASE_WORK_RESTORED_STATE_REQUIRED');
       const casePackets=casePacketBuilder({generated,outputDir,pdfResults,store});
       const plan=casePlanBuilder({store,measurementIdentity:{engineSourceHashes:generated.engineSourceHashes,generatorSourceSha256:generated.generatorSourceSha256},casePackets,maxItems:maxCaseWorkItems});
-      caseWork=await caseWorkRunner({store,plan,sourceRevision,apiKey,paidAllowed,requestRole,checkpoint,now,catalogAuditor,calculateAllowance,limits:{requestLimit:48,maxUsd:0},runtimeMs:60*60000});
+      caseWork=await caseWorkRunner({store,plan,sourceRevision,apiKey,paidAllowed,requestRole,checkpoint,now,catalogAuditor,calculateAllowance,limits:{requestLimit:caseWorkRequestLimit,maxUsd:0},runtimeMs:60*60000});
       writeFileSync(join(outputDir,'case-work.json'),JSON.stringify(caseWork,null,2));
       mkdirSync(join(outputDir,'case-work-evidence'),{recursive:true});
       for(const item of caseWork.workItems||[]) {
@@ -175,7 +177,7 @@ export async function runCloudCycle({stateDir,outputDir,seed,count=12,sourceRevi
           catch { /* Missing audit artifacts remain visible in their task record. */ }
         }
       }
-    } else for(const [role,model,actorId] of [['critique','gpt-6.2-astra','cloud-independent-critic'],['ceo','claude-opus-5.5','cloud-ceo']]) {
+    } else if(!monitorOnly)for(const [role,model,actorId] of [['critique','gpt-6.2-astra','cloud-independent-critic'],['ceo','claude-opus-5.5','cloud-ceo']]) {
       const id=`${workflowId}-${role}`;
       const task={schemaVersion:1,id,workflowId,maxAttempts:1,role,actorId,sourceRevision,datasetRevision:CLOUD_PROTOCOL,
         candidateHash:evaluationHash,policyVersion:CLOUD_PROTOCOL,inputHashes:[inputArtifact.hash],stage:role,
@@ -236,9 +238,10 @@ export async function runCloudCycle({stateDir,outputDir,seed,count=12,sourceRevi
       browserStatus,pdfReview:{checked:pdfReview.checked,failed:pdfReview.failed},fleet,caseWork,
       decision:monitoringDecision(generated.metrics,reviews,pdfReview,browserStatus,fleet),
       allowance,
-      budget:{requestLimit:allowanceOnly?allowanceRequestLimit:fleet?.budget?.requestLimit??2,maxUsd:allowanceOnly?0:fleet?.budget?.maxUsd??AUTHORIZED_BUDGET.maxUsd,dayUsd:AUTHORIZED_BUDGET.dayUsd,weekUsd:20,monthUsd:80,
+      budget:{requestLimit:monitorOnly?0:allowanceWork?caseWorkRequestLimit:allowanceOnly?allowanceRequestLimit:fleet?.budget?.requestLimit??2,maxUsd:monitorOnly||allowanceOnly?0:fleet?.budget?.maxUsd??AUTHORIZED_BUDGET.maxUsd,dayUsd:AUTHORIZED_BUDGET.dayUsd,weekUsd:20,monthUsd:80,
         totalRequests:ledger.requests,reportedUsd:ledger.reportedUsd,committedUsd:ledger.reservedUsd,unknownBillingRequests:ledger.unknownBillingRequests},
-      windowsDownloadsRequired:false,scope:allowanceRecovery?'Three targeted subscription recovery candidates using one existing development counterexample; retained 23-model qualification, full-service and case-work journals remain separate. No fabricated role output, field accuracy or production approval.':allowanceWork?'Distinct development-case investigations by previously qualified subscription models; answers remain proposals pending independent review and tested code changes. No image generation, paid inference, field accuracy evidence or production approval.':allowanceRoster?`All ${ALLOWANCE_ROSTER_MODELS.length} verified free-allowance text models selected; bounded allowance roster run with no image generation, paid-model review or full-service catalog coverage claim. Synthetic cases are not real-property accuracy evidence.`:allowanceQualification?'Three selected free models only: bounded allowance qualification; no image generation, paid-model review or all-catalog coverage claim. Synthetic cases are not real-property accuracy evidence.':'Cloud-generated monitoring; synthetic cases are not real-property accuracy evidence'};
+      windowsDownloadsRequired:false,scope:monitorOnly?'Deterministic generated-case monitoring only: actual tracer, independent analytic comparison and PDF readback; no model inference, engineering proposal, field accuracy evidence or production release.':allowanceRecovery?'Three targeted subscription recovery candidates using one existing development counterexample; retained 23-model qualification, full-service and case-work journals remain separate. No fabricated role output, field accuracy or production approval.':allowanceWork?'Distinct development-case investigations by previously qualified subscription models; answers remain proposals pending independent review and tested code changes. No image generation, paid inference, field accuracy evidence or production approval.':allowanceRoster?`All ${ALLOWANCE_ROSTER_MODELS.length} verified free-allowance text models selected; bounded allowance roster run with no image generation, paid-model review or full-service catalog coverage claim. Synthetic cases are not real-property accuracy evidence.`:allowanceQualification?'Three selected free models only: bounded allowance qualification; no image generation, paid-model review or all-catalog coverage claim. Synthetic cases are not real-property accuracy evidence.':'Cloud-generated monitoring; synthetic cases are not real-property accuracy evidence'};
+    if(monitorOnly)report.decision={...report.decision,status:'review-required',reasons:[...new Set([...report.decision.reasons,'DETERMINISTIC_MONITOR_NO_INFERENCE'])]};
     if(caseWork)report.decision={...report.decision,status:'review-required',reasons:[...new Set([...report.decision.reasons,'CASE_WORK_IS_ADVISORY_NO_IMPLEMENTED_FIX'])]};
     writeFileSync(join(outputDir,'cycle.json'),JSON.stringify(report,null,2));
     const escaped=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -255,7 +258,7 @@ if(process.argv[1]===fileURLToPath(import.meta.url)) {
   const seed=Number(arg('--seed',new Date().toISOString().slice(0,10).replaceAll('-','')));
   runCloudCycle({stateDir:arg('--state','.devcache/cloud-state'),outputDir:arg('--output','.devcache/cloud-output'),
     count:Number(arg('--count','12')),seed,sourceRevision,browserStatus:process.env.ROOF_CLOUD_BROWSER_STATUS==='success'?'passed':'not-run',paidAllowed:process.env.ROOF_CLOUD_PAID_ALLOWED==='true',apiKey:process.env.ROOF_CLOUD_PAID_ALLOWED==='true'?process.env.APINEX_API_KEY:null,
-    ...cloudModelProfile(process.env.ROOF_CLOUD_MODEL_MODE),calculateAllowance:process.env.ROOF_CLOUD_CALCULATE_ALLOWANCE==='true',maxCaseWorkItems:Number(arg('--work-items','8')),
+    ...cloudModelProfile(process.env.ROOF_CLOUD_MODEL_MODE),calculateAllowance:process.env.ROOF_CLOUD_CALCULATE_ALLOWANCE==='true',maxCaseWorkItems:Number(arg('--work-items','8')),caseWorkRequestLimit:Number(arg('--work-request-limit','48')),
     checkpoint:async event=>{if(event.model&&event.phase)console.log(JSON.stringify({event:'model-task',phase:event.phase,model:event.model}));}}).then(r=>{
       console.log(JSON.stringify({status:r.decision.status,metrics:r.metrics,reviews:r.reviews.map(x=>({role:x.role,status:x.status})),caseWork:r.caseWork?{counts:r.caseWork.counts,models:r.caseWork.models}:null,budget:r.budget}));
       if(process.env.GITHUB_STEP_SUMMARY)writeFileSync(process.env.GITHUB_STEP_SUMMARY,
