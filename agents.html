@@ -16,9 +16,38 @@
   </header>
   <main id="main">
     <div class="heading-row">
-      <div><p class="eyebrow">APINEX · Engineering teams</p><h1>Roof agent activity</h1><p class="intro">See each model’s assignment, reviewer and recorded result.</p></div>
+      <div><p class="eyebrow">APINEX · Engineering teams</p><h1>Roof agent activity</h1><p class="intro">Follow the report workflow, then inspect each model’s assignment and evidence.</p></div>
       <div class="heading-actions"><a href="#team-heading">View model teams</a><button id="refresh" type="button">Refresh status</button></div>
     </div>
+    <section id="report-plant" class="panel plant" aria-labelledby="plant-heading">
+      <div class="plant-top">
+        <div><p class="eyebrow">Report operations</p><h2 id="plant-heading">The roof report plant</h2><p class="secondary">Six connected stations. Every handoff needs evidence.</p></div>
+        <span id="plant-mode" class="badge">Awaiting evidence</span>
+      </div>
+      <div class="plant-control-room">
+        <p id="plant-status" role="status" aria-live="polite" aria-atomic="true">Checking the latest published workflow…</p>
+        <dl class="plant-telemetry">
+          <div><dt>Last checked</dt><dd><time id="plant-last-checked">Not checked</time></dd></div>
+          <div><dt>Observed execution</dt><dd><a id="plant-run" href="https://github.com/musabtheone11/roof-measure/actions/workflows/roof-cloud.yml" target="_blank" rel="noopener noreferrer">Open operations</a></dd></div>
+          <div><dt>Heartbeat</dt><dd id="plant-heartbeat">Not published</dd></div>
+          <div><dt>Source</dt><dd><a id="plant-source" aria-disabled="true">Not published</a></dd></div>
+        </dl>
+        <p id="plant-freshness" class="secondary">Refreshes every 60 seconds while visible.</p>
+        <p class="plant-source-note"><span id="plant-source-note">A live pipeline record and finished job evidence are shown separately.</span> <a id="plant-evidence" aria-disabled="true">Run evidence not published</a></p>
+      </div>
+      <ol id="plant-stations" class="plant-stations" aria-label="Report workflow stations"></ol>
+      <div class="plant-return-paths" id="plant-return-paths">
+        <p class="eyebrow">When a gate rejects work</p>
+        <ul>
+          <li><span aria-hidden="true">↶</span><span><b>Comparison fails</b> → correct inputs and generate again.</span></li>
+          <li><span aria-hidden="true">↶</span><span><b>Review requests revisions or verification fails</b> → revise the proposal and recheck.</span></li>
+          <li><span aria-hidden="true">⊣</span><span><b>Approval is missing</b> → hold release for the required reviewer.</span></li>
+        </ul>
+        <p class="secondary">Conditional recovery paths; these arrows do not claim work is currently queued.</p>
+      </div>
+      <div class="plant-job-heading"><h3>Latest published jobs</h3><p class="secondary">Separate cohorts retain their own run, source and publication time.</p></div>
+      <ul id="plant-jobs" class="plant-jobs"><li class="plant-job">Waiting for published job records.</li></ul>
+    </section>
     <div id="connection" class="notice" role="status" aria-live="polite">Loading the latest published cycle…</div>
     <section class="snapshot panel" aria-labelledby="cycle-heading">
       <div class="snapshot-top"><div><p class="eyebrow">Full-roster journal</p><h2 id="cycle-heading">Latest recorded cycle</h2></div><span id="cycle-state" class="badge">Awaiting status</span></div>

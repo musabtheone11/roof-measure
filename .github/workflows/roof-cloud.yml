@@ -2,7 +2,7 @@ name: Self-contained roof laboratory
 
 on:
   schedule:
-    - cron: '17 3 * * *'
+    - cron: '7 */6 * * *'
     - cron: '17 4 * * 0'
   workflow_dispatch:
     inputs:
@@ -10,12 +10,12 @@ on:
         description: Generate a cycle, review retained results, evaluate subscription models, run productive work, or check three recovery routes
         type: choice
         options: [cycle, review-existing, allowance-qualification, allowance-roster, allowance-work, allowance-recovery]
-        default: cycle
+        default: allowance-work
       work_items:
         description: Maximum new case questions, 1 to 8 (allowance-work only)
         type: choice
         options: ['2', '8']
-        default: '8'
+        default: '2'
       review_run_id:
         description: Completed laboratory run to review (review-existing only)
         type: string
@@ -54,7 +54,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: db45e8fdc2955ec9972e4a5de13b5e50d2648ec7
+          ref: 898618b3448f8288dcb6791b0741b2e5731fdb25
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -67,7 +67,7 @@ jobs:
       - name: Resolve bounded cloud operation
         id: operation
         env:
-          SELECTED_OPERATION: ${{ inputs.operation || (github.event_name == 'schedule' && (github.event.schedule == '17 4 * * 0' && 'allowance-roster' || 'allowance-work')) || 'cycle' }}
+          SELECTED_OPERATION: ${{ inputs.operation || (github.event_name == 'schedule' && github.event.schedule == '17 4 * * 0' && 'allowance-roster') || 'allowance-work' }}
         run: |
           case "$SELECTED_OPERATION" in
             cycle|review-existing|allowance-qualification|allowance-roster|allowance-work|allowance-recovery) ;;
@@ -111,7 +111,8 @@ jobs:
           APINEX_API_KEY: ${{ secrets.ROOF_ORG_APINEX_API_KEY || secrets.APINEX_API_KEY }}
           ROOF_CLOUD_PAID_ALLOWED: ${{ steps.bootstrap.outputs.paid_allowed }}
           ROOF_CLOUD_CALCULATE_ALLOWANCE: 'true'
-          ROOF_CLOUD_WORK_ITEMS: ${{ inputs.work_items || '8' }}
+          ROOF_CLOUD_WORK_ITEMS: ${{ inputs.work_items || '2' }}
+          ROOF_CLOUD_WORK_REQUEST_LIMIT: ${{ inputs.work_items == '8' && '16' || '4' }}
           ROOF_CLOUD_BROWSER_STATUS: ${{ steps.browser.outcome }}
           ROOF_CLOUD_MODEL_MODE: ${{ steps.operation.outputs.operation == 'allowance-recovery' && 'allowance-recovery' || steps.operation.outputs.operation == 'allowance-work' && 'allowance-work' || steps.operation.outputs.operation == 'allowance-roster' && 'allowance-roster' || steps.operation.outputs.operation == 'allowance-qualification' && 'allowance-qualification' || 'all-models' }}
           ROOF_CLOUD_OPERATION: ${{ steps.operation.outputs.operation }}
@@ -125,7 +126,7 @@ jobs:
             fi
             node --use-env-proxy organization/review-followup.mjs --state "$STATE_DIR" --baseline baseline-input/cloud-output --output "$OUTPUT_DIR" --baseline-run "$ROOF_REVIEW_RUN_ID" "${review_args[@]}"
           else
-            node --use-env-proxy organization/cloud-cycle.mjs --state "$STATE_DIR" --output "$OUTPUT_DIR" --count 12 --work-items "$ROOF_CLOUD_WORK_ITEMS" --seed "${{ github.run_number }}"
+            node --use-env-proxy organization/cloud-cycle.mjs --state "$STATE_DIR" --output "$OUTPUT_DIR" --count 12 --work-items "$ROOF_CLOUD_WORK_ITEMS" --work-request-limit "$ROOF_CLOUD_WORK_REQUEST_LIMIT" --seed "${{ github.run_number }}"
           fi
       - name: Close and fingerprint cloud state
         if: always() && steps.bootstrap.outcome == 'success'
@@ -188,3 +189,30 @@ jobs:
           ROOF_CLOUD_ARTIFACT_AVAILABLE: ${{ needs.generate-review-and-retain.outputs.report_artifact_id != '' }}
           ROOF_CLOUD_PUBLIC_PROFILE: ${{ needs.generate-review-and-retain.outputs.operation }}
         run: node --use-env-proxy organization/cloud-operations.mjs publish-status --cycle publish-input/cloud-output/cycle.json
+      - name: Publish independently observed pipeline completion
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ROOF_SOURCE_REVISION: ${{ needs.generate-review-and-retain.outputs.source_revision }}
+          ROOF_CLOUD_GENERATION_RESULT: ${{ needs.generate-review-and-retain.result }}
+          ROOF_CLOUD_ARTIFACT_AVAILABLE: ${{ needs.generate-review-and-retain.outputs.report_artifact_id != '' }}
+        run: node --use-env-proxy organization/pipeline-progress.mjs publish --source "$ROOF_SOURCE_REVISION" --cycle publish-input/cloud-output/cycle.json
+  observe-pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 898618b3448f8288dcb6791b0741b2e5731fdb25
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Observe actual generation job and publish sanitized progress
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ROOF_SOURCE_REVISION: 898618b3448f8288dcb6791b0741b2e5731fdb25
+        run: node --use-env-proxy organization/pipeline-progress.mjs watch --source "$ROOF_SOURCE_REVISION" --interval-ms 45000 --runtime-ms 5100000

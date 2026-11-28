@@ -3,12 +3,15 @@
   const STATUS_URL='https://raw.githubusercontent.com/musabtheone11/roof-measure/roof-cloud-status/latest-status.json';
   const QUALIFICATION_URL='https://raw.githubusercontent.com/musabtheone11/roof-measure/roof-cloud-status/latest-qualification.json';
   const WORK_URL='https://raw.githubusercontent.com/musabtheone11/roof-measure/roof-cloud-status/latest-work.json';
+  const MONITOR_URL='https://raw.githubusercontent.com/musabtheone11/roof-measure/roof-cloud-status/latest-monitor.json';
+  const PIPELINE_URL='https://raw.githubusercontent.com/musabtheone11/roof-measure/roof-cloud-status/latest-pipeline.json';
   const RECOVERY_URL='https://raw.githubusercontent.com/musabtheone11/roof-measure/roof-cloud-status/latest-recovery.json';
   const RECOVERY_MODELS=['free/drex-v2.0','free/gemini-4-hydrogen','free/hy4-flash'];
   const WORKFLOW_URL='https://github.com/musabtheone11/roof-measure/actions/workflows/roof-cloud.yml';
-  const POLL_MS=60_000, STALE_MS=36*60*60*1000;
+  const POLL_MS=60_000, STALE_MS=36*60*60*1000, HEARTBEAT_MS=5*60*1000;
   const $=id=>document.getElementById(id);
-  let snapshot=null, qualification=null, work=null, recovery=null, inFlight=false, timer=null, lastAttempt=0;
+  let snapshot=null, qualification=null, work=null, recovery=null, pipeline=null, monitor=null, inFlight=false, timer=null, lastAttempt=0, lastChecked=null, pipelineWarning='', monitorWarning='';
+  const journalErrors={status:null,qualification:null,work:null,recovery:null,pipeline:null,monitor:null};
   const text=(value,max=400)=>typeof value==='string'?value.slice(0,max):'';
   const count=value=>Number.isSafeInteger(value)&&value>=0?value:null;
   const usd=value=>typeof value==='number'&&Number.isFinite(value)&&value>=0?value:null;
@@ -226,6 +229,192 @@
     const artifact=safeProjectURL(data.reportArtifact?.url),available=data.reportArtifact?.available===true&&artifact;$('recovery-evidence').textContent=available?'Open targeted recovery evidence':'Recovery evidence not published';$('recovery-evidence').setAttribute('aria-disabled',available?'false':'true');
     if(available){$('recovery-evidence').href=artifact;$('recovery-evidence').target='_blank';$('recovery-evidence').rel='noopener noreferrer';}else $('recovery-evidence').removeAttribute('href');
   }
+  const STATIONS=[['generate','Generate reports','reports'],['compare','Compare measurements','checks'],['review','Independent review','reviews'],['propose','Propose fixes','proposals'],['verify','Verify','candidates'],['release','Release','releases']];
+  const PIPELINE_STATES=new Set(['waiting','pending','queued','running','in_progress','complete','completed','failed','blocked','paused','unknown','cancelled','skipped']);
+  const stageState=value=>({in_progress:'running',completed:'complete',pending:'waiting',queued:'waiting',cancelled:'failed',paused:'waiting'}[value]||value);
+  function checkedPipeline(data) {
+    if(!data||data.schemaVersion!==1||data.repository!=='musabtheone11/roof-measure'||!['roof-cloud.yml','roof-monitor.yml'].includes(data.workflow)||!/^[a-f0-9]{40}$/.test(data.sourceRevision||'')||!Number.isFinite(timestamp(data)))throw new Error('Invalid pipeline provenance');
+    const run=data.run,id=String(run?.id||'');
+    if(!/^\d{1,30}$/.test(id)||count(run?.attempt)===null||run.attempt<1||run.attempt>1000000||!Number.isFinite(Date.parse(run.startedAt||''))||run.url!==`https://github.com/musabtheone11/roof-measure/actions/runs/${id}`)throw new Error('Invalid pipeline execution');
+    if((data.final!==undefined&&typeof data.final!=='boolean')||!PIPELINE_STATES.has(data.status)||count(data.heartbeatSequence)===null||data.heartbeatSequence>1000000||!Array.isArray(data.stages)||data.stages.length!==6)throw new Error('Invalid pipeline status');
+    if(data.final===true&&!['complete','completed','failed','cancelled','skipped','paused','blocked'].includes(data.status))throw new Error('A final pipeline must be terminal');
+    const ids=new Set();
+    for(const stage of data.stages) {
+      const definition=STATIONS.find(([id])=>id===stage?.id);
+      if(!definition||ids.has(stage.id)||!PIPELINE_STATES.has(stage.status)||stage.unit!==definition[2]||!Number.isFinite(Date.parse(stage.updatedAt||'')))throw new Error('Invalid pipeline station');
+      ids.add(stage.id);
+      if(['completed','total'].some(key=>stage[key]!==null&&(count(stage[key])===null||stage[key]>1000000))||(stage.completed!==null&&stage.total!==null&&stage.completed>stage.total))throw new Error('Invalid pipeline station counts');
+      if(stage.code!==undefined&&stage.code!==null&&!/^[A-Z0-9_]{1,100}$/.test(stage.code))throw new Error('Invalid pipeline station reason');
+    }
+    checkedRunArtifact(data);
+    return data;
+  }
+  function progressRejection(previous,next,sequence=false) {
+    if(!previous)return '';
+    const sameRun=String(previous.run.id)===String(next.run.id),before=Date.parse(previous.run.startedAt),after=Date.parse(next.run.startedAt);
+    if(!sameRun)return after>before?'':'An older or chronologically ambiguous execution was ignored; the last accepted record is retained.';
+    if(previous.workflow!==next.workflow||previous.sourceRevision!==next.sourceRevision)return 'A record with changed execution provenance was ignored; the last accepted record is retained.';
+    if(next.run.attempt<previous.run.attempt)return 'An older execution attempt was ignored; the last accepted record is retained.';
+    if(next.run.attempt>previous.run.attempt)return after>=before?'':'An older execution attempt was ignored; the last accepted record is retained.';
+    if(after!==before)return 'A record with changed execution start time was ignored; the last accepted record is retained.';
+    if(timestamp(next)<timestamp(previous)||(sequence&&next.heartbeatSequence<previous.heartbeatSequence))return 'An older heartbeat was ignored; the last accepted record is retained.';
+    if(sequence) {
+      const terminal=status=>['complete','completed','failed','cancelled','skipped','paused','blocked'].includes(status);
+      if((previous.final===true&&next.final!==true)||(terminal(previous.status)&&!terminal(next.status)))return 'A completed execution cannot return to active work; the last accepted record is retained.';
+      // A terminal Actions observation may precede the final artifact. Its
+      // explicit final publication can enrich counts at the same tick.
+      const finalPromotion=previous.final!==true&&next.final===true;
+      if(next.heartbeatSequence===previous.heartbeatSequence&&!finalPromotion&&JSON.stringify(next)!==JSON.stringify(previous))return 'A changed record reused a heartbeat; the last accepted record is retained.';
+    }
+    return '';
+  }
+  function checkedRunArtifact(data) {
+    const artifact=data.reportArtifact;
+    if(!artifact)return;
+    const runURL=data.run.url,url=artifact.url;
+    const bound=typeof url==='string'&&(url===runURL+'#artifacts'||new RegExp('^'+runURL.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'/artifacts/\\d+$').test(url));
+    if(typeof artifact.available!=='boolean'||(url!==null&&url!==undefined&&(!safeProjectURL(url)||!bound))||(artifact.available&&!bound))throw new Error('Invalid run artifact binding');
+  }
+  function checkedMonitor(data) {
+    if(!data||data.schemaVersion!==1||data.repository!=='musabtheone11/roof-measure'||!['roof-cloud.yml','roof-monitor.yml'].includes(data.workflow)||data.executionProfile!=='deterministic-monitoring'||!/^[a-f0-9]{40}$/.test(data.sourceRevision||'')||!Number.isFinite(timestamp(data)))throw new Error('Invalid monitor provenance');
+    const run=data.run,id=String(run?.id||'');
+    if(!/^\d{1,30}$/.test(id)||count(run?.attempt)===null||run.attempt<1||run.attempt>1000000||!Number.isFinite(Date.parse(run.startedAt||''))||run.url!==`https://github.com/musabtheone11/roof-measure/actions/runs/${id}`)throw new Error('Invalid monitor execution');
+    if(data.modelRequests!==0||data.productionReleaseApproved!==false||data.fieldAccuracyValidated!==false||data.evaluation?.productionReleaseApproved!==false||data.evaluation?.fieldAccuracyValidated!==false)throw new Error('Monitor scope is not zero-inference synthetic monitoring');
+    const evaluation=data.evaluation,fields=['attempted','diagnosticPasses','traceFailures','generatedCustomerPDFs','pdfChecked','pdfFailed'];
+    const bounds=[['diagnosticPasses','attempted'],['traceFailures','attempted'],['generatedCustomerPDFs','attempted'],['pdfChecked','attempted'],['pdfFailed','pdfChecked']];
+    // A missing PDF can still have a failed verification attempt, so checked
+    // count is bounded by attempted cases, not by successfully generated PDFs.
+    if(fields.some(key=>evaluation[key]!==null&&(count(evaluation[key])===null||evaluation[key]>1000000))||bounds.some(([value,total])=>evaluation[value]!==null&&evaluation[total]!==null&&evaluation[value]>evaluation[total]))throw new Error('Invalid monitor evaluation counts');
+    checkedRunArtifact(data);return data;
+  }
+  function reportEvidence() {
+    return [monitor,snapshot].filter(Boolean).sort((a,b)=>timestamp(b)-timestamp(a))[0]||null;
+  }
+  function sourceAge(data) {
+    const time=timestamp(data);
+    return !Number.isFinite(time)?'Publication time unavailable':ageLabel(time);
+  }
+  function evidenceKind(data,kind) {
+    if(/synthetic/i.test(text(data?.scope,1000)))return 'Synthetic evidence';
+    if(kind==='work')return 'Engineering outputs · not field verified';
+    if(['qualification','recovery'].includes(kind))return 'Model qualification';
+    return 'Evidence type unverified';
+  }
+  function wireEvidence(link,url,label) {
+    const safe=safeProjectURL(url);link.textContent=label;link.setAttribute('aria-disabled',safe?'false':'true');
+    if(safe){link.href=safe;link.target='_blank';link.rel='noopener noreferrer';}else link.removeAttribute('href');
+  }
+  function provenance(data,className='station-provenance') {
+    const out=make('div',className);
+    if(!data){out.append(make('span','secondary','No source published'));return out;}
+    const run=make('a','station-run');wireEvidence(run,data.run?.url,`Run #${text(String(data.run?.id||'not reported'),30)}`);out.append(run);
+    const time=timestamp(data),date=make('time','secondary',Number.isFinite(time)?`${formatTime(time)} · ${sourceAge(data)}`:'Publication time unavailable');
+    if(Number.isFinite(time))date.dateTime=new Date(time).toISOString();out.append(date);
+    const revision=/^[a-f0-9]{40}$/.test(data.sourceRevision||'')?data.sourceRevision:null;
+    if(revision){const source=make('a','station-source',`Source ${revision.slice(0,10)}`);source.href=`https://github.com/musabtheone11/roof-measure/commit/${revision}`;source.title=revision;source.setAttribute('aria-label',`Source ${revision}`);source.target='_blank';source.rel='noopener noreferrer';out.append(source);}
+    if(data.reportArtifact?.available===true){const evidence=make('a','station-evidence');wireEvidence(evidence,data.reportArtifact.url,'Evidence ↗');out.append(evidence);}
+    return out;
+  }
+  function recordedStations() {
+    const report=reportEvidence(),reportKind=report===monitor?'monitor':'status',evaluation=report?.evaluation||{},summary=work?.summary;
+    const rows=STATIONS.map(([id,label,unit])=>({id,label,unit,state:'unknown',stateLabel:'No evidence',metric:'—',detail:'No station evidence has been published.',data:null,kind:null,completed:null,total:null}));
+    function set(id,fields){Object.assign(rows.find(row=>row.id===id),fields);}
+    const generated=count(evaluation.generatedCustomerPDFs),retained=count(evaluation.retainedCustomerPDFs),attempted=count(evaluation.attempted),passed=count(evaluation.diagnosticPasses);
+    if(report) {
+      const isRetained=evaluation.evidenceMode==='retained-baseline',reportFailed=['failure','failed','cancelled'].includes(report.run?.pipelineResult)||evaluation.status==='cycle-unavailable';
+      set('generate',{data:report,kind:reportKind,state:reportFailed?'failed':isRetained?'waiting':generated===null?'unknown':generated>0?'complete':'waiting',stateLabel:reportFailed?'Report job failed':isRetained?'Retained baseline':'Recorded result',metric:isRetained?String(retained??'—'):String(generated??'—'),unit:isRetained?'retained PDFs':'generated PDFs',detail:isRetained?'Saved baseline artifacts; no newly generated PDFs in this run.':`${count(evaluation.pdfChecked)??'Unknown'} PDFs checked; ${count(evaluation.pdfFailed)??'unknown'} PDF failures.`,completed:null,total:null});
+      set('compare',{data:report,kind:reportKind,state:attempted===null||passed===null?(reportFailed?'failed':'unknown'):attempted===0?'waiting':passed===attempted?'complete':'blocked',stateLabel:reportFailed?'Report job failed':attempted>0&&passed!==null&&passed<attempted?'Needs correction':'Recorded checks',metric:attempted===null||passed===null?'—':`${passed} / ${attempted}`,unit:'numerical checks passed',detail:'Numerical reference checks are separate from field-verified measurement accuracy.',completed:passed,total:attempted});
+      const approval=evaluation.productionReleaseApproved;
+      set('release',{data:report,kind:reportKind,state:approval===false?'blocked':'waiting',stateLabel:approval===false?'Candidate held':'Release unverified',metric:approval===true?'Candidate approval':'No candidate release',unit:'engineering changes',detail:approval===true?'An approval flag is recorded; no deployed candidate event is published. These gates apply to proposed product changes.':'No candidate release evidence is published in this run. These gates apply to engineering changes proposed by the workflow.'});
+    }
+    if(work&&summary) {
+      set('review',{data:work,kind:'work',state:summary.failed>0?'failed':summary.awaitingIndependentReview>0?'waiting':summary.independentlyReviewed>0?'complete':'waiting',stateLabel:summary.awaitingIndependentReview>0?'Awaiting review':'Recorded reviews',metric:`${summary.independentlyReviewed} / ${summary.workItems}`,unit:'questions reviewed',detail:`${summary.awaitingIndependentReview} awaiting independent review; ${summary.failed} failed tasks. Review is not implementation approval.`,completed:summary.independentlyReviewed,total:summary.workItems});
+      set('propose',{data:work,kind:'work',state:'waiting',stateLabel:'Proposal evidence',metric:String(summary.workItems),unit:'engineering questions',detail:`${summary.authorTasks} author task records; ${summary.validatedTasks} validated author/review outputs. These are not implemented fixes.`});
+      set('verify',{data:work,kind:'work',state:'waiting',stateLabel:'Awaiting candidate',metric:String(summary.completedFixes),unit:'completed fixes',detail:'Validated task outputs and peer reviews do not establish that a product change was implemented and verified.'});
+    }
+    for(const row of rows) {
+      if(!row.data)continue;
+      const time=timestamp(row.data),age=Date.now()-time;
+      if(journalErrors[row.kind]){row.state='unknown';row.stateLabel='Refresh failed';row.detail+=' Showing the last loaded record; current activity is unverified.';}
+      else if(!Number.isFinite(time)||age<0||age>STALE_MS){row.state='stale';row.stateLabel='Older / unverified';}
+    }
+    return rows;
+  }
+  function pipelineStations() {
+    const age=Date.now()-timestamp(pipeline),fresh=age>=0&&age<=HEARTBEAT_MS&&!journalErrors.pipeline;
+    return STATIONS.map(([id,label,unit])=>{
+      const stage=pipeline.stages.find(row=>row.id===id);let state=stageState(stage.status),stateLabel=title(stage.status),metric=stage.completed===null?'—':String(stage.completed),detail='Counts are recorded facts for this station, not a forecast.';
+      if(stage.total!==null)metric+=` / ${stage.total}`;
+      const stageAge=Date.now()-Date.parse(stage.updatedAt);
+      if(state==='running'&&(!fresh||!['running','in_progress'].includes(pipeline.status)||stageAge<0||stageAge>HEARTBEAT_MS)){state='stale';stateLabel='Activity unverified';detail='The last heartbeat cannot establish that this station is still running.';}
+      else if(state==='running')stateLabel='Running in heartbeat';
+      if(stage.code==='STEP_GROUPED'){state=fresh?'unknown':'stale';stateLabel=fresh?'Grouped execution':'Activity unverified';detail='A shared cycle step is observed. Exact station progress and counts are not published.';}
+      if(stage.code==='NO_AUTOMATIC_CODE_CHANGE'){state='skipped';stateLabel='Not automated';metric='—';detail='This run does not implement product code changes or release them. A separate candidate and its required checks are needed.';}
+      if(stage.code==='DETERMINISTIC_MONITOR_NO_INFERENCE'){state='skipped';stateLabel='Not scheduled';detail='This report-monitoring run does not request independent model review.';}
+      // This observer publishes Actions steps, not deployment attestations. A
+      // successful step or approval flag must never turn into a release claim.
+      if(id==='release'){state=stage.code==='NO_AUTOMATIC_CODE_CHANGE'?'skipped':'waiting';stateLabel=stage.code==='NO_AUTOMATIC_CODE_CHANGE'?'Not automated':'Release unverified';metric='No candidate release';detail='No verified candidate release event is published in this run. Proposed product changes are not automatically promoted; their checks and approvals remain separate.';}
+      if(journalErrors.pipeline){state='unknown';stateLabel='Refresh failed';detail+=' The last loaded record is retained; current activity is unverified.';}
+      return{id,label,unit:id==='release'?'engineering changes':stage.code==='STEP_GROUPED'?'count not published':unit,state,stateLabel,metric,detail,data:pipeline,kind:'pipeline',completed:id==='release'||stage.code==='STEP_GROUPED'?null:stage.completed,total:id==='release'||stage.code==='STEP_GROUPED'?null:stage.total,code:stage.code};
+    });
+  }
+  function renderPlantStations(rows) {
+    $('plant-stations').replaceChildren(...rows.map((row,index)=>{
+      const station=make('li','station');station.dataset.stage=row.id;station.dataset.state=row.state;station.dataset.runId=String(row.data?.run?.id||'');
+      const head=make('div','station-head'),state=make('span','station-state',row.stateLabel);state.dataset.state=row.state;head.append(make('span','station-number',String(index+1).padStart(2,'0')),state);
+      const metric=make('p','station-metric',row.metric);metric.append(make('span','station-unit',row.unit));
+      station.append(head,make('h3','',row.label),metric,make('p','station-detail',row.detail));
+      if(row.completed!==null&&row.total!==null&&row.total>0&&row.completed<=row.total){const meter=make('div','station-meter'),fill=make('div','station-meter-fill');fill.style.width=`${row.completed/row.total*100}%`;meter.setAttribute('aria-label',`${row.completed} of ${row.total} ${row.unit}`);meter.append(fill);station.append(meter);}
+      if(row.data)station.append(make('span','station-kind',evidenceKind(row.data,row.kind)));
+      if(row.code)station.append(make('code','station-code',row.code));
+      station.append(provenance(row.data));
+      return station;
+    }));
+  }
+  function renderPlantJobs() {
+    const records=[['monitor','Scheduled report monitor',monitor],['status','Report reference batch',snapshot],['qualification','Subscription qualification',qualification],['recovery','Targeted route recovery',recovery],['work','Engineering questions',work]].filter(([, ,data])=>data).sort((a,b)=>timestamp(b[2])-timestamp(a[2]));
+    if(!records.length){$('plant-jobs').replaceChildren(make('li','plant-job','No finished job evidence has been loaded.'));return;}
+    $('plant-jobs').replaceChildren(...records.map(([kind,label,data])=>{
+      const item=make('li','plant-job');item.dataset.journal=kind;item.dataset.runId=String(data.run?.id||'');
+      const top=make('div','job-top'),badge=make('span','badge',journalErrors[kind]?'Refresh failed':`Recorded ${title(data.run?.pipelineResult||'outcome unreported')}`);badge.dataset.kind=journalErrors[kind]?'review':data.run?.pipelineResult==='success'?'complete':'failed';top.append(make('h3','',label),badge);
+      let detail='Counts not reported.';
+      if(kind==='status'||kind==='monitor'){const e=data.evaluation||{};detail=e.evidenceMode==='retained-baseline'?`${count(e.retainedCustomerPDFs)??'Unknown'} retained PDFs; 0 newly generated. ${count(e.diagnosticPasses)??'?'} / ${count(e.attempted)??'?'} numerical checks passed.`:`${count(e.generatedCustomerPDFs)??'Unknown'} generated PDFs; ${count(e.diagnosticPasses)??'?'} / ${count(e.attempted)??'?'} numerical checks passed.`;}
+      else if(kind==='work'){const s=data.summary;detail=`${s.workItems} questions · ${s.validatedTasks} validated task outputs · ${s.independentlyReviewed} independently reviewed · ${s.completedFixes} completed fixes.`;}
+      else{const s=data.summary;detail=`${s.attemptedCount} attempted · ${s.validCount} valid contributions · ${s.reviewedCount} reviews completed.`;}
+      item.append(top,make('p','job-detail',detail),make('span','station-kind',evidenceKind(data,kind)),provenance(data,'job-links'));
+      if(journalErrors[kind])item.append(make('p','secondary','Last loaded evidence retained. This journal could not refresh.'));
+      return item;
+    }));
+  }
+  function renderPlant() {
+    const hasPipeline=Boolean(pipeline),error=journalErrors.pipeline;
+    if(lastChecked){$('plant-last-checked').dateTime=new Date(lastChecked).toISOString();$('plant-last-checked').textContent=formatTime(lastChecked);}
+    const failed=Object.values(journalErrors).filter(error=>error&&error.status!==404).length,missing=Object.values(journalErrors).filter(error=>error?.status===404).length;
+    $('plant-freshness').textContent=`Refreshes every 60 seconds while visible. ${failed||missing?`${failed} failed reads; ${missing} of 6 journals not yet published. Retained evidence is identified.`:'All 6 journal reads succeeded.'}`;
+    if(!lastChecked)$('plant-freshness').textContent='Checking six public journals; refreshes every 60 seconds while visible.';
+    if(pipelineWarning||monitorWarning)$('plant-freshness').textContent+=' '+[pipelineWarning,monitorWarning].filter(Boolean).join(' ');
+    if(hasPipeline) {
+      const time=timestamp(pipeline),age=Date.now()-time,fresh=age>=0&&age<=HEARTBEAT_MS&&!error,active=['running','in_progress'].includes(pipeline.status);
+      $('plant-mode').textContent=error?'Last loaded pipeline':active&&fresh?'Observed run':'Recorded pipeline';$('plant-mode').dataset.kind=error?'review':active?(fresh?'running':'review'):stageState(pipeline.status);
+      $('plant-status').textContent=error?'Live progress could not refresh. The last loaded pipeline is retained; current activity is unverified.':active&&!fresh?'The pipeline heartbeat is old or ahead of this device. Current activity is unverified.':active?`Run #${pipeline.run.id} was active in its latest heartbeat. Grouped steps do not identify an exact station.`:`Run #${pipeline.run.id}: ${title(pipeline.status)} in the last published record. This is a recorded result, not a claim that work is running now.`;
+      $('plant-status').dataset.state=error||active&&!fresh?'stale':stageState(pipeline.status);
+      wireEvidence($('plant-run'),pipeline.run.url,`Run #${pipeline.run.id} · attempt ${pipeline.run.attempt}`);
+      wireEvidence($('plant-source'),`https://github.com/musabtheone11/roof-measure/commit/${pipeline.sourceRevision}`,pipeline.sourceRevision.slice(0,12));$('plant-source').title=pipeline.sourceRevision;
+      $('plant-heartbeat').textContent=`Tick ${pipeline.heartbeatSequence} · ${sourceAge(pipeline)}`;
+      $('plant-source-note').textContent=`${evidenceKind(pipeline,'pipeline')}. Stations below follow this one observed run. Completed cohort records remain separate underneath.`;
+      wireEvidence($('plant-evidence'),pipeline.reportArtifact?.available?pipeline.reportArtifact.url:null,pipeline.reportArtifact?.available?'Open run evidence ↗':'Run evidence not yet published');
+      renderPlantStations(pipelineStations());
+    } else {
+      $('plant-mode').textContent='Recorded station evidence';$('plant-mode').dataset.kind='queued';
+      $('plant-status').textContent=lastChecked?(error?.status===404?'No live pipeline journal is published. Each station shows its own latest recorded evidence; current activity is unverified.':'Live pipeline status is unavailable. Each station retains its separate recorded evidence; current activity is unverified.'):'Checking the published workflow and station evidence…';$('plant-status').dataset.state=lastChecked?'unknown':'waiting';
+      $('plant-heartbeat').textContent='No live progress ticks published';
+      $('plant-source-note').textContent='These station counts come from different runs, not one shared batch. Synthetic report checks, engineering outputs and field-verified work must not be treated as equivalent.';
+      renderPlantStations(recordedStations());
+    }
+    $('report-plant').dataset.mode=hasPipeline?'pipeline':'recorded';
+    renderPlantJobs();
+  }
+
   function schedule() {
     clearTimeout(timer);if(document.visibilityState!=='visible')return;
     timer=setTimeout(refresh,Math.max(0,POLL_MS-(Date.now()-lastAttempt)));
@@ -233,7 +422,7 @@
   async function refresh() {
     if(inFlight)return;
     if(document.visibilityState!=='visible'){schedule();return;}
-    inFlight=true;lastAttempt=Date.now();$('refresh').disabled=true;$('refresh').textContent='Refreshing…';
+    inFlight=true;lastAttempt=Date.now();$('refresh').disabled=true;$('refresh').textContent='Refreshing…';renderPlant();
     async function read(url,validate) {
       const response=await fetch(url,{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',signal:AbortSignal.timeout(15_000)});
       if(!response.ok){const error=new Error(`HTTP ${response.status}`);error.status=response.status;throw error;}
@@ -241,18 +430,22 @@
     }
     try {
       await Promise.allSettled([
-        read(STATUS_URL,checkedStatus).then(data=>{snapshot=data;renderSnapshot();}).catch(error=>{
+        read(STATUS_URL,checkedStatus).then(data=>{journalErrors.status=null;snapshot=data;renderSnapshot();}).catch(error=>{
+          journalErrors.status=error;
           if(snapshot)renderSnapshot();else {$('agents').setAttribute('aria-busy','false');$('empty').hidden=false;$('empty-title').textContent='Agent status is unavailable';$('empty-detail').textContent='Refresh to try again, or open the cloud workflow to inspect its latest run.';}
           notice(`Could not refresh public status${/^HTTP \d{3}$/.test(error.message)?` (${error.message})`:''}. ${snapshot?'The last successfully loaded record remains below; current activity is unverified.':'No model activity has been loaded. Open the cloud workflow or try Refresh status.'}`,'error');
         }),
-        read(QUALIFICATION_URL,checkedQualification).then(data=>{qualification=data;renderQualification();}).catch(renderQualification),
-        read(WORK_URL,checkedWork).then(data=>{work=data;renderWork();}).catch(renderWork),
-        read(RECOVERY_URL,checkedRecovery).then(data=>{recovery=data;renderRecovery();}).catch(renderRecovery)
+        read(QUALIFICATION_URL,checkedQualification).then(data=>{journalErrors.qualification=null;qualification=data;renderQualification();}).catch(error=>{journalErrors.qualification=error;renderQualification(error);}),
+        read(WORK_URL,checkedWork).then(data=>{journalErrors.work=null;work=data;renderWork();}).catch(error=>{journalErrors.work=error;renderWork(error);}),
+        read(RECOVERY_URL,checkedRecovery).then(data=>{journalErrors.recovery=null;recovery=data;renderRecovery();}).catch(error=>{journalErrors.recovery=error;renderRecovery(error);}),
+        read(PIPELINE_URL,checkedPipeline).then(data=>{journalErrors.pipeline=null;pipelineWarning=progressRejection(pipeline,data,true);if(!pipelineWarning)pipeline=data;}).catch(error=>{journalErrors.pipeline=error;}),
+        read(MONITOR_URL,checkedMonitor).then(data=>{journalErrors.monitor=null;monitorWarning=progressRejection(monitor,data);if(!monitorWarning)monitor=data;}).catch(error=>{journalErrors.monitor=error;})
       ]);
-    }finally {inFlight=false;$('refresh').disabled=false;$('refresh').textContent='Refresh status';schedule();}
+    }finally {lastChecked=Date.now();renderPlant();inFlight=false;$('refresh').disabled=false;$('refresh').textContent='Refresh status';schedule();}
   }
   $('refresh').addEventListener('click',refresh);$('filters').addEventListener('submit',event=>event.preventDefault());
   for(const id of ['search','team','status'])$(id).addEventListener(id==='search'?'input':'change',renderCards);
-  document.addEventListener('visibilitychange',schedule);
+  document.addEventListener('visibilitychange',()=>{renderPlant();schedule();});
+  renderPlant();
   refresh();
 })();

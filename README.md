@@ -13,6 +13,10 @@ A self-contained roof measurement and takeoff tool, like Roofr Measurements or E
 4. **Plan-first report** with an original grayscale Diversity Contracting layout, vector plan and keyed measurement schedules.
 5. **Save / export**: save roofs in the browser, export CSV or JSON, import JSON.
 
+## Report operations
+
+Open [Agent activity](agents.html) for the visual report plant: generation, measurement comparisons, independent model review, proposals, verification and release. It refreshes actual execution records once a minute and keeps each report batch's source and evidence links visible. Numeric reports run on a best-effort half-hour schedule; bounded APINEX investigations run every six hours. See [operations and controls](docs/CONTINUOUS_REPORT_OPERATIONS.md).
+
 ## The report
 
 **Generate roof report** opens the generated PDF inside the app. The optional **Preview report**, **Print report** and **Download report** controls (panel 6) use the same PDF: Print sends that file to the print dialog, Download saves it. US Letter, grayscale, vector (selectable text), with the Diversity Contracting logo. The sheets are built from the selected job's own address, geometry and quantities:
@@ -39,7 +43,7 @@ The "Recommended" waste in the materials list is computed the way Roofr does it,
 
 ## Auto-trace (no hand tracing)
 
-**Auto-trace roof** (panel 2, after *Get roof data*) builds the whole measurement automatically. It downloads Google's building mask and roof height model for the house (10 cm per pixel), assigns every roof pixel to one of Google's roof planes, turns the planes into facets with straight edges snapped to the building's axis and 45-degree diagonals, and classifies every edge as eave, rake, ridge, hip, valley, step flashing, wall flashing or transition from the plane geometry. Outbuildings inside the frame (sheds, detached garages) are traced as separate structures. One auto-trace costs about 10 cents of Google API usage. You can still adjust any facet or line afterwards with the normal tools.
+**Generate roof report** runs tracing automatically. For a separate trace, **Auto-trace roof** is available under Advanced tools (panel 2, after *Get roof data*). It downloads Google's building mask and roof height model for the house (10 cm per pixel), assigns every roof pixel to one of Google's roof planes, turns the planes into facets with straight edges snapped to the building's axis and 45-degree diagonals, and classifies every edge as eave, rake, ridge, hip, valley, step flashing, wall flashing or transition from the plane geometry. Outbuildings inside the frame (sheds, detached garages) are traced as separate structures. One auto-trace costs about 10 cents of Google API usage. You can still adjust any facet or line afterwards with the normal tools.
 
 Tested on 50 random Jacksonville houses; see `reports/_batch_results.json` for the numbers.
 
@@ -157,20 +161,15 @@ You need one Google Maps Platform API key.
    - Maps Static API (the satellite photo on the report cover)
    - Places API (New) (address suggestions; without it the suggestions come from Esri's free geocoder)
 3. **APIs & Services > Credentials > Create credentials > API key.** Click the key, set *API restrictions* to the APIs above. Leave *Website restrictions* at "None" if you open the HTML file directly by double-clicking it (browsers send no referrer for local files).
-4. Double-click `index.html`, paste the key into the *Google Maps API key* box, click **Save**.
+4. Open the app, expand **Map setup & API key**, paste the key and click **Save**.
 
 The key is stored only in your browser's local storage. It is never written into downloaded reports.
 
 ## Daily use
 
-1. Start typing the address. Suggestions appear under the box after the first few characters, nearest to the map area first. Pick one with the mouse or the arrow keys and Enter, or type the full address and press Go. The map jumps to the house at street-level zoom.
-   - **No address?** Double-click the house on the map to lock it in. Or press **Pick on map** and click the house. You can also move the map with the arrow keys (Shift for small steps) until the red + sits on the roof, then press Enter or **Lock center**. Esc cancels.
-   - The locked house gets a red pin. Drag the pin to move it. The address box fills in from Google's nearest street address. If there is none, it shows the coordinates.
-2. Click **Get roof data**. Read off total area, squares, and main pitch. Click *Use X/12 as default pitch*. Uncheck *Show planes on map* to see the roof clearly.
-3. Pick the **Facet** tool, click around each roof plane. Double-click, press Enter, or click the first corner to close. Points snap to existing corners so adjacent facets share edges.
-4. Trace **Ridge / Hip / Valley / Eave / Rake** lines on top for linear footage. Those drive the starter, ice and water, cap, drip edge and valley quantities on the report.
-5. Adjust pitch per facet in the Facets list if some planes differ.
-6. Set the waste factor, type the customer name, and click **Preview report**, **Print report** or **Download report** (all three are the same PDF).
+Enter the property address and press **Generate roof report** (or Enter). The app resolves the address, gets accepted roof data and dated imagery, traces the roof and opens the PDF automatically. Use **Save PDF** or **Print** in the preview. Required reviews remain visible before export.
+
+For manual corrections, imports, permits, separate source lookups or scanning other structures, expand **Advanced tools**. To select a house without an address, use **Pick on map** or double-click its roof, then press **Generate roof report**. Finish or cancel any in-progress drawing before generating. Existing geometry at the same location is preserved.
 
 Keyboard: `S` select, `F` facet, `E` eave, `V` valley, `H` hip, `R` ridge, `K` rake, `W` wall flashing, `T` step flashing, `N` transition, `P` parapet, `U` unspecified, `Enter` finish, `Backspace` undo point, `Esc` cancel, `Delete` remove selected.
 
