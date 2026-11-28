@@ -315,6 +315,20 @@
     if(data.reportArtifact?.available===true){const evidence=make('a','station-evidence');wireEvidence(evidence,data.reportArtifact.url,'Evidence ↗');out.append(evidence);}
     return out;
   }
+  function comparisonCounts(evaluation) {
+    const attempted=count(evaluation?.attempted),passed=count(evaluation?.diagnosticPasses);
+    return attempted!==null&&attempted<=1000000&&passed!==null&&passed<=attempted?{attempted,passed,needsReview:attempted-passed}:null;
+  }
+  function comparisonSummary(evaluation,result) {
+    let summary=`${evaluation.evidenceMode==='retained-baseline'?'Retained baseline. ':''}${result.attempted} cases processed. ${result.needsReview} of ${result.attempted} cases need review.`;
+    const checked=count(evaluation.pdfChecked),failed=count(evaluation.pdfFailed);
+    if(checked===null||failed===null||failed>checked||checked>result.attempted)return summary+' PDF results are not published.';
+    if(checked===result.attempted&&checked>0&&failed===0)return summary+` All ${checked} PDFs passed.`;
+    return summary+` ${checked} of ${result.attempted} PDFs checked. ${failed} PDF checks failed.`;
+  }
+  function matchingMonitor() {
+    return monitor&&monitor.run.id===pipeline.run.id&&monitor.run.attempt===pipeline.run.attempt&&monitor.sourceRevision===pipeline.sourceRevision&&monitor.workflow===pipeline.workflow?monitor:null;
+  }
   function recordedStations() {
     const report=reportEvidence(),reportKind=report===monitor?'monitor':'status',evaluation=report?.evaluation||{},summary=work?.summary;
     const rows=STATIONS.map(([id,label,unit])=>({id,label,unit,state:'unknown',stateLabel:'No evidence',metric:'—',detail:'No station evidence has been published.',data:null,kind:null,completed:null,total:null}));
@@ -323,7 +337,7 @@
     if(report) {
       const isRetained=evaluation.evidenceMode==='retained-baseline',reportFailed=['failure','failed','cancelled'].includes(report.run?.pipelineResult)||evaluation.status==='cycle-unavailable';
       set('generate',{data:report,kind:reportKind,state:reportFailed?'failed':isRetained?'waiting':generated===null?'unknown':generated>0?'complete':'waiting',stateLabel:reportFailed?'Report job failed':isRetained?'Retained baseline':'Recorded result',metric:isRetained?String(retained??'—'):String(generated??'—'),unit:isRetained?'retained PDFs':'generated PDFs',detail:isRetained?'Saved baseline artifacts; no newly generated PDFs in this run.':`${count(evaluation.pdfChecked)??'Unknown'} PDFs checked; ${count(evaluation.pdfFailed)??'unknown'} PDF failures.`,completed:null,total:null});
-      set('compare',{data:report,kind:reportKind,state:attempted===null||passed===null?(reportFailed?'failed':'unknown'):attempted===0?'waiting':passed===attempted?'complete':'blocked',stateLabel:reportFailed?'Report job failed':attempted>0&&passed!==null&&passed<attempted?'Needs correction':'Recorded checks',metric:attempted===null||passed===null?'—':`${passed} / ${attempted}`,unit:'numerical checks passed',detail:'Numerical reference checks are separate from field-verified measurement accuracy.',completed:passed,total:attempted});
+      set('compare',{data:report,kind:reportKind,state:attempted===null||passed===null?(reportFailed?'failed':'unknown'):attempted===0?'waiting':passed===attempted?'complete':'blocked',stateLabel:reportFailed?'Report job failed':attempted>0&&passed!==null&&passed<attempted?'Needs correction':'Recorded checks',metric:attempted===null||passed===null?'—':`${passed} / ${attempted}`,unit:'numerical checks passed',detail:comparisonCounts(evaluation)?comparisonSummary(evaluation,comparisonCounts(evaluation)):'Pass and review counts are not published.',completed:passed,total:attempted});
       const approval=evaluation.productionReleaseApproved;
       set('release',{data:report,kind:reportKind,state:approval===false?'blocked':'waiting',stateLabel:approval===false?'Candidate held':'Release unverified',metric:approval===true?'Candidate approval':'No candidate release',unit:'engineering changes',detail:approval===true?'An approval flag is recorded; no deployed candidate event is published. These gates apply to proposed product changes.':'No candidate release evidence is published in this run. These gates apply to engineering changes proposed by the workflow.'});
     }
@@ -354,8 +368,19 @@
       // This observer publishes Actions steps, not deployment attestations. A
       // successful step or approval flag must never turn into a release claim.
       if(id==='release'){state=stage.code==='NO_AUTOMATIC_CODE_CHANGE'?'skipped':'waiting';stateLabel=stage.code==='NO_AUTOMATIC_CODE_CHANGE'?'Not automated':'Release unverified';metric='No candidate release';detail='No verified candidate release event is published in this run. Proposed product changes are not automatically promoted; their checks and approvals remain separate.';}
+      let displayUnit=id==='compare'?'checks processed':unit,completed=stage.completed,total=stage.total;
+      if(id==='compare'&&pipeline.final===true&&['complete','completed','failed','blocked'].includes(stage.status)&&stage.code!=='STEP_GROUPED') {
+        const report=matchingMonitor(),inline=pipeline.evaluation,evaluation=inline??report?.evaluation,result=comparisonCounts(evaluation);
+        if(result) {
+          metric=`${result.passed} / ${result.attempted}`;displayUnit=evaluation.evidenceMode==='retained-baseline'?'retained numerical checks passed':'numerical checks passed';completed=result.passed;total=result.attempted;
+          detail=comparisonSummary(evaluation,result);
+          const pdfFailure=count(evaluation.pdfFailed)>0&&count(evaluation.pdfChecked)!==null&&evaluation.pdfFailed<=evaluation.pdfChecked&&evaluation.pdfChecked<=result.attempted;
+          stateLabel=result.needsReview?'Needs review':pdfFailure?'PDF checks failed':state==='complete'?'Numerical checks passed':'Review required';
+          if(!inline&&journalErrors.monitor){state='unknown';stateLabel='Evaluation refresh failed';detail+=' The last same-run evaluation is retained.';}
+        } else detail='Processed check counts are shown. Final pass and review counts are not published for this execution.';
+      }
       if(journalErrors.pipeline){state='unknown';stateLabel='Refresh failed';detail+=' The last loaded record is retained; current activity is unverified.';}
-      return{id,label,unit:id==='release'?'engineering changes':stage.code==='STEP_GROUPED'?'count not published':unit,state,stateLabel,metric,detail,data:pipeline,kind:'pipeline',completed:id==='release'||stage.code==='STEP_GROUPED'?null:stage.completed,total:id==='release'||stage.code==='STEP_GROUPED'?null:stage.total,code:stage.code};
+      return{id,label,unit:id==='release'?'engineering changes':stage.code==='STEP_GROUPED'?'count not published':displayUnit,state,stateLabel,metric,detail,data:pipeline,kind:'pipeline',completed:id==='release'||stage.code==='STEP_GROUPED'?null:completed,total:id==='release'||stage.code==='STEP_GROUPED'?null:total,code:stage.code};
     });
   }
   function renderPlantStations(rows) {

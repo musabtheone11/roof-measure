@@ -173,6 +173,57 @@ try {
   responses.monitor={status:200,body:resumedBatch};await refresh(page);
   checks.push('The separate zero-inference monitor supplies recent report counts without replacing roster/work; failed or contradictory monitor records retain accepted evidence and fail closed.');
 
+  // Focused comparison regression: progress is processed work, not pass count.
+  const savedMonitor=responses.monitor;
+  const completedComparison=pipeline({status:'complete',final:true,run:{...pipeline().run,pipelineResult:'success'},evaluation:{status:'review-required',attempted:30,diagnosticPasses:14,pdfChecked:30,pdfFailed:0}});
+  completedComparison.stages[0]={...completedComparison.stages[0],status:'complete',completed:30,total:30,code:'REPORTS_GENERATED'};
+  completedComparison.stages[1]={...completedComparison.stages[1],status:'failed',completed:30,total:30,code:'DIAGNOSTIC_REVIEW_REQUIRED'};
+  completedComparison.stages[2]={...completedComparison.stages[2],status:'skipped',completed:0,total:0,code:'DETERMINISTIC_MONITOR_NO_INFERENCE'};
+  const sameMonitor=monitor({workflow:completedComparison.workflow,sourceRevision:completedComparison.sourceRevision,run:clone(completedComparison.run),reportArtifact:{available:true,url:completedComparison.run.url+'#artifacts'},evaluation:{...monitor().evaluation,attempted:30,diagnosticPasses:9,generatedCustomerPDFs:30,pdfChecked:30,pdfFailed:0}});
+  responses.monitor={status:200,body:sameMonitor};
+  await isolatedPipeline(completedComparison,async final=>{
+    const compare=station(final,'compare');
+    assert.match(await compare.locator('.station-metric').innerText(),/^14\s*\/\s*30\s*numerical checks passed$/);
+    assert.match(await compare.locator('.station-detail').innerText(),/30 cases processed\. 16 of 30 cases need review\. All 30 PDFs passed\./);
+    assert.equal(await compare.locator('.station-state').innerText(),'Needs review');
+    assert.equal(await compare.locator('.station-meter').getAttribute('aria-label'),'14 of 30 numerical checks passed');
+    assert.equal(await final.locator('#agents .agent-card').count(),51);
+    await compare.screenshot({path:path.join(artifacts,'comparison-passes-desktop.png')});
+    await final.setViewportSize({width:390,height:844});await noClipping(final);await compare.screenshot({path:path.join(artifacts,'comparison-passes-mobile.png')});
+  });
+  const pdfFailure=clone(completedComparison);pdfFailure.evaluation={...pdfFailure.evaluation,diagnosticPasses:30,pdfChecked:28,pdfFailed:2};pdfFailure.stages[1].completed=28;
+  await isolatedPipeline(pdfFailure,async final=>{
+    const compare=station(final,'compare');assert.match(await compare.locator('.station-metric').innerText(),/^30\s*\/\s*30\s*numerical checks passed$/);
+    assert.equal(await compare.locator('.station-state').innerText(),'PDF checks failed');assert.equal(await compare.getAttribute('data-state'),'failed');
+    assert.match(await compare.locator('.station-detail').innerText(),/0 of 30 cases need review\. 28 of 30 PDFs checked\. 2 PDF checks failed\./);
+  });
+  const monitorFallback=clone(completedComparison);delete monitorFallback.evaluation;
+  await isolatedPipeline(monitorFallback,async final=>assert.match(await station(final,'compare').locator('.station-metric').innerText(),/^9\s*\/\s*30\s*numerical checks passed$/));
+  for(const mutate of [m=>{m.run.id='77777';m.run.url=`https://github.com/${REPOSITORY}/actions/runs/77777`;m.reportArtifact.url=m.run.url+'#artifacts';},m=>{m.run.attempt=2;},m=>{m.sourceRevision='b'.repeat(40);},m=>{m.workflow='roof-monitor.yml';}]) {
+    const mismatch=clone(sameMonitor);mutate(mismatch);responses.monitor={status:200,body:mismatch};
+    await isolatedPipeline(monitorFallback,async final=>{
+      const compare=station(final,'compare');assert.match(await compare.locator('.station-metric').innerText(),/^30\s*\/\s*30\s*checks processed$/);
+      assert.doesNotMatch(await compare.locator('.station-metric').innerText(),/passed/,'Other executions cannot supply this run’s pass counts.');
+    });
+  }
+  responses.monitor={status:200,body:sameMonitor};
+  const missingEvaluation=clone(completedComparison);missingEvaluation.evaluation={attempted:null,diagnosticPasses:null,pdfChecked:null,pdfFailed:null};
+  await isolatedPipeline(missingEvaluation,async final=>assert.match(await station(final,'compare').locator('.station-metric').innerText(),/^30\s*\/\s*30\s*checks processed$/));
+  const runningComparison=clone(completedComparison);runningComparison.final=false;runningComparison.status='running';runningComparison.run.pipelineResult='in_progress';runningComparison.stages[1]={...runningComparison.stages[1],status:'running',completed:11,code:'INDEPENDENT_NUMERICAL_CHECKS'};
+  await isolatedPipeline(runningComparison,async running=>{
+    assert.match(await station(running,'compare').locator('.station-metric').innerText(),/^11\s*\/\s*30\s*checks processed$/);
+    assert.equal(await station(running,'compare').getAttribute('data-state'),'running');
+  });
+  const groupedComparison=clone(completedComparison);groupedComparison.stages[1]={...groupedComparison.stages[1],status:'waiting',completed:null,total:null,code:'STEP_GROUPED'};
+  await isolatedPipeline(groupedComparison,async grouped=>assert.match(await station(grouped,'compare').locator('.station-metric').innerText(),/^—\s*count not published$/));
+  const retainedComparison=clone(completedComparison);retainedComparison.evaluation.evidenceMode='retained-baseline';
+  await isolatedPipeline(retainedComparison,async retained=>{
+    assert.match(await station(retained,'compare').locator('.station-metric').innerText(),/retained numerical checks passed/);
+    assert.match(await station(retained,'compare').locator('.station-detail').innerText(),/^Retained baseline\./);
+  });
+  responses.monitor=savedMonitor;
+  checks.push('Final comparison separates inline geometry passes and review cases from processed work and PDF failures; bound monitor fallback, running, grouped, missing and retained states remain honest.');
+
   const live=pipeline();
   live.stages[0]={...live.stages[0],status:'complete',completed:48,total:48,code:'GENERATED_SYNTHETIC_REPORTS'};
   live.stages[1]={...live.stages[1],status:'running',completed:11,total:48,code:'INDEPENDENT_NUMERICAL_CHECKS'};

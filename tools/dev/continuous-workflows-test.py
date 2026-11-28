@@ -46,6 +46,7 @@ for name, doc in [('roof-cloud.yml', cloud), ('roof-monitor.yml', monitor)]:
         assert 'roof-cloud-state-' not in str(doc)
         assert cycle['env']['ROOF_CLOUD_MODEL_MODE'] == 'deterministic-monitoring'
         assert cycle['env']['ROOF_CLOUD_PAID_ALLOWED'] == 'false'
+        assert '--count 30 --seed' in cycle['run']  # Two batches account for the 60-per-hour target.
         assert generation['env']['STATE_DIR'] == '.monitor-state'
         assert watch['env']['ROOF_PIPELINE_WORKFLOW'] == name
         status = next(x for x in publisher['steps'] if 'publish-status --cycle' in x.get('run', ''))

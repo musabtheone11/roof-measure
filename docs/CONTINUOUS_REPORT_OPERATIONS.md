@@ -4,7 +4,7 @@ The Agent activity page is the operations board. Its connected stations show rep
 
 ```mermaid
 flowchart LR
-  S[Scheduled batch] --> G[Generate 12 synthetic roofs and reports]
+  S[Scheduled batch] --> G[Generate 30 synthetic roofs and reports]
   G --> C[Compare actual tracer with analytic references]
   C --> P[Read back PDF quantities and pages]
   P --> A[Qualified APINEX author]
@@ -22,7 +22,7 @@ flowchart LR
 
 ## What runs automatically
 
-- **Every 30 minutes at :23 and :53 UTC:** `roof-monitor.yml` generates 12 representative synthetic cases, runs the real tracer, compares with independently calculated references, creates report PDFs and checks their text/quantities/page properties. It receives no APINEX key and cannot invoke a model. Report bundles are retained for seven days.
+- **Every 30 minutes at :23 and :53 UTC**, `roof-monitor.yml` generates 30 synthetic roof reports per batch, for a target of 60 reports per hour. The verifier compares the tracer's measurements against independently calculated references and checks the resulting PDF. Report bundles are retained for seven days.
 - **Every six hours at 00:07, 06:07, 12:07 and 18:07 UTC:** `roof-cloud.yml` assigns at most two development questions to qualified APINEX authors and independent critics, with at most four new model requests. The weekly Sunday 04:17 UTC model qualification remains separate. Existing provider, concurrency, runtime and allowance limits remain authoritative; the paid wallet cap stays $20 per rolling week.
 - **While a batch runs:** a separate observer polls actual Actions steps every 45 seconds, publishing bounded, sanitized progress without model text, credentials or account data. The visible board refreshes once a minute. Grouped steps have unknown individual counts until final evidence exists.
 
