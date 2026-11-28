@@ -13,6 +13,10 @@ A self-contained roof measurement and takeoff tool, like Roofr Measurements or E
 4. **Plan-first report** with an original grayscale Diversity Contracting layout, vector plan and keyed measurement schedules.
 5. **Save / export**: save roofs in the browser, export CSV or JSON, import JSON.
 
+## Report operations
+
+Open [Agent activity](agents.html) for the visual report plant: generation, measurement comparisons, independent model review, proposals, verification and release. It refreshes actual execution records once a minute and keeps each report batch's source and evidence links visible. Numeric reports run on a best-effort half-hour schedule; bounded APINEX investigations run every six hours. See [operations and controls](docs/CONTINUOUS_REPORT_OPERATIONS.md).
+
 ## The report
 
 **Generate roof report** opens the generated PDF inside the app. The optional **Preview report**, **Print report** and **Download report** controls (panel 6) use the same PDF: Print sends that file to the print dialog, Download saves it. US Letter, grayscale, vector (selectable text), with the Diversity Contracting logo. The sheets are built from the selected job's own address, geometry and quantities:

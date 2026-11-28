@@ -1,0 +1,43 @@
+# Report plant operations
+
+The Agent activity page is the operations board. Its connected stations show report generation, comparison, independent review, proposed fixes, candidate verification and release. Live states come from observed GitHub Actions jobs; completed counts come from retained report artifacts. Each historical cohort keeps its own run and source date.
+
+```mermaid
+flowchart LR
+  S[Scheduled batch] --> G[Generate 12 synthetic roofs and reports]
+  G --> C[Compare actual tracer with analytic references]
+  C --> P[Read back PDF quantities and pages]
+  P --> A[Qualified APINEX author]
+  A --> R[Independent model critic]
+  R -->|Revise or reject| A
+  R -->|Evidence ready| I[Engineering implementation]
+  I --> V[Independent tests and visual inspection]
+  V -->|Failed| I
+  V --> H[Repository release policy]
+  H --> M[Monitor next batch]
+  C -->|Confirmed failure| A
+  H -->|Incident| B[Rollback to verified revision]
+  B --> M
+```
+
+## What runs automatically
+
+- **Every 30 minutes at :23 and :53 UTC:** `roof-monitor.yml` generates 12 representative synthetic cases, runs the real tracer, compares with independently calculated references, creates report PDFs and checks their text/quantities/page properties. It receives no APINEX key and cannot invoke a model. Report bundles are retained for seven days.
+- **Every six hours at 00:07, 06:07, 12:07 and 18:07 UTC:** `roof-cloud.yml` assigns at most two development questions to qualified APINEX authors and independent critics, with at most four new model requests. The weekly Sunday 04:17 UTC model qualification remains separate. Existing provider, concurrency, runtime and allowance limits remain authoritative; the paid wallet cap stays $20 per rolling week.
+- **While a batch runs:** a separate observer polls actual Actions steps every 45 seconds, publishing bounded, sanitized progress without model text, credentials or account data. The visible board refreshes once a minute. Grouped steps have unknown individual counts until final evidence exists.
+
+GitHub schedules are best effort. Shared concurrency preserves running jobs and can coalesce pending ticks. The board shows observed timestamps and marks expired heartbeats stale; it does not imply a daemon or guaranteed execution at every scheduled time.
+
+## Financial state and review authority
+
+The numeric workflow is separate from the model workflow. Its ephemeral store never becomes a financial checkpoint. Model jobs continue restoring their exact predecessor from `roof-cloud.yml` and retaining protected state for 90 days. Missing or uncertain model checkpoints remain blockers; they are never skipped based on an operation label.
+
+Model outputs are advisory. A completed author/reviewer task is not an implemented fix. Candidate verification and release stay inactive until actual change, independent verification and repository approval evidence exists. Model agreement cannot certify real-property measurements or override failed checks or usage limits.
+
+## Evidence and controls
+
+Every generated case retains seed, property group, source hashes, tracer output, analytic comparison and report artifacts. Development, validation and holdout rules remain enforced by the existing runtime. Synthetic references establish known geometry for regression checks; generated PDFs are outputs under test, and fresh seeds do not establish before/after improvement. Field accuracy requires independent real-property measurements.
+
+The public journals keep numeric monitoring, model qualification, route recovery, engineering work and full-roster history separate. Links on the board open exact Actions runs and their downloadable artifacts. Failure and revision paths remain visible. Live progress has no release authority.
+
+Use GitHub Actions **Disable workflow** to pause a schedule, **Enable workflow** to resume, and **Run workflow** for a bounded batch. Allow running model work to checkpoint before pausing. Cancel numeric jobs safely if necessary. Roll back by reverting the deployment commit and restoring the previously verified immutable runtime pin; do not rewrite financial journals or delete uncertain reservations.

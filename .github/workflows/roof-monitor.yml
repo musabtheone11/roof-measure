@@ -1,0 +1,154 @@
+name: Scheduled roof report comparisons
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/roof-monitor.yml, .github/workflows/roof-cloud.yml]
+  schedule:
+    - cron: '23,53 * * * *'
+  workflow_dispatch:
+    inputs:
+      case_seed:
+        description: Optional reproducible synthetic case seed
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+  actions: read
+
+# Share capacity with model jobs without entering their financial lineage.
+# GitHub can coalesce pending ticks; timestamps show actual executions.
+concurrency:
+  group: roof-cloud-shared-ledger
+  cancel-in-progress: false
+
+jobs:
+  generate-review-and-retain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      source_revision: ${{ steps.source.outputs.revision }}
+      browser_status: ${{ steps.browser.outcome }}
+      report_artifact_id: ${{ steps.reports.outputs.artifact-id }}
+    env:
+      STATE_DIR: .monitor-state
+      OUTPUT_DIR: cloud-output
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 898618b3448f8288dcb6791b0741b2e5731fdb25
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Freeze source revision
+        id: source
+        run: |
+          echo "ROOF_SOURCE_REVISION=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Install pinned dependencies
+        run: |
+          npm ci --ignore-scripts
+          npm ci --prefix bench --ignore-scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install real browser and PDF inspection tools
+        run: |
+          npx playwright install --with-deps chromium
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          node -e "console.log('CHROMIUM_PATH='+require('playwright').chromium.executablePath())" >> "$GITHUB_ENV"
+      - name: Exercise the actual application PDF and ZIP workflow
+        id: browser
+        continue-on-error: true
+        run: node tools/dev/source-review-delivery-test.mjs
+      - name: Generate cases, run the application and independently review reports
+        id: cycle
+        continue-on-error: true
+        env:
+          ROOF_CLOUD_MODEL_MODE: deterministic-monitoring
+          ROOF_CLOUD_PAID_ALLOWED: 'false'
+          ROOF_CLOUD_BROWSER_STATUS: ${{ steps.browser.outcome }}
+          CASE_SEED: ${{ inputs.case_seed || github.run_number }}
+        run: node --use-env-proxy organization/cloud-cycle.mjs --state "$STATE_DIR" --output "$OUTPUT_DIR" --count 12 --seed "$CASE_SEED"
+      # This workflow has no inference key, budget restore or financial snapshot.
+      # Its ephemeral state can never replace an APINEX admission checkpoint.
+      - name: Create downloadable report bundle
+        if: always() && steps.cycle.outcome != 'skipped'
+        run: node organization/cloud-operations.mjs pack --output "$OUTPUT_DIR" --archive roof-cloud-reports.zip
+      - name: Retain reports for users to download
+        id: reports
+        if: always() && steps.cycle.outcome != 'skipped'
+        uses: actions/upload-artifact@v4
+        with:
+          name: roof-cloud-reports-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            roof-cloud-reports.zip
+            cloud-output/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Preserve failed-cycle status after retaining evidence
+        if: steps.cycle.outcome == 'failure' || steps.browser.outcome == 'failure'
+        run: exit 1
+  publish-status:
+    needs: generate-review-and-retain
+    if: always() && needs.generate-review-and-retain.outputs.source_revision != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.generate-review-and-retain.outputs.source_revision }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Download completed report artifact
+        if: needs.generate-review-and-retain.outputs.report_artifact_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: roof-cloud-reports-${{ github.run_id }}-${{ github.run_attempt }}
+          path: publish-input
+      - name: Publish sanitized numerical comparison journal
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ROOF_SOURCE_REVISION: ${{ needs.generate-review-and-retain.outputs.source_revision }}
+          ROOF_CLOUD_GENERATION_RESULT: ${{ needs.generate-review-and-retain.result }}
+          ROOF_CLOUD_BROWSER_STATUS: ${{ needs.generate-review-and-retain.outputs.browser_status }}
+          ROOF_CLOUD_ARTIFACT_AVAILABLE: ${{ needs.generate-review-and-retain.outputs.report_artifact_id != '' }}
+          ROOF_CLOUD_PUBLIC_PROFILE: deterministic-monitoring
+          ROOF_CLOUD_PUBLIC_WORKFLOW: roof-monitor.yml
+        run: node --use-env-proxy organization/cloud-operations.mjs publish-status --cycle publish-input/cloud-output/cycle.json
+      - name: Publish independently observed pipeline completion
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ROOF_SOURCE_REVISION: ${{ needs.generate-review-and-retain.outputs.source_revision }}
+          ROOF_CLOUD_ARTIFACT_AVAILABLE: ${{ needs.generate-review-and-retain.outputs.report_artifact_id != '' }}
+          ROOF_PIPELINE_WORKFLOW: roof-monitor.yml
+        run: node --use-env-proxy organization/pipeline-progress.mjs publish --source "$ROOF_SOURCE_REVISION" --cycle publish-input/cloud-output/cycle.json
+  observe-pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 898618b3448f8288dcb6791b0741b2e5731fdb25
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Observe actual generation job and publish sanitized progress
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ROOF_SOURCE_REVISION: 898618b3448f8288dcb6791b0741b2e5731fdb25
+          ROOF_PIPELINE_WORKFLOW: roof-monitor.yml
+        run: node --use-env-proxy organization/pipeline-progress.mjs watch --source "$ROOF_SOURCE_REVISION" --interval-ms 45000 --runtime-ms 1200000

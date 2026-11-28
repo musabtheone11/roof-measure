@@ -8,6 +8,8 @@ const STATUS_URL='https://raw.githubusercontent.com/musabtheone11/roof-measure/r
 const QUALIFICATION_URL='https://raw.githubusercontent.com/musabtheone11/roof-measure/roof-cloud-status/latest-qualification.json';
 const WORK_URL='https://raw.githubusercontent.com/musabtheone11/roof-measure/roof-cloud-status/latest-work.json';
 const RECOVERY_URL='https://raw.githubusercontent.com/musabtheone11/roof-measure/roof-cloud-status/latest-recovery.json';
+const PIPELINE_URL='https://raw.githubusercontent.com/musabtheone11/roof-measure/roof-cloud-status/latest-pipeline.json';
+const MONITOR_URL='https://raw.githubusercontent.com/musabtheone11/roof-measure/roof-cloud-status/latest-monitor.json';
 const RECOVERY_MODELS=['free/drex-v2.0','free/gemini-4-hydrogen','free/hy4-flash'];
 const artifacts=path.resolve('.devcache/agents-dashboard');
 await fs.mkdir(artifacts,{recursive:true});
@@ -46,6 +48,8 @@ try {
     } else if(url===RECOVERY_URL) {
       recoveryRequests.push({url,method:route.request().method(),headers:route.request().headers()});
       await route.fulfill({status:recoveryResponse.status,contentType:'application/json',body:JSON.stringify(recoveryResponse.body)});
+    } else if(url===PIPELINE_URL||url===MONITOR_URL) {
+      await route.fulfill({status:404,contentType:'application/json',body:JSON.stringify({error:'No synthetic pipeline journal'})});
     } else if(new URL(url).origin===new URL(server.baseURL).origin)await route.continue();
     else {unexpected.push(url);await route.abort();}
   });
