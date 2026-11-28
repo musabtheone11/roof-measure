@@ -242,10 +242,10 @@ test('zero runtime disables roster and inference and exposes every deferred mode
 });
 
 test('advancing deadline never starts a new bounded call without remaining time',async t=>{
-  // paid routes with a streaming claim are bounded at 120 s: one call fits in 150 s, a second does not
+  // the first (non-streamed, 45 s) call fits in 90 s; after it neither a 45 s nor a streamed 120 s call does
   const store=fixture(t);let clock=100000,calls=0;const base=options(store);
-  const result=await runModelFleet({...base,runtimeMs:150000,now:()=>clock,requestRole:async(task,opts)=>{calls++;const response=await base.requestRole(task,opts);clock+=50000;return response;}});
-  assert.equal(calls,1);assert.equal(result.coverage.attempted,1);assert.ok(result.agents.slice(1).every(a=>a.code==='FLEET_RUNTIME_LIMIT'));
+  const result=await runModelFleet({...base,runtimeMs:90000,now:()=>clock,requestRole:async(task,opts)=>{calls++;const response=await base.requestRole(task,opts);clock+=50000;return response;}});
+  assert.equal(calls,1);assert.equal(result.coverage.attempted,1);assert.ok(result.agents.filter(a=>!a.attempted).every(a=>a.code==='FLEET_RUNTIME_LIMIT'));
 });
 
 test('fresh public-catalog verification gates each dispatch and never silently uses stale prices',async t=>{
@@ -263,14 +263,17 @@ test('an empty or unavailable roster cannot claim zero-of-zero fleet completenes
   assert.equal(blocked.coverage.complete,false);assert.equal(blocked.coverage.attempted,0);
 });
 
-test('paid routes with a streaming claim stream within 120 s and 8000 tokens; a paid route without one stays non-streamed at 45 s and 2000',async t=>{
+test('only verified paid routes stream (120 s, 8000 tokens); other paid routes stay non-streamed at 45 s and 2000',async t=>{
   const store=fixture(t),seen={};
-  const noClaim={...THREE[1],capabilities:{...THREE[1].capabilities,streamingClaim:false}};
-  const catalog=[THREE[0],noClaim,THREE[2]],base=options(store,catalog);
-  const result=await runModelFleet({...base,requestRole:async(task,opts)=>{seen[opts.model]={stream:opts.stream,timeoutMs:opts.timeoutMs,maxRuntimeMs:task.constraints.maxRuntimeMs,maxOutputTokens:task.constraints.maxOutputTokens};return base.requestRole(task,opts);}});
-  assert.ok(result.coverage.attempted>=3);
-  for(const id of [THREE[0].id,THREE[2].id])assert.deepEqual(seen[id],{stream:true,timeoutMs:120000,maxRuntimeMs:120000,maxOutputTokens:8000},id);
-  assert.deepEqual(seen[noClaim.id],{stream:undefined,timeoutMs:45000,maxRuntimeMs:45000,maxOutputTokens:2000});
+  const hydrogenNoClaim={...THREE[1],capabilities:{...THREE[1].capabilities,streamingClaim:false}};
+  const base=options(store,THREE);
+  await runModelFleet({...base,requestRole:async(task,opts)=>{seen[opts.model]={stream:opts.stream,timeoutMs:opts.timeoutMs,maxRuntimeMs:task.constraints.maxRuntimeMs,maxOutputTokens:task.constraints.maxOutputTokens};return base.requestRole(task,opts);}});
+  const streamed={stream:true,timeoutMs:120000,maxRuntimeMs:120000,maxOutputTokens:8000},plain={stream:undefined,timeoutMs:45000,maxRuntimeMs:45000,maxOutputTokens:2000};
+  assert.deepEqual(seen['claude-opus-5.5'],streamed);assert.deepEqual(seen['gemini-4-hydrogen'],streamed);
+  assert.deepEqual(seen['gpt-6.2-astra'],plain,'gpt-6.2-astra streams without usage, so it keeps the settled non-streamed path');
+  const other=fixture(t),seen2={},base2=options(other,[hydrogenNoClaim]);
+  await runModelFleet({...base2,requestRole:async(task,opts)=>{seen2[opts.model]={stream:opts.stream,timeoutMs:opts.timeoutMs,maxRuntimeMs:task.constraints.maxRuntimeMs,maxOutputTokens:task.constraints.maxOutputTokens};return base2.requestRole(task,opts);}});
+  assert.deepEqual(seen2['gemini-4-hydrogen'],plain,'a verified route without a catalog streaming claim never streams');
 });
 test('an ambiguous paid outcome blocks that model for one rolling day, then a new task may dispatch; the unknown cost stays held',async t=>{
   const store=fixture(t),model='gpt-6.2-astra',catalog=MODEL_CATALOG.filter(m=>m.id===model);let calls=0;
@@ -283,4 +286,8 @@ test('an ambiguous paid outcome blocks that model for one rolling day, then a ne
   const later=await runModelFleet({...base,evaluationHash:'d'.repeat(64),now:()=>Date.now()+25*3600000,requestRole:async(task,opts)=>{calls++;return base.requestRole(task,opts);}});
   assert.equal(calls,2);assert.equal(later.agents[0].attempted,true);assert.notEqual(later.agents[0].code,'MODEL_RECONCILIATION_REQUIRED');
   assert.equal(store.ledger().unknownBillingRequests,held,'the earlier unknown attempt is never settled or replayed');
+  // the same evaluation again, a day later: the original task with the unknown attempt is never re-dispatched
+  const replay=await runModelFleet({...options(store,catalog,{requestRole:async()=>{calls++;}}),now:()=>Date.now()+26*3600000});
+  assert.equal(calls,2,'no new provider call for the task that holds the unknown attempt');assert.notEqual(replay.agents[0].attempted&&replay.agents[0].code===null,true);
+  assert.equal(store.ledger().unknownBillingRequests,held);
 });

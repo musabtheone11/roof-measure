@@ -10,6 +10,13 @@ import {setTimeout as wait} from 'node:timers/promises';
 
 export const FLEET_PROTOCOL='apinex-model-fleet-v1';
 export const AMBIGUOUS_BILLING_COOLDOWN_MS=24*3600000;
+// Paid chat routes whose streamed responses were observed (2026-11-28, live APINEX) to end with a usage chunk carrying
+// cost_tokens under the requested model id, so a streamed call settles at the provider-reported cost. Other paid routes
+// stream without usage (gpt-6-luna, gpt-6.1-terra, gpt-6.2-astra, gpt-6.2-sol), report usage conflicts (gemini-4-argon,
+// gemini-4-carbon), a different model id (glm-5.3, glm-5.3-flash) or identity (hy4-preview), or still time out at 120 s
+// (grok-4.7): they keep the non-streamed 45 s path, which settles their completed calls. Add a route only with new evidence.
+export const PAID_STREAM_USAGE_VERIFIED=Object.freeze(new Set(['claude-opus-5.5','claude-fable-5.2','claude-sonnet-5.5',
+  'deepseek-v4-flash','deepseek-v4-pro','deepseek-v4.1-flash','gemini-3.8-flash','gemini-4-hydrogen']));
 export const FLEET_LIMITS=Object.freeze({requestLimit:64,maxUsd:3,hourUsd:3,dayUsd:3,weekUsd:20,monthUsd:80});
 export class FleetError extends Error {constructor(code,message){super(message);this.name='FleetError';this.code=code;}}
 const fail=(code,message)=>{throw new FleetError(code,message);};
@@ -178,7 +185,7 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
       // usage lookup, so the reconciliation it waited for could never arrive. The unknown attempt keeps its full
       // reservation in the ledger (budget windows stay conservative) and the same task is never replayed.
       if(event.kind==='fleet-model-ambiguous-billing'&&entries.get(model)?.billingTier!=='free-allowance'&&
-        !(Number.isFinite(event.created)&&event.created<now()-AMBIGUOUS_BILLING_COOLDOWN_MS))return 'MODEL_RECONCILIATION_REQUIRED';
+        !(Number.isFinite(event.created)&&event.created<=now()-AMBIGUOUS_BILLING_COOLDOWN_MS))return 'MODEL_RECONCILIATION_REQUIRED';
       if(event.kind==='fleet-model-circuit-open') {
         // The original structured-request HTTP400 remains recorded. Only this
         // separately documented minimal protocol gets a one-shot candidate.
@@ -207,11 +214,11 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
     const entry=entries.get(assignment.model),price=entry?priceOf(entry):null;
     let response=null,rawArtifact=null,lease=null,dispatched=false,heartbeat=null,migrationAttemptId=null;
     const freeDecision=assignment.model===FREE_DREX_DECISION_MODEL;
-    // Paid routes with a published streaming claim stream with usage: the provider's non-streamed path is bounded to 45 s
-    // (its gateway drops longer responses), and a request cut at that bound leaves its cost unknown, which holds the whole
-    // conservative reservation against the shared caps and opens the model's reconciliation circuit.
-    const paidStream=entry?.billingTier!=='free-allowance'&&entry?.capabilities?.streamingClaim===true&&!freeDecision&&
-      !isDecisionModel(assignment.model)&&!isPlainClassifier(assignment.model);
+    // Verified paid routes stream with usage, bounded at 120 s. Non-streamed paid requests stay bounded at 45 s (long
+    // non-streamed calls have also returned gateway 502s at about 75 s), and a call cut at that bound leaves its cost
+    // unknown: the whole conservative reservation stays charged against the shared caps and opens the model's circuit.
+    const paidStream=entry?.billingTier!=='free-allowance'&&PAID_STREAM_USAGE_VERIFIED.has(assignment.model)&&
+      entry?.capabilities?.streamingClaim===true&&!freeDecision&&!isDecisionModel(assignment.model)&&!isPlainClassifier(assignment.model);
     const requestRuntimeMs=entry?.billingTier==='free-allowance'||paidStream?120000:45000;
     const requestOutputTokens=entry?.billingTier==='free-allowance'||paidStream?8000:2000;
     const localAbort=new AbortController(),callSignal=AbortSignal.any([fleetSignal,localAbort.signal]);
