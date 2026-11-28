@@ -730,6 +730,7 @@ async function autoTraceRoof(opts = {}) {
   const cache = (window.__layerCache = window.__layerCache || {});
   let cached = cache[cacheKey];
   if (!cached || cached.requestIdentity !== cacheKey) cached = cache[cacheKey] = await rmLoadLayerSet(main, cLat, cLng, radius, null);
+  let traceLayers = cached;
   let { layers, maskT, dsmT } = cached; let rgbT = cached.rgbT && cached.rgbT.bands && cached.rgbT.w === dsmT.w && cached.rgbT.h === dsmT.h ? cached.rgbT : null;
   // Google's building record can come from a newer flight than the best (high quality) layers. When the selected building
   // has no outline in those layers (built after that flight), trace from the flight the record itself comes from. It is
@@ -742,7 +743,7 @@ async function autoTraceRoof(opts = {}) {
       for (let y = 0; y < maskT.h; y += 2) for (let x = 0; x < maskT.w; x += 2) { if (!(maskT.data[y * maskT.w + x] > 0)) continue; const q = maskT.toLL(x + 0.5, y + 0.5); if (q.lat >= lo.la && q.lat <= hi.la && q.lng >= lo.ln && q.lng <= hi.ln) inBox++; }
       const pxM2 = 0.01 * 4; layerChoice = { recordDate: main.imageryDate, recordQuality: recQ, layersDate: layers.imageryDate, layersQuality: layQ, buildingInLayers: inBox * pxM2 >= 15, used: 'layers' };
       if (!layerChoice.buildingInLayers && recQ !== layQ) {
-        try { const A = await altLoadLayers(recQ, cLat, cLng, radius); if (A && A.maskT && A.dsmT) { layers = A.layers; maskT = A.maskT; dsmT = A.dsmT; rgbT = A.rgbT && A.rgbT.bands && A.rgbT.w === A.dsmT.w && A.rgbT.h === A.dsmT.h ? A.rgbT : null; layerChoice.used = 'record'; if (!opts.quiet) toast(`The best image (${fmtDate(layerChoice.layersDate)}) shows no building here; tracing from the newer ${recQ.toLowerCase()} quality image (${fmtDate(main.imageryDate)}).`, true); } }
+        try { const A = await altLoadLayers(recQ, cLat, cLng, radius); if (A && A.maskT && A.dsmT) { traceLayers = A; layers = A.layers; maskT = A.maskT; dsmT = A.dsmT; rgbT = A.rgbT && A.rgbT.bands && A.rgbT.w === A.dsmT.w && A.rgbT.h === A.dsmT.h ? A.rgbT : null; layerChoice.used = 'record'; if (!opts.quiet) toast(`The best image (${fmtDate(layerChoice.layersDate)}) shows no building here; tracing from the newer ${recQ.toLowerCase()} quality image (${fmtDate(main.imageryDate)}).`, true); } }
         catch (e) { layerChoice.error = String(e.message || e); }
       }
     } }
@@ -849,6 +850,7 @@ async function autoTraceRoof(opts = {}) {
     if (resolved < 1) { assertCurrent(); const info2 = await autoTraceRoof({ ...opts0, noAlt: true }); if ((state.locationEpoch || 0) !== locationEpoch || state.solar !== main || window.__rmTraceRequest !== traceRequest + 1) throw new Error('The selected location changed while tracing'); const na = { ...altInfo, used: false, reasons: ['The other dataset shows none of the roof this one has under tree canopy, so nothing was carried in.'] }; info2.alt = na; if (state.trace) state.trace.alt = na; return info2; } }
   const newerRecords = await rmNewerRecords(layerChoice && layerChoice.used === 'record' ? null : main).catch(() => null);
   assertCurrent();
+  if (typeof opts0.assertCurrent === 'function') opts0.assertCurrent();
   // One synchronous mutation batch: do not rebuild all structures and labels for
   // every one of hundreds of new lines. Geometry is unchanged by this display batch.
   let fi = 0, mainSqft = 0;
@@ -877,6 +879,7 @@ async function autoTraceRoof(opts = {}) {
   const info = { structures: results.length, facets: fi, edges: state.edges.length, mainSqft: Math.round(mainSqft), unassignedPct: mainRes.unassignedPct, planes: mainRes.planes, datum: mainRes.datum, radius, imageryDate: layers.imageryDate, size: `${w}x${h}`, obstruction: mainRes.obstruction || null, hiddenZones, repairs: mainRes.repairs || [], plot: mainRes.plot || null, alt: altInfo };
   // what the trace was made from, for the review panel, the audit trail and the report
   state.trace = { engine: 'v2.1', tracedAt: new Date().toISOString(), imageryDate: (layers || {}).imageryDate || main.imageryDate || null, imageryQuality: (layers || {}).imageryQuality || main.imageryQuality || null, source: 'Google Solar API height model (DSM) and building mask, 0.1 m per pixel', hasRgb: !!rgbT, noiseSigmaM: mainRes.noiseSigma || null,
+    rasterRequestIdentity: traceLayers.requestIdentity, rasterSourceIdentity: traceLayers.sourceIdentity || null,
     layerChoice, registration: registered.registration, newerRecords, addressCheck: rmAddressCheck(results[0] && results[0].res, kx, ky, cLat, cLng), obstruction: mainRes.obstruction || null, hiddenZones, alt: altInfo, repairs: mainRes.repairs || [], structures: results.length, buildingName: main.name, radius, ref: { lat: cLat, lng: cLng, kx, ky }, selection: { ...mainComp.selection, planSqft: mainComp.n * geo.pxM2 * 10.7639104, otherPiecesInFrame: comps.length },
     raw: results.map(({ res }, idx) => ({ structure: idx + 1, facets: res.facets.map((f) => ({ pitch: f.pitch, slope: f.slope, status: f.status, path: f.path, rawPath: f.rawPath || null })), edges: res.edges.map((e) => ({ type: e.type, factor: e.factor, status: e.status, path: e.path })) })) };
   rmAttachTraceEvidence();

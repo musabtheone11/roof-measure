@@ -213,15 +213,56 @@ function rpGrayCover(src, ratio, maxW = 900, crop = null) {
     const d = g.getImageData(0, 0, c.width, c.height); const a = d.data; for (let i = 0; i < a.length; i += 4) { const v = 0.299 * a[i] + 0.587 * a[i + 1] + 0.114 * a[i + 2]; a[i] = a[i + 1] = a[i + 2] = v; } g.putImageData(d, 0, 0);
     resolve({ src: c.toDataURL('image/jpeg', 0.88), w: c.width, h: c.height }); } catch (e) { resolve(null); } }; im.onerror = () => resolve(null); im.src = src; });
 }
-// the property aerial for sheet 1: the source document's photo (source takeoffs), else the Solar aerial layer of the
-// trace flight, else Google Static Maps. North up. Returns {src, w, h, caption, credit} or null.
+function rpPhotoDate(value) {
+  const iso = typeof value === 'string' ? value : value && `${value.year}-${String(value.month).padStart(2, '0')}-${String(value.day).padStart(2, '0')}`;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '')) return null;
+  const d = new Date(iso + 'T00:00:00Z'); return Number.isFinite(d.getTime()) && d.toISOString().slice(0, 10) === iso ? iso : null;
+}
+// Select only the raster set actually used by this trace. Cache insertion order
+// and the current building record cannot establish the photographed flight.
+function rpTraceAerialLayer(M) {
+  const tr = M.tr; if (!tr || !tr.buildingName || !tr.ref || !Number.isFinite(tr.radius)) return null;
+  const date = rpPhotoDate(tr.imageryDate), quality = String(tr.imageryQuality || '').toUpperCase();
+  if (!date || !['HIGH', 'MEDIUM', 'LOW'].includes(quality)) return null;
+  const requestIdentity = tr.rasterRequestIdentity;
+  if (requestIdentity != null && (typeof requestIdentity !== 'string' || !requestIdentity)) return null;
+  const sourceIdentity = tr.rasterSourceIdentity;
+  if (sourceIdentity != null && (typeof sourceIdentity !== 'string' || !sourceIdentity)) return null;
+  const found = [];
+  for (const cache of [window.__layerCache || {}, window.__altCache || {}]) for (const [key, entry] of Object.entries(cache)) {
+    if (!entry || entry.requestIdentity !== key || (requestIdentity && key !== requestIdentity)) continue;
+    let request; try { request = JSON.parse(key); } catch (_) { continue; }
+    if (request.version !== 2 || request.building !== tr.buildingName || request.latitude !== tr.ref.lat || request.longitude !== tr.ref.lng ||
+      request.radiusMeters !== tr.radius || request.pixelSizeMeters !== 0.1 || !['best', 'HIGH', 'MEDIUM', 'LOW'].includes(request.quality)) continue;
+    // Older saved traces have no exact identity. Their declared flight and the
+    // recorded record-quality fallback must still identify one unique set.
+    if (!requestIdentity && request.quality !== (tr.layerChoice && tr.layerChoice.used === 'record' ? quality : 'best')) continue;
+    if (rpPhotoDate(entry.layers && entry.layers.imageryDate) !== date || String(entry.layers && entry.layers.imageryQuality || '').toUpperCase() !== quality ||
+      (sourceIdentity && entry.sourceIdentity !== sourceIdentity)) continue;
+    if (entry.sourceIdentity) {
+      let source; try { source = JSON.parse(entry.sourceIdentity); } catch (_) { continue; }
+      if (rpPhotoDate(source.imageryDate) !== date || String(source.imageryQuality || '').toUpperCase() !== quality || !source.assets || !source.assets.rgb) continue;
+    }
+    const rgb = entry.rgbT;
+    if (!rgb || !Number.isInteger(rgb.w) || !Number.isInteger(rgb.h) || rgb.w < 1 || rgb.h < 1 || typeof rgb.toLL !== 'function' ||
+      !Array.isArray(rgb.bands) || rgb.bands.length < 3 || rgb.bands.slice(0, 3).some(band => !band || band.length < rgb.w * rgb.h)) continue;
+    if (!found.some(item => item.entry === entry)) found.push({ entry, rgb, photoDate: date, requestIdentity: key, sourceIdentity: entry.sourceIdentity || null });
+  }
+  return found.length === 1 ? found[0] : null;
+}
+function rpAerialInsetCaption(hero) {
+  return 'Aerial reference, not to scale' + (hero && hero.photoDate ? ' · ' + rpDate(hero.photoDate) : ' · date not published');
+}
+// The photo has its own date: a Static Maps fallback never inherits the DSM's.
+// North up. Returns {src, w, h, photoDate, caption, credit} or null.
 async function rpHeroAerial(M) {
   const ratio = 149 / 136;
-  if (M.src && M.src.aerial && M.src.aerial.src) { const g = await rpGrayCover(M.src.aerial.src, ratio, 900, M.src.aerial.crop || null); return g ? { ...g, caption: M.src.aerial.caption || M.imagery.label, credit: M.src.aerial.credit || '' } : null; }
+  if (M.src && M.src.aerial && M.src.aerial.src) { const aerial = M.src.aerial, photoDate = rpPhotoDate(aerial.imageryDate || aerial.date); const g = await rpGrayCover(aerial.src, ratio, 900, aerial.crop || null); return g ? { ...g, photoDate, caption: aerial.caption || (photoDate ? rpDate(photoDate) : 'Source aerial (date not reported)'), credit: aerial.credit || '' } : null; }
   if (M.kind === 'illustrative') return null;
   const [x0, y0, x1, y1] = M.box; const c = M.fr.ll([((x0 + x1) / 2) / RM.FT, ((y0 + y1) / 2) / RM.FT]); const padFt = 20;
-  try { const cache = window.__layerCache || {}; const keys = Object.keys(cache).filter((k) => state.solar && k.startsWith(state.solar.name + '|')); const key = keys[keys.length - 1]; const rgb = key && cache[key].rgbT;
+  try { const selected = rpTraceAerialLayer(M), rgb = selected && selected.rgb;
     if (rgb && rgb.bands) { const { w, h } = rgb; const o = rgb.toLL(0, 0), ex = rgb.toLL(w, 0), ey = rgb.toLL(0, h); const ax = (ex.lng - o.lng) / w, ay = (ex.lat - o.lat) / w, bx = (ey.lng - o.lng) / h, by = (ey.lat - o.lat) / h, det = ax * by - bx * ay;
+      if (!Number.isFinite(det) || det === 0) throw new Error('Aerial georeferencing is invalid');
       const toPx = (v) => { const dl = v.lng - o.lng, da = v.lat - o.lat; return [(dl * by - bx * da) / det, (ax * da - ay * dl) / det]; };
       const cs = [[x0 - padFt, y0 - padFt], [x1 + padFt, y1 + padFt], [x0 - padFt, y1 + padFt], [x1 + padFt, y0 - padFt]].map((p) => toPx(M.fr.ll([p[0] / RM.FT, p[1] / RM.FT])));
       let cx0 = Math.max(0, Math.floor(Math.min(...cs.map((p) => p[0])))), cx1 = Math.min(w, Math.ceil(Math.max(...cs.map((p) => p[0])))), cy0 = Math.max(0, Math.floor(Math.min(...cs.map((p) => p[1])))), cy1 = Math.min(h, Math.ceil(Math.max(...cs.map((p) => p[1]))));
@@ -230,12 +271,12 @@ async function rpHeroAerial(M) {
       cw = cx1 - cx0; ch = cy1 - cy0;
       if (cw > 20 && ch > 20) { const cv = document.createElement('canvas'); cv.width = cw; cv.height = ch; const g = cv.getContext('2d'); const im = g.createImageData(cw, ch);
         for (let y = 0; y < ch; y++) for (let x = 0; x < cw; x++) { const i = (cy0 + y) * w + cx0 + x, j = (y * cw + x) * 4; const v = 0.299 * rgb.bands[0][i] + 0.587 * rgb.bands[1][i] + 0.114 * rgb.bands[2][i]; im.data[j] = im.data[j + 1] = im.data[j + 2] = v; im.data[j + 3] = 255; }
-        g.putImageData(im, 0, 0); return { src: cv.toDataURL('image/jpeg', 0.88), w: cw, h: ch, caption: (M.imagery.label || '') + '  /  north up', credit: 'Google Solar API aerial, same flight as the height model' }; } }
+        g.putImageData(im, 0, 0); return { src: cv.toDataURL('image/jpeg', 0.88), w: cw, h: ch, photoDate: selected.photoDate, caption: rpDate(selected.photoDate) + '  /  north up', credit: 'Google Solar API aerial, same flight as the height model' }; } }
   } catch (e) { console.warn('aerial layer unavailable', e); }
   if (!state.key) return null;
   const z = 20, sc = 2, W = 640, H = 584;
   const url = `https://maps.googleapis.com/maps/api/staticmap?center=${c.lat.toFixed(7)},${c.lng.toFixed(7)}&zoom=${z}&size=${W}x${H}&scale=${sc}&maptype=satellite&key=${encodeURIComponent(state.key)}`;
-  const src = typeof imageToDataURL === 'function' ? await imageToDataURL(url, 9000) : null; const g = await rpGrayCover(src, ratio); return g ? { ...g, caption: 'Current satellite view  /  north up', credit: 'Google Maps satellite (date not published)' } : null;
+  const src = typeof imageToDataURL === 'function' ? await imageToDataURL(url, 9000) : null; const g = await rpGrayCover(src, ratio); return g ? { ...g, photoDate: null, caption: 'Satellite view (date not published)  /  north up', credit: 'Google Maps satellite (date not published)' } : null;
 }
 
 // ------------------------------------------------------------------ the plan view: one mapping from feet to the page
@@ -709,7 +750,7 @@ function rpSheetPlanFirst(doc, M, S, hero, n, total, ctx, opts = {}) {
     for (const c of ['tr', 'tl', 'br', 'bl']) { const bx = c[1] === 'r' ? area.x + area.w - iw - 4 : area.x + 4, by = c[0] === 't' ? area.y + 4 : area.y + area.h - ih - 16; const r = { x0: bx - 30, y0: by - 26, x1: bx + iw + 30, y1: by + ih + 38 };
       if (!pts.some((p) => p[0] > r.x0 && p[0] < r.x1 && p[1] > r.y0 && p[1] < r.y1)) { inset = { x0: bx, y0: by, x1: bx + iw, y1: by + ih + 12, iw, ih }; break; } } }
   const res = rpPlanDraw(doc, M, V, { area, reserve: inset ? [inset] : [] });
-  if (inset) { doc.addImage(hero.src, 'JPEG', inset.x0, inset.y0, inset.iw, inset.ih, 'planInset', 'FAST'); rpRect(doc, inset.x0, inset.y0, inset.iw, inset.ih, null, 0.4, 0.5); rpText(doc, 'Aerial reference, not to scale' + (M.imagery.date ? ' · ' + rpDate(M.imagery.date) : ''), inset.x0, inset.y0 + inset.ih + 8, { size: 5.9, color: GR(0.36) }); }
+  if (inset) { doc.addImage(hero.src, 'JPEG', inset.x0, inset.y0, inset.iw, inset.ih, 'planInset', 'FAST'); rpRect(doc, inset.x0, inset.y0, inset.iw, inset.ih, null, 0.4, 0.5); rpText(doc, rpAerialInsetCaption(hero), inset.x0, inset.y0 + inset.ih + 8, { size: 5.9, color: GR(0.36) }); }
   // legend, scale bar and north arrow in a band at the foot of the plan
   const by = box.y + box.h - bandH + 4; rpLn(doc, [box.x + 6, by - 4], [box.x + box.w - 6, by - 4], 0.4, 0.78);
   rpLegendDraw(doc, legend, box.x + 10, by + 8, 350);

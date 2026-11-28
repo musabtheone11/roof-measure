@@ -270,7 +270,7 @@ function assertReportCurrent(sig, opts = {}) {
 }
 function currentPreview() {
   if (!RPT.rec) return false;
-  try { assertReportCurrent(RPT.sig, RPT.rec.opts); return true; }
+  try { if (RPT.previewGuard) RPT.previewGuard(); assertReportCurrent(RPT.sig, RPT.rec.opts); return true; }
   catch (e) { toast(e.message, true); return false; }
 }
 async function buildReportPDF(opts = {}) {
@@ -312,9 +312,12 @@ function printReportFrame() {
   catch (e) { viaTab(); }
 }
 // action: 'preview' | 'print' | 'download' | 'both' (download with the estimate appended)
-async function reportAction(action) {
+async function reportAction(action, options = {}) {
+  if (options.assertCurrent) options.assertCurrent();
   toast('Building report...');
   const rec = await buildReportPDF({ both: action === 'both' }); if (!rec) return null;
+  if (options.assertCurrent) options.assertCurrent();
+  RPT.previewGuard = options.assertCurrent || null;
   showReportPreview(rec);
   window.__rmLastReport = { name: rec.name, pages: rec.pages, hash: rec.hash, layout: rec.layout || null, action, previewed: true, printed: null, downloaded: false };
   if (action === 'print') { await new Promise((r) => setTimeout(r, 900)); printReportFrame(); }
@@ -508,7 +511,11 @@ async function downloadPDF(what = "report") {
     try { await autoTraceRoof(); } catch (e) { toast('Auto-trace failed (' + e.message + '). Trace the roof by hand to get the diagram pages.', true); }
     return true;
   };
-  const gateOk = () => { if (typeof reviewGate !== 'function' || reviewGate()) return true; toast('Export cancelled: see "5. Review before export"'); const p = $('#panelReview'); if (p) { p.open = true; p.scrollIntoView({ block: 'start' }); } return false; };
+  const gateOk = () => {
+    if (typeof reviewGate !== 'function') { toast('The review component did not load. Reload the page before saving or printing.', true); return false; }
+    if (reviewGate()) return true;
+    toast('Export cancelled: see "5. Review before export"'); const p = $('#panelReview'); if (p) { p.open = true; p.scrollIntoView({ block: 'start' }); } return false;
+  };
   window.rmExportGate = gateOk;
   const run = (fn, btn, gate) => async () => { const b = $(btn); b.disabled = true; try { if (await ensureTrace() && (!gate || gateOk())) await fn(); } finally { b.disabled = false; } };
   const act = (id, action) => { if ($(id)) $(id).onclick = run(async () => { try { if (!gateOk()) return; await reportAction(action); } catch (e) { console.error(e); toast('Report failed: ' + e.message, true); } }, id); };
@@ -516,7 +523,7 @@ async function downloadPDF(what = "report") {
   // the estimate-only PDF keeps its own layout (rendered pages); it passes the same review gate
   if ($('#btnXmPDF')) $('#btnXmPDF').onclick = run(async () => { try { if (!gateOk()) return; await downloadPDF('estimate'); } catch (e) { console.error(e); toast('PDF failed: ' + e.message, true); } }, '#btnXmPDF');
   // preview panel controls
-  const pf = () => { if (!RPT.url || !currentPreview()) return; printReportFrame(); }; const ps = async () => { if (!RPT.blob || !currentPreview()) return; await deliverFile(RPT.blob, RPT.name); window.__rmLastReport = Object.assign(window.__rmLastReport || {}, { downloaded: true }); };
+  const pf = () => { if (!RPT.url || !currentPreview() || !gateOk()) return; printReportFrame(); }; const ps = async () => { if (!RPT.blob || !currentPreview() || !gateOk()) return; await deliverFile(RPT.blob, RPT.name); window.__rmLastReport = Object.assign(window.__rmLastReport || {}, { downloaded: true }); };
   if ($('#rpPrint')) $('#rpPrint').onclick = pf; if ($('#rpSave')) $('#rpSave').onclick = ps; if ($('#rpClose')) $('#rpClose').onclick = () => { $('#reportPreview').hidden = true; };
   for (const k of Object.keys(COMPANY_DEFAULT)) {
     const el = $('#co_' + k); if (!el) continue;
