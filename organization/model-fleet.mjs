@@ -9,6 +9,7 @@ import {findFreeDrexRoutingEvidence,freeDrexDecisionAdmission,consumeFreeDrexDec
 import {setTimeout as wait} from 'node:timers/promises';
 
 export const FLEET_PROTOCOL='apinex-model-fleet-v1';
+export const AMBIGUOUS_BILLING_COOLDOWN_MS=24*3600000;
 export const FLEET_LIMITS=Object.freeze({requestLimit:64,maxUsd:3,hourUsd:3,dayUsd:3,weekUsd:20,monthUsd:80});
 export class FleetError extends Error {constructor(code,message){super(message);this.name='FleetError';this.code=code;}}
 const fail=(code,message)=>{throw new FleetError(code,message);};
@@ -173,7 +174,11 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
     if(model===FREE_DREX_DECISION_MODEL){const admission=freeDrexDecisionAdmission(store);return admission.ready?null:admission.code;}
     const events=store?.events()||existingEvents,plain=isPlainClassifier(model);
     for(const event of events.filter(e=>e.detail?.model===model)) {
-      if(event.kind==='fleet-model-ambiguous-billing'&&entries.get(model)?.billingTier!=='free-allowance')return 'MODEL_RECONCILIATION_REQUIRED';
+      // An ambiguous paid outcome blocks the model for one rolling day, not forever: the provider offers no per-request
+      // usage lookup, so the reconciliation it waited for could never arrive. The unknown attempt keeps its full
+      // reservation in the ledger (budget windows stay conservative) and the same task is never replayed.
+      if(event.kind==='fleet-model-ambiguous-billing'&&entries.get(model)?.billingTier!=='free-allowance'&&
+        !(Number.isFinite(event.created)&&event.created<now()-AMBIGUOUS_BILLING_COOLDOWN_MS))return 'MODEL_RECONCILIATION_REQUIRED';
       if(event.kind==='fleet-model-circuit-open') {
         // The original structured-request HTTP400 remains recorded. Only this
         // separately documented minimal protocol gets a one-shot candidate.
@@ -202,8 +207,13 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
     const entry=entries.get(assignment.model),price=entry?priceOf(entry):null;
     let response=null,rawArtifact=null,lease=null,dispatched=false,heartbeat=null,migrationAttemptId=null;
     const freeDecision=assignment.model===FREE_DREX_DECISION_MODEL;
-    const requestRuntimeMs=entry?.billingTier==='free-allowance'?120000:45000;
-    const requestOutputTokens=entry?.billingTier==='free-allowance'?8000:2000;
+    // Paid routes with a published streaming claim stream with usage: the provider's non-streamed path is bounded to 45 s
+    // (its gateway drops longer responses), and a request cut at that bound leaves its cost unknown, which holds the whole
+    // conservative reservation against the shared caps and opens the model's reconciliation circuit.
+    const paidStream=entry?.billingTier!=='free-allowance'&&entry?.capabilities?.streamingClaim===true&&!freeDecision&&
+      !isDecisionModel(assignment.model)&&!isPlainClassifier(assignment.model);
+    const requestRuntimeMs=entry?.billingTier==='free-allowance'||paidStream?120000:45000;
+    const requestOutputTokens=entry?.billingTier==='free-allowance'||paidStream?8000:2000;
     const localAbort=new AbortController(),callSignal=AbortSignal.any([fleetSignal,localAbort.signal]);
     const aggregateScope=assignment.role==='ceo'||(closing&&target?.role==='ceo');
     const base=aggregateScope?aggregateContext:developmentContext,facts=aggregateScope?aggregateFacts:devFacts;
@@ -275,6 +285,7 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
       const delay=last==null||minimumDispatchIntervalMs===0?0:Math.max(0,last+minimumDispatchIntervalMs-now());
       if(delay)await waitImpl(delay,{signal:callSignal});
       const responseValue=await requestRole(task,{apiKey,model:assignment.model,context,signal:callSignal,verifiedRoster:roster,timeoutMs:requestRuntimeMs,calculateAllowance,
+        ...(paidStream?{stream:true}:{}),
         onAllowanceCalculationQuote:record=>store.putArtifact(Buffer.from(JSON.stringify(record))),
         ...(freeDecision?{authorizeDecisionRoute:()=>authorizeFreeDrexDecisionDispatch(store,{taskId:task.id,attemptId:migrationAttemptId})}:{}),
         reserve:async({usd,allowance,allowanceCalculationReservation})=>{

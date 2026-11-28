@@ -273,7 +273,9 @@ test('paid deadlines and explicit streaming remain bounded and Decisions never u
   await assert.rejects(requestOrganizationRole(task,{...f.options,model:'jev-1.13',stream:true}),{code:'STREAM_UNSUPPORTED'});assert.equal(f.calls.length,0);
   await assert.rejects(requestOrganizationRole({...task,constraints:{maxOutputTokens:8000}},f.options),{code:'INVALID_LIMIT'});assert.equal(f.calls.length,0);
   const paid=fixture({chat:async()=>sseChat('gpt-6.2-astra',JSON.stringify(output()),{usage:{cost_tokens:3}})});
-  const r=await requestOrganizationRole(task,{...paid.options,stream:true,timeoutMs:120000});assert.equal(r.execution.transport,'sse');assert.equal(r.execution.settings.maxOutputTokens,2000);
+  // streamed paid routes default to the streamed 8000-token ceiling and never exceed it; non-streamed paid stays at 2000 (above)
+  await assert.rejects(requestOrganizationRole({...task,constraints:{maxOutputTokens:8001}},{...f.options,stream:true,timeoutMs:120000}),{code:'INVALID_ORGANIZATION_CONTRACT'});assert.equal(f.calls.length,0);
+  const r=await requestOrganizationRole(task,{...paid.options,stream:true,timeoutMs:120000});assert.equal(r.execution.transport,'sse');assert.equal(r.execution.settings.maxOutputTokens,8000);
 });
 test('a fenced unknown-usage callback cannot discard partial SSE evidence or trigger another usage call/POST',async()=>{
   const model='free/gpt-6-luna',partial='{"partial":true}';let record,calls=0;

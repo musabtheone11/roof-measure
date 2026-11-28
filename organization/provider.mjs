@@ -163,8 +163,11 @@ export async function requestOrganizationRole(task, {
   if(!free&&!streaming&&timeoutMs>45000)fail('INVALID_LIMIT','Paid non-streaming requests remain bounded to45000ms');
   if (task.constraints?.maxRuntimeMs != null) timeoutMs = Math.min(timeoutMs, task.constraints.maxRuntimeMs);
   timeoutSignal(signal, timeoutMs);
-  const maxOutputTokens=task.constraints?.maxOutputTokens??(free?8000:2000);
-  if(!Number.isSafeInteger(maxOutputTokens)||maxOutputTokens<1||maxOutputTokens>(free?8000:2000))fail('INVALID_LIMIT','Output token limit exceeds the exact model billing-tier ceiling');
+  // Streamed routes may use 8000 output tokens (hidden reasoning counts against the cap and truncated 2000-token answers);
+  // non-streamed paid requests keep 2000 so a full answer still fits inside their 45 s bound.
+  const outputCeiling=free||streaming?8000:2000;
+  const maxOutputTokens=task.constraints?.maxOutputTokens??outputCeiling;
+  if(!Number.isSafeInteger(maxOutputTokens)||maxOutputTokens<1||maxOutputTokens>outputCeiling)fail('INVALID_LIMIT','Output token limit exceeds the exact model billing-tier ceiling');
   if (![reserve, onDispatch, onUsage].every(callback => typeof callback === 'function')) {
     fail('BUDGET_DISABLED', 'Durable reservation, dispatch and usage callbacks are required');
   }
