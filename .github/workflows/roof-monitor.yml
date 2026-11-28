@@ -72,7 +72,7 @@ jobs:
           ROOF_CLOUD_PAID_ALLOWED: 'false'
           ROOF_CLOUD_BROWSER_STATUS: ${{ steps.browser.outcome }}
           CASE_SEED: ${{ inputs.case_seed || github.run_number }}
-        run: node --use-env-proxy organization/cloud-cycle.mjs --state "$STATE_DIR" --output "$OUTPUT_DIR" --count 12 --seed "$CASE_SEED"
+        run: node --use-env-proxy organization/cloud-cycle.mjs --state "$STATE_DIR" --output "$OUTPUT_DIR" --count 30 --seed "$CASE_SEED"
       # This workflow has no inference key, budget restore or financial snapshot.
       # Its ephemeral state can never replace an APINEX admission checkpoint.
       - name: Create downloadable report bundle
