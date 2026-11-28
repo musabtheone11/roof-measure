@@ -78,6 +78,33 @@ try {
     assert.equal(await page.locator('#plant-stations .station[data-state="running"]').count(),0,'Stale, failed, or terminal records cannot claim currently running stations.');
   }
 
+  // Production totals are independent from measurement passes and model work.
+  const savedProduction={monitor:responses.monitor,pipeline:responses.pipeline};
+  const productionBatch=monitor({generatedAt:iso(-36*60000),run:{...monitor().run,startedAt:iso(-38*60000)},evaluation:{...monitor().evaluation,attempted:30,diagnosticPasses:16,generatedCustomerPDFs:30,pdfChecked:30,pdfFailed:0}});
+  responses.monitor={status:200,body:productionBatch};
+  const production=await open();
+  assert.equal(await production.locator('#production-generated').innerText(),'30');
+  assert.equal(await production.locator('#production-passes').innerText(),'16 of 30');
+  assert.equal(await production.locator('#production-review').innerText(),'14');
+  assert.equal(await production.locator('#production-completed').getAttribute('datetime'),productionBatch.generatedAt);
+  assert.equal(await production.locator('#production-cadence').getAttribute('data-state'),'overdue');
+  assert.match(await production.locator('#production-summary').innerText(),/60 reports\/hour[\s\S]*Target only/);
+  const activeNumeric=pipeline({workflow:'roof-monitor.yml'});
+  await refresh(production,{status:200,body:activeNumeric});
+  assert.equal(await production.locator('#production-cadence').getAttribute('data-state'),'active');
+  const engineering=pipeline();engineering.run={...engineering.run,id:'67890',url:`https://github.com/${REPOSITORY}/actions/runs/67890`,startedAt:iso(-60000)};
+  await refresh(production,{status:200,body:engineering});
+  assert.equal(await production.locator('#production-cadence').getAttribute('data-state'),'overdue','APINEX engineering activity cannot mask an overdue numeric batch.');
+  responses.monitor={status:503,body:{error:'Synthetic batch refresh outage'}};await refresh(production);
+  assert.equal(await production.locator('#production-generated').innerText(),'30');
+  assert.equal(await production.locator('#production-cadence').getAttribute('data-state'),'unknown');
+  assert.match(await production.locator('#production-cadence').innerText(),/unverified/);
+  assert.equal(await production.locator('#production-completed').getAttribute('datetime'),productionBatch.generatedAt);
+  await production.setViewportSize({width:320,height:844});await noClipping(production);
+  await production.locator('#production-summary').screenshot({path:path.join(artifacts,'production-summary-mobile.png')});
+  await production.close();responses.monitor=savedProduction.monitor;responses.pipeline=savedProduction.pipeline;
+  checks.push('Production summary distinguishes generated reports from passes/review, flags overdue batches, recognizes only fresh numeric work, and retains unverified saved evidence without inventing an hourly guarantee.');
+
   const page=await open();
   assert.deepEqual(await page.locator('#plant-stations .station').evaluateAll(nodes=>nodes.map(node=>node.dataset.stage)),STAGES);
   assert.equal(await page.locator('#plant-stations').evaluate(element=>element.tagName),'OL');
