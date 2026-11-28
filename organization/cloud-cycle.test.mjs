@@ -1,7 +1,35 @@
 import test from 'node:test';import assert from 'node:assert/strict';import{mkdtempSync,rmSync,writeFileSync,readFileSync}from'node:fs';import{tmpdir}from'node:os';import{join}from'node:path';
 import{runCloudCycle,monitoringDecision,cloudModelProfile,ALLOWANCE_QUALIFICATION_MODELS,ALLOWANCE_ROSTER_MODELS,ALLOWANCE_RECOVERY_MODELS}from'./cloud-cycle.mjs';import{renderCustomerPDF}from'./customer-report.mjs';
 import{MODEL_CATALOG}from'./model-catalog.mjs';
+import{OrgStore}from'./store.mjs';
 function setup(t){const dir=mkdtempSync(join(tmpdir(),'roof-cloud-cycle-'));t.after(()=>rmSync(dir,{recursive:true,force:true}));return{stateDir:join(dir,'state'),outputDir:join(dir,'output'),seed:123,count:3,sourceRevision:'fixture-source',browserStatus:'passed'};}
+
+test('deterministic monitor makes no provider or queue calls even with credentials and conflicting modes, preserving prior charges',async t=>{
+ const opts=setup(t),store=new OrgStore(opts.stateDir);
+ store.setControl('running');store.enqueue({id:'old-paid',workflowId:'old-work'});const lease=store.claim('old-worker');
+ const attempt=store.reserve(lease.id,'old-worker',lease.fence,{usd:.1,requestLimit:1,maxUsd:1,hourUsd:1,dayUsd:3,weekUsd:20,monthUsd:80});
+ store.dispatch(attempt,'old-worker',lease.fence);store.finish(lease.id,'old-worker',lease.fence,{status:'failed'});
+ const original=JSON.stringify(store.ledger().attempts);store.close();
+ const forbidden=async()=>{throw new Error('Monitor must never call inference or qualification');};
+ const r=await runCloudCycle({...opts,casesRunner,apiKey:'configured',paidAllowed:true,monitorOnly:true,
+  allowanceWork:true,allowanceRoster:true,fleetMode:true,designMode:true,requestRole:forbidden,fleetRunner:forbidden,catalogAuditor:forbidden,
+  designRunner:forbidden,designReviewer:forbidden,casePacketBuilder:forbidden,caseWorkRunner:forbidden});
+ assert.equal(r.executionProfile,'deterministic-monitoring');assert.equal(r.budget.requestLimit,0);assert.equal(r.budget.maxUsd,0);
+ assert.equal(r.budget.weekUsd,20);assert.equal(r.budget.totalRequests,1);assert.equal(r.budget.committedUsd,.1);
+ assert.deepEqual(r.reviews,[]);assert.equal(r.fleet,null);assert.equal(r.caseWork,null);
+ assert.equal(r.pdfReview.checked,3);assert.equal(r.pdfReview.failed,0);assert.equal(r.decision.productionReleaseApproved,false);
+ assert.ok(r.decision.reasons.includes('DETERMINISTIC_MONITOR_NO_INFERENCE'));
+ const restored=new OrgStore(opts.stateDir);assert.equal(JSON.stringify(restored.ledger().attempts),original);assert.equal(restored.getControl(),'paused');restored.close();
+ assert.equal(cloudModelProfile('deterministic-monitoring').monitorOnly,true);
+});
+
+test('scheduled investigation limit reaches queue and result without increasing limits',async t=>{
+ const opts=setup(t);let received;
+ const r=await runCloudCycle({...opts,casesRunner,allowanceWork:true,maxCaseWorkItems:2,caseWorkRequestLimit:4,
+  casePacketBuilder:()=>[],casePlanBuilder:()=>({planHash:'e'.repeat(64)}),caseWorkRunner:async input=>{received=input;return{workItems:[],models:[],counts:{workItems:0}};}});
+ assert.deepEqual(received.limits,{requestLimit:4,maxUsd:0});assert.equal(r.budget.requestLimit,4);assert.equal(r.budget.maxUsd,0);assert.equal(r.budget.weekUsd,20);
+ for(const caseWorkRequestLimit of [-1,49,1.5,NaN])await assert.rejects(runCloudCycle({...opts,caseWorkRequestLimit}),/bounded/);
+});
 async function casesRunner({outputDir}){const cases=[];for(const [i,split]of['development','validation','holdout'].entries()){
  const report={schemaVersion:1,jobId:'Synthetic'+i,revision:'v1',date:'2026',buildingScope:'Synthetic',status:'REVIEW REQUIRED',quantities:[{name:'Sloped area',value:100,unit:'ft²',status:'inferred',source:'Actual test-output fixture'}],notes:['Not field validation.']};
  writeFileSync(join(outputDir,`case${i}.pdf`),renderCustomerPDF(report));writeFileSync(join(outputDir,`case${i}.json`),JSON.stringify(report));

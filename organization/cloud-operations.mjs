@@ -163,9 +163,10 @@ const STATUS_BRANCH='roof-cloud-status',STATUS_FILE='latest-status.json';
 const QUALIFICATION_FILE='latest-qualification.json';
 const QUALIFICATION_PROFILES=new Set(['allowance-qualification','allowance-roster']);
 const WORK_FILE='latest-work.json',WORK_PROFILE='allowance-work';
+const MONITOR_FILE='latest-monitor.json',MONITOR_PROFILE='deterministic-monitoring';
 const RECOVERY_FILE='latest-recovery.json',RECOVERY_PROFILE='allowance-recovery';
 const RECOVERY_MODELS=new Set(['free/drex-v2.0','free/gemini-4-hydrogen','free/hy4-flash']);
-const SCOPED_PROFILES=new Set([...QUALIFICATION_PROFILES,WORK_PROFILE,RECOVERY_PROFILE]);
+const SCOPED_PROFILES=new Set([...QUALIFICATION_PROFILES,WORK_PROFILE,RECOVERY_PROFILE,MONITOR_PROFILE]);
 function operationProfile(cycle,env) {
   const declared=env.ROOF_CLOUD_PUBLIC_PROFILE,actual=cycle?.executionProfile;
   if(declared&&!['cycle','review-existing',...SCOPED_PROFILES].includes(declared))fail('Unknown public operation profile');
@@ -179,6 +180,8 @@ const publicLabel=(value,max)=>typeof value==='string'&&value.length<=max&&!/[\x
 const publicModel=value=>typeof value==='string'&&/^[a-z0-9][a-z0-9/_.:-]{0,199}$/.test(value)?value:'unknown';
 export function publicCloudStatus(cycle,{env=process.env,now=Date.now}={}) {
   const ctx=context(env);
+  const publicWorkflow=env.ROOF_CLOUD_PUBLIC_WORKFLOW||WORKFLOW;
+  if(![WORKFLOW,'roof-monitor.yml'].includes(publicWorkflow)||(publicWorkflow!==WORKFLOW&&operationProfile(cycle,env)!==MONITOR_PROFILE))fail('Only deterministic monitoring may use the separate monitor workflow journal');
   if(!/^[a-f0-9]{40}$/.test(ctx.sourceRevision))fail('Public status requires the exact checked-out source revision');
   if(cycle&&cycle.sourceRevision!==ctx.sourceRevision)fail('Cycle status source revision mismatch');
   const runURL=`https://github.com/${ctx.repository}/actions/runs/${ctx.runId}`;
@@ -188,7 +191,7 @@ export function publicCloudStatus(cycle,{env=process.env,now=Date.now}={}) {
   const allowedResult=new Set(['pass','revise','reject','needs-human']);
   const pipelineResult=new Set(['success','failure','cancelled','skipped']).has(env.ROOF_CLOUD_GENERATION_RESULT)?env.ROOF_CLOUD_GENERATION_RESULT:'unknown';
   const browserResult=new Set(['success','failure','cancelled','skipped']).has(env.ROOF_CLOUD_BROWSER_STATUS)?env.ROOF_CLOUD_BROWSER_STATUS:'unknown';
-  const status={schemaVersion:1,repository:ctx.repository,workflow:WORKFLOW,generatedAt:new Date(now()).toISOString(),
+  const status={schemaVersion:1,repository:ctx.repository,workflow:publicWorkflow,generatedAt:new Date(now()).toISOString(),
     sourceRevision:ctx.sourceRevision,run:{id:ctx.runId,attempt:ctx.runAttempt,url:runURL,pipelineResult},
     reportArtifact:{name:`roof-cloud-reports-${ctx.runId}-${ctx.runAttempt}`,available:env.ROOF_CLOUD_ARTIFACT_AVAILABLE==='true',url:runURL+'#artifacts'},
     evaluation:{status:allowedDecision.has(cycle?.decision?.status)?cycle.decision.status:'cycle-unavailable',
@@ -295,10 +298,20 @@ export function publicWorkStatus(cycle,{env=process.env,now=Date.now}={}) {
     sourceRevision:base.sourceRevision,run:base.run,reportArtifact:base.reportArtifact,summary,models,
     scope:'Scoped productive engineering work; accepted proposals and reviews are not implemented or released fixes. No field accuracy or production approval.'};
 }
+export function publicMonitorStatus(cycle,{env=process.env,now=Date.now}={}) {
+  if(operationProfile(cycle,env)!==MONITOR_PROFILE)fail('A deterministic monitor profile is required');
+  const base=publicCloudStatus(cycle,{env,now});
+  if(cycle&&(cycle.reviews?.length||cycle.fleet||cycle.caseWork||cycle.budget?.requestLimit!==0||cycle.budget?.maxUsd!==0))fail('A deterministic monitor cannot contain inference or a dispatch budget');
+  if(!cycle&&base.run.pipelineResult==='success')fail('A successful monitor requires its measurement artifact');
+  return {schemaVersion:1,repository:base.repository,workflow:base.workflow,executionProfile:MONITOR_PROFILE,generatedAt:base.generatedAt,
+    sourceRevision:base.sourceRevision,run:base.run,reportArtifact:base.reportArtifact,evaluation:base.evaluation,
+    modelRequests:0,productionReleaseApproved:false,fieldAccuracyValidated:false,
+    scope:'Generated synthetic reports, unchanged tracer, independent analytic comparison and PDF readback only. No model inference, implemented fixes or production approval.'};
+}
 export async function publishCloudStatus(cycle,{env=process.env,fetchImpl=fetch,now=Date.now}={}) {
-  const profile=operationProfile(cycle,env),qualification=QUALIFICATION_PROFILES.has(profile),productive=profile===WORK_PROFILE,recovery=profile===RECOVERY_PROFILE;
-  const status=recovery?publicRecoveryStatus(cycle,{env,now}):productive?publicWorkStatus(cycle,{env,now}):qualification?publicQualificationStatus(cycle,{env,now}):publicCloudStatus(cycle,{env,now}),
-    statusFile=recovery?RECOVERY_FILE:productive?WORK_FILE:qualification?QUALIFICATION_FILE:STATUS_FILE,token=env.GH_TOKEN||env.GITHUB_TOKEN;
+  const profile=operationProfile(cycle,env),qualification=QUALIFICATION_PROFILES.has(profile),productive=profile===WORK_PROFILE,recovery=profile===RECOVERY_PROFILE,monitor=profile===MONITOR_PROFILE;
+  const status=monitor?publicMonitorStatus(cycle,{env,now}):recovery?publicRecoveryStatus(cycle,{env,now}):productive?publicWorkStatus(cycle,{env,now}):qualification?publicQualificationStatus(cycle,{env,now}):publicCloudStatus(cycle,{env,now}),
+    statusFile=monitor?MONITOR_FILE:recovery?RECOVERY_FILE:productive?WORK_FILE:qualification?QUALIFICATION_FILE:STATUS_FILE,token=env.GH_TOKEN||env.GITHUB_TOKEN;
   if(!token)fail('GitHub status-publishing credential is unavailable');
   const base=`https://api.github.com/repos/${status.repository}`;
   async function request(path,{method='GET',body,allow404=false}={}) {
@@ -312,7 +325,7 @@ export async function publishCloudStatus(cycle,{env=process.env,fetchImpl=fetch,
   }
   const execution=await request(`/actions/runs/${status.run.id}/attempts/${status.run.attempt}`);
   const started=Date.parse(execution.run_started_at||'');
-  if(String(execution.id)!==status.run.id||Number(execution.run_attempt)!==status.run.attempt||!Number.isFinite(started)||execution.head_sha!==env.GITHUB_SHA)fail('Public status execution provenance cannot be verified');
+  if(String(execution.id)!==status.run.id||Number(execution.run_attempt)!==status.run.attempt||!Number.isFinite(started)||execution.head_sha!==env.GITHUB_SHA||(monitor&&status.workflow==='roof-monitor.yml'&&execution.path!=='.github/workflows/roof-monitor.yml'))fail('Public status execution provenance cannot be verified');
   status.run.startedAt=new Date(started).toISOString();
   const branch=await request(`/git/ref/heads/${STATUS_BRANCH}`,{allow404:true});
   if(!branch)await request('/git/refs',{method:'POST',body:{ref:`refs/heads/${STATUS_BRANCH}`,sha:status.sourceRevision}});
@@ -320,8 +333,8 @@ export async function publishCloudStatus(cycle,{env=process.env,fetchImpl=fetch,
   if(previous) {
     if(previous.type!=='file'||!/^([a-f0-9]{40})$/.test(previous.sha||'')||previous.encoding!=='base64'||typeof previous.content!=='string'||previous.content.length>200000)fail('Existing public status has invalid content metadata; refusing replacement');
     let old;try{old=JSON.parse(Buffer.from(previous.content,'base64').toString('utf8'));}catch{fail('Existing public status is unreadable; refusing replacement');}
-    const wrongProfile=recovery?old.executionProfile!==RECOVERY_PROFILE:productive?old.executionProfile!==WORK_PROFILE:qualification?!QUALIFICATION_PROFILES.has(old.executionProfile):SCOPED_PROFILES.has(old.executionProfile);
-    if(old.schemaVersion!==1||old.repository!==status.repository||old.workflow!==WORKFLOW||wrongProfile||typeof old.run?.id!=='string'||!/^[1-9]\d*$/.test(old.run.id)||!Number.isInteger(old.run?.attempt)||old.run.attempt<1||!/^([a-f0-9]{40})$/.test(old.sourceRevision||'')||!Number.isFinite(Date.parse(old.run.startedAt||'')))fail('Existing public status provenance mismatch; refusing replacement');
+    const wrongProfile=monitor?old.executionProfile!==MONITOR_PROFILE:recovery?old.executionProfile!==RECOVERY_PROFILE:productive?old.executionProfile!==WORK_PROFILE:qualification?!QUALIFICATION_PROFILES.has(old.executionProfile):SCOPED_PROFILES.has(old.executionProfile);
+    if(old.schemaVersion!==1||old.repository!==status.repository||(monitor?![WORKFLOW,'roof-monitor.yml'].includes(old.workflow):old.workflow!==WORKFLOW)||wrongProfile||typeof old.run?.id!=='string'||!/^[1-9]\d*$/.test(old.run.id)||!Number.isInteger(old.run?.attempt)||old.run.attempt<1||!/^([a-f0-9]{40})$/.test(old.sourceRevision||'')||!Number.isFinite(Date.parse(old.run.startedAt||'')))fail('Existing public status provenance mismatch; refusing replacement');
     const oldStarted=Date.parse(old.run.startedAt);
     if(oldStarted>started||(oldStarted===started&&(old.run.id!==status.run.id||old.run.attempt!==status.run.attempt)))fail('A newer or chronologically ambiguous cloud status exists; refusing stale replacement');
   }

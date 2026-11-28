@@ -3,7 +3,47 @@ import assert from 'node:assert/strict';
 import {mkdtemp,mkdir,writeFile,readFile,rm,readdir,cp} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
-import {previousExecution,selectStateArtifact,bootstrapCloud,checkpointCloud,verifyCheckpoint,packReports,publicCloudStatus,publicQualificationStatus,publicRecoveryStatus,publicWorkStatus,publishCloudStatus} from './cloud-operations.mjs';
+import {previousExecution,selectStateArtifact,bootstrapCloud,checkpointCloud,verifyCheckpoint,packReports,publicCloudStatus,publicQualificationStatus,publicRecoveryStatus,publicWorkStatus,publicMonitorStatus,publishCloudStatus} from './cloud-operations.mjs';
+
+test('deterministic monitor exposes actual report checks without account data or model claims',()=>{
+ const data={...cycle(),executionProfile:'deterministic-monitoring',reviews:[],fleet:null,caseWork:null,budget:{requestLimit:0,maxUsd:0},allowance:{remainingUnits:123456789,periodKey:'PRIVATE_PERIOD'}};
+ const result=publicMonitorStatus(data,{env:env(20)});
+ assert.equal(result.executionProfile,'deterministic-monitoring');assert.equal(result.modelRequests,0);
+ assert.equal(result.evaluation.generatedCustomerPDFs,12);assert.equal(result.productionReleaseApproved,false);
+ assert.doesNotMatch(JSON.stringify(result),/PRIVATE|remainingUnits|periodKey|reportedUsd/);
+ for(const extra of [{reviews:[{model:'paid'}]},{fleet:{}},{caseWork:{}},{budget:{requestLimit:1,maxUsd:0}}])assert.throws(()=>publicMonitorStatus({...data,...extra},{env:env(20)}),/cannot contain/);
+});
+test('monitor publication uses a fifth isolated journal with CAS and rejects other profiles',async()=>{
+ const data={...cycle(),executionProfile:'deterministic-monitoring',reviews:[],budget:{requestLimit:0,maxUsd:0}};
+ const paths=[];let put;
+ await publishCloudStatus(data,{env:{...env(20),GITHUB_TOKEN:'token',ROOF_CLOUD_PUBLIC_PROFILE:'deterministic-monitoring'},fetchImpl:async(url,init)=>{
+  paths.push(url);if(url.includes('/attempts/'))return executionReply(url);if(url.includes('/git/ref/'))return reply({});
+  if(init.method==='GET')return reply({},404);put=JSON.parse(init.body);return reply({commit:{sha:'c'.repeat(40)}},201);
+ }});
+ assert.ok(paths.some(p=>p.includes('/contents/latest-monitor.json')));
+ assert.ok(paths.every(p=>!['latest-work.json','latest-status.json','latest-qualification.json','latest-recovery.json'].some(name=>p.includes(name))));
+ assert.equal(put.force,undefined);assert.equal(JSON.parse(Buffer.from(put.content,'base64')).modelRequests,0);
+ let network=0;await assert.rejects(publishCloudStatus({...data,executionProfile:'allowance-work'},{env:{...env(20),GITHUB_TOKEN:'token',ROOF_CLOUD_PUBLIC_PROFILE:'deterministic-monitoring'},fetchImpl:async()=>{network++;}}));assert.equal(network,0);
+});
+test('failed monitor publishes explicit unavailable evidence while success requires a final artifact',()=>{
+ const e={...env(20),ROOF_CLOUD_PUBLIC_PROFILE:'deterministic-monitoring',ROOF_CLOUD_GENERATION_RESULT:'failure'};
+ const status=publicMonitorStatus(null,{env:e});assert.equal(status.evaluation.status,'cycle-unavailable');assert.equal(status.evaluation.generatedCustomerPDFs,null);
+ assert.throws(()=>publicMonitorStatus(null,{env:{...e,ROOF_CLOUD_GENERATION_RESULT:'success'}}),/requires/);
+});
+test('stateless monitor journal permits only its exact separate workflow and does not change financial bootstrap identity',async()=>{
+ const data={...cycle(),executionProfile:'deterministic-monitoring',reviews:[],budget:{requestLimit:0,maxUsd:0}};
+ const e={...env(20),ROOF_CLOUD_PUBLIC_WORKFLOW:'roof-monitor.yml',ROOF_CLOUD_PUBLIC_PROFILE:'deterministic-monitoring',GITHUB_TOKEN:'token'};
+ assert.equal(publicMonitorStatus(data,{env:e}).workflow,'roof-monitor.yml');
+ assert.throws(()=>publicCloudStatus(cycle(),{env:e}),/conflicts/);
+ assert.throws(()=>publicMonitorStatus(data,{env:{...e,ROOF_CLOUD_PUBLIC_WORKFLOW:'other.yml'}}),/separate monitor/);
+ let published;
+ await publishCloudStatus(data,{env:e,fetchImpl:async(url,init)=>{
+  if(url.includes('/attempts/')){const response=executionReply(url);const value=JSON.parse(await response.text());return reply({...value,path:'.github/workflows/roof-monitor.yml'});}
+  if(url.includes('/git/ref/'))return reply({});if(init.method==='GET')return reply({},404);published=JSON.parse(Buffer.from(JSON.parse(init.body).content,'base64'));return reply({commit:{sha:'c'.repeat(40)}},201);
+ }});
+ assert.equal(published.workflow,'roof-monitor.yml');
+ await assert.rejects(publishCloudStatus(data,{env:e,fetchImpl:async(url,init)=>url.includes('/attempts/')?executionReply(url):reply({})}),/provenance/);
+});
 
 const stamped=r=>({updated_at:new Date(Number(r.id)*10000).toISOString(),...r});
 const env=(id,attempt=1)=>({GITHUB_REPOSITORY:'owner/roof',GITHUB_RUN_ID:String(id),GITHUB_RUN_ATTEMPT:String(attempt),GITHUB_REF_NAME:'work',GITHUB_SHA:'a'.repeat(40)});
