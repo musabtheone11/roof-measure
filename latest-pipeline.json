@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "repository": "musabtheone11/roof-measure",
+  "workflow": "roof-cloud.yml",
+  "generatedAt": "2026-11-28T18:37:25.180Z",
+  "sourceRevision": "898618b3448f8288dcb6791b0741b2e5731fdb25",
+  "run": {
+    "id": "46176843554",
+    "attempt": 1,
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46176843554",
+    "startedAt": "2026-11-28T18:37:13.000Z",
+    "pipelineResult": "unknown"
+  },
+  "status": "running",
+  "heartbeatSequence": 1,
+  "final": false,
+  "stages": [
+    {
+      "id": "generate",
+      "status": "waiting",
+      "completed": null,
+      "total": null,
+      "unit": "reports",
+      "updatedAt": "2026-11-28T18:37:25.180Z",
+      "code": "AWAITING_CYCLE_STEP"
+    },
+    {
+      "id": "compare",
+      "status": "waiting",
+      "completed": null,
+      "total": null,
+      "unit": "checks",
+      "updatedAt": "2026-11-28T18:37:25.180Z",
+      "code": "STEP_GROUPED"
+    },
+    {
+      "id": "review",
+      "status": "waiting",
+      "completed": null,
+      "total": null,
+      "unit": "reviews",
+      "updatedAt": "2026-11-28T18:37:25.180Z",
+      "code": "STEP_GROUPED"
+    },
+    {
+      "id": "propose",
+      "status": "skipped",
+      "completed": null,
+      "total": null,
+      "unit": "proposals",
+      "updatedAt": "2026-11-28T18:37:25.180Z",
+      "code": "NO_AUTOMATIC_CODE_CHANGE"
+    },
+    {
+      "id": "verify",
+      "status": "skipped",
+      "completed": null,
+      "total": null,
+      "unit": "candidates",
+      "updatedAt": "2026-11-28T18:37:25.180Z",
+      "code": "NO_AUTOMATIC_CODE_CHANGE"
+    },
+    {
+      "id": "release",
+      "status": "skipped",
+      "completed": null,
+      "total": null,
+      "unit": "releases",
+      "updatedAt": "2026-11-28T18:37:25.180Z",
+      "code": "NO_AUTOMATIC_CODE_CHANGE"
+    }
+  ],
+  "reportArtifact": {
+    "available": false,
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46176843554#artifacts"
+  },
+  "productionReleaseApproved": false,
+  "fieldAccuracyValidated": false,
+  "scope": "Actual scheduled execution observations. Grouped running steps have unknown counts; completed synthetic evidence is not field accuracy, an implemented fix or release approval."
+}
