@@ -10,6 +10,7 @@ try {
   const p = await browser.newPage(); const errors = [], aiRequests = [];
   p.on('pageerror', (e) => errors.push(e.message)); p.on('request', (r) => { if (/\/api\/ai\//.test(r.url())) aiRequests.push(r.url()); });
   await p.goto('http://localhost:8197/'); await p.waitForFunction(() => document.getElementById('btnOpenAITrace'));
+  await p.click('#advancedTools > summary');
   await p.evaluate(() => document.getElementById('btnOpenAITrace').click());
   await p.waitForFunction(() => /not available on this site/.test(document.body.innerText), null, { timeout: 15000 });
   const text = await p.evaluate(() => document.body.innerText);

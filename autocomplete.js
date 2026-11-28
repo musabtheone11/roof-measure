@@ -31,18 +31,23 @@ function acClose() { ac.items = []; ac.active = -1; if (ac.list) ac.list.hidden 
 async function acChoose(i) {
   const it = ac.items[i]; if (!it) return;
   acClose(); $('#address').value = it.text;
+  const request = ++state.addressRequestEpoch, epoch = locationGeneration();
+  const current = () => request === state.addressRequestEpoch && epoch === locationGeneration() && $('#address').value.trim() === it.text.trim();
   try {
     if (it.src === 'google') {
       const place = it.pred.toPlace(); await place.fetchFields({ fields: ['location', 'formattedAddress'] });
+      if (!current()) return false;
       ac.token = null;                                  // a choice ends the billing session
       setLocation({ lat: place.location.lat(), lng: place.location.lng() }, place.formattedAddress || it.text);
     } else if (it.magicKey) {
       const q = new URLSearchParams({ SingleLine: it.text, magicKey: it.magicKey, maxLocations: 1, outFields: 'Match_addr', f: 'json' });
       const j = await fetch('https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?' + q).then((r) => r.json());
+      if (!current()) return false;
       const c = j.candidates && j.candidates[0]; if (!c) throw new Error('not found');
       setLocation({ lat: c.location.y, lng: c.location.x }, c.address || it.text);
-    } else goToAddress();
-  } catch (_) { goToAddress(); }                       // fall back to the normal geocoder
+    } else return current() ? goToAddress() : false;
+    return true;
+  } catch (_) { return current() ? goToAddress() : false; } // only the current choice may fall back
 }
 async function acQuery() {
   const inp = $('#address'); const text = inp.value.trim();
@@ -63,7 +68,12 @@ async function acQuery() {
     if (L.hidden || !ac.items.length) return;
     if (e.key === 'ArrowDown') { ac.active = (ac.active + 1) % ac.items.length; acRender(); e.preventDefault(); }
     else if (e.key === 'ArrowUp') { ac.active = (ac.active - 1 + ac.items.length) % ac.items.length; acRender(); e.preventDefault(); }
-    else if (e.key === 'Enter' && ac.active >= 0) { e.preventDefault(); e.stopImmediatePropagation(); acChoose(ac.active); }
+    else if (e.key === 'Enter' && ac.active >= 0) {
+      e.preventDefault(); e.stopImmediatePropagation();
+      acChoose(ac.active).then(chosen => {
+        if (chosen && typeof window.rmGenerateRoofReport === 'function' && !document.body.classList.contains('mode-com') && !document.body.classList.contains('mode-lead')) window.rmGenerateRoofReport();
+      });
+    }
     else if (e.key === 'Escape') { acClose(); e.preventDefault(); }
   }, true);
   L.addEventListener('mousedown', (e) => { const el = e.target.closest('.ac-item'); if (el) { e.preventDefault(); acChoose(+el.dataset.i); } });

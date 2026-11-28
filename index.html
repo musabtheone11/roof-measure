@@ -35,50 +35,43 @@
     </details>
 
     <!-- SETUP -->
-    <details class="panel" id="panelSetup" open>
-      <summary>1. Property</summary>
+    <details class="panel lead-keep" id="panelSetup" open>
+      <summary>Property &amp; report</summary>
       <div class="body">
-        <div id="keyRow" class="field">
-          <label>Google Maps API key</label>
-          <div class="row">
-            <input id="apiKey" type="password" placeholder="Paste API key" autocomplete="off">
-            <button id="btnShowKey" class="ghost small" title="Show or hide the saved key">Show</button>
-            <button id="btnCopyKey" class="ghost small" title="Copy the saved key">Copy</button>
-            <button id="btnSaveKey">Save</button>
-          </div>
-          <details class="help">
-            <summary>How to get a key (one time, about 5 minutes)</summary>
-            <ol>
-              <li>Go to <b>console.cloud.google.com</b>, create a project, and enable billing. Google includes a monthly free credit that covers typical use.</li>
-              <li>APIs &amp; Services &rarr; Library &rarr; enable <b>Maps JavaScript API</b>, <b>Geocoding API</b>, <b>Solar API</b>, and <b>Maps Static API</b> (used for the report photo).</li>
-              <li>Credentials &rarr; Create credentials &rarr; API key. Under API restrictions, limit it to those 4 APIs. Leave website restrictions off if you open this file by double-clicking it.</li>
-              <li>Paste the key above and click Save. It is stored only in this browser.</li>
-            </ol>
-          </details>
-        </div>
         <div class="field">
-          <label>Address (or "lat, lng")</label>
+          <label for="address">Property address (or "lat, lng")</label>
           <div class="row">
             <input id="address" type="text" placeholder="123 Main St, Jacksonville, FL">
-            <button id="btnGo" class="primary">Go</button>
+            <button id="btnGo" class="primary address-go">Go</button>
           </div>
         </div>
-        <div class="row wrap pickrow">
-          <button id="btnPick" class="ghost small" title="Click the house on the map, or steer with the arrow keys and press Enter">Pick on map</button>
-          <button id="btnLockCenter" class="primary small" hidden title="Lock the house under the + in the middle of the map (Enter)">Lock center</button>
-          <span class="muted small">or double-click a house on the map</span>
+        <div class="report-workflow residential-only">
+          <button id="btnGenerateReport" class="primary generate-report" type="button" aria-describedby="reportWorkflowStatus">Generate roof report</button>
+          <p id="reportWorkflowStatus" class="report-workflow-status" role="status" aria-live="polite" aria-atomic="true">Automatically check roof data and imagery dates, trace the roof, and prepare a PDF preview.</p>
         </div>
-        <div class="row links" id="extLinks" hidden>
-          <a id="lnkStreet" target="_blank" rel="noopener">Street View</a>
-          <a id="lnkEarth" target="_blank" rel="noopener">Google Earth 3D</a>
-        </div>
-        <h4>Permits &amp; roof age</h4>
-        <div id="permitOut" class="out"></div>
-        <div class="grid2" style="margin-top:6px">
-          <label>Last roof permit date (if not found) <input id="pm_date" type="date"></label>
-          <label>Permit # <input id="pm_number" type="text" placeholder="optional"></label>
-        </div>
-        <div class="row wrap" style="margin-top:6px"><button id="btnPermits" class="ghost small" title="Search the city / county permit records again">Look up permits again</button></div>
+        <details class="help map-setup" id="mapSetup">
+          <summary>Map setup &amp; API key</summary>
+          <div class="map-setup-content">
+            <div id="keyRow" class="field">
+              <label>Google Maps API key</label>
+              <div class="row">
+                <input id="apiKey" type="password" placeholder="Paste API key" autocomplete="off">
+                <button id="btnShowKey" class="ghost small" title="Show or hide the saved key">Show</button>
+                <button id="btnCopyKey" class="ghost small" title="Copy the saved key">Copy</button>
+                <button id="btnSaveKey">Save</button>
+              </div>
+              <details class="help">
+                <summary>How to get a key (one time, about 5 minutes)</summary>
+                <ol>
+                  <li>Go to <b>console.cloud.google.com</b>, create a project, and enable billing. Google includes a monthly free credit that covers typical use.</li>
+                  <li>APIs &amp; Services &rarr; Library &rarr; enable <b>Maps JavaScript API</b>, <b>Geocoding API</b>, <b>Solar API</b>, and <b>Maps Static API</b> (used for the report photo).</li>
+                  <li>Credentials &rarr; Create credentials &rarr; API key. Under API restrictions, limit it to those 4 APIs. Leave website restrictions off if you open this file by double-clicking it.</li>
+                  <li>Paste the key above and click Save. It is stored only in this browser.</li>
+                </ol>
+              </details>
+            </div>
+          </div>
+        </details>
       </div>
     </details>
 
@@ -116,48 +109,9 @@
       </div>
     </details>
 
-    <!-- AUTO MEASURE -->
-    <details class="panel" id="panelAuto" open>
-      <summary>2. Auto measure (Google Solar API)</summary>
-      <div class="body">
-        <p class="muted">Pulls Google's 3D roof model for this building: total roof area, footprint, and every roof plane with its pitch. Covers most US homes.</p>
-        <div class="row wrap">
-          <button id="btnSolar" class="primary" disabled>Get roof data</button>
-          <button id="btnAuto" class="primary" disabled title="Builds every facet and line automatically from Google's roof height model">Auto-trace roof</button>
-          <button id="btnScan" disabled title="Probes 24 points around the pin to find detached garages, sheds and pool houses (24 Solar API lookups)">Scan for other structures</button>
-        </div>
-        <label class="chk" style="margin-top:6px"><input type="checkbox" id="chkSolar" checked> Show planes on map</label>
-        <div id="solarOut" class="out"></div>
-      </div>
-    </details>
-
-    <!-- TRACE -->
-    <details class="panel" id="panelTrace" open>
-      <summary>3. Trace roof</summary>
-      <div class="body">
-        <div class="field">
-          <label>Default pitch (rise per 12")</label>
-          <div class="row">
-            <select id="defaultPitch"></select>
-            <button id="btnApplyPitch" class="ghost small" title="Set every facet to the default pitch">Apply to all facets</button>
-          </div>
-        </div>
-        <p class="muted">Pick a tool, click the roof corners, double-click (or press Enter) to finish. Points snap to existing corners. Hold Alt to place a precise point without snapping. Right-click or Backspace removes the last point. Esc cancels. In <b>Select</b> mode, drag corners to adjust and right-click a corner to delete it. Facets that touch are grouped into one structure; a detached shed or garage becomes Structure #2. Mark skylights or chimneys as <b>Exclude</b> on the facet to subtract them.</p>
-        <div class="field">
-          <label class="chk"><input type="checkbox" id="chkFacetEdges" checked> Show facet edge lengths</label>
-          <label class="chk"><input type="checkbox" id="chkAllLabels"> Show overlapping measurement labels</label>
-        </div>
-        <div id="selection" class="out" hidden></div>
-        <h4>Facets</h4>
-        <div id="facetList" class="list"></div>
-        <h4>Lines</h4>
-        <div id="edgeList" class="list"></div>
-      </div>
-    </details>
-
     <!-- SUMMARY -->
-    <details class="panel" id="panelSummary" open>
-      <summary>4. Measurements &amp; materials</summary>
+    <details class="panel" id="panelSummary">
+      <summary>Measurements &amp; materials</summary>
       <div class="body">
         <div id="summaryOut" class="out"></div>
         <div class="field">
@@ -189,14 +143,11 @@
       </div>
     </details>
 
-    <details class="panel" id="panelAITrace">
-      <summary>AI roof tracing &amp; image review</summary>
-      <div class="body"><p class="muted">Trace an authorized image with independent AI proposals, review disagreements, and correct the geometry. Real dimensions require a calibrated overhead image.</p><button id="btnOpenAITrace" class="primary">Open AI image review</button></div>
-    </details>
+
 
     <!-- EXPORT -->
-    <details class="panel" id="panelReview" open>
-      <summary>5. Review before export</summary>
+    <details class="panel" id="panelReview">
+      <summary>Review before export</summary>
       <div class="body">
         <p class="muted" style="margin:0 0 8px">Compare the roofline with the photo. Click any facet or line to correct its corners, type, pitch, level or status; every total updates as you edit. The original auto-trace stays stored for audit.</p>
         <button id="btnAltView" class="primary" style="width:100%;margin:0 0 8px" title="3D view from overhead, north, east, south and west with free orbit; dated aerial images; import of your own imagery">Review roof from other angles</button>
@@ -205,7 +156,7 @@
     </details>
 
     <details class="panel" id="panelExport">
-      <summary>6. Report, save &amp; export</summary>
+      <summary>Report options &amp; saved roofs</summary>
       <div class="body">
         <div class="grid2">
           <label>Customer / job name <input id="jobName" type="text" placeholder="Smith residence"></label>
@@ -257,136 +208,198 @@
       </div>
     </details>
 
-    <!-- DRONE FLIGHT -->
-    <details class="panel" id="panelDrone">
-      <summary>Drone inspection flight (DJI Mini 5 Pro)</summary>
-      <div class="body">
-        <p class="muted">Plans an automatic photo flight from the roof you traced: a top-down grid for the overview, then a loop around the house with each photo aimed at the roof. Heights come from Google's roof height model, and the loop is raised above any trees it finds.</p>
-        <div class="row wrap">
-          <button id="dr_plan" class="primary">Plan flight</button>
-          <button id="dr_measure" title="Downloads Google's roof height model if Auto-trace has not already (about $0.10)">Measure heights</button>
-        </div>
-        <div class="grid2">
-          <label>Gutter height (ft) <input id="dr_eave" type="number" step="1" placeholder="auto"></label>
-          <label>Ridge height (ft) <input id="dr_ridge" type="number" step="1" placeholder="auto"></label>
-          <label>Tallest tree / obstacle (ft) <input id="dr_obst" type="number" step="1" placeholder="auto"></label>
-          <label>Speed (mph) <input id="dr_speed" type="number" step="1" min="2" max="20"></label>
-        </div>
-        <h4>Loop around the house</h4>
-        <div class="grid2">
-          <label class="chk"><input id="dr_orbitOn" type="checkbox"> Fly the loop</label><span></span>
-          <label>Distance outside gutters (ft) <input id="dr_orbitOffset" type="number" step="1"></label>
-          <label>Height above ridge (ft) <input id="dr_orbitAbove" type="number" step="1"></label>
-          <label>Photo every (ft) <input id="dr_orbitSpacing" type="number" step="1"></label>
-        </div>
-        <h4>Top-down grid</h4>
-        <div class="grid2">
-          <label class="chk"><input id="dr_gridOn" type="checkbox"> Fly the grid</label><span></span>
-          <label>Height above ridge (ft) <input id="dr_gridAbove" type="number" step="5"></label>
-          <label>When finished <select id="dr_finish"><option value="goHome">Return home</option><option value="noAction">Hover</option><option value="autoLand">Land in place</option></select></label>
-          <label>Front overlap % <input id="dr_frontOv" type="number" step="5"></label>
-          <label>Side overlap % <input id="dr_sideOv" type="number" step="5"></label>
-        </div>
-        <div id="dr_out" class="out"></div>
-        <h4>Send to the drone</h4>
-        <div class="row wrap">
-          <button id="dr_send" class="primary" disabled title="Phone plugged in by USB with USB debugging on">Send to DJI Fly (phone on USB)</button>
-          <button id="dr_kmz" disabled>Download DJI Fly KMZ</button>
-          <label class="filebtn">Placeholder route<input id="dr_ph" type="file" accept=".kmz" hidden></label>
-          <button id="dr_csv" disabled>Litchi CSV</button>
-          <button id="dr_raw" disabled>Generic KMZ</button>
-        </div>
-        <div class="muted small" style="margin-top:4px">Placeholder: <span id="dr_phName">none chosen</span></div>
-        <details class="help">
-          <summary>How it works</summary>
-          <p class="muted"><b>One-time setup:</b> in DJI Fly, open Waypoints, drop any 2 points and save the route. This is the placeholder. The planner fills it with the real flight every time, so you always open that same route.</p>
-          <p class="muted" id="dr_sendHelp"><b>Send to DJI Fly (Android phone):</b> turn on Developer options and USB debugging on the phone, plug it into this PC and tap Allow. The button reads the placeholder from the phone, fills it in, copies it back and closes DJI Fly so it reloads. The first time, it downloads Google's free adb tool (about 15 MB). Doesn't work with the DJI RC 2 or an iPhone.</p>
-          <p class="muted"><b>Without USB:</b> pick the placeholder file once (Android: Android/data/dji.go.v5/files/waypoint/&lt;ID&gt;/&lt;ID&gt;.kmz). After that, <b>Download DJI Fly KMZ</b> gives you a file with the same name to copy over the original. Or upload the <b>Litchi CSV</b> to Litchi Hub and export it to DJI Fly.</p>
-          <p class="muted"><b>On site:</b> take off from the ground next to the house, because every height is measured from the take-off point. Turn on obstacle avoidance and set the return-to-home altitude above the trees. Keep the drone in sight with your hands on the sticks. DJI doesn't support replacing the route file, and a DJI Fly update could break it.</p>
-        </details>
-      </div>
-    </details>
-
-    <!-- INSURANCE ESTIMATE (Xactimate format) -->
-    <details class="panel" id="panelXm">
-      <summary>7. Insurance estimate (Xactimate format)</summary>
-      <div class="body">
-        <div id="xmOut" class="out"></div>
-        <div class="grid2">
-          <label>Insured <input id="xm_insured" type="text" placeholder="First Last"></label>
-          <label>Claim number <input id="xm_claim" type="text"></label>
-          <label>Policy number <input id="xm_policy" type="text"></label>
-          <label>Type of loss <select id="xm_lossType"><option>Wind Damage</option><option>Wind</option><option>Hail</option><option>Hurricane</option><option>Windstorm and Hail</option></select></label>
-          <label>Date of loss <input id="xm_dol" type="date"></label>
-          <label>Date inspected <input id="xm_doi" type="date"></label>
-          <label>Deductible ($) <input id="xm_deductible" type="text" inputmode="decimal"></label>
-          <label>Insured cell <input id="xm_phone" type="text"></label>
-          <label>Insured e-mail <input id="xm_email" type="text"></label>
-          <label>Estimate name <input id="xm_estName" type="text" placeholder="LAST-FIRST (auto)"></label>
-        </div>
-        <details class="help" open>
-          <summary>Roof scope</summary>
-          <div class="grid2">
-            <label>Shingle <select id="xm_shingle"><option value="lam">Laminated</option><option value="tab3">3 tab</option></select></label>
-            <label>Waste % <input id="xm_waste" type="number" step="1" placeholder="report's recommended"></label>
-            <label>Tear-off line <select id="xm_removal"><option value="remove">Remove ... w/ felt + haul loads</option><option value="tear">Tear off, haul and dispose</option></select></label>
-            <label>Underlayment <select id="xm_underlay"><option value="felt30">Roofing felt - 30 lb.</option><option value="synth">Synthetic underlayment</option></select></label>
-            <label>Sealed deck <select id="xm_deck"><option value="tape">4" seam tape</option><option value="membrane">Membrane - entire surface</option><option value="none">None</option></select></label>
-            <label>Drip edge <select id="xm_drip"><option value="new">Drip edge</option><option value="rr">R&amp;R Drip edge</option></select></label>
-            <label>Valley metal <select id="xm_valley"><option value="rr">R&amp;R Valley metal</option><option value="new">Valley metal</option><option value="none">None</option></select></label>
-            <label>Chimney <select id="xm_chimney"><option value="none">None</option><option value="small">Small (24" x 24")</option><option value="avg">Average (32" x 36")</option></select></label>
-          </div>
-          <div class="grid2 chks">
-            <label class="chk"><input type="checkbox" id="xm_starter"> Starter, eaves + rakes</label>
-            <label class="chk"><input type="checkbox" id="xm_renail"> Re-nail deck</label>
-            <label class="chk"><input type="checkbox" id="xm_sealant"> Sealant along drip edge</label>
-            <label class="chk"><input type="checkbox" id="xm_iws"> Ice &amp; water in valleys</label>
-            <label class="chk"><input type="checkbox" id="xm_mastic"> Mastic at penetrations</label>
-            <label class="chk"><input type="checkbox" id="xm_ridgeVent"> Ridge vent on ridges</label>
-            <label class="chk"><input type="checkbox" id="xm_steep"> Steep charges (from pitch)</label>
-            <label class="chk"><input type="checkbox" id="xm_high"> High roof (2-story facets)</label>
+    <details class="panel advanced-tools" id="advancedTools">
+      <summary>Advanced tools <span class="advanced-caption">Manual tracing &amp; image review</span></summary>
+      <div class="advanced-content">
+        <details class="panel" id="panelPropertyTools">
+          <summary>Map selection &amp; permit details</summary>
+          <div class="body">
+            <div class="row wrap pickrow">
+              <button id="btnPick" class="ghost small" title="Click the house on the map, or steer with the arrow keys and press Enter">Pick on map</button>
+              <button id="btnLockCenter" class="primary small" hidden title="Lock the house under the + in the middle of the map (Enter)">Lock center</button>
+              <span class="muted small">or double-click a house on the map</span>
+            </div>
+            <div class="row links" id="extLinks" hidden>
+              <a id="lnkStreet" target="_blank" rel="noopener">Street View</a>
+              <a id="lnkEarth" target="_blank" rel="noopener">Google Earth 3D</a>
+            </div>
+            <h4>Permits &amp; roof age</h4>
+            <div id="permitOut" class="out"></div>
+            <div class="grid2" style="margin-top:6px">
+              <label>Last roof permit date (if not found) <input id="pm_date" type="date"></label>
+              <label>Permit # <input id="pm_number" type="text" placeholder="optional"></label>
+            </div>
+            <div class="row wrap" style="margin-top:6px"><button id="btnPermits" class="ghost small" title="Search the city / county permit records again">Look up permits again</button></div>
           </div>
         </details>
-        <details class="help" open>
-          <summary>Counts on the roof</summary>
-          <div class="grid2">
-            <label>Pipe jacks - lead <input id="xm_pipeLead" type="number" min="0" step="1"></label>
-            <label>Pipe jacks - plastic <input id="xm_pipe" type="number" min="0" step="1"></label>
-            <label>Exhaust caps up to 4" <input id="xm_exhaust4" type="number" min="0" step="1"></label>
-            <label>Exhaust caps 6"-8" <input id="xm_exhaust8" type="number" min="0" step="1"></label>
-            <label>Turtle vents <input id="xm_turtle" type="number" min="0" step="1"></label>
-            <label>Off-ridge vents 4' <input id="xm_offridge4" type="number" min="0" step="1"></label>
-            <label>Off-ridge vents 6' <input id="xm_offridge6" type="number" min="0" step="1"></label>
-            <label>Rain diverters <input id="xm_rain" type="number" min="0" step="1"></label>
-            <label>Satellite dishes <input id="xm_satellite" type="number" min="0" step="1"></label>
-            <label>Gutters to detach (LF) <input id="xm_gutterLF" type="number" min="0" step="1"></label>
-            <label>Pickup loads of debris <input id="xm_haul" type="number" min="0" step="1"></label>
-            <label>Dumpsters (30 yd) <input id="xm_dumpster" type="number" min="0" step="1"></label>
+        <details class="panel" id="panelAuto" open>
+          <summary>2. Auto measure (Google Solar API)</summary>
+          <div class="body">
+            <p class="muted">Pulls Google's 3D roof model for this building: total roof area, footprint, and every roof plane with its pitch. Covers most US homes.</p>
+            <div class="row wrap">
+              <button id="btnSolar" class="primary" disabled>Get roof data</button>
+              <button id="btnAuto" class="primary" disabled title="Builds every facet and line automatically from Google's roof height model">Auto-trace roof</button>
+              <button id="btnScan" disabled title="Probes 24 points around the pin to find detached garages, sheds and pool houses (24 Solar API lookups)">Scan for other structures</button>
+            </div>
+            <label class="chk" style="margin-top:6px"><input type="checkbox" id="chkSolar" checked> Show planes on map</label>
+            <div id="solarOut" class="out"></div>
           </div>
         </details>
-        <details class="help">
-          <summary>Pricing, tax and options</summary>
-          <div class="grid2">
-            <label>Price list <input id="xm_priceList" type="text"></label>
-            <label>Material tax % <input id="xm_taxRate" type="number" step="0.1" placeholder="by county"></label>
-            <label class="chk"><input type="checkbox" id="xm_permit"> Permit &amp; fees</label>
-            <label>Permit amount ($) <input id="xm_permitAmt" type="number" step="1"></label>
+        <details class="panel" id="panelTrace" open>
+          <summary>3. Trace roof</summary>
+          <div class="body">
+            <div class="field">
+              <label>Default pitch (rise per 12")</label>
+              <div class="row">
+                <select id="defaultPitch"></select>
+                <button id="btnApplyPitch" class="ghost small" title="Set every facet to the default pitch">Apply to all facets</button>
+              </div>
+            </div>
+            <p class="muted">Pick a tool, click the roof corners, double-click (or press Enter) to finish. Points snap to existing corners. Hold Alt to place a precise point without snapping. Right-click or Backspace removes the last point. Esc cancels. In <b>Select</b> mode, drag corners to adjust and right-click a corner to delete it. Facets that touch are grouped into one structure; a detached shed or garage becomes Structure #2. Mark skylights or chimneys as <b>Exclude</b> on the facet to subtract them.</p>
+            <div class="field">
+              <label class="chk"><input type="checkbox" id="chkFacetEdges" checked> Show facet edge lengths</label>
+              <label class="chk"><input type="checkbox" id="chkAllLabels"> Show overlapping measurement labels</label>
+            </div>
+            <div id="selection" class="out" hidden></div>
+            <h4>Facets</h4>
+            <div id="facetList" class="list"></div>
+            <h4>Lines</h4>
+            <div id="edgeList" class="list"></div>
           </div>
-          <div class="grid2 chks">
-            <label class="chk"><input type="checkbox" id="xm_op"> Overhead &amp; profit 10/10</label>
-            <label class="chk"><input type="checkbox" id="xm_notes"> Code notes under items</label>
-            <label class="chk"><input type="checkbox" id="xm_bold"> Bold the supplement items</label>
-            <label class="chk"><input type="checkbox" id="xm_append"> Add to end of roof report</label>
-          </div>
-          <details class="help"><summary>Unit prices</summary><div id="xmPrices"></div></details>
         </details>
-        <div class="row wrap" style="margin-top:8px">
-          <button id="btnXmPDF" class="primary" title="Saves the estimate as a PDF file on this computer">Download estimate PDF</button>
-          <button id="btnXmBoth" class="primary" title="One PDF: the roof report followed by this estimate">Report + estimate PDF</button>
-          <button id="btnXmPrint">Print</button>
-          <button id="btnXmDownload">Download HTML</button>
-        </div>
-        <div class="muted small" style="margin-top:6px">Quantities come from the measured roof and the counts above. Check counts, pitch and layers on site before sending.</div>
+        <details class="panel" id="panelAITrace">
+          <summary>AI roof tracing &amp; image review</summary>
+          <div class="body"><p class="muted">Trace an authorized image with independent AI proposals, review disagreements, and correct the geometry. Real dimensions require a calibrated overhead image.</p><button id="btnOpenAITrace" class="primary">Open AI image review</button></div>
+        </details>
+        <details class="panel" id="panelDrone">
+          <summary>Drone inspection flight (DJI Mini 5 Pro)</summary>
+          <div class="body">
+            <p class="muted">Plans an automatic photo flight from the roof you traced: a top-down grid for the overview, then a loop around the house with each photo aimed at the roof. Heights come from Google's roof height model, and the loop is raised above any trees it finds.</p>
+            <div class="row wrap">
+              <button id="dr_plan" class="primary">Plan flight</button>
+              <button id="dr_measure" title="Downloads Google's roof height model if Auto-trace has not already (about $0.10)">Measure heights</button>
+            </div>
+            <div class="grid2">
+              <label>Gutter height (ft) <input id="dr_eave" type="number" step="1" placeholder="auto"></label>
+              <label>Ridge height (ft) <input id="dr_ridge" type="number" step="1" placeholder="auto"></label>
+              <label>Tallest tree / obstacle (ft) <input id="dr_obst" type="number" step="1" placeholder="auto"></label>
+              <label>Speed (mph) <input id="dr_speed" type="number" step="1" min="2" max="20"></label>
+            </div>
+            <h4>Loop around the house</h4>
+            <div class="grid2">
+              <label class="chk"><input id="dr_orbitOn" type="checkbox"> Fly the loop</label><span></span>
+              <label>Distance outside gutters (ft) <input id="dr_orbitOffset" type="number" step="1"></label>
+              <label>Height above ridge (ft) <input id="dr_orbitAbove" type="number" step="1"></label>
+              <label>Photo every (ft) <input id="dr_orbitSpacing" type="number" step="1"></label>
+            </div>
+            <h4>Top-down grid</h4>
+            <div class="grid2">
+              <label class="chk"><input id="dr_gridOn" type="checkbox"> Fly the grid</label><span></span>
+              <label>Height above ridge (ft) <input id="dr_gridAbove" type="number" step="5"></label>
+              <label>When finished <select id="dr_finish"><option value="goHome">Return home</option><option value="noAction">Hover</option><option value="autoLand">Land in place</option></select></label>
+              <label>Front overlap % <input id="dr_frontOv" type="number" step="5"></label>
+              <label>Side overlap % <input id="dr_sideOv" type="number" step="5"></label>
+            </div>
+            <div id="dr_out" class="out"></div>
+            <h4>Send to the drone</h4>
+            <div class="row wrap">
+              <button id="dr_send" class="primary" disabled title="Phone plugged in by USB with USB debugging on">Send to DJI Fly (phone on USB)</button>
+              <button id="dr_kmz" disabled>Download DJI Fly KMZ</button>
+              <label class="filebtn">Placeholder route<input id="dr_ph" type="file" accept=".kmz" hidden></label>
+              <button id="dr_csv" disabled>Litchi CSV</button>
+              <button id="dr_raw" disabled>Generic KMZ</button>
+            </div>
+            <div class="muted small" style="margin-top:4px">Placeholder: <span id="dr_phName">none chosen</span></div>
+            <details class="help">
+              <summary>How it works</summary>
+              <p class="muted"><b>One-time setup:</b> in DJI Fly, open Waypoints, drop any 2 points and save the route. This is the placeholder. The planner fills it with the real flight every time, so you always open that same route.</p>
+              <p class="muted" id="dr_sendHelp"><b>Send to DJI Fly (Android phone):</b> turn on Developer options and USB debugging on the phone, plug it into this PC and tap Allow. The button reads the placeholder from the phone, fills it in, copies it back and closes DJI Fly so it reloads. The first time, it downloads Google's free adb tool (about 15 MB). Doesn't work with the DJI RC 2 or an iPhone.</p>
+              <p class="muted"><b>Without USB:</b> pick the placeholder file once (Android: Android/data/dji.go.v5/files/waypoint/&lt;ID&gt;/&lt;ID&gt;.kmz). After that, <b>Download DJI Fly KMZ</b> gives you a file with the same name to copy over the original. Or upload the <b>Litchi CSV</b> to Litchi Hub and export it to DJI Fly.</p>
+              <p class="muted"><b>On site:</b> take off from the ground next to the house, because every height is measured from the take-off point. Turn on obstacle avoidance and set the return-to-home altitude above the trees. Keep the drone in sight with your hands on the sticks. DJI doesn't support replacing the route file, and a DJI Fly update could break it.</p>
+            </details>
+          </div>
+        </details>
+        <details class="panel" id="panelXm">
+          <summary>7. Insurance estimate (Xactimate format)</summary>
+          <div class="body">
+            <div id="xmOut" class="out"></div>
+            <div class="grid2">
+              <label>Insured <input id="xm_insured" type="text" placeholder="First Last"></label>
+              <label>Claim number <input id="xm_claim" type="text"></label>
+              <label>Policy number <input id="xm_policy" type="text"></label>
+              <label>Type of loss <select id="xm_lossType"><option>Wind Damage</option><option>Wind</option><option>Hail</option><option>Hurricane</option><option>Windstorm and Hail</option></select></label>
+              <label>Date of loss <input id="xm_dol" type="date"></label>
+              <label>Date inspected <input id="xm_doi" type="date"></label>
+              <label>Deductible ($) <input id="xm_deductible" type="text" inputmode="decimal"></label>
+              <label>Insured cell <input id="xm_phone" type="text"></label>
+              <label>Insured e-mail <input id="xm_email" type="text"></label>
+              <label>Estimate name <input id="xm_estName" type="text" placeholder="LAST-FIRST (auto)"></label>
+            </div>
+            <details class="help" open>
+              <summary>Roof scope</summary>
+              <div class="grid2">
+                <label>Shingle <select id="xm_shingle"><option value="lam">Laminated</option><option value="tab3">3 tab</option></select></label>
+                <label>Waste % <input id="xm_waste" type="number" step="1" placeholder="report's recommended"></label>
+                <label>Tear-off line <select id="xm_removal"><option value="remove">Remove ... w/ felt + haul loads</option><option value="tear">Tear off, haul and dispose</option></select></label>
+                <label>Underlayment <select id="xm_underlay"><option value="felt30">Roofing felt - 30 lb.</option><option value="synth">Synthetic underlayment</option></select></label>
+                <label>Sealed deck <select id="xm_deck"><option value="tape">4" seam tape</option><option value="membrane">Membrane - entire surface</option><option value="none">None</option></select></label>
+                <label>Drip edge <select id="xm_drip"><option value="new">Drip edge</option><option value="rr">R&amp;R Drip edge</option></select></label>
+                <label>Valley metal <select id="xm_valley"><option value="rr">R&amp;R Valley metal</option><option value="new">Valley metal</option><option value="none">None</option></select></label>
+                <label>Chimney <select id="xm_chimney"><option value="none">None</option><option value="small">Small (24" x 24")</option><option value="avg">Average (32" x 36")</option></select></label>
+              </div>
+              <div class="grid2 chks">
+                <label class="chk"><input type="checkbox" id="xm_starter"> Starter, eaves + rakes</label>
+                <label class="chk"><input type="checkbox" id="xm_renail"> Re-nail deck</label>
+                <label class="chk"><input type="checkbox" id="xm_sealant"> Sealant along drip edge</label>
+                <label class="chk"><input type="checkbox" id="xm_iws"> Ice &amp; water in valleys</label>
+                <label class="chk"><input type="checkbox" id="xm_mastic"> Mastic at penetrations</label>
+                <label class="chk"><input type="checkbox" id="xm_ridgeVent"> Ridge vent on ridges</label>
+                <label class="chk"><input type="checkbox" id="xm_steep"> Steep charges (from pitch)</label>
+                <label class="chk"><input type="checkbox" id="xm_high"> High roof (2-story facets)</label>
+              </div>
+            </details>
+            <details class="help" open>
+              <summary>Counts on the roof</summary>
+              <div class="grid2">
+                <label>Pipe jacks - lead <input id="xm_pipeLead" type="number" min="0" step="1"></label>
+                <label>Pipe jacks - plastic <input id="xm_pipe" type="number" min="0" step="1"></label>
+                <label>Exhaust caps up to 4" <input id="xm_exhaust4" type="number" min="0" step="1"></label>
+                <label>Exhaust caps 6"-8" <input id="xm_exhaust8" type="number" min="0" step="1"></label>
+                <label>Turtle vents <input id="xm_turtle" type="number" min="0" step="1"></label>
+                <label>Off-ridge vents 4' <input id="xm_offridge4" type="number" min="0" step="1"></label>
+                <label>Off-ridge vents 6' <input id="xm_offridge6" type="number" min="0" step="1"></label>
+                <label>Rain diverters <input id="xm_rain" type="number" min="0" step="1"></label>
+                <label>Satellite dishes <input id="xm_satellite" type="number" min="0" step="1"></label>
+                <label>Gutters to detach (LF) <input id="xm_gutterLF" type="number" min="0" step="1"></label>
+                <label>Pickup loads of debris <input id="xm_haul" type="number" min="0" step="1"></label>
+                <label>Dumpsters (30 yd) <input id="xm_dumpster" type="number" min="0" step="1"></label>
+              </div>
+            </details>
+            <details class="help">
+              <summary>Pricing, tax and options</summary>
+              <div class="grid2">
+                <label>Price list <input id="xm_priceList" type="text"></label>
+                <label>Material tax % <input id="xm_taxRate" type="number" step="0.1" placeholder="by county"></label>
+                <label class="chk"><input type="checkbox" id="xm_permit"> Permit &amp; fees</label>
+                <label>Permit amount ($) <input id="xm_permitAmt" type="number" step="1"></label>
+              </div>
+              <div class="grid2 chks">
+                <label class="chk"><input type="checkbox" id="xm_op"> Overhead &amp; profit 10/10</label>
+                <label class="chk"><input type="checkbox" id="xm_notes"> Code notes under items</label>
+                <label class="chk"><input type="checkbox" id="xm_bold"> Bold the supplement items</label>
+                <label class="chk"><input type="checkbox" id="xm_append"> Add to end of roof report</label>
+              </div>
+              <details class="help"><summary>Unit prices</summary><div id="xmPrices"></div></details>
+            </details>
+            <div class="row wrap" style="margin-top:8px">
+              <button id="btnXmPDF" class="primary" title="Saves the estimate as a PDF file on this computer">Download estimate PDF</button>
+              <button id="btnXmBoth" class="primary" title="One PDF: the roof report followed by this estimate">Report + estimate PDF</button>
+              <button id="btnXmPrint">Print</button>
+              <button id="btnXmDownload">Download HTML</button>
+            </div>
+            <div class="muted small" style="margin-top:6px">Quantities come from the measured roof and the counts above. Check counts, pitch and layers on site before sending.</div>
+          </div>
+        </details>
       </div>
     </details>
 
@@ -441,7 +454,7 @@
       <div class="card">
         <h2>Roof Measure</h2>
         <p>Paste your Google Maps API key in the left panel to load satellite imagery.</p>
-        <p class="muted">Need a key? Open "How to get a key" in the Property panel.</p>
+        <p class="muted">Open "Map setup &amp; API key" in the Property panel to get started.</p>
       </div>
     </div>
   </main>
@@ -476,6 +489,7 @@
 <script src="cashpath.js"></script>
 <script src="ai-report.js"></script>
 <script src="ai-trace.js"></script>
+<script src="report-workflow.js"></script>
 <script>(function () { var el = document.getElementById('deployStamp'); var t = new Date(document.lastModified); if (el && !isNaN(t)) el.textContent = ' Site updated ' + t.toUTCString().replace(/:\d\d GMT$/, ' UTC') + '.'; })();</script>
 </body>
 </html>

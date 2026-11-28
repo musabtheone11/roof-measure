@@ -67,6 +67,7 @@ jobs:
           node layer-cache-test.mjs
           node map-label-test.mjs
           node trace-evidence-test.mjs
+          node report-imagery-test.mjs
           node bump-regression-test.mjs
           node straight-edge-test.mjs
           node steep-drop-test.mjs
@@ -101,6 +102,7 @@ jobs:
           node tools/dev/agents-dashboard-test.mjs
           node tools/dev/estimate-text-test.mjs
           node tools/dev/solar-selection-recovery-test.mjs
+          node tools/dev/one-button-report-test.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -109,4 +111,5 @@ jobs:
             .devcache/ai-report-tests/
             .devcache/solar-selection-recovery/
             .devcache/agents-dashboard/
+            .devcache/one-button-report/
           if-no-files-found: ignore

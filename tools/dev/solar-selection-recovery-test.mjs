@@ -74,13 +74,16 @@ try {
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(server.baseURL);
     await page.evaluate(installClickableMap);
+    await page.evaluate(()=>{for(const id of ['advancedTools','panelPropertyTools']){const panel=document.getElementById(id);if(panel)panel.open=true;}});
     // pin.js attaches its actual click handler after map initialization.
     await page.waitForFunction(()=>map.listeners.click?.length >= 2);
     return page;
   }
   async function address(page) {
     await page.fill('#address','Synthetic recovery fixture');
-    await page.click('#btnGo');
+    // The legacy address-only command remains wired for advanced/commercial
+    // workflows; the residential entry point now hides this secondary action.
+    await page.evaluate(()=>document.querySelector('#btnGo').click());
     await page.waitForFunction(()=>state.location?.precision === 'ROOFTOP');
   }
   async function mapClick(page,x=0,y=0) {
@@ -257,7 +260,7 @@ try {
   assert.equal(await retry.locator('#btnSolar').innerText(),'Getting roof data...');
   assert(await retry.locator('#btnSolar').isDisabled());
   await retry.fill('#address','30.301, -81.601');
-  await retry.click('#btnGo');
+  await retry.evaluate(()=>document.querySelector('#btnGo').click());
   await retry.waitForFunction(()=>state.location?.lat === 30.301);
   assert.equal(await retry.locator('#btnSolar').innerText(),'Get roof data',
     'Moving to a new location must reset the abandoned lookup button label immediately.');

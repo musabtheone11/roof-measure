@@ -333,20 +333,25 @@ window.initMap = function initMap() {
 // ------------------------------------------------------------------ geocoding
 async function goToAddress() {
   const q = $('#address').value.trim();
-  if (!q || !map) return;
+  if (!q || !map) return false;
   const request = ++state.addressRequestEpoch, epoch = locationGeneration();
   const m = q.match(/^\s*(-?\d+(\.\d+)?)\s*,\s*(-?\d+(\.\d+)?)\s*$/);
-  if (m) { setLocation({ lat: +m[1], lng: +m[3] }, q); return; }
+  if (m) {
+    if (Math.abs(+m[1]) > 90 || Math.abs(+m[3]) > 180) { toast('Enter valid latitude and longitude.', true); return false; }
+    setLocation({ lat: +m[1], lng: +m[3] }, q); return true;
+  }
   try {
     const res = await geocoder.geocode({ address: q });
-    if (request !== state.addressRequestEpoch || epoch !== locationGeneration()) return;
+    if (request !== state.addressRequestEpoch || epoch !== locationGeneration() || $('#address').value.trim() !== q) return false;
     const r = res.results && res.results[0];
     if (!r) throw new Error('No results');
     const loc = { lat: r.geometry.location.lat(), lng: r.geometry.location.lng(), precision: r.geometry.location_type || null, partial: !!r.partial_match };
     setLocation(loc, r.formatted_address);
+    return true;
   } catch (err) {
-    if (request !== state.addressRequestEpoch || epoch !== locationGeneration()) return;
+    if (request !== state.addressRequestEpoch || epoch !== locationGeneration()) return false;
     toast('Address not found: ' + (err.message || err), true);
+    return false;
   }
 }
 function locationGeneration() { return state.locationEpoch || 0; }
@@ -444,6 +449,7 @@ function renderSolarFailure(issue) {
     state.solarRequestEpoch++;
     $('#btnSolar').disabled = !state.location; $('#btnSolar').textContent = 'Get roof data';
     const panel = $('#panelTrace'); if (panel) panel.open = true;
+    const advanced = $('#advancedTools'); if (advanced) advanced.open = true;
     setTool('facet');
     const hint = 'Manual tracing: click each roof corner, then press Enter or Finish. Set and verify pitch separately.';
     setHint(hint); toast(hint);
@@ -1053,7 +1059,12 @@ function wire() {
   $('#btnShowKey').onclick = () => { const i = $('#apiKey'); const show = i.type === 'password'; i.type = show ? 'text' : 'password'; $('#btnShowKey').textContent = show ? 'Hide' : 'Show'; };
   $('#btnCopyKey').onclick = async () => { const v = $('#apiKey').value.trim(); if (!v) { toast('No key saved yet', true); return; } try { await navigator.clipboard.writeText(v); toast('API key copied'); } catch (e) { $('#apiKey').type = 'text'; $('#apiKey').select(); toast('Press Ctrl+C to copy'); } };
   $('#btnGo').onclick = goToAddress;
-  $('#address').addEventListener('keydown', (e) => { if (e.key === 'Enter') goToAddress(); });
+  $('#address').addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter') return;
+    e.preventDefault();
+    if (typeof window.rmGenerateRoofReport === 'function' && !document.body.classList.contains('mode-com') && !document.body.classList.contains('mode-lead')) window.rmGenerateRoofReport();
+    else goToAddress();
+  });
   $('#btnSolar').onclick = runSolar;
   $('#btnScan').onclick = scanStructures;
   $('#btnAuto').onclick = async () => { const b = $('#btnAuto'); b.disabled = true; b.textContent = 'Tracing...'; try { await autoTraceRoof(); } catch (e) { toast('Auto-trace failed: ' + e.message, true); if (!state.facets.length && state.solar) { const d = state.solar.imageryDate; state.trace = { engine: 'v2.1', failed: e.message, buildingName: state.solar.name, imageryQuality: state.solar.imageryQuality || null, imageryDate: d ? `${d.year}-${String(d.month).padStart(2, '0')}-${String(d.day).padStart(2, '0')}` : null }; recompute(); } } b.disabled = false; b.textContent = 'Auto-trace roof'; };
@@ -1086,6 +1097,7 @@ function wire() {
   renderSaved();
 
   document.addEventListener('keydown', (e) => {
+    if (window.rmReportWorkflow && window.rmReportWorkflow.busy) return;
     const tag = (e.target.tagName || '').toLowerCase();
     if (tag === 'input' || tag === 'select' || tag === 'textarea') return;
     if (e.key === 'Enter') { finishDraft(); e.preventDefault(); }
