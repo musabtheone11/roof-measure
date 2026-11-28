@@ -15,7 +15,7 @@ A self-contained roof measurement and takeoff tool, like Roofr Measurements or E
 
 ## Report operations
 
-Open [Agent activity](agents.html) for the visual report plant: generation, measurement comparisons, independent model review, proposals, verification and release. It refreshes actual execution records once a minute and keeps each report batch's source and evidence links visible. Numeric reports run on a best-effort half-hour schedule; bounded APINEX investigations run every six hours. See [operations and controls](docs/CONTINUOUS_REPORT_OPERATIONS.md).
+Open [Agent activity](agents.html) to see report totals, measurement comparisons, independent model review and batch evidence. The board refreshes once a minute. GitHub checks every five minutes whether a numerical batch is due and targets two 30-report batches per hour. APINEX investigations are scheduled every six hours. See [operations and controls](docs/CONTINUOUS_REPORT_OPERATIONS.md).
 
 ## The report
 

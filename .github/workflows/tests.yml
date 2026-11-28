@@ -93,6 +93,7 @@ jobs:
       - name: Browser source review, local PDF pages and rendered reports
         run: |
           python tools/dev/continuous-workflows-test.py
+          node --test tools/dev/roof-monitor-admission.test.mjs
           node tools/dev/ai-ui-test.mjs
           node tools/dev/ai-cancel-ui-test.mjs
           node tools/dev/ai-source-restrictions-test.mjs

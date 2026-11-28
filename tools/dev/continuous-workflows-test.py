@@ -8,9 +8,10 @@ def workflow(name):
     return yaml.load((root / '.github/workflows' / name).read_text(), Loader=yaml.BaseLoader)
 
 cloud, monitor = workflow('roof-cloud.yml'), workflow('roof-monitor.yml')
-assert [x['cron'] for x in monitor['on']['schedule']] == ['23,53 * * * *']
+assert [x['cron'] for x in monitor['on']['schedule']] == ['3-58/5 * * * *']
 assert [x['cron'] for x in cloud['on']['schedule']] == ['7 */6 * * *', '17 4 * * 0']
-assert monitor['concurrency'] == cloud['concurrency'] == {'group': 'roof-cloud-shared-ledger', 'cancel-in-progress': 'false'}
+assert cloud['concurrency'] == {'group': 'roof-cloud-shared-ledger', 'cancel-in-progress': 'false'}
+assert monitor['concurrency'] == {'group': 'roof-monitor-generation', 'cancel-in-progress': 'false'}
 assert cloud['on']['workflow_dispatch']['inputs']['work_items']['default'] == '2'
 assert 'push' not in cloud['on']  # Numeric deployment verification must not admit models.
 assert monitor['on']['push']['branches'] == ['main']
@@ -19,10 +20,22 @@ pins = set()
 for name, doc in [('roof-cloud.yml', cloud), ('roof-monitor.yml', monitor)]:
     assert doc['permissions'] == {'contents': 'read', 'actions': 'read'}
     jobs = doc['jobs']
-    assert set(jobs) == {'generate-review-and-retain', 'observe-pipeline', 'publish-status'}
+    expected_jobs = {'generate-review-and-retain', 'observe-pipeline', 'publish-status'}
+    if name == 'roof-monitor.yml':
+        expected_jobs.add('check-batch-due')
+    assert set(jobs) == expected_jobs
     generation, observer, publisher = (jobs[x] for x in ['generate-review-and-retain', 'observe-pipeline', 'publish-status'])
-    assert 'needs' not in observer  # Heartbeats start alongside the generation job.
+    if name == 'roof-monitor.yml':
+        assert generation['needs'] == observer['needs'] == 'check-batch-due'
+        assert generation['if'] == observer['if'] == "needs.check-batch-due.outputs.run == 'true'"
+        gate = jobs['check-batch-due']
+        assert 'permissions' not in gate  # Inherit read-only workflow permissions.
+        assert gate['outputs']['run'] == '${{ steps.admission.outputs.run }}'
+        assert gate['steps'][-1]['run'].endswith('tools/dev/roof-monitor-admission.mjs')
+    else:
+        assert 'needs' not in observer
     assert publisher['needs'] == 'generate-review-and-retain'
+    assert publisher['concurrency'] == {'group': 'roof-cloud-status-publish', 'cancel-in-progress': 'false'}
     for job in [observer, publisher]:
         assert job['permissions'] == {'contents': 'write', 'actions': 'read'}
         assert 'secrets.' not in str(job)  # Observation has no inference credential.

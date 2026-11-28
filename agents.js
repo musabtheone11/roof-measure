@@ -10,7 +10,7 @@
   const WORKFLOW_URL='https://github.com/musabtheone11/roof-measure/actions/workflows/roof-cloud.yml';
   const POLL_MS=60_000, STALE_MS=36*60*60*1000, HEARTBEAT_MS=5*60*1000;
   const $=id=>document.getElementById(id);
-  let snapshot=null, qualification=null, work=null, recovery=null, pipeline=null, monitor=null, inFlight=false, timer=null, lastAttempt=0, lastChecked=null, pipelineWarning='', monitorWarning='';
+  let snapshot=null, qualification=null, work=null, recovery=null, pipeline=null, monitor=null, inFlight=false, timer=null, lastAttempt=0, lastChecked=null, pipelineWarning='', monitorWarning='', successfulMonitor=null;
   const journalErrors={status:null,qualification:null,work:null,recovery:null,pipeline:null,monitor:null};
   const text=(value,max=400)=>typeof value==='string'?value.slice(0,max):'';
   const count=value=>Number.isSafeInteger(value)&&value>=0?value:null;
@@ -411,7 +411,39 @@
       return item;
     }));
   }
+  function usableMonitor(data) {
+    if(!data||data.run.pipelineResult!=='success'||data.evaluation.evidenceMode==='retained-baseline')return false;
+    const evaluation=data.evaluation,generated=count(evaluation.generatedCustomerPDFs),checked=count(evaluation.pdfChecked),time=timestamp(data);
+    return generated>0&&checked!==null&&checked>=generated&&evaluation.pdfFailed===0&&time>=Date.parse(data.run.startedAt)&&time<=Date.now();
+  }
+  function renderProductionStatus() {
+    if(usableMonitor(monitor)&&(!successfulMonitor||timestamp(monitor)>=timestamp(successfulMonitor)))successfulMonitor=monitor;
+    const evaluation=monitor?.evaluation,result=comparisonCounts(evaluation),generated=count(evaluation?.generatedCustomerPDFs),retained=evaluation?.evidenceMode==='retained-baseline';
+    $('production-generated').textContent=generated===null?'—':String(generated);
+    $('production-passes').textContent=result?`${result.passed} of ${result.attempted}`:'Not published';
+    $('production-review').textContent=result?String(result.needsReview):'Not published';
+    const completed=$('production-completed');
+    if(successfulMonitor){completed.textContent=formatTime(timestamp(successfulMonitor));completed.dateTime=new Date(timestamp(successfulMonitor)).toISOString();}
+    else {completed.textContent='Not published';completed.removeAttribute('datetime');}
+    const outcome=monitor?.run.pipelineResult,monitorAge=monitor?Date.now()-timestamp(monitor):null,pipelineAge=pipeline?Date.now()-timestamp(pipeline):null;
+    const batchUnverified=Boolean(journalErrors.monitor||monitorWarning||monitorAge!==null&&monitorAge<0||monitor&&!['success','failure','failed','cancelled'].includes(outcome));
+    const runUnverified=Boolean(journalErrors.pipeline&&journalErrors.pipeline.status!==404||pipelineWarning||pipelineAge!==null&&pipelineAge<0);
+    const active=Boolean(pipeline&&pipeline.workflow==='roof-monitor.yml'&&pipeline.final!==true&&['running','in_progress'].includes(pipeline.status)&&pipelineAge>=0&&pipelineAge<=HEARTBEAT_MS&&!runUnverified);
+    const age=successfulMonitor?Date.now()-timestamp(successfulMonitor):null,minutes=age===null?null:Math.floor(age/60000);
+    const failed=['failure','failed','cancelled'].includes(outcome),overdue=age!==null&&age>35*60000&&!active&&!batchUnverified&&!runUnverified;
+    let state='unknown',label='Awaiting batch',kind='queued',message='No successful numeric batch has been loaded. Timing is unknown.';
+    if(batchUnverified){label='Batch status unverified';kind='review';message='Could not confirm the latest batch. Saved results remain visible. Timing is unverified.';}
+    else if(runUnverified){label='Run status unverified';kind='review';message='Current numeric run status is unverified. Saved batch results remain visible.';}
+    else if(active){state='active';label='Numeric run observed';kind='running';message='A numeric batch was active in its latest heartbeat.';}
+    else if(overdue){state='overdue';label='Next batch overdue';kind='review';message=`Next batch overdue. The last successful batch was published ${minutes} minutes ago. No fresh numeric run is recorded.`;}
+    else if(age!==null){state='recent';label='Batch recorded';kind='complete';message=`The last successful batch was published ${minutes===0?'less than a minute':minutes+' minutes'} ago.`;}
+    if(failed&&!batchUnverified){label='Latest batch failed';kind='failed';message+=' The latest batch failed. Check its run evidence.';}
+    else if(retained&&!batchUnverified){label='Retained baseline';kind='review';message+=' The latest record is a retained baseline.';}
+    $('production-cadence').dataset.state=state;$('production-cadence').textContent=message;
+    $('production-state').textContent=label;$('production-state').dataset.kind=kind;
+  }
   function renderPlant() {
+    renderProductionStatus();
     const hasPipeline=Boolean(pipeline),error=journalErrors.pipeline;
     if(lastChecked){$('plant-last-checked').dateTime=new Date(lastChecked).toISOString();$('plant-last-checked').textContent=formatTime(lastChecked);}
     const failed=Object.values(journalErrors).filter(error=>error&&error.status!==404).length,missing=Object.values(journalErrors).filter(error=>error?.status===404).length;

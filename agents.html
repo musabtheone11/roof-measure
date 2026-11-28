@@ -24,6 +24,16 @@
         <div><p class="eyebrow">Report operations</p><h2 id="plant-heading">The roof report plant</h2><p class="secondary">Six connected stations. Every handoff needs evidence.</p></div>
         <span id="plant-mode" class="badge">Awaiting evidence</span>
       </div>
+      <section id="production-summary" class="plant-control-room" aria-labelledby="production-heading">
+        <div class="snapshot-top"><div><p class="eyebrow">Latest numeric batch</p><h3 id="production-heading"><span id="production-generated">—</span> reports generated</h3></div><span id="production-state" class="badge">Awaiting batch</span></div>
+        <dl class="plant-telemetry">
+          <div><dt>Measurement checks passed</dt><dd id="production-passes">Not published</dd></div>
+          <div><dt>Need measurement review</dt><dd id="production-review">Not published</dd></div>
+          <div><dt>Last successful batch published</dt><dd><time id="production-completed">Not published</time></dd></div>
+          <div><dt>Hourly target</dt><dd>60 reports/hour <span class="secondary">Target only. Scheduling is best effort.</span></dd></div>
+        </dl>
+        <p id="production-cadence" class="secondary" role="status" aria-live="polite" aria-atomic="true">Checking published batch history…</p>
+      </section>
       <div class="plant-control-room">
         <p id="plant-status" role="status" aria-live="polite" aria-atomic="true">Checking the latest published workflow…</p>
         <dl class="plant-telemetry">

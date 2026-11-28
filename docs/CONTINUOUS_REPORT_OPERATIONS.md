@@ -22,11 +22,11 @@ flowchart LR
 
 ## What runs automatically
 
-- **Every 30 minutes at :23 and :53 UTC**, `roof-monitor.yml` generates 30 synthetic roof reports per batch, for a target of 60 reports per hour. The verifier compares the tracer's measurements against independently calculated references and checks the resulting PDF. Report bundles are retained for seven days.
+- **Every five minutes**, `roof-monitor.yml` checks the last recorded numerical batch. It starts a batch of 30 when 30 minutes have elapsed since the last full batch started. An incomplete or failed run has a 15-minute cooldown. This targets 60 synthetic reports per hour with several opportunities to start an overdue batch. The verifier compares the tracer's measurements against independently calculated references and checks the resulting PDF. Report bundles are retained for seven days.
 - **Every six hours at 00:07, 06:07, 12:07 and 18:07 UTC:** `roof-cloud.yml` assigns at most two development questions to qualified APINEX authors and independent critics, with at most four new model requests. The weekly Sunday 04:17 UTC model qualification remains separate. Existing provider, concurrency, runtime and allowance limits remain authoritative; the paid wallet cap stays $20 per rolling week.
 - **While a batch runs:** a separate observer polls actual Actions steps every 45 seconds, publishing bounded, sanitized progress without model text, credentials or account data. The visible board refreshes once a minute. Grouped steps have unknown individual counts until final evidence exists.
 
-GitHub schedules are best effort. Shared concurrency preserves running jobs and can coalesce pending ticks. The board shows observed timestamps and marks expired heartbeats stale; it does not imply a daemon or guaranteed execution at every scheduled time.
+GitHub schedules are best effort. The numerical workflow serializes the due check and the report batch in its own concurrency group. A scheduled check that finds a recent batch skips generation and leaves its published result visible. The board identifies overdue batches and refreshes once a minute. Report generation and observations run on GitHub even when the dashboard is closed.
 
 ## Financial state and review authority
 

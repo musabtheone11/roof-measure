@@ -161,6 +161,9 @@ jobs:
     needs: generate-review-and-retain
     # The runtime routes subscription results to their separate scoped journal.
     if: always() && needs.generate-review-and-retain.outputs.source_revision != '' && needs.generate-review-and-retain.outputs.operation != ''
+    concurrency:
+      group: roof-cloud-status-publish
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:

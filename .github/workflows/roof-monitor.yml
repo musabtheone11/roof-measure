@@ -3,9 +3,9 @@ name: Scheduled roof report comparisons
 on:
   push:
     branches: [main]
-    paths: [.github/workflows/roof-monitor.yml, .github/workflows/roof-cloud.yml]
+    paths: [.github/workflows/roof-monitor.yml, .github/workflows/roof-cloud.yml, tools/dev/roof-monitor-admission.mjs]
   schedule:
-    - cron: '23,53 * * * *'
+    - cron: '3-58/5 * * * *'
   workflow_dispatch:
     inputs:
       case_seed:
@@ -17,14 +17,34 @@ permissions:
   contents: read
   actions: read
 
-# Share capacity with model jobs without entering their financial lineage.
-# GitHub can coalesce pending ticks; timestamps show actual executions.
+# Numerical runs use an ephemeral store, so they can test reports while a
+# model run holds the financial ledger. Serialize the journal check and batch.
 concurrency:
-  group: roof-cloud-shared-ledger
+  group: roof-monitor-generation
   cancel-in-progress: false
 
 jobs:
+  check-batch-due:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      run: ${{ steps.admission.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check whether another numerical batch is due
+        id: admission
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node --use-env-proxy tools/dev/roof-monitor-admission.mjs
   generate-review-and-retain:
+    needs: check-batch-due
+    if: needs.check-batch-due.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     outputs:
@@ -95,6 +115,9 @@ jobs:
   publish-status:
     needs: generate-review-and-retain
     if: always() && needs.generate-review-and-retain.outputs.source_revision != ''
+    concurrency:
+      group: roof-cloud-status-publish
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -133,6 +156,8 @@ jobs:
           ROOF_PIPELINE_WORKFLOW: roof-monitor.yml
         run: node --use-env-proxy organization/pipeline-progress.mjs publish --source "$ROOF_SOURCE_REVISION" --cycle publish-input/cloud-output/cycle.json
   observe-pipeline:
+    needs: check-batch-due
+    if: needs.check-batch-due.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 22
     permissions:
