@@ -10,7 +10,7 @@
   const WORKFLOW_URL='https://github.com/musabtheone11/roof-measure/actions/workflows/roof-cloud.yml';
   const POLL_MS=60_000, STALE_MS=36*60*60*1000, HEARTBEAT_MS=5*60*1000;
   const $=id=>document.getElementById(id);
-  let snapshot=null, qualification=null, work=null, recovery=null, pipeline=null, monitor=null, inFlight=false, timer=null, lastAttempt=0, lastChecked=null, pipelineWarning='', monitorWarning='', successfulMonitor=null;
+  let snapshot=null, qualification=null, work=null, recovery=null, pipeline=null, monitor=null, inFlight=false, timer=null, lastAttempt=0, lastChecked=null, pipelineWarning='', monitorWarning='', successfulMonitor=null, productionBadge=null;
   const journalErrors={status:null,qualification:null,work:null,recovery:null,pipeline:null,monitor:null};
   const text=(value,max=400)=>typeof value==='string'?value.slice(0,max):'';
   const count=value=>Number.isSafeInteger(value)&&value>=0?value:null;
@@ -441,6 +441,8 @@
     else if(retained&&!batchUnverified){label='Retained baseline';kind='review';message+=' The latest record is a retained baseline.';}
     $('production-cadence').dataset.state=state;$('production-cadence').textContent=message;
     $('production-state').textContent=label;$('production-state').dataset.kind=kind;
+    // the company map shows this same verdict, so the two can never disagree about the test batch
+    productionBadge={state,kind,label,at:successfulMonitor?timestamp(successfulMonitor):null};
   }
   function renderPlant() {
     renderProductionStatus();
@@ -503,6 +505,8 @@
       // hand the validated journals to the company map (no extra requests); a copy, so the map cannot alter them
       try{document.dispatchEvent(new CustomEvent('roof:journals',{detail:structuredClone({snapshot,qualification,work,recovery,pipeline,monitor,checkedAt:lastChecked,
         reviewModels:snapshot?snapshot.models.filter(needsReview).map(row=>row.model):[],
+        scopedReview:{qualification:qualification?qualification.models.filter(needsReview).map(row=>row.model):[],recovery:recovery?recovery.models.filter(needsReview).map(row=>row.model):[]},
+        batch:productionBadge,
         unavailable:Object.keys(journalErrors).filter(key=>journalErrors[key])})}));}catch(error){console.warn('Company map update skipped',error);}
     }
   }
