@@ -10,6 +10,12 @@ const source=[flat,steep,cut];const r=RM.netFacetAreas(source);
 assert.ok(r.ok);assert.equal(r.rows[2].hostIndex,1);
 assert.ok(Math.abs(r.rows.reduce((s,x)=>s+x.netSloped,0)-206.06601717798213)<1e-10,'net area matches hand-derived mixed-pitch roof');
 for(const flag of ['twoStory','twoLayer'])assert.ok(Math.abs(r.rows.filter(x=>x[flag]).reduce((s,x)=>s+x.netSloped,0)-106.06601717798213)<1e-10,flag+' is net of host cutout');
+
+// a cutout carrying a different pitch from its host removes surface on the host's plane (40 x 40 ft at 12/12, 10 x 10 ft hole
+// entered as 0/12: 1,500 ft2 of plan x 1.41421 = 2,121.32 ft2, not 2,162.74)
+{const host={path:rect(100,0,40,40),plan:1600,sloped:1600*Math.SQRT2,pitch:12,level:1,structure:1};
+ const hole={path:rect(110,10,10,10),plan:100,sloped:100,pitch:0,level:1,structure:1,excluded:true};
+ const q=RM.netFacetAreas([host,hole]);assert.ok(q.ok);assert.ok(Math.abs(q.rows[0].netSloped-1500*Math.SQRT2)<1e-9,'hole removes host-plane surface');assert.ok(Math.abs(q.rows[1].removedSloped-100*Math.SQRT2)<1e-9);}
 assert.equal(r.rows.reduce((s,x)=>s+x.netPlan,0),175);assert.equal(source[1].sloped,100*Math.SQRT2,'inputs untouched');
 for(const extra of [{structure:2},{level:2},{status:'unresolved'},{pitchUnknown:true},{plan:null},{path:rect(18,2,5,5)}]){
  const t=RM.netFacetAreas([flat,steep,{...cut,...extra}]);assert.equal(t.ok,false);assert.equal(t.rows[1].netSloped,steep.sloped,'unmatched cutout never subtracted');

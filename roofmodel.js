@@ -124,8 +124,11 @@ var RM = (function () {
       if(hosts.length!==1){reject(i,hosts.length?'Cutout has more than one possible host.':'Cutout is not fully contained in one facet of the same structure and level.');return;}
       const j=hosts[0];
       if(accepted.some(k=>rows[k].hostIndex===j&&overlaps(rings[i],rings[k]))){reject(i,'Cutout overlaps another cutout on its host.');return;}
-      if(cut.plan>rows[j].netPlan+1e-6||cut.sloped>rows[j].netSloped+1e-6){reject(i,'Cutout quantities exceed its remaining host area.');return;}
-      rows[j].netPlan-=cut.plan;rows[j].netSloped-=cut.sloped;rows[j].cutoutIndices.push(i);cut.hostIndex=j;accepted.push(i);
+      // the surface a hole removes lies on its host's plane: plan area of the hole x the host's slope factor, whatever pitch
+      // the cutout itself was given (a 0/12 cutout on a 12/12 facet removes 1.414 x its plan area, not 1.0 x)
+      const removed=rows[j].plan>0?cut.plan*rows[j].sloped/rows[j].plan:cut.sloped;
+      if(cut.plan>rows[j].netPlan+1e-6||removed>rows[j].netSloped+1e-6){reject(i,'Cutout quantities exceed its remaining host area.');return;}
+      rows[j].netPlan-=cut.plan;rows[j].netSloped-=removed;rows[j].cutoutIndices.push(i);cut.hostIndex=j;cut.removedSloped=removed;accepted.push(i);
     });
     return { rows, unmatchedCutouts, ok: unmatchedCutouts.length === 0 };
   }
