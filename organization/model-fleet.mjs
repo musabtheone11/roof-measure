@@ -14,7 +14,13 @@ export const AMBIGUOUS_BILLING_COOLDOWN_MS=24*3600000;
 // cost_tokens under the requested model id, so a streamed call settles at the provider-reported cost. Other paid routes
 // stream without usage (gpt-6-luna, gpt-6.1-terra, gpt-6.2-astra, gpt-6.2-sol), report usage conflicts (gemini-4-argon,
 // gemini-4-carbon), a different model id (glm-5.3, glm-5.3-flash) or identity (hy4-preview), or still time out at 120 s
-// (grok-4.7): they keep the non-streamed 45 s path, which settles their completed calls. Add a route only with new evidence.
+// (grok-4.7): they keep the non-streamed 70 s path, which settles their completed calls. Add a route only with new evidence.
+// One corrected retry for a malformed answer whose cost is known. The note is fixed host text chosen by the
+// rejection code (never model text); the retry is a new task, so the rejected attempt stays in the record.
+export const REPAIR_NOTES=Object.freeze({
+  INVALID_ORGANIZATION_CONTRACT:'Your previous answer to this assignment was rejected by the schema check: it added or misplaced fields. Return exactly one JSON object with only the required top-level keys, keep role-specific fields inside payload, and add no other keys.',
+  INVALID_AGENT_OUTPUT:'Your previous answer to this assignment was cut off or was not one complete JSON object. Keep hidden reasoning brief, keep summary and findings short, and return one complete JSON object.',
+});
 export const PAID_STREAM_USAGE_VERIFIED=Object.freeze(new Set(['claude-opus-5.5','claude-fable-5.2','claude-sonnet-5.5',
   'deepseek-v4-flash','deepseek-v4-pro','deepseek-v4.1-flash','gemini-3.8-flash','gemini-4-hydrogen']));
 export const FLEET_LIMITS=Object.freeze({requestLimit:64,maxUsd:3,hourUsd:3,dayUsd:3,weekUsd:20,monthUsd:80});
@@ -210,16 +216,16 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
     target.reviewStatus='complete';target.reviewerModel=reviewer.model;target.reviewTaskId=reviewer.taskId;target.peerReviewDecision=review.decision;
     if(review.decision!=='pass'&&target.status==='complete'){target.status='needs-human';target.code='PEER_REVIEW_REVISION_REQUIRED';}
   }
-  async function invoke(assignment,row,{target=null,closing=false}={}) {
+  async function invoke(assignment,row,{target=null,closing=false,repairNote=null}={}) {
     const entry=entries.get(assignment.model),price=entry?priceOf(entry):null;
     let response=null,rawArtifact=null,lease=null,dispatched=false,heartbeat=null,migrationAttemptId=null;
     const freeDecision=assignment.model===FREE_DREX_DECISION_MODEL;
-    // Verified paid routes stream with usage, bounded at 120 s. Non-streamed paid requests stay bounded at 45 s (long
+    // Verified paid routes stream with usage, bounded at 120 s. Non-streamed paid requests are bounded at 70 s (long
     // non-streamed calls have also returned gateway 502s at about 75 s), and a call cut at that bound leaves its cost
     // unknown: the whole conservative reservation stays charged against the shared caps and opens the model's circuit.
     const paidStream=entry?.billingTier!=='free-allowance'&&PAID_STREAM_USAGE_VERIFIED.has(assignment.model)&&
       entry?.capabilities?.streamingClaim===true&&!freeDecision&&!isDecisionModel(assignment.model)&&!isPlainClassifier(assignment.model);
-    const requestRuntimeMs=entry?.billingTier==='free-allowance'||paidStream?120000:45000;
+    const requestRuntimeMs=entry?.billingTier==='free-allowance'||paidStream?120000:70000;
     const requestOutputTokens=entry?.billingTier==='free-allowance'||paidStream?8000:2000;
     const localAbort=new AbortController(),callSignal=AbortSignal.any([fleetSignal,localAbort.signal]);
     const aggregateScope=assignment.role==='ceo'||(closing&&target?.role==='ceo');
@@ -234,7 +240,8 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
     const task={schemaVersion:1,id:row.taskId,workflowId,maxAttempts:2,role:assignment.role,
       actorId:closing?'fleet-review-'+hash(assignment.model).slice(0,16)+'-'+hash(target.taskId).slice(0,8):'fleet-'+hash(assignment.model).slice(0,24),
       sourceRevision,datasetRevision:FLEET_PROTOCOL,candidateHash:hash(planBinding),policyVersion:freeDecision?FREE_DREX_DECISION_PROTOCOL:FLEET_PROTOCOL,
-      inputHashes:[...new Set([inputHash,contextArtifact.hash,...(freeDecision&&migrationEvidence?[migrationEvidence.evidenceHash]:[])])],stage:freeDecision?'fleet-decision-route-primary':closing?'fleet-closing-review':'fleet-primary',artifacts:[contextArtifact.hash,...(freeDecision&&migrationEvidence?[migrationEvidence.evidenceHash]:[])],
+      inputHashes:[...new Set([inputHash,contextArtifact.hash,...(freeDecision&&migrationEvidence?[migrationEvidence.evidenceHash]:[])])],stage:freeDecision?'fleet-decision-route-primary':closing?'fleet-closing-review':repairNote?'fleet-primary-repair':'fleet-primary',
+      ...(repairNote?{priorFindings:[repairNote]}:{}),artifacts:[contextArtifact.hash,...(freeDecision&&migrationEvidence?[migrationEvidence.evidenceHash]:[])],
       constraints:{maxAttempts:2,maxRuntimeMs:requestRuntimeMs,maxOutputTokens:requestOutputTokens,sourceHashes:[inputHash],
         ...(['typed-decision','plain-classification'].includes(assignment.contributionKind)?{}:{requireMetricClaims:true,...(target?{reviewTaskId:target.taskId}:{})})}};
     const old=store?.getTask(row.taskId);
@@ -361,7 +368,16 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
       await checkpoint({phase:'fleet-task-finished',taskId:task.id,model:assignment.model});
     }
   }
-  for(const assignment of all){const row=baseRow(assignment);agents.push(row);await invoke(assignment,row,{target:deferPrimaryPeerReview?null:reviewTarget(assignment)});}
+  for(const assignment of all){
+    const row=baseRow(assignment);agents.push(row);await invoke(assignment,row,{target:deferPrimaryPeerReview?null:reviewTarget(assignment)});
+    if(row.status==='failed'&&Object.hasOwn(REPAIR_NOTES,row.code)&&row.attempted&&!row.unknownBillingRequests&&
+      !['typed-decision','plain-classification'].includes(assignment.contributionKind)&&!circuitFor(assignment.model)) {
+      const repair=baseRow(assignment);repair.taskId=taskId(assignment,'repair');
+      await invoke(assignment,repair,{target:deferPrimaryPeerReview?null:reviewTarget(assignment),repairNote:REPAIR_NOTES[row.code]});
+      if(repair.primaryValidated){repair.repairOf={taskId:row.taskId,code:row.code};agents[agents.indexOf(row)]=repair;}
+      else row.repairCode=repair.code||'REPAIR_NOT_VALIDATED';
+    }
+  }
   for(const target of pending.filter(row=>row.reviewStatus==='pending')){
     const reviewer=agents.find(row=>row.primaryValidated&&row.mayReview&&row.model!==target.model&&row.family!==target.family&&!circuitFor(row.model));
     if(!reviewer){target.reviewStatus='blocked';target.reviewCode='NO_QUALIFIED_DISTINCT_REVIEWER';continue;}

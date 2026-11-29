@@ -268,7 +268,7 @@ test('free streaming deadline cancels its reader, retains partial data and never
   assert.equal(cancelled,true);assert.equal(record.content,'partial');assert.equal(record.failureCode,'TIMEOUT');assert.equal(f.events.find(e=>e[0]==='usage')[2].reportedUsd,null);assert.equal(f.calls.filter(c=>c.init.method==='POST').length,1);
 });
 test('paid deadlines and explicit streaming remain bounded and Decisions never use chat SSE',async()=>{
-  const f=fixture();await assert.rejects(requestOrganizationRole(task,{...f.options,timeoutMs:45001}),{code:'INVALID_LIMIT'});assert.equal(f.calls.length,0);
+  const f=fixture();await assert.rejects(requestOrganizationRole(task,{...f.options,timeoutMs:70001}),{code:'INVALID_LIMIT'});assert.equal(f.calls.length,0);
   await assert.rejects(requestOrganizationRole(task,{...f.options,stream:true,timeoutMs:120001}),{code:'INVALID_LIMIT'});assert.equal(f.calls.length,0);
   await assert.rejects(requestOrganizationRole(task,{...f.options,model:'jev-1.13',stream:true}),{code:'STREAM_UNSUPPORTED'});assert.equal(f.calls.length,0);
   await assert.rejects(requestOrganizationRole({...task,constraints:{maxOutputTokens:8000}},f.options),{code:'INVALID_LIMIT'});assert.equal(f.calls.length,0);
@@ -436,4 +436,12 @@ test('prospective streaming calculation requires DONE; complete JSON compatibili
   assert.equal(compatibility.records.find(r=>r.kind==='response').value.execution.transport,'json-response-to-stream-request');
   assert.equal(compatibility.records.find(r=>r.kind==='usage').value.allowanceCalculation.policy,POLICY);
   for(const f of [complete,partial,compatibility])assert.equal(f.calls.filter(c=>c.init.method==='POST').length,1);
+});
+
+test('a host correction note reaches the system prompt only through priorFindings',async()=>{
+  const f=fixture();await requestOrganizationRole({...task,priorFindings:['Return only the required keys.']},f.options);
+  const body=JSON.parse(f.calls.find(c=>c.init.method==='POST').init.body);
+  assert.match(body.messages[0].content,/Correction from the host: Return only the required keys\./);
+  const g=fixture();await requestOrganizationRole(task,g.options);
+  assert.doesNotMatch(JSON.parse(g.calls.find(c=>c.init.method==='POST').init.body).messages[0].content,/Correction from the host/);
 });

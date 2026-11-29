@@ -5,7 +5,7 @@ import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {OrgStore,ALLOWANCE_LIMITS} from './store.mjs';
 import {MODEL_CATALOG,textAllowanceReservationUnits} from './model-catalog.mjs';
-import {runModelFleet,buildFleetAssignments,buildMetricFacts,validateMetricClaims} from './model-fleet.mjs';
+import {runModelFleet,buildFleetAssignments,buildMetricFacts,validateMetricClaims,REPAIR_NOTES} from './model-fleet.mjs';
 import {isPlainClassifier,PLAIN_CLASSIFIER_PROTOCOL,validatePlainClassificationResponse,expectedPlainClassificationLabel} from './plain-classifier.mjs';
 import {FREE_DREX_DECISION_MODEL,FREE_DREX_DECISION_PROTOCOL,validateDecisionResponse} from './decision-provider.mjs';
 import {FREE_DREX_ROUTING_MESSAGE,findFreeDrexRoutingEvidence,freeDrexDecisionAdmission} from './route-evidence.mjs';
@@ -242,7 +242,7 @@ test('zero runtime disables roster and inference and exposes every deferred mode
 });
 
 test('advancing deadline never starts a new bounded call without remaining time',async t=>{
-  // the first (non-streamed, 45 s) call fits in 90 s; after it neither a 45 s nor a streamed 120 s call does
+  // the first (non-streamed, 70 s) call fits in 90 s; after it neither a 70 s nor a streamed 120 s call does
   const store=fixture(t);let clock=100000,calls=0;const base=options(store);
   const result=await runModelFleet({...base,runtimeMs:90000,now:()=>clock,requestRole:async(task,opts)=>{calls++;const response=await base.requestRole(task,opts);clock+=50000;return response;}});
   assert.equal(calls,1);assert.equal(result.coverage.attempted,1);assert.ok(result.agents.filter(a=>!a.attempted).every(a=>a.code==='FLEET_RUNTIME_LIMIT'));
@@ -263,12 +263,12 @@ test('an empty or unavailable roster cannot claim zero-of-zero fleet completenes
   assert.equal(blocked.coverage.complete,false);assert.equal(blocked.coverage.attempted,0);
 });
 
-test('only verified paid routes stream (120 s, 8000 tokens); other paid routes stay non-streamed at 45 s and 2000',async t=>{
+test('only verified paid routes stream (120 s, 8000 tokens); other paid routes stay non-streamed at 70 s and 2000',async t=>{
   const store=fixture(t),seen={};
   const hydrogenNoClaim={...THREE[1],capabilities:{...THREE[1].capabilities,streamingClaim:false}};
   const base=options(store,THREE);
   await runModelFleet({...base,requestRole:async(task,opts)=>{seen[opts.model]={stream:opts.stream,timeoutMs:opts.timeoutMs,maxRuntimeMs:task.constraints.maxRuntimeMs,maxOutputTokens:task.constraints.maxOutputTokens};return base.requestRole(task,opts);}});
-  const streamed={stream:true,timeoutMs:120000,maxRuntimeMs:120000,maxOutputTokens:8000},plain={stream:undefined,timeoutMs:45000,maxRuntimeMs:45000,maxOutputTokens:2000};
+  const streamed={stream:true,timeoutMs:120000,maxRuntimeMs:120000,maxOutputTokens:8000},plain={stream:undefined,timeoutMs:70000,maxRuntimeMs:70000,maxOutputTokens:2000};
   assert.deepEqual(seen['claude-opus-5.5'],streamed);assert.deepEqual(seen['gemini-4-hydrogen'],streamed);
   assert.deepEqual(seen['gpt-6.2-astra'],plain,'gpt-6.2-astra streams without usage, so it keeps the settled non-streamed path');
   const other=fixture(t),seen2={},base2=options(other,[hydrogenNoClaim]);
@@ -290,4 +290,36 @@ test('an ambiguous paid outcome blocks that model for one rolling day, then a ne
   const replay=await runModelFleet({...options(store,catalog,{requestRole:async()=>{calls++;}}),now:()=>Date.now()+26*3600000});
   assert.equal(calls,2,'no new provider call for the task that holds the unknown attempt');assert.notEqual(replay.agents[0].attempted&&replay.agents[0].code===null,true);
   assert.equal(store.ledger().unknownBillingRequests,held);
+});
+
+test('a malformed answer with a known cost gets one corrected retry carrying a fixed host note',async t=>{
+  const store=fixture(t),base=options(store),seen=[];
+  const bad=model=>Object.assign(new Error('Unexpected top-level key'),{code:'INVALID_ORGANIZATION_CONTRACT'});
+  const result=await runModelFleet({...base,requestRole:async(task,opts)=>{
+    seen.push({model:opts.model,id:task.id,prior:task.priorFindings||null,stage:task.stage});
+    if(opts.model==='gemini-4-hydrogen'&&!task.priorFindings){const id=await opts.reserve({usd:.01});await opts.onDispatch(id);await opts.onUsage(id,{reportedUsd:.0001});throw bad();}
+    return base.requestRole(task,opts);}});
+  const calls=seen.filter(c=>c.model==='gemini-4-hydrogen'&&['fleet-primary','fleet-primary-repair'].includes(c.stage)); // its own answer, not reviews it does later
+  assert.equal(calls.length,2,'exactly one retry');assert.equal(calls[0].prior,null);
+  assert.deepEqual(calls[1].prior,[REPAIR_NOTES.INVALID_ORGANIZATION_CONTRACT]);assert.equal(calls[1].stage,'fleet-primary-repair');assert.notEqual(calls[1].id,calls[0].id);
+  const row=result.agents.find(a=>a.model==='gemini-4-hydrogen');
+  assert.equal(row.primaryValidated,true);assert.deepEqual(row.repairOf,{taskId:calls[0].id,code:'INVALID_ORGANIZATION_CONTRACT'});
+  assert.equal(store.getTask(calls[0].id).status,'failed','the rejected attempt stays in the record');
+  assert.equal(result.agents.length,3);assert.equal(result.coverage.validContributions,3);
+});
+test('no retry after an unknown-cost outcome or a non-format failure; a failed retry keeps the original code',async t=>{
+  for(const [code,known] of [['TIMEOUT',false],['UPSTREAM_HTTP',true],['MODEL_MISMATCH',true]]){
+    const store=fixture(t),base=options(store);let calls=0;
+    const result=await runModelFleet({...base,requestRole:async(task,opts)=>{
+      if(opts.model!=='gpt-6.2-astra')return base.requestRole(task,opts);
+      calls++;const id=await opts.reserve({usd:.01});await opts.onDispatch(id);await opts.onUsage(id,{reportedUsd:known?.0001:null});throw Object.assign(new Error('x'),{code});}});
+    assert.equal(calls,1,code+' is never retried');assert.equal(result.agents.find(a=>a.model==='gpt-6.2-astra').repairOf,undefined);
+  }
+  const store=fixture(t),base=options(store);let calls=0;
+  const result=await runModelFleet({...base,requestRole:async(task,opts)=>{
+    if(opts.model!=='gpt-6.2-astra')return base.requestRole(task,opts);
+    calls++;const id=await opts.reserve({usd:.01});await opts.onDispatch(id);await opts.onUsage(id,{reportedUsd:.0001});
+    throw Object.assign(new Error('cut off'),{code:'INVALID_AGENT_OUTPUT'});}});
+  const row=result.agents.find(a=>a.model==='gpt-6.2-astra');
+  assert.equal(calls,2);assert.equal(row.code,'INVALID_AGENT_OUTPUT');assert.equal(row.repairCode,'INVALID_AGENT_OUTPUT');assert.equal(row.primaryValidated,false);
 });
