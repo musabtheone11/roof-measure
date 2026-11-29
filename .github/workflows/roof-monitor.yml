@@ -58,7 +58,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 24e9cb1cc488e9c2bb1573b2cc19ff8506cc30de
+          ref: 0d0966cae5e43578e75a1d872827bc115eddc531
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -169,7 +169,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 24e9cb1cc488e9c2bb1573b2cc19ff8506cc30de
+          ref: 0d0966cae5e43578e75a1d872827bc115eddc531
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -177,6 +177,6 @@ jobs:
       - name: Observe actual generation job and publish sanitized progress
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          ROOF_SOURCE_REVISION: 24e9cb1cc488e9c2bb1573b2cc19ff8506cc30de
+          ROOF_SOURCE_REVISION: 0d0966cae5e43578e75a1d872827bc115eddc531
           ROOF_PIPELINE_WORKFLOW: roof-monitor.yml
         run: node --use-env-proxy organization/pipeline-progress.mjs watch --source "$ROOF_SOURCE_REVISION" --interval-ms 45000 --runtime-ms 1200000

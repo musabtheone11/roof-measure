@@ -46,5 +46,13 @@ ok('WGS84 metres per degree', Math.abs(k.ky - 110857) < 25 && Math.abs(k.kx - 11
   const A = { name: 'A', plane: [0, 0.5, 3], path: [Q(0, 0), Q(10, 0), Q(10, 5), Q(0, 5)] }, B = { name: 'B', plane: [0, -0.5, 8], path: [Q(0, 5), Q(10, 5), Q(10, 10), Q(0, 10)] }, C = { ...B, name: 'C', plane: [0, -0.5, 9] };
   ok('planes meeting at a ridge agree: no conflict', RM.planeConflicts([A, B], ref).length === 0);
   const c = RM.planeConflicts([A, C], ref); ok('planes 1 m apart at a shared corner are a conflict, worst first', c.length === 2 && Math.abs(c[0].spreadM - 1) < 1e-6 && c[0].names.includes('A') && c[0].names.includes('C'), c);
-  ok('the same corners on a drawn step line are not a conflict', RM.planeConflicts([A, C], ref, 0.6, [[Q(-1, 5), Q(11, 5)]]).length === 0); }
+  ok('the same corners on a drawn step line are not a conflict', RM.planeConflicts([A, C], ref, 0.6, [[Q(-1, 5), Q(11, 5)]]).length === 0);
+  // corners a few centimetres apart are one shared corner wherever the roof sits: the check used to bucket corners in 0.3 m
+  // cells, so two corners 2.8 cm apart on either side of a cell line were never compared (0 conflicts with the roof moved 0.14 m)
+  const roof = (x0, gap) => [{ name: 'A', plane: [0, 0.5, 3], path: [Q(x0, 0), Q(x0 + 9.9, 0), Q(x0 + 9.9, 5), Q(x0, 5)] }, { name: 'C', plane: [0, -0.5, 9], path: [Q(x0 + gap, 5 + gap), Q(x0 + 9.9 + gap, 5 + gap), Q(x0 + 9.9 + gap, 10), Q(x0 + gap, 10)] }];
+  const moved = [0, 0.05, 0.10, 0.14, 0.20, 0.30].map((x0) => RM.planeConflicts(roof(x0, 0.02), ref, 0.75).length);
+  ok('corners 2.8 cm apart are a shared corner wherever the roof sits on the ground', moved.every((v) => v === 2), moved);
+  ok('corners 0.5 m apart are not a shared corner', [0, 0.14].every((x0) => RM.planeConflicts(roof(x0, 0.36), ref, 0.75).length === 0));
+  const B3 = { name: 'B', plane: [0.1, 0, 1], path: [Q(0, 0), Q(20, 0), Q(10, 0), Q(10, 5)] }, A3 = { name: 'A', plane: [0, 0, 0], path: [Q(0, 0), Q(10, 0), Q(20, 0), Q(20, -5), Q(0, -5)] };
+  const w3 = RM.planeConflicts([A3, B3], ref).map((q) => Math.round(q.spreadM)); ok('three conflicts of 1, 3 and 2 m come back worst first', w3.join() === '3,2,1', w3); }
 process.exit(fail ? 1 : 0);

@@ -753,7 +753,7 @@ function absorbBands(dsm, label, regions, w, h, lp, geo) {
   const slopeOf = (id) => Math.hypot(regions[id].plane.a, regions[id].plane.b);
   const changedIds = new Set();
   for (let pass = 0; pass < 4; pass++) {
-    const area = new Map(), perim = new Map(), shared = new Map(), mom = new Map();
+    const area = new Map(), perim = new Map(), shared = new Map(), mom = new Map(), raised = new Set();
     for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
       const i = y * w + x, l = label[i]; if (l < 0) continue; area.set(l, (area.get(l) || 0) + 1);
       let mm = mom.get(l); if (!mm) mom.set(l, (mm = [0, 0, 0, 0, 0])); mm[0] += x; mm[1] += y; mm[2] += x * x; mm[3] += y * y; mm[4] += x * y;
@@ -764,7 +764,7 @@ function absorbBands(dsm, label, regions, w, h, lp, geo) {
     const big = [...area.entries()].filter(([, n]) => n * geo.pxM2 >= AT2.bandMaxM2);
     const bandIds = [];
     for (const [l, n] of area) {
-      const aM2 = n * geo.pxM2; if (aM2 > AT2.bandMaxM2 * 2) continue;
+      const aM2 = n * geo.pxM2; const overCap = aM2 > AT2.bandMaxM2 * 2;
       const t = 2 * n / Math.max(1, perim.get(l) || 1) * px; // thickness (m)
       const nbs = [...(shared.get(l) || new Map()).entries()].filter(([q]) => q >= 0 && q !== l);
       if (!nbs.length) continue;
@@ -779,6 +779,9 @@ function absorbBands(dsm, label, regions, w, h, lp, geo) {
       const tr = cxx + cyy, dt = Math.sqrt(Math.max(0, (cxx - cyy) ** 2 / 4 + cxy * cxy)); const l1 = tr / 2 + dt, l2 = Math.max(1e-9, tr / 2 - dt);
       const widthM = Math.sqrt(12 * l2) * px, lengthM = Math.sqrt(12 * l1) * px;
       const strip = widthM < AT2.bandThickM && lengthM / widthM > AT2.bandAspect;
+      // the size cap protects real facets; a strip narrower than bandThickM is never one however long it is (the blurred
+      // drop-off along a 40 m eave is 0.7 m x 40 m = 28 m2 and was kept as a 28/12 facet)
+      if (overCap && !strip) continue;
       const thin = strip || (t < AT2.bandThickM * 0.5 && aM2 < 3);
       // island: small and almost fully enclosed by one roof plane (DSM warp, a chimney top, debris) -> part of that plane
       const shTot = perim.get(l) || 1; let island = false;
@@ -789,6 +792,13 @@ function absorbBands(dsm, label, regions, w, h, lp, geo) {
         const tot = bigShare.reduce((a, [, c]) => a + c, 0) + outC;
         const P = regions[l].plane;
         for (const [q, c] of bigShare) { if (c / shTot >= 0.8) island = true; else if (tot && c / tot >= 0.8 && angleBetween(P.a, P.b, regions[q].plane.a, regions[q].plane.b) < 10) island = true; }
+        // an object standing on a ridge, hip or valley (a wide chimney): no single plane holds 80% of its border, but it is flat,
+        // the pitched planes around it enclose it together, and it stands above every one of them (a flat deck that cuts the
+        // top off a hip roof lies below them and is kept)
+        if (!island && flatOnPitched && !outC && bigShare.length > 1 && bigShare.reduce((a, [, c]) => a + c, 0) / shTot >= 0.8) {
+          const e = lp.Ecol[Math.round(mx)], nn = lp.Nrow[Math.round(my)], top = P.a * e + P.b * nn + P.c;
+          if (bigShare.every(([q]) => { const Q = regions[q].plane; return top - (Q.a * e + Q.b * nn + Q.c) > 0.3; })) { island = true; raised.add(l); }
+        }
       }
       // steeper than 45 degrees, small, and no other plane of the roof has that pitch: the blurred step between two roof levels
       // a neighbour vouches for the pitch only if it is not itself a small steep region: two blurred drop-offs side by side
@@ -804,10 +814,19 @@ function absorbBands(dsm, label, regions, w, h, lp, geo) {
     for (const l of bandIds) {
       const cands = [...(shared.get(l) || new Map()).keys()].filter((q) => q >= 0 && !bandSet.has(q));
       if (!cands.length) continue;
+      // a raised object's own heights say nothing about the roof under it (the nearest plane in height is the one from the far
+      // side of the crease): the roof there is the lowest of the planes at a ridge or hip and the highest at a valley. Which
+      // of the two it is shows on the pixels just outside the object, where the plane that owns each pixel is known.
+      let pick = 0;
+      if (raised.has(l) && cands.length > 1) { let v = 0; const zq = (q, x, y) => { const pl = regions[q].plane; return pl.a * lp.Ecol[x] + pl.b * lp.Nrow[y] + pl.c; };
+        for (let i = 0; i < label.length; i++) { const q = label[i]; if (q < 0 || q === l || !cands.includes(q)) continue; const x = i % w, y = (i - x) / w;
+          if (!((x > 0 && label[i - 1] === l) || (x < w - 1 && label[i + 1] === l) || (y > 0 && label[i - w] === l) || (y < h - 1 && label[i + w] === l))) continue;
+          for (const r of cands) if (r !== q) v += Math.sign(zq(r, x, y) - zq(q, x, y)); }
+        pick = v >= 0 ? 1 : -1; }
       for (let i = 0; i < label.length; i++) {
         if (label[i] !== l) continue; const x = i % w, y = (i - x) / w; const z = dsm[i];
         let best = cands[0], bd = Infinity;
-        for (const q of cands) { const pl = regions[q].plane; const d = z > -1000 ? Math.abs(z - (pl.a * lp.Ecol[x] + pl.b * lp.Nrow[y] + pl.c)) : 0; if (d < bd) { bd = d; best = q; } }
+        for (const q of cands) { const pl = regions[q].plane; const zp = pl.a * lp.Ecol[x] + pl.b * lp.Nrow[y] + pl.c; const d = pick ? pick * zp : z > -1000 ? Math.abs(z - zp) : 0; if (d < bd) { bd = d; best = q; } }
         label[i] = best; changedIds.add(best);
       }
     }
@@ -927,7 +946,7 @@ function traceBuildingV2Core(tifIn, member, w, h, geo, lp, env) {
   let { label, regions } = growRegions(dsmRaw, member, w, h, lp, geo);
   label = mergeRegions(dsmRaw, label, regions, w, h, lp, geo);
   // ---- obstruction layer: classify canopy, take it off the footprint, continue the fitted planes under it (obstruction.js)
-  let ob = null, st = null;
+  let ob = null, st = null, labelAtInfer = null;
   if (typeof obClassify === 'function' && env && env.mask && !(env.opts && env.opts.noObstruction)) {
     ob = obClassify(dsmRaw, w, h, geo, env.mask, member, env.rgb);
     obDropCanopyRegions(label, regions, w, h, geo, ob, env.rgb, dsmRaw);
@@ -935,6 +954,7 @@ function traceBuildingV2Core(tifIn, member, w, h, geo, lp, env) {
     obRefitClean(dsmRaw, label, regions, w, h, lp, geo, ob, halo);
     st = obInferHidden(dsmRaw, label, regions, member, env.mask, w, h, geo, lp, ob, halo, env.opts);
     label = st.label; member = st.memberEff;
+    labelAtInfer = Int32Array.from(label);
     // heights under canopy are tree heights and heights beside it are blurred upward: hide both from every later plane fit
     let any = false; for (let i = 0; i < w * h; i++) if (st.inferred[i] || (halo[i] && member[i])) { any = true; break; }
     if (any) { const d2 = Float32Array.from(dsmRaw); for (let i = 0; i < w * h; i++) if (st.inferred[i] || halo[i]) d2[i] = -9999; tif = { data: d2, w, h }; }
@@ -966,6 +986,14 @@ function traceBuildingV2Core(tifIn, member, w, h, geo, lp, env) {
       for (let i = 0; i < w * h; i++) { if (label[i] !== id || !(tif.data[i] > -1000)) continue; const x = i % w, y = (i - x) / w; const r = Math.abs(tif.data[i] - (pl.a * lp.Ecol[x] + pl.b * lp.Nrow[y] + pl.c)); if (r > 0.2) continue; acc.add(lp.Ecol[x], lp.Nrow[y], tif.data[i]); }
       const f = acc.solve(); if (f) regions[id].plane = f; }
     if (r3.changedIds.size) { ids.length = 0; for (const l of new Set(label)) if (l >= 0) ids.push(l); for (const id of ids) { let n = 0; for (let i = 0; i < w * h; i++) if (label[i] === id) n++; regions[id].n = n; } } }
+  // hidden zones were recorded against the region ids of the moment the canopy was inferred. A region absorbed since then
+  // (a sliver, a crease band, an object on the roof) is no longer a facet and its plane is stale: its zone now continues
+  // the plane that took over most of its pixels, so the zone's pitch, upper-bound area and facet come from a real facet
+  if (st && labelAtInfer) { const live = new Set(label), took = new Map();
+    for (let i = 0; i < w * h; i++) { const g = st.ghost[i] - 1; if (g >= 0 && !live.has(g) && !took.has(g)) took.set(g, new Map()); }
+    if (took.size) { for (let i = 0; i < w * h; i++) { const m = took.get(labelAtInfer[i]); if (m && label[i] >= 0) m.set(label[i], (m.get(label[i]) || 0) + 1); }
+      const to = new Map(); for (const [g, m] of took) { let best = -1, bn = 0; for (const [l, c] of m) if (c > bn) { bn = c; best = l; } if (best >= 0) to.set(g, best); }
+      if (to.size) for (let i = 0; i < w * h; i++) { const t = to.get(st.ghost[i] - 1); if (t !== undefined) st.ghost[i] = t + 1; } } }
   // dominant building axis
   const dominantDeg = (() => { const bins = new Float64Array(90); for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) { const i = y * w + x; if (label[i] < 0) continue; const outside = label[i - 1] < 0 || label[i + 1] < 0 || label[i - w] < 0 || label[i + w] < 0; if (!outside) continue; } let best = 0;
     // use plane gradient directions weighted by area: roof planes face the building axes
@@ -1089,7 +1117,10 @@ function traceBuildingV2Core(tifIn, member, w, h, geo, lp, env) {
         const rA = (A.a * nrm[0] + A.b * nrm[1]) * sA, rB = (B.a * nrm[0] + B.b * nrm[1]) * sB;
         const along = Math.abs(A.a * ch.line.d[0] + A.b * ch.line.d[1]);
         if (Math.hypot(A.a, A.b) < 0.08 || Math.hypot(B.a, B.b) < 0.08) { type = 'transition'; why = 'ix-flat'; }
-        else if (rA < -0.03 && rB < -0.03) type = along < 0.07 ? 'ridge' : 'hip';
+        // ridge or hip: `along` is the rise per run of the crossing line. A true hip rises at 0.71 x pitch or more (90-degree
+        // corner); a level ridge reads 0 only when both fitted azimuths are exact, and on a steep roof a few degrees of
+        // azimuth error already exceed a fixed 0.07, so the limit scales with the shallower plane's pitch
+        else if (rA < -0.03 && rB < -0.03) type = along < Math.max(0.07, 0.3 * Math.min(Math.hypot(A.a, A.b), Math.hypot(B.a, B.b))) ? 'ridge' : 'hip';
         else if (rA > 0.03 && rB > 0.03) type = 'valley';
         else { const gz = Math.abs((A.a - B.a) * mid[0] + (A.b - B.b) * mid[1] + (A.c - B.c)); type = gz > AT2.bendGapM ? 'step' : 'transition'; why = 'ix-mixed'; }
       } else { const c = classifyInternal(A, B, pa, pb); type = c.type; why = c.why; }

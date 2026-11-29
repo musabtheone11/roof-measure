@@ -33,7 +33,57 @@ Read this first in every work cycle: resume at **Next unfinished check**.
 - Measured on an isolated ledger with the real caps: 40 of 51 models valid (was 39), 38 independently reviewed, $0.74 committed (was $1.18), 9 unknown-cost calls (was 12).
 - Which models fail varies from run to run. The remaining failures are answers malformed twice in a row, provider stream errors and two slow routes.
 - The company map was corrected after an independent review found it showed more movement than the journals record. It now replays only completed reviews, and its numbers follow the page's own rules.
-- **Next unfinished check:** one manual `cycle` run to publish a fresh full-roster journal. gemini-4-carbon is blocked by the one-day rule until about 04:11 UTC on 11-29. Owner: integration lead.
+- Done: two manual `cycle` runs on 11-29 (see the next section).
+
+## Agent operations: gateway errors and held charges (2026-11-29)
+
+- Two paid full-roster runs were made on 11-29 with the owner's approval. Results from the published journals and the provider wallet:
+  - run 46216623569: 33 of 51 valid, real spend $0.03;
+  - run 46224058489: 31 of 51 valid, real spend $0.0143.
+- Why the paid side fell short: the provider gateway answered HTTP 502 within seconds for several paid text models and for every image model. Each such failure kept its whole reservation in the ledger ($2.21 held against $0.03 spent in the first run) and blocked that model for a day. The held amount filled the $3 day cap, so later paid models were refused without being called.
+- Both workflows now pin `0d0966c` (`fix/model-fleet-repair`). It adds:
+  - one retry after a fast gateway rejection (502/503/504 within 15 s with no usage in the body), honouring Retry-After up to 65 s, as a new task with its own full reservation;
+  - wallet reconciliation: a paid run records the provider wallet before its first paid call and may lower the holds of its own unknown-cost attempts when the wallet shows the money was not spent. Holds are only lowered, never raised; earlier runs' holds are never touched; every lowering leaves an audit event.
+- Checks: 416 `organization/*.test.mjs` tests pass. An independent review replayed the first run's ledger: holds $2.211037 become $0.013563 and the five refused models pass the budget check. The no-model monitor profile was run on the new commit (12 reports, 0 failures).
+- Known limit, stated by the review: if the provider posts a charge later than the code assumes (120 s after a fast gateway rejection, 600 s otherwise), a lowered hold can sit below real spend; the code then detects the gap and stops lowering, but does not add it back. Paid runs are started by hand only (scheduled runs call free models and spend nothing), and each is watched against the wallet from outside. Not yet measured: how quickly the provider posts a charge, and whether the workflow key's own spend figure moves (if it does not, reconciliation refuses and only the retry helps).
+- The 11-29 holds and the one-day blocks on six paid models are not released by this change. They expire by about 04:35 UTC on 11-30.
+- **Next unfinished check:** one manual `cycle` after 04:35 UTC on 11-30, watched against the wallet; read its `walletReconciliation` summary and the published journal. Owner: integration lead.
+
+## Tracer and export check: five engine fixes (2026-11-29)
+
+Found by the subscription review lab, each reproduced by an independent check and gated on the synthetic benchmark before it was kept. These are synthetic-benchmark figures, not field accuracy.
+
+- **Level ridge reported as hip** (`autotrace2.js`): the ridge/hip limit was a fixed rise of 0.07, so a few degrees of azimuth error on a steep roof typed a level ridge as a hip. The limit now scales with the shallower plane's pitch (0.3 × pitch, never under 0.07). Check: `bench/ridge-hip-test.mjs`.
+- **Flat-topped object on a ridge, hip or valley kept as a facet** (band absorption): it is absorbed when it stands above every plane around it. Narrow reach: only objects almost on the crease. Check: `bench/crease-object-test.mjs`.
+- **Blurred drop-off along a long eave kept as a steep facet**: the size cap no longer protects a strip narrower than the band limit. Only eaves of about 44 m or more under heavy blur. Check: `bench/steep-drop-test.mjs`.
+- **Hidden zone left pointing at an absorbed region**: a zone now follows the facet that took over most of its pixels, so it names a live facet and quotes that facet's pitch. Check: `bench/hidden-zone-test.mjs`.
+- **Plane-conflict export check missed corners on either side of a grid line** (`roofmodel.js`): shared corners are now matched by distance. Check: three cases in `bench/modeltest.mjs`.
+
+Each new check fails on the previous engine.
+
+| Benchmark (`bench/run.mjs`, before → after) | Seeds 1–120, 71 houses | Seeds 121–400, 162 houses | Seeds 401–1200, 474 houses |
+|---|---|---|---|
+| Area MAPE | 1.30 → 1.30% | 1.28 → 1.28% | 1.30 → 1.30% |
+| Ridge+hip within 10% | 66.2 → 66.2% | 60.5 → 60.5% | 59.9 → 59.7% |
+| Eave+rake within 10% | 73.2 → 76.1% | 81.5 → 82.1% | 79.1 → 79.3% |
+| Ridge within 10% | 53.7 → 53.7% | 62.0 → 67.7% | 60.0 → 66.2% |
+| Hip within 10% | 52.5 → 52.5% | 50.0 → 50.0% | 51.7 → 50.6% |
+| Eave within 10% | 88.7 → 85.9% | 80.9 → 80.9% | 81.0 → 80.6% |
+| Rake within 10% | 27.9 → 27.9% | 37.6 → 40.4% | 45.6 → 46.2% |
+| Report-grade houses | 22.5 → 21.1% | 15.4 → 16.0% | 19.2 → 19.6% |
+
+- **What got worse, and why:** with false hips gone, hips and eaves that were already under-measured lose the false length that was padding them. On seeds 1–120 two houses leave eave within-10% and one leaves report-grade; on seeds 401–1200 ridge+hip loses one house and hip within-10% falls 1.1 points.
+- **Hidden zones (seeds 401–1200):** zones with no facet 10 → 0; mean zone-pitch error 1.5 → 0.6 /12. One zone got worse (8/12 → 14/12 on a true 8/12 roof) because the facet that took it over is itself mis-fitted.
+- **Tried and not kept:** stale adjacency in bump absorption (no effect through the full trace on 707 houses); a 0.7 m canopy-walk step (mixed result); testing the pixel stepped to in the canopy walk (no headline change).
+- **Not done:** no real-house comparison for these five changes. The same fixed ridge limit remains in `classifyInternal` (about 13 ft across 233 houses). Small mis-fitted facets still type some eaves as rakes.
+
+## Reference test against emailed reports (2026-11-29)
+
+- 179 properties with a Roofr, GAF, EagleView or adjuster reference were pulled from company email and the earlier Drive set, and each address was traced with this branch's engine. Aggregate: `bench/EMAIL_REFERENCE_RESULTS.md`. Property table: private.
+- Sloped area against the measurement report on 117 roofs: median difference 4.4%, 91 within 10%, 11 more than 20% off. 12 of 179 properties were refused, 10 of them because Google's imagery shows no building outline.
+- The 11 large misses were each looked at: 4 are roofs hidden by trees, 3 are the wrong or a partial building where the address point is far from the building, 1 is a Google outline that joins two buildings, 3 have no established cause.
+- These are differences from printed report quantities, not verified accuracy.
+- **Next unfinished check:** warn before reporting when the address point is more than 20 m from the selected building or is not located to the rooftop (flags 4 roofs here, 3 of them large misses), then look for a usable signal for tree-hidden roofs. Owner: integration lead.
 
 ## Milestone A. Uneven roof edges (closed)
 
