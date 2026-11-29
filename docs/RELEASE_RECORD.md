@@ -25,6 +25,16 @@ Read this first in every work cycle: resume at **Next unfinished check**.
 - Deploy: this PR moves the pins in `roof-cloud.yml` and `roof-monitor.yml` together; `tools/dev/continuous-workflows-test.py` requires the two to match. The monitor makes no model calls, and its no-model cycle at 5a58702 was checked locally: 3 cases, 3 PDFs read back, 0 failures.
 - **Next unfinished check:** after merge, one manual `cycle` after about 04:15 UTC (once the 11-28 holds age out) to refresh the published full-roster journal. Owner: integration lead.
 
+## Agent operations: second fleet fix and portal corrections (2026-11-29)
+
+- Both workflows pin `24e9cb1` (`fix/model-fleet-repair`). It adds two things to the repaired fleet:
+  - non-streamed paid calls get 70 s (was 45 s);
+  - a malformed answer whose cost is known gets one corrected retry.
+- Measured on an isolated ledger with the real caps: 40 of 51 models valid (was 39), 38 independently reviewed, $0.74 committed (was $1.18), 9 unknown-cost calls (was 12).
+- Which models fail varies from run to run. The remaining failures are answers malformed twice in a row, provider stream errors and two slow routes.
+- The company map was corrected after an independent review found it showed more movement than the journals record. It now replays only completed reviews, and its numbers follow the page's own rules.
+- **Next unfinished check:** one manual `cycle` run to publish a fresh full-roster journal. gemini-4-carbon is blocked by the one-day rule until about 04:11 UTC on 11-29. Owner: integration lead.
+
 ## Milestone A. Uneven roof edges (closed)
 
 **Last verified result (2026-11-27):**

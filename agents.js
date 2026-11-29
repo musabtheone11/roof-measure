@@ -502,6 +502,7 @@
       lastChecked=Date.now();renderPlant();inFlight=false;$('refresh').disabled=false;$('refresh').textContent='Refresh status';schedule();
       // hand the validated journals to the company map (no extra requests); a copy, so the map cannot alter them
       try{document.dispatchEvent(new CustomEvent('roof:journals',{detail:structuredClone({snapshot,qualification,work,recovery,pipeline,monitor,checkedAt:lastChecked,
+        reviewModels:snapshot?snapshot.models.filter(needsReview).map(row=>row.model):[],
         unavailable:Object.keys(journalErrors).filter(key=>journalErrors[key])})}));}catch(error){console.warn('Company map update skipped',error);}
     }
   }
