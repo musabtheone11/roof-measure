@@ -353,9 +353,15 @@ var RM = (function () {
   function planeConflicts(facets, ref, tolM = 0.6, breaks = []) {
     const at = new Map(); const E = (p) => (p.lng - ref.lng) * ref.kx, N = (p) => (p.lat - ref.lat) * ref.ky;
     const brk = breaks.map((L) => L.map((p) => [E(p), N(p)])); const onBreak = (q) => brk.some((L) => { for (let i = 1; i < L.length; i++) if (pointSeg(q, L[i - 1], L[i]) < 0.35) return true; return false; });
-    for (const f of facets) { if (!f.plane || !f.path) continue; const [a, b, c] = f.plane; for (const p of f.path) { const e = E(p), n = N(p); const k = Math.round(e / 0.3) + ',' + Math.round(n / 0.3); if (!at.has(k)) at.set(k, []); at.get(k).push({ name: f.name, z: a * e + b * n + c, e, n }); } }
-    const out = []; for (const arr of at.values()) { const names = [...new Set(arr.map((q) => q.name))]; if (names.length < 2 || onBreak([arr[0].e, arr[0].n])) continue; const zs = arr.map((q) => q.z); const sp = Math.max(...zs) - Math.min(...zs); if (sp > tolM) out.push({ names, spreadM: sp, at: [arr[0].e, arr[0].n] }); }
-    return out.sort((p, q) => q.spreadM - p.spreadM);
+    const pts = []; for (const f of facets) { if (!f.plane || !f.path) continue; const [a, b, c] = f.plane; for (const p of f.path) { const e = E(p), n = N(p); const q = { id: pts.length, name: f.name, z: a * e + b * n + c, e, n, i: Math.round(e / 0.3), j: Math.round(n / 0.3) }; if (onBreak([e, n])) continue; pts.push(q); const k = q.i + ',' + q.j; if (!at.has(k)) at.set(k, []); at.get(k).push(q); } }
+    // a shared corner is a corner and every corner of another facet within 0.3 m of it, by distance: the 0.3 m cells only
+    // find the candidates (3 x 3 cells), so corners a few centimetres apart on either side of a cell line are still compared
+    const found = new Map();
+    for (const p of pts) { const arr = []; for (let di = -1; di <= 1; di++) for (let dj = -1; dj <= 1; dj++) for (const q of at.get((p.i + di) + ',' + (p.j + dj)) || []) if (Math.hypot(q.e - p.e, q.n - p.n) <= 0.3) arr.push(q);
+      arr.sort((u, v) => u.id - v.id); const names = [...new Set(arr.map((q) => q.name))]; if (names.length < 2) continue;
+      const sp = Math.max(...arr.filter((q) => q.name !== p.name).map((q) => Math.abs(q.z - p.z))); if (!(sp > tolM)) continue;
+      const k = arr.map((q) => q.id).join(','), had = found.get(k); if (!had || sp > had.spreadM) found.set(k, { names, spreadM: sp, at: [arr[0].e, arr[0].n] }); }
+    return [...found.values()].sort((p, q) => q.spreadM - p.spreadM);
   }
   return { netFacetAreas, evidenceRevision, modelRevision, auditEvidence, reportStatus, hatch, SQFT, FT, scale, frame, local, ringArea, planSqft, planFt, perimeterFt, pitchFactor, hipFactor, typeFactor, SLOPE_KIND, facetMeasure, lineMeasure, audit, autoFix, reconcile, statusOf, pointSeg, planeConflicts };
 })();
