@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repository": "musabtheone11/roof-measure",
   "workflow": "roof-cloud.yml",
-  "generatedAt": "2026-11-29T07:14:01.268Z",
+  "generatedAt": "2026-11-29T07:14:48.066Z",
   "sourceRevision": "24e9cb1cc488e9c2bb1573b2cc19ff8506cc30de",
   "run": {
     "id": "46237030177",
@@ -11,18 +11,18 @@
     "startedAt": "2026-11-29T07:13:53.000Z",
     "pipelineResult": "unknown"
   },
-  "status": "waiting",
-  "heartbeatSequence": 1,
+  "status": "running",
+  "heartbeatSequence": 2,
   "final": false,
   "stages": [
     {
       "id": "generate",
-      "status": "waiting",
+      "status": "running",
       "completed": null,
       "total": null,
       "unit": "reports",
-      "updatedAt": "2026-11-29T07:14:01.268Z",
-      "code": "AWAITING_CYCLE_STEP"
+      "updatedAt": "2026-11-29T07:14:48.066Z",
+      "code": "STEP_GROUPED"
     },
     {
       "id": "compare",
@@ -30,7 +30,7 @@
       "completed": null,
       "total": null,
       "unit": "checks",
-      "updatedAt": "2026-11-29T07:14:01.268Z",
+      "updatedAt": "2026-11-29T07:14:48.066Z",
       "code": "STEP_GROUPED"
     },
     {
@@ -39,7 +39,7 @@
       "completed": null,
       "total": null,
       "unit": "reviews",
-      "updatedAt": "2026-11-29T07:14:01.268Z",
+      "updatedAt": "2026-11-29T07:14:48.066Z",
       "code": "STEP_GROUPED"
     },
     {
@@ -48,7 +48,7 @@
       "completed": null,
       "total": null,
       "unit": "proposals",
-      "updatedAt": "2026-11-29T07:14:01.268Z",
+      "updatedAt": "2026-11-29T07:14:48.066Z",
       "code": "NO_AUTOMATIC_CODE_CHANGE"
     },
     {
@@ -57,7 +57,7 @@
       "completed": null,
       "total": null,
       "unit": "candidates",
-      "updatedAt": "2026-11-29T07:14:01.268Z",
+      "updatedAt": "2026-11-29T07:14:48.066Z",
       "code": "NO_AUTOMATIC_CODE_CHANGE"
     },
     {
@@ -66,7 +66,7 @@
       "completed": null,
       "total": null,
       "unit": "releases",
-      "updatedAt": "2026-11-29T07:14:01.268Z",
+      "updatedAt": "2026-11-29T07:14:48.066Z",
       "code": "NO_AUTOMATIC_CODE_CHANGE"
     }
   ],
