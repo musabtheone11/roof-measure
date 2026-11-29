@@ -74,6 +74,7 @@ jobs:
           node gable-control-test.mjs
           node ridge-hip-test.mjs
           node crease-object-test.mjs
+          node hidden-zone-test.mjs
         working-directory: bench
       - name: Server-side AI geometry and orchestration contracts
         run: |

@@ -946,7 +946,7 @@ function traceBuildingV2Core(tifIn, member, w, h, geo, lp, env) {
   let { label, regions } = growRegions(dsmRaw, member, w, h, lp, geo);
   label = mergeRegions(dsmRaw, label, regions, w, h, lp, geo);
   // ---- obstruction layer: classify canopy, take it off the footprint, continue the fitted planes under it (obstruction.js)
-  let ob = null, st = null;
+  let ob = null, st = null, labelAtInfer = null;
   if (typeof obClassify === 'function' && env && env.mask && !(env.opts && env.opts.noObstruction)) {
     ob = obClassify(dsmRaw, w, h, geo, env.mask, member, env.rgb);
     obDropCanopyRegions(label, regions, w, h, geo, ob, env.rgb, dsmRaw);
@@ -954,6 +954,7 @@ function traceBuildingV2Core(tifIn, member, w, h, geo, lp, env) {
     obRefitClean(dsmRaw, label, regions, w, h, lp, geo, ob, halo);
     st = obInferHidden(dsmRaw, label, regions, member, env.mask, w, h, geo, lp, ob, halo, env.opts);
     label = st.label; member = st.memberEff;
+    labelAtInfer = Int32Array.from(label);
     // heights under canopy are tree heights and heights beside it are blurred upward: hide both from every later plane fit
     let any = false; for (let i = 0; i < w * h; i++) if (st.inferred[i] || (halo[i] && member[i])) { any = true; break; }
     if (any) { const d2 = Float32Array.from(dsmRaw); for (let i = 0; i < w * h; i++) if (st.inferred[i] || halo[i]) d2[i] = -9999; tif = { data: d2, w, h }; }
@@ -985,6 +986,14 @@ function traceBuildingV2Core(tifIn, member, w, h, geo, lp, env) {
       for (let i = 0; i < w * h; i++) { if (label[i] !== id || !(tif.data[i] > -1000)) continue; const x = i % w, y = (i - x) / w; const r = Math.abs(tif.data[i] - (pl.a * lp.Ecol[x] + pl.b * lp.Nrow[y] + pl.c)); if (r > 0.2) continue; acc.add(lp.Ecol[x], lp.Nrow[y], tif.data[i]); }
       const f = acc.solve(); if (f) regions[id].plane = f; }
     if (r3.changedIds.size) { ids.length = 0; for (const l of new Set(label)) if (l >= 0) ids.push(l); for (const id of ids) { let n = 0; for (let i = 0; i < w * h; i++) if (label[i] === id) n++; regions[id].n = n; } } }
+  // hidden zones were recorded against the region ids of the moment the canopy was inferred. A region absorbed since then
+  // (a sliver, a crease band, an object on the roof) is no longer a facet and its plane is stale: its zone now continues
+  // the plane that took over most of its pixels, so the zone's pitch, upper-bound area and facet come from a real facet
+  if (st && labelAtInfer) { const live = new Set(label), took = new Map();
+    for (let i = 0; i < w * h; i++) { const g = st.ghost[i] - 1; if (g >= 0 && !live.has(g) && !took.has(g)) took.set(g, new Map()); }
+    if (took.size) { for (let i = 0; i < w * h; i++) { const m = took.get(labelAtInfer[i]); if (m && label[i] >= 0) m.set(label[i], (m.get(label[i]) || 0) + 1); }
+      const to = new Map(); for (const [g, m] of took) { let best = -1, bn = 0; for (const [l, c] of m) if (c > bn) { bn = c; best = l; } if (best >= 0) to.set(g, best); }
+      if (to.size) for (let i = 0; i < w * h; i++) { const t = to.get(st.ghost[i] - 1); if (t !== undefined) st.ghost[i] = t + 1; } } }
   // dominant building axis
   const dominantDeg = (() => { const bins = new Float64Array(90); for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) { const i = y * w + x; if (label[i] < 0) continue; const outside = label[i - 1] < 0 || label[i + 1] < 0 || label[i - w] < 0 || label[i + w] < 0; if (!outside) continue; } let best = 0;
     // use plane gradient directions weighted by area: roof planes face the building axes
