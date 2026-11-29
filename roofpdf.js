@@ -25,6 +25,8 @@ const RP = {
 };
 const rpFtIn = (ft) => { let f = Math.floor(ft + 1e-9), i = Math.round((ft - f) * 12); if (i === 12) { f += 1; i = 0; } return `${f}' ${i}"`; };
 const rpDimTxt = (ft) => { let f = Math.floor(ft + 1e-9), i = Math.round((ft - f) * 12); if (i === 12) { f += 1; i = 0; } return `${f}'-${i}"`; };
+// a plan-overview label: the length to the nearest foot (inches under a foot); the schedule keeps feet and inches
+const rpWholeFt = (ft) => (ft < 0.96 ? `${Math.max(1, Math.round(ft * 12))}"` : `${Math.round(ft)}'`);
 const rpNum = (v, d = 0) => (v == null || !isFinite(v) ? '' : (Math.round(v * 10 ** d) / 10 ** d).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d }));
 const rpPitch = (p) => (p == null ? '' : p === 0 ? 'Flat' : `${Number.isInteger(p) ? p : (Math.round(p * 10) / 10)} / 12`);
 const rpDate = (iso) => { if (!iso) return null; const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso)); if (!m) return String(iso); const M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']; return `${m[3]} ${M[+m[2] - 1]} ${m[1]}`; };
@@ -149,9 +151,11 @@ function rpTableD(doc, x, y, widths, head, rows, o = {}) {
     yy += rowh; rpLn(doc, [x, yy], [x + total, yy], 0.42, 0.7); });
   return yy;
 }
+// north arrow: a ring with a needle that points to true north on the sheet (ang degrees clockwise from up the page)
 function rpNorth(doc, x, y, ang = 0) {
   const a = ang * Math.PI / 180, v = [Math.sin(a), -Math.cos(a)], n = [-v[1], v[0]]; const pt = (z, k = 0) => [x + v[0] * z + n[0] * k, y + v[1] * z + n[1] * k];
-  rpLn(doc, pt(-9), pt(13), 0.85, 0.18); rpPolyG(doc, [pt(14), pt(3, -3.7), pt(5), pt(3, 3.7)], 0.13, null); const e = pt(22); rpText(doc, 'N', e[0], e[1] + 3, { size: 8.3, bold: true, color: GR(0.1), align: 'center' });
+  rpColor(doc, 'draw', GR(0.5)); doc.setLineWidth(0.5); doc.setLineDashPattern([], 0); doc.circle(x, y, 8.5, 'S');
+  rpPolyG(doc, [pt(8.5), pt(-5.6, -4.3), pt(-2.4), pt(-5.6, 4.3)], 0.13, null); const e = pt(13.6); rpText(doc, 'N', e[0], e[1] + 2.7, { size: 7.6, bold: true, color: GR(0.1), align: 'center' });
 }
 // scale bar: two segments of `step` feet (filled, open) with monospaced labels
 function rpBar(doc, x, y, k, step) { const d = step * k; rpRect(doc, x, y, d, 3.5, 0.15, 0.15); rpRect(doc, x + d, y, d, 3.5, 1, 0.15); [0, step, step * 2 + ' ft'].forEach((v, j) => rpText(doc, v, x + d * j, y + 15, { size: 7.7, font: 'courier', color: GR(0.25), align: 'center' })); }
@@ -250,12 +254,13 @@ function rpTraceAerialLayer(M) {
   }
   return found.length === 1 ? found[0] : null;
 }
-function rpAerialInsetCaption(hero) {
-  return 'Aerial reference, not to scale' + (hero && hero.photoDate ? ' · ' + rpDate(hero.photoDate) : ' · date not published');
+function rpAerialInsetCaption(hero, rot = 0) {
+  return 'Aerial reference, ' + (rot ? (hero && hero.turned ? 'turned with the plan, ' : 'north up, ') : '') + 'not to scale' + (hero && hero.photoDate ? ' · ' + rpDate(hero.photoDate) : ' · date not published');
 }
 // The photo has its own date: a Static Maps fallback never inherits the DSM's.
-// North up. Returns {src, w, h, photoDate, caption, credit} or null.
-async function rpHeroAerial(M) {
+// North up, or turned with the plan (rot, degrees clockwise) when it comes from the trace's own raster.
+// Returns {src, w, h, photoDate, caption, credit, turned} or null.
+async function rpHeroAerial(M, rot = 0) {
   const ratio = 149 / 136;
   if (M.src && M.src.aerial && M.src.aerial.src) { const aerial = M.src.aerial, photoDate = rpPhotoDate(aerial.imageryDate || aerial.date); const g = await rpGrayCover(aerial.src, ratio, 900, aerial.crop || null); return g ? { ...g, photoDate, caption: aerial.caption || (photoDate ? rpDate(photoDate) : 'Source aerial (date not reported)'), credit: aerial.credit || '' } : null; }
   if (M.kind === 'illustrative') return null;
@@ -264,6 +269,25 @@ async function rpHeroAerial(M) {
     if (rgb && rgb.bands) { const { w, h } = rgb; const o = rgb.toLL(0, 0), ex = rgb.toLL(w, 0), ey = rgb.toLL(0, h); const ax = (ex.lng - o.lng) / w, ay = (ex.lat - o.lat) / w, bx = (ey.lng - o.lng) / h, by = (ey.lat - o.lat) / h, det = ax * by - bx * ay;
       if (!Number.isFinite(det) || det === 0) throw new Error('Aerial georeferencing is invalid');
       const toPx = (v) => { const dl = v.lng - o.lng, da = v.lat - o.lat; return [(dl * by - bx * da) / det, (ax * da - ay * dl) / det]; };
+      if (rot) {
+        // the same crop in the plan's turned frame: every output pixel is looked up in the raster (bilinear), so the photo
+        // and the plan beside it show the building the same way round. The margin round the roof shrinks until the turned
+        // crop lies inside the raster; when even the tightest does not, the picture stays north up and its caption says so
+        const cr = Math.cos(-rot * Math.PI / 180), sr = Math.sin(-rot * Math.PI / 180); const T = (q) => [q[0] * cr - q[1] * sr, q[0] * sr + q[1] * cr], U = (q) => [q[0] * cr + q[1] * sr, -q[0] * sr + q[1] * cr];
+        const geom = [...(M.facets || []), ...(M.lines || []), ...(M.zones || [])].flatMap((g2) => g2.xy || []); const cs = (geom.length ? geom : [[x0, y0], [x1, y0], [x1, y1], [x0, y1]]).map(T);
+        const src = (q) => { const f = U(q); return toPx(M.fr.ll([f[0] / RM.FT, f[1] / RM.FT])); }; const lum = (i) => 0.299 * rgb.bands[0][i] + 0.587 * rgb.bands[1][i] + 0.114 * rgb.bands[2][i];
+        for (const pad of [padFt, 12, 6, 2]) {
+          let u0 = Math.min(...cs.map((q) => q[0])) - pad, u1 = Math.max(...cs.map((q) => q[0])) + pad, v0 = Math.min(...cs.map((q) => q[1])) - pad, v1 = Math.max(...cs.map((q) => q[1])) + pad;
+          if ((u1 - u0) / (v1 - v0) > ratio) { const nh = (u1 - u0) / ratio, mid = (v0 + v1) / 2; v0 = mid - nh / 2; v1 = mid + nh / 2; } else { const nw = (v1 - v0) * ratio, mid = (u0 + u1) / 2; u0 = mid - nw / 2; u1 = mid + nw / 2; }
+          const A = src([u0, v1]), B = src([u1, v1]), C = src([u0, v0]), D = src([u1, v0]); if (![A, B, C, D].every((q) => q[0] >= 0 && q[1] >= 0 && q[0] <= w - 1 && q[1] <= h - 1)) continue;
+          const cw = Math.max(40, Math.min(900, Math.round(Math.hypot(B[0] - A[0], B[1] - A[1])))), ch = Math.round(cw / ratio);
+          const cv = document.createElement('canvas'); cv.width = cw; cv.height = ch; const g = cv.getContext('2d'); const im = g.createImageData(cw, ch);
+          for (let y = 0; y < ch; y++) for (let x = 0; x < cw; x++) { const fx = Math.max(0, Math.min(w - 1.001, A[0] + (B[0] - A[0]) * (x + 0.5) / cw + (C[0] - A[0]) * (y + 0.5) / ch - 0.5)), fy = Math.max(0, Math.min(h - 1.001, A[1] + (B[1] - A[1]) * (x + 0.5) / cw + (C[1] - A[1]) * (y + 0.5) / ch - 0.5));
+            const ix = Math.floor(fx), iy = Math.floor(fy), j = (y * cw + x) * 4, tx = fx - ix, ty = fy - iy, i = iy * w + ix; const v2 = (lum(i) * (1 - tx) + lum(i + 1) * tx) * (1 - ty) + (lum(i + w) * (1 - tx) + lum(i + w + 1) * tx) * ty;
+            im.data[j] = im.data[j + 1] = im.data[j + 2] = v2; im.data[j + 3] = 255; }
+          g.putImageData(im, 0, 0); return { src: cv.toDataURL('image/jpeg', 0.88), w: cw, h: ch, photoDate: selected.photoDate, turned: true, caption: rpDate(selected.photoDate) + '  /  turned with the plan', credit: 'Google Solar API aerial, same flight as the height model' };
+        }
+      }
       const cs = [[x0 - padFt, y0 - padFt], [x1 + padFt, y1 + padFt], [x0 - padFt, y1 + padFt], [x1 + padFt, y0 - padFt]].map((p) => toPx(M.fr.ll([p[0] / RM.FT, p[1] / RM.FT])));
       let cx0 = Math.max(0, Math.floor(Math.min(...cs.map((p) => p[0])))), cx1 = Math.min(w, Math.ceil(Math.max(...cs.map((p) => p[0])))), cy0 = Math.max(0, Math.floor(Math.min(...cs.map((p) => p[1])))), cy1 = Math.min(h, Math.ceil(Math.max(...cs.map((p) => p[1]))));
       // make the crop the panel's aspect ratio, centred on the roof
@@ -280,33 +304,54 @@ async function rpHeroAerial(M) {
 }
 
 // ------------------------------------------------------------------ the plan view: one mapping from feet to the page
-// Scale: the largest architectural scale that fits (1/4" ... 1/64" = 1'-0"), else a round "1 in = N ft". The plan can be
-// rotated to the roof's long axis when that uses the sheet markedly better; the north arrow then shows true north.
+// Scale: the largest architectural scale that fits (1/4" ... 1/64" = 1'-0"), else a round "1 in = N ft". A traced roof is
+// drawn squared to the sheet: the plan is turned so the building's walls run across and up the page, and the north arrow
+// turns with it (it always points to true north). A sketch reproduced from a source document keeps its own orientation.
 const RP_SCALES = [{ perIn: 4, label: '1/4" = 1\'-0"' }, { perIn: 16 / 3, label: '3/16" = 1\'-0"' }, { perIn: 8, label: '1/8" = 1\'-0"' }, { perIn: 10, label: '1" = 10\'-0"' }, { perIn: 32 / 3, label: '3/32" = 1\'-0"' }, { perIn: 12, label: '1" = 12\'-0"' },
   { perIn: 16, label: '1/16" = 1\'-0"' }, { perIn: 20, label: '1" = 20\'-0"' }, { perIn: 24, label: '1" = 24\'-0"' }, { perIn: 30, label: '1" = 30\'-0"' }, { perIn: 32, label: '1/32" = 1\'-0"' }, { perIn: 40, label: '1" = 40\'-0"' }, { perIn: 50, label: '1" = 50\'-0"' }, { perIn: 64, label: '1/64" = 1\'-0"' }, { perIn: 80, label: '1" = 80\'-0"' }, { perIn: 100, label: '1" = 100\'-0"' }];
-function rpDominantAngle(M) {
-  // direction of the longest ridge or eave, in degrees from east (counter-clockwise), folded to (-90, 90]
-  let best = null; for (const L of M.lines) { if (!['ridge', 'eave'].includes(L.type)) continue; const a = L.xy[0], b = L.xy[L.xy.length - 1]; const len = Math.hypot(b[0] - a[0], b[1] - a[1]); if (!best || len > best.len) best = { len, ang: Math.atan2(b[1] - a[1], b[0] - a[0]) * 180 / Math.PI }; }
-  if (!best) return 0; let a = best.ang; while (a > 90) a -= 180; while (a <= -90) a += 180; return a;
-}
 function rpView(M, box, o = {}) {
   const rot = o.rotDeg || 0, cr = Math.cos(-rot * Math.PI / 180), sr = Math.sin(-rot * Math.PI / 180);
   const T = (p) => (rot ? [p[0] * cr - p[1] * sr, p[0] * sr + p[1] * cr] : p);
   let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
-  const src = o.ftBox ? [[o.ftBox[0], o.ftBox[1]], [o.ftBox[2], o.ftBox[3]], [o.ftBox[0], o.ftBox[3]], [o.ftBox[2], o.ftBox[1]]] : [...M.facets, ...M.lines, ...M.obLines, ...M.zones].flatMap((g) => g.xy);
-  for (const p of src) { const q = T(p); if (q[0] < x0) x0 = q[0]; if (q[0] > x1) x1 = q[0]; if (q[1] < y0) y0 = q[1]; if (q[1] > y1) y1 = q[1]; }
+  // o.viewBox: a window given in the turned (view) frame, used as it is; o.ftBox: a window in plan feet (north up)
+  if (o.viewBox) [x0, y0, x1, y1] = o.viewBox;
+  else { const src = o.ftBox ? [[o.ftBox[0], o.ftBox[1]], [o.ftBox[2], o.ftBox[3]], [o.ftBox[0], o.ftBox[3]], [o.ftBox[2], o.ftBox[1]]] : [...M.facets, ...M.lines, ...M.obLines, ...M.zones].flatMap((g) => g.xy);
+    for (const p of src) { const q = T(p); if (q[0] < x0) x0 = q[0]; if (q[0] > x1) x1 = q[0]; if (q[1] < y0) y0 = q[1]; if (q[1] > y1) y1 = q[1]; } }
   const pad = o.padFt == null ? 4 : o.padFt; const wFt = x1 - x0 + 2 * pad, hFt = y1 - y0 + 2 * pad;
   const need = Math.max(wFt / (box.w / 72), hFt / (box.h / 72)); const sc = RP_SCALES.find((s) => s.perIn >= need) || { perIn: Math.ceil(need / 50) * 50, label: `1" = ${Math.ceil(need / 50) * 50}'-0"` };
   const k = 72 / sc.perIn; const ox = box.x + (box.w - (x1 - x0) * k) / 2, oy = box.y + (box.h - (y1 - y0) * k) / 2;
   return { k, perIn: sc.perIn, label: sc.label, rot, T, P: (p) => { const q = T(p); return [ox + (q[0] - x0) * k, oy + (y1 - q[1]) * k]; }, box, ftBox: o.ftBox || null, extent: [x0, y0, x1, y1] };
 }
-// does rotating the plan to the roof's long axis save enough sheet? (the aerial beside it stays north up)
-function rpChooseRotation(M, box) {
-  const a = rpDominantAngle(M); if (Math.abs(a) < 3 || Math.abs(Math.abs(a) - 90) < 3) return 0;
-  const area = (rot) => { const V = rpView(M, box, { rotDeg: rot }); return (V.extent[2] - V.extent[0]) * (V.extent[3] - V.extent[1]); };
-  const base = area(0), r1 = area(a), r2 = area(a - 90 * Math.sign(a || 1));
-  const best = r1 <= r2 ? a : a - 90 * Math.sign(a || 1); return area(best) < 0.86 * base ? best : 0;
+// the straight pieces of the roof outline (eaves and rakes; every roof line when none is typed), in plan feet
+function rpOutlineSegs(M) {
+  const of = (ls) => ls.flatMap((L) => L.xy.slice(1).map((b, i) => [L.xy[i], b]));
+  const out = of((M.lines || []).filter((L) => L.type === 'eave' || L.type === 'rake')); return out.length ? out : of(M.lines || []);
 }
+// The building's dominant wall direction in degrees from east (counter-clockwise), folded to (-45, 45]: walls of a
+// building run in two perpendicular directions, so every outline piece votes with its length for its direction modulo 90.
+// The busiest 1-degree bin (smoothed) picks the pair; the length-weighted median of the pieces within 10 degrees refines
+// it, so the long walls set the turn and a few short crooked pieces cannot tilt the sheet.
+function rpDominantAngle(M) {
+  const segs = rpOutlineSegs(M).map(([a, b]) => ({ len: Math.hypot(b[0] - a[0], b[1] - a[1]), ang: Math.atan2(b[1] - a[1], b[0] - a[0]) * 180 / Math.PI })).filter((s) => s.len > 0.5);
+  if (!segs.length) return 0;
+  const fold = (d) => { d = ((d % 90) + 90) % 90; return d > 45 ? d - 90 : d; };
+  const bins = new Float64Array(90); for (const s of segs) bins[Math.floor(((s.ang % 90) + 90) % 90) % 90] += s.len;
+  let mode = 0, best = -1; for (let i = 0; i < 90; i++) { const v = bins[i] * 2 + bins[(i + 1) % 90] + bins[(i + 89) % 90]; if (v > best) { best = v; mode = i + 0.5; } }
+  const near = segs.map((s) => ({ d: fold(s.ang - mode), len: s.len })).filter((s) => Math.abs(s.d) <= 10).sort((p, q) => p.d - q.d); if (!near.length) return fold(mode);
+  let half = near.reduce((a, s) => a + s.len, 0) / 2, med = near[near.length - 1].d; for (const s of near) { half -= s.len; if (half <= 0) { med = s.d; break; } }
+  return fold(mode + med);
+}
+// How far the plan is turned (degrees; positive = clockwise on the sheet) so the dominant wall direction is horizontal.
+// Of the two square orientations the one that draws at the larger scale wins (the long side across the page when that
+// fits better), then the smaller turn, then the long side across. Sketches from a source document are not turned unless the job asks for it.
+function rpPlanRotation(M, box) {
+  if (M.kind === 'source' && !(M.src && M.src.squarePlan)) return 0;
+  if (!rpOutlineSegs(M).length) return 0;
+  const a = rpDominantAngle(M); const cands = [a, a > 0 ? a - 90 : a + 90].map((rot) => { const V = rpView(M, box, { rotDeg: rot, padFt: 2 }); return { rot, perIn: V.perIn, wide: V.extent[2] - V.extent[0] >= V.extent[3] - V.extent[1] }; });
+  cands.sort((p, q) => p.perIn - q.perIn || (Math.abs(Math.abs(p.rot) - Math.abs(q.rot)) > 1 ? Math.abs(p.rot) - Math.abs(q.rot) : (q.wide ? 1 : 0) - (p.wide ? 1 : 0)));
+  const rot = cands[0].rot; return Math.abs(rot) < 0.5 ? 0 : Math.round(rot * 10) / 10;
+}
+const rpTurnText = (rot) => `turned ${rpNum(Math.abs(rot), Math.abs(rot) < 10 && Math.abs(rot) % 1 ? 1 : 0)}° ${rot > 0 ? 'clockwise' : 'counter-clockwise'}`;
 
 // ------------------------------------------------------------------ the plan drawing (facets, zones, lines, keys, dimensions)
 function rpFacetFill(M, F, i) { if (F.status === 'inferred') return 0.965; return RP.FACET[i % RP.FACET.length]; }
@@ -367,6 +412,10 @@ function rpDownslope(M, F) {
 function rpDrawAxon(doc, M, AX, box, angle = -24, alt = 32) {
   const a = angle * Math.PI / 180, h = alt * Math.PI / 180; const sa = Math.sin(a), ca = Math.cos(a), sh = Math.sin(h), ch = Math.cos(h);
   const project = (p) => [ca * p[0] - sa * p[1], -sh * (sa * p[0] + ca * p[1]) - ch * p[2]]; const dist = (p) => sa * p[0] + ca * p[1] - p[2] * 0.04;
+  // one light, above the viewer's left shoulder: a plane turned to it is bright, one turned away is dark (0.56 to 0.95 gray),
+  // so neighbouring planes always differ and the roof reads as a solid. n is a unit normal in plan feet (x east, y north, z up)
+  const LIGHT = (() => { const v = [-0.52, -0.5, 0.69], l = Math.hypot(...v); return v.map((q) => q / l); })();
+  const lit = (n) => Math.max(0, (ca * n[0] - sa * n[1]) * LIGHT[0] + (sa * n[0] + ca * n[1]) * LIGHT[1] + n[2] * LIGHT[2]);
   // walls under the outline edges that face the viewer (only when heights are absolute)
   const walls = [];
   if (AX.walls) { const edgeCount = new Map(); const key = (p, q) => [p, q].map((v) => v.map((n) => n.toFixed(2)).join(',')).sort().join('|');
@@ -374,11 +423,14 @@ function rpDrawAxon(doc, M, AX, box, angle = -24, alt = 32) {
     for (const f of AX.faces) { const c = f.pts.reduce((s, p) => [s[0] + p[0] / f.pts.length, s[1] + p[1] / f.pts.length], [0, 0]);
       for (let i = 0; i < f.pts.length; i++) { const p = f.pts[i], q = f.pts[(i + 1) % f.pts.length]; if (edgeCount.get(key(p, q)) !== 1) continue;
         const dx = q[0] - p[0], dy = q[1] - p[1]; let n = [dy, -dx]; if ((c[0] - p[0]) * n[0] + (c[1] - p[1]) * n[1] > 0) n = [-n[0], -n[1]];
-        if (n[0] * sa + n[1] * ca < 0) walls.push({ pts: [[p[0], p[1], p[2] - 0.35], [q[0], q[1], q[2] - 0.35], [q[0], q[1], 0], [p[0], p[1], 0]], tone: Math.abs(n[0]) < Math.abs(n[1]) ? 0.957 : 0.913 }); } } }
-  const all = [...AX.faces.flatMap((f) => f.pts), ...walls.flatMap((w) => w.pts)].map(project);
+        const nl = Math.hypot(n[0], n[1]) || 1; if (n[0] * sa + n[1] * ca < 0) walls.push({ pts: [[p[0], p[1], p[2] - 0.35], [q[0], q[1], q[2] - 0.35], [q[0], q[1], 0], [p[0], p[1], 0]], tone: 0.925 + 0.06 * Math.min(1, lit([n[0] / nl, n[1] / nl, 0]) / 0.72) }); } } }
+  // the contact shadow: the footprint on the ground, pushed away from the light (to the right and behind)
+  const shOff = 2.2, shDx = (ca * 0.72 + sa * 0.69) * shOff, shDy = (-sa * 0.72 + ca * 0.69) * shOff; const shadow = AX.walls ? AX.faces.map((f) => f.pts.map((p) => [p[0] + shDx, p[1] + shDy, 0])) : [];
+  const all = [...AX.faces.flatMap((f) => f.pts), ...walls.flatMap((w) => w.pts), ...shadow.flat()].map(project);
   const mi = [Math.min(...all.map((p) => p[0])), Math.min(...all.map((p) => p[1]))], ma = [Math.max(...all.map((p) => p[0])), Math.max(...all.map((p) => p[1]))];
   const sc = Math.min(box.w / Math.max(1e-6, ma[0] - mi[0]), box.h / Math.max(1e-6, ma[1] - mi[1])); const shift = [box.x + box.w / 2 - sc * (mi[0] + ma[0]) / 2, box.y + box.h / 2 - sc * (mi[1] + ma[1]) / 2];
   const pr = (p) => { const q = project(p); return [shift[0] + sc * q[0], shift[1] + sc * q[1]]; };
+  for (const g of shadow) rpPolyG(doc, g.map(pr), 0.9, null);
   for (const w of walls.sort((p, q) => q.pts.reduce((s, v) => s + dist(v), 0) - p.pts.reduce((s, v) => s + dist(v), 0))) { rpPolyG(doc, w.pts.map(pr), w.tone, 0.55, 0.55); rpLn(doc, pr(w.pts[2]), pr(w.pts[3]), 0.65, 0.48); }
   // fascia under every silhouette edge, then the planes back to front, then the lines
   const key = (p, q) => [p, q].map((v) => v.map((n) => n.toFixed(2)).join(',')).sort().join('|'); const cnt = new Map(); const segs = [];
@@ -386,19 +438,19 @@ function rpDrawAxon(doc, M, AX, box, angle = -24, alt = 32) {
   if (AX.walls) for (const s of segs) if (cnt.get(s.kk) === 1) rpPolyG(doc, [pr(s.p), pr(s.q), pr([s.q[0], s.q[1], s.q[2] - 0.35]), pr([s.p[0], s.p[1], s.p[2] - 0.35])], 0.85, 0.37, 0.5);
   const faces = AX.faces.slice().sort((p, q) => q.pts.reduce((s, v) => s + dist(v), 0) / q.pts.length - p.pts.reduce((s, v) => s + dist(v), 0) / p.pts.length);
   for (const f of faces) { const A = f.pts[0], B = f.pts[1], C = f.pts[f.pts.length - 1]; let n = [(B[1] - A[1]) * (C[2] - A[2]) - (B[2] - A[2]) * (C[1] - A[1]), (B[2] - A[2]) * (C[0] - A[0]) - (B[0] - A[0]) * (C[2] - A[2]), (B[0] - A[0]) * (C[1] - A[1]) - (B[1] - A[1]) * (C[0] - A[0])];
-    const nl = Math.hypot(n[0], n[1], n[2]) || 1; n = n.map((v) => v / nl); if (n[2] < 0) n = n.map((v) => -v); const shade = Math.max(0.62, Math.min(0.95, 0.82 + 0.27 * n[0] + 0.29 * n[1]));
-    rpPolyG(doc, f.pts.map(pr), f.status === 'inferred' ? Math.min(0.97, shade + 0.06) : shade, 0.23, 0.78, f.status === 'inferred' ? [3, 2] : []); }
+    const nl = Math.hypot(n[0], n[1], n[2]) || 1; n = n.map((v) => v / nl); if (n[2] < 0) n = n.map((v) => -v); const shade = Math.max(0.58, Math.min(0.9, 0.5 + 0.44 * lit(n)));
+    rpPolyG(doc, f.pts.map(pr), f.status === 'inferred' ? Math.min(0.97, shade + 0.06) : shade, 0.3, 0.5, f.status === 'inferred' ? [3, 2] : []); }
   // edges: silhouette heaviest, level creases (ridges) next, sloped creases lightest; a cut against an omitted plane is dashed + hatched
-  for (const s of segs) { const c = cnt.get(s.kk); const lw = c === 1 ? 1.08 : (Math.abs(s.p[2] - s.q[2]) < 0.05 ? 0.93 : 0.66);
+  for (const s of segs) { const c = cnt.get(s.kk); const lw = c === 1 ? 1.25 : (Math.abs(s.p[2] - s.q[2]) < 0.05 ? 0.9 : 0.55);
     const cut = AX.partial && c === 1 && s.f.F && rpIsCutEdge(M, s.f.F, s.p, s.q);
     if (cut) { rpLn(doc, pr(s.p), pr(s.q), 0.75, 0.3, [3, 2]); const dir = [s.q[0] - s.p[0], s.q[1] - s.p[1]]; const L = Math.hypot(dir[0], dir[1]) || 1; const cx = s.f.pts.reduce((t, v) => t + v[0] / s.f.pts.length, 0), cy = s.f.pts.reduce((t, v) => t + v[1] / s.f.pts.length, 0); let nn = [dir[1] / L, -dir[0] / L]; if ((cx - s.p[0]) * nn[0] + (cy - s.p[1]) * nn[1] < 0) nn = [-nn[0], -nn[1]];
       const w = 2; const quad = [s.p, s.q, [s.q[0] + nn[0] * w, s.q[1] + nn[1] * w, s.q[2]], [s.p[0] + nn[0] * w, s.p[1] + nn[1] * w, s.p[2]]]; rpHatch(doc, quad.map(pr), 3, 0.34, 0.37); }
-    else rpLn(doc, pr(s.p), pr(s.q), lw, 0.18); }
+    else rpLn(doc, pr(s.p), pr(s.q), lw, c === 1 ? 0.1 : 0.24); }
   // facet IDs: only where the label sits inside its plane and clear of the labels already placed (dense roofs keep the sketch clean)
   const boxes = []; const clash = (b) => boxes.some((q) => !(b.x1 + 1 < q.x0 || b.x0 - 1 > q.x1 || b.y1 + 1 < q.y0 || b.y0 - 1 > q.y1));
   for (const f of AX.faces) if (f.label) { const poly = f.pts.map(pr); const lp = rpLabelPoint(poly); const q = lp.p; const ext = Math.max(...poly.map((v) => Math.hypot(v[0] - q[0], v[1] - q[1])));
     const bw = rpWidth(doc, f.label, 7.6, true) + 4; const b = { x0: q[0] - bw / 2, y0: q[1] - 4, x1: q[0] + bw / 2, y1: q[1] + 4 };
-    if (ext > 14 && lp.room * 0.9 > bw && rpInside(q, poly) && !clash(b)) { rpText(doc, f.label, q[0], q[1] + 2.5, { size: 7.6, bold: true, color: GR(0.32), align: 'center' }); boxes.push(b); } }
+    if (ext > 14 && lp.room * 0.9 > bw && rpInside(q, poly) && [[b.x0, b.y0], [b.x1, b.y0], [b.x1, b.y1], [b.x0, b.y1]].every((c) => rpInside(c, poly)) && !clash(b)) { rpText(doc, f.label, q[0], q[1] + 2.5, { size: 7.6, bold: true, color: GR(0.32), align: 'center' }); boxes.push(b); } }
   return pr;
 }
 // a silhouette edge of the sketch that borders a facet left out of it (unresolved) or an obstruction boundary
@@ -439,10 +491,12 @@ function rpReviewItems(M) {
   return out;
 }
 
-function rpDetailWindows(M) {
-  const [x0, y0, x1, y1] = M.box; const ov = 0.07, mx = x1 - x0, my = y1 - y0;
-  if (M.lines.length > 110) return [[x0, y0 + my * (0.5 - ov), x0 + mx * (0.5 + ov), y1, 'north-west'], [x0 + mx * (0.5 - ov), y0 + my * (0.5 - ov), x1, y1, 'north-east'], [x0, y0, x0 + mx * (0.5 + ov), y0 + my * (0.5 + ov), 'south-west'], [x0 + mx * (0.5 - ov), y0, x1, y0 + my * (0.5 + ov), 'south-east']];
-  return mx >= my * 0.78 ? [[x0, y0, x0 + mx * (0.5 + ov), y1, 'west half'], [x0 + mx * (0.5 - ov), y0, x1, y1, 'east half']] : [[x0, y0 + my * (0.5 - ov), x1, y1, 'north half'], [x0, y0, x1, y0 + my * (0.5 + ov), 'south half']];
+// windows are cut in the plan's own (turned) frame, so a detail sheet shows the same way round as sheet 1
+function rpDetailWindows(M, rot = 0) {
+  const [x0, y0, x1, y1] = rot ? rpView(M, { x: 0, y: 0, w: 100, h: 100 }, { rotDeg: rot, padFt: 0 }).extent : M.box; const ov = 0.07, mx = x1 - x0, my = y1 - y0;
+  const nm = rot ? { nw: 'upper left', ne: 'upper right', sw: 'lower left', se: 'lower right', w: 'left half', e: 'right half', n: 'upper half', s: 'lower half' } : { nw: 'north-west', ne: 'north-east', sw: 'south-west', se: 'south-east', w: 'west half', e: 'east half', n: 'north half', s: 'south half' };
+  if (M.lines.length > 110) return [[x0, y0 + my * (0.5 - ov), x0 + mx * (0.5 + ov), y1, nm.nw], [x0 + mx * (0.5 - ov), y0 + my * (0.5 - ov), x1, y1, nm.ne], [x0, y0, x0 + mx * (0.5 + ov), y0 + my * (0.5 + ov), nm.sw], [x0 + mx * (0.5 - ov), y0, x1, y0 + my * (0.5 + ov), nm.se]];
+  return mx >= my * 0.78 ? [[x0, y0, x0 + mx * (0.5 + ov), y1, nm.w], [x0 + mx * (0.5 - ov), y0, x1, y1, nm.e]] : [[x0, y0 + my * (0.5 - ov), x1, y1, nm.n], [x0, y0, x1, y0 + my * (0.5 + ov), nm.s]];
 }
 // evidence used: what was checked, how, and what each view resolved (only when a second view, a source or a review exists)
 function rpSheetEvidence(doc, M, n, total) {
@@ -600,8 +654,8 @@ function rpSchedules(M) {
 // Exterior edges (eaves, rakes) heavy, interior lines lighter; one grayscale style per type. Estimated continuations are
 // dashed and lighter; an unsupported line is stippled. No facet shading: unresolved planes and hidden zones are hatched.
 const RP_PLAN = {
-  eave: { w: 1.7, g: 0.04 }, rake: { w: 1.7, g: 0.04, dash: [7, 1.7] }, ridge: { w: 1.05, g: 0.12 }, hip: { w: 0.8, g: 0.2, dash: [3.4, 1.7] },
-  valley: { w: 0.95, g: 0.16, dash: [0.9, 1.6] }, step: { w: 0.75, g: 0.28, dash: [4, 1.4, 0.9, 1.4] }, wall: { w: 0.75, g: 0.28, dash: [1.8, 1.5] },
+  eave: { w: 2, g: 0.03 }, rake: { w: 2, g: 0.03, dash: [8, 1.8] }, ridge: { w: 1, g: 0.2 }, hip: { w: 0.65, g: 0.3, dash: [3.6, 1.8] },
+  valley: { w: 0.8, g: 0.26, dash: [0.9, 1.7] }, step: { w: 0.75, g: 0.28, dash: [4, 1.4, 0.9, 1.4] }, wall: { w: 0.75, g: 0.28, dash: [1.8, 1.5] },
   transition: { w: 0.8, g: 0.28, dash: [6, 1.5, 1.2, 1.5, 1.2, 1.5] }, parapet: { w: 1.3, g: 0.2 }, unspecified: { w: 0.6, g: 0.5, dash: [2, 2] },
 };
 function rpPlanStyle(doc, type, status, k = 1) {
@@ -621,6 +675,9 @@ const rpShrink = (Q, d) => { const c = Q.reduce((a, p) => [a[0] + p[0] / Q.lengt
 
 // draws the plan in view V and places every label; returns what was placed and what was not
 // o.win: limit the drawing to V.box (detail sheets); o.only: place labels only for these keys (detail sheets)
+// o.whole: overview labels, the length to the nearest foot with a small quiet key (the takeoff lists feet and inches)
+// o.clean: a busy roof's overview (the dry-run rule): lengths only where they fit beside their line, no keys and no
+//          callouts; every key is then placed on the detail sheets, so each one is returned as missed
 function rpPlanDraw(doc, M, V, o = {}) {
   const P = V.P; const k = o.k || 1; const area = o.area || V.box; const clip = !!o.win;
   if (clip) rpClip(doc, area.x, area.y, area.w, area.h);
@@ -644,17 +701,17 @@ function rpPlanDraw(doc, M, V, o = {}) {
   const placed = (o.reserve || []).map(rpBoxQuad); const limit = { x0: area.x + 3, y0: area.y + 3, x1: area.x + area.w - 3, y1: area.y + area.h - 3 };
   const inLimit = (Q) => Q.every((p) => p[0] >= limit.x0 && p[0] <= limit.x1 && p[1] >= limit.y0 && p[1] <= limit.y1);
   const free = (Q, own) => inLimit(Q) && !placed.some((R) => rpQuadHit(Q, R)) && !segs.some((g) => g.owner !== own && rpSegHit(g.s, Q));
-  const out = { labels: [], callouts: [], facets: [], missed: [], facetMissed: [] };
+  const out = { labels: [], callouts: [], lengths: [], facets: [], missed: [], facetMissed: [] };
   const want = o.only ? new Set(o.only) : null;
-  const SZ = 7, SZK = 6.5;   // at 100% on US Letter: 7 pt length labels, 6.5 pt bold keys
+  const SZ = o.whole ? 7.6 : 7, SZK = o.whole ? 5.6 : 6.5;   // at 100% on US Letter: the length reads first, the key beside it is smaller and lighter
   // edges: the longest straight piece of each line carries "KEY  length" beside it, parallel to it, outside the roof first
   const seenTag = new Set(); const lines = M.lines.filter((L) => L.tag && (!want || want.has(L.tag))).slice().sort((p, q) => q.m.trueFt - p.m.trueFt).filter((L) => { if (seenTag.has(L.tag)) return false; seenTag.add(L.tag); return true; });
   const callout = (anchor, key, own, size = 6) => {
-    const w = rpWidth(doc, key, size, true) + 5, h = size + 3.4; const dirs = []; for (let a = 0; a < 24; a++) dirs.push([Math.cos(a * Math.PI / 12), Math.sin(a * Math.PI / 12)]);
-    for (const d of [11, 16, 22, 29, 37, 46, 58, 72, 90]) for (const u of dirs) { const c = [anchor[0] + u[0] * d, anchor[1] + u[1] * d]; const Q = rpBoxQuad({ x0: c[0] - w / 2, y0: c[1] - h / 2, x1: c[0] + w / 2, y1: c[1] + h / 2 });
+    const w = rpWidth(doc, key, size, true) + 3, h = size + 2; const dirs = []; for (let a = 0; a < 24; a++) dirs.push([Math.cos(a * Math.PI / 12), Math.sin(a * Math.PI / 12)]);
+    for (const d of [9, 13, 18, 24, 31, 40, 52, 66, 84]) for (const u of dirs) { const c = [anchor[0] + u[0] * d, anchor[1] + u[1] * d]; const Q = rpBoxQuad({ x0: c[0] - w / 2, y0: c[1] - h / 2, x1: c[0] + w / 2, y1: c[1] + h / 2 });
       if (!free(Q, own)) continue; const lead = [anchor, [c[0] - u[0] * (Math.min(w, h) / 2), c[1] - u[1] * (Math.min(w, h) / 2)]]; if (placed.some((R) => rpSegHit(lead, R))) continue;
-      rpLn(doc, lead[0], lead[1], 0.35, 0.35); doc.setLineDashPattern([], 0); rpColor(doc, 'fill', GR(1)); rpColor(doc, 'draw', GR(0.25)); doc.setLineWidth(0.45); doc.roundedRect(c[0] - w / 2, c[1] - h / 2, w, h, h / 2, h / 2, 'FD');
-      rpText(doc, key, c[0], c[1] + size * 0.35, { size, bold: true, color: GR(0.1), align: 'center' }); placed.push(Q); return true; }
+      rpLn(doc, lead[0], lead[1], 0.3, 0.5); doc.setLineDashPattern([], 0);
+      rpText(doc, key, c[0], c[1] + size * 0.35, { size, bold: true, color: GR(0.3), align: 'center' }); placed.push(Q); return true; }
     return false; };
   for (const L of lines) {
     let bi = null, bl = -1; for (let i = 1; i < L.xy.length; i++) { const d = Math.hypot(L.xy[i][0] - L.xy[i - 1][0], L.xy[i][1] - L.xy[i - 1][1]); if (d > bl) { bl = d; bi = [L.xy[i - 1], L.xy[i]]; } }
@@ -662,8 +719,8 @@ function rpPlanDraw(doc, M, V, o = {}) {
     const n = [-u[1], u[0]]; const mid = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
     if (clip && !(mid[0] > area.x && mid[0] < area.x + area.w && mid[1] > area.y && mid[1] < area.y + area.h)) continue;
     const un = L.status === 'unresolved'; const grp = L.ref ? M.lines.filter((q) => q.ref === L.ref) : [L]; const shown = grp.find((q) => q.displayedFt != null); const ftv = L.ref ? (shown ? shown.displayedFt : null) : L.displayedFt != null ? L.displayedFt : L.m.trueFt;
-    const lenTxt = L.ref ? (ftv == null ? 'source: no length' : rpDimTxt(ftv)) : un ? 'unsupported' : rpDimTxt(ftv) + (L.status === 'inferred' ? ' est.' : '');
-    const kw = rpWidth(doc, L.tag, SZK, true), lw = rpWidth(doc, lenTxt, SZ, false); const tw = kw + 3 + lw; const hh = SZ * 0.62;
+    const fmt = o.whole ? rpWholeFt : rpDimTxt; const lenTxt = L.ref ? (ftv == null ? 'source: no length' : fmt(ftv)) : un ? 'unsupported' : fmt(ftv) + (L.status === 'inferred' ? ' est.' : '');
+    const kw = o.clean ? 0 : rpWidth(doc, L.tag, SZK, !o.whole), lw = rpWidth(doc, lenTxt, SZ, false); const tw = kw + (o.clean ? 0 : o.whole ? 2.2 : 3) + lw; const hh = SZ * 0.62;
     // outside first for exterior edges: the side away from the plane it bounds
     let side = 1; if (L.facets.length) { const F = M.facets.find((q) => q.id === L.facets[0]); if (F) { const c = P(rpLabelPoint(F.xy).p); side = (c[0] - mid[0]) * n[0] + (c[1] - mid[1]) * n[1] > 0 ? -1 : 1; } }
     let done = false;
@@ -672,8 +729,10 @@ function rpPlanDraw(doc, M, V, o = {}) {
       if (!free(Q, L.tag)) continue;
       // text runs along the edge, reading left to right; key bold, then the length
       const ang = Math.atan2(-u[1], u[0]) * 180 / Math.PI; const k0 = [c[0] - u[0] * (tw / 2 - kw / 2), c[1] - u[1] * (tw / 2 - kw / 2)], l0 = [c[0] + u[0] * (tw / 2 - lw / 2), c[1] + u[1] * (tw / 2 - lw / 2)];
-      rpRotText(doc, L.tag, k0[0], k0[1], ang, SZK, GR(0.35), true); rpRotText(doc, lenTxt, l0[0], l0[1], ang, SZ, GR(0.08), false);
-      placed.push(Q); out.labels.push(L.tag); done = true; break; } if (done) break; } if (done) break; }
+      const drop = (SZ - SZK) * 0.34, ar = ang * Math.PI / 180;   // the smaller key sits on the length's baseline
+      if (!o.clean) rpRotText(doc, L.tag, k0[0] + Math.sin(ar) * drop, k0[1] + Math.cos(ar) * drop, ang, SZK, GR(o.whole ? 0.45 : 0.35), !o.whole); rpRotText(doc, lenTxt, l0[0], l0[1], ang, SZ, GR(0.08), false);
+      placed.push(Q); (o.clean ? out.lengths : out.labels).push(L.tag); done = true; break; } if (done) break; } if (done) break; }
+    if (o.clean) { out.missed.push(L.tag); continue; }
     if (!done && callout(mid, L.tag, L.tag)) { out.callouts.push(L.tag); done = true; }
     if (!done) out.missed.push(L.tag);
   }
@@ -740,27 +799,44 @@ function rpSheetPlanFirst(doc, M, S, hero, n, total, ctx, opts = {}) {
   if (why) { top = rpText(doc, why, RP.L, top + 6, { size: 7.4, color: GR(0.25), maxWidth: 548, lh: 1.25 }) + 1; }
   // the plan: everything else on the sheet
   const box = { x: RP.L, y: top, w: 548, h: 724 - top }; rpRect(doc, box.x, box.y, box.w, box.h, 1, 0.72, 0.5);
-  const legend = rpLegendItems(M); const legendRows = (() => { let cx = 0, r = 1; for (const L of legend) { const w = 37 + rpWidth(doc, L.label, 6.8); if (cx + w > 350) { cx = 0; r++; } cx += w; } return r; })(); const bandH = Math.max(30, 12 + 11 * legendRows); const area = { x: box.x + 6, y: box.y + 6, w: box.w - 12, h: box.h - bandH - 10 };
+  const legend = rpLegendItems(M); const legendRows = (() => { let cx = 0, r = 1; for (const L of legend) { const w = 37 + rpWidth(doc, L.label, 6.8); if (cx + w > 350) { cx = 0; r++; } cx += w; } return r; })(); const bandH = Math.max(40, 12 + 11 * legendRows); const area = { x: box.x + 6, y: box.y + 6, w: box.w - 12, h: box.h - bandH - 10 };
   const inner = { x: area.x + 10, y: area.y + 10, w: area.w - 20, h: area.h - 20 };
-  let V = rpView(M, inner, { padFt: 2 }); { const V2 = rpView(M, inner, { padFt: Math.max(2, 20 / V.k) }); if (V2.perIn === V.perIn) V = V2; } V.box = box;
+  // squared to the sheet: the plan is turned so the building's walls run across and up the page (M.planRot, set once in
+  // rpBuild so the aerial inset and the detail sheets turn with it); the largest listed scale that fits the window
+  const rot = M.planRot != null ? M.planRot : rpPlanRotation(M, inner);
+  let V = rpView(M, inner, { padFt: 2, rotDeg: rot }); { const V2 = rpView(M, inner, { padFt: Math.max(2, 20 / V.k), rotDeg: rot }); if (V2.perIn === V.perIn) V = V2; } V.box = box;
+  const centred = V;
   // aerial inset: only into a corner the drawing leaves empty (checked against the geometry before anything is placed)
   let inset = null;
-  if (hero && opts.inset !== false) { const iw = 118, ih = Math.round(118 * hero.h / hero.w); const pts = []; const add = (ring, closed) => { const Q = ring.map(V.P); for (let i = 0; i < Q.length - (closed ? 0 : 1); i++) { const a = Q[i], b = Q[(i + 1) % Q.length]; const m = Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 6)); for (let j = 0; j <= m; j++) pts.push([a[0] + (b[0] - a[0]) * j / m, a[1] + (b[1] - a[1]) * j / m]); } };
-    for (const F of M.facets) add(F.xy, true); for (const L of M.lines) add(L.xy, false); for (const Z of M.zones) add(Z.xy, true);
-    for (const c of ['tr', 'tl', 'br', 'bl']) { const bx = c[1] === 'r' ? area.x + area.w - iw - 4 : area.x + 4, by = c[0] === 't' ? area.y + 4 : area.y + area.h - ih - 16; const r = { x0: bx - 30, y0: by - 26, x1: bx + iw + 30, y1: by + ih + 38 };
-      if (!pts.some((p) => p[0] > r.x0 && p[0] < r.x1 && p[1] > r.y0 && p[1] < r.y1)) { inset = { x0: bx, y0: by, x1: bx + iw, y1: by + ih + 12, iw, ih }; break; } } }
-  const res = rpPlanDraw(doc, M, V, { area, reserve: inset ? [inset] : [] });
-  if (inset) { doc.addImage(hero.src, 'JPEG', inset.x0, inset.y0, inset.iw, inset.ih, 'planInset', 'FAST'); rpRect(doc, inset.x0, inset.y0, inset.iw, inset.ih, null, 0.4, 0.5); rpText(doc, rpAerialInsetCaption(hero), inset.x0, inset.y0 + inset.ih + 8, { size: 5.9, color: GR(0.36) }); }
+  // tried in turn: the plan centred, then (when the drawing leaves the window slack) moved towards the foot or the top of
+  // its window, by the least that lets the picture fit above or below it; then the same with a smaller picture. The scale
+  // never changes for it.
+  if (hero && opts.inset !== false) { const ext = V.extent || [0, 0, 0, 0], slack = (inner.h - (ext[3] - ext[1]) * V.k) / 2;
+    const shifts = slack > 14 ? [0, 0.4 * slack, -0.4 * slack, 0.7 * slack, -0.7 * slack, slack - 6, -(slack - 6)] : [0];   // the least move that makes room
+    for (const iw of [118, 96]) { if (inset) break; const ih = Math.round(iw * hero.h / hero.w);
+      for (const dy of shifts) { if (inset) break; const W = dy ? { ...centred, P: (p) => { const q = centred.P(p); return [q[0], q[1] + dy]; } } : centred;
+        const pts = []; const add = (ring, closed) => { const Q = ring.map(W.P); for (let i = 0; i < Q.length - (closed ? 0 : 1); i++) { const a = Q[i], b = Q[(i + 1) % Q.length]; const m = Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 6)); for (let j = 0; j <= m; j++) pts.push([a[0] + (b[0] - a[0]) * j / m, a[1] + (b[1] - a[1]) * j / m]); } };
+        for (const F of M.facets) add(F.xy, true); for (const L of M.lines) add(L.xy, false); for (const Z of M.zones) add(Z.xy, true);
+        for (const c of (dy > 0 ? ['tr', 'tl'] : dy < 0 ? ['br', 'bl'] : ['tr', 'tl', 'br', 'bl'])) { const bx = c[1] === 'r' ? area.x + area.w - iw - 4 : area.x + 4, by = c[0] === 't' ? area.y + 4 : area.y + area.h - ih - (rot ? 23 : 16); const r = { x0: bx - 24, y0: by - 20, x1: bx + iw + 24, y1: by + ih + (rot ? 37 : 30) };
+          if (!pts.some((p) => p[0] > r.x0 && p[0] < r.x1 && p[1] > r.y0 && p[1] < r.y1)) { inset = { x0: bx, y0: by, x1: bx + iw, y1: by + ih + (rot ? 19 : 12), iw, ih }; V = W; break; } } } } }
+  const res = rpPlanDraw(doc, M, V, { area, reserve: inset ? [inset] : [], whole: opts.whole !== false, clean: !!opts.clean });
+  if (inset) { doc.addImage(hero.src, 'JPEG', inset.x0, inset.y0, inset.iw, inset.ih, 'planInset', 'FAST'); rpRect(doc, inset.x0, inset.y0, inset.iw, inset.ih, null, 0.4, 0.5); rpText(doc, rpAerialInsetCaption(hero, rot), inset.x0, inset.y0 + inset.ih + 8, { size: 5.9, color: GR(0.36), maxWidth: rot ? inset.iw + 2 : inset.iw + 60, lh: 1.2 }); }
   // legend, scale bar and north arrow in a band at the foot of the plan
   const by = box.y + box.h - bandH + 4; rpLn(doc, [box.x + 6, by - 4], [box.x + box.w - 6, by - 4], 0.4, 0.78);
-  rpLegendDraw(doc, legend, box.x + 10, by + 8, 350);
-  const step = V.k >= 4 ? 5 : V.k >= 2 ? 10 : 20; const barIn = (2 * step * V.k / 72).toFixed(2).replace(/\.?0+$/, '');
-  rpNorth(doc, box.x + box.w - 18, by + 12, 0); rpBar(doc, box.x + box.w - 48 - 2 * step * V.k, by + 2, V.k, step); rpText(doc, V.label, box.x + box.w - 54 - 2 * step * V.k, by + 6, { size: 6.8, bold: true, color: GR(0.22), align: 'right' });
-  rpText(doc, `Scale ${V.label} at 100% on US Letter (bar ${barIn} in). North up. Labels give true (sloped) lengths in feet and inches; the drawing is a horizontal projection.` + (res.missed.length || res.facetMissed.length ? ` ${res.missed.length + res.facetMissed.length} key${res.missed.length + res.facetMissed.length > 1 ? 's' : ''} on the plan detail sheet.` : ''), RP.L, 737, { size: 6.9, color: GR(0.3), maxWidth: 548 });
+  rpLegendDraw(doc, legend, box.x + 10, by + (bandH - 8) / 2 - 5.5 * (legendRows - 1) + 1, 350);
+  const step = V.k >= 4 ? 5 : V.k >= 2 ? 10 : 20; const barIn = (2 * step * V.k / 72).toFixed(2).replace(/\.?0+$/, ''); const bandMid = by - 4 + bandH / 2;
+  rpNorth(doc, box.x + box.w - 26, bandMid + 1, rot); rpBar(doc, box.x + box.w - 64 - 2 * step * V.k, bandMid - 7, V.k, step); rpText(doc, V.label, box.x + box.w - 70 - 2 * step * V.k, bandMid - 3, { size: 6.8, bold: true, color: GR(0.22), align: 'right' });
+  const lost = res.missed.length + res.facetMissed.length;
+  rpText(doc, `Scale ${V.label} at 100% on US Letter (bar ${barIn} in). ` + (rot ? `Plan ${rpTurnText(rot)} to square the building to the sheet; the arrow points to true north. ` : 'North up. ')
+    + (opts.clean ? 'A busy roof: this sheet shows true (sloped) lengths to the nearest foot where they fit; every key is on the plan detail sheets and in the takeoff, in feet and inches. '
+      : opts.whole !== false ? 'Labels give true (sloped) lengths to the nearest foot; sheet 2 lists each key in feet and inches. ' : 'Labels give true (sloped) lengths in feet and inches. ') + 'The drawing is a horizontal projection.'
+    + (lost && !opts.clean ? ` ${lost} key${lost > 1 ? 's' : ''} on the plan detail sheet.` : ''), RP.L, 734, { size: 6.9, color: GR(0.3), maxWidth: 548, lh: 1.2 });
   // layout self-check: scale exactness, every key accounted for, the plan's share of the printable sheet
   let chk = null; for (const L of M.lines) for (let i = 1; i < L.xy.length; i++) { const ft = Math.hypot(L.xy[i][0] - L.xy[i - 1][0], L.xy[i][1] - L.xy[i - 1][1]); if (!chk || ft > chk.segmentFt) { const a = V.P(L.xy[i - 1]), b = V.P(L.xy[i]); chk = { key: L.tag, segmentFt: ft, segmentPt: Math.hypot(b[0] - a[0], b[1] - a[1]) }; } }
   if (chk) { chk.expectedPt = chk.segmentFt * V.k; chk.ok = Math.abs(chk.segmentPt - chk.expectedPt) < 1e-6 * Math.max(1, chk.expectedPt); }
-  ctx.layout = { scale: V.label, perIn: V.perIn, ptPerFt: V.k, rotationDeg: 0, bar: { ft: 2 * step, pt: 2 * step * V.k, inches: +barIn }, dims: res.labels.length, keysOnOverview: true, inset: !!inset,
+  const ex = V.extent || [0, 0, 0, 0];
+  ctx.layout = { scale: V.label, perIn: V.perIn, ptPerFt: V.k, rotationDeg: rot, dominantDeg: Math.round(rpDominantAngle(M) * 100) / 100, wholeFeet: opts.whole !== false,
+    fill: { w: Math.round((ex[2] - ex[0]) * V.k / inner.w * 1000) / 1000, h: Math.round((ex[3] - ex[1]) * V.k / inner.h * 1000) / 1000 }, bar: { ft: 2 * step, pt: 2 * step * V.k, inches: +barIn }, dims: res.labels.length + (res.lengths || []).length, keysOnOverview: !opts.clean, inset: !!inset,
     keys: { total: new Set(M.lines.map((L) => L.tag).filter(Boolean)).size, placed: [...res.labels, ...res.callouts], missed: res.missed.slice(), labels: res.labels.length, callouts: res.callouts.length }, facetIds: { placed: res.facets.slice(), missed: res.facetMissed.slice() },
     planShare: Math.round(box.w * box.h / (548 * (724 - 70)) * 100) / 100, scaleCheck: chk };
   ctx.missedAll = [...res.missed, ...res.facetMissed];
@@ -794,6 +870,13 @@ function rpTakeoffBlocks(doc, M, S) {
     { title: 'Facet areas and pitch', head: S.facetHead, widths: S.facetWidths, num: S.facetNum, rows: S.facetRows },
   ];
 }
+// the height the tables, review items and notes below the takeoff band take when they all stay on this sheet (the same
+// arithmetic as rpTakeoffFlow), so the 3D illustration can be given exactly the room that is left
+function rpTakeoffNeed(doc, M, S) {
+  let need = 0; for (const B of rpTakeoffBlocks(doc, M, S)) { const tw = B.widths.reduce((a, b) => a + b, 0); const cols = Math.max(1, Math.floor((548 + 10) / (tw + 10))); need += 6 + 19 + 11 * Math.ceil(B.rows.length / cols) + 14; }
+  const items = rpReviewItems(M); if (items.length) need += 13 + 6 + items.reduce((a, it) => a + Math.max(rpLines(doc, `${it.key}  ${it.title}`, 150, 7.8, true), rpLines(doc, it.action, 390, 7.6)) * 7.8 * 1.25 + 3, 0);
+  const notes = 1 + (S.facetRows.some((r) => /\*$/.test(r[2])) ? 1 : 0); return need + 10 + notes * 26;
+}
 function rpSheetTakeoff(doc, M, S, n, total, ctx, opts = {}) {
   rpHeader(doc, M, 'Takeoff', n, total);
   const t = M.t, R = M.area, src = M.src, est = src && src.estimate; let y = 82;
@@ -815,19 +898,29 @@ function rpSheetTakeoff(doc, M, S, n, total, ctx, opts = {}) {
   // order quantities are withheld while the report needs review or part of the roof is unseen (the summary sheet's waste
   // scenarios follow the same rule), so no purchasing figure rests on an unconfirmed building or an unmeasured part
   const hold = false; const pending = !!est || M.review || !R.fullKnown; const cw = [118, 56], cx = [RP.L, RP.L + 188, RP.L + 376];
+  // the 3D illustration, when the elevations support it, takes the right two thirds of this band and the two small tables
+  // stack beside it; without it the tables sit side by side and a line says why it is not drawn
+  const AX = opts.axon === false ? null : rpAxonModel(M); const axAngle = -24 - (M.planRot || 0); const okAX = opts.axon === false ? { ok: false, why: 'turned off for this report' } : rpAxonCheck(M, AX, axAngle);
+  // room for the large illustration: what the sheet has left once everything below is counted. Too little -> the compact
+  // three-column band; when the tables continue on another sheet anyway, the large one costs no extra sheet
+  const below = rpTakeoffNeed(doc, M, S), room = 744 - 18 - below - y, spills = 744 - 18 - below - y < 104; const big = okAX.ok && (spills || room >= 150);
   rpCap(doc, 'Net, before waste', cx[0], y, 6.6);
   const netRows = est ? [['Sketch-verified subtotal', rpNum(R.confirmed, 2) + ' ft²'], [est.label || 'Reported net estimate', rpNum(est.netSqft, 2) + ' ft²']]
     : [[R.fullKnown && R.estimate < 0.5 ? 'Net sloped area' : 'Confirmed area', rpNum(R.fullKnown && R.estimate < 0.5 ? net : R.confirmed, 2) + ' ft²'], ...(R.estimate > 0.5 ? [['Estimate under canopy', rpNum(R.estimate, 2) + ' ft²']] : []), ...(R.zoneCount ? [['Hidden zones (no total)', R.zoneUnknown ? 'not measured' : `0-${rpNum(R.zoneUpper)} ft²`]] : []), ['Plan (horizontal) area', rpNum(t.plan, 2) + ' ft²'], ['Squares', rpNum(net / 100, 2) + ' SQ'], ['Facets', String(M.facets.filter((F) => !F.f.excluded).length)]];
   let y1 = rpTableD(doc, cx[0], y + 4, cw, ['Quantity', 'Value'], netRows, { rowh: 12.6, size: 7.5, headsz: 6.8, num: [1] });
-  rpCap(doc, `Ordering, ${w}% waste` + (hold && !pending ? ' (provisional)' : ''), cx[1], y, 6.6);
+  const ox = big ? cx[0] : cx[1], oy = big ? y1 + 16 : y;
+  rpCap(doc, `Ordering, ${w}% waste` + (hold && !pending ? ' (provisional)' : ''), ox, oy, 6.6);
   const ordRows = pending ? [['Waste allowance', 'withheld'], ['Order quantities', 'after review']]
     : [['Area with waste', `${rpNum(withWaste, 2)} ft²`], ['Squares with waste', `${rpNum(withWaste / 100, 2)} SQ`], ['Bundles (3 per SQ)', String(Math.ceil(withWaste / 100 * 3))], ['Starter / drip edge', `${rpNum((bt.eave.true + bt.rake.true) * (1 + w / 100), 0)} ft`], ['Hip & ridge cap', `${rpNum((bt.hip.true + bt.ridge.true) * (1 + w / 100), 0)} ft`], ['Valley lining', `${rpNum(bt.valley.true * (1 + w / 100), 0)} ft`]];
-  const y2 = rpTableD(doc, cx[1], y + 4, cw, ['Item', 'Quantity'], ordRows, { rowh: 12.6, size: 7.5, headsz: 6.8, num: [1] });
-  const AX = opts.axon === false ? null : rpAxonModel(M); const okAX = opts.axon === false ? { ok: false, why: 'turned off for this report' } : rpAxonCheck(M, AX);
-  rpCap(doc, '3D illustration', cx[2], y, 6.6); const hBox = Math.max(96, Math.max(y1, y2) - y - 4);
-  if (okAX.ok) { rpRect(doc, cx[2], y + 4, 172, hBox, 0.99, 0.8, 0.45); rpDrawAxon(doc, M, AX, { x: cx[2] + 8, y: y + 10, w: 156, h: hBox - 30 }); rpText(doc, 'Same planes as the plan; ' + (M.kind === 'illustrative' ? 'modelled heights' : 'heights from the height model') + '. Not to scale.', cx[2] + 5, y + hBox - 7, { size: 5.9, color: GR(0.35), maxWidth: 164, lh: 1.2 }); }
-  else rpText(doc, `Not drawn: ${okAX.why}. The scaled plan on sheet 1 is the drawing of record.`, cx[2], y + 14, { size: 7.2, color: GR(0.3), maxWidth: 172, lh: 1.3 });
-  ctx.axon = okAX; y = Math.max(y1, y2, okAX.ok ? y + 4 + hBox + 8 : y) + 4;
+  const y2 = rpTableD(doc, ox, oy + 4, cw, ['Item', 'Quantity'], ordRows, { rowh: 12.6, size: 7.5, headsz: 6.8, num: [1] });
+  if (big) { const bx = cx[1] + 4, bw = RP.R - bx, hBox = Math.max(y2 - y - 4, Math.min(236, spills ? 236 : room - 6)); rpCap(doc, '3D illustration', bx, y, 6.6);
+    rpRect(doc, bx, y + 4, bw, hBox, 1, 0.8, 0.45); rpDrawAxon(doc, M, AX, { x: bx + 14, y: y + 16, w: bw - 28, h: hBox - 40 }, axAngle);
+    rpText(doc, 'Same planes as the plan, seen from above its lower left corner; ' + (M.kind === 'illustrative' ? 'modelled heights' : 'heights from the height model') + '. Not to scale.', bx + 6, y + hBox - 3, { size: 6.2, color: GR(0.35), maxWidth: bw - 12, lh: 1.2 });
+    y = Math.max(y2, y + 4 + hBox) + 4; }
+  else if (okAX.ok) { const hBox = Math.max(96, Math.max(y1, y2) - y - 4); rpCap(doc, '3D illustration', cx[2], y, 6.6); rpRect(doc, cx[2], y + 4, 172, hBox, 1, 0.8, 0.45); rpDrawAxon(doc, M, AX, { x: cx[2] + 8, y: y + 10, w: 156, h: hBox - 30 }, axAngle);
+    rpText(doc, 'Same planes as the plan; ' + (M.kind === 'illustrative' ? 'modelled heights' : 'heights from the height model') + '. Not to scale.', cx[2] + 5, y + hBox - 7, { size: 5.9, color: GR(0.35), maxWidth: 164, lh: 1.2 }); y = Math.max(y1, y2, y + 4 + hBox + 8) + 4; }
+  else { rpCap(doc, '3D illustration', cx[2], y, 6.6); rpText(doc, `Not drawn: ${okAX.why}. The scaled plan on sheet 1 is the drawing of record.`, cx[2], y + 14, { size: 7.2, color: GR(0.3), maxWidth: 172, lh: 1.3 }); y = Math.max(y1, y2) + 4; }
+  ctx.axon = okAX;
   if (hold && !pending) y = rpText(doc, 'Provisional: the review items below can change these quantities.', RP.L, y + 8, { size: 7, color: GR(0.35) }) - 4;
   y += 18;
   return rpTakeoffFlow(doc, M, S, y, ctx, true);
@@ -860,13 +953,13 @@ function rpTakeoffFlow(doc, M, S, y, ctx, first) {
 function rpSheetTakeoffCont(doc, M, S, n, total, ctx) { rpHeader(doc, M, 'Takeoff (continued)', n, total); return rpTakeoffFlow(doc, M, S, 82, ctx, false); }
 
 // plan detail (only when a key found no room on sheet 1): an enlarged window of the same plan with those keys placed
-function rpSheetDetail(doc, M, win, i, m, n, total, keys) {
+function rpSheetDetail(doc, M, win, i, m, n, total, keys, unplaced) {
   rpHeader(doc, M, 'Plan detail', n, total); rpTitleBar(doc, 82, `Plan detail ${i} of ${m}  ·  ${win[4]}`, 'Same plan, enlarged; keys match the takeoff');
   const box = { x: RP.L, y: 92, w: 548, h: 600 }; rpRect(doc, box.x, box.y, box.w, box.h, 1, 0.72, 0.5);
-  const inner = { x: box.x + 12, y: box.y + 12, w: box.w - 24, h: box.h - 24 }; const V = rpView(M, inner, { ftBox: win.slice(0, 4), padFt: 1 }); V.box = box;
+  const inner = { x: box.x + 12, y: box.y + 12, w: box.w - 24, h: box.h - 24 }; const rot = M.planRot || 0; const V = rpView(M, inner, rot ? { viewBox: win.slice(0, 4), rotDeg: rot, padFt: 1 } : { ftBox: win.slice(0, 4), padFt: 1 }); V.box = box;
   const res = rpPlanDraw(doc, M, V, { area: { x: box.x + 2, y: box.y + 2, w: box.w - 4, h: box.h - 4 }, win: true, only: keys });
-  const step = V.k >= 4 ? 5 : V.k >= 2 ? 10 : 20; rpNorth(doc, box.x + box.w - 20, box.y + box.h - 40); rpBar(doc, box.x + 14, box.y + box.h - 22, V.k, step);
-  rpText(doc, `${V.label} at 100% on US Letter. North up. Keys match the takeoff tables on sheet 2.`, RP.L, box.y + box.h + 14, { size: 7.2, color: GR(0.3), maxWidth: 548 });
+  const step = V.k >= 4 ? 5 : V.k >= 2 ? 10 : 20; rpNorth(doc, box.x + box.w - 26, box.y + box.h - 26, rot); rpBar(doc, box.x + 14, box.y + box.h - 22, V.k, step);
+  rpText(doc, `${V.label} at 100% on US Letter. ${rot ? 'Plan ' + rpTurnText(rot) + ', as on sheet 1; the arrow points to true north' : 'North up'}. Keys match the takeoff tables on sheet 2.` + (unplaced && unplaced.length ? ` No room on any sheet for ${rpCompactIds(unplaced)}: ${unplaced.length > 1 ? 'their lengths are' : 'its length is'} in the takeoff.` : ''), RP.L, box.y + box.h + 14, { size: 7.2, color: GR(0.3), maxWidth: 548, lh: 1.2 });
   return res;
 }
 
@@ -887,16 +980,30 @@ function rpAxonPreview(canvas, heading = -24) {
   return chk;
 }
 
+// text over text: every text box the document logged while it was drawn (page, string, bounds; rotated text as its
+// rotated box), tested pairwise per page. Used by rpBuild's self-check and by bench/sketch-quality-test.mjs.
+function rpTextOverlaps(texts) {
+  const byPage = new Map(); for (const t of texts || []) { if (!byPage.has(t.pg)) byPage.set(t.pg, []); byPage.get(t.pg).push(t); } const hits = [];
+  for (const [pg, arr] of byPage) for (let i = 0; i < arr.length; i++) for (let j = i + 1; j < arr.length; j++) { const a = arr[i], b = arr[j]; const ow = Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0), oh = Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0); if (ow > 0.75 && oh > 0.75 && (!(a.q || b.q) || rpQuadHit(rpShrink(a.q || rpBoxQuad(a), 0.4), rpShrink(b.q || rpBoxQuad(b), 0.4)))) hits.push({ page: pg, a: a.s, b: b.s, at: [Math.round(a.x0), Math.round(a.y0)] }); }
+  return { count: hits.length, first: hits.slice(0, 12) };
+}
+
 // ------------------------------------------------------------------ build
 // Sheet 1 roof plan, sheet 2 takeoff; a plan detail sheet only when a key found no room on sheet 1, a continuation only
 // when the tables run long; the evidence and materials sheets when they apply. One model (rpModel) feeds every sheet.
 async function rpBuild(opts = {}) {
   if (!window.jspdf) throw new Error('PDF library did not load; check the internet connection');
   const M = rpModel(); if (!M || !M.facets.length) { if (state.trace && state.trace.failed) return rpBuildNoRoof(); throw new Error('Trace the roof first'); }
-  await rpLoadLogo(); const hero = await rpHeroAerial(M); const S = rpSchedules(M); const axon = opts.axon == null ? (state.report3d !== false) : !!opts.axon;
+  // one turn for the whole report: the plan, its aerial inset and the detail sheets show the building the same way round
+  M.planRot = rpPlanRotation(M, { x: 0, y: 0, w: 516, h: 520 });
+  await rpLoadLogo(); const hero = await rpHeroAerial(M, M.planRot); const S = rpSchedules(M); const axon = opts.axon == null ? (state.report3d !== false) : !!opts.axon;
   // dry run on throwaway documents: which keys need a detail sheet, how many continuation sheets the tables take
-  const probe = rpDoc(); const pctx = {}; rpSheetPlanFirst(probe, M, S, hero, 1, 2, pctx); const missed = pctx.missedAll || [];
-  const wins = missed.length ? rpDetailWindows(M) : []; const placedOnDetail = new Set();
+  // the dry-run rule: when more than a third of the keys find no room beside their own line, the overview keeps
+  // lengths only and every key moves to the detail sheets
+  let probe = rpDoc(); let pctx = {}; rpSheetPlanFirst(probe, M, S, hero, 1, 2, pctx); const k0 = pctx.layout && pctx.layout.keys;
+  const clean = opts.clean != null ? !!opts.clean : !!k0 && k0.total >= 12 && (k0.callouts + k0.missed.length) > k0.total / 3;
+  if (clean) { probe = rpDoc(); pctx = {}; rpSheetPlanFirst(probe, M, S, hero, 1, 2, pctx, { clean }); } const missed = pctx.missedAll || [];
+  const wins = missed.length ? rpDetailWindows(M, M.planRot) : []; const placedOnDetail = new Set();
   for (const [i, w] of wins.entries()) { const r = rpSheetDetail(probe, M, w, i + 1, wins.length, 0, 0, missed); for (const kk of [...r.labels, ...r.callouts, ...r.facets]) placedOnDetail.add(kk); }
   const unplaced = missed.filter((kk) => !placedOnDetail.has(kk));
   const tctx = {}; probe.addPage('letter', 'portrait'); let more = rpSheetTakeoff(probe, M, S, 2, 2, tctx, { axon }).more; let cont = 0; while (more && cont < 8) { probe.addPage('letter', 'portrait'); more = rpSheetTakeoffCont(probe, M, S, 0, 0, tctx).more; cont++; }
@@ -904,9 +1011,9 @@ async function rpBuild(opts = {}) {
   probe.addPage('letter', 'portrait'); const infoPages = rpSheetInformation(probe, M, 0, 0); const mats = !!opts.materials && !M.review;
   const total = 2 + cont + wins.length + infoPages + (hasEvidence ? 1 : 0) + (mats ? 1 : 0);
   const doc = rpDoc(); doc.__rpText = []; const ctx = {}; let n = 1;
-  rpSheetPlanFirst(doc, M, S, hero, n, total, ctx); doc.addPage('letter', 'portrait'); n++;
+  rpSheetPlanFirst(doc, M, S, hero, n, total, ctx, { clean }); doc.addPage('letter', 'portrait'); n++;
   const kctx = {}; let mo = rpSheetTakeoff(doc, M, S, n, total, kctx, { axon }).more; for (let i = 0; i < cont && mo; i++) { doc.addPage('letter', 'portrait'); n++; mo = rpSheetTakeoffCont(doc, M, S, n, total, kctx).more; }
-  wins.forEach((w, i) => { doc.addPage('letter', 'portrait'); n++; rpSheetDetail(doc, M, w, i + 1, wins.length, n, total, missed); });
+  wins.forEach((w, i) => { doc.addPage('letter', 'portrait'); n++; rpSheetDetail(doc, M, w, i + 1, wins.length, n, total, missed, i === wins.length - 1 ? unplaced : null); });
   doc.addPage('letter', 'portrait'); n++; n += rpSheetInformation(doc, M, n, total) - 1;
   if (hasEvidence) { doc.addPage('letter', 'portrait'); n++; rpSheetEvidence(doc, M, n, total); }
   if (mats) { doc.addPage('letter', 'portrait'); n++; rpSheetMaterials(doc, M, n, total); }
@@ -919,9 +1026,7 @@ async function rpBuild(opts = {}) {
     const notInSchedule = [...onPlan].filter((kk) => !rowKeys.has(kk)); const notOnPlan = [...rowKeys].filter((kk) => !shown.has(kk) && !unplaced.includes(kk));
     layout = { ...Lk, keys: { ...Lk.keys, total: Lk.keys.total, overview: Lk.keys.placed.length, detail: placedOnDetail.size, unplaced, unaccounted: notOnPlan }, callouts: { onPlan: onPlan.size, rows: rowKeys.size, notInSchedule, notOnPlan, ok: !notInSchedule.length && !notOnPlan.length },
       axon: kctx.axon || null, sheets: { total, detail: wins.length, schedules: cont, information: infoPages, evidence: hasEvidence, materials: mats } }; }
-  if (layout) { const byPage = new Map(); for (const t of doc.__rpText) { if (!byPage.has(t.pg)) byPage.set(t.pg, []); byPage.get(t.pg).push(t); } const hits = [];
-    for (const [pg, arr] of byPage) for (let i = 0; i < arr.length; i++) for (let j = i + 1; j < arr.length; j++) { const a = arr[i], b = arr[j]; const ow = Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0), oh = Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0); if (ow > 0.75 && oh > 0.75 && (!(a.q || b.q) || rpQuadHit(rpShrink(a.q || rpBoxQuad(a), 0.4), rpShrink(b.q || rpBoxQuad(b), 0.4)))) hits.push({ page: pg, a: a.s, b: b.s, at: [Math.round(a.x0), Math.round(a.y0)] }); }
-    layout.textOverlaps = { count: hits.length, first: hits.slice(0, 12) }; }
+  if (layout) layout.textOverlaps = rpTextOverlaps(doc.__rpText);
   doc.__rpText = null;
   return { doc, M, pages: doc.getNumberOfPages(), layout };
 }

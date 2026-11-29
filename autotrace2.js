@@ -49,6 +49,7 @@ var AT2 = {
   hipCornerEave: true,  // short sloped outline pieces at the low end of a hip are part of the eave round the corner
   edgeHalfHeight: false, // move each outline wall to the half-way point of the height drop. Benchmarked: synthetic 93.0% -> 93.7% within 3%, but real houses got worse (median area error 6.0% -> 8.4%), so it stays off
   regularizeFootprint: true,
+  foldCollapseM: 0.3,  // two fitted corners closer than this that come out in the opposite order to the raster's are one point (see reconstruct)
   bendGapM: 0.15,      // a pitch break is continuous: one plane rising and one falling across a line with a bigger gap is a step
   pitchAnchorM2: 15,   // facets at least this big define the house's design pitches
   bandThickM: 0.9,     // crease bands thinner than this (2*area/perimeter, m) are candidates
@@ -546,6 +547,13 @@ function reconstruct(label, regions, w, h, geo, dominantDeg, obstTest) {
     }
     return p;
   });
+  // Two junctions that the fitted lines put on (nearly) the same point can come out in the opposite order to the raster's
+  // (a hip that reaches the outline a few pixels short of the corner it belongs to: both of its ends solve to the corner).
+  // The short chain between them then runs backwards and the facet folds over itself by a few millimetres; the audit reads
+  // that as a crossing and answers by discarding every fitted corner of the facet. Such a chain has no length: both ends
+  // take the midpoint.
+  if (AT2.foldCollapseM > 0) for (const ch of chains) { if (ch.j0 === ch.j1 || (ch.runs && ch.runs.length > 1)) continue; const a = jFinal[ch.j0], b = jFinal[ch.j1], p = jPos[ch.j0], q = jPos[ch.j1];
+    if (Math.hypot(b[0] - a[0], b[1] - a[1]) < AT2.foldCollapseM && (b[0] - a[0]) * (q[0] - p[0]) + (b[1] - a[1]) * (q[1] - p[1]) < 0) { const m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; jFinal[ch.j0] = m; jFinal[ch.j1] = [m[0], m[1]]; } }
   // ---- final chain geometry
   const buildGeoms = () => {
     for (const ch of chains) {
