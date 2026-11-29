@@ -77,6 +77,13 @@ Each new check fails on the previous engine.
 - **Tried and not kept:** stale adjacency in bump absorption (no effect through the full trace on 707 houses); a 0.7 m canopy-walk step (mixed result); testing the pixel stepped to in the canopy walk (no headline change).
 - **Not done:** no real-house comparison for these five changes. The same fixed ridge limit remains in `classifyInternal` (about 13 ft across 233 houses). Small mis-fitted facets still type some eaves as rakes.
 
+## Reference test against emailed reports (2026-11-29)
+
+- 180 properties with a Roofr, GAF, EagleView or adjuster reference were pulled from company email and the earlier Drive set, and each address was traced with this branch's engine. Aggregate: `bench/EMAIL_REFERENCE_RESULTS.md`. Property table: private.
+- Sloped area against the measurement report on 118 roofs: median difference 4.5%, 86 within 10%, 15 more than 20% off. 12 of 180 properties were refused, 10 of them because Google's imagery shows no building outline.
+- These are differences from printed report quantities, not verified accuracy.
+- **Next unfinished check:** diagnose the roofs more than 20% off (most are traces that cover part of the building) and decide whether the app can warn before it reports them. Owner: integration lead.
+
 ## Milestone A. Uneven roof edges (closed)
 
 **Last verified result (2026-11-27):**
