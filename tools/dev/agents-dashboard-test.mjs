@@ -331,6 +331,41 @@ try {
   assert.equal(await page.locator('.agent-card').count(),51);assert.equal(await page.locator('#qualification-models li').count(),23);assert.equal(await page.locator('#work-models li').count(),3);
   await page.close();
 
+  // The company map counts each model by its newest published record. A newer subscription journal flips one
+  // model from blocked to valid and one from valid to failed; the header, both rows and their run labels must
+  // follow it, while the full-roster section keeps describing its own run.
+  const flips={schemaVersion:1,repository:'musabtheone11/roof-measure',executionProfile:'allowance-roster',generatedAt:new Date(now-3600_000).toISOString(),sourceRevision:'e'.repeat(40),
+    run:{id:'99999',attempt:1,url:'https://github.com/musabtheone11/roof-measure/actions/runs/99999',pipelineResult:'success'},
+    summary:{selectedCount:3,attemptedCount:3,validCount:2,reviewedCount:1},scope:'SYNTHETIC SUBSCRIPTION TEST FIXTURE — three rows newer than the full roster.',
+    models:[{model:'fixture/full-roster-29',status:'needs-human',attempted:true,contributionValidated:true,reviewStatus:'complete'},
+      {model:'fixture/full-roster-36',status:'complete',attempted:true,contributionValidated:true,reviewStatus:'pending'},
+      {model:'fixture/full-roster-01',status:'failed',attempted:true,contributionValidated:false,reviewStatus:'pending',code:'UPSTREAM_HTTP'}]};
+  assert.deepEqual(['fixture/full-roster-29','fixture/full-roster-36','fixture/full-roster-01'].map(id=>fullRoster.models.find(row=>row.model===id)).map(row=>[row.status,row.contributionValidated]),[['blocked',false],['blocked',false],['complete',true]],'The fixture must start from two blocked rows and one valid row.');
+  const mapReady=target=>target.waitForFunction(()=>!document.querySelector('#refresh').disabled&&document.querySelector('#company-map').getAttribute('aria-busy')==='false'&&/valid in each model/.test(document.querySelector('#cm-basis').textContent));
+  const mapRow=(target,id)=>target.locator(`#company-map .cm-agent[data-model="${id}"]`);
+  response={status:200,body:fullRoster};qualificationResponse={status:200,body:flips};workResponse={status:404,body:{error:'No synthetic work journal'}};recoveryResponse={status:404,body:{error:'No synthetic recovery journal'}};
+  const merged=await open();await loaded(merged,51);await mapReady(merged);
+  assert.equal(await merged.locator('#cm-chip-valid').innerText().then(value=>value.toLowerCase()),'19 of 51 valid in latest records','18 valid in the full run, plus two newer valid rows, minus one newer failure.');
+  assert.match(await merged.locator('#cm-basis').innerText(),/^19 of 51 valid in each model's latest record · 48 have nothing newer than the full run of [^·]+ \(48 paid, 0 subscription\) · 3 from the subscription run of [^·]+\. The recovery journal is not published, so its results are not included\.$/);
+  assert.match(await merged.locator('#cm-hub-sub').innerText(),/ 19 valid .*latest record/);
+  assert.equal(await merged.locator('#cm-stat-models').innerText(),'51');
+  assert.equal(await mapRow(merged,'fixture/full-roster-29').getAttribute('data-state'),'human','A blocked model whose newer record is valid must not stay blocked.');
+  assert.match(await mapRow(merged,'fixture/full-roster-29').innerText(),/needs you[\s\S]*subscription run/i);
+  assert.equal(await mapRow(merged,'fixture/full-roster-01').getAttribute('data-state'),'fail','A valid model whose newer record failed must not stay valid.');
+  assert.match(await mapRow(merged,'fixture/full-roster-01').innerText(),/failed[\s\S]*subscription run/i);
+  assert.match(await mapRow(merged,'fixture/full-roster-08').innerText(),/full run/i,'A model with no newer record names the full run.');
+  assert.match(await mapRow(merged,'fixture/full-roster-29').locator('.cm-src').getAttribute('title'),/subscription run #99999/);
+  // Engineering holds roster rows 01, 08, 15, 22, 29, 36, 43 and 46. Full run: three valid (01, 08, 15), two reviewed (01, 08), one failed (22), four blocked.
+  assert.equal(await merged.locator('#company-map .cm-dept[data-role="engineering"] .cm-foot').innerText(),'4 valid · 2 reviewed · 2 failed · 2 blocked','The card counts each model by its newest record: 01 now failed, 29 and 36 now valid, 29 reviewed.');
+  assert.equal(await merged.locator('.coverage-item[data-kind="valid"] strong').innerText(),'18','The full-roster section keeps reporting its own run.');
+  await merged.close();
+  // When the newer journal cannot be read, the map falls back to the journals it has and names the missing one.
+  qualificationResponse={status:503,body:{error:'Synthetic subscription outage'}};
+  const fallback=await open();await loaded(fallback,51);await mapReady(fallback);
+  assert.match(await fallback.locator('#cm-basis').innerText(),/^18 of 51 valid in each model's latest record · all from the full run of [^·]+\. The subscription journal could not be read, so its results are not included\. The recovery journal is not published, so its results are not included\.$/);
+  assert.equal(await mapRow(fallback,'fixture/full-roster-01').getAttribute('data-state'),'ok');
+  await fallback.close();
+
   // Run the real browser timer under a virtual clock. Hidden tabs must not poll;
   // visible polling is bounded to one request a minute, with manual refresh allowed.
   response={status:200,body:fixture};qualificationResponse={status:404,body:{error:'No synthetic subscription journal'}};workResponse={status:404,body:{error:'No synthetic work journal'}};recoveryResponse={status:404,body:{error:'No synthetic recovery journal'}};
