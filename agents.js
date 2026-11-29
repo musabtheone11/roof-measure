@@ -507,7 +507,7 @@
         reviewModels:snapshot?snapshot.models.filter(needsReview).map(row=>row.model):[],
         scopedReview:{qualification:qualification?qualification.models.filter(needsReview).map(row=>row.model):[],recovery:recovery?recovery.models.filter(needsReview).map(row=>row.model):[]},
         batch:productionBadge,
-        unavailable:Object.keys(journalErrors).filter(key=>journalErrors[key])})}));}catch(error){console.warn('Company map update skipped',error);}
+        unavailable:Object.keys(journalErrors).filter(key=>journalErrors[key]),notPublished:Object.keys(journalErrors).filter(key=>journalErrors[key]?.status===404)})}));}catch(error){console.warn('Company map update skipped',error);}
     }
   }
   $('refresh').addEventListener('click',refresh);$('filters').addEventListener('submit',event=>event.preventDefault());

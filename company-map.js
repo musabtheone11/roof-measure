@@ -179,7 +179,7 @@
   const pulseHub = () => flash(hub, 'cm-hub-pulse');
 
   // ---------- state from journals ----------
-  let data = null, roster = [], unavailable = new Set(), handoffs = [], replayIndex = 0, replayTimer = 0, liveTimer = 0, rosterSig = '';
+  let data = null, roster = [], current = [], unavailable = new Set(), handoffs = [], replayIndex = 0, replayTimer = 0, liveTimer = 0, rosterSig = '';
   const seen = new Set(), primed = new Set();
   const feed = $('cm-feed'), feedLive = $('cm-feed-live'), calls = $('cm-calls'), always = $('cm-always'), ticker = $('cm-ticker');
   const deptOf = (model) => roster.find((m) => m.model === model)?.role || null;
@@ -193,32 +193,62 @@
     return { short: handoffs.length ? `${sent} out · ${recv} in` : '',
       long: handoffs.length ? `Completed reviews in this roster run: ${sent} of this department's contributions reviewed (out) · ${recv} done by its models (in).` : '' };
   };
-  // a scoped run published after the roster may say something newer about a model; the roster word stays, this is added
-  const SCOPED = [['qualification', 'subscription run'], ['recovery', 'recovery run'], ['work', 'work run']];
-  function laterNote(model) {
-    const base = time(data?.snapshot?.generatedAt); let best = null;
-    for (const [key, label] of SCOPED) {
-      const j = data?.[key], t = time(j?.generatedAt);
-      if (!j || !Array.isArray(j.models) || !finite(t) || !(t > base)) continue;
-      const row = j.models.find((r) => r && r.model === model); if (!row) continue;
-      let said;
-      if (key === 'work') { if (!int(row.taskCount) || !int(row.validatedTaskCount)) continue; said = `${row.taskCount} task${row.taskCount === 1 ? '' : 's'}, ${row.validatedTaskCount} validated`; }
-      else {
-        const flagged = Array.isArray(data.scopedReview?.[key]) && data.scopedReview[key].includes(model);
-        said = [row.contributionValidated === true ? 'valid' : '', wordOf(row), flagged && wordOf(row) !== 'needs you' ? 'review needed' : ''].filter(Boolean).join(' · ');
+  // ---------- each model's newest published record ----------
+  // The full-roster journal names every model and its department. The subscription and recovery journals publish newer
+  // rows for some of the same model ids. For the header counts, the card counts and each row's state, the journal with
+  // the newest publication time wins per model id; every row says which run its state comes from.
+  const SOURCES = [['snapshot', 'full run', 'full-roster'], ['qualification', 'subscription run', 'subscription'], ['recovery', 'recovery run', 'recovery']];
+  const dated = (t) => finite(t) ? new Date(t).toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) : 'an unpublished time';
+  function mergeLatest() {
+    const picked = new Map();
+    for (const [key, label] of SOURCES) {
+      const j = data?.[key], published = time(j?.generatedAt), t = finite(published) ? published : key === 'snapshot' ? -Infinity : NaN;
+      if (!j || !Array.isArray(j.models) || Number.isNaN(t)) continue;
+      for (const row of j.models) {
+        if (!row || typeof row !== 'object' || !str(row.model)) continue;
+        const had = picked.get(row.model);
+        if (!had || t > had.src.t) picked.set(row.model, { row, src: { key, label, t: published, run: runId(j) } });
       }
-      if (!best || t > best.t) best = { t, text: `Later ${label}, ${stamp(t)}: ${said}`, title: `${label[0].toUpperCase()}${label.slice(1)} #${runId(j)}, published ${stamp(t)}${unavailable.has(key) ? ' (last loaded record; the latest read failed)' : ''}` };
     }
-    return best;
+    return [...picked].map(([model, { row, src }]) => {
+      const base = roster.find((m) => m.model === model);
+      // a newer scoped row carries its own state; the reviewer, task and recommendation of the older full run are not carried over
+      return src.key === 'snapshot' ? { ...base, src } : { model, role: base?.role || null, team: base?.team, status: row.status, attempted: row.attempted,
+        contributionValidated: row.contributionValidated, reviewStatus: row.reviewStatus, code: row.code, src };
+    });
+  }
+  // the work journal counts tasks, not contributions, so it never replaces a row's state; a newer one is added as a note
+  function workNote(m) {
+    const w = data?.work, t = time(w?.generatedAt), row = Array.isArray(w?.models) ? w.models.find((r) => r && r.model === m.model) : null;
+    if (!row || !finite(t) || !(t > m.src.t) || !int(row.taskCount) || !int(row.validatedTaskCount)) return null;
+    return { text: `Later work run, ${stamp(t)}: ${row.taskCount} task${row.taskCount === 1 ? '' : 's'}, ${row.validatedTaskCount} validated`,
+      title: `Work run #${runId(w)}, published ${dated(t)}${failedRead('work') ? ' (last loaded record; the latest read failed)' : ''}` };
+  }
+  // where the header numbers come from, in words, computed from the journals' own times and rows
+  function basisText() {
+    if (!current.length) return '';
+    const valid = current.filter((m) => m.contributionValidated === true).length, parts = [];
+    for (const [key, label] of SOURCES) {
+      const rows = current.filter((m) => m.src.key === key); if (!rows.length) continue;
+      const when = dated(rows[0].src.t);
+      if (key !== 'snapshot') { parts.push(`${rows.length} from the ${label} of ${when}`); continue; }
+      const sub = rows.filter((m) => m.model.startsWith('free/')).length;
+      parts.push(current.length === rows.length ? `all from the full run of ${when}` : `${rows.length} have nothing newer than the full run of ${when} (${rows.length - sub} paid, ${sub} subscription)`);
+    }
+    const missing = SOURCES.filter(([key]) => !data?.[key]).map(([key, , name]) => `The ${name} journal ${Array.isArray(data?.notPublished) && data.notPublished.includes(key === 'snapshot' ? 'status' : key) ? 'is not published' : 'could not be read'}, so its results are not included.`);
+    const kept = SOURCES.filter(([key]) => data?.[key] && failedRead(key)).map(([, , name]) => `The latest read of the ${name} journal failed; its last loaded record is used.`);
+    const unplaced = current.filter((m) => !m.role).length;
+    return [`${valid} of ${current.length} valid in each model's latest record · ${parts.join(' · ')}.`, ...missing, ...kept,
+      unplaced ? `${unplaced} of these model${unplaced === 1 ? ' is' : 's are'} not in a full-roster record, so ${unplaced === 1 ? 'it has' : 'they have'} no department here.` : ''].filter(Boolean).join(' ');
   }
   const liveNow = () => { const p = data?.pipeline; return !!p && !unavailable.has('pipeline') && p.status === 'running' && p.final !== true && Date.now() - time(p.generatedAt) < LIVE_MS; };
 
   function renderDepartments() {
     for (const [role, c] of cards) {
-      const rows = roster.filter((m) => m.role === role);
+      const rows = current.filter((m) => m.role === role);
       c.list.textContent = ''; c.faces.textContent = '';
       c.count.textContent = rows.length === 1 ? '1 model' : `${rows.length} models`;
-      if (!rows.length) { c.flow.textContent = ''; c.foot.textContent = unavailable.has('status') && !data?.snapshot ? 'The roster could not be read.' : data?.snapshot ? 'No model assigned in the published roster.' : 'Waiting for the published roster…'; continue; }
+      if (!rows.length) { c.flow.textContent = ''; c.foot.textContent = !data?.snapshot && current.length ? 'Departments come from the full-roster journal, which is missing.' : unavailable.has('status') && !data?.snapshot ? 'The roster could not be read.' : data?.snapshot ? 'No model assigned in the published roster.' : 'Waiting for the published roster…'; continue; }
       for (const m of rows.slice(0, 3)) { const f = el('span', 'cm-face', initials(m.model)); f.style.background = famColor(m.model); c.faces.append(f); }
       const shown = rows.slice(0, ROWS);
       for (const m of shown) {
@@ -227,16 +257,20 @@
         const name = el('span', 'cm-model', short(m.model)); name.title = m.model;
         if (m.model.startsWith('free/')) { const sub = el('small', 'cm-free', ' sub'); sub.title = 'Runs on the subscription allowance'; name.append(sub); }
         const word = el('span', 'cm-word', wordOf(m));
-        const rev = el('span', 'cm-rev');
-        if (reviewOf(m) === 'complete' && str(m.reviewerModel)) {
-          const tick = el('span', '', '✓ '); tick.setAttribute('aria-hidden', 'true');
-          rev.append(tick, `reviewed by ${short(m.reviewerModel)}`); rev.title = `Independently reviewed by ${m.reviewerModel}`;
+        // line two: which run this state comes from, then the review that run records
+        const from = el('span', 'cm-from'), src = el('span', 'cm-src', `${m.src.label} · ${stamp(m.src.t)}`); src.title = `State from ${m.src.label} #${m.src.run}, published ${dated(m.src.t)}`;
+        from.append(src);
+        if (reviewOf(m) === 'complete') {
+          const rev = el('span', 'cm-rev'), tick = el('span', '', '✓ '); tick.setAttribute('aria-hidden', 'true');
+          if (str(m.reviewerModel)) { rev.append(tick, `reviewed by ${short(m.reviewerModel)}`); rev.title = `Independently reviewed by ${m.reviewerModel}`; }
+          else { rev.append(tick, 'review complete'); rev.title = `The ${m.src.label} records a completed review; that journal does not name the reviewer`; }
+          from.append(rev);
         }
-        li.append(dot, name, word, rev);
-        const later = laterNote(m.model);
+        li.append(dot, name, word, from);
+        const later = workNote(m);
         if (later) { const note = el('span', 'cm-later', later.text); note.title = later.title; li.append(note); }
         if (rows.length <= 2) { // a department with one or two models has room for what the record says about each
-          const called = m.attempted === true ? 'Called in this run' : m.attempted === false ? 'Not called in this run' : '';
+          const called = m.attempted === true ? `Called in the ${m.src.label}` : m.attempted === false ? `Not called in the ${m.src.label}` : '';
           const why = [called, str(m.code, 100) ? `recorded reason ${str(m.code, 100)}` : ''].filter(Boolean).join(' · ');
           if (why) li.append(el('span', 'cm-detail', why));
           if (str(m.task, 600)) li.append(el('span', 'cm-detail', `Task: ${str(m.task, 600)}`));
@@ -250,7 +284,7 @@
       c.foot.textContent = parts.map(([v, label]) => `${v} ${label}`).join(' · ');
     }
   }
-  function renderFlows() { for (const [role, c] of cards) c.flow.textContent = roster.some((m) => m.role === role) ? flowOf(role).long : ''; }
+  function renderFlows() { for (const [role, c] of cards) c.flow.textContent = current.some((m) => m.role === role) ? flowOf(role).long : ''; }
 
   // The test-batch verdict is the page's own (agents.js renderProductionStatus), so the map and the plant cannot disagree.
   // Green only for a batch the page calls recorded or running; overdue, failed, retained or unverified is amber, in words.
@@ -262,13 +296,14 @@
   }
   function setChip(id, text, state) { const node = $(id); if (!node) return; node.textContent = text; const dot = node.previousElementSibling; if (dot) dot.dataset.state = state; }
   function renderHub() {
-    const s = data?.snapshot, total = new Set(roster.map((m) => m.model)).size;
-    const valid = roster.filter((m) => m.contributionValidated === true).length, reviewed = roster.filter((m) => reviewOf(m) === 'complete').length;
+    const s = data?.snapshot, total = current.length;
+    const valid = current.filter((m) => m.contributionValidated === true).length, reviewed = current.filter((m) => reviewOf(m) === 'complete').length;
     $('cm-total').textContent = total ? String(total) : '—';
-    $('cm-hub-sub').textContent = total ? `${roster.filter((m) => m.attempted === true).length} attempted · ${valid} valid · ${reviewed} independently reviewed` : unavailable.has('status') ? 'The roster could not be read' : 'No roster published yet';
+    $('cm-hub-sub').textContent = total ? `${current.filter((m) => m.attempted === true).length} attempted · ${valid} valid · ${reviewed} reviews complete, by each model's latest record` : unavailable.has('status') ? 'The roster could not be read' : 'No roster published yet';
+    const basis = $('cm-basis'); if (basis) basis.textContent = basisText();
     const live = liveNow(), tag = $('cm-hub-mode'); tag.textContent = live ? 'Live run' : 'Recorded'; tag.dataset.live = String(live);
     const published = time(s?.generatedAt);
-    const src = $('cm-hub-source'); src.textContent = s ? `Roster run #${runId(s)} · published ${stamp(published)} ` : '';
+    const src = $('cm-hub-source'); src.textContent = s ? `Roster and departments from full run #${runId(s)} · published ${stamp(published)} ` : '';
     if (s) {
       const age = el('span', 'cm-nowrap', `(${ago(published)})`); src.append(age);
       // the roster shown is the last one read successfully; say so when the latest read failed or the record is old
@@ -276,10 +311,11 @@
       if (notes.length) src.append(` · ${notes.join(' · ')}`);
     }
     $('cm-stat-dept').textContent = String(new Set(roster.map((m) => m.role)).size || DEPTS.length);
+    // "N of M valid": both numbers count models by their latest record; the line under the chips says which runs those are
     $('cm-stat-teams').textContent = total ? String(new Set(roster.map((m) => str(m.team))).size) : '—';
     $('cm-stat-models').textContent = total ? String(total) : '—';
     $('cm-stat-reviews').textContent = total ? String(reviewed) : '—';
-    setChip('cm-chip-valid', total ? `${valid} of ${roster.length} valid contributions` : 'Roster not published', 'info');
+    setChip('cm-chip-valid', total ? `${valid} of ${total} valid in latest records` : 'Roster not published', 'info');
     const b = batchVerdict();
     setChip('cm-chip-batch', b.state === 'ok' ? (b.running ? `Test batch running${finite(b.at) ? ` · last ${ago(b.at)}` : ''}` : `Last test batch ${ago(b.at)}`) : b.state === 'late' ? `${b.label}${finite(b.at) ? ` · last good ${ago(b.at)}` : ''}` : 'No test batch recorded', b.state);
     const record = latest('snapshot', 'work', 'qualification', 'recovery', 'pipeline', 'monitor');
@@ -295,19 +331,21 @@
   }
   function renderCalls() {
     calls.textContent = '';
-    const flagged = new Set(Array.isArray(data?.reviewModels) ? data.reviewModels : []);
-    // the page's own review rule (agents.js needsReview) decides who is listed, so this panel and the 'Review needed' tile agree
-    const decide = roster.filter((m) => (!flagged.size || flagged.has(m.model)) && (m.status === 'needs-human' || ['needs-human', 'revise', 'reject'].includes(m.decision)));
-    const waiting = roster.filter((m) => flagged.has(m.model) && !decide.includes(m));
+    // The page's own review rule (agents.js needsReview) is applied by agents.js to every journal's rows. A model is
+    // listed when the rule flags its latest record, so this panel agrees with the rows above.
+    const list = (v) => new Set(Array.isArray(v) ? v : []);
+    const flaggedBy = { snapshot: list(data?.reviewModels), qualification: list(data?.scopedReview?.qualification), recovery: list(data?.scopedReview?.recovery) };
+    const flagged = current.filter((m) => flaggedBy[m.src.key].has(m.model)), own = flagged.filter((m) => m.src.key === 'snapshot');
+    const decide = own.filter((m) => m.status === 'needs-human' || ['needs-human', 'revise', 'reject'].includes(m.decision));
+    const waiting = own.filter((m) => !decide.includes(m));
     const e = data?.monitor?.evaluation, needs = e && int(e.attempted) && int(e.diagnosticPasses) && e.diagnosticPasses <= e.attempted ? e.attempted - e.diagnosticPasses : 0;
-    // the scoped runs flag their own rows with the same rule; each run is one item here and never overwrites the roster
-    const scoped = [['qualification', 'Subscription run', 'subscription-run results', '#qualification'], ['recovery', 'Recovery run', 'recovery-route results', '#recovery']]
-      .map(([key, name, noun, href]) => ({ key, name, noun, href, j: data?.[key], n: Array.isArray(data?.scopedReview?.[key]) ? data.scopedReview[key].length : 0 }))
-      .filter((x) => x.j && Array.isArray(x.j.models) && x.n > 0 && x.n <= x.j.models.length);
-    $('cm-calls-count').textContent = String(decide.length + waiting.length + (needs > 0 ? 1 : 0) + scoped.length);
+    // models whose latest record is a scoped run are grouped under that run: it publishes no task or recommendation per row
+    const scoped = [['qualification', 'Subscription run', '#qualification'], ['recovery', 'Recovery run', '#recovery']]
+      .map(([key, name, href]) => ({ key, name, href, j: data?.[key], n: flagged.filter((m) => m.src.key === key).length, of: current.filter((m) => m.src.key === key).length })).filter((x) => x.n > 0);
+    $('cm-calls-count').textContent = String(flagged.length + (needs > 0 ? 1 : 0));
     for (const x of scoped) {
       const icon = el('span', 'cm-call-icon cm-call-run', '↻'); icon.setAttribute('aria-hidden', 'true');
-      calls.append(callRow(icon, `${x.n} of ${x.j.models.length} ${x.noun} need review`, `${x.name} #${runId(x.j)} · published ${stamp(time(x.j.generatedAt))}${unavailable.has(x.key) ? ' · last loaded record, the latest read failed' : ''}`, 'Review', null, x.href));
+      calls.append(callRow(icon, `${x.n} of ${x.of} model${x.of === 1 ? '' : 's'} need review in the ${x.name.toLowerCase()}`, `Their latest record · ${x.name} #${runId(x.j)} · published ${stamp(time(x.j?.generatedAt))}${failedRead(x.key) ? ' · last loaded record, the latest read failed' : ''}`, 'Review', null, x.href));
     }
     if (needs > 0) { const icon = el('span', 'cm-call-icon', '⌂'); icon.setAttribute('aria-hidden', 'true'); calls.prepend(callRow(icon, `${needs} of ${e.attempted} test roofs need measurement review`, `Latest test batch · run #${runId(data.monitor)}${unavailable.has('monitor') ? ' · last loaded record, the latest read failed' : ''}`, 'Review', null, '#report-plant')); }
     for (const m of decide.slice(0, 3)) {
@@ -320,15 +358,16 @@
       li.append(a); calls.append(li);
     }
     if (!calls.children.length) calls.append(el('li', 'cm-empty', 'Nothing is waiting for you in the published records.'));
+    else calls.append(el('li', 'cm-call-note', 'Counted from each model’s latest record, plus the latest test batch.'));
   }
 
   function renderAlways() {
     always.textContent = '';
-    const row = (name, what, t, state, word) => {
+    const row = (name, what, t, state, word, when = ago(t)) => {
       const li = el('li', 'cm-sys'); li.dataset.state = state;
       const dot = el('span', 'cm-sys-dot'); dot.setAttribute('aria-hidden', 'true');
-      const when = el('span', 'cm-sys-time', ago(t)); when.append(el('small', 'cm-sys-word', word));
-      li.append(dot, el('strong', '', name), el('small', '', what), when); always.append(li);
+      const cell = el('span', 'cm-sys-time', when); cell.append(el('small', 'cm-sys-word', word));
+      li.append(dot, el('strong', '', name), el('small', '', what), cell); always.append(li);
     };
     // green needs a record that was read on the last check and is inside its window; kept-over data is never green
     const judged = (name, what, src, freshMinutes) => {
@@ -336,7 +375,7 @@
       row(name, what, src ? src.t : NaN, state, !src ? 'no record' : failed ? 'read failed' : state === 'ok' ? 'on time' : 'late');
     };
     const b = batchVerdict();
-    row('Report monitor', `${b.label} · test-roof batches on GitHub Actions`, b.at, b.state, b.word);
+    row('Report monitor', `${b.label} · test-roof batches on GitHub Actions`, b.at, b.state, b.word, finite(b.at) ? ago(b.at) : 'no good batch read');
     judged('Model laboratory', 'Model work on GitHub Actions', newest(['work', 'snapshot', 'qualification', 'recovery']), 7 * 60);
     // the gateway row describes the newest run that records a model call, with that same run's counts and time
     const called = newest(['snapshot', 'qualification', 'recovery', 'work'], (j, key) => key === 'snapshot' ? roster.some((m) => m.attempted === true)
@@ -450,11 +489,12 @@
       data = detail && typeof detail === 'object' ? detail : {};
       unavailable = new Set(Array.isArray(data.unavailable) ? data.unavailable.filter((k) => typeof k === 'string') : []);
       roster = Array.isArray(data.snapshot?.models) ? data.snapshot.models.filter((m) => m && typeof m === 'object' && str(m.model)).map((m) => ({ ...m, role: deptKey(m.role) })) : [];
+      current = mergeLatest();
       renderDepartments(); renderHub(); renderCalls(); renderAlways();
       const fresh = renderFeed();
       requestAnimationFrame(() => {
         try {
-          const sig = `${str(data.snapshot?.generatedAt, 40)}|${roster.length}`;
+          const sig = `${str(data.snapshot?.generatedAt, 40)}|${roster.length}`; // the replay is of the full run's own named reviews
           if (sig !== rosterSig) { rosterSig = sig; buildHandoffs(); }
           layoutWires();
           if (handoffs.length && !replayTimer) replayTimer = setTimeout(replayStep, 900);

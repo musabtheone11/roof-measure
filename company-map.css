@@ -43,27 +43,36 @@ body {
 .cm-plain { text-transform:none; letter-spacing:.06em }
 .cm-title { margin:6px 0 14px; font-family:Georgia,"Times New Roman",serif; font-weight:400; font-size:clamp(26px,4.2vw,46px);
   letter-spacing:.16em; text-transform:uppercase; color:var(--cm-ink); text-shadow:0 0 30px rgba(120,160,255,.25) }
-.cm-top-row { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; text-align:left }
+.cm-top-row { display:flex; justify-content:center; align-items:center; gap:12px 16px; flex-wrap:wrap; text-align:left }
 .cm-chips { display:flex; gap:8px; flex-wrap:wrap; margin:0; padding:0; list-style:none }
 .cm-chips li { display:flex; align-items:center; gap:7px; padding:5px 11px; border:1px solid var(--cm-line); border-radius:999px;
   background:rgba(13,19,34,.8); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#c3cde0 }
 .cm-chip-dot { width:7px; height:7px; border-radius:50%; background:#5b6680 }
 .cm-chip-dot[data-state=ok] { background:#3ee08f; box-shadow:0 0 8px #3ee08f }
-.cm-chip-dot[data-state=late] { background:#fbbf24 }
+.cm-chip-dot[data-state=late] { background:#fbbf24; border-radius:1px }
 .cm-chip-dot[data-state=info] { background:#8fb4ff }
 .cm-stats { display:flex; gap:18px; margin:0 }
 .cm-stats div { display:flex; flex-direction:row-reverse; align-items:baseline; gap:6px }
 .cm-stats dd { margin:0; font-weight:700; font-size:16px; color:var(--cm-ink); font-variant-numeric:tabular-nums }
 .cm-stats dt { font-size:12px; color:var(--cm-soft) }
+/* where the header numbers come from, in words, right under them */
+.cm-basis { margin:10px 0 0; font-size:12px; line-height:1.45; color:#c3cde0; text-align:left }
+.cm-basis:empty { display:none }
+.cm-nowrap { white-space:nowrap }
 
 /* board */
 .cm-board { position:relative; display:grid; gap:44px 40px; grid-template-columns:1fr 1.3fr 1fr;
   grid-template-areas:"a b c" "d hub e" "f g h"; padding:6px 0 }
 .cm-wires { position:absolute; inset:0; pointer-events:none; overflow:visible; z-index:0 }
-.cm-wire { fill:none; stroke-width:1.8; opacity:.55; stroke-linejoin:round; transition:opacity .4s }
-.cm-wire-glow { fill:none; stroke-width:7; opacity:.10; filter:url(#cm-glow); transition:opacity .4s }
+.cm-wire { fill:none; stroke-width:2; opacity:.7; stroke-linejoin:round; transition:opacity .4s }
+.cm-wire-glow { fill:none; stroke-width:8; opacity:.16; filter:url(#cm-glow); transition:opacity .4s }
 .cm-wire.hot { opacity:1 }
-.cm-wire-glow.hot { opacity:.34 }
+.cm-wire-glow.hot { opacity:.5 }
+/* fixed label on each wire: completed reviews out of and in to that department, counted from the roster run */
+.cm-wire-label rect { fill:#0a1020; stroke-width:1; stroke-opacity:.7 }
+.cm-wire-label text { fill:#c8d3e8; font-size:9px; font-weight:600; letter-spacing:.04em; text-anchor:middle; font-family:system-ui,sans-serif }
+.cm-wire-label.hot rect { stroke-opacity:1; stroke-width:1.5 }
+.cm-wire-label.hot text { fill:#fff }
 .cm-node circle { fill:#0a1020; stroke-width:1.5 }
 .cm-node text { fill:#dbe3f2; font-size:9px; font-weight:700; text-anchor:middle; font-family:system-ui,sans-serif }
 .cm-packet circle { pointer-events:none }
@@ -73,7 +82,8 @@ body {
   box-shadow:0 0 0 1px rgba(0,0,0,.4), 0 12px 30px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.035);
   transition:border-color .4s, box-shadow .4s }
 .cm-dept::after { content:""; position:absolute; left:14px; right:14px; top:-1px; height:1px; background:linear-gradient(90deg, transparent, var(--dept), transparent); opacity:.65 }
-.cm-dept.cm-flash { border-color:color-mix(in srgb, var(--dept) 70%, transparent); box-shadow:0 0 0 1px color-mix(in srgb, var(--dept) 40%, transparent), 0 0 28px color-mix(in srgb, var(--dept) 35%, transparent) }
+/* replay highlights use one neutral tint: a department colour marks identity only (badge, top line, wire), never state */
+.cm-dept.cm-flash { border-color:rgba(170,195,255,.75); box-shadow:0 0 0 1px rgba(170,195,255,.35), 0 0 28px rgba(150,180,255,.28) }
 .cm-dept-head { display:flex; align-items:center; gap:8px; margin-bottom:8px }
 .cm-num { display:grid; place-items:center; min-width:24px; height:20px; padding:0 5px; border-radius:6px; font-size:10.5px; font-weight:800;
   color:#0a0f1a; background:var(--dept) }
@@ -98,9 +108,13 @@ body {
 .cm-agent[data-state=human] .cm-word { color:#f6cf6a }
 .cm-agent[data-state=fail] .cm-word { color:#ff9aa8 }
 .cm-agent[data-state=run] .cm-word { color:#9cc3ff }
-.cm-rev { grid-column:2 / -1; color:#9fe3bf; font-size:10.5px; overflow-wrap:anywhere }
-.cm-rev:empty { display:none }
-.cm-agent.cm-send { background:color-mix(in srgb, var(--dept) 24%, transparent) }
+.cm-from { grid-column:2 / -1; display:flex; flex-wrap:wrap; gap:0 9px; font-size:10px; overflow-wrap:anywhere }
+.cm-src { color:var(--cm-soft) }
+.cm-rev { color:#9fe3bf }
+.cm-later, .cm-detail { grid-column:2 / -1; font-size:10px; line-height:1.4; color:#b7c3d8; overflow-wrap:anywhere }
+.cm-agent.cm-send { background:rgba(150,180,255,.16) }
+.cm-flow { margin:0 0 7px; font-size:10.5px; line-height:1.4; color:var(--cm-soft) }
+.cm-flow:empty { display:none }
 .cm-more a { font-size:11px; color:#8fb4ff }
 .cm-foot { margin:auto 0 0; padding-top:7px; border-top:1px solid #151f35; font-size:10.5px; color:var(--cm-soft) }
 
@@ -113,18 +127,19 @@ body {
 .cm-hub-row { display:flex; align-items:center; gap:16px }
 .cm-hub-mark { display:grid; place-items:center; width:62px; height:62px; border-radius:16px; font-size:34px; color:#fff;
   background:linear-gradient(145deg, #ff9a3c, #ff6a00); box-shadow:0 8px 26px rgba(255,122,0,.35), inset 0 1px 0 rgba(255,255,255,.35) }
-.cm-hub-num { font-size:clamp(54px,6.4vw,88px); font-weight:800; line-height:1; letter-spacing:-.02em;
+.cm-hub-num { font-size:clamp(54px,8.5vw,124px); font-weight:800; line-height:1; letter-spacing:-.02em;
   background:linear-gradient(180deg, #9cc0ff, #3d7bff); -webkit-background-clip:text; background-clip:text; color:transparent;
   font-variant-numeric:tabular-nums; filter:drop-shadow(0 0 18px rgba(61,123,255,.35)) }
-.cm-hub-text { margin:8px 0 0; font-size:clamp(11.5px,1.15vw,15px); font-weight:800; letter-spacing:.18em; text-transform:uppercase; color:var(--cm-ink) }
+.cm-hub-text { margin:8px 0 0; font-size:clamp(13px,1.3vw,18px); font-weight:800; letter-spacing:.2em; text-transform:uppercase; color:var(--cm-ink); text-wrap:balance }
 .cm-hub-sub { margin:2px 0 0; font-size:12px; color:#b3c0d8 }
-.cm-hub-meta { margin:4px 0 0; font-size:11px; color:var(--cm-soft) }
+.cm-hub-meta { margin:4px 0 0; font-size:11px; line-height:1.5; color:var(--cm-soft); text-wrap:balance }
 .cm-mode { padding:2px 8px; border-radius:999px; border:1px solid #2a3756; font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:#b7c3d8 }
 .cm-mode[data-live=true] { color:#3ee08f; border-color:rgba(62,224,143,.5); box-shadow:0 0 12px rgba(62,224,143,.25); animation:cm-pulse 1.6s infinite }
 .cm-ticker { margin:8px 0 0; min-height:1.4em; font-size:11.5px; color:#c8d3e8 }
 .cm-live { width:100%; margin:2px 0 0; padding:0; list-style:none; font-size:11px; color:#c8d3e8 }
 .cm-live-line { animation:cm-in .6s ease-out }
-.cm-replay { margin:14px 0 0; text-align:center; font-size:11.5px; color:var(--cm-soft) }
+/* the replay caption sits above the board, so the default view has a replay label on screen while anything moves */
+.cm-replay { margin:0 0 14px; text-align:center; font-size:11.5px; line-height:1.5; color:var(--cm-soft); text-wrap:balance }
 .cm-pause { margin-left:8px; padding:3px 11px; border:1px solid #33456b; border-radius:999px; background:transparent; color:#dbe3f2; font:inherit; font-size:11px; cursor:pointer }
 .cm-pause:hover, .cm-pause:focus-visible { border-color:#8fb4ff; color:#fff }
 .cm-paused .cm-mode, .cm-paused .cm-dot { animation:none }
@@ -137,9 +152,11 @@ body {
 .cm-panel-meta { font-size:11px; color:var(--cm-soft) }
 .cm-pill { min-width:22px; padding:1px 8px; border-radius:999px; background:#2a1e0b; color:#fbbf24; font-size:11px; font-weight:800; text-align:center }
 .cm-feed { margin:0; padding:0; list-style:none; display:grid; gap:2px }
-.cm-event { display:grid; grid-template-columns:max-content 9px 1fr; align-items:baseline; gap:8px; padding:4px 6px; border-radius:7px; font-size:11.5px; color:#cbd5e6 }
+.cm-event { display:grid; grid-template-columns:max-content 22px 1fr; align-items:baseline; gap:8px; padding:4px 6px; border-radius:7px; font-size:11.5px; color:#cbd5e6 }
 .cm-event-time { color:var(--cm-soft); font-variant-numeric:tabular-nums; white-space:nowrap; min-width:58px }
-.cm-event-dot { width:7px; height:7px; border-radius:2px; background:var(--dept); align-self:center }
+/* the department number, as on its card; a dash for records that belong to no department */
+.cm-event-tag { display:grid; place-items:center; height:15px; border-radius:5px; font-size:9px; font-weight:800; background:#222c45; color:#b7c3d8; align-self:center }
+.cm-event-tag[title] { background:var(--dept); color:#0a0f1a }
 .cm-event.cm-new { animation:cm-new 2.4s ease-out }
 .cm-calls, .cm-always { margin:0; padding:0; list-style:none; display:grid; gap:6px }
 a.cm-call { display:grid; grid-template-columns:24px minmax(0,1fr) auto; align-items:center; gap:9px; padding:6px 7px; border:1px solid #151f35; border-radius:9px;
@@ -151,17 +168,24 @@ a.cm-call:hover, a.cm-call:focus-visible { border-color:#33456b; color:inherit }
 .cm-call strong { display:block; font-size:11.5px; color:#e6ebf5; font-weight:600; line-height:1.3 }
 .cm-call small { display:block; font-size:10.5px; color:var(--cm-soft); overflow-wrap:anywhere }
 .cm-call-tag { color:#8fb4ff; font-size:10px; letter-spacing:.08em; text-transform:uppercase }
+.cm-call-run { background:#2b3a5e }
 .cm-call-more, .cm-empty { padding:4px 2px; font-size:11.5px; color:var(--cm-soft) }
+.cm-call-note { padding:0 2px; font-size:10.5px; color:var(--cm-soft) }
 .cm-cta { display:block; margin-top:10px; padding:8px; border-radius:999px; text-align:center; font-size:12px; font-weight:700; color:#fff; text-decoration:none;
   background:#2a5fe0; box-shadow:0 6px 18px rgba(42,95,224,.3) }
 .cm-cta:hover, .cm-cta:focus-visible { color:#fff; background:#2553c7 }
 .cm-sys { display:grid; grid-template-columns:10px minmax(0,1fr) auto; grid-template-rows:auto auto; column-gap:9px; align-items:center; padding:4px 2px }
 .cm-sys-dot { grid-row:span 2; width:8px; height:8px; border-radius:50%; background:#5b6680 }
 .cm-sys[data-state=ok] .cm-sys-dot { background:#3ee08f; box-shadow:0 0 6px #3ee08f }
-.cm-sys[data-state=late] .cm-sys-dot { background:#fbbf24 }
+.cm-sys[data-state=late] .cm-sys-dot { background:#fbbf24; border-radius:1px }
+.cm-sys[data-state=info] .cm-sys-dot { background:transparent; border:1.5px solid #8fb4ff }
 .cm-sys strong { font-size:11.5px; color:#e6ebf5; font-weight:600 }
 .cm-sys small { grid-column:2; font-size:10.5px; color:var(--cm-soft) }
-.cm-sys-time { grid-row:1 / span 2; grid-column:3; font-size:10.5px; color:#b3c0d8; white-space:nowrap }
+.cm-sys-time { grid-row:1 / span 2; grid-column:3; font-size:10.5px; color:#b3c0d8; white-space:nowrap; text-align:right }
+/* every row says its state in a word; the dot's colour and shape only repeat it */
+.cm-sys .cm-sys-word { display:block; font-size:9.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--cm-soft) }
+.cm-sys[data-state=ok] .cm-sys-word { color:#7ee2ae }
+.cm-sys[data-state=late] .cm-sys-word { color:#f6cf6a }
 .cm-note { margin:14px 0 0; text-align:center; font-size:11px; color:var(--cm-soft) }
 
 @keyframes cm-pulse { 50% { opacity:.45 } }
@@ -172,12 +196,27 @@ a.cm-call:hover, a.cm-call:focus-visible { border-color:#33456b; color:inherit }
   100% { box-shadow:0 0 0 28px rgba(110,150,255,0), 0 0 60px rgba(70,120,255,.25), inset 0 0 40px rgba(70,120,255,.10) }
 }
 
-/* medium: departments in two columns under the hub, no wires (hand-offs show as row highlights and the hub line) */
+/* wide: the map is wider than the text column, the hub fills its row, and Activity fills whatever height its row has */
+@media (min-width:1101px) {
+  .cm { margin-inline:calc(50% - min(50vw - 24px, 720px)) }
+  .cm-hub { align-self:stretch; min-height:0 }
+  .cm-hub-mark { width:84px; height:84px; font-size:44px; border-radius:21px }
+  /* the wire labels carry these counts here; the sentence stays for screen readers */
+  .cm-flow { position:absolute; width:1px; height:1px; margin:0; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap }
+  .cm-bottom > .cm-panel:first-child { display:flex; flex-direction:column }
+  .cm-bottom > .cm-panel:first-child .cm-feed { flex:1 1 0; min-height:200px; contain:size; overflow:hidden; align-content:start;
+    -webkit-mask-image:linear-gradient(#000 calc(100% - 26px), transparent); mask-image:linear-gradient(#000 calc(100% - 26px), transparent) }
+}
+@media (min-width:1160px) { .cm-stats { margin-left:auto } }
+@media (max-width:1240px) { .cm-dept-name { letter-spacing:.06em; font-size:11.5px } .cm-faces { display:none } }
+/* medium: departments in two columns under the hub, no wires. Each card says its hand-off counts in a sentence instead,
+   and replayed reviews show as row highlights while the hub's replay line is on screen */
 @media (max-width:1100px) {
   .cm-board { grid-template-columns:1fr 1fr; grid-template-areas:"hub hub" "a b" "c d" "e f" "g h"; gap:14px }
   .cm-wires { display:none }
-  .cm-bottom { grid-template-columns:1fr 1fr }
+  .cm-bottom { grid-template-columns:1fr 1fr; align-items:start }
   .cm-bottom > :first-child { grid-column:1 / -1 }
+  .cm-feed .cm-event:nth-child(n+9) { display:none }
 }
 /* phone: hub, then what needs you and the activity, then the departments */
 @media (max-width:640px) {
@@ -189,10 +228,12 @@ a.cm-call:hover, a.cm-call:focus-visible { border-color:#33456b; color:inherit }
   .cm-bottom { order:3; margin-top:0; grid-template-columns:1fr }
   .cm-dept { order:4 }
   .cm-note { order:5; margin:0 }
-  .cm-title { letter-spacing:.08em }
-  .cm-top-row { justify-content:center }
+  .cm-title { font-size:24px; letter-spacing:.06em; text-wrap:balance }
   .cm-chips { justify-content:center }
-  .cm-stats { flex-wrap:wrap; justify-content:center; gap:10px 14px }
+  .cm-stats { display:grid; grid-template-columns:repeat(4,auto); justify-content:center; gap:4px 16px }
+  .cm-stats div { flex-direction:column; align-items:center; gap:0 }
+  .cm-stats dt { font-size:10.5px; text-align:center }
+  .cm-basis { text-align:center }
   .cm-hub-mark { width:48px; height:48px; font-size:26px }
   .cm-faces { display:none }
 }
@@ -200,5 +241,5 @@ a.cm-call:hover, a.cm-call:focus-visible { border-color:#33456b; color:inherit }
   .cm *, .cm *::before, .cm *::after { animation:none!important; transition:none!important }
 }
 @media (forced-colors:active) {
-  .cm-dot, .cm-sys-dot, .cm-chip-dot, .cm-event-dot { forced-color-adjust:none }
+  .cm-dot, .cm-sys-dot, .cm-chip-dot, .cm-event-tag, .cm-num { forced-color-adjust:none }
 }
