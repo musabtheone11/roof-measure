@@ -1089,7 +1089,10 @@ function traceBuildingV2Core(tifIn, member, w, h, geo, lp, env) {
         const rA = (A.a * nrm[0] + A.b * nrm[1]) * sA, rB = (B.a * nrm[0] + B.b * nrm[1]) * sB;
         const along = Math.abs(A.a * ch.line.d[0] + A.b * ch.line.d[1]);
         if (Math.hypot(A.a, A.b) < 0.08 || Math.hypot(B.a, B.b) < 0.08) { type = 'transition'; why = 'ix-flat'; }
-        else if (rA < -0.03 && rB < -0.03) type = along < 0.07 ? 'ridge' : 'hip';
+        // ridge or hip: `along` is the rise per run of the crossing line. A true hip rises at 0.71 x pitch or more (90-degree
+        // corner); a level ridge reads 0 only when both fitted azimuths are exact, and on a steep roof a few degrees of
+        // azimuth error already exceed a fixed 0.07, so the limit scales with the shallower plane's pitch
+        else if (rA < -0.03 && rB < -0.03) type = along < Math.max(0.07, 0.3 * Math.min(Math.hypot(A.a, A.b), Math.hypot(B.a, B.b))) ? 'ridge' : 'hip';
         else if (rA > 0.03 && rB > 0.03) type = 'valley';
         else { const gz = Math.abs((A.a - B.a) * mid[0] + (A.b - B.b) * mid[1] + (A.c - B.c)); type = gz > AT2.bendGapM ? 'step' : 'transition'; why = 'ix-mixed'; }
       } else { const c = classifyInternal(A, B, pa, pb); type = c.type; why = c.why; }

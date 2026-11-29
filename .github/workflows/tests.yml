@@ -72,6 +72,7 @@ jobs:
           node straight-edge-test.mjs
           node steep-drop-test.mjs
           node gable-control-test.mjs
+          node ridge-hip-test.mjs
         working-directory: bench
       - name: Server-side AI geometry and orchestration contracts
         run: |
