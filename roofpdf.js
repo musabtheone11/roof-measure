@@ -808,10 +808,11 @@ function rpSheetPlanFirst(doc, M, S, hero, n, total, ctx, opts = {}) {
   const centred = V;
   // aerial inset: only into a corner the drawing leaves empty (checked against the geometry before anything is placed)
   let inset = null;
-  // tried in turn: the plan centred, then (when the drawing leaves the window slack) moved to the foot or the top of its
-  // window so the picture fits above or below it; then the same with a smaller picture. The scale never changes for it.
+  // tried in turn: the plan centred, then (when the drawing leaves the window slack) moved towards the foot or the top of
+  // its window, by the least that lets the picture fit above or below it; then the same with a smaller picture. The scale
+  // never changes for it.
   if (hero && opts.inset !== false) { const ext = V.extent || [0, 0, 0, 0], slack = (inner.h - (ext[3] - ext[1]) * V.k) / 2;
-    const shifts = slack > 14 ? [0, slack - 6, -(slack - 6)] : [0];
+    const shifts = slack > 14 ? [0, 0.4 * slack, -0.4 * slack, 0.7 * slack, -0.7 * slack, slack - 6, -(slack - 6)] : [0];   // the least move that makes room
     for (const iw of [118, 96]) { if (inset) break; const ih = Math.round(iw * hero.h / hero.w);
       for (const dy of shifts) { if (inset) break; const W = dy ? { ...centred, P: (p) => { const q = centred.P(p); return [q[0], q[1] + dy]; } } : centred;
         const pts = []; const add = (ring, closed) => { const Q = ring.map(W.P); for (let i = 0; i < Q.length - (closed ? 0 : 1); i++) { const a = Q[i], b = Q[(i + 1) % Q.length]; const m = Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 6)); for (let j = 0; j <= m; j++) pts.push([a[0] + (b[0] - a[0]) * j / m, a[1] + (b[1] - a[1]) * j / m]); } };
