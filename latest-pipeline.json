@@ -2,45 +2,45 @@
   "schemaVersion": 1,
   "repository": "musabtheone11/roof-measure",
   "workflow": "roof-monitor.yml",
-  "generatedAt": "2026-11-29T03:13:25.727Z",
+  "generatedAt": "2026-11-29T03:14:12.509Z",
   "sourceRevision": "24e9cb1cc488e9c2bb1573b2cc19ff8506cc30de",
   "run": {
     "id": "46219275955",
     "attempt": 1,
     "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46219275955",
     "startedAt": "2026-11-29T03:12:14.000Z",
-    "pipelineResult": "unknown"
+    "pipelineResult": "success"
   },
-  "status": "running",
-  "heartbeatSequence": 2,
+  "status": "complete",
+  "heartbeatSequence": 3,
   "final": false,
   "stages": [
     {
       "id": "generate",
-      "status": "running",
+      "status": "unknown",
       "completed": null,
       "total": null,
       "unit": "reports",
-      "updatedAt": "2026-11-29T03:13:25.727Z",
-      "code": "STEP_GROUPED"
+      "updatedAt": "2026-11-29T03:14:12.509Z",
+      "code": "COMPLETION_COUNTS_UNAVAILABLE"
     },
     {
       "id": "compare",
-      "status": "waiting",
+      "status": "unknown",
       "completed": null,
       "total": null,
       "unit": "checks",
-      "updatedAt": "2026-11-29T03:13:25.727Z",
-      "code": "STEP_GROUPED"
+      "updatedAt": "2026-11-29T03:14:12.509Z",
+      "code": "COMPLETION_COUNTS_UNAVAILABLE"
     },
     {
       "id": "review",
-      "status": "waiting",
+      "status": "unknown",
       "completed": null,
       "total": null,
       "unit": "reviews",
-      "updatedAt": "2026-11-29T03:13:25.727Z",
-      "code": "STEP_GROUPED"
+      "updatedAt": "2026-11-29T03:14:12.509Z",
+      "code": "COMPLETION_COUNTS_UNAVAILABLE"
     },
     {
       "id": "propose",
@@ -48,7 +48,7 @@
       "completed": null,
       "total": null,
       "unit": "proposals",
-      "updatedAt": "2026-11-29T03:13:25.727Z",
+      "updatedAt": "2026-11-29T03:14:12.509Z",
       "code": "NO_AUTOMATIC_CODE_CHANGE"
     },
     {
@@ -57,7 +57,7 @@
       "completed": null,
       "total": null,
       "unit": "candidates",
-      "updatedAt": "2026-11-29T03:13:25.727Z",
+      "updatedAt": "2026-11-29T03:14:12.509Z",
       "code": "NO_AUTOMATIC_CODE_CHANGE"
     },
     {
@@ -66,7 +66,7 @@
       "completed": null,
       "total": null,
       "unit": "releases",
-      "updatedAt": "2026-11-29T03:13:25.727Z",
+      "updatedAt": "2026-11-29T03:14:12.509Z",
       "code": "NO_AUTOMATIC_CODE_CHANGE"
     }
   ],
