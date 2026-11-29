@@ -16,6 +16,10 @@ Install the .NET 8 SDK, then from the repository root run:
 npm run geometry3sharp:smoke
 ```
 
+On Windows PowerShell 5.1, use `npm.cmd run geometry3sharp:smoke` so the command does not depend
+on PowerShell script execution policy. You can also double-click `Run Native Geometry Checks.cmd`
+at the repository root to run both native-library checks.
+
 The command creates a two-plane, 40 ft by 24 ft gable at 6/12 pitch, validates its `DMesh3`
 topology, and independently checks the triangle surface area against the analytic roof area. It
 prints a JSON result and exits nonzero if topology or area validation fails.

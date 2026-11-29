@@ -16,6 +16,11 @@ Install CMake 3.22 or newer and a C++17 compiler, then run:
 npm run s2geometry:smoke
 ```
 
+On Windows PowerShell 5.1, use `npm.cmd run s2geometry:smoke`, or double-click
+`Run Native Geometry Checks.cmd` at the repository root. The launcher checks for Node.js, the
+.NET 8 SDK, CMake, Git, and the native build toolchain without changing PowerShell execution
+policy.
+
 The first configure downloads the pinned S2 source and its pinned Abseil dependency into the local
 `.devcache` build directory. The executable checks two valid Jacksonville coordinates, computes
 their spherical distance, verifies a meter-angle-meter round trip, and emits JSON.
