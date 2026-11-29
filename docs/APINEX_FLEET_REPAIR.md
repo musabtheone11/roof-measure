@@ -132,6 +132,8 @@ A gateway rejection is an HTTP 502, 503 or 504 that arrives within 15 s of dispa
 - No task is dispatched twice. An assignment gets a gateway retry or a format repair, never both. A retry is never retried.
 - Image phase: the pause applies to the whole route. The phase waits at most 195 s in total and then stops dispatching (`DESIGN_GATEWAY_COOLDOWN`, no hold created) instead of sending more calls into the cooldown. A retry is only sent when the shared workflow keeps one request free for the visual review.
 - Never retried: timeouts, network drops, stream errors, HTTP 429, 500 and 4xx, a 5xx slower than 15 s, typed-decision probes, repair calls.
+- Usage in the error body means `usage` or `cost_tokens` as a field anywhere in it: at any depth of a JSON body, inside an array, or written as a field in a non-JSON body such as an event stream. An HTML body is not read.
+- A `Retry-After` header that cannot be read as a delay is recorded and not retried.
 
 ### Change B: holds are lowered with wallet evidence
 
@@ -171,3 +173,32 @@ Tests: 41 new; all 414 `organization/*.test.mjs` tests pass and no existing asse
 9. **A retry that fails again leaves two full holds** until the next reconciliation, and spending by other keys during a run makes the bound larger (holds then stay above one cent and blocks stay).
 10. **Closing reviewer selection** (item 1 above) is unchanged.
 11. **Deployment.** Nothing is enabled until the pin in `.github/workflows/roof-cloud.yml` moves to this commit.
+
+### Independent review (2026-11-29)
+
+A second reviewer read the change against the ledger of run 46216623569 and the live balance endpoint. No model was called.
+
+Confirmed:
+
+- The replay figures above, with a separate script on a copy of that ledger: bound $0.001507, nine holds $2.211037 to $0.013563, window charge $0.042008, rolling day $0.785019. The four refused models and the refused closing reviewer (gemini-4-argon, gemini-4-hydrogen, gpt-6.2-sol, claude-opus-5.5, gpt-6.2-astra) then pass the budget check.
+- A reconciliation at the first budget refusal of that run (about 02:59:44) would wait 88 s and lower four holds to $0.006085 each. The rejected stream stays at its full $0.104858 until it is 600 s old.
+- Capping each hold at the whole bound over-counts: N lowered holds sum to N times the bound, and each single hold stays at or above its own true cost when the debits have posted.
+- A top-up, spending by another key, a changed key, a failed or malformed read, a second reconciliation of the same attempt and a restarted process were each checked: none lowers a hold further than the key meter allows.
+- No existing assertion was removed or changed.
+
+Fixed in this review:
+
+- An error body that named usage below its top level, inside an array, or in a non-JSON event stream was still treated as a clean gateway rejection. It is now billing evidence (see Change A).
+- An unreadable `Retry-After` header was treated as no header.
+
+Not fixed, because they are decisions about the rule itself:
+
+1. **A late debit makes the ledger under-count, and nothing adds it back.** Reproduced with a simulated wallet: a 503 after 5 s whose $0.30 debit posts five minutes later has its $1.048576 hold lowered to $0.000001 after 120 s. When the debit posts, the ledger is $0.299999 below real spend. The same run then refuses with `LEDGER_BELOW_METER`, and the next run records the drift and suspends lowering, but the hold stays at $0.000001 and the model stays unblocked. In the worst case (every failed call billed in full and posted 20 minutes late) six reconciliations of one wallet window admitted twelve $1.048576 reservations against the $3 caps.
+   - Options: restore the lowered holds of a key to their reservations when a drift is recorded; or run the first live cycle with the lowering computed and logged but not applied.
+2. **Provider meters on this account are not known to be prompt.**
+   - `GET /v1/subscription` showed `tokens_used` 0 and `tokens_remaining` 1,155,000,000 at 05:18 UTC on 11-29. The ledger holds 115 subscription calls since 11-28 14:32 UTC, and every snapshot before them shows the same 1,155,000,000.
+   - The account balance read 52.241029 at 05:08 and 05:18 UTC, $0.014303 below the figure taken after the run, while the reading key's own spend stayed at 1.54169. Whether that is another key or a late debit of the run cannot be told from this endpoint. If it was a late debit, the rule would have left the run's ledger $0.002246 under real spend.
+3. **The positive control does not show that the meter has caught up with the hold.** It asks that all settled costs at least 120 s old fit inside the key meter. A hold that failed after the last settled paid call (the five image holds of run 46216623569) has no later settled call behind it. Requiring one aged settled paid call that finished after the hold would replace the fixed 120 s with evidence.
+4. **A fast HTTP 504 gets the 120 s class.** A gateway timeout is the one status of the three that says the upstream was reached and may still be working. Only 502 and 503 were observed. Giving 504 the 600 s class costs nothing in the observed cases.
+5. `design/manifest.json` and `fleet.design.budget` in `cycle.json` are written before the last reconciliation and can show a higher committed total than `budget.committedUsd`. Nothing reads them as a guard.
+
