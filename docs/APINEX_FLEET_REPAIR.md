@@ -83,6 +83,7 @@ The contract failures are genuine model errors, and the validators correctly rej
    - Ask APINEX to send usage on streams for the GPT routes and to fix the GLM, Gemini and Hy4 stream faults below; once fixed, add those routes to the verified set.
    - Evaluate a longer non-streamed bound under the gateway's observed ~75 s 502.
 3. **A reconciliation path for unknown holds** that can only lower a hold, and only with evidence: provider usage by request id (ask APINEX whether it exists), or an invoice. When a rejected stream still carried `cost_tokens`, settle the attempt at that cost.
+   - Partly done on 2026-11-29 with wallet evidence; see the update at the end of this file. Settling a rejected stream at its own `cost_tokens` is still open.
 4. **Report to APINEX:**
    - GPT routes send no usage chunk when streamed, even with `stream_options.include_usage`.
    - glm-5.3 and glm-5.3-flash streams return a different model id.
@@ -108,3 +109,65 @@ The contract failures are genuine model errors, and the validators correctly rej
   - `/v1/usage`, `/requests`, `/logs`, `/generation`, `/billing`: 404.
 - Independent cross-check by gpt-6.2-sol (OpenAI family) of the first change. It warned that streamed usage might not hold for every paid route. The live rerun confirmed this, which led to the verified-route set.
 - Adversarial review: 5 investigators, each checked by 2 skeptics. Every mechanism was confirmed; corrections (commit attribution, latency median, the live schedule on `main`) are incorporated above.
+
+## Update 2026-11-29: one retry after a gateway rejection, and wallet evidence for unknown holds
+
+### What happened in run 46216623569
+
+The first full 51-model run on the repaired code really spent $0.029951 (provider wallet 52.285283 to 52.255332). The ledger charged $2.239482 for it.
+
+- Ten attempts ended in state `unknown`. An unknown attempt keeps its whole reservation, because nothing tells the ledger what the call cost. Nine were paid and held $2.211037 together; claude-fable-5.2 alone held $1.048576.
+- Five were paid text calls that failed 5-8 s after dispatch: four with HTTP 503 (`UPSTREAM_HTTP`, JSON error body) and one with `STREAM_INVALID_CHOICE`.
+- Five were image calls that got HTTP 502 with a non-JSON body and `Retry-After: 60` within about one second. All five were sent inside the same 60 s.
+- $0.743011 was still held from the day before. The rolling-day charge reached $2.982493 of the $3 cap, and five more paid models were refused with `BUDGET_LIMIT` without being called.
+- Each unknown text attempt also wrote `fleet-model-ambiguous-billing`, which blocks that paid model for 24 hours.
+
+### Change A: one retry after a fast gateway rejection
+
+A gateway rejection is an HTTP 502, 503 or 504 that arrives within 15 s of dispatch with a readable body and no `usage` or `cost_tokens` in it (`classifyGatewayFailure` in `provider-error.mjs`). Anything else, or any missing fact, is not a rejection.
+
+- Every rejection is recorded as a `gateway-rejection` event on its task. This is always on.
+- With `gatewayRetryLimit` above 0 the assignment gets one new attempt. It waits for `Retry-After` first (10 s when the server names none; never more than 65 s; a longer `Retry-After` means no retry). No lease is held during the wait.
+- The first attempt is accounted exactly as before: `unknown`, whole reservation charged, model block written. The retry is a new task with its own lease, fence and full reservation, admitted by the unchanged `store.reserve`. If the caps cannot hold both, the retry is not sent.
+- No task is dispatched twice. An assignment gets a gateway retry or a format repair, never both. A retry is never retried.
+- Image phase: the pause applies to the whole route. The phase waits at most 195 s in total and then stops dispatching (`DESIGN_GATEWAY_COOLDOWN`, no hold created) instead of sending more calls into the cooldown. A retry is only sent when the shared workflow keeps one request free for the visual review.
+- Never retried: timeouts, network drops, stream errors, HTTP 429, 500 and 4xx, a 5xx slower than 15 s, typed-decision probes, repair calls.
+
+### Change B: holds are lowered with wallet evidence
+
+`GET /v1/balance` reports the account balance and the calling key's cumulative `spent_usd`. A run reads it before its first paid dispatch and stores the reading as a `fleet-wallet-baseline` event (`wallet-evidence.mjs`). This opens the run's wallet window.
+
+- Only unknown holds of attempts dispatched after that event can be lowered, and only by the process that opened the window. Holds of earlier runs (the $0.743011 from 11-28, and run 46216623569 itself) are never touched.
+- The window is reconciled when a paid model is about to be refused on budget (at most three such reconciliations may read the wallet per run), once before the CEO for rows refused earlier, after the text phase, and at the end before `cycle.json` is written.
+- The bound is `max(key spend delta, balance drop) - reported cost of settled calls at least 120 s old + 1 micro-dollar`. Each eligible hold becomes `min(hold, bound)`. A hold is eligible 120 s after a recorded gateway rejection and 600 s after anything else (timeout, cut stream, crash).
+- Nothing is lowered unless all of this holds: same key as the baseline; two reads 15 s apart with equal key spend; both provider `reserved_usd` figures zero; key spend not decreased; balance drop not below key spend (a top-up shrinks the balance drop only, and is refused); at least one settled paid call of this window that is 120 s old and already visible in the key meter; the ledger total not below the key meter; nothing leased or in flight.
+- A refusal changes nothing and writes `fleet-wallet-reconcile-refused` with its code. A lowering writes `hold-reconciled` per hold (reserve, before, after, bound and the readings used) and one `fleet-wallet-reconciled` per pass, in the same transaction.
+- `cycle.json` carries aggregates only, in `budget.walletReconciliation` (status, number of reconciliations, amount lowered, last bound, refusal codes, drift amount). The readings themselves stay in the state database, which is uploaded as a private workflow artifact; the API key and the raw key id are never stored.
+- A reconciled attempt stays `unknown` and its task is never retried. Its model block lifts only when every unknown hold of that task was lowered to at most $0.01; a larger bound keeps the full 24 hours.
+- If the key meter ever exceeds what the ledger charges since the day's first baseline, a `fleet-wallet-drift` event is written and nothing is lowered for that key for 24 hours (after two drifts in 7 days: until `node organization/cli.mjs wallet-drift-reviewed --reason ...`). Holds are never raised.
+
+On the ledger of run 46216623569 this rule gives: bound $0.001507, holds $2.211037 to $0.013563, window charge $0.042008, rolling day $0.785019. A test replays the same five failures on an 11-model paid roster, with a real ledger and a simulated wallet: without the changes two paid models are refused on budget; with them none is, a same-day rerun also fits, and at every checkpoint the ledger holds at least the simulated real spend.
+
+### Why this is safe for money
+
+- A status code alone never lowers a hold and never lifts a block. During a retry both reservations are held in full, so the ledger can only over-count.
+- For the eligible unknowns, true cost plus aged settled cost cannot exceed what the key meter shows, if their debits have posted. Capping each hold at the whole bound (not a share of it) keeps every single charge and every hour, day, week, month and workflow sum an upper bound.
+- Other users of the key or the account only make the bound larger. A top-up cannot make it smaller than the key meter allows. The key meter is trusted only after it has shown this window's own settled costs.
+- A run lowers only its own attempts and does so before its `cycle.json` is written, so the follow-up guard on retained totals is unchanged.
+- Both switches are off by default and are set only in the CLI block of `cloud-cycle.mjs`. With the defaults the only differences are the `gateway-rejection` event and a `billingEvidence` flag when an error body carries usage.
+
+Tests: 41 new; all 414 `organization/*.test.mjs` tests pass and no existing assertion was changed. Two of the new tests are controls that also pass on the old code (the replay without the changes, and "no wallet reader, no read"); the other 39 fail without the change.
+
+### Still open
+
+1. **Posting delay is not measured.** Nothing shows how fast the provider posts a debit for a failed call. The 120 s and 600 s ages are judgments. If a debit posts later while both `reserved_usd` figures read 0, a hold can be lowered too far; the drift check records it at the next reading but does not add it back.
+2. **The Actions key's `spent_usd` has not been seen to move.** Only the account balance has. Reconciliation refuses (`METER_BEHIND`) until the key meter shows the window's own settled costs. Check the first live run for a `fleet-wallet-reconciled` event, and the next run for no `fleet-wallet-drift`.
+3. **The balance moved again after the run.** A read during this work showed balance 52.241029 (was 52.255332) with this session's key still at 1.54169 spent. Either another key spent $0.014303 or a debit posted late; this endpoint cannot tell which.
+4. **The rejected stream is still charged by bound, not by its own cost.** gemini-3.8-flash returned a complete answer that the stream reader rejected while its usage chunk carried `cost_tokens` 1506. The reader is not fixed and the attempt is not settled at that cost.
+5. **Drift review has no cloud path**, and a reviewed drift is found again while its origin baseline is inside the same rolling day. In the cloud a drift simply returns the fleet to full holds.
+6. **`design-review.mjs` and `review-followup.mjs` still block their model on any `fleet-model-ambiguous-billing` event**, with no expiry and no wallet clearance.
+7. **A `Retry-After` above 65 s on the image route** is not retried and does not pause the remaining image calls.
+8. **Old holds are not corrected.** Those of 11-28 leave the rolling day about 04:15 UTC on 11-29, those of run 46216623569 about 03:17 UTC on 11-30.
+9. **A retry that fails again leaves two full holds** until the next reconciliation, and spending by other keys during a run makes the bound larger (holds then stay above one cent and blocks stay).
+10. **Closing reviewer selection** (item 1 above) is unchanged.
+11. **Deployment.** Nothing is enabled until the pin in `.github/workflows/roof-cloud.yml` moves to this commit.

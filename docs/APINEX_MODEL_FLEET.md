@@ -97,6 +97,13 @@ reservation ceiling leaves capacity for CEO and visual-review holds after
 other provider timeouts; it does not increase the user's weekly limit.
 Explicit zero budgets disable inference. All paid/free allowance use is recorded;
 unknown billing retains its conservative reservation. No idle model calls.
+A fast gateway rejection (HTTP 502/503/504 within 15 seconds, readable body, no usage
+in it) is recorded and, in the cloud cycle, followed by one new attempt after the
+server's Retry-After (at most 65 seconds). The first attempt keeps its whole
+reservation and the retry needs a full reservation of its own. A run also reads the
+provider wallet before its first paid dispatch; its own aged unknown holds may then be
+lowered, never raised, to the bound those wallet figures prove. Rules, safety argument
+and open items: APINEX_FLEET_REPAIR.md, update of 2026-11-29.
 The text fleet has a 60-minute deadline inside a 90-minute hosted job, leaving time to
 run a bounded 15-minute design phase, perform visual review, close the database, upload checkpoints and retain artifacts. Unstarted work is
 explicitly deferred when the remaining runtime cannot accommodate another call.
