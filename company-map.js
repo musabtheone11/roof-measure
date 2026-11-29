@@ -42,7 +42,8 @@
   const STATE = { complete: 'ok', completed: 'ok', 'needs-human': 'human', rejected: 'human', failed: 'fail', running: 'run', in_progress: 'run' };
   const WORD = { complete: 'complete', completed: 'complete', 'needs-human': 'needs you', rejected: 'rejected', failed: 'failed', running: 'running', in_progress: 'running', blocked: 'blocked', deferred: 'deferred', disabled: 'disabled', pending: 'pending', queued: 'queued' };
   const stateOf = (row) => STATE[row.status] || 'idle';
-  const wordOf = (row) => WORD[row.status] || 'unreported';
+  // A validated answer that waits for a person is a working model, so the row says so first. Both facts are in the record.
+  const wordOf = (row) => row.status === 'needs-human' && row.contributionValidated === true ? 'valid · your review' : WORD[row.status] || 'unreported';
   const reviewOf = (row) => typeof row.reviewStatus === 'string' ? row.reviewStatus : str(row.reviewStatus?.status) || 'pending';
   // published roles are the eight department keys; an unfamiliar or renamed role joins the closest department
   const ROLE_HINTS = [[/ceo|exec|lead|supervis/i, 'ceo'], [/critiq|challenge|audit/i, 'critique'], [/verif|test|qa|check/i, 'verification'],
@@ -252,7 +253,7 @@
       for (const m of rows.slice(0, 3)) { const f = el('span', 'cm-face', initials(m.model)); f.style.background = famColor(m.model); c.faces.append(f); }
       const shown = rows.slice(0, ROWS);
       for (const m of shown) {
-        const li = el('li', 'cm-agent'); li.dataset.model = m.model; li.dataset.state = stateOf(m);
+        const li = el('li', 'cm-agent'); li.dataset.model = m.model; li.dataset.state = m.status === 'needs-human' && m.contributionValidated === true ? 'valid' : stateOf(m);
         const dot = el('span', 'cm-dot'); dot.setAttribute('aria-hidden', 'true');
         const name = el('span', 'cm-model', short(m.model)); name.title = m.model;
         if (m.model.startsWith('free/')) { const sub = el('small', 'cm-free', ' sub'); sub.title = 'Runs on the subscription allowance'; name.append(sub); }

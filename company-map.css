@@ -99,6 +99,7 @@ body {
 .cm-dot { width:7px; height:7px; border-radius:50%; background:#5b6680 }
 .cm-agent[data-state=ok] .cm-dot { background:#3ee08f; box-shadow:0 0 6px #3ee08f }
 .cm-agent[data-state=human] .cm-dot { background:#fbbf24; box-shadow:0 0 6px rgba(251,191,36,.8) }
+.cm-agent[data-state=valid] .cm-dot { background:#3ee08f; box-shadow:0 0 0 2px rgba(251,191,36,.75) }
 .cm-agent[data-state=fail] .cm-dot { background:#ff5d73 }
 .cm-agent[data-state=run] .cm-dot { background:#60a5fa; animation:cm-pulse 1.4s infinite }
 .cm-model { color:#dde4f2; overflow-wrap:anywhere }
@@ -106,6 +107,7 @@ body {
 .cm-word { font-size:10px; letter-spacing:.06em; text-transform:uppercase; color:var(--cm-soft); white-space:nowrap; text-align:right }
 .cm-agent[data-state=ok] .cm-word { color:#7ee2ae }
 .cm-agent[data-state=human] .cm-word { color:#f6cf6a }
+.cm-agent[data-state=valid] .cm-word { color:#7ee2ae }
 .cm-agent[data-state=fail] .cm-word { color:#ff9aa8 }
 .cm-agent[data-state=run] .cm-word { color:#9cc3ff }
 .cm-from { grid-column:2 / -1; display:flex; flex-wrap:wrap; gap:0 9px; font-size:10px; overflow-wrap:anywhere }

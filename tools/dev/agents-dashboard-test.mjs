@@ -349,8 +349,8 @@ try {
   assert.match(await merged.locator('#cm-basis').innerText(),/^19 of 51 valid in each model's latest record · 48 have nothing newer than the full run of [^·]+ \(48 paid, 0 subscription\) · 3 from the subscription run of [^·]+\. The recovery journal is not published, so its results are not included\.$/);
   assert.match(await merged.locator('#cm-hub-sub').innerText(),/ 19 valid .*latest record/);
   assert.equal(await merged.locator('#cm-stat-models').innerText(),'51');
-  assert.equal(await mapRow(merged,'fixture/full-roster-29').getAttribute('data-state'),'human','A blocked model whose newer record is valid must not stay blocked.');
-  assert.match(await mapRow(merged,'fixture/full-roster-29').innerText(),/needs you[\s\S]*subscription run/i);
+  assert.equal(await mapRow(merged,'fixture/full-roster-29').getAttribute('data-state'),'valid','A blocked model whose newer record is valid must not stay blocked.');
+  assert.match(await mapRow(merged,'fixture/full-roster-29').innerText(),/valid · your review[\s\S]*subscription run/i);
   assert.equal(await mapRow(merged,'fixture/full-roster-01').getAttribute('data-state'),'fail','A valid model whose newer record failed must not stay valid.');
   assert.match(await mapRow(merged,'fixture/full-roster-01').innerText(),/failed[\s\S]*subscription run/i);
   assert.match(await mapRow(merged,'fixture/full-roster-08').innerText(),/full run/i,'A model with no newer record names the full run.');
