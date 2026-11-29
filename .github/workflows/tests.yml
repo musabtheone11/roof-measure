@@ -76,6 +76,9 @@ jobs:
           node crease-object-test.mjs
           node hidden-zone-test.mjs
         working-directory: bench
+      - name: Sketch design check (plan squared to the sheet, outline on the wall directions, no text overlaps, plan fills its window)
+        run: node sketch-quality-test.mjs
+        working-directory: bench
       - name: Server-side AI geometry and orchestration contracts
         run: |
           node --test server/*.test.mjs
