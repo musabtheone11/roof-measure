@@ -231,7 +231,14 @@
     const p = d.pipeline;
     if (p?.stages) for (const st of p.stages) {
       const t = Date.parse(st.updatedAt || p.generatedAt || ''); if (!Number.isFinite(t)) continue;
+      if (st.status === 'skipped') continue; // nothing happened in a skipped stage
       const total = Number.isInteger(st.total) ? `/${st.total}` : '';
+      const ev = d.monitor?.run?.id === p.run?.id ? d.monitor.evaluation : p.evaluation;
+      if (st.code === 'DIAGNOSTIC_REVIEW_REQUIRED' && Number.isInteger(ev?.diagnosticPasses) && Number.isInteger(ev?.attempted)) {
+        out.push({ key: `p:${p.run?.id}:${st.id}:${st.status}:${st.completed}`, t, role: PLANT[st.id] || 'operations', kind: 'plant', stage: st.id,
+          text: `Run #${p.run?.id} · compared ${ev.attempted} reports: ${ev.diagnosticPasses} passed, ${ev.attempted - ev.diagnosticPasses} need measurement review` });
+        continue;
+      }
       out.push({ key: `p:${p.run?.id}:${st.id}:${st.status}:${st.completed}`, t, role: PLANT[st.id] || 'operations', kind: 'plant', stage: st.id,
         text: `Run #${p.run?.id} · ${st.id}: ${st.status}${Number.isInteger(st.completed) ? ` (${st.completed}${total} ${st.unit || ''})`.replace(' )', ')') : ''}` });
     }
