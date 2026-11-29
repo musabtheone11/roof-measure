@@ -3,30 +3,30 @@
   "repository": "musabtheone11/roof-measure",
   "workflow": "roof-cloud.yml",
   "executionProfile": "allowance-work",
-  "generatedAt": "2026-11-29T07:17:22.871Z",
+  "generatedAt": "2026-11-29T13:02:54.148Z",
   "sourceRevision": "24e9cb1cc488e9c2bb1573b2cc19ff8506cc30de",
   "run": {
-    "id": "46237030177",
+    "id": "46265129939",
     "attempt": 1,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46237030177",
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46265129939",
     "pipelineResult": "success",
-    "startedAt": "2026-11-29T07:13:53.000Z"
+    "startedAt": "2026-11-29T13:00:08.000Z"
   },
   "reportArtifact": {
-    "name": "roof-cloud-reports-46237030177-1",
+    "name": "roof-cloud-reports-46265129939-1",
     "available": true,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46237030177#artifacts"
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46265129939#artifacts"
   },
   "summary": {
-    "uniqueModels": 3,
+    "uniqueModels": 2,
     "workItems": 2,
     "authorTasks": 2,
-    "reviewTasks": 1,
-    "dispatchedTasks": 3,
-    "validatedTasks": 2,
-    "independentlyReviewed": 1,
+    "reviewTasks": 0,
+    "dispatchedTasks": 2,
+    "validatedTasks": 0,
+    "independentlyReviewed": 0,
     "awaitingIndependentReview": 0,
-    "failed": 1,
+    "failed": 2,
     "completedFixes": 0
   },
   "models": [
@@ -38,12 +38,7 @@
     {
       "model": "free/deepseek-v4-pro-0813",
       "taskCount": 1,
-      "validatedTaskCount": 1
-    },
-    {
-      "model": "free/gemini-3.1-pro",
-      "taskCount": 1,
-      "validatedTaskCount": 1
+      "validatedTaskCount": 0
     }
   ],
   "scope": "Scoped productive engineering work; accepted proposals and reviews are not implemented or released fixes. No field accuracy or production approval."
