@@ -160,3 +160,66 @@ test('standalone image fleet imports a mapped legacy free hold before reserving 
   assert.deepEqual(one.store.ledger().attempts.find(row=>row.id===original.id),original);
   await runDesignFleet(one.base);assert.equal(one.calls(),1);assert.equal(one.store.allowanceLedger().requests,2);
 });
+
+// ---- one retry after a fast gateway rejection, with Retry-After honoured for the whole image route ----
+// The real adapter against a scripted gateway. `answer(model,n)` decides the n-th POST: 'ok', or a 502 with Retry-After 60.
+function gatewayRun(t,{catalog=DESIGN_CATALOG,answer,limit=6,slowMs=0,extra={}}={}){
+  const one=options(t,catalog),log=[],waits=[];let clock=Date.now(),posts=0;
+  const fetchImpl=async(url,init)=>{
+    if(url.endsWith('/subscription'))return new Response(JSON.stringify({allowed:true,mode:'subscription',unlimited:false,tokens_remaining:100000000,expires_at_utc:new Date(Date.now()+3600000).toISOString()}));
+    const model=JSON.parse(init.body).model,n=++posts;log.push({post:model});
+    if(answer(model,n)==='ok')return new Response(JSON.stringify({data:[{b64_json:IMAGE.toString('base64')}],usage:model.startsWith('free/')?{cost_tokens:0,allowance_tokens:1}:{cost_tokens:20000}}));
+    clock+=slowMs;return new Response('<html>Bad Gateway</html>',{status:502,headers:{'content-type':'text/html','retry-after':'60'}});
+  };
+  const base={...one.base,...(limit===null?{}:{gatewayRetryLimit:limit}),now:()=>clock,waitImpl:async ms=>{waits.push(ms);log.push({wait:ms});clock+=ms;},
+    requestDesign:(task,opts)=>requestDesignConcept(task,{...opts,fetchImpl}),...extra};
+  return {...one,base,log,waits,posts:()=>posts,advance:ms=>{clock+=ms;}};
+}
+test('an image 502 with Retry-After 60 is retried once after one 60 s wait; the first hold stays and the retry image is used',async t=>{
+  const made=gatewayRun(t,{answer:(model,n)=>model==='nano-banana-2'&&n===2?'502':'ok'}),result=await runDesignFleet(made.base);
+  assert.equal(made.posts(),7);assert.deepEqual(made.waits,[60000]);
+  assert.deepEqual(made.log.slice(0,4),[{post:'free/nano-banana-2'},{post:'nano-banana-2'},{wait:60000},{post:'nano-banana-2'}],'nothing is posted during the cooldown');
+  assert.equal(result.agents.length,6);assert.equal(result.coverage.complete,true);assert.equal(result.coverage.generated,6);assert.equal(result.artifacts.length,6);
+  const row=result.agents[1];assert.equal(row.model,'nano-banana-2');assert.equal(row.status,'complete');assert.ok(row.artifact);
+  const tasks=made.store.listTasks().filter(task=>task.actorId===made.store.getTask(row.taskId).actorId);assert.equal(tasks.length,2);
+  const first=tasks.find(task=>task.id!==row.taskId);assert.equal(first.status,'failed');assert.equal(first.stage,'design-concept');assert.equal(made.store.getTask(row.taskId).stage,'design-concept');
+  assert.deepEqual(row.gatewayRetryOf,{taskId:first.id,code:'UPSTREAM_HTTP',httpStatus:502});
+  const held=made.store.ledger(first.id).attempts;assert.equal(held.length,1);assert.equal(held[0].state,'unknown');assert.equal(held[0].charged_usd,.03,'the first hold stays at the flat price');
+  assert.equal(made.store.ledger(row.taskId).attempts[0].state,'settled');assert.equal(made.store.ledger().requests,7);
+  const rejection=made.store.events(first.id).find(e=>e.kind==='gateway-rejection').detail;
+  assert.deepEqual({...rejection,elapsedMs:0,notBefore:0},{attemptId:held[0].id,model:'nano-banana-2',status:502,elapsedMs:0,bodyStatus:'not-json',retryAfterMs:60000,retryable:true,notBefore:0});
+  assert.equal(made.store.events().filter(e=>e.kind==='design-unknown-flat-reservation-retained').length,1);
+  const html=readFileSync(join(made.base.outputDir,result.galleryPath),'utf8');assert.equal((html.match(/<img /g)||[]).length,6);
+  const again=await runDesignFleet(made.base);
+  assert.equal(made.posts(),7,'a rerun makes no new call');assert.deepEqual(made.waits,[60000]);assert.equal(again.coverage.complete,true);
+  assert.equal(again.agents[1].taskId,row.taskId);assert.equal(again.agents[1].reused,true);assert.deepEqual(again.agents[1].gatewayRetryOf,row.gatewayRetryOf);assert.ok(again.agents[1].artifact);
+  for(const gatewayRetryLimit of [-1,7,1.5,'1'])await assert.rejects(runDesignFleet({...options(t).base,gatewayRetryLimit}),{code:'INVALID_DESIGN_LIMIT'});
+});
+test('a route that keeps answering 502 is waited for three times at most; the remaining images are not dispatched and hold nothing',async t=>{
+  const made=gatewayRun(t,{answer:()=>'502'}),result=await runDesignFleet(made.base);
+  assert.deepEqual(made.waits,[60000,60000,60000]);assert.ok(made.waits.reduce((a,b)=>a+b,0)<=195000);
+  assert.equal(made.posts(),4);assert.deepEqual(made.log.map(e=>e.post||'wait'),['free/nano-banana-2','wait','free/nano-banana-2','wait','nano-banana-2','wait','nano-banana-2']);
+  assert.deepEqual(result.agents.map(a=>[a.status,a.code,a.retryCode||null,a.attempted]),[['failed','UPSTREAM_HTTP','UPSTREAM_HTTP',true],['failed','UPSTREAM_HTTP','UPSTREAM_HTTP',true],
+    ...Array(4).fill(['blocked','DESIGN_GATEWAY_COOLDOWN',null,false])]);
+  assert.equal(made.store.ledger().requests,4,'no hold is created for an image that was not dispatched');assert.equal(made.store.listTasks().length,4);
+  assert.equal(made.store.ledger().unknownBillingRequests,4);assert.equal(made.store.ledger().reservedUsd,.06);
+});
+test('a slow 502, the default limit and a full workflow never retry an image',async t=>{
+  const paid=DESIGN_CATALOG.filter(m=>m.id==='nano-banana-2');
+  let made=gatewayRun(t,{catalog:paid,answer:(model,n)=>n===1?'502':'ok',slowMs:20000}),result=await runDesignFleet(made.base);
+  assert.equal(made.posts(),1,'a 502 that took 20 s may have run the model');assert.deepEqual(made.waits,[]);assert.equal(result.agents[0].status,'failed');
+  assert.equal(made.store.events().some(e=>e.kind==='gateway-rejection'),false);
+  made=gatewayRun(t,{catalog:paid,answer:(model,n)=>n===1?'502':'ok',limit:null});result=await runDesignFleet(made.base);
+  assert.equal(made.posts(),1);assert.deepEqual(made.waits,[]);assert.equal(result.agents[0].retryCode,undefined);assert.equal(made.store.events().filter(e=>e.kind==='gateway-rejection').length,1);
+  // the shared workflow must keep one request free for the visual review
+  for(const [used,retried] of [[62,false],[61,true]]){
+    made=gatewayRun(t,{catalog:paid,answer:(model,n)=>n===1?'502':'ok',extra:{workflowId:'fleet-shared-workflow'}});
+    made.store.setControl('running');
+    for(let i=0;i<used;i++){const id='text-'+i;made.store.enqueue({id,workflowId:'fleet-shared-workflow',stage:'fleet-primary',maxAttempts:1});const lease=made.store.claim('text-worker');
+      const attempt=made.store.reserve(id,'text-worker',lease.fence,{usd:0,requestLimit:64,maxUsd:3,hourUsd:3,dayUsd:3,weekUsd:20,monthUsd:80});
+      made.store.dispatch(attempt,'text-worker',lease.fence);made.store.settle(attempt,'text-worker',lease.fence,{reportedUsd:0});made.store.finish(id,'text-worker',lease.fence,{status:'complete'});}
+    result=await runDesignFleet(made.base);
+    assert.equal(made.posts(),retried?2:1);assert.equal(result.agents[0].retryCode,retried?undefined:'DESIGN_RETRY_REQUEST_LIMIT');assert.equal(result.agents[0].status,retried?'complete':'failed');
+    assert.equal(made.store.ledger().attempts.filter(a=>a.workflow_id==='fleet-shared-workflow').length,63,'one of the 64 requests is left for the review');
+  }
+});

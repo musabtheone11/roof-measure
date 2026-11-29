@@ -24,6 +24,8 @@ export function sanitizeProviderErrorDetails(value,{apiKey}={}) {
   }
   if(Number.isFinite(value.retryAfterMs)&&value.retryAfterMs>=0)out.retryAfterMs=Math.min(MAX_RETRY_MS,Math.ceil(value.retryAfterMs));
   if(BODY_STATES.has(value.bodyStatus))out.bodyStatus=value.bodyStatus;
+  // Set only when the error body itself carried usage or cost_tokens: the request may have been billed.
+  if(value.billingEvidence===true)out.billingEvidence=true;
   // JSON escaping may expand bounded strings; cap the entire persisted object too.
   while(Buffer.byteLength(JSON.stringify(out))>MAX_STORED_BYTES) {
     const key=Object.keys(out).filter(k=>typeof out[k]==='string'&&k!=='bodyStatus').sort((a,b)=>out[b].length-out[a].length)[0];
@@ -61,6 +63,7 @@ export async function readProviderErrorDetails(response,{apiKey,signal,now=Date.
           const error=parsed.error&&typeof parsed.error==='object'&&!Array.isArray(parsed.error)?parsed.error:parsed;
           for(const key of ['code','type','param','message'])details[key]=error[key];
           details.requestId=details.requestId||parsed.request_id||error.request_id;
+          if([parsed,error].some(body=>Object.hasOwn(body,'usage')||Object.hasOwn(body,'cost_tokens')))details.billingEvidence=true;
           details.bodyStatus='parsed';
         }
       }catch{details.bodyStatus='not-json';}
@@ -68,4 +71,21 @@ export async function readProviderErrorDetails(response,{apiKey,signal,now=Date.
   }catch{details.bodyStatus='unavailable';}
   finally{signal?.removeEventListener('abort',cancel);reader.releaseLock();}
   return sanitizeProviderErrorDetails(details,{apiKey});
+}
+
+// A gateway rejection is a 502/503/504 that came back quickly with a readable body and nothing in it about usage:
+// observed rejections took 0.4-8.0 s, while the gateway's cut of a long call (about 75 s) may have run the model.
+// Image routes send Retry-After 60; 65 s leaves room for a date-form header. Any missing fact means "not rejected".
+export const GATEWAY_RETRY=Object.freeze({statuses:Object.freeze([502,503,504]),fastMs:15000,defaultWaitMs:10000,maxWaitMs:65000});
+const NOT_REJECTED=Object.freeze({rejected:false,retryable:false,waitMs:null,status:null,retryAfterMs:null});
+/** Pure and fail-closed. A status alone is never billing evidence: this only decides whether one new attempt may follow. */
+export function classifyGatewayFailure(error,{elapsedMs}={}) {
+  const details=error?.errorDetails;
+  if(!error||error.code!=='UPSTREAM_HTTP'||!GATEWAY_RETRY.statuses.includes(error.status)||!details||typeof details!=='object'||
+    details.httpStatus!==error.status||!['parsed','not-json','empty'].includes(details.bodyStatus)||details.billingEvidence===true||
+    !Number.isFinite(elapsedMs)||elapsedMs<0||elapsedMs>GATEWAY_RETRY.fastMs)return {...NOT_REJECTED};
+  const stated=[error.retryAfterMs,details.retryAfterMs].find(value=>value!==undefined&&value!==null);
+  if(stated!==undefined&&(!Number.isFinite(stated)||stated<0))return {rejected:true,retryable:false,waitMs:null,status:error.status,retryAfterMs:null};
+  const retryAfterMs=stated??null,retryable=retryAfterMs===null||retryAfterMs<=GATEWAY_RETRY.maxWaitMs;
+  return {rejected:true,retryable,waitMs:retryable?Math.max(retryAfterMs??0,GATEWAY_RETRY.defaultWaitMs):null,status:error.status,retryAfterMs};
 }

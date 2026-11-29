@@ -172,3 +172,50 @@ test('manual work limit can reduce the validation batch and cannot exceed the da
  assert.equal(seen,2);assert.equal(r.allowance.calculatedAllowanceRequests,0);assert.equal(r.allowance.calculatedUnits,0);
  for(const maxCaseWorkItems of [0,9,1.5,NaN])await assert.rejects(runCloudCycle({...opts,maxCaseWorkItems,casesRunner:()=>{throw new Error('Must reject before execution');}}),/limit must be 1..8/);
 });
+test('a paid fleet run opens a wallet window before the fleet, hands it over, and closes it before the final ledger read',async t=>{
+ const opts=setup(t);let clock=Date.parse('2026-11-29T03:00:00Z'),spent=0,received=null,designInput=null;const order=[],keys=[],waits=[];
+ const images=['free/nano-banana-2','nano-banana-2','gpt-image-2.6-flare','gpt-image-2.6-sunburst','seedream-5','grok-imagine-2'];
+ const walletReader=async({apiKey,now})=>{order.push('read');keys.push(apiKey);return{keyRef:'00112233445566aa',keySpent:1541690+spent,keyReserved:0,balance:52255332-spent,reserved:0,readAt:now()};};
+ const caps={requestLimit:64,maxUsd:3,hourUsd:3,dayUsd:3,weekUsd:20,monthUsd:80};
+ const fleetRunner=async input=>{
+  order.push('fleet');received=input;const store=input.store;
+  assert.equal(store.events().filter(e=>e.kind==='fleet-wallet-baseline'&&e.detail.status==='ok').length,1,'the baseline is stored before the fleet runs');
+  for(const [id,usd,reported]of[['text-ok',.05,.004],['text-rejected',1.048576,null]]){
+   store.enqueue({id,workflowId:'fleet-'+'d'.repeat(32),maxAttempts:1});const lease=store.claim('fleet-worker');const attempt=store.reserve(id,'fleet-worker',lease.fence,{usd,...caps});
+   store.dispatch(attempt,'fleet-worker',lease.fence);store.settle(attempt,'fleet-worker',lease.fence,{reportedUsd:reported});store.finish(id,'fleet-worker',lease.fence,{status:reported===null?'failed':'complete'});
+   if(reported===null)store.event(id,'gateway-rejection',{attemptId:attempt,model:'claude-fable-5.2',status:503,retryable:true});else spent+=reported*1e6;
+  }
+  clock+=180000;
+  return{planHash:'d'.repeat(64),catalog:{rosterCount:45},coverage:{},budget:{maxUsd:3},agents:Array.from({length:45},(_,i)=>({model:i===0?'gpt-6.1-terra':'fixture/'+i,role:'engineering',attempted:true,primaryValidated:true,status:'complete',reviewStatus:'complete',decision:'revise'}))};};
+ const run=extra=>runCloudCycle({...opts,casesRunner,apiKey:'wallet-test-key',paidAllowed:true,fleetMode:true,designMode:true,now:()=>clock,
+  catalogAuditor:async()=>({status:'verified',hash:'c'.repeat(64),issuesByModel:{}}),fleetRunner,
+  designRunner:async input=>{order.push('design');designInput=input;clock+=600000;return{workflowId:input.workflowId,agents:images.map(model=>({model,team:'design studio',task:'Create a raster design concept.',status:'complete',attempted:true,artifact:{sha256:'e'.repeat(64)}})),artifacts:[],coverage:{assigned:6,attempted:6,generated:6}};},
+  designReviewer:async()=>{order.push('review');return{reviewerModel:'gpt-6.1-terra',attempted:true,reviewCompleted:true,status:'complete',decision:'revise'};},...extra});
+ const r=await run({walletReader,walletWait:async ms=>{waits.push(ms);clock+=ms;},gatewayRetryLimit:6});
+ assert.deepEqual(order,['read','fleet','read','read','design','review','read','read'],'baseline, fleet, a reconciliation after the text phase, images, and one at the end');
+ assert.deepEqual(waits,[15000,15000]);assert.ok(keys.every(key=>key==='wallet-test-key'));
+ assert.equal(typeof received.reconcileHolds,'function');assert.equal(received.gatewayRetryLimit,6);assert.equal(designInput.gatewayRetryLimit,6);
+ const written=JSON.parse(readFileSync(join(opts.outputDir,'cycle.json'),'utf8')),store=new OrgStore(opts.stateDir);
+ try{
+  const ledger=store.ledger();
+  assert.equal(written.budget.committedUsd,ledger.reservedUsd,'cycle.json shows the totals after reconciliation');assert.equal(written.fleet.budget.committedUsd,ledger.reservedUsd);
+  assert.ok(Math.abs(ledger.reservedUsd-.004001)<1e-9);assert.equal(written.budget.unknownBillingRequests,1);assert.equal(ledger.unknownBillingRequests,1);
+  assert.deepEqual(written.budget.walletReconciliation,{status:'ok',reconciliations:2,loweredUsd:1.048576-.000001,lastBoundUsd:.000001,refusedCodes:[],drift:null});
+  assert.deepEqual(r.budget.walletReconciliation,written.budget.walletReconciliation);
+  assert.doesNotMatch(JSON.stringify(written),/keyRef|keySpent|00112233445566aa|52255332|52\.255|1541690|1\.5416|wallet-test-key/);
+  assert.doesNotMatch(JSON.stringify(store.events()),/wallet-test-key/);
+  assert.equal(store.events().filter(e=>e.kind==='hold-reconciled').length,1);assert.equal(store.events().filter(e=>e.kind==='fleet-wallet-reconciled').length,2);
+ }finally{store.close();}
+ await assert.rejects(run({gatewayRetryLimit:7}),/Gateway retry limit/);await assert.rejects(run({walletReader:'reader'}),/wallet reader/i);
+});
+test('without a wallet reader, without paid eligibility or in an allowance-only run nothing is read and the report has no wallet field',async t=>{
+ const reader=async()=>{throw new Error('The wallet must not be read');};
+ for(const extra of [{},{walletReader:reader,paidAllowed:false},{walletReader:reader,allowanceRoster:true},{walletReader:reader,apiKey:null}]){
+  const opts=setup(t);let received=null;
+  const r=await runCloudCycle({...opts,casesRunner,apiKey:'test',paidAllowed:true,fleetMode:true,catalogAuditor:async()=>({status:'verified',hash:'c'.repeat(64),issuesByModel:{}}),
+   fleetRunner:async input=>{received=input;return{catalog:{rosterCount:1},coverage:{},budget:{requestLimit:64,maxUsd:2},agents:[{model:'fixture/one',role:'engineering',status:'complete',attempted:true,reviewStatus:'complete',decision:'revise'}]};},...extra});
+  assert.equal('reconcileHolds' in received,false);assert.equal('gatewayRetryLimit' in received,false);
+  assert.equal('walletReconciliation' in r.budget,false);assert.equal('walletReconciliation' in JSON.parse(readFileSync(join(opts.outputDir,'cycle.json'),'utf8')).budget,false);
+  const store=new OrgStore(opts.stateDir);try{assert.equal(store.events().some(e=>e.kind.startsWith('fleet-wallet')),false);}finally{store.close();}
+ }
+});

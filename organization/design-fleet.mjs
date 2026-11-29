@@ -4,11 +4,14 @@ import {resolve,join,parse} from 'node:path';
 import {setTimeout as wait} from 'node:timers/promises';
 import {DESIGN_CATALOG,DESIGN_CATALOG_METADATA,auditDesignCatalog} from './design-catalog.mjs';
 import {requestDesignConcept,inspectDesignImage} from './design-provider.mjs';
-import {sanitizeProviderErrorDetails} from './provider-error.mjs';
+import {sanitizeProviderErrorDetails,classifyGatewayFailure} from './provider-error.mjs';
 import {reconcileLegacyFreeAllowance} from './allowance-legacy.mjs';
 
 export const DESIGN_PROTOCOL='roof-design-concepts-v1';
 export const DESIGN_LIMITS=Object.freeze({requestLimit:6,maxUsd:3,hourUsd:3,dayUsd:3,weekUsd:20,monthUsd:80});
+// Image routes answer a busy gateway with HTTP 502 and Retry-After 60. With gateway retries switched on the whole phase
+// honours that delay, for at most this long in total; after that it stops dispatching instead of creating more holds.
+export const DESIGN_GATEWAY_WAIT_LIMIT_MS=195000;
 const MAX_IMAGE_BYTES=4*1024*1024,MAX_TOTAL_IMAGE_BYTES=24*1024*1024;
 const hash=value=>createHash('sha256').update(Buffer.isBuffer(value)||typeof value==='string'?value:JSON.stringify(value)).digest('hex');
 const fail=(code,message)=>{const error=new Error(message);error.code=code;throw error;};
@@ -85,12 +88,13 @@ function gallery(directory,agents){
 export async function runDesignFleet({store,evaluationHash,sourceRevision,inputHash,paidAllowed=false,apiKey=process.env.APINEX_API_KEY,
   checkpoint=async()=>{},requestDesign=requestDesignConcept,catalog=DESIGN_CATALOG,outputDir,now=Date.now,signal,limits={},workflowId,workflowRequestLimit,
   auditCatalog=auditDesignCatalog,catalogAudit,runtimeMs=15*60000,minimumDispatchIntervalMs=4200,
-  waitImpl=(ms,options)=>wait(ms,null,options),archiveRef}={}){
+  waitImpl=(ms,options)=>wait(ms,null,options),archiveRef,gatewayRetryLimit=0}={}){
   if(!text(evaluationHash,200)||!text(sourceRevision,200)||!/^([a-f0-9]{64})$/.test(inputHash||'')||!text(outputDir,2000))fail('INVALID_DESIGN_INPUT','Frozen source/input/evaluation and output directory are required');
   if(!Array.isArray(catalog)||!catalog.length||catalog.length>64||catalog.some(m=>!text(m?.id)||!Number.isFinite(m?.reserveUsd)||m.reserveUsd<0)||new Set(catalog.map(m=>m.id)).size!==catalog.length)
     fail('INVALID_DESIGN_CATALOG','Design models must have unique IDs and verified bounded flat-price reservations');
   if(!Number.isInteger(runtimeMs)||runtimeMs<0||runtimeMs>15*60000||!Number.isFinite(minimumDispatchIntervalMs)||minimumDispatchIntervalMs<0||minimumDispatchIntervalMs>10000)
     fail('INVALID_DESIGN_LIMIT','Design runtime is bounded to15minutes and pacing to0..10000ms');
+  if(!Number.isInteger(gatewayRetryLimit)||gatewayRetryLimit<0||gatewayRetryLimit>6)fail('INVALID_DESIGN_LIMIT','Gateway retries per design phase must be 0..6');
   const actualLimits=limitsOf(limits),deadline=now()+runtimeMs,timeout=AbortSignal.timeout(Math.max(1,runtimeMs));
   const phaseSignal=signal?AbortSignal.any([signal,timeout]):timeout;
   const directory=safeDirectory(join(outputDir,'design')),assignments=new Map(DESIGN_ASSIGNMENTS.map(a=>[a.model,a]));
@@ -108,8 +112,10 @@ export async function runDesignFleet({store,evaluationHash,sourceRevision,inputH
   if(store){store.recover();store.setControl('running');}
   const otherWorkflowRequests=store?store.ledger().attempts.filter(a=>a.workflow_id===workflowId&&store.getTask(a.task_id)?.stage!=='design-concept').length:0;
   if(workflowRequestLimit!==undefined&&(!Number.isInteger(workflowRequestLimit)||workflowRequestLimit<0||workflowRequestLimit>64))fail('INVALID_DESIGN_LIMIT','Shared workflow request limit must be0..64');
-  const requestCap=workflowRequestLimit??Math.min(64,otherWorkflowRequests+actualLimits.requestLimit);
-  let phaseDispatches=0;
+  // phaseDispatches counts first attempts only. A gateway retry is one more request of the shared workflow, so the cap
+  // passed to the budget check and to store.reserve grows by the retries that were admitted.
+  let phaseDispatches=0,routeNotBefore=0,gatewayWaited=0,retryCount=0;
+  const requestCap=()=>workflowRequestLimit??Math.min(64,otherWorkflowRequests+actualLimits.requestLimit+retryCount);
   function restoreImage(row,result){
     const bytes=store.readArtifact(result.imageHash),actual=validateImage(bytes,{...result,sha256:result.imageHash});
     if(totalBytes+bytes.length>MAX_TOTAL_IMAGE_BYTES)fail('DESIGN_ARCHIVE_LIMIT','Design raster output exceeds24MiB');
@@ -120,15 +126,12 @@ export async function runDesignFleet({store,evaluationHash,sourceRevision,inputH
       artifactKind:'raster-design-concept',reviewStatus:'pending',measurementUse:false};
     row.artifact=artifact;artifacts.push(artifact);return artifact;
   }
-  for(const entry of catalog){
-    const assignment=assignments.get(entry.id),prompt=assignment?COMMON+' '+assignment.prompt:null;
-    const row={model:entry.id,team:assignment?.team||'unassigned design model',role:'reporting',task:assignment?.task||'A reviewed design assignment is required.',
-      taskId:'design-'+hash({...identity,model:entry.id,prompt}).slice(0,48),status:'blocked',code:null,attempted:false,reportedUsd:0,execution:null,
-      contributionKind:'design-concept',artifact:null,reviewStatus:'pending',measurementUse:false,productionApproved:false};agents.push(row);
+  const retryTaskId=(entry,prompt,firstTaskId)=>'design-'+hash({...identity,model:entry.id,prompt,gatewayRetryOf:firstTaskId}).slice(0,48);
+  async function concept(entry,assignment,prompt,row,retryOf){
     const old=store?.getTask(row.taskId);
     if(old){
       row.attempted=dispatched(store,row.taskId);const billed=store.ledger(row.taskId);row.reportedUsd=billed.unknownBillingRequests?null:billed.reportedUsd;
-      if(row.attempted)phaseDispatches++;
+      if(row.attempted&&!retryOf)phaseDispatches++;
       row.status=old.status;row.code=old.result?.code||null;row.execution=old.result?.execution||null;row.reused=true;
       if(old.result?.errorDetails)row.errorDetails=sanitizeProviderErrorDetails(old.result.errorDetails,{apiKey});
       if(old.result?.imageHash)try{restoreImage(row,old.result);}catch(error){
@@ -136,32 +139,39 @@ export async function runDesignFleet({store,evaluationHash,sourceRevision,inputH
           row.status='blocked';row.code='ARTIFACT_ARCHIVED';row.archivedArtifact={sha256:old.result.imageHash,archiveRef:old.result.archiveRef||null};
         }else{row.status='failed';row.code=error.code||'DESIGN_ARTIFACT_UNREADABLE';}
       }
-      continue;
+      return;
     }
-    if(!assignment){row.code='DESIGN_ASSIGNMENT_REQUIRED';continue;}
-    if(phaseDispatches>=actualLimits.requestLimit){row.code='DESIGN_REQUEST_LIMIT';continue;}
-    if(!paidAllowed||!apiKey||!store){row.status='disabled';row.code=!paidAllowed?'CHECKPOINT_LINEAGE_BLOCKED':!apiKey?'CLOUD_SECRET_NOT_CONFIGURED':'DURABLE_STORE_UNAVAILABLE';continue;}
-    if(signal?.aborted){row.code='CANCELLED';continue;}
-    if(timeout.aborted||now()+120000>deadline){row.code='DESIGN_RUNTIME_LIMIT';continue;}
-    if(authBlocked){row.code='PROVIDER_AUTH_RECONCILIATION_REQUIRED';continue;}
-    if(quotaUntil>now()){row.code='DESIGN_QUOTA_COOLDOWN';continue;}
-    if(existingEvents.some(e=>e.kind==='design-model-circuit-open'&&e.detail?.model===entry.id)){row.code='DESIGN_MODEL_RECONCILIATION_REQUIRED';continue;}
-    if(!audit||!Array.isArray(audit.readyIds)){row.code=auditError||'DESIGN_CATALOG_UNVERIFIED';continue;}
-    if(!audit.readyIds.includes(entry.id)){row.code=audit.blocked?.find(m=>m.id===entry.id)?.code||'DESIGN_MODEL_NOT_READY';continue;}
+    if(!assignment){row.code='DESIGN_ASSIGNMENT_REQUIRED';return;}
+    if(!retryOf&&phaseDispatches>=actualLimits.requestLimit){row.code='DESIGN_REQUEST_LIMIT';return;}
+    if(!paidAllowed||!apiKey||!store){row.status='disabled';row.code=!paidAllowed?'CHECKPOINT_LINEAGE_BLOCKED':!apiKey?'CLOUD_SECRET_NOT_CONFIGURED':'DURABLE_STORE_UNAVAILABLE';return;}
+    if(signal?.aborted){row.code='CANCELLED';return;}
+    if(timeout.aborted||now()+120000>deadline){row.code='DESIGN_RUNTIME_LIMIT';return;}
+    if(authBlocked){row.code='PROVIDER_AUTH_RECONCILIATION_REQUIRED';return;}
+    if(quotaUntil>now()){row.code='DESIGN_QUOTA_COOLDOWN';return;}
+    if(existingEvents.some(e=>e.kind==='design-model-circuit-open'&&e.detail?.model===entry.id)){row.code='DESIGN_MODEL_RECONCILIATION_REQUIRED';return;}
+    if(!audit||!Array.isArray(audit.readyIds)){row.code=auditError||'DESIGN_CATALOG_UNVERIFIED';return;}
+    if(!audit.readyIds.includes(entry.id)){row.code=audit.blocked?.find(m=>m.id===entry.id)?.code||'DESIGN_MODEL_NOT_READY';return;}
     if(entry.billingTier==='free-allowance'){
       try{reconcileLegacyFreeAllowance(store);}
-      catch{row.code='ALLOWANCE_LEGACY_MAPPING_REQUIRED';continue;}
+      catch{row.code='ALLOWANCE_LEGACY_MAPPING_REQUIRED';return;}
     }
-    const blocked=budgetBlock(store,workflowId,entry.reserveUsd,actualLimits,now(),requestCap);
-    if(blocked){row.code=blocked;continue;}
+    const blocked=budgetBlock(store,workflowId,entry.reserveUsd,actualLimits,now(),requestCap());
+    if(blocked){row.code=blocked;return;}
+    // Route-level Retry-After: nothing is dispatched while the gateway asked for a pause. The wait holds no lease.
+    if(gatewayRetryLimit>0&&routeNotBefore>now()){
+      const need=routeNotBefore-now();
+      if(gatewayWaited+need>DESIGN_GATEWAY_WAIT_LIMIT_MS||now()+need+120000>deadline){row.code='DESIGN_GATEWAY_COOLDOWN';return;}
+      try{await waitImpl(need,{signal:phaseSignal});}catch{row.code=signal?.aborted?'CANCELLED':'DESIGN_RUNTIME_LIMIT';return;}
+      gatewayWaited+=need;
+    }
     const priorDispatch=store.events().filter(e=>['fleet-dispatched','design-dispatched'].includes(e.kind)).at(-1)?.created;
     const delay=priorDispatch==null||minimumDispatchIntervalMs===0?0:Math.max(0,priorDispatch+minimumDispatchIntervalMs-now());
-    if(now()+delay+120000>deadline){row.code='DESIGN_RUNTIME_LIMIT';continue;}
+    if(now()+delay+120000>deadline){row.code='DESIGN_RUNTIME_LIMIT';return;}
     const promptArtifact=store.putArtifact(Buffer.from(JSON.stringify({protocol:DESIGN_PROTOCOL,model:entry.id,prompt,assignment:assignment.task,conceptOnly:true})));
     const task={schemaVersion:1,id:row.taskId,workflowId,maxAttempts:1,role:'reporting',actorId:'design-'+hash(entry.id).slice(0,24),sourceRevision,
       datasetRevision:DESIGN_PROTOCOL,candidateHash:hash({...identity,model:entry.id,prompt}),policyVersion:DESIGN_PROTOCOL,
       inputHashes:[...new Set([inputHash,promptArtifact.hash])],artifacts:[promptArtifact.hash],stage:'design-concept',constraints:{maxAttempts:1,maxRuntimeMs:120000,sourceHashes:[inputHash]}};
-    let lease=null,heartbeat=null,response=null,rawMetadata=null,dispatchedNow=false;
+    let lease=null,heartbeat=null,response=null,rawMetadata=null,dispatchedNow=false,attemptId=null,dispatchedAt=null;
     const localAbort=new AbortController(),callSignal=AbortSignal.any([phaseSignal,localAbort.signal]);
     try{
       if(store.listTasks().some(t=>['pending','leased'].includes(t.status)&&t.id!==task.id))fail('DESIGN_QUEUE_RECONCILIATION_REQUIRED','Earlier queue work must be reconciled before image admission');
@@ -172,8 +182,8 @@ export async function runDesignFleet({store,evaluationHash,sourceRevision,inputH
       response=await requestDesign(task,{model:entry.id,prompt,apiKey,signal:callSignal,timeoutMs:120000,
         reserve:async({usd,allowance})=>{if(usd!==entry.reserveUsd)fail('DESIGN_RESERVATION_MISMATCH','Image reservation differs from verified flat-price hold');
           if(entry.billingTier==='free-allowance'&&(!allowance||allowance.reservedUnits!==entry.allowanceTokens))fail('ALLOWANCE_UNVERIFIED','Free image requires a durable verified allowance reservation');
-          const id=store.reserve(task.id,'design-worker',lease.fence,{usd,...actualLimits,requestLimit:requestCap,...(allowance?{allowance}:{})});await checkpoint({phase:'design-reserved',taskId:task.id,model:entry.id});return id;},
-        onDispatch:async id=>{if(timeout.aborted||now()+120000>deadline)fail('DESIGN_RUNTIME_LIMIT','Insufficient design runtime before image dispatch');store.dispatch(id,'design-worker',lease.fence);dispatchedNow=true;row.attempted=true;phaseDispatches++;store.event(task.id,'design-dispatched',{model:entry.id});await checkpoint({phase:'design-dispatched',taskId:task.id,model:entry.id});},
+          const id=store.reserve(task.id,'design-worker',lease.fence,{usd,...actualLimits,requestLimit:requestCap(),...(allowance?{allowance}:{})});await checkpoint({phase:'design-reserved',taskId:task.id,model:entry.id});return id;},
+        onDispatch:async id=>{if(timeout.aborted||now()+120000>deadline)fail('DESIGN_RUNTIME_LIMIT','Insufficient design runtime before image dispatch');store.dispatch(id,'design-worker',lease.fence);attemptId=id;dispatchedAt=now();dispatchedNow=true;row.attempted=true;if(!retryOf)phaseDispatches++;store.event(task.id,'design-dispatched',{model:entry.id});await checkpoint({phase:'design-dispatched',taskId:task.id,model:entry.id});},
         onUsage:async(id,usage)=>{store.settle(id,'design-worker',lease.fence,usage);await checkpoint({phase:'design-settled',taskId:task.id,model:entry.id});},
         onResponse:record=>{rawMetadata=store.putArtifact(Buffer.from(JSON.stringify(record)));}});
       if(!dispatchedNow)fail('DESIGN_DISPATCH_EVIDENCE_MISSING','An adapter response without durable dispatch is not model participation');
@@ -189,11 +199,19 @@ export async function runDesignFleet({store,evaluationHash,sourceRevision,inputH
       store.finish(task.id,'design-worker',lease.fence,{status:'complete',result});
       store.event(task.id,'design-image-cached',{hash:image.hash,taskId:task.id,evaluationHash,model:entry.id,archiveRef:archive});
     }catch(error){
+      // A fast, complete 502/503/504 with nothing about usage in its body is recorded. The flat hold stays as it is.
+      const elapsedMs=dispatchedAt===null?null:now()-dispatchedAt,rejection=classifyGatewayFailure(error,{elapsedMs});
       row.status='failed';row.code=error.code||'DESIGN_GENERATION_FAILED';
       const errorDetails=sanitizeProviderErrorDetails(error.errorDetails||{httpStatus:error.status,retryAfterMs:error.retryAfterMs},{apiKey});
       if(errorDetails)row.errorDetails=errorDetails;
       if(lease?.id===task.id)try{store.finish(task.id,'design-worker',lease.fence,{status:'failed',result:{rawMetadataHash:rawMetadata?.hash||null,code:row.code,...(errorDetails?{errorDetails}:{})},error:row.code});}catch{row.code='DESIGN_LEASE_RECONCILIATION_REQUIRED';store.recover();}
       if(errorDetails)store.event(task.id,'design-http-failure',{model:entry.id,code:row.code,errorDetails});
+      if(dispatchedNow&&rejection.rejected){
+        const notBefore=rejection.retryable?now()+rejection.waitMs:null;
+        store.event(task.id,'gateway-rejection',{attemptId,model:entry.id,status:rejection.status,elapsedMs,bodyStatus:error.errorDetails.bodyStatus,
+          retryAfterMs:rejection.retryAfterMs,retryable:rejection.retryable,notBefore});
+        if(gatewayRetryLimit>0&&notBefore!==null)routeNotBefore=Math.max(routeNotBefore,notBefore);
+      }
       if(error.status===401){authBlocked=true;store.event(null,'design-provider-circuit-open',{status:401,code:row.code});store.event(null,'fleet-provider-circuit-open',{status:401,code:row.code});}
       else if([400,403].includes(error.status)||['DESIGN_MODEL_IDENTITY_MISMATCH','MODEL_MISMATCH','SUBSCRIPTION_REQUIRED'].includes(row.code))store.event(null,'design-model-circuit-open',{model:entry.id,status:error.status||null,code:row.code});
       if(error.status===429){quotaUntil=now()+Math.max(60000,error.retryAfterMs||0);store.event(null,'design-quota-cooldown',{notBefore:quotaUntil,model:entry.id});}
@@ -203,6 +221,31 @@ export async function runDesignFleet({store,evaluationHash,sourceRevision,inputH
       row.attempted=dispatched(store,row.taskId);const billed=store.ledger(row.taskId);row.reportedUsd=billed.unknownBillingRequests?null:billed.reportedUsd;
       await checkpoint({phase:'design-task-finished',taskId:task.id,model:entry.id});
     }
+  }
+  // One list for first attempts and their single retries. A retry is a new task (same stage, prompt and flat reservation)
+  // placed directly after its first attempt; a validated retry takes that row's place, so the report keeps six rows.
+  const work=catalog.map(entry=>({entry,retryOf:null,rejection:null}));
+  for(let index=0;index<work.length;index++){
+    const {entry,retryOf,rejection}=work[index],assignment=assignments.get(entry.id),prompt=assignment?COMMON+' '+assignment.prompt:null;
+    const row={model:entry.id,team:assignment?.team||'unassigned design model',role:'reporting',task:assignment?.task||'A reviewed design assignment is required.',
+      taskId:retryOf?retryTaskId(entry,prompt,retryOf.taskId):'design-'+hash({...identity,model:entry.id,prompt}).slice(0,48),status:'blocked',code:null,attempted:false,reportedUsd:0,execution:null,
+      contributionKind:'design-concept',artifact:null,reviewStatus:'pending',measurementUse:false,productionApproved:false};
+    if(!retryOf)agents.push(row);
+    await concept(entry,assignment,prompt,row,retryOf);
+    if(retryOf){
+      if((row.status==='complete'&&row.artifact)||row.code==='ARTIFACT_ARCHIVED'){row.gatewayRetryOf={taskId:retryOf.taskId,code:'UPSTREAM_HTTP',httpStatus:rejection.status};agents[agents.indexOf(retryOf)]=row;}
+      else retryOf.retryCode=row.code||'RETRY_NOT_VALIDATED';
+      continue;
+    }
+    if(!(gatewayRetryLimit>0&&store&&row.status==='failed'&&row.attempted))continue;
+    const stored=store.events(row.taskId).find(e=>e.kind==='gateway-rejection')?.detail;
+    if(!stored?.retryable)continue;
+    if(store.getTask(retryTaskId(entry,prompt,row.taskId))){work.splice(index+1,0,{entry,retryOf:row,rejection:stored});retryCount++;continue;}
+    if(retryCount>=gatewayRetryLimit)continue;
+    // Keep one request of the shared workflow for the visual review: this retry plus every first attempt still ahead.
+    const used=store.ledger().attempts.filter(a=>a.workflow_id===workflowId).length,ahead=work.slice(index+1).filter(item=>!item.retryOf).length;
+    if(used+ahead+2>64){row.retryCode='DESIGN_RETRY_REQUEST_LIMIT';continue;}
+    work.splice(index+1,0,{entry,retryOf:row,rejection:stored});retryCount++;routeNotBefore=Math.max(routeNotBefore,stored.notBefore);
   }
   gallery(directory,agents);
   const ledger=store?.ledger()||{requests:null,reportedUsd:null,reservedUsd:null,unknownBillingRequests:null};

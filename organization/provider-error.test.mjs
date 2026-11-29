@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readProviderErrorDetails,sanitizeProviderErrorDetails} from './provider-error.mjs';
+import {readProviderErrorDetails,sanitizeProviderErrorDetails,classifyGatewayFailure,GATEWAY_RETRY} from './provider-error.mjs';
 
 test('HTTP diagnostics preserve allowlisted JSON fields, request ID and Retry-After while redacting credentials',async()=>{
   const response=new Response(JSON.stringify({error:{code:'upstream_unavailable',type:'server_error',param:'model',message:'api_key=test-key Bearer hidden-token; retry later',debug:'must not persist'},request_id:'body-id',other:'must not persist'}),
@@ -42,4 +42,39 @@ test('a cancellation hook that never settles cannot hold an oversized diagnostic
   let cancelled=false;const body=new ReadableStream({start(){},cancel(){cancelled=true;return new Promise(()=>{});}});
   const details=await readProviderErrorDetails(new Response(body,{status:500,headers:{'content-length':'9000'}}));
   assert.equal(cancelled,true);assert.equal(details.bodyStatus,'oversized');
+});
+
+const gateway=(status,details={},extra={})=>Object.assign(new Error('HTTP '+status),{code:'UPSTREAM_HTTP',status,errorDetails:{httpStatus:status,bodyStatus:'not-json',...details},...extra});
+test('a fast 502/503/504 with a readable body and no billing evidence is a gateway rejection; the wait honours Retry-After within 65 s',()=>{
+  assert.deepEqual(GATEWAY_RETRY,{statuses:[502,503,504],fastMs:15000,defaultWaitMs:10000,maxWaitMs:65000});
+  assert.deepEqual(classifyGatewayFailure(gateway(502,{retryAfterMs:60000},{retryAfterMs:60000}),{elapsedMs:900}),{rejected:true,retryable:true,waitMs:60000,status:502,retryAfterMs:60000});
+  assert.deepEqual(classifyGatewayFailure(gateway(503,{bodyStatus:'parsed'}),{elapsedMs:7900}),{rejected:true,retryable:true,waitMs:10000,status:503,retryAfterMs:null});
+  assert.deepEqual(classifyGatewayFailure(gateway(504,{bodyStatus:'empty',retryAfterMs:2000}),{elapsedMs:0}),{rejected:true,retryable:true,waitMs:10000,status:504,retryAfterMs:2000});
+  assert.deepEqual(classifyGatewayFailure(gateway(502,{},{retryAfterMs:65000}),{elapsedMs:15000}),{rejected:true,retryable:true,waitMs:65000,status:502,retryAfterMs:65000});
+  assert.deepEqual(classifyGatewayFailure(gateway(502,{retryAfterMs:65001}),{elapsedMs:400}),{rejected:true,retryable:false,waitMs:null,status:502,retryAfterMs:65001});
+});
+test('the gateway classifier fails closed on slow, unreadable, billed or non-gateway failures and on missing facts',()=>{
+  const no={rejected:false,retryable:false,waitMs:null};
+  const cases=[
+    [gateway(504),{elapsedMs:15001}],[gateway(500),{elapsedMs:100}],[gateway(429),{elapsedMs:100}],[gateway(400),{elapsedMs:100}],
+    [gateway(503),{}],[gateway(503),{elapsedMs:null}],[gateway(503),{elapsedMs:NaN}],[gateway(503),{elapsedMs:-1}],[gateway(503),undefined],
+    [Object.assign(new Error('x'),{code:'UPSTREAM_HTTP',status:503}),{elapsedMs:100}],
+    [gateway(503,{httpStatus:502}),{elapsedMs:100}],[gateway(503,{bodyStatus:'oversized'}),{elapsedMs:100}],[gateway(503,{bodyStatus:'unavailable'}),{elapsedMs:100}],
+    [gateway(503,{bodyStatus:undefined}),{elapsedMs:100}],[gateway(503,{bodyStatus:'parsed',billingEvidence:true}),{elapsedMs:100}],
+    [Object.assign(new Error('x'),{code:'TIMEOUT'}),{elapsedMs:100}],[Object.assign(new Error('x'),{code:'NETWORK_ERROR'}),{elapsedMs:100}],
+    [Object.assign(new Error('x'),{code:'STREAM_INVALID_CHOICE',status:503,errorDetails:{httpStatus:503,bodyStatus:'parsed'}}),{elapsedMs:100}],
+    [null,{elapsedMs:100}],[{code:'UPSTREAM_HTTP',status:'503',errorDetails:{httpStatus:'503',bodyStatus:'parsed'}},{elapsedMs:100}]];
+  for(const [error,facts] of cases){const verdict=classifyGatewayFailure(error,facts);
+    assert.equal(verdict.rejected,no.rejected,JSON.stringify([error?.code,error?.status,error?.errorDetails,facts]));assert.equal(verdict.retryable,false);assert.equal(verdict.waitMs,null);}
+});
+test('usage or cost_tokens in an error body is billing evidence and survives sanitizing; other bodies carry no such field',async()=>{
+  for(const body of [{error:{message:'late failure'},usage:{cost_tokens:1506}},{error:{message:'late failure',usage:{cost_tokens:0}}},{cost_tokens:12,message:'x'},{error:{cost_tokens:12}}]){
+    const details=await readProviderErrorDetails(new Response(JSON.stringify(body),{status:503}));
+    assert.equal(details.billingEvidence,true,JSON.stringify(body));assert.equal(details.bodyStatus,'parsed');
+    assert.equal(sanitizeProviderErrorDetails(details).billingEvidence,true);
+    assert.equal(classifyGatewayFailure({code:'UPSTREAM_HTTP',status:503,errorDetails:details},{elapsedMs:100}).rejected,false);
+  }
+  for(const response of [new Response(JSON.stringify({error:{message:'plain'}}),{status:503}),new Response('not json',{status:502}),new Response(null,{status:504})])
+    assert.equal(Object.hasOwn(await readProviderErrorDetails(response),'billingEvidence'),false);
+  for(const value of [false,'true',1,null])assert.equal(Object.hasOwn(sanitizeProviderErrorDetails({httpStatus:503,billingEvidence:value}),'billingEvidence'),false);
 });

@@ -7,9 +7,13 @@ import {isPlainClassifier,PLAIN_CLASSIFIER_PROTOCOL} from './plain-classifier.mj
 import {isDecisionModel,FREE_DREX_DECISION_MODEL,FREE_DREX_DECISION_PROTOCOL} from './decision-provider.mjs';
 import {findFreeDrexRoutingEvidence,freeDrexDecisionAdmission,consumeFreeDrexDecisionDispatch,authorizeFreeDrexDecisionDispatch,recordFreeDrexDecisionQualification,validateFreeDrexDecisionOutput} from './route-evidence.mjs';
 import {setTimeout as wait} from 'node:timers/promises';
+import {classifyGatewayFailure} from './provider-error.mjs';
 
 export const FLEET_PROTOCOL='apinex-model-fleet-v1';
 export const AMBIGUOUS_BILLING_COOLDOWN_MS=24*3600000;
+// The block was "until reconciled". A hold that the provider's own wallet figures bound to at most one cent (about the
+// cost of an ordinary settled call) is that reconciliation; any larger or untouched hold keeps the full 24 h.
+export const AMBIGUOUS_BILLING_CLEAR_USD=.01;
 // Paid chat routes whose streamed responses were observed (2026-11-28, live APINEX) to end with a usage chunk carrying
 // cost_tokens under the requested model id, so a streamed call settles at the provider-reported cost. Other paid routes
 // stream without usage (gpt-6-luna, gpt-6.1-terra, gpt-6.2-astra, gpt-6.2-sol), report usage conflicts (gemini-4-argon,
@@ -137,11 +141,15 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
   developmentContext={},aggregateContext={},paidAllowed=false,apiKey=process.env.APINEX_API_KEY,
   requestRole=requestOrganizationRole,verifyModels=verifyRoster,checkpoint=async()=>{},limits={},now=Date.now,signal,
   minimumDispatchIntervalMs=4200,waitImpl=(ms,options)=>wait(ms,null,options),runtimeMs=60*60000,catalogAudit,selectedModelIds=null,allowanceReserveUnits=0,
-  scheduleHeartbeat=(callback,ms)=>setInterval(callback,ms),cancelHeartbeat=clearInterval,preserveCatalogRoles=false,deferPrimaryPeerReview=false,calculateAllowance=false}={}) {
+  scheduleHeartbeat=(callback,ms)=>setInterval(callback,ms),cancelHeartbeat=clearInterval,preserveCatalogRoles=false,deferPrimaryPeerReview=false,calculateAllowance=false,
+  gatewayRetryLimit=0,reconcileHolds=null}={}) {
   if(!text(evaluationHash,200)||!text(sourceRevision,200)||!/^([a-f0-9]{64})$/.test(inputHash||''))fail('INVALID_FLEET_INPUT','Frozen evaluation/source/input bindings are required');
   if(!Number.isInteger(runtimeMs)||runtimeMs<0||runtimeMs>60*60000)fail('INVALID_FLEET_LIMIT','Fleet runtime must be 0..60minutes');
   if(!Number.isSafeInteger(allowanceReserveUnits)||allowanceReserveUnits<0||allowanceReserveUnits>500000000)fail('INVALID_FLEET_LIMIT','Allowance design headroom must be a bounded host policy');
   if(typeof calculateAllowance!=='boolean')fail('INVALID_FLEET_INPUT','Calculated allowance opt-in must be explicit');
+  // Both switches are off by default and are not part of the plan binding, so task ids of existing plans do not change.
+  if(!Number.isInteger(gatewayRetryLimit)||gatewayRetryLimit<0||gatewayRetryLimit>8)fail('INVALID_FLEET_LIMIT','Gateway retries per fleet run must be 0..8');
+  if(reconcileHolds!==null&&typeof reconcileHolds!=='function')fail('INVALID_FLEET_INPUT','The wallet reconciliation hook must be a function or null');
   if(typeof preserveCatalogRoles!=='boolean'||typeof deferPrimaryPeerReview!=='boolean'||(preserveCatalogRoles&&selectedModelIds===null))fail('INVALID_FLEET_INPUT','Scoped role/review controls require explicit booleans and selected IDs for preserved catalog roles');
   const deadline=now()+runtimeMs,timeout=AbortSignal.timeout(Math.max(1,runtimeMs));
   const fleetSignal=signal?AbortSignal.any([signal,timeout]):timeout;
@@ -183,15 +191,25 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
     if(priorPlan)all=JSON.parse(store.readArtifact(priorPlan.detail.artifactHash)).assignments;
     else{const artifact=store.putArtifact(Buffer.from(JSON.stringify({planBinding,assignments:all})));store.event(null,'fleet-plan',{planHash,artifactHash:artifact.hash,assigned:all.length});}
   }
-  function circuitReason(model) {
+  // A hold that wallet evidence lowered to at most one cent no longer blocks its model. The attempt itself stays
+  // 'unknown' and its task is never replayed; a new call takes a full new reservation and a new failure a new block.
+  function walletCleared(id) {
+    if(!store||typeof id!=='string')return false;
+    let attempts;try{attempts=store.ledger(id).attempts;}catch{return false;}
+    const unknown=attempts.filter(a=>a.state==='unknown');
+    return unknown.length>0&&!attempts.some(a=>a.state==='dispatched')&&unknown.every(a=>a.reserve_usd>0&&a.charged_usd<a.reserve_usd&&a.charged_usd<=AMBIGUOUS_BILLING_CLEAR_USD);
+  }
+  function circuitReason(model,{ignoreTaskId=null}={}) {
     if(model===FREE_DREX_DECISION_MODEL){const admission=freeDrexDecisionAdmission(store);return admission.ready?null:admission.code;}
     const events=store?.events()||existingEvents,plain=isPlainClassifier(model);
     for(const event of events.filter(e=>e.detail?.model===model)) {
       // An ambiguous paid outcome blocks the model for one rolling day, not forever: the provider offers no per-request
       // usage lookup, so the reconciliation it waited for could never arrive. The unknown attempt keeps its full
       // reservation in the ledger (budget windows stay conservative) and the same task is never replayed.
+      // The one gateway retry of an assignment ignores the block its own first attempt just raised (ignoreTaskId).
       if(event.kind==='fleet-model-ambiguous-billing'&&entries.get(model)?.billingTier!=='free-allowance'&&
-        !(Number.isFinite(event.created)&&event.created<=now()-AMBIGUOUS_BILLING_COOLDOWN_MS))return 'MODEL_RECONCILIATION_REQUIRED';
+        !(Number.isFinite(event.created)&&event.created<=now()-AMBIGUOUS_BILLING_COOLDOWN_MS)&&
+        !(ignoreTaskId!==null&&event.detail.taskId===ignoreTaskId)&&!walletCleared(event.detail.taskId))return 'MODEL_RECONCILIATION_REQUIRED';
       if(event.kind==='fleet-model-circuit-open') {
         // The original structured-request HTTP400 remains recorded. Only this
         // separately documented minimal protocol gets a one-shot candidate.
@@ -216,9 +234,10 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
     target.reviewStatus='complete';target.reviewerModel=reviewer.model;target.reviewTaskId=reviewer.taskId;target.peerReviewDecision=review.decision;
     if(review.decision!=='pass'&&target.status==='complete'){target.status='needs-human';target.code='PEER_REVIEW_REVISION_REQUIRED';}
   }
-  async function invoke(assignment,row,{target=null,closing=false,repairNote=null}={}) {
+  let gatewayRetries=0,walletReads=0;
+  async function invoke(assignment,row,{target=null,closing=false,repairNote=null,retryOf=null,noReconcile=false}={}) {
     const entry=entries.get(assignment.model),price=entry?priceOf(entry):null;
-    let response=null,rawArtifact=null,lease=null,dispatched=false,heartbeat=null,migrationAttemptId=null;
+    let response=null,rawArtifact=null,lease=null,dispatched=false,heartbeat=null,migrationAttemptId=null,attemptId=null,dispatchedAt=null;
     const freeDecision=assignment.model===FREE_DREX_DECISION_MODEL;
     // Verified paid routes stream with usage, bounded at 120 s. Non-streamed paid requests are bounded at 70 s (long
     // non-streamed calls have also returned gateway 502s at about 75 s), and a call cut at that bound leaves its cost
@@ -240,7 +259,7 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
     const task={schemaVersion:1,id:row.taskId,workflowId,maxAttempts:2,role:assignment.role,
       actorId:closing?'fleet-review-'+hash(assignment.model).slice(0,16)+'-'+hash(target.taskId).slice(0,8):'fleet-'+hash(assignment.model).slice(0,24),
       sourceRevision,datasetRevision:FLEET_PROTOCOL,candidateHash:hash(planBinding),policyVersion:freeDecision?FREE_DREX_DECISION_PROTOCOL:FLEET_PROTOCOL,
-      inputHashes:[...new Set([inputHash,contextArtifact.hash,...(freeDecision&&migrationEvidence?[migrationEvidence.evidenceHash]:[])])],stage:freeDecision?'fleet-decision-route-primary':closing?'fleet-closing-review':repairNote?'fleet-primary-repair':'fleet-primary',
+      inputHashes:[...new Set([inputHash,contextArtifact.hash,...(freeDecision&&migrationEvidence?[migrationEvidence.evidenceHash]:[])])],stage:freeDecision?'fleet-decision-route-primary':closing?(retryOf?'fleet-closing-review-retry':'fleet-closing-review'):repairNote?'fleet-primary-repair':retryOf?'fleet-primary-retry':'fleet-primary',
       ...(repairNote?{priorFindings:[repairNote]}:{}),artifacts:[contextArtifact.hash,...(freeDecision&&migrationEvidence?[migrationEvidence.evidenceHash]:[])],
       constraints:{maxAttempts:2,maxRuntimeMs:requestRuntimeMs,maxOutputTokens:requestOutputTokens,sourceHashes:[inputHash],
         ...(['typed-decision','plain-classification'].includes(assignment.contributionKind)?{}:{requireMetricClaims:true,...(target?{reviewTaskId:target.taskId}:{})})}};
@@ -281,9 +300,18 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
     if(!entry||!price){row.code='PRICING_UNKNOWN';return;}
     if(entry.billingTier==='free-allowance'&&allowanceLegacyFailure){row.code=allowanceLegacyFailure;return;}
     if(providerBlocked){row.code=providerBlocked;return;}
-    const circuit=circuitReason(assignment.model);if(circuit){row.code=circuit;return;}
+    const circuit=circuitReason(assignment.model,{ignoreTaskId:retryOf?.taskId??null});if(circuit){row.code=circuit;return;}
     if(providerCooldown||(freeCooldown&&entry.billingTier==='free-allowance')){row.code='RATE_LIMIT_COOLDOWN';return;}
-    const denied=budgetCheck(store,workflowId,price.contextTokens*price.maxRate/1e6,actualLimits,now());
+    const reservationUsd=price.contextTokens*price.maxRate/1e6;
+    let denied=budgetCheck(store,workflowId,reservationUsd,actualLimits,now());
+    // Before refusing on budget, let the wallet window lower its own aged unknown holds. No task exists and no lease is
+    // held here; the hook can only lower holds, and store.reserve checks every cap again by itself.
+    if(denied==='BUDGET_LIMIT'&&reservationUsd>0&&reconcileHolds&&!noReconcile&&walletReads<3){
+      let outcome=null;
+      try{outcome=await reconcileHolds({reason:'budget-refusal',notAfter:deadline-requestRuntimeMs,signal:fleetSignal});}catch{outcome=null;}
+      if(outcome?.read===true)walletReads++;
+      if(outcome?.lowered>0)denied=budgetCheck(store,workflowId,reservationUsd,actualLimits,now());
+    }
     if(denied){row.code=denied;row.deferred=true;return;}
     const priorDispatch=store.events().filter(e=>e.kind==='fleet-dispatched').at(-1)?.created;
     const pacingDelay=priorDispatch==null||minimumDispatchIntervalMs===0?0:Math.max(0,priorDispatch+minimumDispatchIntervalMs-now());
@@ -317,7 +345,7 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
               if(!qualified)store.event(task.id,'plain-protocol-probe-dispatched',{attemptId:id,model:assignment.model,protocol:PLAIN_CLASSIFIER_PROTOCOL,planHash});
             }
           }});
-          migrationAttemptId=freeDecision?id:null;
+          migrationAttemptId=freeDecision?id:null;attemptId=id;dispatchedAt=now();
           dispatched=true;row.attempted=true;store.event(task.id,'fleet-dispatched',{model:assignment.model,planHash,requestProtocol:freeDecision?FREE_DREX_DECISION_PROTOCOL:isPlainClassifier(assignment.model)?PLAIN_CLASSIFIER_PROTOCOL:null});await checkpoint({phase:'dispatched',taskId:task.id,model:assignment.model});
         },
         onUsage:async(id,usage)=>{store.settle(id,'fleet-worker',lease.fence,usage);await checkpoint({phase:'settled',taskId:task.id,model:assignment.model});},
@@ -351,6 +379,9 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
       else if(isPlainClassifier(assignment.model))store.event(task.id,'plain-protocol-qualified',{model:assignment.model,protocol:PLAIN_CLASSIFIER_PROTOCOL,resultHash:row.resultHash});
       if(!closing)pending.push(row);
     }catch(error){
+      // A fast, complete 502/503/504 with nothing about usage in its body. It never lowers the hold and never lifts
+      // a block; it is recorded so one new attempt may follow and so the wallet rule may treat the hold as 'rejected'.
+      const elapsedMs=dispatchedAt===null?null:now()-dispatchedAt,rejection=classifyGatewayFailure(error,{elapsedMs});
       row.code=error.code||'FLEET_REVIEW_FAILED';row.status='failed';row.primaryValidated=false;row.errorDetails=error.errorDetails||null;
       row.rawResponseHash=rawArtifact?.hash||null;
       if(['FLEET_RUNTIME_LIMIT','ALLOWANCE_DESIGN_CAPACITY_RESERVED'].includes(row.code)&&!dispatched){row.status=row.code==='ALLOWANCE_DESIGN_CAPACITY_RESERVED'?'deferred':'blocked';row.deferred=true;}
@@ -361,6 +392,8 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
       else if([400,403].includes(error.status)||['MODEL_MISMATCH','MODEL_UNAVAILABLE','PRICING_UNKNOWN'].includes(row.code))store?.event(null,'fleet-model-circuit-open',{model:assignment.model,code:row.code,status:error.status||null,requestProtocol:freeDecision?FREE_DREX_DECISION_PROTOCOL:isPlainClassifier(assignment.model)?PLAIN_CLASSIFIER_PROTOCOL:null});
       if(freeDecision&&dispatched)store?.event(task.id,'decision-route-failed',{model:assignment.model,protocol:FREE_DREX_DECISION_PROTOCOL,code:row.code,status:error.status||null});
       if(error.status===429){if(error.quotaScope==='free-allowance')freeCooldown=true;else providerCooldown=true;store?.event(null,'fleet-quota-cooldown',{scope:freeCooldown?'free-allowance':'provider',notBefore:now()+Math.max(60000,error.retryAfterMs||0)});}
+      if(store&&dispatched&&rejection.rejected)store.event(task.id,'gateway-rejection',{attemptId,model:assignment.model,status:rejection.status,elapsedMs,
+        bodyStatus:error.errorDetails.bodyStatus,retryAfterMs:rejection.retryAfterMs,retryable:rejection.retryable,notBefore:rejection.retryable?now()+rejection.waitMs:null});
       if(store&&store.ledger(task.id).unknownBillingRequests)store.event(null,'fleet-model-ambiguous-billing',{model:assignment.model,taskId:task.id});
     }finally{
       if(heartbeat!==null)cancelHeartbeat(heartbeat);
@@ -368,22 +401,58 @@ export async function runModelFleet({store,catalog=MODEL_CATALOG,evaluationHash,
       await checkpoint({phase:'fleet-task-finished',taskId:task.id,model:assignment.model});
     }
   }
-  for(const assignment of all){
-    const row=baseRow(assignment);agents.push(row);await invoke(assignment,row,{target:deferPrimaryPeerReview?null:reviewTarget(assignment)});
+  // One new attempt after a fast gateway rejection. The first attempt stays 'unknown' at its whole reservation; the retry
+  // is a different task with its own lease, fence and full reservation, admitted only if every cap fits both. The wait
+  // honours Retry-After, is made with no lease held, and the decision is read from the stored event, so it survives a
+  // restart. Returns true when the assignment used (or was refused) its gateway retry: it then gets no format repair.
+  async function withGatewayRetry(assignment,row,opts,list,suffix) {
+    await invoke(assignment,row,opts);
+    if(!(gatewayRetryLimit>0&&store&&row.status==='failed'&&row.attempted&&!['typed-decision','plain-classification'].includes(assignment.contributionKind)))return false;
+    const rejection=store.events(row.taskId).find(e=>e.kind==='gateway-rejection')?.detail,retryId=taskId(assignment,suffix),stored=!!store.getTask(retryId);
+    if(!rejection?.retryable||!(stored||gatewayRetries<gatewayRetryLimit))return false;
+    if(!stored){
+      gatewayRetries++;
+      const delay=Math.max(0,rejection.notBefore-now());
+      if(timeout.aborted||now()+delay+120000>deadline){row.retryCode='FLEET_RUNTIME_LIMIT';return true;}
+      try{if(delay)await waitImpl(delay,{signal:fleetSignal});}catch{row.retryCode='CANCELLED';return true;}
+    }
+    const retry=baseRow(assignment);retry.taskId=retryId;
+    await invoke(assignment,retry,{...opts,retryOf:row});
+    if(retry.primaryValidated){retry.gatewayRetryOf={taskId:row.taskId,code:'UPSTREAM_HTTP',httpStatus:rejection.status};list[list.indexOf(row)]=retry;}
+    else row.retryCode=retry.code||'RETRY_NOT_VALIDATED';
+    return true;
+  }
+  async function primary(assignment,row,extra={}) {
+    if(await withGatewayRetry(assignment,row,{target:deferPrimaryPeerReview?null:reviewTarget(assignment),...extra},agents,'retry'))return;
     if(row.status==='failed'&&Object.hasOwn(REPAIR_NOTES,row.code)&&row.attempted&&!row.unknownBillingRequests&&
       !['typed-decision','plain-classification'].includes(assignment.contributionKind)&&!circuitFor(assignment.model)) {
       const repair=baseRow(assignment);repair.taskId=taskId(assignment,'repair');
-      await invoke(assignment,repair,{target:deferPrimaryPeerReview?null:reviewTarget(assignment),repairNote:REPAIR_NOTES[row.code]});
+      await invoke(assignment,repair,{target:deferPrimaryPeerReview?null:reviewTarget(assignment),repairNote:REPAIR_NOTES[row.code],...extra});
       if(repair.primaryValidated){repair.repairOf={taskId:row.taskId,code:row.code};agents[agents.indexOf(row)]=repair;}
       else row.repairCode=repair.code||'REPAIR_NOT_VALIDATED';
     }
   }
+  // Rows refused on budget get one more chance just before the CEO: by then the holds that blocked them have aged and
+  // the wallet may bound them. Each such row is handled once more; the CEO still runs last and sees the results.
+  let secondPassDone=false;
+  async function secondPass() {
+    if(secondPassDone||!reconcileHolds||!store)return;secondPassDone=true;
+    const refused=agents.filter(row=>row.code==='BUDGET_LIMIT'&&row.deferred&&!row.attempted&&!store.getTask(row.taskId));
+    if(!refused.length)return;
+    try{await reconcileHolds({reason:'second-pass',notAfter:deadline-120000,signal:fleetSignal});}catch{}
+    for(const row of refused){row.code=null;delete row.deferred;await primary(all.find(a=>a.model===row.model),row,{noReconcile:true});}
+  }
+  for(const assignment of all){
+    if(assignment.role==='ceo')await secondPass();
+    const row=baseRow(assignment);agents.push(row);await primary(assignment,row);
+  }
+  await secondPass();
   for(const target of pending.filter(row=>row.reviewStatus==='pending')){
     const reviewer=agents.find(row=>row.primaryValidated&&row.mayReview&&row.model!==target.model&&row.family!==target.family&&!circuitFor(row.model));
     if(!reviewer){target.reviewStatus='blocked';target.reviewCode='NO_QUALIFIED_DISTINCT_REVIEWER';continue;}
     const assignment={...reviewer,role:'critique',team:'independent closing review',task:'Challenge the exact earlier contribution against its deterministic numeric evidence. An advisory approval cannot override failed checks.'};
     const closing=baseRow(assignment);closing.taskId=taskId(assignment,'review-'+hash(target.taskId).slice(0,16));closingReviews.push(closing);
-    await invoke(assignment,closing,{target,closing:true});
+    await withGatewayRetry(assignment,closing,{target,closing:true},closingReviews,'review-'+hash(target.taskId).slice(0,16)+'-retry');
     if(target.reviewStatus==='pending'){target.reviewStatus='blocked';target.reviewCode=closing.code||'PEER_REVIEW_INCOMPLETE';}
   }
   const ledger=store?store.ledger():{requests:null,reportedUsd:null,reservedUsd:null,unknownBillingRequests:null};

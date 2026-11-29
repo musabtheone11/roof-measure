@@ -17,6 +17,7 @@ import {reviewDesignConcepts,DESIGN_REVIEW_MODEL} from './design-review.mjs';
 import {pruneDesignImageCache} from './design-cache.mjs';
 import {buildCaseWorkPlan,runCaseWorkQueue} from './case-work-queue.mjs';
 import {buildCloudCaseWorkPackets} from './case-work-packets.mjs';
+import {readWallet,openWalletWindow} from './wallet-evidence.mjs';
 
 export const CLOUD_PROTOCOL='cloud-evaluation-v1';
 export const ALLOWANCE_QUALIFICATION_MODELS=Object.freeze(['free/gpt-6-luna','free/qwen-3.8-max','free/minimax-m3.1-flash']);
@@ -60,10 +61,15 @@ function directoryZip(directory) {
 export async function runCloudCycle({stateDir,outputDir,seed,count=12,sourceRevision,apiKey=process.env.APINEX_API_KEY,paidAllowed=false,browserStatus='not-run',
   casesRunner=runCloudCases,requestRole=requestOrganizationRole,checkpoint=async()=>{},now=Date.now,
   fleetMode=false,fleetRunner=runModelFleet,catalogAuditor=auditModelCatalog,
-  designMode=false,designRunner=runDesignFleet,designReviewer=reviewDesignConcepts,allowanceQualification=false,allowanceRoster=false,allowanceWork=false,allowanceRecovery=false,caseWorkRunner=runCaseWorkQueue,casePacketBuilder=buildCloudCaseWorkPackets,casePlanBuilder=buildCaseWorkPlan,calculateAllowance=false,maxCaseWorkItems=8,monitorOnly=false,caseWorkRequestLimit=48}={}) {
+  designMode=false,designRunner=runDesignFleet,designReviewer=reviewDesignConcepts,allowanceQualification=false,allowanceRoster=false,allowanceWork=false,allowanceRecovery=false,caseWorkRunner=runCaseWorkQueue,casePacketBuilder=buildCloudCaseWorkPackets,casePlanBuilder=buildCaseWorkPlan,calculateAllowance=false,maxCaseWorkItems=8,monitorOnly=false,caseWorkRequestLimit=48,
+  gatewayRetryLimit=0,walletReader=null,walletWait}={}) {
   if(!stateDir||!outputDir||!sourceRevision||!Number.isSafeInteger(seed))throw new Error('Explicit cloud state/output/seed/revision required');
   if(!Number.isInteger(maxCaseWorkItems)||maxCaseWorkItems<1||maxCaseWorkItems>8)throw new Error('Case-work item limit must be 1..8');
   if(typeof monitorOnly!=='boolean'||!Number.isInteger(caseWorkRequestLimit)||caseWorkRequestLimit<0||caseWorkRequestLimit>48)throw new Error('Monitor flag and case-work request limit must be bounded');
+  // Both are off unless the caller switches them on (the CLI block below does): one retry after a fast gateway rejection,
+  // and lowering of this run's own unknown holds with wallet evidence.
+  if(!Number.isInteger(gatewayRetryLimit)||gatewayRetryLimit<0||gatewayRetryLimit>6)throw new Error('Gateway retry limit must be 0..6');
+  if(walletReader!==null&&typeof walletReader!=='function')throw new Error('The wallet reader must be a function or null');
   if(monitorOnly){allowanceQualification=false;allowanceRoster=false;allowanceWork=false;allowanceRecovery=false;fleetMode=false;designMode=false;}
   const allowanceOnly=allowanceQualification||allowanceRoster||allowanceWork||allowanceRecovery,allowanceRequestLimit=allowanceRoster||allowanceWork?48:6;
   if(allowanceOnly){fleetMode=!allowanceWork;designMode=false;}
@@ -90,7 +96,7 @@ export async function runCloudCycle({stateDir,outputDir,seed,count=12,sourceRevi
     generatorSourceSha256:generated.generatorSourceSha256,engineSourceHashes:generated.engineSourceHashes,
     metricsHash:digest(generated.metrics),verificationPolicyHash:digest(generated.policy||{})};
   const evaluationHash=digest(identity),workflowId=`cloud-${evaluationHash.slice(0,32)}`;
-  let store;const reviews=[];let stateWarning=null,fleet=null,caseWork=null;
+  let store;const reviews=[];let stateWarning=null,fleet=null,caseWork=null,wallet=null;
   try {store=new OrgStore(stateDir,{now});}catch(error){if(paidAllowed&&apiKey)throw error;stateWarning='Prior state is unreadable; deterministic reports continue without resetting paid history';}
   try {
     store?.recover();store?.setControl('running');
@@ -135,18 +141,24 @@ export async function runCloudCycle({stateDir,outputDir,seed,count=12,sourceRevi
       }
     } else if(fleetMode) {
       const catalogAudit=paidAllowed&&apiKey?await catalogAuditor():null;
+      // The wallet window opens before the first paid dispatch. Only attempts dispatched after its stored baseline can
+      // be lowered, by this process only; a failed baseline read leaves every hold exactly as before.
+      if(walletReader&&paidAllowed&&apiKey&&store&&!allowanceOnly)
+        wallet=await openWalletWindow({store,read:options=>walletReader({...options,apiKey}),...(walletWait?{wait:walletWait}:{}),checkpoint});
       fleet=await fleetRunner({store,evaluationHash,sourceRevision,inputHash:inputArtifact.hash,
         developmentContext:{...contextBase,metrics:developmentMetrics,pdfReview:{checked:developmentPDFs.length,failed:developmentPDFs.filter(p=>!p.ok).length},developmentCases:development,...(allowanceRecovery?{qualificationQuestion:'Review only the single supplied development counterexample. Verify one diagnostic finding or draft one concise provisional-report note using your assigned role. Return the shortest complete contract, at most one finding and a short summary. Do not invent UI controls, create artifacts, or analyze absent cases.'}:{})},
         aggregateContext:contextBase,paidAllowed,apiKey,requestRole,checkpoint,now,catalogAudit,calculateAllowance,
         allowanceReserveUnits:designMode?5000000:0,
+        ...(gatewayRetryLimit>0?{gatewayRetryLimit}:{}),...(wallet?{reconcileHolds:request=>wallet.reconcile(request)}:{}),
         ...(allowanceOnly?{selectedModelIds:[...(allowanceRecovery?ALLOWANCE_RECOVERY_MODELS:allowanceRoster?ALLOWANCE_ROSTER_MODELS:ALLOWANCE_QUALIFICATION_MODELS)]}:{}),
         ...(allowanceRoster?{runtimeMs:60*60000}:{}),
         ...(allowanceRecovery?{preserveCatalogRoles:true,deferPrimaryPeerReview:true,runtimeMs:15*60000}:{}),
         limits:allowanceOnly?{requestLimit:allowanceRequestLimit,maxUsd:0}:{requestLimit:designMode?57:64}});
       if(designMode) {
         const workflowId='fleet-'+fleet.planHash.slice(0,32);
+        if(wallet)await wallet.reconcile({reason:'after-text'}); // frees the room the image phase and its review need
         const design=await designRunner({store,evaluationHash,sourceRevision,inputHash:inputArtifact.hash,
-          paidAllowed,apiKey,checkpoint,outputDir,now,workflowId});
+          paidAllowed,apiKey,checkpoint,outputDir,now,workflowId,...(gatewayRetryLimit>0?{gatewayRetryLimit}:{})});
         const designReview=await designReviewer({store,designFleet:design,evaluationHash,sourceRevision,inputHash:inputArtifact.hash,
           paidAllowed,apiKey,checkpoint,outputDir,now,workflowId});
         writeFileSync(join(outputDir,'design-review.json'),JSON.stringify(designReview,null,2));
@@ -218,6 +230,9 @@ export async function runCloudCycle({stateDir,outputDir,seed,count=12,sourceRevi
         reviews.push({taskId:id,role,model,status:'failed',code,httpStatus:error.status||null,...result});
       }finally {if(!settled)store.recover();}
     }
+    // Close the wallet window before the totals are read, so cycle.json already shows the lowered holds and the store
+    // total can never drop below a figure a retained report has published.
+    if(wallet)await wallet.close();
     const ledger=store?store.ledger():{requests:null,reportedUsd:null,reservedUsd:null,unknownBillingRequests:null};
     const allowanceLedger=store?.allowanceLedger();
     // This private aggregate omits attempt-level provider balances/snapshots.
@@ -239,7 +254,8 @@ export async function runCloudCycle({stateDir,outputDir,seed,count=12,sourceRevi
       decision:monitoringDecision(generated.metrics,reviews,pdfReview,browserStatus,fleet),
       allowance,
       budget:{requestLimit:monitorOnly?0:allowanceWork?caseWorkRequestLimit:allowanceOnly?allowanceRequestLimit:fleet?.budget?.requestLimit??2,maxUsd:monitorOnly||allowanceOnly?0:fleet?.budget?.maxUsd??AUTHORIZED_BUDGET.maxUsd,dayUsd:AUTHORIZED_BUDGET.dayUsd,weekUsd:20,monthUsd:80,
-        totalRequests:ledger.requests,reportedUsd:ledger.reportedUsd,committedUsd:ledger.reservedUsd,unknownBillingRequests:ledger.unknownBillingRequests},
+        totalRequests:ledger.requests,reportedUsd:ledger.reportedUsd,committedUsd:ledger.reservedUsd,unknownBillingRequests:ledger.unknownBillingRequests,
+        ...(wallet?{walletReconciliation:wallet.summary()}:{})},
       windowsDownloadsRequired:false,scope:monitorOnly?'Deterministic generated-case monitoring only: actual tracer, independent analytic comparison and PDF readback; no model inference, engineering proposal, field accuracy evidence or production release.':allowanceRecovery?'Three targeted subscription recovery candidates using one existing development counterexample; retained 23-model qualification, full-service and case-work journals remain separate. No fabricated role output, field accuracy or production approval.':allowanceWork?'Distinct development-case investigations by previously qualified subscription models; answers remain proposals pending independent review and tested code changes. No image generation, paid inference, field accuracy evidence or production approval.':allowanceRoster?`All ${ALLOWANCE_ROSTER_MODELS.length} verified free-allowance text models selected; bounded allowance roster run with no image generation, paid-model review or full-service catalog coverage claim. Synthetic cases are not real-property accuracy evidence.`:allowanceQualification?'Three selected free models only: bounded allowance qualification; no image generation, paid-model review or all-catalog coverage claim. Synthetic cases are not real-property accuracy evidence.':'Cloud-generated monitoring; synthetic cases are not real-property accuracy evidence'};
     if(monitorOnly)report.decision={...report.decision,status:'review-required',reasons:[...new Set([...report.decision.reasons,'DETERMINISTIC_MONITOR_NO_INFERENCE'])]};
     if(caseWork)report.decision={...report.decision,status:'review-required',reasons:[...new Set([...report.decision.reasons,'CASE_WORK_IS_ADVISORY_NO_IMPLEMENTED_FIX'])]};
@@ -259,10 +275,11 @@ if(process.argv[1]===fileURLToPath(import.meta.url)) {
   runCloudCycle({stateDir:arg('--state','.devcache/cloud-state'),outputDir:arg('--output','.devcache/cloud-output'),
     count:Number(arg('--count','12')),seed,sourceRevision,browserStatus:process.env.ROOF_CLOUD_BROWSER_STATUS==='success'?'passed':'not-run',paidAllowed:process.env.ROOF_CLOUD_PAID_ALLOWED==='true',apiKey:process.env.ROOF_CLOUD_PAID_ALLOWED==='true'?process.env.APINEX_API_KEY:null,
     ...cloudModelProfile(process.env.ROOF_CLOUD_MODEL_MODE),calculateAllowance:process.env.ROOF_CLOUD_CALCULATE_ALLOWANCE==='true',maxCaseWorkItems:Number(arg('--work-items','8')),caseWorkRequestLimit:Number(arg('--work-request-limit','48')),
+    gatewayRetryLimit:6,walletReader:readWallet,
     checkpoint:async event=>{if(event.model&&event.phase)console.log(JSON.stringify({event:'model-task',phase:event.phase,model:event.model}));}}).then(r=>{
       console.log(JSON.stringify({status:r.decision.status,metrics:r.metrics,reviews:r.reviews.map(x=>({role:x.role,status:x.status})),caseWork:r.caseWork?{counts:r.caseWork.counts,models:r.caseWork.models}:null,budget:r.budget}));
       if(process.env.GITHUB_STEP_SUMMARY)writeFileSync(process.env.GITHUB_STEP_SUMMARY,
-        `# Roof cloud evaluation\n\nDecision: **${r.decision.status}**\n\nGenerated reports: ${r.metrics.generatedCustomerPDFs}; numerical diagnostic passes: ${r.metrics.diagnosticPasses}/${r.metrics.attempted}; PDF failures: ${r.pdfReview.failed}.\n\nModel review: ${r.reviews.map(x=>x.role+'='+x.status).join(', ')}.\n\n${r.caseWork?`Engineering work: ${r.caseWork.counts.workItems} distinct questions; ${r.caseWork.counts.uniqueModels} models used; ${r.caseWork.counts.validatedTasks} validated stage outputs; ${r.caseWork.counts.independentlyReviewed} independent reviews; 0 implemented fixes. See case-work.json in the report artifact.\n\n`:''}Reported cumulative debit: ${r.budget.reportedUsd==null?'unknown':'$'+r.budget.reportedUsd}; unknown billing requests: ${r.budget.unknownBillingRequests}.\n\nDownload the report artifact attached to this run, extract it and open index.html or the individual PDFs.\n\nSynthetic monitoring only. No field accuracy certification or code promotion. Windows Downloads are not required.\n`,{flag:'a'});
+        `# Roof cloud evaluation\n\nDecision: **${r.decision.status}**\n\nGenerated reports: ${r.metrics.generatedCustomerPDFs}; numerical diagnostic passes: ${r.metrics.diagnosticPasses}/${r.metrics.attempted}; PDF failures: ${r.pdfReview.failed}.\n\nModel review: ${r.reviews.map(x=>x.role+'='+x.status).join(', ')}.\n\n${r.caseWork?`Engineering work: ${r.caseWork.counts.workItems} distinct questions; ${r.caseWork.counts.uniqueModels} models used; ${r.caseWork.counts.validatedTasks} validated stage outputs; ${r.caseWork.counts.independentlyReviewed} independent reviews; 0 implemented fixes. See case-work.json in the report artifact.\n\n`:''}Reported cumulative debit: ${r.budget.reportedUsd==null?'unknown':'$'+r.budget.reportedUsd}; unknown billing requests: ${r.budget.unknownBillingRequests}.\n\n${r.budget.walletReconciliation?`Wallet evidence: ${r.budget.walletReconciliation.status}; holds lowered by $${r.budget.walletReconciliation.loweredUsd.toFixed(6)} in ${r.budget.walletReconciliation.reconciliations} reconciliation(s)${r.budget.walletReconciliation.refusedCodes.length?'; refused: '+r.budget.walletReconciliation.refusedCodes.join(', '):''}.\n\n`:''}Download the report artifact attached to this run, extract it and open index.html or the individual PDFs.\n\nSynthetic monitoring only. No field accuracy certification or code promotion. Windows Downloads are not required.\n`,{flag:'a'});
     })
     .catch(error=>{console.error(error.message);process.exitCode=1;});
 }
