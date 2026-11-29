@@ -22,7 +22,10 @@ flowchart LR
 
 ## What runs automatically
 
-- **Every five minutes**, `roof-monitor.yml` checks the last recorded numerical batch. It starts a batch of 30 when 30 minutes have elapsed since the last full batch started. An incomplete or failed run has a 15-minute cooldown. This targets 60 synthetic reports per hour with several opportunities to start an overdue batch. The verifier compares the tracer's measurements against independently calculated references and checks the resulting PDF. Report bundles are retained for seven days.
+- **Every five minutes**, `roof-monitor.yml` checks the last recorded numerical batch. The target is 100 synthetic reports per hour.
+  - It starts a batch once 20 minutes have passed since the last full batch started. An incomplete or failed run has a 15-minute cooldown.
+  - Each batch is sized from the time since the last batch started, at 100 reports per hour of elapsed time, bounded to 34–100. If GitHub runs the schedule late, the next batch makes up the gap, but never more than one hour's worth.
+  - A 30-report batch generates in about 18 s in Actions, so a 100-report batch takes about a minute. The verifier compares the tracer's measurements against independently calculated references and checks the resulting PDF. Report bundles are retained for seven days.
 - **Every six hours at 00:07, 06:07, 12:07 and 18:07 UTC:** `roof-cloud.yml` assigns at most two development questions to qualified APINEX authors and independent critics, with at most four new model requests. The weekly Sunday 04:17 UTC model qualification remains separate. Existing provider, concurrency, runtime and allowance limits remain authoritative; the paid wallet cap stays $20 per rolling week.
 - **While a batch runs:** a separate observer polls actual Actions steps every 45 seconds, publishing bounded, sanitized progress without model text, credentials or account data. The visible board refreshes once a minute. Grouped steps have unknown individual counts until final evidence exists.
 

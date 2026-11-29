@@ -88,7 +88,7 @@ try {
   assert.equal(await production.locator('#production-review').innerText(),'14');
   assert.equal(await production.locator('#production-completed').getAttribute('datetime'),productionBatch.generatedAt);
   assert.equal(await production.locator('#production-cadence').getAttribute('data-state'),'overdue');
-  assert.match(await production.locator('#production-summary').innerText(),/60 reports\/hour[\s\S]*Target only/);
+  assert.match(await production.locator('#production-summary').innerText(),/100 reports\/hour[\s\S]*Target only/);
   const activeNumeric=pipeline({workflow:'roof-monitor.yml'});
   await refresh(production,{status:200,body:activeNumeric});
   assert.equal(await production.locator('#production-cadence').getAttribute('data-state'),'active');

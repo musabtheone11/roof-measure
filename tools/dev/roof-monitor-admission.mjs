@@ -4,14 +4,23 @@ import {fileURLToPath} from 'node:url';
 
 export const MONITOR_REPOSITORY='musabtheone11/roof-measure';
 export const MONITOR_JOURNAL_URL=`https://api.github.com/repos/${MONITOR_REPOSITORY}/contents/latest-monitor.json?ref=roof-cloud-status`;
-export const COMPLETE_COOLDOWN_MS=30*60*1000;
+export const COMPLETE_COOLDOWN_MS=20*60*1000;
 export const FAILED_COOLDOWN_MS=15*60*1000;
+// 100 synthetic reports per hour. GitHub fires this schedule far less often than every 5 minutes, so each batch is
+// sized from the time since the last batch started (100 per hour of elapsed time), bounded to 34..100: a missed slot is
+// made up, but never more than one hour's worth. 100 reports take about a minute to generate.
+export const TARGET_REPORTS_PER_HOUR=100;
+export const MIN_BATCH=34,MAX_BATCH=100,DEFAULT_BATCH=34;
+export function batchSize(elapsedMs){
+  if(!Number.isFinite(elapsedMs)||elapsedMs<0)return DEFAULT_BATCH;
+  return Math.min(MAX_BATCH,Math.max(MIN_BATCH,Math.round(TARGET_REPORTS_PER_HOUR*elapsedMs/3600000)));
+}
 const MAX_RESPONSE=128*1024,MAX_JOURNAL=64*1024;
 const SHA=/^[a-f0-9]{40}$/;
 const RESULTS=new Set(['success','failure','cancelled','skipped','unknown']);
 const fail=(code,message)=>{throw Object.assign(new Error(message),{code});};
 const object=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
-const count=v=>Number.isSafeInteger(v)&&v>=0&&v<=48;
+const count=v=>Number.isSafeInteger(v)&&v>=0&&v<=MAX_BATCH;
 function timestamp(value){
   if(typeof value!=='string'||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{3})?Z$/.test(value))fail('MONITOR_JOURNAL_INVALID','An exact UTC timestamp is required');
   const ms=Date.parse(value);
@@ -57,7 +66,7 @@ function decodeJournal(envelope){
 export async function evaluateMonitorAdmission({env=process.env,fetchImpl=fetch,now=Date.now}={}){
   const closed=reason=>({run:false,reason});
   if(env.GITHUB_REPOSITORY!==MONITOR_REPOSITORY)return closed('MONITOR_REPOSITORY_MISMATCH');
-  if(['push','workflow_dispatch'].includes(env.GITHUB_EVENT_NAME))return {run:true,reason:'EXPLICIT_MONITOR_TRIGGER'};
+  if(['push','workflow_dispatch'].includes(env.GITHUB_EVENT_NAME))return {run:true,reason:'EXPLICIT_MONITOR_TRIGGER',count:DEFAULT_BATCH};
   if(env.GITHUB_EVENT_NAME!=='schedule')return closed('MONITOR_TRIGGER_UNSUPPORTED');
   if(env.GITHUB_REF!=='refs/heads/main')return closed('MONITOR_SCHEDULE_DEFAULT_BRANCH_ONLY');
   if(env.GITHUB_ACTIONS!=='true'||env.GITHUB_SERVER_URL&&env.GITHUB_SERVER_URL!=='https://github.com'||env.GITHUB_API_URL&&env.GITHUB_API_URL!=='https://api.github.com')return closed('MONITOR_HOST_CONTEXT_INVALID');
@@ -65,7 +74,7 @@ export async function evaluateMonitorAdmission({env=process.env,fetchImpl=fetch,
   if(typeof token!=='string'||!token.trim())return closed('MONITOR_READ_AUTH_REQUIRED');
   try{
     const response=await fetchImpl(MONITOR_JOURNAL_URL,{method:'GET',redirect:'error',signal:AbortSignal.timeout(20000),headers:{Authorization:`Bearer ${token}`,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}});
-    if(response.status===404)return {run:true,reason:'MONITOR_JOURNAL_BOOTSTRAP'};
+    if(response.status===404)return {run:true,reason:'MONITOR_JOURNAL_BOOTSTRAP',count:DEFAULT_BATCH};
     if(!response.ok)return closed('MONITOR_JOURNAL_HTTP_'+response.status);
     const declared=Number(response.headers?.get?.('content-length'));
     if(Number.isFinite(declared)&&declared>MAX_RESPONSE)return closed('MONITOR_JOURNAL_RESPONSE_LIMIT');
@@ -73,15 +82,18 @@ export async function evaluateMonitorAdmission({env=process.env,fetchImpl=fetch,
     let envelope;try{envelope=JSON.parse(text);}catch{return closed('MONITOR_JOURNAL_INVALID');}
     const prior=validateMonitorJournal(decodeJournal(envelope),{now});
     const elapsedMs=now()-prior.startedAt,cooldownMs=prior.complete?COMPLETE_COOLDOWN_MS:FAILED_COOLDOWN_MS;
-    return {run:elapsedMs>=cooldownMs,reason:elapsedMs>=cooldownMs?'MONITOR_BATCH_DUE':prior.complete?'MONITOR_COMPLETE_COOLDOWN':'MONITOR_FAILURE_COOLDOWN',
-      referenceRunId:prior.runId,cooldownMs,elapsedMs,nextEligibleAt:new Date(prior.startedAt+cooldownMs).toISOString()};
+    const due=elapsedMs>=cooldownMs;
+    return {run:due,reason:due?'MONITOR_BATCH_DUE':prior.complete?'MONITOR_COMPLETE_COOLDOWN':'MONITOR_FAILURE_COOLDOWN',
+      ...(due?{count:batchSize(elapsedMs)}:{}),referenceRunId:prior.runId,cooldownMs,elapsedMs,nextEligibleAt:new Date(prior.startedAt+cooldownMs).toISOString()};
   }catch(error){return closed(typeof error.code==='string'&&/^MONITOR_[A-Z_]+$/.test(error.code)?error.code:'MONITOR_JOURNAL_UNAVAILABLE');}
 }
 export async function writeMonitorAdmission(result,{outputPath=process.env.GITHUB_OUTPUT,summaryPath=process.env.GITHUB_STEP_SUMMARY}={}){
   if(!object(result)||typeof result.run!=='boolean'||!/^MONITOR_[A-Z0-9_]+$|^EXPLICIT_MONITOR_TRIGGER$/.test(result.reason||''))fail('MONITOR_OUTPUT_INVALID','Only bounded admission facts may be written');
+  const size=result.run?result.count:0;
+  if(result.run&&!(Number.isSafeInteger(size)&&size>=1&&size<=MAX_BATCH))fail('MONITOR_OUTPUT_INVALID','An admitted batch needs a bounded report count');
   if(!outputPath)fail('MONITOR_OUTPUT_MISSING','GITHUB_OUTPUT is required for the admission job');
-  await appendFile(outputPath,`run=${result.run?'true':'false'}\n`);
-  if(summaryPath)await appendFile(summaryPath,`### Numerical monitor admission\n\nRun batch: **${result.run?'yes':'no'}**. Reason: \`${result.reason}\`.\n\nThis gate makes no model calls and dispatches no workflow. Scheduled cadence is best effort.\n`);
+  await appendFile(outputPath,`run=${result.run?'true':'false'}\ncount=${size}\n`);
+  if(summaryPath)await appendFile(summaryPath,`### Numerical monitor admission\n\nRun batch: **${result.run?`yes, ${size} reports`:'no'}**. Reason: \`${result.reason}\`. Target: ${TARGET_REPORTS_PER_HOUR} reports per hour.\n\nThis gate makes no model calls and dispatches no workflow. Scheduled cadence is best effort.\n`);
 }
 async function main() {
   const result = await evaluateMonitorAdmission();
