@@ -2,6 +2,8 @@
   "name": "roof-measure-runtime",
   "private": true,
   "scripts": {
+    "agents:install": "node tools/dev/install-agent-catalog.mjs",
+    "agents:verify": "node tools/dev/install-agent-catalog.mjs --verify",
     "start": "node --use-env-proxy server/main.mjs",
     "test:runtime": "node --test server/*.test.mjs",
     "start:private-preview": "node --use-env-proxy server/preview.mjs"
