@@ -3,6 +3,7 @@ import { createHash, randomUUID } from 'node:crypto';
 import { constants, openSync, closeSync, readFileSync, writeFileSync, lstatSync, mkdirSync, chmodSync, existsSync, fsyncSync } from 'node:fs';
 import { resolve, join, parse } from 'node:path';
 import {POLICY as ALLOWANCE_CALCULATION_POLICY,validateAllowanceCalculationReservation,calculateDocumentedAllowance} from './allowance-calculation.mjs';
+import {WALLET_POLICY} from './wallet-evidence.mjs';
 
 const HASH = /^[a-f0-9]{64}$/;
 const ID = /^[A-Za-z0-9][A-Za-z0-9_.:-]{0,199}$/;
@@ -26,6 +27,13 @@ const allowanceSnapshot = (value,now) => {
   if(!Number.isSafeInteger(value.observedAt)||value.observedAt<0||value.observedAt>now||now-value.observedAt>60000||
     !Number.isSafeInteger(value.expiresAt)||value.expiresAt<=now||value.expiresAt<=value.observedAt)fail('ALLOWANCE_SNAPSHOT_STALE','Allowance observation must be at most60seconds old and unexpired');
   id(value.periodKey);return value;
+};
+const microUsd = usd => Math.round(usd * 1e6);
+const walletReading = value => {
+  if (!value || typeof value !== 'object' || Array.isArray(value) || typeof value.keyRef !== 'string' || !/^[a-f0-9]{16}$/.test(value.keyRef) ||
+    ['keySpent', 'keyReserved', 'balance', 'reserved', 'readAt'].some(key => !Number.isSafeInteger(value[key]) || value[key] < 0))
+    fail('INVALID_WALLET_READING', 'A wallet reading is a hashed key reference with nonnegative whole micro-dollar figures and a read time');
+  return { keyRef: value.keyRef, keySpent: value.keySpent, keyReserved: value.keyReserved, balance: value.balance, reserved: value.reserved, readAt: value.readAt };
 };
 
 function noSymlinkPath(path) {
@@ -493,6 +501,105 @@ export class OrgStore {
       reportedUsd: rows.reduce((s, a) => s + (a.reported_usd ?? 0), 0),
       unknownBillingRequests: rows.filter(a => a.state === 'dispatched' || a.state === 'unknown').length,
       budgetIncident: this.db.prepare("SELECT value FROM settings WHERE key='budgetIncident'").get().value === 'true', attempts: rows };
+  }
+  // ---- Wallet evidence (wallet-evidence.mjs). Unknown holds may be lowered, never raised, and only for attempts
+  // dispatched after a stored baseline reading. Nothing here takes a lease or changes a task, fence or lease; every
+  // write is one BEGIN IMMEDIATE transaction, the same lock claim, reserve, dispatch and settle use. ----
+  walletDispatched(afterSeq) {
+    const ids = this.db.prepare("SELECT detail FROM events WHERE kind='dispatched' AND seq>? ORDER BY seq").all(afterSeq).map(e => JSON.parse(e.detail).attemptId);
+    const find = this.db.prepare('SELECT * FROM attempts WHERE id=?');
+    return [...new Set(ids.filter(value => typeof value === 'string'))].map(value => find.get(value)).filter(Boolean);
+  }
+  walletSuspended(keyRef) {
+    // One drift suspends its key for 24 h; two within seven days suspend it until a later operator review.
+    const reviewed = this.db.prepare("SELECT coalesce(max(seq),0) AS seq FROM events WHERE kind='fleet-wallet-drift-reviewed'").get().seq;
+    const drifts = this.db.prepare("SELECT detail,created FROM events WHERE kind='fleet-wallet-drift' AND seq>? AND created>?").all(reviewed, this.now() - 7 * 86400000)
+      .filter(e => JSON.parse(e.detail).keyRef === keyRef);
+    return drifts.some(e => e.created > this.now() - 86400000) || drifts.length >= 2;
+  }
+  walletSpan(reading, fallback, inRun) {
+    // Ledger-versus-meter: since the first baseline of this key in the rolling day, the key meter may not have moved by
+    // more than the ledger charges for the attempts dispatched since then. Otherwise the ledger is below real spend.
+    const origin = this.db.prepare("SELECT seq,detail FROM events WHERE kind='fleet-wallet-baseline' AND created>=? ORDER BY seq").all(this.now() - 86400000)
+      .map(e => ({ seq: e.seq, ...JSON.parse(e.detail) })).find(e => e.status === 'ok' && e.keyRef === reading.keyRef) || fallback;
+    if (!origin) return null;
+    const dKeyMicro = reading.keySpent - origin.keySpent, ledgerMicro = microUsd(this.walletDispatched(origin.seq).reduce((sum, a) => sum + a.charged_usd, 0));
+    if (dKeyMicro >= 0 && dKeyMicro <= ledgerMicro + WALLET_POLICY.toleranceMicro) return null;
+    const detail = { keyRef: reading.keyRef, originSeq: origin.seq, dKeyMicro, ledgerMicro, driftMicro: dKeyMicro - ledgerMicro, inRun };
+    this.event(null, 'fleet-wallet-drift', detail); return detail;
+  }
+  recordWalletBaseline(reading) {
+    return this.transaction(() => {
+      const value = walletReading(reading);
+      if (value.readAt > this.now()) fail('INVALID_WALLET_READING', 'A baseline reading cannot be newer than the ledger clock');
+      this.walletSpan(value, null, false);
+      this.event(null, 'fleet-wallet-baseline', { status: 'ok', ...value });
+      return { seq: this.db.prepare('SELECT last_insert_rowid() AS seq').get().seq, suspended: this.walletSuspended(value.keyRef) };
+    });
+  }
+  walletWindow(baselineSeq) {
+    if (!Number.isSafeInteger(baselineSeq) || baselineSeq < 0) fail('INVALID_WALLET_RECONCILIATION', 'A stored baseline event sequence is required');
+    const rejected = new Set(this.db.prepare("SELECT task_id,detail FROM events WHERE kind='gateway-rejection' AND seq>?").all(baselineSeq).map(e => e.task_id + ' ' + JSON.parse(e.detail).attemptId));
+    return { maxSeq: this.db.prepare('SELECT coalesce(max(seq),0) AS seq FROM events').get().seq,
+      busy: this.db.prepare("SELECT (SELECT count(*) FROM tasks WHERE status='leased')+(SELECT count(*) FROM attempts WHERE state IN ('reserved','dispatched')) AS n").get().n > 0,
+      rows: this.walletDispatched(baselineSeq).map(a => ({ id: a.id, taskId: a.task_id, state: a.state, reserveUsd: a.reserve_usd, chargedUsd: a.charged_usd,
+        reportedUsd: a.reported_usd, updated: a.updated, class: rejected.has(a.task_id + ' ' + a.id) ? 'rejected' : 'abandoned' })) };
+  }
+  reconcileWalletWindow({ baselineSeq, closing, quiescentSeq, reason } = {}) {
+    if (!Number.isSafeInteger(baselineSeq) || !Number.isSafeInteger(quiescentSeq) || !Array.isArray(closing) || closing.length !== 2 ||
+      typeof reason !== 'string' || !reason || reason.length > 100) fail('INVALID_WALLET_RECONCILIATION', 'A baseline, two closing readings, a quiescent sequence and a reason are required');
+    const P = WALLET_POLICY;
+    return this.transaction(() => {
+      const now = this.now(), [first, second] = closing.map(walletReading);
+      const stored = this.db.prepare("SELECT detail FROM events WHERE seq=? AND kind='fleet-wallet-baseline'").get(baselineSeq), baseline = stored ? JSON.parse(stored.detail) : null;
+      if (baseline?.status !== 'ok') fail('WALLET_BASELINE_MISSING', 'Holds are lowered only inside a window opened by a stored wallet reading');
+      const window = this.walletWindow(baselineSeq), holds = window.rows.filter(r => r.state === 'unknown' && r.reserveUsd > 0 && r.chargedUsd > 0);
+      if (!holds.length) return { status: 'nothing' };
+      const figures = {}, refuse = code => { this.event(null, 'fleet-wallet-reconcile-refused', { code, reason, baselineSeq, closing: [first, second], figures }); return { status: 'refused', code }; };
+      if (this.walletSuspended(baseline.keyRef)) return refuse('WALLET_SUSPENDED');
+      if (window.busy || this.db.prepare("SELECT count(*) AS n FROM events WHERE kind='dispatched' AND seq>?").get(quiescentSeq).n) return refuse('LEDGER_BUSY');
+      if (first.keyRef !== baseline.keyRef || second.keyRef !== baseline.keyRef) return refuse('KEY_CHANGED');
+      if (!(baseline.readAt <= first.readAt && first.readAt + P.stableGapMs <= second.readAt && second.readAt <= now && now - second.readAt <= P.maxReadingAgeMs)) return refuse('READINGS_STALE_OR_UNORDERED');
+      if ([first, second].some(r => r.reserved > 0 || r.keyReserved > 0)) return refuse('PROVIDER_PENDING');
+      if (first.keySpent !== second.keySpent) return refuse('NOT_STABLE');
+      const dKey = second.keySpent - baseline.keySpent; figures.dKey = dKey;
+      if (dKey < 0) return refuse('COUNTER_RESET');
+      // A top-up shrinks the balance drop only. The key meter is the primary figure; a balance that contradicts it is refused.
+      const dBal = baseline.balance - Math.min(first.balance, second.balance); figures.dBal = dBal;
+      if (second.balance > first.balance || dBal < 0 || dBal < dKey - P.toleranceMicro) return refuse('CREDIT_DETECTED');
+      // Positive control: the key meter must already show this window's own settled costs that are at least 120 s old.
+      const paid = window.rows.filter(r => r.state === 'settled' && r.reportedUsd > 0), aged = paid.filter(r => r.updated <= first.readAt - P.settledAgeMs);
+      const total = rows => rows.reduce((sum, r) => sum + microUsd(r.reportedUsd), 0);
+      const settledAged = { count: aged.length, micro: total(aged) }, settledYoung = { count: paid.length - aged.length, micro: total(paid) - total(aged) };
+      figures.settledAgedMicro = settledAged.micro;
+      if (settledAged.micro === 0) return refuse('NO_POSITIVE_CONTROL');
+      if (settledAged.micro > dKey + P.toleranceMicro) return refuse('METER_BEHIND');
+      const drift = this.walletSpan(second, { seq: baselineSeq, ...baseline }, true);
+      if (drift) { figures.driftMicro = drift.driftMicro; return refuse('LEDGER_BELOW_METER'); }
+      // Every eligible unknown is capped at the whole bound, not given a share, so each charge and every hour, day,
+      // week, month and per-workflow sum stays an upper bound. Young settled costs are simply not subtracted.
+      const E = Math.max(dKey, dBal), boundMicro = Math.max(0, E - settledAged.micro) + P.toleranceMicro, boundUsd = boundMicro / 1e6;
+      const status = this.db.prepare('SELECT status FROM tasks WHERE id=?');
+      const eligible = holds.filter(h => TERMINAL.has(status.get(h.taskId)?.status) && first.readAt - h.updated >= (h.class === 'rejected' ? P.rejectedAgeMs : P.abandonedAgeMs));
+      const lower = this.db.prepare("UPDATE attempts SET charged_usd=? WHERE id=? AND state='unknown' AND charged_usd=?"), attemptIds = [];
+      const readings = [first, second].map(r => ({ keySpent: r.keySpent, balance: r.balance, readAt: r.readAt })); let loweredUsd = 0;
+      for (const hold of eligible) {
+        if (microUsd(hold.chargedUsd) <= boundMicro) continue;
+        if (!(boundUsd < hold.chargedUsd) || Number(lower.run(boundUsd, hold.id, hold.chargedUsd).changes) !== 1) fail('WALLET_RECONCILE_CONFLICT', 'An unknown hold changed while it was being lowered');
+        attemptIds.push(hold.id); loweredUsd += hold.chargedUsd - boundUsd;
+        this.event(hold.taskId, 'hold-reconciled', { attemptId: hold.id, class: hold.class, reserveUsd: hold.reserveUsd, beforeUsd: hold.chargedUsd, afterUsd: boundUsd, boundMicro,
+          baseline: { seq: baselineSeq, keySpent: baseline.keySpent, balance: baseline.balance, readAt: baseline.readAt }, closing: readings, dKey, dBal, settledAgedMicro: settledAged.micro, reason });
+      }
+      const beforeUsd = holds.reduce((sum, h) => sum + h.chargedUsd, 0), deferred = holds.length - eligible.length;
+      this.event(null, 'fleet-wallet-reconciled', { keyRef: baseline.keyRef, baselineSeq, closing: [first, second], dKey, dBal, E, settledAged, settledYoung,
+        eligible: eligible.length, deferred, lowered: attemptIds.length, boundMicro, beforeUsd, afterUsd: beforeUsd - loweredUsd, attemptIds, policy: P, reason });
+      return { status: 'reconciled', lowered: attemptIds.length, deferred, loweredUsd, boundUsd };
+    });
+  }
+  reviewWalletDrift({ operatorId, evidence } = {}) {
+    id(operatorId);
+    if (typeof evidence !== 'string' || !evidence.trim() || evidence.length > 4000) fail('REVIEW_REQUIRED', 'A bounded operator explanation is required');
+    return this.transaction(() => { this.event(null, 'fleet-wallet-drift-reviewed', { operatorId, evidence }); return true; });
   }
   allowanceLedger(taskId) {
     const rows=taskId?this.db.prepare('SELECT * FROM attempt_allowances WHERE task_id=? ORDER BY created,attempt_id').all(id(taskId)):

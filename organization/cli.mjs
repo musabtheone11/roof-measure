@@ -58,6 +58,11 @@ export async function main(args = process.argv.slice(2)) {
       store.retryFailed(args[1], {operatorId: process.env.USER || process.env.USERNAME || 'local-operator', evidence: arg('--reason')});
       print({retryRequested: args[1]}); return;
     }
+    if (command === 'wallet-drift-reviewed') {
+      if (!arg('--reason')) throw new Error('A drift review requires --reason; it lifts the suspension of wallet reconciliation and changes no hold');
+      store.reviewWalletDrift({operatorId: process.env.USER || process.env.USERNAME || 'local-operator', evidence: arg('--reason')});
+      print({walletDriftReviewed: true}); return;
+    }
     if (command === 'roster') { print(await verifyRoster()); return; }
     if (command === 'customer-report') {
       const report = customerProjection(JSON.parse(readFileSync(args[1], 'utf8')));
@@ -66,7 +71,7 @@ export async function main(args = process.argv.slice(2)) {
     }
     if (command === 'rollback') throw new Error('Rollback blocked: register an authenticated deployment adapter with recorded known-good digest and reconciliation; no deployment is claimed');
     if (command === 'once') { print(await workOnce(store, {budget})); return; }
-    if (!['discover', 'start', 'run'].includes(command)) throw new Error('Commands: status health discover start run once pause resume stop cancel retry roster customer-report rollback');
+    if (!['discover', 'start', 'run'].includes(command)) throw new Error('Commands: status health discover start run once pause resume stop cancel retry wallet-drift-reviewed roster customer-report rollback');
     const root = arg('--downloads') || process.env.ROOF_DOWNLOADS;
     if (!root || !isAbsolute(root)) throw new Error('Configure the actual local absolute Downloads path with --downloads or ROOF_DOWNLOADS; this cloud cannot read your computer');
     const discovery = new DownloadsDiscovery(root, {roofOnlyFolder: args.includes('--roof-only-folder')});

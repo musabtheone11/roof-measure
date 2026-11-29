@@ -632,3 +632,274 @@ test('calculation dispatch eligibility and trusted dispatch markers commit or ro
   assert.equal(JSON.stringify(store.ledger()),before.usd);assert.equal(JSON.stringify(store.allowanceLedger()),before.allowance);assert.equal(JSON.stringify(store.events()),before.events);assert.equal(store.allowanceCalculations().dispatches.length,0);
   store.dispatch(attempt,'allowance-worker',lease.fence);assert.equal(store.allowanceCalculations().dispatches.length,1);
 });
+
+// ---- wallet evidence: unknown holds may be lowered, never raised, and only inside one process's own window ----
+const WALLET_BUDGET={requestLimit:64,maxUsd:100,hourUsd:100,dayUsd:100,weekUsd:100,monthUsd:100};
+const KEY='a1b2c3d4e5f60718';
+const micro=usd=>Math.round(usd*1e6);
+const reading=(clock,{key=5000000,balance=52285283,keyReserved=0,reserved=0,keyRef=KEY}={})=>({keyRef,keySpent:key,keyReserved,balance,reserved,readAt:clock()});
+// outcome: a number settles at that reported cost; 'rejected' is unknown plus a gateway-rejection event; 'abandoned' settles
+// unknown with no such event; 'finish' leaves the dispatched attempt to finish(); 'recover' lets the lease expire.
+function walletAttempt(store,advance,id,usd,outcome,{workflow='wallet-flow',allowance=null}={}){
+  store.enqueue({id,workflowId:workflow,maxAttempts:2});const lease=store.claim('wallet-worker',{leaseMs:outcome==='recover'?10:120000});
+  const attemptId=store.reserve(id,'wallet-worker',lease.fence,{usd,...WALLET_BUDGET,...(allowance?{allowance}:{})});store.dispatch(attemptId,'wallet-worker',lease.fence);
+  if(outcome==='recover'){advance(11);store.recover();return attemptId;}
+  if(outcome!=='finish')store.settle(attemptId,'wallet-worker',lease.fence,{reportedUsd:typeof outcome==='number'?outcome:null});
+  store.finish(id,'wallet-worker',lease.fence,{status:typeof outcome==='number'?'complete':'failed'});
+  if(outcome==='rejected')store.event(id,'gateway-rejection',{attemptId,model:'fixture',status:503,retryable:true});
+  return attemptId;
+}
+function closePair(store,advance,clock,base,{key=0,balance=0}={},mutate=()=>{}){
+  const first=reading(clock,{keyRef:base.keyRef,key:base.keySpent+key,balance:base.balance-balance});advance(15000);
+  const second={...first,readAt:clock()},closing=[first,second];mutate(closing);return closing;
+}
+const rowOf=(store,attemptId)=>store.ledger().attempts.find(a=>a.id===attemptId);
+function simpleWindow(t){
+  const made=setup(t),{store,advance,clock}=made;store.setControl('running');
+  const base=reading(clock),{seq,suspended}=store.recordWalletBaseline(base);assert.equal(suspended,false);
+  const settled=walletAttempt(store,advance,'paid-ok',.01,.01),hold=walletAttempt(store,advance,'paid-rejected',.5,'rejected');
+  advance(200000);
+  return {...made,base,seq,settled,hold};
+}
+const refusals=store=>store.events().filter(e=>e.kind==='fleet-wallet-reconcile-refused');
+
+test('incident replay: nine unknown holds of one window fall to the wallet bound; the earlier hold and the free hold are untouched',t=>{
+  const {store,advance,clock}=setup(t);store.setControl('running');
+  const older=walletAttempt(store,advance,'older-unknown',.743011,'abandoned',{workflow:'previous-day'});
+  const base=reading(clock),{seq,suspended}=store.recordWalletBaseline(base);assert.equal(suspended,false);
+  assert.deepEqual(store.events().at(-1).detail,{status:'ok',...base});
+  for(let i=0;i<15;i++)walletAttempt(store,advance,'settled-'+i,.05,i<14?.0019:.001845);
+  const holds=[[1.048576,'rejected'],[.1536,'rejected'],[.3145728,'rejected'],[.4194304,'rejected'],[.1048576,'abandoned'],[.03,'rejected'],[.05,'rejected'],[.07,'rejected'],[.02,'rejected']]
+    .map(([usd,kind],i)=>({usd,kind,id:walletAttempt(store,advance,'hold-'+i,usd,kind)}));
+  const free=walletAttempt(store,advance,'free-unknown',0,'abandoned',{allowance:snapshot(clock,1000)});
+  advance(700000);
+  const before=store.ledger(),allowanceBefore=JSON.stringify(store.allowanceLedger().attempts),window=store.walletWindow(seq);
+  assert.equal(window.busy,false);assert.equal(window.rows.length,25);assert.equal(window.rows.some(r=>r.id===older),false);
+  assert.deepEqual(window.rows.filter(r=>r.state==='unknown'&&r.reserveUsd>0).map(r=>r.class).sort(),[...holds.map(h=>h.kind)].sort());
+  assert.equal(micro(before.attempts.filter(a=>a.id!==older).reduce((s,a)=>s+a.charged_usd,0)),2239482,'the ledger charged $2.24 for the window');
+  const closing=closePair(store,advance,clock,base,{key:29951,balance:29951});
+  const result=store.reconcileWalletWindow({baselineSeq:seq,closing,quiescentSeq:window.maxSeq,reason:'close'});
+  assert.deepEqual(result,{status:'reconciled',lowered:9,deferred:0,loweredUsd:result.loweredUsd,boundUsd:.001507});
+  assert.equal(micro(result.loweredUsd),2211037-9*1507);
+  const after=store.ledger();
+  for(const hold of holds){
+    const was=before.attempts.find(a=>a.id===hold.id),now=after.attempts.find(a=>a.id===hold.id);
+    assert.equal(now.charged_usd,.001507);assert.deepEqual({...now,charged_usd:was.charged_usd},{...was},'only charged_usd changes: state, reserve, reported and updated stay');
+    assert.equal(now.state,'unknown');assert.equal(now.reserve_usd,hold.usd);assert.equal(now.reported_usd,null);
+    const audit=store.events(now.task_id).filter(e=>e.kind==='hold-reconciled');assert.equal(audit.length,1);
+    assert.deepEqual(audit[0].detail,{attemptId:hold.id,class:hold.kind,reserveUsd:hold.usd,beforeUsd:hold.usd,afterUsd:.001507,boundMicro:1507,
+      baseline:{seq,keySpent:base.keySpent,balance:base.balance,readAt:base.readAt},
+      closing:closing.map(c=>({keySpent:c.keySpent,balance:c.balance,readAt:c.readAt})),dKey:29951,dBal:29951,settledAgedMicro:28445,reason:'close'});
+  }
+  assert.equal(micro(after.attempts.filter(a=>a.id!==older).reduce((s,a)=>s+a.charged_usd,0)),42008,'window charge after reconciliation');
+  assert.deepEqual(rowOf(store,older),before.attempts.find(a=>a.id===older));assert.deepEqual(rowOf(store,free),before.attempts.find(a=>a.id===free));
+  assert.equal(micro(after.reservedUsd),785019);assert.equal(after.unknownBillingRequests,before.unknownBillingRequests);assert.equal(after.unknownBillingRequests,11);
+  assert.equal(after.reportedUsd,before.reportedUsd);assert.equal(after.requests,before.requests);
+  assert.equal(JSON.stringify(store.allowanceLedger().attempts),allowanceBefore);
+  const summary=store.events().filter(e=>e.kind==='fleet-wallet-reconciled');assert.equal(summary.length,1);
+  const d=summary[0].detail;assert.equal(d.keyRef,KEY);assert.equal(d.baselineSeq,seq);assert.deepEqual(d.closing,closing);assert.equal(d.E,29951);
+  assert.deepEqual(d.settledAged,{count:15,micro:28445});assert.deepEqual(d.settledYoung,{count:0,micro:0});assert.equal(d.eligible,9);assert.equal(d.lowered,9);assert.equal(d.deferred,0);
+  assert.equal(d.boundMicro,1507);assert.equal(micro(d.beforeUsd),2211037);assert.equal(micro(d.afterUsd),13563);assert.deepEqual([...d.attemptIds].sort(),holds.map(h=>h.id).sort());
+  assert.equal(d.policy.rejectedAgeMs,120000);assert.equal(d.policy.abandonedAgeMs,600000);assert.equal(refusals(store).length,0);
+  for(const hold of holds)assert.throws(()=>store.retryFailed('hold-'+holds.indexOf(hold),{operatorId:'operator',evidence:'retry'}),{code:'UNKNOWN_BILLING'});
+});
+
+test('every reconciliation refusal leaves all attempts untouched and writes exactly one refusal event with its code',t=>{
+  const cases={
+    WALLET_SUSPENDED:[w=>w.store.event(null,'fleet-wallet-drift',{keyRef:KEY,originSeq:w.seq,dKeyMicro:9,ledgerMicro:1,driftMicro:8,inRun:false})],
+    LEDGER_BUSY:[w=>{w.store.enqueue({id:'busy',workflowId:'wallet-flow'});w.store.claim('other');},
+      w=>{w.store.enqueue({id:'busy',workflowId:'wallet-flow'});const lease=w.store.claim('other');w.store.reserve('busy','other',lease.fence,{usd:.01,...WALLET_BUDGET});},
+      w=>{w.late=true;}],
+    KEY_CHANGED:[(w,c)=>{c[1].keyRef='ffffffffffffffff';},(w,c)=>{c[0].keyRef='ffffffffffffffff';}],
+    READINGS_STALE_OR_UNORDERED:[(w,c)=>{c[1].readAt=c[0].readAt+14999;},w=>w.advance(60001),(w,c)=>{c[0].readAt=w.base.readAt-1;},(w,c)=>{c[1].readAt=w.clock()+1;}],
+    PROVIDER_PENDING:[(w,c)=>{c[0].reserved=1;},(w,c)=>{c[1].keyReserved=1;}],
+    NOT_STABLE:[(w,c)=>{c[1].keySpent+=1;}],
+    COUNTER_RESET:[(w,c)=>{for(const r of c)r.keySpent=w.base.keySpent-1;}],
+    CREDIT_DETECTED:[(w,c)=>{for(const r of c)r.balance=w.base.balance+1;},(w,c)=>{for(const r of c)r.balance=w.base.balance-9998;},(w,c)=>{c[0].balance-=5;}],
+    NO_POSITIVE_CONTROL:[w=>{w.store.db.prepare("UPDATE attempts SET updated=? WHERE id=?").run(w.clock()-100000,w.settled);}],
+    METER_BEHIND:[(w,c)=>{for(const r of c)r.keySpent=w.base.keySpent;},(w,c)=>{for(const r of c)r.keySpent=w.base.keySpent+9998;}],
+    LEDGER_BELOW_METER:[(w,c)=>{for(const r of c){r.keySpent=w.base.keySpent+600000;r.balance=w.base.balance-600000;}}],
+  };
+  for(const [code,variants] of Object.entries(cases))for(const [index,variant] of variants.entries()){
+    const w=simpleWindow(t),{store,advance,clock,base,seq}=w;
+    const closing=closePair(store,advance,clock,base,{key:10000,balance:10000});
+    let quiescentSeq=store.walletWindow(seq).maxSeq;
+    variant(w,closing);
+    if(w.late){ // a dispatch after the first closing read, made through another connection, and already finished again
+      const other=new OrgStore(join(w.root,'state'),{now:clock});
+      try{other.enqueue({id:'late',workflowId:'wallet-flow',maxAttempts:1});const lease=other.claim('late-worker');const a=other.reserve('late','late-worker',lease.fence,{usd:.01,...WALLET_BUDGET});
+        other.dispatch(a,'late-worker',lease.fence);other.settle(a,'late-worker',lease.fence,{reportedUsd:.001});other.finish('late','late-worker',lease.fence,{status:'complete'});}finally{other.close();}
+    }else if(code==='LEDGER_BUSY')quiescentSeq=store.walletWindow(seq).maxSeq;
+    const before=JSON.stringify(store.ledger().attempts),events=store.events().length;
+    const result=store.reconcileWalletWindow({baselineSeq:seq,closing,quiescentSeq,reason:'close'});
+    assert.deepEqual(result,{status:'refused',code},code+' variant '+index);
+    assert.equal(JSON.stringify(store.ledger().attempts),before,code+' changes no attempt');
+    const refused=refusals(store);assert.equal(refused.length,1,code);assert.equal(refused[0].detail.code,code);assert.equal(refused[0].detail.baselineSeq,seq);
+    assert.equal(refused[0].detail.reason,'close');assert.deepEqual(refused[0].detail.closing,closing);
+    const drift=store.events().filter(e=>e.kind==='fleet-wallet-drift').length;
+    assert.equal(store.events().length,events+(code==='LEDGER_BELOW_METER'?2:1));
+    if(code==='LEDGER_BELOW_METER')assert.deepEqual(store.events().find(e=>e.kind==='fleet-wallet-drift').detail,{keyRef:KEY,originSeq:seq,dKeyMicro:600000,ledgerMicro:510000,driftMicro:90000,inRun:true});assert.equal(drift,['LEDGER_BELOW_METER','WALLET_SUSPENDED'].includes(code)?1:0);
+    assert.equal(store.events().some(e=>['hold-reconciled','fleet-wallet-reconciled'].includes(e.kind)),false);
+  }
+  const w=simpleWindow(t);
+  assert.throws(()=>w.store.reconcileWalletWindow({baselineSeq:w.seq+999,closing:closePair(w.store,w.advance,w.clock,w.base),quiescentSeq:w.seq+999,reason:'close'}),{code:'WALLET_BASELINE_MISSING'});
+  assert.throws(()=>w.store.recordWalletBaseline({...reading(w.clock),balance:1.5}),{code:'INVALID_WALLET_READING'});
+  assert.throws(()=>w.store.recordWalletBaseline({...reading(w.clock),keyRef:'key_raw_identifier'}),{code:'INVALID_WALLET_READING'});
+});
+
+test('a window without a paid unknown hold reconciles to nothing and writes nothing',t=>{
+  const {store,advance,clock}=setup(t);store.setControl('running');
+  const base=reading(clock),{seq}=store.recordWalletBaseline(base);walletAttempt(store,advance,'only-settled',.01,.01);
+  walletAttempt(store,advance,'free-unknown',0,'abandoned',{allowance:snapshot(clock,1000)});advance(700000);
+  const events=store.events().length,closing=closePair(store,advance,clock,base,{key:10000,balance:10000});
+  assert.deepEqual(store.reconcileWalletWindow({baselineSeq:seq,closing,quiescentSeq:store.walletWindow(seq).maxSeq,reason:'close'}),{status:'nothing'});
+  assert.equal(store.events().length,events);
+});
+
+test('a rejected hold is eligible after 120 s and an abandoned one after 600 s; a young settled cost is never subtracted',t=>{
+  const {store,advance,clock}=setup(t);store.setControl('running');
+  const base=reading(clock),{seq}=store.recordWalletBaseline(base);
+  walletAttempt(store,advance,'aged',.05,.01);advance(200000);
+  const recovered=walletAttempt(store,advance,'h-recover',.5,'recover');
+  const start=clock(),rejected=walletAttempt(store,advance,'h-rejected',.5,'rejected'),abandoned=walletAttempt(store,advance,'h-abandoned',.5,'abandoned'),finished=walletAttempt(store,advance,'h-finish',.5,'finish');
+  for(const id of [recovered,abandoned,finished])assert.equal(rowOf(store,id).state,'unknown');
+  assert.equal(store.walletWindow(seq).rows.find(r=>r.id===rejected).class,'rejected');
+  for(const id of [recovered,abandoned,finished])assert.equal(store.walletWindow(seq).rows.find(r=>r.id===id).class,'abandoned');
+  advance(20000);walletAttempt(store,advance,'young',.05,.02);
+  const pass=(firstReadAt,delta)=>{advance(start+firstReadAt-clock());const closing=closePair(store,advance,clock,base,{key:delta,balance:delta});
+    return store.reconcileWalletWindow({baselineSeq:seq,closing,quiescentSeq:store.walletWindow(seq).maxSeq,reason:'age-test'});};
+  const charged=()=>[rejected,abandoned,finished,recovered].map(id=>rowOf(store,id).charged_usd);
+  assert.deepEqual(pass(119999,30000),{status:'reconciled',lowered:0,deferred:4,loweredUsd:0,boundUsd:.020001});assert.deepEqual(charged(),[.5,.5,.5,.5]);
+  assert.equal(store.events().filter(e=>e.kind==='fleet-wallet-reconciled').length,1,'a pass that lowers nothing still leaves its summary');
+  let result=pass(135000,30000);assert.equal(result.lowered,1);assert.equal(result.deferred,3);assert.equal(result.boundUsd,.020001,'the 0.02 settled 20 s after the holds is still young and is not subtracted');
+  assert.deepEqual(charged(),[.020001,.5,.5,.5]);
+  assert.deepEqual(store.events().filter(e=>e.kind==='fleet-wallet-reconciled').at(-1).detail.settledYoung,{count:1,micro:20000});
+  result=pass(599999,30000);assert.equal(result.lowered,1);assert.equal(result.deferred,3);assert.deepEqual(charged(),[.000001,.5,.5,.5]);
+  result=pass(615000,30000);assert.equal(result.lowered,3);assert.equal(result.deferred,0);assert.deepEqual(charged(),[.000001,.000001,.000001,.000001]);
+  assert.equal(store.events().filter(e=>e.kind==='hold-reconciled').length,5);
+});
+
+test('other spending in the window keeps holds at the larger bound; later passes can lower again but never raise',t=>{
+  const {store,advance,clock}=setup(t);store.setControl('running');
+  const base=reading(clock),{seq}=store.recordWalletBaseline(base);
+  walletAttempt(store,advance,'aged',.05,.03);const big=walletAttempt(store,advance,'big',1,'rejected'),small=walletAttempt(store,advance,'small',.2,'rejected');advance(200000);
+  const pass=balance=>{const closing=closePair(store,advance,clock,base,{key:30000,balance});return store.reconcileWalletWindow({baselineSeq:seq,closing,quiescentSeq:store.walletWindow(seq).maxSeq,reason:'bound-test'});};
+  assert.deepEqual(pass(500000),{status:'reconciled',lowered:1,deferred:0,loweredUsd:1-.470001,boundUsd:.470001});
+  assert.equal(rowOf(store,big).charged_usd,.470001);assert.equal(rowOf(store,small).charged_usd,.2,'a hold already under the bound is left alone');
+  assert.equal(pass(800000).lowered,0);assert.equal(rowOf(store,big).charged_usd,.470001,'a larger bound raises nothing');
+  assert.equal(pass(300000).lowered,1);assert.equal(rowOf(store,big).charged_usd,.270001);assert.equal(rowOf(store,small).charged_usd,.2);
+  assert.equal(pass(100000).lowered,2);assert.equal(rowOf(store,big).charged_usd,.070001);assert.equal(rowOf(store,small).charged_usd,.070001);
+  const trail=store.events('big').filter(e=>e.kind==='hold-reconciled').map(e=>[e.detail.beforeUsd,e.detail.afterUsd]);
+  assert.deepEqual(trail,[[1,.470001],[.470001,.270001],[.270001,.070001]]);for(const [was,now] of trail)assert.ok(now<was);
+});
+
+test('a failure while writing the reconciliation summary rolls back every lowering of that call',t=>{
+  const w=simpleWindow(t),{store,advance,clock,base,seq}=w;walletAttempt(store,advance,'second-hold',.4,'rejected');advance(200000);
+  const closing=closePair(store,advance,clock,base,{key:10000,balance:10000}),before=JSON.stringify(store.ledger().attempts),events=JSON.stringify(store.events());
+  const original=store.event.bind(store);store.event=(taskId,kind,detail)=>{if(kind==='fleet-wallet-reconciled')throw new Error('disk full');return original(taskId,kind,detail);};
+  assert.throws(()=>store.reconcileWalletWindow({baselineSeq:seq,closing,quiescentSeq:store.walletWindow(seq).maxSeq,reason:'close'}),/disk full/);
+  assert.equal(JSON.stringify(store.ledger().attempts),before);assert.equal(JSON.stringify(store.events()),events);
+  store.event=original;
+  assert.equal(store.reconcileWalletWindow({baselineSeq:seq,closing,quiescentSeq:store.walletWindow(seq).maxSeq,reason:'close'}).lowered,2);
+});
+
+test('after reconciliation a refused reservation fits, the failed task still cannot be retried and leases work as before',t=>{
+  const {store,advance,clock}=setup(t);store.setControl('running');const caps={requestLimit:64,maxUsd:3,hourUsd:3,dayUsd:3,weekUsd:20,monthUsd:80};
+  const base=reading(clock),{seq}=store.recordWalletBaseline(base);
+  walletAttempt(store,advance,'aged',.05,.01);walletAttempt(store,advance,'hold-a',1.5,'rejected');walletAttempt(store,advance,'hold-b',1.2,'rejected');advance(200000);
+  store.enqueue({id:'next',workflowId:'wallet-flow',maxAttempts:2});let lease=store.claim('next-worker');
+  assert.throws(()=>store.reserve('next','next-worker',lease.fence,{usd:1,...caps}),{code:'BUDGET_LIMIT'});
+  store.retry('next','next-worker',lease.fence);
+  const closing=closePair(store,advance,clock,base,{key:10000,balance:10000});
+  assert.equal(store.reconcileWalletWindow({baselineSeq:seq,closing,quiescentSeq:store.walletWindow(seq).maxSeq,reason:'budget-refusal'}).lowered,2);
+  assert.throws(()=>store.retryFailed('hold-a',{operatorId:'operator',evidence:'wallet shows no debit'}),{code:'UNKNOWN_BILLING'});
+  lease=store.claim('next-worker');const attemptId=store.reserve('next','next-worker',lease.fence,{usd:1,...caps});
+  store.heartbeat('next','next-worker',lease.fence);store.dispatch(attemptId,'next-worker',lease.fence);store.settle(attemptId,'next-worker',lease.fence,{reportedUsd:.002});
+  assert.equal(store.finish('next','next-worker',lease.fence,{status:'complete'}).status,'complete');assert.equal(store.ledger().unknownBillingRequests,2);
+});
+
+test('property: with any hidden true costs and foreign spending, no attempt or subset is ever charged below its true cost and no hold rises',t=>{
+  const {store,advance,clock}=setup(t);store.setControl('running');store.db.exec('PRAGMA synchronous=OFF');
+  let seed=20261129;const random=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;},pick=n=>Math.floor(random()*n);
+  const insertTask=store.db.prepare("INSERT INTO tasks(id,workflow_id,body,status,attempts,fence,created,updated) VALUES (?,?,?,?,1,1,?,?)"),
+    insertAttempt=store.db.prepare("INSERT INTO attempts(id,task_id,workflow_id,worker,fence,state,reserve_usd,charged_usd,reported_usd,created,updated) VALUES (?,?,?,'w',1,?,?,?,?,?,?)");
+  let reconciled=0,lowered=0,refused=0;const codes={};
+  for(let n=0;n<2000;n++){
+    const keyRef=n.toString(16).padStart(16,'0'),base=reading(clock,{keyRef,key:pick(9e6),balance:5e7+pick(1e6)}),{seq}=store.recordWalletBaseline(base);
+    const rows=[];let posted=0;
+    store.transaction(()=>{
+      for(let i=0,count=1+pick(7);i<count;i++){
+        const id=`p${n}-${i}`,settled=random()<.45,age=[0,60000,119999,120000,300000,599999,600000,900000][pick(8)],rejected=random()<.6;
+        const reserve=(1+pick(1200000))/1e6,trueMicro=settled?pick(Math.min(40000,micro(reserve))+1):random()<.6?0:pick(micro(reserve)+1);
+        const eligible=!settled&&age>=(rejected?120000:600000),certain=settled?age>=120000:eligible; // only aged settled and eligible unknown debits must have posted
+        if(certain||random()<.5)posted+=trueMicro;
+        insertTask.run(id,'prop-'+n,JSON.stringify({id}),settled?'complete':'failed',clock(),clock());
+        insertAttempt.run(id,id,'prop-'+n,settled?'settled':'unknown',reserve,settled?trueMicro/1e6:reserve,settled?trueMicro/1e6:null,clock(),clock()+900000-age);
+        store.event(id,'dispatched',{attemptId:id});if(!settled&&rejected)store.event(id,'gateway-rejection',{attemptId:id,status:503});
+        rows.push({id,trueMicro,settled,before:settled?trueMicro/1e6:reserve});
+      }
+    });
+    advance(900000);
+    const foreignKey=random()<.5?0:pick(300000),otherKeys=random()<.5?0:pick(2000000);
+    const closing=closePair(store,advance,clock,base,{key:posted+foreignKey,balance:posted+foreignKey+otherKeys});
+    const result=store.reconcileWalletWindow({baselineSeq:seq,closing,quiescentSeq:store.walletWindow(seq).maxSeq,reason:'property'});
+    if(result.status==='reconciled'){reconciled++;lowered+=result.lowered;}else if(result.status==='refused')refused++;codes[result.code||result.status]=(codes[result.code||result.status]||0)+1;
+    const after=new Map(store.db.prepare('SELECT id,charged_usd FROM attempts WHERE workflow_id=?').all('prop-'+n).map(a=>[a.id,a.charged_usd]));
+    for(const row of rows){
+      assert.ok(micro(after.get(row.id))>=row.trueMicro,`case ${n}: ${row.id} charged ${after.get(row.id)} below its true cost ${row.trueMicro}`);
+      assert.ok(after.get(row.id)<=row.before,`case ${n}: a hold rose`);if(row.settled)assert.equal(after.get(row.id),row.before);
+    }
+    for(let s=0;s<4;s++){const subset=rows.filter(()=>random()<.5);
+      assert.ok(micro(subset.reduce((sum,row)=>sum+after.get(row.id),0))>=subset.reduce((sum,row)=>sum+row.trueMicro,0),`case ${n}: subset under-counted`);}
+  }
+  assert.ok(reconciled>400&&lowered>400&&refused>100,JSON.stringify({reconciled,lowered,refused,codes}));
+});
+
+test('drift: a key meter above the ledger suspends lowering for a day, and after two drifts in a week until an operator review',t=>{
+  const {store,advance,clock}=setup(t);store.setControl('running');
+  const origin=reading(clock),first=store.recordWalletBaseline(origin);
+  walletAttempt(store,advance,'aged',.05,.01);const hold=walletAttempt(store,advance,'hold',.5,'rejected');advance(200000);
+  let closing=closePair(store,advance,clock,origin,{key:10000,balance:10000});
+  assert.equal(store.reconcileWalletWindow({baselineSeq:first.seq,closing,quiescentSeq:store.walletWindow(first.seq).maxSeq,reason:'close'}).lowered,1);
+  assert.equal(rowOf(store,hold).charged_usd,.000001);
+  // a later run inside the day: a charge covered by the ledger total is fine ...
+  advance(3600000);
+  assert.deepEqual(store.recordWalletBaseline(reading(clock,{key:origin.keySpent+10001,balance:origin.balance-10001})).suspended,false);
+  assert.equal(store.events().filter(e=>e.kind==='fleet-wallet-drift').length,0);
+  // ... but a meter 0.40 above the ledger total since the origin is drift: the lowered hold was too low, or the key was used elsewhere
+  advance(3600000);
+  const second=reading(clock,{key:origin.keySpent+410001,balance:origin.balance-410001}),next=store.recordWalletBaseline(second);
+  assert.equal(next.suspended,true);
+  const drift=store.events().filter(e=>e.kind==='fleet-wallet-drift');assert.equal(drift.length,1);
+  assert.deepEqual(drift[0].detail,{keyRef:KEY,originSeq:first.seq,dKeyMicro:410001,ledgerMicro:10001,driftMicro:400000,inRun:false});
+  assert.equal(rowOf(store,hold).charged_usd,.000001,'holds are never raised');
+  walletAttempt(store,advance,'aged-2',.05,.01);const held=walletAttempt(store,advance,'hold-2',.5,'rejected');advance(200000);
+  const attempt=()=>{closing=closePair(store,advance,clock,second,{key:10000,balance:10000});return store.reconcileWalletWindow({baselineSeq:next.seq,closing,quiescentSeq:store.walletWindow(next.seq).maxSeq,reason:'close'});};
+  assert.deepEqual(attempt(),{status:'refused',code:'WALLET_SUSPENDED'});assert.equal(rowOf(store,held).charged_usd,.5);
+  store.reviewWalletDrift({operatorId:'operator',evidence:'The key was used for a manual probe on another machine.'});
+  assert.equal(store.events().at(-1).kind,'fleet-wallet-drift-reviewed');
+  const resumed=attempt();assert.equal(resumed.status,'reconciled');assert.equal(resumed.lowered,1);assert.equal(rowOf(store,held).charged_usd,.000001);
+  // the reviewed gap is still inside the day that starts at the origin baseline, so the next baseline finds it again
+  advance(3600000);
+  assert.equal(store.recordWalletBaseline(reading(clock,{key:second.keySpent+10000,balance:second.balance-10000})).suspended,true);
+  assert.equal(store.events().filter(e=>e.kind==='fleet-wallet-drift').length,2);
+  assert.throws(()=>store.reviewWalletDrift({operatorId:'operator',evidence:''}),{code:'REVIEW_REQUIRED'});
+  assert.throws(()=>store.reviewWalletDrift({operatorId:'operator',evidence:'x'.repeat(4001)}),{code:'REVIEW_REQUIRED'});
+});
+
+test('drift suspension expires after 24 h for one event, stays after two within seven days, and a covered late charge is no drift',t=>{
+  const {store,advance,clock}=setup(t);store.setControl('running');
+  const drifted=()=>store.event(null,'fleet-wallet-drift',{keyRef:KEY,originSeq:1,dKeyMicro:2,ledgerMicro:1,driftMicro:1,inRun:false});
+  drifted();assert.equal(store.recordWalletBaseline(reading(clock)).suspended,true);
+  advance(86400000-1);assert.equal(store.recordWalletBaseline(reading(clock,{keyRef:'0000000000000001'})).suspended,false,'another key is not suspended');
+  assert.equal(store.recordWalletBaseline(reading(clock)).suspended,true);
+  advance(2);assert.equal(store.recordWalletBaseline(reading(clock)).suspended,false,'one drift expires after 24 h');
+  drifted();advance(3*86400000);assert.equal(store.recordWalletBaseline(reading(clock)).suspended,true,'two drifts within seven days stay suspended past 24 h');
+  store.reviewWalletDrift({operatorId:'operator',evidence:'Both drifts explained and accepted.'});
+  assert.equal(store.recordWalletBaseline(reading(clock)).suspended,false);
+  // a late charge that a still-full hold covers: the meter moved by 0.30 while the ledger still holds 0.50
+  const other=setup(t);other.store.setControl('running');
+  const base=reading(other.clock),{seq}=other.store.recordWalletBaseline(base);walletAttempt(other.store,other.advance,'full-hold',.5,'abandoned');other.advance(3600000);
+  assert.equal(other.store.recordWalletBaseline(reading(other.clock,{key:base.keySpent+300000,balance:base.balance-300000})).suspended,false);
+  assert.equal(other.store.events().some(e=>e.kind==='fleet-wallet-drift'),false);assert.ok(seq>0);
+});

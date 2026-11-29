@@ -180,3 +180,27 @@ test('fresh text pricing audit blocks changed models independently and fails clo
   const second=fixture(t),unavailable=await runReviewFollowup({...second.options,catalogAuditor:async()=>({status:'unavailable',issuesByModel:{}})});
   assert.equal(second.calls.length,0);assert.equal(unavailable.fleet.designReview.code,'PUBLIC_CATALOG_UNVERIFIED');assert.equal(unavailable.budget.totalRequests,1);
 });
+test('a baseline whose holds were lowered by wallet evidence before cycle.json was written passes the retained-ledger guard',async t=>{
+  const f=fixture(t),state=join(f.root,'reconciled-state');let clock=Date.now()-3600000;
+  // the cycle's own run: baseline reading, one settled call, one fast gateway rejection, reconciliation, then cycle.json
+  const store=new OrgStore(state,{now:()=>clock});store.setControl('running');
+  const reading=spent=>({keyRef:'00112233445566aa',keySpent:1541690+spent,keyReserved:0,balance:52255332-spent,reserved:0,readAt:clock});
+  const {seq}=store.recordWalletBaseline(reading(0));
+  for(const [id,usd,reported] of [['original-settled',.05,.004],['original-unknown',1.8,null]]){
+    store.enqueue({id,workflowId:'fleet-retained'});const lease=store.claim('old-worker'),attempt=store.reserve(id,'old-worker',lease.fence,{usd,requestLimit:2,maxUsd:3,hourUsd:3,dayUsd:3,weekUsd:20,monthUsd:80});
+    store.dispatch(attempt,'old-worker',lease.fence);store.settle(attempt,'old-worker',lease.fence,{reportedUsd:reported});store.finish(id,'old-worker',lease.fence,{status:reported===null?'failed':'complete'});
+    if(reported===null)store.event(id,'gateway-rejection',{attemptId:attempt,model:'fixture',status:503,retryable:true});
+  }
+  clock+=200000;const first=reading(4000);clock+=15000;
+  assert.equal(store.reconcileWalletWindow({baselineSeq:seq,closing:[first,reading(4000)],quiescentSeq:store.walletWindow(seq).maxSeq,reason:'close'}).lowered,1);
+  const ledger=store.ledger();store.close();clock=Date.now();
+  assert.ok(Math.abs(ledger.reservedUsd-.004001)<1e-9);
+  f.file('cycle.json',{...f.cycle,budget:{totalRequests:ledger.requests,reportedUsd:ledger.reportedUsd,committedUsd:ledger.reservedUsd,unknownBillingRequests:ledger.unknownBillingRequests}});
+  const report=await runReviewFollowup({...f.options,stateDir:state});
+  assert.equal(f.calls.length,2,'the follow-up runs on the reconciled ledger');assert.equal(report.budget.unknownBillingRequests,1);
+  // the guard itself is unchanged: fewer attempts than the retained report, or a total lowered after the report, still fail
+  const other=fixture(t);other.file('cycle.json',{...other.cycle,budget:{totalRequests:2,reportedUsd:.004,committedUsd:.004001,unknownBillingRequests:1}});
+  await assert.rejects(runReviewFollowup(other.options),{code:'BASELINE_LEDGER_MISSING'});
+  const late=fixture(t),lowered=new OrgStore(late.state);lowered.db.prepare('UPDATE attempts SET charged_usd=?').run(.000001);lowered.close();
+  await assert.rejects(runReviewFollowup(late.options),{code:'BASELINE_LEDGER_MISSING'});assert.equal(other.calls.length+late.calls.length,0);
+});
