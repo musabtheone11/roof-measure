@@ -3,44 +3,28 @@
   "repository": "musabtheone11/roof-measure",
   "workflow": "roof-cloud.yml",
   "executionProfile": "allowance-roster",
-  "generatedAt": "2026-11-28T15:37:34.211Z",
-  "sourceRevision": "ef1155c4d750eecef4777b5b63038e82ab602b14",
+  "generatedAt": "2026-11-29T02:56:51.955Z",
+  "sourceRevision": "24e9cb1cc488e9c2bb1573b2cc19ff8506cc30de",
   "run": {
-    "id": "46159095870",
+    "id": "46216520308",
     "attempt": 1,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46159095870",
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46216520308",
     "pipelineResult": "success",
-    "startedAt": "2026-11-28T15:17:39.000Z"
+    "startedAt": "2026-11-29T02:35:32.000Z"
   },
   "reportArtifact": {
-    "name": "roof-cloud-reports-46159095870-1",
+    "name": "roof-cloud-reports-46216520308-1",
     "available": true,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46159095870#artifacts"
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46216520308#artifacts"
   },
   "models": [
-    {
-      "model": "free/claude-sonnet-4.6",
-      "status": "needs-human",
-      "attempted": true,
-      "contributionValidated": true,
-      "reviewStatus": "complete",
-      "code": null
-    },
-    {
-      "model": "free/deepseek-v4-flash-0731",
-      "status": "needs-human",
-      "attempted": true,
-      "contributionValidated": true,
-      "reviewStatus": "complete",
-      "code": null
-    },
     {
       "model": "free/deepseek-v4-pro-0813",
       "status": "needs-human",
       "attempted": true,
       "contributionValidated": true,
       "reviewStatus": "complete",
-      "code": "PEER_REVIEW_REVISION_REQUIRED"
+      "code": null
     },
     {
       "model": "free/deepseek-v4.1-flash",
@@ -51,28 +35,12 @@
       "code": null
     },
     {
-      "model": "free/drex-v2.0",
-      "status": "failed",
-      "attempted": true,
-      "contributionValidated": false,
-      "reviewStatus": "pending",
-      "code": "UPSTREAM_HTTP"
-    },
-    {
       "model": "free/gemini-3.1-pro",
       "status": "needs-human",
       "attempted": true,
       "contributionValidated": true,
       "reviewStatus": "complete",
       "code": null
-    },
-    {
-      "model": "free/gemini-4-hydrogen",
-      "status": "failed",
-      "attempted": true,
-      "contributionValidated": false,
-      "reviewStatus": "pending",
-      "code": "INVALID_AGENT_OUTPUT"
     },
     {
       "model": "free/glm-5.3",
@@ -99,20 +67,12 @@
       "code": null
     },
     {
-      "model": "free/hy4-flash",
+      "model": "free/kimi-k2.8",
       "status": "failed",
       "attempted": true,
       "contributionValidated": false,
       "reviewStatus": "pending",
-      "code": "INVALID_ORGANIZATION_CONTRACT"
-    },
-    {
-      "model": "free/kimi-k2.8",
-      "status": "needs-human",
-      "attempted": true,
-      "contributionValidated": true,
-      "reviewStatus": "complete",
-      "code": null
+      "code": "STREAM_INVALID_CHOICE"
     },
     {
       "model": "free/mimo-v2.6-flash",
@@ -191,8 +151,48 @@
       "status": "needs-human",
       "attempted": true,
       "contributionValidated": true,
+      "reviewStatus": "complete",
+      "code": "PEER_REVIEW_REVISION_REQUIRED"
+    },
+    {
+      "model": "free/claude-sonnet-4.6",
+      "status": "needs-human",
+      "attempted": true,
+      "contributionValidated": true,
       "reviewStatus": "blocked",
       "code": null
+    },
+    {
+      "model": "free/deepseek-v4-flash-0731",
+      "status": "needs-human",
+      "attempted": true,
+      "contributionValidated": true,
+      "reviewStatus": "complete",
+      "code": null
+    },
+    {
+      "model": "free/drex-v2.0",
+      "status": "needs-human",
+      "attempted": true,
+      "contributionValidated": true,
+      "reviewStatus": "complete",
+      "code": "PEER_REVIEW_REVISION_REQUIRED"
+    },
+    {
+      "model": "free/hy4-flash",
+      "status": "needs-human",
+      "attempted": true,
+      "contributionValidated": true,
+      "reviewStatus": "complete",
+      "code": null
+    },
+    {
+      "model": "free/gemini-4-hydrogen",
+      "status": "needs-human",
+      "attempted": true,
+      "contributionValidated": true,
+      "reviewStatus": "complete",
+      "code": "PEER_REVIEW_REVISION_REQUIRED"
     },
     {
       "model": "free/claude-opus-4.6",
@@ -206,8 +206,8 @@
   "summary": {
     "selectedCount": 23,
     "attemptedCount": 23,
-    "validCount": 20,
-    "reviewedCount": 19
+    "validCount": 22,
+    "reviewedCount": 21
   },
   "scope": "Selected subscription model results only; paid and image evidence remains in the separately dated full-roster journal. No field accuracy or production approval."
 }
