@@ -30,6 +30,12 @@ def parse_roofr(t):
     for key, lab in [('eave', 'Eaves'), ('valley', 'Valleys'), ('hip', 'Hips'), ('ridge', 'Ridges'), ('rake', 'Rakes'), ('wall', 'Wall flashing'), ('step', 'Step flashing'), ('transition', 'Transitions'), ('parapet', 'Parapet wall'), ('unspecified', 'Unspecified')]:
         m = re.search(lab + r':\s+(\d[\d,]*ft\s*\d+in)', t); ft[key] = ftin(m.group(1)) if m else None
     d['ft'] = ft
+    # a report on several buildings prints one summary per structure after the combined totals
+    st = []
+    for m in re.finditer(r'Structure #\s*(\d+) summary(.{0,600})', t, re.S):
+        a = re.search(r'Total roof area\s+([\d,]+)\s*sqft', m.group(2))
+        if a and int(m.group(1)) == len(st) + 1: st.append(num(a.group(1)))
+    d['structuresSqft'] = st if len(st) > 1 else None
     return d
 
 def parse_gaf(t):

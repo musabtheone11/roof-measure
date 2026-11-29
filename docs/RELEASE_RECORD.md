@@ -79,10 +79,11 @@ Each new check fails on the previous engine.
 
 ## Reference test against emailed reports (2026-11-29)
 
-- 180 properties with a Roofr, GAF, EagleView or adjuster reference were pulled from company email and the earlier Drive set, and each address was traced with this branch's engine. Aggregate: `bench/EMAIL_REFERENCE_RESULTS.md`. Property table: private.
-- Sloped area against the measurement report on 118 roofs: median difference 4.5%, 86 within 10%, 15 more than 20% off. 12 of 180 properties were refused, 10 of them because Google's imagery shows no building outline.
+- 179 properties with a Roofr, GAF, EagleView or adjuster reference were pulled from company email and the earlier Drive set, and each address was traced with this branch's engine. Aggregate: `bench/EMAIL_REFERENCE_RESULTS.md`. Property table: private.
+- Sloped area against the measurement report on 117 roofs: median difference 4.4%, 91 within 10%, 11 more than 20% off. 12 of 179 properties were refused, 10 of them because Google's imagery shows no building outline.
+- The 11 large misses were each looked at: 4 are roofs hidden by trees, 3 are the wrong or a partial building where the address point is far from the building, 1 is a Google outline that joins two buildings, 3 have no established cause.
 - These are differences from printed report quantities, not verified accuracy.
-- **Next unfinished check:** diagnose the roofs more than 20% off (most are traces that cover part of the building) and decide whether the app can warn before it reports them. Owner: integration lead.
+- **Next unfinished check:** warn before reporting when the address point is more than 20 m from the selected building or is not located to the rooftop (flags 4 roofs here, 3 of them large misses), then look for a usable signal for tree-hidden roofs. Owner: integration lead.
 
 ## Milestone A. Uneven roof edges (closed)
 

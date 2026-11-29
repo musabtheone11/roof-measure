@@ -48,12 +48,20 @@ def prop(addr):
     p = {'key': k[0], 'zip': k[1], 'addresses': [], 'measure': [], 'adjuster': [], 'contractor': []}; props[k] = p; return p
 # 1. earlier Drive truth files
 for f in sorted(glob.glob(os.path.join(TRUTH, '*.json'))):
-    T = json.load(open(f)); p = prop(T['address'])
+    T = json.load(open(f)); mr, ad = T.get('measurementReport') or {}, T.get('adjusterReport') or {}
+    notes = ' '.join(str(x) for x in (T.get('notes'), mr.get('notes')) if x)
+    printed = re.search(r"ADDRESS MISMATCH.*?prints '([^']+)'", notes)
+    p = prop(T['address'])
     if p is None: continue
     p['driveSlug'] = os.path.basename(f)[:-5]; p['addresses'].append(T['address'])
-    mr, ad = T.get('measurementReport') or {}, T.get('adjusterReport') or {}
     v = lambda x: x.get('value') if isinstance(x, dict) else None
-    if v(mr.get('areaSqft')): p['measure'].append({'src': 'drive', 'vendor': mr.get('vendor'), 'areaSqft': v(mr['areaSqft']), 'facets': v(mr.get('facets')), 'pitch': v(mr.get('predominantPitch')), 'structures': len(mr.get('structures') or []) or None, 'ft': {k: v(x) for k, x in (mr.get('ft') or {}).items()}})
+    if v(mr.get('areaSqft')):
+        sts = [x.get('areaSqft') for x in (mr.get('structures') or []) if isinstance(x, dict) and x.get('areaSqft')]
+        e = {'src': 'drive', 'vendor': mr.get('vendor'), 'areaSqft': v(mr['areaSqft']), 'mainAreaSqft': max(sts) if len(sts) > 1 else v(mr['areaSqft']), 'structuresSqft': sts if len(sts) > 1 else None, 'facets': v(mr.get('facets')), 'pitch': v(mr.get('predominantPitch')), 'ft': {k: v(x) for k, x in (mr.get('ft') or {}).items()}}
+        if printed:   # the report itself names another house: it is that house's reference, not this folder's
+            q = prop(printed.group(1) + ',' + T['address'].split(',', 1)[1]); p['mislabelled'] = printed.group(1)
+            if q is not None: q['addresses'].append(printed.group(1) + ',' + T['address'].split(',', 1)[1]); q['measure'].append(e)
+        else: p['measure'].append(e)
     sk = ad.get('roofSketch') or {}
     if v(sk.get('surfaceAreaSf')): 
         tear = [li['qty'] for li in ad.get('lineItems') or [] if li.get('unit') == 'SQ' and re.search(r'tear off|remove', li.get('description', ''), re.I) and not re.search(r'felt|steep|high', li.get('description', ''), re.I)]
@@ -76,8 +84,12 @@ for l in open(os.path.join(E, 'parsed.jsonl')):
         p = prop(r.get('address'))
         if p is None: unplaced.append({'file': r['file'], 'kind': k, 'why': 'no address', 'filename': m.get('filename')}); continue
         p['addresses'].append(r['address'])
-        e = {'src': 'email', 'file': r['file'], 'vendor': r['vendor'], 'areaSqft': r['areaSqft'], 'facets': r.get('facets'), 'pitch': r.get('predominantPitch'), 'flatSqft': r.get('flatSqft'), 'ft': r.get('ft'), 'latlng': r.get('latlng')}
-        if not any(x['vendor'] == e['vendor'] and x['areaSqft'] == e['areaSqft'] for x in p['measure'] if x['src'] == 'email'): p['measure'].append(e)
+        sts = r.get('structuresSqft'); e = {'src': 'email', 'file': r['file'], 'vendor': r['vendor'], 'areaSqft': r['areaSqft'], 'mainAreaSqft': max(sts) if sts else r['areaSqft'], 'structuresSqft': sts, 'facets': r.get('facets'), 'pitch': r.get('predominantPitch'), 'flatSqft': r.get('flatSqft'), 'ft': r.get('ft'), 'latlng': r.get('latlng')}
+        same = [x for x in p['measure'] if abs(x['areaSqft'] - e['areaSqft']) < 1.5]
+        if same:
+            for x in same:
+                if e.get('structuresSqft') and not x.get('structuresSqft'): x['structuresSqft'] = e['structuresSqft']; x['mainAreaSqft'] = e['mainAreaSqft']
+        else: p['measure'].append(e)
     elif k == 'xact':
         sk = r.get('sketch') or {}; sec = r.get('sketchSectionsSf') or []
         sf, scope = adjuster_area(sk.get('surfaceAreaSf'), sec, r.get('tearOffSq'))
@@ -101,7 +113,7 @@ for fid, r in reviewed.items():
     if p is None: nrev['no address'] += 1; continue
     p['addresses'].append(r['address'])
     if dt == 'measurement-report':
-        if r.get('areaSqft') and not re.search(r'diversity|in-house', r.get('vendor') or '', re.I): p['measure'].append({'src': 'email-reviewed', 'file': fid, 'vendor': r.get('vendor'), 'areaSqft': r['areaSqft'], 'facets': r.get('facets'), 'pitch': r.get('predominantPitch'), 'ft': {}, 'confidence': r.get('confidence')})
+        if r.get('areaSqft') and not re.search(r'diversity|in-house', r.get('vendor') or '', re.I): p['measure'].append({'src': 'email-reviewed', 'file': fid, 'vendor': r.get('vendor'), 'areaSqft': r['areaSqft'], 'mainAreaSqft': r['areaSqft'], 'facets': r.get('facets'), 'pitch': r.get('predominantPitch'), 'ft': {}, 'confidence': r.get('confidence')})
         continue
     sf, scope = adjuster_area(r.get('sketchSurfaceAreaSf'), r.get('sketchSectionsSf') or [], r.get('tearOffSq'))
     if r.get('scope') in ('partial', 'repair-only', 'no-roof-scope') and scope not in ('whole',): scope = 'partial'
