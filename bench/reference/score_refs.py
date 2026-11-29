@@ -42,15 +42,15 @@ def series(kind, which, vendor=None, filt=None):
         if kind == 'meas':
             ms = [m for m in r['meas'] if not vendor or (m['vendor'] or '').startswith(vendor)]
             if not ms: continue
-            # a report that lists several structures does not say whether they are separate buildings or parts of one house,
-            # so the app's main building is compared with the report's largest structure and with its total, and the nearer is kept
-            def pm(w, m):
-                if w in ('all', 'baseAll') or not m.get('structuresSqft'): return pct(r[w], m['areaSqft'] if w in ('all', 'baseAll') else m.get('mainAreaSqft') or m['areaSqft'])
-                return min(pct(r[w], m['mainAreaSqft']), pct(r[w], m['areaSqft']), key=abs)
+            # The reference is fixed before the app's figure is looked at: the first report on file for the property, and,
+            # where that report lists several structures, its largest structure for the app's main building and its total
+            # for every building the app traced. Nothing is chosen by closeness (the 'closer' row is the one exception, and
+            # is labelled as such).
+            def pm(w, m): return pct(r[w], m['areaSqft'] if w in ('all', 'baseAll') else m.get('mainAreaSqft') or m['areaSqft'])
             if which == 'closer': e = min((pm(w, m) for m in ms for w in ('main', 'all')), key=abs)
             else:
                 if r.get(which) is None: continue
-                e = min((pm(which, m) for m in ms), key=abs)
+                e = pm(which, ms[0])
         else:
             refs = [a['sketchSf'] for a in r['adj'] if a.get('scope') in ADJ_SCOPES]
             if not refs: continue
@@ -82,12 +82,12 @@ def band(e):
 with open(os.path.join(E, 'detail.csv'), 'w', newline='') as fh:
     w = csv.writer(fh); w.writerow(['Address', 'Result vs measurement report', 'App SQ (main building)', 'Measurement report', 'Report SQ compared', 'Difference SQ', 'Difference %', 'App SQ (all buildings on the lot)', 'Buildings traced', 'Adjuster sketch SQ', 'Adjuster scope', 'App vs adjuster %', 'Adjuster tear-off SQ', 'Google imagery date', 'Imagery quality', 'Tree cover %', 'Note'])
     for r in sorted(rows, key=lambda r: r['address'] or ''):
-        mref = lambda x: (min((x['mainAreaSqft'], x['areaSqft']), key=lambda a: abs((r.get('main') or 0) - a)) if x.get('structuresSqft') else x.get('mainAreaSqft') or x['areaSqft'])
-        m = min(r['meas'], key=lambda x: abs((r.get('main') or 0) - mref(x))) if r['meas'] else None
+        mref = lambda x: x.get('mainAreaSqft') or x['areaSqft']
+        m = r['meas'][0] if r['meas'] else None
         a = (sorted(r['adj'], key=lambda x: x.get('scope') not in ('whole', 'sketch-only')) or [None])[0]
         tear = (a or {}).get('tearOffSq') or (r['tearOnly'][0]['tearOffSq'] if r['tearOnly'] else None)
         note = []; em = pct(r.get('main'), mref(m)) if m and 'main' in r else None
-        if m and m.get('structuresSqft'): note.append('report covers ' + str(len(m['structuresSqft'])) + ' buildings (' + ', '.join(f'{x / 100:.2f}' for x in m['structuresSqft']) + ' SQ, total ' + f"{m['areaSqft'] / 100:.2f}" + '): compared with the nearer of the largest and the total')
+        if m and m.get('structuresSqft'): note.append('report covers ' + str(len(m['structuresSqft'])) + ' buildings (' + ', '.join(f'{x / 100:.2f}' for x in m['structuresSqft']) + ' SQ, total ' + f"{m['areaSqft'] / 100:.2f}" + '): the largest is compared')
         if 'error' in r: note.append('NOT TRACED: ' + r['error'][:110])
         if len(r['meas']) > 1 and len(set(round(x['areaSqft']) for x in r['meas'])) > 1: note.append('other reports: ' + ', '.join(f"{x['vendor']} {x['areaSqft'] / 100:.2f}" for x in r['meas'] if x is not m))
         if len(r['adj']) > 1: note.append('other adjuster sketches: ' + ', '.join(f"{x['sketchSf'] / 100:.2f} ({x.get('scope')})" for x in r['adj'] if x is not a))
@@ -102,8 +102,9 @@ with open(os.path.join(E, 'detail.csv'), 'w', newline='') as fh:
 def cut(f): return agg(series('meas', 'main', None, f))
 A['byImageryYear'] = {'2012-2016': cut(lambda r: (r.get('imagery') or '9') <= '2016-12-31'), '2019': cut(lambda r: (r.get('imagery') or '')[:4] == '2019'), '2021-2024': cut(lambda r: (r.get('imagery') or '') >= '2021')}
 A['byImageryQuality'] = {q: cut(lambda r, q=q: r.get('quality') == q) for q in ('HIGH', 'MEDIUM')}
-dsq = [min(min(abs(r['main'] - (x.get('mainAreaSqft') or x['areaSqft'])), abs(r['main'] - x['areaSqft']) if x.get('structuresSqft') else 1e9) for x in r['meas']) / 100 for r in ok if r['meas']]
+dsq = [abs(r['main'] - (r['meas'][0].get('mainAreaSqft') or r['meas'][0]['areaSqft'])) / 100 for r in ok if r['meas']]
 A['squares'] = {'n': len(dsq), 'medianAbsSq': round(st.median(dsq), 2), 'within1Sq': sum(x <= 1 for x in dsq), 'within2Sq': sum(x <= 2 for x in dsq), 'over5Sq': sum(x > 5 for x in dsq)}
+A['withReportNotTraced'] = sum(1 for r in rows if r['meas'] and 'main' not in r)
 A['counts'] = {'withMeasurementReport': sum(bool(r['meas']) for r in rows), 'withAdjusterEstimate': sum(bool(r['adj'] or r['tearOnly']) for r in rows), 'withBoth': sum(bool(r['meas'] and r['adj']) for r in rows), 'adjusterScopes': dict(collections.Counter(a.get('scope') for r in rows for a in r['adj']))}
 json.dump(A, open(os.path.join(E, 'aggregate.json'), 'w'), indent=1)
 print(json.dumps(A, indent=1))
