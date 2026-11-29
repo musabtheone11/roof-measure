@@ -349,6 +349,15 @@ main {
   gap:18px;
   margin-bottom:18px
 }
+.shown-block {
+  text-align:right
+}
+.shown-block p {
+  margin:0
+}
+.shown-block p+p {
+  margin-top:2px
+}
 .filters {
   display:grid;
   grid-template-columns:minmax(220px,1.7fr) minmax(150px,1fr) minmax(180px,1fr);
@@ -589,6 +598,9 @@ main {
     align-items:start;
     flex-direction:column;
     gap:6px
+  }
+  .shown-block {
+    text-align:left
   }
   .filters {
     grid-template-columns:1fr;

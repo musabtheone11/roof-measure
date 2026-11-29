@@ -405,7 +405,8 @@ try {
   await merged.waitForFunction(()=>/completed reviews/.test(document.querySelector('#cm-replay').textContent));
   assert.equal(await merged.locator('#cm-replay').innerText(),'Roster run #77777 records 13 completed reviews, but none names a reviewer with a department here, so nothing is replayed.');
   assert.match(await merged.locator('#cm-always').innerText(),/Roster journal\s*latest-status\.json\s*2 hours ago/);
-  assert.match(await merged.locator('#shown').innerText(),/^Showing 51 of 51 assignments · full-roster run #77777 · Published 2 hours ago$/);
+  assert.equal(await merged.locator('#shown').innerText(),'Showing 51 of 51 assignments');
+  assert.equal(await merged.locator('#shown-source').innerText(),'Full-roster run #77777 · Published 2 hours ago','The card count names the run it counts and its age.');
   // The pill names its unit, and the header count of departments is counted from the roster, not typed in.
   assert.match(await merged.locator('#cm-calls-count').innerText(),/^\d+ models$/);
   assert.equal(await merged.locator('#cm-stat-dept').innerText(),'2 of 8','Only the departments that hold a model are counted as staffed.');

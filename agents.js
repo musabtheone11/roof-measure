@@ -184,9 +184,11 @@
     if(!snapshot)return;
     const search=$('search').value.trim().toLocaleLowerCase(),team=$('team').value,status=$('status').value,later=laterRecords();
     const rows=modelRows().filter(row=>(!team||row.team===team)&&(!status||(status==='valid'?isValid(row):status==='review'?needsReview(row):row.category===status))&&(!search||[row.model,row.team,row.role,row.task,row.reviewerModel,row.code].join(' ').toLocaleLowerCase().includes(search)));
-    // the count line names the run it counts, its age and whether the last read worked; it is rewritten on every filter change
+    // Beside the count: the run it counts, its age and whether the last read worked, rewritten with every filter change.
+    // It sits outside the announced status line, so a screen reader is not told the age again every minute.
     const run=boundRun(snapshot),time=timestamp(snapshot),old=!Number.isFinite(time)||Date.now()-time>STALE_MS||Date.now()-time < -AHEAD_MS;
-    $('shown').textContent=`Showing ${rows.length} of ${plural(snapshot.models.length,'assignment')} · full-roster run${run?` #${run.id}`:''} · ${ageLabel(time)}${journalErrors.status?' · the latest read failed; this is the last loaded record':old?' · an older record, not current activity':''}`;
+    $('shown').textContent=`Showing ${rows.length} of ${plural(snapshot.models.length,'assignment')}`;
+    $('shown-source').textContent=`Full-roster run${run?` #${run.id}`:''} · ${ageLabel(time)}${journalErrors.status?' · the latest read failed; this is the last loaded record':old?' · an older record, not current activity':''}`;
     $('agents').replaceChildren(...rows.map((row,index)=>{
       const card=make('article','agent-card');card.dataset.model=row.model;card.dataset.status=row.category;card.dataset.valid=isValid(row)?'true':row.contributionValidated===false?'false':'unknown';card.setAttribute('aria-labelledby',`model-${index}`);
       const top=make('div','agent-card-top'),states=make('div','card-statuses'),badge=make('span','badge',isValid(row)?'Valid contribution':labels[row.status]||'Not reported');badge.dataset.kind=isValid(row)?'valid':row.category;badge.dataset.state=text(row.status,30);
@@ -248,7 +250,8 @@
     const selected=$('team').value,teams=[...new Set(modelRows().map(row=>row.team))].sort();
     $('team').replaceChildren(new Option('All teams',''),...teams.map(team=>new Option(team,team)));$('team').value=teams.includes(selected)?selected:'';
     renderCards();
-    const error=journalErrors.status,which=`full-roster run${run?` #${run.id}`:''}, ${ageLabel(time).toLowerCase()}`;
+    // the announced notice names the run; its age is beside it on the page, not in the announcement, so it is not re-read every minute
+    const error=journalErrors.status,which=`full-roster run${run?` #${run.id}`:''}`;
     if(error)notice(`Could not refresh public status${/^HTTP \d{3}$/.test(error.message)?` (${error.message})`:refusal(error)}. The last successfully loaded record remains below (${which}); current activity is unverified.`,'error');
     else if(!fresh)notice(`Status freshness needs review. ${ageLabel(time)}. Counts and “running” labels describe this older record, not current activity.`,'warning');
     else if(counts.blocked+counts.failed+counts.disabled===data.models.length&&data.models.length)notice(`No model is recorded as running. ${counts.blocked} blocked or deferred; ${counts.failed} execution failures; ${counts.disabled} disabled in this published cycle. Open the cards for the recorded reasons.`,'warning');

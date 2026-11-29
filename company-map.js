@@ -588,7 +588,8 @@
 
   document.addEventListener('roof:journals', (e) => update(e.detail));
   // Between checks the ages on the map keep counting: the texts that carry an age are rewritten from the same data.
-  setInterval(() => { if (!data || document.visibilityState !== 'visible') return; try { renderHub(); renderCalls(); renderAlways(); renderReplayCaption(); } catch (error) { console.warn('Company map age refresh skipped', error); } }, 30000);
+  // (not while a link inside the map has keyboard focus: redrawing the list would drop that focus)
+  setInterval(() => { if (!data || document.visibilityState !== 'visible' || root.contains(document.activeElement)) return; try { renderHub(); renderCalls(); renderAlways(); renderReplayCaption(); } catch (error) { console.warn('Company map age refresh skipped', error); } }, 30000);
   let resizeTimer = 0;
   addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => { try { layoutWires(); } catch (_) { /* layout only */ } }, 150); });
 })();
