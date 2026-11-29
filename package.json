@@ -2,6 +2,8 @@
   "name": "roof-measure-runtime",
   "private": true,
   "scripts": {
+    "geometry3sharp:smoke": "dotnet run --project tools/geometry3sharp/RoofGeometry3Sharp.csproj --configuration Release",
+    "s2geometry:smoke": "cmake -S tools/s2geometry -B .devcache/s2geometry-build -DCMAKE_BUILD_TYPE=Release && cmake --build .devcache/s2geometry-build --parallel 2 && .devcache/s2geometry-build/roof-s2-smoke",
     "start": "node --use-env-proxy server/main.mjs",
     "test:runtime": "node --test server/*.test.mjs",
     "start:private-preview": "node --use-env-proxy server/preview.mjs"
