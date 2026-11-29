@@ -3,27 +3,27 @@
   "repository": "musabtheone11/roof-measure",
   "workflow": "roof-monitor.yml",
   "executionProfile": "deterministic-monitoring",
-  "generatedAt": "2026-11-29T06:02:00.296Z",
+  "generatedAt": "2026-11-29T06:59:25.107Z",
   "sourceRevision": "24e9cb1cc488e9c2bb1573b2cc19ff8506cc30de",
   "run": {
-    "id": "46231481825",
+    "id": "46235797876",
     "attempt": 1,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46231481825",
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46235797876",
     "pipelineResult": "success",
-    "startedAt": "2026-11-29T05:59:44.000Z"
+    "startedAt": "2026-11-29T06:57:38.000Z"
   },
   "reportArtifact": {
-    "name": "roof-cloud-reports-46231481825-1",
+    "name": "roof-cloud-reports-46235797876-1",
     "available": true,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46231481825#artifacts"
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46235797876#artifacts"
   },
   "evaluation": {
     "status": "review-required",
-    "attempted": 90,
-    "diagnosticPasses": 42,
+    "attempted": 97,
+    "diagnosticPasses": 43,
     "traceFailures": 0,
-    "generatedCustomerPDFs": 90,
-    "pdfChecked": 90,
+    "generatedCustomerPDFs": 97,
+    "pdfChecked": 97,
     "pdfFailed": 0,
     "browserResult": "success",
     "productionReleaseApproved": false,
