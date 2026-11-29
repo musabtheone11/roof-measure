@@ -49,6 +49,34 @@ Read this first in every work cycle: resume at **Next unfinished check**.
 - The 11-29 holds and the one-day blocks on six paid models are not released by this change. They expire by about 04:35 UTC on 11-30.
 - **Next unfinished check:** one manual `cycle` after 04:35 UTC on 11-30, watched against the wallet; read its `walletReconciliation` summary and the published journal. Owner: integration lead.
 
+## Tracer and export check: five engine fixes (2026-11-29)
+
+Found by the subscription review lab, each reproduced by an independent check and gated on the synthetic benchmark before it was kept. These are synthetic-benchmark figures, not field accuracy.
+
+- **Level ridge reported as hip** (`autotrace2.js`): the ridge/hip limit was a fixed rise of 0.07, so a few degrees of azimuth error on a steep roof typed a level ridge as a hip. The limit now scales with the shallower plane's pitch (0.3 × pitch, never under 0.07). Check: `bench/ridge-hip-test.mjs`.
+- **Flat-topped object on a ridge, hip or valley kept as a facet** (band absorption): it is absorbed when it stands above every plane around it. Narrow reach: only objects almost on the crease. Check: `bench/crease-object-test.mjs`.
+- **Blurred drop-off along a long eave kept as a steep facet**: the size cap no longer protects a strip narrower than the band limit. Only eaves of about 44 m or more under heavy blur. Check: `bench/steep-drop-test.mjs`.
+- **Hidden zone left pointing at an absorbed region**: a zone now follows the facet that took over most of its pixels, so it names a live facet and quotes that facet's pitch. Check: `bench/hidden-zone-test.mjs`.
+- **Plane-conflict export check missed corners on either side of a grid line** (`roofmodel.js`): shared corners are now matched by distance. Check: three cases in `bench/modeltest.mjs`.
+
+Each new check fails on the previous engine.
+
+| Benchmark (`bench/run.mjs`, before → after) | Seeds 1–120, 71 houses | Seeds 121–400, 162 houses | Seeds 401–1200, 474 houses |
+|---|---|---|---|
+| Area MAPE | 1.30 → 1.30% | 1.28 → 1.28% | 1.30 → 1.30% |
+| Ridge+hip within 10% | 66.2 → 66.2% | 60.5 → 60.5% | 59.9 → 59.7% |
+| Eave+rake within 10% | 73.2 → 76.1% | 81.5 → 82.1% | 79.1 → 79.3% |
+| Ridge within 10% | 53.7 → 53.7% | 62.0 → 67.7% | 60.0 → 66.2% |
+| Hip within 10% | 52.5 → 52.5% | 50.0 → 50.0% | 51.7 → 50.6% |
+| Eave within 10% | 88.7 → 85.9% | 80.9 → 80.9% | 81.0 → 80.6% |
+| Rake within 10% | 27.9 → 27.9% | 37.6 → 40.4% | 45.6 → 46.2% |
+| Report-grade houses | 22.5 → 21.1% | 15.4 → 16.0% | 19.2 → 19.6% |
+
+- **What got worse, and why:** with false hips gone, hips and eaves that were already under-measured lose the false length that was padding them. On seeds 1–120 two houses leave eave within-10% and one leaves report-grade; on seeds 401–1200 ridge+hip loses one house and hip within-10% falls 1.1 points.
+- **Hidden zones (seeds 401–1200):** zones with no facet 10 → 0; mean zone-pitch error 1.5 → 0.6 /12. One zone got worse (8/12 → 14/12 on a true 8/12 roof) because the facet that took it over is itself mis-fitted.
+- **Tried and not kept:** stale adjacency in bump absorption (no effect through the full trace on 707 houses); a 0.7 m canopy-walk step (mixed result); testing the pixel stepped to in the canopy walk (no headline change).
+- **Not done:** no real-house comparison for these five changes. The same fixed ridge limit remains in `classifyInternal` (about 13 ft across 233 houses). Small mis-fitted facets still type some eaves as rakes.
+
 ## Milestone A. Uneven roof edges (closed)
 
 **Last verified result (2026-11-27):**
