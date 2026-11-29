@@ -1,40 +1,53 @@
 'use strict';
-// The company map: every model team as a department around one hub, with movement drawn only from published records.
-// agents.js loads and validates the public journals and hands them over in a 'roof:journals' event; this file makes no
-// network requests. Recorded peer-review hand-offs are replayed (and labelled as a replay of that run); pipeline
-// heartbeats, finished batches and new journal records animate when they are first seen.
+// The company map: every model team as a department around one hub. Everything shown comes from the published journals
+// that agents.js loads and validates, handed over in a 'roof:journals' event. This file makes no network requests.
+// Movement, and what each kind stands for:
+// - completed independent reviews in the published roster are replayed, from the author's department to the
+//   reviewer's, and the page labels them as a replay of that run;
+// - a model work record first seen on this page travels from its department to the hub;
+// - report-plant heartbeats and finished test batches pulse the hub (the plant makes no model calls, so nothing
+//   moves between departments for them);
+// - "Live run" shows only while a successfully read, fresh heartbeat says a run is in progress.
 (() => {
+  // department colours stay clear of the status colours (green, amber, red, blue)
   const DEPTS = [
     { role: 'engineering', n: '01', name: 'Roof engineering', color: '#ff8a3d', area: 'a', side: 'top' },
-    { role: 'verification', n: '02', name: 'Real-case testing', color: '#ff5d73', area: 'b', side: 'top' },
+    { role: 'verification', n: '02', name: 'Real-case testing', color: '#e879f9', area: 'b', side: 'top' },
     { role: 'reporting', n: '03', name: 'Reporting', color: '#a78bfa', area: 'c', side: 'top' },
     { role: 'extraction', n: '04', name: 'Extraction', color: '#38bdf8', area: 'd', side: 'left' },
     { role: 'operations', n: '05', name: 'Operations', color: '#2dd4bf', area: 'e', side: 'right' },
-    { role: 'reference', n: '06', name: 'Reference data', color: '#60a5fa', area: 'f', side: 'bottom' },
-    { role: 'critique', n: '07', name: 'Independent critique', color: '#fbbf24', area: 'g', side: 'bottom' },
+    { role: 'reference', n: '06', name: 'Reference data', color: '#818cf8', area: 'f', side: 'bottom' },
+    { role: 'critique', n: '07', name: 'Independent critique', color: '#cbd5e1', area: 'g', side: 'bottom' },
     { role: 'ceo', n: '08', name: 'Executive review', color: '#f472b6', area: 'h', side: 'bottom' },
   ];
-  // the report plant (numeric batches, no model calls): generate -> compare -> PDF readback -> publish
-  const PLANT = { generate: 'engineering', compare: 'verification', pdf: 'reporting', publish: 'operations' };
-  const SVGNS = 'http://www.w3.org/2000/svg';
+  const SVGNS = 'http://www.w3.org/2000/svg', LIVE_MS = 5 * 60000, ROWS = 5;
   const $ = (id) => document.getElementById(id);
   const root = $('company-map');
   if (!root) return;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
-  const short = (id) => String(id || '').replace(/^free\//, '');
+  const str = (v, max = 300) => typeof v === 'string' ? v.slice(0, max) : '';
+  const int = (v) => Number.isSafeInteger(v) && v >= 0;
+  const finite = Number.isFinite;
+  const time = (v) => typeof v === 'number' ? v : Date.parse(str(v));
+  const short = (id) => str(id).replace(/^free\//, '');
+  const colorOf = (role) => DEPTS.find((d) => d.role === role)?.color || '#94a3b8';
   const famColor = (id) => { const s = short(id); return /^claude/.test(s) ? '#f59e6b' : /^gpt/.test(s) ? '#74d3ae' : /^gemini/.test(s) ? '#7aa2ff' : /^deepseek/.test(s) ? '#6ea8fe' : /^glm/.test(s) ? '#c4a1ff' : /^grok/.test(s) ? '#e5e7eb' : /^kimi/.test(s) ? '#fca5a5' : '#94a3b8'; };
   const initials = (id) => short(id).split(/[-.]/).filter(Boolean).slice(0, 2).map((p) => p[0]).join('').toUpperCase();
-  const clock = (t) => new Date(t).toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' });
-  const ago = (t) => { const m = Math.round((Date.now() - t) / 60000); return m < 1 ? 'just now' : m < 60 ? `${m} min ago` : m < 48 * 60 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} d ago`; };
-  const statusOf = (row) => row.status === 'complete' ? 'ok' : row.status === 'needs-human' ? 'human' : row.status === 'failed' ? 'fail' : row.status === 'running' || row.status === 'in_progress' ? 'run' : 'idle';
-  const STATUS_LABEL = { ok: 'Complete', human: 'Needs a person', fail: 'Failed', run: 'Running', idle: 'Blocked or not run' };
-  const reviewOf = (row) => typeof row.reviewStatus === 'string' ? row.reviewStatus : row.reviewStatus?.status || 'pending';
+  const stamp = (t) => !finite(t) ? 'not published' : new Date(t).toDateString() === new Date().toDateString()
+    ? new Date(t).toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })
+    : new Date(t).toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  const ago = (t) => { if (!finite(t)) return 'not published'; const m = Math.max(0, Math.round((Date.now() - t) / 60000)); return m < 1 ? 'just now' : m < 60 ? `${m} min ago` : m < 48 * 60 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} d ago`; };
+  const STATE = { complete: 'ok', completed: 'ok', 'needs-human': 'human', rejected: 'human', failed: 'fail', running: 'run', in_progress: 'run' };
+  const WORD = { complete: 'complete', completed: 'complete', 'needs-human': 'needs you', rejected: 'rejected', failed: 'failed', running: 'running', in_progress: 'running', blocked: 'blocked', deferred: 'deferred', disabled: 'disabled', pending: 'pending', queued: 'queued' };
+  const stateOf = (row) => STATE[row.status] || 'idle';
+  const wordOf = (row) => WORD[row.status] || 'unreported';
+  const reviewOf = (row) => typeof row.reviewStatus === 'string' ? row.reviewStatus : str(row.reviewStatus?.status) || 'pending';
   // published roles are the eight department keys; an unfamiliar or renamed role joins the closest department
   const ROLE_HINTS = [[/ceo|exec|lead|supervis/i, 'ceo'], [/critiq|challenge|audit/i, 'critique'], [/verif|test|qa|check/i, 'verification'],
     [/extract|intake|document/i, 'extraction'], [/refer|knowledge|data/i, 'reference'], [/report|design|brand|typograph|layout/i, 'reporting'],
     [/engineer|geometr|measure|trace/i, 'engineering'], [/oper|deploy|reliab|ops/i, 'operations'], [/review/i, 'critique']];
-  const deptKey = (role) => DEPTS.some((d) => d.role === role) ? role : (ROLE_HINTS.find(([re]) => re.test(String(role || '')))?.[1] || 'operations');
+  const deptKey = (role) => DEPTS.some((d) => d.role === role) ? role : (ROLE_HINTS.find(([re]) => re.test(str(role)))?.[1] || 'operations');
 
   // ---------- static frame ----------
   const svg = document.createElementNS(SVGNS, 'svg'); svg.setAttribute('class', 'cm-wires'); svg.setAttribute('aria-hidden', 'true');
@@ -44,7 +57,7 @@
   const wireLayer = document.createElementNS(SVGNS, 'g'), nodeLayer = document.createElementNS(SVGNS, 'g'), packetLayer = document.createElementNS(SVGNS, 'g');
   svg.append(wireLayer, nodeLayer, packetLayer);
   const board = root.querySelector('.cm-board'); board.prepend(svg);
-  const cards = new Map(); // role -> {card, list, count, foot}
+  const cards = new Map(); // role -> card parts
   for (const d of DEPTS) {
     const card = el('article', 'cm-dept'); card.style.gridArea = d.area; card.style.setProperty('--dept', d.color); card.dataset.role = d.role;
     card.setAttribute('aria-labelledby', `cm-h-${d.role}`);
@@ -54,20 +67,29 @@
     const faces = el('span', 'cm-faces'); faces.setAttribute('aria-hidden', 'true');
     const count = el('span', 'cm-count', '—');
     head.append(badge, h, faces, count);
-    const task = el('p', 'cm-task', 'Waiting for the published roster…');
     const list = el('ul', 'cm-agents'); list.setAttribute('aria-label', `${d.name} models`);
     const foot = el('p', 'cm-foot', '');
-    card.append(head, task, list, foot);
+    card.append(head, list, foot);
     board.append(card);
-    cards.set(d.role, { card, list, count, foot, task, faces, d });
+    cards.set(d.role, { card, list, count, foot, faces, d });
   }
   const hub = root.querySelector('.cm-hub');
 
+  // ---------- movement gate ----------
+  let paused = false, inView = true;
+  const canMove = () => !paused && inView && !reduced.matches && document.visibilityState === 'visible';
+  const pause = $('cm-pause');
+  if (pause) pause.addEventListener('click', () => {
+    paused = !paused; pause.setAttribute('aria-pressed', String(paused)); pause.textContent = paused ? 'Resume movement' : 'Pause movement';
+    root.classList.toggle('cm-paused', paused); if (paused) clearPackets();
+  });
+  if ('IntersectionObserver' in window) new IntersectionObserver((entries) => { inView = entries.some((e) => e.isIntersecting); }).observe(root);
+
   // ---------- geometry ----------
-  let wires = new Map(); // role -> {path, length, node}
+  let wires = new Map(); // role -> {path, glow, length}
   function centerOf(r, box) { return { x: r.left - box.left + r.width / 2, y: r.top - box.top + r.height / 2 }; }
   function layoutWires() {
-    wireLayer.textContent = ''; nodeLayer.textContent = ''; wires = new Map();
+    clearPackets(); wireLayer.textContent = ''; nodeLayer.textContent = ''; wires = new Map();
     if (getComputedStyle(svg).display === 'none') return;
     const box = board.getBoundingClientRect(); svg.setAttribute('viewBox', `0 0 ${box.width} ${box.height}`); svg.setAttribute('width', box.width); svg.setAttribute('height', box.height);
     const hr = hub.getBoundingClientRect(), H = { l: hr.left - box.left, r: hr.right - box.left, t: hr.top - box.top, b: hr.bottom - box.top }, hc = centerOf(hr, box);
@@ -80,44 +102,45 @@
         const sx = (C.l + C.r) / 2, sy = d.side === 'top' ? C.b : C.t, ey = d.side === 'top' ? H.t : H.b, my = (sy + ey) / 2;
         pts = [[sx, sy], [sx, my], [hx, my], [hx, ey]];
       } else {
-        const sy = (C.t + C.b) / 2, sx = d.side === 'left' ? C.r : C.l, ex = d.side === 'left' ? H.l : H.r, ey = hc.y + (d.side === 'left' ? -14 : 14), mx = (sx + ex) / 2;
-        pts = [[sx, sy], [mx, sy], [mx, ey], [ex, ey]];
+        const sx = d.side === 'left' ? C.r : C.l, ex = d.side === 'left' ? H.l : H.r, y = Math.min(Math.max(hc.y, C.t + 12), C.b - 12);
+        pts = [[sx, y], [(sx + ex) / 2, y], [ex, y]];
       }
       const dstr = 'M' + pts.map((p) => p.map((v) => v.toFixed(1)).join(' ')).join(' L');
       const glow = document.createElementNS(SVGNS, 'path'); glow.setAttribute('d', dstr); glow.setAttribute('class', 'cm-wire-glow'); glow.style.stroke = d.color;
       const path = document.createElementNS(SVGNS, 'path'); path.setAttribute('d', dstr); path.setAttribute('class', 'cm-wire'); path.style.stroke = d.color;
       wireLayer.append(glow, path);
-      const knee = pts[2], node = document.createElementNS(SVGNS, 'g'); node.setAttribute('class', 'cm-node'); node.setAttribute('transform', `translate(${knee[0]} ${knee[1]})`);
-      node.innerHTML = `<circle r="9" style="stroke:${d.color}"/><text dy="3.2">${d.n}</text>`;
+      const knee = pts[pts.length - 2], node = document.createElementNS(SVGNS, 'g'); node.setAttribute('class', 'cm-node'); node.setAttribute('transform', `translate(${knee[0]} ${knee[1]})`);
+      node.innerHTML = `<circle r="10" style="stroke:${d.color}"/><text dy="3.2">${d.n}</text>`;
       nodeLayer.append(node);
-      wires.set(d.role, { path, glow, length: path.getTotalLength(), node });
+      wires.set(d.role, { path, glow, length: path.getTotalLength() });
     }
   }
 
   // ---------- packets ----------
   const packets = [];
-  let raf = 0;
-  function launch(route, color, { onArrive, dwell = 0, speed = 0.32 } = {}) {
-    // route: list of [role, 'in'|'out'] legs; 'in' = card -> hub along the wire, 'out' = hub -> card
-    if (reduced.matches || !wires.size || document.visibilityState !== 'visible') { onArrive?.(); return; }
+  let raf = 0, last = 0;
+  function clearPackets() {
+    for (const p of packets) p.g.remove(); packets.length = 0;
+    for (const w of wires.values()) { w.path.classList.remove('hot'); w.glow.classList.remove('hot'); }
+  }
+  function launch(route, color, { onArrive, speed = 0.34 } = {}) {
+    // route: [role, 'in' | 'out'] legs; 'in' runs from the card to the hub along its wire, 'out' from the hub to the card
     const legs = route.map(([role, dir]) => ({ wire: wires.get(role), dir })).filter((l) => l.wire);
-    if (!legs.length) { onArrive?.(); return; }
+    if (!canMove() || !legs.length) { onArrive?.(); return; }
     const g = document.createElementNS(SVGNS, 'g'); g.setAttribute('class', 'cm-packet');
     const halo = document.createElementNS(SVGNS, 'circle'); halo.setAttribute('r', '9'); halo.setAttribute('fill', color); halo.setAttribute('opacity', '0.18');
     const trail = [0, 1, 2].map((k) => { const t = document.createElementNS(SVGNS, 'circle'); t.setAttribute('r', String(2.6 - k * 0.7)); t.setAttribute('fill', color); t.setAttribute('opacity', String(0.5 - k * 0.14)); return t; });
     const dot = document.createElementNS(SVGNS, 'circle'); dot.setAttribute('r', '3.4'); dot.setAttribute('fill', '#fff'); dot.setAttribute('stroke', color); dot.setAttribute('stroke-width', '1.6');
     g.append(halo, ...trail, dot); packetLayer.append(g);
-    packets.push({ g, halo, trail, dot, legs, leg: 0, s: -dwell, speed, hist: [], onArrive });
+    packets.push({ g, halo, trail, dot, legs, leg: 0, s: 0, speed, hist: [], onArrive });
     for (const l of legs) { l.wire.path.classList.add('hot'); l.wire.glow.classList.add('hot'); }
     if (!raf) { last = performance.now(); raf = requestAnimationFrame(tick); }
   }
-  let last = 0;
   function tick(now) {
     const dt = Math.min(64, now - last); last = now;
     for (let i = packets.length - 1; i >= 0; i--) {
       const p = packets[i], leg = p.legs[p.leg];
       p.s += dt * p.speed;
-      if (p.s < 0) continue;
       const L = leg.wire.length, s = Math.min(L, p.s), at = leg.dir === 'in' ? s : L - s;
       const pt = leg.wire.path.getPointAtLength(at);
       p.hist.unshift([pt.x, pt.y]); p.hist.length = Math.min(p.hist.length, 10);
@@ -134,211 +157,209 @@
     }
     raf = packets.length ? requestAnimationFrame(tick) : 0;
   }
-  function flash(node, cls = 'cm-flash') { if (!node) return; node.classList.remove(cls); void node.offsetWidth; node.classList.add(cls); setTimeout(() => node.classList.remove(cls), 1400); }
+  function flash(node, cls = 'cm-flash') { if (!node || !canMove()) return; node.classList.remove(cls); void node.offsetWidth; node.classList.add(cls); setTimeout(() => node.classList.remove(cls), 1500); }
+  const pulseHub = () => flash(hub, 'cm-hub-pulse');
 
   // ---------- state from journals ----------
-  let data = null, roster = [], handoffs = [], replayIndex = 0, replayTimer = 0;
-  const seen = new Set(); let firstLoad = true;
-  const feed = $('cm-feed'), feedLive = $('cm-feed-live'), calls = $('cm-calls'), always = $('cm-always');
-  function deptOf(model) { const r = roster.find((m) => m.model === model); return r && cards.has(r.role) ? r.role : null; }
+  let data = null, roster = [], unavailable = new Set(), handoffs = [], replayIndex = 0, replayTimer = 0, liveTimer = 0, rosterSig = '';
+  const seen = new Set(), primed = new Set();
+  const feed = $('cm-feed'), feedLive = $('cm-feed-live'), calls = $('cm-calls'), always = $('cm-always'), ticker = $('cm-ticker');
+  const deptOf = (model) => roster.find((m) => m.model === model)?.role || null;
+  const latest = (...keys) => { const ts = keys.map((k) => time(data?.[k]?.generatedAt)).filter(finite); return ts.length ? Math.max(...ts) : NaN; };
+  const liveNow = () => { const p = data?.pipeline; return !!p && !unavailable.has('pipeline') && p.status === 'running' && p.final !== true && Date.now() - time(p.generatedAt) < LIVE_MS; };
 
   function renderDepartments() {
     for (const [role, c] of cards) {
       const rows = roster.filter((m) => m.role === role);
       c.list.textContent = ''; c.faces.textContent = '';
-      c.count.textContent = rows.length ? `${rows.length} ${rows.length === 1 ? 'model' : 'models'}` : '0';
-      if (!rows.length) { c.task.textContent = data?.snapshot ? 'No model assigned in the latest roster.' : 'Waiting for the published roster…'; c.foot.textContent = ''; continue; }
-      const t = rows[0].task || '';
-      c.task.textContent = t.split(':')[0] || t;
+      c.count.textContent = rows.length === 1 ? '1 model' : `${rows.length} models`;
+      if (!rows.length) { c.foot.textContent = unavailable.has('status') && !data?.snapshot ? 'The roster could not be read.' : data?.snapshot ? 'No model assigned in the published roster.' : 'Waiting for the published roster…'; continue; }
       for (const m of rows.slice(0, 3)) { const f = el('span', 'cm-face', initials(m.model)); f.style.background = famColor(m.model); c.faces.append(f); }
-      const shown = rows.slice(0, 6);
+      const shown = rows.slice(0, ROWS);
       for (const m of shown) {
-        const li = el('li', 'cm-agent'); li.dataset.model = m.model; const st = statusOf(m); li.dataset.state = st;
-        const dot = el('span', 'cm-dot'); dot.title = STATUS_LABEL[st];
-        const name = el('span', 'cm-model', short(m.model)); if (m.model.startsWith('free/')) name.append(el('small', 'cm-free', ' sub'));
-        const bar = el('span', 'cm-bar'); bar.setAttribute('aria-hidden', 'true'); const fill = el('i'); fill.style.width = st === 'ok' ? '100%' : st === 'human' ? '78%' : st === 'run' ? '45%' : st === 'fail' ? '22%' : '8%'; bar.append(fill);
-        const rv = reviewOf(m);
-        const rev = el('span', 'cm-rev', m.reviewerModel ? `→ ${short(m.reviewerModel)}` : ''); rev.dataset.review = rv; rev.title = m.reviewerModel ? `Reviewer ${m.reviewerModel}: review ${rv}` : '';
-        const sr = el('span', 'visually-hidden', `${STATUS_LABEL[st]}${m.reviewerModel ? `, reviewed by ${m.reviewerModel}: ${rv}` : ''}`);
-        li.append(dot, name, bar, rev, sr); c.list.append(li);
+        const li = el('li', 'cm-agent'); li.dataset.model = m.model; li.dataset.state = stateOf(m);
+        const dot = el('span', 'cm-dot'); dot.setAttribute('aria-hidden', 'true');
+        const name = el('span', 'cm-model', short(m.model)); name.title = m.model;
+        if (m.model.startsWith('free/')) { const sub = el('small', 'cm-free', ' sub'); sub.title = 'Runs on the subscription allowance'; name.append(sub); }
+        const word = el('span', 'cm-word', wordOf(m));
+        const rev = el('span', 'cm-rev');
+        if (reviewOf(m) === 'complete' && str(m.reviewerModel)) {
+          const tick = el('span', '', '✓ '); tick.setAttribute('aria-hidden', 'true');
+          rev.append(el('span', 'visually-hidden', 'reviewed by '), tick, short(m.reviewerModel)); rev.title = `Independently reviewed by ${m.reviewerModel}`;
+        }
+        li.append(dot, name, word, rev); c.list.append(li);
       }
       if (rows.length > shown.length) { const more = el('li', 'cm-more'); const a = el('a', '', `+${rows.length - shown.length} more in model teams`); a.href = '#team-heading'; more.append(a); c.list.append(more); }
-      const ok = rows.filter((m) => m.contributionValidated === true).length, human = rows.filter((m) => m.status === 'needs-human').length, blocked = rows.filter((m) => ['blocked', 'failed', 'disabled'].includes(m.status)).length;
-      const usd = rows.reduce((s, m) => s + (typeof m.reportedUsd === 'number' ? m.reportedUsd : 0), 0);
-      c.foot.textContent = `${ok} valid · ${human} awaiting a person · ${blocked} blocked or failed${usd ? ` · $${usd.toFixed(4)} reported` : ''}`;
+      const n = (test) => rows.filter(test).length;
+      const parts = [[n((m) => m.contributionValidated === true), 'valid'], [n((m) => reviewOf(m) === 'complete'), 'reviewed'], [n((m) => m.status === 'failed'), 'failed'],
+        [n((m) => ['blocked', 'deferred', 'disabled'].includes(m.status)), 'blocked']].filter(([v, label]) => v > 0 || label === 'valid');
+      c.foot.textContent = parts.map(([v, label]) => `${v} ${label}`).join(' · ');
     }
   }
 
+  function setChip(id, text, state) { const node = $(id); if (!node) return; node.textContent = text; const dot = node.previousElementSibling; if (dot) dot.dataset.state = state; }
   function renderHub() {
-    const s = data?.snapshot, total = roster.length;
+    const s = data?.snapshot, total = new Set(roster.map((m) => m.model)).size;
+    const valid = roster.filter((m) => m.contributionValidated === true).length, reviewed = roster.filter((m) => reviewOf(m) === 'complete').length;
     $('cm-total').textContent = total ? String(total) : '—';
-    $('cm-hub-sub').textContent = total ? `${roster.filter((m) => m.attempted).length} attempted · ${roster.filter((m) => m.contributionValidated === true).length} valid · ${roster.filter((m) => reviewOf(m) === 'complete').length} independently reviewed` : 'No roster published yet';
-    const p = data?.pipeline, live = p && p.status === 'running' && !p.final && Date.now() - Date.parse(p.generatedAt) < 10 * 60000;
-    const tag = $('cm-hub-mode'); tag.textContent = live ? 'Live run' : 'Recorded'; tag.dataset.live = live ? 'true' : 'false';
-    $('cm-hub-source').textContent = s ? `Roster run #${s.run?.id || '—'} · published ${clock(Date.parse(s.generatedAt))} (${ago(Date.parse(s.generatedAt))})` : '';
-    const teams = new Set(roster.map((m) => m.team)).size;
+    $('cm-hub-sub').textContent = total ? `${roster.filter((m) => m.attempted === true).length} attempted · ${valid} valid · ${reviewed} independently reviewed` : unavailable.has('status') ? 'The roster could not be read' : 'No roster published yet';
+    const live = liveNow(), tag = $('cm-hub-mode'); tag.textContent = live ? 'Live run' : 'Recorded'; tag.dataset.live = String(live);
+    const published = time(s?.generatedAt);
+    $('cm-hub-source').textContent = s ? `Roster run #${str(s.run?.id, 30) || '—'} · published ${stamp(published)} (${ago(published)})` : '';
     $('cm-stat-dept').textContent = String(new Set(roster.map((m) => m.role)).size || DEPTS.length);
-    $('cm-stat-teams').textContent = teams ? String(teams) : '—';
+    $('cm-stat-teams').textContent = total ? String(new Set(roster.map((m) => str(m.team))).size) : '—';
     $('cm-stat-models').textContent = total ? String(total) : '—';
-    $('cm-stat-tasks').textContent = total ? String(roster.filter((m) => m.task).length + roster.filter((m) => m.reviewerModel).length) : '—';
-    const valid = roster.filter((m) => m.contributionValidated === true).length;
-    $('cm-chip-valid').textContent = total ? `${valid} of ${total} models valid` : 'Roster not published';
-    const times = ['snapshot', 'work', 'qualification', 'recovery', 'pipeline', 'monitor'].map((k) => Date.parse(data?.[k]?.generatedAt || '')).filter(Number.isFinite);
-    $('cm-chip-sync').textContent = times.length ? `Last record ${clock(Math.max(...times))}` : 'No record yet';
-    $('cm-rev').textContent = s?.sourceRevision ? `Source ${s.sourceRevision.slice(0, 7)}` : 'Source —';
+    $('cm-stat-reviews').textContent = total ? String(reviewed) : '—';
+    setChip('cm-chip-valid', total ? `${valid} of ${total} models valid` : 'Roster not published', 'info');
+    const batch = time(data?.monitor?.run?.startedAt);
+    setChip('cm-chip-batch', finite(batch) ? `Last test batch ${ago(batch)}` : 'No test batch recorded', !finite(batch) ? 'unknown' : Date.now() - batch < 90 * 60000 ? 'ok' : 'late');
+    const record = latest('snapshot', 'work', 'qualification', 'recovery', 'pipeline', 'monitor');
+    setChip('cm-chip-sync', finite(record) ? `Last record ${stamp(record)}` : 'No record yet', unavailable.size ? 'late' : finite(record) ? 'info' : 'unknown');
+    $('cm-rev').textContent = /^[a-f0-9]{40}$/.test(str(s?.sourceRevision)) ? `source ${s.sourceRevision.slice(0, 7)}` : 'source not published';
   }
 
+  function focusModel(model) { const search = $('search'); if (!search) return; search.value = model; search.dispatchEvent(new Event('input', { bubbles: true })); }
+  function callRow(icon, title, detail, tag, model) {
+    const a = el('a', 'cm-call'); a.href = '#team-heading'; if (model) a.addEventListener('click', () => focusModel(model));
+    const body = el('span', 'cm-call-body'); body.append(el('strong', '', title), el('small', '', detail));
+    a.append(icon, body, el('span', 'cm-call-tag', tag)); const li = el('li'); li.append(a); return li;
+  }
   function renderCalls() {
     calls.textContent = '';
-    const waiting = roster.filter((m) => m.status === 'needs-human');
-    const mon = data?.monitor?.evaluation;
-    $('cm-calls-count').textContent = String(waiting.length + (mon && Number.isInteger(mon.attempted) && Number.isInteger(mon.diagnosticPasses) ? 1 : 0));
-    if (mon && Number.isInteger(mon.attempted) && Number.isInteger(mon.diagnosticPasses)) {
-      const li = el('li', 'cm-call'); li.append(el('span', 'cm-call-icon', '⌂'));
-      const body = el('div'); body.append(el('strong', '', `${mon.attempted - mon.diagnosticPasses} of ${mon.attempted} test reports need measurement review`), el('small', '', `Numeric batch · run #${data.monitor.run?.id || '—'}`));
-      li.append(body, el('span', 'cm-call-tag', 'Review')); calls.append(li);
+    const flagged = new Set(Array.isArray(data?.reviewModels) ? data.reviewModels : []);
+    // the page's own review rule (agents.js needsReview) decides who is listed, so this panel and the 'Review needed' tile agree
+    const decide = roster.filter((m) => (!flagged.size || flagged.has(m.model)) && (m.status === 'needs-human' || ['needs-human', 'revise', 'reject'].includes(m.decision)));
+    const waiting = roster.filter((m) => flagged.has(m.model) && !decide.includes(m));
+    const e = data?.monitor?.evaluation, needs = e && int(e.attempted) && int(e.diagnosticPasses) && e.diagnosticPasses <= e.attempted ? e.attempted - e.diagnosticPasses : 0;
+    $('cm-calls-count').textContent = String(decide.length + waiting.length + (needs > 0 ? 1 : 0));
+    if (needs > 0) { const icon = el('span', 'cm-call-icon', '⌂'); icon.setAttribute('aria-hidden', 'true'); calls.append(callRow(icon, `${needs} of ${e.attempted} test roofs need measurement review`, `Latest test batch · run #${str(data.monitor.run?.id, 30) || '—'}`, 'Review')); }
+    for (const m of decide.slice(0, 4)) {
+      const f = el('span', 'cm-face', initials(m.model)); f.style.background = famColor(m.model); f.setAttribute('aria-hidden', 'true');
+      calls.append(callRow(f, str(m.task).split(':')[0] || 'Proposal', `${short(m.model)} · ${str(m.team, 60)}${str(m.decision) ? ` · says ${m.decision}` : ''}`, 'Decide', m.model));
     }
-    for (const m of waiting.slice(0, 4)) {
-      const li = el('li', 'cm-call'); const f = el('span', 'cm-face', initials(m.model)); f.style.background = famColor(m.model);
-      const body = el('div'); body.append(el('strong', '', `${(m.task || '').split(':')[0] || 'Proposal'}`), el('small', '', `${short(m.model)} · ${m.team}${m.decision ? ` · ${m.decision}` : ''}`));
-      li.append(f, body, el('span', 'cm-call-tag', 'Decide')); calls.append(li);
+    const rest = decide.length - Math.min(4, decide.length);
+    if (rest > 0 || waiting.length) {
+      const li = el('li', 'cm-call-more'); const a = el('a', '', [rest > 0 ? `${rest} more proposals await your decision` : '', waiting.length ? `${waiting.length} delivered work without a completed independent review` : ''].filter(Boolean).join(' · ')); a.href = '#team-heading';
+      li.append(a); calls.append(li);
     }
-    if (waiting.length > 4) { const li = el('li', 'cm-call cm-call-more'); const a = el('a', '', `${waiting.length - 4} more proposals await a person`); a.href = '#team-heading'; li.append(a); calls.append(li); }
-    if (!calls.children.length) calls.append(el('li', 'cm-call cm-empty', 'Nothing is waiting for a person in the published records.'));
+    if (!calls.children.length) calls.append(el('li', 'cm-empty', 'Nothing is waiting for you in the published records.'));
   }
 
   function renderAlways() {
     always.textContent = '';
-    const p = data?.pipeline, mon = data?.monitor, s = data?.snapshot, w = data?.work;
+    const lab = latest('work', 'snapshot', 'qualification', 'recovery'), answered = roster.filter((m) => m.attempted === true).length;
     const rows = [
-      ['Report monitor', 'GitHub Actions · every 5 min', p?.run?.startedAt || mon?.generatedAt, p ? (p.status === 'running' && !p.final ? 'running' : 'idle') : 'unknown'],
-      ['Model laboratory', 'GitHub Actions · every 6 h', w?.generatedAt || s?.generatedAt, w || s ? 'idle' : 'unknown'],
-      ['APINEX model gateway', `${roster.filter((m) => m.attempted).length || '—'} models reached in the roster run`, s?.generatedAt, s ? 'idle' : 'unknown'],
-      ['Status journal', 'roof-cloud-status branch', Math.max(...['snapshot', 'work', 'pipeline', 'monitor'].map((k) => Date.parse(data?.[k]?.generatedAt || '')).filter(Number.isFinite)), 'idle'],
-      ['This portal', 'GitHub Pages · reads every 60 s', data?.checkedAt, 'running'],
+      ['Report monitor', 'Test-roof batches on GitHub Actions', time(data?.monitor?.run?.startedAt), 90],
+      ['Model laboratory', 'Model work on GitHub Actions', lab, 7 * 60],
+      ['APINEX model gateway', roster.length ? `${answered} models answered in the roster run` : 'No roster run published', time(data?.snapshot?.generatedAt), 36 * 60],
+      ['Status journal', 'roof-cloud-status branch', latest('snapshot', 'work', 'qualification', 'recovery', 'pipeline', 'monitor'), 90],
+      ['This portal', unavailable.size ? `${unavailable.size} of 6 journal reads failed on the last check` : 'Reads the six journals every 60 s while open', time(data?.checkedAt), unavailable.size ? -1 : 3],
     ];
-    for (const [name, what, t, state] of rows) {
-      const time = typeof t === 'number' ? t : Date.parse(t || '');
-      const li = el('li', 'cm-sys'); li.dataset.state = Number.isFinite(time) ? state : 'unknown';
-      li.append(el('span', 'cm-sys-dot'), el('strong', '', name), el('small', '', what), el('time', '', Number.isFinite(time) ? ago(time) : 'not published'));
+    for (const [name, what, t, freshMinutes] of rows) {
+      const li = el('li', 'cm-sys'); const state = !finite(t) ? 'unknown' : Date.now() - t <= freshMinutes * 60000 ? 'ok' : 'late'; li.dataset.state = state;
+      const dot = el('span', 'cm-sys-dot'); dot.setAttribute('aria-hidden', 'true');
+      li.append(dot, el('strong', '', name), el('small', '', what), el('span', 'cm-sys-time', `${ago(t)}${state === 'late' ? ' · late' : ''}`));
       always.append(li);
     }
   }
 
-  // ---------- activity: real records only ----------
+  // ---------- activity: published records only ----------
   function events() {
-    const out = [], d = data || {};
-    const p = d.pipeline;
-    if (p?.stages) for (const st of p.stages) {
-      const t = Date.parse(st.updatedAt || p.generatedAt || ''); if (!Number.isFinite(t)) continue;
-      if (st.status === 'skipped') continue; // nothing happened in a skipped stage
-      const total = Number.isInteger(st.total) ? `/${st.total}` : '';
-      const ev = d.monitor?.run?.id === p.run?.id ? d.monitor.evaluation : p.evaluation;
-      if (st.code === 'DIAGNOSTIC_REVIEW_REQUIRED' && Number.isInteger(ev?.diagnosticPasses) && Number.isInteger(ev?.attempted)) {
-        out.push({ key: `p:${p.run?.id}:${st.id}:${st.status}:${st.completed}`, t, role: PLANT[st.id] || 'operations', kind: 'plant', stage: st.id,
-          text: `Run #${p.run?.id} · compared ${ev.attempted} reports: ${ev.diagnosticPasses} passed, ${ev.attempted - ev.diagnosticPasses} need measurement review` });
-        continue;
-      }
-      out.push({ key: `p:${p.run?.id}:${st.id}:${st.status}:${st.completed}`, t, role: PLANT[st.id] || 'operations', kind: 'plant', stage: st.id,
-        text: `Run #${p.run?.id} · ${st.id}: ${st.status}${Number.isInteger(st.completed) ? ` (${st.completed}${total} ${st.unit || ''})`.replace(' )', ')') : ''}` });
+    const out = [], d = data || {}, p = d.pipeline, run = (j) => str(j?.run?.id, 30);
+    if (p && Array.isArray(p.stages)) for (const st of p.stages) {
+      if (!st || !['complete', 'completed', 'failed', 'running'].includes(st.status)) continue; // skipped and waiting stages did nothing
+      const t = finite(time(st.updatedAt)) ? time(st.updatedAt) : time(p.generatedAt);
+      const ev = run(d.monitor) && run(d.monitor) === run(p) ? d.monitor.evaluation : p.evaluation;
+      const kind = p.workflow === 'roof-monitor.yml' ? 'Test batch' : 'Lab run';
+      let text = `${kind} · ${str(st.id, 30)}: ${st.status}${int(st.completed) && int(st.total) ? ` (${st.completed}/${st.total} ${str(st.unit, 20)})` : ''}`;
+      if (st.code === 'DIAGNOSTIC_REVIEW_REQUIRED' && int(ev?.attempted) && int(ev?.diagnosticPasses) && ev.diagnosticPasses <= ev.attempted)
+        text = `${kind} · compared ${ev.attempted} test roofs: ${ev.diagnosticPasses} passed, ${ev.attempted - ev.diagnosticPasses} need measurement review`;
+      out.push({ key: `p:${run(p)}:${st.id}:${st.status}:${st.completed}`, t, src: 'pipeline', role: null, text, title: `Run #${run(p)}` });
     }
-    const m = d.monitor;
-    if (m?.evaluation && m.generatedAt) {
-      const e = m.evaluation;
-      out.push({ key: `m:${m.run?.id}:${m.generatedAt}`, t: Date.parse(m.generatedAt), role: 'operations', kind: 'batch',
-        text: `Batch published: ${e.generatedCustomerPDFs ?? e.attempted} reports · ${e.diagnosticPasses}/${e.attempted} measurement checks passed · ${e.pdfFailed ?? 0} PDF failures` });
-    }
+    const m = d.monitor, e = m?.evaluation;
+    if (e && int(e.generatedCustomerPDFs) && int(e.pdfFailed)) out.push({ key: `m:${run(m)}:${m.generatedAt}`, t: time(m.generatedAt), src: 'monitor', role: null,
+      text: `Test batch published: ${e.generatedCustomerPDFs} reports, ${e.pdfFailed} PDF failures`, title: `Run #${run(m)}` });
     const w = d.work;
-    if (w?.models && w.generatedAt) for (const x of w.models) out.push({ key: `w:${w.generatedAt}:${x.model}`, t: Date.parse(w.generatedAt), role: deptOf(x.model) || 'engineering', kind: 'work', model: x.model,
-      text: `${short(x.model)} worked ${x.taskCount} task${x.taskCount === 1 ? '' : 's'}, ${x.validatedTaskCount} validated` });
+    if (w && Array.isArray(w.models)) for (const x of w.models) if (x && str(x.model) && int(x.taskCount) && int(x.validatedTaskCount))
+      out.push({ key: `w:${w.generatedAt}:${x.model}`, t: time(w.generatedAt), src: 'work', role: deptOf(x.model), model: x.model,
+        text: `${short(x.model)} worked ${x.taskCount} task${x.taskCount === 1 ? '' : 's'}, ${x.validatedTaskCount} validated`, title: `Run #${run(w)}` });
     const s = d.snapshot;
-    if (s?.models && s.generatedAt) {
-      const t = Date.parse(s.generatedAt);
-      for (const r of s.models) if (r.reviewerModel && reviewOf(r) === 'complete') out.push({ key: `s:${s.generatedAt}:${r.model}`, t, role: r.role, kind: 'review', model: r.model,
-        text: `${short(r.reviewerModel)} reviewed ${short(r.model)} (${r.team})${r.decision ? `: ${r.decision}` : ''}` });
-    }
-    return out.filter((x) => Number.isFinite(x.t)).sort((a, b) => b.t - a.t);
+    if (s) for (const r of roster) if (reviewOf(r) === 'complete' && str(r.reviewerModel))
+      out.push({ key: `s:${s.generatedAt}:${r.model}`, t: time(s.generatedAt), src: 'snapshot', role: r.role, model: r.model,
+        text: `${short(r.reviewerModel)} reviewed ${short(r.model)}'s work`, title: `Roster run #${run(s)}` });
+    return out.filter((x) => finite(x.t)).sort((a, b) => b.t - a.t);
   }
   function renderFeed() {
-    const list = events(), fresh = [];
+    const list = events(), fresh = list.filter((e) => !seen.has(e.key) && primed.has(e.src));
     feed.textContent = '';
-    for (const e of list.slice(0, 9)) {
-      const li = el('li', 'cm-event'); li.style.setProperty('--dept', DEPTS.find((d) => d.role === e.role)?.color || '#94a3b8');
-      li.append(el('time', '', clock(e.t)), el('span', 'cm-event-dot'), el('span', 'cm-event-text', e.text));
-      if (!seen.has(e.key) && !firstLoad) li.classList.add('cm-new');
+    for (const e of list.slice(0, 8)) {
+      const li = el('li', 'cm-event'); li.style.setProperty('--dept', e.role ? colorOf(e.role) : '#7f8ca6'); li.title = e.title;
+      const dot = el('span', 'cm-event-dot'); dot.setAttribute('aria-hidden', 'true');
+      li.append(el('span', 'cm-event-time', stamp(e.t)), dot, el('span', 'cm-event-text', e.text));
+      if (fresh.includes(e)) li.classList.add('cm-new');
       feed.append(li);
     }
-    for (const e of list) if (!seen.has(e.key)) { seen.add(e.key); if (!firstLoad) fresh.push(e); }
-    $('cm-feed-count').textContent = list.length ? `${list.length} recorded events` : 'No events published';
+    for (const e of list) seen.add(e.key);
+    // a journal read for the first time is the baseline: its records are not new arrivals
+    for (const k of ['pipeline', 'monitor', 'work', 'snapshot']) if (data?.[k]) primed.add(k);
+    $('cm-feed-count').textContent = list.length ? `${list.length} published events` : 'No events published';
     return fresh;
   }
-
-  // movement for records that appeared since the last refresh (real, first seen now)
   function animateFresh(fresh) {
-    const order = ['generate', 'compare', 'pdf', 'publish'];
-    fresh.sort((a, b) => a.t - b.t).slice(-12).forEach((e, i) => {
-      setTimeout(() => {
-        const color = DEPTS.find((d) => d.role === e.role)?.color || '#fff';
-        if (e.kind === 'plant') {
-          const k = order.indexOf(e.stage), next = order[k + 1];
-          launch([[PLANT[e.stage] || 'operations', 'in'], [PLANT[next] || 'operations', 'out']], color, { onArrive: () => flash(cards.get(PLANT[next] || 'operations')?.card) });
-        } else if (e.kind === 'batch') launch([['operations', 'in'], ['reporting', 'out']], color, { onArrive: () => flash(cards.get('reporting')?.card) });
-        else launch([[e.role, 'in'], [deptOf(roster.find((r) => r.model === e.model)?.reviewerModel) || 'critique', 'out']], color);
-        const live = el('li', 'cm-live-line', e.text); feedLive.prepend(live); while (feedLive.children.length > 3) feedLive.lastChild.remove();
-      }, i * 900);
-    });
+    fresh.filter((e) => e.src !== 'snapshot').sort((a, b) => a.t - b.t).slice(-8).forEach((e, i) => setTimeout(() => {
+      if (e.src === 'work' && e.role) launch([[e.role, 'in']], colorOf(e.role), { onArrive: pulseHub }); else pulseHub();
+      const line = el('li', 'cm-live-line', e.text); feedLive.prepend(line); while (feedLive.children.length > 2) feedLive.lastChild.remove();
+    }, i * 900));
+  }
+  function liveBeat() {
+    clearInterval(liveTimer); liveTimer = 0;
+    if (liveNow()) liveTimer = setInterval(() => { if (liveNow()) pulseHub(); else { clearInterval(liveTimer); liveTimer = 0; renderHub(); } }, 2500);
   }
 
-  // a running pipeline: continuous flow through the plant while the published heartbeat says it is running
-  let flowTimer = 0;
-  function flow() {
-    clearInterval(flowTimer); flowTimer = 0;
-    const p = data?.pipeline, live = p && p.status === 'running' && !p.final && Date.now() - Date.parse(p.generatedAt) < 10 * 60000;
-    if (!live || reduced.matches) return;
-    let k = 0; const hops = [['engineering', 'verification'], ['verification', 'reporting'], ['reporting', 'operations']];
-    flowTimer = setInterval(() => { const [a, b] = hops[k++ % hops.length]; launch([[a, 'in'], [b, 'out']], DEPTS.find((d) => d.role === a).color, { speed: 0.42 }); }, 1100);
-  }
-
-  // recorded hand-offs: author's department -> hub -> reviewer's department, labelled as a replay of that run
+  // completed reviews, replayed: author's department -> hub -> reviewer's department
   function buildHandoffs() {
-    handoffs = roster.filter((m) => m.reviewerModel && cards.has(m.role) && deptOf(m.reviewerModel)).map((m) => ({ from: m.role, to: deptOf(m.reviewerModel), m }));
-    replayIndex = 0;
-    const s = data?.snapshot;
-    $('cm-replay').textContent = handoffs.length ? `Replaying the ${handoffs.length} reviewer hand-offs recorded in run #${s?.run?.id || '—'} (published ${clock(Date.parse(s?.generatedAt))}). Pacing is for display; live heartbeats move as they are published.` : 'No reviewer hand-offs in the published roster.';
+    handoffs = roster.filter((m) => reviewOf(m) === 'complete' && str(m.reviewerModel) && deptOf(m.reviewerModel)).map((m) => ({ from: m.role, to: deptOf(m.reviewerModel), m }));
+    replayIndex = 0; if (ticker) ticker.textContent = '';
+    const s = data?.snapshot, published = time(s?.generatedAt);
+    $('cm-replay').textContent = handoffs.length
+      ? `Replaying the ${handoffs.length} completed review${handoffs.length === 1 ? '' : 's'} recorded in roster run #${str(s?.run?.id, 30) || '—'}, published ${stamp(published)} (${ago(published)}). The pacing is for display.`
+      : 'The published roster has no completed reviews to replay.';
+    if (pause) pause.hidden = !handoffs.length;
   }
   function replayStep() {
-    clearTimeout(replayTimer);
-    if (!handoffs.length || reduced.matches || document.visibilityState !== 'visible') { replayTimer = setTimeout(replayStep, 4000); return; }
+    clearTimeout(replayTimer); replayTimer = 0;
+    if (!handoffs.length) return;
+    if (!canMove()) { replayTimer = setTimeout(replayStep, 2000); return; }
     const h = handoffs[replayIndex % handoffs.length]; replayIndex++;
-    const color = DEPTS.find((d) => d.role === h.from).color, rv = reviewOf(h.m);
-    const fromRow = cards.get(h.from).list.querySelector(`[data-model="${CSS.escape(h.m.model)}"]`);
-    flash(fromRow, 'cm-send');
-    launch([[h.from, 'in'], [h.to, 'out']], color, {
-      speed: 0.36,
-      onArrive: () => {
-        const card = cards.get(h.to); flash(card.list.querySelector(`[data-model="${CSS.escape(h.m.reviewerModel)}"]`), rv === 'complete' ? 'cm-recv' : 'cm-blocked'); flash(card.card, rv === 'complete' ? 'cm-flash' : 'cm-flash-bad');
-      },
-    });
-    replayTimer = setTimeout(replayStep, replayIndex % handoffs.length === 0 ? 4200 : 1300);
+    if (ticker) ticker.textContent = `Replay: ${short(h.m.reviewerModel)} reviewed ${short(h.m.model)}`;
+    flash(cards.get(h.from).list.querySelector(`[data-model="${CSS.escape(h.m.model)}"]`), 'cm-send');
+    launch([[h.from, 'in'], [h.to, 'out']], colorOf(h.from), { onArrive: () => {
+      const card = cards.get(h.to); flash(card.list.querySelector(`[data-model="${CSS.escape(h.m.reviewerModel)}"]`), 'cm-send'); flash(card.card);
+    } });
+    replayTimer = setTimeout(replayStep, replayIndex % handoffs.length === 0 ? 6000 : 1500);
   }
 
   function update(detail) {
-    data = detail; roster = Array.isArray(detail?.snapshot?.models) ? detail.snapshot.models.filter((m) => m && typeof m.model === 'string').map((m) => ({ ...m, role: deptKey(m.role), publishedRole: m.role })) : [];
-    renderDepartments(); renderHub(); renderCalls(); renderAlways();
-    const fresh = renderFeed();
-    requestAnimationFrame(() => {
-      layoutWires();
-      const sig = `${detail?.snapshot?.generatedAt}|${roster.length}`;
-      if (sig !== update.sig) { update.sig = sig; buildHandoffs(); if (!replayTimer) replayTimer = setTimeout(replayStep, 900); }
-      animateFresh(fresh); flow();
-    });
-    firstLoad = false;
-    root.setAttribute('aria-busy', 'false');
+    try {
+      data = detail && typeof detail === 'object' ? detail : {};
+      unavailable = new Set(Array.isArray(data.unavailable) ? data.unavailable.filter((k) => typeof k === 'string') : []);
+      roster = Array.isArray(data.snapshot?.models) ? data.snapshot.models.filter((m) => m && typeof m === 'object' && str(m.model)).map((m) => ({ ...m, role: deptKey(m.role) })) : [];
+      renderDepartments(); renderHub(); renderCalls(); renderAlways();
+      const fresh = renderFeed();
+      requestAnimationFrame(() => {
+        try {
+          layoutWires();
+          const sig = `${str(data.snapshot?.generatedAt, 40)}|${roster.length}`;
+          if (sig !== rosterSig) { rosterSig = sig; buildHandoffs(); }
+          if (handoffs.length && !replayTimer) replayTimer = setTimeout(replayStep, 900);
+          animateFresh(fresh); liveBeat();
+        } catch (error) { console.warn('Company map movement skipped', error); }
+      });
+    } catch (error) { console.warn('Company map update failed', error); }
+    finally { root.setAttribute('aria-busy', 'false'); }
   }
 
   document.addEventListener('roof:journals', (e) => update(e.detail));
   let resizeTimer = 0;
-  addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(layoutWires, 150); });
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && !replayTimer) replayTimer = setTimeout(replayStep, 600); });
-  reduced.addEventListener?.('change', () => { flow(); });
+  addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => { try { layoutWires(); } catch (_) { /* layout only */ } }, 150); });
 })();

@@ -23,19 +23,19 @@
     </div>
     <section id="company-map" class="cm" aria-labelledby="cm-title" aria-busy="true">
       <header class="cm-top">
-        <p class="cm-kicker">Diversity Contracting · Company blueprint · <span id="cm-rev">Source —</span></p>
+        <p class="cm-kicker">Diversity Contracting · Company blueprint · <span id="cm-rev" class="cm-plain">source not published</span></p>
         <h2 id="cm-title" class="cm-title">The roof company map</h2>
         <div class="cm-top-row">
           <ul class="cm-chips" aria-label="Fleet status">
-            <li><span class="cm-chip-dot" aria-hidden="true"></span><span id="cm-chip-valid">Roster not published</span></li>
-            <li><span class="cm-chip-dot" aria-hidden="true"></span>Report monitor every 5 min</li>
-            <li><span class="cm-chip-dot" aria-hidden="true"></span><span id="cm-chip-sync">No record yet</span></li>
+            <li><span class="cm-chip-dot" data-state="unknown" aria-hidden="true"></span><span id="cm-chip-valid">Roster not published</span></li>
+            <li><span class="cm-chip-dot" data-state="unknown" aria-hidden="true"></span><span id="cm-chip-batch">No test batch recorded</span></li>
+            <li><span class="cm-chip-dot" data-state="unknown" aria-hidden="true"></span><span id="cm-chip-sync">No record yet</span></li>
           </ul>
           <dl class="cm-stats">
-            <div><dd id="cm-stat-dept">8</dd><dt>departments</dt></div>
-            <div><dd id="cm-stat-teams">—</dd><dt>teams</dt></div>
-            <div><dd id="cm-stat-models">—</dd><dt>models</dt></div>
-            <div><dd id="cm-stat-tasks">—</dd><dt>assignments</dt></div>
+            <div><dt>departments</dt><dd id="cm-stat-dept">8</dd></div>
+            <div><dt>teams</dt><dd id="cm-stat-teams">—</dd></div>
+            <div><dt>models</dt><dd id="cm-stat-models">—</dd></div>
+            <div><dt>reviews done</dt><dd id="cm-stat-reviews">—</dd></div>
           </dl>
         </div>
       </header>
@@ -45,16 +45,17 @@
           <p class="cm-hub-text">AI models, one roof company</p>
           <p id="cm-hub-sub" class="cm-hub-sub"></p>
           <p class="cm-hub-meta"><span id="cm-hub-mode" class="cm-mode" data-live="false">Recorded</span> <span id="cm-hub-source"></span></p>
+          <p id="cm-ticker" class="cm-ticker" aria-hidden="true"></p>
           <ul id="cm-feed-live" class="cm-live" aria-hidden="true"></ul>
         </div>
       </div>
-      <p id="cm-replay" class="cm-replay"></p>
+      <p class="cm-replay"><span id="cm-replay"></span> <button id="cm-pause" type="button" class="cm-pause" aria-pressed="false" hidden>Pause movement</button></p>
       <div class="cm-bottom">
         <section class="cm-panel" aria-labelledby="cm-act-h"><header><h3 id="cm-act-h">Activity</h3><span id="cm-feed-count" class="cm-panel-meta"></span></header><ol id="cm-feed" class="cm-feed"></ol></section>
         <section class="cm-panel" aria-labelledby="cm-call-h"><header><h3 id="cm-call-h">Needs your call</h3><span id="cm-calls-count" class="cm-pill">0</span></header><ul id="cm-calls" class="cm-calls"></ul><a class="cm-cta" href="#team-heading">Review in model teams</a></section>
         <section class="cm-panel" aria-labelledby="cm-on-h"><header><h3 id="cm-on-h">Always on</h3><span class="cm-panel-meta">last seen</span></header><ul id="cm-always" class="cm-always"></ul></section>
       </div>
-      <p class="cm-note">Movement comes only from the published journals. Recorded reviewer hand-offs are replayed; pipeline heartbeats, finished batches and work records move when they are first seen. Nothing here is simulated, and none of it establishes field accuracy.</p>
+      <p class="cm-note">Everything here comes from the published journals. Completed reviews are replayed with display pacing. A new work record travels to the hub, and test-batch records pulse the hub, when this page first sees them. None of this establishes field accuracy.</p>
     </section>
     <section id="report-plant" class="panel plant" aria-labelledby="plant-heading">
       <div class="plant-top">
