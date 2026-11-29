@@ -30,7 +30,7 @@ const executionStatus=value=>value?.status==='completed'?(value.conclusion==='su
 function finalFacts(cycle,sourceRevision){
   if(!cycle||cycle.schemaVersion!==1||cycle.sourceRevision!==sourceRevision)fail('PIPELINE_CYCLE_MISMATCH','Final cycle must bind the pinned runtime source');
   const m=cycle.metrics,p=cycle.pdfReview;
-  if(!m||!p||![m.attempted,m.generatedCustomerPDFs,m.diagnosticPasses,m.traceFailures,p.checked,p.failed].every(integer)||m.attempted<1||m.attempted>48||
+  if(!m||!p||![m.attempted,m.generatedCustomerPDFs,m.diagnosticPasses,m.traceFailures,p.checked,p.failed].every(integer)||m.attempted<1||m.attempted>100||
     m.generatedCustomerPDFs>m.attempted||m.diagnosticPasses+m.traceFailures>m.attempted||p.checked>m.attempted||p.failed>p.checked)
     fail('PIPELINE_COUNTS_INVALID','Final report counts must be finite and internally consistent');
   return {attempted:m.attempted,generated:m.generatedCustomerPDFs,passes:m.diagnosticPasses,traceFailures:m.traceFailures,pdfChecked:p.checked,pdfFailed:p.failed};

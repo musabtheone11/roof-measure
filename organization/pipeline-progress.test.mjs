@@ -24,6 +24,12 @@ test('final artifact supplies counts and numeric failures remain visible without
  assert.equal(p.stages[2].status,'skipped');assert.equal(p.stages[2].completed,0);assert.equal(p.stages[2].code,'DETERMINISTIC_MONITOR_NO_INFERENCE');
  assert.equal(p.reportArtifact.available,true);assert.equal(p.productionReleaseApproved,false);assert.equal(p.fieldAccuracyValidated,false);
 });
+test('a full 100-report batch is accepted; 101 is not',()=>{
+ const done=[{...jobs[0],status:'completed',conclusion:'success'}];
+ const big=n=>({...cycle,metrics:{...cycle.metrics,attempted:n,generatedCustomerPDFs:n,diagnosticPasses:Math.floor(n/2)},pdfReview:{checked:n,failed:0}});
+ const p=build({cycle:big(100),jobs:done,artifactAvailable:true});assert.equal(p.stages[0].completed,100);assert.equal(p.stages[0].total,100);
+ assert.throws(()=>build({cycle:big(101),jobs:done,artifactAvailable:true}),{code:'PIPELINE_COUNTS_INVALID'});
+});
 test('real cross-family review and advisory author output are counted separately from implemented fixes',()=>{
  const c={...cycle,executionProfile:'allowance-work',caseWork:{counts:{workItems:2,independentlyReviewed:1},workItems:[{author:{primaryValidated:true}},{author:{primaryValidated:false}}]}};
  const p=build({cycle:c});assert.equal(p.stages[2].completed,1);assert.equal(p.stages[2].total,2);assert.equal(p.stages[2].status,'waiting');

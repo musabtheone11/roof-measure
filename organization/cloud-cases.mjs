@@ -20,7 +20,8 @@ export const CLOUD_CASE_POLICY=Object.freeze({id:'synthetic-diagnostic-v1',areaR
 
 export function generateCloudFixtures({seed,count=12}={}) {
   if(!Number.isInteger(seed)||seed<0||seed>0xffffffff)throw new Error('Explicit unsigned 32-bit seed required');
-  if(!Number.isInteger(count)||count<1||count>48)throw new Error('Cloud batch count must be 1..48');
+  // up to 100 numerical cases per batch: about 1 minute of generation, sized by the monitor to reach 100 reports per hour
+  if(!Number.isInteger(count)||count<1||count>100)throw new Error('Cloud batch count must be 1..100');
   const fixtures=[];
   for(let i=0;i<count;i++) {
     const family=Math.floor(i/3),variant=i%3;

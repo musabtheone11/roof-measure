@@ -15,7 +15,7 @@ test('bounded deterministic fixtures keep every rendition of one roof in the sam
     assert.equal(new Set(family.map(f=>f.propertyGroup)).size,1);
     assert.equal(new Set(family.map(f=>f.widthM)).size,1);
   }
-  assert.throws(()=>generateCloudFixtures({seed:1,count:49}));
+  assert.throws(()=>generateCloudFixtures({seed:1,count:101}));assert.equal(generateCloudFixtures({seed:1,count:100}).length,100);
   assert.throws(()=>generateCloudFixtures({seed:-1,count:1}));
 });
 test('independent oracle uses closed-form metric geometry with explicit physical basis',()=>{
