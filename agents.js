@@ -91,7 +91,7 @@
     $('fleet-coverage').hidden=!fleet||fleet.mode!=='all-models';
     if(fleet?.mode==='all-models') {
       const amount=value=>count(value)===null?'Not reported':String(value);
-      $('fleet-coverage').textContent=`Catalog models: ${amount(fleet.rosterCount)} · Assigned: ${amount(fleet.assignedCount)} · Inference attempted: ${amount(fleet.attemptedCount)} · Valid contributions: ${amount(fleet.validCount)} · Recorded reviews: ${amount(fleet.reviewedCount)}. Accepted output and completed reviews do not establish roofing accuracy or release approval.`;
+      $('fleet-coverage').textContent=`This full-roster run only. Catalog models: ${amount(fleet.rosterCount)} · Assigned: ${amount(fleet.assignedCount)} · Inference attempted: ${amount(fleet.attemptedCount)} · Valid contributions: ${amount(fleet.validCount)} · Recorded reviews: ${amount(fleet.reviewedCount)}. Accepted output and completed reviews do not establish roofing accuracy or release approval.`;
       const checked=Date.parse(fleet.catalogCheckedAt||'');
       if(Number.isFinite(checked))$('fleet-coverage').append(make('span','secondary',`Model catalog checked ${formatTime(checked)}.`));
     }

@@ -206,7 +206,7 @@
       if (!j || !Array.isArray(j.models) || Number.isNaN(t)) continue;
       for (const row of j.models) {
         if (!row || typeof row !== 'object' || !str(row.model)) continue;
-        const had = picked.get(row.model);
+        const had = picked.get(row.model); // one record per model id: within one journal the first row stands
         if (!had || t > had.src.t) picked.set(row.model, { row, src: { key, label, t: published, run: runId(j) } });
       }
     }
@@ -472,7 +472,7 @@
   function replayStep() {
     clearTimeout(replayTimer); replayTimer = 0;
     if (!handoffs.length) return;
-    if (ticker && !ticker.textContent) ticker.textContent = 'Replay of recorded reviews';
+    if (ticker && !ticker.textContent && canMove()) ticker.textContent = 'Replay of recorded reviews'; // names what is about to move here, before it moves
     if (!canMove() || !replayLabelled()) { replayTimer = setTimeout(replayStep, 1000); return; }
     const h = handoffs[replayIndex % handoffs.length]; replayIndex++;
     if (ticker) ticker.textContent = `Replay: ${short(h.m.reviewerModel)} reviewed ${short(h.m.model)}`;
