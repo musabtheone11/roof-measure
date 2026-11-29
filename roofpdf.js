@@ -444,6 +444,7 @@ function rpReviewItems(M) {
 
 function rpDetailWindows(M) {
   const [x0, y0, x1, y1] = M.box; const ov = 0.07, mx = x1 - x0, my = y1 - y0;
+  if (M.lines.length <= 20) return [[x0, y0, x1, y1, 'complete roof']];
   if (M.lines.length > 110) return [[x0, y0 + my * (0.5 - ov), x0 + mx * (0.5 + ov), y1, 'north-west'], [x0 + mx * (0.5 - ov), y0 + my * (0.5 - ov), x1, y1, 'north-east'], [x0, y0, x0 + mx * (0.5 + ov), y0 + my * (0.5 + ov), 'south-west'], [x0 + mx * (0.5 - ov), y0, x1, y0 + my * (0.5 + ov), 'south-east']];
   return mx >= my * 0.78 ? [[x0, y0, x0 + mx * (0.5 + ov), y1, 'west half'], [x0 + mx * (0.5 - ov), y0, x1, y1, 'east half']] : [[x0, y0 + my * (0.5 - ov), x1, y1, 'north half'], [x0, y0, x1, y0 + my * (0.5 + ov), 'south half']];
 }
@@ -652,7 +653,8 @@ function rpPlanDraw(doc, M, V, o = {}) {
   const want = o.only ? new Set(o.only) : null;
   const SZ = 7, SZK = 6.5;   // at 100% on US Letter: 7 pt length labels, 6.5 pt bold keys
   // edges: the longest straight piece of each line carries "KEY  length" beside it, parallel to it, outside the roof first
-  const seenTag = new Set(); const lines = M.lines.filter((L) => L.tag && (!want || want.has(L.tag))).slice().sort((p, q) => q.m.trueFt - p.m.trueFt).filter((L) => { if (seenTag.has(L.tag)) return false; seenTag.add(L.tag); return true; });
+  const seenTag = new Set(); const lines = (o.noEdgeLabels ? [] : M.lines).filter((L) => L.tag && (!want || want.has(L.tag))).slice().sort((p, q) => q.m.trueFt - p.m.trueFt).filter((L) => { if (seenTag.has(L.tag)) return false; seenTag.add(L.tag); return true; });
+  if (o.noEdgeLabels) out.missed.push(...new Set(M.lines.map((L) => L.tag).filter(Boolean)));
   const callout = (anchor, key, own, size = 6) => {
     const w = rpWidth(doc, key, size, true) + 5, h = size + 3.4; const dirs = []; for (let a = 0; a < 24; a++) dirs.push([Math.cos(a * Math.PI / 12), Math.sin(a * Math.PI / 12)]);
     for (const d of [11, 16, 22, 29, 37, 46, 58, 72, 90]) for (const u of dirs) { const c = [anchor[0] + u[0] * d, anchor[1] + u[1] * d]; const Q = rpBoxQuad({ x0: c[0] - w / 2, y0: c[1] - h / 2, x1: c[0] + w / 2, y1: c[1] + h / 2 });
@@ -761,6 +763,34 @@ function rpSheetModelOverview(doc, M, hero, n, total, opts = {}) {
   if (hero) { const ph = 92, px = RP.R - photoW, py = infoY - 4; doc.addImage(hero.src, 'JPEG', px, py, photoW, ph, 'coverAerial', 'FAST'); doc.setDrawColor(180, 191, 199); doc.rect(px, py, photoW, ph, 'S'); rpText(doc, rpAerialInsetCaption(hero), px, py + ph + 9, { size: 6, color: RP_COLOR.slate }); }
   rpText(doc, 'MODEL VIEW — NOT TO SCALE', RP.L, 736, { size: 6.8, bold: true, color: RP_COLOR.slate });
   return { axon: check };
+}
+function rpSheetCleanPlan(doc, M, hero, n, total, ctx) {
+  rpHeader(doc, M, 'Roof geometry', n, total);
+  rpText(doc, 'ROOF GEOMETRY', RP.L, 90, { size: 17, bold: true, color: RP_COLOR.navy });
+  rpText(doc, 'A clean plan of roof planes and connections. Dimensions are moved to enlarged detail sheets.', RP.L, 107, { size: 8.2, color: RP_COLOR.slate });
+  const box = { x: RP.L, y: 124, w: 548, h: 544 };
+  doc.setFillColor(250, 252, 253); doc.setDrawColor(205, 216, 224); doc.roundedRect(box.x, box.y, box.w, box.h, 5, 5, 'FD');
+  const area = { x: box.x + 12, y: box.y + 12, w: box.w - 24, h: box.h - 64 };
+  const inner = { x: area.x + 14, y: area.y + 14, w: area.w - 28, h: area.h - 28 };
+  let V = rpView(M, inner, { padFt: 4 }); V.box = box;
+  const res = rpPlanDraw(doc, M, V, { area, noEdgeLabels: true });
+  const legend = rpLegendItems(M); const by = box.y + box.h - 38;
+  doc.setDrawColor(218, 225, 230); doc.line(box.x + 12, by - 8, box.x + box.w - 12, by - 8);
+  rpLegendDraw(doc, legend, box.x + 16, by + 4, 360);
+  const step = V.k >= 4 ? 5 : V.k >= 2 ? 10 : 20; rpBar(doc, box.x + box.w - 155, by - 4, V.k, step); rpNorth(doc, box.x + box.w - 22, by + 3);
+  const cards = [
+    ['ROOF PLANES', String(M.facets.filter((F) => !F.f.excluded).length)],
+    ['BUILDINGS', String(M.structs.length)],
+    ['DRAWING SCALE', V.label],
+    ['DIMENSION DETAILS', `${new Set(M.lines.map((L) => L.tag).filter(Boolean)).size} keyed lines`],
+  ];
+  const gap = 8, w = (548 - gap * 3) / 4, y = 686;
+  cards.forEach(([cap, val], i) => { const x = RP.L + i * (w + gap); doc.setFillColor(...RP_COLOR.pale); doc.setDrawColor(215, 224, 230); doc.roundedRect(x, y, w, 39, 4, 4, 'FD'); rpText(doc, cap, x + 9, y + 13, { size: 6.1, bold: true, color: RP_COLOR.slate }); rpText(doc, val, x + 9, y + 29, { size: 9.4, bold: true, color: RP_COLOR.navy, maxWidth: w - 18 }); });
+  rpText(doc, 'North up. Facet IDs match the measurement schedules. Line lengths are intentionally kept off this overview and appear on enlarged dimension sheets.', RP.L, 741, { size: 7, color: RP_COLOR.slate, maxWidth: 548 });
+  ctx.layout = { scale: V.label, perIn: V.perIn, ptPerFt: V.k, rotationDeg: 0, dims: 0, keysOnOverview: false,
+    keys: { total: res.missed.length, placed: [], missed: res.missed.slice(), labels: 0, callouts: 0 }, facetIds: { placed: res.facets.slice(), missed: res.facetMissed.slice() }, planShare: 0.72 };
+  ctx.missedAll = [...res.missed, ...res.facetMissed];
+  return res;
 }
 function rpSheetPlanFirst(doc, M, S, hero, n, total, ctx, opts = {}) {
   rpHeader(doc, M, 'Roof plan', n, total);
@@ -898,7 +928,7 @@ function rpSheetTakeoffCont(doc, M, S, n, total, ctx) { rpHeader(doc, M, 'Takeof
 
 // plan detail (only when a key found no room on sheet 1): an enlarged window of the same plan with those keys placed
 function rpSheetDetail(doc, M, win, i, m, n, total, keys) {
-  rpHeader(doc, M, 'Plan detail', n, total); rpTitleBar(doc, 82, `Plan detail ${i} of ${m}  ·  ${win[4]}`, 'Same plan, enlarged; keys match the takeoff');
+  rpHeader(doc, M, 'Dimension plan', n, total); rpTitleBar(doc, 82, `Dimension plan ${i} of ${m}  ·  ${win[4]}`, 'Enlarged keyed measurements; values match the takeoff');
   const box = { x: RP.L, y: 92, w: 548, h: 600 }; rpRect(doc, box.x, box.y, box.w, box.h, 1, 0.72, 0.5);
   const inner = { x: box.x + 12, y: box.y + 12, w: box.w - 24, h: box.h - 24 }; const V = rpView(M, inner, { ftBox: win.slice(0, 4), padFt: 1 }); V.box = box;
   const res = rpPlanDraw(doc, M, V, { area: { x: box.x + 2, y: box.y + 2, w: box.w - 4, h: box.h - 4 }, win: true, only: keys });
@@ -932,7 +962,7 @@ async function rpBuild(opts = {}) {
   const M = rpModel(); if (!M || !M.facets.length) { if (state.trace && state.trace.failed) return rpBuildNoRoof(); throw new Error('Trace the roof first'); }
   await rpLoadLogo(); const hero = await rpHeroAerial(M); const S = rpSchedules(M); const axon = opts.axon == null ? (state.report3d !== false) : !!opts.axon;
   // dry run on throwaway documents: which keys need a detail sheet, how many continuation sheets the tables take
-  const probe = rpDoc(); const pctx = {}; rpSheetPlanFirst(probe, M, S, hero, 1, 2, pctx); const missed = pctx.missedAll || [];
+  const probe = rpDoc(); const pctx = {}; rpSheetCleanPlan(probe, M, hero, 1, 2, pctx); const missed = pctx.missedAll || [];
   const wins = missed.length ? rpDetailWindows(M) : []; const placedOnDetail = new Set();
   for (const [i, w] of wins.entries()) { const r = rpSheetDetail(probe, M, w, i + 1, wins.length, 0, 0, missed); for (const kk of [...r.labels, ...r.callouts, ...r.facets]) placedOnDetail.add(kk); }
   const unplaced = missed.filter((kk) => !placedOnDetail.has(kk));
@@ -942,7 +972,7 @@ async function rpBuild(opts = {}) {
   const total = 3 + cont + wins.length + infoPages + (hasEvidence ? 1 : 0) + (mats ? 1 : 0);
   const doc = rpDoc(); doc.__rpText = []; const ctx = {}; let n = 1;
   const cover = rpSheetModelOverview(doc, M, hero, n, total, { axon }); doc.addPage('letter', 'portrait'); n++;
-  rpSheetPlanFirst(doc, M, S, hero, n, total, ctx); doc.addPage('letter', 'portrait'); n++;
+  rpSheetCleanPlan(doc, M, hero, n, total, ctx); doc.addPage('letter', 'portrait'); n++;
   const kctx = {}; let mo = rpSheetTakeoff(doc, M, S, n, total, kctx, { axon }).more; for (let i = 0; i < cont && mo; i++) { doc.addPage('letter', 'portrait'); n++; mo = rpSheetTakeoffCont(doc, M, S, n, total, kctx).more; }
   wins.forEach((w, i) => { doc.addPage('letter', 'portrait'); n++; rpSheetDetail(doc, M, w, i + 1, wins.length, n, total, missed); });
   doc.addPage('letter', 'portrait'); n++; n += rpSheetInformation(doc, M, n, total) - 1;
