@@ -753,7 +753,7 @@ function absorbBands(dsm, label, regions, w, h, lp, geo) {
   const slopeOf = (id) => Math.hypot(regions[id].plane.a, regions[id].plane.b);
   const changedIds = new Set();
   for (let pass = 0; pass < 4; pass++) {
-    const area = new Map(), perim = new Map(), shared = new Map(), mom = new Map();
+    const area = new Map(), perim = new Map(), shared = new Map(), mom = new Map(), raised = new Set();
     for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
       const i = y * w + x, l = label[i]; if (l < 0) continue; area.set(l, (area.get(l) || 0) + 1);
       let mm = mom.get(l); if (!mm) mom.set(l, (mm = [0, 0, 0, 0, 0])); mm[0] += x; mm[1] += y; mm[2] += x * x; mm[3] += y * y; mm[4] += x * y;
@@ -789,6 +789,13 @@ function absorbBands(dsm, label, regions, w, h, lp, geo) {
         const tot = bigShare.reduce((a, [, c]) => a + c, 0) + outC;
         const P = regions[l].plane;
         for (const [q, c] of bigShare) { if (c / shTot >= 0.8) island = true; else if (tot && c / tot >= 0.8 && angleBetween(P.a, P.b, regions[q].plane.a, regions[q].plane.b) < 10) island = true; }
+        // an object standing on a ridge, hip or valley (a wide chimney): no single plane holds 80% of its border, but it is flat,
+        // the pitched planes around it enclose it together, and it stands above every one of them (a flat deck that cuts the
+        // top off a hip roof lies below them and is kept)
+        if (!island && flatOnPitched && !outC && bigShare.length > 1 && bigShare.reduce((a, [, c]) => a + c, 0) / shTot >= 0.8) {
+          const e = lp.Ecol[Math.round(mx)], nn = lp.Nrow[Math.round(my)], top = P.a * e + P.b * nn + P.c;
+          if (bigShare.every(([q]) => { const Q = regions[q].plane; return top - (Q.a * e + Q.b * nn + Q.c) > 0.3; })) { island = true; raised.add(l); }
+        }
       }
       // steeper than 45 degrees, small, and no other plane of the roof has that pitch: the blurred step between two roof levels
       // a neighbour vouches for the pitch only if it is not itself a small steep region: two blurred drop-offs side by side
@@ -804,10 +811,19 @@ function absorbBands(dsm, label, regions, w, h, lp, geo) {
     for (const l of bandIds) {
       const cands = [...(shared.get(l) || new Map()).keys()].filter((q) => q >= 0 && !bandSet.has(q));
       if (!cands.length) continue;
+      // a raised object's own heights say nothing about the roof under it (the nearest plane in height is the one from the far
+      // side of the crease): the roof there is the lowest of the planes at a ridge or hip and the highest at a valley. Which
+      // of the two it is shows on the pixels just outside the object, where the plane that owns each pixel is known.
+      let pick = 0;
+      if (raised.has(l) && cands.length > 1) { let v = 0; const zq = (q, x, y) => { const pl = regions[q].plane; return pl.a * lp.Ecol[x] + pl.b * lp.Nrow[y] + pl.c; };
+        for (let i = 0; i < label.length; i++) { const q = label[i]; if (q < 0 || q === l || !cands.includes(q)) continue; const x = i % w, y = (i - x) / w;
+          if (!((x > 0 && label[i - 1] === l) || (x < w - 1 && label[i + 1] === l) || (y > 0 && label[i - w] === l) || (y < h - 1 && label[i + w] === l))) continue;
+          for (const r of cands) if (r !== q) v += Math.sign(zq(r, x, y) - zq(q, x, y)); }
+        pick = v >= 0 ? 1 : -1; }
       for (let i = 0; i < label.length; i++) {
         if (label[i] !== l) continue; const x = i % w, y = (i - x) / w; const z = dsm[i];
         let best = cands[0], bd = Infinity;
-        for (const q of cands) { const pl = regions[q].plane; const d = z > -1000 ? Math.abs(z - (pl.a * lp.Ecol[x] + pl.b * lp.Nrow[y] + pl.c)) : 0; if (d < bd) { bd = d; best = q; } }
+        for (const q of cands) { const pl = regions[q].plane; const zp = pl.a * lp.Ecol[x] + pl.b * lp.Nrow[y] + pl.c; const d = pick ? pick * zp : z > -1000 ? Math.abs(z - zp) : 0; if (d < bd) { bd = d; best = q; } }
         label[i] = best; changedIds.add(best);
       }
     }
