@@ -29,6 +29,7 @@ jobs:
     timeout-minutes: 3
     outputs:
       run: ${{ steps.admission.outputs.run }}
+      count: ${{ steps.admission.outputs.count }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -57,7 +58,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 5a587020fdf19b080a2f3ecff430e0360f58ede4
+          ref: 6f6246542be529e4571731345e4938b63595ccb4
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -92,7 +93,9 @@ jobs:
           ROOF_CLOUD_PAID_ALLOWED: 'false'
           ROOF_CLOUD_BROWSER_STATUS: ${{ steps.browser.outcome }}
           CASE_SEED: ${{ inputs.case_seed || github.run_number }}
-        run: node --use-env-proxy organization/cloud-cycle.mjs --state "$STATE_DIR" --output "$OUTPUT_DIR" --count 30 --seed "$CASE_SEED"
+          # sized by the admission gate toward 100 reports per hour (34..100)
+          BATCH_COUNT: ${{ needs.check-batch-due.outputs.count }}
+        run: node --use-env-proxy organization/cloud-cycle.mjs --state "$STATE_DIR" --output "$OUTPUT_DIR" --count "$BATCH_COUNT" --seed "$CASE_SEED"
       # This workflow has no inference key, budget restore or financial snapshot.
       # Its ephemeral state can never replace an APINEX admission checkpoint.
       - name: Create downloadable report bundle
@@ -166,7 +169,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 5a587020fdf19b080a2f3ecff430e0360f58ede4
+          ref: 6f6246542be529e4571731345e4938b63595ccb4
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -174,6 +177,6 @@ jobs:
       - name: Observe actual generation job and publish sanitized progress
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          ROOF_SOURCE_REVISION: 5a587020fdf19b080a2f3ecff430e0360f58ede4
+          ROOF_SOURCE_REVISION: 6f6246542be529e4571731345e4938b63595ccb4
           ROOF_PIPELINE_WORKFLOW: roof-monitor.yml
         run: node --use-env-proxy organization/pipeline-progress.mjs watch --source "$ROOF_SOURCE_REVISION" --interval-ms 45000 --runtime-ms 1200000
