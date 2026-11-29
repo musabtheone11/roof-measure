@@ -214,7 +214,8 @@
   const absent = (key) => notPublished(key) ? 'not published' : readError(key) ? unread(key) : 'not loaded yet';
   const staleMs = () => finite(data?.limits?.staleMs) ? data.limits.staleMs : Infinity;
   const oldRecord = (t) => !finite(t) || Date.now() - t > staleMs();
-  const runId = (j) => str(j?.run?.id, 30) || '—';
+  // agents.js hands over a run id only when the record's own link names that run; with none, no number is printed
+  const runTag = (j) => str(j?.run?.id, 30) ? ` #${str(j.run.id, 30)}` : '';
   // completed reviews that left a department (its work, reviewed) and came in to it (reviews its models completed)
   const flowOf = (role) => {
     const sent = handoffs.filter((h) => h.from === role).length, recv = handoffs.filter((h) => h.to === role).length;
@@ -235,7 +236,7 @@
       for (const row of j.models) {
         if (!row || typeof row !== 'object' || !str(row.model)) continue;
         const had = picked.get(row.model); // one record per model id: within one journal the first row stands
-        if (!had || t > had.src.t) picked.set(row.model, { row, src: { key, label, t: published, run: runId(j) } });
+        if (!had || t > had.src.t) picked.set(row.model, { row, src: { key, label, t: published, run: runTag(j) } });
       }
     }
     return [...picked].map(([model, { row, src }]) => {
@@ -250,7 +251,7 @@
     const w = data?.work, t = time(w?.generatedAt), row = Array.isArray(w?.models) ? w.models.find((r) => r && r.model === m.model) : null;
     if (!row || !finite(t) || !(t > m.src.t) || !int(row.taskCount) || !int(row.validatedTaskCount)) return null;
     return { text: `Later work run, ${stamp(t)}: ${plural(row.taskCount, 'task')}, ${row.validatedTaskCount} validated`,
-      title: `Work run #${runId(w)}, published ${dated(t)}${failedRead('work') ? ' (last loaded record; the latest read failed)' : ''}` };
+      title: `Work run${runTag(w)}, published ${dated(t)}${failedRead('work') ? ' (last loaded record; the latest read failed)' : ''}` };
   }
   // where the header numbers come from, in words, computed from the journals' own times and rows
   function basisText() {
@@ -301,7 +302,7 @@
         const word = el('span', 'cm-word', words.get(m));
         // line two: which run this state comes from, then the review that run records
         const from = el('span', 'cm-from'), src = el('span', 'cm-src', `${m.src.label} · ${stamp(m.src.t)}${failedRead(m.src.key) ? ' · not refreshed' : ''}`);
-        src.title = `State from ${m.src.label} #${m.src.run}, published ${dated(m.src.t)}${failedRead(m.src.key) ? '; the latest read of that journal failed, so this is its last loaded record' : ''}`;
+        src.title = `State from ${m.src.label}${m.src.run}, published ${dated(m.src.t)}${failedRead(m.src.key) ? '; the latest read of that journal failed, so this is its last loaded record' : ''}`;
         from.append(src);
         if (reviewOf(m) === 'complete') {
           const rev = el('span', 'cm-rev'), tick = el('span', '', '✓ '); tick.setAttribute('aria-hidden', 'true');
@@ -356,7 +357,7 @@
     // the live tag names the run that is live, with its own heartbeat age; the roster run beside it is labelled as the roster
     const live = liveRun(), tag = $('cm-hub-mode'); tag.textContent = live ? `Live run #${str(live.id, 30)} · heartbeat ${age(time(live.at))}` : 'Recorded'; tag.dataset.live = String(!!live);
     const published = time(s?.generatedAt), failed = !!s && failedRead('snapshot'), old = !!s && !failed && oldRecord(published);
-    const src = $('cm-hub-source'); src.textContent = s ? `Roster and departments from full run #${runId(s)} · published ${stamp(published)} ` : `${noRoster}.`;
+    const src = $('cm-hub-source'); src.textContent = s ? `Roster and departments from full run${runTag(s)} · published ${stamp(published)} ` : `${noRoster}.`;
     if (s) {
       src.append(el('span', 'cm-nowrap', `(${age(published)})`));
       // the roster shown is the last one read successfully; say so when the latest read failed or the record is old
@@ -398,9 +399,9 @@
     $('cm-calls-count').textContent = !data?.snapshot && !flagged.length ? '—' : `${plural(flagged.length, 'model')}${!data?.snapshot ? ', roster unread' : ''}${needs > 0 ? ' + 1 test batch' : ''}`;
     for (const x of scoped) {
       const icon = el('span', 'cm-call-icon cm-call-run', '↻'); icon.setAttribute('aria-hidden', 'true'); const t = time(x.j?.generatedAt);
-      calls.append(callRow(icon, `${x.n} of ${plural(x.of, 'model')} need a decision or review in the ${x.name.toLowerCase()}`, `Their latest record · ${x.name} #${runId(x.j)} · published ${stamp(t)} (${age(t)})${failedRead(x.key) ? ' · last loaded record, the latest read failed' : ''}`, 'Review', null, x.href));
+      calls.append(callRow(icon, `${x.n} of ${plural(x.of, 'model')} need a decision or review in the ${x.name.toLowerCase()}`, `Their latest record · ${x.name}${runTag(x.j)} · published ${stamp(t)} (${age(t)})${failedRead(x.key) ? ' · last loaded record, the latest read failed' : ''}`, 'Review', null, x.href));
     }
-    if (needs > 0) { const icon = el('span', 'cm-call-icon', '⌂'); icon.setAttribute('aria-hidden', 'true'); const t = time(mon.generatedAt); calls.prepend(callRow(icon, `${needs} of ${plural(e.attempted, 'test roof')} need measurement review`, `Latest test batch · run #${runId(mon)} · published ${stamp(t)} (${age(t)})${failedRead('monitor') ? ' · last loaded record, the latest read failed' : ''}`, 'Review', null, '#report-plant')); }
+    if (needs > 0) { const icon = el('span', 'cm-call-icon', '⌂'); icon.setAttribute('aria-hidden', 'true'); const t = time(mon.generatedAt); calls.prepend(callRow(icon, `${needs} of ${plural(e.attempted, 'test roof')} need measurement review`, `Latest test batch · run${runTag(mon)} · published ${stamp(t)} (${age(t)})${failedRead('monitor') ? ' · last loaded record, the latest read failed' : ''}`, 'Review', null, '#report-plant')); }
     for (const m of decide.slice(0, 3)) {
       const f = el('span', 'cm-face', initials(m.model)); f.style.background = famColor(m.model); f.setAttribute('aria-hidden', 'true');
       calls.append(callRow(f, str(m.task).split(':')[0] || 'Proposal', `${short(m.model)} · ${str(m.team, 60)}${str(m.decision) ? ` · says ${m.decision}` : ''}`, 'Decide', m.model));
@@ -413,7 +414,7 @@
     // a journal that was not read is named here; "nothing waiting" is only said when both journals were read
     const s = data?.snapshot, st = time(s?.generatedAt);
     if (!s) calls.append(el('li', 'cm-empty', notPublished('snapshot') ? 'No model roster is published, so no models are listed.' : readError('snapshot') ? `The model roster ${unread('snapshot')}, so the models waiting for you are unknown. This is a failed read, not an empty list.` : 'The model roster is not loaded yet.'));
-    else if (own.length) calls.append(el('li', 'cm-call-note', `Roster items are from full run #${runId(s)}, published ${stamp(st)} (${age(st)})${failedRead('snapshot') ? '; the latest read failed, so this is the last loaded record' : ''}.`));
+    else if (own.length) calls.append(el('li', 'cm-call-note', `Roster items are from full run${runTag(s)}, published ${stamp(st)} (${age(st)})${failedRead('snapshot') ? '; the latest read failed, so this is the last loaded record' : ''}.`));
     if (!mon) calls.append(el('li', 'cm-empty', notPublished('monitor') ? 'No test-batch journal is published, so no test roofs are listed.' : readError('monitor') ? `The test-batch record ${unread('monitor')}, so test roofs needing review are unknown.` : 'The test-batch record is not loaded yet.'));
     if (s && mon && !flagged.length && !needs) calls.append(el('li', 'cm-empty', `Nothing is waiting for you in the published records${failedRead('snapshot') || failedRead('monitor') ? ' that were last loaded; the latest read of at least one of them failed' : ''}.`));
     else if (flagged.length) calls.append(el('li', 'cm-call-note', 'Models are counted from each model’s latest record; the test batch is listed separately.'));
@@ -445,9 +446,9 @@
     if (!called) row('APINEX model gateway', unreadCalls.length ? `${plural(unreadCalls.length, 'journal')} that would record model calls could not be read` : 'No run with a model call is published', unreadCalls.length ? 'could not be read' : 'not published', unreadCalls.length ? 'late' : 'unknown', unreadCalls.length ? 'read failed' : 'no record');
     else {
       const j = data[called.key], f = facts[called.key](j), sum = j.summary;
-      const text = called.key === 'snapshot' ? `Full run #${runId(j)}: ${plural(f.called, 'model')} attempted, ${f.valid} valid`
-        : called.key === 'work' ? `Work run #${runId(j)}: ${plural(f.called, 'task')} dispatched, ${f.valid} validated${int(sum.uniqueModels) ? `, ${plural(sum.uniqueModels, 'model')}` : ''}`
-        : `${called.key === 'recovery' ? 'Recovery' : 'Subscription'} run #${runId(j)}: ${plural(f.called, 'model')} attempted, ${f.valid} valid`;
+      const text = called.key === 'snapshot' ? `Full run${runTag(j)}: ${plural(f.called, 'model')} attempted, ${f.valid} valid`
+        : called.key === 'work' ? `Work run${runTag(j)}: ${plural(f.called, 'task')} dispatched, ${f.valid} validated${int(sum.uniqueModels) ? `, ${plural(sum.uniqueModels, 'model')}` : ''}`
+        : `${called.key === 'recovery' ? 'Recovery' : 'Subscription'} run${runTag(j)}: ${plural(f.called, 'model')} attempted, ${f.valid} valid`;
       // no schedule applies to "the newest run with a model call", so there is no on-time verdict: only whether it was read and answered
       row('APINEX model gateway', `Newest run with a model call · ${text}`, age(called.t), failedRead(called.key) || !f.valid ? 'late' : 'info', failedRead(called.key) ? 'read failed · last loaded' : f.valid ? 'answers recorded' : 'no valid answer');
     }
@@ -474,26 +475,26 @@
       let text = `${kind} · ${str(st.id, 30)}: ${st.status}${int(st.completed) && int(st.total) ? ` (${st.completed}/${st.total} ${st.id === 'compare' ? 'checks processed' : str(st.unit, 20)})` : ''}`;
       if (st.code === 'DIAGNOSTIC_REVIEW_REQUIRED' && int(ev?.attempted) && int(ev?.diagnosticPasses) && ev.diagnosticPasses <= ev.attempted)
         text = `${kind} · compared ${plural(ev.attempted, 'test roof')}: ${ev.diagnosticPasses} passed, ${ev.attempted - ev.diagnosticPasses} need measurement review`;
-      out.push({ key: `p:${run(p)}:${st.id}:${st.status}:${st.completed}`, t, src: 'pipeline', role: null, text, title: `Run #${run(p)}` });
+      out.push({ key: `p:${run(p)}:${st.id}:${st.status}:${st.completed}`, t, src: 'pipeline', role: null, text, title: `Run${runTag(p)}` });
     }
     const m = d.monitor, e = m?.evaluation;
     if (e && int(e.generatedCustomerPDFs) && int(e.pdfFailed)) out.push({ key: `m:${run(m)}:${m.generatedAt}`, t: time(m.generatedAt), src: 'monitor', role: null,
-      text: `Test batch published: ${plural(e.generatedCustomerPDFs, 'report')}, ${plural(e.pdfFailed, 'PDF failure')}`, title: `Run #${run(m)}` });
+      text: `Test batch published: ${plural(e.generatedCustomerPDFs, 'report')}, ${plural(e.pdfFailed, 'PDF failure')}`, title: `Run${runTag(m)}` });
     const w = d.work;
     if (w && Array.isArray(w.models)) for (const x of w.models) if (x && str(x.model) && int(x.taskCount) && int(x.validatedTaskCount))
       out.push({ key: `w:${w.generatedAt}:${x.model}`, t: time(w.generatedAt), src: 'work', role: deptOf(x.model), model: x.model,
-        text: `${short(x.model)} worked ${plural(x.taskCount, 'task')}, ${x.validatedTaskCount} validated`, title: `Run #${run(w)}` });
+        text: `${short(x.model)} worked ${plural(x.taskCount, 'task')}, ${x.validatedTaskCount} validated`, title: `Run${runTag(w)}` });
     // scoped runs: one event each, with the counts the page shows for that run (counted from its rows by agents.js);
     // they pulse the hub and move nothing between departments
     for (const [key, name] of [['qualification', 'Subscription run'], ['recovery', 'Recovery run']]) {
       const q = d[key], c = d.counts?.[key];
       if (q && c && int(c.attemptedCount) && int(c.validCount) && int(c.reviewedCount)) out.push({ key: `${key[0]}:${run(q)}:${q.generatedAt}`, t: time(q.generatedAt), src: key, role: null,
-        text: `${name} · ${c.attemptedCount} attempted, ${c.validCount} valid, ${plural(c.reviewedCount, 'review')} completed`, title: `Run #${run(q)}` });
+        text: `${name} · ${c.attemptedCount} attempted, ${c.validCount} valid, ${plural(c.reviewedCount, 'review')} completed`, title: `Run${runTag(q)}` });
     }
     const s = d.snapshot;
     if (s) for (const r of roster) if (reviewOf(r) === 'complete' && str(r.reviewerModel))
       out.push({ key: `s:${s.generatedAt}:${r.model}`, t: time(s.generatedAt), src: 'snapshot', role: r.role, model: r.model,
-        text: `${short(r.reviewerModel)} reviewed ${short(r.model)}'s work`, title: `Roster run #${run(s)}` });
+        text: `${short(r.reviewerModel)} reviewed ${short(r.model)}'s work`, title: `Roster run${runTag(s)}` });
     return out.filter((x) => finite(x.t)).sort((a, b) => b.t - a.t);
   }
   function renderFeed() {
@@ -545,8 +546,8 @@
   function renderReplayCaption() {
     const s = data?.snapshot, published = time(s?.generatedAt), done = roster.filter((m) => reviewOf(m) === 'complete').length, n = handoffs.length;
     $('cm-replay').textContent = n
-      ? `Replay of ${n === done ? `the ${plural(n, 'completed review')}` : `${n} of the ${plural(done, 'completed review')}`} recorded in roster run #${runId(s)}, published ${stamp(published)} (${age(published)}).${n === done ? '' : ` The other ${done - n} cannot be replayed: the record names no reviewer, or one with no department here.`} The pacing is for display, and it only moves while this line or the hub's replay line is on screen. Counts beside each department: out = its contributions reviewed, in = reviews its models completed.`
-      : !s ? '' : done ? `Roster run #${runId(s)} records ${plural(done, 'completed review')}, but none names a reviewer with a department here, so nothing is replayed.` : 'The published roster has no completed reviews to replay.';
+      ? `Replay of ${n === done ? `the ${plural(n, 'completed review')}` : `${n} of the ${plural(done, 'completed review')}`} recorded in roster run${runTag(s)}, published ${stamp(published)} (${age(published)}).${n === done ? '' : ` The other ${done - n} cannot be replayed: the record names no reviewer, or one with no department here.`} The pacing is for display, and it only moves while this line or the hub's replay line is on screen. Counts beside each department: out = its contributions reviewed, in = reviews its models completed.`
+      : !s ? '' : done ? `Roster run${runTag(s)} records ${plural(done, 'completed review')}, but none names a reviewer with a department here, so nothing is replayed.` : 'The published roster has no completed reviews to replay.';
   }
   function replayStep() {
     clearTimeout(replayTimer); replayTimer = 0;

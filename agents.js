@@ -644,7 +644,7 @@
           journalErrors.status=error;
           if(snapshot)renderSnapshot();else {
             $('agents').setAttribute('aria-busy','false');$('empty').hidden=false;$('empty-title').textContent='Agent status is unavailable';$('empty-detail').textContent='Refresh to try again, or open the cloud workflow to inspect its latest run.';
-            notice(`Could not refresh public status${/^HTTP \d{3}$/.test(error.message)?` (${error.message})`:refusal(error)}. No model activity has been loaded. Open the cloud workflow or try Refresh status.`,'error');
+            notice(error.status===404?'No full-roster journal is published (HTTP 404), so no model activity has been loaded. Open the cloud workflow or try Refresh status.':`Could not refresh public status${/^HTTP \d{3}$/.test(error.message)?` (${error.message})`:refusal(error)}. No model activity has been loaded. Open the cloud workflow or try Refresh status.`,'error');
           }
         }),
         read(QUALIFICATION_URL,checkedQualification).then(data=>{journalErrors.qualification=null;qualification=data;renderQualification();}).catch(error=>{journalErrors.qualification=error;renderQualification(error);}),
@@ -672,6 +672,8 @@
         // helpers are attached after the copy (functions cannot be cloned): the page's one age formatter, its one
         // singular/plural rule and its one "run observed now" rule
         detail.age=ageWords;detail.plural=plural;detail.observedRun=observedRun;
+        // a run number travels only when the record's own link names that run (the full-roster journal is not refused for this, so it is checked here)
+        for(const key of ['snapshot','qualification','work','recovery','pipeline','monitor'])if(detail[key]&&!boundRun(detail[key]))detail[key].run={...detail[key].run,id:null};
         document.dispatchEvent(new CustomEvent('roof:journals',{detail}));
       }catch(error){console.warn('Company map update skipped',error);}
     }
