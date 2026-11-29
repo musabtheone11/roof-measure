@@ -8,7 +8,10 @@
 // - a model work record first seen on this page travels from its department to the hub;
 // - report-plant heartbeats and finished test batches pulse the hub (the plant makes no model calls, so nothing
 //   moves between departments for them);
-// - "Live run" shows only while a successfully read, fresh heartbeat says a run is in progress.
+// - "Live run" shows only while the page's own rule (agents.js observedRun) says a fresh, successfully read heartbeat
+//   reports a run in progress; the tag names that run.
+// Ages, the review split, the test-batch verdict and the read counts are computed once in agents.js and arrive with the
+// journals, so this file never keeps a second copy of a rule or a formatter.
 (() => {
   // department colours stay clear of the status colours (green, amber, red, blue)
   const DEPTS = [
@@ -21,7 +24,7 @@
     { role: 'critique', n: '07', name: 'Independent critique', color: '#cbd5e1', area: 'g', side: 'bottom' },
     { role: 'ceo', n: '08', name: 'Executive review', color: '#f472b6', area: 'h', side: 'bottom' },
   ];
-  const SVGNS = 'http://www.w3.org/2000/svg', LIVE_MS = 5 * 60000, ROWS = 5;
+  const SVGNS = 'http://www.w3.org/2000/svg', ROWS = 5, FEED_ROWS = 20;
   const $ = (id) => document.getElementById(id);
   const root = $('company-map');
   if (!root) return;
@@ -35,21 +38,33 @@
   const colorOf = (role) => DEPTS.find((d) => d.role === role)?.color || '#94a3b8';
   const famColor = (id) => { const s = short(id); return /^claude/.test(s) ? '#f59e6b' : /^gpt/.test(s) ? '#74d3ae' : /^gemini/.test(s) ? '#7aa2ff' : /^deepseek/.test(s) ? '#6ea8fe' : /^glm/.test(s) ? '#c4a1ff' : /^grok/.test(s) ? '#e5e7eb' : /^kimi/.test(s) ? '#fca5a5' : '#94a3b8'; };
   const initials = (id) => short(id).split(/[-.]/).filter(Boolean).slice(0, 2).map((p) => p[0]).join('').toUpperCase();
-  const stamp = (t) => !finite(t) ? 'not published' : new Date(t).toDateString() === new Date().toDateString()
+  const stamp = (t) => !finite(t) ? 'at an unpublished time' : new Date(t).toDateString() === new Date().toDateString()
     ? new Date(t).toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })
     : new Date(t).toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
-  const ago = (t) => { if (!finite(t)) return 'not published'; const m = Math.max(0, Math.floor((Date.now() - t) / 60000)); return m < 1 ? 'just now' : m < 60 ? `${m} min ago` : m < 48 * 60 ? `${Math.floor(m / 60)} h ago` : `${Math.floor(m / 1440)} d ago`; };
-  const STATE = { complete: 'ok', completed: 'ok', 'needs-human': 'human', rejected: 'human', failed: 'fail', running: 'run', in_progress: 'run' };
-  const WORD = { complete: 'complete', completed: 'complete', 'needs-human': 'needs you', rejected: 'rejected', failed: 'failed', running: 'running', in_progress: 'running', blocked: 'blocked', deferred: 'deferred', disabled: 'disabled', pending: 'pending', queued: 'queued' };
-  const stateOf = (row) => STATE[row.status] || 'idle';
+  // The age text and the singular/plural rule are the page's own (agents.js ageWords and plural), received with the journals.
+  const age = (t) => typeof data?.age === 'function' ? data.age(t) : 'age not available';
+  const plural = (n, one, many) => typeof data?.plural === 'function' ? data.plural(n, one, many) : `${n} × ${one}`;
+  const STATE = { complete: 'ok', completed: 'ok', 'needs-human': 'human', 'review-required': 'human', rejected: 'human', failed: 'fail', running: 'run', in_progress: 'run' };
+  const WORD = { complete: 'complete', completed: 'complete', 'needs-human': 'needs you', 'review-required': 'needs you', rejected: 'rejected', failed: 'failed', running: 'running in record', in_progress: 'running in record',
+    blocked: 'blocked', deferred: 'deferred', disabled: 'disabled', pending: 'pending', queued: 'queued', scheduled: 'scheduled' };
+  // A row's lifecycle word stands when the run did not deliver; otherwise the page's review rule decides what the row says.
+  const HELD = ['failed', 'blocked', 'deferred', 'disabled', 'running', 'in_progress'];
+  // 'decision' = reviewed, the owner's decision remains; 'review' = independent review not complete (agents.js reviewKind)
+  const kindOf = (m) => m?.src ? str(data?.reviewKinds?.[m.src.key]?.[m.model], 20) || null : null;
+  const stateOf = (m) => kindOf(m) && !HELD.includes(m.status) ? (m.contributionValidated === true ? 'valid' : 'human') : STATE[m.status] || 'idle';
   // A validated answer that waits for a person is a working model, so the row says so first. Both facts are in the record.
-  const wordOf = (row) => row.status === 'needs-human' && row.contributionValidated === true ? 'valid · your review' : WORD[row.status] || 'unreported';
+  const wordOf = (m) => {
+    const kind = kindOf(m);
+    if (kind && !HELD.includes(m.status)) return m.contributionValidated === true ? (kind === 'decision' ? 'valid · your review' : 'valid · not reviewed') : m.status === 'rejected' ? 'rejected' : 'needs you';
+    return WORD[m.status] || str(m.status, 30).replace(/[-_]+/g, ' ') || 'unreported';
+  };
   const reviewOf = (row) => typeof row.reviewStatus === 'string' ? row.reviewStatus : str(row.reviewStatus?.status) || 'pending';
-  // published roles are the eight department keys; an unfamiliar or renamed role joins the closest department
+  // A published role that is one of the eight department keys is placed exactly. A different role name is placed by
+  // its wording, and the card says so. A role with no recognisable wording is placed nowhere, and the header says so.
   const ROLE_HINTS = [[/ceo|exec|lead|supervis/i, 'ceo'], [/critiq|challenge|audit/i, 'critique'], [/verif|test|qa|check/i, 'verification'],
     [/extract|intake|document/i, 'extraction'], [/refer|knowledge|data/i, 'reference'], [/report|design|brand|typograph|layout/i, 'reporting'],
     [/engineer|geometr|measure|trace/i, 'engineering'], [/oper|deploy|reliab|ops/i, 'operations'], [/review/i, 'critique']];
-  const deptKey = (role) => DEPTS.some((d) => d.role === role) ? role : (ROLE_HINTS.find(([re]) => re.test(str(role)))?.[1] || 'operations');
+  const placeOf = (role) => DEPTS.some((d) => d.role === role) ? { role, byName: false } : { role: ROLE_HINTS.find(([re]) => re.test(str(role)))?.[1] || null, byName: true };
 
   // ---------- static frame ----------
   const svg = document.createElementNS(SVGNS, 'svg'); svg.setAttribute('class', 'cm-wires'); svg.setAttribute('aria-hidden', 'true');
@@ -180,13 +195,23 @@
   const pulseHub = () => flash(hub, 'cm-hub-pulse');
 
   // ---------- state from journals ----------
-  let data = null, roster = [], current = [], unavailable = new Set(), handoffs = [], replayIndex = 0, replayTimer = 0, liveTimer = 0, rosterSig = '';
+  let data = null, roster = [], current = [], unavailable = new Set(), missing = new Set(), handoffs = [], replayIndex = 0, replayTimer = 0, liveTimer = 0, rosterSig = '';
   const seen = new Set(), primed = new Set();
   const feed = $('cm-feed'), feedLive = $('cm-feed-live'), calls = $('cm-calls'), always = $('cm-always'), ticker = $('cm-ticker');
+  // one row per journal in the "Always on" panel; the same list names a journal wherever a read is described
+  const JOURNALS = [['snapshot', 'Roster journal', 'latest-status.json', 'full-roster'], ['work', 'Work journal', 'latest-work.json', 'work'], ['monitor', 'Test-batch journal', 'latest-monitor.json', 'test-batch'],
+    ['pipeline', 'Run heartbeat journal', 'latest-pipeline.json', 'run heartbeat'], ['qualification', 'Subscription journal', 'latest-qualification.json', 'subscription'], ['recovery', 'Recovery journal', 'latest-recovery.json', 'recovery']];
   const deptOf = (model) => roster.find((m) => m.model === model)?.role || null;
   const latest = (...keys) => { const ts = keys.map((k) => time(data?.[k]?.generatedAt)).filter(finite); return ts.length ? Math.max(...ts) : NaN; };
   const newest = (keys, has = () => true) => keys.map((key) => ({ key, t: time(data?.[key]?.generatedAt) })).filter((x) => finite(x.t) && has(data[x.key], x.key)).sort((a, b) => b.t - a.t)[0] || null;
-  const failedRead = (key) => unavailable.has(key === 'snapshot' ? 'status' : key); // agents.js calls the roster journal 'status'
+  const errKey = (key) => key === 'snapshot' ? 'status' : key; // agents.js calls the roster journal 'status'
+  const failedRead = (key) => unavailable.has(errKey(key));   // not read on the last check, for any reason
+  const notPublished = (key) => missing.has(errKey(key));     // the file does not exist (HTTP 404)
+  const readError = (key) => failedRead(key) && !notPublished(key); // the file may exist, but the read failed
+  // what to say in place of a value when a journal is not loaded: a failed read is never worded as "nothing there"
+  const absent = (key) => notPublished(key) ? 'not published' : readError(key) ? 'could not be read' : 'not loaded yet';
+  const staleMs = () => finite(data?.limits?.staleMs) ? data.limits.staleMs : Infinity;
+  const oldRecord = (t) => !finite(t) || Date.now() - t > staleMs();
   const runId = (j) => str(j?.run?.id, 30) || '—';
   // completed reviews that left a department (its work, reviewed) and came in to it (reviews its models completed)
   const flowOf = (role) => {
@@ -214,7 +239,7 @@
     return [...picked].map(([model, { row, src }]) => {
       const base = roster.find((m) => m.model === model);
       // a newer scoped row carries its own state; the reviewer, task and recommendation of the older full run are not carried over
-      return src.key === 'snapshot' ? { ...base, src } : { model, role: base?.role || null, team: base?.team, status: row.status, attempted: row.attempted,
+      return src.key === 'snapshot' ? { ...base, src } : { model, role: base?.role || null, byName: base?.byName, publishedRole: base?.publishedRole, inRoster: !!base, team: base?.team, status: row.status, attempted: row.attempted,
         contributionValidated: row.contributionValidated, reviewStatus: row.reviewStatus, code: row.code, src };
     });
   }
@@ -222,7 +247,7 @@
   function workNote(m) {
     const w = data?.work, t = time(w?.generatedAt), row = Array.isArray(w?.models) ? w.models.find((r) => r && r.model === m.model) : null;
     if (!row || !finite(t) || !(t > m.src.t) || !int(row.taskCount) || !int(row.validatedTaskCount)) return null;
-    return { text: `Later work run, ${stamp(t)}: ${row.taskCount} task${row.taskCount === 1 ? '' : 's'}, ${row.validatedTaskCount} validated`,
+    return { text: `Later work run, ${stamp(t)}: ${plural(row.taskCount, 'task')}, ${row.validatedTaskCount} validated`,
       title: `Work run #${runId(w)}, published ${dated(t)}${failedRead('work') ? ' (last loaded record; the latest read failed)' : ''}` };
   }
   // where the header numbers come from, in words, computed from the journals' own times and rows
@@ -236,30 +261,45 @@
       const sub = rows.filter((m) => m.model.startsWith('free/')).length;
       parts.push(current.length === rows.length ? `all from the full run of ${when}` : `${rows.length} have nothing newer than the full run of ${when} (${rows.length - sub} paid, ${sub} subscription)`);
     }
-    const missing = SOURCES.filter(([key]) => !data?.[key]).map(([key, , name]) => `The ${name} journal ${Array.isArray(data?.notPublished) && data.notPublished.includes(key === 'snapshot' ? 'status' : key) ? 'is not published' : 'could not be read'}, so its results are not included.`);
+    const gone = SOURCES.filter(([key]) => !data?.[key]).map(([key, , name]) => `The ${name} journal ${notPublished(key) ? 'is not published' : 'could not be read'}, so its results are not included.`);
     const kept = SOURCES.filter(([key]) => data?.[key] && failedRead(key)).map(([, , name]) => `The latest read of the ${name} journal failed; its last loaded record is used.`);
-    const unplaced = current.filter((m) => !m.role).length;
-    return [`${valid} of ${current.length} valid in each model's latest record · ${parts.join(' · ')}.`, ...missing, ...kept,
-      unplaced ? `${unplaced} of these model${unplaced === 1 ? ' is' : 's are'} not in a full-roster record, so ${unplaced === 1 ? 'it has' : 'they have'} no department here.` : ''].filter(Boolean).join(' ');
+    const outside = current.filter((m) => m.src.key !== 'snapshot' && !m.inRoster).length;
+    const noDept = current.filter((m) => !m.role && (m.src.key === 'snapshot' || m.inRoster)), roles = [...new Set(noDept.map((m) => str(m.publishedRole, 40) || 'no role'))].slice(0, 4);
+    return [`${valid} of ${current.length} valid in each model's latest record · ${parts.join(' · ')}.`, ...gone, ...kept,
+      outside ? `${outside} of these model${outside === 1 ? ' is' : 's are'} not in a full-roster record, so ${outside === 1 ? 'it has' : 'they have'} no department here.` : '',
+      noDept.length ? `${noDept.length} of these model${noDept.length === 1 ? ' has' : 's have'} a published role this map has no department for (${roles.join(', ')}), so ${noDept.length === 1 ? 'it is' : 'they are'} on no card.` : ''].filter(Boolean).join(' ');
   }
-  const liveNow = () => { const p = data?.pipeline; return !!p && !unavailable.has('pipeline') && p.status === 'running' && p.final !== true && Date.now() - time(p.generatedAt) < LIVE_MS; };
+  // the run the page is observing right now, by the page's one rule (agents.js observedRun); null when there is none
+  const liveRun = () => { try { const run = typeof data?.observedRun === 'function' ? data.observedRun() : null; return run && str(run.id, 30) ? run : null; } catch (_) { return null; } };
 
+  // what a card's foot calls each row word, in a fixed order, so the parts add up to the card's model count
+  const FOOT = [['valid · your review', 'awaiting your review'], ['valid · not reviewed', 'valid, not reviewed'], ['needs you', 'need you'], ['rejected', 'rejected'], ['running in record', 'running in record'],
+    ['was running in record', 'were running in record'], ['complete', 'complete'], ['failed', 'failed'], ['blocked', 'blocked'], ['deferred', 'deferred'], ['disabled', 'disabled'], ['pending', 'pending'], ['queued', 'queued'], ['scheduled', 'scheduled']];
   function renderDepartments() {
     for (const [role, c] of cards) {
       const rows = current.filter((m) => m.role === role);
       c.list.textContent = ''; c.faces.textContent = '';
-      c.count.textContent = rows.length === 1 ? '1 model' : `${rows.length} models`;
-      if (!rows.length) { c.flow.textContent = ''; c.foot.textContent = !data?.snapshot && current.length ? 'Departments come from the full-roster journal, which is missing.' : unavailable.has('status') && !data?.snapshot ? 'The roster could not be read.' : data?.snapshot ? 'No model assigned in the published roster.' : 'Waiting for the published roster…'; continue; }
+      // no roster read means no count: a dash, never a zero
+      c.count.textContent = !data?.snapshot ? '—' : plural(rows.length, 'model');
+      if (!rows.length) {
+        c.flow.textContent = '';
+        c.foot.textContent = data?.snapshot ? 'No model assigned in the published roster.' : current.length ? `Departments come from the full-roster journal, which ${notPublished('snapshot') ? 'is not published' : readError('snapshot') ? 'could not be read' : 'is not loaded yet'}.`
+          : notPublished('snapshot') ? 'No full-roster journal is published.' : readError('snapshot') ? 'The roster could not be read.' : 'Waiting for the published roster…';
+        continue;
+      }
       for (const m of rows.slice(0, 3)) { const f = el('span', 'cm-face', initials(m.model)); f.style.background = famColor(m.model); c.faces.append(f); }
+      // a "running" row is only as current as its record: after a failed read or in an old record it reads "was running"
+      const words = new Map(rows.map((m) => { const word = wordOf(m), stale = failedRead(m.src.key) || oldRecord(m.src.t); return [m, word === 'running in record' && stale ? 'was running in record' : word]; }));
       const shown = rows.slice(0, ROWS);
       for (const m of shown) {
-        const li = el('li', 'cm-agent'); li.dataset.model = m.model; li.dataset.state = m.status === 'needs-human' && m.contributionValidated === true ? 'valid' : stateOf(m);
+        const li = el('li', 'cm-agent'); li.dataset.model = m.model; li.dataset.state = words.get(m) === 'was running in record' ? 'idle' : stateOf(m);
         const dot = el('span', 'cm-dot'); dot.setAttribute('aria-hidden', 'true');
         const name = el('span', 'cm-model', short(m.model)); name.title = m.model;
         if (m.model.startsWith('free/')) { const sub = el('small', 'cm-free', ' sub'); sub.title = 'Runs on the subscription allowance'; name.append(sub); }
-        const word = el('span', 'cm-word', wordOf(m));
+        const word = el('span', 'cm-word', words.get(m));
         // line two: which run this state comes from, then the review that run records
-        const from = el('span', 'cm-from'), src = el('span', 'cm-src', `${m.src.label} · ${stamp(m.src.t)}`); src.title = `State from ${m.src.label} #${m.src.run}, published ${dated(m.src.t)}`;
+        const from = el('span', 'cm-from'), src = el('span', 'cm-src', `${m.src.label} · ${stamp(m.src.t)}${failedRead(m.src.key) ? ' · not refreshed' : ''}`);
+        src.title = `State from ${m.src.label} #${m.src.run}, published ${dated(m.src.t)}${failedRead(m.src.key) ? '; the latest read of that journal failed, so this is its last loaded record' : ''}`;
         from.append(src);
         if (reviewOf(m) === 'complete') {
           const rev = el('span', 'cm-rev'), tick = el('span', '', '✓ '); tick.setAttribute('aria-hidden', 'true');
@@ -279,48 +319,60 @@
         c.list.append(li);
       }
       if (rows.length > shown.length) { const more = el('li', 'cm-more'); const a = el('a', '', `+${rows.length - shown.length} more in model teams`); a.href = '#team-heading'; more.append(a); c.list.append(more); }
-      const n = (test) => rows.filter(test).length;
-      const parts = [[n((m) => m.contributionValidated === true), 'valid'], [n((m) => reviewOf(m) === 'complete'), 'reviewed'], [n((m) => m.status === 'failed'), 'failed'],
-        [n((m) => ['blocked', 'deferred', 'disabled'].includes(m.status)), 'blocked']].filter(([v, label]) => v > 0 || label === 'valid');
-      c.foot.textContent = parts.map(([v, label]) => `${v} ${label}`).join(' · ');
+      // every model is counted once, under the word its row shows; valid and reviewed are given with what they are counted out of
+      const tally = new Map(); for (const m of rows) tally.set(words.get(m), (tally.get(words.get(m)) || 0) + 1);
+      const parts = [...FOOT.filter(([word]) => tally.has(word)).map(([word, label]) => `${tally.get(word)} ${label}`), ...[...tally].filter(([word]) => !FOOT.some(([known]) => known === word)).map(([word, n]) => `${n} ${word}`)];
+      const valid = rows.filter((m) => m.contributionValidated === true), reviewed = valid.filter((m) => reviewOf(m) === 'complete').length;
+      const byName = rows.filter((m) => m.byName).length, unread = [...new Set(rows.filter((m) => failedRead(m.src.key)).map((m) => m.src.label))];
+      const old = rows.filter((m) => m.src.key === 'snapshot' && !failedRead('snapshot') && oldRecord(m.src.t)).length;
+      c.foot.textContent = [`${parts.join(' · ')} — ${valid.length} of ${rows.length} valid${valid.length ? `, ${reviewed} of those reviewed` : ''}.`,
+        unread.length ? `Not refreshed: the latest read of the ${unread.join(' and ')} journal failed; last loaded record shown.` : '',
+        old ? `The full-roster record was published ${age(rows.find((m) => m.src.key === 'snapshot').src.t)}.` : '',
+        byName ? `${byName} placed here by role name, not by a department key.` : ''].filter(Boolean).join(' ');
+      c.foot.title = byName ? `Published role names placed here by their wording: ${[...new Set(rows.filter((m) => m.byName).map((m) => str(m.publishedRole, 60)))].slice(0, 6).join(', ')}` : '';
     }
   }
   function renderFlows() { for (const [role, c] of cards) c.flow.textContent = current.some((m) => m.role === role) ? flowOf(role).long : ''; }
 
   // The test-batch verdict is the page's own (agents.js renderProductionStatus), so the map and the plant cannot disagree.
-  // Green only for a batch the page calls recorded or running; overdue, failed, retained or unverified is amber, in words.
+  // Green only for a batch the page calls recorded or running; overdue, failed, retained, unverified or unread is amber, in words.
   function batchVerdict() {
-    const v = data?.batch, kind = str(v?.kind, 20), at = time(v?.at);
+    const v = data?.batch, kind = str(v?.kind, 20), at = time(v?.at), unread = v?.readFailed === true && !finite(at);
     const state = !v ? 'unknown' : kind === 'complete' || kind === 'running' ? (finite(at) || kind === 'running' ? 'ok' : 'unknown') : kind === 'failed' || kind === 'review' ? 'late' : 'unknown';
-    const word = state === 'ok' ? (kind === 'running' ? 'running' : 'on time') : state === 'unknown' ? 'no batch yet' : v.state === 'overdue' ? 'overdue' : kind === 'failed' ? 'failed' : /retained/i.test(str(v.label, 60)) ? 'retained baseline' : 'unverified';
-    return { state, at, word, running: kind === 'running', label: str(v?.label, 60) || 'Batch status unknown' };
+    const word = state === 'ok' ? (kind === 'running' ? 'running' : 'recorded') : unread ? 'read failed' : state === 'unknown' ? (v?.missing === true ? 'not published' : 'no batch yet')
+      : v.state === 'overdue' ? 'overdue' : kind === 'failed' ? 'failed' : /retained/i.test(str(v.label, 60)) ? 'retained baseline' : /not a clean/i.test(str(v.label, 60)) ? 'not clean' : 'unverified';
+    return { state, at, word, unread, missing: v?.missing === true, readFailed: v?.readFailed === true, running: kind === 'running', label: str(v?.label, 60) || 'Batch status unknown' };
   }
   function setChip(id, text, state) { const node = $(id); if (!node) return; node.textContent = text; const dot = node.previousElementSibling; if (dot) dot.dataset.state = state; }
   function renderHub() {
     const s = data?.snapshot, total = current.length;
     const valid = current.filter((m) => m.contributionValidated === true).length, reviewed = current.filter((m) => reviewOf(m) === 'complete').length;
+    const noRoster = notPublished('snapshot') ? 'No roster published' : readError('snapshot') ? 'The roster could not be read' : 'No roster loaded yet';
     $('cm-total').textContent = total ? String(total) : '—';
-    $('cm-hub-sub').textContent = total ? `${current.filter((m) => m.attempted === true).length} attempted · ${valid} valid · ${reviewed} reviews complete, by each model's latest record` : unavailable.has('status') ? 'The roster could not be read' : 'No roster published yet';
+    $('cm-hub-sub').textContent = total ? `${current.filter((m) => m.attempted === true).length} attempted · ${valid} valid · ${plural(reviewed, 'review')} complete, by each model's latest record` : noRoster;
     const basis = $('cm-basis'); if (basis) basis.textContent = basisText();
-    const live = liveNow(), tag = $('cm-hub-mode'); tag.textContent = live ? 'Live run' : 'Recorded'; tag.dataset.live = String(live);
-    const published = time(s?.generatedAt);
-    const src = $('cm-hub-source'); src.textContent = s ? `Roster and departments from full run #${runId(s)} · published ${stamp(published)} ` : '';
+    // the live tag names the run that is live, with its own heartbeat age; the roster run beside it is labelled as the roster
+    const live = liveRun(), tag = $('cm-hub-mode'); tag.textContent = live ? `Live run #${str(live.id, 30)} · heartbeat ${age(time(live.at))}` : 'Recorded'; tag.dataset.live = String(!!live);
+    const published = time(s?.generatedAt), failed = !!s && failedRead('snapshot'), old = !!s && !failed && oldRecord(published);
+    const src = $('cm-hub-source'); src.textContent = s ? `Roster and departments from full run #${runId(s)} · published ${stamp(published)} ` : `${noRoster}.`;
     if (s) {
-      const age = el('span', 'cm-nowrap', `(${ago(published)})`); src.append(age);
+      src.append(el('span', 'cm-nowrap', `(${age(published)})`));
       // the roster shown is the last one read successfully; say so when the latest read failed or the record is old
-      const notes = [unavailable.has('status') ? 'the latest read failed, so this is the last loaded roster' : '', finite(published) && Date.now() - published > 36 * 3600000 ? 'older than 36 h' : ''].filter(Boolean);
+      const notes = [failed ? 'the latest read failed, so this is the last loaded roster' : '', old ? 'an older record, not current activity' : ''].filter(Boolean);
       if (notes.length) src.append(` · ${notes.join(' · ')}`);
     }
-    $('cm-stat-dept').textContent = String(new Set(roster.map((m) => m.role)).size || DEPTS.length);
-    // "N of M valid": both numbers count models by their latest record; the line under the chips says which runs those are
-    $('cm-stat-teams').textContent = total ? String(new Set(roster.map((m) => str(m.team))).size) : '—';
+    // departments staffed = cards that hold at least one model, out of the cards drawn; no roster, no number
+    $('cm-stat-dept').textContent = s ? `${[...cards.keys()].filter((role) => current.some((m) => m.role === role)).length} of ${cards.size}` : '—';
+    $('cm-stat-teams').textContent = s ? String(new Set(roster.map((m) => str(m.team))).size) : '—';
     $('cm-stat-models').textContent = total ? String(total) : '—';
     $('cm-stat-reviews').textContent = total ? String(reviewed) : '—';
-    setChip('cm-chip-valid', total ? `${valid} of ${total} valid in latest records` : 'Roster not published', 'info');
-    const b = batchVerdict();
-    setChip('cm-chip-batch', b.state === 'ok' ? (b.running ? `Test batch running${finite(b.at) ? ` · last ${ago(b.at)}` : ''}` : `Last test batch ${ago(b.at)}`) : b.state === 'late' ? `${b.label}${finite(b.at) ? ` · last good ${ago(b.at)}` : ''}` : 'No test batch recorded', b.state);
-    const record = latest('snapshot', 'work', 'qualification', 'recovery', 'pipeline', 'monitor');
-    setChip('cm-chip-sync', `${unavailable.size ? `${unavailable.size} of 6 journal reads failed · ` : ''}${finite(record) ? `${unavailable.size ? 'last' : 'Last'} record ${stamp(record)}` : unavailable.size ? 'no record' : 'No record yet'}`, unavailable.size ? 'late' : finite(record) ? 'info' : 'unknown');
+    // "N of M valid": both numbers count models by their latest record; the line under the chips says which runs those are
+    const validNote = failed ? ' · roster not refreshed' : old ? ' · older roster record' : '';
+    setChip('cm-chip-valid', total ? `${valid} of ${total} valid in latest records${validNote}` : noRoster, total ? (validNote ? 'late' : 'info') : readError('snapshot') ? 'late' : 'unknown');
+    const b = batchVerdict(), batchAge = finite(b.at) ? ` · latest batch ${age(b.at)}` : '';
+    setChip('cm-chip-batch', b.state === 'ok' ? (b.running ? `Test batch running${batchAge}` : `Latest test batch ${age(b.at)}`) : `${b.label}${b.state === 'late' ? batchAge : ''}`, b.state);
+    const record = latest('snapshot', 'work', 'qualification', 'recovery', 'pipeline', 'monitor'), reads = data?.reads, bad = int(reads?.failed) && reads.failed > 0, gap = bad || (int(reads?.missing) && reads.missing > 0);
+    setChip('cm-chip-sync', `${finite(record) ? `Latest record ${stamp(record)} (${age(record)})` : bad ? 'Records could not be read' : gap ? 'No record published' : 'No record yet'}${gap ? ` · ${str(reads.words, 120)}` : ''}`, bad ? 'late' : finite(record) ? 'info' : 'unknown');
     $('cm-rev').textContent = /^[a-f0-9]{40}$/.test(str(s?.sourceRevision)) ? `source ${s.sourceRevision.slice(0, 7)}` : 'source not published';
   }
 
@@ -332,68 +384,80 @@
   }
   function renderCalls() {
     calls.textContent = '';
-    // The page's own review rule (agents.js needsReview) is applied by agents.js to every journal's rows. A model is
-    // listed when the rule flags its latest record, so this panel agrees with the rows above.
-    const list = (v) => new Set(Array.isArray(v) ? v : []);
-    const flaggedBy = { snapshot: list(data?.reviewModels), qualification: list(data?.scopedReview?.qualification), recovery: list(data?.scopedReview?.recovery) };
-    const flagged = current.filter((m) => flaggedBy[m.src.key].has(m.model)), own = flagged.filter((m) => m.src.key === 'snapshot');
-    const decide = own.filter((m) => m.status === 'needs-human' || ['needs-human', 'revise', 'reject'].includes(m.decision));
-    const waiting = own.filter((m) => !decide.includes(m));
-    const e = data?.monitor?.evaluation, needs = e && int(e.attempted) && int(e.diagnosticPasses) && e.diagnosticPasses <= e.attempted ? e.attempted - e.diagnosticPasses : 0;
+    // The page's own review rule (agents.js needsReview, split by reviewKind) is applied by agents.js to every journal's
+    // rows. A model is listed when the rule flags its latest record, so this panel agrees with the rows above.
+    const flagged = current.filter(kindOf), own = flagged.filter((m) => m.src.key === 'snapshot');
+    const decide = own.filter((m) => kindOf(m) === 'decision'), waiting = own.filter((m) => kindOf(m) === 'review');
+    const mon = data?.monitor, e = mon?.evaluation, needs = e && int(e.attempted) && int(e.diagnosticPasses) && e.diagnosticPasses <= e.attempted ? e.attempted - e.diagnosticPasses : 0;
     // models whose latest record is a scoped run are grouped under that run: it publishes no task or recommendation per row
     const scoped = [['qualification', 'Subscription run', '#qualification'], ['recovery', 'Recovery run', '#recovery']]
       .map(([key, name, href]) => ({ key, name, href, j: data?.[key], n: flagged.filter((m) => m.src.key === key).length, of: current.filter((m) => m.src.key === key).length })).filter((x) => x.n > 0);
-    $('cm-calls-count').textContent = String(flagged.length + (needs > 0 ? 1 : 0));
+    // The pill counts models and says so; the test batch is one more row with its own unit. No roster read, no number.
+    $('cm-calls-count').textContent = !data?.snapshot && !flagged.length ? '—' : `${plural(flagged.length, 'model')}${!data?.snapshot ? ', roster unread' : ''}${needs > 0 ? ' + 1 test batch' : ''}`;
     for (const x of scoped) {
-      const icon = el('span', 'cm-call-icon cm-call-run', '↻'); icon.setAttribute('aria-hidden', 'true');
-      calls.append(callRow(icon, `${x.n} of ${x.of} model${x.of === 1 ? '' : 's'} need review in the ${x.name.toLowerCase()}`, `Their latest record · ${x.name} #${runId(x.j)} · published ${stamp(time(x.j?.generatedAt))}${failedRead(x.key) ? ' · last loaded record, the latest read failed' : ''}`, 'Review', null, x.href));
+      const icon = el('span', 'cm-call-icon cm-call-run', '↻'); icon.setAttribute('aria-hidden', 'true'); const t = time(x.j?.generatedAt);
+      calls.append(callRow(icon, `${x.n} of ${plural(x.of, 'model')} need a decision or review in the ${x.name.toLowerCase()}`, `Their latest record · ${x.name} #${runId(x.j)} · published ${stamp(t)} (${age(t)})${failedRead(x.key) ? ' · last loaded record, the latest read failed' : ''}`, 'Review', null, x.href));
     }
-    if (needs > 0) { const icon = el('span', 'cm-call-icon', '⌂'); icon.setAttribute('aria-hidden', 'true'); calls.prepend(callRow(icon, `${needs} of ${e.attempted} test roofs need measurement review`, `Latest test batch · run #${runId(data.monitor)}${unavailable.has('monitor') ? ' · last loaded record, the latest read failed' : ''}`, 'Review', null, '#report-plant')); }
+    if (needs > 0) { const icon = el('span', 'cm-call-icon', '⌂'); icon.setAttribute('aria-hidden', 'true'); const t = time(mon.generatedAt); calls.prepend(callRow(icon, `${needs} of ${plural(e.attempted, 'test roof')} need measurement review`, `Latest test batch · run #${runId(mon)} · published ${stamp(t)} (${age(t)})${failedRead('monitor') ? ' · last loaded record, the latest read failed' : ''}`, 'Review', null, '#report-plant')); }
     for (const m of decide.slice(0, 3)) {
       const f = el('span', 'cm-face', initials(m.model)); f.style.background = famColor(m.model); f.setAttribute('aria-hidden', 'true');
       calls.append(callRow(f, str(m.task).split(':')[0] || 'Proposal', `${short(m.model)} · ${str(m.team, 60)}${str(m.decision) ? ` · says ${m.decision}` : ''}`, 'Decide', m.model));
     }
     const rest = decide.length - Math.min(3, decide.length);
     if (rest > 0 || waiting.length) {
-      const li = el('li', 'cm-call-more'); const a = el('a', '', [rest > 0 ? `${rest} more proposals await your decision` : '', waiting.length ? `${waiting.length} delivered work without a completed independent review` : ''].filter(Boolean).join(' · ')); a.href = '#team-heading';
+      const li = el('li', 'cm-call-more'); const a = el('a', '', [rest > 0 ? `${rest} more reviewed and awaiting your decision` : '', waiting.length ? `${waiting.length} with independent review not completed` : ''].filter(Boolean).join(' · ')); a.href = '#team-heading';
       li.append(a); calls.append(li);
     }
-    if (!calls.children.length) calls.append(el('li', 'cm-empty', 'Nothing is waiting for you in the published records.'));
-    else calls.append(el('li', 'cm-call-note', 'Counted from each model’s latest record, plus the latest test batch.'));
+    // a journal that was not read is named here; "nothing waiting" is only said when both journals were read
+    const s = data?.snapshot, st = time(s?.generatedAt);
+    if (!s) calls.append(el('li', 'cm-empty', notPublished('snapshot') ? 'No model roster is published, so no models are listed.' : readError('snapshot') ? 'The model roster could not be read, so the models waiting for you are unknown. This is a failed read, not an empty list.' : 'The model roster is not loaded yet.'));
+    else if (own.length) calls.append(el('li', 'cm-call-note', `Roster items are from full run #${runId(s)}, published ${stamp(st)} (${age(st)})${failedRead('snapshot') ? '; the latest read failed, so this is the last loaded record' : ''}.`));
+    if (!mon) calls.append(el('li', 'cm-empty', notPublished('monitor') ? 'No test-batch journal is published, so no test roofs are listed.' : readError('monitor') ? 'The test-batch record could not be read, so test roofs needing review are unknown.' : 'The test-batch record is not loaded yet.'));
+    if (s && mon && !flagged.length && !needs) calls.append(el('li', 'cm-empty', `Nothing is waiting for you in the published records${failedRead('snapshot') || failedRead('monitor') ? ' that were last loaded; the latest read of at least one of them failed' : ''}.`));
+    else if (flagged.length) calls.append(el('li', 'cm-call-note', 'Models are counted from each model’s latest record; the test batch is listed separately.'));
   }
 
   function renderAlways() {
     always.textContent = '';
-    const row = (name, what, t, state, word, when = ago(t)) => {
+    const row = (name, what, when, state, word) => {
       const li = el('li', 'cm-sys'); li.dataset.state = state;
       const dot = el('span', 'cm-sys-dot'); dot.setAttribute('aria-hidden', 'true');
       const cell = el('span', 'cm-sys-time', when); cell.append(el('small', 'cm-sys-word', word));
       li.append(dot, el('strong', '', name), el('small', '', what), cell); always.append(li);
     };
-    // green needs a record that was read on the last check and is inside its window; kept-over data is never green
-    const judged = (name, what, src, freshMinutes) => {
-      const failed = !!src && failedRead(src.key), state = !src ? 'unknown' : failed || Date.now() - src.t > freshMinutes * 60000 ? 'late' : 'ok';
-      row(name, what, src ? src.t : NaN, state, !src ? 'no record' : failed ? 'read failed' : state === 'ok' ? 'on time' : 'late');
-    };
     const b = batchVerdict();
-    row('Report monitor', `${b.label} · test-roof batches on GitHub Actions`, b.at, b.state, b.word, finite(b.at) ? ago(b.at) : 'no good batch read');
-    judged('Model laboratory', 'Model work on GitHub Actions', newest(['work', 'snapshot', 'qualification', 'recovery']), 7 * 60);
+    row('Report monitor', `${b.label} · test-roof batches on GitHub Actions`, finite(b.at) ? age(b.at) : b.unread ? 'could not be read' : b.missing ? 'not published' : 'no batch loaded', b.state, b.word);
+    // the work run is the laboratory's scheduled job; it is judged against that schedule, which agents.js names
+    const w = data?.work, wt = time(w?.generatedAt), lateMs = data?.limits?.workLateMs, every = str(data?.limits?.workEvery, 40);
+    row('Model laboratory', `Scheduled work run${every ? `, ${every}` : ''} · GitHub Actions`, w ? age(wt) : absent('work'),
+      !w ? (readError('work') ? 'late' : 'unknown') : failedRead('work') || !finite(lateMs) || !(Date.now() - wt <= lateMs) ? 'late' : 'ok',
+      !w ? (readError('work') ? 'read failed' : 'no record') : failedRead('work') ? 'read failed · last loaded' : !finite(lateMs) ? 'no schedule known' : Date.now() - wt <= lateMs ? 'on schedule' : 'overdue');
     // the gateway row describes the newest run that records a model call, with that same run's counts and time
-    const called = newest(['snapshot', 'qualification', 'recovery', 'work'], (j, key) => key === 'snapshot' ? roster.some((m) => m.attempted === true)
-      : key === 'work' ? int(j.summary?.dispatchedTasks) && j.summary.dispatchedTasks > 0 : int(j.summary?.attemptedCount) && j.summary.attemptedCount > 0);
-    const j = called && data[called.key], sum = j?.summary;
-    const calledText = !called ? 'No run with a model call is published'
-      : called.key === 'snapshot' ? `Roster run: ${roster.filter((m) => m.attempted === true).length} attempted, ${roster.filter((m) => m.attempted === true && m.status === 'failed').length} failed`
-      : called.key === 'work' ? `Work run: ${int(sum.uniqueModels) ? `${sum.uniqueModels} models, ` : ''}${sum.dispatchedTasks} tasks${int(sum.failed) ? `, ${sum.failed} failed` : ''}`
-      : `${called.key === 'recovery' ? 'Recovery' : 'Subscription'} run: ${sum.attemptedCount} attempted${int(sum.validCount) ? `, ${sum.validCount} valid` : ''}`;
-    judged('APINEX model gateway', calledText, called, 7 * 60);
-    row('This portal', unavailable.size ? `${unavailable.size} of 6 journal reads failed on the last check` : 'Reads the six journals every 60 s while open', time(data?.checkedAt),
-      !finite(time(data?.checkedAt)) ? 'unknown' : unavailable.size ? 'late' : 'ok', !finite(time(data?.checkedAt)) ? 'not checked' : unavailable.size ? 'reads failed' : 'all six read');
+    const firstRows = [...new Map(roster.map((m) => [m.model, m])).values()], counts = data?.counts || {};
+    const facts = { snapshot: () => ({ called: firstRows.filter((m) => m.attempted === true).length, valid: firstRows.filter((m) => m.attempted === true && m.contributionValidated === true).length }),
+      work: (j) => ({ called: int(j.summary?.dispatchedTasks) ? j.summary.dispatchedTasks : 0, valid: int(j.summary?.validatedTasks) ? j.summary.validatedTasks : 0 }),
+      qualification: () => ({ called: int(counts.qualification?.attemptedCount) ? counts.qualification.attemptedCount : 0, valid: int(counts.qualification?.validCount) ? counts.qualification.validCount : 0 }),
+      recovery: () => ({ called: int(counts.recovery?.attemptedCount) ? counts.recovery.attemptedCount : 0, valid: int(counts.recovery?.validCount) ? counts.recovery.validCount : 0 }) };
+    const callKeys = ['snapshot', 'qualification', 'recovery', 'work'], called = newest(callKeys, (j, key) => facts[key](j).called > 0);
+    const unreadCalls = callKeys.filter((key) => !data?.[key] && readError(key));
+    if (!called) row('APINEX model gateway', unreadCalls.length ? `${plural(unreadCalls.length, 'journal')} that would record model calls could not be read` : 'No run with a model call is published', unreadCalls.length ? 'could not be read' : 'not published', unreadCalls.length ? 'late' : 'unknown', unreadCalls.length ? 'read failed' : 'no record');
+    else {
+      const j = data[called.key], f = facts[called.key](j), sum = j.summary;
+      const text = called.key === 'snapshot' ? `Full run #${runId(j)}: ${plural(f.called, 'model')} attempted, ${f.valid} valid`
+        : called.key === 'work' ? `Work run #${runId(j)}: ${plural(f.called, 'task')} dispatched, ${f.valid} validated${int(sum.uniqueModels) ? `, ${plural(sum.uniqueModels, 'model')}` : ''}`
+        : `${called.key === 'recovery' ? 'Recovery' : 'Subscription'} run #${runId(j)}: ${plural(f.called, 'model')} attempted, ${f.valid} valid`;
+      // no schedule applies to "the newest run with a model call", so there is no on-time verdict: only whether it was read and answered
+      row('APINEX model gateway', `Newest run with a model call · ${text}`, age(called.t), failedRead(called.key) || !f.valid ? 'late' : 'info', failedRead(called.key) ? 'read failed · last loaded' : f.valid ? 'answers recorded' : 'no valid answer');
+    }
+    // this row is about the page itself: when it last checked, and the same read counts the report plant prints
+    const checked = time(data?.checkedAt), reads = data?.reads, bad = int(reads?.failed) && reads.failed > 0, full = time(data?.fullReadAt), poll = data?.limits?.pollMs;
+    row('This portal', `${str(reads?.words, 120) || 'Read counts not available'}${finite(poll) ? ` · reads every ${poll / 1000} s while this page is visible` : ''}${bad ? ` · ${finite(full) ? `last check with every journal read: ${stamp(full)} (${age(full)})` : 'no check has read every journal yet'}` : ''}`,
+      finite(checked) ? `checked ${stamp(checked)}` : 'not checked', !finite(checked) ? 'unknown' : bad ? 'late' : 'ok', !finite(checked) ? 'not checked' : bad ? 'reads failed' : int(reads?.missing) && reads.missing > 0 ? 'some not published' : 'all read');
     // one row per journal: when its record was published and whether the last read worked; no health verdict here
-    for (const [key, name, file] of [['snapshot', 'Roster journal', 'latest-status.json'], ['work', 'Work journal', 'latest-work.json'], ['monitor', 'Test-batch journal', 'latest-monitor.json'],
-      ['pipeline', 'Run heartbeat journal', 'latest-pipeline.json'], ['qualification', 'Subscription journal', 'latest-qualification.json'], ['recovery', 'Recovery journal', 'latest-recovery.json']]) {
-      const t = time(data?.[key]?.generatedAt), failed = failedRead(key);
-      row(name, file, t, failed ? (finite(t) ? 'late' : 'unknown') : finite(t) ? 'info' : 'unknown', failed ? (finite(t) ? 'read failed · last loaded' : 'not read') : finite(t) ? 'read' : 'not published');
+    for (const [key, name, file] of JOURNALS) {
+      const t = time(data?.[key]?.generatedAt), failed = failedRead(key), gone = notPublished(key);
+      row(name, file, finite(t) ? age(t) : absent(key), failed && !gone ? (finite(t) ? 'late' : 'unknown') : finite(t) ? 'info' : 'unknown',
+        gone ? (finite(t) ? 'no longer published · last loaded' : 'not published') : failed ? (finite(t) ? 'read failed · last loaded' : 'read failed') : finite(t) ? 'read' : 'not loaded');
     }
   }
 
@@ -407,21 +471,22 @@
       const kind = p.workflow === 'roof-monitor.yml' ? 'Test batch' : 'Lab run';
       let text = `${kind} · ${str(st.id, 30)}: ${st.status}${int(st.completed) && int(st.total) ? ` (${st.completed}/${st.total} ${st.id === 'compare' ? 'checks processed' : str(st.unit, 20)})` : ''}`;
       if (st.code === 'DIAGNOSTIC_REVIEW_REQUIRED' && int(ev?.attempted) && int(ev?.diagnosticPasses) && ev.diagnosticPasses <= ev.attempted)
-        text = `${kind} · compared ${ev.attempted} test roofs: ${ev.diagnosticPasses} passed, ${ev.attempted - ev.diagnosticPasses} need measurement review`;
+        text = `${kind} · compared ${plural(ev.attempted, 'test roof')}: ${ev.diagnosticPasses} passed, ${ev.attempted - ev.diagnosticPasses} need measurement review`;
       out.push({ key: `p:${run(p)}:${st.id}:${st.status}:${st.completed}`, t, src: 'pipeline', role: null, text, title: `Run #${run(p)}` });
     }
     const m = d.monitor, e = m?.evaluation;
     if (e && int(e.generatedCustomerPDFs) && int(e.pdfFailed)) out.push({ key: `m:${run(m)}:${m.generatedAt}`, t: time(m.generatedAt), src: 'monitor', role: null,
-      text: `Test batch published: ${e.generatedCustomerPDFs} reports, ${e.pdfFailed} PDF failures`, title: `Run #${run(m)}` });
+      text: `Test batch published: ${plural(e.generatedCustomerPDFs, 'report')}, ${plural(e.pdfFailed, 'PDF failure')}`, title: `Run #${run(m)}` });
     const w = d.work;
     if (w && Array.isArray(w.models)) for (const x of w.models) if (x && str(x.model) && int(x.taskCount) && int(x.validatedTaskCount))
       out.push({ key: `w:${w.generatedAt}:${x.model}`, t: time(w.generatedAt), src: 'work', role: deptOf(x.model), model: x.model,
-        text: `${short(x.model)} worked ${x.taskCount} task${x.taskCount === 1 ? '' : 's'}, ${x.validatedTaskCount} validated`, title: `Run #${run(w)}` });
-    // scoped runs: one event each, from the run's own validated summary; they pulse the hub and move nothing between departments
+        text: `${short(x.model)} worked ${plural(x.taskCount, 'task')}, ${x.validatedTaskCount} validated`, title: `Run #${run(w)}` });
+    // scoped runs: one event each, with the counts the page shows for that run (counted from its rows by agents.js);
+    // they pulse the hub and move nothing between departments
     for (const [key, name] of [['qualification', 'Subscription run'], ['recovery', 'Recovery run']]) {
-      const q = d[key], c = q?.summary;
+      const q = d[key], c = d.counts?.[key];
       if (q && c && int(c.attemptedCount) && int(c.validCount) && int(c.reviewedCount)) out.push({ key: `${key[0]}:${run(q)}:${q.generatedAt}`, t: time(q.generatedAt), src: key, role: null,
-        text: `${name} · ${c.attemptedCount} attempted, ${c.validCount} valid, ${c.reviewedCount} reviews completed`, title: `Run #${run(q)}` });
+        text: `${name} · ${c.attemptedCount} attempted, ${c.validCount} valid, ${plural(c.reviewedCount, 'review')} completed`, title: `Run #${run(q)}` });
     }
     const s = d.snapshot;
     if (s) for (const r of roster) if (reviewOf(r) === 'complete' && str(r.reviewerModel))
@@ -432,7 +497,7 @@
   function renderFeed() {
     const list = events(), fresh = list.filter((e) => !seen.has(e.key) && primed.has(e.src));
     feed.textContent = '';
-    for (const e of list.slice(0, 20)) {
+    for (const e of list.slice(0, FEED_ROWS)) {
       const li = el('li', 'cm-event'), dept = DEPTS.find((x) => x.role === e.role); li.title = e.title;
       // the department is named by its number tag (and in words for screen readers), not by a colour alone
       const tag = el('span', 'cm-event-tag', dept ? dept.n : '—'); tag.setAttribute('aria-hidden', 'true'); if (dept) { tag.style.setProperty('--dept', dept.color); tag.title = dept.name; }
@@ -444,31 +509,42 @@
     }
     for (const e of list) seen.add(e.key);
     // a journal read for the first time is the baseline: its records are not new arrivals
-    for (const k of ['pipeline', 'monitor', 'work', 'snapshot', 'qualification', 'recovery']) if (data?.[k]) primed.add(k);
-    $('cm-feed-count').textContent = list.length ? `${list.length} published events` : 'No events published';
+    const keys = JOURNALS.map(([key]) => key);
+    for (const k of keys) if (data?.[k]) primed.add(k);
+    // The header says what the list is: lines built from the latest record of each journal, not a count of events over time.
+    // A journal that could not be read is named as that, never as "nothing published".
+    const n = list.length, shown = Math.min(FEED_ROWS, n), lost = keys.filter((k) => !data?.[k] && readError(k)).length, kept = keys.filter((k) => data?.[k] && failedRead(k)).length;
+    $('cm-feed-count').textContent = `${n > shown ? `Newest ${shown} of ${n} lines from the latest records` : n ? `${plural(n, 'line')} from the latest records` : lost ? 'Records could not be read' : 'No activity in the latest records'}${n && lost ? ` · ${lost} of ${plural(keys.length, 'journal')} could not be read` : ''}${kept ? ` · ${plural(kept, 'journal')} not refreshed` : ''}`;
     return fresh;
   }
+  // Lines in the hub announce records this page has just seen for the first time. Each carries its record's own time,
+  // and the lines are cleared by the next update that brings nothing new, so an old line cannot sit there undated.
   function animateFresh(fresh) {
-    fresh.filter((e) => e.src !== 'snapshot').sort((a, b) => a.t - b.t).slice(-8).forEach((e, i) => setTimeout(() => {
+    const arrivals = fresh.filter((e) => e.src !== 'snapshot').sort((a, b) => a.t - b.t).slice(-8);
+    if (!arrivals.length) { feedLive.textContent = ''; return; }
+    arrivals.forEach((e, i) => setTimeout(() => {
       if (e.src === 'work' && e.role) launch([[e.role, 'in']], colorOf(e.role), { onArrive: pulseHub }); else pulseHub();
-      const line = el('li', 'cm-live-line', e.text); feedLive.prepend(line); while (feedLive.children.length > 2) feedLive.lastChild.remove();
+      const line = el('li', 'cm-live-line', `${stamp(e.t)} · ${e.text}`); feedLive.prepend(line); while (feedLive.children.length > 2) feedLive.lastChild.remove();
     }, i * 900));
   }
   function liveBeat() {
     clearInterval(liveTimer); liveTimer = 0;
-    if (liveNow()) liveTimer = setInterval(() => { if (liveNow()) pulseHub(); else { clearInterval(liveTimer); liveTimer = 0; renderHub(); } }, 2500);
+    if (liveRun()) liveTimer = setInterval(() => { if (liveRun()) pulseHub(); else { clearInterval(liveTimer); liveTimer = 0; renderHub(); } }, 2500);
   }
 
   // completed reviews, replayed: author's department -> hub -> reviewer's department
   function buildHandoffs() {
-    handoffs = roster.filter((m) => reviewOf(m) === 'complete' && str(m.reviewerModel) && deptOf(m.reviewerModel)).map((m) => ({ from: m.role, to: deptOf(m.reviewerModel), m }));
+    handoffs = roster.filter((m) => m.role && reviewOf(m) === 'complete' && str(m.reviewerModel) && deptOf(m.reviewerModel)).map((m) => ({ from: m.role, to: deptOf(m.reviewerModel), m }));
     replayIndex = 0; if (ticker) ticker.textContent = '';
-    const s = data?.snapshot, published = time(s?.generatedAt);
-    $('cm-replay').textContent = handoffs.length
-      ? `Replay of the ${handoffs.length} completed review${handoffs.length === 1 ? '' : 's'} recorded in roster run #${runId(s)}, published ${stamp(published)} (${ago(published)}). The pacing is for display, and it only moves while this line or the hub's replay line is on screen. Counts beside each department: out = its contributions reviewed, in = reviews its models completed.`
-      : 'The published roster has no completed reviews to replay.';
     renderFlows();
     if (pause) pause.hidden = !handoffs.length;
+  }
+  // Written on every update, so its age moves with the other ages. It gives both numbers when not every completed review can be replayed.
+  function renderReplayCaption() {
+    const s = data?.snapshot, published = time(s?.generatedAt), done = roster.filter((m) => reviewOf(m) === 'complete').length, n = handoffs.length;
+    $('cm-replay').textContent = n
+      ? `Replay of ${n === done ? `the ${plural(n, 'completed review')}` : `${n} of the ${plural(done, 'completed review')}`} recorded in roster run #${runId(s)}, published ${stamp(published)} (${age(published)}).${n === done ? '' : ` The other ${done - n} cannot be replayed: the record names no reviewer, or one with no department here.`} The pacing is for display, and it only moves while this line or the hub's replay line is on screen. Counts beside each department: out = its contributions reviewed, in = reviews its models completed.`
+      : !s ? '' : done ? `Roster run #${runId(s)} records ${plural(done, 'completed review')}, but none names a reviewer with a department here, so nothing is replayed.` : 'The published roster has no completed reviews to replay.';
   }
   function replayStep() {
     clearTimeout(replayTimer); replayTimer = 0;
@@ -488,8 +564,9 @@
   function update(detail) {
     try {
       data = detail && typeof detail === 'object' ? detail : {};
-      unavailable = new Set(Array.isArray(data.unavailable) ? data.unavailable.filter((k) => typeof k === 'string') : []);
-      roster = Array.isArray(data.snapshot?.models) ? data.snapshot.models.filter((m) => m && typeof m === 'object' && str(m.model)).map((m) => ({ ...m, role: deptKey(m.role) })) : [];
+      const keys = (v) => new Set(Array.isArray(v) ? v.filter((k) => typeof k === 'string') : []);
+      unavailable = keys(data.unavailable); missing = keys(data.notPublished);
+      roster = Array.isArray(data.snapshot?.models) ? data.snapshot.models.filter((m) => m && typeof m === 'object' && str(m.model)).map((m) => ({ ...m, publishedRole: m.role, inRoster: true, ...placeOf(m.role) })) : [];
       current = mergeLatest();
       renderDepartments(); renderHub(); renderCalls(); renderAlways();
       const fresh = renderFeed();
@@ -497,6 +574,7 @@
         try {
           const sig = `${str(data.snapshot?.generatedAt, 40)}|${roster.length}`; // the replay is of the full run's own named reviews
           if (sig !== rosterSig) { rosterSig = sig; buildHandoffs(); }
+          renderReplayCaption();
           layoutWires();
           if (handoffs.length && !replayTimer) replayTimer = setTimeout(replayStep, 900);
           animateFresh(fresh); liveBeat();
@@ -507,6 +585,8 @@
   }
 
   document.addEventListener('roof:journals', (e) => update(e.detail));
+  // Between checks the ages on the map keep counting: the texts that carry an age are rewritten from the same data.
+  setInterval(() => { if (!data || document.visibilityState !== 'visible') return; try { renderHub(); renderCalls(); renderAlways(); renderReplayCaption(); } catch (error) { console.warn('Company map age refresh skipped', error); } }, 30000);
   let resizeTimer = 0;
   addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => { try { layoutWires(); } catch (_) { /* layout only */ } }, 150); });
 })();

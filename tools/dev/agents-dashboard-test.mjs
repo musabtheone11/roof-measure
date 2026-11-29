@@ -162,6 +162,19 @@ try {
   assert.equal(await unavailable.locator('.agent-card').count(),0);
   assert.equal(await unavailable.locator('.coverage-item').count(),0,'Unknown activity must not be represented by fabricated zeros.');
   assert.match(await unavailable.locator('#empty').innerText(),/Agent status is unavailable/);
+  // A roster that could not be read is said in words on the company map; a dash, never a zero, stands where its counts would be.
+  await unavailable.waitForFunction(()=>document.querySelector('#company-map').getAttribute('aria-busy')==='false');
+  assert.equal(await unavailable.locator('#cm-calls-count').innerText(),'—','A failed roster read must not show "0 waiting".');
+  assert.match(await unavailable.locator('#cm-calls').innerText(),/roster could not be read[\s\S]*failed read, not an empty list/i);
+  assert.doesNotMatch(await unavailable.locator('#cm-calls').innerText(),/Nothing is waiting/);
+  assert.match(await unavailable.locator('#cm-chip-valid').innerText(),/roster could not be read/i);
+  assert.match(await unavailable.locator('#cm-hub-sub').innerText(),/roster could not be read/i);
+  assert.deepEqual(await unavailable.locator('#company-map .cm-count').allInnerTexts(),Array(8).fill('—'),'No department may show "0 models" when the roster was not read.');
+  assert.deepEqual(await unavailable.locator('#cm-stat-dept,#cm-stat-teams,#cm-stat-models,#cm-stat-reviews').allInnerTexts(),['—','—','—','—'],'No header count, including departments, may be a number without a roster.');
+  assert.match(await unavailable.locator('#company-map .cm-foot').first().innerText(),/roster could not be read/i);
+  assert.match(await unavailable.locator('#cm-always').innerText(),/Roster journal\s*latest-status\.json\s*could not be read/i);
+  assert.equal(await unavailable.locator('#recovery-badge').innerText(),'Not published','The recovery badge is words until a recovery record is read.');
+  assert.doesNotMatch(await unavailable.locator('body').innerText(),/3 selected routes/i,'The page must not state a route count no record supplied.');
   await unavailable.screenshot({path:path.join(artifacts,'unavailable.png')});await unavailable.close();
 
   const stale={...fixture,generatedAt:new Date(now-4*24*3600_000).toISOString(),models:fixture.models.map(model=>({...model,status:'running'}))};
@@ -258,8 +271,16 @@ try {
   assert.equal(await page.locator('#work-counts [data-metric="workItems"] dd').innerText(),'4');
   assert.equal(await page.locator('#work-counts [data-metric="uniqueModels"] dd').innerText(),'3');
   assert.equal(await page.locator('#work-counts [data-metric="validatedTasks"] dd').innerText(),'6');
-  assert.equal(await page.locator('#work-counts [data-metric="completedFixes"] dd').innerText(),'0');
-  assert.match(await page.locator('#work-task-counts').innerText(),/Author tasks: 4 · Review tasks: 4 · Awaiting independent review: 2 · Failed tasks: 1/);
+  // Deliberately changed: the journal cannot count implemented fixes (the page refuses any record that claims one),
+  // so a "Completed fixes 0" tile was a number that could never change. The page now shows no fix count at all.
+  assert.equal(await page.locator('#work-counts [data-metric="completedFixes"]').count(),0,'No "Completed fixes" count may be shown: no record can back it.');
+  assert.doesNotMatch(await page.locator('#productive-work').innerText(),/completed fixes/i);
+  assert.match(await page.locator('#productive-work .work-release-note').innerText(),/does not count implemented fixes/);
+  assert.equal(await page.locator('#work-counts [data-metric="independentlyReviewed"] dd').innerText(),'2 of 4','Reviewed questions are counted out of the questions.');
+  // Deliberately changed: each count now names its unit and what it is counted out of.
+  assert.match(await page.locator('#work-task-counts').innerText(),/Author tasks: 4 · Review tasks: 4 · Failed tasks: 1 of 8 · Questions awaiting independent review: 2 of 4/);
+  assert.match(await page.locator('#work-models').evaluate(element=>element.textContent),/3 recorded tasks · 3 validated outputs/);
+  assert.match(await page.locator('#work-models').evaluate(element=>element.textContent),/2 recorded tasks · 1 validated output(?!s)/,'One validated output is singular.');
   assert.equal(await page.locator('#work-models li').count(),3);
   assert.match(await page.locator('#work-source').innerText(),new RegExp('d'.repeat(40)));
   assert.match(await page.locator('#work-run').innerText(),/Run #99999/);
@@ -276,7 +297,9 @@ try {
   assert.equal(await page.locator('.agent-card').count(),51);assert.equal(await page.locator('#qualification-models li').count(),23);
   workResponse={status:200,body:{...work,summary:{...work.summary,completedFixes:6}}};await refresh(page,{status:200,body:fullRoster});
   assert.match(await page.locator('#work-notice').innerText(),/Could not refresh/);
-  assert.equal(await page.locator('#work-counts [data-metric="completedFixes"] dd').innerText(),'0','Validated outputs must not turn into fictitious completed fixes.');
+  assert.equal(await page.locator('#work-counts [data-metric="completedFixes"]').count(),0,'Validated outputs must not turn into fictitious completed fixes.');
+  assert.doesNotMatch(await page.locator('body').innerText(),/\b6 (completed|implemented) fixes|completed fixes/i,'A record claiming six completed fixes is refused and no fix count appears.');
+  assert.equal(await page.locator('#work-counts [data-metric="workItems"] dd').innerText(),'4','The refused record must not replace the last accepted work record.');
   const failedWork={...work,run:{...work.run,pipelineResult:'failure'},models:[],summary:Object.fromEntries(Object.keys(work.summary).map(key=>[key,0]))};
   workResponse={status:200,body:failedWork};await refresh(page,{status:200,body:fullRoster});
   assert.match(await page.locator('#work-notice').innerText(),/No productive work questions were recorded/);
@@ -298,7 +321,11 @@ try {
     allowance:{remainingUnits:'SYNTHETIC_PRIVATE_RECOVERY_BALANCE'},packet:{prompt:'SYNTHETIC_PRIVATE_RECOVERY_PACKET'}};
   workResponse={status:200,body:work};recoveryResponse={status:200,body:recovery};await refresh(page,{status:200,body:fullRoster});
   assert(await page.locator('#qualification #recovery-heading').isVisible());
-  assert.match(await page.locator('#recovery-counts').innerText(),/Published route records: 3 \/ 3 · Inference attempted: 3 · Valid contributions: 2 · Reviews completed: 2/);
+  // Deliberately changed: the journal publishes how many route records it holds, not how many were targeted, so the
+  // typed-in "/ 3" and the fixed "3 selected routes" badge are gone. The badge and counts come from the record.
+  assert.match(await page.locator('#recovery-counts').innerText(),/^Published route records: 3 · Inference attempted: 3 · Valid contributions: 2 · Reviews completed: 2$/);
+  assert.equal(await page.locator('#recovery-badge').innerText(),'3 route records');
+  assert.match(await page.locator('#recovery-models-heading').innerText(),/^Recovery route records \(3\)$/);
   assert.deepEqual(await page.locator('#recovery-models li code').allTextContents(),RECOVERY_MODELS);
   assert.equal(await page.locator('#recovery-source').innerText(),'Source '+'e'.repeat(40));
   assert.match(await page.locator('#recovery-run').innerText(),/Run #33333/);
@@ -312,14 +339,17 @@ try {
   await page.setViewportSize({width:390,height:844});await noClipping(page);await page.locator('#recovery').evaluate(element=>element.scrollIntoView({block:'start'}));await page.screenshot({path:path.join(artifacts,'recovery-journal-mobile.png')});await page.setViewportSize({width:1440,height:1000});
   recoveryResponse={status:503,body:{error:'Synthetic recovery outage'}};await refresh(page,{status:200,body:fullRoster});
   assert.match(await page.locator('#recovery-notice').innerText(),/last loaded record remains/);
-  assert.match(await page.locator('#recovery-counts').innerText(),/Published route records: 3 \/ 3/);
+  assert.match(await page.locator('#recovery-counts').innerText(),/Published route records: 3 ·/);
+  assert.equal(await page.locator('#recovery-badge').innerText(),'3 route records · last loaded');
   for(const invalid of [
     {...recovery,executionProfile:'allowance-roster'},
     {...recovery,sourceRevision:'not-a-source-revision'},
     {...recovery,models:[...recovery.models.slice(0,2),{...recovery.models[2],model:'free/qwen-3.8-max'}]},
     {...recovery,models:[recovery.models[0],recovery.models[0],recovery.models[2]]},
     {...recovery,models:recovery.models.slice(0,2),summary:{selectedCount:2,attemptedCount:2,validCount:1,reviewedCount:1}}
-  ]){recoveryResponse={status:200,body:invalid};await refresh(page,{status:200,body:fullRoster});assert.match(await page.locator('#recovery-notice').innerText(),/Could not refresh/);assert.match(await page.locator('#recovery-counts').innerText(),/Published route records: 3 \/ 3/);}
+  ]){recoveryResponse={status:200,body:invalid};await refresh(page,{status:200,body:fullRoster});assert.match(await page.locator('#recovery-notice').innerText(),/Could not refresh/);assert.match(await page.locator('#recovery-counts').innerText(),/Published route records: 3 ·/);}
+  // A scoped record whose run number and run link name different runs is refused, like the other provenance failures.
+  for(const invalid of [{...recovery,run:{...recovery.run,id:'999'}},{...recovery,run:{...recovery.run,attempt:0}}]){recoveryResponse={status:200,body:invalid};await refresh(page,{status:200,body:fullRoster});assert.match(await page.locator('#recovery-notice').innerText(),/Could not refresh/);assert.match(await page.locator('#recovery-run').innerText(),/Run #33333 · attempt 1/);}
   const failedRecovery={...recovery,run:{...recovery.run,pipelineResult:'failure'},models:[],summary:{selectedCount:0,attemptedCount:0,validCount:0,reviewedCount:0}};
   recoveryResponse={status:200,body:failedRecovery};await refresh(page,{status:200,body:fullRoster});
   assert.match(await page.locator('#recovery-notice').innerText(),/No recovery model results were published/);
@@ -327,7 +357,10 @@ try {
   recoveryResponse={status:200,body:{...failedRecovery,run:{...failedRecovery.run,pipelineResult:'success'}}};await refresh(page,{status:200,body:fullRoster});
   assert.match(await page.locator('#recovery-notice').innerText(),/Could not refresh/);assert.match(await page.locator('#recovery-run').innerText(),/pipeline Failure/);
   recoveryResponse={status:200,body:{...recovery,run:{...recovery.run,pipelineResult:'failure'},models:recovery.models.slice(0,2),summary:{selectedCount:2,attemptedCount:2,validCount:1,reviewedCount:1}}};await refresh(page,{status:200,body:fullRoster});
-  assert.match(await page.locator('#recovery-counts').innerText(),/Published route records: 2 \/ 3/);
+  assert.match(await page.locator('#recovery-counts').innerText(),/^Published route records: 2 · Inference attempted: 2 · Valid contributions: 1 · Reviews completed: 1$/);
+  assert.equal(await page.locator('#recovery-badge').innerText(),'2 route records','The badge follows the record, not a fixed "3 selected routes".');
+  assert.match(await page.locator('#recovery-notice').innerText(),/did not succeed, so its record may be incomplete/);
+  assert.doesNotMatch(await page.locator('body').innerText(),/3 selected routes|of 3 targets/i);
   assert.equal(await page.locator('.agent-card').count(),51);assert.equal(await page.locator('#qualification-models li').count(),23);assert.equal(await page.locator('#work-models li').count(),3);
   await page.close();
 
@@ -356,7 +389,27 @@ try {
   assert.match(await mapRow(merged,'fixture/full-roster-08').innerText(),/full run/i,'A model with no newer record names the full run.');
   assert.match(await mapRow(merged,'fixture/full-roster-29').locator('.cm-src').getAttribute('title'),/subscription run #99999/);
   // Engineering holds roster rows 01, 08, 15, 22, 29, 36, 43 and 46. Full run: three valid (01, 08, 15), two reviewed (01, 08), one failed (22), four blocked.
-  assert.equal(await merged.locator('#company-map .cm-dept[data-role="engineering"] .cm-foot').innerText(),'4 valid · 2 reviewed · 2 failed · 2 blocked','The card counts each model by its newest record: 01 now failed, 29 and 36 now valid, 29 reviewed.');
+  // Deliberately changed: the foot used to list overlapping counts (4 valid + 2 reviewed + 2 failed + 2 blocked = 10 for 8 models).
+  // Each model is now counted once under the word its row shows, valid and reviewed are given with what they are out of,
+  // and models placed by the wording of a role name (this fixture's "geometry-engineer") are said to be.
+  assert.equal(await merged.locator('#company-map .cm-dept[data-role="engineering"] .cm-count').innerText(),'8 models');
+  assert.equal(await merged.locator('#company-map .cm-dept[data-role="engineering"] .cm-foot').innerText(),'2 awaiting your review · 2 valid, not reviewed · 2 failed · 2 blocked — 4 of 8 valid, 2 of those reviewed. 8 placed here by role name, not by a department key.','The card counts each model once by its newest record: 01 now failed, 29 and 36 now valid, 08 and 29 reviewed.');
+  // One age formatter: the roster panel, the map hub, the replay caption and the map's journal row give the same words for the same record.
+  const rosterAge=(await merged.locator('#age').innerText()).replace(/^Published /,'');
+  assert.equal(rosterAge,'2 hours ago');
+  assert.match(await merged.locator('#cm-hub-source').innerText(),/\(2 hours ago\)/);
+  // This fixture's reviewers are not roster models, so none of its 13 completed reviews can be replayed: the caption says
+  // so with the record's own count instead of claiming there are no completed reviews.
+  await merged.waitForFunction(()=>/completed reviews/.test(document.querySelector('#cm-replay').textContent));
+  assert.equal(await merged.locator('#cm-replay').innerText(),'Roster run #77777 records 13 completed reviews, but none names a reviewer with a department here, so nothing is replayed.');
+  assert.match(await merged.locator('#cm-always').innerText(),/Roster journal\s*latest-status\.json\s*2 hours ago/);
+  assert.match(await merged.locator('#shown').innerText(),/^Showing 51 of 51 assignments · full-roster run #77777 · Published 2 hours ago$/);
+  // The pill names its unit, and the header count of departments is counted from the roster, not typed in.
+  assert.match(await merged.locator('#cm-calls-count').innerText(),/^\d+ models$/);
+  assert.equal(await merged.locator('#cm-stat-dept').innerText(),'2 of 8','Only the departments that hold a model are counted as staffed.');
+  // A roster card says what a newer journal records for the same model.
+  assert.match(await merged.locator('.agent-card[data-model="fixture/full-roster-29"] .newer-record').innerText(),/^Newer record: Valid contribution · awaiting your decision · subscription run #99999 · Published 1 hour ago$/);
+  assert.match(await merged.locator('#coverage-note').innerText(),/Since this run, 3 of these 51 models have a newer record \(subscription run #99999, published 1 hour ago\): 2 of the 27 blocked, deferred or disabled and 0 of the 6 failed here are valid in it\./);
   assert.equal(await merged.locator('.coverage-item[data-kind="valid"] strong').innerText(),'18','The full-roster section keeps reporting its own run.');
   await merged.close();
   // When the newer journal cannot be read, the map falls back to the journals it has and names the missing one.
@@ -365,6 +418,22 @@ try {
   assert.match(await fallback.locator('#cm-basis').innerText(),/^18 of 51 valid in each model's latest record · all from the full run of [^·]+\. The subscription journal could not be read, so its results are not included\. The recovery journal is not published, so its results are not included\.$/);
   assert.equal(await mapRow(fallback,'fixture/full-roster-01').getAttribute('data-state'),'ok');
   await fallback.close();
+
+  // Ages are whole units rounded down, singular when the value is one, and identical wherever the same record is dated.
+  const ninety={...fullRoster,generatedAt:new Date(now-90*60_000).toISOString()};
+  const single={...work,generatedAt:new Date(now-61_000).toISOString(),summary:{...work.summary,uniqueModels:1,workItems:1,authorTasks:1,reviewTasks:1,dispatchedTasks:1,validatedTasks:1,independentlyReviewed:1,awaitingIndependentReview:0,failed:0},models:[{model:'free/gpt-6-luna',taskCount:1,validatedTaskCount:1}]};
+  response={status:200,body:ninety};qualificationResponse={status:404,body:{error:'No synthetic subscription journal'}};workResponse={status:200,body:single};
+  const aged=await open();await loaded(aged,51);await mapReady(aged);
+  assert.equal(await aged.locator('#age').innerText(),'Published 1 hour ago','Ninety minutes is one whole hour, not "2 h" and not "1 hours".');
+  assert.match(await aged.locator('#cm-hub-source').innerText(),/\(1 hour ago\)/,'The map hub uses the same formatter as the roster panel.');
+  assert.match(await aged.locator('#cm-always').innerText(),/Roster journal\s*latest-status\.json\s*1 hour ago/);
+  assert.equal(await aged.locator('#work-age').innerText(),'Published 1 minute ago');
+  assert.match(await aged.locator('#cm-always').innerText(),/Work journal\s*latest-work\.json\s*1 minute ago/);
+  assert.match(await aged.locator('#work-models').evaluate(element=>element.textContent),/1 recorded task · 1 validated output$/);
+  assert.match(await aged.locator('#work-models-heading').innerText(),/\(1 unique model\)/);
+  assert.match(await aged.locator('#plant-jobs [data-journal="work"] .job-detail').innerText(),/^1 question · 1 validated task output · 1 of 1 question independently reviewed\.$/);
+  assert.doesNotMatch(await aged.locator('body').evaluate(element=>element.textContent),/\b1 (minutes|hours|days|tasks|outputs|questions|models|assignments|reviews|reports|records) |\d+ (min|h|d) ago|\d{3,} minutes ago/,'No "1 hours"-style plural and no second age style may remain.');
+  await aged.close();
 
   // Run the real browser timer under a virtual clock. Hidden tabs must not poll;
   // visible polling is bounded to one request a minute, with manual refresh allowed.
