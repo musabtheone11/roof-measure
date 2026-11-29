@@ -33,7 +33,21 @@ Read this first in every work cycle: resume at **Next unfinished check**.
 - Measured on an isolated ledger with the real caps: 40 of 51 models valid (was 39), 38 independently reviewed, $0.74 committed (was $1.18), 9 unknown-cost calls (was 12).
 - Which models fail varies from run to run. The remaining failures are answers malformed twice in a row, provider stream errors and two slow routes.
 - The company map was corrected after an independent review found it showed more movement than the journals record. It now replays only completed reviews, and its numbers follow the page's own rules.
-- **Next unfinished check:** one manual `cycle` run to publish a fresh full-roster journal. gemini-4-carbon is blocked by the one-day rule until about 04:11 UTC on 11-29. Owner: integration lead.
+- Done: two manual `cycle` runs on 11-29 (see the next section).
+
+## Agent operations: gateway errors and held charges (2026-11-29)
+
+- Two paid full-roster runs were made on 11-29 with the owner's approval. Results from the published journals and the provider wallet:
+  - run 46216623569: 33 of 51 valid, real spend $0.03;
+  - run 46224058489: 31 of 51 valid, real spend $0.0143.
+- Why the paid side fell short: the provider gateway answered HTTP 502 within seconds for several paid text models and for every image model. Each such failure kept its whole reservation in the ledger ($2.21 held against $0.03 spent in the first run) and blocked that model for a day. The held amount filled the $3 day cap, so later paid models were refused without being called.
+- Both workflows now pin `0d0966c` (`fix/model-fleet-repair`). It adds:
+  - one retry after a fast gateway rejection (502/503/504 within 15 s with no usage in the body), honouring Retry-After up to 65 s, as a new task with its own full reservation;
+  - wallet reconciliation: a paid run records the provider wallet before its first paid call and may lower the holds of its own unknown-cost attempts when the wallet shows the money was not spent. Holds are only lowered, never raised; earlier runs' holds are never touched; every lowering leaves an audit event.
+- Checks: 416 `organization/*.test.mjs` tests pass. An independent review replayed the first run's ledger: holds $2.211037 become $0.013563 and the five refused models pass the budget check. The no-model monitor profile was run on the new commit (12 reports, 0 failures).
+- Known limit, stated by the review: if the provider posts a charge later than the code assumes (120 s after a fast gateway rejection, 600 s otherwise), a lowered hold can sit below real spend; the code then detects the gap and stops lowering, but does not add it back. Paid runs are started by hand only (scheduled runs call free models and spend nothing), and each is watched against the wallet from outside. Not yet measured: how quickly the provider posts a charge, and whether the workflow key's own spend figure moves (if it does not, reconciliation refuses and only the retry helps).
+- The 11-29 holds and the one-day blocks on six paid models are not released by this change. They expire by about 04:35 UTC on 11-30.
+- **Next unfinished check:** one manual `cycle` after 04:35 UTC on 11-30, watched against the wallet; read its `walletReconciliation` summary and the published journal. Owner: integration lead.
 
 ## Milestone A. Uneven roof edges (closed)
 

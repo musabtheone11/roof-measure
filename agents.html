@@ -27,15 +27,15 @@
         <h2 id="cm-title" class="cm-title">The roof company map</h2>
         <div class="cm-top-row">
           <ul class="cm-chips" aria-label="Fleet status">
-            <li><span class="cm-chip-dot" data-state="unknown" aria-hidden="true"></span><span id="cm-chip-valid">Roster not published</span></li>
-            <li><span class="cm-chip-dot" data-state="unknown" aria-hidden="true"></span><span id="cm-chip-batch">No test batch recorded</span></li>
-            <li><span class="cm-chip-dot" data-state="unknown" aria-hidden="true"></span><span id="cm-chip-sync">No record yet</span></li>
+            <li><span class="cm-chip-dot" data-state="unknown" aria-hidden="true"></span><span id="cm-chip-valid">Reading the roster…</span></li>
+            <li><span class="cm-chip-dot" data-state="unknown" aria-hidden="true"></span><span id="cm-chip-batch">Reading the test batch…</span></li>
+            <li><span class="cm-chip-dot" data-state="unknown" aria-hidden="true"></span><span id="cm-chip-sync">Reading the journals…</span></li>
           </ul>
           <dl class="cm-stats">
-            <div><dt>departments</dt><dd id="cm-stat-dept">8</dd></div>
+            <div><dt>departments staffed</dt><dd id="cm-stat-dept">—</dd></div>
             <div><dt>teams</dt><dd id="cm-stat-teams">—</dd></div>
             <div><dt>models</dt><dd id="cm-stat-models">—</dd></div>
-            <div><dt>reviews done</dt><dd id="cm-stat-reviews">—</dd></div>
+            <div><dt title="Models whose latest record shows a completed independent review">models reviewed</dt><dd id="cm-stat-reviews">—</dd></div>
           </dl>
         </div>
         <p id="cm-basis" class="cm-basis"></p>
@@ -53,8 +53,8 @@
       </div>
       <div class="cm-bottom">
         <section class="cm-panel" aria-labelledby="cm-act-h"><header><h3 id="cm-act-h">Activity</h3><span id="cm-feed-count" class="cm-panel-meta"></span></header><ol id="cm-feed" class="cm-feed"></ol></section>
-        <section class="cm-panel" aria-labelledby="cm-call-h"><header><h3 id="cm-call-h">Needs your call</h3><span id="cm-calls-count" class="cm-pill">0</span></header><ul id="cm-calls" class="cm-calls"></ul><a class="cm-cta" href="#team-heading">Review in model teams</a></section>
-        <section class="cm-panel" aria-labelledby="cm-on-h"><header><h3 id="cm-on-h">Always on</h3><span class="cm-panel-meta">last seen</span></header><ul id="cm-always" class="cm-always"></ul></section>
+        <section class="cm-panel" aria-labelledby="cm-call-h"><header><h3 id="cm-call-h">Needs your call</h3><span id="cm-calls-count" class="cm-pill">—</span></header><ul id="cm-calls" class="cm-calls"></ul><a class="cm-cta" href="#team-heading">Review in model teams</a></section>
+        <section class="cm-panel" aria-labelledby="cm-on-h"><header><h3 id="cm-on-h">Always on</h3><span class="cm-panel-meta">latest record</span></header><ul id="cm-always" class="cm-always"></ul></section>
       </div>
       <p class="cm-note">Everything here comes from the published journals. Model counts and row states use each model’s latest record across the full-roster, subscription and recovery journals; each row names its run. Completed reviews are replayed with display pacing. A new work record travels to the hub, and test-batch records pulse the hub, when this page first sees them. None of this establishes field accuracy.</p>
     </section>
@@ -68,8 +68,8 @@
         <dl class="plant-telemetry">
           <div><dt>Measurement checks passed</dt><dd id="production-passes">Not published</dd></div>
           <div><dt>Need measurement review</dt><dd id="production-review">Not published</dd></div>
-          <div><dt>Last successful batch published</dt><dd><time id="production-completed">Not published</time></dd></div>
-          <div><dt>Hourly target</dt><dd>100 reports/hour <span class="secondary">Target only. Scheduling is best effort.</span></dd></div>
+          <div><dt>This batch published</dt><dd><time id="production-completed">Not published</time><span id="production-age" class="secondary"></span></dd></div>
+          <div><dt>Configured hourly target</dt><dd>100 reports/hour <span class="secondary">The batch scheduler’s setting, not a measured rate. No journal publishes this target or the rate achieved, so this page cannot check either.</span></dd></div>
         </dl>
         <p id="production-cadence" class="secondary" role="status" aria-live="polite" aria-atomic="true">Checking published batch history…</p>
       </section>
@@ -81,7 +81,7 @@
           <div><dt>Heartbeat</dt><dd id="plant-heartbeat">Not published</dd></div>
           <div><dt>Source</dt><dd><a id="plant-source" aria-disabled="true">Not published</a></dd></div>
         </dl>
-        <p id="plant-freshness" class="secondary">Refreshes every 60 seconds while visible.</p>
+        <p id="plant-freshness" class="secondary">Checking the public journals…</p>
         <p class="plant-source-note"><span id="plant-source-note">A live pipeline record and finished job evidence are shown separately.</span> <a id="plant-evidence" aria-disabled="true">Run evidence not published</a></p>
       </div>
       <ol id="plant-stations" class="plant-stations" aria-label="Report workflow stations"></ol>
@@ -97,13 +97,13 @@
       <div class="plant-job-heading"><h3>Latest published jobs</h3><p class="secondary">Separate cohorts retain their own run, source and publication time.</p></div>
       <ul id="plant-jobs" class="plant-jobs"><li class="plant-job">Waiting for published job records.</li></ul>
     </section>
-    <div id="connection" class="notice" role="status" aria-live="polite">Loading the latest published cycle…</div>
+    <div id="connection" class="notice" role="status" aria-live="polite">Loading the full-roster record…</div>
     <section class="snapshot panel" aria-labelledby="cycle-heading">
-      <div class="snapshot-top"><div><p class="eyebrow">Full-roster journal</p><h2 id="cycle-heading">Latest recorded cycle</h2></div><span id="cycle-state" class="badge">Awaiting status</span></div>
+      <div class="snapshot-top"><div><p class="eyebrow">Full-roster journal</p><h2 id="cycle-heading">Latest full-roster cycle</h2></div><span id="cycle-state" class="badge">Awaiting status</span></div>
       <dl class="cycle-details">
         <div><dt>Last published</dt><dd><time id="published">Not loaded</time><span id="age" class="secondary"></span></dd></div>
         <div><dt>Cloud execution</dt><dd><a id="run-link" href="https://github.com/musabtheone11/roof-measure/actions/workflows/roof-cloud.yml" target="_blank" rel="noopener noreferrer">Open workflow</a><span id="run-result" class="secondary">No execution loaded</span><time id="run-started" class="secondary"></time><a id="source-link" class="secondary source-link" aria-disabled="true">Source not loaded</a></dd></div>
-        <div><dt>Reports and verification</dt><dd><a id="evidence-link" aria-disabled="true">Evidence not loaded</a><span id="evaluation" class="secondary">No evaluation loaded</span></dd></div>
+        <div><dt>Reports and verification</dt><dd><a id="evidence-link" aria-disabled="true">Evidence not loaded</a><span id="evaluation" class="secondary">No evaluation loaded</span><span id="evaluation-newer" class="secondary" hidden></span></dd></div>
       </dl>
       <p id="scope" class="scope">This page reads public status only. It does not start agents or make model requests.</p>
       <p id="legacy" class="legacy" hidden></p>
@@ -118,7 +118,7 @@
         <details class="subscription-models"><summary id="qualification-models-heading">Selected models</summary><ul id="qualification-models"></ul></details>
       </div>
       <section id="recovery" class="scoped-recovery" aria-labelledby="recovery-heading" hidden>
-        <div class="snapshot-top"><h3 id="recovery-heading">Targeted route recovery</h3><span class="badge">3 selected routes</span></div>
+        <div class="snapshot-top"><h3 id="recovery-heading">Targeted route recovery</h3><span id="recovery-badge" class="badge">Awaiting record</span></div>
         <p id="recovery-notice" class="secondary" role="status" aria-live="polite"></p>
         <div id="recovery-content" hidden>
           <p class="subscription-links"><a id="recovery-run" target="_blank" rel="noopener noreferrer">Cloud execution</a><time id="recovery-time"></time><span id="recovery-age" class="secondary"></span><a id="recovery-source" class="secondary source-link" target="_blank" rel="noopener noreferrer"></a></p>
@@ -134,7 +134,7 @@
       <div id="work-content" hidden>
         <p class="subscription-links"><a id="work-run" target="_blank" rel="noopener noreferrer">Cloud execution</a><time id="work-time"></time><span id="work-age" class="secondary"></span><a id="work-source" class="secondary source-link" target="_blank" rel="noopener noreferrer"></a></p>
         <dl id="work-counts" class="work-counts"></dl><p id="work-task-counts" class="secondary"></p><p id="work-scope" class="secondary"></p>
-        <p class="work-release-note">Completed fixes remain zero until an implemented change has verification evidence. Accepted task outputs and independent reviews are recorded separately.</p>
+        <p class="work-release-note">This journal does not count implemented fixes, so none are shown. Accepted task outputs and independent reviews are recorded separately; neither is an implemented or verified change.</p>
         <p><a id="work-evidence" aria-disabled="true">Evidence not published</a></p>
         <details class="subscription-models"><summary id="work-models-heading">Model task counts</summary><ul id="work-models"></ul></details>
       </div>
@@ -145,11 +145,11 @@
       <ul id="unavailable-list"></ul>
     </details>
     <section class="team-section" aria-labelledby="team-heading">
-      <div class="section-heading"><div><p class="eyebrow">Assignments and handoffs</p><h2 id="team-heading">The model teams</h2></div><p id="shown" class="secondary" role="status" aria-live="polite">No record loaded</p></div>
+      <div class="section-heading"><div><p class="eyebrow">Assignments and handoffs</p><h2 id="team-heading">The model teams</h2></div><div class="shown-block"><p id="shown" class="secondary" role="status" aria-live="polite">No record loaded</p><p id="shown-source" class="secondary"></p></div></div>
       <form id="filters" class="filters" role="search" autocomplete="off">
         <label class="search-label">Search models, teams or tasks<input id="search" type="search" placeholder="Find a model or assignment"></label>
         <label>Team<select id="team"><option value="">All teams</option></select></label>
-        <label>Recorded status<select id="status"><option value="">All assignments</option><option value="valid">Valid contributions</option><option value="review">Review needed</option><option value="failed">Execution failed</option><option value="blocked">Blocked or deferred</option><option value="disabled">Disabled</option><option value="running">Running</option><option value="complete">Recorded complete</option><option value="queued">Queued or pending</option><option value="other">Other / not reported</option></select></label>
+        <label>Recorded status<select id="status"><option value="">All assignments</option><option value="valid">Valid contributions</option><option value="review">Decision or review needed</option><option value="failed">Execution failed</option><option value="blocked">Blocked or deferred</option><option value="disabled">Disabled</option><option value="running">Running</option><option value="complete">Recorded complete</option><option value="queued">Queued or pending</option><option value="other">Other / not reported</option></select></label>
       </form>
       <p class="review-note">Valid contributions record accepted model output. Independent review and approval are tracked separately; an accepted proposal may still need review. Reviewer names show assignments, not proof of completed verification.</p>
       <div id="agents" class="agent-grid" aria-busy="true"></div>
