@@ -20,8 +20,11 @@ COUNTING RULE (one physical item is counted once)
       paint     "Prime & paint roof vent / roof jack", "Paint ..."      (the same vent, never another one)
       service   mastic / sealant around pipes, alignment only            (work on an item, not an item)
  2. The same line printed again (same item number, description, quantity: a continuation page, a second copy
-    of the estimate in the PDF, a recap) is one line. Material and recap tables have no item number and are
-    not read. Pages that print two estimates side by side (comparison reports) are skipped.
+    of the estimate in the PDF, a recap) is one line. When a PDF holds two versions of one estimate (the
+    numbering starts again and many items return with the same quantity), each version is counted on its own and
+    the last one printed is the estimate. Material and recap tables have no item number and are not read.
+    Pages that print two estimates side by side (comparison reports) and sample "how to read" pages are
+    skipped. A line printed with quantity 0 counts nothing.
  3. Within one section of the estimate and one item (description without its action words):
       count = max(sum of remove lines, sum of present lines, sum of install lines, sum of material lines)
     so "Remove X 3 EA" + "X 3 EA" is 3, "R&R X 2 EA" + "X - Detach & reset 1 EA" is 3.
@@ -112,27 +115,40 @@ def read_lines(text):
             k0 = (it['page'], it['desc'].lower(), it['qty'], it['unit']); occ[k0] += 1
             it['n'] = None; it['sub'] = str(occ[k0]); it['cov'] = it['section']; del it['page']
         items = bare
-    seen, out = set(), []
+    full = lambda x: (x['cov'], x['n'], x['sub'], x['desc'].lower(), x['qty'], x['unit'])
+    num_key = lambda x: (x['cov'], x['n'], x['sub'])
+    if items and items[0]['n'] is None:                      # unnumbered layout: drop exact repeats
+        seen, out = set(), []
+        for it in items:
+            if full(it) in seen: continue
+            seen.add(full(it)); out.append(it)
+        items = out
+    # The numbering starting again means a repeat, a second version of the estimate, or another part of it:
+    #   every line already printed            -> a repeat (second copy, continuation, recap): dropped
+    #   many items return with their quantity -> a second version: counted on its own; the last one printed is the estimate
+    #   otherwise                             -> another part with its own numbering: added, minus lines already printed
+    copies, cur = [[]], set()
     for it in items:
-        k = (it['cov'], it['n'], it['sub'], it['desc'].lower(), it['qty'], it['unit'])
-        if k in seen: continue
-        seen.add(k); out.append(it)
-    # a PDF can hold two versions of one estimate (the numbering starts again and most numbers carry the same
-    # quantity as before): each version is counted on its own and the last one printed is the estimate
-    copies, cur = [[]], {}
-    for it in out:
-        k = (it['cov'], it['n'], it['sub'])
-        if it['n'] is not None and k in cur: copies.append([]); cur = {}
-        cur[k] = it; copies[-1].append(it)
+        if it['n'] is not None and num_key(it) in cur: copies.append([]); cur = set()
+        cur.add(num_key(it)); copies[-1].append(it)
     versions = [copies[0]]
     for c in copies[1:]:
-        prev = {(x['cov'], x['n'], x['sub']): x for x in versions[-1]}
-        same = sum(1 for x in c if (x['cov'], x['n'], x['sub']) in prev and prev[(x['cov'], x['n'], x['sub'])]['qty'] == x['qty'] and prev[(x['cov'], x['n'], x['sub'])]['unit'] == x['unit'])
-        if len(c) >= 5 and same >= 0.4 * len(c): versions.append(c)        # a version of the same estimate
-        else: versions[-1] = versions[-1] + c                               # another part of it (its own numbering)
+        item = lambda x: (re.sub(r'[^a-z0-9]+', ' ', action_of(x['desc'], [])[1].lower())[:24], x['qty'], x['unit'])   # the item, whatever its number or action
+        prev = {item(x) for x in versions[-1]}; had = {full(x) for x in versions[-1]}
+        fresh = [x for x in c if full(x) not in had]
+        same = sum(1 for x in c if item(x) in prev)
+        if not fresh: continue
+        if len(c) >= 5 and same >= 0.4 * min(len(c), len(versions[-1])): versions.append(c)
+        else: versions[-1] = versions[-1] + fresh
     for v, c in enumerate(versions):
         for it in c: it['version'] = v
     return [it for c in versions for it in c]
+
+
+def last_version(lines):
+    """The lines of the last version printed (all of them when the text holds one estimate)."""
+    nv = max(((x.get('version') or 0) for x in lines), default=0)
+    return [x for x in lines if (x.get('version') or 0) == nv]
 
 
 ACTIONS = [
@@ -190,6 +206,7 @@ def count(lines):
     groups = collections.defaultdict(lambda: collections.defaultdict(float))   # (section, cat, sub, base) -> action -> qty
     other, painted, ann = [], [], []
     for it in lines:
+        if not it['qty']: continue                      # a line printed with quantity 0 counts nothing
         act, base = action_of(it['desc'], it.get('more') or [])
         if act == 'paint':
             if re.search(r'roof vent|roof jack|pipe jack|vent|flue|stack|turbine|exhaust', base, re.I) and not re.search(r'soffit|gable|door|wall|ceiling|trim|register|foundation', base, re.I):
@@ -313,7 +330,7 @@ def main():
                 nv = max((x.get('version') or 0) for x in lines) + 1
                 if nv > 1:
                     rec['versions'] = [count([x for x in lines if (x.get('version') or 0) == v])[0] for v in range(nv)]
-                    lines = [x for x in lines if (x.get('version') or 0) == nv - 1]
+                    lines = last_version(lines)
                 c, other, painted, ann = count(lines)
                 rec['counts'], rec['other'], rec['painted'] = c, other, painted
                 rec['lines'] = [{'n': x.get('n'), 'section': x.get('section'), 'action': x['action'], 'category': x['category'], 'desc': x['desc'], 'qty': x['qty'], 'unit': x['unit']} for x in ann]
