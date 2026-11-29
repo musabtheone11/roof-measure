@@ -72,8 +72,9 @@ using the existing SQLite queue, fencing, content-addressed evidence, reservatio
 dispatch markers and usage settlement. Tasks bind source, fixture, policy and
 candidate hashes. One request at a time, at most one primary attempt/model/evaluation
 plus bounded closing reviews by different models (within 64 total requests),
-45 seconds/2,000 output tokens for paid roles, and 120 seconds/8,000 for
-subscription roles, with bounded catalog size. Re-running an
+45 seconds/2,000 output tokens for paid roles (120 seconds/8,000 streamed for the
+paid routes with verified streamed usage, see APINEX_FLEET_REPAIR.md), and 120
+seconds/8,000 for subscription roles, with bounded catalog size. Re-running an
 evaluation reuses terminal results; ambiguous dispatched work is never resent.
 Checkpoints and the same global GitHub concurrency group preserve budget lineage.
 
