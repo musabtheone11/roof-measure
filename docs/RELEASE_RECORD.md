@@ -22,7 +22,7 @@ Read this first in every work cycle: resume at **Next unfinished check**.
   - one timeout blocked a paid model permanently.
 - The repair is on `fix/model-fleet-repair` (5a58702, on top of 898618b). It streams only the paid routes verified to report cost, and lets the block expire after a day while the hold stays charged. Details and evidence: `docs/APINEX_FLEET_REPAIR.md` on that branch.
 - Measured on isolated ledger copies with the real caps: valid contributions 18 → 39 of 51, independently reviewed 38, committed $1.18 (was $2.98–$4.71), real spend $0.42.
-- Deploy: this PR moves `roof-cloud.yml`'s pin. `roof-monitor.yml` (no model calls) stays on 898618b.
+- Deploy: this PR moves the pins in `roof-cloud.yml` and `roof-monitor.yml` together; `tools/dev/continuous-workflows-test.py` requires the two to match. The monitor makes no model calls, and its no-model cycle at 5a58702 was checked locally: 3 cases, 3 PDFs read back, 0 failures.
 - **Next unfinished check:** after merge, one manual `cycle` after about 04:15 UTC (once the 11-28 holds age out) to refresh the published full-roster journal. Owner: integration lead.
 
 ## Milestone A. Uneven roof edges (closed)
