@@ -956,8 +956,11 @@ function rpSheetDetail(doc, M, win, i, m, n, total, keys, unplaced) {
   rpHeader(doc, M, 'Plan detail', n, total); rpTitleBar(doc, 82, `Plan detail ${i} of ${m}  ·  ${win[4]}`, 'Same plan, enlarged; keys match the takeoff');
   const box = { x: RP.L, y: 92, w: 548, h: 600 }; rpRect(doc, box.x, box.y, box.w, box.h, 1, 0.72, 0.5);
   const inner = { x: box.x + 12, y: box.y + 12, w: box.w - 24, h: box.h - 24 }; const rot = M.planRot || 0; const V = rpView(M, inner, rot ? { viewBox: win.slice(0, 4), rotDeg: rot, padFt: 1 } : { ftBox: win.slice(0, 4), padFt: 1 }); V.box = box;
-  const res = rpPlanDraw(doc, M, V, { area: { x: box.x + 2, y: box.y + 2, w: box.w - 4, h: box.h - 4 }, win: true, only: keys });
-  const step = V.k >= 4 ? 5 : V.k >= 2 ? 10 : 20; rpNorth(doc, box.x + box.w - 26, box.y + box.h - 26, rot); rpBar(doc, box.x + 14, box.y + box.h - 22, V.k, step);
+  // the north arrow and the scale bar keep their own corners: no label is placed there, and the plan is masked behind them
+  const step = V.k >= 4 ? 5 : V.k >= 2 ? 10 : 20; const nb = { x0: box.x + box.w - 48, y0: box.y + box.h - 48, x1: box.x + box.w - 3, y1: box.y + box.h - 3 }, bb = { x0: box.x + 3, y0: box.y + box.h - 31, x1: box.x + 14 + 2 * step * V.k + 26, y1: box.y + box.h - 3 };
+  const res = rpPlanDraw(doc, M, V, { area: { x: box.x + 2, y: box.y + 2, w: box.w - 4, h: box.h - 4 }, win: true, only: keys, reserve: [nb, bb] });
+  for (const b of [nb, bb]) rpRect(doc, b.x0, b.y0, b.x1 - b.x0, b.y1 - b.y0, 1, null);
+  rpNorth(doc, box.x + box.w - 26, box.y + box.h - 26, rot); rpBar(doc, box.x + 14, box.y + box.h - 22, V.k, step);
   rpText(doc, `${V.label} at 100% on US Letter. ${rot ? 'Plan ' + rpTurnText(rot) + ', as on sheet 1; the arrow points to true north' : 'North up'}. Keys match the takeoff tables on sheet 2.` + (unplaced && unplaced.length ? ` No room on any sheet for ${rpCompactIds(unplaced)}: ${unplaced.length > 1 ? 'their lengths are' : 'its length is'} in the takeoff.` : ''), RP.L, box.y + box.h + 14, { size: 7.2, color: GR(0.3), maxWidth: 548, lh: 1.2 });
   return res;
 }
