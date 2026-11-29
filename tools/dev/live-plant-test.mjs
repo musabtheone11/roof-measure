@@ -50,6 +50,7 @@ try {
   });
   async function open(){
     const page=await context.newPage();page.setDefaultTimeout(10000);page.on('pageerror',error=>errors.push(error.message));
+    page.on('console',message=>{if(/^Company map /.test(message.text()))errors.push(message.text());}); // the map catches its own errors; one is still a failure
     await page.clock.install({time:new Date(now)});
     await page.addInitScript(()=>Object.defineProperty(document,'visibilityState',{configurable:true,get:()=>window.__testVisibility||'visible'}));
     const document=await page.goto(server.baseURL+'/agents.html');assert.equal(document.status(),200);

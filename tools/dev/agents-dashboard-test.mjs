@@ -55,6 +55,8 @@ try {
   });
   async function open({clock=false}={}) {
     const page=await context.newPage();page.setDefaultTimeout(10_000);page.on('pageerror',error=>errors.push(error.message));
+    // the company map catches its own errors so the rest of the page keeps working; a caught error is still a test failure
+    page.on('console',message=>{if(/^Company map /.test(message.text()))errors.push(message.text());});
     if(clock) {
       await page.clock.install({time:new Date(now)});
       await page.addInitScript(()=>Object.defineProperty(document,'visibilityState',{configurable:true,get:()=>window.__fixtureVisibility||'visible'}));

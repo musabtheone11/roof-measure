@@ -195,7 +195,7 @@
   const pulseHub = () => flash(hub, 'cm-hub-pulse');
 
   // ---------- state from journals ----------
-  let data = null, roster = [], current = [], unavailable = new Set(), missing = new Set(), handoffs = [], replayIndex = 0, replayTimer = 0, liveTimer = 0, rosterSig = '';
+  let data = null, roster = [], current = [], unavailable = new Set(), missing = new Set(), refused = new Set(), handoffs = [], replayIndex = 0, replayTimer = 0, liveTimer = 0, rosterSig = '';
   const seen = new Set(), primed = new Set();
   const feed = $('cm-feed'), feedLive = $('cm-feed-live'), calls = $('cm-calls'), always = $('cm-always'), ticker = $('cm-ticker');
   // one row per journal in the "Always on" panel; the same list names a journal wherever a read is described
@@ -207,9 +207,11 @@
   const errKey = (key) => key === 'snapshot' ? 'status' : key; // agents.js calls the roster journal 'status'
   const failedRead = (key) => unavailable.has(errKey(key));   // not read on the last check, for any reason
   const notPublished = (key) => missing.has(errKey(key));     // the file does not exist (HTTP 404)
-  const readError = (key) => failedRead(key) && !notPublished(key); // the file may exist, but the read failed
+  const readError = (key) => failedRead(key) && !notPublished(key); // the file may exist, but it was not read or was refused
+  // what happened to a journal that did not load: the read failed, or a record arrived and the page's checks refused it
+  const unread = (key) => refused.has(errKey(key)) ? 'did not pass this page’s checks' : 'could not be read';
   // what to say in place of a value when a journal is not loaded: a failed read is never worded as "nothing there"
-  const absent = (key) => notPublished(key) ? 'not published' : readError(key) ? 'could not be read' : 'not loaded yet';
+  const absent = (key) => notPublished(key) ? 'not published' : readError(key) ? unread(key) : 'not loaded yet';
   const staleMs = () => finite(data?.limits?.staleMs) ? data.limits.staleMs : Infinity;
   const oldRecord = (t) => !finite(t) || Date.now() - t > staleMs();
   const runId = (j) => str(j?.run?.id, 30) || '—';
@@ -261,20 +263,20 @@
       const sub = rows.filter((m) => m.model.startsWith('free/')).length;
       parts.push(current.length === rows.length ? `all from the full run of ${when}` : `${rows.length} have nothing newer than the full run of ${when} (${rows.length - sub} paid, ${sub} subscription)`);
     }
-    const gone = SOURCES.filter(([key]) => !data?.[key]).map(([key, , name]) => `The ${name} journal ${notPublished(key) ? 'is not published' : 'could not be read'}, so its results are not included.`);
+    const gone = SOURCES.filter(([key]) => !data?.[key]).map(([key, , name]) => `The ${name} journal ${notPublished(key) ? 'is not published' : unread(key)}, so its results are not included.`);
     const kept = SOURCES.filter(([key]) => data?.[key] && failedRead(key)).map(([, , name]) => `The latest read of the ${name} journal failed; its last loaded record is used.`);
     const outside = current.filter((m) => m.src.key !== 'snapshot' && !m.inRoster).length;
     const noDept = current.filter((m) => !m.role && (m.src.key === 'snapshot' || m.inRoster)), roles = [...new Set(noDept.map((m) => str(m.publishedRole, 40) || 'no role'))].slice(0, 4);
     return [`${valid} of ${current.length} valid in each model's latest record · ${parts.join(' · ')}.`, ...gone, ...kept,
-      outside ? `${outside} of these model${outside === 1 ? ' is' : 's are'} not in a full-roster record, so ${outside === 1 ? 'it has' : 'they have'} no department here.` : '',
-      noDept.length ? `${noDept.length} of these model${noDept.length === 1 ? ' has' : 's have'} a published role this map has no department for (${roles.join(', ')}), so ${noDept.length === 1 ? 'it is' : 'they are'} on no card.` : ''].filter(Boolean).join(' ');
+      outside ? `${outside} of these models ${outside === 1 ? 'is' : 'are'} not in a full-roster record, so ${outside === 1 ? 'it has' : 'they have'} no department here.` : '',
+      noDept.length ? `${noDept.length} of these models ${noDept.length === 1 ? 'has' : 'have'} a published role this map has no department for (${roles.join(', ')}), so ${noDept.length === 1 ? 'it is' : 'they are'} on no card.` : ''].filter(Boolean).join(' ');
   }
   // the run the page is observing right now, by the page's one rule (agents.js observedRun); null when there is none
   const liveRun = () => { try { const run = typeof data?.observedRun === 'function' ? data.observedRun() : null; return run && str(run.id, 30) ? run : null; } catch (_) { return null; } };
 
   // what a card's foot calls each row word, in a fixed order, so the parts add up to the card's model count
-  const FOOT = [['valid · your review', 'awaiting your review'], ['valid · not reviewed', 'valid, not reviewed'], ['needs you', 'need you'], ['rejected', 'rejected'], ['running in record', 'running in record'],
-    ['was running in record', 'were running in record'], ['complete', 'complete'], ['failed', 'failed'], ['blocked', 'blocked'], ['deferred', 'deferred'], ['disabled', 'disabled'], ['pending', 'pending'], ['queued', 'queued'], ['scheduled', 'scheduled']];
+  const FOOT = [['valid · your review', 'awaiting your review'], ['valid · not reviewed', 'valid, not reviewed'], ['needs you', 'need you', 'needs you'], ['rejected', 'rejected'], ['running in record', 'running in record'],
+    ['was running in record', 'were running in record', 'was running in record'], ['complete', 'complete'], ['failed', 'failed'], ['blocked', 'blocked'], ['deferred', 'deferred'], ['disabled', 'disabled'], ['pending', 'pending'], ['queued', 'queued'], ['scheduled', 'scheduled']];
   function renderDepartments() {
     for (const [role, c] of cards) {
       const rows = current.filter((m) => m.role === role);
@@ -283,8 +285,8 @@
       c.count.textContent = !data?.snapshot ? '—' : plural(rows.length, 'model');
       if (!rows.length) {
         c.flow.textContent = '';
-        c.foot.textContent = data?.snapshot ? 'No model assigned in the published roster.' : current.length ? `Departments come from the full-roster journal, which ${notPublished('snapshot') ? 'is not published' : readError('snapshot') ? 'could not be read' : 'is not loaded yet'}.`
-          : notPublished('snapshot') ? 'No full-roster journal is published.' : readError('snapshot') ? 'The roster could not be read.' : 'Waiting for the published roster…';
+        c.foot.textContent = data?.snapshot ? 'No model assigned in the published roster.' : current.length ? `Departments come from the full-roster journal, which ${notPublished('snapshot') ? 'is not published' : readError('snapshot') ? unread('snapshot') : 'is not loaded yet'}.`
+          : notPublished('snapshot') ? 'No full-roster journal is published.' : readError('snapshot') ? `The roster ${unread('snapshot')}.` : 'Waiting for the published roster…';
         continue;
       }
       for (const m of rows.slice(0, 3)) { const f = el('span', 'cm-face', initials(m.model)); f.style.background = famColor(m.model); c.faces.append(f); }
@@ -321,12 +323,12 @@
       if (rows.length > shown.length) { const more = el('li', 'cm-more'); const a = el('a', '', `+${rows.length - shown.length} more in model teams`); a.href = '#team-heading'; more.append(a); c.list.append(more); }
       // every model is counted once, under the word its row shows; valid and reviewed are given with what they are counted out of
       const tally = new Map(); for (const m of rows) tally.set(words.get(m), (tally.get(words.get(m)) || 0) + 1);
-      const parts = [...FOOT.filter(([word]) => tally.has(word)).map(([word, label]) => `${tally.get(word)} ${label}`), ...[...tally].filter(([word]) => !FOOT.some(([known]) => known === word)).map(([word, n]) => `${n} ${word}`)];
+      const parts = [...FOOT.filter(([word]) => tally.has(word)).map(([word, label, one = label]) => `${tally.get(word)} ${tally.get(word) === 1 ? one : label}`), ...[...tally].filter(([word]) => !FOOT.some(([known]) => known === word)).map(([word, n]) => `${n} ${word}`)];
       const valid = rows.filter((m) => m.contributionValidated === true), reviewed = valid.filter((m) => reviewOf(m) === 'complete').length;
-      const byName = rows.filter((m) => m.byName).length, unread = [...new Set(rows.filter((m) => failedRead(m.src.key)).map((m) => m.src.label))];
+      const byName = rows.filter((m) => m.byName).length, kept = [...new Set(rows.filter((m) => failedRead(m.src.key)).map((m) => SOURCES.find(([key]) => key === m.src.key)[2]))];
       const old = rows.filter((m) => m.src.key === 'snapshot' && !failedRead('snapshot') && oldRecord(m.src.t)).length;
       c.foot.textContent = [`${parts.join(' · ')} — ${valid.length} of ${rows.length} valid${valid.length ? `, ${reviewed} of those reviewed` : ''}.`,
-        unread.length ? `Not refreshed: the latest read of the ${unread.join(' and ')} journal failed; last loaded record shown.` : '',
+        kept.length ? `Not refreshed: the latest read of the ${kept.join(' and ')} journal failed; last loaded record shown.` : '',
         old ? `The full-roster record was published ${age(rows.find((m) => m.src.key === 'snapshot').src.t)}.` : '',
         byName ? `${byName} placed here by role name, not by a department key.` : ''].filter(Boolean).join(' ');
       c.foot.title = byName ? `Published role names placed here by their wording: ${[...new Set(rows.filter((m) => m.byName).map((m) => str(m.publishedRole, 60)))].slice(0, 6).join(', ')}` : '';
@@ -337,17 +339,17 @@
   // The test-batch verdict is the page's own (agents.js renderProductionStatus), so the map and the plant cannot disagree.
   // Green only for a batch the page calls recorded or running; overdue, failed, retained, unverified or unread is amber, in words.
   function batchVerdict() {
-    const v = data?.batch, kind = str(v?.kind, 20), at = time(v?.at), unread = v?.readFailed === true && !finite(at);
+    const v = data?.batch, kind = str(v?.kind, 20), at = time(v?.at), neverRead = v?.readFailed === true && !finite(at);
     const state = !v ? 'unknown' : kind === 'complete' || kind === 'running' ? (finite(at) || kind === 'running' ? 'ok' : 'unknown') : kind === 'failed' || kind === 'review' ? 'late' : 'unknown';
-    const word = state === 'ok' ? (kind === 'running' ? 'running' : 'recorded') : unread ? 'read failed' : state === 'unknown' ? (v?.missing === true ? 'not published' : 'no batch yet')
+    const word = state === 'ok' ? (kind === 'running' ? 'running' : 'recorded') : neverRead ? 'read failed' : state === 'unknown' ? (v?.missing === true ? 'not published' : 'no batch yet')
       : v.state === 'overdue' ? 'overdue' : kind === 'failed' ? 'failed' : /retained/i.test(str(v.label, 60)) ? 'retained baseline' : /not a clean/i.test(str(v.label, 60)) ? 'not clean' : 'unverified';
-    return { state, at, word, unread, missing: v?.missing === true, readFailed: v?.readFailed === true, running: kind === 'running', label: str(v?.label, 60) || 'Batch status unknown' };
+    return { state, at, word, neverRead, missing: v?.missing === true, readFailed: v?.readFailed === true, running: kind === 'running', label: str(v?.label, 60) || 'Batch status unknown' };
   }
   function setChip(id, text, state) { const node = $(id); if (!node) return; node.textContent = text; const dot = node.previousElementSibling; if (dot) dot.dataset.state = state; }
   function renderHub() {
     const s = data?.snapshot, total = current.length;
     const valid = current.filter((m) => m.contributionValidated === true).length, reviewed = current.filter((m) => reviewOf(m) === 'complete').length;
-    const noRoster = notPublished('snapshot') ? 'No roster published' : readError('snapshot') ? 'The roster could not be read' : 'No roster loaded yet';
+    const noRoster = notPublished('snapshot') ? 'No roster published' : readError('snapshot') ? `The roster ${unread('snapshot')}` : 'No roster loaded yet';
     $('cm-total').textContent = total ? String(total) : '—';
     $('cm-hub-sub').textContent = total ? `${current.filter((m) => m.attempted === true).length} attempted · ${valid} valid · ${plural(reviewed, 'review')} complete, by each model's latest record` : noRoster;
     const basis = $('cm-basis'); if (basis) basis.textContent = basisText();
@@ -367,11 +369,11 @@
     $('cm-stat-models').textContent = total ? String(total) : '—';
     $('cm-stat-reviews').textContent = total ? String(reviewed) : '—';
     // "N of M valid": both numbers count models by their latest record; the line under the chips says which runs those are
-    const validNote = failed ? ' · roster not refreshed' : old ? ' · older roster record' : '';
+    const validNote = !s ? (notPublished('snapshot') ? ' · no roster published' : readError('snapshot') ? ` · roster ${unread('snapshot')}` : ' · roster not loaded') : failed ? ' · roster not refreshed' : old ? ' · older roster record' : '';
     setChip('cm-chip-valid', total ? `${valid} of ${total} valid in latest records${validNote}` : noRoster, total ? (validNote ? 'late' : 'info') : readError('snapshot') ? 'late' : 'unknown');
     const b = batchVerdict(), batchAge = finite(b.at) ? ` · latest batch ${age(b.at)}` : '';
     setChip('cm-chip-batch', b.state === 'ok' ? (b.running ? `Test batch running${batchAge}` : `Latest test batch ${age(b.at)}`) : `${b.label}${b.state === 'late' ? batchAge : ''}`, b.state);
-    const record = latest('snapshot', 'work', 'qualification', 'recovery', 'pipeline', 'monitor'), reads = data?.reads, bad = int(reads?.failed) && reads.failed > 0, gap = bad || (int(reads?.missing) && reads.missing > 0);
+    const record = latest('snapshot', 'work', 'qualification', 'recovery', 'pipeline', 'monitor'), reads = data?.reads, bad = int(reads?.problems) && reads.problems > 0, gap = bad || (int(reads?.missing) && reads.missing > 0);
     setChip('cm-chip-sync', `${finite(record) ? `Latest record ${stamp(record)} (${age(record)})` : bad ? 'Records could not be read' : gap ? 'No record published' : 'No record yet'}${gap ? ` · ${str(reads.words, 120)}` : ''}`, bad ? 'late' : finite(record) ? 'info' : 'unknown');
     $('cm-rev').textContent = /^[a-f0-9]{40}$/.test(str(s?.sourceRevision)) ? `source ${s.sourceRevision.slice(0, 7)}` : 'source not published';
   }
@@ -410,9 +412,9 @@
     }
     // a journal that was not read is named here; "nothing waiting" is only said when both journals were read
     const s = data?.snapshot, st = time(s?.generatedAt);
-    if (!s) calls.append(el('li', 'cm-empty', notPublished('snapshot') ? 'No model roster is published, so no models are listed.' : readError('snapshot') ? 'The model roster could not be read, so the models waiting for you are unknown. This is a failed read, not an empty list.' : 'The model roster is not loaded yet.'));
+    if (!s) calls.append(el('li', 'cm-empty', notPublished('snapshot') ? 'No model roster is published, so no models are listed.' : readError('snapshot') ? `The model roster ${unread('snapshot')}, so the models waiting for you are unknown. This is a failed read, not an empty list.` : 'The model roster is not loaded yet.'));
     else if (own.length) calls.append(el('li', 'cm-call-note', `Roster items are from full run #${runId(s)}, published ${stamp(st)} (${age(st)})${failedRead('snapshot') ? '; the latest read failed, so this is the last loaded record' : ''}.`));
-    if (!mon) calls.append(el('li', 'cm-empty', notPublished('monitor') ? 'No test-batch journal is published, so no test roofs are listed.' : readError('monitor') ? 'The test-batch record could not be read, so test roofs needing review are unknown.' : 'The test-batch record is not loaded yet.'));
+    if (!mon) calls.append(el('li', 'cm-empty', notPublished('monitor') ? 'No test-batch journal is published, so no test roofs are listed.' : readError('monitor') ? `The test-batch record ${unread('monitor')}, so test roofs needing review are unknown.` : 'The test-batch record is not loaded yet.'));
     if (s && mon && !flagged.length && !needs) calls.append(el('li', 'cm-empty', `Nothing is waiting for you in the published records${failedRead('snapshot') || failedRead('monitor') ? ' that were last loaded; the latest read of at least one of them failed' : ''}.`));
     else if (flagged.length) calls.append(el('li', 'cm-call-note', 'Models are counted from each model’s latest record; the test batch is listed separately.'));
   }
@@ -426,7 +428,7 @@
       li.append(dot, el('strong', '', name), el('small', '', what), cell); always.append(li);
     };
     const b = batchVerdict();
-    row('Report monitor', `${b.label} · test-roof batches on GitHub Actions`, finite(b.at) ? age(b.at) : b.unread ? 'could not be read' : b.missing ? 'not published' : 'no batch loaded', b.state, b.word);
+    row('Report monitor', `${b.label} · test-roof batches on GitHub Actions`, finite(b.at) ? age(b.at) : b.neverRead ? unread('monitor') : b.missing ? 'not published' : 'no batch loaded', b.state, b.word);
     // the work run is the laboratory's scheduled job; it is judged against that schedule, which agents.js names
     const w = data?.work, wt = time(w?.generatedAt), lateMs = data?.limits?.workLateMs, every = str(data?.limits?.workEvery, 40);
     row('Model laboratory', `Scheduled work run${every ? `, ${every}` : ''} · GitHub Actions`, w ? age(wt) : absent('work'),
@@ -450,14 +452,14 @@
       row('APINEX model gateway', `Newest run with a model call · ${text}`, age(called.t), failedRead(called.key) || !f.valid ? 'late' : 'info', failedRead(called.key) ? 'read failed · last loaded' : f.valid ? 'answers recorded' : 'no valid answer');
     }
     // this row is about the page itself: when it last checked, and the same read counts the report plant prints
-    const checked = time(data?.checkedAt), reads = data?.reads, bad = int(reads?.failed) && reads.failed > 0, full = time(data?.fullReadAt), poll = data?.limits?.pollMs;
+    const checked = time(data?.checkedAt), reads = data?.reads, bad = int(reads?.problems) && reads.problems > 0, full = time(data?.fullReadAt), poll = data?.limits?.pollMs;
     row('This portal', `${str(reads?.words, 120) || 'Read counts not available'}${finite(poll) ? ` · reads every ${poll / 1000} s while this page is visible` : ''}${bad ? ` · ${finite(full) ? `last check with every journal read: ${stamp(full)} (${age(full)})` : 'no check has read every journal yet'}` : ''}`,
       finite(checked) ? `checked ${stamp(checked)}` : 'not checked', !finite(checked) ? 'unknown' : bad ? 'late' : 'ok', !finite(checked) ? 'not checked' : bad ? 'reads failed' : int(reads?.missing) && reads.missing > 0 ? 'some not published' : 'all read');
     // one row per journal: when its record was published and whether the last read worked; no health verdict here
     for (const [key, name, file] of JOURNALS) {
       const t = time(data?.[key]?.generatedAt), failed = failedRead(key), gone = notPublished(key);
       row(name, file, finite(t) ? age(t) : absent(key), failed && !gone ? (finite(t) ? 'late' : 'unknown') : finite(t) ? 'info' : 'unknown',
-        gone ? (finite(t) ? 'no longer published · last loaded' : 'not published') : failed ? (finite(t) ? 'read failed · last loaded' : 'read failed') : finite(t) ? 'read' : 'not loaded');
+        gone ? (finite(t) ? 'no longer published · last loaded' : 'not published') : failed ? `${refused.has(errKey(key)) ? 'new record refused' : 'read failed'}${finite(t) ? ' · last loaded' : ''}` : finite(t) ? 'read' : 'not loaded');
     }
   }
 
@@ -565,7 +567,7 @@
     try {
       data = detail && typeof detail === 'object' ? detail : {};
       const keys = (v) => new Set(Array.isArray(v) ? v.filter((k) => typeof k === 'string') : []);
-      unavailable = keys(data.unavailable); missing = keys(data.notPublished);
+      unavailable = keys(data.unavailable); missing = keys(data.notPublished); refused = keys(data.refused);
       roster = Array.isArray(data.snapshot?.models) ? data.snapshot.models.filter((m) => m && typeof m === 'object' && str(m.model)).map((m) => ({ ...m, publishedRole: m.role, inRoster: true, ...placeOf(m.role) })) : [];
       current = mergeLatest();
       renderDepartments(); renderHub(); renderCalls(); renderAlways();

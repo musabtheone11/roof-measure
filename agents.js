@@ -100,6 +100,7 @@
   // and the owner's decision is what remains, 'review' when the independent review itself is not complete.
   function reviewKind(row) {return !needsReview(row)?null:reviewState(row)==='complete'?'decision':'review';}
   const REVIEW_WORDS={decision:'Awaiting your decision',review:'Independent review not completed'};
+  const refusal=error=>error?.refused?': the newly published record did not pass this page’s checks':'';
   function notice(message,kind='') {$('connection').textContent=message;$('connection').dataset.kind=kind;}
   // Rows the subscription and recovery journals published after the full-roster record: the newest one per model.
   function laterRecords() {
@@ -203,7 +204,9 @@
       if(row.reviewCode)details.lastElementChild.append(make('span','secondary',`Review reason: ${text(row.reviewCode,100)}`));
       card.append(top,heading,details);
       const code=text(row.code,100),newer=later.get(row.model);
-      if(code) {const http=Number.isInteger(row.httpStatus)&&row.httpStatus>=100&&row.httpStatus<=599?` APINEX returned HTTP ${row.httpStatus}.`:'';const block=make('div','blocker',`${newer?'In this run: ':''}${blockers[code]||`Recorded reason: ${title(code)}.`}${http}`);block.append(make('code','',code));card.append(block);}
+      if(code) {const http=Number.isInteger(row.httpStatus)&&row.httpStatus>=100&&row.httpStatus<=599?` APINEX returned HTTP ${row.httpStatus}.`:'';const reason=`${blockers[code]||`Recorded reason: ${title(code)}.`}${http}`;
+        // a reason such as "before another request can run" describes that run only; when a later journal records a request, the card says so
+        const block=make('div','blocker',!newer?reason:newer.row.attempted===true?`In this run: ${(labels[row.status]||'not run').toLowerCase()} for the recorded reason below. A later request did run; see the newer record.`:`In this run: ${reason}`);block.append(make('code','',code));card.append(block);}
       if(newer) {
         const scoped=newer.row,outcome=isValid(scoped)?'Valid contribution':labels[scoped.status]||'Not reported';
         card.append(make('p','secondary newer-record',`Newer record: ${outcome}${reviewKind(scoped)?` · ${REVIEW_WORDS[reviewKind(scoped)].toLowerCase()}`:''} · ${newer.name}${boundRun(newer.data)?` #${boundRun(newer.data).id}`:''} · ${ageLabel(newer.time)}${journalErrors[newer.key]?' · last loaded record, the latest read failed':''}`));
@@ -246,7 +249,7 @@
     $('team').replaceChildren(new Option('All teams',''),...teams.map(team=>new Option(team,team)));$('team').value=teams.includes(selected)?selected:'';
     renderCards();
     const error=journalErrors.status,which=`full-roster run${run?` #${run.id}`:''}, ${ageLabel(time).toLowerCase()}`;
-    if(error)notice(`Could not refresh public status${/^HTTP \d{3}$/.test(error.message)?` (${error.message})`:''}. The last successfully loaded record remains below (${which}); current activity is unverified.`,'error');
+    if(error)notice(`Could not refresh public status${/^HTTP \d{3}$/.test(error.message)?` (${error.message})`:refusal(error)}. The last successfully loaded record remains below (${which}); current activity is unverified.`,'error');
     else if(!fresh)notice(`Status freshness needs review. ${ageLabel(time)}. Counts and “running” labels describe this older record, not current activity.`,'warning');
     else if(counts.blocked+counts.failed+counts.disabled===data.models.length&&data.models.length)notice(`No model is recorded as running. ${counts.blocked} blocked or deferred; ${counts.failed} execution failures; ${counts.disabled} disabled in this published cycle. Open the cards for the recorded reasons.`,'warning');
     else notice(`Showing ${which}. ${plural(counts.running,'assignment')} ${counts.running===1?'is':'are'} recorded as running in that run; completed results remain visible. This is a status snapshot.`);
@@ -272,12 +275,12 @@
     $('qualification').hidden=false;
     $('qualification-content').hidden=!qualification;
     if(!qualification) {
-      $('qualification-notice').textContent=error?.status===404?'No subscription run journal has been published. The full-roster journal is shown separately.':'Subscription run status could not be loaded. The full-roster journal is shown separately.';
+      $('qualification-notice').textContent=error?.status===404?'No subscription run journal has been published. The full-roster journal is shown separately.':error?.refused?'A subscription run journal is published, but it did not pass this page’s checks, so it is not shown. The full-roster journal is shown separately.':'Subscription run status could not be loaded. The full-roster journal is shown separately.';
       return;
     }
     const data=qualification,time=timestamp(data),summary=data.summary,counts=scopedCounts(data);
     $('qualification-profile').textContent=data.executionProfile==='allowance-roster'?'Subscription roster':'Targeted qualification';
-    $('qualification-notice').textContent=error?'Could not refresh this scoped run. Its last loaded record remains below; full-roster assignments are unchanged.':'This scoped run is separate from the full-roster journal and does not replace its assignments.';
+    $('qualification-notice').textContent=error?`Could not refresh this scoped run${refusal(error)}. Its last loaded record remains below; full-roster assignments are unchanged.`:'This scoped run is separate from the full-roster journal and does not replace its assignments.';
     if(summary.selectedCount===0)$('qualification-notice').textContent+=' No model results published. Inspect this run for its recorded pipeline outcome.';
     $('qualification-notice').dataset.kind=error||summary.selectedCount===0?'warning':'';
     $('qualification-notice').textContent+=scheduleNote('qualification',time,'subscription');
@@ -291,9 +294,9 @@
   }
   function renderWork(error=null) {
     $('productive-work').hidden=false;$('work-content').hidden=!work;
-    if(!work) {$('work-notice').textContent=error?.status===404?'No productive engineering work journal has been published. The other journals remain separate.':'Productive work status could not be loaded. The other journals remain available.';return;}
+    if(!work) {$('work-notice').textContent=error?.status===404?'No productive engineering work journal has been published. The other journals remain separate.':error?.refused?'A productive work journal is published, but it did not pass this page’s checks, so it is not shown. The other journals remain available.':'Productive work status could not be loaded. The other journals remain available.';return;}
     const data=work,time=timestamp(data),summary=data.summary;
-    $('work-notice').textContent=error?'Could not refresh this work run. Its last loaded record remains below; roster and subscription records are unchanged.':'These are distinct engineering questions and their task records, separate from model qualification and the full-roster journal.';
+    $('work-notice').textContent=error?`Could not refresh this work run${refusal(error)}. Its last loaded record remains below; roster and subscription records are unchanged.`:'These are distinct engineering questions and their task records, separate from model qualification and the full-roster journal.';
     if(summary.workItems===0)$('work-notice').textContent+=' No productive work questions were recorded for this run.';
     else if(summary.dispatchedTasks===0)$('work-notice').textContent+=' Questions were recorded, but no model task was dispatched.';
     $('work-notice').textContent+=scheduleNote('work',time,'work');
@@ -315,12 +318,12 @@
   }
   function renderRecovery(error=null) {
     $('qualification').hidden=false;$('recovery').hidden=false;$('recovery-content').hidden=!recovery;
-    if(!recovery){$('recovery-badge').textContent=error?.status===404?'Not published':'Not loaded';$('recovery-notice').textContent=error?.status===404?'No targeted recovery journal has been published. The subscription, full-roster and work journals are unchanged.':'Recovery status could not be loaded. The other journals remain available.';return;}
+    if(!recovery){$('recovery-badge').textContent=error?.status===404?'Not published':error?.refused?'Record refused':'Not loaded';$('recovery-notice').textContent=error?.status===404?'No targeted recovery journal has been published. The subscription, full-roster and work journals are unchanged.':error?.refused?'A recovery journal is published, but it did not pass this page’s checks, so it is not shown. The other journals remain available.':'Recovery status could not be loaded. The other journals remain available.';return;}
     const data=recovery,time=timestamp(data),summary=data.summary,counts=scopedCounts(data),routes=plural(summary.selectedCount,'route record');
     // the journal publishes how many route records it holds, not how many routes were targeted; a target count is shown only if a record supplies one
     const target=count(summary.targetCount)!==null&&summary.targetCount>=summary.selectedCount?summary.targetCount:null;
     $('recovery-badge').textContent=error?`${routes} · last loaded`:routes;
-    $('recovery-notice').textContent=error?'Could not refresh this recovery run. Its last loaded record remains below; the other journals are unchanged.':`A separate check of selected routes, started by hand (no schedule applies); this record holds ${routes}. It does not replace the broader subscription run, full-roster journal or productive work records.`;
+    $('recovery-notice').textContent=error?`Could not refresh this recovery run${refusal(error)}. Its last loaded record remains below; the other journals are unchanged.`:`A separate check of selected routes, started by hand (no schedule applies); this record holds ${routes}. It does not replace the broader subscription run, full-roster journal or productive work records.`;
     if(summary.selectedCount===0)$('recovery-notice').textContent+=' No recovery model results were published for this run.';
     else if(data.run?.pipelineResult!=='success')$('recovery-notice').textContent+=' This run did not succeed, so its record may be incomplete.';
     $('recovery-notice').dataset.kind=error||summary.selectedCount===0?'warning':'';
@@ -539,9 +542,9 @@
   function pipelineOld() {const age=Date.now()-timestamp(pipeline);return !Number.isFinite(age)||age < -AHEAD_MS||age>STALE_MS;}
   // How many of the journal reads failed, and how many journals are simply not published. Built once for the plant and the map.
   function readSummary() {
-    const failed=Object.values(journalErrors).filter(error=>error&&error.status!==404).length,missing=Object.values(journalErrors).filter(error=>error?.status===404).length;
-    const words=!failed&&!missing?`All ${JOURNAL_COUNT} journal reads succeeded`:[failed?`${plural(failed,'journal read')} failed`:'',missing?`${missing} of ${JOURNAL_COUNT} journals not published`:''].filter(Boolean).join(' · ');
-    return {failed,missing,words};
+    const errors=Object.values(journalErrors).filter(Boolean),missing=errors.filter(error=>error.status===404).length,refused=errors.filter(error=>error.refused).length,failed=errors.length-missing-refused;
+    const words=!errors.length?`All ${JOURNAL_COUNT} journal reads succeeded`:[failed?`${plural(failed,'journal read')} failed`:'',refused?`${plural(refused,'published record')} refused by this page’s checks`:'',missing?`${missing} of ${JOURNAL_COUNT} journals not published`:''].filter(Boolean).join(' · ');
+    return {failed,refused,missing,problems:failed+refused,words};
   }
   function renderProductionStatus() {
     const evaluation=monitor?.evaluation,result=comparisonCounts(evaluation),generated=count(evaluation?.generatedCustomerPDFs),retained=evaluation?.evidenceMode==='retained-baseline';
@@ -592,7 +595,7 @@
     const hasPipeline=Boolean(pipeline),error=journalErrors.pipeline;
     if(lastChecked){$('plant-last-checked').dateTime=new Date(lastChecked).toISOString();$('plant-last-checked').textContent=formatTime(lastChecked);}
     const reads=readSummary();
-    $('plant-freshness').textContent=`Refreshes every ${POLL_MS/1000} seconds while this page is visible. ${reads.words}.${reads.failed||reads.missing?' Retained evidence is identified.':''}`;
+    $('plant-freshness').textContent=`Refreshes every ${POLL_MS/1000} seconds while this page is visible. ${reads.words}.${reads.problems||reads.missing?' Retained evidence is identified.':''}`;
     if(!lastChecked)$('plant-freshness').textContent=`Checking ${JOURNAL_COUNT} public journals; refreshes every ${POLL_MS/1000} seconds while this page is visible.`;
     if(pipelineWarning||monitorWarning)$('plant-freshness').textContent+=' '+[pipelineWarning,monitorWarning].filter(Boolean).join(' ');
     if(hasPipeline) {
@@ -628,7 +631,9 @@
     async function read(url,validate) {
       const response=await fetch(url,{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',signal:AbortSignal.timeout(15_000)});
       if(!response.ok){const error=new Error(`HTTP ${response.status}`);error.status=response.status;throw error;}
-      const body=await response.text();if(body.length>262144)throw new Error('Status exceeds its size limit');return validate(JSON.parse(body));
+      // a record that arrives but fails the page's checks is refused; that is said differently from a read that failed
+      const body=await response.text();
+      try{if(body.length>262144)throw new Error('Status exceeds its size limit');return validate(JSON.parse(body));}catch(error){error.refused=true;throw error;}
     }
     try {
       await Promise.allSettled([
@@ -636,7 +641,7 @@
           journalErrors.status=error;
           if(snapshot)renderSnapshot();else {
             $('agents').setAttribute('aria-busy','false');$('empty').hidden=false;$('empty-title').textContent='Agent status is unavailable';$('empty-detail').textContent='Refresh to try again, or open the cloud workflow to inspect its latest run.';
-            notice(`Could not refresh public status${/^HTTP \d{3}$/.test(error.message)?` (${error.message})`:''}. No model activity has been loaded. Open the cloud workflow or try Refresh status.`,'error');
+            notice(`Could not refresh public status${/^HTTP \d{3}$/.test(error.message)?` (${error.message})`:refusal(error)}. No model activity has been loaded. Open the cloud workflow or try Refresh status.`,'error');
           }
         }),
         read(QUALIFICATION_URL,checkedQualification).then(data=>{journalErrors.qualification=null;qualification=data;renderQualification();}).catch(error=>{journalErrors.qualification=error;renderQualification(error);}),
@@ -660,7 +665,7 @@
           batch:productionBadge,reads:readSummary(),
           counts:{qualification:qualification?scopedCounts(qualification):null,recovery:recovery?scopedCounts(recovery):null},
           limits:{pollMs:POLL_MS,journalCount:JOURNAL_COUNT,staleMs:STALE_MS,workLateMs:SCHEDULES.work.lateMs,workEvery:SCHEDULES.work.every},
-          unavailable:Object.keys(journalErrors).filter(key=>journalErrors[key]),notPublished:Object.keys(journalErrors).filter(key=>journalErrors[key]?.status===404)});
+          unavailable:Object.keys(journalErrors).filter(key=>journalErrors[key]),notPublished:Object.keys(journalErrors).filter(key=>journalErrors[key]?.status===404),refused:Object.keys(journalErrors).filter(key=>journalErrors[key]?.refused)});
         // helpers are attached after the copy (functions cannot be cloned): the page's one age formatter, its one
         // singular/plural rule and its one "run observed now" rule
         detail.age=ageWords;detail.plural=plural;detail.observedRun=observedRun;
