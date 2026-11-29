@@ -85,6 +85,16 @@ Each new check fails on the previous engine.
 - These are differences from printed report quantities, not verified accuracy.
 - **Next unfinished check:** warn before reporting when the address point is more than 20 m from the selected building or is not located to the rooftop (flags 4 roofs here, 3 of them large misses), then look for a usable signal for tree-hidden roofs. Owner: integration lead.
 
+## Report sketch redesign, accessories verdict and two review findings (2026-11-29)
+
+- **Sketch (owner's request).** The plan is squared to the sheet (north arrow turned with it, turn stated), the overview prints whole feet beside small gray keys with feet and inches kept in the takeoff, the outline is the heaviest line, and the 3D illustration takes the room the takeoff sheet has left. `bench/sketch-quality-test.mjs` is the standing design check. The sketch rules in `.claude/skills/roof-sketch-layout/SKILL.md` are updated to match.
+- **Tracer.** Two fitted corners that land on one point no longer fold a facet (the audit used to discard that facet's fitted corners and leave a raster outline). Synthetic area MAPE 1.30 → 1.27% (seeds 1–120) and 1.28 → 1.26% (121–400); eave+rake and ridge+hip within 10% unchanged. Real reference, reference fixed in advance: median 4.51 → 4.50%, within 10% 90 → 90 of 117.
+- **Tried and dropped.** Snapping outline runs within 6° of a wall direction: on the real roofs it moved within-3% from 39 to 37 and the median from 4.51 to 4.52%, and on its own it cost 0.02–0.03 points of synthetic area. About 39% of real outline length is still more than 3° off the wall directions; where the mask cuts a corner the height model is rounded too, so a real cut corner cannot be told from a missing one.
+- **Accessories.** No accessory category can be counted reliably from the report-time rasters (`bench/ACCESSORIES_RESULTS.md`), so nothing was added to the report. The answer key from insurer estimates (60 whole-roof properties) and its reader are in `bench/reference/accessories_refs.py`.
+- **Independent review (`docs/CODEX_REVIEW.md`).** RM-03 fixed: a cutout removes surface on its host's plane. RM-05 addressed: the reference test fixes its reference before scoring and counts refusals (`bench/EMAIL_REFERENCE_RESULTS.md`).
+- **Not verified:** the Download step in the headless browser (it crashes there on the previous code too); preview and print carry identical bytes.
+- **Next unfinished check:** reproduce RM-01 and RM-02 (the estimate pricing quantities the roof report withholds, and a stale estimate after settings or the property change), then fix them once the owner decides whether a draft estimate may leave the app. Owner: integration lead.
+
 ## Milestone A. Uneven roof edges (closed)
 
 **Last verified result (2026-11-27):**
