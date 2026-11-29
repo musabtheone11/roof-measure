@@ -263,7 +263,7 @@ window.__rmLastReport = null;
 async function sha256Hex(blob) { try { const d = await crypto.subtle.digest('SHA-256', await blob.arrayBuffer()); return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, '0')).join(''); } catch (_) { return ''; } }
 function reportSignature(opts = {}) {
   const wantEst = !!opts.both || (typeof xm !== 'undefined' && !!xm.appendToReport && state.facets.length > 0);
-  return JSON.stringify({ j: { ...serialize(), savedAt: null }, est: wantEst, mat: !!($('#chkPdfMaterials') && $('#chkPdfMaterials').checked), ax: !($('#chkPdf3d') && !$('#chkPdf3d').checked), co: company, w: state.waste });
+  return JSON.stringify({ j: { ...serialize(), savedAt: null }, est: wantEst, estimate: wantEst && typeof xmSignature === 'function' ? xmSignature() : null, mat: !!($('#chkPdfMaterials') && $('#chkPdfMaterials').checked), ax: !($('#chkPdf3d') && !$('#chkPdf3d').checked), co: company, w: state.waste });
 }
 function assertReportCurrent(sig, opts = {}) {
   if (sig !== reportSignature(opts)) throw new Error('The roof changed while this report was being prepared. Generate a new report.');
@@ -427,9 +427,10 @@ async function pagesToPDF(pages) {
 async function deliverFile(blob, name) {
   const roofSig = RPT.rec && blob === RPT.rec.blob ? RPT.sig : null;
   const roofOpts = roofSig ? RPT.rec.opts : null;
-  let saved = false;
+  let saved = false, savePromise = null;
   if (location.hostname === "localhost") {
-    try { const r = await fetch("/save?name=" + encodeURIComponent(name), { method: "POST", body: blob }).then((x) => x.json()); saved = !!r.saved; } catch (_) { /* download anyway */ }
+    const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 2500);
+    savePromise = fetch("/save?name=" + encodeURIComponent(name), { method: "POST", body: blob, signal: ctl.signal }).then((x) => x.json()).then((r) => { saved = !!r.saved; }).catch(() => {}).finally(() => clearTimeout(timer));
   }
   const url = URL.createObjectURL(blob);
   // download it (lands in the browser's download folder and shows in its downloads list) and, for a PDF, also open it
@@ -443,6 +444,7 @@ async function deliverFile(blob, name) {
   // click has "expired" show a Save button: that fresh click is never blocked as an unwanted automatic download.
   if (navigator.userActivation && !navigator.userActivation.isActive) showReadyBar(name, go, () => URL.revokeObjectURL(url));
   else { go(); setTimeout(() => URL.revokeObjectURL(url), 60000); }
+  if (savePromise) await savePromise;
   return saved;
 }
 function showReadyBar(name, go, done) {
@@ -487,14 +489,17 @@ async function downloadPDF(what = "report") {
     if (!await xmEnsureRoof()) return;
   }
   toast("Building PDF...");
-  let html, title, name;
+  let html, title, name, sig;
   if (what === "estimate") {
+    sig = typeof xmSignature === 'function' ? xmSignature() : reportSignature({ both: true });
     html = xmBuildHTML().html;
     title = "Estimate - " + (state.address || ""); name = fileBase() + "_Estimate.pdf";
   } else throw new Error("The roof report is built by reportAction(); only the estimate uses this path");
   const pdf = await htmlToPDF(html, title);
+  if (typeof xmAssertCurrent === 'function') xmAssertCurrent(sig);
   const n = pdf.getNumberOfPages();
   const saved = await deliverFile(pdf.output("blob"), name);
+  if (typeof xmAssertCurrent === 'function') xmAssertCurrent(sig);
   toast(`Ready: ${name} (${n} pages)${saved ? "; copy saved in the reports folder" : ""}`);
 }
 
