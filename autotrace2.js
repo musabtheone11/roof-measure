@@ -49,9 +49,6 @@ var AT2 = {
   hipCornerEave: true,  // short sloped outline pieces at the low end of a hip are part of the eave round the corner
   edgeHalfHeight: false, // move each outline wall to the half-way point of the height drop. Benchmarked: synthetic 93.0% -> 93.7% within 3%, but real houses got worse (median area error 6.0% -> 8.4%), so it stays off
   regularizeFootprint: true,
-  axisSmallDeg: 6,     // an outline run whose own direction is within this of a wall direction takes the wall direction (see axisSupported) ...
-  axisSmallTolM: 0.3,  // ... when every point lies within this of the wall-direction line (3 source pixels; twice that in the blur-rounded corner zone at each end)
-  axisSmallRmsM: 0.08, // ... and the run is straight in itself: its own best line fits it this well (a wall with a bump-out is not a leaning wall)
   foldCollapseM: 0.3,  // two fitted corners closer than this that come out in the opposite order to the raster's are one point (see reconstruct)
   bendGapM: 0.15,      // a pitch break is continuous: one plane rising and one falling across a line with a bigger gap is a step
   pitchAnchorM2: 15,   // facets at least this big define the house's design pitches
@@ -471,7 +468,7 @@ function planeIntersectionLine(pA, pB) {
   return { n: [ga / L, gb / L], c: (pB.c - pA.c) / L, d: [-gb / L, ga / L] };
 }
 
-function reconstruct(label, regions, w, h, geo, dominantDeg, obstTest, canopy) {
+function reconstruct(label, regions, w, h, geo, dominantDeg, obstTest) {
   const topo = topology(label, w, h);
   const cornerXY = (c) => { const x = c % topo.W1, y = (c - x) / topo.W1; return [geo.E(x), geo.N(y)]; };
   const planeOf = (id) => (id >= 0 && regions[id] ? regions[id].plane : null);
@@ -486,11 +483,11 @@ function reconstruct(label, regions, w, h, geo, dominantDeg, obstTest, canopy) {
       let ok = false;
       if (ln) { let dmax = 0, dsum = 0; for (const t of pts) { const d = Math.abs(ln.n[0] * t[0] + ln.n[1] * t[1] - ln.c); dsum += d; if (d > dmax) dmax = d; } ok = dsum / pts.length < 0.45 && dmax < 1.2; }
       if (ok) { m.kind = 'intersect'; m.line = ln; }
-      else { m.kind = 'fitted'; const simp = dpM(pts, AT2.dpEpsM); m.runs = splitRuns(simp, pts, null, dominantDeg, canopy); }
+      else { m.kind = 'fitted'; const simp = dpM(pts, AT2.dpEpsM); m.runs = splitRuns(simp, pts, null, dominantDeg); }
     } else {
       m.kind = 'outline';
       const own = A || B; m.own = own; const simp = dpM(pts, AT2.dpEpsM);
-      m.runs = splitRuns(simp, pts, own, dominantDeg, canopy);
+      m.runs = splitRuns(simp, pts, own, dominantDeg);
     }
     return m;
   });
@@ -676,30 +673,7 @@ function runSupported(pts, line) {
     && !(freeRms <= 0.05 && constrainedRms > freeRms + 0.025);
 }
 
-// Small-angle rule. Walls of a building run in its two wall directions; a run a few degrees off one of them is the same
-// wall read through a mask that is good to two or three pixels (blur rounds the corner at each end, a neighbouring
-// structure pulls one end out). When the run's own direction is within AT2.axisSmallDeg of the wall direction `dir` and
-// every point lies within AT2.axisSmallTolM of the wall-direction line through its centroid (twice that within
-// AT2.cornerZoneM of either end), the wall direction is supported and the run takes it. The turn is about the centroid,
-// so the area on either side cancels to first order. A real diagonal (a bay, a cut corner, an angled wing) is far more
-// than AT2.axisSmallDeg off both wall directions and never passes; neither does a longer run that really leans, because
-// its ends leave the tolerance (0.3 m allows 4 degrees over 8.6 m, 6 degrees over 5.7 m). The run must be straight in
-// itself (its own best line fits it to AT2.axisSmallRmsM): a wall with a shallow bump-out reads as a lean of a degree or
-// two, and squaring it would erase the bump. A run that touches tree canopy is left alone: there the mask follows the
-// canopy, not a wall, and where the roof ends is for the hidden-zone rules. The rule works on the outline runs only; the
-// footprint raster, which decides what is roof, is not touched (applied there as well it squared more of the outline but
-// cost area accuracy on the synthetic benchmark: see docs/RELEASE_RECORD.md, "Sketch design").
-function axisSupported(pts, dir, canopy) {
-  if (!(AT2.axisSmallDeg > 0) || pts.length < 3) return null;
-  if (canopy && pts.some(canopy)) return null;
-  const free = lineFromPts(pts); if (Math.abs(free.d[0] * dir[0] + free.d[1] * dir[1]) < Math.cos(AT2.axisSmallDeg * Math.PI / 180)) return null;
-  { let ss = 0; for (const p of pts) { const d = free.n[0] * p[0] + free.n[1] * p[1] - free.c; ss += d * d; } if (Math.sqrt(ss / pts.length) > AT2.axisSmallRmsM) return null; }
-  const n = [-dir[1], dir[0]]; const c = n[0] * free.m[0] + n[1] * free.m[1]; const a = pts[0], b = pts[pts.length - 1];
-  for (const p of pts) { const d = Math.abs(n[0] * p[0] + n[1] * p[1] - c); const end = Math.min(Math.hypot(p[0] - a[0], p[1] - a[1]), Math.hypot(p[0] - b[0], p[1] - b[1])) <= AT2.cornerZoneM; if (!(d <= (end ? 2 : 1) * AT2.axisSmallTolM)) return null; }
-  return { n, c, d: dir, m: free.m };
-}
-
-function splitRuns(simp, raw, plane, dominantDeg, canopy) {
+function splitRuns(simp, raw, plane, dominantDeg) {
   const runs = [];
   let dirs = [];
   if (plane && Math.hypot(plane.a, plane.b) > 0.06) { const g = [plane.a, plane.b]; const L = Math.hypot(g[0], g[1]); dirs = [[g[0] / L, g[1] / L], [-g[1] / L, g[0] / L]]; }
@@ -714,18 +688,15 @@ function splitRuns(simp, raw, plane, dominantDeg, canopy) {
     for (const cand of cands) { const cs = Math.abs(du[0] * cand[0] + du[1] * cand[1]); if (cs > bestCos) { bestCos = cs; snap = cand; } }
     return snap;
   };
-  const axisFor = (du) => { const c0 = Math.abs(du[0] * axis[0][0] + du[1] * axis[0][1]), c1 = Math.abs(du[0] * axis[1][0] + du[1] * axis[1][1]); return Math.max(c0, c1) > Math.cos(AT2.snapDeg * Math.PI / 180) ? (c0 >= c1 ? axis[0] : axis[1]) : null; };
   for (let i = 1; i < simp.length; i++) {
     const a = simp[i - 1], b = simp[i]; const seg = [];
     while (k < raw.length) { seg.push(raw[k]); if (raw[k][0] === b[0] && raw[k][1] === b[1]) break; k++; }
     const d0 = [b[0] - a[0], b[1] - a[1]]; const L = Math.hypot(d0[0], d0[1]) || 1e-9; const du = [d0[0] / L, d0[1] / L];
     let snap = snapFor(du, L);
     const pts = seg.length > 1 ? seg : [a, b];
-    let candidate = snap && lineWithDir(pts, snap);
+    const candidate = snap && lineWithDir(pts, snap);
     // Angle agreement alone can rotate a real diagonal through metres of supported roof.
     if (candidate && !runSupported(pts, candidate)) snap = null;
-    // a few degrees off a wall direction, within the mask's own accuracy: the wall direction (see axisSupported)
-    if (!snap || (snap !== axis[0] && snap !== axis[1])) { const ax = axisFor(du), small = ax && axisSupported(pts, ax, canopy); if (small) { snap = ax; candidate = small; } }
     const line = snap ? candidate : lineFromPts(pts);
     runs.push({ start: a, end: b, line, len: L, pts, snap });
   }
@@ -1057,13 +1028,7 @@ function traceBuildingV2Core(tifIn, member, w, h, geo, lp, env) {
   if (st) { st.unresolved = obContact(label, st.ghost, w, h); let anyC = false; const cd = new Uint8Array(w * h);
     for (let y = 3; y < h - 3; y++) for (let x = 3; x < w - 3; x++) if (st.unresolved[y * w + x]) { anyC = true; for (let dy = -3; dy <= 3; dy++) for (let dx = -3; dx <= 3; dx++) cd[(y + dy) * w + x + dx] = 1; }
     if (anyC) obstTest = (p) => { const x = Math.floor(geo.X(p[0])), y = Math.floor(geo.Y(p[1])); return x >= 0 && y >= 0 && x < w && y < h && cd[y * w + x] === 1; }; }
-  // "is this point within half a metre of tree canopy?": outline runs there are not offered the small-angle rule
-  let canopyNear = null;
-  if (ob && ob.tree) { const R = Math.max(1, Math.round(0.5 / Math.sqrt(geo.pxM2))), row = new Uint8Array(w * h), near = new Uint8Array(w * h); let any = false;
-    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (ob.tree[y * w + x] === 1) { any = true; for (let k = Math.max(0, x - R); k <= Math.min(w - 1, x + R); k++) row[y * w + k] = 1; }
-    if (any) { for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (row[y * w + x]) for (let k = Math.max(0, y - R); k <= Math.min(h - 1, y + R); k++) near[k * w + x] = 1;
-      canopyNear = (p) => { const x = Math.floor(geo.X(p[0])), y = Math.floor(geo.Y(p[1])); return x >= 0 && y >= 0 && x < w && y < h && near[y * w + x] === 1; }; } }
-  const rec = reconstruct(label, regions, w, h, geo, dominantDeg, obstTest, canopyNear);
+  const rec = reconstruct(label, regions, w, h, geo, dominantDeg, obstTest);
   // ---- assemble facets: walk each region's chains into loops
   let facets = []; const edges = [];
   // ground beside the house (same datum as the obstruction layer): facet planes are stored relative to it for the 3D view

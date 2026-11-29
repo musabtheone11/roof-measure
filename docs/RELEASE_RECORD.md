@@ -49,45 +49,6 @@ Read this first in every work cycle: resume at **Next unfinished check**.
 - The 11-29 holds and the one-day blocks on six paid models are not released by this change. They expire by about 04:35 UTC on 11-30.
 - **Next unfinished check:** one manual `cycle` after 04:35 UTC on 11-30, watched against the wallet; read its `walletReconciliation` summary and the published journal. Owner: integration lead.
 
-## Sketch design: plan squared to the sheet, straighter outline, design check (2026-11-29)
-
-The owner pulled a report and said the sketches looked terrible: the plan stood at 45 degrees on the sheet, the outline was crooked, the plan was crowded with keys and feet-inch labels, and the 3D picture was tiny.
-
-**Drawing (`roofpdf.js`; no measurement changes):**
-- A traced roof is drawn squared to the sheet. The turn is the building's dominant wall direction (length-weighted median of the outline pieces near the busiest direction), the north arrow turns with the plan and still points to true north, the footnote states the turn, and the aerial inset and detail sheets turn the same way. Sketches from a source document keep their own orientation.
-- Overview labels give each length to the nearest foot beside a small gray key; the takeoff keeps feet and inches and the sheet says so. Callouts are a key on a hairline. The outline is the heaviest line. When more than a third of the keys find no room beside their line, the overview keeps lengths only and every key moves to the detail sheets.
-- The 3D illustration takes the room the takeoff sheet has left (never an extra sheet), is seen square to the building, lit from one side, with a contact shadow.
-- Rules updated in `.claude/skills/roof-sketch-layout/SKILL.md`.
-
-**Tracer (`autotrace2.js`; these change measurements):**
-1. Corner fold. A hip that reaches the outline a few pixels short of its corner left a short chain whose two fitted ends could swap order; the facet folded by millimetres, the audit read a crossing and threw away every fitted corner of the facet. Such a chain now has no length.
-2. Small-angle rule (`axisSupported`). An outline run whose own direction is within 6 degrees of one of the building's two wall directions takes that direction when every point lies within 0.3 m of the wall-direction line (0.6 m in the corner zone at each end), the run is straight in itself (0.08 m RMS) and it does not touch tree canopy. The turn is about the run's centroid. Applied to the outline runs only; the footprint raster is unchanged.
-
-**Where the crookedness comes from (finding).** On 167 traced real roofs, 42% of outline length ran more than 3 degrees off the building's two wall directions: 19 points within 3-12 degrees, 13 within 12-30, 10 beyond 30. The 3-12 band is mostly straight walls read through a building mask that is good to two or three pixels: a run was put on the wall direction only when every pixel lay within 0.2 m and, for clean runs, when the fit was nearly as good as the free fit, so a 3 m wall leaning 4 degrees (0.23 m end to end) kept its lean. The other two bands are corners the mask or the height model cuts off (pool cages, canopy, blur): squaring those needs evidence the data does not hold, and fixture D15 forbids it.
-
-| Gate | Before | Corner fold only | Both (shipped) |
-|---|---|---|---|
-| Engine tests (34) | 34 pass | 34 pass | 34 pass |
-| Synthetic seeds 1-120: area MAPE / eave+rake within 10% / ridge+hip within 10% | 1.30% / 76.1% / 66.2% | 1.27% / 76.1% / 66.2% | 1.30% / 76.1% / 67.6% |
-| Synthetic seeds 121-400: same | 1.28% / 82.1% / 60.5% | 1.26% / 82.1% / 60.5% | 1.28% / 82.7% / 60.5% |
-| Real reference (117 roofs): median / within 10% / over 20% | 4.4% / 91 / 11 | 4.4% / 91 / 11 | 3.99% / 92 / 11 |
-| Real reference: within 3% / within 5% / mean | 41 / 70 / 8.0% | 41 / 71 / 7.99% | 39 / 70 / 8.03% |
-| Real outline more than 3 degrees off the wall directions (167 roofs, mean share) | 42.3% | 42.1% | 39.3% |
-
-Read the table plainly: the small-angle rule by itself costs 0.02-0.03 points of synthetic area MAPE (a wall with a 0.3 m bump-out can read as a lean and be squared); the corner-fold fix gains the same amount, so the two together sit exactly on the old figures. On real roofs the rule moves the median from 4.4% to 3.99% and one more roof inside 10%, and two roofs out of the within-3% group. The two changes are separate commits so the rule can be reverted on its own.
-
-**Tried and dropped (each measured):**
-- The same rule on the footprint raster as well: more of the real outline squared (36% off-axis instead of 39%), but synthetic area MAPE 1.31% / 1.30% (worse than before), and on its own eave+rake within 10% fell on seeds 121-400 (82.1% to 81.5%).
-- Reading the wall directions from the long outline runs instead of the roof planes: the direction was more accurate (17.22 against a true 17.19; the planes gave 17.12) but it changed which pixels the regularised footprint kept, hips ended 2 ft short of their corners on the 3/12 hip fixture (`ridge-hip-test` failed) and ridge+hip within 10% fell to 63.4%.
-- Trying the wall direction before a facet's own contour direction: one synthetic house lost 3% of area; area MAPE 1.33-1.35%.
-- Squaring cut corners: not attempted in code. Fixture D15 requires a real 1.7 m corner cut to stay diagonal, and where the mask cuts a real corner the height model is rounded too, so there is no evidence to tell the two apart.
-
-**Standing check:** `bench/sketch-quality-test.mjs` (in CI): on 12 fixed synthetic houses the plan is squared within 1 degree (0.70 worst), off-axis outline share mean 6.4% / worst 19.7% (limits 9% / 26%), 34 outline pieces under 3 ft (limit 45), no text overlaps, drawing at least 60% of its window (75% worst); a mask that leans 2.5 degrees over 10 m is drawn 0.4 degrees off the wall direction (1.6 before), and a wall really 12 degrees off keeps its angle. Synthetic masks are cleaner than real ones, so the outline figures guard against regression; they do not predict how square a real roof comes out.
-
-**Still not good:** on real roofs about 39% of outline length is still more than 3 degrees off the wall directions. Cut corners, canopy edges and medium-quality flights draw as they are measured: short diagonals where a square corner probably is, and wandering edges on blurred roofs. The report says "review required" on those and the drawing does not hide them.
-
-**Not verified here:** the Download button in the headless browser (the page crashes at the download step on the old code too); Preview and Print were exercised and the PDF bytes were built with the app's own builder.
-
 ## Tracer and export check: five engine fixes (2026-11-29)
 
 Found by the subscription review lab, each reproduced by an independent check and gated on the synthetic benchmark before it was kept. These are synthetic-benchmark figures, not field accuracy.
