@@ -14,6 +14,17 @@ Read this first in every work cycle: resume at **Next unfinished check**.
 
 **Next unfinished check:** verify the commercial, leads and permits outputs. Open owner question: should the cash-estimate builder (`cash/`) also say Diversity Contracting? Owner: integration lead.
 
+## Agent operations: model fleet repair (2026-11-28)
+
+- The laboratory's paid models were failing for three reasons:
+  - paid calls were cut at 45 s;
+  - each cut call kept a phantom charge that used up the $3 daily cap;
+  - one timeout blocked a paid model permanently.
+- The repair is on `fix/model-fleet-repair` (5a58702, on top of 898618b). It streams only the paid routes verified to report cost, and lets the block expire after a day while the hold stays charged. Details and evidence: `docs/APINEX_FLEET_REPAIR.md` on that branch.
+- Measured on isolated ledger copies with the real caps: valid contributions 18 → 39 of 51, independently reviewed 38, committed $1.18 (was $2.98–$4.71), real spend $0.42.
+- Deploy: this PR moves `roof-cloud.yml`'s pin. `roof-monitor.yml` (no model calls) stays on 898618b.
+- **Next unfinished check:** after merge, one manual `cycle` after about 04:15 UTC (once the 11-28 holds age out) to refresh the published full-roster journal. Owner: integration lead.
+
 ## Milestone A. Uneven roof edges (closed)
 
 **Last verified result (2026-11-27):**
