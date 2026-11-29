@@ -6,6 +6,8 @@
   <meta name="color-scheme" content="dark">
   <title>Agent activity · Roof Measure</title>
   <link rel="stylesheet" href="agents.css">
+  <link rel="stylesheet" href="company-map.css">
+  <script src="company-map.js" defer></script>
   <script src="agents.js" defer></script>
 </head>
 <body>
@@ -19,6 +21,41 @@
       <div><p class="eyebrow">APINEX · Engineering teams</p><h1>Roof agent activity</h1><p class="intro">Follow the report workflow, then inspect each model’s assignment and evidence.</p></div>
       <div class="heading-actions"><a href="#team-heading">View model teams</a><button id="refresh" type="button">Refresh status</button></div>
     </div>
+    <section id="company-map" class="cm" aria-labelledby="cm-title" aria-busy="true">
+      <header class="cm-top">
+        <p class="cm-kicker">Diversity Contracting · Company blueprint · <span id="cm-rev">Source —</span></p>
+        <h2 id="cm-title" class="cm-title">The roof company map</h2>
+        <div class="cm-top-row">
+          <ul class="cm-chips" aria-label="Fleet status">
+            <li><span class="cm-chip-dot" aria-hidden="true"></span><span id="cm-chip-valid">Roster not published</span></li>
+            <li><span class="cm-chip-dot" aria-hidden="true"></span>Report monitor every 5 min</li>
+            <li><span class="cm-chip-dot" aria-hidden="true"></span><span id="cm-chip-sync">No record yet</span></li>
+          </ul>
+          <dl class="cm-stats">
+            <div><dd id="cm-stat-dept">8</dd><dt>departments</dt></div>
+            <div><dd id="cm-stat-teams">—</dd><dt>teams</dt></div>
+            <div><dd id="cm-stat-models">—</dd><dt>models</dt></div>
+            <div><dd id="cm-stat-tasks">—</dd><dt>assignments</dt></div>
+          </dl>
+        </div>
+      </header>
+      <div class="cm-board">
+        <div class="cm-hub">
+          <div class="cm-hub-row"><span class="cm-hub-mark" aria-hidden="true">⌂</span><span id="cm-total" class="cm-hub-num">—</span></div>
+          <p class="cm-hub-text">AI models, one roof company</p>
+          <p id="cm-hub-sub" class="cm-hub-sub"></p>
+          <p class="cm-hub-meta"><span id="cm-hub-mode" class="cm-mode" data-live="false">Recorded</span> <span id="cm-hub-source"></span></p>
+          <ul id="cm-feed-live" class="cm-live" aria-hidden="true"></ul>
+        </div>
+      </div>
+      <p id="cm-replay" class="cm-replay"></p>
+      <div class="cm-bottom">
+        <section class="cm-panel" aria-labelledby="cm-act-h"><header><h3 id="cm-act-h">Activity</h3><span id="cm-feed-count" class="cm-panel-meta"></span></header><ol id="cm-feed" class="cm-feed"></ol></section>
+        <section class="cm-panel" aria-labelledby="cm-call-h"><header><h3 id="cm-call-h">Needs your call</h3><span id="cm-calls-count" class="cm-pill">0</span></header><ul id="cm-calls" class="cm-calls"></ul><a class="cm-cta" href="#team-heading">Review in model teams</a></section>
+        <section class="cm-panel" aria-labelledby="cm-on-h"><header><h3 id="cm-on-h">Always on</h3><span class="cm-panel-meta">last seen</span></header><ul id="cm-always" class="cm-always"></ul></section>
+      </div>
+      <p class="cm-note">Movement comes only from the published journals. Recorded reviewer hand-offs are replayed; pipeline heartbeats, finished batches and work records move when they are first seen. Nothing here is simulated, and none of it establishes field accuracy.</p>
+    </section>
     <section id="report-plant" class="panel plant" aria-labelledby="plant-heading">
       <div class="plant-top">
         <div><p class="eyebrow">Report operations</p><h2 id="plant-heading">The roof report plant</h2><p class="secondary">Six connected stations. Every handoff needs evidence.</p></div>
