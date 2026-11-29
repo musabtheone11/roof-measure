@@ -136,6 +136,66 @@ try {
   await unread.close();responses.monitor=savedProduction.monitor;responses.pipeline=savedProduction.pipeline;
   checks.push('Production summary distinguishes generated reports from passes/review, flags overdue batches, recognizes only fresh numeric work, and retains unverified saved evidence without inventing an hourly guarantee.');
 
+  // The company map on the four real journal snapshots, at the page's width. The roster record here is days old, so the
+  // map must say "recorded", give the record's age and call it an older record, while the recorded reviews are replayed.
+  const board=await open();
+  await board.waitForFunction(()=>document.querySelector('#company-map').getAttribute('aria-busy')==='false'&&/completed review/.test(document.querySelector('#cm-replay').textContent));
+  const rosterRows=PUBLIC_BASELINE.status.models,brief=id=>id.replace(/^free\//,'');
+  const completedReviews=rosterRows.filter(row=>row.reviewStatus==='complete'&&rosterRows.some(other=>other.model===row.reviewerModel));
+  assert(completedReviews.length>0&&completedReviews.length<rosterRows.filter(row=>row.reviewerModel).length,'The baseline holds completed reviews and reviewers that were only assigned.');
+  assert.match(await board.locator('#cm-replay').innerText(),new RegExp(`^Replaying the ${completedReviews.length} completed reviews recorded in roster run #${PUBLIC_BASELINE.status.run.id} \\(published [^)]+, \\d+ (?:hours|days) ago\\)\\. Pacing is for display\\.$`),'The line under the departments names the recorded run, its age and the number of completed reviews.');
+  assert.equal(await board.locator('#cm-hub-mode').evaluate(element=>`${element.textContent}|${element.dataset.live}`),'Recorded|false','An old record is never shown as a live run.');
+  assert.match(await board.locator('#cm-hub-source').innerText(),new RegExp(`^Roster from full run #${PUBLIC_BASELINE.status.run.id} · published [^(]+\\(\\d+ (?:hours|days) ago\\) · an older record, not current activity$`));
+  assert.match(await board.locator('#cm-chip-valid').innerText(),/^\d+ models valid · older roster record$/i,'The first chip gives the count from the records, no roster size, and says the roster record is old.');
+  assert.equal(await board.locator('#cm-total,#cm-stat-models,#company-map .cm-hub-num').count(),0);
+  assert.doesNotMatch(await board.locator('#company-map .cm-hub,#company-map .cm-top').evaluateAll(nodes=>nodes.map(node=>node.textContent).join(' ')),new RegExp(`\\b${rosterRows.length}\\b`),'The roster size is not shown in the hub or the header.');
+  assert.doesNotMatch(await board.locator('#company-map').evaluate(element=>element.textContent),new RegExp(`\\bof ${rosterRows.length}\\b`),'The roster size is never a denominator on the map.');
+  assert.equal(await board.locator('#cm-stat-dept').innerText(),'8');
+  // every department is drawn with one-line rows and a numbered wire, and no "out · in" pill
+  assert.equal(await board.locator('#company-map .cm-dept').count(),8);
+  assert.deepEqual(await board.locator('#company-map svg.cm-wires text').allTextContents(),['01','02','03','04','05','06','07','08']);
+  assert.equal(await board.locator('#company-map .cm-wire-label').count(),0);
+  const faces=await board.locator('#company-map .cm-agent').evaluateAll(rows=>rows.map(row=>({model:row.dataset.model,parts:[...row.children].map(child=>child.className).join(' '),height:Math.round(row.getBoundingClientRect().height),text:row.innerText.replace(/\s+/g,' ').trim(),bar:row.dataset.bar,arrow:row.querySelector('.cm-rev').textContent,review:row.querySelector('.cm-rev').dataset.review||null,label:row.getAttribute('aria-label'),tip:row.title})));
+  assert(faces.length>=30,'The departments list their models.');
+  for(const row of faces){
+    assert.equal(row.parts,'cm-dot cm-model cm-bar cm-rev');assert(row.height<=28,`One line per model: ${JSON.stringify(row)}`);
+    assert.doesNotMatch(row.text,/valid|review|failed|blocked|complete|needs you|run ·|\d:\d\d/i,`No status word, run or time on the row face: ${row.text}`);
+    assert(row.label&&row.tip.startsWith(row.label.split('. ')[0]),'The words are in the tooltip and the aria-label.');
+    // the reviewer is shown only when the row's own latest record names one, bright only when that record says the review completed
+    const latestIsRoster=/State from full run/.test(row.tip),record=rosterRows.find(item=>item.model===row.model);
+    assert.equal(row.arrow,latestIsRoster?`→ ${brief(record.reviewerModel)}`:'',row.model);
+    assert.equal(row.review,latestIsRoster?(record.reviewStatus==='complete'?'complete':'assigned'):null,row.model);
+  }
+  // a model the full run blocked but a newer journal records as valid shows the newer state: a full bar, named in its tooltip
+  const recovered=faces.find(row=>row.model==='free/claude-sonnet-4.6');
+  assert.equal(rosterRows.find(row=>row.model==='free/claude-sonnet-4.6').status,'blocked');
+  assert.equal(recovered.bar,'full');assert.match(recovered.tip,/valid · your review[\s\S]*State from subscription run #46159095870/);
+  assert.match(faces.find(row=>row.model==='gemini-4-hydrogen').tip,/gemini-4-hydrogen: failed/);assert.equal(faces.find(row=>row.model==='gemini-4-hydrogen').bar,'fail');
+  assert.equal(faces.find(row=>row.model==='claude-opus-5.5').bar,'none','Blocked in its latest record: the grey stub.');
+  // The replay, under the virtual clock: every line the hub shows is one of the completed reviews, each of them is shown
+  // within one loop, and no reviewer that was only assigned is ever replayed.
+  const recorded=new Set(completedReviews.map(row=>`Replay: ${brief(row.reviewerModel)} reviewed ${brief(row.model)}`)),shown=new Set();let packetsSeen=0;
+  for(let step=0;step<completedReviews.length*2+12;step++){
+    await board.clock.runFor(650);
+    const state=await board.evaluate(()=>({line:document.querySelector('#cm-ticker').textContent,packets:document.querySelectorAll('#company-map .cm-packet').length}));
+    if(state.line)shown.add(state.line);packetsSeen=Math.max(packetsSeen,state.packets);
+  }
+  assert.deepEqual([...shown].filter(line=>!recorded.has(line)),[],'Only completed reviews are replayed.');
+  assert.equal(shown.size,recorded.size,'Every completed review of the recorded run is replayed in the loop.');
+  assert(packetsSeen>=1&&packetsSeen<=4,`Packets travel the wires and leave them again: ${packetsSeen}`);
+  // a hidden tab stops the replay; the hub line stays on the last review it named
+  await board.evaluate(()=>{window.__testVisibility='hidden';document.dispatchEvent(new Event('visibilitychange'));});
+  const heldLine=await board.locator('#cm-ticker').evaluate(element=>element.textContent);
+  await board.clock.runFor(6000);
+  assert.deepEqual(await board.evaluate(()=>[document.querySelector('#cm-ticker').textContent,document.querySelectorAll('#company-map .cm-packet').length]),[heldLine,0],'Nothing moves in a hidden tab.');
+  await board.evaluate(()=>{window.__testVisibility='visible';document.dispatchEvent(new Event('visibilitychange'));});
+  await board.clock.runFor(2500);
+  assert.notEqual(await board.locator('#cm-ticker').evaluate(element=>element.textContent),heldLine,'The replay starts again when the tab is visible.');
+  await board.setViewportSize({width:390,height:844});await noClipping(board);
+  await board.locator('#company-map').screenshot({path:path.join(artifacts,'company-map-phone-390.png')});
+  await board.close();
+  checks.push('The company map on the real snapshots: one-line rows, numbered wires, no roster size featured, recorded reviews replayed and only those, stopped in a hidden tab, and an old record named as old.');
+
   const page=await open();
   assert.deepEqual(await page.locator('#plant-stations .station').evaluateAll(nodes=>nodes.map(node=>node.dataset.stage)),STAGES);
   assert.equal(await page.locator('#plant-stations').evaluate(element=>element.tagName),'OL');

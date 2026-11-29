@@ -123,7 +123,9 @@
   });
   if ('IntersectionObserver' in window) new IntersectionObserver((entries) => { inView = entries[entries.length - 1].isIntersecting; gate(); }).observe(root);
   document.addEventListener('visibilitychange', gate);
-  reduced.addEventListener?.('change', gate);
+  // A second list object, never read, carries the change listener: a browser can skip the event on a list whose
+  // "matches" was read between the setting changing and the event being sent, and canMove() reads the first one every frame.
+  const reducedWatch = matchMedia(reduced.media); reducedWatch.addEventListener?.('change', gate);
 
   // ---------- geometry ----------
   let wires = new Map(), wireSig = ''; // role -> {path, glow, length}
@@ -185,7 +187,7 @@
     if (!raf) { last = performance.now(); raf = requestAnimationFrame(tick); }
   }
   function tick(now) {
-    if (!canMove()) { clearPackets(); raf = 0; return; }
+    if (!canMove()) { raf = 0; gate(); return; }
     const dt = Math.min(64, now - last); last = now;
     for (let i = packets.length - 1; i >= 0; i--) {
       const p = packets[i], leg = p.legs[p.leg];
@@ -582,7 +584,8 @@
   // light on arrival; the hub line names the review. Then the next recorded review, in a loop, with a longer rest at the end.
   function replayStep() {
     clearTimeout(replayTimer); replayTimer = 0;
-    if (!handoffs.length || !canMove()) return; // gate() starts it again
+    if (!handoffs.length) return;
+    if (!canMove()) { gate(); return; } // stopped; gate() starts it again when movement is allowed
     const h = handoffs[replayIndex % handoffs.length]; replayIndex++;
     if (ticker) ticker.textContent = `Replay: ${short(h.m.reviewerModel)} reviewed ${short(h.m.model)}`;
     flash(cards.get(h.from).list.querySelector(`[data-model="${CSS.escape(h.m.model)}"]`), 'cm-send');
