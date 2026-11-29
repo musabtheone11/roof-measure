@@ -764,7 +764,7 @@ function absorbBands(dsm, label, regions, w, h, lp, geo) {
     const big = [...area.entries()].filter(([, n]) => n * geo.pxM2 >= AT2.bandMaxM2);
     const bandIds = [];
     for (const [l, n] of area) {
-      const aM2 = n * geo.pxM2; if (aM2 > AT2.bandMaxM2 * 2) continue;
+      const aM2 = n * geo.pxM2; const overCap = aM2 > AT2.bandMaxM2 * 2;
       const t = 2 * n / Math.max(1, perim.get(l) || 1) * px; // thickness (m)
       const nbs = [...(shared.get(l) || new Map()).entries()].filter(([q]) => q >= 0 && q !== l);
       if (!nbs.length) continue;
@@ -779,6 +779,9 @@ function absorbBands(dsm, label, regions, w, h, lp, geo) {
       const tr = cxx + cyy, dt = Math.sqrt(Math.max(0, (cxx - cyy) ** 2 / 4 + cxy * cxy)); const l1 = tr / 2 + dt, l2 = Math.max(1e-9, tr / 2 - dt);
       const widthM = Math.sqrt(12 * l2) * px, lengthM = Math.sqrt(12 * l1) * px;
       const strip = widthM < AT2.bandThickM && lengthM / widthM > AT2.bandAspect;
+      // the size cap protects real facets; a strip narrower than bandThickM is never one however long it is (the blurred
+      // drop-off along a 40 m eave is 0.7 m x 40 m = 28 m2 and was kept as a 28/12 facet)
+      if (overCap && !strip) continue;
       const thin = strip || (t < AT2.bandThickM * 0.5 && aM2 < 3);
       // island: small and almost fully enclosed by one roof plane (DSM warp, a chimney top, debris) -> part of that plane
       const shTot = perim.get(l) || 1; let island = false;

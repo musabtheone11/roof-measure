@@ -24,4 +24,20 @@ const steep = run(22.7, 21.8);
 assert.ok(!steep.has(1) && !steep.has(2), 'two side-by-side 22/12 drop-off regions are absorbed (were kept vouching for each other)');
 const blurred = run(15.3, 16.8);
 assert.ok(blurred.has(1) && blurred.has(2), 'two small real planes blurred to 15-17/12 keep each other');
-console.log('steep drop-offs: 22/12 pair absorbed, 15-17/12 pair kept');
+// The blurred drop-off along a long straight eave is one strip about 0.7 m wide. The band pass skipped every region over
+// 2 x AT2.bandMaxM2 (28 m2) before looking at its shape, so on an eave longer than about 40 m the strip was kept as a
+// 26-40/12 facet (a 44 m gable: 4 facets for 2, sloped area +11.5%, 289 ft of false transition line). A strip narrower
+// than AT2.bandThickM is not a facet however long it is; anything wider keeps the cap.
+function eave(stripLenM, stripWidthM) {
+  const W = 520, H = 100, label = new Int32Array(W * H).fill(-1), dsm = new Float32Array(W * H).fill(3);
+  const x0 = 10, y0 = 10, len = Math.round(stripLenM / px), wid = Math.round(stripWidthM / px);
+  for (let y = y0; y < y0 + 80; y++) for (let x = x0; x < x0 + 500; x++) label[y * W + x] = 0;                 // 50 m x 8 m roof plane, 6/12
+  for (let y = y0 + 80 - wid; y < y0 + 80; y++) for (let x = x0; x < x0 + len; x++) label[y * W + x] = 1;        // drop-off strip along its eave, 28/12
+  const regions = [{ plane: plane(6, -Math.PI / 2) }, { plane: plane(28, -Math.PI / 2) }];
+  const lp = { Ecol: Array.from({ length: W }, (_, x) => x * px), Nrow: Array.from({ length: H }, (_, y) => -y * px) };
+  const r = absorbBands(dsm, label, regions, W, H, lp, { pxM2: px * px }); return new Set(r.label.filter((l) => l >= 0));
+}
+assert.ok(!eave(36, 0.7).has(1), 'a 0.7 m x 36 m eave drop-off strip (25 m2) is absorbed (as before)');
+assert.ok(!eave(44, 0.7).has(1), 'a 0.7 m x 44 m eave drop-off strip (31 m2, over the size cap) is absorbed (was kept as a 28/12 facet)');
+assert.ok(eave(12, 3).has(1), 'a 3 m x 12 m steep region (36 m2, not a strip) keeps the size cap');
+console.log('steep drop-offs: 22/12 pair absorbed, 15-17/12 pair kept, 44 m eave strip absorbed, wide steep region kept');
