@@ -170,7 +170,8 @@ try {
   assert.match(await page.locator('#connection').innerText(),/not current activity/);
   const unsafe={...fixture,run:{...fixture.run,url:'javascript:alert(1)'},reportArtifact:{available:true,url:'https://example.invalid/evidence'},models:[{...fixture.models[0],model:'fixture/<img src=x onerror="alert(1)">',team:'<script>not executable</script>',task:'<img src=x onerror="alert(1)">',reviewerModel:'fixture/<img src=x onerror="alert(1)">'}]};
   await refresh(page,{status:200,body:unsafe});await loaded(page,1);
-  assert.equal(await page.locator('img,script:not([src="agents.js"])').count(),0,'Public strings must remain inert text.');
+  assert.equal(await page.locator('img,script:not([src="agents.js"]):not([src="company-map.js"])').count(),0,'Public strings must remain inert text.');
+  assert.match(await page.locator('#company-map .cm-agent').first().innerText(),/<img src=x onerror="alert\(1\)">/,'The company map shows unsafe names as text.');
   assert.match(await page.locator('.reviewer-note').innerText(),/independence is not established/);
   assert.match(await page.locator('#run-link').getAttribute('href'),/actions\/workflows\/roof-cloud.yml$/);
   assert.equal(await page.locator('#evidence-link').getAttribute('href'),null);

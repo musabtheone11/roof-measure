@@ -498,7 +498,12 @@
         read(PIPELINE_URL,checkedPipeline).then(data=>{journalErrors.pipeline=null;pipelineWarning=progressRejection(pipeline,data,true);if(!pipelineWarning)pipeline=data;}).catch(error=>{journalErrors.pipeline=error;}),
         read(MONITOR_URL,checkedMonitor).then(data=>{journalErrors.monitor=null;monitorWarning=progressRejection(monitor,data);if(!monitorWarning)monitor=data;}).catch(error=>{journalErrors.monitor=error;})
       ]);
-    }finally {lastChecked=Date.now();renderPlant();inFlight=false;$('refresh').disabled=false;$('refresh').textContent='Refresh status';schedule();}
+    }finally {
+      lastChecked=Date.now();renderPlant();inFlight=false;$('refresh').disabled=false;$('refresh').textContent='Refresh status';schedule();
+      // hand the validated journals to the company map (no extra requests); a copy, so the map cannot alter them
+      try{document.dispatchEvent(new CustomEvent('roof:journals',{detail:structuredClone({snapshot,qualification,work,recovery,pipeline,monitor,checkedAt:lastChecked,
+        unavailable:Object.keys(journalErrors).filter(key=>journalErrors[key])})}));}catch(error){console.warn('Company map update skipped',error);}
+    }
   }
   $('refresh').addEventListener('click',refresh);$('filters').addEventListener('submit',event=>event.preventDefault());
   for(const id of ['search','team','status'])$(id).addEventListener(id==='search'?'input':'change',renderCards);
