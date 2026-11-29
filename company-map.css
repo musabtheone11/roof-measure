@@ -50,7 +50,8 @@ body {
 .cm-chip-dot[data-state=ok] { background:#3ee08f; box-shadow:0 0 8px #3ee08f }
 .cm-chip-dot[data-state=late] { background:#fbbf24; border-radius:1px }
 .cm-chip-dot[data-state=info] { background:#8fb4ff; box-shadow:0 0 8px rgba(143,180,255,.7) }
-.cm-stats { display:flex; gap:18px; margin:0 }
+/* the stat row keeps to the right edge, also when long chip wording pushes it onto its own line */
+.cm-stats { display:flex; gap:18px; margin:0 0 0 auto }
 .cm-stats div { display:flex; flex-direction:row-reverse; align-items:baseline; gap:6px }
 .cm-stats dd { margin:0; font-weight:700; font-size:16px; color:var(--cm-ink); font-variant-numeric:tabular-nums }
 .cm-stats dt { font-size:12px; color:var(--cm-soft) }
@@ -204,6 +205,7 @@ a.cm-call:hover, a.cm-call:focus-visible { border-color:#33456b; color:inherit }
   .cm-board { grid-template-columns:1fr 1fr; grid-template-areas:"hub hub" "a b" "c d" "e f" "g h"; gap:14px }
   .cm-wires { display:none }
   .cm-top-row { justify-content:center }
+  .cm-stats { margin:0 }
   .cm-bottom { grid-template-columns:1fr 1fr; align-items:start }
   .cm-bottom > :first-child { grid-column:1 / -1 }
 }

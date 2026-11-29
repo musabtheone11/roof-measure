@@ -394,7 +394,7 @@
     const validNote = !s ? (notPublished('snapshot') ? ' · no roster published' : readError('snapshot') ? ` · roster ${unread('snapshot')}` : ' · roster not loaded') : failed ? ' · roster not refreshed' : old ? ' · older roster record' : '';
     setChip('cm-chip-valid', total ? `${plural(valid, 'model')} valid${validNote}` : noRoster, total ? (validNote ? 'late' : 'info') : readError('snapshot') ? 'late' : 'unknown');
     $('cm-chip-valid').parentElement.title = [basis.where, basis.gaps].filter(Boolean).join(' ');
-    const b = batchVerdict(), batchAge = finite(b.at) ? ` · latest batch ${age(b.at)}` : '';
+    const b = batchVerdict(), batchAge = finite(b.at) ? ` · latest ${age(b.at)}` : '';
     setChip('cm-chip-batch', b.state === 'ok' ? (b.running ? `Test batch running${batchAge}` : `Latest test batch ${age(b.at)}`) : `${b.label}${b.state === 'late' ? batchAge : ''}`, b.state);
     const record = latest('snapshot', 'work', 'qualification', 'recovery', 'pipeline', 'monitor'), reads = data?.reads, bad = int(reads?.problems) && reads.problems > 0, gap = bad || (int(reads?.missing) && reads.missing > 0);
     setChip('cm-chip-sync', `${finite(record) ? `Latest record ${stamp(record)} (${age(record)})` : bad ? 'Records could not be read' : gap ? 'No record published' : 'No record yet'}${gap ? ` · ${str(reads.words, 120)}` : ''}`, bad ? 'late' : finite(record) ? 'info' : 'unknown');
