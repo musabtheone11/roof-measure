@@ -3,36 +3,28 @@
   "repository": "musabtheone11/roof-measure",
   "workflow": "roof-cloud.yml",
   "executionProfile": "allowance-roster",
-  "generatedAt": "2026-11-29T02:56:51.955Z",
+  "generatedAt": "2026-11-29T05:37:58.811Z",
   "sourceRevision": "24e9cb1cc488e9c2bb1573b2cc19ff8506cc30de",
   "run": {
-    "id": "46216520308",
+    "id": "46228664431",
     "attempt": 1,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46216520308",
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46228664431",
     "pipelineResult": "success",
-    "startedAt": "2026-11-29T02:35:32.000Z"
+    "startedAt": "2026-11-29T05:19:45.000Z"
   },
   "reportArtifact": {
-    "name": "roof-cloud-reports-46216520308-1",
+    "name": "roof-cloud-reports-46228664431-1",
     "available": true,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46216520308#artifacts"
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46228664431#artifacts"
   },
   "models": [
-    {
-      "model": "free/deepseek-v4-pro-0813",
-      "status": "needs-human",
-      "attempted": true,
-      "contributionValidated": true,
-      "reviewStatus": "complete",
-      "code": null
-    },
     {
       "model": "free/deepseek-v4.1-flash",
       "status": "needs-human",
       "attempted": true,
       "contributionValidated": true,
       "reviewStatus": "complete",
-      "code": null
+      "code": "PEER_REVIEW_REVISION_REQUIRED"
     },
     {
       "model": "free/gemini-3.1-pro",
@@ -68,11 +60,11 @@
     },
     {
       "model": "free/kimi-k2.8",
-      "status": "failed",
+      "status": "needs-human",
       "attempted": true,
-      "contributionValidated": false,
-      "reviewStatus": "pending",
-      "code": "STREAM_INVALID_CHOICE"
+      "contributionValidated": true,
+      "reviewStatus": "complete",
+      "code": null
     },
     {
       "model": "free/mimo-v2.6-flash",
@@ -152,14 +144,14 @@
       "attempted": true,
       "contributionValidated": true,
       "reviewStatus": "complete",
-      "code": "PEER_REVIEW_REVISION_REQUIRED"
+      "code": null
     },
     {
       "model": "free/claude-sonnet-4.6",
       "status": "needs-human",
       "attempted": true,
       "contributionValidated": true,
-      "reviewStatus": "blocked",
+      "reviewStatus": "complete",
       "code": null
     },
     {
@@ -180,7 +172,7 @@
     },
     {
       "model": "free/hy4-flash",
-      "status": "needs-human",
+      "status": "complete",
       "attempted": true,
       "contributionValidated": true,
       "reviewStatus": "complete",
@@ -192,7 +184,15 @@
       "attempted": true,
       "contributionValidated": true,
       "reviewStatus": "complete",
-      "code": "PEER_REVIEW_REVISION_REQUIRED"
+      "code": null
+    },
+    {
+      "model": "free/deepseek-v4-pro-0813",
+      "status": "needs-human",
+      "attempted": true,
+      "contributionValidated": true,
+      "reviewStatus": "complete",
+      "code": null
     },
     {
       "model": "free/claude-opus-4.6",
@@ -206,8 +206,8 @@
   "summary": {
     "selectedCount": 23,
     "attemptedCount": 23,
-    "validCount": 22,
-    "reviewedCount": 21
+    "validCount": 23,
+    "reviewedCount": 23
   },
   "scope": "Selected subscription model results only; paid and image evidence remains in the separately dated full-roster journal. No field accuracy or production approval."
 }
