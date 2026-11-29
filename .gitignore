@@ -2,6 +2,7 @@
 leads-data/
 tools/leads/leads.config.json
 .claude/*
+!.claude/settings.json
 !.claude/skills/
 leads-pilot.log
 leads-data-inv/
