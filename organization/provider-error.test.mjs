@@ -78,3 +78,34 @@ test('usage or cost_tokens in an error body is billing evidence and survives san
     assert.equal(Object.hasOwn(await readProviderErrorDetails(response),'billingEvidence'),false);
   for(const value of [false,'true',1,null])assert.equal(Object.hasOwn(sanitizeProviderErrorDetails({httpStatus:503,billingEvidence:value}),'billingEvidence'),false);
 });
+test('usage anywhere in a readable error body is billing evidence: nested, in an array or in a non-JSON event stream',async()=>{
+  const bodies=[
+    JSON.stringify({error:{message:'upstream closed the connection'},response:{id:'r1',usage:{cost_tokens:1506}}}),
+    JSON.stringify({error:{message:'late failure',metadata:{raw:{cost_tokens:1506}}}}),
+    JSON.stringify([{error:'bad gateway',usage:{cost_tokens:1506}}]),
+    JSON.stringify({choices:[{finish_reason:'error'}],data:[{usage:{prompt_tokens:9000,cost_tokens:4500}}]}),
+    'data: {"error":"bad gateway","usage":{"cost_tokens":1506}}\n\ndata: [DONE]\n\n',
+    'upstream failed after billing; cost_tokens=1506',
+  ];
+  for(const body of bodies)for(const status of [502,503,504]){
+    const details=await readProviderErrorDetails(new Response(body,{status}));
+    assert.equal(details.billingEvidence,true,body);
+    const verdict=classifyGatewayFailure({code:'UPSTREAM_HTTP',status,errorDetails:details},{elapsedMs:900});
+    assert.deepEqual([verdict.rejected,verdict.retryable,verdict.waitMs],[false,false,null],'a body that names usage is never a clean gateway rejection: '+body);
+  }
+  // words in a message are not a usage field, and an ordinary gateway page is still a clean rejection
+  for(const body of [JSON.stringify({error:{message:'Service unavailable because of high usage; cost_tokens were not charged'}}),'Bad Gateway','upstream connect error or disconnect/reset before headers']){
+    const details=await readProviderErrorDetails(new Response(body,{status:503}));
+    assert.equal(Object.hasOwn(details,'billingEvidence'),false,body);
+    assert.equal(classifyGatewayFailure({code:'UPSTREAM_HTTP',status:503,errorDetails:details},{elapsedMs:900}).retryable,true);
+  }
+});
+test('a Retry-After header that cannot be read is not treated as no Retry-After: the rejection is recorded but never retried',async()=>{
+  for(const header of ['soon','1 minute','60s']){
+    const details=await readProviderErrorDetails(new Response('Bad Gateway',{status:502,headers:{'retry-after':header}}));
+    assert.equal(details.retryAfter,header);assert.equal(Object.hasOwn(details,'retryAfterMs'),false);
+    assert.deepEqual(classifyGatewayFailure({code:'UPSTREAM_HTTP',status:502,retryAfterMs:null,errorDetails:details},{elapsedMs:900}),{rejected:true,retryable:false,waitMs:null,status:502,retryAfterMs:null},header);
+  }
+  const numeric=await readProviderErrorDetails(new Response('Bad Gateway',{status:502,headers:{'retry-after':'60'}}));
+  assert.deepEqual(classifyGatewayFailure({code:'UPSTREAM_HTTP',status:502,retryAfterMs:60000,errorDetails:numeric},{elapsedMs:900}),{rejected:true,retryable:true,waitMs:60000,status:502,retryAfterMs:60000});
+});

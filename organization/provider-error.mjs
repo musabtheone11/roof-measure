@@ -1,5 +1,17 @@
 const MAX_READ_BYTES=8192,MAX_STORED_BYTES=2048,MAX_RETRY_MS=30*86400000;
 const BODY_STATES=new Set(['parsed','empty','not-json','oversized','unavailable']);
+// Billing evidence is a usage or cost_tokens field anywhere in a readable error body: at any depth of a JSON value, or
+// written as a field in text that is not JSON (an event stream, a log line). Words inside a message are not a field.
+const BILLING_FIELD=/["']?\b(?:usage|cost_tokens)\b["']?\s*[:=]/i;
+function namesBilling(value) {
+  const pending=[value];
+  while(pending.length) {
+    const item=pending.pop();if(!item||typeof item!=='object')continue;
+    if(!Array.isArray(item)&&(Object.hasOwn(item,'usage')||Object.hasOwn(item,'cost_tokens')))return true;
+    for(const child of Object.values(item))pending.push(child);
+  }
+  return false;
+}
 
 function safeText(value,maxBytes,apiKey) {
   if(typeof value!=='string')return null;
@@ -56,17 +68,18 @@ export async function readProviderErrorDetails(response,{apiKey,signal,now=Date.
       chunks.push(value);
     }
     if(details.bodyStatus==='empty'&&size) {
+      const text=Buffer.concat(chunks).toString('utf8');
       try {
-        const parsed=JSON.parse(Buffer.concat(chunks).toString('utf8'));
+        const parsed=JSON.parse(text);
+        if(namesBilling(parsed))details.billingEvidence=true;
         if(!parsed||typeof parsed!=='object'||Array.isArray(parsed))details.bodyStatus='not-json';
         else {
           const error=parsed.error&&typeof parsed.error==='object'&&!Array.isArray(parsed.error)?parsed.error:parsed;
           for(const key of ['code','type','param','message'])details[key]=error[key];
           details.requestId=details.requestId||parsed.request_id||error.request_id;
-          if([parsed,error].some(body=>Object.hasOwn(body,'usage')||Object.hasOwn(body,'cost_tokens')))details.billingEvidence=true;
           details.bodyStatus='parsed';
         }
-      }catch{details.bodyStatus='not-json';}
+      }catch{details.bodyStatus='not-json';if(BILLING_FIELD.test(text))details.billingEvidence=true;}
     }
   }catch{details.bodyStatus='unavailable';}
   finally{signal?.removeEventListener('abort',cancel);reader.releaseLock();}
@@ -85,7 +98,8 @@ export function classifyGatewayFailure(error,{elapsedMs}={}) {
     details.httpStatus!==error.status||!['parsed','not-json','empty'].includes(details.bodyStatus)||details.billingEvidence===true||
     !Number.isFinite(elapsedMs)||elapsedMs<0||elapsedMs>GATEWAY_RETRY.fastMs)return {...NOT_REJECTED};
   const stated=[error.retryAfterMs,details.retryAfterMs].find(value=>value!==undefined&&value!==null);
-  if(stated!==undefined&&(!Number.isFinite(stated)||stated<0))return {rejected:true,retryable:false,waitMs:null,status:error.status,retryAfterMs:null};
+  // A Retry-After header that was sent but could not be read as a delay is not "no delay named": it cannot be honoured.
+  if(stated===undefined?typeof details.retryAfter==='string':!Number.isFinite(stated)||stated<0)return {rejected:true,retryable:false,waitMs:null,status:error.status,retryAfterMs:null};
   const retryAfterMs=stated??null,retryable=retryAfterMs===null||retryAfterMs<=GATEWAY_RETRY.maxWaitMs;
   return {rejected:true,retryable,waitMs:retryable?Math.max(retryAfterMs??0,GATEWAY_RETRY.defaultWaitMs):null,status:error.status,retryAfterMs};
 }
