@@ -80,6 +80,7 @@ def case_row(case, ans, res, ref='measurement'):
         m = ans.get('measurement'); refA = m and m.get('mainSqft')
     else:
         m = None; a = ans.get('adjusterWhole'); refA = a and a.get('sketchSqft')
+        row['reviewed'] = bool(a) and a.get('reviewStatus') in ('hand-transcribed', 'reader-read', 'script-read + spot-checked')
     if not refA: row['state'] = 'no-reference'; return row
     row['refSqft'] = refA
     if res is None: row['state'] = 'not-run'; return row
