@@ -55,7 +55,15 @@ export async function readChatStream(response,{signal,requestedModel}={}){
     if(!Array.isArray(chunk.choices)||chunk.choices.length>1)fail('STREAM_INVALID_EVENT','Streaming chat choices are missing or ambiguous');
     if(!chunk.choices.length)return;
     const choice=chunk.choices[0];
-    if(!choice||typeof choice!=='object'||(choice.index!==undefined&&choice.index!==0)||finish!==null)fail('STREAM_INVALID_CHOICE','Streaming chat choice is invalid or follows its finish');
+    if(!choice||typeof choice!=='object'||(choice.index!==undefined&&choice.index!==0))fail('STREAM_INVALID_CHOICE','Streaming chat choice is invalid or follows its finish');
+    if(finish!==null){
+      // The gateway may repeat an empty choice after the finish chunk (seen on long free-route replies, 2026-11-30). It carries
+      // nothing, so it is ignored; any content, role, tool call or a different finish reason after the finish is still refused.
+      const d=choice.delta,emptyDelta=d==null||(typeof d==='object'&&!Array.isArray(d)&&Object.keys(d).every((k)=>d[k]==null||(k==='content'&&d[k]==='')));
+      const sameFinish=choice.finish_reason==null||choice.finish_reason===finish;
+      if(!emptyDelta||!sameFinish||choice.message!==undefined)fail('STREAM_INVALID_CHOICE','Streaming chat choice is invalid or follows its finish');
+      return;
+    }
     const delta=choice.delta==null&&validFinish(choice.finish_reason)?{}:choice.delta;
     if(!delta||typeof delta!=='object'||Array.isArray(delta)||choice.message!==undefined)fail('STREAM_UNSUPPORTED_DELTA','Streaming chat delta format is unsupported');
     if((delta.role!==undefined&&delta.role!=='assistant')||delta.function_call!=null||(Array.isArray(delta.tool_calls)?delta.tool_calls.length>0:delta.tool_calls!=null)||delta.refusal)

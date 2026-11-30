@@ -76,3 +76,13 @@ test('compatibility frames cannot invent text, finish or tools and do not admit 
   for(const terminal of [{index:0,delta:null,finish_reason:null},{index:0,finish_reason:''},{index:0,message:{content:'invented'},finish_reason:'stop'}])
     await assert.rejects(readChatStream(response(event(chunk({content:'x'}))+event({model,choices:[terminal]})),{requestedModel:model}),{code:'STREAM_UNSUPPORTED_DELTA'});
 });
+
+test('an empty choice repeated after the finish is ignored; content after the finish is still refused',async()=>{
+  const fin=event(chunk({content:'{"ok":true}'},{choices:[{index:0,delta:{content:'{"ok":true}'},finish_reason:'stop'}]}));
+  for(const tail of [{choices:[{index:0,delta:{},finish_reason:null}]},{choices:[{index:0,delta:{},finish_reason:'stop'}]},{choices:[{index:0,delta:{content:''},finish_reason:null}]}]){
+    const r=await readChatStream(response(fin+event(chunk({},tail))+'data: [DONE]\n\n'),{requestedModel:model});
+    assert.equal(r.choices[0].message.content,'{"ok":true}');assert.equal(r.choices[0].finish_reason,'stop');
+  }
+  for(const [tail,code] of [[{choices:[{index:0,delta:{content:'more'},finish_reason:null}]},'STREAM_INVALID_CHOICE'],[{choices:[{index:0,delta:{},finish_reason:'length'}]},'STREAM_INVALID_CHOICE'],[{choices:[{index:0,delta:{role:'assistant'}}]},'STREAM_INVALID_CHOICE']])
+    await assert.rejects(readChatStream(response(fin+event(chunk({},tail))+'data: [DONE]\n\n'),{requestedModel:model}),(e)=>e.code===code);
+});
