@@ -3,22 +3,22 @@
   "repository": "musabtheone11/roof-measure",
   "workflow": "roof-cloud.yml",
   "executionProfile": "allowance-work",
-  "generatedAt": "2026-11-29T18:57:59.005Z",
-  "sourceRevision": "24e9cb1cc488e9c2bb1573b2cc19ff8506cc30de",
+  "generatedAt": "2026-11-30T01:20:34.925Z",
+  "sourceRevision": "0d0966cae5e43578e75a1d872827bc115eddc531",
   "run": {
-    "id": "46297851591",
+    "id": "46333989449",
     "attempt": 1,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46297851591",
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46333989449",
     "pipelineResult": "success",
-    "startedAt": "2026-11-29T18:54:24.000Z"
+    "startedAt": "2026-11-30T01:17:26.000Z"
   },
   "reportArtifact": {
-    "name": "roof-cloud-reports-46297851591-1",
+    "name": "roof-cloud-reports-46333989449-1",
     "available": true,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46297851591#artifacts"
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46333989449#artifacts"
   },
   "summary": {
-    "uniqueModels": 4,
+    "uniqueModels": 3,
     "workItems": 2,
     "authorTasks": 2,
     "reviewTasks": 2,
@@ -36,17 +36,12 @@
       "validatedTaskCount": 1
     },
     {
-      "model": "free/deepseek-v4.1-flash",
-      "taskCount": 1,
-      "validatedTaskCount": 0
-    },
-    {
       "model": "free/deepseek-v4-pro-0813",
-      "taskCount": 1,
+      "taskCount": 2,
       "validatedTaskCount": 1
     },
     {
-      "model": "free/gemini-3.1-pro",
+      "model": "free/claude-opus-4.6",
       "taskCount": 1,
       "validatedTaskCount": 0
     }
