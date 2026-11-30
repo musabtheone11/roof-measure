@@ -7,65 +7,41 @@
  * Every quantity comes from the measurements or from a count entered in the panel; nothing is added that is not on the
  * roof. The scope is the full code-compliant replacement (the items carriers pay on supplements: starter on eaves and
  * rakes, re-nail, sealed deck seam tape, sealant along the drip edge, mastic at penetrations, steep / high charges...).
- * Unit prices are the Jacksonville price list values from the estimates in the claim files; edit them under Prices.
+ * Unit prices come from xactimate-prices.js (the Xactimate estimates on file, per price list); edit them under Prices.
  * Uses globals from app.js / report.js: state, computeTotals, esc, fmt, $, toast, download, fileBase, company,
  * roofrDiagram, permit.
  */
 
 // ------------------------------------------------------------------ price list
-// [description, unit, unit price, material cost per unit (taxable part), recap category]
-// Prices: FLJA8X_SEP26 unless marked; the material part is the tax per unit seen on the estimates / 7%.
-const XM_PRICE_LIST = 'FLJA8X_SEP26';
-const XM_DEFAULT_PRICES = {
-  rem_lam:      ['Remove Laminated - comp. shingle rfg. - w/ felt', 'SQ', 80.86, 0, 'GENERAL DEMOLITION'],
-  tear_lam:     ['Tear off, haul and dispose of comp. shingles - Laminated', 'SQ', 80.86, 0, 'GENERAL DEMOLITION'],
-  rem_3tab:     ['Remove 3 tab - 25 yr. - composition shingle roofing - incl. felt', 'SQ', 78.49, 0, 'GENERAL DEMOLITION'],
-  rem_layer:    ['Remove Laminated - comp. shingle rfg. - w/out felt', 'SQ', 80.74, 0, 'GENERAL DEMOLITION'],            // AUG26; second layer
-  lam:          ['Laminated - comp. shingle rfg. - w/out felt', 'SQ', 293.88, 128.77, 'ROOFING'],
-  tab3:         ['3 tab - 25 yr. - comp. shingle roofing - w/out felt', 'SQ', 266.31, 127.52, 'ROOFING'],
-  felt30:       ['Roofing felt - 30 lb.', 'SQ', 49.17, 17.96, 'ROOFING'],
-  synth:        ['Roofing felt - synthetic underlayment', 'SQ', 52.04, 16.82, 'ROOFING'],
-  renail:       ['Re-nailing of roof sheathing - complete re-nail', 'SF', 0.30, 0.01, 'ROOFING'],
-  tape:         ['Water barrier joint taping - Mod. bitumen - 4" seam tape', 'SF', 0.37, 0.11, 'ROOFING'],
-  membrane:     ['Water barrier membrane - Mod. bitumen - entire surface', 'SF', 0.99, 0.54, 'ROOFING'],
-  drip:         ['Drip edge', 'LF', 3.34, 1.39, 'ROOFING'],
-  rr_drip:      ['R&R Drip edge', 'LF', 3.81, 1.11, 'ROOFING'],
-  starter:      ['Asphalt starter - universal starter course', 'LF', 2.11, 0.63, 'ROOFING'],
-  sealant:      ['Apply roofing sealant/cement - per LF', 'LF', 0.85, 0.34, 'ROOFING'],
-  valley:       ['Valley metal', 'LF', 7.06, 2.71, 'ROOFING'],
-  rr_valley:    ['R&R Valley metal', 'LF', 7.91, 2.71, 'ROOFING'],
-  iws:          ['Ice & water barrier', 'SF', 2.06, 0.64, 'ROOFING'],                                                 // AUG26
-  step:         ['Step flashing', 'LF', 12.56, 2.41, 'ROOFING'],
-  wallflash:    ['R&R Aluminum sidewall/endwall flashing - color finish', 'LF', 10.23, 5.04, 'ROOFING'],             // JUN26
-  chim_small:   ['R&R Chimney flashing - small (24" x 24")', 'EA', 422.17, 70.29, 'ROOFING'],                         // AUG26
-  chim_avg:     ['R&R Chimney flashing - average (32" x 36")', 'EA', 539.31, 123.71, 'ROOFING'],                      // AUG26
-  pipe_lead:    ['Flashing - pipe jack - lead', 'EA', 93.94, 56.96, 'ROOFING'],
-  rr_pipe_lead: ['R&R Flashing - pipe jack - lead', 'EA', 104.11, 56.96, 'ROOFING'],                                  // AUG26
-  pipe:         ['Flashing - pipe jack', 'EA', 61.08, 21.76, 'ROOFING'],
-  exhaust4:     ['R&R Exhaust cap - through roof - up to 4"', 'EA', 118.03, 34.14, 'ROOFING'],
-  exhaust8:     ['R&R Exhaust cap - through roof - 6" to 8"', 'EA', 131.62, 57.29, 'ROOFING'],                        // AUG26
-  turtle:       ['Roof vent - turtle type - Metal', 'EA', 85.16, 30.79, 'ROOFING'],                                   // AUG26
-  offridge4:    ['R&R Roof vent - off ridge type - 4\'', 'EA', 174.80, 54.93, 'ROOFING'],
-  offridge6:    ['R&R Roof vent - off ridge type - 6\'', 'EA', 241.94, 67.93, 'ROOFING'],
-  ridgevent:    ['R&R Continuous ridge vent - shingle-over style', 'LF', 12.59, 4.91, 'ROOFING'],                     // AUG26
-  ridgecap:     ['Hip / Ridge cap - Standard profile - composition shingles', 'LF', 6.75, 3.21, 'ROOFING'],
-  ridgecap3:    ['Hip / Ridge cap - cut from 3 tab - composition shingles', 'LF', 5.38, 1.42, 'ROOFING'],
-  rain:         ['Flashing - rain diverter', 'EA', 52.99, 15.21, 'ROOFING'],                                          // AUG26
-  steep79_rem:  ['Remove Additional charge for steep roof - 7/12 to 9/12 slope', 'SQ', 18.55, 0, 'GENERAL DEMOLITION'],   // AUG26
-  steep79:      ['Additional charge for steep roof - 7/12 to 9/12 slope', 'SQ', 49.34, 0, 'ROOFING'],                 // AUG26
-  steep1012_rem:['Remove Additional charge for steep roof - 10/12 - 12/12 slope', 'SQ', 31.13, 0, 'GENERAL DEMOLITION'],
-  steep1012:    ['Additional charge for steep roof - 10/12 - 12/12 slope', 'SQ', 79.26, 0, 'ROOFING'],
-  steep12_rem:  ['Remove Additional charge for steep roof greater than 12/12 slope', 'SQ', null, 0, 'GENERAL DEMOLITION'], // not in the claim files: enter it
-  steep12:      ['Additional charge for steep roof greater than 12/12 slope', 'SQ', null, 0, 'ROOFING'],           // not in the claim files: enter it
-  high_rem:     ['Remove Additional charge for high roof (2 stories or greater)', 'SQ', 7.64, 0, 'GENERAL DEMOLITION'],  // JUL26
-  high:         ['Additional charge for high roof (2 stories or greater)', 'SQ', 25.20, 0, 'ROOFING'],                // JUL26
-  mastic:       ['Apply mastic around vent pipes to repair leakage', 'EA', 33.61, 1.07, 'ROOFING'],
-  satellite:    ['Digital satellite system - Detach & reset', 'EA', 56.48, 0, 'ELECTRICAL - SPECIAL SYSTEMS'],
-  gutter:       ['Gutter / downspout - Detach & reset', 'LF', 4.30, 0, 'SOFFIT, FASCIA, & GUTTER'],                   // JUL26
-  haul:         ['Haul debris - per pickup truck load - including dump fees', 'EA', 195.18, 0, 'GENERAL DEMOLITION'],
-  dumpster:     ['Dumpster load - Approx. 30 yards, 5-7 tons of debris', 'EA', 884.95, 0, 'GENERAL DEMOLITION'],
-  permit:       ['Taxes, insurance, permits & fees (Bid Item)', 'EA', 350.00, 0, 'PERMITS AND FEES'],
-};
+// Unit prices come from xactimate-prices.js, generated by tools/prices/refresh.mjs from the Xactimate estimates on file
+// (adjusters' and the company's own): XM_PRICE_ITEMS key -> [description, unit, recap category], and XM_PRICE_LISTS
+// price list -> items: key -> [unit price, material (taxable) part per unit, estimates printing it, estimates with the item].
+// The estimate prices from the list picked in the panel (default: the latest month with good coverage). An item missing
+// from that list takes the nearest earlier month of the same region (else the nearest later one), and its line says so.
+// XM_DEFAULT_PRICES keeps its old shape: [description, unit, unit price, material per unit, recap category].
+const XM_PRICE_LIST = typeof XM_PRICE_LIST_DEFAULT !== 'undefined' && XM_PRICE_LIST_DEFAULT ? XM_PRICE_LIST_DEFAULT : 'FLJA8X_SEP26';
+const XM_LIST_MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+function xmListKey(code) {   // FLJA8X_02MAY26 -> { region: 'FLJA8X', order: 260402 }
+  const m = /^([A-Z0-9]{6})_(\d{2})?([A-Z]{3})(\d{2})$/.exec(String(code || '').trim().toUpperCase());
+  const mo = m ? XM_LIST_MONTHS.indexOf(m[3]) : -1;
+  return mo < 0 ? null : { region: m[1], order: +m[4] * 10000 + mo * 100 + (+m[2] || 0) };
+}
+function xmListPrice(k, code) {
+  const lists = typeof XM_PRICE_LISTS !== 'undefined' ? XM_PRICE_LISTS : {};
+  const seed = typeof XM_PRICE_SEED !== 'undefined' ? XM_PRICE_SEED[k] : null;
+  const want = String(code || XM_PRICE_LIST).trim().toUpperCase();
+  const row = (it, from, fallback) => ({ price: it[0], mat: it[1] != null ? it[1] : seed ? seed[1] : 0, from, fallback });
+  if (lists[want] && lists[want].items[k]) return row(lists[want].items[k], want, false);
+  const me = xmListKey(want) || xmListKey(XM_PRICE_LIST);
+  const has = Object.keys(lists).map((c) => ({ c, o: xmListKey(c) })).filter((x) => x.o && me && x.o.region === me.region && lists[x.c].items[k]);
+  const pick = has.filter((x) => x.o.order < me.order).sort((a, b) => b.o.order - a.o.order)[0] || has.filter((x) => x.o.order > me.order).sort((a, b) => a.o.order - b.o.order)[0];
+  if (pick) return row(lists[pick.c].items[k], pick.c, true);
+  if (seed && seed[0] != null) return { price: seed[0], mat: seed[1], from: seed[2] + ' (hand-typed, no estimate on file)', fallback: true };
+  return { price: null, mat: 0, from: null, fallback: false };
+}
+const XM_DEFAULT_PRICES = Object.fromEntries(Object.entries(typeof XM_PRICE_ITEMS !== 'undefined' ? XM_PRICE_ITEMS : {}).map(([k, [desc, unit, cat]]) => {
+  const p = xmListPrice(k, XM_PRICE_LIST); return [k, [desc, unit, p.price, p.mat, cat]];
+}));
 
 // item notes in the wording Diversity uses on its supplements (shown under the line, like Xactimate line item notes)
 const XM_NOTES = {
@@ -94,7 +70,11 @@ const XM_DEFAULTS = {
 };
 const xm = Object.assign({}, XM_DEFAULTS, JSON.parse(localStorage.getItem('rm.xm') || '{}'));
 const xmSave = () => { const s = Object.assign({}, xm); for (const k of ['insured', 'phone', 'email', 'claim', 'policy', 'dateOfLoss', 'dateInspected', 'deductible', 'estName']) delete s[k]; localStorage.setItem('rm.xm', JSON.stringify(s)); };
-const xmPrice = (k) => { const d = XM_DEFAULT_PRICES[k]; const o = xm.prices[k]; return { desc: d[0], unit: d[1], price: o && o.price != null ? +o.price : d[2], mat: o && o.mat != null ? +o.mat : d[3], cat: d[4] }; };
+// price of item k on the chosen list; `from` names the other list a price was taken from (null when on the chosen list or typed in)
+const xmPrice = (k) => {
+  const d = XM_DEFAULT_PRICES[k], o = xm.prices[k], lp = xmListPrice(k, xm.priceList), own = o && o.price != null;
+  return { desc: d[0], unit: d[1], price: own ? +o.price : lp.price, mat: o && o.mat != null ? +o.mat : lp.mat, cat: d[4], from: !own && lp.fallback ? lp.from : null };
+};
 
 // county material sales tax (state 6% + county surtax)
 const XM_COUNTY_TAX = { Duval: 7.5, Clay: 7.5, 'St. Johns': 6.5, 'St Johns': 6.5, Nassau: 7.0, Baker: 7.0, Putnam: 7.0, Flagler: 7.0 };
@@ -176,7 +156,7 @@ function xmPriced() {
     const price = l.price != null ? l.price : p.price;
     const ext = r2(l.qty * price);
     const tax = r2(l.qty * p.mat * rate);
-    return { n: ++n, key: l.key, desc: p.desc, unit: p.unit, qty: l.qty, price, ext, tax, rcv: r2(ext + tax), deprec: 0, cat: p.cat, note: xm.notes && l.note ? XM_NOTES[l.note] : '' };
+    return { n: ++n, key: l.key, desc: p.desc, unit: p.unit, qty: l.qty, price, ext, tax, rcv: r2(ext + tax), deprec: 0, cat: p.cat, note: [xm.notes && l.note ? XM_NOTES[l.note] : '', l.price == null && p.from ? `Unit price from price list ${p.from}; ${xm.priceList || XM_PRICE_LIST} has no price for this item on file.` : ''].filter(Boolean).join(' ') };
   });
   const lit = r2(items.reduce((s, i) => s + i.ext, 0));
   const tax = r2(items.reduce((s, i) => s + i.tax, 0));

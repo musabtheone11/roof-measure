@@ -81,6 +81,8 @@ jobs:
       - name: Sketch design check (plan squared to the sheet, outline on the wall directions, no text overlaps, plan fills its window)
         run: node sketch-quality-test.mjs
         working-directory: bench
+      - name: Xactimate price agent (extractor, price table, match check, the estimate's price lookup)
+        run: node --test tools/prices/prices.test.mjs
       - name: Evaluation set (tagging rules, neighbourhood split, holdout guard incl. the pinned lab packet builder, synthetic categories)
         run: |
           pin=$(grep -oE 'ref: [0-9a-f]{40}' .github/workflows/roof-cloud.yml | head -1 | cut -d' ' -f2)
