@@ -3,30 +3,30 @@
   "repository": "musabtheone11/roof-measure",
   "workflow": "roof-cloud.yml",
   "executionProfile": "allowance-work",
-  "generatedAt": "2026-11-30T07:40:40.043Z",
+  "generatedAt": "2026-11-30T13:24:27.153Z",
   "sourceRevision": "09401693c1e82c524faa4d4cf7dc7742a90db302",
   "run": {
-    "id": "46375220680",
+    "id": "46427624585",
     "attempt": 1,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46375220680",
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46427624585",
     "pipelineResult": "success",
-    "startedAt": "2026-11-30T07:38:01.000Z"
+    "startedAt": "2026-11-30T13:21:47.000Z"
   },
   "reportArtifact": {
-    "name": "roof-cloud-reports-46375220680-1",
+    "name": "roof-cloud-reports-46427624585-1",
     "available": true,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46375220680#artifacts"
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46427624585#artifacts"
   },
   "summary": {
-    "uniqueModels": 3,
+    "uniqueModels": 2,
     "workItems": 2,
     "authorTasks": 2,
-    "reviewTasks": 1,
-    "dispatchedTasks": 3,
-    "validatedTasks": 2,
-    "independentlyReviewed": 1,
+    "reviewTasks": 0,
+    "dispatchedTasks": 2,
+    "validatedTasks": 0,
+    "independentlyReviewed": 0,
     "awaitingIndependentReview": 0,
-    "failed": 1,
+    "failed": 2,
     "completedFixes": 0
   },
   "models": [
@@ -38,27 +38,22 @@
     {
       "model": "free/deepseek-v4-pro-0813",
       "taskCount": 1,
-      "validatedTaskCount": 1
-    },
-    {
-      "model": "free/gemini-3.1-pro",
-      "taskCount": 1,
-      "validatedTaskCount": 1
+      "validatedTaskCount": 0
     }
   ],
   "cases": [
     {
-      "caseId": "case-8b1fab96277ea8ed2790a92c",
+      "caseId": "case-37507b40f2e932db60250d00",
       "category": "spurious-roof-segment",
       "sourceKind": "synthetic",
-      "fixtureId": "roof-000-2",
+      "fixtureId": "roof-000-0",
       "seed": null,
-      "rasterSha256": "64711ac38acf38695fb2110ee73dfc4eb7a11a12ee9aff425ee81fd4399b7b58",
+      "rasterSha256": "714c82bad14bd8121091c05ef46e4757dd7d168c4f19b72eb83f3b8b40a66c88",
       "region": [
-        48,
-        48,
-        213,
-        253
+        137,
+        46,
+        173,
+        268
       ],
       "authorModel": "free/qwen-3.8-max",
       "reviewerModel": null,
@@ -67,7 +62,7 @@
       "reviewerVerdict": null,
       "disagreementFields": [],
       "run": {
-        "runId": "46375220680",
+        "runId": "46427624585",
         "attempt": 1,
         "workflow": "roof-cloud.yml",
         "sourceRevision": "09401693c1e82c524faa4d4cf7dc7742a90db302"
@@ -83,26 +78,26 @@
       "humanCorrections": 0
     },
     {
-      "caseId": "case-b9e9df31840cddb67eca1ce8",
+      "caseId": "case-cb4ecebca7ece52c00c10f93",
       "category": "facet-topology",
       "sourceKind": "synthetic",
-      "fixtureId": "roof-000-2",
+      "fixtureId": "roof-000-0",
       "seed": null,
-      "rasterSha256": "64711ac38acf38695fb2110ee73dfc4eb7a11a12ee9aff425ee81fd4399b7b58",
+      "rasterSha256": "714c82bad14bd8121091c05ef46e4757dd7d168c4f19b72eb83f3b8b40a66c88",
       "region": [
-        48,
         47,
-        212,
-        253
+        46,
+        173,
+        274
       ],
       "authorModel": "free/deepseek-v4-pro-0813",
-      "reviewerModel": "free/gemini-3.1-pro",
-      "promptVersion": "organization-v3-bounded-stream",
-      "renderedPromptSha256": "65b50d151da565cee33e921a8be14800e38028d50934e58d542e3762c6d11857",
-      "reviewerVerdict": "needs-human",
+      "reviewerModel": null,
+      "promptVersion": null,
+      "renderedPromptSha256": null,
+      "reviewerVerdict": null,
       "disagreementFields": [],
       "run": {
-        "runId": "46375220680",
+        "runId": "46427624585",
         "attempt": 1,
         "workflow": "roof-cloud.yml",
         "sourceRevision": "09401693c1e82c524faa4d4cf7dc7742a90db302"
@@ -111,10 +106,10 @@
         "settledUsd": 0,
         "reservedUsd": 0,
         "unknownUsd": 0,
-        "unknownRequests": 0,
-        "requests": 2
+        "unknownRequests": 1,
+        "requests": 1
       },
-      "outcome": "needs-human",
+      "outcome": "rejected",
       "humanCorrections": 0
     }
   ],
