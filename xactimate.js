@@ -113,12 +113,10 @@ const third = (sq) => Math.ceil(sq * 3 - 1e-6) / 3;                 // shingles 
 function xmScope() {
   const t = computeTotals();
   const bt = t.byType;
-  const reportStatus = typeof reviewReportStatus === 'function' ? reviewReportStatus() : { status: t.complete ? 'COMPLETE' : 'REVIEW REQUIRED', reasons: [] };
-  const draft = reportStatus.status !== 'COMPLETE';
-  const areaSupported = t.complete && !(t.hiddenZones && t.hiddenZones.length) && t.areaByStatus.unresolved < 0.5;
-  const lineSupported = (k) => !!bt[k] && bt[k].unresolved < 0.01;
-  const L = (k) => lineSupported(k) ? bt[k].true : 0;
-  const area = areaSupported ? t.pitched : 0;
+  // every line is priced from the measured quantities whatever the roof report's review status (owner's decision,
+  // Nov 2026): the estimate always comes out in full; the roof report keeps its own REVIEW REQUIRED status
+  const L = (k) => (bt[k] ? bt[k].true : 0);
+  const area = t.pitched;                                           // shingle area (flat sections are not shingled)
   const SQ = area / 100;
   const eaves = L('eave'), rakes = L('rake'), per = eaves + rakes, valleys = L('valley'), hips = L('hip'), ridges = L('ridge');
   const waste = xm.waste !== '' && xm.waste != null && isFinite(+xm.waste) ? +xm.waste : (t.recWaste != null ? t.recWaste : 10);
@@ -128,9 +126,7 @@ function xmScope() {
   const s79 = sqAt(7, 9.49), s1012 = sqAt(9.5, 12.49), s12 = sqAt(12.5, 99);
   const twoStorySQ = t.twoStory / 100, twoLayerSQ = t.twoLayer / 100;
   const pen = (+xm.pipeLead || 0) + (+xm.pipe || 0) + (+xm.exhaust4 || 0) + (+xm.exhaust8 || 0) + (+xm.turtle || 0) + (+xm.offridge4 || 0) + (+xm.offridge6 || 0);
-  const lines = [], withheld = [];
-  if (!areaSupported) withheld.push({ quantity: 'roof area and pitch-derived quantities', reason: 'The roof area, pitch, or roof scope still requires review.' });
-  for (const k of ['eave', 'rake', 'valley', 'hip', 'ridge', 'step', 'wall']) if (!lineSupported(k)) withheld.push({ quantity: k + ' length', reason: 'One or more ' + k + ' measurements are unresolved.' });
+  const lines = [];
   const add = (key, qty, extra = {}) => { if (qty > 0.004) lines.push(Object.assign({ key, qty: r2(qty) }, extra)); };
 
   add(xm.removal === 'tear' ? 'tear_lam' : xm.shingle === 'tab3' ? 'rem_3tab' : 'rem_lam', SQ);
@@ -166,12 +162,12 @@ function xmScope() {
   if (xm.permit) add('permit', 1, { note: 'permit', price: +xm.permitAmt || 0 });
 
   const meas = { area: t.sloped, SQ: t.sloped / 100, per, ridges, hips, valleys, eaves, rakes, step: L('step'), wall: L('wall'), waste, installSQ, flat: t.flat };
-  return { lines, meas, t, draft, reportStatus, withheld, areaSupported, lineSupported };
+  return { lines, meas, t };
 }
 
 // ------------------------------------------------------------------ pricing
 function xmPriced() {
-  const { lines, meas, t, draft, reportStatus, withheld, areaSupported, lineSupported } = xmScope();
+  const { lines, meas, t } = xmScope();
   const rate = xmTaxRate();
   let n = 0;
   const unpriced = [];                                              // items with no price on file are left out and listed in the panel
@@ -191,7 +187,7 @@ function xmPriced() {
   const rcv = r2(lit + tax + overhead + profit);
   const deprec = 0, acv = rcv;
   const deductible = +String(xm.deductible || '').replace(/[^\d.]/g, '') || 0;
-  return { items, lit, tax, rate, overhead, profit, rcv, deprec, acv, deductible, net: r2(acv - deductible), meas, t, draft, reportStatus, withheld, areaSupported, lineSupported };
+  return { items, lit, tax, rate, overhead, profit, rcv, deprec, acv, deductible, net: r2(acv - deductible), meas, t };
 }
 
 // ------------------------------------------------------------------ formatting
@@ -212,6 +208,13 @@ function xmAddrLines() {
   const a = (state.address || '').replace(/,\s*(USA|United States)$/i, '');
   const i = a.indexOf(','); if (i < 0) return [a, ''];
   return [a.slice(0, i).trim(), a.slice(i + 1).trim().replace(/,\s*FL\b/, ' , FL')];
+}
+
+// the one line on the summary page that names the roof report the quantities came from: the job name (else the
+// address line) and the date, as the roof report's own header prints them
+function xmSourceLine() {
+  const job = (state.jobName || '').trim() || xmAddrLines()[0] || 'this roof';
+  return `Quantities from the Roof Measure roof report: ${job}, ${new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })}.`;
 }
 
 // ------------------------------------------------------------------ CSS (Xactimate print look: Times, black rules)
@@ -255,6 +258,7 @@ const XM_CSS = `
 .xm .sum tr.dbl td.v { border-bottom: 3px double #000; }
 .xm h3 { text-align: center; font-size: 12pt; margin: .1in 0 .12in; }
 .xm .sig { margin: .55in 0 0 3.0in; width: 2.3in; border-top: 1px solid #000; padding-top: 2px; }
+.xm .src { margin: .3in auto 0; width: 6.9in; font-size: 9pt; }
 .xm .recap { width: 100%; } .xm .recap td, .xm .recap th { padding: 3px 4px; text-align: right; } .xm .recap td:first-child, .xm .recap th:first-child { text-align: left; }
 .xm .recap th { border-bottom: 1px solid #000; } .xm .recap tr.t td { font-weight: bold; border-top: 3px double #000; }
 .xm .sketch { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; }
@@ -266,7 +270,7 @@ function xmHead() {
   const logo = localStorage.getItem('rm.logo');
   return `<div class="hd">${logo ? `<img src="${logo}" alt="">` : ''}<div class="co">${esc((company.name || '').toUpperCase())}</div></div>`;
 }
-function xmPage(inner, ctx) { ctx.n++; return `<section class="xm-page">${ctx.draft ? '<div style="border:2px solid #9b1c1c;color:#9b1c1c;text-align:center;font:bold 13pt Arial;padding:5px;margin-bottom:8px">DRAFT — REVIEW REQUIRED</div>' : ''}${xmHead()}${inner}<div class="ft"><span>${esc(ctx.name)}</span><span>${ctx.date}</span><span>Page: ${ctx.n}</span></div></section>`; }
+function xmPage(inner, ctx) { ctx.n++; return `<section class="xm-page">${xmHead()}${inner}<div class="ft"><span>${esc(ctx.name)}</span><span>${ctx.date}</span><span>Page: ${ctx.n}</span></div></section>`; }
 
 function xmHeaderPage(E, ctx) {
   const [a1, a2] = xmAddrLines();
@@ -338,13 +342,12 @@ function xmSummaryPage(E, ctx) {
   const rows = [['Line Item Total', money(E.lit)], ['Material Sales Tax', money(E.tax)]];
   if (xm.op) rows.push(['Overhead', money(E.overhead)], ['Profit', money(E.profit)]);
   let h = rows.map(([l, v]) => `<tr><td>${l}</td><td class="v">${v}</td></tr>`).join('');
-  h += E.draft ? `<tr class="rule b"><td>Replacement Cost Value</td><td class="v">WITHHELD — REVIEW REQUIRED</td></tr>` : `<tr class="rule b"><td>Replacement Cost Value</td><td class="v">$${money(E.rcv)}</td></tr>`;
+  h += `<tr class="rule b"><td>Replacement Cost Value</td><td class="v">$${money(E.rcv)}</td></tr>`;
   if (E.deprec) h += `<tr><td>Less Depreciation</td><td class="v">${paren(E.deprec)}</td></tr><tr class="rule b"><td>Actual Cash Value</td><td class="v">$${money(E.acv)}</td></tr>`;
   if (E.deductible) h += `<tr><td>Less Deductible</td><td class="v">${paren(E.deductible)}</td></tr>`;
-  h += E.draft ? `<tr class="rule b dbl"><td>Net Claim</td><td class="v">WITHHELD</td></tr>` : `<tr class="rule b dbl"><td>Net Claim</td><td class="v">$${money(E.net)}</td></tr>`;
-  if (E.withheld.length) h += `<tr><td colspan="2"><b>Quantities excluded from pricing:</b><br>${E.withheld.map((q) => esc(q.quantity + ': ' + q.reason)).join('<br>')}</td></tr>`;
+  h += `<tr class="rule b dbl"><td>Net Claim</td><td class="v">$${money(E.net)}</td></tr>`;
   return xmPage(`<div style="height:.35in"></div><h3>Summary for Dwelling</h3><table class="sum">${h}</table>
-    <div class="sig">${esc(company.name || '')}</div><div style="flex:1"></div>`, ctx);
+    <div class="sig">${esc(company.name || '')}</div><div class="src">${esc(xmSourceLine())}</div><div style="flex:1"></div>`, ctx);
 }
 
 function xmTaxPage(E, ctx) {
@@ -382,7 +385,7 @@ function xmRecapPages(E, ctx) {
 
 function xmBuildHTML(startPage = 0) {
   const E = xmPriced();
-  const ctx = { n: startPage, name: xmEstName(), date: dstr(new Date()), draft: E.draft };
+  const ctx = { n: startPage, name: xmEstName(), date: dstr(new Date()) };
   const html = [xmHeaderPage(E, ctx), xmSketchPage(E, ctx), xmLinePages(E, ctx), xmSummaryPage(E, ctx), xmTaxPage(E, ctx), xmRecapPages(E, ctx)].join('');
   return { html: `<style>${XM_CSS}</style><div class="xm">${html}</div>`, E };
 }
@@ -440,9 +443,8 @@ function xmRenderSummary() {
     <div class="kv"><span>Line item total</span><b>$${money(E.lit)}</b></div>
     <div class="kv"><span>Material tax (${(E.rate * 100).toFixed(1)}%)</span><b>$${money(E.tax)}</b></div>
     ${xm.op ? `<div class="kv"><span>Overhead + profit</span><b>$${money(E.overhead + E.profit)}</b></div>` : ''}
-    <div class="kv"><span>Replacement cost value</span><b>${E.draft ? 'WITHHELD — REVIEW REQUIRED' : '$' + money(E.rcv)}</b></div>
-    ${E.deductible ? `<div class="kv"><span>Net claim</span><b>${E.draft ? 'WITHHELD' : '$' + money(E.net)}</b></div>` : ''}
-    ${E.withheld.length ? `<div class="warn small">Draft only. Excluded: ${E.withheld.map((q) => esc(q.quantity)).join(', ')}.</div>` : ''}
+    <div class="kv"><span>Replacement cost value</span><b>$${money(E.rcv)}</b></div>
+    ${E.deductible ? `<div class="kv"><span>Net claim</span><b>$${money(E.net)}</b></div>` : ''}
     ${m.flat > 1 ? `<div class="muted small">Flat area (${fmt(m.flat)} sf) is not in this estimate; add it by hand.</div>` : ''}`;
 }
 function xmPriceEditor() {
