@@ -231,8 +231,8 @@ review-lab ranking cases (12 seeded defects, 3 controls). It used five `free/` m
 provider on `https://api.apinex.bond/v1`, with the lab's exact prompt and request body and the lab's pass rule as
 deterministic assertions. Calls ran one at a time with a 2.6 s pause, telemetry and sharing were off, and a local
 proxy allowed only `api.apinex.bond`. The run cost $0: the wallet did not change, the subscription token count did
-not change, and the cache scan found `cost_tokens` 0 in all 147 responses.
-- **Agreement with review-lab.** Every model matched the lab's verdict on all 14 cases other than `control-contact`.
+not change, and the cache scan found `cost_tokens` 0 in all 147 responses (153 chat requests in total).
+- **Agreement with review-lab.** With the lab prompt, every model matched the lab's verdict on all 14 cases other than `control-contact`.
   That case is the lab's false-alarm trap: models think for 60 to 75 s, the gateway often returns 502, and the verdict
   changes from run to run in both tools. promptfoo measured nothing the lab had not already measured.
 - **What it adds.** A side-by-side table of prompts × models, a self-contained HTML report, a response cache that
