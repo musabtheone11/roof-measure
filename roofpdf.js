@@ -438,7 +438,7 @@ function rpReviewItems(M) {
     const planKeys = M.lines.filter(L => ids.includes(L.e.modelId)).map(L => L.key);
     const facetKeys = M.facets.filter(F => ids.includes(F.f.modelId)).map(F => F.id);
     const lookup = [planKeys.length ? 'plan keys ' + rpCompactIds(planKeys) : '', facetKeys.length ? 'facets ' + rpCompactIds(facetKeys) : ''].filter(Boolean).join('; ');
-    const labels = { 'quantity-evidence': 'Missing or unresolved evidence', 'stale-evidence': 'Evidence needs rechecking after an edit', 'inferred-quantity': 'Evidence-backed estimate', 'unsupported-quantity': 'Unsupported quantity', 'non-roof-boundary': 'Canopy or shadow is not a roof boundary', 'evidence-unsupported': 'No visible support (' + first.quantity + ')', 'evidence-contradicted': 'Contradicted by the traced data (' + first.quantity + ')' };
+    const labels = { 'quantity-evidence': 'Missing or unresolved evidence', 'stale-evidence': 'Evidence needs rechecking after an edit', 'inferred-quantity': 'Evidence-backed estimate', 'unsupported-quantity': 'Unsupported quantity', 'non-roof-boundary': 'Canopy or shadow is not a roof boundary', 'evidence-unsupported': 'No visible support', 'evidence-contradicted': 'Contradicted by the traced data' };
     out.push({ key: first.quantity, title: (labels[first.code] || first.code) + ': ' + rpCompactIds(ids), action: 'Affected ' + (lookup || 'model items') + '. ' + first.needs.replace(/and the affected .* quantity\./, 'and each affected quantity.') });
   }
   return out;

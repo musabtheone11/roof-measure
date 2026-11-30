@@ -76,6 +76,7 @@ jobs:
           node ridge-hip-test.mjs
           node crease-object-test.mjs
           node hidden-zone-test.mjs
+          node evidence-audit-test.mjs
         working-directory: bench
       - name: Server-side AI geometry and orchestration contracts
         run: |

@@ -55,7 +55,9 @@ function reviewDrawOverlays() {
     const fr = RM.frame([z.path]); for (const sg of RM.hatch(z.path.map(fr.xy), 0.8, 45)) add(new google.maps.Polyline({ map, path: sg.map(fr.ll), clickable: false, zIndex: 6, strokeColor: '#ff3b30', strokeOpacity: .75, strokeWeight: 1 }));
   }
   // evidence auditor: an open orange ring where a claim has no visible support (a flag on the plan, not a block)
-  for (const c of reviewEvidenceClaims().flagged) if (c.location) add(new google.maps.Circle({ map, center: c.location, radius: 0.6, clickable: false, zIndex: 31, strokeColor: '#ff9500', strokeOpacity: .95, strokeWeight: 2, fillOpacity: 0 }));
+  for (const c of reviewEvidenceClaims().flagged) if (c.location) { const k = RM.scale(c.location.lat), ring = [];
+    for (let i = 0; i <= 16; i++) { const a = i * Math.PI / 8; ring.push({ lat: c.location.lat + 0.7 * Math.sin(a) / k.ky, lng: c.location.lng + 0.7 * Math.cos(a) / k.kx }); }
+    add(new google.maps.Polyline({ map, path: ring, clickable: false, zIndex: 31, strokeColor: '#ff9500', strokeOpacity: .95, strokeWeight: 2 })); }
   if (state.showRaw && state.trace.raw) for (const st of state.trace.raw) for (const f of st.facets) if (f.rawPath) add(new google.maps.Polyline({ map, path: [...f.rawPath, f.rawPath[0]], clickable: false, zIndex: 30, strokeColor: '#ff3df2', strokeWeight: 1, strokeOpacity: .95 }));
 }
 function reviewApplyFix() {

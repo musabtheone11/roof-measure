@@ -225,7 +225,7 @@ var EA = (function () {
             verdict = med <= T.transitionMaxM && dg >= T.awaySlopeMin ? 'supported' : med >= T.stepMinM ? 'contradicted' : 'unsupported'; }
           else { evs.push(ev('height-step-at-line', med, T.stepMinM, 'm', med >= T.stepMinM)); verdict = med >= T.stepMinM ? 'supported' : med < T.stepNoneM ? 'contradicted' : 'unsupported'; }
         }
-        add({ kind: 'line-type', claim: `${label}: the height change across it matches a ${type}`, subject: L.id, verdict, evidence: evs, location: loc, weight: trueFt, unit: 'ft' });
+        add({ kind: 'line-type', claim: `${L.id} is ${/^[aeiou]/.test(type) ? 'an' : 'a'} ${type}`, subject: L.id, verdict, evidence: evs, location: loc, weight: trueFt, unit: 'ft' });
       }
       // a pitch typed onto a line overrides its plane slope: it needs a source
       if (e.pitch != null) { const rec = recorded(e, 'length', job);
@@ -259,13 +259,13 @@ var EA = (function () {
     'manual-value': 'Record where the value came from (site measurement or a dated report), or let the trace fit it.',
   };
   const TITLE = { boundary: 'Edge under canopy', pitch: 'Pitch without a supporting plane', 'line-type': 'Line type without the height change', 'area-in-total': 'Area counted without being seen', 'manual-value': 'Value entered by hand without a source' };
-  const brief = (c) => c.evidence.filter((x) => !x.pass).map((x) => `${x.check} ${typeof x.value === 'number' ? +x.value.toFixed(2) : x.value}${x.unit && x.unit !== 'flag' ? ' ' + x.unit : ''}${x.limit != null ? ' (limit ' + x.limit + ')' : ''}`).join(', ');
+  const brief = (c) => c.evidence.filter((x) => !x.pass).map((x) => `${x.check.replace(/-/g, ' ')} ${typeof x.value === 'number' ? +x.value.toFixed(2) : x.value}${x.unit && x.unit !== 'flag' ? ' ' + x.unit : ''}${x.limit != null ? ' (limit ' + x.limit + ')' : ''}`).join(', ');
   // REVIEW REQUIRED reasons, in the shape RM.reportStatus and the PDF's review items already use (id + quantity group them
   // and key them to the plan). They never block an export.
   // Only shown kinds and verdicts, and only where that kind is material on this roof (roofFlags.shownFlagged).
   function reasons(result, opt) {
     const all = opt && opt.all; const rf = (result && result.roofFlags) || {};
-    return (result && result.flagged || []).filter((c) => all || (shown(c) && rf[c.kind] && rf[c.kind].shownFlagged)).map((c) => ({ code: 'evidence-' + c.verdict, id: c.subject, quantity: c.kind, text: `Evidence audit (${TITLE[c.kind]}): ${c.claim} is ${c.verdict}${brief(c) ? ' - ' + brief(c) : ''}.`, needs: NEEDS[c.kind], at: c.location, claim: c }));
+    return (result && result.flagged || []).filter((c) => all || (shown(c) && rf[c.kind] && rf[c.kind].shownFlagged)).map((c) => ({ code: 'evidence-' + c.verdict, id: c.subject, quantity: c.kind, text: `Evidence audit (${TITLE[c.kind]}): "${c.claim}" is ${c.verdict}${brief(c) ? ': ' + brief(c) : ''}.`, needs: NEEDS[c.kind], at: c.location, claim: c }));
   }
   return { VERSION, T, SHOW, audit, reasons, summarize, roofFlags, NEEDS, TITLE, isFlag: FLAG, isShown: shown };
 })();
