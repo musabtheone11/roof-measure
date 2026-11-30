@@ -223,3 +223,33 @@ neither count means the designs are production-ready or roof accuracy is proven.
 Known visual defects include low contrast, tiny text, inconsistent units,
 misspelling and an unsupported inferred-status claim. The customer report and
 measurement algorithms are unchanged by the design studio.
+
+## Evaluated tools
+
+**promptfoo: tried, not adopted (2026-11-30).** The trial ran promptfoo 0.125.1 (MIT, Node 24.22) over the 15
+review-lab ranking cases (12 seeded defects, 3 controls). It used five `free/` models through its OpenAI-compatible
+provider on `https://api.apinex.bond/v1`, with the lab's exact prompt and request body and the lab's pass rule as
+deterministic assertions. Calls ran one at a time with a 2.6 s pause, telemetry and sharing were off, and a local
+proxy allowed only `api.apinex.bond`. The run cost $0: the wallet did not change, the subscription token count did
+not change, and the cache scan found `cost_tokens` 0 in all 147 responses (153 chat requests in total).
+- **Agreement with review-lab.** With the lab prompt, every model matched the lab's verdict on all 14 cases other than `control-contact`.
+  That case is the lab's false-alarm trap: models think for 60 to 75 s, the gateway often returns 502, and the verdict
+  changes from run to run in both tools. promptfoo measured nothing the lab had not already measured.
+- **What it adds.** A side-by-side table of prompts × models, a self-contained HTML report, a response cache that
+  replayed 72 of 75 v1 answers at no cost, and reruns of failures only. Before and after one wording change
+  ("report a defect only if you can name a concrete input"), 3 of 75 cells changed and all got worse: two correct
+  controls became false alarms, and `control-contact` was not fixed. Note that the cache replays a stored answer.
+  It does not run the model again, so it hides exactly the run-to-run variance that matters on the trap case.
+- **What it costs.** 627 packages, 758 MB installed and a 344 KB lockfile, where the lab runner has no dependencies.
+  With `PROMPTFOO_DISABLE_TELEMETRY=1` it still posts a "telemetry disabled" event to `r.promptfoo.app` on every run
+  (observed and blocked once per run), so keeping it would also need a blocking proxy. Its OpenAI provider does not
+  expose the gateway's `usage.cost_tokens` or the returned model id, so the free-only cost stop needed a separate
+  guard script. A delay forces concurrency to 1, so 75 calls took 15.5 min, about 5 a minute against a 24 a minute
+  limit. 5xx answers are not retried by default.
+- If prompt A/B comparison is wanted, the smaller path is a prompt-variant argument to `review-lab.mjs` plus a
+  per-case diff of two `ranking.json` files, which takes a few dozen lines and no new dependency.
+  The trial files are in this branch's history (commits `99313a4`, `26a71e4`) if it needs to be repeated.
+
+**Langfuse and OpenTelemetry: not adopted.** Langfuse needs hosting of its own or sending prompts and outputs to a
+third party. OpenTelemetry fills no specific observability gap here: the lab already writes per-call status,
+latency, tokens and wallet accounting to its run files.
