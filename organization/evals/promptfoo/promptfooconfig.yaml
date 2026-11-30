@@ -1,0 +1,45 @@
+# promptfoo trial over the review-lab seeded-defect cases (12 seeded bugs + 3 controls), free/ APInex models only.
+# Run with ./run.sh (it sets the no-telemetry environment, the host allowlist and the wallet watchdog).
+description: review-lab seeded defects, free/ models
+sharing: false            # never upload results; run.sh also sets PROMPTFOO_DISABLE_SHARING=1
+
+prompts:
+  - id: file://review-cases.pf.mjs:v1
+    label: v1-lab
+  - id: file://review-cases.pf.mjs:v2
+    label: v2-concrete-input
+
+# Same request body as review-lab.mjs: system + user message, max_tokens 4000, no temperature (omitDefaults).
+providers:
+  - id: openai:chat:free/mimo-v2.6-pro
+    config: &apinex
+      apiBaseUrl: https://api.apinex.bond/v1
+      apiKeyEnvar: APINEX_API_KEY   # the proxy injects the real key; the value is never read or printed
+      omitDefaults: true
+      max_tokens: 4000
+      showThinking: false           # keep reasoning text out of the graded output
+      maxRetries: 1
+  - id: openai:chat:free/qwen-3.8-max
+    config: *apinex
+  - id: openai:chat:free/gemini-3.8-flash
+    config: *apinex
+  - id: openai:chat:free/claude-sonnet-4.6
+    config: *apinex
+  - id: openai:chat:free/glm-5.3
+    config: *apinex
+
+tests: file://review-cases.pf.mjs:tests
+
+defaultTest:
+  assert:
+    - type: javascript
+      value: file://review-cases.pf.mjs:contract
+      metric: contract
+    - type: javascript
+      value: file://review-cases.pf.mjs:verdict
+      metric: verdict
+
+# Sequential, with a pause after every call: at most 60000 / 2600 = 23 requests per minute even at zero latency.
+evaluateOptions:
+  maxConcurrency: 1
+  delay: 2600

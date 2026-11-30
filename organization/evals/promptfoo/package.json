@@ -1,0 +1,10 @@
+{
+  "name": "roof-review-promptfoo-trial",
+  "private": true,
+  "description": "Trial: promptfoo over the review-lab seeded-defect cases, free/ APInex models only",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "devDependencies": {
+    "promptfoo": "0.125.1"
+  }
+}
