@@ -57,9 +57,10 @@ export async function readChatStream(response,{signal,requestedModel}={}){
     const choice=chunk.choices[0];
     if(!choice||typeof choice!=='object'||(choice.index!==undefined&&choice.index!==0))fail('STREAM_INVALID_CHOICE','Streaming chat choice is invalid or follows its finish');
     if(finish!==null){
-      // The gateway may repeat an empty choice after the finish chunk (seen on long free-route replies, 2026-11-30). It carries
-      // nothing, so it is ignored; any content, role, tool call or a different finish reason after the finish is still refused.
-      const d=choice.delta,emptyDelta=d==null||(typeof d==='object'&&!Array.isArray(d)&&Object.keys(d).every((k)=>d[k]==null||(k==='content'&&d[k]==='')));
+      // The gateway repeats the finish chunk once more with the usage totals (captured on free routes, 2026-11-30):
+      // delta {content:'', role:'assistant'}, the same finish reason. It adds no text, so it is ignored; any content, a
+      // different role, a tool call or a different finish reason after the finish is still refused.
+      const d=choice.delta,emptyDelta=d==null||(typeof d==='object'&&!Array.isArray(d)&&Object.keys(d).every((k)=>d[k]==null||(k==='content'&&d[k]==='')||(k==='role'&&d[k]==='assistant')));
       const sameFinish=choice.finish_reason==null||choice.finish_reason===finish;
       if(!emptyDelta||!sameFinish||choice.message!==undefined)fail('STREAM_INVALID_CHOICE','Streaming chat choice is invalid or follows its finish');
       return;

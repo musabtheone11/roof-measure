@@ -77,12 +77,14 @@ test('compatibility frames cannot invent text, finish or tools and do not admit 
     await assert.rejects(readChatStream(response(event(chunk({content:'x'}))+event({model,choices:[terminal]})),{requestedModel:model}),{code:'STREAM_UNSUPPORTED_DELTA'});
 });
 
-test('an empty choice repeated after the finish is ignored; content after the finish is still refused',async()=>{
+test('the finish chunk repeated with usage (role assistant, empty content) is ignored; content or another role after the finish is still refused',async()=>{
   const fin=event(chunk({content:'{"ok":true}'},{choices:[{index:0,delta:{content:'{"ok":true}'},finish_reason:'stop'}]}));
-  for(const tail of [{choices:[{index:0,delta:{},finish_reason:null}]},{choices:[{index:0,delta:{},finish_reason:'stop'}]},{choices:[{index:0,delta:{content:''},finish_reason:null}]}]){
+  // the exact repeat the gateway sent on free routes (2026-11-30): the finish chunk again, role set, empty content, usage totals
+  const repeat={choices:[{index:0,delta:{content:'',role:'assistant'},finish_reason:'stop',native_finish_reason:'stop'}],usage:{prompt_tokens:3135,completion_tokens:2237,total_tokens:5372}};
+  for(const tail of [{choices:[{index:0,delta:{},finish_reason:null}]},{choices:[{index:0,delta:{},finish_reason:'stop'}]},{choices:[{index:0,delta:{content:''},finish_reason:null}]},{choices:[{index:0,delta:{role:'assistant'}}]},repeat]){
     const r=await readChatStream(response(fin+event(chunk({},tail))+'data: [DONE]\n\n'),{requestedModel:model});
     assert.equal(r.choices[0].message.content,'{"ok":true}');assert.equal(r.choices[0].finish_reason,'stop');
   }
-  for(const [tail,code] of [[{choices:[{index:0,delta:{content:'more'},finish_reason:null}]},'STREAM_INVALID_CHOICE'],[{choices:[{index:0,delta:{},finish_reason:'length'}]},'STREAM_INVALID_CHOICE'],[{choices:[{index:0,delta:{role:'assistant'}}]},'STREAM_INVALID_CHOICE']])
+  for(const [tail,code] of [[{choices:[{index:0,delta:{content:'more'},finish_reason:null}]},'STREAM_INVALID_CHOICE'],[{choices:[{index:0,delta:{},finish_reason:'length'}]},'STREAM_INVALID_CHOICE'],[{choices:[{index:0,delta:{role:'tool'}}]},'STREAM_INVALID_CHOICE'],[{choices:[{index:0,delta:{content:'',role:'user'},finish_reason:'stop'}]},'STREAM_INVALID_CHOICE'],[{choices:[{index:0,delta:{content:'x',role:'assistant'},finish_reason:'stop'}]},'STREAM_INVALID_CHOICE']])
     await assert.rejects(readChatStream(response(fin+event(chunk({},tail))+'data: [DONE]\n\n'),{requestedModel:model}),(e)=>e.code===code);
 });
