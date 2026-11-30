@@ -75,6 +75,7 @@
         if (draft) throw blocked('Finish or cancel the shape in Advanced tools, then press Generate roof report.', '#panelTrace');
         const unchanged = state.address === acceptedQuery;
         let existingGeometry = unchanged && (state.facets.length || state.edges.length);
+        let generatedGeometry = false;
         if (!existingGeometry) {
           if (!map) {
             if (!state.key) throw blocked('Save your Google Maps API key in Map setup, then press Generate roof report.', '#mapSetup');
@@ -94,6 +95,7 @@
         locationEpoch = locationGeneration(); acceptedAddress = state.address;
         assertCurrent();
         if (!existingGeometry) {
+          generatedGeometry = true;
           if (!state.solar || state.solarIssue) await step('Getting roof data…', () => runSolar(), 45_000);
           assertCurrent();
           if (!state.solar || state.solarIssue) throw blocked(state.solarIssue?.message || 'Roof data is unavailable. Use Advanced tools to select the roof or supply another source.', '#panelAuto');
@@ -112,23 +114,30 @@
             assertCurrent();
             if (error.workflowBlocked || state.solar !== source || state.facets.length || state.edges.length) throw error;
             // Existing failure-report format: no invented quantities, explicit review.
-            state.trace = { engine: 'v2.1', failed: String(error.message || error), buildingName: source.name,
+            const failure = String(error.message || error).replace(/\s*Trace manually\.?/gi, '').trim() || 'The automatic roof model is unavailable.';
+            state.trace = { engine: 'v2.1', failed: failure, buildingName: source.name,
               imageryQuality: source.imageryQuality || null, imageryDate: source.imageryDate || null };
             recompute();
           }
         }
         assertCurrent();
+        if (typeof rmAutomaticReview === 'function') {
+          await step('Automatically resolving incomplete roof evidence…', () => rmAutomaticReview({ assertCurrent, generated: generatedGeometry }), 180_000);
+          assertCurrent();
+        }
         const rec = await step('Building the roof report and aerial reference…', () => reportAction('preview', { assertCurrent }), 180_000);
         assertCurrent();
         if (!rec) throw new Error('The report could not be built. Open Advanced tools to review this roof.');
         const reportStatus = typeof reviewReportStatus === 'function' ? reviewReportStatus().status : 'REVIEW REQUIRED';
         workflow.reportStatus = reportStatus;
-        const review = reportStatus !== 'COMPLETE' && reportStatus !== 'ILLUSTRATIVE';
-        status(review ? 'review' : 'ready', review
-          ? 'Report ready — REVIEW REQUIRED. See the findings in the PDF and Review before export.'
-          : 'Report ready. Your PDF is open; use Save PDF or Print.');
+        const limited = reportStatus === 'AUTOMATED LIMITED';
+        const review = !limited && reportStatus !== 'COMPLETE' && reportStatus !== 'ILLUSTRATIVE';
+        status(limited ? 'limited' : review ? 'review' : 'ready', limited
+          ? 'Automated limited report ready. Unobservable quantities were withheld; no drawing or manual entry is required.'
+          : review ? 'Report ready — REVIEW REQUIRED. See the findings in the PDF and Review before export.'
+            : 'Report ready. Your PDF is open; use Save PDF or Print.');
         if (review) { const panel = $('#panelReview'); if (panel) panel.open = true; }
-        return { status: review ? 'review' : 'ready', report: rec };
+        return { status: limited ? 'limited' : review ? 'review' : 'ready', report: rec };
       } catch (error) {
         valid = false;
         let message = String(error.message || error);
@@ -151,7 +160,7 @@
   button.onclick = window.rmGenerateRoofReport;
   $('#address').addEventListener('input', () => {
     if (cancelRun) cancelRun('The address changed. Press Generate roof report for the new address.');
-    else if (workflow.phase === 'ready' || workflow.phase === 'review') {
+    else if (workflow.phase === 'ready' || workflow.phase === 'review' || workflow.phase === 'limited') {
       generation++; status('idle', 'Address changed. Press Generate roof report to create its report.');
       const preview = $('#reportPreview'); if (preview) preview.hidden = true;
     }

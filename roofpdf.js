@@ -68,8 +68,8 @@ function rpModel() {
       sloped: g.sloped, confirmed: g.areaByStatus.measured, estimate: g.areaByStatus.inferred, unresolved: g.areaByStatus.unresolved, unresolvedFacets: fs.filter((F) => F.status === 'unresolved').length, zones: zs.length, zoneUpper: zs.reduce((a, z) => a + (z.upperSqft || 0), 0),
       predominant: g.predominant, eave: b.eave.true, rake: b.rake.true, ridge: b.ridge.true, hip: b.hip.true, valley: b.valley.true, step: b.step.true, wall: b.wall.true, transition: b.transition.true, flashing: b.step.true + b.wall.true }; });
   const kind = src ? (src.kind === 'illustrative' ? 'illustrative' : 'source') : 'measured';
-  const review = status.status === 'REVIEW REQUIRED';
-  const statusLabel = kind === 'illustrative' ? 'ILLUSTRATIVE' : review ? 'REVIEW REQUIRED' : kind === 'source' ? 'SOURCE TAKEOFF' : 'COMPLETE';
+  const review = status.status === 'REVIEW REQUIRED' || status.status === 'AUTOMATED LIMITED';
+  const statusLabel = kind === 'illustrative' ? 'ILLUSTRATIVE' : status.status === 'AUTOMATED LIMITED' ? 'AUTOMATED LIMITED' : review ? 'REVIEW REQUIRED' : kind === 'source' ? 'SOURCE TAKEOFF' : 'COMPLETE';
   const addr = String(state.address || '').split(','); const line1 = (src && src.addressLine1) || addr[0].trim() || 'Roof'; const line2 = (src && src.addressLine2) || addr.slice(1).join(',').replace(/,?\s*USA\s*$/, '').trim();
   const alt = tr && tr.alt && tr.alt.used ? tr.alt : null;
   const M = { status, statusLabel, kind, review, src, t, rv, tr, fr, ft, facets, lines, obLines, zones, area, structs, alt, ob, imagery, line1, line2,
@@ -419,8 +419,10 @@ function rpCompactIds(values) {
   return out.join(', ');
 }
 function rpReviewItems(M) {
-  const out = []; const seen = new Set();
-  for (const Z of M.zones) { out.push({ key: Z.id, title: Z.label || `Hidden section${Z.facetName ? ' beside ' + Z.facetName : ''}`, action: Z.action || (Z.upperSqft != null ? `Up to ${rpNum(Z.upperSqft)} ft² of roof may continue under the canopy. Measure the edge on site or on an image without the canopy.` : 'Locate the edges and confirm the extent on site.') }); seen.add(Z.id); }
+  const out = []; const seen = new Set(); const automatic = M.statusLabel === 'AUTOMATED LIMITED';
+  for (const Z of M.zones) { out.push({ key: Z.id, title: Z.label || `Hidden section${Z.facetName ? ' beside ' + Z.facetName : ''}`, action: automatic
+    ? `The available validated sources cannot measure this hidden section${Z.upperSqft != null ? ` (possible extent 0-${rpNum(Z.upperSqft)} ft²)` : ''}. It is withheld from every total; a new measurable source can replace this limitation.`
+    : Z.action || (Z.upperSqft != null ? `Up to ${rpNum(Z.upperSqft)} ft² of roof may continue under the canopy. Measure the edge on site or on an image without the canopy.` : 'Locate the edges and confirm the extent on site.') }); seen.add(Z.id); }
   const byNote = new Map(); if (!(M.src && M.src.zones && M.src.zones.length)) for (const F of M.facets) if (F.status === 'unresolved' && !F.f.excluded) { const k = F.f.missing || F.f.note || ''; if (!byNote.has(k)) byNote.set(k, []); byNote.get(k).push(F); }
   for (const [k, Fs] of byNote) out.push({ key: Fs.map((F) => F.id).join(', '), title: Fs[0].f.label || 'Roof plane not supported', action: k || 'Measure the footprint and pitch. Confirm inclusion in scope.' });
   if (M.rv) for (const v of M.rv.verify) out.push({ key: v.label.split(' ')[0], title: 'Marked for verification', action: v.note || `Seen on ${v.source}${v.date ? ' (' + v.date + ')' : ''}; confirm the measurement on site.` });
@@ -429,7 +431,7 @@ function rpReviewItems(M) {
     if (r.id && r.id !== 'roof' && r.quantity) { const key = r.code + ':' + r.quantity; if (!groups.has(key)) groups.set(key, []); groups.get(key).push(r); continue; }
     const SHORT = { 'imagery-change': 'Newer imagery', 'imagery-quality': 'Image quality', selection: 'Building selection', geometry: 'Geometry check', reconcile: 'Sketch reconciliation', 'no-roof': 'No roof traced' };
     const k = r.code + ':' + (r.text || ''); if (seen.has(k)) continue; seen.add(k);
-    out.push({ key: '•', title: SHORT[r.code] || 'Review', action: r.text + (r.needs ? ' Needed: ' + r.needs : '') });
+    out.push({ key: '•', title: SHORT[r.code] || (automatic ? 'Limitation' : 'Review'), action: r.text + (r.needs ? ' Needed: ' + r.needs : '') });
   }
   for (const rows of groups.values()) {
     const first = rows[0]; const ids = rows.map(r => r.id);
@@ -544,7 +546,7 @@ function rpSheetInformation(doc, M, n, total) {
   table('Pitch distribution / net area', [124, 142, 142, 140], ['Pitch', 'Area ft²', 'Squares', 'Scope'], I.pitches.map(([pitch, area]) => [rpPitch(pitch), val(area), rpNum(area / 100, 2), I.estimated ? 'Includes estimates' : I.complete ? 'Net scope' : 'Supported subtotal']), [1, 2]);
   table('Facet orientation / downhill bearing from true north (fitted or modelled plane, not a field compass reading)', [78, 126, 172, 172], ['Facet', 'Pitch', 'Azimuth', 'Facing'], I.directions.map((D) => [D.id, rpPitch(D.pitch), D.azimuth == null ? '' : rpNum(D.azimuth, 1) + '°', D.facing]), [1, 2]);
   table('Waste scenarios / separate from net measurements', [78, 160, 155, 155], ['Waste', 'Scenario', 'Area with waste ft²', 'Squares with waste'], I.waste.map((W) => [W.percent + '%', [W.selected ? 'Selected' : '', W.recommended ? 'Recommended' : '', M.review ? 'On hold' : M.kind === 'illustrative' ? 'Illustrative' : 'Allowance'].filter(Boolean).join(' / '), val(W.area), val(W.squares)]), [0, 2, 3]);
-  y -= 6; room(26); rpText(doc, (I.estimated ? 'Area subtotals include inferred estimates; see keyed facet schedule. ' : '') + 'Unknown values stay blank. Unspecified-pitch area is projected, not a supported sloped area. Two-story and two-layer values follow recorded facet flags. Waste scenarios are allowances, never net measurements.' + (M.review ? ' Order-ready quantities withheld until evidence review closes.' : ''), RP.L, y, { size: 8, maxWidth: 548 });
+  y -= 6; room(26); rpText(doc, (I.estimated ? 'Area subtotals include inferred estimates; see keyed facet schedule. ' : '') + 'Unknown values stay blank. Unspecified-pitch area is projected, not a supported sloped area. Two-story and two-layer values follow recorded facet flags. Waste scenarios are allowances, never net measurements.' + (M.statusLabel === 'AUTOMATED LIMITED' ? ' Order-ready quantities are withheld wherever validated sources could not support them.' : M.review ? ' Order-ready quantities withheld until evidence review closes.' : ''), RP.L, y, { size: 8, maxWidth: 548 });
   return 1 + added;
 }
 
@@ -553,7 +555,7 @@ function rpSheetInformation(doc, M, n, total) {
 function rpHeader(doc, M, sheet, n, total) {
   doc.setFillColor(...RP_COLOR.navy); doc.rect(0, 0, 612, 64, 'F');
   doc.setFillColor(...RP_COLOR.white); doc.roundedRect(RP.L, 13, 72, 38, 3, 3, 'F'); rpLogo(doc, RP.L + 3, 15, 66, 34);
-  const dark = M.statusLabel === 'REVIEW REQUIRED'; const sw = rpWidth(doc, M.statusLabel, 7.8, true) + 14;
+  const dark = M.review; const sw = rpWidth(doc, M.statusLabel, 7.8, true) + 14;
   doc.setFillColor(...(dark ? RP_COLOR.red : RP_COLOR.orange)); doc.roundedRect(RP.R - sw, 17, sw, 17, 3, 3, 'F'); rpText(doc, M.statusLabel, RP.R - sw / 2, 28.5, { size: 7.8, bold: true, color: GR(1), align: 'center' });
   rpText(doc, 'ROOF MEASUREMENT REPORT', 118, 27, { size: 12.5, bold: true, color: GR(1) });
   const room = RP.R - sw - 14 - 121; let addr = [M.line1, M.line2].filter(Boolean).join(', '); while (addr.length > 8 && rpWidth(doc, addr, 9.2) > room) addr = addr.slice(0, -2).trim() + '…';
@@ -754,7 +756,7 @@ function rpSheetModelOverview(doc, M, hero, n, total, opts = {}) {
     rpText(doc, val || '—', x + 12, y + 34, { size: 11, bold: true, color: RP_COLOR.navy, maxWidth: cardW - 18 });
   });
   const infoY = 622, photoW = hero ? 154 : 0;
-  rpText(doc, M.review ? 'REVIEW PATH' : 'MODEL BASIS', RP.L, infoY, { size: 7, bold: true, color: RP_COLOR.orange });
+  rpText(doc, M.statusLabel === 'AUTOMATED LIMITED' ? 'AUTOMATION RESULT' : M.review ? 'REVIEW PATH' : 'MODEL BASIS', RP.L, infoY, { size: 7, bold: true, color: RP_COLOR.orange });
   const basis = M.review ? (M.status.reasons.slice(0, 3).map((r) => r.text).join(' ') || 'Resolve the keyed review items before ordering or pricing.')
     : (AX && AX.note ? AX.note.join(' ') : 'The 3D overview and the plan use one geometry model.');
   rpText(doc, basis, RP.L, infoY + 16, { size: 8.2, color: RP_COLOR.slate, maxWidth: hero ? 548 - photoW - 18 : 548, lh: 1.35 });
@@ -771,7 +773,8 @@ function rpSheetPlanFirst(doc, M, S, hero, n, total, ctx, opts = {}) {
     rpText(doc, cap, x + 6, y0 + 12, { size: 6.2 * Math.min(1, scale + 0.08), bold: true, color: GR(0.34) }); rpText(doc, val, x + 6, y0 + 26.5, { size: 10.2 * Math.min(1, scale + 0.08), bold: true }); x += w; });
   let top = y0 + hS + 8;
   // one status line: why the report needs review, or what the numbers are based on
-  const why = M.review ? 'Review required: ' + (M.status.reasons.slice(0, 2).map((r) => r.text.replace(/\.$/, '')).join('; ') || 'see sheet 2') + '. Estimated and unsupported parts are marked on the plan; sheet 2 lists them.'
+  const why = M.statusLabel === 'AUTOMATED LIMITED' ? 'Automated limitations: ' + (M.status.reasons.slice(0, 2).map((r) => r.text.replace(/\.$/, '')).join('; ') || 'see the takeoff') + '. Unsupported parts are withheld automatically; the takeoff lists them.'
+    : M.review ? 'Review required: ' + (M.status.reasons.slice(0, 2).map((r) => r.text.replace(/\.$/, '')).join('; ') || 'see sheet 2') + '. Estimated and unsupported parts are marked on the plan; sheet 2 lists them.'
     : M.kind === 'source' ? `Source takeoff: ${(M.src.document || 'source report')}${M.src.pages ? ', ' + M.src.pages : ''}. The plan reproduces the reported geometry.`
       : M.kind === 'illustrative' ? 'Illustrative model: all coordinates and quantities are examples, not measurements.' : null;
   if (why) { top = rpText(doc, why, RP.L, top + 6, { size: 7.4, color: GR(0.25), maxWidth: 548, lh: 1.25 }) + 1; }
@@ -857,7 +860,7 @@ function rpSheetTakeoff(doc, M, S, n, total, ctx, opts = {}) {
     : [[R.fullKnown && R.estimate < 0.5 ? 'Net sloped area' : 'Confirmed area', rpNum(R.fullKnown && R.estimate < 0.5 ? net : R.confirmed, 2) + ' ft²'], ...(R.estimate > 0.5 ? [['Estimate under canopy', rpNum(R.estimate, 2) + ' ft²']] : []), ...(R.zoneCount ? [['Hidden zones (no total)', R.zoneUnknown ? 'not measured' : `0-${rpNum(R.zoneUpper)} ft²`]] : []), ['Plan (horizontal) area', rpNum(t.plan, 2) + ' ft²'], ['Squares', rpNum(net / 100, 2) + ' SQ'], ['Facets', String(M.facets.filter((F) => !F.f.excluded).length)]];
   let y1 = rpTableD(doc, cx[0], y + 4, cw, ['Quantity', 'Value'], netRows, { rowh: 12.6, size: 7.5, headsz: 6.8, num: [1] });
   rpCap(doc, `Ordering, ${w}% waste` + (hold && !pending ? ' (provisional)' : ''), cx[1], y, 6.6);
-  const ordRows = pending ? [['Waste allowance', 'withheld'], ['Order quantities', 'after review']]
+  const ordRows = pending ? [['Waste allowance', 'withheld'], ['Order quantities', M.statusLabel === 'AUTOMATED LIMITED' ? 'better source required' : 'after review']]
     : [['Area with waste', `${rpNum(withWaste, 2)} ft²`], ['Squares with waste', `${rpNum(withWaste / 100, 2)} SQ`], ['Bundles (3 per SQ)', String(Math.ceil(withWaste / 100 * 3))], ['Starter / drip edge', `${rpNum((bt.eave.true + bt.rake.true) * (1 + w / 100), 0)} ft`], ['Hip & ridge cap', `${rpNum((bt.hip.true + bt.ridge.true) * (1 + w / 100), 0)} ft`], ['Valley lining', `${rpNum(bt.valley.true * (1 + w / 100), 0)} ft`]];
   const y2 = rpTableD(doc, cx[1], y + 4, cw, ['Item', 'Quantity'], ordRows, { rowh: 12.6, size: 7.5, headsz: 6.8, num: [1] });
   const AX = opts.axon === false ? null : rpAxonModel(M); const okAX = opts.axon === false ? { ok: false, why: 'turned off for this report' } : rpAxonCheck(M, AX);
@@ -888,7 +891,8 @@ function rpTakeoffFlow(doc, M, S, y, ctx, first) {
   const itemH = (it) => Math.max(rpLines(doc, `${it.key}  ${it.title}`, 150, 7.8, true), rpLines(doc, it.action, 390, 7.6)) * 7.8 * 1.25 + 3;
   const noteH = notes.reduce((a, q) => a + rpLines(doc, q, 548, 7.2) * 7.2 * 1.3 + 4, 0);
   if (items.length) { if (!ctx.itemsAt) ctx.itemsAt = 0; if (y + 13 + itemH(items[ctx.itemsAt]) > bottom - noteH - 6) return { more: true };   // never a heading without its first item
-    rpTitleBar(doc, y, ctx.itemsAt ? 'Items for field review (continued)' : 'Items for field review', 'Marked on the plan; in no total until measured'); y += 13;
+    const automatic = M.statusLabel === 'AUTOMATED LIMITED';
+    rpTitleBar(doc, y, automatic ? (ctx.itemsAt ? 'Automatically withheld items (continued)' : 'Automatically withheld items') : (ctx.itemsAt ? 'Items for field review (continued)' : 'Items for field review'), automatic ? 'Unsupported quantities remain out of the totals' : 'Marked on the plan; in no total until measured'); y += 13;
     while (ctx.itemsAt < items.length) { const it = items[ctx.itemsAt]; const hh = itemH(it); if (y + hh > bottom - noteH - 6) return { more: true };
       rpText(doc, `${it.key}  ${it.title}`, RP.L, y, { size: 7.8, bold: true, maxWidth: 150, lh: 1.25 }); rpText(doc, it.action, RP.L + 158, y, { size: 7.6, maxWidth: 390, lh: 1.25 }); y += hh; ctx.itemsAt++; } y += 6; }
   y = Math.max(y + 4, bottom - noteH); for (const q of notes) y = rpText(doc, q, RP.L, y, { size: 7.2, color: GR(0.3), maxWidth: 548, lh: 1.3 }) + 4;
@@ -964,16 +968,20 @@ async function rpBuild(opts = {}) {
   return { doc, M, pages: doc.getNumberOfPages(), layout };
 }
 
-// no roof could be measured from the imagery: a one-sheet REVIEW REQUIRED report with what was found and what is needed
+// no roof could be measured from the imagery: a one-sheet automatic limited
+// report when the one-button resolver exhausted its sources, otherwise the
+// existing REVIEW REQUIRED document used by Advanced tools.
 function rpBuildNoRoof() {
   const tr = state.trace || {}; const st = typeof reviewReportStatus === 'function' ? reviewReportStatus() : { status: 'REVIEW REQUIRED', reasons: [{ text: tr.failed, needs: 'Imagery that shows the building.' }] };
-  const addr = String(state.address || '').split(','); const d = tr.imageryDate;
-  const M = { line1: addr[0] || 'Roof', line2: addr.slice(1).join(',').replace(/,?\s*USA\s*$/, '').trim(), statusLabel: 'REVIEW REQUIRED', imagery: { label: d ? rpDate(d) : 'not reported' } };
+  const addr = String(state.address || '').split(','); const rawDate = tr.imageryDate;
+  const d = typeof rawDate === 'string' ? rawDate : rawDate && rawDate.year ? `${rawDate.year}-${String(rawDate.month || 1).padStart(2, '0')}-${String(rawDate.day || 1).padStart(2, '0')}` : null;
+  const limited = st.status === 'AUTOMATED LIMITED';
+  const M = { line1: addr[0] || 'Roof', line2: addr.slice(1).join(',').replace(/,?\s*USA\s*$/, '').trim(), statusLabel: limited ? 'AUTOMATED LIMITED' : 'REVIEW REQUIRED', review: true, imagery: { label: d ? rpDate(d) : 'not reported' } };
   const doc = rpDoc(); M.date = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }); rpHeader(doc, M, 'No roof measured', 1, 1); rpTitleBar(doc, 82, 'No roof measured'); let y = 96;
-  rpRect(doc, RP.L, y, 548, 37, 0.94); rpRect(doc, RP.L, y, 2, 37, 0.22); rpText(doc, 'Review required', RP.L + 10, y + 15, { size: 9.3, bold: true }); rpText(doc, 'No roof area or length could be measured from the imagery. Nothing in this report is a measurement.', RP.L + 10, y + 28, { size: 8.7 }); y += 60;
-  rpTitleBar(doc, y, 'What was found'); y += 18; for (const q of st.reasons) { y = rpText(doc, q.text, RP.L, y, { size: 9.2, maxWidth: 548 }) + 2; y = rpText(doc, 'Needed: ' + q.needs, RP.L + 10, y, { size: 8.8, color: GR(0.32), maxWidth: 538 }) + 8; }
+  rpRect(doc, RP.L, y, 548, 37, 0.94); rpRect(doc, RP.L, y, 2, 37, 0.22); rpText(doc, limited ? 'Automatic sources exhausted' : 'Review required', RP.L + 10, y + 15, { size: 9.3, bold: true }); rpText(doc, limited ? 'No manual input is requested. The available sources could not support roof quantities, so every quantity is withheld.' : 'No roof area or length could be measured from the imagery. Nothing in this report is a measurement.', RP.L + 10, y + 28, { size: 8.7 }); y += 60;
+  rpTitleBar(doc, y, 'What was found'); y += 18; for (const q of st.reasons) { const finding = limited ? String(q.text || '').replace(/\s*Trace manually\.?/gi, '').trim() : q.text; y = rpText(doc, finding, RP.L, y, { size: 9.2, maxWidth: 548 }) + 2; y = rpText(doc, 'Needed: ' + q.needs, RP.L + 10, y, { size: 8.8, color: GR(0.32), maxWidth: 538 }) + 8; }
   y += 10; rpTitleBar(doc, y, 'Property & imagery'); y += 18; const kv = (k, v) => { rpText(doc, k, RP.L, y, { size: 8.8, color: GR(0.32) }); y = rpText(doc, v, RP.L + 110, y, { size: 8.8, maxWidth: 438 }) + 2; };
   kv('Property', state.address || '-'); kv('Image date', d ? rpDate(d) : 'not reported by the source'); kv('Image source', 'Google Solar API (aerial photo, building mask and 10 cm height model)' + (tr.imageryQuality ? ' - ' + String(tr.imageryQuality).toLowerCase() + ' quality' : '')); kv('Building record', tr.buildingName || '-');
-  doc.setProperties({ title: `${M.line1} - roof measurement (review required)`, author: 'Diversity Contracting | Roof Measure', creator: 'Roof Measure' });
+  doc.setProperties({ title: `${M.line1} - roof measurement (${limited ? 'automated limited' : 'review required'})`, author: 'Diversity Contracting | Roof Measure', creator: 'Roof Measure' });
   return { doc, M, pages: 1 };
 }
