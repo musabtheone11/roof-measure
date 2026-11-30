@@ -136,7 +136,7 @@ var RM = (function () {
   // ---- geometry audit. facets: [{name, path, excluded, level, omit}], lines: [{type, path, omit}]
   // returns { issues: [{severity:'error'|'warn'|'info', code, message, facet?, line?, at:{lat,lng}}], unclassifiedFt, ok }
   function audit(facets, lines, opt) {
-    const o = Object.assign({ gapM: 0.6, joinM: 0.05, artifactSqft: 4, artifactWidthFt: 0.5, overlapSqft: 6, dupFt: 1.5, coverM: 0.45 }, opt || {});
+    const o = Object.assign({ gapM: 0.6, joinM: 0.05, artifactSqft: 4, artifactWidthFt: 0.5, overlapSqft: 6, dupFt: 1.5, coverM: 0.45, sharedEdgeM: 0.12 }, opt || {});
     const F = facets.filter((f) => !f.omit), L = lines.filter((e) => !e.omit); const issues = [];
     const fr = frame([...F.map((f) => f.path), ...L.map((e) => e.path)]);
     if (!fr) return { issues, unclassifiedFt: 0, ok: true };
@@ -188,6 +188,27 @@ var RM = (function () {
         const off = (pt) => Math.abs((pt[0] - s.a[0]) * d[1] - (pt[1] - s.a[1]) * d[0]) / Ls; if (off(t.a) > 0.25 || off(t.b) > 0.25) continue;
         const u0 = ((t.a[0] - s.a[0]) * d[0] + (t.a[1] - s.a[1]) * d[1]) / Ls, u1 = ((t.b[0] - s.a[0]) * d[0] + (t.b[1] - s.a[1]) * d[1]) / Ls; const ov = Math.min(Ls, Math.max(u0, u1)) - Math.max(0, Math.min(u0, u1));
         if (ov * FT >= o.dupFt) { const key = Math.min(s.i, t.i) + ',' + Math.max(s.i, t.i); if (seen.has(key)) continue; seen.add(key); push('error', 'duplicate-line', `Two ${s.type} lines lie on the same ${(ov * FT).toFixed(0)} ft stretch (counted twice)`, { line: s.i, line2: t.i, dupFt: ov * FT, at: fr.ll([(s.a[0] + s.b[0]) / 2, (s.a[1] + s.b[1]) / 2]), fixable: true }); } } }
+    // Auto-trace records the facets that own each physical line. A ridge, hip
+    // or valley must lie on every referenced facet boundary, not merely near
+    // one of them. Sample the entire polyline so bowed or bridged lines cannot
+    // pass an endpoint-only check.
+    { const byName = new Map(F.map((f, i) => [f.name, i]));
+      L.forEach((e, i) => {
+        if (!Array.isArray(e.facets) || !e.facets.length || Q[i].length < 2) return;
+        for (const name of [...new Set(e.facets)]) {
+          const fi = byName.get(name);
+          if (fi == null) { push('error', 'shared-edge-missing-facet', `${e.type} line references missing facet ${name}`, { line: i, facet: name, at: e.path[0] }); continue; }
+          const ring = P[fi]; let worst = 0, worstPt = Q[i][0];
+          for (let k = 1; k < Q[i].length; k++) {
+            const a = Q[i][k - 1], b = Q[i][k], len = Math.hypot(b[0] - a[0], b[1] - a[1]); const n = Math.max(1, Math.ceil(len / 0.1));
+            for (let s = 0; s <= n; s++) { const p = [a[0] + (b[0] - a[0]) * s / n, a[1] + (b[1] - a[1]) * s / n]; let best = Infinity;
+              for (let m = 0; m < ring.length; m++) best = Math.min(best, pointSeg(p, ring[m], ring[(m + 1) % ring.length]));
+              if (best > worst) { worst = best; worstPt = p; }
+            }
+          }
+          if (worst > o.sharedEdgeM) push('error', 'shared-edge-off-facet', `${e.type} line is ${(worst * FT * 12).toFixed(0)} in. off ${name}; shared lines must follow every owning facet boundary`, { line: i, facet: name, distanceM: worst, at: fr.ll(worstPt) });
+        }
+      }); }
     // lines that are not on any facet boundary, and facet outline that no line classifies
     let unclassified = 0;
     if (F.length) {

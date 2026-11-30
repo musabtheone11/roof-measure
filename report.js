@@ -314,6 +314,7 @@ function printReportFrame() {
 // action: 'preview' | 'print' | 'download' | 'both' (download with the estimate appended)
 async function reportAction(action, options = {}) {
   if (options.assertCurrent) options.assertCurrent();
+  if (typeof reviewGeometryGate === 'function' && !reviewGeometryGate()) throw new Error('The roof geometry is internally inconsistent. Fix the highlighted Review before export finding, then generate the report again.');
   toast('Building report...');
   const rec = await buildReportPDF({ both: action === 'both' }); if (!rec) return null;
   if (options.assertCurrent) options.assertCurrent();

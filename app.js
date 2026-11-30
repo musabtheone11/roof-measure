@@ -743,7 +743,10 @@ function addEdge(type, path, pitch, name, flags = {}) {
   const e = { id, modelId: flags.modelId || 'E' + id, measurementEvidence: flags.measurementEvidence || null, type, pitch: pitch == null ? null : pitch, name: name || '', status: flags.status || 'measured', factor: flags.factor == null ? null : flags.factor, basis: flags.basis || null, autoType: flags.autoType || null,
     obscuredFt: +flags.obscuredFt || 0, structure: Number.isInteger(+flags.structure) && +flags.structure > 0 ? +flags.structure : null, evidence: flags.evidence || null, missing: flags.missing || null, note: flags.note || '', paired: flags.paired || null, omit: !!flags.omit, verify: flags.verify || null, confirmedBy: flags.confirmedBy || null, altFt: flags.altFt || 0,
     // source takeoffs: the document's reference key (D1 ...), its displayed length and its name
-    ref: flags.ref || null, displayedFt: flags.displayedFt == null ? null : +flags.displayedFt, label: flags.label || null };
+    ref: flags.ref || null, displayedFt: flags.displayedFt == null ? null : +flags.displayedFt, label: flags.label || null,
+    // Facet names supplied by the trace engine.  Keep this topology with the
+    // drawing so a shared ridge/hip/valley can be checked before export.
+    facets: Array.isArray(flags.facets) ? [...new Set(flags.facets.filter((x) => typeof x === 'string' && x))] : [] };
   e.shape = new google.maps.Polyline({ map, path, clickable: state.tool === 'select', zIndex: 20, ...edgeStyle(e, false) });
   state.edges.push(e); attachShape(e, 'edge'); recompute();
   return e;
@@ -954,7 +957,7 @@ function serialize() {
     jobName: state.jobName, address: state.address, location: state.location, defaultPitch: state.defaultPitch, waste: state.waste, mat: state.mat,
     facets: state.facets.map((f) => ({ modelId: f.modelId, measurementEvidence: f.measurementEvidence, name: f.name, pitch: f.pitch, twoStory: f.twoStory, twoLayer: f.twoLayer, excluded: f.excluded, azimuth: f.azimuth, path: pathToLiteral(f.shape),
       status: RM.statusOf(f), level: f.level || 1, slope: f.slope, rms: f.rms, auto: f.auto, structure: f.structure, rangeSqft: f.rangeSqft, evidence: f.evidence, missing: f.missing, note: f.note, rawPath: f.rawPath, inferredSqft: f.inferredSqft, omit: f.omit, edited: f.edited, plane: f.plane, repaired: f.repaired, verify: f.verify, confirmedBy: f.confirmedBy, evidenceKind: f.evidenceKind, altSqft: f.altSqft, label: f.label, reportedSqft: f.reportedSqft, reportedPitch: f.reportedPitch, pitchUnknown: f.pitchUnknown, areaUnsupported: f.areaUnsupported })),
-    edges: state.edges.map((e) => ({ modelId: e.modelId, measurementEvidence: e.measurementEvidence, type: e.type, pitch: e.pitch, path: pathToLiteral(e.shape), status: RM.statusOf(e), factor: e.factor, basis: e.basis, autoType: e.autoType, obscuredFt: e.obscuredFt, structure: e.structure, evidence: e.evidence, missing: e.missing, note: e.note, paired: e.paired, omit: e.omit, verify: e.verify, confirmedBy: e.confirmedBy, altFt: e.altFt, ref: e.ref, displayedFt: e.displayedFt, label: e.label })),
+    edges: state.edges.map((e) => ({ modelId: e.modelId, measurementEvidence: e.measurementEvidence, type: e.type, pitch: e.pitch, path: pathToLiteral(e.shape), status: RM.statusOf(e), factor: e.factor, basis: e.basis, autoType: e.autoType, obscuredFt: e.obscuredFt, structure: e.structure, evidence: e.evidence, missing: e.missing, note: e.note, paired: e.paired, omit: e.omit, verify: e.verify, confirmedBy: e.confirmedBy, altFt: e.altFt, ref: e.ref, displayedFt: e.displayedFt, label: e.label, facets: e.facets })),
     trace: state.trace, source: state.source,
     acceptedHidden: state.acceptedHidden, evidence: state.evidence, altFusion: state.altFusion, altViews: state.altViews,
     solar: state.solar, otherSolar: state.otherSolar,

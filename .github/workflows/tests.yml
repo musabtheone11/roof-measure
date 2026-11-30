@@ -52,6 +52,7 @@ jobs:
         run: |
           node evidence-gate-test.mjs
           node evidence-ui-test.mjs
+          node geometry-audit-test.mjs
           node geometrytest.mjs
           node planfirsttest.mjs
           node stale-report-test.mjs

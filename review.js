@@ -8,7 +8,7 @@ const RV = { shapes: [], timer: null, last: null, form: null };
 function reviewPlain() {
   return {
     facets: state.facets.map((f) => ({ name: f.name, path: pathToLiteral(f.shape), excluded: f.excluded, level: f.level || 1, omit: f.omit, status: RM.statusOf(f), id: f.id })),
-    lines: state.edges.map((e) => ({ type: e.type, path: pathToLiteral(e.shape), omit: e.omit, status: RM.statusOf(e), id: e.id })),
+    lines: state.edges.map((e) => ({ type: e.type, path: pathToLiteral(e.shape), omit: e.omit, status: RM.statusOf(e), id: e.id, facets: e.facets })),
   };
 }
 // audit + status summary of what is on the map right now (also used by the PDF and by the test runner)
@@ -246,6 +246,27 @@ function reviewGate() {
   const st = reviewReportStatus(); if (st.status === 'COMPLETE' || st.status === 'ILLUSTRATIVE') return true;
   const reasons = st.reasons.length > 12 ? [...new Map(st.reasons.map(q => [q.code, q.text])).values()].slice(0, 8).concat(st.reasons.length + ' review findings are keyed to the plan in the report evidence notes.') : st.reasons.map(q => q.text);
   return window.__rmNoConfirm ? true : confirm('REVIEW REQUIRED before you export:\n\n- ' + reasons.join('\n- ') + '\n\nThe report states this on its first page with the evidence each item needs. Open "5. Review before export" (and "Review roof from other angles") to resolve them, or press OK to export a REVIEW REQUIRED report.');
+}
+
+// Geometry errors are different from incomplete evidence: they mean the plan
+// contradicts itself and its quantities may be wrong.  They cannot be waived
+// with the REVIEW REQUIRED acknowledgement used for otherwise honest drafts.
+function reviewGeometryGate() {
+  if (!state.facets.length && state.trace && state.trace.failed) return true;
+  const r = reviewState();
+  const errors = r.audit.issues.filter((x) => x.severity === 'error');
+  if (!errors.length && r.reconcile.ok) return true;
+  const panel = $('#panelReview'); if (panel) panel.open = true;
+  const first = errors[0];
+  if (first) {
+    reviewZoom(first.at);
+    const f = first.facet && state.facets.find((x) => x.name === first.facet);
+    if (f) { if (state.tool !== 'select') setTool('select'); select({ kind: 'facet', id: f.id }); }
+  }
+  toast(errors.length
+    ? `Report blocked: fix ${errors.length} geometry error${errors.length === 1 ? '' : 's'} in Review before export.`
+    : 'Report blocked: measurement subtotals do not reconcile.', true);
+  return false;
 }
 
 // the export validator's geometry check on the fitted planes: neighbouring planes must meet at one height at a shared corner
