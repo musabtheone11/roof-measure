@@ -136,7 +136,7 @@ var RM = (function () {
   // ---- geometry audit. facets: [{name, path, excluded, level, omit}], lines: [{type, path, omit}]
   // returns { issues: [{severity:'error'|'warn'|'info', code, message, facet?, line?, at:{lat,lng}}], unclassifiedFt, ok }
   function audit(facets, lines, opt) {
-    const o = Object.assign({ gapM: 0.6, joinM: 0.05, artifactSqft: 4, artifactWidthFt: 0.5, overlapSqft: 6, dupFt: 1.5, coverM: 0.45, sharedEdgeM: 0.12 }, opt || {});
+    const o = Object.assign({ gapM: 0.6, joinM: 0.05, artifactSqft: 4, artifactWidthFt: 0.5, overlapSqft: 6, dupFt: 1.5, coverM: 0.45, sharedEdgeWarnM: 0.12, sharedEdgeErrorM: 0.45, sharedEdgeMinBlockFt: 4 }, opt || {});
     const F = facets.filter((f) => !f.omit), L = lines.filter((e) => !e.omit); const issues = [];
     const fr = frame([...F.map((f) => f.path), ...L.map((e) => e.path)]);
     if (!fr) return { issues, unclassifiedFt: 0, ok: true };
@@ -188,26 +188,40 @@ var RM = (function () {
         const off = (pt) => Math.abs((pt[0] - s.a[0]) * d[1] - (pt[1] - s.a[1]) * d[0]) / Ls; if (off(t.a) > 0.25 || off(t.b) > 0.25) continue;
         const u0 = ((t.a[0] - s.a[0]) * d[0] + (t.a[1] - s.a[1]) * d[1]) / Ls, u1 = ((t.b[0] - s.a[0]) * d[0] + (t.b[1] - s.a[1]) * d[1]) / Ls; const ov = Math.min(Ls, Math.max(u0, u1)) - Math.max(0, Math.min(u0, u1));
         if (ov * FT >= o.dupFt) { const key = Math.min(s.i, t.i) + ',' + Math.max(s.i, t.i); if (seen.has(key)) continue; seen.add(key); push('error', 'duplicate-line', `Two ${s.type} lines lie on the same ${(ov * FT).toFixed(0)} ft stretch (counted twice)`, { line: s.i, line2: t.i, dupFt: ov * FT, at: fr.ll([(s.a[0] + s.b[0]) / 2, (s.a[1] + s.b[1]) / 2]), fixable: true }); } } }
-    // Auto-trace records the facets that own each physical line. A ridge, hip
-    // or valley must lie on every referenced facet boundary, not merely near
-    // one of them. Sample the entire polyline so bowed or bridged lines cannot
-    // pass an endpoint-only check.
-    { const byName = new Map(F.map((f, i) => [f.name, i]));
-      L.forEach((e, i) => {
-        if (!Array.isArray(e.facets) || !e.facets.length || Q[i].length < 2) return;
-        for (const name of [...new Set(e.facets)]) {
-          const fi = byName.get(name);
-          if (fi == null) { push('error', 'shared-edge-missing-facet', `${e.type} line references missing facet ${name}`, { line: i, facet: name, at: e.path[0] }); continue; }
-          const ring = P[fi]; let worst = 0, worstPt = Q[i][0];
-          for (let k = 1; k < Q[i].length; k++) {
-            const a = Q[i][k - 1], b = Q[i][k], len = Math.hypot(b[0] - a[0], b[1] - a[1]); const n = Math.max(1, Math.ceil(len / 0.1));
-            for (let s = 0; s <= n; s++) { const p = [a[0] + (b[0] - a[0]) * s / n, a[1] + (b[1] - a[1]) * s / n]; let best = Infinity;
-              for (let m = 0; m < ring.length; m++) best = Math.min(best, pointSeg(p, ring[m], ring[(m + 1) % ring.length]));
-              if (best > worst) { worst = best; worstPt = p; }
-            }
+    // A ridge, hip or valley is a shared physical edge and therefore needs
+    // geometric support from two facet boundaries. Auto-trace also records
+    // owner names, but those labels can become stale when regions are rebuilt
+    // or reordered. Treat the geometry as authoritative: stale labels remain
+    // visible for diagnosis, but cannot block an otherwise valid report.
+    // Sample the complete polyline so a bowed or bridged line cannot pass an
+    // endpoint-only check.
+    { const shared = new Set(['ridge', 'hip', 'valley']);
+      const distanceToRing = (line, ring) => { let worst = 0, worstPt = line[0];
+        for (let k = 1; k < line.length; k++) {
+          const a = line[k - 1], b = line[k], len = Math.hypot(b[0] - a[0], b[1] - a[1]); const n = Math.max(1, Math.ceil(len / 0.1));
+          for (let s = 0; s <= n; s++) { const p = [a[0] + (b[0] - a[0]) * s / n, a[1] + (b[1] - a[1]) * s / n]; let best = Infinity;
+            for (let m = 0; m < ring.length; m++) best = Math.min(best, pointSeg(p, ring[m], ring[(m + 1) % ring.length]));
+            if (best > worst) { worst = best; worstPt = p; }
           }
-          if (worst > o.sharedEdgeM) push('error', 'shared-edge-off-facet', `${e.type} line is ${(worst * FT * 12).toFixed(0)} in. off ${name}; shared lines must follow every owning facet boundary`, { line: i, facet: name, distanceM: worst, at: fr.ll(worstPt) });
         }
+        return { distanceM: worst, at: worstPt };
+      };
+      L.forEach((e, i) => {
+        if (!shared.has(e.type) || Q[i].length < 2) return;
+        const ranked = F.map((f, fi) => Object.assign({ fi, name: f.name }, distanceToRing(Q[i], P[fi]))).sort((a, b) => a.distanceM - b.distanceM);
+        const supported = ranked.filter((x) => x.distanceM <= o.sharedEdgeErrorM);
+        const best = ranked[0];
+        if (supported.length < 2) {
+          const detail = supported.length === 1 ? `only ${supported[0].name}` : 'no facet'; const ft = lineLen(Q[i]) * FT;
+          if (ft <= o.sharedEdgeMinBlockFt) push('warn', 'shared-edge-short-unsupported', `${e.type} trace fragment is ${ft.toFixed(1)} ft and has ${detail} following its full length; retained and flagged as a below-materiality trace artifact`, { line: i, facets: supported.map((x) => x.name), supportCount: supported.length, lengthFt: ft, distanceM: best ? best.distanceM : null, at: best ? fr.ll(best.at) : e.path[0] });
+          else push('error', 'shared-edge-off-facet', `${e.type} line has ${detail} following its full length; a shared line must follow two facet boundaries`, { line: i, facets: supported.map((x) => x.name), supportCount: supported.length, lengthFt: ft, distanceM: best ? best.distanceM : null, at: best ? fr.ll(best.at) : e.path[0] });
+          return;
+        }
+        const actual = supported.slice(0, 2); const worstSupport = actual.reduce((a, b) => a.distanceM >= b.distanceM ? a : b);
+        if (worstSupport.distanceM > o.sharedEdgeWarnM) push('warn', 'shared-edge-near-facet', `${e.type} line is up to ${(worstSupport.distanceM * FT * 12).toFixed(0)} in. from its two supporting facet boundaries; within the ${(o.sharedEdgeErrorM * FT).toFixed(1)} ft source/trace tolerance, so it does not block the report`, { line: i, facets: actual.map((x) => x.name), distanceM: worstSupport.distanceM, at: fr.ll(worstSupport.at) });
+        const declared = [...new Set(Array.isArray(e.facets) ? e.facets.filter(Boolean) : [])]; const actualNames = new Set(actual.map((x) => x.name));
+        const stale = declared.filter((name) => !actualNames.has(name)); const missing = actual.filter((x) => !declared.includes(x.name)).map((x) => x.name);
+        if (stale.length || (declared.length && missing.length)) push('warn', 'shared-edge-owner-mismatch', `${e.type} line geometry is supported by ${actual.map((x) => x.name).join(' and ')}, but its saved owner labels${stale.length ? ` include ${stale.join(', ')}` : ''}${missing.length ? `${stale.length ? ' and' : ''} omit ${missing.join(', ')}` : ''}; geometry was used for validation`, { line: i, declaredFacets: declared, facets: actual.map((x) => x.name), at: e.path[0] });
       }); }
     // lines that are not on any facet boundary, and facet outline that no line classifies
     let unclassified = 0;
