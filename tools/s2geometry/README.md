@@ -25,6 +25,10 @@ The first configure downloads the pinned S2 source and its pinned Abseil depende
 `.devcache` build directory. The executable checks two valid Jacksonville coordinates, computes
 their spherical distance, verifies a meter-angle-meter round trip, and emits JSON.
 
+The Node launcher handles single-configuration Linux builds and Visual Studio's multi-configuration
+Windows builds. The Windows test target explicitly enables the standard math constants required by
+S2 headers.
+
 Production integration requires a native service or WebAssembly boundary. Roof-scale lengths must
 continue using the repository's WGS84 local-scale rules unless a separately validated migration
 shows that S2's spherical-Earth model meets the required tolerance.

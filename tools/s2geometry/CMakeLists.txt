@@ -18,4 +18,7 @@ FetchContent_MakeAvailable(s2geometry)
 
 add_executable(roof-s2-smoke main.cc)
 target_compile_features(roof-s2-smoke PRIVATE cxx_std_17)
+if(MSVC)
+  target_compile_definitions(roof-s2-smoke PRIVATE _USE_MATH_DEFINES NOMINMAX)
+endif()
 target_link_libraries(roof-s2-smoke PRIVATE s2)
