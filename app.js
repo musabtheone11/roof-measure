@@ -1041,6 +1041,16 @@ function exportCSV() {
 }
 function csv(v) { v = String(v == null ? '' : v); return /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; }
 
+// Narrow bridge for the optional lazy-loaded GIS/AI lab. Do not expose the
+// Google key or mutable state; imported geometry must enter through addFacet
+// as unresolved and is still checked by the normal review/export gates.
+window.rmGeoBridge = Object.freeze({
+  getMap: () => map,
+  getDefaultPitch: () => state.defaultPitch,
+  addUnresolvedFacet: (path, note) => addFacet(path, state.defaultPitch, null, { status: 'unresolved', edited: true, evidenceKind: 'imported', note }),
+  recompute: () => recompute(),
+});
+
 // ------------------------------------------------------------------ UI wiring
 function wire() {
   const ps = $('#defaultPitch');
