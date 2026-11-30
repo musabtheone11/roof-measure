@@ -27,12 +27,21 @@ function measure(facets, edges) {
   for (const e of edges) if (LTYPES.includes(e.type)) byType[e.type] += RM.lineMeasure({ type: e.type, path: e.path, factor: e.factor, autoType: e.type }, null, 6).trueFt;
   return { sloped, byType };
 }
-function auditMain(facets, edges, trace) {
+// the main structure as a job the auditor reads: facets, lines, and the trace summary it uses (reference, canopy, zones)
+function mainJob(facets, edges, trace) {
   const sMain = (x) => (x.structure || x.struct || 1) === 1;
-  const F = facets.filter(sMain), E = edges.filter(sMain);
-  const job = { facets: F, edges: E, trace: { ...trace, hiddenZones: (trace.hiddenZones || []).filter(sMain) } };
+  const tr = { ref: trace.ref, obstruction: trace.obstruction ? { trees: trace.obstruction.trees || [] } : null, hiddenZones: (trace.hiddenZones || []).filter(sMain) };
+  return { facets: facets.filter(sMain), edges: edges.filter(sMain), trace: tr };
+}
+function auditJob(job) {
   const r = EA.audit(job);
-  return { m: measure(F, E), flags: r.roofFlags, summary: r.summary, flagged: r.flagged.map((c) => ({ kind: c.kind, verdict: c.verdict, subject: c.subject, weight: c.weight, evidence: c.evidence.filter((x) => !x.pass).map((x) => x.check) })) };
+  return { m: measure(job.facets, job.edges), flags: r.roofFlags, summary: r.summary, flagged: r.flagged };
+}
+// the blocking geometry gate on main (review.js reviewGeometryGate): any RM.audit error over every structure, as the app runs it
+function gateOf(facets, edges) {
+  const a = RM.audit(facets.map((f) => ({ name: f.name, path: f.path, excluded: f.excluded, level: f.level || 1, omit: f.omit })), edges.map((e) => ({ type: e.type, path: e.path, omit: e.omit, facets: e.facets })));
+  const errors = {}; let sharedMaxM = 0; for (const x of a.issues) if (x.severity === 'error') { errors[x.code] = (errors[x.code] || 0) + 1; if (x.code === 'shared-edge-off-facet') sharedMaxM = Math.max(sharedMaxM, x.distanceM); }
+  return { errors, sharedMaxM, blocked: Object.keys(errors).length > 0 };
 }
 
 // ---------------------------------------------------------------- real roofs: one worker process per property
@@ -45,7 +54,7 @@ if (arg('one')) {
     const run = await runApp(prop, ROOT, { quiet: true });
     const facets = run.facets.map((f) => { const { shape, ...rest } = f; return rest; }), edges = run.edges.map((e) => { const { shape, ...rest } = e; return rest; });
     edges.forEach((e, i) => { e.modelId = 'L' + (i + 1); });
-    Object.assign(rec, auditMain(facets, edges, run.ctx.state.trace || {}));
+    rec.job = mainJob(facets, edges, run.ctx.state.trace || {}); rec.gate = gateOf(facets, edges);
   } catch (e) { rec.error = String(e && e.message || e).slice(0, 200); }
   fs.writeFileSync(path.join(OUT, slug + '.json'), JSON.stringify(rec)); process.exit(0);
 }
@@ -76,8 +85,9 @@ function separate(rows, flagOf) {
   return { flagged: side(a), notFlagged: side(b), falseAlarms: a.filter((r) => r.areaErr <= 3).length, auc: Object.fromEntries(Object.entries(ERRS).map(([k, f]) => [k, auc(vals(a, f), vals(b, f))])), p: { area: perm('areaErr'), line: perm('lineErr') } };
 }
 function table(rows, title) {
-  const out = { title, roofs: rows.length, any: separate(rows, (r) => KINDS.some((k) => r.flags[k] && r.flags[k].flagged)) };
-  for (const k of KINDS) out[k] = { flagRate: rows.length ? r1(rows.filter((r) => r.flags[k] && r.flags[k].flagged).length / rows.length * 100) : null, ...separate(rows, (r) => r.flags[k] && r.flags[k].flagged) };
+  const out = { title, roofs: rows.length, any: separate(rows, (r) => KINDS.some((k) => r.flags[k] && r.flags[k].flagged)), anyShown: separate(rows, (r) => KINDS.some((k) => r.flags[k] && r.flags[k].shownFlagged)) };
+  const rate = (sel) => (rows.length ? r1(rows.filter(sel).length / rows.length * 100) : null);
+  for (const k of KINDS) out[k] = { flagRate: rate((r) => r.flags[k] && r.flags[k].flagged), shownRate: rate((r) => r.flags[k] && r.flags[k].shownFlagged), ...separate(rows, (r) => r.flags[k] && r.flags[k].flagged) };
   return out;
 }
 const lineErr = (en, ref, types = LTYPES) => { let num = 0, den = 0; for (const t of types) { if (ref[t] == null) continue; num += Math.abs((en[t] || 0) - ref[t]); den += ref[t]; } return den > 0 ? num / den * 100 : null; };
@@ -88,12 +98,22 @@ if (has('score')) {
   const rows = []; let errors = 0;
   for (const p of P) {
     const f = path.join(OUT, (p.slug || '-') + '.json'); if (!p.slug || !fs.existsSync(f)) continue;
-    const r = JSON.parse(fs.readFileSync(f, 'utf8')); if (r.error || !r.m || !(r.m.sloped > 0)) { errors++; continue; }
+    const rec = JSON.parse(fs.readFileSync(f, 'utf8')); if (rec.error || !rec.job || !rec.job.facets.length) { errors++; continue; }
+    const r = { ...auditJob(rec.job), gate: rec.gate }; if (!(r.m.sloped > 0)) { errors++; continue; }
     const m = p.measure[0]; const refArea = m.mainAreaSqft || m.areaSqft; if (!refArea) continue;
-    rows.push({ blind: blind.has(p.slug), areaErr: Math.abs(r.m.sloped - refArea) / refArea * 100, lineErr: m.ft ? lineErr(r.m.byType, m.ft) : null, perimErr: m.ft ? lineErr(r.m.byType, m.ft, ['eave', 'rake']) : null, interiorErr: m.ft ? lineErr(r.m.byType, m.ft, ['ridge', 'hip', 'valley']) : null, flags: r.flags, summary: r.summary });
+    rows.push({ blind: blind.has(p.slug), areaErr: Math.abs(r.m.sloped - refArea) / refArea * 100, lineErr: m.ft ? lineErr(r.m.byType, m.ft) : null, perimErr: m.ft ? lineErr(r.m.byType, m.ft, ['eave', 'rake']) : null, interiorErr: m.ft ? lineErr(r.m.byType, m.ft, ['ridge', 'hip', 'valley']) : null, flags: r.flags, summary: r.summary, gate: r.gate });
   }
   const claimTotals = {}; for (const r of rows) for (const [k, v] of Object.entries(r.summary || {})) { const t = claimTotals[k] || (claimTotals[k] = { supported: 0, unsupported: 0, contradicted: 0 }); for (const q of Object.keys(t)) t[q] += v[q] || 0; }
-  const res = { thresholds: EA.T, notTraced: errors, claimTotals, development: table(rows.filter((r) => !r.blind), 'development (not regional blind)'), blind: table(rows.filter((r) => r.blind), 'regional blind (never tuned on)'), all: table(rows, 'all real roofs') };
+  // the 12 cm shared-edge rule on main's blocking gate: how many roofs it blocks and whether they are worse
+  const g = rows.filter((r) => r.gate); const onlyShared = (r) => r.gate.blocked && Object.keys(r.gate.errors).every((c) => c === 'shared-edge-off-facet');
+  const q = (v, p) => { const s = [...v].sort((x, y) => x - y); return s.length ? Math.round(s[Math.min(s.length - 1, Math.floor(p * s.length))] * 100) / 100 : null; };
+  const sh = g.filter((r) => r.gate.errors['shared-edge-off-facet']).map((r) => r.gate.sharedMaxM);
+  const codes = {}; for (const r of g) for (const c of Object.keys(r.gate.errors)) codes[c] = (codes[c] || 0) + 1;
+  const gate = { roofs: g.length, blocked: g.filter((r) => r.gate.blocked).length, blockedOnlyBySharedEdge: g.filter(onlyShared).length, roofsByErrorCode: codes,
+    sharedEdgeWorstM: { p25: q(sh, 0.25), median: q(sh, 0.5), p75: q(sh, 0.75), max: q(sh, 1) }, all: separate(g, (r) => r.gate.blocked), sharedEdge: separate(g, (r) => !!r.gate.errors['shared-edge-off-facet']),
+    sharedEdgeOver30cm: separate(g, (r) => r.gate.sharedMaxM > 0.3),
+    sharedEdgeRoofsAlsoFlaggedByShownAudit: g.filter((r) => r.gate.errors['shared-edge-off-facet'] && KINDS.some((k) => r.flags[k] && r.flags[k].shownFlagged)).length };
+  const res = { thresholds: EA.T, notTraced: errors, claimTotals, geometryGate: gate, development: table(rows.filter((r) => !r.blind), 'development (not regional blind)'), blind: table(rows.filter((r) => r.blind), 'regional blind (never tuned on)'), all: table(rows, 'all real roofs') };
   console.log(JSON.stringify(res, null, 1));
   if (arg('save')) fs.writeFileSync(arg('save'), JSON.stringify(res, null, 1));
 }
@@ -112,7 +132,7 @@ if (has('synthetic')) {
     const edges = res.edges.map((e, i) => ({ modelId: 'L' + (i + 1), type: e.type, path: e.path.map(LL), factor: e.factor, status: e.status, obscuredFt: e.obscuredFt, paired: e.paired, facets: (e.facets || []).map((j) => 'F' + (j + 1)), structure: 1 }));
     const ob = res.obstruction ? { ...res.obstruction, trees: (res.obstruction.trees || []).map((t) => ({ ...t, path: t.path.map(LL) })) } : null;
     const zones = res.obstruction && res.obstruction.hiddenZones ? res.obstruction.hiddenZones.map((z) => ({ ...z, path: z.path.map(LL), structure: 1 })) : [];
-    const a = auditMain(facets, edges, { ref: { lat: 30, lng: -81, kx: k.kx, ky: k.ky }, obstruction: ob, hiddenZones: zones });
+    const a = auditJob(mainJob(facets, edges, { ref: { lat: 30, lng: -81, kx: k.kx, ky: k.ky }, obstruction: ob, hiddenZones: zones }));
     const gtT = {}; for (const t of LTYPES) gtT[t] = gt.byType[t] || 0;
     rows.push({ seed, trees: (sc.meta.clutter || []).some((c) => /tree/.test(c)), areaErr: Math.abs(a.m.sloped - gt.sloped) / gt.sloped * 100, lineErr: lineErr(a.m.byType, gtT), perimErr: lineErr(a.m.byType, gtT, ['eave', 'rake']), interiorErr: lineErr(a.m.byType, gtT, ['ridge', 'hip', 'valley']), flags: a.flags, summary: a.summary });
   }

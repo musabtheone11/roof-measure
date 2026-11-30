@@ -44,7 +44,7 @@
       "type": "object",
       "properties": {
         "pxM2": { "type": "number" }, "canopyMinFt": { "type": "number" }, "canopyShare": { "type": "number" }, "canopyContradictShare": { "type": "number" },
-        "canopyInsetM": { "type": "number" }, "fitMinPx": { "type": "number" }, "fitMaxRmsM": { "type": "number" }, "minMeasuredShare": { "type": "number" },
+        "canopyInsetM": { "type": "number" }, "canopyOverRoofOnly": { "type": "boolean" }, "fitMinPx": { "type": "number" }, "fitMaxRmsM": { "type": "number" }, "minMeasuredShare": { "type": "number" },
         "awaySlopeMin": { "type": "number" }, "flatSlope": { "type": "number" }, "rakeAlongShare": { "type": "number" }, "eaveAlongMax": { "type": "number" },
         "stepMinM": { "type": "number" }, "stepNoneM": { "type": "number" }, "transitionMaxM": { "type": "number" }, "ownerSnapM": { "type": "number" },
         "handPitchContradict": { "type": "number" }, "inferredShare": { "type": "number" }, "inferredMinSqft": { "type": "number" },

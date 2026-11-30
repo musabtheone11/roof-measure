@@ -35,13 +35,15 @@ function check(v, s, at) {
   const eave = { modelId: 'E1', type: 'eave', path: line([0, 0], [10, 0]), factor: 1, status: 'measured', facets: ['F1'] };
   ok(claim(EA.audit(job({ edges: [eave] })), 'boundary', 'E1').verdict === 'supported', 'boundary: a clear eave is supported');
   const near = job({ edges: [eave] }); near.trace.obstruction.trees = [{ kind: 'near', path: rect(-1, -2, 6, 1.5) }];
-  const c1 = claim(EA.audit(near), 'boundary', 'E1');
-  ok(c1.verdict === 'unsupported' && c1.evidence.find((x) => x.check === 'canopy-share').value >= 0.3, 'boundary: more than 30% of an eave inside a canopy outline is unsupported');
+  ok(claim(EA.audit(near), 'boundary', 'E1').verdict === 'supported', 'boundary: a tree beside the house touches the eave line in plan without hiding it');
+  const part = job({ edges: [{ ...eave, status: 'inferred' }] }); part.trace.obstruction.trees = [{ kind: 'overlap', path: rect(-1, -2, 6, 1.5) }];
+  const c1 = claim(EA.audit(part), 'boundary', 'E1');
+  ok(c1.verdict === 'unsupported' && c1.evidence.find((x) => x.check === 'canopy-share').value >= 0.3, 'boundary: more than 30% of an eave under canopy over the roof is unsupported');
   const engine = job({ edges: [{ ...eave, obscuredFt: 12, status: 'inferred' }] });
   ok(claim(EA.audit(engine), 'boundary', 'E1').verdict === 'unsupported', 'boundary: the length the tracer found under canopy counts too');
   const over = job({ edges: [eave] }); over.trace.obstruction.trees = [{ kind: 'overlap', path: rect(-1, -2, 11, 1.5) }];
   ok(claim(EA.audit(over), 'boundary', 'E1').verdict === 'contradicted', 'boundary: an edge recorded as measured that lies inside canopy over the roof is contradicted');
-  const second = job({ edges: [{ ...eave, status: 'inferred', confirmedBy: 'Google Solar API, medium quality' }] }); second.trace.obstruction.trees = [{ kind: 'near', path: rect(-1, -2, 6, 1.5) }];
+  const second = job({ edges: [{ ...eave, status: 'inferred', confirmedBy: 'Google Solar API, medium quality' }] }); second.trace.obstruction.trees = [{ kind: 'overlap', path: rect(-1, -2, 6, 1.5) }];
   ok(claim(EA.audit(second), 'boundary', 'E1').verdict === 'supported', 'boundary: an edge located on a second dataset is supported');
 }
 
@@ -121,12 +123,19 @@ function check(v, s, at) {
 // ---- output contract and effect on the report: flag, never block
 {
   const j = job({ edges: [{ modelId: 'R1', type: 'valley', path: line([0, 4], [10, 4]), factor: 1, facets: ['F1', 'F2'] }] });
-  j.trace.obstruction.trees = [{ kind: 'near', path: rect(-1, -2, 6, 1.5) }]; j.edges.push({ modelId: 'E1', type: 'eave', path: line([0, 0], [10, 0]), factor: 1, facets: ['F1'] });
+  j.trace.obstruction.trees = [{ kind: 'overlap', path: rect(-1, -2, 6, 1.5) }]; j.edges.push({ modelId: 'E1', type: 'eave', path: line([0, 0], [10, 0]), factor: 1, status: 'inferred', facets: ['F1'] });
   const res = EA.audit(j);
   check(res, schema, 'result'); n++;
   ok(res.claims.every((c) => c.location && Number.isFinite(c.location.lat) && Number.isFinite(c.location.lng)), 'every claim has a map location');
+  ok(res.flagged.some((c) => c.kind === 'boundary') && res.roofFlags.boundary.flagged, 'the boundary claim is in the audit output and flags the roof');
   const reasons = EA.reasons(res);
-  ok(reasons.length === res.flagged.length && reasons.every((r) => /^evidence-(unsupported|contradicted)$/.test(r.code) && r.id && r.quantity && r.needs && r.at), 'every flagged claim becomes a REVIEW REQUIRED reason keyed by subject and kind');
+  ok(reasons.length && reasons.every((r) => /^evidence-(unsupported|contradicted)$/.test(r.code) && r.id && r.quantity && r.needs && r.at), 'a shown flagged claim becomes a REVIEW REQUIRED reason keyed by subject and kind');
+  ok(reasons.some((r) => r.id === 'R1') && !reasons.some((r) => r.quantity === 'boundary'), 'only shown kinds reach the report: boundary claims did not separate worse roofs and are listed in the audit only');
+  ok(EA.reasons(res, { all: true }).length === res.flagged.length, 'every flagged claim is available to a reviewer on request');
+  const tiny = job({ facets: [south(), north(), { ...south(), name: 'F9', modelId: 'F9', path: rect(20, 0, 20.5, 0.5) }] });
+  ok(EA.audit(tiny).flagged.some((c) => c.subject === 'F9') && !EA.reasons(EA.audit(tiny)).length, 'a flagged claim carrying under 5% of the roof is listed in the audit, not raised on the report');
+  const zone = job(); zone.trace.hiddenZones = [{ id: 'Z1', path: rect(2, 1, 3.5, 2.5) }];
+  ok(EA.reasons(EA.audit(zone)).some((r) => r.id === 'Z1'), 'a hidden zone counted in a total is raised even when it is a small part of the roof');
   const st = RM.reportStatus({ facets: 2, reconcileOk: true, extra: reasons });
   ok(st.status === 'REVIEW REQUIRED' && st.reasons.some((r) => r.code === 'evidence-contradicted'), 'flags make the report REVIEW REQUIRED with the claim listed');
   ok(RM.audit(j.facets, j.edges).issues.every((x) => !String(x.code).startsWith('evidence')), 'flags are not geometry errors: they never reach the blocking geometry gate');

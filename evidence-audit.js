@@ -33,6 +33,8 @@ var EA = (function () {
     canopyShare: 0.3,        // ... and at least this share of its length -> unsupported (same rule the tracer uses for "inferred")
     canopyContradictShare: 0.6, // a line recorded as measured with this share deep inside a canopy polygon -> contradicted
     canopyInsetM: 0.3,       // a sample counts as under canopy only this far inside the canopy outline (outlines are smoothed)
+    canopyOverRoofOnly: true,// retune 1 (the only one): only canopy recorded over the roof hides an edge; a tree beside the
+                             // house touches the eave line in plan without hiding it (v1 counted both and did not separate)
     fitMinPx: 200,           // pitch: height pixels behind the plane (2 m2); Google's DSM rounds each crease over ~0.5 m
     fitMaxRmsM: 0.10,        // pitch: heights scatter about the plane by at most this (twice the DSM's ~5 cm noise)
     minMeasuredShare: 0.5,   // pitch: at least half of the facet has height data (not under canopy)
@@ -53,6 +55,16 @@ var EA = (function () {
   };
   const SQFT = 10.7639104, FT = 3.28084;
   const FLAG = (c) => c.verdict !== 'supported';
+  // What the report shows, decided by bench/evidence-eval.mjs on the development roofs (docs/EVIDENCE_AUDIT_CONTRACT.md):
+  // every claim stays in the audit output; only these kinds and verdicts become REVIEW REQUIRED reasons and plan marks.
+  const SHOW = {
+    'line-type': ['unsupported', 'contradicted'],      // separates worse roofs (real and synthetic)
+    pitch: ['unsupported', 'contradicted'],            // weaker on real roofs, strong on synthetic: kept, stated as weak
+    'area-in-total': ['contradicted'],                 // a hidden zone counted in a total; inferred area is the existing "estimate" reason
+    'manual-value': ['unsupported', 'contradicted'],   // not exercised by traced roofs (no hand values): kept as a rule
+    boundary: [],                                      // did not separate, before or after its one retune: listed, not shown
+  };
+  const shown = (c) => (SHOW[c.kind] || []).includes(c.verdict);
 
   // ---- geometry helpers in metres, east/north of the trace reference (where the fitted planes live)
   function frameOf(job) {
@@ -168,7 +180,7 @@ var EA = (function () {
       // boundary: an eave or rake must be a visible edge, not canopy lying over where the edge might be
       if (type === 'eave' || type === 'rake') {
         let deep = 0, deepOverlap = 0;
-        for (const s of S) { const hit = trees.filter((t) => inside(s.p, t.ring) && ringDist(s.p, t.ring) >= T.canopyInsetM); if (hit.length) { deep += s.w; if (hit.some((t) => t.kind === 'overlap')) deepOverlap += s.w; } }
+        for (const s of S) { const hit = trees.filter((t) => (!T.canopyOverRoofOnly || t.kind === 'overlap') && inside(s.p, t.ring) && ringDist(s.p, t.ring) >= T.canopyInsetM); if (hit.length) { deep += s.w; if (hit.some((t) => t.kind === 'overlap')) deepOverlap += s.w; } }
         const geomFt = deep * FT * factor, engineFt = Math.max(0, +e.obscuredFt || 0); const canopyFt = Math.max(geomFt, engineFt); const share = trueFt > 0 ? canopyFt / trueFt : 0;
         const big = canopyFt >= T.canopyMinFt && share >= T.canopyShare;
         const ev1 = [ev('canopy-length', canopyFt, T.canopyMinFt, 'ft', !big), ev('canopy-share', share, T.canopyShare, 'share', !big), ev('engine-obscured-length', engineFt, null, 'ft', true), ev('inside-canopy-outline-length', geomFt, null, 'ft', true)];
@@ -227,12 +239,14 @@ var EA = (function () {
     const s = {}; for (const c of claims) { const k = s[c.kind] || (s[c.kind] = { supported: 0, unsupported: 0, contradicted: 0 }); k[c.verdict]++; } return s;
   }
   // roof-level flags: a kind is flagged when its non-supported claims carry at least T.material of that kind's quantity
+  // (any contradicted area claim flags: a hidden zone in a total is wrong at any size). `shownFlagged` applies SHOW.
   function roofFlags(claims) {
     const out = {};
     for (const kind of ['boundary', 'pitch', 'line-type', 'area-in-total', 'manual-value']) {
-      const cs = claims.filter((c) => c.kind === kind); if (!cs.length) { out[kind] = { flagged: false, share: 0, claims: 0 }; continue; }
-      const tot = cs.reduce((a, c) => a + (c.weight || 0), 0), bad = cs.filter(FLAG).reduce((a, c) => a + (c.weight || 0), 0);
-      const share = tot > 0 ? bad / tot : 0; out[kind] = { flagged: share >= T.material || cs.some((c) => c.verdict === 'contradicted' && kind === 'area-in-total'), share, claims: cs.filter(FLAG).length };
+      const cs = claims.filter((c) => c.kind === kind); if (!cs.length) { out[kind] = { flagged: false, shownFlagged: false, share: 0, claims: 0 }; continue; }
+      const tot = cs.reduce((a, c) => a + (c.weight || 0), 0), w = (sel) => cs.filter(sel).reduce((a, c) => a + (c.weight || 0), 0);
+      const share = tot > 0 ? w(FLAG) / tot : 0, shownShare = tot > 0 ? w(shown) / tot : 0, hard = (sel) => kind === 'area-in-total' && cs.some((c) => c.verdict === 'contradicted' && sel(c));
+      out[kind] = { flagged: share >= T.material || hard(FLAG), shownFlagged: shownShare >= T.material || hard(shown), share, claims: cs.filter(FLAG).length };
     }
     return out;
   }
@@ -248,10 +262,11 @@ var EA = (function () {
   const brief = (c) => c.evidence.filter((x) => !x.pass).map((x) => `${x.check} ${typeof x.value === 'number' ? +x.value.toFixed(2) : x.value}${x.unit && x.unit !== 'flag' ? ' ' + x.unit : ''}${x.limit != null ? ' (limit ' + x.limit + ')' : ''}`).join(', ');
   // REVIEW REQUIRED reasons, in the shape RM.reportStatus and the PDF's review items already use (id + quantity group them
   // and key them to the plan). They never block an export.
+  // Only shown kinds and verdicts, and only where that kind is material on this roof (roofFlags.shownFlagged).
   function reasons(result, opt) {
-    const kinds = (opt && opt.kinds) || ['boundary', 'pitch', 'line-type', 'area-in-total', 'manual-value'];
-    return (result && result.flagged || []).filter((c) => kinds.includes(c.kind)).map((c) => ({ code: 'evidence-' + c.verdict, id: c.subject, quantity: c.kind, text: `Evidence audit (${TITLE[c.kind]}): ${c.claim} is ${c.verdict}${brief(c) ? ' - ' + brief(c) : ''}.`, needs: NEEDS[c.kind], at: c.location, claim: c }));
+    const all = opt && opt.all; const rf = (result && result.roofFlags) || {};
+    return (result && result.flagged || []).filter((c) => all || (shown(c) && rf[c.kind] && rf[c.kind].shownFlagged)).map((c) => ({ code: 'evidence-' + c.verdict, id: c.subject, quantity: c.kind, text: `Evidence audit (${TITLE[c.kind]}): ${c.claim} is ${c.verdict}${brief(c) ? ' - ' + brief(c) : ''}.`, needs: NEEDS[c.kind], at: c.location, claim: c }));
   }
-  return { VERSION, T, audit, reasons, summarize, roofFlags, NEEDS, TITLE, isFlag: FLAG };
+  return { VERSION, T, SHOW, audit, reasons, summarize, roofFlags, NEEDS, TITLE, isFlag: FLAG, isShown: shown };
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = EA;
