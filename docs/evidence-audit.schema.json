@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://roof-measure.local/schemas/evidence-audit-v1.json",
+  "title": "Roof evidence audit, version 1",
+  "description": "Output of evidence-audit.js (EA.audit) and the required shape of any person's or model's evidence audit, so the two can be compared claim by claim. See docs/EVIDENCE_AUDIT_CONTRACT.md.",
+  "type": "object",
+  "required": ["version", "claims"],
+  "properties": {
+    "version": { "type": "integer", "enum": [1] },
+    "thresholds": { "$ref": "#/$defs/thresholds" },
+    "claims": { "type": "array", "items": { "$ref": "#/$defs/claim" } },
+    "flagged": { "type": "array", "items": { "$ref": "#/$defs/claim" } },
+    "summary": { "type": "object" },
+    "roofFlags": { "type": "object" }
+  },
+  "$defs": {
+    "claim": {
+      "type": "object",
+      "required": ["kind", "claim", "subject", "verdict", "evidence", "location"],
+      "properties": {
+        "kind": { "type": "string", "enum": ["boundary", "pitch", "line-type", "area-in-total", "manual-value"] },
+        "claim": { "type": "string", "description": "What the sketch or proposal asserts, in words, naming the subject." },
+        "subject": { "type": "string", "description": "The facet, line or hidden-zone id the claim is about (modelId when the app has one)." },
+        "verdict": { "type": "string", "enum": ["supported", "unsupported", "contradicted"] },
+        "evidence": { "type": "array", "items": { "$ref": "#/$defs/check" } },
+        "location": { "type": "object", "required": ["lat", "lng"], "properties": { "lat": { "type": "number" }, "lng": { "type": "number" } } },
+        "weight": { "type": "number", "description": "The quantity the claim carries (sq ft for facets and zones, true ft for lines)." },
+        "unit": { "type": "string", "enum": ["sq ft", "ft"] }
+      }
+    },
+    "check": {
+      "type": "object",
+      "required": ["check", "pass"],
+      "properties": {
+        "check": { "type": "string", "description": "A named check, e.g. canopy-share, fit-pixels, fit-rms, F2-rise-away-from-line, height-step-at-line, inferred-share, recorded-source." },
+        "value": { "type": ["number", "string", "null"] },
+        "limit": { "type": ["number", "string", "null"] },
+        "unit": { "type": "string" },
+        "pass": { "type": "boolean" },
+        "note": { "type": "string" }
+      }
+    },
+    "thresholds": {
+      "type": "object",
+      "properties": {
+        "pxM2": { "type": "number" }, "canopyMinFt": { "type": "number" }, "canopyShare": { "type": "number" }, "canopyContradictShare": { "type": "number" },
+        "canopyInsetM": { "type": "number" }, "canopyOverRoofOnly": { "type": "boolean" }, "fitMinPx": { "type": "number" }, "fitMaxRmsM": { "type": "number" }, "minMeasuredShare": { "type": "number" },
+        "awaySlopeMin": { "type": "number" }, "flatSlope": { "type": "number" }, "rakeAlongShare": { "type": "number" }, "eaveAlongMax": { "type": "number" },
+        "stepMinM": { "type": "number" }, "stepNoneM": { "type": "number" }, "transitionMaxM": { "type": "number" }, "ownerSnapM": { "type": "number" },
+        "handPitchContradict": { "type": "number" }, "inferredShare": { "type": "number" }, "inferredMinSqft": { "type": "number" },
+        "zoneCountedShare": { "type": "number" }, "zoneCountedMinSqft": { "type": "number" }, "material": { "type": "number" }
+      }
+    }
+  }
+}
