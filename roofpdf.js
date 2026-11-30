@@ -94,6 +94,8 @@ function rpModel() {
     for (const B of structs) { const fs = facets.filter((F) => F.structure === B.index && !F.f.excluded); B.confirmed = fs.reduce((a, F) => a + rpAreaParts(F).measured, 0); B.estimate = fs.reduce((a, F) => a + rpAreaParts(F).inferred, 0); B.unresolved = fs.reduce((a, F) => a + rpAreaParts(F).unresolved, 0); if (fs.some((F) => F.pitchUnsupported)) B.predominant = null; }
     M.evidenceAudit = audit;
   }
+  // evidence auditor flags (evidence-audit.js), taken from the listed REVIEW REQUIRED reasons: a ring on the plan, never a block
+  M.evidenceFlags = kind === 'illustrative' ? [] : (status.reasons || []).filter((r) => /^evidence-(unsupported|contradicted)$/.test(r.code) && r.at).map((r) => ({ id: r.id, kind: r.quantity, verdict: r.code.slice(9), xy: ft(r.at) }));
   M.selectedWaste = +state.waste; M.keys = rpKeys(M); return M;
 }
 // a descriptive sheet title from the geometry (the handoff examples carry their own)
@@ -436,7 +438,7 @@ function rpReviewItems(M) {
     const planKeys = M.lines.filter(L => ids.includes(L.e.modelId)).map(L => L.key);
     const facetKeys = M.facets.filter(F => ids.includes(F.f.modelId)).map(F => F.id);
     const lookup = [planKeys.length ? 'plan keys ' + rpCompactIds(planKeys) : '', facetKeys.length ? 'facets ' + rpCompactIds(facetKeys) : ''].filter(Boolean).join('; ');
-    const labels = { 'quantity-evidence': 'Missing or unresolved evidence', 'stale-evidence': 'Evidence needs rechecking after an edit', 'inferred-quantity': 'Evidence-backed estimate', 'unsupported-quantity': 'Unsupported quantity', 'non-roof-boundary': 'Canopy or shadow is not a roof boundary' };
+    const labels = { 'quantity-evidence': 'Missing or unresolved evidence', 'stale-evidence': 'Evidence needs rechecking after an edit', 'inferred-quantity': 'Evidence-backed estimate', 'unsupported-quantity': 'Unsupported quantity', 'non-roof-boundary': 'Canopy or shadow is not a roof boundary', 'evidence-unsupported': 'No visible support (' + first.quantity + ')', 'evidence-contradicted': 'Contradicted by the traced data (' + first.quantity + ')' };
     out.push({ key: first.quantity, title: (labels[first.code] || first.code) + ': ' + rpCompactIds(ids), action: 'Affected ' + (lookup || 'model items') + '. ' + first.needs.replace(/and the affected .* quantity\./, 'and each affected quantity.') });
   }
   return out;
@@ -642,6 +644,8 @@ function rpPlanDraw(doc, M, V, o = {}) {
     if (L.e.paired === 'lower' && pts.length >= 2) { const dx = pts[pts.length - 1][0] - pts[0][0], dy = pts[pts.length - 1][1] - pts[0][1], l = Math.hypot(dx, dy) || 1; pts = pts.map((p) => [p[0] - dy / l * 1.8, p[1] + dx / l * 1.8]); }
     rpPolyline(doc, pts); }
   doc.setLineDashPattern([], 0);
+  // evidence flags: an open orange ring where the evidence audit found a claim without visible support (listed on sheet 2)
+  if (M.evidenceFlags && M.evidenceFlags.length) { doc.setDrawColor(...RP_COLOR.orange); doc.setLineWidth(0.6 * k); for (const q of M.evidenceFlags) { const c = P(q.xy); doc.circle(c[0], c[1], 2.4 * k, 'S'); } }
   // ---- labels. Obstacles: every drawn segment (sampled as segments), every label placed, the reserved boxes
   const segs = []; const addRing = (ring, closed, owner) => { const Q = ring.map(P); for (let i = 0; i < Q.length - (closed ? 0 : 1); i++) segs.push({ s: [Q[i], Q[(i + 1) % Q.length]], owner }); };
   for (const F of M.facets) if (!F.f.excluded) addRing(F.xy, true, F.id); for (const Z of M.zones) addRing(Z.xy, true, Z.id); for (const L of M.lines) addRing(L.xy, false, L.tag); for (const L of M.obLines) addRing(L.xy, false, L.id);
@@ -705,11 +709,13 @@ function rpLegendItems(M) {
   if (M.lines.some((L) => L.status === 'unresolved')) it.push({ type: 'eave', status: 'unresolved', label: 'Unsupported' });
   if (M.obLines.length) it.push({ canopy: true, label: 'Canopy edge' });
   if (M.zones.length || M.facets.some((F) => F.status === 'unresolved')) it.push({ hatch: true, label: 'Not measured' });
+  if (M.evidenceFlags && M.evidenceFlags.length) it.push({ flag: true, label: 'Evidence flag' });
   return it;
 }
 function rpLegendDraw(doc, items, x, y, maxW) {
   let cx = x, cy = y; for (const L of items) { const w = 22 + 4 + rpWidth(doc, L.label, 6.8) + 11; if (cx + w > x + maxW) { cx = x; cy += 11; }
     if (L.hatch) rpHatch(doc, [[cx, cy - 6], [cx + 20, cy - 6], [cx + 20, cy + 1], [cx, cy + 1]], 3, 0.5);
+    else if (L.flag) { doc.setDrawColor(...RP_COLOR.orange); doc.setLineWidth(0.6); doc.circle(cx + 10, cy - 2.5, 2.4, 'S'); }
     else if (L.canopy) { rpColor(doc, 'draw', GR(0.55)); doc.setLineWidth(0.5); doc.setLineDashPattern([0.4, 1.8], 0); doc.line(cx, cy - 2.5, cx + 20, cy - 2.5); doc.setLineDashPattern([], 0); }
     else { rpPlanStyle(doc, L.type, L.status); doc.line(cx, cy - 2.5, cx + 20, cy - 2.5); doc.setLineDashPattern([], 0); }
     rpText(doc, L.label, cx + 25, cy, { size: 6.8, color: GR(0.22) }); cx += w; }

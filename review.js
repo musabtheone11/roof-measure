@@ -54,6 +54,8 @@ function reviewDrawOverlays() {
     add(new google.maps.Polyline({ map, path: [...z.path, z.path[0]], clickable: false, zIndex: 7, strokeOpacity: 0, icons: [{ icon: { path: 'M 0,-1 0,1', strokeOpacity: 1, strokeColor: '#ff3b30', strokeWeight: 2, scale: 2 }, offset: '0', repeat: '9px' }] }));
     const fr = RM.frame([z.path]); for (const sg of RM.hatch(z.path.map(fr.xy), 0.8, 45)) add(new google.maps.Polyline({ map, path: sg.map(fr.ll), clickable: false, zIndex: 6, strokeColor: '#ff3b30', strokeOpacity: .75, strokeWeight: 1 }));
   }
+  // evidence auditor: an open orange ring where a claim has no visible support (a flag on the plan, not a block)
+  for (const c of reviewEvidenceClaims().flagged) if (c.location) add(new google.maps.Circle({ map, center: c.location, radius: 0.6, clickable: false, zIndex: 31, strokeColor: '#ff9500', strokeOpacity: .95, strokeWeight: 2, fillOpacity: 0 }));
   if (state.showRaw && state.trace.raw) for (const st of state.trace.raw) for (const f of st.facets) if (f.rawPath) add(new google.maps.Polyline({ map, path: [...f.rawPath, f.rawPath[0]], clickable: false, zIndex: 30, strokeColor: '#ff3df2', strokeWeight: 1, strokeOpacity: .95 }));
 }
 function reviewApplyFix() {
@@ -211,7 +213,11 @@ function renderReviewNow() {
   if (!r.audit.issues.length) h += '<div class="muted small">No self-intersections, overlaps, duplicate lines, artifacts or unclassified outline found.</div>';
   else h += `<div class="list">${r.audit.issues.map((i, k) => `<div class="item" data-issue="${k}"><span class="sw" style="background:${sev[i.severity] || '#8fb8ff'}"></span><span class="name" style="white-space:normal;font-weight:400">${esc(i.message)}</span></div>`).join('')}</div>${r.audit.issues.some((i) => i.fixable) ? '<div class="row" style="margin-top:6px"><button id="btnAutoFix" class="small">Fix what can be fixed safely</button></div>' : ''}`;
   if (tr && tr.repairs && tr.repairs.length) h += `<details class="help"><summary>${tr.repairs.length} automatic repair${tr.repairs.length > 1 ? 's' : ''} during tracing</summary><div class="muted small">${tr.repairs.map((x) => esc(`${x.reason}: ${x.action}`)).join('<br>')}</div></details>`;
-  h += `<div class="muted small" style="margin-top:6px">Totals check: ${r.reconcile.ok ? 'all subtotals reconcile' : '<b style="color:#ff6b61">a subtotal does not reconcile</b>'}.</div>`;
+  { const ev = reviewEvidenceClaims(); RV.evidence = ev.flagged;
+    h += `<h4>Evidence audit</h4>` + (ev.flagged.length
+      ? `<div class="muted small">${ev.flagged.length} claim${ev.flagged.length > 1 ? 's have' : ' has'} no visible support (orange rings on the map). They are listed on the report as REVIEW REQUIRED; export is not blocked.</div><div class="list">${ev.flagged.map((c, k) => `<div class="item" data-evclaim="${k}" title="${esc(EA.NEEDS[c.kind] || '')}"><span class="sw" style="background:#ff9500"></span><span class="name" style="white-space:normal;font-weight:400">${esc(c.claim)}: <b>${esc(c.verdict)}</b></span></div>`).join('')}</div>`
+      : '<div class="muted small">Every audited claim has visible support in the traced data.</div>'); }
+  h += `<div class="muted small" style="margin-top:6px">Totals check:${r.reconcile.ok ? 'all subtotals reconcile' : '<b style="color:#ff6b61">a subtotal does not reconcile</b>'}.</div>`;
   out.innerHTML = h;
   renderQuantityEvidence(out);
   out.querySelectorAll('[data-struct]').forEach((el) => { el.onchange = () => reviewSetStructure(+el.dataset.struct, el.checked); });
@@ -222,6 +228,7 @@ function renderReviewNow() {
   if (RV.form && $('#rvOk')) { $('#rvCancel').onclick = () => { RV.form = null; renderReviewNow(); };
     $('#rvOk').onclick = async () => { const id = RV.form; const src = $('#rvSrc').value, date = $('#rvDate').value.trim(), cfg = $('#rvCfg').checked, note = $('#rvNote').value.trim(); RV.form = null; await reviewAcceptZone(id, src, date, cfg, note); }; }
   out.querySelectorAll('[data-issue]').forEach((el) => { el.onclick = () => { const i = r.audit.issues[+el.dataset.issue]; reviewZoom(i.at); const f = i.facet && state.facets.find((x) => x.name === i.facet); if (f) { if (state.tool !== 'select') setTool('select'); select({ kind: 'facet', id: f.id }); } }; });
+  out.querySelectorAll('[data-evclaim]').forEach((el) => { el.onclick = () => { const c = (RV.evidence || [])[+el.dataset.evclaim]; if (c) reviewZoom(c.location); }; });
   const fx = $('#btnAutoFix'); if (fx) fx.onclick = reviewApplyFix;
   const co = $('#chkObst'); if (co) co.onchange = (e) => { state.showObstruction = e.target.checked; reviewDrawOverlays(); };
   const cr = $('#chkRaw'); if (cr) cr.onchange = (e) => { state.showRaw = e.target.checked; reviewDrawOverlays(); };
@@ -236,9 +243,17 @@ function reviewReportStatus(r) {
   const evidenceAudit = illustrative ? null : RM.auditEvidence(job, reviewEvidenceContext(job));
   const result = RM.reportStatus({ evidenceAudit, unclassifiedFt: r.audit.unclassifiedFt, failed: tr.failed, facets: state.facets.length, hiddenZones: r.unresolved.filter((u) => u.kind === 'zone'), hiddenUpperSqft: t.hiddenUpperKnown === false ? null : t.hiddenUpperSloped,
     inferredSqft: t.inferredSloped, unresolved: r.unresolved.filter((u) => u.kind !== 'zone'), verify: r.verify, geometryErrors: r.errors, reconcileOk: r.reconcile.ok,
-    imageryQuality: tr.engine ? tr.imageryQuality : null, layerChoice: tr.layerChoice, addressCheck: tr.addressCheck, newerRecords: tr.newerRecords, extra: [...(typeof reviewExtraReasons === 'function' ? reviewExtraReasons(r) : []), ...(t.netAreaIssues || []).map(x => ({ code: 'cutout-scope', id: x.id, text: x.id + ': ' + x.reason, needs: 'Locate the cutout within one supported facet at the correct roof level and structure, and verify its quantity.' }))] });
+    imageryQuality: tr.engine ? tr.imageryQuality : null, layerChoice: tr.layerChoice, addressCheck: tr.addressCheck, newerRecords: tr.newerRecords, extra: [...(typeof reviewExtraReasons === 'function' ? reviewExtraReasons(r) : []), ...(t.netAreaIssues || []).map(x => ({ code: 'cutout-scope', id: x.id, text: x.id + ': ' + x.reason, needs: 'Locate the cutout within one supported facet at the correct roof level and structure, and verify its quantity.' })),
+      // evidence auditor (evidence-audit.js): claims without visible support. Flag, never block: listed, marked on the plan
+      ...(illustrative ? [] : reviewEvidenceClaims(job).reasons)] });
   if (illustrative && result.status === 'COMPLETE') result.status = 'ILLUSTRATIVE';
   return result;
+}
+// the evidence auditor's flagged claims for the current model (shown kinds only), with their REVIEW REQUIRED reasons
+function reviewEvidenceClaims(job = serialize()) {
+  if (typeof EA === 'undefined') return { flagged: [], reasons: [] };
+  try { const res = EA.audit(job); const reasons = EA.reasons(res); return { flagged: reasons.map((x) => x.claim), reasons, result: res }; }
+  catch (e) { console.warn('evidence audit failed', e); return { flagged: [], reasons: [] }; }
 }
 // asked before any export: incomplete totals and geometry errors must be acknowledged, never silently exported
 function reviewGate() {
