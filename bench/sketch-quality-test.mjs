@@ -49,7 +49,7 @@ function model(res, seed) {
   const byType = Object.fromEntries(TYPES.map((t) => [t, { true: lines.filter((L) => L.type === t).reduce((s, L) => s + L.m.trueFt, 0) }]));
   const sloped = res.facets.reduce((s, f) => s + (f.slopedSqft || 0), 0);
   const M = { kind: 'measured', src: null, review: false, status: { reasons: [] }, statusLabel: 'COMPLETE', line1: 'Synthetic house ' + seed, line2: 'design-check fixture', imagery: { label: 'Model only' }, job: '', date: 'fixture',
-    facets, lines, obLines: [], zones: [], t: { sloped, predominant: 6, byType }, area: { confirmed: sloped, estimate: 0, fullKnown: true } };
+    facets, lines, obLines: [], zones: [], structs: [{ index: 1, name: 'Main house', facets: facets.length }], t: { sloped, predominant: 6, byType }, area: { confirmed: sloped, estimate: 0, fullKnown: true } };
   M.keys = pdf.rpKeys(M); return M;
 }
 
@@ -57,13 +57,14 @@ const rows = [];
 for (const seed of SEEDS) {
   const r = rng(seed * 7919 + 13); const wings = randomHouse(r); const gt = summarizeGT(wings); const res = trace(engine, render(wings, r));
   const M = model(res, seed); const doc = pdf.rpDoc(); doc.__rpText = []; const ctx = {};
-  pdf.rpSheetPlanFirst(doc, M, {}, null, 1, 2, ctx); const L = ctx.layout;
+  // the plan sheet the report uses for a traced roof: the clean overview where the build has one, else the plan-first sheet
+  if (typeof pdf.rpSheetCleanPlan === 'function') pdf.rpSheetCleanPlan(doc, M, null, 1, 2, ctx); else pdf.rpSheetPlanFirst(doc, M, {}, null, 1, 2, ctx); const L = ctx.layout;
   const segs = M.lines.filter((q) => outline(q.type)).flatMap((q) => q.xy.slice(1).map((b, i) => ({ len: Math.hypot(b[0] - q.xy[i][0], b[1] - q.xy[i][1]), ang: Math.atan2(b[1] - q.xy[i][1], b[0] - q.xy[i][0]) * 180 / Math.PI }))).filter((s) => s.len > 0.05);
   const total = segs.reduce((s, q) => s + q.len, 0), dom = pdf.rpDominantAngle(M);
   const trueDeg = wings[0].th * 180 / Math.PI;
   rows.push({ seed, wings: wings.length, facets: M.facets.length, turnDeg: L.rotationDeg, squaredErr: Math.abs(fold(trueDeg - L.rotationDeg)),
     offAxis: segs.filter((q) => Math.abs(fold(q.ang - dom)) > 3).reduce((s, q) => s + q.len, 0) / total, short: segs.filter((q) => q.len < 3).length, trueShort: gt.edges.filter((e) => outline(e.type) && e.plan * FT < 3).length, pieces: segs.length,
-    overlaps: pdf.rpTextOverlaps(doc.__rpText), fill: Math.max(L.fill.w, L.fill.h), scale: L.scale, keys: L.keys, scaleOk: L.scaleCheck && L.scaleCheck.ok });
+    overlaps: pdf.rpTextOverlaps(doc.__rpText), fill: Math.max(L.fill.w, L.fill.h), scale: L.scale, keys: L.keys, scaleOk: L.scaleCheck ? L.scaleCheck.ok : null });
 }
 const sum = (f) => rows.reduce((s, q) => s + f(q), 0);
 const agg = { squaredWorst: Math.max(...rows.map((q) => q.squaredErr)), offAxisMean: sum((q) => q.offAxis) / rows.length, offAxisWorst: Math.max(...rows.map((q) => q.offAxis)), short: sum((q) => q.short), trueShort: sum((q) => q.trueShort), pieces: sum((q) => q.pieces), overlaps: sum((q) => q.overlaps.count), fillWorst: Math.min(...rows.map((q) => q.fill)) };
@@ -75,7 +76,8 @@ for (const q of rows) {
   assert.ok(q.squaredErr <= LIMIT.squaredDeg, `house ${q.seed}: the plan is squared to the sheet within ${LIMIT.squaredDeg} degree (off by ${q.squaredErr.toFixed(2)})`);
   assert.equal(q.overlaps.count, 0, `house ${q.seed}: no text over text on the plan sheet ${JSON.stringify(q.overlaps.first)}`);
   assert.ok(q.fill >= LIMIT.fill, `house ${q.seed}: the plan spans at least ${100 * LIMIT.fill}% of its window (${(100 * q.fill).toFixed(0)}% at ${q.scale})`);
-  assert.ok(q.scaleOk, `house ${q.seed}: the turned plan keeps its exact scale`);
+  // the clean overview records no scale check of its own (the build's self-check and planfirsttest hold the exact scale)
+  assert.notEqual(q.scaleOk, false, `house ${q.seed}: the turned plan keeps its exact scale`);
   assert.equal(new Set([...q.keys.placed, ...q.keys.missed]).size, q.keys.total, `house ${q.seed}: every key is on the plan or named for the detail sheet`);
   assert.ok(q.offAxis <= LIMIT.offAxisShareWorst, `house ${q.seed}: at most ${100 * LIMIT.offAxisShareWorst}% of the outline is more than 3 degrees off the wall directions (${(100 * q.offAxis).toFixed(1)}%)`);
 }

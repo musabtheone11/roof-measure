@@ -13,19 +13,39 @@ const valid = RM.audit(facets, [{ type: 'ridge', facets: ['F1', 'F2'], path: [ll
 assert.equal(valid.issues.some((x) => x.code.startsWith('shared-edge-')), false,
   'a ridge on both owning facet boundaries passes');
 
+const near = RM.audit(facets, [{ type: 'ridge', facets: ['F1'], path: [ll(2.2, 0), ll(2.2, 2)] }]);
+const nearMismatch = near.issues.filter((x) => x.code === 'shared-edge-near-facet');
+assert.equal(nearMismatch.length, 1, 'a one-to-four pixel trace mismatch remains visible as a warning');
+assert.equal(nearMismatch[0].severity, 'warn');
+assert.equal(near.ok, true, 'routine source and trace tolerance does not block report export');
+assert.ok(near.issues.some((x) => x.code === 'shared-edge-owner-mismatch'),
+  'incomplete saved owner metadata remains visible without blocking sound geometry');
+
 const off = RM.audit(facets, [{ type: 'valley', facets: ['F1', 'F2'], path: [ll(2.5, 0), ll(2.5, 2)] }]);
 const mismatch = off.issues.filter((x) => x.code === 'shared-edge-off-facet');
-assert.equal(mismatch.length, 2, 'a shared line inside both facets fails both ownership checks');
-assert.ok(mismatch.every((x) => x.distanceM > 0.49), 'the reported mismatch retains its measured distance');
-assert.equal(off.ok, false, 'a shared-edge ownership mismatch is export-blocking');
+assert.equal(mismatch.length, 1, 'a shared line without two supporting boundaries produces one actionable error');
+assert.equal(mismatch[0].supportCount, 0);
+assert.ok(mismatch[0].distanceM > 0.49, 'the reported mismatch retains its measured distance');
+assert.equal(off.ok, false, 'unsupported shared-edge geometry is export-blocking');
 
 const missing = RM.audit(facets, [{ type: 'hip', facets: ['F9'], path: [ll(2, 0), ll(2, 2)] }]);
-assert.ok(missing.issues.some((x) => x.code === 'shared-edge-missing-facet'),
-  'a stale facet reference is export-blocking');
-assert.equal(missing.ok, false);
+assert.ok(missing.issues.some((x) => x.code === 'shared-edge-owner-mismatch'),
+  'a stale facet reference is retained as diagnostic metadata');
+assert.equal(missing.ok, true, 'stale owner names do not block geometrically supported shared edges');
 
-const manual = RM.audit(facets, [{ type: 'ridge', path: [ll(2.5, 0), ll(2.5, 2)] }]);
-assert.equal(manual.issues.some((x) => x.code.startsWith('shared-edge-')), false,
-  'legacy and manual lines without ownership metadata are not assigned invented owners');
+const manualValid = RM.audit(facets, [{ type: 'ridge', path: [ll(2, 0), ll(2, 2)] }]);
+assert.equal(manualValid.issues.some((x) => x.code.startsWith('shared-edge-')), false,
+  'legacy and manual shared lines pass when two facet boundaries support them');
+
+const manualOff = RM.audit(facets, [{ type: 'ridge', path: [ll(2.5, 0), ll(2.5, 2)] }]);
+assert.ok(manualOff.issues.some((x) => x.code === 'shared-edge-off-facet'),
+  'manual shared lines still fail when geometry has no two supporting facet boundaries');
+assert.equal(manualOff.ok, false);
+
+const traceCrumb = RM.audit(facets, [{ type: 'hip', path: [ll(2.5, 0), ll(2.5, 0.9)] }]);
+const crumbIssue = traceCrumb.issues.find((x) => x.code === 'shared-edge-short-unsupported');
+assert.ok(crumbIssue, 'a below-materiality unsupported trace fragment remains visible');
+assert.ok(crumbIssue.lengthFt < 4);
+assert.equal(traceCrumb.ok, true, 'a short trace fragment cannot stop the automatic report');
 
 console.log('ok shared-edge topology audit');
