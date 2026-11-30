@@ -7,65 +7,41 @@
  * Every quantity comes from the measurements or from a count entered in the panel; nothing is added that is not on the
  * roof. The scope is the full code-compliant replacement (the items carriers pay on supplements: starter on eaves and
  * rakes, re-nail, sealed deck seam tape, sealant along the drip edge, mastic at penetrations, steep / high charges...).
- * Unit prices are the Jacksonville price list values from the estimates in the claim files; edit them under Prices.
+ * Unit prices come from xactimate-prices.js (the Xactimate estimates on file, per price list); edit them under Prices.
  * Uses globals from app.js / report.js: state, computeTotals, esc, fmt, $, toast, download, fileBase, company,
  * roofrDiagram, permit.
  */
 
 // ------------------------------------------------------------------ price list
-// [description, unit, unit price, material cost per unit (taxable part), recap category]
-// Prices: FLJA8X_SEP26 unless marked; the material part is the tax per unit seen on the estimates / 7%.
-const XM_PRICE_LIST = 'FLJA8X_SEP26';
-const XM_DEFAULT_PRICES = {
-  rem_lam:      ['Remove Laminated - comp. shingle rfg. - w/ felt', 'SQ', 80.86, 0, 'GENERAL DEMOLITION'],
-  tear_lam:     ['Tear off, haul and dispose of comp. shingles - Laminated', 'SQ', 80.86, 0, 'GENERAL DEMOLITION'],
-  rem_3tab:     ['Remove 3 tab - 25 yr. - composition shingle roofing - incl. felt', 'SQ', 78.49, 0, 'GENERAL DEMOLITION'],
-  rem_layer:    ['Remove Laminated - comp. shingle rfg. - w/out felt', 'SQ', 80.74, 0, 'GENERAL DEMOLITION'],            // AUG26; second layer
-  lam:          ['Laminated - comp. shingle rfg. - w/out felt', 'SQ', 293.88, 128.77, 'ROOFING'],
-  tab3:         ['3 tab - 25 yr. - comp. shingle roofing - w/out felt', 'SQ', 266.31, 127.52, 'ROOFING'],
-  felt30:       ['Roofing felt - 30 lb.', 'SQ', 49.17, 17.96, 'ROOFING'],
-  synth:        ['Roofing felt - synthetic underlayment', 'SQ', 52.04, 16.82, 'ROOFING'],
-  renail:       ['Re-nailing of roof sheathing - complete re-nail', 'SF', 0.30, 0.01, 'ROOFING'],
-  tape:         ['Water barrier joint taping - Mod. bitumen - 4" seam tape', 'SF', 0.37, 0.11, 'ROOFING'],
-  membrane:     ['Water barrier membrane - Mod. bitumen - entire surface', 'SF', 0.99, 0.54, 'ROOFING'],
-  drip:         ['Drip edge', 'LF', 3.34, 1.39, 'ROOFING'],
-  rr_drip:      ['R&R Drip edge', 'LF', 3.81, 1.11, 'ROOFING'],
-  starter:      ['Asphalt starter - universal starter course', 'LF', 2.11, 0.63, 'ROOFING'],
-  sealant:      ['Apply roofing sealant/cement - per LF', 'LF', 0.85, 0.34, 'ROOFING'],
-  valley:       ['Valley metal', 'LF', 7.06, 2.71, 'ROOFING'],
-  rr_valley:    ['R&R Valley metal', 'LF', 7.91, 2.71, 'ROOFING'],
-  iws:          ['Ice & water barrier', 'SF', 2.06, 0.64, 'ROOFING'],                                                 // AUG26
-  step:         ['Step flashing', 'LF', 12.56, 2.41, 'ROOFING'],
-  wallflash:    ['R&R Aluminum sidewall/endwall flashing - color finish', 'LF', 10.23, 5.04, 'ROOFING'],             // JUN26
-  chim_small:   ['R&R Chimney flashing - small (24" x 24")', 'EA', 422.17, 70.29, 'ROOFING'],                         // AUG26
-  chim_avg:     ['R&R Chimney flashing - average (32" x 36")', 'EA', 539.31, 123.71, 'ROOFING'],                      // AUG26
-  pipe_lead:    ['Flashing - pipe jack - lead', 'EA', 93.94, 56.96, 'ROOFING'],
-  rr_pipe_lead: ['R&R Flashing - pipe jack - lead', 'EA', 104.11, 56.96, 'ROOFING'],                                  // AUG26
-  pipe:         ['Flashing - pipe jack', 'EA', 61.08, 21.76, 'ROOFING'],
-  exhaust4:     ['R&R Exhaust cap - through roof - up to 4"', 'EA', 118.03, 34.14, 'ROOFING'],
-  exhaust8:     ['R&R Exhaust cap - through roof - 6" to 8"', 'EA', 131.62, 57.29, 'ROOFING'],                        // AUG26
-  turtle:       ['Roof vent - turtle type - Metal', 'EA', 85.16, 30.79, 'ROOFING'],                                   // AUG26
-  offridge4:    ['R&R Roof vent - off ridge type - 4\'', 'EA', 174.80, 54.93, 'ROOFING'],
-  offridge6:    ['R&R Roof vent - off ridge type - 6\'', 'EA', 241.94, 67.93, 'ROOFING'],
-  ridgevent:    ['R&R Continuous ridge vent - shingle-over style', 'LF', 12.59, 4.91, 'ROOFING'],                     // AUG26
-  ridgecap:     ['Hip / Ridge cap - Standard profile - composition shingles', 'LF', 6.75, 3.21, 'ROOFING'],
-  ridgecap3:    ['Hip / Ridge cap - cut from 3 tab - composition shingles', 'LF', 5.38, 1.42, 'ROOFING'],
-  rain:         ['Flashing - rain diverter', 'EA', 52.99, 15.21, 'ROOFING'],                                          // AUG26
-  steep79_rem:  ['Remove Additional charge for steep roof - 7/12 to 9/12 slope', 'SQ', 18.55, 0, 'GENERAL DEMOLITION'],   // AUG26
-  steep79:      ['Additional charge for steep roof - 7/12 to 9/12 slope', 'SQ', 49.34, 0, 'ROOFING'],                 // AUG26
-  steep1012_rem:['Remove Additional charge for steep roof - 10/12 - 12/12 slope', 'SQ', 31.13, 0, 'GENERAL DEMOLITION'],
-  steep1012:    ['Additional charge for steep roof - 10/12 - 12/12 slope', 'SQ', 79.26, 0, 'ROOFING'],
-  steep12_rem:  ['Remove Additional charge for steep roof greater than 12/12 slope', 'SQ', null, 0, 'GENERAL DEMOLITION'], // not in the claim files: enter it
-  steep12:      ['Additional charge for steep roof greater than 12/12 slope', 'SQ', null, 0, 'ROOFING'],           // not in the claim files: enter it
-  high_rem:     ['Remove Additional charge for high roof (2 stories or greater)', 'SQ', 7.64, 0, 'GENERAL DEMOLITION'],  // JUL26
-  high:         ['Additional charge for high roof (2 stories or greater)', 'SQ', 25.20, 0, 'ROOFING'],                // JUL26
-  mastic:       ['Apply mastic around vent pipes to repair leakage', 'EA', 33.61, 1.07, 'ROOFING'],
-  satellite:    ['Digital satellite system - Detach & reset', 'EA', 56.48, 0, 'ELECTRICAL - SPECIAL SYSTEMS'],
-  gutter:       ['Gutter / downspout - Detach & reset', 'LF', 4.30, 0, 'SOFFIT, FASCIA, & GUTTER'],                   // JUL26
-  haul:         ['Haul debris - per pickup truck load - including dump fees', 'EA', 195.18, 0, 'GENERAL DEMOLITION'],
-  dumpster:     ['Dumpster load - Approx. 30 yards, 5-7 tons of debris', 'EA', 884.95, 0, 'GENERAL DEMOLITION'],
-  permit:       ['Taxes, insurance, permits & fees (Bid Item)', 'EA', 350.00, 0, 'PERMITS AND FEES'],
-};
+// Unit prices come from xactimate-prices.js, generated by tools/prices/refresh.mjs from the Xactimate estimates on file
+// (adjusters' and the company's own): XM_PRICE_ITEMS key -> [description, unit, recap category], and XM_PRICE_LISTS
+// price list -> items: key -> [unit price, material (taxable) part per unit, estimates printing it, estimates with the item].
+// The estimate prices from the list picked in the panel (default: the latest month with good coverage). An item missing
+// from that list takes the nearest earlier month of the same region (else the nearest later one), and its line says so.
+// XM_DEFAULT_PRICES keeps its old shape: [description, unit, unit price, material per unit, recap category].
+const XM_PRICE_LIST = typeof XM_PRICE_LIST_DEFAULT !== 'undefined' && XM_PRICE_LIST_DEFAULT ? XM_PRICE_LIST_DEFAULT : 'FLJA8X_SEP26';
+const XM_LIST_MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+function xmListKey(code) {   // FLJA8X_02MAY26 -> { region: 'FLJA8X', order: 260402 }
+  const m = /^([A-Z0-9]{6})_(\d{2})?([A-Z]{3})(\d{2})$/.exec(String(code || '').trim().toUpperCase());
+  const mo = m ? XM_LIST_MONTHS.indexOf(m[3]) : -1;
+  return mo < 0 ? null : { region: m[1], order: +m[4] * 10000 + mo * 100 + (+m[2] || 0) };
+}
+function xmListPrice(k, code) {
+  const lists = typeof XM_PRICE_LISTS !== 'undefined' ? XM_PRICE_LISTS : {};
+  const seed = typeof XM_PRICE_SEED !== 'undefined' ? XM_PRICE_SEED[k] : null;
+  const want = String(code || XM_PRICE_LIST).trim().toUpperCase();
+  const row = (it, from, fallback) => ({ price: it[0], mat: it[1] != null ? it[1] : seed ? seed[1] : 0, from, fallback });
+  if (lists[want] && lists[want].items[k]) return row(lists[want].items[k], want, false);
+  const me = xmListKey(want) || xmListKey(XM_PRICE_LIST);
+  const has = Object.keys(lists).map((c) => ({ c, o: xmListKey(c) })).filter((x) => x.o && me && x.o.region === me.region && lists[x.c].items[k]);
+  const pick = has.filter((x) => x.o.order < me.order).sort((a, b) => b.o.order - a.o.order)[0] || has.filter((x) => x.o.order > me.order).sort((a, b) => a.o.order - b.o.order)[0];
+  if (pick) return row(lists[pick.c].items[k], pick.c, true);
+  if (seed && seed[0] != null) return { price: seed[0], mat: seed[1], from: seed[2] + ' (hand-typed, no estimate on file)', fallback: true };
+  return { price: null, mat: 0, from: null, fallback: false };
+}
+const XM_DEFAULT_PRICES = Object.fromEntries(Object.entries(typeof XM_PRICE_ITEMS !== 'undefined' ? XM_PRICE_ITEMS : {}).map(([k, [desc, unit, cat]]) => {
+  const p = xmListPrice(k, XM_PRICE_LIST); return [k, [desc, unit, p.price, p.mat, cat]];
+}));
 
 // item notes in the wording Diversity uses on its supplements (shown under the line, like Xactimate line item notes)
 const XM_NOTES = {
@@ -93,8 +69,14 @@ const XM_DEFAULTS = {
   gutterLF: 0, haul: 1, dumpster: 0, permit: true, permitAmt: 350, bold: true, appendToReport: false, prices: {},
 };
 const xm = Object.assign({}, XM_DEFAULTS, JSON.parse(localStorage.getItem('rm.xm') || '{}'));
+// FLJA8X_SEP26 was the fixed default before the price agent; a browser that saved it without picking it moves to the newest list
+if (xm.priceList === 'FLJA8X_SEP26' && !xm.priceListPicked) xm.priceList = XM_PRICE_LIST;
 const xmSave = () => { const s = Object.assign({}, xm); for (const k of ['insured', 'phone', 'email', 'claim', 'policy', 'dateOfLoss', 'dateInspected', 'deductible', 'estName']) delete s[k]; localStorage.setItem('rm.xm', JSON.stringify(s)); };
-const xmPrice = (k) => { const d = XM_DEFAULT_PRICES[k]; const o = xm.prices[k]; return { desc: d[0], unit: d[1], price: o && o.price != null ? +o.price : d[2], mat: o && o.mat != null ? +o.mat : d[3], cat: d[4] }; };
+// price of item k on the chosen list; `from` names the other list a price was taken from (null when on the chosen list or typed in)
+const xmPrice = (k) => {
+  const d = XM_DEFAULT_PRICES[k], o = xm.prices[k], lp = xmListPrice(k, xm.priceList), own = o && o.price != null;
+  return { desc: d[0], unit: d[1], price: own ? +o.price : lp.price, mat: o && o.mat != null ? +o.mat : lp.mat, cat: d[4], from: !own && lp.fallback ? lp.from : null };
+};
 
 // county material sales tax (state 6% + county surtax)
 const XM_COUNTY_TAX = { Duval: 7.5, Clay: 7.5, 'St. Johns': 6.5, 'St Johns': 6.5, Nassau: 7.0, Baker: 7.0, Putnam: 7.0, Flagler: 7.0 };
@@ -113,12 +95,10 @@ const third = (sq) => Math.ceil(sq * 3 - 1e-6) / 3;                 // shingles 
 function xmScope() {
   const t = computeTotals();
   const bt = t.byType;
-  const reportStatus = typeof reviewReportStatus === 'function' ? reviewReportStatus() : { status: t.complete ? 'COMPLETE' : 'REVIEW REQUIRED', reasons: [] };
-  const draft = reportStatus.status !== 'COMPLETE';
-  const areaSupported = t.complete && !(t.hiddenZones && t.hiddenZones.length) && t.areaByStatus.unresolved < 0.5;
-  const lineSupported = (k) => !!bt[k] && bt[k].unresolved < 0.01;
-  const L = (k) => lineSupported(k) ? bt[k].true : 0;
-  const area = areaSupported ? t.pitched : 0;
+  // every line is priced from the measured quantities whatever the roof report's review status (owner's decision,
+  // Nov 2026): the estimate always comes out in full; the roof report keeps its own REVIEW REQUIRED status
+  const L = (k) => (bt[k] ? bt[k].true : 0);
+  const area = t.pitched;                                           // shingle area (flat sections are not shingled)
   const SQ = area / 100;
   const eaves = L('eave'), rakes = L('rake'), per = eaves + rakes, valleys = L('valley'), hips = L('hip'), ridges = L('ridge');
   const waste = xm.waste !== '' && xm.waste != null && isFinite(+xm.waste) ? +xm.waste : (t.recWaste != null ? t.recWaste : 10);
@@ -128,9 +108,7 @@ function xmScope() {
   const s79 = sqAt(7, 9.49), s1012 = sqAt(9.5, 12.49), s12 = sqAt(12.5, 99);
   const twoStorySQ = t.twoStory / 100, twoLayerSQ = t.twoLayer / 100;
   const pen = (+xm.pipeLead || 0) + (+xm.pipe || 0) + (+xm.exhaust4 || 0) + (+xm.exhaust8 || 0) + (+xm.turtle || 0) + (+xm.offridge4 || 0) + (+xm.offridge6 || 0);
-  const lines = [], withheld = [];
-  if (!areaSupported) withheld.push({ quantity: 'roof area and pitch-derived quantities', reason: 'The roof area, pitch, or roof scope still requires review.' });
-  for (const k of ['eave', 'rake', 'valley', 'hip', 'ridge', 'step', 'wall']) if (!lineSupported(k)) withheld.push({ quantity: k + ' length', reason: 'One or more ' + k + ' measurements are unresolved.' });
+  const lines = [];
   const add = (key, qty, extra = {}) => { if (qty > 0.004) lines.push(Object.assign({ key, qty: r2(qty) }, extra)); };
 
   add(xm.removal === 'tear' ? 'tear_lam' : xm.shingle === 'tab3' ? 'rem_3tab' : 'rem_lam', SQ);
@@ -166,12 +144,12 @@ function xmScope() {
   if (xm.permit) add('permit', 1, { note: 'permit', price: +xm.permitAmt || 0 });
 
   const meas = { area: t.sloped, SQ: t.sloped / 100, per, ridges, hips, valleys, eaves, rakes, step: L('step'), wall: L('wall'), waste, installSQ, flat: t.flat };
-  return { lines, meas, t, draft, reportStatus, withheld, areaSupported, lineSupported };
+  return { lines, meas, t };
 }
 
 // ------------------------------------------------------------------ pricing
 function xmPriced() {
-  const { lines, meas, t, draft, reportStatus, withheld, areaSupported, lineSupported } = xmScope();
+  const { lines, meas, t } = xmScope();
   const rate = xmTaxRate();
   let n = 0;
   const unpriced = [];                                              // items with no price on file are left out and listed in the panel
@@ -180,7 +158,7 @@ function xmPriced() {
     const price = l.price != null ? l.price : p.price;
     const ext = r2(l.qty * price);
     const tax = r2(l.qty * p.mat * rate);
-    return { n: ++n, key: l.key, desc: p.desc, unit: p.unit, qty: l.qty, price, ext, tax, rcv: r2(ext + tax), deprec: 0, cat: p.cat, note: xm.notes && l.note ? XM_NOTES[l.note] : '' };
+    return { n: ++n, key: l.key, desc: p.desc, unit: p.unit, qty: l.qty, price, ext, tax, rcv: r2(ext + tax), deprec: 0, cat: p.cat, note: [xm.notes && l.note ? XM_NOTES[l.note] : '', l.price == null && p.from ? `Unit price from price list ${p.from}; ${xm.priceList || XM_PRICE_LIST} has no price for this item on file.` : ''].filter(Boolean).join(' ') };
   });
   const lit = r2(items.reduce((s, i) => s + i.ext, 0));
   const tax = r2(items.reduce((s, i) => s + i.tax, 0));
@@ -191,7 +169,7 @@ function xmPriced() {
   const rcv = r2(lit + tax + overhead + profit);
   const deprec = 0, acv = rcv;
   const deductible = +String(xm.deductible || '').replace(/[^\d.]/g, '') || 0;
-  return { items, lit, tax, rate, overhead, profit, rcv, deprec, acv, deductible, net: r2(acv - deductible), meas, t, draft, reportStatus, withheld, areaSupported, lineSupported };
+  return { items, lit, tax, rate, overhead, profit, rcv, deprec, acv, deductible, net: r2(acv - deductible), meas, t };
 }
 
 // ------------------------------------------------------------------ formatting
@@ -212,6 +190,13 @@ function xmAddrLines() {
   const a = (state.address || '').replace(/,\s*(USA|United States)$/i, '');
   const i = a.indexOf(','); if (i < 0) return [a, ''];
   return [a.slice(0, i).trim(), a.slice(i + 1).trim().replace(/,\s*FL\b/, ' , FL')];
+}
+
+// the one line on the summary page that names the roof report the quantities came from: the job name (else the
+// address line) and the date, as the roof report's own header prints them
+function xmSourceLine() {
+  const job = (state.jobName || '').trim() || xmAddrLines()[0] || 'this roof';
+  return `Quantities from the Roof Measure roof report: ${job}, ${new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })}.`;
 }
 
 // ------------------------------------------------------------------ CSS (Xactimate print look: Times, black rules)
@@ -255,10 +240,12 @@ const XM_CSS = `
 .xm .sum tr.dbl td.v { border-bottom: 3px double #000; }
 .xm h3 { text-align: center; font-size: 12pt; margin: .1in 0 .12in; }
 .xm .sig { margin: .55in 0 0 3.0in; width: 2.3in; border-top: 1px solid #000; padding-top: 2px; }
+.xm .src { margin: .3in auto 0; width: 6.9in; font-size: 9pt; }
 .xm .recap { width: 100%; } .xm .recap td, .xm .recap th { padding: 3px 4px; text-align: right; } .xm .recap td:first-child, .xm .recap th:first-child { text-align: left; }
 .xm .recap th { border-bottom: 1px solid #000; } .xm .recap tr.t td { font-weight: bold; border-top: 3px double #000; }
-.xm .sketch { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; }
-.xm .sketch svg { width: 100%; height: 100%; }
+.xm .sketch { flex: 1; min-height: 0; display: flex; align-items: flex-start; justify-content: center; }
+.xm .sketch svg { flex: none; display: block; }
+.xm .sketch svg:not([width]) { width: 100%; height: 100%; }
 `;
 
 // ------------------------------------------------------------------ pages
@@ -266,7 +253,7 @@ function xmHead() {
   const logo = localStorage.getItem('rm.logo');
   return `<div class="hd">${logo ? `<img src="${logo}" alt="">` : ''}<div class="co">${esc((company.name || '').toUpperCase())}</div></div>`;
 }
-function xmPage(inner, ctx) { ctx.n++; return `<section class="xm-page">${ctx.draft ? '<div style="border:2px solid #9b1c1c;color:#9b1c1c;text-align:center;font:bold 13pt Arial;padding:5px;margin-bottom:8px">DRAFT — REVIEW REQUIRED</div>' : ''}${xmHead()}${inner}<div class="ft"><span>${esc(ctx.name)}</span><span>${ctx.date}</span><span>Page: ${ctx.n}</span></div></section>`; }
+function xmPage(inner, ctx) { ctx.n++; return `<section class="xm-page">${xmHead()}${inner}<div class="ft"><span>${esc(ctx.name)}</span><span>${ctx.date}</span><span>Page: ${ctx.n}</span></div></section>`; }
 
 function xmHeaderPage(E, ctx) {
   const [a1, a2] = xmAddrLines();
@@ -294,10 +281,154 @@ function xmHeaderPage(E, ctx) {
 
 function xmSketchPage(E, ctx) {
   const t = E.t;
-  if (!t.facets.length || typeof roofrDiagram !== 'function') return '';
+  if (!t.facets.length) return '';
+  const sk = xmSketchSVG();
+  const svg = sk ? sk.svg : typeof roofrDiagram === 'function' ? roofrDiagram(t, 'lengths', 700, 640) : '';
+  if (!svg) return '';
   return xmPage(`<div class="ctr">${esc(ctx.name)}</div><div class="ctr" style="margin-bottom:6px">Main Level</div>
     <div class="room">Dwelling Roof</div>${xmAreas(E)}
-    <div class="sketch">${roofrDiagram(t, 'lengths', 700, 640)}</div>`, ctx);
+    <div class="sketch">${svg}</div>`, ctx);
+}
+
+// ------------------------------------------------------------------ roof sketch, drawn the way an adjuster's Xactimate
+// estimate prints it (checked against the insurer sketches in the claim files): black lines on white, the outline heavy,
+// ridges, hips and valleys lighter (valleys dashed, flashing dotted), facet names inside the planes in gray, every
+// outline and crease length in feet and inches beside its line, a hollow north arrow. Same geometry as the roof report
+// (rpModel), squared to the page with the report's turn (rpPlanRotation) and drawn at the largest whole "1 in = N ft"
+// scale that fits. Units are points (1/72 in) so the stated scale holds on the printed page.
+const XM_SK = { Win: 7.66, Hin: 8.0, foot: 40, size: 8 };
+const XM_SK_LINE = {
+  eave: { w: 2.3 }, rake: { w: 2.3 }, parapet: { w: 2.3 }, ridge: { w: 1.6 }, hip: { w: 1.05 }, valley: { w: 1.05, dash: '5 2.5' },
+  step: { w: 0.9, dash: '1.2 1.8' }, wall: { w: 0.9, dash: '1.2 1.8' }, transition: { w: 0.9, dash: '6 2 1.5 2' }, unspecified: { w: 0.7, dash: '2.5 2', g: '#666' },
+};
+const xmFtIn = (ft) => { let f = Math.floor(ft + 1e-9), i = Math.round((ft - f) * 12); if (i === 12) { f += 1; i = 0; } return i ? `${f}' ${i}"` : `${f}'`; };
+function xmSketchSVG() {
+  if (typeof rpModel !== 'function' || typeof rpView !== 'function' || typeof rpQuadHit !== 'function') return null;
+  const M = rpModel(); if (!M || !M.facets.length) return null;
+  const W = Math.round(XM_SK.Win * 72), H = Math.round(XM_SK.Hin * 72), SZ = XM_SK.size;
+  // the plan box leaves room around the roof for the outside length labels, and a strip at the bottom for scale and north
+  const box = { x: 40, y: 22, w: W - 80, h: H - XM_SK.foot - 22 - 24 };
+  const rot = typeof rpPlanRotation === 'function' ? rpPlanRotation(M, box) : 0;
+  // extent of what is drawn (the planes and roof lines; hidden zones and canopy edges are not in the estimate)
+  const V0 = rpView(M, box, { rotDeg: rot, padFt: 0 }); let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  for (const g of [...M.facets, ...M.lines]) for (const p of g.xy) { const q = V0.T(p); x0 = Math.min(x0, q[0]); x1 = Math.max(x1, q[0]); y0 = Math.min(y0, q[1]); y1 = Math.max(y1, q[1]); }
+  const need = Math.max((x1 - x0) / (box.w / 72), (y1 - y0) / (box.h / 72)); const perIn = Math.max(4, Math.ceil(need - 1e-9));
+  const k = 72 / perIn, ox = box.x + (box.w - (x1 - x0) * k) / 2, oy = box.y + (box.h - (y1 - y0) * k) / 2;
+  const P = (p) => { const q = V0.T(p); return [ox + (q[0] - x0) * k, oy + (y1 - q[1]) * k]; };
+  const f1 = (v) => v.toFixed(1), pts = (Q) => Q.map((p) => `${f1(p[0])},${f1(p[1])}`).join(' ');
+  const FONT = '"Times New Roman", Times, "Liberation Serif", serif';
+  const cv = document.createElement('canvas').getContext('2d');
+  const tw = (s, size, bold) => { cv.font = `${bold ? 'bold ' : ''}${size}px ${FONT}`; return cv.measureText(String(s)).width; };
+  let s = `<svg xmlns="http://www.w3.org/2000/svg" width="${XM_SK.Win}in" height="${XM_SK.Hin}in" viewBox="0 0 ${W} ${H}" font-family='${FONT}' data-pdf-font="times"><rect width="${W}" height="${H}" fill="#fff"/>`;
+  // planes: hairline gray rings (the roof lines are drawn over them); a cut-out dashed
+  for (const F of M.facets) s += `<polygon points="${pts(F.xy.map(P))}" fill="none" stroke="${F.f.excluded ? '#555' : '#9a9a9a'}" stroke-width="${F.f.excluded ? 0.6 : 0.45}"${F.f.excluded ? ' stroke-dasharray="2 2"' : ''}/>`;
+  const ext = (t) => t === 'eave' || t === 'rake' || t === 'parapet';
+  for (const L of [...M.lines.filter((q) => !ext(q.type)), ...M.lines.filter((q) => ext(q.type))]) {
+    const st = XM_SK_LINE[L.type] || XM_SK_LINE.unspecified;
+    s += `<polyline points="${pts(L.xy.map(P))}" fill="none" stroke="${st.g || '#000'}" stroke-width="${st.w}" stroke-linecap="${st.dash ? 'butt' : 'round'}" stroke-linejoin="round"${st.dash ? ` stroke-dasharray="${st.dash}"` : ''}/>`;
+  }
+  // ---- labels: never on another label, never across a line that is not their own, inside the sheet
+  const segs = []; const ring = (xy, closed, owner) => { const Q = xy.map(P); for (let i = 0; i < Q.length - (closed ? 0 : 1); i++) segs.push({ s: [Q[i], Q[(i + 1) % Q.length]], owner }); };
+  for (const F of M.facets) ring(F.xy, true, F.id); M.lines.forEach((L, i) => ring(L.xy, false, 'L' + i));
+  const placed = [], texts = [], missed = [];
+  const north = [W - 26, H - XM_SK.foot / 2 - 2];
+  placed.push(rpBoxQuad({ x0: 0, y0: H - XM_SK.foot, x1: W, y1: H }));          // the scale / key / north strip
+  const inside = (Q) => Q.every((p) => p[0] >= 2 && p[0] <= W - 2 && p[1] >= 2 && p[1] <= H - 2);
+  const free = (Q, own) => inside(Q) && !placed.some((R) => rpQuadHit(Q, R)) && !segs.some((g) => g.owner !== own && rpSegHit(g.s, Q));
+  const text = (str, c, ang, size, o = {}) => {
+    texts.push({ s: str, c, ang, size, w: tw(str, size, o.bold) });
+    return `<text x="${f1(c[0])}" y="${f1(c[1])}" font-size="${size}" text-anchor="middle" dominant-baseline="middle"${o.bold ? ' font-weight="bold"' : ''} fill="${o.fill || '#000'}"${ang ? ` transform="rotate(${ang.toFixed(1)} ${f1(c[0])} ${f1(c[1])})"` : ''}>${esc(str)}</text>`;
+  };
+  const callout = (anchor, str, own, size) => {
+    const w = tw(str, size) + 3, h = size + 2;
+    for (const d of [12, 17, 23, 30, 38, 48, 60, 75]) for (let a = 0; a < 24; a++) {
+      const u = [Math.cos(a * Math.PI / 12), Math.sin(a * Math.PI / 12)], c = [anchor[0] + u[0] * d, anchor[1] + u[1] * d];
+      const Q = rpBoxQuad({ x0: c[0] - w / 2, y0: c[1] - h / 2, x1: c[0] + w / 2, y1: c[1] + h / 2 });
+      if (!free(Q, own)) continue;
+      const end = [c[0] - u[0] * Math.min(w / 2, (h / 2) / Math.max(Math.abs(u[1]), 1e-3)), c[1] - u[1] * Math.min(h / 2 / Math.max(Math.abs(u[1]), 1e-3), w / 2 / Math.max(Math.abs(u[0]), 1e-3))];
+      if (placed.some((R) => rpSegHit([anchor, end], R))) continue;
+      placed.push(Q); return `<line x1="${f1(anchor[0])}" y1="${f1(anchor[1])}" x2="${f1(end[0])}" y2="${f1(end[1])}" stroke="#000" stroke-width="0.4"/>` + text(str, c, 0, size);
+    }
+    return null;
+  };
+  // lengths: each roof line's true length (the length the estimate prices) beside its longest straight piece, parallel to
+  // it and reading left to right; outline lengths outside the roof, crease lengths beside the crease
+  const out = { labels: 0, callouts: 0, facets: 0 };
+  const order = M.lines.map((L, i) => ({ L, i })).sort((p, q) => (ext(q.L.type) ? 1 : 0) - (ext(p.L.type) ? 1 : 0) || q.L.m.trueFt - p.L.m.trueFt);
+  // two lines traced on the same stretch (wall flashing along a rake, a crease traced twice) carry one length label
+  const onLine = (A, B) => A.xy.every((p) => B.xy.some((q, j) => j && RM.pointSeg(p, B.xy[j - 1], q) < 0.8));
+  const labelled = [];
+  for (const { L, i } of order) {
+    const own = 'L' + i;
+    if (labelled.some((B) => onLine(L, B) && onLine(B, L) && Math.abs(B.m.trueFt - L.m.trueFt) < 0.5)) continue;
+    labelled.push(L);
+    const grp = L.ref ? M.lines.filter((q) => q.ref === L.ref) : [L]; const shown = grp.find((q) => q.displayedFt != null);
+    const ft = L.ref ? (shown ? shown.displayedFt : null) : L.displayedFt != null ? L.displayedFt : L.m.trueFt;
+    if (ft == null || !isFinite(ft) || ft < 0.5) continue;
+    if (L.ref && grp[0] !== L) continue;                                  // a source reference prints its length once
+    let bi = null, bl = -1; for (let j = 1; j < L.xy.length; j++) { const a = P(L.xy[j - 1]), b = P(L.xy[j]); const d = Math.hypot(b[0] - a[0], b[1] - a[1]); if (d > bl) { bl = d; bi = [a, b]; } }
+    if (!bi) continue;
+    const [a, b] = bi, len = bl || 1; let u = [(b[0] - a[0]) / len, (b[1] - a[1]) / len]; if (u[0] < -1e-9 || (Math.abs(u[0]) < 1e-9 && u[1] > 0)) u = [-u[0], -u[1]];
+    const n = [-u[1], u[0]], mid = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], str = xmFtIn(ft);
+    let side = 1; if (L.facets.length) { const F = M.facets.find((q) => q.id === L.facets[0]); if (F) { const c = P(rpLabelPoint(F.xy).p); side = (c[0] - mid[0]) * n[0] + (c[1] - mid[1]) * n[1] > 0 ? -1 : 1; } }
+    let done = false;
+    for (const size of [SZ, SZ - 1]) {
+      const w = tw(str, size), hh = size * 0.55; if (w > len + 18) continue;
+      for (const dd of [hh + 2.4, hh + 5.5]) { for (const sg of (ext(L.type) ? [side] : [side, -side])) { for (const sh of [0, 0.2, -0.2, 0.36, -0.36]) {
+        const c = [mid[0] + n[0] * dd * sg + u[0] * sh * len, mid[1] + n[1] * dd * sg + u[1] * sh * len]; const Q = rpQuad(c, u, w / 2 + 1, hh + 0.5);
+        if (!free(Q, own)) continue;
+        s += text(str, c, Math.atan2(u[1], u[0]) * 180 / Math.PI, size); placed.push(Q); out.labels++; done = true; break;
+      } if (done) break; } if (done) break; }
+      if (done) break;
+    }
+    if (!done && ext(L.type)) {                                            // an outline label on the inside before a callout
+      const size = SZ - 1, w = tw(str, size), hh = size * 0.55;
+      if (w <= len + 6) for (const sh of [0, 0.2, -0.2]) { const c = [mid[0] - n[0] * (hh + 3) * side + u[0] * sh * len, mid[1] - n[1] * (hh + 3) * side + u[1] * sh * len]; const Q = rpQuad(c, u, w / 2 + 1, hh + 0.5);
+        if (!free(Q, own)) continue; s += text(str, c, Math.atan2(u[1], u[0]) * 180 / Math.PI, size); placed.push(Q); out.labels++; done = true; break; }
+    }
+    if (!done) { const c = callout(mid, str, own, SZ - 1); if (c) { s += c; out.callouts++; done = true; } }
+    if (!done) missed.push(str);
+  }
+  // facet names inside their planes (gray, as Xactimate prints them), with pitch and area underneath where they fit
+  for (const F of M.facets) {
+    if (F.f.excluded) continue;
+    const poly = F.xy.map(P), c0 = P(rpLabelPoint(F.xy).p);
+    const pitch = F.f.pitchUnknown || F.f.pitch == null ? '' : F.f.pitch === 0 ? 'Flat' : `${Number.isInteger(F.f.pitch) ? F.f.pitch : (Math.round(F.f.pitch * 10) / 10)}/12`;
+    const area = F.m && isFinite(F.m.sloped) ? `${Math.round(F.m.sloped).toLocaleString('en-US')} SF` : '';
+    const variants = [[F.id, [pitch, area].filter(Boolean).join('  ')], [F.id, pitch], [F.id]].map((v) => v.filter(Boolean));
+    const cands = [c0]; for (const d of [6, 12, 18, 26]) for (let a = 0; a < 8; a++) cands.push([c0[0] + Math.cos(a * Math.PI / 4) * d, c0[1] + Math.sin(a * Math.PI / 4) * d]);
+    let done = false;
+    for (const v of variants) {
+      const sizes = [SZ + 1, SZ - 0.5], lh = SZ + 1.5; const w = Math.max(tw(v[0], sizes[0]), ...(v.slice(1).map((x) => tw(x, sizes[1])))) / 2 + 1.5, h = (v.length * lh) / 2 + 0.5;
+      for (const c of cands) {
+        const Q = rpBoxQuad({ x0: c[0] - w, y0: c[1] - h, x1: c[0] + w, y1: c[1] + h });
+        if (!Q.every((p) => rpInside(p, poly)) || !free(Q, F.id)) continue;
+        v.forEach((line, j) => { s += text(line, [c[0], c[1] - h + 0.5 + lh * (j + 0.5)], 0, j ? sizes[1] : sizes[0], { fill: j ? '#444' : '#555' }); });
+        placed.push(Q); out.facets++; done = true; break;
+      }
+      if (done) break;
+    }
+    if (!done) { const c = callout(c0, F.id, F.id, SZ); if (c) { s += c; out.facets++; done = true; } }
+    if (!done) missed.push(F.id);
+  }
+  // bottom strip: scale and turn at the left, the line key in the middle, the north arrow at the right
+  const yb = H - XM_SK.foot + 12; const step = perIn * 2 <= 40 ? 10 : 20; const bar = step * k;
+  s += `<rect x="40" y="${yb}" width="${f1(bar)}" height="3" fill="#000"/><rect x="${f1(40 + bar)}" y="${yb}" width="${f1(bar)}" height="3" fill="#fff" stroke="#000" stroke-width="0.6"/>`;
+  s += text('0', [40, yb + 11], 0, 7) + text(`${step}'`, [40 + bar, yb + 11], 0, 7) + text(`${step * 2}'`, [40 + 2 * bar, yb + 11], 0, 7);
+  const scaleTxt = `Scale 1" = ${perIn}'` + (rot ? `, plan ${typeof rpTurnText === 'function' ? rpTurnText(rot) : 'turned'} to fit` : '');
+  s += `<text x="${f1(40 + 2 * bar + 14)}" y="${yb + 3}" font-size="8" dominant-baseline="middle">${esc(scaleTxt)}</text>`;
+  texts.push({ s: scaleTxt, c: [40 + 2 * bar + 14 + tw(scaleTxt, 8) / 2, yb + 3], ang: 0, size: 8, w: tw(scaleTxt, 8) });
+  const kinds = [['eave', 'Eave / rake'], ['ridge', 'Ridge'], ['hip', 'Hip'], ['valley', 'Valley'], ['wall', 'Wall / step flashing']].filter(([t]) => M.lines.some((L) => L.type === t || (t === 'eave' && ext(L.type)) || (t === 'wall' && L.type === 'step')));
+  let kx = 40, ky = yb + 23;
+  for (const [t, lab] of kinds) { const st = XM_SK_LINE[t]; s += `<line x1="${kx}" y1="${ky}" x2="${kx + 22}" y2="${ky}" stroke="#000" stroke-width="${st.w}"${st.dash ? ` stroke-dasharray="${st.dash}"` : ''}/>` + `<text x="${kx + 26}" y="${ky}" font-size="7.5" dominant-baseline="middle">${esc(lab)}</text>`;
+    texts.push({ s: lab, c: [kx + 26 + tw(lab, 7.5) / 2, ky], ang: 0, size: 7.5, w: tw(lab, 7.5) }); kx += 26 + tw(lab, 7.5) + 14; }
+  // north arrow (Xactimate draws a hollow arrow under an outlined N): turned with the plan, pointing to true north
+  const nv = (() => { const a = P([0, 0]), b = P([0, 10]); const l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; return [(b[0] - a[0]) / l, (b[1] - a[1]) / l]; })();
+  const nn = [-nv[1], nv[0]], at = (z, q) => [north[0] + nv[0] * z + nn[0] * q, north[1] + nv[1] * z + nn[1] * q];
+  s += `<polygon points="${pts([at(-11, -2.6), at(4, -2.6), at(4, -6), at(12, 0), at(4, 6), at(4, 2.6), at(-11, 2.6)])}" fill="#fff" stroke="#000" stroke-width="0.9" stroke-linejoin="miter"/>`;
+  const nc = at(20, 0); s += `<text x="${f1(nc[0])}" y="${f1(nc[1])}" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#000">N</text>`;
+  s += '</svg>';
+  return { svg: s, rot, perIn, texts, missed, out };
 }
 function xmAreas(E) {
   const m = E.meas;
@@ -338,13 +469,12 @@ function xmSummaryPage(E, ctx) {
   const rows = [['Line Item Total', money(E.lit)], ['Material Sales Tax', money(E.tax)]];
   if (xm.op) rows.push(['Overhead', money(E.overhead)], ['Profit', money(E.profit)]);
   let h = rows.map(([l, v]) => `<tr><td>${l}</td><td class="v">${v}</td></tr>`).join('');
-  h += E.draft ? `<tr class="rule b"><td>Replacement Cost Value</td><td class="v">WITHHELD — REVIEW REQUIRED</td></tr>` : `<tr class="rule b"><td>Replacement Cost Value</td><td class="v">$${money(E.rcv)}</td></tr>`;
+  h += `<tr class="rule b"><td>Replacement Cost Value</td><td class="v">$${money(E.rcv)}</td></tr>`;
   if (E.deprec) h += `<tr><td>Less Depreciation</td><td class="v">${paren(E.deprec)}</td></tr><tr class="rule b"><td>Actual Cash Value</td><td class="v">$${money(E.acv)}</td></tr>`;
   if (E.deductible) h += `<tr><td>Less Deductible</td><td class="v">${paren(E.deductible)}</td></tr>`;
-  h += E.draft ? `<tr class="rule b dbl"><td>Net Claim</td><td class="v">WITHHELD</td></tr>` : `<tr class="rule b dbl"><td>Net Claim</td><td class="v">$${money(E.net)}</td></tr>`;
-  if (E.withheld.length) h += `<tr><td colspan="2"><b>Quantities excluded from pricing:</b><br>${E.withheld.map((q) => esc(q.quantity + ': ' + q.reason)).join('<br>')}</td></tr>`;
+  h += `<tr class="rule b dbl"><td>Net Claim</td><td class="v">$${money(E.net)}</td></tr>`;
   return xmPage(`<div style="height:.35in"></div><h3>Summary for Dwelling</h3><table class="sum">${h}</table>
-    <div class="sig">${esc(company.name || '')}</div><div style="flex:1"></div>`, ctx);
+    <div class="sig">${esc(company.name || '')}</div><div class="src">${esc(xmSourceLine())}</div><div style="flex:1"></div>`, ctx);
 }
 
 function xmTaxPage(E, ctx) {
@@ -382,8 +512,8 @@ function xmRecapPages(E, ctx) {
 
 function xmBuildHTML(startPage = 0) {
   const E = xmPriced();
-  const ctx = { n: startPage, name: xmEstName(), date: dstr(new Date()), draft: E.draft };
-  const html = [xmHeaderPage(E, ctx), xmSketchPage(E, ctx), xmLinePages(E, ctx), xmSummaryPage(E, ctx), xmTaxPage(E, ctx), xmRecapPages(E, ctx)].join('');
+  const ctx = { n: startPage, name: xmEstName(), date: dstr(new Date()) };
+  const html = [xmHeaderPage(E, ctx), xmLinePages(E, ctx), xmSummaryPage(E, ctx), xmTaxPage(E, ctx), xmRecapPages(E, ctx)].join('');
   return { html: `<style>${XM_CSS}</style><div class="xm">${html}</div>`, E };
 }
 
@@ -440,9 +570,8 @@ function xmRenderSummary() {
     <div class="kv"><span>Line item total</span><b>$${money(E.lit)}</b></div>
     <div class="kv"><span>Material tax (${(E.rate * 100).toFixed(1)}%)</span><b>$${money(E.tax)}</b></div>
     ${xm.op ? `<div class="kv"><span>Overhead + profit</span><b>$${money(E.overhead + E.profit)}</b></div>` : ''}
-    <div class="kv"><span>Replacement cost value</span><b>${E.draft ? 'WITHHELD — REVIEW REQUIRED' : '$' + money(E.rcv)}</b></div>
-    ${E.deductible ? `<div class="kv"><span>Net claim</span><b>${E.draft ? 'WITHHELD' : '$' + money(E.net)}</b></div>` : ''}
-    ${E.withheld.length ? `<div class="warn small">Draft only. Excluded: ${E.withheld.map((q) => esc(q.quantity)).join(', ')}.</div>` : ''}
+    <div class="kv"><span>Replacement cost value</span><b>$${money(E.rcv)}</b></div>
+    ${E.deductible ? `<div class="kv"><span>Net claim</span><b>$${money(E.net)}</b></div>` : ''}
     ${m.flat > 1 ? `<div class="muted small">Flat area (${fmt(m.flat)} sf) is not in this estimate; add it by hand.</div>` : ''}`;
 }
 function xmPriceEditor() {
@@ -465,6 +594,7 @@ function xmPriceEditor() {
   [['xm_insured', 'insured'], ['xm_phone', 'phone'], ['xm_email', 'email'], ['xm_claim', 'claim'], ['xm_policy', 'policy'], ['xm_lossType', 'lossType'], ['xm_dol', 'dateOfLoss'], ['xm_doi', 'dateInspected'],
     ['xm_deductible', 'deductible'], ['xm_priceList', 'priceList'], ['xm_estName', 'estName'], ['xm_shingle', 'shingle'], ['xm_underlay', 'underlay'], ['xm_deck', 'deck'], ['xm_drip', 'drip'],
     ['xm_valley', 'valley'], ['xm_chimney', 'chimney'], ['xm_removal', 'removal']].forEach(([id, k]) => bind(id, k));
+  { const pl = $('#xm_priceList'); if (pl) pl.addEventListener('change', () => { xm.priceListPicked = true; xmSave(); }); }
   [['xm_taxRate', 'taxRate'], ['xm_waste', 'waste'], ['xm_pipeLead', 'pipeLead'], ['xm_pipe', 'pipe'], ['xm_exhaust4', 'exhaust4'], ['xm_exhaust8', 'exhaust8'], ['xm_turtle', 'turtle'], ['xm_offridge4', 'offridge4'],
     ['xm_offridge6', 'offridge6'], ['xm_rain', 'rain'], ['xm_satellite', 'satellite'], ['xm_gutterLF', 'gutterLF'], ['xm_haul', 'haul'], ['xm_dumpster', 'dumpster'], ['xm_permitAmt', 'permitAmt']].forEach(([id, k]) => bind(id, k, 'num'));
   [['xm_iws', 'iws'], ['xm_renail', 'renail'], ['xm_sealant', 'sealant'], ['xm_starter', 'starter'], ['xm_ridgeVent', 'ridgeVent'], ['xm_mastic', 'mastic'], ['xm_steep', 'steep'], ['xm_high', 'high'],

@@ -90,7 +90,11 @@ try {
   // parity check (use when a headless download is not available; acceptance runs must not use it)
   if (process.argv.includes('--direct-pdf')) {
     const b64 = await step('build PDF directly', () => page.evaluate(async () => { const { doc } = await rpBuild({ materials: false, axon: true }); return doc.output('datauristring').split(',')[1]; }));
-    fs.writeFileSync(path.join(out, 'report.pdf'), Buffer.from(b64, 'base64')); fs.writeFileSync(path.join(out, 'console.log'), log.join('\n')); await browser.close(); srv.close(); process.exit(0);
+    fs.writeFileSync(path.join(out, 'report.pdf'), Buffer.from(b64, 'base64'));
+    // with --estimate: the app's own estimate PDF (the same htmlToPDF the Download estimate button uses)
+    if (process.argv.includes('--estimate')) { const e64 = await step('build estimate PDF directly', () => page.evaluate(async () => { await xmEnsureRoof(); const pdf = await htmlToPDF(xmBuildHTML().html, 'Estimate'); const blob = pdf.blob || (pdf.output ? pdf.output('blob') : pdf); const b = new Uint8Array(await blob.arrayBuffer()); let s2 = ''; for (let i = 0; i < b.length; i += 32768) s2 += String.fromCharCode(...b.subarray(i, i + 32768)); return btoa(s2); }));
+      fs.writeFileSync(path.join(out, 'estimate.pdf'), Buffer.from(e64, 'base64')); }
+    fs.writeFileSync(path.join(out, 'console.log'), log.join('\n')); await browser.close(); srv.close(); process.exit(0);
   }
   await pdf('report.pdf');
   const dlRec = await page.evaluate(() => ({ ...window.__rmLastReport }));

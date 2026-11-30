@@ -91,6 +91,9 @@ try {
     const r = registration(f, pg);
     if (Math.abs(r.shiftPt) > 1.5 || r.covered < 0.9) fail(`page ${pg} text layer is off the printed words (best shift ${r.shiftPt.toFixed(1)} pt, ${(r.covered * 100).toFixed(0)}% of ${r.words} words on ink)`);
   }
+  // no roof sketch in the estimate (owner, 30 Nov 2026): the drawings live in the roof report only
+  for (let pg = 1; pg <= pages; pg++) { const tx = pageText(f, pg); if (/Scale 1" = \d+'/.test(tx)) fail('page ' + pg + ' prints a roof sketch; the estimate has none'); }
+  for (let pg = 1; pg <= pages; pg++) { const tx = pageText(f, pg); if (/\bDRAFT\b|WITHHELD|REVIEW REQUIRED/i.test(tx)) fail('page ' + pg + ' marks the estimate as a draft / withheld'); }
   const stored = await p.evaluate(() => JSON.parse(localStorage.getItem('rm.company') || '{}').name);
   if (stored !== 'Diversity Contracting') fail('saved old default name was not replaced: ' + stored);
   // 2. The Report + estimate PDF: the estimate pages are added to the roof report's points-based document
@@ -115,7 +118,23 @@ try {
   if (kept.live !== 'Diversity Roofing & Sons' || kept.saved !== 'Diversity Roofing & Sons') fail(`a typed business name was replaced: ${kept.live} / ${kept.saved}`);
   if (!/Diversity Roofing &amp; Sons/i.test(kept.html)) fail('the estimate does not print the typed business name');
   if (o2.errors.length) fail('page errors: ' + o2.errors.join(' | '));
-  console.log(`estimate text: ${pages} pages and ${cPages - first + 1} estimate pages in the Report + estimate PDF searchable and on the printed words; pages render identically with and without the layer; accented insured name findable; old default replaced, typed name kept`);
+  await ctx2.close();
+  // 4. The estimate comes out in full while the roof report needs review (owner's decision, Nov 2026): one facet
+  //    unresolved puts the report in REVIEW REQUIRED; the estimate still prices tear-off, shingles and underlayment from the
+  //    measured quantities, prints RCV and net claim, and carries no draft band or "excluded" block
+  const ctx3 = await browser.newContext({ viewport: { width: 1400, height: 1000 } }); await ctx3.addInitScript(installOfflineMap);
+  const full = async (mut) => { const o = await openJob(ctx3); if (mut) await o.p.evaluate(() => { state.facets[0].status = 'unresolved'; recompute(); });
+    const r = await o.p.evaluate(() => { xm.deductible = '1000'; const { html, E } = xmBuildHTML(); return { html, status: reviewReportStatus().status, items: E.items.map((i) => [i.key, i.qty]), rcv: E.rcv, net: E.net, money: [money(E.rcv), money(E.net)] }; });
+    if (o.errors.length) fail('page errors: ' + o.errors.join(' | ')); await o.p.close(); return r; };
+  const clean = await full(false), review = await full(true);
+  if (review.status !== 'REVIEW REQUIRED') fail('fixture did not put the roof report in REVIEW REQUIRED: ' + review.status);
+  for (const k of ['tear_lam', 'lam', 'felt30', 'rr_drip', 'ridgecap']) if (!review.items.some(([key, q]) => key === k && q > 0)) fail(`estimate for a roof under review leaves out ${k}`);
+  if (JSON.stringify(review.items) !== JSON.stringify(clean.items) || review.rcv !== clean.rcv) fail('the report review status changed the estimate quantities or total');
+  if (!review.html.includes(`Replacement Cost Value</td><td class="v">$${review.money[0]}`) || !review.html.includes(`Net Claim</td><td class="v">$${review.money[1]}`)) fail('RCV or net claim not printed while the report needs review');
+  if (/WITHHELD|DRAFT|Quantities excluded/i.test(review.html)) fail('estimate still carries a withheld / draft marking');
+  if (!/Quantities from the Roof Measure roof report: /.test(review.html)) fail('summary page does not name the roof report it was built from');
+  await ctx3.close();
+  console.log(`estimate text: ${pages} pages and ${cPages - first + 1} estimate pages in the Report + estimate PDF searchable and on the printed words; pages render identically with and without the layer; accented insured name findable; old default replaced, typed name kept; sketch grayscale, at its stated scale, labels apart; full estimate priced while the report needs review`);
 } catch (e) { console.error('FAIL ' + e.message.split('\n')[0]); code = 1; }
 finally { await Promise.race([browser.close(), new Promise((r) => setTimeout(r, 15000))]); if (srv && srv.close) srv.close(); }   // a crashed browser can hang on close
 process.exit(code);
