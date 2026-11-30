@@ -262,8 +262,12 @@ export async function requestOrganizationRole(task, {
     const response = await fetchJSON(`${baseUrl}/${typed?'decisions':'chat/completions'}`, { method: 'POST', body }, { fetchImpl, apiKey, signal: combined,stream:streaming,model });
     const cost = response?.usage?.cost_tokens ?? response?.cost_tokens;
     const reportedUsd = Number.isSafeInteger(cost) && cost >= 0 ? cost / 1e6 : null;
+    const promptVersion=freeDecision?FREE_DREX_DECISION_PROTOCOL:typed?'organization-decision-v1':plain?PLAIN_CLASSIFIER_PROTOCOL:streaming?'organization-v3-bounded-stream':'organization-v2-compact';
     const execution = {
-      promptVersion: freeDecision?FREE_DREX_DECISION_PROTOCOL:typed?'organization-decision-v1':plain?PLAIN_CLASSIFIER_PROTOCOL:streaming?'organization-v3-bounded-stream':'organization-v2-compact',
+      promptVersion,
+      // Audit identity of what was sent: the template id and the SHA-256 of the exact request body bytes posted
+      // (system and user messages with every bound value already filled in). Neither carries the prompt text.
+      promptTemplateId:promptVersion,renderedPromptSha256:createHash('sha256').update(body).digest('hex'),
       finishReason:typeof response?.choices?.[0]?.finish_reason==='string'?response.choices[0].finish_reason.slice(0,80):null,
       settings:typed?{route:'decisions',...(freeDecision?{protocol:FREE_DREX_DECISION_PROTOCOL}:{}),questionType:'choice',questionNames:['review_queue'],requestOutputTokenLimit:null,responseFormat:'typed-decision'}:plain?
         {route:'chat/completions',protocol:PLAIN_CLASSIFIER_PROTOCOL,requestOutputTokenLimit:null,responseFormat:'literal-enum',clientOutputByteLimit:MAX_OUTPUT,stream:false}:

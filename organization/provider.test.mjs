@@ -62,6 +62,15 @@ test('roster verifies exact IDs without exposing credentials or following redire
   assert.equal(calls.length, 1);
 });
 
+test('the execution record names the prompt template and hashes the exact request body that was posted', async () => {
+  const { options, calls } = fixture();
+  const result = await requestOrganizationRole(task, options);
+  const post = calls.find(c => c.init.method === 'POST');
+  assert.equal(result.execution.promptTemplateId, result.execution.promptVersion);
+  assert.equal(result.execution.renderedPromptSha256, createHash('sha256').update(post.init.body).digest('hex'));
+  assert.ok(!JSON.stringify(result.execution).includes('You are the engineering specialist'), 'Only the hash of the prompt is recorded, not its text.');
+});
+
 test('reservation and dispatch commit before the only POST, runtime owns actor identity', async () => {
   const { options, calls, events } = fixture();
   const result = await requestOrganizationRole(task, options);
