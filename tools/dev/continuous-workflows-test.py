@@ -76,4 +76,28 @@ for name, doc in [('roof-cloud.yml', cloud), ('roof-monitor.yml', monitor)]:
         assert "inputs.work_items == '8' && '16' || '4'" in cycle['env']['ROOF_CLOUD_WORK_REQUEST_LIMIT']
         assert '--work-request-limit "$ROOF_CLOUD_WORK_REQUEST_LIMIT"' in cycle['run']
 assert len(pins) == 1, 'Generation and observers must execute the same reviewed runtime revision.'
-print('Continuous workflows: schedule, zero-inference isolation, financial lineage, exact source and observer permissions pass.')
+
+# Lab jobs never get pull-request, workflow or other write scopes; only the two publishers may write contents.
+for doc in (cloud, monitor):
+    for job in doc['jobs'].values():
+        for scope, level in job.get('permissions', {}).items():
+            assert scope in ('contents', 'actions') and (level == 'read' or (scope == 'contents' and level == 'write')), (scope, level)
+
+# Agent-authored changes: agent/<caseId> pull requests, read-only token, gate script from the base commit.
+agent = workflow('agent-change-gate.yml')
+assert set(agent['on']) == {'pull_request', 'pull_request_review'}
+assert agent['permissions'] == {'contents': 'read', 'pull-requests': 'read'}
+assert 'secrets.' not in str(agent) and 'pull_request_target' not in str(agent)
+gate_job = agent['jobs']['gate']
+assert set(agent['jobs']) == {'gate'} and gate_job['name'] == 'agent-change-gate' and 'permissions' not in gate_job
+assert gate_job['if'] == "startsWith(github.event.pull_request.head.ref, 'agent/')"
+checkouts = [x for x in gate_job['steps'] if x.get('uses') == 'actions/checkout@v4']
+assert [x['with']['path'] for x in checkouts] == ['base', 'head'] and all(x['with']['persist-credentials'] == 'false' for x in checkouts)
+assert checkouts[0]['with']['ref'] == '${{ github.event.pull_request.base.sha }}'
+runs = [x['run'] for x in gate_job['steps'] if 'agent-change-gate.mjs' in x.get('run', '')]
+assert len(runs) == 5 and all('base/tools/dev/agent-change-gate.mjs' in r for r in runs), 'The gate always runs from the base checkout.'
+for needed in ['manifest --file head/agent-change.json', '--expect fail --from head --in base', '--expect pass --in head', 'suite --in head', 'approval --repo']:
+    assert any(needed in r for r in runs), needed
+token_steps = [x for x in gate_job['steps'] if 'GITHUB_TOKEN' in str(x.get('env', {}))]
+assert len(token_steps) == 1 and 'approval' in token_steps[0]['run'], 'Only the approval read sees a token; proposed code never does.'
+print('Continuous workflows: schedule, zero-inference isolation, financial lineage, exact source, observer permissions and the agent change gate pass.')
