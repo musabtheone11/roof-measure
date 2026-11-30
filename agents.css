@@ -193,6 +193,10 @@ main {
   margin-top:10px;
   font-size:15px
 }
+.page-purpose {
+  margin-top:4px;
+  color:var(--text)
+}
 .notice {
   border:1px solid #3e4858;
   border-left:3px solid #9caec6;
@@ -736,6 +740,13 @@ main {
   display:block;
   color:var(--text);
   margin-bottom:4px;
+}
+.subscription-models .work-cases {
+  display:block;
+  margin-top:4px;
+}
+.subscription-models .work-cases code {
+  display:inline;
 }
 @media(max-width:1000px) and (min-width:681px) {
   .coverage {

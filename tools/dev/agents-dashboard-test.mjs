@@ -80,6 +80,9 @@ try {
 
   const page=await open();await loaded(page);
   assert.equal(await page.locator('h1').innerText(),'Roof agent activity');
+  // One line near the top says what the page is: published results and evidence, not an agent runner or live work.
+  assert.equal(await page.locator('#page-purpose').innerText(),'This page shows published results and their evidence. It does not run agents, and nothing on it is live work; “Live run” only means a run’s latest published heartbeat is recent.');
+  assert.equal(await page.evaluate(()=>document.querySelector('#page-purpose').parentElement===document.querySelector('h1').parentElement),true,'The line sits with the page title.');
   assert.match(await page.locator('#scope').innerText(),/SYNTHETIC DASHBOARD TEST FIXTURE/);
   assert.equal(await page.locator('.coverage-item').first().locator('strong').innerText(),'45');
   assert.equal(await page.locator('.coverage-item[data-kind="running"] strong').innerText(),'8');
@@ -274,6 +277,9 @@ try {
     summary:{uniqueModels:3,workItems:4,authorTasks:4,reviewTasks:4,dispatchedTasks:7,validatedTasks:6,independentlyReviewed:2,awaitingIndependentReview:2,failed:1,completedFixes:0},
     models:[{model:'free/gpt-6-luna',taskCount:3,validatedTaskCount:3},{model:'free/qwen-3.8-max',taskCount:2,validatedTaskCount:2},{model:'free/minimax-m3.1-flash',taskCount:2,validatedTaskCount:1}],
     scope:'SYNTHETIC PRODUCTIVE WORK FIXTURE — accepted proposals and review outputs; zero implemented or released fixes.',
+    cases:[{caseId:'case-'+'1'.repeat(24),category:'edge-fit-drift',sourceKind:'synthetic',authorModel:'free/qwen-3.8-max',reviewerModel:'free/gemini-3.8-flash',outcome:'needs-human'},
+      {caseId:'case-'+'2'.repeat(24),category:'facet-topology',model:'free/qwen-3.8-max',promptVersion:'organization-v2-compact',outcome:'rejected'},
+      {caseId:'not-a-case-id',authorModel:'free/gpt-6-luna',outcome:'accepted'}],
     caseWork:{workItems:[{prompt:'SYNTHETIC_PRIVATE_PACKET_SENTINEL'}]},allowance:{remainingUnits:987654321},budget:{walletBalance:'SYNTHETIC_PRIVATE_BALANCE'}};
   qualificationResponse={status:200,body:broad};workResponse={status:200,body:work};await refresh(page,{status:200,body:fullRoster});
   assert.equal(await page.locator('#work-counts [data-metric="workItems"] dd').innerText(),'4');
@@ -290,6 +296,9 @@ try {
   assert.match(await page.locator('#work-models').evaluate(element=>element.textContent),/3 recorded tasks · 3 validated outputs/);
   assert.match(await page.locator('#work-models').evaluate(element=>element.textContent),/2 recorded tasks · 1 validated output(?!s)/,'One validated output is singular.');
   assert.equal(await page.locator('#work-models li').count(),3);
+  // Rows with a case record name its id as text; the audit viewer is local, so nothing here links to it.
+  assert.deepEqual(await page.locator('#work-models li .work-cases').allTextContents(),[`Case records case-${'1'.repeat(24)}, case-${'2'.repeat(24)}`],'Only the qwen row has case records; an invalid id is dropped.');
+  assert.equal(await page.locator('#work-models a').count(),0);
   assert.match(await page.locator('#work-source').innerText(),new RegExp('d'.repeat(40)));
   assert.match(await page.locator('#work-run').innerText(),/Run #99999/);
   assert.equal(await page.locator('#work-evidence').getAttribute('href'),work.reportArtifact.url);
