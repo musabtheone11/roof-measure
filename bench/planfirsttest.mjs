@@ -11,6 +11,7 @@ const slice = (a, b) => source.slice(source.indexOf(a), source.indexOf(b, source
 const ctx = vm.createContext({ RM });
 vm.runInContext(slice('const RP_SCALES', '// does rotating the plan'), ctx);
 vm.runInContext(slice('function rpOutlineSegs', '// ------------------------------------------------------------------ the plan drawing'), ctx);
+vm.runInContext(slice('function rpDetailWindows', '// evidence used:'), ctx);
 vm.runInContext(slice('const rpInside', 'function rpLabelPoint'), ctx);
 vm.runInContext(slice('const rpQuadHit', '// draws the plan in view V'), ctx);
 const G = (name) => vm.runInContext(name, ctx);   // top-level const bindings are not context properties
@@ -32,6 +33,8 @@ const rot = G('rpPlanRotation')(traced, { x: 40, y: 140, w: 532, h: 560 });
 assert.ok(Math.min(...[-90, 0, 90].map((q) => Math.abs(rot - 27 + q))) < 0.6, 'traced roof is squared from its dominant exterior direction');
 assert.equal(G('rpPlanRotation')({ ...traced, kind: 'source', src: {} }, { x: 40, y: 140, w: 532, h: 560 }), 0, 'source sketch orientation is preserved');
 assert.notEqual(G('rpPlanRotation')({ ...traced, kind: 'source', src: { squarePlan: true } }, { x: 40, y: 140, w: 532, h: 560 }), 0, 'source sketch may explicitly request squaring');
+assert.equal(G('rpDetailWindows')({ box: [0, 0, 100, 60], lines: Array(61) }).length, 4,
+  'a complex traced roof gets four enlarged dimension quadrants instead of two crowded halves');
 
 // 2. rotated label boxes: two 45-degree labels whose axis-aligned boxes overlap but whose rotated boxes do not
 const u = [Math.SQRT1_2, Math.SQRT1_2];

@@ -456,7 +456,10 @@ function rpReviewItems(M) {
 function rpDetailWindows(M) {
   const [x0, y0, x1, y1] = M.box; const ov = 0.07, mx = x1 - x0, my = y1 - y0;
   if (M.lines.length <= 20) return [[x0, y0, x1, y1, 'complete roof']];
-  if (M.lines.length > 110) return [[x0, y0 + my * (0.5 - ov), x0 + mx * (0.5 + ov), y1, 'north-west'], [x0 + mx * (0.5 - ov), y0 + my * (0.5 - ov), x1, y1, 'north-east'], [x0, y0, x0 + mx * (0.5 + ov), y0 + my * (0.5 + ov), 'south-west'], [x0 + mx * (0.5 - ov), y0, x1, y0 + my * (0.5 + ov), 'south-east']];
+  // A two-page split is still too dense on ordinary complex traced roofs.
+  // Four overlapping quadrants keep every keyed length legible and give the
+  // placement engine enough room to avoid stacking labels at intersections.
+  if (M.lines.length > 60) return [[x0, y0 + my * (0.5 - ov), x0 + mx * (0.5 + ov), y1, 'north-west'], [x0 + mx * (0.5 - ov), y0 + my * (0.5 - ov), x1, y1, 'north-east'], [x0, y0, x0 + mx * (0.5 + ov), y0 + my * (0.5 + ov), 'south-west'], [x0 + mx * (0.5 - ov), y0, x1, y0 + my * (0.5 + ov), 'south-east']];
   return mx >= my * 0.78 ? [[x0, y0, x0 + mx * (0.5 + ov), y1, 'west half'], [x0 + mx * (0.5 - ov), y0, x1, y1, 'east half']] : [[x0, y0 + my * (0.5 - ov), x1, y1, 'north half'], [x0, y0, x1, y0 + my * (0.5 + ov), 'south half']];
 }
 // evidence used: what was checked, how, and what each view resolved (only when a second view, a source or a review exists)
@@ -757,7 +760,7 @@ function rpSheetModelOverview(doc, M, hero, n, total, opts = {}) {
     rpText(doc, AX.note[0], model.x + 18, model.y + model.h - 11, { size: 6.9, color: RP_COLOR.slate, maxWidth: model.w - 36 });
   } else {
     rpText(doc, '3D view withheld', model.x + model.w / 2, model.y + 155, { size: 16, bold: true, color: RP_COLOR.slate, align: 'center' });
-    rpText(doc, `A defensible 3D view could not be made: ${check.why}. The scaled plan remains the drawing of record.`, model.x + 74, model.y + 180, { size: 9, color: RP_COLOR.slate, maxWidth: model.w - 148, align: 'center', lh: 1.35 });
+    rpText(doc, `A defensible 3D view could not be made: ${check.why}. The scaled plan remains the drawing of record.`, model.x + model.w / 2, model.y + 180, { size: 9, color: RP_COLOR.slate, maxWidth: model.w - 148, align: 'center', lh: 1.35 });
   }
   const cells = rpSummaryCells(M).slice(0, 8), cardY = 505, gap = 7, cardW = (548 - gap * 3) / 4;
   cells.forEach(([cap, val], i) => { const row = Math.floor(i / 4), col = i % 4, x = RP.L + col * (cardW + gap), y = cardY + row * 55;
@@ -796,10 +799,10 @@ function rpSheetCleanPlan(doc, M, hero, n, total, ctx) {
     ['DRAWING SCALE', V.label],
     ['DIMENSION DETAILS', `${new Set(M.lines.map((L) => L.tag).filter(Boolean)).size} keyed lines`],
   ];
-  const gap = 8, w = (548 - gap * 3) / 4, y = 686;
-  cards.forEach(([cap, val], i) => { const x = RP.L + i * (w + gap); doc.setFillColor(...RP_COLOR.pale); doc.setDrawColor(215, 224, 230); doc.roundedRect(x, y, w, 39, 4, 4, 'FD'); rpText(doc, cap, x + 9, y + 13, { size: 6.1, bold: true, color: RP_COLOR.slate }); rpText(doc, val, x + 9, y + 29, { size: 9.4, bold: true, color: RP_COLOR.navy, maxWidth: w - 18 }); });
+  const gap = 8, w = (548 - gap * 3) / 4, y = 680;
+  cards.forEach(([cap, val], i) => { const x = RP.L + i * (w + gap); doc.setFillColor(...RP_COLOR.pale); doc.setDrawColor(215, 224, 230); doc.roundedRect(x, y, w, 36, 4, 4, 'FD'); rpText(doc, cap, x + 9, y + 12, { size: 6.1, bold: true, color: RP_COLOR.slate }); rpText(doc, val, x + 9, y + 27, { size: 9.2, bold: true, color: RP_COLOR.navy, maxWidth: w - 18 }); });
   const orientation = rot ? `Plan ${rpTurnText(rot)} to square the building; arrow points true north.` : 'Plan is north up.';
-  rpText(doc, `${orientation} Facet IDs match the measurement schedules. Line lengths are intentionally kept off this overview and appear on enlarged dimension sheets.`, RP.L, 741, { size: 7, color: RP_COLOR.slate, maxWidth: 548 });
+  rpText(doc, `${orientation} Facet IDs match the measurement schedules. Line lengths are intentionally kept off this overview and appear on enlarged dimension sheets.`, RP.L, 729, { size: 6.7, color: RP_COLOR.slate, maxWidth: 548, lh: 1.2 });
   ctx.layout = { scale: V.label, perIn: V.perIn, ptPerFt: V.k, rotationDeg: rot, dims: 0, keysOnOverview: false,
     keys: { total: res.missed.length, placed: [], missed: res.missed.slice(), labels: 0, callouts: 0 }, facetIds: { placed: res.facets.slice(), missed: res.facetMissed.slice() }, planShare: 0.72 };
   ctx.missedAll = [...res.missed, ...res.facetMissed];
@@ -944,8 +947,13 @@ function rpSheetDetail(doc, M, win, i, m, n, total, keys) {
   rpHeader(doc, M, 'Dimension plan', n, total); rpTitleBar(doc, 82, `Dimension plan ${i} of ${m}  ·  ${win[4]}`, 'Enlarged keyed measurements; values match the takeoff');
   const box = { x: RP.L, y: 92, w: 548, h: 600 }; rpRect(doc, box.x, box.y, box.w, box.h, 1, 0.72, 0.5);
   const inner = { x: box.x + 12, y: box.y + 12, w: box.w - 24, h: box.h - 24 }; const rot = M.planRot || 0; const V = rpView(M, inner, { ftBox: win.slice(0, 4), padFt: 1, rotDeg: rot }); V.box = box;
-  const res = rpPlanDraw(doc, M, V, { area: { x: box.x + 2, y: box.y + 2, w: box.w - 4, h: box.h - 4 }, win: true, only: keys });
-  const step = V.k >= 4 ? 5 : V.k >= 2 ? 10 : 20; rpNorth(doc, box.x + box.w - 20, box.y + box.h - 40, rot); rpBar(doc, box.x + 14, box.y + box.h - 22, V.k, step);
+  const step = V.k >= 4 ? 5 : V.k >= 2 ? 10 : 20;
+  const reserve = [
+    { x0: box.x + 7, y0: box.y + box.h - 49, x1: box.x + 26 + 2 * step * V.k, y1: box.y + box.h - 2 },
+    { x0: box.x + box.w - 50, y0: box.y + box.h - 72, x1: box.x + box.w - 2, y1: box.y + box.h - 2 },
+  ];
+  const res = rpPlanDraw(doc, M, V, { area: { x: box.x + 2, y: box.y + 2, w: box.w - 4, h: box.h - 4 }, win: true, only: keys, reserve });
+  rpNorth(doc, box.x + box.w - 20, box.y + box.h - 40, rot); rpBar(doc, box.x + 14, box.y + box.h - 22, V.k, step);
   rpText(doc, `${V.label} at 100% on US Letter. ${rot ? `Plan ${rpTurnText(rot)}; arrow points true north.` : 'North up.'} Keys match the takeoff tables on sheet 2.`, RP.L, box.y + box.h + 14, { size: 7.2, color: GR(0.3), maxWidth: 548 });
   return res;
 }
@@ -976,18 +984,25 @@ async function rpBuild(opts = {}) {
   await rpLoadLogo(); const hero = await rpHeroAerial(M); const S = rpSchedules(M); const axon = opts.axon == null ? (state.report3d !== false) : !!opts.axon;
   // dry run on throwaway documents: which keys need a detail sheet, how many continuation sheets the tables take
   const probe = rpDoc(); const pctx = {}; rpSheetCleanPlan(probe, M, hero, 1, 2, pctx); const missed = pctx.missedAll || [];
-  const wins = missed.length ? rpDetailWindows(M) : []; const placedOnDetail = new Set();
-  for (const [i, w] of wins.entries()) { const r = rpSheetDetail(probe, M, w, i + 1, wins.length, 0, 0, missed); for (const kk of [...r.labels, ...r.callouts, ...r.facets]) placedOnDetail.add(kk); }
-  const unplaced = missed.filter((kk) => !placedOnDetail.has(kk));
+  const detailPlans = (missed.length ? rpDetailWindows(M) : []).map((win) => ({ win, keys: missed })); const placedOnDetail = new Set();
+  for (const [i, d] of detailPlans.entries()) { const r = rpSheetDetail(probe, M, d.win, i + 1, detailPlans.length, 0, 0, d.keys); for (const kk of [...r.labels, ...r.callouts, ...r.facets]) placedOnDetail.add(kk); }
+  let unplaced = missed.filter((kk) => !placedOnDetail.has(kk));
+  // Extremely short lines at a busy junction may have no room for their
+  // length label even in a quadrant. Give just those remaining keys a sparse
+  // full-roof index page; their values remain in the takeoff schedule.
+  if (unplaced.length) {
+    const d = { win: [...M.box, 'remaining key index'], keys: unplaced.slice() }; const r = rpSheetDetail(probe, M, d.win, detailPlans.length + 1, detailPlans.length + 1, 0, 0, d.keys);
+    detailPlans.push(d); for (const kk of [...r.labels, ...r.callouts, ...r.facets]) placedOnDetail.add(kk); unplaced = missed.filter((kk) => !placedOnDetail.has(kk));
+  }
   const tctx = {}; probe.addPage('letter', 'portrait'); let more = rpSheetTakeoff(probe, M, S, 2, 2, tctx, { axon }).more; let cont = 0; while (more && cont < 8) { probe.addPage('letter', 'portrait'); more = rpSheetTakeoffCont(probe, M, S, 0, 0, tctx).more; cont++; }
   const hasEvidence = M.kind === 'source' ? false : (M.views.length > 0 || M.evidence.length > 0 || !!M.alt);
   probe.addPage('letter', 'portrait'); const infoPages = rpSheetInformation(probe, M, 0, 0); const mats = !!opts.materials && !M.review;
-  const total = 3 + cont + wins.length + infoPages + (hasEvidence ? 1 : 0) + (mats ? 1 : 0);
+  const total = 3 + cont + detailPlans.length + infoPages + (hasEvidence ? 1 : 0) + (mats ? 1 : 0);
   const doc = rpDoc(); doc.__rpText = []; const ctx = {}; let n = 1;
   const cover = rpSheetModelOverview(doc, M, hero, n, total, { axon }); doc.addPage('letter', 'portrait'); n++;
   rpSheetCleanPlan(doc, M, hero, n, total, ctx); doc.addPage('letter', 'portrait'); n++;
   const kctx = {}; let mo = rpSheetTakeoff(doc, M, S, n, total, kctx, { axon }).more; for (let i = 0; i < cont && mo; i++) { doc.addPage('letter', 'portrait'); n++; mo = rpSheetTakeoffCont(doc, M, S, n, total, kctx).more; }
-  wins.forEach((w, i) => { doc.addPage('letter', 'portrait'); n++; rpSheetDetail(doc, M, w, i + 1, wins.length, n, total, missed); });
+  detailPlans.forEach((d, i) => { doc.addPage('letter', 'portrait'); n++; rpSheetDetail(doc, M, d.win, i + 1, detailPlans.length, n, total, d.keys); });
   doc.addPage('letter', 'portrait'); n++; n += rpSheetInformation(doc, M, n, total) - 1;
   if (hasEvidence) { doc.addPage('letter', 'portrait'); n++; rpSheetEvidence(doc, M, n, total); }
   if (mats) { doc.addPage('letter', 'portrait'); n++; rpSheetMaterials(doc, M, n, total); }
@@ -999,7 +1014,7 @@ async function rpBuild(opts = {}) {
     const shown = new Set([...onPlan, ...placedOnDetail]); const refMode = S.refs;
     const notInSchedule = [...onPlan].filter((kk) => !rowKeys.has(kk)); const notOnPlan = [...rowKeys].filter((kk) => !shown.has(kk) && !unplaced.includes(kk));
     layout = { ...Lk, keys: { ...Lk.keys, total: Lk.keys.total, overview: Lk.keys.placed.length, detail: placedOnDetail.size, unplaced, unaccounted: notOnPlan }, callouts: { onPlan: onPlan.size, rows: rowKeys.size, notInSchedule, notOnPlan, ok: !notInSchedule.length && !notOnPlan.length },
-      axon: cover.axon || kctx.axon || null, sheets: { total, modelOverview: 1, detail: wins.length, schedules: cont, information: infoPages, evidence: hasEvidence, materials: mats } }; }
+      axon: cover.axon || kctx.axon || null, sheets: { total, modelOverview: 1, detail: detailPlans.length, schedules: cont, information: infoPages, evidence: hasEvidence, materials: mats } }; }
   if (layout) { const byPage = new Map(); for (const t of doc.__rpText) { if (!byPage.has(t.pg)) byPage.set(t.pg, []); byPage.get(t.pg).push(t); } const hits = [];
     for (const [pg, arr] of byPage) for (let i = 0; i < arr.length; i++) for (let j = i + 1; j < arr.length; j++) { const a = arr[i], b = arr[j]; const ow = Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0), oh = Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0); if (ow > 0.75 && oh > 0.75 && (!(a.q || b.q) || rpQuadHit(rpShrink(a.q || rpBoxQuad(a), 0.4), rpShrink(b.q || rpBoxQuad(b), 0.4)))) hits.push({ page: pg, a: a.s, b: b.s, at: [Math.round(a.x0), Math.round(a.y0)] }); }
     layout.textOverlaps = { count: hits.length, first: hits.slice(0, 12) }; }
