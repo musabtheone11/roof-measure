@@ -91,34 +91,9 @@ try {
     const r = registration(f, pg);
     if (Math.abs(r.shiftPt) > 1.5 || r.covered < 0.9) fail(`page ${pg} text layer is off the printed words (best shift ${r.shiftPt.toFixed(1)} pt, ${(r.covered * 100).toFixed(0)}% of ${r.words} words on ink)`);
   }
-  // the roof sketch (page 2) reads like an adjuster's Xactimate sketch: its labels are vector text in the PDF, lengths in
-  // feet and inches, facet names, a stated scale; grayscale; drawn at that scale; no two labels overlap
-  const sk = pageText(f, 2);
-  if (!/30'/.test(sk) || !/11' 2"/.test(sk)) fail('sketch lengths are not printed in feet and inches beside the lines');
-  if (!/\bF1\b/.test(sk) || !/\bF2\b/.test(sk)) fail('sketch facet names missing');
-  if (!/Scale 1" = \d+'/.test(sk)) fail('sketch scale not stated');
-  if (!/Surface Area/.test(sk) || !/Total Ridge Length/.test(sk)) fail('area block missing above the sketch');
-  const skc = await p.evaluate(() => {
-    const r = xmSketchSVG(); const host = document.createElement('div'); host.innerHTML = r.svg; document.body.appendChild(host);
-    try {
-      const svg = host.querySelector('svg'); const colours = new Set();
-      for (const el of svg.querySelectorAll('*')) for (const a of ['fill', 'stroke']) { const v = el.getAttribute(a); if (v && v !== 'none') colours.add(v.toLowerCase()); }
-      const gray = [...colours].every((c) => { const m = /^#([0-9a-f])([0-9a-f])([0-9a-f])$/.exec(c) || /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/.exec(c); return m && m[1] === m[2] && m[2] === m[3]; });
-      // every label's real box (font metrics from the browser), turned with its rotation, against every other label
-      const quads = [...svg.querySelectorAll('text')].map((t) => { const b = t.getBBox(); const m = /rotate\(([-\d.]+) ([-\d.]+) ([-\d.]+)\)/.exec(t.getAttribute('transform') || ''); const a = m ? +m[1] * Math.PI / 180 : 0, cx = m ? +m[2] : 0, cy = m ? +m[3] : 0;
-        const turn = ([x, y]) => [cx + (x - cx) * Math.cos(a) - (y - cy) * Math.sin(a), cy + (x - cx) * Math.sin(a) + (y - cy) * Math.cos(a)];
-        return { s: t.textContent, q: rpShrink([[b.x, b.y], [b.x + b.width, b.y], [b.x + b.width, b.y + b.height], [b.x, b.y + b.height]].map(turn), 0.5) }; });
-      const hits = []; for (let i = 0; i < quads.length; i++) for (let j = i + 1; j < quads.length; j++) if (rpQuadHit(quads[i].q, quads[j].q)) hits.push(quads[i].s + ' / ' + quads[j].s);
-      // the stated scale: a 30 ft eave of this fixture is 30 x 72 / N points long on the sheet
-      const eave = [...svg.querySelectorAll('polyline')].map((pl) => pl.getAttribute('points').split(' ').map((q) => q.split(',').map(Number))).map((q) => Math.hypot(q[q.length - 1][0] - q[0][0], q[q.length - 1][1] - q[0][1])).sort((x, y) => y - x)[0];
-      const inch = svg.getAttribute('width'), vb = svg.getAttribute('viewBox').split(' ').map(Number);
-      return { colours: [...colours], gray, hits, missed: r.missed, perIn: r.perIn, eave, ptPerUnit: parseFloat(inch) * 72 / vb[2] };
-    } finally { host.remove(); }
-  });
-  if (!skc.gray) fail('sketch uses colour: ' + skc.colours.join(' '));
-  if (skc.hits.length) fail('sketch labels overlap: ' + skc.hits.slice(0, 4).join('; '));
-  if (skc.missed.length) fail('sketch left labels off: ' + skc.missed.join(', '));
-  if (Math.abs(skc.ptPerUnit - 1) > 0.005 || Math.abs(skc.eave - 30 * 72 / skc.perIn) > 0.6) fail(`sketch is not at its stated scale 1" = ${skc.perIn}' (30 ft eave drawn ${skc.eave.toFixed(1)} pt)`);
+  // no roof sketch in the estimate (owner, 30 Nov 2026): the drawings live in the roof report only
+  for (let pg = 1; pg <= pages; pg++) { const tx = pageText(f, pg); if (/Scale 1" = \d+'/.test(tx)) fail('page ' + pg + ' prints a roof sketch; the estimate has none'); }
+  for (let pg = 1; pg <= pages; pg++) { const tx = pageText(f, pg); if (/\bDRAFT\b|WITHHELD|REVIEW REQUIRED/i.test(tx)) fail('page ' + pg + ' marks the estimate as a draft / withheld'); }
   const stored = await p.evaluate(() => JSON.parse(localStorage.getItem('rm.company') || '{}').name);
   if (stored !== 'Diversity Contracting') fail('saved old default name was not replaced: ' + stored);
   // 2. The Report + estimate PDF: the estimate pages are added to the roof report's points-based document

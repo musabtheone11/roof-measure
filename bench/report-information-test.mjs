@@ -30,7 +30,8 @@ I = context.rpInformation(M);
 assert.ok(I.net < net);
 assert.equal(I.estimated, true);
 assert.equal(I.inferred, facets[1].m.sloped);
-assert.ok(I.waste.every((W) => W.area === null && W.squares === null));
+// waste scenarios are always printed from the supported net area (owner, 30 Nov 2026: nothing on hold)
+assert.ok(I.waste.every((W) => Math.abs(W.area - I.net * (1 + W.percent / 100)) < 1e-6 && Math.abs(W.squares - W.area / 100) < 1e-9));
 assert.equal(I.twoStory, null);
 facets[2].f.azimuth = 90;
 assert.equal(context.rpInformation(M).directions[2].facing, 'E');

@@ -513,7 +513,7 @@ function xmRecapPages(E, ctx) {
 function xmBuildHTML(startPage = 0) {
   const E = xmPriced();
   const ctx = { n: startPage, name: xmEstName(), date: dstr(new Date()) };
-  const html = [xmHeaderPage(E, ctx), xmSketchPage(E, ctx), xmLinePages(E, ctx), xmSummaryPage(E, ctx), xmTaxPage(E, ctx), xmRecapPages(E, ctx)].join('');
+  const html = [xmHeaderPage(E, ctx), xmLinePages(E, ctx), xmSummaryPage(E, ctx), xmTaxPage(E, ctx), xmRecapPages(E, ctx)].join('');
   return { html: `<style>${XM_CSS}</style><div class="xm">${html}</div>`, E };
 }
 

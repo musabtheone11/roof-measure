@@ -210,11 +210,12 @@ function rpLogo(doc, x, y, w, h) {
   doc.setFontSize(36 * k); const tag = 'PROTECTING HOMES. RESPECTING PEOPLE'; const tsp = Math.max(0, (1090 * k - doc.getTextWidth(tag)) / (tag.length - 1)); doc.text(tag, X(240), Y(724), { charSpace: tsp });
 }
 // a data URL -> grayscale JPEG cropped to cover w:h (object-fit: cover); returns {src, w, h} or null
-function rpGrayCover(src, ratio, maxW = 900, crop = null) {
+function rpGrayCover(src, ratio, maxW = 900, crop = null, color = false, info = null) {
   return new Promise((resolve) => { if (!src) { resolve(null); return; } const im = new Image(); im.onload = () => { try {
     let sw = im.naturalWidth, sh = im.naturalHeight, sx = 0, sy = 0; if (crop && crop.length === 4) { sx = crop[0]; sy = crop[1]; sw = crop[2] - crop[0]; sh = crop[3] - crop[1]; } if (ratio) { if (sw / sh > ratio) { const nw = sh * ratio; sx += (sw - nw) / 2; sw = nw; } else { const nh = sw / ratio; sy += (sh - nh) / 2; sh = nh; } }
     const k = Math.min(1, maxW / sw); const c = document.createElement('canvas'); c.width = Math.round(sw * k); c.height = Math.round(sh * k); const g = c.getContext('2d'); g.drawImage(im, sx, sy, sw, sh, 0, 0, c.width, c.height);
-    const d = g.getImageData(0, 0, c.width, c.height); const a = d.data; for (let i = 0; i < a.length; i += 4) { const v = 0.299 * a[i] + 0.587 * a[i + 1] + 0.114 * a[i + 2]; a[i] = a[i + 1] = a[i + 2] = v; } g.putImageData(d, 0, 0);
+    if (info) Object.assign(info, { sx, sy, sw, sh, nw: im.naturalWidth, nh: im.naturalHeight });
+    if (!color) { const d = g.getImageData(0, 0, c.width, c.height); const a = d.data; for (let i = 0; i < a.length; i += 4) { const v = 0.299 * a[i] + 0.587 * a[i + 1] + 0.114 * a[i + 2]; a[i] = a[i + 1] = a[i + 2] = v; } g.putImageData(d, 0, 0); }
     resolve({ src: c.toDataURL('image/jpeg', 0.88), w: c.width, h: c.height }); } catch (e) { resolve(null); } }; im.onerror = () => resolve(null); im.src = src; });
 }
 function rpPhotoDate(value) {
@@ -259,11 +260,11 @@ function rpAerialInsetCaption(hero) {
 }
 // The photo has its own date: a Static Maps fallback never inherits the DSM's.
 // North up. Returns {src, w, h, photoDate, caption, credit} or null.
-async function rpHeroAerial(M) {
-  const ratio = 149 / 136;
+async function rpHeroAerial(M, o = {}) {
+  const ratio = o.ratio || 149 / 136, color = !!o.color, padFt = o.padFt || 20;
   if (M.src && M.src.aerial && M.src.aerial.src) { const aerial = M.src.aerial, photoDate = rpPhotoDate(aerial.imageryDate || aerial.date); const g = await rpGrayCover(aerial.src, ratio, 900, aerial.crop || null); return g ? { ...g, photoDate, caption: aerial.caption || (photoDate ? rpDate(photoDate) : 'Source aerial (date not reported)'), credit: aerial.credit || '' } : null; }
   if (M.kind === 'illustrative') return null;
-  const [x0, y0, x1, y1] = M.box; const c = M.fr.ll([((x0 + x1) / 2) / RM.FT, ((y0 + y1) / 2) / RM.FT]); const padFt = 20;
+  const [x0, y0, x1, y1] = M.box; const c = M.fr.ll([((x0 + x1) / 2) / RM.FT, ((y0 + y1) / 2) / RM.FT]);
   try { const selected = rpTraceAerialLayer(M), rgb = selected && selected.rgb;
     if (rgb && rgb.bands) { const { w, h } = rgb; const o = rgb.toLL(0, 0), ex = rgb.toLL(w, 0), ey = rgb.toLL(0, h); const ax = (ex.lng - o.lng) / w, ay = (ex.lat - o.lat) / w, bx = (ey.lng - o.lng) / h, by = (ey.lat - o.lat) / h, det = ax * by - bx * ay;
       if (!Number.isFinite(det) || det === 0) throw new Error('Aerial georeferencing is invalid');
@@ -274,13 +275,17 @@ async function rpHeroAerial(M) {
       let cw = cx1 - cx0, ch = cy1 - cy0; if (cw / ch > ratio) { const nh = cw / ratio; const mid = (cy0 + cy1) / 2; cy0 = Math.max(0, Math.round(mid - nh / 2)); cy1 = Math.min(h, Math.round(mid + nh / 2)); } else { const nw = ch * ratio; const mid = (cx0 + cx1) / 2; cx0 = Math.max(0, Math.round(mid - nw / 2)); cx1 = Math.min(w, Math.round(mid + nw / 2)); }
       cw = cx1 - cx0; ch = cy1 - cy0;
       if (cw > 20 && ch > 20) { const cv = document.createElement('canvas'); cv.width = cw; cv.height = ch; const g = cv.getContext('2d'); const im = g.createImageData(cw, ch);
-        for (let y = 0; y < ch; y++) for (let x = 0; x < cw; x++) { const i = (cy0 + y) * w + cx0 + x, j = (y * cw + x) * 4; const v = 0.299 * rgb.bands[0][i] + 0.587 * rgb.bands[1][i] + 0.114 * rgb.bands[2][i]; im.data[j] = im.data[j + 1] = im.data[j + 2] = v; im.data[j + 3] = 255; }
-        g.putImageData(im, 0, 0); return { src: cv.toDataURL('image/jpeg', 0.88), w: cw, h: ch, photoDate: selected.photoDate, caption: rpDate(selected.photoDate) + '  /  north up', credit: 'Google Solar API aerial, same flight as the height model' }; } }
+        for (let y = 0; y < ch; y++) for (let x = 0; x < cw; x++) { const i = (cy0 + y) * w + cx0 + x, j = (y * cw + x) * 4; if (color) { im.data[j] = rgb.bands[0][i]; im.data[j + 1] = rgb.bands[1][i]; im.data[j + 2] = rgb.bands[2][i]; } else { const v = 0.299 * rgb.bands[0][i] + 0.587 * rgb.bands[1][i] + 0.114 * rgb.bands[2][i]; im.data[j] = im.data[j + 1] = im.data[j + 2] = v; } im.data[j + 3] = 255; }
+        g.putImageData(im, 0, 0); const X0 = cx0, Y0 = cy0, CW = cw, CH = ch; const toImg = (p) => { const q = toPx(M.fr.ll([p[0] / RM.FT, p[1] / RM.FT])); return [(q[0] - X0) / CW, (q[1] - Y0) / CH]; };
+        return { src: cv.toDataURL('image/jpeg', 0.88), w: cw, h: ch, toImg, photoDate: selected.photoDate, caption: rpDate(selected.photoDate) + '  /  north up', credit: 'Google Solar API aerial, same flight as the height model' }; } }
   } catch (e) { console.warn('aerial layer unavailable', e); }
   if (!state.key) return null;
   const z = 20, sc = 2, W = 640, H = 584;
   const url = `https://maps.googleapis.com/maps/api/staticmap?center=${c.lat.toFixed(7)},${c.lng.toFixed(7)}&zoom=${z}&size=${W}x${H}&scale=${sc}&maptype=satellite&key=${encodeURIComponent(state.key)}`;
-  const src = typeof imageToDataURL === 'function' ? await imageToDataURL(url, 9000) : null; const g = await rpGrayCover(src, ratio); return g ? { ...g, photoDate: null, caption: 'Satellite view (date not published)  /  north up', credit: 'Google Maps satellite (date not published)' } : null;
+  const src = typeof imageToDataURL === 'function' ? await imageToDataURL(url, 9000) : null; const info = {}; const g = await rpGrayCover(src, ratio, 900, null, color, info);
+  // web-mercator pixels of the static map around its centre, then the centred crop: where a roof point lands on the photo
+  const mpp = 156543.03392 * Math.cos(c.lat * Math.PI / 180) / 2 ** z / sc; const toImg = info.nw ? (p) => { const q = M.fr.ll([p[0] / RM.FT, p[1] / RM.FT]); const dx = (q.lng - c.lng) * Math.PI / 180 * 6378137 * Math.cos(c.lat * Math.PI / 180) / mpp, dy = -(q.lat - c.lat) * Math.PI / 180 * 6378137 / mpp; return [(info.nw / 2 + dx - info.sx) / info.sw, (info.nh / 2 + dy - info.sy) / info.sh]; } : null;
+  return g ? { ...g, toImg, photoDate: null, caption: 'Satellite view (date not published)  /  north up', credit: 'Google Maps satellite (date not published)' } : null;
 }
 
 // ------------------------------------------------------------------ the plan view: one mapping from feet to the page
@@ -309,7 +314,7 @@ function rpView(M, box, o = {}) {
   const src = o.ftBox ? [[o.ftBox[0], o.ftBox[1]], [o.ftBox[2], o.ftBox[3]], [o.ftBox[0], o.ftBox[3]], [o.ftBox[2], o.ftBox[1]]] : [...M.facets, ...M.lines, ...M.obLines, ...M.zones].flatMap((g) => g.xy);
   for (const p of src) { const q = T(p); if (q[0] < x0) x0 = q[0]; if (q[0] > x1) x1 = q[0]; if (q[1] < y0) y0 = q[1]; if (q[1] > y1) y1 = q[1]; }
   const pad = o.padFt == null ? 4 : o.padFt; const wFt = x1 - x0 + 2 * pad, hFt = y1 - y0 + 2 * pad;
-  const need = Math.max(wFt / (box.w / 72), hFt / (box.h / 72)); const sc = RP_SCALES.find((s) => s.perIn >= need) || { perIn: Math.ceil(need / 50) * 50, label: `1" = ${Math.ceil(need / 50) * 50}'-0"` };
+  const need = Math.max(wFt / (box.w / 72), hFt / (box.h / 72)); const sc = o.fit ? { perIn: Math.max(1, Math.ceil(need)), label: `1" = ${Math.max(1, Math.ceil(need))}'-0"` } : RP_SCALES.find((s) => s.perIn >= need) || { perIn: Math.ceil(need / 50) * 50, label: `1" = ${Math.ceil(need / 50) * 50}'-0"` };
   const k = 72 / sc.perIn; const ox = box.x + (box.w - (x1 - x0) * k) / 2, oy = box.y + (box.h - (y1 - y0) * k) / 2;
   return { k, perIn: sc.perIn, label: sc.label, rot, T, P: (p) => { const q = T(p); return [ox + (q[0] - x0) * k, oy + (y1 - q[1]) * k]; }, box, ftBox: o.ftBox || null, extent: [x0, y0, x1, y1] };
 }
@@ -523,7 +528,7 @@ function rpInformation(M) {
   const pitches = [...groups].sort((a, b) => a[0] - b[0]);
   const dominant = pitches.slice().sort((a, b) => b[1] - a[1])[0] || [null, null];
   const types = ['eave', 'valley', 'hip', 'ridge', 'rake', 'wall', 'step', 'transition', 'parapet', 'unspecified'];
-  const lines = Object.fromEntries(types.map((type) => { const ls = M.lines.filter((L) => L.type === type); return [type, { value: ls.some((L) => L.status === 'unresolved') || (!ls.length && (M.review || !complete)) ? null : ls.reduce((a, L) => a + L.m.trueFt, 0), inferred: ls.some((L) => L.status === 'inferred') }]; }));
+  const lines = Object.fromEntries(types.map((type) => { const ls = M.lines.filter((L) => L.type === type); return [type, { value: ls.some((L) => L.status === 'unresolved') || (!ls.length && !complete) ? null : ls.reduce((a, L) => a + L.m.trueFt, 0), inferred: ls.some((L) => L.status === 'inferred') }]; }));
   const combine = (a, b) => ({ value: lines[a].value == null || lines[b].value == null ? null : lines[a].value + lines[b].value, inferred: lines[a].inferred || lines[b].inferred });
   const directions = facets.map((F) => {
     const supported = F.status !== 'unresolved' && !F.f.pitchUnknown && !F.pitchUnsupported && !F.areaUnsupported;
@@ -534,7 +539,7 @@ function rpInformation(M) {
   });
   const chosen = Number.isFinite(M.selectedWaste) ? M.selectedWaste : 10;
   const recommended = Number.isFinite(M.t.recWaste) ? M.t.recWaste : null;
-  const waste = [...new Set([0, 10, 12, 15, 17, 20, chosen, recommended].filter((x) => x != null))].sort((a, b) => a - b).map((percent) => ({ percent, selected: percent === chosen, recommended: percent === recommended, area: M.review || !complete ? null : net * (1 + percent / 100), squares: M.review || !complete ? null : net * (1 + percent / 100) / 100 }));
+  const waste = [...new Set([0, 10, 12, 15, 17, 20, chosen, recommended].filter((x) => x != null))].sort((a, b) => a - b).map((percent) => ({ percent, selected: percent === chosen, recommended: percent === recommended, area: usable.length ? net * (1 + percent / 100) : null, squares: usable.length ? net * (1 + percent / 100) / 100 : null }));
   return { complete, measured: usable.length ? measured : null, inferred: usable.length ? inferred : null, estimated: usable.some((F) => F.status === 'inferred'), directions, net: usable.length ? net : null, projected: usable.length ? projected : null, flat: usable.length && complete ? groups.get(0) || 0 : usable.length && groups.get(0) ? groups.get(0) : null, pitched: usable.length ? net - (groups.get(0) || 0) : null, facetCount: facets.length, supportedFacetCount: usable.length, predominant: dominant[0], predominantArea: dominant[1], unspecifiedProjected: M.kind !== 'illustrative' && facets.some((F) => F.areaUnsupported) ? null : unspecifiedProjected, twoStory: complete ? twoStory : null, twoLayer: complete ? twoLayer : null, pitches, lines, combined: { hipRidge: combine('hip', 'ridge'), eaveRake: combine('eave', 'rake') }, waste };
 }
 function rpSheetInformation(doc, M, n, total) {
@@ -560,8 +565,8 @@ function rpSheetInformation(doc, M, n, total) {
   table('Linear measurement totals', [157, 104, 183, 104], ['Edge category', 'True length', 'Edge category', 'True length'], rows, [1, 3]);
   table('Pitch distribution / net area', [124, 142, 142, 140], ['Pitch', 'Area ft²', 'Squares', 'Scope'], I.pitches.map(([pitch, area]) => [rpPitch(pitch), val(area), rpNum(area / 100, 2), I.estimated ? 'Includes estimates' : I.complete ? 'Net scope' : 'Supported subtotal']), [1, 2]);
   table('Facet orientation / downhill bearing from true north (fitted or modelled plane, not a field compass reading)', [78, 126, 172, 172], ['Facet', 'Pitch', 'Azimuth', 'Facing'], I.directions.map((D) => [D.id, rpPitch(D.pitch), D.azimuth == null ? '' : rpNum(D.azimuth, 1) + '°', D.facing]), [1, 2]);
-  table('Waste scenarios / separate from net measurements', [78, 160, 155, 155], ['Waste', 'Scenario', 'Area with waste ft²', 'Squares with waste'], I.waste.map((W) => [W.percent + '%', [W.selected ? 'Selected' : '', W.recommended ? 'Recommended' : '', M.review ? 'On hold' : M.kind === 'illustrative' ? 'Illustrative' : 'Allowance'].filter(Boolean).join(' / '), val(W.area), val(W.squares)]), [0, 2, 3]);
-  y -= 6; room(26); rpText(doc, (I.estimated ? 'Area subtotals include inferred estimates; see keyed facet schedule. ' : '') + 'Unknown values stay blank. Unspecified-pitch area is projected, not a supported sloped area. Two-story and two-layer values follow recorded facet flags. Waste scenarios are allowances, never net measurements.' + (M.review ? ' Order-ready quantities withheld until evidence review closes.' : ''), RP.L, y, { size: 8, maxWidth: 548 });
+  table('Waste scenarios / separate from net measurements', [78, 160, 155, 155], ['Waste', 'Scenario', 'Area with waste ft²', 'Squares with waste'], I.waste.map((W) => [W.percent + '%', [W.selected ? 'Selected' : '', W.recommended ? 'Recommended' : '', M.kind === 'illustrative' ? 'Illustrative' : W.selected || W.recommended ? '' : 'Allowance'].filter(Boolean).join(' / '), val(W.area), val(W.squares)]), [0, 2, 3]);
+  y -= 8; if (y + 12 > RP.FOOT - 4) room(40); rpText(doc, (I.estimated ? 'Subtotals include inferred estimates (keyed facet schedule). ' : '') + 'Unknown values stay blank. Waste scenarios are allowances, never net measurements.', RP.L, y, { size: 7, maxWidth: 548 });
   return 1 + added;
 }
 
@@ -570,8 +575,9 @@ function rpSheetInformation(doc, M, n, total) {
 function rpHeader(doc, M, sheet, n, total) {
   doc.setFillColor(...RP_COLOR.navy); doc.rect(0, 0, 612, 64, 'F');
   doc.setFillColor(...RP_COLOR.white); doc.roundedRect(RP.L, 13, 72, 38, 3, 3, 'F'); rpLogo(doc, RP.L + 3, 15, 66, 34);
-  const dark = M.statusLabel === 'REVIEW REQUIRED'; const sw = rpWidth(doc, M.statusLabel, 7.8, true) + 14;
-  doc.setFillColor(...(dark ? RP_COLOR.red : RP_COLOR.orange)); doc.roundedRect(RP.R - sw, 17, sw, 17, 3, 3, 'F'); rpText(doc, M.statusLabel, RP.R - sw / 2, 28.5, { size: 7.8, bold: true, color: GR(1), align: 'center' });
+  // the report status is stated once, on the cover; the other sheets keep a clean band
+  const badge = n === 1 ? M.statusLabel : ''; const sw = badge ? rpWidth(doc, badge, 7.8, true) + 14 : 0;
+  if (badge) { doc.setFillColor(...RP_COLOR.orange); doc.roundedRect(RP.R - sw, 17, sw, 17, 3, 3, 'F'); rpText(doc, badge, RP.R - sw / 2, 28.5, { size: 7.8, bold: true, color: GR(1), align: 'center' }); }
   rpText(doc, 'ROOF MEASUREMENT REPORT', 118, 27, { size: 12.5, bold: true, color: GR(1) });
   const room = RP.R - sw - 14 - 121; let addr = [M.line1, M.line2].filter(Boolean).join(', '); while (addr.length > 8 && rpWidth(doc, addr, 9.2) > room) addr = addr.slice(0, -2).trim() + '…';
   rpText(doc, addr, 118, 41, { size: 9.2, color: GR(0.93) });
@@ -655,7 +661,7 @@ function rpPlanDraw(doc, M, V, o = {}) {
   rpColor(doc, 'draw', GR(0.55)); doc.setLineWidth(0.5 * k); doc.setLineDashPattern([0.4, 1.8], 0); for (const L of M.obLines) rpPolyline(doc, L.xy.map(P)); doc.setLineDashPattern([], 0);
   // roof lines: interior first, exterior on top
   const ext = (t) => t === 'eave' || t === 'rake';
-  for (const L of [...M.lines.filter((q) => !ext(q.type)), ...M.lines.filter((q) => ext(q.type))]) { rpPlanStyle(doc, L.type, L.status, k); let pts = L.xy.map(P);
+  for (const L of [...M.lines.filter((q) => !ext(q.type)), ...M.lines.filter((q) => ext(q.type))]) { rpPlanStyle(doc, L.type, L.status, k); if (o.color) { doc.setDrawColor(...(RP_EDGE_RGB[L.type] || RP_EDGE_RGB.unspecified)); doc.setLineWidth((ext(L.type) ? 2.2 : 1.6) * k); if (L.status === 'measured') doc.setLineDashPattern(L.type === 'step' || L.type === 'wall' ? [1.6, 1.6] : [], 0); } let pts = L.xy.map(P);
     if (L.e.paired === 'lower' && pts.length >= 2) { const dx = pts[pts.length - 1][0] - pts[0][0], dy = pts[pts.length - 1][1] - pts[0][1], l = Math.hypot(dx, dy) || 1; pts = pts.map((p) => [p[0] - dy / l * 1.8, p[1] + dx / l * 1.8]); }
     rpPolyline(doc, pts); }
   doc.setLineDashPattern([], 0);
@@ -669,7 +675,7 @@ function rpPlanDraw(doc, M, V, o = {}) {
   const free = (Q, own) => inLimit(Q) && !placed.some((R) => rpQuadHit(Q, R)) && !segs.some((g) => g.owner !== own && rpSegHit(g.s, Q));
   const out = { labels: [], callouts: [], facets: [], missed: [], facetMissed: [] };
   const want = o.only ? new Set(o.only) : null;
-  const SZ = 7, SZK = 6.5;   // at 100% on US Letter: 7 pt length labels, 6.5 pt bold keys
+  const SZ = o.labelSize || 7, SZK = o.labelSize ? o.labelSize - 0.5 : 6.5;   // at 100% on US Letter: 7 pt length labels, 6.5 pt bold keys
   // edges: the longest straight piece of each line carries "KEY  length" beside it, parallel to it, outside the roof first
   const seenTag = new Set(); const lines = (o.noEdgeLabels ? [] : M.lines).filter((L) => L.tag && (!want || want.has(L.tag))).slice().sort((p, q) => q.m.trueFt - p.m.trueFt).filter((L) => { if (seenTag.has(L.tag)) return false; seenTag.add(L.tag); return true; });
   if (o.noEdgeLabels) out.missed.push(...new Set(M.lines.map((L) => L.tag).filter(Boolean)));
@@ -750,6 +756,84 @@ function rpSummaryCells(M) {
   for (const [cap, kk] of [['EAVES', 'eave'], ['RAKES', 'rake'], ['RIDGES', 'ridge'], ['HIPS', 'hip'], ['VALLEYS', 'valley']]) { const x = v(kk); cells.push([cap, x == null ? '' : x < 0.05 && !verified ? 'none seen' : rpFtIn(x)]); }
   const fl = li ? (li.step || 0) + (li.wall || 0) : t.byType.step.true + t.byType.wall.true; if (fl > 0.05) cells.push(['FLASHING', rpFtIn(fl)]);
   return cells;
+}
+// ------------------------------------------------------------------ the report a customer reads first (owner, 30 Nov 2026)
+// Laid out like the measurement reports the company already uses: an aerial cover with the totals, then one full-page
+// diagram each for lengths, areas and pitch, then the summary with the waste table. Same geometry M as every other sheet.
+const RP_EDGE_RGB = { eave: [34, 139, 34], rake: [230, 126, 34], ridge: [0, 114, 189], hip: [123, 63, 160], valley: [200, 30, 30], step: [139, 87, 42], wall: [0, 150, 170], transition: [214, 51, 132], parapet: [90, 90, 90], unspecified: [150, 150, 150] };
+const RP_FACET_RGB = [[226, 236, 244], [236, 242, 247], [221, 232, 241], [232, 239, 245]];
+function rpSheetCover(doc, M, hero, n, total) {
+  rpHeader(doc, M, 'Roof report', n, total);
+  const I = rpInformation(M), net = M.t.sloped;
+  rpText(doc, 'Roof Report', RP.L, 104, { size: 26, bold: true, color: RP_COLOR.navy });
+  rpText(doc, M.line1 || '', RP.L, 124, { size: 11, bold: true, color: RP_COLOR.navy }); if (M.line2) rpText(doc, M.line2, RP.L, 139, { size: 9.5, color: RP_COLOR.slate });
+  rpText(doc, rpNum(net, 0) + ' ft²', RP.R, 100, { size: 16, bold: true, color: RP_COLOR.navy, align: 'right' });
+  rpText(doc, `${rpNum(net / 100, 2)} squares   ·   ${I.facetCount} facet${I.facetCount === 1 ? '' : 's'}`, RP.R, 118, { size: 9.5, color: RP_COLOR.slate, align: 'right' });
+  rpText(doc, 'Predominant pitch ' + rpPitch(M.t.predominant), RP.R, 133, { size: 9.5, color: RP_COLOR.slate, align: 'right' });
+  const box = { x: RP.L, y: 152, w: 548, h: 380 };
+  if (hero) {
+    doc.addImage(hero.src, 'JPEG', box.x, box.y, box.w, box.h, 'coverPhoto', 'FAST');
+    // the measured roof outlined on the photo, so the reader sees which building was measured
+    if (hero.toImg) { rpClip(doc, box.x, box.y, box.w, box.h); doc.setDrawColor(...RP_COLOR.orange); doc.setLineWidth(1.5); doc.setLineDashPattern([], 0);
+      for (const F of M.facets) { if (F.f.excluded) continue; const pts = F.xy.map((p) => { const q = hero.toImg(p); return [box.x + q[0] * box.w, box.y + q[1] * box.h]; }); if (pts.every((q) => Number.isFinite(q[0]) && Number.isFinite(q[1]))) rpPoly(doc, pts, 'S'); }
+      rpUnclip(doc); }
+    doc.setDrawColor(190, 200, 208); doc.setLineWidth(0.6); doc.rect(box.x, box.y, box.w, box.h, 'S');
+    rpText(doc, rpAerialInsetCaption(hero) + (hero.toImg ? '   ·   measured roof outlined in orange' : ''), box.x, box.y + box.h + 10, { size: 6.6, color: RP_COLOR.slate });
+  } else { doc.setFillColor(...RP_COLOR.pale); doc.roundedRect(box.x, box.y, box.w, box.h, 5, 5, 'F'); rpText(doc, 'Aerial photo not available for this job', box.x + box.w / 2, box.y + box.h / 2, { size: 11, color: RP_COLOR.slate, align: 'center' }); }
+  const cells = rpSummaryCells(M).slice(0, 8), cardY = 556, gap = 7, cardW = (548 - gap * 3) / 4;
+  cells.forEach(([cap, val], i) => { const row = Math.floor(i / 4), col = i % 4, x = RP.L + col * (cardW + gap), y = cardY + row * 53;
+    doc.setFillColor(248, 250, 251); doc.setDrawColor(215, 223, 229); doc.roundedRect(x, y, cardW, 45, 4, 4, 'FD');
+    doc.setFillColor(...RP_COLOR.orange); doc.roundedRect(x, y, 4, 45, 2, 2, 'F');
+    rpText(doc, cap, x + 12, y + 15, { size: 6.2, bold: true, color: RP_COLOR.slate, maxWidth: cardW - 18 });
+    rpText(doc, val || '—', x + 12, y + 33, { size: 11, bold: true, color: RP_COLOR.navy, maxWidth: cardW - 18 }); });
+  const y0 = cardY + (cells.length > 4 ? 2 : 1) * 53 + 12;
+  if (M.review) { rpText(doc, 'FIELD CHECK', RP.L, y0, { size: 7, bold: true, color: RP_COLOR.orange }); rpText(doc, M.status.reasons.slice(0, 2).map((r) => r.text).join(' ') || 'Confirm the listed items in the field.', RP.L, y0 + 13, { size: 8, color: RP_COLOR.slate, maxWidth: 548, lh: 1.3 }); }
+  return {};
+}
+// one full-page diagram: 'length' (coloured edges with their lengths), 'area' (ft² per plane) or 'pitch' (x/12 and downslope)
+function rpSheetDiagram(doc, M, kind, n, total, ctx = {}) {
+  const T = { length: ['Length diagram', 'True (sloped) lengths in feet and inches. Keys match the edge schedule.'], area: ['Area diagram', 'Sloped area of each roof plane in ft². Totals are sums of the exact areas.'], pitch: ['Pitch & direction', 'Pitch of each roof plane (rise in 12); arrows point downslope.'] }[kind];
+  rpHeader(doc, M, T[0], n, total);
+  rpText(doc, T[0].toUpperCase(), RP.L, 90, { size: 17, bold: true, color: RP_COLOR.navy }); rpText(doc, T[1], RP.L, 105, { size: 8.2, color: RP_COLOR.slate });
+  const I = rpInformation(M); let items = [];
+  if (kind === 'length') { const bt = M.t.byType; items = RP_ORDER.filter((t) => ['eave', 'rake', 'ridge', 'hip', 'valley'].includes(t) || bt[t].true > 0.05).map((t) => ({ color: RP_EDGE_RGB[t], dash: t === 'step' || t === 'wall', text: `${EDGE_TYPES[t].label}s: ${rpFtIn(bt[t].true)}`.replace('ss:', 's:').replace('hings:', 'hing:') })); }
+  else if (kind === 'area') items = [`Total roof area: ${rpNum(M.t.sloped, 2)} ft²`, `Squares: ${rpNum(M.t.sloped / 100, 2)}`, `Pitched area: ${I.pitched == null ? '' : rpNum(I.pitched, 2) + ' ft²'}`, `Flat area: ${I.flat == null ? '' : rpNum(I.flat, 2) + ' ft²'}`, `Roof planes: ${I.facetCount}`, `Plan (horizontal) area: ${rpNum(M.t.plan, 2)} ft²`].map((text) => ({ text }));
+  else items = [`Predominant pitch: ${rpPitch(I.predominant)}`, ...I.pitches.map(([p, a]) => `${rpPitch(p)}: ${rpNum(a, 2)} ft²  (${rpNum(a / 100, 2)} SQ)`)].map((text) => ({ text }));
+  const cols = 3, colW = 548 / cols; items.forEach((it, i) => { const x = RP.L + (i % cols) * colW, y = 124 + Math.floor(i / cols) * 13;
+    if (it.color) { doc.setDrawColor(...it.color); doc.setLineWidth(2.2); doc.setLineDashPattern(it.dash ? [1.6, 1.6] : [], 0); doc.line(x, y - 3, x + 14, y - 3); doc.setLineDashPattern([], 0); }
+    rpText(doc, it.text, x + (it.color ? 19 : 0), y, { size: 8.2, color: RP_COLOR.navy }); });
+  const top = 124 + Math.ceil(items.length / cols) * 13 + 4;
+  const box = { x: RP.L, y: top, w: 548, h: 724 - top };
+  doc.setFillColor(252, 253, 254); doc.setDrawColor(205, 216, 224); doc.roundedRect(box.x, box.y, box.w, box.h, 5, 5, 'FD');
+  const area = { x: box.x + 8, y: box.y + 8, w: box.w - 16, h: box.h - 40 }; const inner = { x: area.x + 18, y: area.y + 16, w: area.w - 36, h: area.h - 32 };
+  const rot = M.planRot == null ? rpPlanRotation(M, inner) : M.planRot; M.planRot = rot;
+  const V = rpView(M, inner, { padFt: 2, rotDeg: rot, fit: true }); V.box = box; const P = V.P;
+  M.facets.forEach((F, i) => { if (F.f.excluded) return; doc.setFillColor(...RP_FACET_RGB[i % RP_FACET_RGB.length]); rpPoly(doc, F.xy.map(P), 'F'); });
+  const res = kind === 'length' ? rpPlanDraw(doc, M, V, { area, color: true, labelSize: 8 }) : rpPlanDraw(doc, M, V, { area, noEdgeLabels: true, noFacets: true });
+  if (kind !== 'length') {
+    const placed = []; const hit = (b) => placed.some((q) => b.x0 < q.x1 && b.x1 > q.x0 && b.y0 < q.y1 && b.y1 > q.y0);
+    const dir = Object.fromEntries(I.directions.map((D) => [D.id, D]));
+    for (const F of M.facets) { if (F.f.excluded) continue; const lp = rpLabelPoint(F.xy); const c = P(lp.p); const roomPt = lp.room * V.k;
+      const big = roomPt > 70 ? 10.5 : roomPt > 40 ? 8.6 : 6.8; const D = dir[F.id] || {};
+      // the nominal x/12 pitch, the same grouping as the pitch table and the predominant pitch (the fitted slope is in the orientation table)
+      const nominal = D.pitch == null ? null : Number.isFinite(F.f.pitch) ? F.f.pitch : F.m.basis === 'fitted' ? Math.round(F.m.slope12) : D.pitch;
+      const main = kind === 'area' ? (F.status === 'unresolved' || F.areaUnsupported ? 'not measured' : rpNum(F.m.sloped, 0) + (F.status === 'inferred' ? ' est.' : '')) : (nominal == null ? 'pitch ?' : rpPitch(nominal));
+      const w = Math.max(rpWidth(doc, main, big, true), rpWidth(doc, F.id, 6.2, true)) / 2 + 2; const h = big + 8;
+      let at = null; for (const d of [0, 8, 14, 20]) { for (let a = 0; a < (d ? 8 : 1); a++) { const q = [c[0] + Math.cos(a * Math.PI / 4) * d, c[1] + Math.sin(a * Math.PI / 4) * d]; const b = { x0: q[0] - w, y0: q[1] - h / 2 - 3, x1: q[0] + w, y1: q[1] + h / 2 + (kind === 'pitch' ? 22 : 0) }; if (!hit(b)) { at = q; placed.push(b); break; } } if (at) break; }
+      if (!at) continue;
+      rpText(doc, F.id, at[0], at[1] - big * 0.55, { size: 6.2, bold: true, color: RP_COLOR.slate, align: 'center' });
+      rpText(doc, main, at[0], at[1] + big * 0.55, { size: big, bold: true, color: RP_COLOR.navy, align: 'center' });
+      if (kind === 'pitch' && nominal) { const d = rpDownslope(M, F); if (d) { const a0 = P(lp.p), a1 = P([lp.p[0] + d[0], lp.p[1] + d[1]]); const u = [a1[0] - a0[0], a1[1] - a0[1]], L = Math.hypot(u[0], u[1]) || 1, v = [u[0] / L, u[1] / L];
+        const ay = at[1] + big * 0.55 + 14; const s0 = [at[0] - v[0] * 8, ay - v[1] * 8], s1 = [at[0] + v[0] * 8, ay + v[1] * 8]; doc.setDrawColor(...RP_COLOR.orange); doc.setLineWidth(1.1); doc.line(s0[0], s0[1], s1[0], s1[1]);
+        doc.setFillColor(...RP_COLOR.orange); doc.triangle(s1[0] + v[0] * 3, s1[1] + v[1] * 3, s1[0] - v[1] * 2.6, s1[1] + v[0] * 2.6, s1[0] + v[1] * 2.6, s1[1] - v[0] * 2.6, 'F'); } } } }
+  const by = box.y + box.h - 14; const step = [2, 5, 10, 20, 25, 50, 100].find((st) => st * V.k >= 28) || 100;
+  rpBar(doc, box.x + 16, by - 6, V.k, step); rpText(doc, 'Scale ' + V.label, box.x + 30 + step * 2 * V.k, by - 1, { size: 7.4, color: RP_COLOR.slate });
+  rpNorth(doc, box.x + box.w - 22, by - 6, rot);
+  rpText(doc, (rot ? `Drawing ${rpTurnText(rot)} to square the building; the arrow points true north. ` : 'North is up. ') + (kind === 'length' ? 'Very short lines without room for a label are on the edge schedule and the enlarged sheets.' : 'Every value is also in the measurement summary.'), RP.L, 736, { size: 6.7, color: RP_COLOR.slate, maxWidth: 548, lh: 1.2 });
+  if (kind === 'length') { ctx.layout = { scale: V.label, perIn: V.perIn, ptPerFt: V.k, rotationDeg: rot, dims: 0, keysOnOverview: true, fill: { w: (V.extent[2] - V.extent[0]) * V.k / inner.w, h: (V.extent[3] - V.extent[1]) * V.k / inner.h },
+    keys: { total: res.labels.length + res.callouts.length + res.missed.length, placed: [...res.labels, ...res.callouts], missed: res.missed.slice(), labels: res.labels.length, callouts: res.callouts.length }, facetIds: { placed: res.facets.slice(), missed: res.facetMissed.slice() }, planShare: box.h / 690 };
+    ctx.missedAll = [...res.missed, ...res.facetMissed]; }
+  return res;
 }
 // A presentation-first cover: the verified roof planes are the hero. Dimensions stay on the scaled plan so the
 // model remains readable; both views are generated from the same M geometry and therefore cannot drift apart.
@@ -903,13 +987,13 @@ function rpSheetTakeoff(doc, M, S, n, total, ctx, opts = {}) {
   y += 16; const yBlock = y; const w = state.waste != null ? +state.waste : 10; const withWaste = net * (1 + w / 100); const bt = t.byType;
   // order quantities are withheld while the report needs review or part of the roof is unseen (the summary sheet's waste
   // scenarios follow the same rule), so no purchasing figure rests on an unconfirmed building or an unmeasured part
-  const hold = false; const pending = !!est || M.review || !R.fullKnown; const cw = [118, 56], cx = [RP.L, RP.L + 188, RP.L + 376];
+  const hold = false; const pending = !!est; const cw = [118, 56], cx = [RP.L, RP.L + 188, RP.L + 376];
   rpCap(doc, 'Net, before waste', cx[0], y, 6.6);
   const netRows = est ? [['Sketch-verified subtotal', rpNum(R.confirmed, 2) + ' ft²'], [est.label || 'Reported net estimate', rpNum(est.netSqft, 2) + ' ft²']]
     : [[R.fullKnown && R.estimate < 0.5 ? 'Net sloped area' : 'Confirmed area', rpNum(R.fullKnown && R.estimate < 0.5 ? net : R.confirmed, 2) + ' ft²'], ...(R.estimate > 0.5 ? [['Estimate under canopy', rpNum(R.estimate, 2) + ' ft²']] : []), ...(R.zoneCount ? [['Hidden zones (no total)', R.zoneUnknown ? 'not measured' : `0-${rpNum(R.zoneUpper)} ft²`]] : []), ['Plan (horizontal) area', rpNum(t.plan, 2) + ' ft²'], ['Squares', rpNum(net / 100, 2) + ' SQ'], ['Facets', String(M.facets.filter((F) => !F.f.excluded).length)]];
   let y1 = rpTableD(doc, cx[0], y + 4, cw, ['Quantity', 'Value'], netRows, { rowh: 12.6, size: 7.5, headsz: 6.8, num: [1] });
   rpCap(doc, `Ordering, ${w}% waste` + (hold && !pending ? ' (provisional)' : ''), cx[1], y, 6.6);
-  const ordRows = pending ? [['Waste allowance', 'withheld'], ['Order quantities', 'after review']]
+  const ordRows = pending ? [['Waste allowance', 'see source report'], ['Order quantities', 'see source report']]
     : [['Area with waste', `${rpNum(withWaste, 2)} ft²`], ['Squares with waste', `${rpNum(withWaste / 100, 2)} SQ`], ['Bundles (3 per SQ)', String(Math.ceil(withWaste / 100 * 3))], ['Starter / drip edge', `${rpNum((bt.eave.true + bt.rake.true) * (1 + w / 100), 0)} ft`], ['Hip & ridge cap', `${rpNum((bt.hip.true + bt.ridge.true) * (1 + w / 100), 0)} ft`], ['Valley lining', `${rpNum(bt.valley.true * (1 + w / 100), 0)} ft`]];
   const y2 = rpTableD(doc, cx[1], y + 4, cw, ['Item', 'Quantity'], ordRows, { rowh: 12.6, size: 7.5, headsz: 6.8, num: [1] });
   const AX = opts.axon === false ? null : rpAxonModel(M); const okAX = opts.axon === false ? { ok: false, why: 'turned off for this report' } : rpAxonCheck(M, AX);
@@ -995,9 +1079,9 @@ for (const [pg, arr] of byPage) for (let i = 0; i < arr.length; i++) for (let j 
 async function rpBuild(opts = {}) {
   if (!window.jspdf) throw new Error('PDF library did not load; check the internet connection');
   const M = rpModel(); if (!M || !M.facets.length) { if (state.trace && state.trace.failed) return rpBuildNoRoof(); throw new Error('Trace the roof first'); }
-  await rpLoadLogo(); const hero = await rpHeroAerial(M); const S = rpSchedules(M); const axon = opts.axon == null ? (state.report3d !== false) : !!opts.axon;
+  await rpLoadLogo(); const hero = await rpHeroAerial(M, { ratio: 548 / 380, color: true, padFt: 30 }); const S = rpSchedules(M); const axon = opts.axon == null ? (state.report3d !== false) : !!opts.axon;
   // dry run on throwaway documents: which keys need a detail sheet, how many continuation sheets the tables take
-  const probe = rpDoc(); const pctx = {}; rpSheetCleanPlan(probe, M, hero, 1, 2, pctx); const missed = pctx.missedAll || [];
+  const probe = rpDoc(); const pctx = {}; rpSheetDiagram(probe, M, 'length', 2, 2, pctx); const missed = pctx.missedAll || [];
   const detailPlans = (missed.length ? rpDetailWindows(M) : []).map((win) => ({ win, keys: missed })); const placedOnDetail = new Set();
   for (const [i, d] of detailPlans.entries()) { const r = rpSheetDetail(probe, M, d.win, i + 1, detailPlans.length, 0, 0, d.keys); for (const kk of [...r.labels, ...r.callouts, ...r.facets]) placedOnDetail.add(kk); }
   let unplaced = missed.filter((kk) => !placedOnDetail.has(kk));
@@ -1011,13 +1095,15 @@ async function rpBuild(opts = {}) {
   const tctx = {}; probe.addPage('letter', 'portrait'); let more = rpSheetTakeoff(probe, M, S, 2, 2, tctx, { axon }).more; let cont = 0; while (more && cont < 8) { probe.addPage('letter', 'portrait'); more = rpSheetTakeoffCont(probe, M, S, 0, 0, tctx).more; cont++; }
   const hasEvidence = M.kind === 'source' ? false : (M.views.length > 0 || M.evidence.length > 0 || !!M.alt);
   probe.addPage('letter', 'portrait'); const infoPages = rpSheetInformation(probe, M, 0, 0); const mats = !!opts.materials && !M.review;
-  const total = 3 + cont + detailPlans.length + infoPages + (hasEvidence ? 1 : 0) + (mats ? 1 : 0);
+  const total = 5 + cont + detailPlans.length + infoPages + (hasEvidence ? 1 : 0) + (mats ? 1 : 0);
   const doc = rpDoc(); doc.__rpText = []; const ctx = {}; let n = 1;
-  const cover = rpSheetModelOverview(doc, M, hero, n, total, { axon }); doc.addPage('letter', 'portrait'); n++;
-  rpSheetCleanPlan(doc, M, hero, n, total, ctx); doc.addPage('letter', 'portrait'); n++;
-  const kctx = {}; let mo = rpSheetTakeoff(doc, M, S, n, total, kctx, { axon }).more; for (let i = 0; i < cont && mo; i++) { doc.addPage('letter', 'portrait'); n++; mo = rpSheetTakeoffCont(doc, M, S, n, total, kctx).more; }
+  const cover = rpSheetCover(doc, M, hero, n, total); doc.addPage('letter', 'portrait'); n++;
+  rpSheetDiagram(doc, M, 'length', n, total, ctx); doc.addPage('letter', 'portrait'); n++;
+  rpSheetDiagram(doc, M, 'area', n, total); doc.addPage('letter', 'portrait'); n++;
+  rpSheetDiagram(doc, M, 'pitch', n, total); doc.addPage('letter', 'portrait'); n++;
+  n += rpSheetInformation(doc, M, n, total) - 1;
+  doc.addPage('letter', 'portrait'); n++; const kctx = {}; let mo = rpSheetTakeoff(doc, M, S, n, total, kctx, { axon }).more; for (let i = 0; i < cont && mo; i++) { doc.addPage('letter', 'portrait'); n++; mo = rpSheetTakeoffCont(doc, M, S, n, total, kctx).more; }
   detailPlans.forEach((d, i) => { doc.addPage('letter', 'portrait'); n++; rpSheetDetail(doc, M, d.win, i + 1, detailPlans.length, n, total, d.keys); });
-  doc.addPage('letter', 'portrait'); n++; n += rpSheetInformation(doc, M, n, total) - 1;
   if (hasEvidence) { doc.addPage('letter', 'portrait'); n++; rpSheetEvidence(doc, M, n, total); }
   if (mats) { doc.addPage('letter', 'portrait'); n++; rpSheetMaterials(doc, M, n, total); }
   doc.setProperties({ title: `${M.line1} - Roof Measurement Report`, author: 'Diversity Contracting | Roof Measure', subject: 'US Letter roof measurement report: scaled roof plan and takeoff', creator: 'Roof Measure' });
@@ -1028,7 +1114,7 @@ async function rpBuild(opts = {}) {
     const shown = new Set([...onPlan, ...placedOnDetail]); const refMode = S.refs;
     const notInSchedule = [...onPlan].filter((kk) => !rowKeys.has(kk)); const notOnPlan = [...rowKeys].filter((kk) => !shown.has(kk) && !unplaced.includes(kk));
     layout = { ...Lk, keys: { ...Lk.keys, total: Lk.keys.total, overview: Lk.keys.placed.length, detail: placedOnDetail.size, unplaced, unaccounted: notOnPlan }, callouts: { onPlan: onPlan.size, rows: rowKeys.size, notInSchedule, notOnPlan, ok: !notInSchedule.length && !notOnPlan.length },
-      axon: cover.axon || kctx.axon || null, sheets: { total, modelOverview: 1, detail: detailPlans.length, schedules: cont, information: infoPages, evidence: hasEvidence, materials: mats } }; }
+      axon: cover.axon || kctx.axon || null, sheets: { total, cover: 1, diagrams: 3, modelOverview: 0, detail: detailPlans.length, schedules: cont, information: infoPages, evidence: hasEvidence, materials: mats } }; }
   if (layout) layout.textOverlaps = rpTextOverlaps(doc.__rpText);
   doc.__rpText = null;
   return { doc, M, pages: doc.getNumberOfPages(), layout };
