@@ -1,8 +1,8 @@
 // Wallet guard around a promptfoo run. promptfoo's OpenAI provider does not expose the gateway's usage.cost_tokens,
 // so this wrapper (1) refuses a config that lists anything but free/ models, (2) snapshots /v1/balance and
 // /v1/subscription, (3) runs the command and polls the balance every 20 s, killing the run on any drop,
-// (4) afterwards scans promptfoo's response cache for cost_tokens > 0 and for a returned model id that differs
-// from the one asked for, and writes guard.json. Exit code is nonzero on any cost or mismatch.
+// (4) afterwards scans promptfoo's response cache for cost_tokens > 0 and for a returned model id the config did
+// not ask for, and writes guard.json. Exit code is nonzero on any cost or mismatch.
 // Usage: node guard.mjs <outdir> -- <command...>
 import fs from 'node:fs'; import path from 'node:path'; import { spawn } from 'node:child_process';
 import { configModels } from './config-models.mjs';
@@ -27,20 +27,17 @@ const code = await new Promise((r) => child.on('exit', (c) => r(c ?? 1)));
 clearInterval(poll);
 const after = await snap();
 
-// scan the disk cache (keyv-file JSON) for gateway accounting and returned model ids
+// scan the disk cache (keyv-file JSON, values are JSON strings nested inside JSON strings) for gateway accounting and
+// returned model ids. Cache keys are hashes, so identity is checked as "returned id is one the config asked for".
 const cost = [], mismatch = []; let responses = 0;
 const cacheDir = process.env.PROMPTFOO_CACHE_PATH;
-const walk = (v) => { if (!v || typeof v !== 'object') return; if (Array.isArray(v)) return v.forEach(walk);
-  if (v.choices && v.model && v.usage) { responses++; if (v.usage.cost_tokens > 0) cost.push({ model: v.model, cost_tokens: v.usage.cost_tokens }); }
+const walk = (v) => {
+  if (typeof v === 'string') { if (/^\s*[[{]/.test(v)) { try { walk(JSON.parse(v)); } catch { /* not JSON */ } } return; }
+  if (!v || typeof v !== 'object') return; if (Array.isArray(v)) return v.forEach(walk);
+  if (v.choices && v.model && v.usage) { responses++; if (v.usage.cost_tokens > 0) cost.push({ model: v.model, cost_tokens: v.usage.cost_tokens }); if (!models.includes(v.model)) mismatch.push({ returned: v.model }); }
   for (const x of Object.values(v)) walk(x); };
-const asked = (key) => { const m = String(key).match(/"model":"([^"]+)"/); return m ? m[1] : null; };
 if (cacheDir && fs.existsSync(cacheDir)) for (const f of fs.readdirSync(cacheDir)) {
-  let j; try { j = JSON.parse(fs.readFileSync(path.join(cacheDir, f), 'utf8')); } catch { continue; }
-  for (const [key, entry] of Object.entries(j.cache ? Object.fromEntries(j.cache) : j)) {
-    let val = entry?.value ?? entry; if (typeof val === 'string') { try { val = JSON.parse(val); } catch { continue; } }
-    walk(val); const data = val?.value?.data ?? val?.data ?? null, want = asked(key);
-    if (data?.model && want && data.model !== want) mismatch.push({ asked: want, returned: data.model });
-  }
+  try { walk(JSON.parse(fs.readFileSync(path.join(cacheDir, f), 'utf8'))); } catch { /* not a cache file */ }
 }
 const report = { command: cmd.join(' '), exitCode: code, stopped, seconds: Math.round((Date.now() - t0) / 1000), before, after,
   wallet_spent_usd: Number((before.balance_usd - after.balance_usd).toFixed(6)), tokens_used_delta: after.tokens_used - before.tokens_used,
