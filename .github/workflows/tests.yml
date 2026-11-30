@@ -83,6 +83,7 @@ jobs:
           node bench/runtime-agents-test.mjs
       - name: Browser GIS and draft-segmentation adapters
         run: |
+          npm ci --ignore-scripts
           npm run test:geo-ai
           npm run build:geo-ai
       - name: Source-image report quantity and revision checks
@@ -92,7 +93,6 @@ jobs:
           python-version: '3.12'
       - name: Install pinned browser test dependencies
         run: |
-          npm ci --ignore-scripts
           npx playwright install --with-deps chromium
           python -m pip install PyMuPDF==1.26.6 PyYAML==6.0.3
           sudo apt-get update
