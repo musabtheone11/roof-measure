@@ -80,6 +80,11 @@ jobs:
       - name: Sketch design check (plan squared to the sheet, outline on the wall directions, no text overlaps, plan fills its window)
         run: node sketch-quality-test.mjs
         working-directory: bench
+      - name: Evaluation set (tagging rules, neighbourhood split, holdout guard incl. the pinned lab packet builder, synthetic categories)
+        run: |
+          pin=$(grep -oE 'ref: [0-9a-f]{40}' .github/workflows/roof-cloud.yml | head -1 | cut -d' ' -f2)
+          git fetch --no-tags --depth=1 origin "$pin" || echo "pinned lab commit not fetched: the packet-builder check is skipped"
+          node bench/eval/eval-test.mjs
       - name: Server-side AI geometry and orchestration contracts
         run: |
           node --test server/*.test.mjs
@@ -94,6 +99,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Evaluation scorer by category (made-up data)
+        run: python -I bench/eval/score_by_category_test.py
       - name: Install pinned browser test dependencies
         run: |
           npx playwright install --with-deps chromium

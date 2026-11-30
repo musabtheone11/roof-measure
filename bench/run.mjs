@@ -7,6 +7,7 @@ import { summarizeGT, render, rng, randomHouse } from './synth.mjs';
 import { loadEngine, trace } from './engine.mjs';
 import { summarizeEngine, compare } from './score.mjs';
 import { spatialScore } from './spatial.mjs';
+import { assertAgentReadable } from './eval/guard.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const EXACT = isMainThread ? process.argv.includes('--exact') : !!(workerData && workerData.exact);
@@ -37,7 +38,7 @@ if (isMainThread && process.argv[1] === fileURLToPath(import.meta.url)) {
   const fh = fs.openSync(out, 'w'); let done = 0; const t0 = Date.now();
   await Promise.all(Array.from({ length: nw }, (_, k) => new Promise((resolve, reject) => {
     // --list file.json: run exactly these seeds (e.g. only the tree-covered houses of an earlier run)
-    const listed = arg('list', null) ? JSON.parse(fs.readFileSync(arg('list'), 'utf8')) : null;
+    const listed = arg('list', null) ? JSON.parse(fs.readFileSync(assertAgentReadable(arg('list')), 'utf8')) : null;
     const seeds = []; if (listed) { for (let i = k; i < listed.length; i += nw) seeds.push(listed[i]); } else for (let s = seed0 + k; s < seed0 + n; s += nw) seeds.push(s);
     const wk = new Worker(fileURLToPath(import.meta.url), { workerData: { seeds, engine: arg('engine', null), exact: process.argv.includes('--exact') } });
     wk.on('message', (row) => { fs.writeSync(fh, JSON.stringify(row) + '\n'); if (++done % 100 === 0) process.stderr.write(`${done}/${n} ${((Date.now() - t0) / 1000).toFixed(0)}s\n`); });
