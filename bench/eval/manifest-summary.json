@@ -1,0 +1,455 @@
+{
+ "schema": "roof-eval-summary-v1",
+ "rulesVersion": "eval-rules-v1",
+ "manifestSha256": "b02f008e735485fbc3d5236e62e26d0251b9cd2882bc1e3f3178cd175c7ed93b",
+ "holdoutSha256": "edaf5ced6ae05d8e798b92ae0ab7f295f3f790e862c54c7b2fcc53020927af23",
+ "cases": 180,
+ "frozenAt": "2026-11-30T02:11:13.790Z",
+ "labMapping": {
+  "dev": "development",
+  "regression": "development",
+  "blind": "holdout",
+  "holdout": "holdout"
+ },
+ "splits": {
+  "all": {
+   "holdout": 41,
+   "total": 180,
+   "dev": 121,
+   "blind": 15,
+   "regression": 3
+  }
+ },
+ "categories": {
+  "roofType": {
+   "gable": {
+    "holdout": 5,
+    "total": 32,
+    "dev": 25,
+    "blind": 1,
+    "regression": 1
+   },
+   "unknown": {
+    "dev": 11,
+    "total": 20,
+    "holdout": 7,
+    "regression": 2
+   },
+   "complex": {
+    "dev": 34,
+    "total": 48,
+    "holdout": 7,
+    "blind": 7
+   },
+   "hip": {
+    "blind": 7,
+    "total": 60,
+    "holdout": 18,
+    "dev": 35
+   },
+   "mixed": {
+    "dev": 12,
+    "total": 15,
+    "holdout": 3
+   },
+   "low-slope": {
+    "dev": 4,
+    "total": 5,
+    "holdout": 1
+   }
+  },
+  "pitch": {
+   "unknown": {
+    "holdout": 23,
+    "total": 57,
+    "dev": 32,
+    "regression": 2
+   },
+   "steep": {
+    "dev": 6,
+    "total": 9,
+    "holdout": 2,
+    "blind": 1
+   },
+   "mid": {
+    "blind": 14,
+    "total": 91,
+    "dev": 63,
+    "holdout": 14
+   },
+   "low": {
+    "dev": 20,
+    "total": 23,
+    "holdout": 2,
+    "regression": 1
+   }
+  },
+  "tree": {
+   "heavy": {
+    "holdout": 18,
+    "total": 63,
+    "blind": 5,
+    "dev": 38,
+    "regression": 2
+   },
+   "partial": {
+    "dev": 36,
+    "total": 55,
+    "holdout": 14,
+    "blind": 5
+   },
+   "clear": {
+    "dev": 39,
+    "total": 53,
+    "holdout": 9,
+    "blind": 4,
+    "regression": 1
+   },
+   "unknown": {
+    "dev": 8,
+    "total": 9,
+    "blind": 1
+   }
+  },
+  "shadow": {
+   "light": {
+    "holdout": 35,
+    "total": 143,
+    "dev": 96,
+    "blind": 11,
+    "regression": 1
+   },
+   "strong": {
+    "dev": 17,
+    "total": 28,
+    "holdout": 6,
+    "blind": 3,
+    "regression": 2
+   },
+   "unknown": {
+    "dev": 8,
+    "total": 9,
+    "blind": 1
+   }
+  },
+  "detached": {
+   "single": {
+    "holdout": 29,
+    "total": 112,
+    "dev": 72,
+    "blind": 10,
+    "regression": 1
+   },
+   "detached": {
+    "dev": 49,
+    "total": 68,
+    "holdout": 12,
+    "blind": 5,
+    "regression": 2
+   }
+  },
+  "edges": {
+   "unknown": {
+    "holdout": 23,
+    "total": 56,
+    "dev": 31,
+    "regression": 2
+   },
+   "difficult": {
+    "dev": 45,
+    "total": 62,
+    "holdout": 9,
+    "blind": 7,
+    "regression": 1
+   },
+   "normal": {
+    "blind": 8,
+    "total": 62,
+    "holdout": 9,
+    "dev": 45
+   }
+  },
+  "imageryYear": {
+   "2021+": {
+    "holdout": 16,
+    "total": 68,
+    "dev": 45,
+    "blind": 5,
+    "regression": 2
+   },
+   "2012-2016": {
+    "dev": 54,
+    "total": 84,
+    "blind": 10,
+    "holdout": 19,
+    "regression": 1
+   },
+   "2017-2020": {
+    "dev": 22,
+    "total": 28,
+    "holdout": 6
+   }
+  },
+  "imageryQuality": {
+   "HIGH": {
+    "holdout": 33,
+    "total": 147,
+    "dev": 96,
+    "blind": 15,
+    "regression": 3
+   },
+   "MEDIUM": {
+    "dev": 25,
+    "total": 33,
+    "holdout": 8
+   }
+  }
+ },
+ "reviewed": {
+  "roofType": {
+   "hip": {
+    "blind": 7,
+    "total": 19,
+    "dev": 10,
+    "holdout": 2
+   },
+   "gable": {
+    "dev": 10,
+    "total": 13,
+    "holdout": 1,
+    "blind": 1,
+    "regression": 1
+   },
+   "complex": {
+    "dev": 18,
+    "total": 27,
+    "holdout": 2,
+    "blind": 7
+   },
+   "mixed": {
+    "dev": 3,
+    "total": 4,
+    "holdout": 1
+   },
+   "unknown": {
+    "dev": 1,
+    "total": 1
+   },
+   "low-slope": {
+    "dev": 1,
+    "total": 1
+   }
+  },
+  "pitch": {
+   "mid": {
+    "blind": 14,
+    "total": 43,
+    "dev": 26,
+    "holdout": 3
+   },
+   "steep": {
+    "dev": 4,
+    "total": 5,
+    "blind": 1
+   },
+   "unknown": {
+    "dev": 7,
+    "total": 10,
+    "holdout": 3
+   },
+   "low": {
+    "dev": 6,
+    "total": 7,
+    "regression": 1
+   }
+  },
+  "tree": {
+   "heavy": {
+    "blind": 5,
+    "total": 19,
+    "dev": 12,
+    "regression": 1,
+    "holdout": 1
+   },
+   "clear": {
+    "dev": 12,
+    "total": 16,
+    "blind": 4
+   },
+   "partial": {
+    "dev": 15,
+    "total": 25,
+    "holdout": 5,
+    "blind": 5
+   },
+   "unknown": {
+    "dev": 4,
+    "total": 5,
+    "blind": 1
+   }
+  },
+  "shadow": {
+   "light": {
+    "blind": 11,
+    "total": 49,
+    "dev": 34,
+    "holdout": 4
+   },
+   "strong": {
+    "dev": 5,
+    "total": 11,
+    "holdout": 2,
+    "blind": 3,
+    "regression": 1
+   },
+   "unknown": {
+    "dev": 4,
+    "total": 5,
+    "blind": 1
+   }
+  },
+  "detached": {
+   "single": {
+    "blind": 10,
+    "total": 43,
+    "dev": 28,
+    "holdout": 5
+   },
+   "detached": {
+    "dev": 15,
+    "total": 22,
+    "holdout": 1,
+    "blind": 5,
+    "regression": 1
+   }
+  },
+  "edges": {
+   "normal": {
+    "blind": 8,
+    "total": 25,
+    "dev": 16,
+    "holdout": 1
+   },
+   "difficult": {
+    "dev": 21,
+    "total": 31,
+    "holdout": 2,
+    "blind": 7,
+    "regression": 1
+   },
+   "unknown": {
+    "dev": 6,
+    "total": 9,
+    "holdout": 3
+   }
+  },
+  "imageryYear": {
+   "2012-2016": {
+    "blind": 10,
+    "total": 34,
+    "dev": 22,
+    "holdout": 1,
+    "regression": 1
+   },
+   "2021+": {
+    "dev": 12,
+    "total": 20,
+    "blind": 5,
+    "holdout": 3
+   },
+   "2017-2020": {
+    "dev": 9,
+    "total": 11,
+    "holdout": 2
+   }
+  },
+  "imageryQuality": {
+   "HIGH": {
+    "blind": 15,
+    "total": 53,
+    "dev": 34,
+    "holdout": 3,
+    "regression": 1
+   },
+   "MEDIUM": {
+    "dev": 9,
+    "total": 12,
+    "holdout": 3
+   }
+  }
+ },
+ "primaryReference": {
+  "adjuster-whole": {
+   "holdout": 9,
+   "total": 18,
+   "dev": 9
+  },
+  "none": {
+   "dev": 10,
+   "total": 18,
+   "holdout": 6,
+   "regression": 2
+  },
+  "measurement": {
+   "dev": 90,
+   "total": 124,
+   "blind": 15,
+   "holdout": 18,
+   "regression": 1
+  },
+  "adjuster-sketch-only": {
+   "dev": 12,
+   "total": 20,
+   "holdout": 8
+  }
+ },
+ "reviewStatus": {
+  "script-read": {
+   "holdout": 29,
+   "total": 97,
+   "dev": 68
+  },
+  "no reference": {
+   "dev": 10,
+   "total": 18,
+   "holdout": 6,
+   "regression": 2
+  },
+  "hand-transcribed": {
+   "blind": 15,
+   "total": 48,
+   "dev": 30,
+   "holdout": 2,
+   "regression": 1
+  },
+  "script-read + spot-checked": {
+   "dev": 10,
+   "total": 13,
+   "holdout": 3
+  },
+  "reader-read": {
+   "holdout": 1,
+   "total": 4,
+   "dev": 3
+  }
+ },
+ "referencesDisagree": {
+  "no": {
+   "holdout": 41,
+   "total": 168,
+   "dev": 111,
+   "blind": 14,
+   "regression": 2
+  },
+  "yes": {
+   "dev": 10,
+   "total": 12,
+   "regression": 1,
+   "blind": 1
+  }
+ },
+ "regionalTreeAgreement": {
+  "cases": 40,
+  "computedMatchesRegional": 40
+ }
+}
