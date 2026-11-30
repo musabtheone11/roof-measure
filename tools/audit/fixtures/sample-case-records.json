@@ -1,0 +1,1298 @@
+{
+  "schema": "roof-case-record-v1-export",
+  "exportedAt": "2026-11-30T17:00:00.000Z",
+  "run": {
+    "runId": "4242",
+    "attempt": 1,
+    "workflow": "roof-cloud.yml",
+    "repository": "owner/repo",
+    "sourceRevision": "ffffffffffffffffffffffffffffffffffffffff"
+  },
+  "retention": {
+    "imageryInRecord": false,
+    "cropCacheMaxDays": 14,
+    "rule": "No image bytes are stored in a case record or the ledger. Synthetic sources are regenerated from seed and generator on demand. Real imagery is shown only from a local crop cache that deletes each crop at most 14 days after it was written."
+  },
+  "note": "Records from a real property are exported with public fields only; their full records stay in the local ledger.",
+  "records": [
+    {
+      "schema": "roof-case-record-v1",
+      "caseId": "case-7d98b3db51b04a0d573df9df",
+      "dedupeHash": "7d98b3db51b04a0d573df9df5bea56eccc53a6dd9855a77ec4c2cfaee848f646",
+      "dedupeKey": {
+        "inputIdentity": {
+          "kind": "synthetic",
+          "caseHash": "85688f3fe37fa3c2fa84e4e870b8f3312aa8dc0a60fefc9ca093a2c2059454c1"
+        },
+        "contract": {
+          "protocol": "development-case-work-v1",
+          "questionId": "spurious-roof-segment:v1"
+        }
+      },
+      "category": "spurious-roof-segment",
+      "tags": [
+        "gable",
+        "obstructed-clutter"
+      ],
+      "workId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87",
+      "measurementIdentityHash": "ac312f30c2dbb25ed25dc7e356c9f9ca6e5cd22047ae7830c8d1b7dfb647dde5",
+      "firstSeenAt": "2026-11-30T02:20:13.112Z",
+      "runs": [
+        {
+          "runId": "4242",
+          "attempt": 1,
+          "workflow": "roof-cloud.yml",
+          "repository": "owner/repo",
+          "sourceRevision": "ffffffffffffffffffffffffffffffffffffffff",
+          "measurementSourceRevision": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "ledgerWorkflowId": "casebatch-93ce489a78afb6178ad5cd8439900148",
+          "workState": "independently-reviewed-proposal"
+        }
+      ],
+      "source": {
+        "kind": "synthetic",
+        "fixtureId": "roof-000-2",
+        "propertyGroup": "synthetic-roof-v1:3:0",
+        "split": "development",
+        "seed": 2901790656,
+        "batchSeed": 3,
+        "generatorVersion": "cloud-cases-v1",
+        "generatorSourceSha256": "3b86a3d65a7414d1ea22a03c392d663bc395f9ed4bd43d040f5010c2d157e1de",
+        "renderer": "bench/synth.mjs render() via bench/edge-validation.mjs evaluate()",
+        "fixture": {
+          "kind": "gable",
+          "difficulty": "obstructed-clutter",
+          "widthM": 7.36178012099117,
+          "lengthM": 15.861966258846223,
+          "riseIn12": 6,
+          "rotationDeg": 178.54108373634517,
+          "options": {
+            "noise": 0.035,
+            "blur": 1,
+            "hard": false,
+            "clutter": true,
+            "trees": 2
+          },
+          "scaleMPerPixel": 0.1
+        },
+        "rasterSha256": "19f57957d7f75a7f40ef9d0addde229e0290c89590aaa2f1e413af6eea62db87",
+        "regeneratedRasterSha256": "19f57957d7f75a7f40ef9d0addde229e0290c89590aaa2f1e413af6eea62db87",
+        "regeneratedMatches": true,
+        "grid": {
+          "E0": -14,
+          "N0": 9,
+          "px": 0.1,
+          "width": 271,
+          "height": 179,
+          "axes": "x east, y south; origin at the top-left pixel corner"
+        }
+      },
+      "region": {
+        "frame": "source-pixels",
+        "units": "px",
+        "box": [
+          50,
+          114,
+          229,
+          139
+        ],
+        "polygon": [
+          [
+            50,
+            114
+          ],
+          [
+            229,
+            114
+          ],
+          [
+            229,
+            139
+          ],
+          [
+            50,
+            139
+          ]
+        ],
+        "features": [
+          {
+            "kind": "extra-edge",
+            "id": "extra-5",
+            "line": [
+              [
+                60.55,
+                124.98
+              ],
+              [
+                210.98,
+                128.6
+              ]
+            ],
+            "predictedType": "eave"
+          },
+          {
+            "kind": "extra-edge",
+            "id": "extra-6",
+            "line": [
+              [
+                210.98,
+                128.6
+              ],
+              [
+                218.61,
+                127.84
+              ]
+            ],
+            "predictedType": "eave"
+          }
+        ],
+        "questionCodes": [
+          "EXTRAEDGES"
+        ],
+        "issueCodes": [
+          "EXTRAEDGES"
+        ]
+      },
+      "proposal": {
+        "taskId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87-author",
+        "model": "free/qwen-3.8-max",
+        "route": "free",
+        "billingTier": "free-allowance",
+        "family": "qwen",
+        "status": "complete",
+        "attempted": true,
+        "contractValidated": true,
+        "code": null,
+        "available": true,
+        "decision": "revise",
+        "summary": "A bounded engineering hypothesis; no implemented fix.",
+        "payload": {
+          "hypothesis": "Reject disconnected eave fragments by connectivity.",
+          "patchArtifact": null,
+          "predictedMetric": "Extra roof edges fall to zero on this case."
+        },
+        "findings": [
+          {
+            "code": "COUNTEREXAMPLE",
+            "severity": "warning",
+            "message": "A targeted regression is required.",
+            "evidence": [
+              "verification"
+            ]
+          }
+        ],
+        "metricClaims": {
+          "metrics.attempted": 1,
+          "metrics.diagnosticPasses": 0,
+          "metrics.reviewRequired": 1,
+          "metrics.traceFailures": 0,
+          "pdfReview.checked": 1,
+          "pdfReview.failed": 0
+        },
+        "peerReview": null,
+        "promptTemplateId": "organization-v2-compact",
+        "renderedPromptSha256": "3bb53b9838a74524cfb4b4005b50a366d8c336942289dcdf899d97ee43fc28fb",
+        "promptHashStatus": "recorded-at-dispatch",
+        "contract": {
+          "policyVersion": "development-case-work-v1",
+          "datasetRevision": "development-case-work-v1",
+          "schemaVersion": 1,
+          "role": "engineering",
+          "payloadContractSha256": "5e740ce4f23d1414fcff5ac1d1f12cfea5ea68b4344d55ffbeab2b44ad8bba3e"
+        },
+        "requestId": "req-5fa87-author",
+        "resultSha256": "e2d2f0303ee206607471bdda0ad02cb2b9faa743a6f91d1f18c94234c58012df",
+        "rawResponseSha256": "b0c7df66f5998021e0d42e266bbe02fd2b286c433c8ccf2344709fc077af3c0d"
+      },
+      "checks": {
+        "diagnosticPass": false,
+        "issueCodes": [
+          "EDGE_LENGTH_OUTSIDE_DIAGNOSTIC_TOLERANCE",
+          "EDGE_TYPE_MISMATCH",
+          "EXTRAEDGES",
+          "MISSEDEDGES",
+          "MISSING_OR_DUPLICATE_EDGE"
+        ],
+        "policyVersion": "synthetic-diagnostic-v1",
+        "oracleVersion": "closed-form-roof-v1",
+        "proposalContract": "passed: schema, bound facts and evidence references",
+        "reviewContract": "passed",
+        "sourceRegenerated": "regenerated raster matches the recorded hash"
+      },
+      "review": {
+        "taskId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87-review",
+        "model": "free/gemini-3.8-flash",
+        "route": "free",
+        "billingTier": "free-allowance",
+        "family": "gemini",
+        "status": "complete",
+        "attempted": true,
+        "contractValidated": true,
+        "code": null,
+        "available": true,
+        "decision": "revise",
+        "summary": "A bounded engineering hypothesis; no implemented fix.",
+        "payload": {
+          "counterexamples": [
+            "A genuine short eave must survive."
+          ],
+          "recommendation": "Test the invariant on the unchanged oracle."
+        },
+        "findings": [
+          {
+            "code": "COUNTEREXAMPLE",
+            "severity": "warning",
+            "message": "A targeted regression is required.",
+            "evidence": [
+              "verification"
+            ]
+          }
+        ],
+        "metricClaims": {
+          "metrics.attempted": 1,
+          "metrics.diagnosticPasses": 0,
+          "metrics.reviewRequired": 1,
+          "metrics.traceFailures": 0,
+          "pdfReview.checked": 1,
+          "pdfReview.failed": 0
+        },
+        "peerReview": {
+          "taskId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87-author",
+          "decision": "pass",
+          "findings": [
+            "The hypothesis matches the supplied case."
+          ]
+        },
+        "promptTemplateId": "organization-v2-compact",
+        "renderedPromptSha256": "05c337fbe1e6a6e92a3abe2f1d6551fcb594dbc27c6ce232bde9fd356f5ae2fb",
+        "promptHashStatus": "recorded-at-dispatch",
+        "contract": {
+          "policyVersion": "development-case-work-v1",
+          "datasetRevision": "development-case-work-v1",
+          "schemaVersion": 1,
+          "role": "critique",
+          "payloadContractSha256": "6b2e87e72d1bdba89137a28997c95e14130f43fc870c1aae9a7f2239081b4251"
+        },
+        "requestId": "req-5fa87-review",
+        "resultSha256": "d587dc9fabf5db8c2b2f076c35139c9a5fdfbb485377a8363fbc7ad18330615b",
+        "rawResponseSha256": "705acf3d07cd232afdfb87a21eb54471a87fba66373e1cc92bdefbbacd7348ab"
+      },
+      "disagreement": {
+        "status": "disagree",
+        "fields": [
+          {
+            "field": "decision",
+            "author": "revise",
+            "reviewer": "pass"
+          }
+        ]
+      },
+      "outcome": {
+        "outcome": "needs-human",
+        "reason": "REVIEWER_DISAGREES"
+      },
+      "cost": {
+        "requests": 2,
+        "settledUsd": 0,
+        "reservedUsd": 0,
+        "unknownUsd": 0,
+        "unknownRequests": 0,
+        "allowanceUnits": {
+          "settled": 0,
+          "reserved": 0,
+          "unknown": 12582912
+        },
+        "status": "settled",
+        "allowanceStatus": "partly-unresolved",
+        "note": "Dollars and subscription allowance units are reported separately. Settled is provider-reported; reserved is held for requests not yet sent; unknown is the conservative hold on sent requests whose charge was never reported."
+      },
+      "owner": {
+        "assignee": "repository-owner",
+        "dueAt": "2026-12-07T02:20:13.112Z"
+      },
+      "timeline": [
+        {
+          "at": "2026-11-30T02:20:13.112Z",
+          "kind": "case-work-item"
+        },
+        {
+          "at": "2026-11-30T02:20:13.156Z",
+          "kind": "case-work-assigned"
+        },
+        {
+          "at": "2026-11-30T02:20:13.159Z",
+          "kind": "queued",
+          "taskId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87-author"
+        },
+        {
+          "at": "2026-11-30T02:20:13.159Z",
+          "kind": "leased",
+          "taskId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87-author"
+        },
+        {
+          "at": "2026-11-30T02:20:13.160Z",
+          "kind": "reserved",
+          "taskId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87-author",
+          "attemptId": "2f0e2155-1055-4bed-a191-4596834ed2fe"
+        },
+        {
+          "at": "2026-11-30T02:20:13.161Z",
+          "kind": "dispatched",
+          "taskId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87-author",
+          "attemptId": "2f0e2155-1055-4bed-a191-4596834ed2fe"
+        },
+        {
+          "at": "2026-11-30T02:20:13.161Z",
+          "kind": "settled",
+          "taskId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87-author",
+          "attemptId": "2f0e2155-1055-4bed-a191-4596834ed2fe"
+        },
+        {
+          "at": "2026-11-30T02:20:13.163Z",
+          "kind": "finished",
+          "taskId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87-author",
+          "status": "complete"
+        },
+        {
+          "at": "2026-11-30T02:20:13.166Z",
+          "kind": "queued",
+          "taskId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87-review"
+        },
+        {
+          "at": "2026-11-30T02:20:13.167Z",
+          "kind": "leased",
+          "taskId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87-review"
+        },
+        {
+          "at": "2026-11-30T02:20:13.168Z",
+          "kind": "reserved",
+          "taskId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87-review",
+          "attemptId": "617cd3e6-41ea-4b74-ad6e-e30a6b90d26c"
+        },
+        {
+          "at": "2026-11-30T02:20:13.168Z",
+          "kind": "dispatched",
+          "taskId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87-review",
+          "attemptId": "617cd3e6-41ea-4b74-ad6e-e30a6b90d26c"
+        },
+        {
+          "at": "2026-11-30T02:20:13.169Z",
+          "kind": "settled",
+          "taskId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87-review",
+          "attemptId": "617cd3e6-41ea-4b74-ad6e-e30a6b90d26c"
+        },
+        {
+          "at": "2026-11-30T02:20:13.170Z",
+          "kind": "finished",
+          "taskId": "casework-7bde32b41a4a3be6a0a3d8e6db88397015adabb36a75fa87-review",
+          "status": "complete"
+        }
+      ],
+      "retention": {
+        "imageryInRecord": false,
+        "cropCacheMaxDays": 14,
+        "rule": "No image bytes are stored in a case record or the ledger. Synthetic sources are regenerated from seed and generator on demand. Real imagery is shown only from a local crop cache that deletes each crop at most 14 days after it was written."
+      },
+      "implementation": {
+        "allowedBranch": "agent/case-7d98b3db51b04a0d573df9df",
+        "gate": ".github/workflows/agent-change-gate.yml",
+        "releasedFix": false
+      },
+      "humanCorrections": []
+    },
+    {
+      "schema": "roof-case-record-v1",
+      "caseId": "case-ac1b39f042650592be33761c",
+      "dedupeHash": "ac1b39f042650592be33761cc33fe5d6d0754855c5da33c32528b8cdec304b54",
+      "dedupeKey": {
+        "inputIdentity": {
+          "kind": "synthetic",
+          "caseHash": "85688f3fe37fa3c2fa84e4e870b8f3312aa8dc0a60fefc9ca093a2c2059454c1"
+        },
+        "contract": {
+          "protocol": "development-case-work-v1",
+          "questionId": "facet-topology:v1"
+        }
+      },
+      "category": "facet-topology",
+      "tags": [
+        "gable",
+        "obstructed-clutter"
+      ],
+      "workId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088",
+      "measurementIdentityHash": "ac312f30c2dbb25ed25dc7e356c9f9ca6e5cd22047ae7830c8d1b7dfb647dde5",
+      "firstSeenAt": "2026-11-30T02:20:13.119Z",
+      "runs": [
+        {
+          "runId": "4242",
+          "attempt": 1,
+          "workflow": "roof-cloud.yml",
+          "repository": "owner/repo",
+          "sourceRevision": "ffffffffffffffffffffffffffffffffffffffff",
+          "measurementSourceRevision": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "ledgerWorkflowId": "casebatch-93ce489a78afb6178ad5cd8439900148",
+          "workState": "independently-reviewed-proposal"
+        }
+      ],
+      "source": {
+        "kind": "synthetic",
+        "fixtureId": "roof-000-2",
+        "propertyGroup": "synthetic-roof-v1:3:0",
+        "split": "development",
+        "seed": 2901790656,
+        "batchSeed": 3,
+        "generatorVersion": "cloud-cases-v1",
+        "generatorSourceSha256": "3b86a3d65a7414d1ea22a03c392d663bc395f9ed4bd43d040f5010c2d157e1de",
+        "renderer": "bench/synth.mjs render() via bench/edge-validation.mjs evaluate()",
+        "fixture": {
+          "kind": "gable",
+          "difficulty": "obstructed-clutter",
+          "widthM": 7.36178012099117,
+          "lengthM": 15.861966258846223,
+          "riseIn12": 6,
+          "rotationDeg": 178.54108373634517,
+          "options": {
+            "noise": 0.035,
+            "blur": 1,
+            "hard": false,
+            "clutter": true,
+            "trees": 2
+          },
+          "scaleMPerPixel": 0.1
+        },
+        "rasterSha256": "19f57957d7f75a7f40ef9d0addde229e0290c89590aaa2f1e413af6eea62db87",
+        "regeneratedRasterSha256": "19f57957d7f75a7f40ef9d0addde229e0290c89590aaa2f1e413af6eea62db87",
+        "regeneratedMatches": true,
+        "grid": {
+          "E0": -14,
+          "N0": 9,
+          "px": 0.1,
+          "width": 271,
+          "height": 179,
+          "axes": "x east, y south; origin at the top-left pixel corner"
+        }
+      },
+      "region": {
+        "frame": "source-pixels",
+        "units": "px",
+        "box": [
+          47,
+          40,
+          231,
+          139
+        ],
+        "polygon": [
+          [
+            47,
+            40
+          ],
+          [
+            231,
+            40
+          ],
+          [
+            231,
+            139
+          ],
+          [
+            47,
+            139
+          ]
+        ],
+        "features": [
+          {
+            "kind": "expected-edge",
+            "id": "BY",
+            "line": [
+              [
+                61.65,
+                51.18
+              ],
+              [
+                60.72,
+                87.98
+              ]
+            ]
+          },
+          {
+            "kind": "traced-edge",
+            "id": "BY",
+            "line": [
+              [
+                59.07,
+                88.06
+              ],
+              [
+                57.7,
+                50.82
+              ]
+            ],
+            "predictedType": "obstruction"
+          },
+          {
+            "kind": "expected-edge",
+            "id": "CD",
+            "line": [
+              [
+                59.78,
+                124.78
+              ],
+              [
+                218.35,
+                128.82
+              ]
+            ]
+          },
+          {
+            "kind": "expected-edge",
+            "id": "CY",
+            "line": [
+              [
+                59.78,
+                124.78
+              ],
+              [
+                60.72,
+                87.98
+              ]
+            ]
+          },
+          {
+            "kind": "traced-edge",
+            "id": "CY",
+            "line": [
+              [
+                59.07,
+                88.06
+              ],
+              [
+                60.55,
+                124.98
+              ]
+            ],
+            "predictedType": "obstruction"
+          },
+          {
+            "kind": "footprint",
+            "id": "ABCD",
+            "polygon": [
+              [
+                220.22,
+                55.22
+              ],
+              [
+                61.65,
+                51.18
+              ],
+              [
+                59.78,
+                124.78
+              ],
+              [
+                218.35,
+                128.82
+              ]
+            ]
+          }
+        ],
+        "questionCodes": [
+          "FACET_COUNT_MISMATCH",
+          "FACET_CORRESPONDENCE_OUTSIDE_TOLERANCE",
+          "REUSED_PREDICTED_FACET",
+          "MISSING_OR_DUPLICATE_EDGE",
+          "EDGE_TYPE_MISMATCH",
+          "MISSEDFACETS",
+          "EXTRAFACETS",
+          "MISSEDEDGES"
+        ],
+        "issueCodes": [
+          "EDGE_TYPE_MISMATCH",
+          "MISSEDEDGES",
+          "MISSING_OR_DUPLICATE_EDGE"
+        ]
+      },
+      "proposal": {
+        "taskId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088-author",
+        "model": "free/qwen-3.8-max",
+        "route": "free",
+        "billingTier": "free-allowance",
+        "family": "qwen",
+        "status": "complete",
+        "attempted": true,
+        "contractValidated": true,
+        "code": null,
+        "available": true,
+        "decision": "revise",
+        "summary": "A bounded engineering hypothesis; no implemented fix.",
+        "payload": {
+          "hypothesis": "Reject disconnected eave fragments by connectivity.",
+          "patchArtifact": null,
+          "predictedMetric": "Extra roof edges fall to zero on this case."
+        },
+        "findings": [
+          {
+            "code": "COUNTEREXAMPLE",
+            "severity": "warning",
+            "message": "A targeted regression is required.",
+            "evidence": [
+              "verification"
+            ]
+          }
+        ],
+        "metricClaims": {
+          "metrics.attempted": 1,
+          "metrics.diagnosticPasses": 0,
+          "metrics.reviewRequired": 1,
+          "metrics.traceFailures": 0,
+          "pdfReview.checked": 1,
+          "pdfReview.failed": 0
+        },
+        "peerReview": null,
+        "promptTemplateId": "organization-v2-compact",
+        "renderedPromptSha256": "bff01399fb9e43ed407d6ccc43c4f693c90c8a2c5c136999a1ec5591bbff4d12",
+        "promptHashStatus": "recorded-at-dispatch",
+        "contract": {
+          "policyVersion": "development-case-work-v1",
+          "datasetRevision": "development-case-work-v1",
+          "schemaVersion": 1,
+          "role": "engineering",
+          "payloadContractSha256": "5e740ce4f23d1414fcff5ac1d1f12cfea5ea68b4344d55ffbeab2b44ad8bba3e"
+        },
+        "requestId": "req-2f088-author",
+        "resultSha256": "7152acbff179e817bb16a8a492ed73749391d61d9a0a9c83358675592ff62853",
+        "rawResponseSha256": "c4d8112f94a145bf2a1df3dc446dec40090c38a449a27ad386412b74ebfbb6c5"
+      },
+      "checks": {
+        "diagnosticPass": false,
+        "issueCodes": [
+          "EDGE_LENGTH_OUTSIDE_DIAGNOSTIC_TOLERANCE",
+          "EDGE_TYPE_MISMATCH",
+          "EXTRAEDGES",
+          "MISSEDEDGES",
+          "MISSING_OR_DUPLICATE_EDGE"
+        ],
+        "policyVersion": "synthetic-diagnostic-v1",
+        "oracleVersion": "closed-form-roof-v1",
+        "proposalContract": "passed: schema, bound facts and evidence references",
+        "reviewContract": "passed",
+        "sourceRegenerated": "regenerated raster matches the recorded hash"
+      },
+      "review": {
+        "taskId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088-review",
+        "model": "free/gemini-3.8-flash",
+        "route": "free",
+        "billingTier": "free-allowance",
+        "family": "gemini",
+        "status": "complete",
+        "attempted": true,
+        "contractValidated": true,
+        "code": null,
+        "available": true,
+        "decision": "revise",
+        "summary": "A bounded engineering hypothesis; no implemented fix.",
+        "payload": {
+          "counterexamples": [
+            "A genuine short eave must survive."
+          ],
+          "recommendation": "Test the invariant on the unchanged oracle."
+        },
+        "findings": [
+          {
+            "code": "COUNTEREXAMPLE",
+            "severity": "warning",
+            "message": "A targeted regression is required.",
+            "evidence": [
+              "verification"
+            ]
+          }
+        ],
+        "metricClaims": {
+          "metrics.attempted": 1,
+          "metrics.diagnosticPasses": 0,
+          "metrics.reviewRequired": 1,
+          "metrics.traceFailures": 0,
+          "pdfReview.checked": 1,
+          "pdfReview.failed": 0
+        },
+        "peerReview": {
+          "taskId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088-author",
+          "decision": "pass",
+          "findings": [
+            "The hypothesis matches the supplied case."
+          ]
+        },
+        "promptTemplateId": "organization-v2-compact",
+        "renderedPromptSha256": "5ac9ab0ee6afe7801c33f12348f06a588e02ce9623093eddb77109c139625c3c",
+        "promptHashStatus": "recorded-at-dispatch",
+        "contract": {
+          "policyVersion": "development-case-work-v1",
+          "datasetRevision": "development-case-work-v1",
+          "schemaVersion": 1,
+          "role": "critique",
+          "payloadContractSha256": "6b2e87e72d1bdba89137a28997c95e14130f43fc870c1aae9a7f2239081b4251"
+        },
+        "requestId": "req-2f088-review",
+        "resultSha256": "caf191f17565410df1915b557422e4a047b0b6ab70ceccc8f2f90842534723df",
+        "rawResponseSha256": "3ce248ae9b36bdb3c7cd4826bced157c153bca5d61e7228208e2aec1a65d5aa2"
+      },
+      "disagreement": {
+        "status": "disagree",
+        "fields": [
+          {
+            "field": "decision",
+            "author": "revise",
+            "reviewer": "pass"
+          }
+        ]
+      },
+      "outcome": {
+        "outcome": "needs-human",
+        "reason": "REVIEWER_DISAGREES"
+      },
+      "cost": {
+        "requests": 2,
+        "settledUsd": 0,
+        "reservedUsd": 0,
+        "unknownUsd": 0,
+        "unknownRequests": 0,
+        "allowanceUnits": {
+          "settled": 0,
+          "reserved": 0,
+          "unknown": 12582912
+        },
+        "status": "settled",
+        "allowanceStatus": "partly-unresolved",
+        "note": "Dollars and subscription allowance units are reported separately. Settled is provider-reported; reserved is held for requests not yet sent; unknown is the conservative hold on sent requests whose charge was never reported."
+      },
+      "owner": {
+        "assignee": "repository-owner",
+        "dueAt": "2026-12-07T02:20:13.119Z"
+      },
+      "timeline": [
+        {
+          "at": "2026-11-30T02:20:13.119Z",
+          "kind": "case-work-item"
+        },
+        {
+          "at": "2026-11-30T02:20:13.172Z",
+          "kind": "case-work-assigned"
+        },
+        {
+          "at": "2026-11-30T02:20:13.176Z",
+          "kind": "queued",
+          "taskId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088-author"
+        },
+        {
+          "at": "2026-11-30T02:20:13.176Z",
+          "kind": "leased",
+          "taskId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088-author"
+        },
+        {
+          "at": "2026-11-30T02:20:13.177Z",
+          "kind": "reserved",
+          "taskId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088-author",
+          "attemptId": "ebee370f-7fb3-4d2b-9541-20cc4260d41f"
+        },
+        {
+          "at": "2026-11-30T02:20:13.178Z",
+          "kind": "dispatched",
+          "taskId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088-author",
+          "attemptId": "ebee370f-7fb3-4d2b-9541-20cc4260d41f"
+        },
+        {
+          "at": "2026-11-30T02:20:13.178Z",
+          "kind": "settled",
+          "taskId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088-author",
+          "attemptId": "ebee370f-7fb3-4d2b-9541-20cc4260d41f"
+        },
+        {
+          "at": "2026-11-30T02:20:13.180Z",
+          "kind": "finished",
+          "taskId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088-author",
+          "status": "complete"
+        },
+        {
+          "at": "2026-11-30T02:20:13.184Z",
+          "kind": "queued",
+          "taskId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088-review"
+        },
+        {
+          "at": "2026-11-30T02:20:13.184Z",
+          "kind": "leased",
+          "taskId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088-review"
+        },
+        {
+          "at": "2026-11-30T02:20:13.185Z",
+          "kind": "reserved",
+          "taskId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088-review",
+          "attemptId": "3d7ba782-5489-4fb5-b26b-7c69b837e288"
+        },
+        {
+          "at": "2026-11-30T02:20:13.186Z",
+          "kind": "dispatched",
+          "taskId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088-review",
+          "attemptId": "3d7ba782-5489-4fb5-b26b-7c69b837e288"
+        },
+        {
+          "at": "2026-11-30T02:20:13.186Z",
+          "kind": "settled",
+          "taskId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088-review",
+          "attemptId": "3d7ba782-5489-4fb5-b26b-7c69b837e288"
+        },
+        {
+          "at": "2026-11-30T02:20:13.188Z",
+          "kind": "finished",
+          "taskId": "casework-7eb105e071d0476921be5b8d5979f7d0434502923df2f088-review",
+          "status": "complete"
+        }
+      ],
+      "retention": {
+        "imageryInRecord": false,
+        "cropCacheMaxDays": 14,
+        "rule": "No image bytes are stored in a case record or the ledger. Synthetic sources are regenerated from seed and generator on demand. Real imagery is shown only from a local crop cache that deletes each crop at most 14 days after it was written."
+      },
+      "implementation": {
+        "allowedBranch": "agent/case-ac1b39f042650592be33761c",
+        "gate": ".github/workflows/agent-change-gate.yml",
+        "releasedFix": false
+      },
+      "humanCorrections": []
+    },
+    {
+      "schema": "roof-case-record-v1",
+      "caseId": "case-dc8ab39ed02d9cc19871f62d",
+      "dedupeHash": "dc8ab39ed02d9cc19871f62dd893de6ceb2bdcc85c0b3752596238212271d505",
+      "dedupeKey": {
+        "inputIdentity": {
+          "kind": "synthetic",
+          "caseHash": "85688f3fe37fa3c2fa84e4e870b8f3312aa8dc0a60fefc9ca093a2c2059454c1"
+        },
+        "contract": {
+          "protocol": "development-case-work-v1",
+          "questionId": "edge-fit-drift:v1"
+        }
+      },
+      "category": "edge-fit-drift",
+      "tags": [
+        "gable",
+        "obstructed-clutter"
+      ],
+      "workId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416",
+      "measurementIdentityHash": "ac312f30c2dbb25ed25dc7e356c9f9ca6e5cd22047ae7830c8d1b7dfb647dde5",
+      "firstSeenAt": "2026-11-30T02:20:13.104Z",
+      "runs": [
+        {
+          "runId": "4242",
+          "attempt": 1,
+          "workflow": "roof-cloud.yml",
+          "repository": "owner/repo",
+          "sourceRevision": "ffffffffffffffffffffffffffffffffffffffff",
+          "measurementSourceRevision": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "ledgerWorkflowId": "casebatch-93ce489a78afb6178ad5cd8439900148",
+          "workState": "independently-reviewed-proposal"
+        }
+      ],
+      "source": {
+        "kind": "synthetic",
+        "fixtureId": "roof-000-2",
+        "propertyGroup": "synthetic-roof-v1:3:0",
+        "split": "development",
+        "seed": 2901790656,
+        "batchSeed": 3,
+        "generatorVersion": "cloud-cases-v1",
+        "generatorSourceSha256": "3b86a3d65a7414d1ea22a03c392d663bc395f9ed4bd43d040f5010c2d157e1de",
+        "renderer": "bench/synth.mjs render() via bench/edge-validation.mjs evaluate()",
+        "fixture": {
+          "kind": "gable",
+          "difficulty": "obstructed-clutter",
+          "widthM": 7.36178012099117,
+          "lengthM": 15.861966258846223,
+          "riseIn12": 6,
+          "rotationDeg": 178.54108373634517,
+          "options": {
+            "noise": 0.035,
+            "blur": 1,
+            "hard": false,
+            "clutter": true,
+            "trees": 2
+          },
+          "scaleMPerPixel": 0.1
+        },
+        "rasterSha256": "19f57957d7f75a7f40ef9d0addde229e0290c89590aaa2f1e413af6eea62db87",
+        "regeneratedRasterSha256": "19f57957d7f75a7f40ef9d0addde229e0290c89590aaa2f1e413af6eea62db87",
+        "regeneratedMatches": true,
+        "grid": {
+          "E0": -14,
+          "N0": 9,
+          "px": 0.1,
+          "width": 271,
+          "height": 179,
+          "axes": "x east, y south; origin at the top-left pixel corner"
+        }
+      },
+      "region": {
+        "frame": "source-pixels",
+        "units": "px",
+        "box": [
+          47,
+          40,
+          72,
+          135
+        ],
+        "polygon": [
+          [
+            47,
+            40
+          ],
+          [
+            72,
+            40
+          ],
+          [
+            72,
+            135
+          ],
+          [
+            47,
+            135
+          ]
+        ],
+        "features": [
+          {
+            "kind": "expected-edge",
+            "id": "BY",
+            "line": [
+              [
+                61.65,
+                51.18
+              ],
+              [
+                60.72,
+                87.98
+              ]
+            ]
+          },
+          {
+            "kind": "traced-edge",
+            "id": "BY",
+            "line": [
+              [
+                59.07,
+                88.06
+              ],
+              [
+                57.7,
+                50.82
+              ]
+            ],
+            "predictedType": "obstruction"
+          },
+          {
+            "kind": "expected-edge",
+            "id": "CY",
+            "line": [
+              [
+                59.78,
+                124.78
+              ],
+              [
+                60.72,
+                87.98
+              ]
+            ]
+          },
+          {
+            "kind": "traced-edge",
+            "id": "CY",
+            "line": [
+              [
+                59.07,
+                88.06
+              ],
+              [
+                60.55,
+                124.98
+              ]
+            ],
+            "predictedType": "obstruction"
+          }
+        ],
+        "questionCodes": [
+          "EDGE_LENGTH_OUTSIDE_DIAGNOSTIC_TOLERANCE",
+          "EDGE_CORRESPONDENCE_OUTSIDE_TOLERANCE"
+        ],
+        "issueCodes": [
+          "EDGE_LENGTH_OUTSIDE_DIAGNOSTIC_TOLERANCE"
+        ]
+      },
+      "proposal": {
+        "taskId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416-author",
+        "model": "free/qwen-3.8-max",
+        "route": "free",
+        "billingTier": "free-allowance",
+        "family": "qwen",
+        "status": "complete",
+        "attempted": true,
+        "contractValidated": true,
+        "code": null,
+        "available": true,
+        "decision": "revise",
+        "summary": "A bounded engineering hypothesis; no implemented fix.",
+        "payload": {
+          "hypothesis": "Reject disconnected eave fragments by connectivity.",
+          "patchArtifact": null,
+          "predictedMetric": "Extra roof edges fall to zero on this case."
+        },
+        "findings": [
+          {
+            "code": "COUNTEREXAMPLE",
+            "severity": "warning",
+            "message": "A targeted regression is required.",
+            "evidence": [
+              "verification"
+            ]
+          }
+        ],
+        "metricClaims": {
+          "metrics.attempted": 1,
+          "metrics.diagnosticPasses": 0,
+          "metrics.reviewRequired": 1,
+          "metrics.traceFailures": 0,
+          "pdfReview.checked": 1,
+          "pdfReview.failed": 0
+        },
+        "peerReview": null,
+        "promptTemplateId": "organization-v2-compact",
+        "renderedPromptSha256": "d79f4fa7c8044bef503b79d5febacfd28921f177dc6507bf66aaebfa7b2abed2",
+        "promptHashStatus": "recorded-at-dispatch",
+        "contract": {
+          "policyVersion": "development-case-work-v1",
+          "datasetRevision": "development-case-work-v1",
+          "schemaVersion": 1,
+          "role": "engineering",
+          "payloadContractSha256": "5e740ce4f23d1414fcff5ac1d1f12cfea5ea68b4344d55ffbeab2b44ad8bba3e"
+        },
+        "requestId": "req-fc416-author",
+        "resultSha256": "270cc7323592d0c0f93ed749cd2c1ac0972d82822c3f64b2851a0620ebc26b6f",
+        "rawResponseSha256": "454456439f516831bdad5e8e6da3b7ed10a398199c4d4d725badf895b5ba0a67"
+      },
+      "checks": {
+        "diagnosticPass": false,
+        "issueCodes": [
+          "EDGE_LENGTH_OUTSIDE_DIAGNOSTIC_TOLERANCE",
+          "EDGE_TYPE_MISMATCH",
+          "EXTRAEDGES",
+          "MISSEDEDGES",
+          "MISSING_OR_DUPLICATE_EDGE"
+        ],
+        "policyVersion": "synthetic-diagnostic-v1",
+        "oracleVersion": "closed-form-roof-v1",
+        "proposalContract": "passed: schema, bound facts and evidence references",
+        "reviewContract": "passed",
+        "sourceRegenerated": "regenerated raster matches the recorded hash"
+      },
+      "review": {
+        "taskId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416-review",
+        "model": "free/gemini-3.8-flash",
+        "route": "free",
+        "billingTier": "free-allowance",
+        "family": "gemini",
+        "status": "complete",
+        "attempted": true,
+        "contractValidated": true,
+        "code": null,
+        "available": true,
+        "decision": "revise",
+        "summary": "A bounded engineering hypothesis; no implemented fix.",
+        "payload": {
+          "counterexamples": [
+            "A genuine short eave must survive."
+          ],
+          "recommendation": "Test the invariant on the unchanged oracle."
+        },
+        "findings": [
+          {
+            "code": "COUNTEREXAMPLE",
+            "severity": "warning",
+            "message": "A targeted regression is required.",
+            "evidence": [
+              "verification"
+            ]
+          }
+        ],
+        "metricClaims": {
+          "metrics.attempted": 1,
+          "metrics.diagnosticPasses": 0,
+          "metrics.reviewRequired": 1,
+          "metrics.traceFailures": 0,
+          "pdfReview.checked": 1,
+          "pdfReview.failed": 0
+        },
+        "peerReview": {
+          "taskId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416-author",
+          "decision": "pass",
+          "findings": [
+            "The hypothesis matches the supplied case."
+          ]
+        },
+        "promptTemplateId": "organization-v2-compact",
+        "renderedPromptSha256": "8ede1e5d58b163e766e4f57974dad510655716b9d965e6f7670159be692e809f",
+        "promptHashStatus": "recorded-at-dispatch",
+        "contract": {
+          "policyVersion": "development-case-work-v1",
+          "datasetRevision": "development-case-work-v1",
+          "schemaVersion": 1,
+          "role": "critique",
+          "payloadContractSha256": "6b2e87e72d1bdba89137a28997c95e14130f43fc870c1aae9a7f2239081b4251"
+        },
+        "requestId": "req-fc416-review",
+        "resultSha256": "85febc1fd0f999460706513d37382ca8e54aa997dcdf1f1ce46729c9e3d2bc61",
+        "rawResponseSha256": "4e650c6c48bb74affec33b84e955a3fc0329178cc6b9d061351c3703d2e494d1"
+      },
+      "disagreement": {
+        "status": "disagree",
+        "fields": [
+          {
+            "field": "decision",
+            "author": "revise",
+            "reviewer": "pass"
+          }
+        ]
+      },
+      "outcome": {
+        "outcome": "closed-as-experiment",
+        "reason": "HUMAN_DECISION",
+        "by": "repository-owner",
+        "at": "2026-11-30T16:00:00.000Z"
+      },
+      "cost": {
+        "requests": 2,
+        "settledUsd": 0,
+        "reservedUsd": 0,
+        "unknownUsd": 0,
+        "unknownRequests": 0,
+        "allowanceUnits": {
+          "settled": 0,
+          "reserved": 0,
+          "unknown": 12582912
+        },
+        "status": "settled",
+        "allowanceStatus": "partly-unresolved",
+        "note": "Dollars and subscription allowance units are reported separately. Settled is provider-reported; reserved is held for requests not yet sent; unknown is the conservative hold on sent requests whose charge was never reported."
+      },
+      "owner": {
+        "assignee": "repository-owner",
+        "dueAt": null
+      },
+      "timeline": [
+        {
+          "at": "2026-11-30T02:20:13.104Z",
+          "kind": "case-work-item"
+        },
+        {
+          "at": "2026-11-30T02:20:13.140Z",
+          "kind": "case-work-assigned"
+        },
+        {
+          "at": "2026-11-30T02:20:13.143Z",
+          "kind": "queued",
+          "taskId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416-author"
+        },
+        {
+          "at": "2026-11-30T02:20:13.143Z",
+          "kind": "leased",
+          "taskId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416-author"
+        },
+        {
+          "at": "2026-11-30T02:20:13.144Z",
+          "kind": "reserved",
+          "taskId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416-author",
+          "attemptId": "b94f9b8c-7717-4b03-bbad-6e225ea858fd"
+        },
+        {
+          "at": "2026-11-30T02:20:13.145Z",
+          "kind": "dispatched",
+          "taskId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416-author",
+          "attemptId": "b94f9b8c-7717-4b03-bbad-6e225ea858fd"
+        },
+        {
+          "at": "2026-11-30T02:20:13.145Z",
+          "kind": "settled",
+          "taskId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416-author",
+          "attemptId": "b94f9b8c-7717-4b03-bbad-6e225ea858fd"
+        },
+        {
+          "at": "2026-11-30T02:20:13.147Z",
+          "kind": "finished",
+          "taskId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416-author",
+          "status": "complete"
+        },
+        {
+          "at": "2026-11-30T02:20:13.150Z",
+          "kind": "queued",
+          "taskId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416-review"
+        },
+        {
+          "at": "2026-11-30T02:20:13.151Z",
+          "kind": "leased",
+          "taskId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416-review"
+        },
+        {
+          "at": "2026-11-30T02:20:13.151Z",
+          "kind": "reserved",
+          "taskId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416-review",
+          "attemptId": "c37fb77f-9377-433d-85b8-f6405e0944eb"
+        },
+        {
+          "at": "2026-11-30T02:20:13.152Z",
+          "kind": "dispatched",
+          "taskId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416-review",
+          "attemptId": "c37fb77f-9377-433d-85b8-f6405e0944eb"
+        },
+        {
+          "at": "2026-11-30T02:20:13.152Z",
+          "kind": "settled",
+          "taskId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416-review",
+          "attemptId": "c37fb77f-9377-433d-85b8-f6405e0944eb"
+        },
+        {
+          "at": "2026-11-30T02:20:13.154Z",
+          "kind": "finished",
+          "taskId": "casework-24e11709c8568d85bf63463c4290bc0bde1c0896326fc416-review",
+          "status": "complete"
+        },
+        {
+          "at": "2026-11-30T16:00:00.000Z",
+          "kind": "human-correction",
+          "by": "repository-owner",
+          "fields": [
+            "outcome"
+          ]
+        }
+      ],
+      "retention": {
+        "imageryInRecord": false,
+        "cropCacheMaxDays": 14,
+        "rule": "No image bytes are stored in a case record or the ledger. Synthetic sources are regenerated from seed and generator on demand. Real imagery is shown only from a local crop cache that deletes each crop at most 14 days after it was written."
+      },
+      "implementation": {
+        "allowedBranch": "agent/case-dc8ab39ed02d9cc19871f62d",
+        "gate": ".github/workflows/agent-change-gate.yml",
+        "releasedFix": false
+      },
+      "humanCorrections": [
+        {
+          "by": "repository-owner",
+          "at": "2026-11-30T16:00:00.000Z",
+          "changes": {
+            "outcome": {
+              "from": "needs-human",
+              "to": "closed-as-experiment"
+            }
+          },
+          "reason": "Sample correction: the extra segment is covered by an existing regression fixture."
+        }
+      ]
+    }
+  ]
+}
