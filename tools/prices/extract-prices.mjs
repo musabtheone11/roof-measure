@@ -1,0 +1,288 @@
+// Xactimate line-item prices from estimate text (pdftotext -layout output).
+//
+// Every Xactimate estimate prints its price list code (FLJA8X_SEP26 = Jacksonville, September 2026) and, for each line,
+// the quantity, unit, unit price (or REMOVE / REPLACE / RESET parts) and tax. This module reads those lines back:
+//   extractEstimate(text, { source, sourceKind }) -> { meta, lines }
+// and, run as a script, turns folders of .txt files into observations (one JSON line per priced line item):
+//   node tools/prices/extract-prices.mjs --in <dir|file>... [--kind insurer|contractor] --out observations.jsonl
+//
+// Layouts handled (picked from the column header above the lines, then confirmed by the line's own arithmetic):
+//   B  DESCRIPTION  QUANTITY  UNIT PRICE  TAX  [O&P]  RCV  [DEPREC.  ACV]   (description and numbers on one line)
+//   A  N. description            (own line)                                   (numbers on the next line)
+//      qty UNIT  price  tax  [O&P]  RCV ...
+//   C  DESCRIPTION  QTY  [RESET]  REMOVE  REPLACE  TAX  [O&P]  TOTAL          (unit price = reset + remove + replace)
+// A line counts only when qty x unit price + tax (+ O&P) equals the printed RCV / TOTAL to the cent (±0.02 for
+// rounding), so a misread column never becomes a price. Wrapped descriptions are joined when the next word could
+// not have fitted on the first line (word-wrap test against the column width) or the joined text is a description
+// seen whole elsewhere. "R&R", "Remove", "Detach & Reset" and plain items stay distinct (they are priced differently).
+// Lines that carry the estimator's own price (bid items, paid bills, agreed prices, "*" items) are flagged custom.
+// No customer details are read: only the price list code, tax rate, date and the line items.
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+
+const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+export const PRICE_LIST_RE = /\b([A-Z]{4}[0-9A-Z]{2})_(\d{2})?(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)(\d{2})\b/g;
+const UNITS = 'SQ|SF|LF|EA|HR|SY|CF|CY|DA|WK|MO|SH|RL|BX|GL|TN|LS|PR|ST|BD|RM|CT|DY|MN|LB|GA|KT|PK|BG|TB|SE|PC';
+const NUM = /^\(?<?-?\$?\d[\d,]*\.\d{2}>?\)?$/;
+const OWN_COMPANY = /DIVERSITY (ROOFING|CONTRACTING)/i;
+// carrier named at the top of the estimate (reported with price conflicts: some carriers print their own prices)
+const CARRIERS = ['USAA', 'Universal', 'Citizens', 'State Farm', 'Allstate', 'Tower Hill', 'Security First', 'Heritage', 'American Integrity',
+  'Southern Oak', 'Florida Peninsula', 'Edison', 'Slide', 'Homeowners Choice', 'Olympus', 'Frontline', "People's Trust", 'Farmers', 'Liberty Mutual',
+  'Progressive', 'Travelers', 'Nationwide', 'Safeco', 'American Strategic', 'Florida Family', 'First Protective', 'Cypress', 'Monarch', 'TypTap',
+  'Vault', 'Openly', 'Chubb', 'Foremost', 'Kin Insurance', 'Velocity', 'Florida Specialty', 'Weston', 'Centauri', 'Safepoint', 'Capitol Preferred',
+  'Avatar', 'Bankers', 'Amica', 'Erie', 'Hippo', 'Lemonade', 'Mercury', 'Philadelphia', 'QBE', 'SageSure', 'Stillwater', 'Universal Insurance'];
+const CARRIER_RE = new RegExp(`\\b(${CARRIERS.map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'i');
+const CUSTOM = /\bbid item\b|paid bill|agreed price|lump sum|\*\s*$|\(bid\)|\ballowance\b/i;
+
+const r2 = (x) => Math.round((x + 1e-9) * 100) / 100;
+const num = (t) => { const neg = /^\(|^<|^-/.test(t); const v = parseFloat(t.replace(/[^\d.]/g, '')); return neg ? -v : v; };
+
+/** "FLJA8X_02MAY26" -> { code, region: 'FLJA8X', month: '2026-05', day: 2 } */
+export function parsePriceList(code) {
+  const m = new RegExp(PRICE_LIST_RE.source).exec(code || '');
+  if (!m) return null;
+  return { code: m[0], region: m[1], month: `20${m[4]}-${String(MONTHS.indexOf(m[3]) + 1).padStart(2, '0')}`, day: m[2] ? +m[2] : null };
+}
+
+/** description key: case, spacing and quote marks do not make a different item */
+export function normDesc(s) {
+  return String(s || '').replace(/[‘’′`]/g, "'").replace(/[“”″]/g, '"').replace(/\s+/g, ' ').replace(/\s+([,.])/g, '$1').trim().toLowerCase();
+}
+const cleanDesc = (s) => String(s || '').replace(/^(R&R|Remove|Detach & Reset);/, '$1').replace(/^[l|I]\.\s+/, '').replace(/[‘’′`]/g, "'").replace(/[“”″]/g, '"').replace(/\s+/g, ' ').trim();
+
+function headerKind(line) {
+  if (!/\bDESCRIPTION\b/.test(line) && !/\bQUANTITY\b.*\bUNIT\b/.test(line)) return null;
+  if (!/\b(QUANTITY|QTY)\b/.test(line)) return null;
+  if (!/\bTAX\b/.test(line)) return /\bUNIT\b/.test(line) && /\bRCV\b|\bTOTAL\b/.test(line) ? { layout: 'B', op: /O&P/.test(line), tax: false } : null;
+  if (/\bREMOVE\b/.test(line) && /\bREPLACE\b/.test(line)) return { layout: 'C', reset: /\bRESET\b/.test(line), op: /O&P/.test(line), tax: true };
+  if (/\bUNIT\b/.test(line) || /UNIT PRICE|UNITPRICE/.test(line)) return { layout: 'B', op: /O&P/.test(line), tax: true };
+  return null;
+}
+
+// numbers after "qty UNIT" on a line; null when the line has no such tail
+const TAIL = new RegExp(`(^|\\s)(\\d[\\d,]*\\.\\d{2})\\s*(${UNITS})\\b`, 'g');
+function numericTail(line) {
+  for (const m of line.matchAll(TAIL)) {
+    const after = line.slice(m.index + m[0].length).trim().split(/\s+/);
+    const nums = []; let edited = false;
+    for (const t of after) {
+      if (NUM.test(t)) nums.push(num(t));
+      else if (t === '*' && nums.length === 1) edited = true;          // Xactimate marks a unit price changed by hand with *
+      else if (/^\.\d{2}$/.test(t)) nums.push(+t);
+      else break;
+    }
+    if (nums.length >= 2) return { qtyCol: m.index + m[1].length, qty: num(m[2]), unit: m[3], nums, edited, before: line.slice(0, m.index + m[1].length) };
+  }
+  return null;
+}
+
+// try the column readings the header allows; return the one whose arithmetic closes
+function readNumbers(qty, nums, hdr) {
+  const close = (price, tax, op, total) => Math.abs(r2(qty * price) + tax + op - total) <= 0.021 + Math.abs(qty) * 0.00005;
+  const tries = [];
+  if (hdr.layout === 'C') {
+    hdr = { tax: true, ...hdr };
+    const opFirst = hdr.op ? [1, 0] : [0, 1];
+    for (const op of opFirst) for (let k = 1; k <= (hdr.reset ? 3 : 2); k++) {
+      if (nums.length < k + 2 + op) continue;
+      const parts = nums.slice(0, k), tax = nums[k], o = op ? nums[k + 1] : 0, total = nums[k + 1 + op];
+      // the parts may also be priced separately: total = qty*remove + qty*replace (each rounded) + tax
+      const price = r2(parts.reduce((s, v) => s + v, 0));
+      const sepTotal = r2(parts.reduce((s, v) => s + r2(qty * v), 0)) + tax + o;
+      if (close(price, tax, o, total) || Math.abs(sepTotal - total) <= 0.021) tries.push({ price, tax, op: o, total, parts, k });
+    }
+    // REMOVE / REPLACE / RESET names for the parts (blank RESET cells drop out of the text)
+    for (const t of tries) {
+      const names = hdr.reset ? (t.k === 3 ? ['reset', 'remove', 'replace'] : ['remove', 'replace']) : ['remove', 'replace'];
+      t.split = Object.fromEntries(t.parts.map((v, i) => [names[i + names.length - t.k] || `p${i}`, v]));
+    }
+  } else {
+    const opFirst = hdr.op === false ? [0, 1] : [1, 0];
+    for (const op of opFirst) {
+      if (nums.length < 3 + op) continue;
+      const price = nums[0], tax = nums[1], o = op ? nums[2] : 0, total = nums[2 + op];
+      if (close(price, tax, o, total)) tries.push({ price, tax, op: o, total });
+    }
+    // no TAX column (some carriers print tax only in the summary): qty x price = RCV
+    if (!tries.length && nums.length >= 2 && close(nums[0], 0, 0, nums[1]) && hdr.tax !== true) tries.push({ price: nums[0], tax: null, op: 0, total: nums[1] });
+  }
+  return tries[0] || null;
+}
+
+const START = /^(\s*)(?:[A-Z]{1,3}\d{0,3}\s+)?(\d{1,3})\.\s+(\S.*)$/;
+const STOP_LINE = /^\s*(Totals?:|Total |CONTINUED|DESCRIPTION|Line Item Totals|Area:|Page:|Coverage:|Subtotal)/i;
+
+function metaOf(lines, text, from, to) {
+  const block = lines.slice(from, to).join('\n');
+  const codes = [...block.matchAll(PRICE_LIST_RE)].map((m) => m[0]);
+  const date = /Date Est\. Completed:\s*(\d{1,2})\/(\d{1,2})\/(\d{4})/.exec(block) || /Date Entered:\s*(\d{1,2})\/(\d{1,2})\/(\d{4})/.exec(block) || /\b(\d{1,2})\/(\d{1,2})\/(20\d\d)\b/.exec(block);
+  return { codes, date: date ? `${date[3]}-${date[1].padStart(2, '0')}-${date[2].padStart(2, '0')}` : null };
+}
+
+// "Material Sales Tax (7.5%)", "Material Sales Tax @ 7.500%", or the rate on the next line under the label
+function taxRates(lines) {
+  const out = [];
+  lines.forEach((l, i) => {
+    const at = l.indexOf('Material Sales Tax'); if (at < 0) return;
+    const seg = l.slice(at + 18).split(/\b[A-Z][a-z]+\.? ?(?:Home |Rental |Food )?Tax\b/)[0];
+    let m = /\(?@?\s*(\d{1,2}(?:\.\d+)?)\s*%/.exec(seg);
+    if (!m && lines[i + 1]) {
+      for (const mm of lines[i + 1].matchAll(/\((\d{1,2}(?:\.\d+)?)%\)/g)) if (Math.abs(mm.index - at - 9) <= 14) { m = mm; break; }
+    }
+    if (m) out.push({ line: i, rate: +m[1] / 100 });
+  });
+  return out;
+}
+
+/**
+ * One estimate text -> { meta, lines }. Each line: { n, description, unit, quantity, unitPrice, tax, taxPerUnit,
+ * op, total, layout, parts, custom, lineNo, priceList, taxRate }. `dict` (normalised descriptions seen whole) helps
+ * join wrapped descriptions; pass the same Set across files and run twice for the best joins.
+ */
+export function extractEstimate(text, opts = {}) {
+  const lines = String(text).replace(/\f/g, '\n').split('\n');
+  const dict = opts.dict || new Set();
+  const rates = taxRates(lines);
+  const own = OWN_COMPANY.test(lines.slice(0, 12).join('\n')) || /Estimator:\s+Diversity/i.test(text) || (text.match(/^\s*DIVERSITY (?:ROOFING|CONTRACTING)(?: LLC)?\s*$/gim) || []).length >= 2;
+  // price list sections: each "Price List:" header starts one; lines before the first take the first code in the file
+  const plMarks = [];
+  lines.forEach((l, i) => { if (/Price List/i.test(l)) { const c = [...(l + ' ' + (lines[i + 1] || '')).matchAll(PRICE_LIST_RE)].map((m) => m[0]); if (c.length) plMarks.push({ line: i, code: c[c.length - 1] }); } });
+  const anyCode = (text.match(PRICE_LIST_RE) || [])[0] || null;
+  const codeAt = (i) => { let c = null; for (const p of plMarks) if (p.line <= i) c = p.code; return c || (plMarks[0] && plMarks[0].code) || anyCode; };
+  const rateAt = (i) => { const after = rates.find((r) => r.line >= i); return (after || rates[rates.length - 1] || {}).rate ?? null; };
+
+  let hdr = { layout: 'B', op: null };
+  const raw = [];
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    const h = headerKind(line); if (h) { hdr = h; continue; }
+    const tail = numericTail(line); if (!tail) continue;
+    const got = readNumbers(tail.qty, tail.nums, hdr); if (!got) continue;
+    let first = tail.before.replace(/\s+$/, '');
+    let n = null, indent = null, descStart = null, layout = hdr.layout;
+    const s = START.exec(first);
+    if (s && s[3].trim()) { n = +s[2]; indent = s[1].length; descStart = first.length - s[3].length; first = s[3]; }
+    else if (!first.trim()) {
+      // layout A: the description is on the line(s) above, from the numbered line down
+      layout = hdr.layout === 'C' ? 'C' : 'A';
+      let j = i - 1; const parts = [];
+      while (j >= 0 && i - j <= 4) {
+        const l = lines[j];
+        if (!l.trim()) { if (parts.length) break; j--; continue; }
+        if (numericTail(l) || headerKind(l) || STOP_LINE.test(l)) break;
+        parts.unshift(l.trim());
+        const st = START.exec(l); if (st) { n = +st[2]; parts[0] = st[3].trim(); break; }
+        j--;
+      }
+      if (n == null) continue;           // unnumbered description above: not a line item we can trust
+      first = parts.join(' ');
+      dict.add(normDesc(first));
+    } else {
+      first = first.trim();               // unnumbered line with description and numbers
+      descStart = tail.before.length - tail.before.trimStart().length; indent = descStart;
+    }
+    // continuation lines (wrapped description) for same-line layouts
+    const cont = [];
+    if (layout !== 'A') {
+      for (let j = i + 1; j < lines.length && cont.length < 3; j++) {
+        const l = lines[j];
+        if (!l.trim() || numericTail(l) || headerKind(l) || STOP_LINE.test(l) || START.test(l)) break;
+        const ind = l.length - l.trimStart().length;
+        if (descStart != null && (ind < (indent ?? 0) - 1 || ind > descStart + 2)) break;
+        if (/\d[\d,]*\.\d{2}\s*$/.test(l.trim()) && l.trim().split(/\s+/).length > 6) break;
+        cont.push(l.trim());
+      }
+    }
+    raw.push({ i, n, first, cont, descStart, layout, tail, got, hdr });
+  }
+  // description column width: the longest first-line description of same-line items in this text
+  const width = {};
+  for (const r of raw) if (r.layout !== 'A') width[r.layout] = Math.max(width[r.layout] || 0, r.first.length);
+  const out = [];
+  for (const r of raw) {
+    let desc = r.first;
+    if (r.layout !== 'A' && r.cont.length) {
+      const W = width[r.layout] || 0;
+      let cur = desc;
+      for (const c of r.cont) {
+        const word = c.split(/\s+/)[0];
+        const wraps = (cur.length + 1 + word.length > W - 1) || / -$|\bw\/$|\b(the|of|per|to|and|or|for|up|with|w\/out)$/i.test(cur);
+        const joined = cur + (/[-/]$/.test(cur) && !/\s-$/.test(cur) ? '' : ' ') + c;
+        const known = dict.has(normDesc(joined)) || [...dict].some((d) => d.startsWith(normDesc(joined) + ' '));
+        const curKnownWhole = dict.has(normDesc(cur)) && !known;
+        if ((known || (wraps && c.length <= W + 2 && !/[.:]$/.test(c) && !curKnownWhole))) { cur = joined; if (dict.has(normDesc(cur))) break; } else break;
+        if (cur.length - desc.length > 2 * W) break;
+      }
+      desc = cur;
+    }
+    desc = cleanDesc(desc);
+    const priceList = codeAt(r.i);
+    const rate = rateAt(r.i);
+    out.push({
+      n: r.n, lineNo: r.i + 1, description: desc, unit: r.tail.unit, quantity: r.tail.qty, unitPrice: r.got.price,
+      tax: r.got.tax, taxPerUnit: r.got.tax == null ? null : r.tail.qty ? r.got.tax / r.tail.qty : 0, op: r.got.op, total: r.got.total,
+      parts: r.got.split || null, layout: r.layout, custom: CUSTOM.test(desc) || r.tail.edited, edited: r.tail.edited || undefined, priceList, taxRate: rate,
+    });
+  }
+  const m = metaOf(lines, text, 0, lines.length);
+  const sourceKind = opts.sourceKind || (own ? 'contractor' : 'insurer');
+  const cm = sourceKind === 'insurer' ? CARRIER_RE.exec(lines.slice(0, 80).join('\n')) : null;
+  const carrier = cm ? CARRIERS.find((c) => c.toLowerCase() === cm[1].toLowerCase()) : null;
+  return { meta: { codes: [...new Set(m.codes)], estimateDate: m.date, sourceKind, carrier, taxRates: [...new Set(rates.map((x) => x.rate))] }, lines: out };
+}
+
+/** stable id of an estimate's priced content (the same estimate mailed and filed in Drive counts once) */
+export function fingerprint(priceList, lines) {
+  const h = crypto.createHash('sha1');
+  h.update(String(priceList)); for (const l of lines) h.update(`|${normDesc(l.description)}|${l.quantity}|${l.unitPrice}|${l.tax}`);
+  return h.digest('hex').slice(0, 16);
+}
+
+/** many texts -> observation rows. files: [{ id, text, sourceKind? , origin }] */
+export function extractAll(files) {
+  const dict = new Set();
+  // pass 1 learns whole descriptions (own-line layouts and complete same-line ones), pass 2 uses them for wraps
+  for (const f of files) extractEstimate(f.text, { dict });
+  for (const f of files) for (const l of extractEstimate(f.text, { dict }).lines) if (l.layout === 'A') dict.add(normDesc(l.description));
+  const rows = [];
+  for (const f of files) {
+    const { meta, lines } = extractEstimate(f.text, { dict, sourceKind: f.sourceKind });
+    const byList = {};
+    for (const l of lines) (byList[l.priceList || ''] = byList[l.priceList || ''] || []).push(l);
+    for (const [pl, ls] of Object.entries(byList)) {
+      const p = parsePriceList(pl);
+      const est = fingerprint(pl, ls);
+      for (const l of ls) rows.push({
+        priceList: p ? p.code : null, month: p ? p.month : null, description: l.description, unit: l.unit,
+        unitPrice: l.unitPrice, taxPerUnit: l.taxPerUnit == null ? null : Math.round(l.taxPerUnit * 1e6) / 1e6, quantity: l.quantity, tax: l.tax,
+        taxRate: l.taxRate, parts: l.parts, custom: l.custom || undefined, edited: l.edited, layout: l.layout,
+        estimateDate: meta.estimateDate, carrier: meta.carrier || null, source: f.id, origin: f.origin || null, sourceKind: f.sourceKind || meta.sourceKind,
+        estimate: est, line: l.n, lineNo: l.lineNo,
+      });
+    }
+  }
+  return rows;
+}
+
+export function readTextFiles(inputs) {
+  const files = [];
+  for (const p of inputs) {
+    const st = fs.statSync(p);
+    const list = st.isDirectory() ? fs.readdirSync(p).filter((f) => f.endsWith('.txt')).sort().map((f) => path.join(p, f)) : [p];
+    for (const f of list) files.push({ id: path.basename(f, '.txt'), text: fs.readFileSync(f, 'utf8'), origin: path.basename(path.dirname(f)) });
+  }
+  return files;
+}
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  const a = process.argv.slice(2); const ins = []; let out = null, kind = null;
+  for (let i = 0; i < a.length; i++) { if (a[i] === '--in') ins.push(a[++i]); else if (a[i] === '--out') out = a[++i]; else if (a[i] === '--kind') kind = a[++i]; }
+  if (!ins.length) { console.error('usage: extract-prices.mjs --in <dir|file>... [--kind insurer|contractor] [--out observations.jsonl]'); process.exit(2); }
+  const files = readTextFiles(ins).map((f) => (kind ? { ...f, sourceKind: kind } : f));
+  const rows = extractAll(files);
+  const body = rows.map((r) => JSON.stringify(r)).join('\n') + (rows.length ? '\n' : '');
+  if (out) { fs.mkdirSync(path.dirname(out), { recursive: true }); fs.writeFileSync(out, body); console.log(`${rows.length} priced lines from ${files.length} texts -> ${out}`); }
+  else process.stdout.write(body);
+}

@@ -1,0 +1,568 @@
+[
+ {
+  "key": "rem_lam",
+  "description": "Remove Laminated - comp. shingle rfg. - w/ felt",
+  "unit": "SQ",
+  "category": "GENERAL DEMOLITION",
+  "seed": {
+   "unitPrice": 80.86,
+   "material": 0,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "tear_lam",
+  "description": "Tear off, haul and dispose of comp. shingles - Laminated",
+  "unit": "SQ",
+  "category": "GENERAL DEMOLITION",
+  "seed": {
+   "unitPrice": 80.86,
+   "material": 0,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "rem_3tab",
+  "description": "Remove 3 tab - 25 yr. - composition shingle roofing - incl. felt",
+  "unit": "SQ",
+  "category": "GENERAL DEMOLITION",
+  "seed": {
+   "unitPrice": 78.49,
+   "material": 0,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "rem_layer",
+  "description": "Remove Laminated - comp. shingle rfg. - w/out felt",
+  "unit": "SQ",
+  "category": "GENERAL DEMOLITION",
+  "seed": {
+   "unitPrice": 80.74,
+   "material": 0,
+   "priceList": "FLJA8X_AUG26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "lam",
+  "description": "Laminated - comp. shingle rfg. - w/out felt",
+  "unit": "SQ",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 293.88,
+   "material": 128.77,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "tab3",
+  "description": "3 tab - 25 yr. - comp. shingle roofing - w/out felt",
+  "unit": "SQ",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 266.31,
+   "material": 127.52,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "felt30",
+  "description": "Roofing felt - 30 lb.",
+  "unit": "SQ",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 49.17,
+   "material": 17.96,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "synth",
+  "description": "Roofing felt - synthetic underlayment",
+  "unit": "SQ",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 52.04,
+   "material": 16.82,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "renail",
+  "description": "Re-nailing of roof sheathing - complete re-nail",
+  "unit": "SF",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 0.3,
+   "material": 0.01,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "tape",
+  "description": "Water barrier joint taping - Mod. bitumen - 4\" seam tape",
+  "unit": "SF",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 0.37,
+   "material": 0.11,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "membrane",
+  "description": "Water barrier membrane - Mod. bitumen - entire surface",
+  "unit": "SF",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 0.99,
+   "material": 0.54,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "drip",
+  "description": "Drip edge",
+  "unit": "LF",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 3.34,
+   "material": 1.39,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "rr_drip",
+  "description": "R&R Drip edge",
+  "unit": "LF",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 3.81,
+   "material": 1.11,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "starter",
+  "description": "Asphalt starter - universal starter course",
+  "unit": "LF",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 2.11,
+   "material": 0.63,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "sealant",
+  "description": "Apply roofing sealant/cement - per LF",
+  "unit": "LF",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 0.85,
+   "material": 0.34,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "valley",
+  "description": "Valley metal",
+  "unit": "LF",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 7.06,
+   "material": 2.71,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "rr_valley",
+  "description": "R&R Valley metal",
+  "unit": "LF",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 7.91,
+   "material": 2.71,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "iws",
+  "description": "Ice & water barrier",
+  "unit": "SF",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 2.06,
+   "material": 0.64,
+   "priceList": "FLJA8X_AUG26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "step",
+  "description": "Step flashing",
+  "unit": "LF",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 12.56,
+   "material": 2.41,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "wallflash",
+  "description": "R&R Aluminum sidewall/endwall flashing - color finish",
+  "unit": "LF",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 10.23,
+   "material": 5.04,
+   "priceList": "FLJA8X_JUN26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "chim_small",
+  "description": "R&R Chimney flashing - small (24\" x 24\")",
+  "unit": "EA",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 422.17,
+   "material": 70.29,
+   "priceList": "FLJA8X_AUG26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "chim_avg",
+  "description": "R&R Chimney flashing - average (32\" x 36\")",
+  "unit": "EA",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 539.31,
+   "material": 123.71,
+   "priceList": "FLJA8X_AUG26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "pipe_lead",
+  "description": "Flashing - pipe jack - lead",
+  "unit": "EA",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 93.94,
+   "material": 56.96,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "rr_pipe_lead",
+  "description": "R&R Flashing - pipe jack - lead",
+  "unit": "EA",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 104.11,
+   "material": 56.96,
+   "priceList": "FLJA8X_AUG26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "pipe",
+  "description": "Flashing - pipe jack",
+  "unit": "EA",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 61.08,
+   "material": 21.76,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "exhaust4",
+  "description": "R&R Exhaust cap - through roof - up to 4\"",
+  "unit": "EA",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 118.03,
+   "material": 34.14,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "exhaust8",
+  "description": "R&R Exhaust cap - through roof - 6\" to 8\"",
+  "unit": "EA",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 131.62,
+   "material": 57.29,
+   "priceList": "FLJA8X_AUG26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "turtle",
+  "description": "Roof vent - turtle type - Metal",
+  "unit": "EA",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 85.16,
+   "material": 30.79,
+   "priceList": "FLJA8X_AUG26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "offridge4",
+  "description": "R&R Roof vent - off ridge type - 4'",
+  "unit": "EA",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 174.8,
+   "material": 54.93,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "offridge6",
+  "description": "R&R Roof vent - off ridge type - 6'",
+  "unit": "EA",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 241.94,
+   "material": 67.93,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "ridgevent",
+  "description": "R&R Continuous ridge vent - shingle-over style",
+  "unit": "LF",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 12.59,
+   "material": 4.91,
+   "priceList": "FLJA8X_AUG26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "ridgecap",
+  "description": "Hip / Ridge cap - Standard profile - composition shingles",
+  "unit": "LF",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 6.75,
+   "material": 3.21,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "ridgecap3",
+  "description": "Hip / Ridge cap - cut from 3 tab - composition shingles",
+  "unit": "LF",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 5.38,
+   "material": 1.42,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "rain",
+  "description": "Flashing - rain diverter",
+  "unit": "EA",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 52.99,
+   "material": 15.21,
+   "priceList": "FLJA8X_AUG26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "steep79_rem",
+  "description": "Remove Additional charge for steep roof - 7/12 to 9/12 slope",
+  "unit": "SQ",
+  "category": "GENERAL DEMOLITION",
+  "seed": {
+   "unitPrice": 18.55,
+   "material": 0,
+   "priceList": "FLJA8X_AUG26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "steep79",
+  "description": "Additional charge for steep roof - 7/12 to 9/12 slope",
+  "unit": "SQ",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 49.34,
+   "material": 0,
+   "priceList": "FLJA8X_AUG26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "steep1012_rem",
+  "description": "Remove Additional charge for steep roof - 10/12 - 12/12 slope",
+  "unit": "SQ",
+  "category": "GENERAL DEMOLITION",
+  "seed": {
+   "unitPrice": 31.13,
+   "material": 0,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "steep1012",
+  "description": "Additional charge for steep roof - 10/12 - 12/12 slope",
+  "unit": "SQ",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 79.26,
+   "material": 0,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "steep12_rem",
+  "description": "Remove Additional charge for steep roof greater than 12/12 slope",
+  "unit": "SQ",
+  "category": "GENERAL DEMOLITION",
+  "seed": null
+ },
+ {
+  "key": "steep12",
+  "description": "Additional charge for steep roof greater than 12/12 slope",
+  "unit": "SQ",
+  "category": "ROOFING",
+  "seed": null
+ },
+ {
+  "key": "high_rem",
+  "description": "Remove Additional charge for high roof (2 stories or greater)",
+  "unit": "SQ",
+  "category": "GENERAL DEMOLITION",
+  "seed": {
+   "unitPrice": 7.64,
+   "material": 0,
+   "priceList": "FLJA8X_JUL26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "high",
+  "description": "Additional charge for high roof (2 stories or greater)",
+  "unit": "SQ",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 25.2,
+   "material": 0,
+   "priceList": "FLJA8X_JUL26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "mastic",
+  "description": "Apply mastic around vent pipes to repair leakage",
+  "unit": "EA",
+  "category": "ROOFING",
+  "seed": {
+   "unitPrice": 33.61,
+   "material": 1.07,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "satellite",
+  "description": "Digital satellite system - Detach & reset",
+  "unit": "EA",
+  "category": "ELECTRICAL - SPECIAL SYSTEMS",
+  "seed": {
+   "unitPrice": 56.48,
+   "material": 0,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "gutter",
+  "description": "Gutter / downspout - Detach & reset",
+  "unit": "LF",
+  "category": "SOFFIT, FASCIA, & GUTTER",
+  "seed": {
+   "unitPrice": 4.3,
+   "material": 0,
+   "priceList": "FLJA8X_JUL26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "haul",
+  "description": "Haul debris - per pickup truck load - including dump fees",
+  "unit": "EA",
+  "category": "GENERAL DEMOLITION",
+  "seed": {
+   "unitPrice": 195.18,
+   "material": 0,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "dumpster",
+  "description": "Dumpster load - Approx. 30 yards, 5-7 tons of debris",
+  "unit": "EA",
+  "category": "GENERAL DEMOLITION",
+  "seed": {
+   "unitPrice": 884.95,
+   "material": 0,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ },
+ {
+  "key": "permit",
+  "description": "Taxes, insurance, permits & fees (Bid Item)",
+  "unit": "EA",
+  "category": "PERMITS AND FEES",
+  "seed": {
+   "unitPrice": 350,
+   "material": 0,
+   "priceList": "FLJA8X_SEP26",
+   "note": "hand-typed in xactimate.js before the price agent"
+  }
+ }
+]
