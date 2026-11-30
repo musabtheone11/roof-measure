@@ -112,6 +112,7 @@ jobs:
         run: |
           python tools/dev/continuous-workflows-test.py
           node --test tools/dev/roof-monitor-admission.test.mjs
+          node --test tools/dev/agent-change-gate.test.mjs
           node tools/dev/ai-ui-test.mjs
           node tools/dev/ai-cancel-ui-test.mjs
           node tools/dev/ai-source-restrictions-test.mjs
@@ -120,6 +121,7 @@ jobs:
           node tools/dev/ai-report-test.mjs
           node tools/dev/static-ai-test.mjs
           node tools/dev/agents-dashboard-test.mjs
+          node tools/audit/audit-viewer-test.mjs
           node tools/dev/live-plant-test.mjs
           node tools/dev/estimate-text-test.mjs
           node tools/dev/solar-selection-recovery-test.mjs
@@ -132,6 +134,7 @@ jobs:
             .devcache/ai-report-tests/
             .devcache/solar-selection-recovery/
             .devcache/agents-dashboard/
+            .devcache/audit-viewer/
             .devcache/live-plant/
             .devcache/one-button-report/
           if-no-files-found: ignore

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Local only: no request can leave this page. Data comes from ../../.devcache/audit/viewer-data.js (written by audit-cache.mjs prepare). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Case audit · Roof Measure</title>
+  <style>
+    :root{--bg:#f6f5f2;--panel:#fff;--ink:#1d2329;--muted:#5b6670;--line:#d8dcdf;--accent:#1f5fa8;--expected:#00a6d6;--traced:#c25a00;--extra:#c0182b;--foot:#1f5fa8;--warn:#8a5a00}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+    header{padding:14px 20px;border-bottom:1px solid var(--line);background:var(--panel)}h1{margin:0;font-size:18px}header p{margin:4px 0 0;color:var(--muted)}
+    main{display:grid;grid-template-columns:minmax(320px,520px) 1fr;gap:16px;padding:16px 20px}@media(max-width:900px){main{grid-template-columns:1fr}}
+    section,aside{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-width:0}
+    h2{font-size:15px;margin:0 0 8px}h3{font-size:13px;margin:14px 0 6px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+    table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:5px 6px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}th{font-weight:600;color:var(--muted);font-size:12px}
+    #results tbody tr{cursor:pointer}#results tbody tr:hover,#results tbody tr[aria-selected="true"]{background:#eaf1fa}
+    #results a{color:var(--accent);text-decoration:none;font-family:ui-monospace,monospace;font-size:12px}
+    code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;overflow-wrap:anywhere}
+    .badge{display:inline-block;padding:1px 7px;border-radius:10px;font-size:12px;border:1px solid var(--line)}
+    .badge[data-outcome="needs-human"]{background:#fff4d6;border-color:#e3c169}.badge[data-outcome="accepted"]{background:#ddf3e3;border-color:#8cc79e}
+    .badge[data-outcome="rejected"]{background:#fbe0e2;border-color:#e3a0a7}.badge[data-outcome="closed-as-experiment"]{background:#e8e8ef;border-color:#b9b9cc}
+    figure{margin:0;position:relative;display:block;width:100%}figure img{display:block;image-rendering:pixelated;width:100%;height:auto}
+    figure svg{position:absolute;inset:0;width:100%;height:100%}.figure-wrap{width:min(100%,640px)}
+    .legend{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0;color:var(--muted);font-size:12px}.legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:4px}
+    .callout{position:absolute;left:8px;top:8px;max-width:45%;background:rgba(255,255,255,.92);border:1px solid var(--line);border-left:4px solid var(--traced);border-radius:4px;padding:6px 8px;font-size:12px}
+    .note{color:var(--muted)}.warn{color:var(--warn)}dl{display:grid;grid-template-columns:max-content 1fr;gap:3px 12px;margin:0}dt{color:var(--muted)}dd{margin:0;min-width:0;overflow-wrap:anywhere}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:1200px){.grid2{grid-template-columns:1fr}}
+    #empty{padding:24px}
+  </style>
+  <script src="../../.devcache/audit/viewer-data.js"></script>
+  <script src="viewer.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Case audit</h1>
+    <p>Local viewer for exported case records. It reads only the prepared local file, makes no network request and runs no agent.</p>
+    <p id="data-status" class="note"></p>
+  </header>
+  <main>
+    <aside aria-labelledby="results-h">
+      <h2 id="results-h">Results</h2>
+      <p class="note">Each row is one published result. Select a row to open its case evidence.</p>
+      <table id="results"><thead><tr><th>Case</th><th>Category</th><th>Author model</th><th>Reviewer</th><th>Outcome</th></tr></thead><tbody></tbody></table>
+    </aside>
+    <section id="case" aria-live="polite"><p id="empty" class="note">Select a result to see its case.</p></section>
+  </main>
+</body>
+</html>

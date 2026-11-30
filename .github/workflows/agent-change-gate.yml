@@ -1,0 +1,69 @@
+name: Agent change gate
+
+# Agent-authored code may only arrive on agent/<caseId> branches. This check passes only when the change names its
+# case and independent reviewer (agent-change.json), its regression test fails on the base commit and passes on the
+# head, the core suite passes, and the repository owner approved the latest commit. The gate script runs from the
+# BASE checkout, so a change cannot edit its own gate. This workflow cannot enforce anything by itself: the owner
+# must, in GitHub settings, protect main with required status checks "agent-change-gate" and "engine" (tests.yml),
+# required pull request approval with stale approvals dismissed on new commits, no bypass, and a ruleset that lets
+# workflow tokens create or update only roof-cloud-status and agent/* branches.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+  pull_request_review:
+    types: [submitted, edited, dismissed]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: agent-change-gate-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  gate:
+    name: agent-change-gate
+    if: startsWith(github.event.pull_request.head.ref, 'agent/')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out the base commit (the gate runs from here)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+      - name: Check out the proposed head commit
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: head
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Case, branch and independent reviewer are named
+        env:
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: node base/tools/dev/agent-change-gate.mjs manifest --file head/agent-change.json --head-ref "$HEAD_REF"
+      - name: Install pinned dependencies in both checkouts
+        run: |
+          for tree in base head; do
+            (cd "$tree" && npm ci --ignore-scripts && npm ci --prefix bench --ignore-scripts)
+          done
+      - name: Regression test fails on the base commit
+        run: node base/tools/dev/agent-change-gate.mjs regression --manifest head/agent-change.json --expect fail --from head --in base
+      - name: Regression test passes on the head commit
+        run: node base/tools/dev/agent-change-gate.mjs regression --manifest head/agent-change.json --expect pass --in head
+      - name: Core test suite passes on the head commit
+        run: node base/tools/dev/agent-change-gate.mjs suite --in head
+      - name: Repository owner approved the latest commit
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          OWNER: ${{ github.repository_owner }}
+        run: node --use-env-proxy base/tools/dev/agent-change-gate.mjs approval --repo "$REPOSITORY" --pr "$PR_NUMBER" --owner "$OWNER" --head-sha "$HEAD_SHA"
