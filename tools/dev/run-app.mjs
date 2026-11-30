@@ -42,11 +42,11 @@ try {
     if (offline && job.source?.kind !== 'illustrative') throw new Error('--offline accepts illustrative jobs only');
     await step('load saved job', async () => { await page.evaluate((d) => { restore(d); }, job); await page.waitForFunction((n) => state.facets.length === n, job.facets.length, { timeout: 30000 }); });
   } else
-  await step('address', async () => { await page.fill('#address', address); await page.click('#btnGo'); await page.waitForFunction(() => state.location, null, { timeout: 30000 }); });
+  await step('address', async () => { await page.fill('#address', address); await page.keyboard.press('Escape'); await page.evaluate(() => document.getElementById('btnGo').click()); await page.waitForFunction(() => state.location, null, { timeout: 30000 }); });
   await page.waitForTimeout(6000);
   await page.locator('#map').screenshot({ path: path.join(out, 'map-clean.png') });
-  if (!jobFile) await step('get roof data', async () => { await page.click('#btnSolar'); await page.waitForFunction(() => state.solar || /class="err"/.test(document.querySelector('#solarOut').innerHTML), null, { timeout: 30000 }); });
-  if (!jobFile) await step('auto-trace', async () => { await page.click('#btnAuto'); await page.waitForFunction(() => (state.facets.length > 0 || (state.trace && state.trace.failed)) && !document.querySelector('#btnAuto').disabled, null, { timeout: 180000 }); const why = await page.evaluate(() => state.facets.length ? null : state.trace.failed); if (why) console.log('     no roof traced: ' + why); });
+  if (!jobFile) await step('get roof data', async () => { await page.evaluate(() => document.getElementById('btnSolar').click()); await page.waitForFunction(() => state.solar || /class="err"/.test(document.querySelector('#solarOut').innerHTML), null, { timeout: 30000 }); });
+  if (!jobFile) await step('auto-trace', async () => { await page.evaluate(() => document.getElementById('btnAuto').click()); await page.waitForFunction(() => (state.facets.length > 0 || (state.trace && state.trace.failed)) && !document.querySelector('#btnAuto').disabled, null, { timeout: 180000 }); const why = await page.evaluate(() => state.facets.length ? null : state.trace.failed); if (why) console.log('     no roof traced: ' + why); });
   await page.evaluate(() => { const b = new google.maps.LatLngBounds(); state.facets.forEach((f) => f.shape.getPath().forEach((p) => b.extend(p))); ((state.trace && state.trace.hiddenZones) || []).forEach((z) => z.path.forEach((p) => b.extend(p))); map.fitBounds(b, 60); });
   await page.waitForTimeout(5000);
   await page.locator('#map').screenshot({ path: path.join(out, 'map-overlay.png') });
@@ -86,6 +86,12 @@ try {
   const previewRec = await page.evaluate(() => ({ ...window.__rmLastReport }));
   await step('report: print', async () => { await clickBtn('btnReport'); await page.waitForFunction(() => window.__rmLastReport && window.__rmLastReport.printed, null, { timeout: 240000 }); });
   const printRec = await page.evaluate(() => ({ ...window.__rmLastReport }));
+  // --direct-pdf: build the report with the app's own builder and write its bytes, without the preview / print / download
+  // parity check (use when a headless download is not available; acceptance runs must not use it)
+  if (process.argv.includes('--direct-pdf')) {
+    const b64 = await step('build PDF directly', () => page.evaluate(async () => { const { doc } = await rpBuild({ materials: false, axon: true }); return doc.output('datauristring').split(',')[1]; }));
+    fs.writeFileSync(path.join(out, 'report.pdf'), Buffer.from(b64, 'base64')); fs.writeFileSync(path.join(out, 'console.log'), log.join('\n')); await browser.close(); srv.close(); process.exit(0);
+  }
   await pdf('report.pdf');
   const dlRec = await page.evaluate(() => ({ ...window.__rmLastReport }));
   // independent reconciliation: the PDF's printed numbers read back and compared with the app's own model (needs pdftotext)

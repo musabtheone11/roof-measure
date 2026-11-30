@@ -76,7 +76,16 @@ jobs:
           node ridge-hip-test.mjs
           node crease-object-test.mjs
           node hidden-zone-test.mjs
+          node evidence-audit-test.mjs
         working-directory: bench
+      - name: Sketch design check (plan squared to the sheet, outline on the wall directions, no text overlaps, plan fills its window)
+        run: node sketch-quality-test.mjs
+        working-directory: bench
+      - name: Evaluation set (tagging rules, neighbourhood split, holdout guard incl. the pinned lab packet builder, synthetic categories)
+        run: |
+          pin=$(grep -oE 'ref: [0-9a-f]{40}' .github/workflows/roof-cloud.yml | head -1 | cut -d' ' -f2)
+          git fetch --no-tags --depth=1 origin "$pin" || echo "pinned lab commit not fetched: the packet-builder check is skipped"
+          node bench/eval/eval-test.mjs
       - name: Server-side AI geometry and orchestration contracts
         run: |
           node --test server/*.test.mjs
@@ -91,6 +100,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Evaluation scorer by category (made-up data)
+        run: python -I bench/eval/score_by_category_test.py
       - name: Install pinned browser test dependencies
         run: |
           npx playwright install --with-deps chromium
@@ -102,6 +113,7 @@ jobs:
         run: |
           python tools/dev/continuous-workflows-test.py
           node --test tools/dev/roof-monitor-admission.test.mjs
+          node --test tools/dev/agent-change-gate.test.mjs
           node tools/dev/ai-ui-test.mjs
           node tools/dev/ai-cancel-ui-test.mjs
           node tools/dev/ai-source-restrictions-test.mjs
@@ -110,6 +122,7 @@ jobs:
           node tools/dev/ai-report-test.mjs
           node tools/dev/static-ai-test.mjs
           node tools/dev/agents-dashboard-test.mjs
+          node tools/audit/audit-viewer-test.mjs
           node tools/dev/live-plant-test.mjs
           node tools/dev/estimate-text-test.mjs
           node tools/dev/solar-selection-recovery-test.mjs
@@ -122,6 +135,7 @@ jobs:
             .devcache/ai-report-tests/
             .devcache/solar-selection-recovery/
             .devcache/agents-dashboard/
+            .devcache/audit-viewer/
             .devcache/live-plant/
             .devcache/one-button-report/
           if-no-files-found: ignore

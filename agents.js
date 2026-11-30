@@ -317,7 +317,12 @@
     $('work-evidence').textContent=available?'Open work and review evidence artifacts':'Work evidence not published';$('work-evidence').setAttribute('aria-disabled',available?'false':'true');
     if(available){$('work-evidence').href=artifact;$('work-evidence').target='_blank';$('work-evidence').rel='noopener noreferrer';}else $('work-evidence').removeAttribute('href');
     $('work-models-heading').textContent=`Model task counts (${plural(data.models.length,'unique model')})`;
-    $('work-models').replaceChildren(...data.models.map(row=>{const item=make('li');item.append(make('code','',text(row.model,200)),make('span','',`${plural(row.taskCount,'recorded task')} · ${plural(row.validatedTaskCount,'validated output')}`));return item;}));
+    // Case records (case-<24 hex>) are text only: their audit viewer runs locally (tools/audit), not on this page.
+    const cases=(Array.isArray(data.cases)?data.cases:[]).filter(row=>/^case-[a-f0-9]{24}$/.test(row?.caseId||'')).slice(0,64);
+    $('work-models').replaceChildren(...data.models.map(row=>{const item=make('li');item.append(make('code','',text(row.model,200)),make('span','',`${plural(row.taskCount,'recorded task')} · ${plural(row.validatedTaskCount,'validated output')}`));
+      const own=cases.filter(c=>c.authorModel===row.model||c.reviewerModel===row.model||c.model===row.model);
+      if(own.length){const ids=make('span','work-cases',own.length===1?'Case record ':'Case records ');own.forEach((c,i)=>ids.append(...(i?[', ']:[]),make('code','',c.caseId)));ids.title='Open a case id in the local audit viewer (tools/audit); it is not served by this page.';item.append(ids);}
+      return item;}));
   }
   function renderRecovery(error=null) {
     $('qualification').hidden=false;$('recovery').hidden=false;$('recovery-content').hidden=!recovery;

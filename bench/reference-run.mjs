@@ -9,6 +9,7 @@ import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { fetchProperty, runApp, ROOT } from './appcore.mjs';
+import { assertAgentReadable } from './eval/guard.mjs';
 const RM = createRequire(import.meta.url)('../roofmodel.js');
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const TYPES = ['eave', 'rake', 'ridge', 'hip', 'valley', 'step', 'wall', 'transition'];
@@ -45,7 +46,7 @@ if (arg('one')) {
   process.exit(0);
 }
 
-const list = JSON.parse(fs.readFileSync(arg('list'), 'utf8')).filter((p) => arg('redo') || !fs.existsSync(path.join(OUT, p.slug + '.json')));
+const list = JSON.parse(fs.readFileSync(assertAgentReadable(arg('list')), 'utf8')).filter((p) => arg('redo') || !fs.existsSync(path.join(OUT, p.slug + '.json')));
 const jobs = +arg('jobs', Math.max(1, Math.min(8, os.cpus().length - 1))); let i = 0, done = 0, failed = 0;
 const self = fileURLToPath(import.meta.url);
 await Promise.all(Array.from({ length: jobs }, async () => {

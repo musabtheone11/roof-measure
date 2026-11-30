@@ -94,6 +94,8 @@ function rpModel() {
     for (const B of structs) { const fs = facets.filter((F) => F.structure === B.index && !F.f.excluded); B.confirmed = fs.reduce((a, F) => a + rpAreaParts(F).measured, 0); B.estimate = fs.reduce((a, F) => a + rpAreaParts(F).inferred, 0); B.unresolved = fs.reduce((a, F) => a + rpAreaParts(F).unresolved, 0); if (fs.some((F) => F.pitchUnsupported)) B.predominant = null; }
     M.evidenceAudit = audit;
   }
+  // evidence auditor flags (evidence-audit.js), taken from the listed REVIEW REQUIRED reasons: a ring on the plan, never a block
+  M.evidenceFlags = kind === 'illustrative' ? [] : (status.reasons || []).filter((r) => /^evidence-(unsupported|contradicted)$/.test(r.code) && r.at).map((r) => ({ id: r.id, kind: r.quantity, verdict: r.code.slice(9), xy: ft(r.at) }));
   M.selectedWaste = +state.waste; M.keys = rpKeys(M); return M;
 }
 // a descriptive sheet title from the geometry (the handoff examples carry their own)
@@ -447,7 +449,7 @@ function rpReviewItems(M) {
     const planKeys = M.lines.filter(L => ids.includes(L.e.modelId)).map(L => L.key);
     const facetKeys = M.facets.filter(F => ids.includes(F.f.modelId)).map(F => F.id);
     const lookup = [planKeys.length ? 'plan keys ' + rpCompactIds(planKeys) : '', facetKeys.length ? 'facets ' + rpCompactIds(facetKeys) : ''].filter(Boolean).join('; ');
-    const labels = { 'quantity-evidence': 'Missing or unresolved evidence', 'stale-evidence': 'Evidence needs rechecking after an edit', 'inferred-quantity': 'Evidence-backed estimate', 'unsupported-quantity': 'Unsupported quantity', 'non-roof-boundary': 'Canopy or shadow is not a roof boundary' };
+    const labels = { 'quantity-evidence': 'Missing or unresolved evidence', 'stale-evidence': 'Evidence needs rechecking after an edit', 'inferred-quantity': 'Evidence-backed estimate', 'unsupported-quantity': 'Unsupported quantity', 'non-roof-boundary': 'Canopy or shadow is not a roof boundary', 'evidence-unsupported': 'No visible support', 'evidence-contradicted': 'Contradicted by the traced data' };
     out.push({ key: first.quantity, title: (labels[first.code] || first.code) + ': ' + rpCompactIds(ids), action: 'Affected ' + (lookup || 'model items') + '. ' + first.needs.replace(/and the affected .* quantity\./, 'and each affected quantity.') });
   }
   return out;
@@ -657,6 +659,8 @@ function rpPlanDraw(doc, M, V, o = {}) {
     if (L.e.paired === 'lower' && pts.length >= 2) { const dx = pts[pts.length - 1][0] - pts[0][0], dy = pts[pts.length - 1][1] - pts[0][1], l = Math.hypot(dx, dy) || 1; pts = pts.map((p) => [p[0] - dy / l * 1.8, p[1] + dx / l * 1.8]); }
     rpPolyline(doc, pts); }
   doc.setLineDashPattern([], 0);
+  // evidence flags: an open orange ring where the evidence audit found a claim without visible support (listed on sheet 2)
+  if (M.evidenceFlags && M.evidenceFlags.length) { doc.setDrawColor(...RP_COLOR.orange); doc.setLineWidth(0.6 * k); for (const q of M.evidenceFlags) { const c = P(q.xy); doc.circle(c[0], c[1], 2.4 * k, 'S'); } }
   // ---- labels. Obstacles: every drawn segment (sampled as segments), every label placed, the reserved boxes
   const segs = []; const addRing = (ring, closed, owner) => { const Q = ring.map(P); for (let i = 0; i < Q.length - (closed ? 0 : 1); i++) segs.push({ s: [Q[i], Q[(i + 1) % Q.length]], owner }); };
   for (const F of M.facets) if (!F.f.excluded) addRing(F.xy, true, F.id); for (const Z of M.zones) addRing(Z.xy, true, Z.id); for (const L of M.lines) addRing(L.xy, false, L.tag); for (const L of M.obLines) addRing(L.xy, false, L.id);
@@ -721,11 +725,13 @@ function rpLegendItems(M) {
   if (M.lines.some((L) => L.status === 'unresolved')) it.push({ type: 'eave', status: 'unresolved', label: 'Unsupported' });
   if (M.obLines.length) it.push({ canopy: true, label: 'Canopy edge' });
   if (M.zones.length || M.facets.some((F) => F.status === 'unresolved')) it.push({ hatch: true, label: 'Not measured' });
+  if (M.evidenceFlags && M.evidenceFlags.length) it.push({ flag: true, label: 'Evidence flag' });
   return it;
 }
 function rpLegendDraw(doc, items, x, y, maxW) {
   let cx = x, cy = y; for (const L of items) { const w = 22 + 4 + rpWidth(doc, L.label, 6.8) + 11; if (cx + w > x + maxW) { cx = x; cy += 11; }
     if (L.hatch) rpHatch(doc, [[cx, cy - 6], [cx + 20, cy - 6], [cx + 20, cy + 1], [cx, cy + 1]], 3, 0.5);
+    else if (L.flag) { doc.setDrawColor(...RP_COLOR.orange); doc.setLineWidth(0.6); doc.circle(cx + 10, cy - 2.5, 2.4, 'S'); }
     else if (L.canopy) { rpColor(doc, 'draw', GR(0.55)); doc.setLineWidth(0.5); doc.setLineDashPattern([0.4, 1.8], 0); doc.line(cx, cy - 2.5, cx + 20, cy - 2.5); doc.setLineDashPattern([], 0); }
     else { rpPlanStyle(doc, L.type, L.status); doc.line(cx, cy - 2.5, cx + 20, cy - 2.5); doc.setLineDashPattern([], 0); }
     rpText(doc, L.label, cx + 25, cy, { size: 6.8, color: GR(0.22) }); cx += w; }
@@ -803,7 +809,7 @@ function rpSheetCleanPlan(doc, M, hero, n, total, ctx) {
   cards.forEach(([cap, val], i) => { const x = RP.L + i * (w + gap); doc.setFillColor(...RP_COLOR.pale); doc.setDrawColor(215, 224, 230); doc.roundedRect(x, y, w, 36, 4, 4, 'FD'); rpText(doc, cap, x + 9, y + 12, { size: 6.1, bold: true, color: RP_COLOR.slate }); rpText(doc, val, x + 9, y + 27, { size: 9.2, bold: true, color: RP_COLOR.navy, maxWidth: w - 18 }); });
   const orientation = rot ? `Plan ${rpTurnText(rot)} to square the building; arrow points true north.` : 'Plan is north up.';
   rpText(doc, `${orientation} Facet IDs match the measurement schedules. Line lengths are intentionally kept off this overview and appear on enlarged dimension sheets.`, RP.L, 729, { size: 6.7, color: RP_COLOR.slate, maxWidth: 548, lh: 1.2 });
-  ctx.layout = { scale: V.label, perIn: V.perIn, ptPerFt: V.k, rotationDeg: rot, dims: 0, keysOnOverview: false,
+  ctx.layout = { scale: V.label, perIn: V.perIn, ptPerFt: V.k, rotationDeg: rot, dims: 0, keysOnOverview: false, fill: { w: (V.extent[2] - V.extent[0]) * V.k / inner.w, h: (V.extent[3] - V.extent[1]) * V.k / inner.h },
     keys: { total: res.missed.length, placed: [], missed: res.missed.slice(), labels: 0, callouts: 0 }, facetIds: { placed: res.facets.slice(), missed: res.facetMissed.slice() }, planShare: 0.72 };
   ctx.missedAll = [...res.missed, ...res.facetMissed];
   return res;
@@ -975,6 +981,14 @@ function rpAxonPreview(canvas, heading = -24) {
   return chk;
 }
 
+// every pair of text boxes on one page that overlap (the layout self-check and the sketch design check share this)
+function rpTextOverlaps(texts) {
+  const byPage = new Map(); for (const t of texts || []) { if (!byPage.has(t.pg)) byPage.set(t.pg, []); byPage.get(t.pg).push(t); } const hits = [];
+for (const [pg, arr] of byPage) for (let i = 0; i < arr.length; i++) for (let j = i + 1; j < arr.length; j++) { const a = arr[i], b = arr[j]; const ow = Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0), oh = Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0); if (ow > 0.75 && oh > 0.75 && (!(a.q || b.q) || rpQuadHit(rpShrink(a.q || rpBoxQuad(a), 0.4), rpShrink(b.q || rpBoxQuad(b), 0.4)))) hits.push({ page: pg, a: a.s, b: b.s, at: [Math.round(a.x0), Math.round(a.y0)] }); }
+    
+  return { count: hits.length, first: hits.slice(0, 12) };
+}
+
 // ------------------------------------------------------------------ build
 // Sheet 1 is the 3D overview, sheet 2 the drawing-of-record plan, then takeoff and details. A plan detail sheet is added
 // when the tables run long; the evidence and materials sheets when they apply. One model (rpModel) feeds every sheet.
@@ -1015,9 +1029,7 @@ async function rpBuild(opts = {}) {
     const notInSchedule = [...onPlan].filter((kk) => !rowKeys.has(kk)); const notOnPlan = [...rowKeys].filter((kk) => !shown.has(kk) && !unplaced.includes(kk));
     layout = { ...Lk, keys: { ...Lk.keys, total: Lk.keys.total, overview: Lk.keys.placed.length, detail: placedOnDetail.size, unplaced, unaccounted: notOnPlan }, callouts: { onPlan: onPlan.size, rows: rowKeys.size, notInSchedule, notOnPlan, ok: !notInSchedule.length && !notOnPlan.length },
       axon: cover.axon || kctx.axon || null, sheets: { total, modelOverview: 1, detail: detailPlans.length, schedules: cont, information: infoPages, evidence: hasEvidence, materials: mats } }; }
-  if (layout) { const byPage = new Map(); for (const t of doc.__rpText) { if (!byPage.has(t.pg)) byPage.set(t.pg, []); byPage.get(t.pg).push(t); } const hits = [];
-    for (const [pg, arr] of byPage) for (let i = 0; i < arr.length; i++) for (let j = i + 1; j < arr.length; j++) { const a = arr[i], b = arr[j]; const ow = Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0), oh = Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0); if (ow > 0.75 && oh > 0.75 && (!(a.q || b.q) || rpQuadHit(rpShrink(a.q || rpBoxQuad(a), 0.4), rpShrink(b.q || rpBoxQuad(b), 0.4)))) hits.push({ page: pg, a: a.s, b: b.s, at: [Math.round(a.x0), Math.round(a.y0)] }); }
-    layout.textOverlaps = { count: hits.length, first: hits.slice(0, 12) }; }
+  if (layout) layout.textOverlaps = rpTextOverlaps(doc.__rpText);
   doc.__rpText = null;
   return { doc, M, pages: doc.getNumberOfPages(), layout };
 }

@@ -44,4 +44,37 @@ export function print(s, label = '') {
   for (const [t, v] of Object.entries(s.types)) console.log(`${t.padEnd(12)}${f(v.gt, 0).padStart(8)}${f(v.en, 0).padStart(10)}${f(v.ratio, 2).padStart(8)}${f(v.meanAbsFt).padStart(11)}${f(v.medRelPct).padStart(9)}${f(v.within10).padStart(11)}`);
 }
 
-if (process.argv[1].endsWith('report.mjs')) for (const f of process.argv.slice(2)) print(stats(load(f)), f);
+// Synthetic roof categories (opt-in: node report.mjs --by-category a.jsonl). A house can be in several.
+//   tree: a tree over the roof (mask kept); canopy: a tree that cuts the building mask; multi-level: wings at more than one
+//   eave height; multi-wing: more than one wing; detached: a separate building (synth.mjs does not generate one yet);
+//   hard: the noisier, blurrier rendering; plain: none of these.
+export const SYNTH_CATEGORIES = ['plain', 'tree', 'canopy', 'multi-level', 'multi-wing', 'detached', 'hard'];
+export function synthCategories(r) {
+  const cl = (r.meta && r.meta.clutter) || [], c = [];
+  if (cl.includes('tree')) c.push('tree');
+  if (cl.includes('tree-cut')) c.push('canopy');
+  if ((r.levels || 1) > 1) c.push('multi-level');
+  if ((r.wings || 1) > 1) c.push('multi-wing');
+  if (r.detached) c.push('detached');
+  if (r.meta && r.meta.hard) c.push('hard');
+  return c.length ? c : ['plain'];
+}
+export function byCategory(rows) {
+  const out = {};
+  for (const k of SYNTH_CATEGORIES) { const rs = rows.filter((r) => !r.skipped && synthCategories(r).includes(k)); out[k] = rs.length ? stats(rs) : null; }
+  return out;
+}
+export function printCategories(cats, label = '') {
+  const f = (v, d = 1) => (v == null || Number.isNaN(v) ? '-' : v.toFixed(d));
+  console.log(`\n== ${label} by category (a house can be in several)`);
+  console.log('category      houses errors  areaMAPE% within3%  facetExact% pitchOK%  ridgeHipW10%  reportGrade%');
+  for (const [k, s] of Object.entries(cats)) {
+    if (!s) { console.log(`${k.padEnd(14)}${'0'.padStart(6)}  (none in this run${k === 'detached' ? ': synth.mjs does not generate detached buildings' : ''})`); continue; }
+    console.log(`${k.padEnd(14)}${String(s.n).padStart(6)}${String(s.errors).padStart(7)}${f(s.areaMAPE, 2).padStart(10)}${f(s.areaWithin3).padStart(9)}${f(s.facetExact).padStart(13)}${f(s.predPitchOK).padStart(9)}${f(s.ridgeHipWithin10).padStart(14)}${f(s.reportGrade).padStart(14)}`);
+  }
+}
+
+if (process.argv[1].endsWith('report.mjs')) {
+  const byCat = process.argv.includes('--by-category');
+  for (const f of process.argv.slice(2).filter((a) => a !== '--by-category')) { const rows = load(f); print(stats(rows), f); if (byCat) printCategories(byCategory(rows), f); }
+}
