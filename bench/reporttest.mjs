@@ -42,10 +42,10 @@ const none = RM.reportStatus({ facets: false, failed: 'No building outline in th
 ok('no traced roof -> REVIEW REQUIRED with what is needed', none.status === 'REVIEW REQUIRED' && none.reasons[0].code === 'no-roof' && /needs|Imagery/i.test(none.reasons[0].needs), none.reasons);
 ok('low-quality trace imagery is a reason on its own', RM.reportStatus({ ...base, imageryQuality: 'MEDIUM' }).reasons.some((r) => r.code === 'imagery-quality'));
 
-// ---- the report code itself: parses, grayscale only, US Letter, and the three delivery buttons share one build
+// ---- the report code itself: parses, uses the controlled brand palette, US Letter, and one delivery build
 const pdfSrc = fs.readFileSync(path.join(ROOT, 'roofpdf.js'), 'utf8'), rep = fs.readFileSync(path.join(ROOT, 'report.js'), 'utf8'), html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 ok('roofpdf.js draws on US Letter', /format: 'letter'/.test(pdfSrc));
-ok('report colours are gray levels only (no RGB triplets in roofpdf.js)', !/set(Fill|Draw|Text)Color\(\s*\d+\s*,\s*\d+\s*,\s*\d+\s*\)/.test(pdfSrc.replace(/GR\([^)]*\)/g, '')), 'rgb call found');
+ok('report uses the controlled navy/orange brand palette', /RP_COLOR\s*=\s*\{[^}]*navy:\s*\[22, 39, 55\][^}]*orange:\s*\[235, 113, 24\]/s.test(pdfSrc) && /3D ROOF OVERVIEW/.test(pdfSrc), 'brand palette or 3D overview missing');
 ok('verified black-and-white logo is used', /logo-black\.png/.test(pdfSrc) && fs.existsSync(path.join(ROOT, 'assets', 'logo-black.png')));
 ok('Preview, Print and Download all go through one buildReportPDF()', /act\('#btnReportPreview', 'preview'\)/.test(rep) && /act\('#btnReport', 'print'\)/.test(rep) && /act\('#btnReportPDF', 'download'\)/.test(rep) && (rep.match(/await buildReportPDF\(/g) || []).length >= 1);
 ok('index.html has the three report buttons and the preview frame', ['btnReportPreview', 'btnReport"', 'btnReportPDF', 'reportFrame'].every((id) => html.includes(id)));

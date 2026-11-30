@@ -1,0 +1,1 @@
+import{a as o}from"./chunk-5KDX57RP.js";import{a as e}from"./chunk-EDRPLJ7M.js";import"./chunk-NM6J3ND7.js";var r=class extends o{decodeBlock(t){return e(new Uint8Array(t)).buffer}};export{r as default};

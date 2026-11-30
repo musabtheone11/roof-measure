@@ -867,7 +867,12 @@ async function autoTraceRoof(opts = {}) {
       const added = addFacet(f.path, f.pitch, `F${++fi}`, f.slope != null ? { azimuth: f.azimuth, slope: f.slope, rms: f.rms, status: f.status, auto: true, structure: idx + 1, plane: f.plane, repaired: f.repaired, evidenceKind: f.evidenceKind, rangeSqft: f.rangeSqft, evidence: f.evidence, missing: f.missing, rawPath: f.rawPath, inferredSqft: f.inferredSqft, altSqft: f.altSqft, confirmedBy: f.confirmedBy ? { source: f.confirmedBy, date: (altInfo && altInfo.date) || '' } : null, verify: rmOpenCover(f) } : { azimuth: f.azimuth, structure: idx + 1, verify: f.pitchAssumed ? { source: 'assumed', date: '', note: 'no roof plane could be fitted here: the pitch is the job default, not a measurement' } : null });
       if (idx === 0) mainSqft += facetMetrics(added).sloped;
     }
-    for (const e of res.edges) addEdge(e.type, e.path, null, '', e.factor != null ? { factor: e.factor, basis: e.basis, status: e.status, autoType: e.type, obscuredFt: e.obscuredFt, structure: idx + 1, evidence: e.evidence, missing: e.missing, paired: e.paired, confirmedBy: e.confirmedBy ? { source: e.confirmedBy, date: (altInfo && altInfo.date) || '' } : null, altFt: e.altFt } : { structure: idx + 1 });
+    for (const e of res.edges) {
+      // traceBuilding returns facet indexes local to this structure. Convert
+      // them to the globally displayed names before preserving ownership.
+      const owners = (e.facets || []).filter(Number.isInteger).map((n) => `F${base + n + 1}`);
+      addEdge(e.type, e.path, null, '', e.factor != null ? { factor: e.factor, basis: e.basis, status: e.status, autoType: e.type, obscuredFt: e.obscuredFt, structure: idx + 1, evidence: e.evidence, missing: e.missing, paired: e.paired, facets: owners, confirmedBy: e.confirmedBy ? { source: e.confirmedBy, date: (altInfo && altInfo.date) || '' } : null, altFt: e.altFt } : { structure: idx + 1, facets: owners });
+    }
   });
   } finally { state.deferRecompute--; }
   state.otherSolar = results.slice(1).map((r) => r.resp).filter(Boolean);

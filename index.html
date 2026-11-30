@@ -6,6 +6,7 @@
 <title>Roof Measure - Diversity Contracting</title>
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="ai-trace.css">
+<link rel="stylesheet" href="geo-ai-lab.css">
 </head>
 <body>
 <div id="app">
@@ -430,6 +431,7 @@
       <button id="btnDelete" class="tool danger" title="Delete selected (Del)">Delete</button>
       <span class="sep"></span>
       <button id="btnAltViewTb" class="tool" title="Review roof from other angles: 3D views, dated imagery, import">Other angles</button>
+      <button id="geoAiOpen" class="tool" title="Drone orthomosaics, GIS validation and optional draft-only local AI">Drone &amp; AI lab</button>
     </div>
     <div id="hint"></div>
     <div id="crosshair" aria-hidden="true"></div>
@@ -450,6 +452,22 @@
         <div id="avSide"></div>
       </div>
     </div>
+    <section id="geoAiPanel" class="geo-ai-lab" hidden aria-label="Drone and AI laboratory">
+      <div class="geo-ai-head"><strong>Drone &amp; AI lab</strong><span class="muted small">All AI geometry is draft-only and requires independent review.</span><button id="geoAiClose" class="small ghost">Close</button></div>
+      <div class="geo-ai-body">
+        <div class="geo-ai-controls">
+          <h4>Orthomosaic</h4><label>Georeferenced GeoTIFF <input id="geoAiTiff" type="file" accept=".tif,.tiff,image/tiff"></label>
+          <div class="geo-ai-actions"><button id="geoAiView">Open in OpenLayers</button></div>
+          <h4>Roof polygons</h4><label>GeoJSON <input id="geoAiJson" type="file" accept=".geojson,.json,application/geo+json,application/json"></label>
+          <div class="geo-ai-actions"><button id="geoAiValidate">Validate Turf + JSTS</button><button id="geoAiRepair" disabled>Repair draft</button><button id="geoAiDeck">Deck.gl overlay</button><button id="geoAiImport" class="primary" disabled>Import unresolved facets</button></div>
+          <div id="geoAiFindings" class="geo-ai-findings muted small">No geometry loaded.</div>
+          <h4>Optional segmentation engines</h4><label>Engine <select id="geoAiEngine"><option value="onnx">ONNX Runtime Web</option><option value="tensorflow">TensorFlow.js</option><option value="roboflow">Roboflow inferencejs</option></select></label>
+          <div class="geo-ai-actions"><button id="geoAiLoadEngine">Load engine</button></div>
+          <p class="muted small">Models are not interchangeable. A reviewed model adapter must define image normalization, tensor names, output decoding and CRS conversion. No confidence score becomes a measurement.</p>
+          <div id="geoAiStatus" class="muted" role="status"></div>
+        </div><div id="geoAiMap" class="geo-ai-map"></div>
+      </div>
+    </section>
     <div id="nokey" class="overlay">
       <div class="card">
         <h2>Roof Measure</h2>
@@ -490,6 +508,7 @@
 <script src="ai-report.js"></script>
 <script src="ai-trace.js"></script>
 <script src="report-workflow.js"></script>
+<script src="geo-ai-lab-loader.js"></script>
 <script>(function () { var el = document.getElementById('deployStamp'); var t = new Date(document.lastModified); if (el && !isNaN(t)) el.textContent = ' Site updated ' + t.toUTCString().replace(/:\d\d GMT$/, ' UTC') + '.'; })();</script>
 </body>
 </html>

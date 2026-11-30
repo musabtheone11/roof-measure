@@ -23,6 +23,7 @@ const RP = {
   },
   FACET: [0.93, 0.9, 0.974, 0.951, 0.893, 0.925, 0.882],
 };
+const RP_COLOR = { navy: [22, 39, 55], slate: [62, 82, 99], blue: [72, 119, 150], pale: [239, 244, 247], orange: [235, 113, 24], white: [255, 255, 255], red: [151, 35, 35] };
 const rpFtIn = (ft) => { let f = Math.floor(ft + 1e-9), i = Math.round((ft - f) * 12); if (i === 12) { f += 1; i = 0; } return `${f}' ${i}"`; };
 const rpDimTxt = (ft) => { let f = Math.floor(ft + 1e-9), i = Math.round((ft - f) * 12); if (i === 12) { f += 1; i = 0; } return `${f}'-${i}"`; };
 // a plan-overview label: the length to the nearest foot (inches under a foot); the schedule keeps feet and inches
@@ -125,6 +126,7 @@ function rpRect(doc, x, y, w, h, fill, stroke, lw = 0.55) { if (fill != null) rp
 function rpPoly(doc, pts, style) { if (pts.length < 2) return; const d = []; for (let i = 1; i < pts.length; i++) d.push([pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]]); doc.lines(d, pts[0][0], pts[0][1], [1, 1], style, true); }
 function rpPolyline(doc, pts) { if (pts.length < 2) return; const d = []; for (let i = 1; i < pts.length; i++) d.push([pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]]); doc.lines(d, pts[0][0], pts[0][1], [1, 1], 'S', false); }
 function rpPolyG(doc, pts, fill, stroke, w = 0.65, dash = []) { if (fill != null) rpColor(doc, 'fill', GR(fill)); if (stroke != null) { rpColor(doc, 'draw', GR(stroke)); doc.setLineWidth(w); } doc.setLineDashPattern(dash, 0); rpPoly(doc, pts, fill != null && stroke != null ? 'FD' : fill != null ? 'F' : 'S'); doc.setLineDashPattern([], 0); }
+function rpPolyC(doc, pts, fill, stroke = RP_COLOR.navy, w = 0.65, dash = []) { if (fill) doc.setFillColor(...fill); if (stroke) { doc.setDrawColor(...stroke); doc.setLineWidth(w); } doc.setLineDashPattern(dash, 0); rpPoly(doc, pts, fill && stroke ? 'FD' : fill ? 'F' : 'S'); doc.setLineDashPattern([], 0); }
 function rpHatch(doc, pts, step = 6, g = 0.52, w = 0.37) { rpColor(doc, 'draw', GR(g)); doc.setLineWidth(w); doc.setLineDashPattern([], 0); for (const s of RM.hatch(pts, step, 45)) doc.line(s[0][0], s[0][1], s[1][0], s[1][1]); }
 // the line style of a roof feature: by type when it is measured; a dashed, lighter line for an evidence-backed continuation
 // (inferred); a coarse stipple for a line marked unresolved. k scales the weight for small drawings.
@@ -438,8 +440,9 @@ function rpDrawAxon(doc, M, AX, box, angle = -24, alt = 32) {
   if (AX.walls) for (const s of segs) if (cnt.get(s.kk) === 1) rpPolyG(doc, [pr(s.p), pr(s.q), pr([s.q[0], s.q[1], s.q[2] - 0.35]), pr([s.p[0], s.p[1], s.p[2] - 0.35])], 0.85, 0.37, 0.5);
   const faces = AX.faces.slice().sort((p, q) => q.pts.reduce((s, v) => s + dist(v), 0) / q.pts.length - p.pts.reduce((s, v) => s + dist(v), 0) / p.pts.length);
   for (const f of faces) { const A = f.pts[0], B = f.pts[1], C = f.pts[f.pts.length - 1]; let n = [(B[1] - A[1]) * (C[2] - A[2]) - (B[2] - A[2]) * (C[1] - A[1]), (B[2] - A[2]) * (C[0] - A[0]) - (B[0] - A[0]) * (C[2] - A[2]), (B[0] - A[0]) * (C[1] - A[1]) - (B[1] - A[1]) * (C[0] - A[0])];
-    const nl = Math.hypot(n[0], n[1], n[2]) || 1; n = n.map((v) => v / nl); if (n[2] < 0) n = n.map((v) => -v); const shade = Math.max(0.58, Math.min(0.9, 0.5 + 0.44 * lit(n)));
-    rpPolyG(doc, f.pts.map(pr), f.status === 'inferred' ? Math.min(0.97, shade + 0.06) : shade, 0.3, 0.5, f.status === 'inferred' ? [3, 2] : []); }
+    const nl = Math.hypot(n[0], n[1], n[2]) || 1; n = n.map((v) => v / nl); if (n[2] < 0) n = n.map((v) => -v); const shade = Math.max(0.62, Math.min(0.95, 0.5 + 0.48 * lit(n)));
+    const base = f.status === 'inferred' ? [218, 229, 235] : [Math.round(122 + shade * 55), Math.round(151 + shade * 48), Math.round(169 + shade * 45)];
+    rpPolyC(doc, f.pts.map(pr), base, RP_COLOR.navy, 0.82, f.status === 'inferred' ? [3, 2] : []); }
   // edges: silhouette heaviest, level creases (ridges) next, sloped creases lightest; a cut against an omitted plane is dashed + hatched
   for (const s of segs) { const c = cnt.get(s.kk); const lw = c === 1 ? 1.25 : (Math.abs(s.p[2] - s.q[2]) < 0.05 ? 0.9 : 0.55);
     const cut = AX.partial && c === 1 && s.f.F && rpIsCutEdge(M, s.f.F, s.p, s.q);
@@ -602,15 +605,16 @@ function rpSheetInformation(doc, M, n, total) {
 // ------------------------------------------------------------------ sheet frame: slim header and footer
 // Logo, document title, address and status on one band; imagery and report dates under the address. No sheet titles.
 function rpHeader(doc, M, sheet, n, total) {
-  rpLogo(doc, RP.L, 16, 70, 34); rpLn(doc, [111, 19], [111, 50], 0.6, 0.7);
+  doc.setFillColor(...RP_COLOR.navy); doc.rect(0, 0, 612, 64, 'F');
+  doc.setFillColor(...RP_COLOR.white); doc.roundedRect(RP.L, 13, 72, 38, 3, 3, 'F'); rpLogo(doc, RP.L + 3, 15, 66, 34);
   const dark = M.statusLabel === 'REVIEW REQUIRED'; const sw = rpWidth(doc, M.statusLabel, 7.8, true) + 14;
-  rpRect(doc, RP.R - sw, 18, sw, 16, dark ? 0.13 : 0.94, dark ? 0.13 : 0.43, 0.6); rpText(doc, M.statusLabel, RP.R - sw / 2, 29, { size: 7.8, bold: true, color: dark ? GR(1) : GR(0.13), align: 'center' });
-  rpText(doc, 'Roof Measurement Report', 121, 29, { size: 12.5, bold: true });
+  doc.setFillColor(...(dark ? RP_COLOR.red : RP_COLOR.orange)); doc.roundedRect(RP.R - sw, 17, sw, 17, 3, 3, 'F'); rpText(doc, M.statusLabel, RP.R - sw / 2, 28.5, { size: 7.8, bold: true, color: GR(1), align: 'center' });
+  rpText(doc, 'ROOF MEASUREMENT REPORT', 118, 27, { size: 12.5, bold: true, color: GR(1) });
   const room = RP.R - sw - 14 - 121; let addr = [M.line1, M.line2].filter(Boolean).join(', '); while (addr.length > 8 && rpWidth(doc, addr, 9.2) > room) addr = addr.slice(0, -2).trim() + '…';
-  rpText(doc, addr, 121, 42, { size: 9.2, color: GR(0.18) });
+  rpText(doc, addr, 118, 41, { size: 9.2, color: GR(0.93) });
   const meta = [M.imagery.label ? 'Imagery ' + M.imagery.label : null, M.job ? M.job : null, 'Report ' + M.date].filter(Boolean).join('   ·   ');
-  rpText(doc, meta, 121, 53, { size: 7.3, color: GR(0.36) });
-  rpLn(doc, [RP.L, 62], [RP.R, 62], 0.75, 0.2);
+  rpText(doc, meta, 118, 53, { size: 7.3, color: GR(0.76) });
+  doc.setFillColor(...RP_COLOR.orange); doc.rect(0, 62, 612, 2, 'F');
   rpLn(doc, [RP.L, 756], [RP.R, 756], 0.5, 0.45); rpCap(doc, 'Diversity Contracting  /  Roof Measure', RP.L, 768, 6.6);
   rpText(doc, `${sheet}   ·   ${n} of ${total}`, RP.R, 768, { size: 7.3, bold: true, color: GR(0.28), align: 'right' });
 }
@@ -784,6 +788,39 @@ function rpSummaryCells(M) {
   const fl = li ? (li.step || 0) + (li.wall || 0) : t.byType.step.true + t.byType.wall.true; if (fl > 0.05) cells.push(['FLASHING', rpFtIn(fl)]);
   return cells;
 }
+// A presentation-first cover: the verified roof planes are the hero. Dimensions stay on the scaled plan so the
+// model remains readable; both views are generated from the same M geometry and therefore cannot drift apart.
+function rpSheetModelOverview(doc, M, hero, n, total, opts = {}) {
+  rpHeader(doc, M, '3D roof overview', n, total);
+  const AX = opts.axon === false ? null : rpAxonModel(M); const check = opts.axon === false ? { ok: false, why: 'turned off for this report' } : rpAxonCheck(M, AX);
+  rpText(doc, '3D ROOF OVERVIEW', RP.L, 91, { size: 17, bold: true, color: RP_COLOR.navy });
+  rpText(doc, 'A clean model of the measured roof planes. The scaled dimension plan and keyed schedules follow.', RP.L, 107, { size: 8.2, color: RP_COLOR.slate });
+  const model = { x: RP.L, y: 122, w: 548, h: 365 };
+  doc.setFillColor(...RP_COLOR.pale); doc.setDrawColor(204, 216, 224); doc.roundedRect(model.x, model.y, model.w, model.h, 5, 5, 'FD');
+  if (check.ok) {
+    rpDrawAxon(doc, M, AX, { x: model.x + 24, y: model.y + 24, w: model.w - 48, h: model.h - 66 }, -32, 35);
+    rpText(doc, AX.caption, model.x + 18, model.y + model.h - 24, { size: 8.2, bold: true, color: RP_COLOR.navy });
+    rpText(doc, AX.note[0], model.x + 18, model.y + model.h - 11, { size: 6.9, color: RP_COLOR.slate, maxWidth: model.w - 36 });
+  } else {
+    rpText(doc, '3D view withheld', model.x + model.w / 2, model.y + 155, { size: 16, bold: true, color: RP_COLOR.slate, align: 'center' });
+    rpText(doc, `A defensible 3D view could not be made: ${check.why}. The scaled plan remains the drawing of record.`, model.x + 74, model.y + 180, { size: 9, color: RP_COLOR.slate, maxWidth: model.w - 148, align: 'center', lh: 1.35 });
+  }
+  const cells = rpSummaryCells(M).slice(0, 8), cardY = 505, gap = 7, cardW = (548 - gap * 3) / 4;
+  cells.forEach(([cap, val], i) => { const row = Math.floor(i / 4), col = i % 4, x = RP.L + col * (cardW + gap), y = cardY + row * 55;
+    doc.setFillColor(248, 250, 251); doc.setDrawColor(215, 223, 229); doc.roundedRect(x, y, cardW, 46, 4, 4, 'FD');
+    doc.setFillColor(...RP_COLOR.orange); doc.roundedRect(x, y, 4, 46, 2, 2, 'F');
+    rpText(doc, cap, x + 12, y + 15, { size: 6.2, bold: true, color: RP_COLOR.slate, maxWidth: cardW - 18 });
+    rpText(doc, val || '—', x + 12, y + 34, { size: 11, bold: true, color: RP_COLOR.navy, maxWidth: cardW - 18 });
+  });
+  const infoY = 622, photoW = hero ? 154 : 0;
+  rpText(doc, M.review ? 'REVIEW PATH' : 'MODEL BASIS', RP.L, infoY, { size: 7, bold: true, color: RP_COLOR.orange });
+  const basis = M.review ? (M.status.reasons.slice(0, 3).map((r) => r.text).join(' ') || 'Resolve the keyed review items before ordering or pricing.')
+    : (AX && AX.note ? AX.note.join(' ') : 'The 3D overview and the plan use one geometry model.');
+  rpText(doc, basis, RP.L, infoY + 16, { size: 8.2, color: RP_COLOR.slate, maxWidth: hero ? 548 - photoW - 18 : 548, lh: 1.35 });
+  if (hero) { const ph = 92, px = RP.R - photoW, py = infoY - 4; doc.addImage(hero.src, 'JPEG', px, py, photoW, ph, 'coverAerial', 'FAST'); doc.setDrawColor(180, 191, 199); doc.rect(px, py, photoW, ph, 'S'); rpText(doc, rpAerialInsetCaption(hero), px, py + ph + 9, { size: 6, color: RP_COLOR.slate }); }
+  rpText(doc, 'MODEL VIEW — NOT TO SCALE', RP.L, 736, { size: 6.8, bold: true, color: RP_COLOR.slate });
+  return { axon: check };
+}
 function rpSheetPlanFirst(doc, M, S, hero, n, total, ctx, opts = {}) {
   rpHeader(doc, M, 'Roof plan', n, total);
   // compact summary strip
@@ -849,9 +886,9 @@ function rpSheetPlanFirst(doc, M, S, hero, n, total, ctx, opts = {}) {
 // the roof is too simple for a 3D view to add anything.
 function rpAxonCheck(M, AX, angle = -24, alt = 32) {
   if (!AX) return { ok: false, why: 'no roof plane has a measured height' };
-  if (AX.illustrative && M.kind !== 'illustrative') return { ok: false, why: 'heights would come from the pitch alone (no measured elevations)' };
+  // Pitch-derived relative elevations are useful as a clearly labelled model. They are never presented as surveyed
+  // heights, but withholding them would turn a valid gable into the same unreadable flat sketch this page replaces.
   if (AX.partial) return { ok: false, why: 'some planes have no supported height' };
-  if (AX.faces.length < 3) return { ok: false, why: 'the plan shows this roof completely' };
   const brk = M.lines.filter((L) => ['step', 'wall', 'parapet', 'transition'].includes(L.type) || L.e.paired).map((L) => L.xy); const onBreak = (q) => brk.some((L) => { for (let i = 1; i < L.length; i++) if (RM.pointSeg(q, L[i - 1], L[i]) < 1.2) return true; return false; });
   const at = new Map(); for (const f of AX.faces) for (const p of f.pts) { if (onBreak([p[0], p[1]])) continue; const kk = Math.round(p[0] * 2) + ',' + Math.round(p[1] * 2); if (!at.has(kk)) at.set(kk, []); at.get(kk).push({ z: p[2], id: f.label }); }
   let worst = null; for (const arr of at.values()) if (arr.length > 1) { const zs = arr.map((q) => q.z); const sp = Math.max(...zs) - Math.min(...zs); if (!worst || sp > worst.sp) worst = { sp, ids: [...new Set(arr.map((q) => q.id))] }; }
@@ -989,7 +1026,7 @@ function rpTextOverlaps(texts) {
 }
 
 // ------------------------------------------------------------------ build
-// Sheet 1 roof plan, sheet 2 takeoff; a plan detail sheet only when a key found no room on sheet 1, a continuation only
+// Sheet 1 is the 3D overview, sheet 2 the drawing-of-record plan, then takeoff and details. A plan detail sheet is added
 // when the tables run long; the evidence and materials sheets when they apply. One model (rpModel) feeds every sheet.
 async function rpBuild(opts = {}) {
   if (!window.jspdf) throw new Error('PDF library did not load; check the internet connection');
@@ -1009,8 +1046,9 @@ async function rpBuild(opts = {}) {
   const tctx = {}; probe.addPage('letter', 'portrait'); let more = rpSheetTakeoff(probe, M, S, 2, 2, tctx, { axon }).more; let cont = 0; while (more && cont < 8) { probe.addPage('letter', 'portrait'); more = rpSheetTakeoffCont(probe, M, S, 0, 0, tctx).more; cont++; }
   const hasEvidence = M.kind === 'source' ? false : (M.views.length > 0 || M.evidence.length > 0 || !!M.alt);
   probe.addPage('letter', 'portrait'); const infoPages = rpSheetInformation(probe, M, 0, 0); const mats = !!opts.materials && !M.review;
-  const total = 2 + cont + wins.length + infoPages + (hasEvidence ? 1 : 0) + (mats ? 1 : 0);
+  const total = 3 + cont + wins.length + infoPages + (hasEvidence ? 1 : 0) + (mats ? 1 : 0);
   const doc = rpDoc(); doc.__rpText = []; const ctx = {}; let n = 1;
+  const cover = rpSheetModelOverview(doc, M, hero, n, total, { axon }); doc.addPage('letter', 'portrait'); n++;
   rpSheetPlanFirst(doc, M, S, hero, n, total, ctx, { clean }); doc.addPage('letter', 'portrait'); n++;
   const kctx = {}; let mo = rpSheetTakeoff(doc, M, S, n, total, kctx, { axon }).more; for (let i = 0; i < cont && mo; i++) { doc.addPage('letter', 'portrait'); n++; mo = rpSheetTakeoffCont(doc, M, S, n, total, kctx).more; }
   wins.forEach((w, i) => { doc.addPage('letter', 'portrait'); n++; rpSheetDetail(doc, M, w, i + 1, wins.length, n, total, missed, i === wins.length - 1 ? unplaced : null); });
@@ -1025,7 +1063,7 @@ async function rpBuild(opts = {}) {
     const shown = new Set([...onPlan, ...placedOnDetail]); const refMode = S.refs;
     const notInSchedule = [...onPlan].filter((kk) => !rowKeys.has(kk)); const notOnPlan = [...rowKeys].filter((kk) => !shown.has(kk) && !unplaced.includes(kk));
     layout = { ...Lk, keys: { ...Lk.keys, total: Lk.keys.total, overview: Lk.keys.placed.length, detail: placedOnDetail.size, unplaced, unaccounted: notOnPlan }, callouts: { onPlan: onPlan.size, rows: rowKeys.size, notInSchedule, notOnPlan, ok: !notInSchedule.length && !notOnPlan.length },
-      axon: kctx.axon || null, sheets: { total, detail: wins.length, schedules: cont, information: infoPages, evidence: hasEvidence, materials: mats } }; }
+      axon: cover.axon || kctx.axon || null, sheets: { total, modelOverview: 1, detail: wins.length, schedules: cont, information: infoPages, evidence: hasEvidence, materials: mats } }; }
   if (layout) layout.textOverlaps = rpTextOverlaps(doc.__rpText);
   doc.__rpText = null;
   return { doc, M, pages: doc.getNumberOfPages(), layout };

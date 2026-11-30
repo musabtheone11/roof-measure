@@ -2,6 +2,8 @@
   "name": "roof-measure-runtime",
   "private": true,
   "scripts": {
+    "build:geo-ai": "node tools/build-geo-ai.mjs",
+    "test:geo-ai": "node bench/geo-ai-stack-test.mjs",
     "start": "node --use-env-proxy server/main.mjs",
     "test:runtime": "node --test server/*.test.mjs",
     "start:private-preview": "node --use-env-proxy server/preview.mjs"
@@ -10,9 +12,22 @@
     "node": ">=24"
   },
   "dependencies": {
-    "pdfjs-dist": "6.5.438"
+    "@deck.gl/core": "9.4.2",
+    "@deck.gl/google-maps": "9.4.2",
+    "@deck.gl/layers": "9.4.2",
+    "@tensorflow/tfjs": "4.22.0",
+    "@turf/turf": "7.4.0",
+    "geotiff": "3.0.5",
+    "inferencejs": "1.3.0",
+    "jsts": "2.12.1",
+    "maplibre-gl": "6.20.0",
+    "ol": "10.11.0",
+    "onnxruntime-web": "1.31.1",
+    "pdfjs-dist": "6.5.438",
+    "util": "0.12.5"
   },
   "devDependencies": {
+    "esbuild": "0.27.0",
     "playwright": "1.62.1"
   }
 }
