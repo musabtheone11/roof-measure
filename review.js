@@ -59,6 +59,10 @@ function reviewDrawOverlays() {
 function reviewApplyFix() {
   const g = reviewPlain(); const fx = RM.autoFix(g.facets, g.lines);
   if (!fx.log.length) { toast('Nothing to fix automatically'); return; }
+  reviewCommitFix(fx);
+  recompute(); toast(fx.log.length + ' fix' + (fx.log.length === 1 ? '' : 'es') + ' applied: ' + fx.log.slice(0, 3).join('; ') + (fx.log.length > 3 ? '; ...' : ''));
+}
+function reviewCommitFix(fx) {
   state.facets.forEach((f, i) => { if (fx.facets[i] && fx.facets[i].path.length >= 3) f.shape.setPath(fx.facets[i].path); });
   const drop = [];
   state.edges.forEach((e, i) => { if (!fx.lines[i]) drop.push(e); else e.shape.setPath(fx.lines[i].path); });
@@ -66,7 +70,15 @@ function reviewApplyFix() {
   // setPath replaces the path object: re-attach the edit listeners
   for (const it of [...state.facets, ...state.edges]) { const path = it.shape.getPath(); ['set_at', 'insert_at', 'remove_at'].forEach((ev) => path.addListener(ev, recompute)); }
   if (state.trace) (state.trace.edits = state.trace.edits || []).push({ at: new Date().toISOString(), action: 'automatic fix', log: fx.log });
-  recompute(); toast(fx.log.length + ' fix' + (fx.log.length === 1 ? '' : 'es') + ' applied: ' + fx.log.slice(0, 3).join('; ') + (fx.log.length > 3 ? '; ...' : ''));
+}
+// One-button automation may apply only the bounded fixes RM.autoFix already
+// considers safe: doubled vertices, near-miss joins and duplicate lines. It
+// never guesses a new facet, edge type, pitch or hidden extent.
+function reviewAutomaticGeometry() {
+  let r = reviewState(); if (!r.errors && r.reconcile.ok) return { ok: true, fixed: [] };
+  const g = reviewPlain(), fx = RM.autoFix(g.facets, g.lines);
+  if (fx.log.length) { reviewCommitFix(fx); recompute(); r = reviewState(); }
+  return { ok: !r.errors && r.reconcile.ok, fixed: fx.log, errors: r.audit.issues.filter((x) => x.severity === 'error') };
 }
 function reviewSetStructure(idx, on) {
   for (const f of state.facets) if ((f.structure || 1) === idx) { f.omit = !on; f.shape.setOptions(facetStyle(f, false)); }
@@ -238,12 +250,22 @@ function reviewReportStatus(r) {
     inferredSqft: t.inferredSloped, unresolved: r.unresolved.filter((u) => u.kind !== 'zone'), verify: r.verify, geometryErrors: r.errors, reconcileOk: r.reconcile.ok,
     imageryQuality: tr.engine ? tr.imageryQuality : null, layerChoice: tr.layerChoice, addressCheck: tr.addressCheck, newerRecords: tr.newerRecords, extra: [...(typeof reviewExtraReasons === 'function' ? reviewExtraReasons(r) : []), ...(t.netAreaIssues || []).map(x => ({ code: 'cutout-scope', id: x.id, text: x.id + ': ' + x.reason, needs: 'Locate the cutout within one supported facet at the correct roof level and structure, and verify its quantity.' }))] });
   if (illustrative && result.status === 'COMPLETE') result.status = 'ILLUSTRATIVE';
+  // The one-button workflow is allowed to finish without asking the customer
+  // to draw or type a measurement.  It is not allowed to turn missing evidence
+  // into a measurement: an automatic limited report keeps every open quantity
+  // withheld and tells the reader that a different measurable source is the
+  // only way to make it order-ready.
+  if (tr.automation && tr.automation.completed && result.status === 'REVIEW REQUIRED') {
+    result.status = 'AUTOMATED LIMITED';
+    result.reasons = result.reasons.map((q) => ({ ...q,
+      needs: 'No input is required for this limited report. This quantity is withheld; a new measurable source is required only for an order-ready total.' }));
+  }
   return result;
 }
 // asked before any export: incomplete totals and geometry errors must be acknowledged, never silently exported
 function reviewGate() {
   if (!state.facets.length && !(state.trace && state.trace.failed)) return true;
-  const st = reviewReportStatus(); if (st.status === 'COMPLETE' || st.status === 'ILLUSTRATIVE') return true;
+  const st = reviewReportStatus(); if (st.status === 'COMPLETE' || st.status === 'ILLUSTRATIVE' || st.status === 'AUTOMATED LIMITED') return true;
   const reasons = st.reasons.length > 12 ? [...new Map(st.reasons.map(q => [q.code, q.text])).values()].slice(0, 8).concat(st.reasons.length + ' review findings are keyed to the plan in the report evidence notes.') : st.reasons.map(q => q.text);
   return window.__rmNoConfirm ? true : confirm('REVIEW REQUIRED before you export:\n\n- ' + reasons.join('\n- ') + '\n\nThe report states this on its first page with the evidence each item needs. Open "5. Review before export" (and "Review roof from other angles") to resolve them, or press OK to export a REVIEW REQUIRED report.');
 }
