@@ -69,6 +69,8 @@ const XM_DEFAULTS = {
   gutterLF: 0, haul: 1, dumpster: 0, permit: true, permitAmt: 350, bold: true, appendToReport: false, prices: {},
 };
 const xm = Object.assign({}, XM_DEFAULTS, JSON.parse(localStorage.getItem('rm.xm') || '{}'));
+// FLJA8X_SEP26 was the fixed default before the price agent; a browser that saved it without picking it moves to the newest list
+if (xm.priceList === 'FLJA8X_SEP26' && !xm.priceListPicked) xm.priceList = XM_PRICE_LIST;
 const xmSave = () => { const s = Object.assign({}, xm); for (const k of ['insured', 'phone', 'email', 'claim', 'policy', 'dateOfLoss', 'dateInspected', 'deductible', 'estName']) delete s[k]; localStorage.setItem('rm.xm', JSON.stringify(s)); };
 // price of item k on the chosen list; `from` names the other list a price was taken from (null when on the chosen list or typed in)
 const xmPrice = (k) => {
@@ -592,6 +594,7 @@ function xmPriceEditor() {
   [['xm_insured', 'insured'], ['xm_phone', 'phone'], ['xm_email', 'email'], ['xm_claim', 'claim'], ['xm_policy', 'policy'], ['xm_lossType', 'lossType'], ['xm_dol', 'dateOfLoss'], ['xm_doi', 'dateInspected'],
     ['xm_deductible', 'deductible'], ['xm_priceList', 'priceList'], ['xm_estName', 'estName'], ['xm_shingle', 'shingle'], ['xm_underlay', 'underlay'], ['xm_deck', 'deck'], ['xm_drip', 'drip'],
     ['xm_valley', 'valley'], ['xm_chimney', 'chimney'], ['xm_removal', 'removal']].forEach(([id, k]) => bind(id, k));
+  { const pl = $('#xm_priceList'); if (pl) pl.addEventListener('change', () => { xm.priceListPicked = true; xmSave(); }); }
   [['xm_taxRate', 'taxRate'], ['xm_waste', 'waste'], ['xm_pipeLead', 'pipeLead'], ['xm_pipe', 'pipe'], ['xm_exhaust4', 'exhaust4'], ['xm_exhaust8', 'exhaust8'], ['xm_turtle', 'turtle'], ['xm_offridge4', 'offridge4'],
     ['xm_offridge6', 'offridge6'], ['xm_rain', 'rain'], ['xm_satellite', 'satellite'], ['xm_gutterLF', 'gutterLF'], ['xm_haul', 'haul'], ['xm_dumpster', 'dumpster'], ['xm_permitAmt', 'permitAmt']].forEach(([id, k]) => bind(id, k, 'num'));
   [['xm_iws', 'iws'], ['xm_renail', 'renail'], ['xm_sealant', 'sealant'], ['xm_starter', 'starter'], ['xm_ridgeVent', 'ridgeVent'], ['xm_mastic', 'mastic'], ['xm_steep', 'steep'], ['xm_high', 'high'],
