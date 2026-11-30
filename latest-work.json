@@ -3,115 +3,33 @@
   "repository": "musabtheone11/roof-measure",
   "workflow": "roof-cloud.yml",
   "executionProfile": "allowance-work",
-  "generatedAt": "2026-11-30T13:24:27.153Z",
-  "sourceRevision": "09401693c1e82c524faa4d4cf7dc7742a90db302",
+  "generatedAt": "2026-11-30T19:11:18.307Z",
+  "sourceRevision": "cbc65f6cfef2436dc56c2c2cba87e0a651f6c876",
   "run": {
-    "id": "46427624585",
+    "id": "46492248324",
     "attempt": 1,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46427624585",
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46492248324",
     "pipelineResult": "success",
-    "startedAt": "2026-11-30T13:21:47.000Z"
+    "startedAt": "2026-11-30T19:10:08.000Z"
   },
   "reportArtifact": {
-    "name": "roof-cloud-reports-46427624585-1",
+    "name": "roof-cloud-reports-46492248324-1",
     "available": true,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46427624585#artifacts"
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46492248324#artifacts"
   },
   "summary": {
-    "uniqueModels": 2,
+    "uniqueModels": 0,
     "workItems": 2,
-    "authorTasks": 2,
+    "authorTasks": 0,
     "reviewTasks": 0,
-    "dispatchedTasks": 2,
+    "dispatchedTasks": 0,
     "validatedTasks": 0,
     "independentlyReviewed": 0,
     "awaitingIndependentReview": 0,
-    "failed": 2,
+    "failed": 0,
     "completedFixes": 0
   },
-  "models": [
-    {
-      "model": "free/qwen-3.8-max",
-      "taskCount": 1,
-      "validatedTaskCount": 0
-    },
-    {
-      "model": "free/deepseek-v4-pro-0813",
-      "taskCount": 1,
-      "validatedTaskCount": 0
-    }
-  ],
-  "cases": [
-    {
-      "caseId": "case-37507b40f2e932db60250d00",
-      "category": "spurious-roof-segment",
-      "sourceKind": "synthetic",
-      "fixtureId": "roof-000-0",
-      "seed": null,
-      "rasterSha256": "714c82bad14bd8121091c05ef46e4757dd7d168c4f19b72eb83f3b8b40a66c88",
-      "region": [
-        137,
-        46,
-        173,
-        268
-      ],
-      "authorModel": "free/qwen-3.8-max",
-      "reviewerModel": null,
-      "promptVersion": null,
-      "renderedPromptSha256": null,
-      "reviewerVerdict": null,
-      "disagreementFields": [],
-      "run": {
-        "runId": "46427624585",
-        "attempt": 1,
-        "workflow": "roof-cloud.yml",
-        "sourceRevision": "09401693c1e82c524faa4d4cf7dc7742a90db302"
-      },
-      "cost": {
-        "settledUsd": 0,
-        "reservedUsd": 0,
-        "unknownUsd": 0,
-        "unknownRequests": 1,
-        "requests": 1
-      },
-      "outcome": "rejected",
-      "humanCorrections": 0
-    },
-    {
-      "caseId": "case-cb4ecebca7ece52c00c10f93",
-      "category": "facet-topology",
-      "sourceKind": "synthetic",
-      "fixtureId": "roof-000-0",
-      "seed": null,
-      "rasterSha256": "714c82bad14bd8121091c05ef46e4757dd7d168c4f19b72eb83f3b8b40a66c88",
-      "region": [
-        47,
-        46,
-        173,
-        274
-      ],
-      "authorModel": "free/deepseek-v4-pro-0813",
-      "reviewerModel": null,
-      "promptVersion": null,
-      "renderedPromptSha256": null,
-      "reviewerVerdict": null,
-      "disagreementFields": [],
-      "run": {
-        "runId": "46427624585",
-        "attempt": 1,
-        "workflow": "roof-cloud.yml",
-        "sourceRevision": "09401693c1e82c524faa4d4cf7dc7742a90db302"
-      },
-      "cost": {
-        "settledUsd": 0,
-        "reservedUsd": 0,
-        "unknownUsd": 0,
-        "unknownRequests": 1,
-        "requests": 1
-      },
-      "outcome": "rejected",
-      "humanCorrections": 0
-    }
-  ],
+  "models": [],
+  "cases": [],
   "scope": "Scoped productive engineering work; accepted proposals and reviews are not implemented or released fixes. No field accuracy or production approval."
 }
