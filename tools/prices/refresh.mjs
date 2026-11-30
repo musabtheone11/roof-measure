@@ -100,6 +100,8 @@ export function refresh() {
     'in-sample = the table as shipped (the estimate itself included), the fair comparison with the old table, which was typed from these same files.', '',
     '| price list | estimates | lines | before | after | after, same list | in-sample | app-item lines | before | after | in-sample | tax exact (after) |', '|---|---|---|---|---|---|---|---|---|---|---|---|');
   for (const r of [...match.rows, match.total]) S.push(`| ${r.priceList} | ${r.estimates} | ${r.lines} | ${r.beforeExact} (${pct(r.beforeExact, r.lines)}) | ${r.afterExact} (${pct(r.afterExact, r.lines)}) | ${r.afterExactSameList} | ${r.afterInSample} (${pct(r.afterInSample, r.lines)}) | ${r.appLines} | ${r.appBeforeExact} (${pct(r.appBeforeExact, r.appLines)}) | ${r.appAfterExact} (${pct(r.appAfterExact, r.appLines)}) | ${r.appAfterInSample} (${pct(r.appAfterInSample, r.appLines)}) | ${r.taxExact}/${r.taxChecked} |`);
+  S.push('', 'Lines of the items the app\'s estimate itself prices (the original 48 keys):', '', '| price list | lines | before | after (leave-one-out) | in-sample |', '|---|---|---|---|---|');
+  for (const r of [...match.rows, match.total]) if (r.estLines) S.push(`| ${r.priceList} | ${r.estLines} | ${r.estBeforeExact} (${pct(r.estBeforeExact, r.estLines)}) | ${r.estAfterExact} (${pct(r.estAfterExact, r.estLines)}) | ${r.estAfterInSample} (${pct(r.estAfterInSample, r.estLines)}) |`);
   S.push('', '## Conflicts (same list, same item, more than one printed price)', '');
   for (const [c, L] of lists) for (const it of Object.values(L.items)) if (it.conflict) S.push(`- ${c} ${it.description} (${it.unit}): ${it.conflict.map((x) => `${money(x.unitPrice)} x${x.estimates} (${Object.entries(x.by).map(([w, n]) => w + (n > 1 ? ' ' + n : '')).join(', ')})`).join('; ')}`);
   S.push('', '## App items with no price on the default list', '');
@@ -122,6 +124,6 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   const r = refresh();
   console.log(`${r.files} texts, ${r.rows} lines, ${r.estimates} estimates, ${Object.keys(r.table.lists).length} price lists; default ${r.def && r.def.code}`);
   const t = r.match.total;
-  console.log(`match check (insurer lines exact to the cent): before ${t.beforeExact}/${t.lines}, after ${t.afterExact}/${t.lines}; app items before ${t.appBeforeExact}/${t.appLines}, after ${t.appAfterExact}/${t.appLines}`);
+  console.log(`match check (insurer lines exact to the cent): all lines before ${t.beforeExact}/${t.lines}, after ${t.afterExact}/${t.lines} (leave-one-out), ${t.afterInSample} in-sample; estimate items before ${t.estBeforeExact}/${t.estLines}, after ${t.estAfterExact}/${t.estLines}, ${t.estAfterInSample} in-sample`);
   console.log(`details: ${path.relative(ROOT, path.join(PRIV, 'summary.md'))}${CHECK_ONLY ? '' : '; wrote ' + path.relative(ROOT, APP)}`);
 }

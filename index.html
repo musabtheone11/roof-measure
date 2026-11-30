@@ -379,7 +379,7 @@
             <details class="help">
               <summary>Pricing, tax and options</summary>
               <div class="grid2">
-                <label>Price list <input id="xm_priceList" type="text"></label>
+                <label>Price list <input id="xm_priceList" type="text" list="xmPriceLists"></label><datalist id="xmPriceLists"></datalist>
                 <label>Material tax % <input id="xm_taxRate" type="number" step="0.1" placeholder="by county"></label>
                 <label class="chk"><input type="checkbox" id="xm_permit"> Permit &amp; fees</label>
                 <label>Permit amount ($) <input id="xm_permitAmt" type="number" step="1"></label>
@@ -497,6 +497,7 @@
 <script src="autocomplete.js"></script>
 <script src="commercial.js"></script>
 <script src="commercial_report.js"></script>
+<script src="xactimate-prices.js"></script>
 <script src="xactimate.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>

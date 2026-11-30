@@ -121,12 +121,13 @@ export function lookup(table, code, key) {
 export function matchCheck(estimates, appItems, appPrices) {
   const full = buildTable(estimates);
   const appByKey = new Map(appItems.map((a) => [itemKey(a.description, a.unit), a.key]));
+  const estKeys = new Set(appItems.filter((a) => a.inEstimate !== false).map((a) => itemKey(a.description, a.unit)));  // items the estimate itself prices
   const insurer = estimates.filter((e) => e.sourceKind === 'insurer');
   const by = {};
   for (const e of insurer) {
     const loo = buildTable(estimates, { exclude: e.id });
     const B = by[e.priceList] = by[e.priceList] || { priceList: e.priceList, month: e.month, estimates: 0, lines: 0, beforeExact: 0, afterExact: 0, afterExactSameList: 0, afterFallback: 0, appLines: 0, appBeforeExact: 0, appAfterExact: 0, taxChecked: 0, taxExact: 0 };
-    B.estimates++; B.appAfterInSample = B.appAfterInSample || 0; B.afterInSample = B.afterInSample || 0;
+    B.estimates++; for (const f of ['appAfterInSample', 'afterInSample', 'estLines', 'estBeforeExact', 'estAfterExact', 'estAfterInSample']) B[f] = B[f] || 0;
     for (const r of e.rows) {
       if (r.custom || r.edited || !(r.unitPrice > 0)) continue;
       const k = itemKey(r.description, r.unit);
@@ -140,6 +141,7 @@ export function matchCheck(estimates, appItems, appPrices) {
       if (before) B.beforeExact++;
       if (after) { B.afterExact++; if (!hit.fallback) B.afterExactSameList++; else B.afterFallback++; }
       if (appKey != null) { B.appLines++; if (before) B.appBeforeExact++; if (after) B.appAfterExact++; }
+      if (estKeys.has(k)) { B.estLines++; if (before) B.estBeforeExact++; if (after) B.estAfterExact++; if (hin && Math.abs(hin.unitPrice - r.unitPrice) < 0.005) B.estAfterInSample++; }
       if (after && hit.material != null && r.tax != null && r.taxRate) { B.taxChecked++; if (Math.abs(r2(r.quantity * hit.material * r.taxRate) - r.tax) <= 0.005) B.taxExact++; }
     }
   }

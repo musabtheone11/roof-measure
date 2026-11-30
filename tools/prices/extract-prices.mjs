@@ -69,7 +69,7 @@ function numericTail(line) {
     const nums = []; let edited = false;
     for (const t of after) {
       if (NUM.test(t)) nums.push(num(t));
-      else if (t === '*' && nums.length === 1) edited = true;          // Xactimate marks a unit price changed by hand with *
+      else if (t === '*' && nums.length >= 1) edited = true;           // Xactimate marks a unit price changed by hand with *
       else if (/^\.\d{2}$/.test(t)) nums.push(+t);
       else break;
     }
