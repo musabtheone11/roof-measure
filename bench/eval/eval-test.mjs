@@ -160,9 +160,9 @@ try {
     assert.doesNotMatch(src, /holdout-answers|private[/'", ]+eval\b/, 'lab code names the eval folder at ' + ref);
     const { buildCloudCaseWorkPackets } = await import(pathToFileURL(path.join(lab, 'organization', 'case-work-packets.mjs')).href);
     const out = path.join(lab, 'out'); fs.mkdirSync(out); fs.symlinkSync(hold, path.join(out, 'case.json'));
-    const bytes = fs.readFileSync(hold), sha = (await import('node:crypto')).createHash('sha256').update(bytes).digest('hex');
+    const bytes = fs.readFileSync(hold), fileSha = (await import('node:crypto')).createHash('sha256').update(bytes).digest('hex');
     const store = { putArtifact: () => ({ hash: 'x' }) };
-    const mk = (p) => ({ generated: { cases: [{ id: 'E001', split: 'development', propertyGroup: 'g', inputHash: 'a'.repeat(64), artifacts: { case: { path: p, bytes: bytes.length, sha256: sha }, customerData: { path: p, bytes: bytes.length, sha256: sha } } }] }, outputDir: out, pdfResults: [], store });
+    const mk = (p) => ({ generated: { cases: [{ id: 'E001', split: 'development', propertyGroup: 'g', inputHash: 'a'.repeat(64), artifacts: { case: { path: p, bytes: bytes.length, sha256: fileSha }, customerData: { path: p, bytes: bytes.length, sha256: fileSha } } }] }, outputDir: out, pdfResults: [], store });
     t(`lab packet builder (${ref.slice(0, 12)}) refuses a symlink to the holdout file`, () => assert.throws(() => buildCloudCaseWorkPackets(mk('case.json')), /CASE_WORK_ARTIFACT_PATH_INVALID/));
     t(`lab packet builder (${ref.slice(0, 12)}) refuses a path outside its output folder`, () => assert.throws(() => buildCloudCaseWorkPackets(mk(path.relative(out, hold))), /CASE_WORK_ARTIFACT_PATH_INVALID/));
     t(`lab packet builder (${ref.slice(0, 12)}) emits nothing for holdout cases`, () => {
