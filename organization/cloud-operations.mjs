@@ -5,6 +5,8 @@ import {fileURLToPath} from 'node:url';
 import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
 import {CATALOG_METADATA} from './model-catalog.mjs';
+import {sanitizePublicCase} from './case-record.mjs';
+import {assertLabWrite} from './repo-writes.mjs';
 const execute=promisify(execFile);
 const WORKFLOW='roof-cloud.yml',BUDGET_VERSION='roof-cloud-budget-v1';
 const MANIFEST='cloud-checkpoint.json',BOOTSTRAP='cloud-bootstrap.json';
@@ -294,8 +296,12 @@ export function publicWorkStatus(cycle,{env=process.env,now=Date.now}={}) {
   }
   // Model answers and review records are proposals, not applied or released fixes.
   summary.completedFixes=0;
+  // One public row per case record: identity, versions, verdict, cost and outcome; a real-property case carries seven fields.
+  const rows=Array.isArray(cycle?.caseRecords?.public)?cycle.caseRecords.public:[];
+  const cases=rows.slice(0,64).map(sanitizePublicCase).filter(Boolean);
+  if(new Set(cases.map(row=>row.caseId)).size!==cases.length)fail('Duplicate public case records');
   return {schemaVersion:1,repository:base.repository,workflow:base.workflow,executionProfile:WORK_PROFILE,generatedAt:base.generatedAt,
-    sourceRevision:base.sourceRevision,run:base.run,reportArtifact:base.reportArtifact,summary,models,
+    sourceRevision:base.sourceRevision,run:base.run,reportArtifact:base.reportArtifact,summary,models,cases,
     scope:'Scoped productive engineering work; accepted proposals and reviews are not implemented or released fixes. No field accuracy or production approval.'};
 }
 export function publicMonitorStatus(cycle,{env=process.env,now=Date.now}={}) {
@@ -315,6 +321,7 @@ export async function publishCloudStatus(cycle,{env=process.env,fetchImpl=fetch,
   if(!token)fail('GitHub status-publishing credential is unavailable');
   const base=`https://api.github.com/repos/${status.repository}`;
   async function request(path,{method='GET',body,allow404=false}={}) {
+    assertLabWrite({method,path,body});
     const response=await fetchImpl(base+path,{method,redirect:'error',signal:AbortSignal.timeout(20000),
       headers:{Authorization:`Bearer ${token}`,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(body?{'Content-Type':'application/json'}:{})},
       ...(body?{body:JSON.stringify(body)}:{})});

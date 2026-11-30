@@ -56,3 +56,48 @@ had no pending or leased tasks. Original role proofs, output hashes, numeric
 claims, citations and author-result/family bindings were independently replayed.
 Twelve PDF readbacks and the actual application browser workflow passed. This
 validates the workflow execution, not roof measurement accuracy.
+
+## Case records (one owned case per proposal)
+
+`organization/case-record.mjs` turns every dispatched case-work proposal into one
+case record in the same ledger (tables `case_records` and `case_corrections`;
+the store's schema version stays 1). The case id is `case-` plus 24 hex of the
+SHA-256 of the failing input identity (`caseHash`) and the task contract
+(protocol and question id), so the same failure asked the same question is one
+case across runs; each run that touched it is listed.
+
+A record holds: run id, attempt, workflow, operator and measurement source
+revisions, ledger workflow id; author and reviewer exact model id, route
+(free / paid), family, prompt template id, SHA-256 of the exact posted request
+(recorded at dispatch from this revision on; older dispatches say "not
+recorded"), contract (policy version, schema version, role, hash of the payload
+contract); source identity (synthetic: fixture seed, batch seed, generator
+version and source hash, raster hash, and a regeneration check; Google Solar:
+raster and layer hashes, imagery date, bbox; upload: image hash); the region (a
+pixel box and polygon in source coordinates, with the expected, traced and extra
+edges the question names); the structured proposal; deterministic checks; the
+reviewer's verdict and the fields that disagree; human corrections (who, when,
+from/to, reason); outcome (accepted / rejected / needs-human /
+closed-as-experiment; only a person can accept or close); cost in dollars and
+allowance units, settled, reserved and unknown kept apart; assignee, due date
+(7 days) and a timeline.
+
+The allowance-work cycle writes `case-records.json` into the run output and puts
+one public row per case into `latest-work.json` (`cases`). A synthetic row has
+ids, seed, raster hash, region box, models, prompt version and hash, verdict,
+disagreement field names, run, cost and outcome; a real-property row has only
+case id, category, model, prompt version, run, cost and outcome.
+
+No record holds imagery (`assertNoImagery`). Synthetic sources are regenerated
+from their seed; real imagery is only shown from the local audit viewer's crop
+cache on main, which deletes crops after 14 days (`tools/audit/`).
+
+    node organization/case-record.mjs list   --state .cloud-state
+    node organization/case-record.mjs show   --state .cloud-state --case case-…
+    node organization/case-record.mjs export --state .cloud-state [--run 123] --out case-records.json
+    node organization/case-record.mjs correct --state .cloud-state --case case-… --by NAME --reason "…" --set outcome=accepted
+
+Lab code may write to the repository only through `organization/repo-writes.mjs`:
+`latest-*.json` on `roof-cloud-status`, and non-workflow files on
+`agent/<caseId>` branches. No lab code creates pull requests or pushes code today.
+The workflows keep checking out the pinned commit until that pin is moved.

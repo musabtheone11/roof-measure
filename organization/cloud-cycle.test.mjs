@@ -152,6 +152,22 @@ test('productive case mode uses restored store, dev packets, zeroUSD and no qual
  assert.deepEqual(cloudModelProfile('allowance-work'),{allowanceQualification:false,allowanceRoster:false,allowanceWork:true,allowanceRecovery:false,fleetMode:false,designMode:false});
 });
 
+test('productive case mode exports one case record file per run and keeps only public rows in the cycle',async t=>{
+ const opts=setup(t);let given;
+ const record={caseId:'case-'+'1'.repeat(24),category:'edge-fit-drift',source:{kind:'synthetic',fixtureId:'roof-000-0',seed:1,rasterSha256:'b'.repeat(64)},region:{box:[1,2,3,4]},
+   proposal:{model:'free/qwen-3.8-max',promptTemplateId:'organization-v2-compact',summary:'PRIVATE_MODEL_TEXT'},runs:[{runId:'local',attempt:1,workflow:'local'}],outcome:{outcome:'needs-human'},cost:{settledUsd:0}};
+ const r=await runCloudCycle({...opts,casesRunner,apiKey:'test',paidAllowed:true,allowanceWork:true,
+   casePacketBuilder:()=>[],casePlanBuilder:()=>({planHash:'e'.repeat(64)}),
+   caseWorkRunner:async()=>({planHash:'e'.repeat(64),workItems:[],models:[],counts:{uniqueModels:0,workItems:0},productionReleaseApproved:false}),
+   caseRecordBuilder:async input=>{given=input;return{records:[record],skipped:[]};}});
+ assert.ok(given.store&&given.generated&&given.run);assert.equal(r.caseRecords.count,1);assert.equal(r.caseRecords.file,'case-records.json');
+ const exported=JSON.parse(readFileSync(join(opts.outputDir,'case-records.json')));assert.equal(exported.records[0].caseId,record.caseId);assert.equal(exported.retention.cropCacheMaxDays,14);
+ assert.equal(r.caseRecords.public[0].authorModel,'free/qwen-3.8-max');assert.equal(JSON.stringify(r.caseRecords.public).includes('PRIVATE_'),false);
+ const failed=await runCloudCycle({...opts,casesRunner,apiKey:'test',paidAllowed:true,allowanceWork:true,casePacketBuilder:()=>[],casePlanBuilder:()=>({planHash:'e'.repeat(64)}),
+   caseWorkRunner:async()=>({planHash:'e'.repeat(64),workItems:[],models:[],counts:{uniqueModels:0,workItems:0}}),caseRecordBuilder:async()=>{throw Object.assign(new Error('x'),{code:'CASE_RECORD_BINDING_INVALID'});}});
+ assert.deepEqual([failed.caseRecords.error,failed.caseRecords.count,failed.caseWork.planHash],['CASE_RECORD_BINDING_INVALID',0,'e'.repeat(64)],'A record failure is reported and never hides the case work.');
+});
+
 test('targeted recovery uses one existing development case, preserved specialist roles and no paid/design route',async t=>{
  const opts=setup(t);let input;
  const r=await runCloudCycle({...opts,casesRunner,apiKey:'mock',paidAllowed:true,allowanceRecovery:true,designMode:true,

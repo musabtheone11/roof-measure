@@ -50,7 +50,7 @@ function membership(store,packet,measurementIdentityHash){
     !packet.inputHashes.includes(found[0].inputHash)||manifest.cases.some(c=>c.propertyGroup===packet.propertyGroup&&c.split!=='development'))
     fail('CASE_WORK_MEMBERSHIP_MISMATCH','Case/property does not belong exclusively to the declared development source');
 }
-const QUESTIONS=Object.freeze([
+export const CASE_WORK_QUESTIONS=Object.freeze([
   {id:'edge-fit-drift:v1',codes:['EDGE_LENGTH_OUTSIDE_DIAGNOSTIC_TOLERANCE','EDGE_CORRESPONDENCE_OUTSIDE_TOLERANCE'],
     instruction:'Explain the supplied edge-fit counterexample. Propose one minimal deterministic regression and a bounded fitting hypothesis that preserves the supported boundary. Do not invent corrected measurements or claim a fix ran.'},
   {id:'spurious-roof-segment:v1',codes:['EXTRAEDGES'],
@@ -76,7 +76,7 @@ export function buildCaseWorkPlan({store,measurementIdentity,casePackets,maxItem
   for(const packet of packets){
     membership(store,packet,measurementIdentityHash);
     if(packet.verification?.diagnosticPass!==false||!Array.isArray(packet.verification.issues))continue;
-    for(const question of QUESTIONS){
+    for(const question of CASE_WORK_QUESTIONS){
       if(items.length>=maxItems)break;
       const issues=packet.verification.issues.filter(i=>question.codes.includes(i.code));if(!issues.length)continue;
       if(question.id==='spurious-roof-segment:v1'&&issues.every(i=>Array.isArray(i.detail)&&i.detail.every(e=>e.type==='obstruction')))continue;

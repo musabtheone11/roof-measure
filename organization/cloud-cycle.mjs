@@ -17,6 +17,7 @@ import {reviewDesignConcepts,DESIGN_REVIEW_MODEL} from './design-review.mjs';
 import {pruneDesignImageCache} from './design-cache.mjs';
 import {buildCaseWorkPlan,runCaseWorkQueue} from './case-work-queue.mjs';
 import {buildCloudCaseWorkPackets} from './case-work-packets.mjs';
+import {recordCaseWork,exportCaseRecords,publicCaseRecord,runContext} from './case-record.mjs';
 import {readWallet,openWalletWindow} from './wallet-evidence.mjs';
 
 export const CLOUD_PROTOCOL='cloud-evaluation-v1';
@@ -61,7 +62,7 @@ function directoryZip(directory) {
 export async function runCloudCycle({stateDir,outputDir,seed,count=12,sourceRevision,apiKey=process.env.APINEX_API_KEY,paidAllowed=false,browserStatus='not-run',
   casesRunner=runCloudCases,requestRole=requestOrganizationRole,checkpoint=async()=>{},now=Date.now,
   fleetMode=false,fleetRunner=runModelFleet,catalogAuditor=auditModelCatalog,
-  designMode=false,designRunner=runDesignFleet,designReviewer=reviewDesignConcepts,allowanceQualification=false,allowanceRoster=false,allowanceWork=false,allowanceRecovery=false,caseWorkRunner=runCaseWorkQueue,casePacketBuilder=buildCloudCaseWorkPackets,casePlanBuilder=buildCaseWorkPlan,calculateAllowance=false,maxCaseWorkItems=8,monitorOnly=false,caseWorkRequestLimit=48,
+  designMode=false,designRunner=runDesignFleet,designReviewer=reviewDesignConcepts,allowanceQualification=false,allowanceRoster=false,allowanceWork=false,allowanceRecovery=false,caseWorkRunner=runCaseWorkQueue,casePacketBuilder=buildCloudCaseWorkPackets,casePlanBuilder=buildCaseWorkPlan,caseRecordBuilder=recordCaseWork,calculateAllowance=false,maxCaseWorkItems=8,monitorOnly=false,caseWorkRequestLimit=48,
   gatewayRetryLimit=0,walletReader=null,walletWait}={}) {
   if(!stateDir||!outputDir||!sourceRevision||!Number.isSafeInteger(seed))throw new Error('Explicit cloud state/output/seed/revision required');
   if(!Number.isInteger(maxCaseWorkItems)||maxCaseWorkItems<1||maxCaseWorkItems>8)throw new Error('Case-work item limit must be 1..8');
@@ -96,7 +97,7 @@ export async function runCloudCycle({stateDir,outputDir,seed,count=12,sourceRevi
     generatorSourceSha256:generated.generatorSourceSha256,engineSourceHashes:generated.engineSourceHashes,
     metricsHash:digest(generated.metrics),verificationPolicyHash:digest(generated.policy||{})};
   const evaluationHash=digest(identity),workflowId=`cloud-${evaluationHash.slice(0,32)}`;
-  let store;const reviews=[];let stateWarning=null,fleet=null,caseWork=null,wallet=null;
+  let store;const reviews=[];let stateWarning=null,fleet=null,caseWork=null,wallet=null,caseRecords=null;
   try {store=new OrgStore(stateDir,{now});}catch(error){if(paidAllowed&&apiKey)throw error;stateWarning='Prior state is unreadable; deterministic reports continue without resetting paid history';}
   try {
     store?.recover();store?.setControl('running');
@@ -139,6 +140,13 @@ export async function runCloudCycle({stateDir,outputDir,seed,count=12,sourceRevi
           try {writeFileSync(join(outputDir,'case-work-evidence',`${hash}-${label}.json`),store.readArtifact(hash));}catch { /* Original task records retain absent evidence explicitly. */ }
         }
       }
+      // One owned case record per dispatched proposal, kept in the ledger and exported for this run. A failure here is
+      // recorded, never allowed to hide the case work above.
+      try {
+        const run=runContext(process.env,{sourceRevision}),{records,skipped}=await caseRecordBuilder({store,caseWork,generated,outputDir,run,now});
+        const bytes=Buffer.from(JSON.stringify(exportCaseRecords(records,{run,now}),null,2)+'\n');writeFileSync(join(outputDir,'case-records.json'),bytes);
+        caseRecords={file:'case-records.json',sha256:digest(bytes),count:records.length,skipped:skipped.length,public:records.map(publicCaseRecord)};
+      }catch(error){caseRecords={file:null,error:String(error.code||'CASE_RECORD_FAILED').slice(0,100),count:0,public:[]};}
     } else if(fleetMode) {
       const catalogAudit=paidAllowed&&apiKey?await catalogAuditor():null;
       // The wallet window opens before the first paid dispatch. Only attempts dispatched after its stored baseline can
@@ -250,7 +258,7 @@ export async function runCloudCycle({stateDir,outputDir,seed,count=12,sourceRevi
     }
     const report={schemaVersion:1,protocol:CLOUD_PROTOCOL,sourceRevision,seed,count,evaluationHash,executionProfile,
       generatedAt:new Date(now()).toISOString(),metrics:generated.metrics,reviews,stateWarning,
-      browserStatus,pdfReview:{checked:pdfReview.checked,failed:pdfReview.failed},fleet,caseWork,
+      browserStatus,pdfReview:{checked:pdfReview.checked,failed:pdfReview.failed},fleet,caseWork,...(caseRecords?{caseRecords}:{}),
       decision:monitoringDecision(generated.metrics,reviews,pdfReview,browserStatus,fleet),
       allowance,
       budget:{requestLimit:monitorOnly?0:allowanceWork?caseWorkRequestLimit:allowanceOnly?allowanceRequestLimit:fleet?.budget?.requestLimit??2,maxUsd:monitorOnly||allowanceOnly?0:fleet?.budget?.maxUsd??AUTHORIZED_BUDGET.maxUsd,dayUsd:AUTHORIZED_BUDGET.dayUsd,weekUsd:20,monthUsd:80,

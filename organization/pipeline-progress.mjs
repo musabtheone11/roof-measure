@@ -2,6 +2,7 @@
 import {readFile} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import {setTimeout as wait} from 'node:timers/promises';
+import {assertLabWrite} from './repo-writes.mjs';
 
 export const PIPELINE_FILE='latest-pipeline.json';
 export const PIPELINE_BRANCH='roof-cloud-status';
@@ -103,6 +104,7 @@ export function reconcilePipelineProgress(previous,candidate){
 function github(env,fetchImpl){
   const token=env.GH_TOKEN||env.GITHUB_TOKEN;if(!token)fail('PIPELINE_AUTH_MISSING','GitHub observer credential is required');
   return async(path,{method='GET',body,allow404=false}={})=>{
+    assertLabWrite({method,path,body});
     const response=await fetchImpl('https://api.github.com/repos/'+env.GITHUB_REPOSITORY+path,{method,redirect:'error',signal:AbortSignal.timeout(20000),
       headers:{Authorization:`Bearer ${token}`,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});
     if(allow404&&response.status===404)return null;

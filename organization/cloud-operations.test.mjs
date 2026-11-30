@@ -224,9 +224,23 @@ test('productive work public summary distinguishes questions, tasks and unique m
  assert.equal(status.executionProfile,'allowance-work');assert.equal(status.sourceRevision,'a'.repeat(40));assert.equal(status.generatedAt,'1970-01-01T00:00:00.000Z');
  assert.deepEqual(status.summary,{uniqueModels:2,workItems:3,authorTasks:3,reviewTasks:3,dispatchedTasks:5,validatedTasks:4,independentlyReviewed:1,awaitingIndependentReview:1,failed:1,completedFixes:0});
  assert.deepEqual(status.models,[{model:'free/qwen-3.8-max',taskCount:3,validatedTaskCount:2},{model:'free/gpt-6-luna',taskCount:2,validatedTaskCount:2}]);
- assert.deepEqual(Object.keys(status).sort(),['schemaVersion','repository','workflow','executionProfile','generatedAt','sourceRevision','run','reportArtifact','summary','models','scope'].sort());
+ assert.deepEqual(Object.keys(status).sort(),['schemaVersion','repository','workflow','executionProfile','generatedAt','sourceRevision','run','reportArtifact','summary','models','cases','scope'].sort());
+ assert.deepEqual(status.cases,[]);
  for(const marker of ['PRIVATE_','DO_NOT_PUBLISH','RAW_SOURCE_CONTENT','remainingUnits','periodKey','taskId','planHash','productionReleaseApproved'])assert.equal(JSON.stringify(status).includes(marker),false,marker);
  assert.match(status.scope,/not implemented or released fixes/);
+});
+test('productive work publishes one sanitized row per case record and only seven fields for a real property',()=>{
+ const run={runId:'20',attempt:1,workflow:'roof-cloud.yml',sourceRevision:'a'.repeat(40)},cost={settledUsd:0,reservedUsd:0,unknownUsd:0,unknownRequests:0,requests:2};
+ const synthetic={caseId:'case-'+'1'.repeat(24),category:'edge-fit-drift',sourceKind:'synthetic',fixtureId:'roof-000-2',seed:7,rasterSha256:'b'.repeat(64),region:[1,2,3,4],
+   authorModel:'free/qwen-3.8-max',reviewerModel:'free/gemini-3.8-flash',promptVersion:'organization-v2-compact',renderedPromptSha256:'c'.repeat(64),reviewerVerdict:'pass',
+   disagreementFields:['decision'],run,cost,outcome:'needs-human',humanCorrections:0,summary:'PRIVATE_MODEL_TEXT'};
+ const real={caseId:'case-'+'2'.repeat(24),category:'edge-fit-drift',model:'free/qwen-3.8-max',promptVersion:'organization-v2-compact',run,cost,outcome:'rejected',address:'PRIVATE_ADDRESS',imageryDate:'PRIVATE_DATE'};
+ const status=publicWorkStatus({...workCycle(),caseRecords:{public:[synthetic,real,{caseId:'main',outcome:'accepted'}]}},{env:{...env(20),ROOF_CLOUD_GENERATION_RESULT:'success'},now:()=>0});
+ assert.equal(status.cases.length,2,'A row without a valid case id is dropped.');
+ assert.deepEqual(Object.keys(status.cases[1]).sort(),['caseId','category','model','promptVersion','run','cost','outcome'].sort());
+ assert.equal(status.cases[0].reviewerVerdict,'pass');assert.deepEqual(status.cases[0].disagreementFields,['decision']);
+ assert.equal(JSON.stringify(status).includes('PRIVATE_'),false);
+ assert.throws(()=>publicWorkStatus({...workCycle(),caseRecords:{public:[synthetic,synthetic]}},{env:{...env(20),ROOF_CLOUD_GENERATION_RESULT:'success'},now:()=>0}),/Duplicate public case/);
 });
 test('productive work summary fails closed on malformed counts, duplicate models and source conflicts',()=>{
  for(const mutate of [
