@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "repository": "musabtheone11/roof-measure",
   "workflow": "roof-cloud.yml",
-  "generatedAt": "2026-11-30T05:15:05.920Z",
-  "sourceRevision": "09401693c1e82c524faa4d4cf7dc7742a90db302",
+  "generatedAt": "2026-11-30T17:00:45.289Z",
+  "sourceRevision": "cbc65f6cfef2436dc56c2c2cba87e0a651f6c876",
   "run": {
-    "id": "46354841966",
+    "id": "46462550805",
     "attempt": 1,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46354841966",
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46462550805",
     "pipelineResult": "success",
-    "startedAt": "2026-11-30T04:41:25.000Z"
+    "startedAt": "2026-11-30T16:29:52.000Z"
   },
   "reportArtifact": {
-    "name": "roof-cloud-reports-46354841966-1",
+    "name": "roof-cloud-reports-46462550805-1",
     "available": true,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46354841966#artifacts"
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46462550805#artifacts"
   },
   "evaluation": {
     "status": "review-required",
     "attempted": 12,
-    "diagnosticPasses": 1,
+    "diagnosticPasses": 3,
     "traceFailures": 0,
     "generatedCustomerPDFs": 12,
     "pdfChecked": 12,
@@ -30,52 +30,20 @@
   },
   "models": [
     {
-      "role": "critique",
-      "model": "gemini-4-carbon",
-      "team": "independent critique",
-      "task": "Resolve segmentation disagreements into review issues: Compare independent candidate outlines against source evidence, localize divergent boundary intervals and specify the extra view or manual correction needed.",
-      "reviewerModel": "gpt-6.2-sol",
-      "status": "needs-human",
-      "decision": "needs-human",
-      "code": null,
-      "httpStatus": null,
-      "attempted": true,
-      "contributionValidated": true,
-      "reviewStatus": "complete",
-      "reviewCode": null,
-      "reportedUsd": 0.007081
-    },
-    {
       "role": "engineering",
       "model": "gemini-4-hydrogen",
       "team": "roof engineering",
       "task": "Separate selected house from accessory roofs: Check target pin, dated source, mask components and source witnesses to identify main roof versus detached garage, pool structure or neighboring house.",
       "reviewerModel": "free/claude-sonnet-4.6",
-      "status": "failed",
+      "status": "blocked",
       "decision": null,
-      "code": "STREAM_IDENTITY_CONFLICT",
+      "code": "MODEL_RECONCILIATION_REQUIRED",
       "httpStatus": null,
-      "attempted": true,
+      "attempted": false,
       "contributionValidated": false,
       "reviewStatus": "pending",
       "reviewCode": null,
-      "reportedUsd": null
-    },
-    {
-      "role": "engineering",
-      "model": "gpt-6.2-sol",
-      "team": "roof engineering",
-      "task": "Propose the smallest registration defect patch: Using a confirmed failing raster/pin fixture, produce a constrained patch plan and adversarial regression cases covering both the defect and currently correct transforms.",
-      "reviewerModel": "claude-fable-5.2",
-      "status": "needs-human",
-      "decision": "needs-human",
-      "code": null,
-      "httpStatus": null,
-      "attempted": true,
-      "contributionValidated": true,
-      "reviewStatus": "complete",
-      "reviewCode": null,
-      "reportedUsd": 0.00192
+      "reportedUsd": 0
     },
     {
       "role": "critique",
@@ -91,7 +59,7 @@
       "contributionValidated": true,
       "reviewStatus": "complete",
       "reviewCode": null,
-      "reportedUsd": 0.01144
+      "reportedUsd": 0.061432
     },
     {
       "role": "engineering",
@@ -107,7 +75,7 @@
       "contributionValidated": true,
       "reviewStatus": "complete",
       "reviewCode": null,
-      "reportedUsd": 0.003552
+      "reportedUsd": 0.00328
     },
     {
       "role": "critique",
@@ -115,22 +83,22 @@
       "team": "independent critique",
       "task": "Red-team unsupported completion claims: Find claims that turn synthetic pass, model agreement, visual similarity or API success into field accuracy, completed measurement or deployment success.",
       "reviewerModel": "claude-fable-5.2",
-      "status": "failed",
+      "status": "blocked",
       "decision": null,
-      "code": "TIMEOUT",
+      "code": "MODEL_RECONCILIATION_REQUIRED",
       "httpStatus": null,
-      "attempted": true,
+      "attempted": false,
       "contributionValidated": false,
       "reviewStatus": "pending",
       "reviewCode": null,
-      "reportedUsd": null
+      "reportedUsd": 0
     },
     {
       "role": "reporting",
       "model": "hy4-preview",
       "team": "reporting",
       "task": "Design uncertainty correction and recovery steps: For unsupported roof boundaries or failed lookups, specify visible repick, manual-trace and evidence-review steps with clear preserved/changed job state.",
-      "reviewerModel": "gemini-4-argon",
+      "reviewerModel": "deepseek-v4.1-flash",
       "status": "needs-human",
       "decision": "needs-human",
       "code": null,
@@ -139,7 +107,7 @@
       "contributionValidated": true,
       "reviewStatus": "complete",
       "reviewCode": null,
-      "reportedUsd": 0.005867
+      "reportedUsd": 0.004844
     },
     {
       "role": "reference",
@@ -147,15 +115,15 @@
       "team": "reference data",
       "task": "Audit source and revision provenance: Check page/region references, content hashes, property identity, dated imagery and file replacement against the current job revision.",
       "reviewerModel": "free/deepseek-v4.1-flash",
-      "status": "failed",
+      "status": "blocked",
       "decision": null,
-      "code": "TIMEOUT",
+      "code": "MODEL_RECONCILIATION_REQUIRED",
       "httpStatus": null,
-      "attempted": true,
+      "attempted": false,
       "contributionValidated": false,
       "reviewStatus": "pending",
       "reviewCode": null,
-      "reportedUsd": null
+      "reportedUsd": 0
     },
     {
       "role": "reporting",
@@ -165,13 +133,13 @@
       "reviewerModel": "free/gpt-6-luna",
       "status": "failed",
       "decision": null,
-      "code": "INVALID_AGENT_OUTPUT",
+      "code": "INVALID_ORGANIZATION_CONTRACT",
       "httpStatus": null,
       "attempted": true,
       "contributionValidated": false,
       "reviewStatus": "pending",
       "reviewCode": null,
-      "reportedUsd": 0.003514
+      "reportedUsd": 0.004765
     },
     {
       "role": "extraction",
@@ -179,6 +147,38 @@
       "team": "extraction",
       "task": "Propose a multipage selection and rotation correction: Map selected rendered page regions back to source pages with intrinsic rotation, user rotation, crop and scale separated; propose a narrow ingestion patch and regression fixture.",
       "reviewerModel": "free/gemini-3.1-pro",
+      "status": "blocked",
+      "decision": null,
+      "code": "MODEL_RECONCILIATION_REQUIRED",
+      "httpStatus": null,
+      "attempted": false,
+      "contributionValidated": false,
+      "reviewStatus": "pending",
+      "reviewCode": null,
+      "reportedUsd": 0
+    },
+    {
+      "role": "extraction",
+      "model": "gemini-3.8-flash",
+      "team": "extraction",
+      "task": "Triage report pages and orientation: Create a page inventory with page purpose, printed page number, intrinsic/display rotation and all geometry/dimension-bearing regions, including cluttered pages.",
+      "reviewerModel": "free/kimi-k2.8",
+      "status": "blocked",
+      "decision": null,
+      "code": "MODEL_RECONCILIATION_REQUIRED",
+      "httpStatus": null,
+      "attempted": false,
+      "contributionValidated": false,
+      "reviewStatus": "pending",
+      "reviewCode": null,
+      "reportedUsd": 0
+    },
+    {
+      "role": "engineering",
+      "model": "gemini-4-argon",
+      "team": "roof engineering",
+      "task": "Challenge occluded roof boundaries: From supplied image and candidate masks, identify shadow, tree occlusion, touching structures and unsupported connections; propose visible boundary candidates only.",
+      "reviewerModel": "free/qwen-3.8-max",
       "status": "failed",
       "decision": null,
       "code": "TIMEOUT",
@@ -190,14 +190,14 @@
       "reportedUsd": null
     },
     {
-      "role": "extraction",
-      "model": "gemini-3.8-flash",
-      "team": "extraction",
-      "task": "Triage report pages and orientation: Create a page inventory with page purpose, printed page number, intrinsic/display rotation and all geometry/dimension-bearing regions, including cluttered pages.",
-      "reviewerModel": "free/kimi-k2.8",
+      "role": "engineering",
+      "model": "deepseek-v4-pro",
+      "team": "roof engineering",
+      "task": "Derive a closed-form measurement oracle: Derive plan and sloped facet area, slope factors, shared-edge lengths and opening deductions from declared analytic roof geometry.",
+      "reviewerModel": "free/glm-5.3",
       "status": "failed",
       "decision": null,
-      "code": "STREAM_INCOMPLETE",
+      "code": "STREAM_IDENTITY_CONFLICT",
       "httpStatus": null,
       "attempted": true,
       "contributionValidated": false,
@@ -206,26 +206,10 @@
       "reportedUsd": null
     },
     {
-      "role": "engineering",
-      "model": "gemini-4-argon",
-      "team": "roof engineering",
-      "task": "Challenge occluded roof boundaries: From supplied image and candidate masks, identify shadow, tree occlusion, touching structures and unsupported connections; propose visible boundary candidates only.",
-      "reviewerModel": "deepseek-v4-pro",
-      "status": "needs-human",
-      "decision": "needs-human",
-      "code": null,
-      "httpStatus": null,
-      "attempted": true,
-      "contributionValidated": true,
-      "reviewStatus": "complete",
-      "reviewCode": null,
-      "reportedUsd": 0.008352
-    },
-    {
-      "role": "engineering",
-      "model": "deepseek-v4-pro",
-      "team": "roof engineering",
-      "task": "Derive a closed-form measurement oracle: Derive plan and sloped facet area, slope factors, shared-edge lengths and opening deductions from declared analytic roof geometry.",
+      "role": "verification",
+      "model": "deepseek-v4.1-flash",
+      "team": "real-case testing",
+      "task": "Generate geometry metamorphic tests: Create translated, rotated, reflected and rescaled roof families with explicit invariants for area, edge classification and facet adjacency.",
       "reviewerModel": "gpt-6-luna",
       "status": "needs-human",
       "decision": "needs-human",
@@ -235,39 +219,23 @@
       "contributionValidated": true,
       "reviewStatus": "complete",
       "reviewCode": null,
-      "reportedUsd": 0.00122
-    },
-    {
-      "role": "verification",
-      "model": "deepseek-v4.1-flash",
-      "team": "real-case testing",
-      "task": "Generate geometry metamorphic tests: Create translated, rotated, reflected and rescaled roof families with explicit invariants for area, edge classification and facet adjacency.",
-      "reviewerModel": "gpt-6.1-terra",
-      "status": "needs-human",
-      "decision": "needs-human",
-      "code": null,
-      "httpStatus": null,
-      "attempted": true,
-      "contributionValidated": true,
-      "reviewStatus": "complete",
-      "reviewCode": null,
-      "reportedUsd": 0.000736
+      "reportedUsd": 0.000841
     },
     {
       "role": "operations",
       "model": "drex-v2.0",
       "team": "operations",
       "task": "Route invalid polygon jobs using typed decisions: Classify precomputed polygon diagnostics into reject input, request correction or eligible for deterministic measurement.",
-      "reviewerModel": "glm-5.3",
-      "status": "needs-human",
+      "reviewerModel": "gpt-6.1-terra",
+      "status": "complete",
       "decision": "pass",
-      "code": "PEER_REVIEW_REVISION_REQUIRED",
+      "code": null,
       "httpStatus": null,
       "attempted": true,
       "contributionValidated": true,
       "reviewStatus": "complete",
       "reviewCode": null,
-      "reportedUsd": 0.000512
+      "reportedUsd": 0.000471
     },
     {
       "role": "extraction",
@@ -275,22 +243,22 @@
       "team": "extraction",
       "task": "Normalize pitch and dimension labels: Parse supplied OCR candidates into typed pitch, length, area and dimensionless values, retaining original text and explicit ambiguity.",
       "reviewerModel": "free/gpt-6-luna",
-      "status": "failed",
+      "status": "blocked",
       "decision": null,
-      "code": "TIMEOUT",
+      "code": "MODEL_RECONCILIATION_REQUIRED",
       "httpStatus": null,
-      "attempted": true,
+      "attempted": false,
       "contributionValidated": false,
       "reviewStatus": "pending",
       "reviewCode": null,
-      "reportedUsd": null
+      "reportedUsd": 0
     },
     {
       "role": "reporting",
       "model": "gpt-6-luna",
       "team": "reporting",
       "task": "Reconcile report detail with summary quantities: Review a report manifest and schedules for area, squares, waste, pitch breakdown and edge totals, with explicit unknown quantities excluded from complete totals.",
-      "reviewerModel": "free/gemini-3.1-pro",
+      "reviewerModel": "free/qwen-3.8-max",
       "status": "needs-human",
       "decision": "needs-human",
       "code": null,
@@ -299,7 +267,7 @@
       "contributionValidated": true,
       "reviewStatus": "complete",
       "reviewCode": null,
-      "reportedUsd": 0.00056
+      "reportedUsd": 0.00053
     },
     {
       "role": "verification",
@@ -315,14 +283,14 @@
       "contributionValidated": true,
       "reviewStatus": "complete",
       "reviewCode": null,
-      "reportedUsd": 0.001017
+      "reportedUsd": 0.000876
     },
     {
       "role": "reporting",
       "model": "jev-1.13",
       "team": "reporting",
       "task": "Route incomplete report manifests using typed decisions: Classify precomputed manifest coverage and reconciliation facts into complete, review required or failed.",
-      "reviewerModel": "gemini-4-carbon",
+      "reviewerModel": "gpt-6.2-sol",
       "status": "complete",
       "decision": "pass",
       "code": null,
@@ -331,7 +299,7 @@
       "contributionValidated": true,
       "reviewStatus": "complete",
       "reviewCode": null,
-      "reportedUsd": 0.000575
+      "reportedUsd": 0.000531
     },
     {
       "role": "operations",
@@ -339,31 +307,31 @@
       "team": "operations",
       "task": "Classify provider failures and bounded retries: Classify supplied HTTP errors, Retry-After headers, network interruptions and ambiguous dispatch outcomes into stop, retry, pause or human review.",
       "reviewerModel": "free/glm-5.3-flashx",
-      "status": "failed",
+      "status": "blocked",
       "decision": null,
-      "code": "STREAM_IDENTITY_CONFLICT",
+      "code": "MODEL_RECONCILIATION_REQUIRED",
       "httpStatus": null,
-      "attempted": true,
+      "attempted": false,
       "contributionValidated": false,
       "reviewStatus": "pending",
       "reviewCode": null,
-      "reportedUsd": null
+      "reportedUsd": 0
     },
     {
       "role": "reference",
       "model": "glm-5.3",
       "team": "reference data",
       "task": "Audit the cross-stage quantity contract: Trace each required quantity from extraction through geometry and serialization into the report manifest, detecting missing units, provenance, status or dependencies.",
-      "reviewerModel": "gemini-4-carbon",
-      "status": "needs-human",
-      "decision": "needs-human",
-      "code": null,
+      "reviewerModel": "free/deepseek-v4-pro-0813",
+      "status": "failed",
+      "decision": null,
+      "code": "INVALID_AGENT_OUTPUT",
       "httpStatus": null,
       "attempted": true,
-      "contributionValidated": true,
-      "reviewStatus": "complete",
+      "contributionValidated": false,
+      "reviewStatus": "pending",
       "reviewCode": null,
-      "reportedUsd": 0.002377
+      "reportedUsd": 0.001917
     },
     {
       "role": "reference",
@@ -421,8 +389,8 @@
       "reviewerModel": "free/deepseek-v4.1-flash",
       "status": "failed",
       "decision": null,
-      "code": "STREAM_INVALID_CHOICE",
-      "httpStatus": null,
+      "code": "UPSTREAM_HTTP",
+      "httpStatus": 502,
       "attempted": true,
       "contributionValidated": false,
       "reviewStatus": "pending",
@@ -453,8 +421,8 @@
       "reviewerModel": "free/kimi-k2.8",
       "status": "failed",
       "decision": null,
-      "code": "STREAM_INVALID_CHOICE",
-      "httpStatus": null,
+      "code": "UPSTREAM_HTTP",
+      "httpStatus": 502,
       "attempted": true,
       "contributionValidated": false,
       "reviewStatus": "pending",
@@ -469,13 +437,13 @@
       "reviewerModel": "free/gpt-6-luna",
       "status": "failed",
       "decision": null,
-      "code": "STREAM_INVALID_CHOICE",
-      "httpStatus": null,
-      "attempted": true,
+      "code": "UPSTREAM_HTTP",
+      "httpStatus": 502,
+      "attempted": false,
       "contributionValidated": false,
       "reviewStatus": "pending",
       "reviewCode": null,
-      "reportedUsd": null
+      "reportedUsd": 0
     },
     {
       "role": "reporting",
@@ -485,13 +453,13 @@
       "reviewerModel": "free/gpt-6-luna",
       "status": "failed",
       "decision": null,
-      "code": "STREAM_INVALID_CHOICE",
-      "httpStatus": null,
-      "attempted": true,
+      "code": "UPSTREAM_HTTP",
+      "httpStatus": 502,
+      "attempted": false,
       "contributionValidated": false,
       "reviewStatus": "pending",
       "reviewCode": null,
-      "reportedUsd": null
+      "reportedUsd": 0
     },
     {
       "role": "extraction",
@@ -501,13 +469,13 @@
       "reviewerModel": "free/claude-sonnet-4.6",
       "status": "failed",
       "decision": null,
-      "code": "STREAM_INVALID_CHOICE",
-      "httpStatus": null,
-      "attempted": true,
+      "code": "UPSTREAM_HTTP",
+      "httpStatus": 502,
+      "attempted": false,
       "contributionValidated": false,
       "reviewStatus": "pending",
       "reviewCode": null,
-      "reportedUsd": null
+      "reportedUsd": 0
     },
     {
       "role": "reporting",
@@ -562,16 +530,16 @@
       "model": "free/qwen-3.8-max",
       "team": "roof engineering",
       "task": "Propose calibrated visible roof outline candidates: From declared overhead source pixels, return only visible outline/facet candidate coordinates with source locators and uncertain intervals; physical quantities are delegated to deterministic code.",
-      "reviewerModel": "free/claude-opus-4.6",
-      "status": "failed",
-      "decision": null,
-      "code": "STREAM_INVALID_CHOICE",
+      "reviewerModel": "claude-fable-5.2",
+      "status": "needs-human",
+      "decision": "needs-human",
+      "code": null,
       "httpStatus": null,
       "attempted": true,
-      "contributionValidated": false,
-      "reviewStatus": "pending",
+      "contributionValidated": true,
+      "reviewStatus": "complete",
       "reviewCode": null,
-      "reportedUsd": null
+      "reportedUsd": 0
     },
     {
       "role": "reporting",
@@ -626,10 +594,10 @@
       "model": "free/drex-v2.0",
       "team": "operations",
       "task": "Classify unsupported target selections: Classify precomputed pin-to-box/mask evidence into retry same source, repick, alternate source or manual review; do not infer boundaries.",
-      "reviewerModel": "gemini-4-carbon",
-      "status": "complete",
+      "reviewerModel": "claude-fable-5.2",
+      "status": "needs-human",
       "decision": "pass",
-      "code": null,
+      "code": "PEER_REVIEW_REVISION_REQUIRED",
       "httpStatus": null,
       "attempted": true,
       "contributionValidated": true,
@@ -706,16 +674,16 @@
       "model": "free/gemini-3.1-pro",
       "team": "reference data",
       "task": "Validate extracted multipage dimensions: Cross-check each extracted value and connecting line against its source page/region and identify contradictory or missing dimensions across pages.",
-      "reviewerModel": "gpt-6.2-sol",
-      "status": "needs-human",
-      "decision": "needs-human",
-      "code": null,
+      "reviewerModel": "free/claude-opus-4.6",
+      "status": "failed",
+      "decision": null,
+      "code": "STREAM_INVALID_CHOICE",
       "httpStatus": null,
       "attempted": true,
-      "contributionValidated": true,
-      "reviewStatus": "complete",
+      "contributionValidated": false,
+      "reviewStatus": "pending",
       "reviewCode": null,
-      "reportedUsd": 0
+      "reportedUsd": null
     },
     {
       "role": "verification",
@@ -734,6 +702,38 @@
       "reportedUsd": null
     },
     {
+      "role": "critique",
+      "model": "gemini-4-carbon",
+      "team": "independent critique",
+      "task": "Resolve segmentation disagreements into review issues: Compare independent candidate outlines against source evidence, localize divergent boundary intervals and specify the extra view or manual correction needed.",
+      "reviewerModel": "claude-fable-5.2",
+      "status": "needs-human",
+      "decision": "needs-human",
+      "code": null,
+      "httpStatus": null,
+      "attempted": true,
+      "contributionValidated": true,
+      "reviewStatus": "complete",
+      "reviewCode": null,
+      "reportedUsd": 0.014714
+    },
+    {
+      "role": "engineering",
+      "model": "gpt-6.2-sol",
+      "team": "roof engineering",
+      "task": "Propose the smallest registration defect patch: Using a confirmed failing raster/pin fixture, produce a constrained patch plan and adversarial regression cases covering both the defect and currently correct transforms.",
+      "reviewerModel": "claude-fable-5.2",
+      "status": "needs-human",
+      "decision": "needs-human",
+      "code": null,
+      "httpStatus": null,
+      "attempted": true,
+      "contributionValidated": true,
+      "reviewStatus": "complete",
+      "reviewCode": null,
+      "reportedUsd": 0.001663
+    },
+    {
       "role": "ceo",
       "model": "claude-opus-5.5",
       "team": "executive review",
@@ -747,7 +747,7 @@
       "contributionValidated": false,
       "reviewStatus": "pending",
       "reviewCode": null,
-      "reportedUsd": 0.022683
+      "reportedUsd": 0.028823
     },
     {
       "role": "reporting",
@@ -849,14 +849,14 @@
   "scope": "Generated synthetic monitoring only; no field accuracy certification or production code promotion",
   "fleet": {
     "mode": "all-models",
-    "catalogCheckedAt": "2026-11-30T05:07:30.538Z",
+    "catalogCheckedAt": "2026-11-30T16:48:11.492Z",
     "catalogHash": "b8d94621382f0d9cac59a0b0bacd2ff5e2989aecf8288e8e232c67b2868f2b58",
     "rosterCount": 51,
     "assignedCount": 51,
-    "attemptedCount": 51,
-    "validCount": 21,
-    "blockedCount": 0,
-    "reviewedCount": 21,
+    "attemptedCount": 41,
+    "validCount": 18,
+    "blockedCount": 7,
+    "reviewedCount": 18,
     "textModelCount": 45,
     "designModelCount": 6,
     "unavailableModels": [
@@ -881,6 +881,6 @@
     "conceptOnly": true,
     "measurementUse": false,
     "productionApproved": false,
-    "artifactURL": "https://github.com/musabtheone11/roof-measure/actions/runs/46354841966#artifacts"
+    "artifactURL": "https://github.com/musabtheone11/roof-measure/actions/runs/46462550805#artifacts"
   }
 }
