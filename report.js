@@ -333,10 +333,10 @@ async function downloadReport() { return reportAction('download'); }
 // pages with a photo), then every roof diagram is drawn on top as true vector lines (svg2pdf), so edges stay sharp
 // at any zoom and when printed.
 function svgForPDF(svg) {
-  const c = svg.cloneNode(true);
-  c.setAttribute('font-family', 'helvetica');
+  const c = svg.cloneNode(true), fam = svg.getAttribute('data-pdf-font') || 'helvetica';   // a built-in PDF font (the estimate sketch asks for times)
+  c.setAttribute('font-family', fam);
   c.querySelectorAll('text').forEach((t) => {
-    t.setAttribute('font-family', 'helvetica');
+    t.setAttribute('font-family', fam);
     if (t.getAttribute('dominant-baseline') === 'middle') {     // svg2pdf ignores dominant-baseline: shift to the baseline by hand
       t.removeAttribute('dominant-baseline');
       t.setAttribute('y', (parseFloat(t.getAttribute('y')) + 0.35 * parseFloat(t.getAttribute('font-size') || 10)).toFixed(2));
