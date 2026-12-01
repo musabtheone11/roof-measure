@@ -71,7 +71,11 @@ try {
   if (pages < 2) fail('estimate has ' + pages + ' page(s)');
   if (pageCount(f0) !== pages) fail('the build without the layer has a different page count');
   for (let pg = 1; pg <= pages; pg++) if (pageText(f, pg).trim().split(/\s+/).length < 5) fail('page ' + pg + ' has no searchable text');
-  if (!/DIVERSITY CONTRACTING/.test(all)) fail('header business name missing');
+  // the company's estimate layout (Dec 2026): company block on every page, House Roof area with its DWELLING lines,
+  // the two summaries and the recap by room
+  if (!/Diversity Contracting LLC/.test(all) || !/6620 Southpoint Dr\. S\., Suite 600/.test(all) || !/jacksonville@diversity-roofing\.com/.test(all)) fail('header company block missing');
+  for (let pg = 1; pg <= pages; pg++) if (!/Diversity Contracting LLC/.test(pageText(f, pg))) fail('page ' + pg + ' has no company block');
+  for (const want of [/House Roof/, /DWELLING/, /Totals:\s+House Roof/, /Summary for Dwelling/, /Recap by Room/, /Carrier:/, /Net Claim if Depreciation is Recovered/]) if (!want.test(all)) fail('layout piece missing: ' + want);
   if (!/Estimator:\s+Diversity Contracting/.test(all)) fail('estimator line does not read Diversity Contracting');
   if (/Diversity Roofing/i.test(all)) fail('old business name still printed');
   if (!/Drip edge/i.test(all) || !/\d+\.\d{2}\s+(SQ|LF|SF)/.test(all)) fail('line items with quantities are not searchable');
@@ -124,13 +128,14 @@ try {
   //    measured quantities, prints RCV and net claim, and carries no draft band or "excluded" block
   const ctx3 = await browser.newContext({ viewport: { width: 1400, height: 1000 } }); await ctx3.addInitScript(installOfflineMap);
   const full = async (mut) => { const o = await openJob(ctx3); if (mut) await o.p.evaluate(() => { state.facets[0].status = 'unresolved'; recompute(); });
-    const r = await o.p.evaluate(() => { xm.deductible = '1000'; const { html, E } = xmBuildHTML(); return { html, status: reviewReportStatus().status, items: E.items.map((i) => [i.key, i.qty]), rcv: E.rcv, net: E.net, money: [money(E.rcv), money(E.net)] }; });
+    const r = await o.p.evaluate(() => { xm.deductible = '1000'; const { html, E } = xmBuildHTML(); return { html, status: reviewReportStatus().status, items: E.items.map((i) => [i.key, i.qty]), rcv: E.rcv, net: E.net, money: [money(E.dw.rcv), money(E.dw.net), money(E.rcv)] }; });
     if (o.errors.length) fail('page errors: ' + o.errors.join(' | ')); await o.p.close(); return r; };
   const clean = await full(false), review = await full(true);
   if (review.status !== 'REVIEW REQUIRED') fail('fixture did not put the roof report in REVIEW REQUIRED: ' + review.status);
   for (const k of ['tear_lam', 'lam', 'felt30', 'rr_drip', 'ridgecap']) if (!review.items.some(([key, q]) => key === k && q > 0)) fail(`estimate for a roof under review leaves out ${k}`);
   if (JSON.stringify(review.items) !== JSON.stringify(clean.items) || review.rcv !== clean.rcv) fail('the report review status changed the estimate quantities or total');
-  if (!review.html.includes(`Replacement Cost Value</td><td class="v">$${review.money[0]}`) || !review.html.includes(`Net Claim</td><td class="v">$${review.money[1]}`)) fail('RCV or net claim not printed while the report needs review');
+  // the dwelling summary carries its RCV and net claim (deductible off); the recap's total is the whole estimate
+  if (!review.html.includes(`Replacement Cost Value</td><td class="v">$${review.money[0]}`) || !review.html.includes(`Net Claim</td><td class="v">$${review.money[1]}`) || !review.html.includes(`<td>Total</td><td>${review.money[2]}</td>`)) fail('RCV, net claim or total not printed while the report needs review');
   if (/WITHHELD|DRAFT|Quantities excluded/i.test(review.html)) fail('estimate still carries a withheld / draft marking');
   if (!/Quantities from the Roof Measure roof report: /.test(review.html)) fail('summary page does not name the roof report it was built from');
   await ctx3.close();

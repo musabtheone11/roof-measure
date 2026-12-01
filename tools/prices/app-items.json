@@ -796,5 +796,17 @@
   "category": "GENERAL DEMOLITION",
   "inEstimate": false,
   "added": "frequent in insurer roof estimates (price agent, 2026-11)"
+ },
+ {
+  "key": "mb_rem",
+  "description": "Remove Modified bitumen roof",
+  "unit": "SQ",
+  "category": "GENERAL DEMOLITION"
+ },
+ {
+  "key": "mb",
+  "description": "Modified bitumen roof",
+  "unit": "SQ",
+  "category": "ROOFING"
  }
 ]

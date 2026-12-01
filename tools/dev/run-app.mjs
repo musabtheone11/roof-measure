@@ -92,7 +92,10 @@ try {
     const b64 = await step('build PDF directly', () => page.evaluate(async () => { const { doc } = await rpBuild({ materials: false, axon: true }); return doc.output('datauristring').split(',')[1]; }));
     fs.writeFileSync(path.join(out, 'report.pdf'), Buffer.from(b64, 'base64'));
     // with --estimate: the app's own estimate PDF (the same htmlToPDF the Download estimate button uses)
-    if (process.argv.includes('--estimate')) { const e64 = await step('build estimate PDF directly', () => page.evaluate(async () => { await xmEnsureRoof(); const pdf = await htmlToPDF(xmBuildHTML().html, 'Estimate'); const blob = pdf.blob || (pdf.output ? pdf.output('blob') : pdf); const b = new Uint8Array(await blob.arrayBuffer()); let s2 = ''; for (let i = 0; i < b.length; i += 32768) s2 += String.fromCharCode(...b.subarray(i, i + 32768)); return btoa(s2); }));
+    if (process.argv.includes('--estimate')) {
+      const xmSet0 = arg('xm', null);
+      if (xmSet0 != null) await page.evaluate((kv) => { for (const part of kv.split(',')) { const i = part.indexOf('='); if (i < 1) continue; const k = part.slice(0, i).trim(), v = part.slice(i + 1).trim(); if (!(k in XM_DEFAULTS)) throw new Error('unknown estimate setting ' + k); const d = XM_DEFAULTS[k]; xm[k] = typeof d === 'boolean' ? v === 'true' : typeof d === 'number' ? +v : v; } }, xmSet0);
+      const e64 = await step('build estimate PDF directly', () => page.evaluate(async () => { await xmEnsureRoof(); const pdf = await htmlToPDF(xmBuildHTML().html, 'Estimate'); const blob = pdf.blob || (pdf.output ? pdf.output('blob') : pdf); const b = new Uint8Array(await blob.arrayBuffer()); let s2 = ''; for (let i = 0; i < b.length; i += 32768) s2 += String.fromCharCode(...b.subarray(i, i + 32768)); return btoa(s2); }));
       fs.writeFileSync(path.join(out, 'estimate.pdf'), Buffer.from(e64, 'base64')); }
     fs.writeFileSync(path.join(out, 'console.log'), log.join('\n')); await browser.close(); srv.close(); process.exit(0);
   }

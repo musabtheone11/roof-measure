@@ -61,17 +61,19 @@ const XM_NOTES = {
 
 // ------------------------------------------------------------------ settings (saved in this browser)
 const XM_DEFAULTS = {
-  insured: '', phone: '', email: '', claim: '', policy: '', lossType: 'Wind Damage', dateOfLoss: '', dateInspected: '',
+  insured: '', phone: '', email: '', claim: '', policy: '', carrier: '', lossType: 'Wind Damage', dateOfLoss: '', dateInspected: '',
   deductible: '', priceList: XM_PRICE_LIST, taxRate: '', estName: '',
   shingle: 'lam', waste: '', underlay: 'felt30', deck: 'tape', drip: 'rr', valley: 'rr', iws: true, renail: true, sealant: true,
   starter: true, ridgeVent: false, mastic: true, steep: true, high: true, notes: true, op: false, removal: 'tear',
   pipeLead: 3, pipe: 0, exhaust4: 0, exhaust8: 0, turtle: 0, offridge4: 0, offridge6: 0, rain: 0, satellite: 0, chimney: 'none',
-  gutterLF: 0, haul: 1, dumpster: 0, permit: true, permitAmt: 350, bold: true, appendToReport: false, prices: {},
+  gutterLF: 0, haul: 1, dumpster: 0, permit: true, permitAmt: 350, bold: false, flat: true, appendToReport: false, prices: {},
 };
 const xm = Object.assign({}, XM_DEFAULTS, JSON.parse(localStorage.getItem('rm.xm') || '{}'));
 // FLJA8X_SEP26 was the fixed default before the price agent; a browser that saved it without picking it moves to the newest list
 if (xm.priceList === 'FLJA8X_SEP26' && !xm.priceListPicked) xm.priceList = XM_PRICE_LIST;
-const xmSave = () => { const s = Object.assign({}, xm); for (const k of ['insured', 'phone', 'email', 'claim', 'policy', 'dateOfLoss', 'dateInspected', 'deductible', 'estName']) delete s[k]; localStorage.setItem('rm.xm', JSON.stringify(s)); };
+// bold supplement lines were the old default; the company's estimates (Dec 2026) print every line plain with an italic reason
+if (xm.bold && !xm.boldPicked) xm.bold = false;
+const xmSave = () => { const s = Object.assign({}, xm); for (const k of ['insured', 'phone', 'email', 'claim', 'policy', 'carrier', 'dateOfLoss', 'dateInspected', 'deductible', 'estName']) delete s[k]; localStorage.setItem('rm.xm', JSON.stringify(s)); };
 // price of item k on the chosen list; `from` names the other list a price was taken from (null when on the chosen list or typed in)
 const xmPrice = (k) => {
   const d = XM_DEFAULT_PRICES[k], o = xm.prices[k], lp = xmListPrice(k, xm.priceList), own = o && o.price != null;
@@ -109,7 +111,7 @@ function xmScope() {
   const twoStorySQ = t.twoStory / 100, twoLayerSQ = t.twoLayer / 100;
   const pen = (+xm.pipeLead || 0) + (+xm.pipe || 0) + (+xm.exhaust4 || 0) + (+xm.exhaust8 || 0) + (+xm.turtle || 0) + (+xm.offridge4 || 0) + (+xm.offridge6 || 0);
   const lines = [];
-  const add = (key, qty, extra = {}) => { if (qty > 0.004) lines.push(Object.assign({ key, qty: r2(qty) }, extra)); };
+  const add = (key, qty, extra = {}) => { if (qty > 0.004) lines.push(Object.assign({ key, qty: r2(qty), area: 'house', section: 'dwelling' }, extra)); };
 
   add(xm.removal === 'tear' ? 'tear_lam' : xm.shingle === 'tab3' ? 'rem_3tab' : 'rem_lam', SQ);
   add('rem_layer', twoLayerSQ);
@@ -121,7 +123,7 @@ function xmScope() {
   add(xm.underlay === 'synth' ? 'synth' : 'felt30', SQ);
   // the re-nail code note only applies to houses permitted before March 1, 2002 (FBC-EB 706.7 exception)
   const built = typeof permit !== 'undefined' && permit.data && permit.data.yearBuilt;
-  if (xm.renail) add('renail', area, { note: built && +built >= 2002 ? null : 'renail' });
+  if (xm.renail) add('renail', area, { note: built && +built >= 2002 ? null : 'renail', section: 'ol' });
   if (xm.deck === 'tape') add('tape', area, { note: 'tape' }); else if (xm.deck === 'membrane') add('membrane', area, { note: 'membrane' });
   add(xm.drip === 'rr' ? 'rr_drip' : 'drip', per, { note: 'drip' });
   if (xm.starter && xm.shingle !== 'tab3') add('starter', per, { note: 'starter' });    // 3-tab starter rows are inside the shingle waste
@@ -142,8 +144,15 @@ function xmScope() {
   add('gutter', +xm.gutterLF || 0);
   add('haul', +xm.haul || 0, { note: 'haul' }); add('dumpster', +xm.dumpster || 0);
   if (xm.permit) add('permit', 1, { note: 'permit', price: +xm.permitAmt || 0 });
+  // the low-slope (flat) section is its own area, as on the company's estimates: modified bitumen off and on, and the
+  // same code re-nailing once its covering is removed
+  const flatSF = t.flat || 0;
+  if (xm.flat && flatSF > 1) {
+    add('mb_rem', flatSF / 100, { area: 'flat' }); add('mb', flatSF / 100, { area: 'flat' });
+    if (xm.renail) add('renail', flatSF, { area: 'flat', section: 'ol', note: built && +built >= 2002 ? null : 'renail' });
+  }
 
-  const meas = { area: t.sloped, SQ: t.sloped / 100, per, ridges, hips, valleys, eaves, rakes, step: L('step'), wall: L('wall'), waste, installSQ, flat: t.flat };
+  const meas = { area: t.sloped, SQ: t.sloped / 100, house: area, houseSQ: SQ, per, ridges, hips, valleys, eaves, rakes, step: L('step'), wall: L('wall'), waste, installSQ, flat: t.flat || 0 };
   return { lines, meas, t };
 }
 
@@ -158,18 +167,29 @@ function xmPriced() {
     const price = l.price != null ? l.price : p.price;
     const ext = r2(l.qty * price);
     const tax = r2(l.qty * p.mat * rate);
-    return { n: ++n, key: l.key, desc: p.desc, unit: p.unit, qty: l.qty, price, ext, tax, rcv: r2(ext + tax), deprec: 0, cat: p.cat, note: [xm.notes && l.note ? XM_NOTES[l.note] : '', l.price == null && p.from ? `Unit price from price list ${p.from}; ${xm.priceList || XM_PRICE_LIST} has no price for this item on file.` : ''].filter(Boolean).join(' ') };
+    return { n: 0, key: l.key, area: l.area, section: l.section, desc: p.desc, unit: p.unit, qty: l.qty, price, ext, tax, op: 0, rcv: r2(ext + tax), deprec: 0, cat: p.cat, note: [xm.notes && l.note ? XM_NOTES[l.note] : '', l.price == null && p.from ? `Unit price from price list ${p.from}; ${xm.priceList || XM_PRICE_LIST} has no price for this item on file.` : ''].filter(Boolean).join(' ') };
   });
+  // printed order: house roof (dwelling, then ordinance and law), then the flat roof; numbered in that order
+  const rank = (i) => (i.area === 'flat' ? 2 : 0) + (i.section === 'ol' ? 1 : 0);
+  items.sort((a, b) => rank(a) - rank(b)); items.forEach((i, k) => { i.n = k + 1; });
   const lit = r2(items.reduce((s, i) => s + i.ext, 0));
   const tax = r2(items.reduce((s, i) => s + i.tax, 0));
-  const overhead = xm.op ? r2((lit + tax) * 0.10) : 0, profit = xm.op ? r2((lit + tax) * 0.10) : 0;
-  if (xm.op) { // O&P column: each line's share
+  if (xm.op) { // O&P column: each line's share (10% overhead + 10% profit on the line and its tax)
     for (const i of items) { i.op = r2((i.ext + i.tax) * 0.20); i.rcv = r2(i.ext + i.tax + i.op); }
   }
+  const opSplit = (its) => { const t2 = r2(its.reduce((s2, i) => s2 + (i.op || 0), 0)); const oh = r2(t2 / 2); return [oh, r2(t2 - oh)]; };
+  const [overhead, profit] = opSplit(items);
   const rcv = r2(lit + tax + overhead + profit);
   const deprec = 0, acv = rcv;
   const deductible = +String(xm.deductible || '').replace(/[^\d.]/g, '') || 0;
-  return { items, lit, tax, rate, overhead, profit, rcv, deprec, acv, deductible, net: r2(acv - deductible), meas, t };
+  // Summary for Dwelling and Summary for Ordinance and Law, as the company's estimates print them (the deductible
+  // comes off the dwelling claim)
+  const part = (sec) => { const its = items.filter((i) => i.section === sec); const l = r2(its.reduce((s, i) => s + i.ext, 0)), tx = r2(its.reduce((s, i) => s + i.tax, 0));
+    const [oh, pr] = opSplit(its), rc = r2(l + tx + oh + pr), dp = r2(its.reduce((s, i) => s + i.deprec, 0));
+    return { count: its.length, lit: l, tax: tx, sub: r2(l + tx), overhead: oh, profit: pr, rcv: rc, deprec: dp, acv: r2(rc - dp) }; };
+  const dw = part('dwelling'), ol = part('ol');
+  dw.deductible = deductible; dw.net = r2(dw.acv - deductible); dw.netRecovered = r2(dw.net + dw.deprec); ol.net = ol.acv;
+  return { items, lit, tax, rate, overhead, profit, rcv, deprec, acv, deductible, net: r2(acv - deductible), meas, t, dw, ol };
 }
 
 // ------------------------------------------------------------------ formatting
@@ -243,40 +263,60 @@ const XM_CSS = `
 .xm .src { margin: .3in auto 0; width: 6.9in; font-size: 9pt; }
 .xm .recap { width: 100%; } .xm .recap td, .xm .recap th { padding: 3px 4px; text-align: right; } .xm .recap td:first-child, .xm .recap th:first-child { text-align: left; }
 .xm .recap th { border-bottom: 1px solid #000; } .xm .recap tr.t td { font-weight: bold; border-top: 3px double #000; }
+/* the company's estimate layout (Dec 2026): logo and company block on every page, cover fields in two columns,
+   one area per roof section with its measurements line, DWELLING / ORDINANCE AND LAW groups, italic reasons */
+.xm .hd2 { display: flex; align-items: center; gap: 12px; margin-bottom: .28in; font-size: 9.5pt; line-height: 1.25; }
+.xm .hd2 img { height: .62in; width: auto; display: block; }
+.xm .hd2 .mark { width: 1.05in; height: .62in; background: #1d2b3a; color: #fff; font: bold 8pt Arial, sans-serif; display: flex; align-items: center; justify-content: center; text-align: center; }
+.xm .hd2 b { font-size: 11pt; }
+.xm .cov { width: 100%; font-size: 10.5pt; } .xm .cov td { padding: 1px 4px; vertical-align: top; }
+.xm .cov td.l { font-weight: bold; white-space: nowrap; width: 1.0in; } .xm .cov td.l2 { font-weight: bold; white-space: nowrap; width: 1.3in; }
+.xm .cov tr.gap td { height: 9px; }
+.xm .plist { margin: 12px 0 10px; font-size: 10pt; } .xm .plist b { display: inline-block; width: 1.0in; padding-left: 4px; }
+.xm .intro { font-size: 10pt; margin: 0 0 8px; text-align: justify; }
+.xm .sect { text-align: center; font-weight: bold; font-size: 11pt; margin: 2px 0 4px; }
+.xm .area { font-weight: bold; font-size: 11pt; margin: 8px 0 1px; }
+.xm .astat { font-size: 9pt; margin: 0 0 3px; display: flex; gap: 18px; flex-wrap: wrap; }
+.xm .li8 th:nth-child(1) { width: 36%; } .xm .li8 th:nth-child(2) { width: 11.5%; } .xm .li8 th:nth-child(3) { width: 8.5%; } .xm .li8 th:nth-child(4) { width: 7%; }
+.xm .li8 th:nth-child(5) { width: 8.5%; } .xm .li8 th:nth-child(6) { width: 10%; } .xm .li8 th:nth-child(7) { width: 9%; } .xm .li8 th:nth-child(8) { width: 9.5%; }
+.xm .li8 th { white-space: normal; vertical-align: bottom; }
+.xm .li td.grp { font-weight: bold; text-decoration: underline; padding-top: 4px; }
+.xm .li td.xnote2 { white-space: normal; text-align: left; padding: 0 0 5px 20px; font-style: italic; font-size: 9pt; color: #333; }
+.xm .li tr.at td { font-weight: bold; border-top: 1px solid #000; padding-top: 3px; padding-bottom: 8px; }
+.xm .sum2 { width: 6.9in; margin: 0 auto 14px; } .xm .sum2 td { padding: 1.5px 4px; } .xm .sum2 td.v { text-align: right; width: 1.6in; }
+.xm .sum2 tr.b td { font-weight: bold; }
+.xm .cosig { margin: .25in 0 0 .1in; font-size: 10pt; line-height: 1.35; }
 .xm .sketch { flex: 1; min-height: 0; display: flex; align-items: flex-start; justify-content: center; }
 .xm .sketch svg { flex: none; display: block; }
 .xm .sketch svg:not([width]) { width: 100%; height: 100%; }
 `;
 
 // ------------------------------------------------------------------ pages
+// the company block printed at the top of every page (the company's own estimates, Dec 2026)
+function xmCo() {
+  const nm = (company.name || '').trim(); const name = nm === 'Diversity Contracting' ? 'Diversity Contracting LLC' : nm;
+  const ad = (company.address || '').split(',').map((x) => x.trim()).filter(Boolean); const a2 = ad.length > 2 ? ad.slice(-2).join(', ') : ad.slice(1).join(', '), a1 = ad.slice(0, ad.length > 2 ? -2 : 1).join(', ');
+  return { name, a1, a2, phone: company.phone || '', email: company.email || (nm === 'Diversity Contracting' ? 'jacksonville@diversity-roofing.com' : '') };
+}
 function xmHead() {
-  const logo = localStorage.getItem('rm.logo');
-  return `<div class="hd">${logo ? `<img src="${logo}" alt="">` : ''}<div class="co">${esc((company.name || '').toUpperCase())}</div></div>`;
+  const logo = localStorage.getItem('rm.logo') || 'assets/logo-black.png'; const c = xmCo();
+  return `<div class="hd2"><img src="${logo}" alt=""><div><b>${esc(c.name)}</b>${[c.a1, c.a2, c.phone, c.email].filter(Boolean).map((x) => '<br>' + esc(x)).join('')}</div></div>`;
 }
 function xmPage(inner, ctx) { ctx.n++; return `<section class="xm-page">${xmHead()}${inner}<div class="ft"><span>${esc(ctx.name)}</span><span>${ctx.date}</span><span>Page: ${ctx.n}</span></div></section>`; }
 
 function xmHeaderPage(E, ctx) {
-  const [a1, a2] = xmAddrLines();
+  const [a1, a2] = xmAddrLines(); const c = xmCo();
   const now = new Date(), dl = dIn(xm.dateOfLoss), di = dIn(xm.dateInspected);
   const row = (l, v, l2, v2) => `<tr><td class="l">${l}</td><td>${v || ''}</td><td class="l2">${l2 || ''}</td><td>${v2 || ''}</td></tr>`;
-  return xmPage(`<table class="hdr">
-      ${row('Insured:', esc(xm.insured || ''), xm.phone ? 'Cellular:' : '', esc(xm.phone || ''))}
-      ${row('Home:', esc(a1), xm.email ? 'E-mail:' : '', esc(xm.email || ''))}
-      ${row('', esc(a2))}
-      ${row('Property:', esc(a1))}
-      ${row('', esc(a2))}
-      <tr class="gap"><td colspan="4"></td></tr>
-      ${row('Estimator:', esc(company.name || ''), 'Business:', esc(company.phone || ''))}
-    </table>
-    <div class="claimrow"><span><b>Claim Number:</b>${esc(xm.claim || '')}</span><span><b>Policy Number:</b>${esc(xm.policy || '')}</span><span><b>Type of Loss:</b>${esc(xm.lossType || '')}</span></div>
-    <table class="hdr" style="margin-top:4px">
-      ${row('Date of Loss:', dl ? dtstr(new Date(dl.setHours(0, 0))) : '', 'Date Entered:', dtstr(now))}
-      ${row('Date Inspected:', di ? dtstr(new Date(di.setHours(0, 0))) : '')}
-      <tr class="gap"><td colspan="4"></td></tr>
-      ${row('Price List:', esc(xm.priceList || XM_PRICE_LIST))}
-      ${row('', 'Restoration/Service/Remodel')}
-      ${row('Estimate:', esc(ctx.name))}
-    </table><div style="flex:1"></div>`, ctx);
+  const left = [['Insured:', esc(xm.insured || '')], ['Property:', esc(a1)], ['', esc(a2.replace(' , ', ', '))], ['Carrier:', esc(xm.carrier || '')], ['', ''], ['Estimator:', esc(c.name)]];
+  const right = [['Claim Number:', esc(xm.claim || '')], ['Policy Number:', esc(xm.policy || '')], ['Type of Loss:', esc(xm.lossType || '')], ['Date of Loss:', dl ? dstr(dl) : ''], ['Date Inspected:', di ? dstr(di) : ''], ['Date Entered:', dstr(now)], ['Estimate:', esc(ctx.name)]];
+  if (xm.phone) left.splice(1, 0, ['Cellular:', esc(xm.phone)]); if (xm.email) left.splice(xm.phone ? 2 : 1, 0, ['E-mail:', esc(xm.email)]);
+  const n = Math.max(left.length, right.length); let rows = ''; for (let k = 0; k < n; k++) rows += row(...(left[k] || ['', '']), ...(right[k] || ['', '']));
+  const op = xm.op ? ' General contractor overhead and profit at 10% and 10% is applied to all lines.' : '';
+  return xmPage(`<table class="cov">${rows}</table>
+    <div class="plist"><b>Price List:</b>${esc(xm.priceList || XM_PRICE_LIST)} unit prices. Quantities from the Roof Measure roof report.</div>
+    <div class="intro">This estimate covers the roof replacement priced line by line on the price list above, from the measured roof: the shingle roof as House Roof${E.items.some((i) => i.area === 'flat') ? ' and the low-slope section as Flat Roof (Low Slope)' : ''}. Code-required items are listed under Ordinance and Law.${op}</div>
+    <div style="flex:1"></div>`, ctx);
 }
 
 function xmSketchPage(E, ctx) {
@@ -430,51 +470,85 @@ function xmSketchSVG() {
   s += '</svg>';
   return { svg: s, rot, perIn, texts, missed, out };
 }
-function xmAreas(E) {
-  const m = E.meas;
-  const cells = [[q2(m.area), 'Surface Area'], [q2(m.SQ), 'Number of Squares'], [q2(m.per), 'Total Perimeter Length'], [q2(m.ridges), 'Total Ridge Length'], [q2(m.hips), 'Total Hip Length'], [q2(m.valleys), 'Total Valley Length']];
-  return `<div class="areas">${cells.map(([v, l]) => `<span><b>${v}</b>${l}</span>`).join('')}</div>`;
+// the measurements line under each area heading, as the company's estimates print it
+function xmAreaStat(E, area) {
+  const m = E.meas; const cells = area === 'flat' ? [[q2(m.flat), 'Surface Area'], [q2(m.flat / 100), 'Number of Squares']]
+    : [[q2(m.house), 'Surface Area'], [q2(m.per), 'Total Perimeter Length'], [q2(m.hips), 'Total Hip Length'], [q2(m.houseSQ), 'Number of Squares'], [q2(m.ridges), 'Total Ridge Length']].concat(m.valleys > 0.05 ? [[q2(m.valleys), 'Total Valley Length']] : []);
+  return `<div class="astat">${cells.map(([v, l]) => `<span>${v} ${l}</span>`).join('')}</div>`;
 }
+const XM_AREAS = [['house', 'House Roof'], ['flat', 'Flat Roof (Low Slope)']];
 
-// split the line items over pages (Xactimate keeps the room heading and column header on each page)
+// one block per area: heading, measurements line, column header, DWELLING then ORDINANCE AND LAW lines, area totals;
+// blocks flow over pages (the column header repeats on each page) and the line item totals end the last page
 function xmLinePages(E, ctx) {
-  const op = !!xm.op;
-  const thead = `<tr><th>DESCRIPTION</th><th>QUANTITY</th><th>UNIT PRICE</th><th>TAX</th>${op ? '<th>O&amp;P</th>' : ''}<th>RCV</th><th>DEPREC.</th><th>ACV</th></tr>`;
-  const cols = op ? 8 : 7;
+  const thead = `<tr><th>DESCRIPTION</th><th>QTY</th><th>UNIT<br>PRICE</th><th>TAX</th><th>O&amp;P</th><th>RCV</th><th>DEPREC.</th><th>ACV</th></tr>`;
+  const cols = 8;
   const rowHtml = (i) => {
     const b = xm.bold && /^(renail|tape|membrane|starter|sealant|iws|mastic|steep|high|haul|permit|rr_valley|step|wallflash)/.test(i.key) ? ' class="b"' : '';
-    const r = `<tr${b}><td>${i.n}.&nbsp; ${esc(i.desc)}</td><td>${q2(i.qty)} ${i.unit}</td><td>${money(i.price)}</td><td>${money(i.tax)}</td>${op ? `<td>${money(i.op)}</td>` : ''}<td>${money(i.rcv)}</td><td>${paren(i.deprec)}</td><td>${money(i.rcv - i.deprec)}</td></tr>`;
-    return i.note ? r + `<tr><td class="xnote" colspan="${cols}">${esc(i.note)}</td></tr>` : r;
+    const r = `<tr${b}><td>${i.n}.&nbsp; ${esc(i.desc)}</td><td>${q2(i.qty)} ${i.unit}</td><td>${money(i.price)}</td><td>${money(i.tax)}</td><td>${money(i.op || 0)}</td><td>${money(i.rcv)}</td><td>${paren(i.deprec)}</td><td>${money(i.rcv - i.deprec)}</td></tr>`;
+    return i.note ? r + `<tr><td class="xnote2" colspan="${cols}">${esc(i.note)}</td></tr>` : r;
   };
-  const lineCost = (i) => Math.ceil(i.desc.length / 44) + (i.note ? Math.ceil(i.note.length / 125) + 0.4 : 0);
-  const totals = (label) => `<tr class="tot"><td>${label}</td><td></td><td></td><td>${money(E.tax)}</td>${op ? `<td>${money(E.overhead + E.profit)}</td>` : ''}<td>${money(E.rcv)}</td><td>${money(E.deprec)}</td><td>${money(E.acv)}</td></tr>`;
-  const pages = [];
-  let cur = [], used = 0, first = true;
-  const CAP_FIRST = 34, CAP = 40;
-  for (const i of E.items) {
-    const c = lineCost(i);
-    if (used + c > (first ? CAP_FIRST : CAP) && cur.length) { pages.push({ rows: cur, first }); cur = []; used = 0; first = false; }
-    cur.push(i); used += c;
+  const sum = (its, k) => r2(its.reduce((s2, i) => s2 + (i[k] || 0), 0));
+  const tot = (label, its, cls = 'at') => `<tr class="${cls}"><td>${label}</td><td></td><td></td><td>${money(sum(its, 'tax'))}</td><td>${money(sum(its, 'op'))}</td><td>${money(sum(its, 'rcv'))}</td><td>${money(sum(its, 'deprec'))}</td><td>${money(r2(sum(its, 'rcv') - sum(its, 'deprec')))}</td></tr>`;
+  // a flat list of printable pieces with a line cost each, then cut into pages
+  const pieces = [];
+  for (const [area, title] of XM_AREAS) {
+    const its = E.items.filter((i) => i.area === area); if (!its.length) continue;
+    pieces.push({ kind: 'area', area, title, cost: 4 });
+    for (const [sec, label] of [['dwelling', 'DWELLING'], ['ol', 'ORDINANCE AND LAW']]) {
+      const ss = its.filter((i) => i.section === sec); if (!ss.length) continue;
+      ss.forEach((i, k) => pieces.push({ kind: 'line', i, grp: k === 0 ? label : null, cost: (k === 0 ? 1.3 : 0) + Math.ceil(i.desc.length / 44) + (i.note ? Math.ceil(i.note.length / 110) + 0.3 : 0) }));
+    }
+    pieces.push({ kind: 'tot', html: tot('Totals:&nbsp; ' + title, its), cost: 2 });
   }
-  const tailNeeds = 6;
-  if (used + tailNeeds > (first ? CAP_FIRST : CAP)) { pages.push({ rows: cur, first }); cur = []; first = false; }
-  pages.push({ rows: cur, first, last: true });
-  return pages.map((p) => xmPage(`${p.first ? `<div class="ctr">${esc(ctx.name)}</div><div class="ctr" style="margin-bottom:4px">Main Level</div>` : ''}
-    <div class="room">Dwelling Roof${p.first ? '' : ' (continued)'}</div>${p.first ? xmAreas(E) : ''}
-    <table class="li">${thead}${p.rows.map(rowHtml).join('')}
-    ${p.last ? totals('Totals:&nbsp; Dwelling Roof') + totals('Total:&nbsp; Main Level') + totals(`Line Item Totals:&nbsp; ${esc(ctx.name)}`) : ''}</table>`, ctx)).join('');
+  pieces.push({ kind: 'tot', html: tot('Line Item Totals:&nbsp; ' + esc(ctx.name), E.items, 'tot'), cost: 2.5 });
+  const render = (pg, pi) => {
+    let h = pi === 0 ? '<div class="sect">Roof</div>' : ''; let open = false;
+    const openTable = () => { h += `<table class="li li8">${thead}`; open = true; };
+    for (const pc of pg) {
+      if (pc.kind === 'area') { if (open) { h += '</table>'; open = false; } h += `<div class="area">${pc.title}</div>${xmAreaStat(E, pc.area)}`; openTable(); continue; }
+      if (!open) openTable();
+      if (pc.kind === 'line') { if (pc.grp) h += `<tr><td class="grp" colspan="${cols}">${pc.grp}</td></tr>`; h += rowHtml(pc.i); }
+      else h += pc.html;
+    }
+    if (open) h += '</table>';
+    return h;
+  };
+  const pages = []; let cur = [];
+  const fits = xmFitter();
+  if (fits) {
+    for (const pc of pieces) { const tryPg = cur.concat([pc]); if (cur.length && !fits(render(tryPg, pages.length))) { pages.push(cur); cur = [pc]; } else cur = tryPg; }
+  } else {   // no browser layout (tests in Node): the line-count estimate
+    let used = 0; for (const pc of pieces) { const cap = pages.length ? 41 : 36; if (used + pc.cost > cap && cur.length) { pages.push(cur); cur = []; used = 0; } cur.push(pc); used += pc.cost; }
+  }
+  if (cur.length) pages.push(cur);
+  return pages.map((pg, pi) => xmPage(render(pg, pi), ctx)).join('');
+}
+// does this page content fit on one estimate page? measured on a hidden page with the same CSS and header
+function xmFitter() {
+  if (typeof document === 'undefined' || !document.body) return null;
+  let host = document.getElementById('xmMeasure');
+  if (!host) { host = document.createElement('div'); host.id = 'xmMeasure'; host.style.cssText = 'position:fixed;left:-20000px;top:0;width:8.5in;visibility:hidden'; document.body.appendChild(host); }
+  return (inner) => { host.innerHTML = `<style>${XM_CSS}</style><div class="xm"><section class="xm-page">${xmHead()}${inner}<div class="ft"><span>X</span><span>1/1/2026</span><span>Page: 1</span></div></section></div>`;
+    const sec = host.querySelector('.xm-page'); const ok = sec.scrollHeight <= sec.clientHeight + 1; host.innerHTML = ''; return ok; };
 }
 
 function xmSummaryPage(E, ctx) {
-  const rows = [['Line Item Total', money(E.lit)], ['Material Sales Tax', money(E.tax)]];
-  if (xm.op) rows.push(['Overhead', money(E.overhead)], ['Profit', money(E.profit)]);
-  let h = rows.map(([l, v]) => `<tr><td>${l}</td><td class="v">${v}</td></tr>`).join('');
-  h += `<tr class="rule b"><td>Replacement Cost Value</td><td class="v">$${money(E.rcv)}</td></tr>`;
-  if (E.deprec) h += `<tr><td>Less Depreciation</td><td class="v">${paren(E.deprec)}</td></tr><tr class="rule b"><td>Actual Cash Value</td><td class="v">$${money(E.acv)}</td></tr>`;
-  if (E.deductible) h += `<tr><td>Less Deductible</td><td class="v">${paren(E.deductible)}</td></tr>`;
-  h += `<tr class="rule b dbl"><td>Net Claim</td><td class="v">$${money(E.net)}</td></tr>`;
-  return xmPage(`<div style="height:.35in"></div><h3>Summary for Dwelling</h3><table class="sum">${h}</table>
-    <div class="sig">${esc(company.name || '')}</div><div class="src">${esc(xmSourceLine())}</div><div style="flex:1"></div>`, ctx);
+  const tr = (l, v, b) => `<tr${b ? ' class="b"' : ''}><td>${l}</td><td class="v">${v}</td></tr>`;
+  const block = (title, P, dwelling) => {
+    let h = tr('Line Item Total', money(P.lit)) + tr('Material Sales Tax', money(P.tax)) + tr('Subtotal', money(P.sub), true);
+    if (xm.op) h += tr('Overhead', money(P.overhead)) + tr('Profit', money(P.profit));
+    h += tr('Replacement Cost Value', '$' + money(P.rcv), true);
+    if (dwelling) {
+      h += tr('Less Depreciation', paren(P.deprec)) + tr('Actual Cash Value', '$' + money(P.acv), true);
+      if (P.deductible) h += tr('Less Deductible', paren(P.deductible));
+      h += tr('Net Claim', '$' + money(P.net), true) + tr('Total Recoverable Depreciation', money(P.deprec)) + tr('Net Claim if Depreciation is Recovered', '$' + money(P.netRecovered), true);
+    } else h += tr('Net Claim', '$' + money(P.net), true);
+    return `<h3>${title}</h3><table class="sum2">${h}</table>`;
+  };
+  const c = xmCo();
+  return xmPage(`<div style="height:.1in"></div>${block('Summary for Dwelling', E.dw, true)}${E.ol.count ? block('Summary for Ordinance and Law', E.ol, false) : ''}
+    <div class="cosig">${[c.name, c.phone, c.email].filter(Boolean).map(esc).join('<br>')}</div><div class="src">${esc(xmSourceLine())}</div><div style="flex:1"></div>`, ctx);
 }
 
 function xmTaxPage(E, ctx) {
@@ -486,34 +560,21 @@ function xmTaxPage(E, ctx) {
 }
 
 function xmRecapPages(E, ctx) {
-  const base = E.lit;
-  const pct = (v) => (base ? (v / base * 100) : 0).toFixed(2) + '%';
-  const room = xmPage(`<div style="height:.35in"></div><h3>Recap by Room</h3>
-    <div style="margin:0 0 8px">Estimate: ${esc(ctx.name)}</div>
-    <table class="recap"><tr><td colspan="3"><b>Area: Main Level</b></td></tr>
-    <tr><td style="padding-left:.3in">Dwelling Roof</td><td>${money(base)}</td><td>${pct(base)}</td></tr>
-    <tr class="t"><td>Area Subtotal: Main Level</td><td>${money(base)}</td><td>${pct(base)}</td></tr>
-    <tr><td>Subtotal of Areas</td><td>${money(base)}</td><td>${pct(base)}</td></tr>
-    <tr class="t"><td>Total</td><td>${money(base)}</td><td>${pct(base)}</td></tr></table><div style="flex:1"></div>`, ctx);
-  const cats = {};
-  for (const i of E.items) cats[i.cat] = (cats[i.cat] || 0) + i.ext;
-  const order = Object.keys(cats).sort();
-  const total = E.rcv;
-  const p2 = (v) => (total ? (v / total * 100) : 0).toFixed(2) + '%';
-  const catRows = order.map((c) => `<tr><td>${c}</td><td>${money(r2(cats[c]))}</td><td>${p2(cats[c])}</td></tr>`).join('');
+  const rows = XM_AREAS.map(([area, title]) => [title, r2(E.items.filter((i) => i.area === area).reduce((s2, i) => s2 + i.ext, 0))]).filter(([, v]) => v > 0);
+  const base = E.lit; const pct = (v) => (base ? (v / base * 100) : 0).toFixed(2) + '%';
   const extra = [['Material Sales Tax', E.tax]].concat(xm.op ? [['Overhead', E.overhead], ['Profit', E.profit]] : []);
-  const cat = xmPage(`<div style="height:.35in"></div><h3>Recap by Category</h3>
-    <table class="recap"><tr><th>Items</th><th>Total</th><th>%</th></tr>${catRows}
-    <tr class="t"><td>Subtotal</td><td>${money(base)}</td><td>${p2(base)}</td></tr>
-    ${extra.map(([l, v]) => `<tr><td>${l}</td><td>${money(v)}</td><td>${p2(v)}</td></tr>`).join('')}
-    <tr class="t"><td>Total</td><td>${money(total)}</td><td>100.00%</td></tr></table><div style="flex:1"></div>`, ctx);
-  return room + cat;
+  return xmPage(`<div style="height:.1in"></div><h3>Recap by Room</h3>
+    <table class="recap"><tr><td colspan="3"><b>Area: Roof</b></td></tr>
+    ${rows.map(([l, v]) => `<tr><td style="padding-left:.3in">${l}</td><td>${money(v)}</td><td>${pct(v)}</td></tr>`).join('')}
+    <tr class="t"><td>Subtotal of Areas</td><td>${money(base)}</td><td>100.00%</td></tr>
+    ${extra.map(([l, v]) => `<tr><td>${l}</td><td>${money(v)}</td><td></td></tr>`).join('')}
+    <tr class="t"><td>Total</td><td>${money(E.rcv)}</td><td></td></tr></table><div style="flex:1"></div>`, ctx);
 }
 
 function xmBuildHTML(startPage = 0) {
   const E = xmPriced();
   const ctx = { n: startPage, name: xmEstName(), date: dstr(new Date()) };
-  const html = [xmHeaderPage(E, ctx), xmLinePages(E, ctx), xmSummaryPage(E, ctx), xmTaxPage(E, ctx), xmRecapPages(E, ctx)].join('');
+  const html = [xmHeaderPage(E, ctx), xmLinePages(E, ctx), xmSummaryPage(E, ctx), xmRecapPages(E, ctx)].join('');
   return { html: `<style>${XM_CSS}</style><div class="xm">${html}</div>`, E };
 }
 
@@ -572,7 +633,7 @@ function xmRenderSummary() {
     ${xm.op ? `<div class="kv"><span>Overhead + profit</span><b>$${money(E.overhead + E.profit)}</b></div>` : ''}
     <div class="kv"><span>Replacement cost value</span><b>$${money(E.rcv)}</b></div>
     ${E.deductible ? `<div class="kv"><span>Net claim</span><b>$${money(E.net)}</b></div>` : ''}
-    ${m.flat > 1 ? `<div class="muted small">Flat area (${fmt(m.flat)} sf) is not in this estimate; add it by hand.</div>` : ''}`;
+    ${m.flat > 1 && !xm.flat ? `<div class="muted small">Flat area (${fmt(m.flat)} sf) is left out (Flat roof is unticked).</div>` : ''}`;
 }
 function xmPriceEditor() {
   const el = $('#xmPrices'); if (!el) return;
@@ -591,14 +652,15 @@ function xmPriceEditor() {
       xmSave(); xmRenderSummary();
     });
   };
-  [['xm_insured', 'insured'], ['xm_phone', 'phone'], ['xm_email', 'email'], ['xm_claim', 'claim'], ['xm_policy', 'policy'], ['xm_lossType', 'lossType'], ['xm_dol', 'dateOfLoss'], ['xm_doi', 'dateInspected'],
+  [['xm_insured', 'insured'], ['xm_carrier', 'carrier'], ['xm_phone', 'phone'], ['xm_email', 'email'], ['xm_claim', 'claim'], ['xm_policy', 'policy'], ['xm_lossType', 'lossType'], ['xm_dol', 'dateOfLoss'], ['xm_doi', 'dateInspected'],
     ['xm_deductible', 'deductible'], ['xm_priceList', 'priceList'], ['xm_estName', 'estName'], ['xm_shingle', 'shingle'], ['xm_underlay', 'underlay'], ['xm_deck', 'deck'], ['xm_drip', 'drip'],
     ['xm_valley', 'valley'], ['xm_chimney', 'chimney'], ['xm_removal', 'removal']].forEach(([id, k]) => bind(id, k));
   { const pl = $('#xm_priceList'); if (pl) pl.addEventListener('change', () => { xm.priceListPicked = true; xmSave(); }); }
   [['xm_taxRate', 'taxRate'], ['xm_waste', 'waste'], ['xm_pipeLead', 'pipeLead'], ['xm_pipe', 'pipe'], ['xm_exhaust4', 'exhaust4'], ['xm_exhaust8', 'exhaust8'], ['xm_turtle', 'turtle'], ['xm_offridge4', 'offridge4'],
     ['xm_offridge6', 'offridge6'], ['xm_rain', 'rain'], ['xm_satellite', 'satellite'], ['xm_gutterLF', 'gutterLF'], ['xm_haul', 'haul'], ['xm_dumpster', 'dumpster'], ['xm_permitAmt', 'permitAmt']].forEach(([id, k]) => bind(id, k, 'num'));
   [['xm_iws', 'iws'], ['xm_renail', 'renail'], ['xm_sealant', 'sealant'], ['xm_starter', 'starter'], ['xm_ridgeVent', 'ridgeVent'], ['xm_mastic', 'mastic'], ['xm_steep', 'steep'], ['xm_high', 'high'],
-    ['xm_notes', 'notes'], ['xm_op', 'op'], ['xm_permit', 'permit'], ['xm_bold', 'bold'], ['xm_append', 'appendToReport']].forEach(([id, k]) => bind(id, k, 'chk'));
+    ['xm_notes', 'notes'], ['xm_op', 'op'], ['xm_permit', 'permit'], ['xm_bold', 'bold'], ['xm_flat', 'flat'], ['xm_append', 'appendToReport']].forEach(([id, k]) => bind(id, k, 'chk'));
+  { const bb = $('#xm_bold'); if (bb) bb.addEventListener('change', () => { xm.boldPicked = true; xmSave(); }); }
   // the estimate is priced from the roof totals, so it passes the same review gate as the roof report
   const run = (fn, btn) => async () => { const b = $(btn); b.disabled = true; try { await fn(); } finally { b.disabled = false; } };
   $('#btnXmPrint').onclick = run(xmPrint, '#btnXmPrint');
