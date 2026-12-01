@@ -35,6 +35,7 @@
 
   if (typeof module !== 'undefined' && module.exports) { module.exports = { buildCashHandoff }; return; }
   root.buildCashHandoff = buildCashHandoff;
+  root.rmOpenCash = () => openCash(); root.rmOpenInsurance = () => openInsurance();
 
   // ---------------------------------------------------------------- the path switch in panel 5
   async function openCash() {
@@ -46,7 +47,8 @@
   }
   function openInsurance() {
     const p = document.getElementById('xmPanel') || [...document.querySelectorAll('details.panel')].find((d) => /Insurance estimate/i.test(d.querySelector('summary').textContent));
-    if (!p) return; p.open = true; p.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (!p) return; for (let d = p; d; d = d.parentElement && d.parentElement.closest('details')) d.open = true;   // the estimate panel sits inside Advanced tools
+    p.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
   function wire() {
     const a = document.getElementById('btnPathInsurance'), b = document.getElementById('btnPathCash');

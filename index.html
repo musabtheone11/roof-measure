@@ -39,6 +39,11 @@
     <details class="panel lead-keep" id="panelSetup" open>
       <summary>Property &amp; report</summary>
       <div class="body">
+        <div class="paths residential-only" role="group" aria-label="What to make for this roof">
+          <button id="pathCash" type="button" title="Roof report, then a priced retail quote">Roof report + cash quote</button>
+          <button id="pathInsurance" type="button" title="Roof report, then the insurance estimate in Xactimate format">Insurance (Xactimate)</button>
+          <button id="pathSupplement" type="button" title="Upload the carrier's estimate; the app finds what is missing against the measured roof and CompanyCam">Supplement</button>
+        </div>
         <div class="field">
           <label for="address">Property address (or "lat, lng")</label>
           <div class="row">
@@ -209,6 +214,29 @@
       </div>
     </details>
 
+    <details class="panel residential-only" id="panelSup">
+      <summary>Supplement</summary>
+      <div class="body">
+        <label class="filebtn">Carrier's estimate (PDF)<input id="supFile" type="file" accept="application/pdf,.pdf" hidden></label>
+        <div id="supCarrier" class="out" aria-live="polite"></div>
+        <div id="supStatus" class="muted small" role="status" aria-live="polite">Upload the carrier's Xactimate estimate PDF to start.</div>
+        <h4>Added lines (S)</h4>
+        <div id="supLines"></div>
+        <div id="supHand" class="muted small"></div>
+        <div class="row wrap" style="margin-top:6px"><span id="supTrades" class="muted small"></span>
+          <label class="small">Overhead &amp; profit <select id="supOP"><option value="auto">When several trades</option><option value="on">On</option><option value="off">Off</option></select></label></div>
+        <h4>CompanyCam photos</h4>
+        <div class="row wrap"><input id="supCCToken" type="password" autocomplete="off" placeholder="CompanyCam access token" aria-label="CompanyCam access token"><button id="supCCSave" type="button">Show photos</button></div>
+        <div id="supCCMsg" class="muted small" role="status" aria-live="polite"></div>
+        <div id="supPhotos" class="sup-photos"></div>
+        <h4>Photo review by Claude</h4>
+        <button id="supClaude" type="button" title="Opens Claude with this job; Claude reviews the CompanyCam photos and replies with items in JSON">Check photos with Claude</button>
+        <textarea id="supClaudeIn" rows="3" placeholder="Paste Claude's JSON reply here" aria-label="Claude's reply"></textarea>
+        <button id="supClaudeAdd" type="button">Add Claude's items</button>
+        <div id="supClaudeMsg" class="muted small" role="status" aria-live="polite"></div>
+        <div class="row wrap" style="margin-top:10px"><button id="supPDF" class="primary" type="button">Download supplement PDF</button></div>
+      </div>
+    </details>
     <details class="panel advanced-tools" id="advancedTools">
       <summary>Advanced tools <span class="advanced-caption">Manual tracing &amp; image review</span></summary>
       <div class="advanced-content">
@@ -510,6 +538,9 @@
 <script src="leadopen.js"></script>
 <script src="leads.js"></script>
 <script src="cashpath.js"></script>
+<script src="supplement.js"></script>
+<script src="companycam.js"></script>
+<script src="supplement-ui.js"></script>
 <script src="ai-report.js"></script>
 <script src="ai-trace.js"></script>
 <script src="report-workflow.js"></script>
