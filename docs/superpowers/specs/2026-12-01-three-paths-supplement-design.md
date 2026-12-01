@@ -58,8 +58,17 @@ Split of the work **(owner: option C)**:
 
 Each rule compares the carrier's quantity with the measured one and only adds the difference:
 
-- Shingle waste: carrier shingle SQ vs measured SQ x waste for the roof shape (hip 15%, otherwise the report's
-  recommended waste), rounded up to the bundle (1/3 SQ); add the difference as a separate S line.
+Scope of the comparison **(builder's call)**: every roof item the insurance estimate already prices (`xmScope`: tear-off,
+second layer, steep and high charges, shingles, underlayment, sealed deck, drip edge, starter, sealant, valley, ice and
+water, step and wall flashing, chimney, pipe jacks and vents, ridge vent, ridge cap, mastic, haul-off, permit) plus the
+rules below. Roof areas are compared on the carrier's roof totals against the whole measured roof; S lines go in the
+carrier's main roof area (a detached structure on Other Structures is left to the owner or Claude's review).
+A short item becomes a separate S line for the difference only, described like the carrier's line with the reason in
+brackets (e.g. "(additional waste to 15%, hip roof)"), priced at the carrier's own printed unit price for that item.
+
+- Shingle waste: carrier shingle SQ vs measured SQ x waste, rounded up to the bundle (1/3 SQ); add the difference as a
+  separate S line. Waste is 15% when hips are more than half of the roof's hip + ridge + rake length, otherwise the
+  roof report's recommended waste; the higher of the two applies **(builder's call)**.
 - Drip edge, starter, ridge cap, valley metal / ice and water, step flashing, wall flashing: vs the measured eaves,
   rakes, hips + ridges, valleys, step and wall lengths.
 - Roofing cement at drip edge (FBC R905.2.8.5) = drip edge LF, when absent.
@@ -124,6 +133,13 @@ Same pages as the insurance estimate, plus:
   and the layout already live in the app and run instantly.
 - **C. Split (chosen by the owner)** - app does PDF reading, measured comparison, checklist, layout and photo display;
   Claude does the photo review on request.
+
+## Checks
+
+- CI: a made-up carrier estimate (text and PDF) in the repo exercises the browser PDF reader, every rule and the layout.
+- Locally, never committed: the browser reader is run against the adjuster estimates already in `bench/private/` and its
+  lines compared with the price agent's `pdftotext` reading of the same files (parity), before the feature is trusted.
+- The reference supplement (private) is the visual check for the layout.
 
 ## Left to the builder
 
