@@ -2,7 +2,8 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const ctx = vm.createContext({});
+const store = new Map();
+const ctx = vm.createContext({ localStorage: { getItem: (k) => (store.has(k) ? store.get(k) : null), setItem: (k, v) => store.set(k, String(v)), removeItem: (k) => store.delete(k) } });
 for (const f of ['estimate-reader.js', 'supplement.js']) vm.runInContext(fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8'), ctx);
 const plain = (x) => JSON.parse(JSON.stringify(x));
 // price list stand-in: the app passes xmListPrice; here a fixed table on the carrier's list
@@ -59,4 +60,24 @@ assert.deepEqual(plain(ctx.supTrades([{ description: 'Drip edge' }, { descriptio
 assert.deepEqual(plain(ctx.supTrades([{ description: 'Drip edge' }, { description: 'Tear off, haul and dispose of comp. shingles' }, { description: 'Taxes, insurance, permits & fees' }, { description: 'Final cleaning - construction - Residential' }])), ['roofing']);
 assert.equal(run([...base, L(10, '1/2" drywall - hung, taped, ready for texture', 50, 'SF', 3.54), L(11, 'Paint the walls - one coat', 50, 'SF', 0.78)]).op, true);
 assert.equal(run(base, meas, { opOverride: true }).op, true);
+// ---- Task 6: typed contractor prices, the packet for Claude, Claude's items back
+ctx.supSetPrice('Prime & paint roof vent', 'EA', 40);
+assert.equal(ctx.supPrice('  prime & paint ROOF vent ', 'EA'), 40);
+assert.equal(ctx.supPrice('Prime & paint roof vent', 'LF'), null);
+const noList = (key) => ({ price: null, from: null, fallback: false });
+ctx.supSetPrice('Prime & paint roof jack', 'EA', 41.5);
+r = plain(ctx.supFind(carrierOf(base), meas, { price: noList }));
+const pj2 = r.sLines.find((x) => x.key === 'paint_jack'); assert.equal(pj2.unitPrice, 41.5); assert.equal(pj2.priceSource, 'typed');
+assert.equal(r.sLines.find((x) => x.key === 'sealant').priceSource, null);   // no list price and nothing typed: listed, never invented
+store.set('rm.companycam', 'cc-secret-token-xyz');
+const job = { address: '1 Fixture Lane, Testville, FL 30000', project: { id: '22', name: 'Example job' }, carrier: carrierOf(base), measured: meas, sup: plain(ctx.supFind(carrierOf(base), meas, { price })) };
+const packet = ctx.supPacket(job);
+assert.match(packet, /9 carrier lines/); assert.match(packet, /CompanyCam project 22/); assert.match(packet, /diversity-supplement/);
+assert.ok(!packet.includes('cc-secret-token-xyz'), 'token in the packet');
+assert.match(ctx.supClaudeURL('short packet'), /^https:\/\/claude\.ai\/new\?q=short%20packet$/);
+assert.equal(ctx.supClaudeURL('x'.repeat(7001)), 'https://claude.ai/new');
+const imp = plain(ctx.supImportClaude('```json\n[{"description":"Antimicrobial agent - ceiling cavity","quantity":120,"unit":"SF","area":"Bedroom 1","reason":"Photo 3 shows staining over the bed.","photoIds":["p3"]},{"description":"Paint ceiling","quantity":120,"unit":"SF","area":"Bedroom 1"}]\n```'));
+assert.equal(imp.items.length, 1); assert.equal(imp.errors.length, 1);
+assert.deepEqual([imp.items[0].area, imp.items[0].section, imp.items[0].key, imp.items[0].photoIds[0]], ['Bedroom 1', 'dwelling', 'claude', 'p3']);
+assert.equal(plain(ctx.supImportClaude('not json')).errors.length, 1);
 console.log('supplement rules: waste, edges, cement, re-nail, flat, jacks, no duplicates, unit mismatch, carrier O&P, trades');

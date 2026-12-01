@@ -148,5 +148,49 @@
     return { sLines, handCheck, trades, op: opts.opOverride != null ? !!opts.opOverride : trades.length >= 2, waiting: false };
   }
 
-  Object.assign(root, { supFind, supTrades, SUP_DESC });
+  // ------------------------------------------------------------------ prices the owner typed (kept in this browser)
+  const PKEY = 'rm.supPrices';
+  const pkey = (desc, unit) => String(desc || '').toLowerCase().replace(/\s+/g, ' ').trim() + '|' + String(unit || '').toUpperCase();
+  const pread = () => { try { return JSON.parse(localStorage.getItem(PKEY) || '{}') || {}; } catch (_) { return {}; } };
+  function supPrice(desc, unit) { const v = pread()[pkey(desc, unit)]; return Number.isFinite(v) ? v : null; }
+  function supSetPrice(desc, unit, price) { const all = pread(); if (price == null || !isFinite(price)) delete all[pkey(desc, unit)]; else all[pkey(desc, unit)] = +price; try { localStorage.setItem(PKEY, JSON.stringify(all)); } catch (_) { /* storage blocked */ } }
+
+  // ------------------------------------------------------------------ Claude reviews the CompanyCam photos
+  // The packet is plain text: no token, no photo bytes. Claude opens the CompanyCam project with its own connector.
+  function supPacket(job) {
+    const c = job.carrier || { meta: {}, areas: [] }; const lines = c.areas.flatMap((a) => a.lines.map((l) => ({ ...l, area: a.name })));
+    const m = job.measured || {}; const sup = job.sup || { sLines: [] };
+    const out = [
+      'Supplement review for Diversity Contracting LLC (use the diversity-supplement skill and the CompanyCam connector).',
+      `Property: ${job.address || ''}`,
+      job.project ? `CompanyCam project ${job.project.id} (${job.project.name || ''}): review every roof and interior photo.` : 'No CompanyCam project was found for this address; ask the owner for photos.',
+      `Carrier estimate: ${c.meta.carrier || 'carrier'}, price list ${c.meta.priceList || 'not stated'}, dated ${c.meta.estimateDate || 'not stated'}, RCV ${c.meta.rcv != null ? c.meta.rcv : 'not stated'}; ${lines.length} carrier lines:`,
+      ...lines.map((l) => `  ${l.area} | ${l.n}. ${l.description} | ${l.quantity} ${l.unit} @ ${l.unitPrice}`),
+      `Measured roof: ${r2(m.SQ || 0)} SQ, ${r2(m.area || 0)} SF; eaves ${r2(m.eaves || 0)} LF, rakes ${r2(m.rakes || 0)} LF, hips ${r2(m.hips || 0)} LF, ridges ${r2(m.ridges || 0)} LF, valleys ${r2(m.valleys || 0)} LF, step ${r2(m.step || 0)} LF, wall ${r2(m.wall || 0)} LF, flat ${r2(m.flat || 0)} SF.`,
+      `Already added by the app (${sup.sLines.length}):`, ...sup.sLines.map((s) => `  S ${s.area} | ${s.description} | ${s.quantity} ${s.unit}`),
+      'Add only what the photos show and the carrier and the app have not covered (interior rooms, damage, accessories). Never repeat a carrier line or an app line.',
+      'Reply with one JSON array only, one object per item: {"description": Xactimate wording, "quantity": number, "unit": "SF|LF|SQ|EA|SY", "area": room or roof area as named above (new rooms allowed), "section": "dwelling" or "ol", "reason": one to three sentences naming the photo, "photoIds": [CompanyCam photo ids]}.',
+    ];
+    return out.join('\n');
+  }
+  const CLAUDE_MAX = 7000;
+  function supClaudeURL(packet) { return packet.length <= CLAUDE_MAX ? 'https://claude.ai/new?q=' + encodeURIComponent(packet) : 'https://claude.ai/new'; }
+  // Claude's JSON reply -> S lines (prices from the list, the owner's typed prices, or typed in the panel)
+  function supImportClaude(text) {
+    const errors = [], items = [];
+    let raw = String(text || '').trim(); const fence = /```(?:json)?\s*([\s\S]*?)```/.exec(raw); if (fence) raw = fence[1].trim();
+    let arr; try { arr = JSON.parse(raw); } catch (_) { return { items, errors: ['That is not the JSON list Claude was asked for. Paste only the JSON array.'] }; }
+    if (!Array.isArray(arr)) arr = [arr];
+    arr.forEach((o, i) => {
+      const q = +o.quantity; const ok = o && typeof o.description === 'string' && o.description.trim() && isFinite(q) && q > 0 && typeof o.unit === 'string' && typeof o.reason === 'string' && o.reason.trim();
+      if (!ok) { errors.push(`Item ${i + 1} left out: it needs a description, a quantity above zero, a unit and a reason.`); return; }
+      const unit = o.unit.trim().toUpperCase(); const typed = supPrice(o.description, unit);
+      items.push({ key: 'claude', area: String(o.area || 'Roof').trim(), section: o.section === 'ol' ? 'ol' : 'dwelling', description: o.description.trim(), quantity: r2(q), unit,
+        unitPrice: isFinite(+o.unitPrice) && +o.unitPrice > 0 ? +o.unitPrice : typed, priceSource: isFinite(+o.unitPrice) && +o.unitPrice > 0 ? 'typed' : typed != null ? 'typed' : null,
+        reason: o.reason.trim(), photoIds: Array.isArray(o.photoIds) ? o.photoIds.map(String) : [] });
+    });
+    return { items, errors };
+  }
+
+  Object.assign(root, { supFind, supTrades, SUP_DESC, supPrice, supSetPrice, supPacket, supClaudeURL, supImportClaude });
 })(typeof globalThis !== 'undefined' ? globalThis : this);
