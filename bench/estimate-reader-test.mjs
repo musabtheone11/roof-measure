@@ -16,6 +16,9 @@ assert.equal(l3.description, '3 tab - 25 yr. - comp. shingle roofing - w/out fel
 assert.deepEqual([l3.quantity, l3.unit, l3.unitPrice, l3.tax, l3.op, l3.rcv, l3.deprec, l3.acv], [14.33, 'SQ', 274.19, 132.15, 812.26, 4873.55, 881.01, 3992.54]);
 assert.equal(C.meta.priceList, 'FLJA8X_OCT26');
 assert.equal(C.meta.claim, 'TEST-12345');
+// the carrier is the heading above Insured:, never a word in a line item ("universal starter course")
+assert.equal(C.meta.carrier, 'Sample Mutual Insurance Company');
+assert.equal(C.meta.insured, 'Pat Example');
 assert.equal(C.meta.policy, 'POL-0000');
 assert.equal(C.meta.dateOfLoss, '2026-03-16');
 assert.equal(C.meta.estimateDate, '2026-10-01');

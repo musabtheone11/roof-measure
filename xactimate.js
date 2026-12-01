@@ -280,6 +280,10 @@ const XM_CSS = `
 .xm .li8 th:nth-child(1) { width: 36%; } .xm .li8 th:nth-child(2) { width: 11.5%; } .xm .li8 th:nth-child(3) { width: 8.5%; } .xm .li8 th:nth-child(4) { width: 7%; }
 .xm .li8 th:nth-child(5) { width: 8.5%; } .xm .li8 th:nth-child(6) { width: 10%; } .xm .li8 th:nth-child(7) { width: 9%; } .xm .li8 th:nth-child(8) { width: 9.5%; }
 .xm .li8 th { white-space: normal; vertical-align: bottom; }
+.xm .li9 th:nth-child(1) { width: 2.5%; } .xm .li9 th:nth-child(2) { width: 40%; } .xm .li9 th:nth-child(3) { width: 10%; } .xm .li9 th:nth-child(4) { width: 7.5%; }
+.xm .li9 th:nth-child(5) { width: 6.5%; } .xm .li9 th:nth-child(6) { width: 7.5%; } .xm .li9 th:nth-child(7) { width: 9%; } .xm .li9 th:nth-child(8) { width: 8.5%; } .xm .li9 th:nth-child(9) { width: 8.5%; }
+.xm .li9 { font-size: 9.5pt; }
+.xm .li9 th { white-space: normal; vertical-align: bottom; } .xm .li9 td:first-child { text-align: left; } .xm .li9 td:nth-child(2) { text-align: left; white-space: normal; } .xm .li9 td.sm { font-weight: bold; }
 .xm .li td.grp { font-weight: bold; text-decoration: underline; padding-top: 4px; }
 .xm .li td.xnote2 { white-space: normal; text-align: left; padding: 0 0 5px 20px; font-style: italic; font-size: 9pt; color: #333; }
 .xm .li tr.at td { font-weight: bold; border-top: 1px solid #000; padding-top: 3px; padding-bottom: 8px; }
@@ -576,6 +580,113 @@ function xmBuildHTML(startPage = 0) {
   const ctx = { n: startPage, name: xmEstName(), date: dstr(new Date()) };
   const html = [xmHeaderPage(E, ctx), xmLinePages(E, ctx), xmSummaryPage(E, ctx), xmRecapPages(E, ctx)].join('');
   return { html: `<style>${XM_CSS}</style><div class="xm">${html}</div>`, E };
+}
+
+// ------------------------------------------------------------------ supplement (the company's supplement layout)
+// The carrier's estimate restated line by line at the carrier's numbers, the S lines (supplement.js) placed after the
+// carrier line they add to, an S marker and the italic reason under each added line, the two summaries and a
+// Supplement Reconciliation. S lines without a price are left out of the document (the panel lists them).
+const xmUS = (iso) => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || ''); return m ? `${+m[2]}/${+m[3]}/${m[1]}` : ''; };
+function xmSupLines(carrier, sup) {
+  const rate = xmTaxRate(), op = !!sup.op, out = [];
+  const lineOP = (ext, tax, printed) => (printed ? printed : op ? r2((ext + tax) * 0.20) : 0);
+  const byArea = new Map();
+  for (const a of carrier.areas) byArea.set(a.name, a.lines.map((l) => ({ ...l, area: a.name, section: l.section || 'dwelling', s: false })));
+  for (const sl of sup.sLines || []) {
+    if (sl.unitPrice == null || !isFinite(sl.unitPrice)) continue;
+    const carrierLine = sl.carrierLine != null ? (byArea.get(sl.area) || []).find((l) => l.n === sl.carrierLine && !l.s) : null;
+    const tpu = carrierLine && carrierLine.quantity ? (carrierLine.tax || 0) / carrierLine.quantity : sl.priceSource === 'typed' ? 0 : (xmListPrice(sl.key, carrier.meta.priceList).mat || 0) * rate;
+    const ext = r2(sl.quantity * sl.unitPrice), tax = r2(sl.quantity * tpu), o = lineOP(ext, tax, 0);
+    const row = { n: 0, description: sl.description, quantity: sl.quantity, unit: sl.unit, unitPrice: sl.unitPrice, tax, op: o, rcv: r2(ext + tax + o), deprec: 0, acv: r2(ext + tax + o), area: sl.area, section: sl.section || 'dwelling', s: true, reason: sl.reason, priceSource: sl.priceSource };
+    if (!byArea.has(sl.area)) byArea.set(sl.area, []);
+    const arr = byArea.get(sl.area); const at = carrierLine ? arr.indexOf(carrierLine) : -1;
+    if (at >= 0) { let k = at + 1; while (k < arr.length && arr[k].s && arr[k].section === row.section) k++; arr.splice(k, 0, row); } else arr.push(row);
+  }
+  // carrier lines keep their printed numbers; O&P added to them only when the job has several trades and they carry none
+  for (const [name, arr] of byArea) {
+    for (const l of arr) if (!l.s && op && !l.op) { const ext = r2(l.quantity * l.unitPrice); l.op = r2((ext + (l.tax || 0)) * 0.20); l.rcv = r2(l.rcv + l.op); l.acv = r2(l.acv + l.op); }
+    const ordered = [...arr.filter((l) => l.section !== 'ol'), ...arr.filter((l) => l.section === 'ol')];
+    out.push({ name, lines: ordered });
+  }
+  let n = 0; for (const a of out) for (const l of a.lines) l.n = ++n;
+  return out;
+}
+function xmBuildSupplementHTML(carrier, sup, opts = {}) {
+  const areas = xmSupLines(carrier, sup); const items = areas.flatMap((a) => a.lines);
+  const ctx = { n: 0, name: xmEstName() + '_SUPPLEMENT', date: dstr(new Date()) };
+  const ext = (l) => r2(l.quantity * l.unitPrice);
+  const part = (sec) => { const its = items.filter((l) => (l.section === 'ol') === (sec === 'ol'));
+    const lit = r2(its.reduce((s, l) => s + ext(l), 0)), tax = r2(its.reduce((s, l) => s + (l.tax || 0), 0)), opT = r2(its.reduce((s, l) => s + (l.op || 0), 0));
+    const oh = r2(opT / 2), pr = r2(opT - oh), rcv = r2(its.reduce((s, l) => s + l.rcv, 0)), dp = r2(its.reduce((s, l) => s + (l.deprec || 0), 0));
+    return { count: its.length, lit, tax, sub: r2(lit + tax), overhead: oh, profit: pr, rcv, deprec: dp, acv: r2(rcv - dp) }; };
+  const dw = part('dwelling'), ol = part('ol');
+  const deductible = carrier.meta.deductible || (+String(xm.deductible || '').replace(/[^\d.]/g, '') || 0);
+  dw.deductible = deductible; dw.net = r2(dw.acv - deductible); dw.netRecovered = r2(dw.net + dw.deprec); ol.net = ol.acv;
+  const rcv = r2(dw.rcv + ol.rcv), carrierRcv = carrier.meta.rcv || 0, requested = r2(rcv - carrierRcv);
+  const list = carrier.meta.priceList || xm.priceList || XM_PRICE_LIST, est = xmUS(carrier.meta.estimateDate);
+  const c = xmCo(), [a1, a2] = xmAddrLines();
+  // cover
+  const row = (l, v, l2, v2) => `<tr><td class="l">${l}</td><td>${v || ''}</td><td class="l2">${l2 || ''}</td><td>${v2 || ''}</td></tr>`;
+  const left = [['Insured:', esc(xm.insured || carrier.meta.insured || '')], ['Property:', esc(a1)], ['', esc(a2.replace(' , ', ', '))], ['Carrier:', esc(xm.carrier || carrier.meta.carrier || '')], ['', ''], ['Estimator:', esc(c.name)]];
+  const right = [['Claim Number:', esc(carrier.meta.claim || xm.claim || '')], ['Policy Number:', esc(carrier.meta.policy || xm.policy || '')], ['Type of Loss:', esc(xm.lossType || '')], ['Date of Loss:', xmUS(carrier.meta.dateOfLoss) || (dIn(xm.dateOfLoss) ? dstr(dIn(xm.dateOfLoss)) : '')], ['Date Inspected:', dIn(xm.dateInspected) ? dstr(dIn(xm.dateInspected)) : ''], ['Date Entered:', dstr(new Date())], ['Estimate:', esc(ctx.name)], ['Carrier Estimate:', est]];
+  let rows = ''; for (let k = 0; k < Math.max(left.length, right.length); k++) rows += row(...(left[k] || ['', '']), ...(right[k] || ['', '']));
+  const opPara = sup.op ? `<div class="intro">General contractor overhead and profit at 10% and 10% is applied to all lines. Overhead and profit basis: this job combines ${esc((sup.trades || []).join(', '))} work, which must be permitted, sequenced, supervised and warranted together and requires a general contractor's overhead and profit.</div>` : '';
+  const cover = xmPage(`<table class="cov">${rows}</table>
+    <div class="plist"><b>Price List:</b>${esc(list)} unit prices as published in the carrier estimate. Lines marked S not in the carrier estimate carry contractor unit prices.</div>
+    <div class="intro" style="font-weight:bold;margin-bottom:2px">THIS ESTIMATE IS A SUPPLEMENT TO THE CARRIER'S ESTIMATE DATED ${est || '(date not stated)'}.</div><div class="intro">It restates every line of the carrier's estimate at the carrier's quantities and unit prices, and adds the items required to complete the work. Added or revised lines are marked S in the first column.</div>${opPara}<div style="flex:1"></div>`, ctx);
+  // line pages
+  const thead = `<tr><th></th><th>DESCRIPTION</th><th>QTY</th><th>UNIT<br>PRICE</th><th>TAX</th><th>O&amp;P</th><th>RCV</th><th>DEPREC.</th><th>ACV</th></tr>`;
+  const cols = 9;
+  const rowHtml = (l) => { const r = `<tr><td class="sm">${l.s ? 'S' : ''}</td><td>${l.n}.&nbsp; ${esc(l.description)}</td><td>${q2(l.quantity)} ${l.unit}</td><td>${money(l.unitPrice)}</td><td>${money(l.tax || 0)}</td><td>${money(l.op || 0)}</td><td>${money(l.rcv)}</td><td>${paren(l.deprec || 0)}</td><td>${money(l.acv)}</td></tr>`;
+    return l.s && l.reason ? r + `<tr><td></td><td class="xnote2" colspan="${cols - 1}">${esc(l.reason)}</td></tr>` : r; };
+  const sum = (its, k) => r2(its.reduce((s2, i) => s2 + (i[k] || 0), 0));
+  const tot = (label, its, cls = 'at') => `<tr class="${cls}"><td></td><td>${label}</td><td></td><td></td><td>${money(sum(its, 'tax'))}</td><td>${money(sum(its, 'op'))}</td><td>${money(sum(its, 'rcv'))}</td><td>${money(sum(its, 'deprec'))}</td><td>${money(sum(its, 'acv'))}</td></tr>`;
+  const pieces = [];
+  for (const a of areas) {
+    pieces.push({ kind: 'area', title: a.name });
+    let lastSec = null;
+    for (const l of a.lines) { const g = l.section !== lastSec ? (l.section === 'ol' ? 'ORDINANCE AND LAW' : 'DWELLING') : null; lastSec = l.section; pieces.push({ kind: 'line', l, grp: g }); }
+    pieces.push({ kind: 'tot', html: tot('Totals:&nbsp; ' + esc(a.name), a.lines) });
+  }
+  const needNote = items.some((l) => l.s && l.priceSource !== 'carrier');
+  pieces.push({ kind: 'tot', html: tot('Line Item Totals:&nbsp; ' + esc(ctx.name), items, 'tot') + (needNote ? `<tr><td></td><td class="xnote2" colspan="${cols - 1}">Lines marked S that are not priced in the carrier estimate: contractor price, verify against ${esc(list)}.</td></tr>` : '') });
+  const render = (pg, pi) => { let h = pi === 0 ? '<div class="sect">Supplement</div>' : ''; let open = false;
+    const openT = () => { h += `<table class="li li9">${thead}`; open = true; };
+    for (const pc of pg) {
+      if (pc.kind === 'area') { if (open) { h += '</table>'; open = false; } h += `<div class="area">${esc(pc.title)}</div>`; openT(); continue; }
+      if (!open) openT();
+      if (pc.kind === 'line') { if (pc.grp) h += `<tr><td></td><td class="grp" colspan="${cols - 1}">${pc.grp}</td></tr>`; h += rowHtml(pc.l); } else h += pc.html;
+    }
+    if (open) h += '</table>'; return h; };
+  const pages = []; let cur = []; const fits = xmFitter();
+  for (const pc of pieces) { const t = cur.concat([pc]); if (cur.length && fits && !fits(render(t, pages.length))) { pages.push(cur); cur = [pc]; } else if (!fits && cur.length >= 34) { pages.push(cur); cur = [pc]; } else cur = t; }
+  if (cur.length) pages.push(cur);
+  const linePages = pages.map((pg, pi) => xmPage(render(pg, pi), ctx)).join('');
+  // summaries and reconciliation
+  const tr = (l, v, b) => `<tr${b ? ' class="b"' : ''}><td>${l}</td><td class="v">${v}</td></tr>`;
+  const block = (title, P, dwelling) => { let h = tr('Line Item Total', money(P.lit)) + tr('Material Sales Tax', money(P.tax)) + tr('Subtotal', money(P.sub), true);
+    if (P.overhead || P.profit) h += tr('Overhead', money(P.overhead)) + tr('Profit', money(P.profit));
+    h += tr('Replacement Cost Value', '$' + money(P.rcv), true);
+    if (dwelling) { h += tr('Less Depreciation', paren(P.deprec)) + tr('Actual Cash Value', '$' + money(P.acv), true); if (P.deductible) h += tr('Less Deductible', paren(P.deductible));
+      h += tr('Net Claim', '$' + money(P.net), true) + tr('Total Recoverable Depreciation', money(P.deprec)) + tr('Net Claim if Depreciation is Recovered', '$' + money(P.netRecovered), true); }
+    else h += tr('Net Claim', '$' + money(P.net), true);
+    return `<h3>${title}</h3><table class="sum2">${h}</table>`; };
+  const rec = tr('Replacement Cost Value, this estimate (Dwelling plus Ordinance and Law)', money(rcv)) + tr(`Less carrier's Replacement Cost Value per estimate dated ${est || '(not stated)'}`, paren(carrierRcv)) +
+    tr('Supplement Requested (RCV)', '$' + money(requested), true) + tr('Net claim, this estimate, if depreciation is recovered (Dwelling plus Ordinance and Law)', money(r2(dw.netRecovered + ol.net))) + tr('Prior payment', 'not stated in the carrier estimate');
+  const summary = xmPage(`${block('Summary for Dwelling', dw, true)}${ol.count ? block('Summary for Ordinance and Law', ol, false) : ''}<h3>Supplement Reconciliation</h3><table class="sum2">${rec}</table>
+    <div class="cosig">${[c.name, c.phone, c.email].filter(Boolean).map(esc).join('<br>')}</div><div style="flex:1"></div>`, ctx);
+  const recapRows = areas.map((a) => [a.name, r2(a.lines.reduce((s2, l) => s2 + ext(l), 0))]); const base = r2(recapRows.reduce((s2, [, v]) => s2 + v, 0));
+  const pct = (v) => (base ? (v / base * 100) : 0).toFixed(2) + '%';
+  const recap = xmPage(`<h3>Recap by Room</h3><table class="recap">${recapRows.map(([l, v]) => `<tr><td style="padding-left:.3in">${esc(l)}</td><td>${money(v)}</td><td>${pct(v)}</td></tr>`).join('')}
+    <tr class="t"><td>Subtotal of Areas</td><td>${money(base)}</td><td>100.00%</td></tr><tr><td>Material Sales Tax</td><td>${money(r2(dw.tax + ol.tax))}</td><td></td></tr>
+    ${dw.overhead + ol.overhead ? `<tr><td>Overhead</td><td>${money(r2(dw.overhead + ol.overhead))}</td><td></td></tr><tr><td>Profit</td><td>${money(r2(dw.profit + ol.profit))}</td><td></td></tr>` : ''}
+    <tr class="t"><td>Total</td><td>${money(rcv)}</td><td></td></tr></table><div style="flex:1"></div>`, ctx);
+  return { html: `<style>${XM_CSS}</style><div class="xm">${cover}${linePages}${summary}${recap}</div>`, totals: { rcv, carrierRcv, requested, netRecovered: r2(dw.netRecovered + ol.net), dw, ol } };
+}
+async function xmSupplementPDF(carrier, sup) {
+  const { html } = xmBuildSupplementHTML(carrier, sup);
+  const pdf = await htmlToPDF(html, 'Supplement - ' + (state.address || ''));
+  pdf.save(fileBase() + '_Supplement.pdf');
 }
 
 // ------------------------------------------------------------------ print / download

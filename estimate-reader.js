@@ -235,6 +235,14 @@ function extractEstimate(text, opts = {}) {
    * meta: { priceList, carrier, claim, policy, dateOfLoss, estimateDate, deductible, rcv, hasOP }
    * areas: [{ name, lines: [{ n, description, quantity, unit, unitPrice, tax, op, rcv, deprec, acv, custom }] }]
    */
+  // the carrier: a heading line above "Insured:" that names an insurer; a known carrier name in that header block next;
+  // never a word from a line item (a "universal starter course" is not Universal Insurance)
+  function carrierName(lines) {
+    const end = lines.findIndex((l) => /^\s*Insured\s*:/i.test(l)); const head = lines.slice(0, end > 0 ? end : 15);
+    const named = head.map((l) => l.trim()).find((l) => /insurance|mutual|casualty|exchange|indemnity|assurance|underwriters|\bcompany\b|\bins\.? co/i.test(l) && l.length < 80);
+    if (named) return named.replace(/\s{2,}.*$/, '');
+    const m = CARRIER_RE.exec(head.join('\n')); return m ? CARRIERS.find((c) => c.toLowerCase() === m[1].toLowerCase()) : null;
+  }
   function readCarrierEstimate(text) {
     const lines = String(text).replace(/\f/g, '\n').split('\n');
     const ex = extractEstimate(text, { sourceKind: 'insurer' });
@@ -248,7 +256,7 @@ function extractEstimate(text, opts = {}) {
     const sumLine = (label) => { for (const l of lines) { const m = new RegExp('^\\s*' + label + '\\s+\\(?\\$?([\\d,]+\\.\\d{2})\\)?\\s*$').exec(l); if (m) return money(m[1]); } return null; };
     const hdr = lines.find((l) => /\bDESCRIPTION\b/.test(l) && /\b(QUANTITY|QTY)\b/.test(l)) || '';
     const meta = {
-      priceList: ex.meta.codes[0] || null, carrier: ex.meta.carrier || null,
+      priceList: ex.meta.codes[0] || null, carrier: carrierName(lines), insured: field(lines, 'Insured'),
       claim: field(lines, 'Claim Number'), policy: field(lines, 'Policy Number'),
       dateOfLoss: isoDate(field(lines, 'Date of Loss')), estimateDate: ex.meta.estimateDate,
       deductible: sumLine('Less Deductible'), rcv: sumLine('Replacement Cost Value'), hasOP: /O&P/.test(hdr),
