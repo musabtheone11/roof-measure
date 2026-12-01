@@ -3,19 +3,19 @@
   "repository": "musabtheone11/roof-measure",
   "workflow": "roof-cloud.yml",
   "executionProfile": "allowance-work",
-  "generatedAt": "2026-12-01T01:45:54.623Z",
+  "generatedAt": "2026-12-01T08:30:19.666Z",
   "sourceRevision": "82fd49f76c2b274f62188fe923f628885327789d",
   "run": {
-    "id": "46555695576",
+    "id": "46607251572",
     "attempt": 1,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46555695576",
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46607251572",
     "pipelineResult": "success",
-    "startedAt": "2026-12-01T01:44:13.000Z"
+    "startedAt": "2026-12-01T08:28:27.000Z"
   },
   "reportArtifact": {
-    "name": "roof-cloud-reports-46555695576-1",
+    "name": "roof-cloud-reports-46607251572-1",
     "available": true,
-    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46555695576#artifacts"
+    "url": "https://github.com/musabtheone11/roof-measure/actions/runs/46607251572#artifacts"
   },
   "summary": {
     "uniqueModels": 0,
