@@ -489,7 +489,7 @@ function xmLinePages(E, ctx) {
   const cols = 8;
   const rowHtml = (i) => {
     const b = xm.bold && /^(renail|tape|membrane|starter|sealant|iws|mastic|steep|high|haul|permit|rr_valley|step|wallflash)/.test(i.key) ? ' class="b"' : '';
-    const r = `<tr${b}><td>${i.n}.&nbsp; ${esc(i.desc)}</td><td>${q2(i.qty)} ${i.unit}</td><td>${money(i.price)}</td><td>${money(i.tax)}</td><td>${money(i.op || 0)}</td><td>${money(i.rcv)}</td><td>${paren(i.deprec)}</td><td>${money(i.rcv - i.deprec)}</td></tr>`;
+    const r = `<tr${b}><td>${i.n}.&nbsp; ${esc(i.desc)}</td><td>${q2(i.qty)} ${esc(i.unit)}</td><td>${money(i.price)}</td><td>${money(i.tax)}</td><td>${money(i.op || 0)}</td><td>${money(i.rcv)}</td><td>${paren(i.deprec)}</td><td>${money(i.rcv - i.deprec)}</td></tr>`;
     return i.note ? r + `<tr><td class="xnote2" colspan="${cols}">${esc(i.note)}</td></tr>` : r;
   };
   const sum = (its, k) => r2(its.reduce((s2, i) => s2 + (i[k] || 0), 0));
@@ -597,14 +597,15 @@ function xmSupLines(carrier, sup) {
     const carrierLine = sl.carrierLine != null ? (byArea.get(sl.area) || []).find((l) => l.n === sl.carrierLine && !l.s) : null;
     const tpu = carrierLine && carrierLine.quantity ? (carrierLine.tax || 0) / carrierLine.quantity : sl.priceSource === 'typed' ? 0 : (xmListPrice(sl.key, carrier.meta.priceList).mat || 0) * rate;
     const ext = r2(sl.quantity * sl.unitPrice), tax = r2(sl.quantity * tpu), o = lineOP(ext, tax, 0);
-    const row = { n: 0, description: sl.description, quantity: sl.quantity, unit: sl.unit, unitPrice: sl.unitPrice, tax, op: o, rcv: r2(ext + tax + o), deprec: 0, acv: r2(ext + tax + o), area: sl.area, section: sl.section || 'dwelling', s: true, reason: sl.reason, priceSource: sl.priceSource };
+    const row = { n: 0, ext, description: sl.description, quantity: sl.quantity, unit: sl.unit, unitPrice: sl.unitPrice, tax, op: o, rcv: r2(ext + tax + o), deprec: 0, acv: r2(ext + tax + o), area: sl.area, section: sl.section || 'dwelling', s: true, reason: sl.reason, priceSource: sl.priceSource };
     if (!byArea.has(sl.area)) byArea.set(sl.area, []);
     const arr = byArea.get(sl.area); const at = carrierLine ? arr.indexOf(carrierLine) : -1;
     if (at >= 0) { let k = at + 1; while (k < arr.length && arr[k].s && arr[k].section === row.section) k++; arr.splice(k, 0, row); } else arr.push(row);
   }
   // carrier lines keep their printed numbers; O&P added to them only when the job has several trades and they carry none
   for (const [name, arr] of byArea) {
-    for (const l of arr) if (!l.s && op && !l.op) { const ext = r2(l.quantity * l.unitPrice); l.op = r2((ext + (l.tax || 0)) * 0.20); l.rcv = r2(l.rcv + l.op); l.acv = r2(l.acv + l.op); }
+    for (const l of arr) if (!l.s) l.ext = r2(l.rcv - (l.tax || 0) - (l.op || 0));   // the carrier's own amount, cent for cent
+    for (const l of arr) if (!l.s && op && !l.op) { l.op = r2((l.ext + (l.tax || 0)) * 0.20); l.rcv = r2(l.rcv + l.op); l.acv = r2(l.acv + l.op); }
     const ordered = [...arr.filter((l) => l.section !== 'ol'), ...arr.filter((l) => l.section === 'ol')];
     out.push({ name, lines: ordered });
   }
@@ -614,7 +615,7 @@ function xmSupLines(carrier, sup) {
 function xmBuildSupplementHTML(carrier, sup, opts = {}) {
   const areas = xmSupLines(carrier, sup); const items = areas.flatMap((a) => a.lines);
   const ctx = { n: 0, name: xmEstName() + '_SUPPLEMENT', date: dstr(new Date()) };
-  const ext = (l) => r2(l.quantity * l.unitPrice);
+  const ext = (l) => (l.ext != null ? l.ext : r2(l.quantity * l.unitPrice));
   const part = (sec) => { const its = items.filter((l) => (l.section === 'ol') === (sec === 'ol'));
     const lit = r2(its.reduce((s, l) => s + ext(l), 0)), tax = r2(its.reduce((s, l) => s + (l.tax || 0), 0)), opT = r2(its.reduce((s, l) => s + (l.op || 0), 0));
     const oh = r2(opT / 2), pr = r2(opT - oh), rcv = r2(its.reduce((s, l) => s + l.rcv, 0)), dp = r2(its.reduce((s, l) => s + (l.deprec || 0), 0));
@@ -622,7 +623,8 @@ function xmBuildSupplementHTML(carrier, sup, opts = {}) {
   const dw = part('dwelling'), ol = part('ol');
   const deductible = carrier.meta.deductible || (+String(xm.deductible || '').replace(/[^\d.]/g, '') || 0);
   dw.deductible = deductible; dw.net = r2(dw.acv - deductible); dw.netRecovered = r2(dw.net + dw.deprec); ol.net = ol.acv;
-  const rcv = r2(dw.rcv + ol.rcv), carrierRcv = carrier.meta.rcv || 0, requested = r2(rcv - carrierRcv);
+  const chk = carrier.meta.rcvCheck || { ok: false, printed: carrier.meta.rcv || null, linesRcv: null };
+  const rcv = r2(dw.rcv + ol.rcv), carrierRcv = chk.ok ? chk.printed : null, requested = carrierRcv == null ? null : r2(rcv - carrierRcv);
   const list = carrier.meta.priceList || xm.priceList || XM_PRICE_LIST, est = xmUS(carrier.meta.estimateDate);
   const c = xmCo(), [a1, a2] = xmAddrLines();
   // cover
@@ -637,7 +639,7 @@ function xmBuildSupplementHTML(carrier, sup, opts = {}) {
   // line pages
   const thead = `<tr><th></th><th>DESCRIPTION</th><th>QTY</th><th>UNIT<br>PRICE</th><th>TAX</th><th>O&amp;P</th><th>RCV</th><th>DEPREC.</th><th>ACV</th></tr>`;
   const cols = 9;
-  const rowHtml = (l) => { const r = `<tr><td class="sm">${l.s ? 'S' : ''}</td><td>${l.n}.&nbsp; ${esc(l.description)}</td><td>${q2(l.quantity)} ${l.unit}</td><td>${money(l.unitPrice)}</td><td>${money(l.tax || 0)}</td><td>${money(l.op || 0)}</td><td>${money(l.rcv)}</td><td>${paren(l.deprec || 0)}</td><td>${money(l.acv)}</td></tr>`;
+  const rowHtml = (l) => { const r = `<tr><td class="sm">${l.s ? 'S' : ''}</td><td>${l.n}.&nbsp; ${esc(l.description)}</td><td>${q2(l.quantity)} ${esc(l.unit)}</td><td>${money(l.unitPrice)}</td><td>${money(l.tax || 0)}</td><td>${money(l.op || 0)}</td><td>${money(l.rcv)}</td><td>${paren(l.deprec || 0)}</td><td>${money(l.acv)}</td></tr>`;
     return l.s && l.reason ? r + `<tr><td></td><td class="xnote2" colspan="${cols - 1}">${esc(l.reason)}</td></tr>` : r; };
   const sum = (its, k) => r2(its.reduce((s2, i) => s2 + (i[k] || 0), 0));
   const tot = (label, its, cls = 'at') => `<tr class="${cls}"><td></td><td>${label}</td><td></td><td></td><td>${money(sum(its, 'tax'))}</td><td>${money(sum(its, 'op'))}</td><td>${money(sum(its, 'rcv'))}</td><td>${money(sum(its, 'deprec'))}</td><td>${money(sum(its, 'acv'))}</td></tr>`;
@@ -671,8 +673,10 @@ function xmBuildSupplementHTML(carrier, sup, opts = {}) {
       h += tr('Net Claim', '$' + money(P.net), true) + tr('Total Recoverable Depreciation', money(P.deprec)) + tr('Net Claim if Depreciation is Recovered', '$' + money(P.netRecovered), true); }
     else h += tr('Net Claim', '$' + money(P.net), true);
     return `<h3>${title}</h3><table class="sum2">${h}</table>`; };
-  const rec = tr('Replacement Cost Value, this estimate (Dwelling plus Ordinance and Law)', money(rcv)) + tr(`Less carrier's Replacement Cost Value per estimate dated ${est || '(not stated)'}`, paren(carrierRcv)) +
-    tr('Supplement Requested (RCV)', '$' + money(requested), true) + tr('Net claim, this estimate, if depreciation is recovered (Dwelling plus Ordinance and Law)', money(r2(dw.netRecovered + ol.net))) + tr('Prior payment', 'not stated in the carrier estimate');
+  const recCarrier = carrierRcv == null
+    ? tr(`Carrier's Replacement Cost Value per estimate dated ${est || '(not stated)'}`, chk.printed != null ? money(chk.printed) : 'not found') + tr('Supplement Requested (RCV)', 'not computed: the carrier lines read do not add up to the carrier total', true)
+    : tr(`Less carrier's Replacement Cost Value per estimate dated ${est || '(not stated)'}`, paren(carrierRcv)) + tr('Supplement Requested (RCV)', '$' + money(requested), true);
+  const rec = tr('Replacement Cost Value, this estimate (Dwelling plus Ordinance and Law)', money(rcv)) + recCarrier + tr('Net claim, this estimate, if depreciation is recovered (Dwelling plus Ordinance and Law)', money(r2(dw.netRecovered + ol.net))) + tr('Prior payment', 'not stated in the carrier estimate');
   const summary = xmPage(`${block('Summary for Dwelling', dw, true)}${ol.count ? block('Summary for Ordinance and Law', ol, false) : ''}<h3>Supplement Reconciliation</h3><table class="sum2">${rec}</table>
     <div class="cosig">${[c.name, c.phone, c.email].filter(Boolean).map(esc).join('<br>')}</div><div style="flex:1"></div>`, ctx);
   const recapRows = areas.map((a) => [a.name, r2(a.lines.reduce((s2, l) => s2 + ext(l), 0))]); const base = r2(recapRows.reduce((s2, [, v]) => s2 + v, 0));

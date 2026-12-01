@@ -25,13 +25,14 @@
       recWaste: t.recWaste, yearBuilt: yb, steep79: sqAt(7, 9.49), steep1012: sqAt(9.5, 12.49), steep12: sqAt(12.5, 99), twoStorySQ: (t.twoStory || 0) / 100 };
   }
   const opChoice = () => { const v = $('supOP') ? $('supOP').value : 'auto'; return v === 'on' ? true : v === 'off' ? false : null; };
-  const allLines = () => [...((S.sup && S.sup.sLines) || []).filter((l, i) => !S.removed.has('r' + i)), ...S.extra.filter((l, i) => !S.removed.has('c' + i))];
+  const lid = (l) => l.id || [l.key, l.area, l.section, l.description].join('|');   // stable across re-runs of the rules
+  const allLines = () => [...((S.sup && S.sup.sLines) || []), ...S.extra].filter((l) => !S.removed.has(lid(l)));
 
   // ---------------------------------------------------------------- render
   function refresh() {
     if (!S.carrier) return;
     const m = measured();
-    S.sup = supFind(S.carrier, m, { opOverride: opChoice() });
+    S.sup = supFind(S.carrier, m, { opOverride: opChoice(), extra: S.extra });   // Claude's items count as trades too
     // Claude's items take the owner's typed price as soon as one exists
     for (const it of S.extra) if (it.unitPrice == null) { const p = supPrice(it.description, it.unit); if (p != null) { it.unitPrice = p; it.priceSource = 'typed'; } }
     $('supStatus').textContent = m ? 'Compared with the measured roof.' : 'Measure the roof to compare (Go, then Generate roof report).';
@@ -40,25 +41,31 @@
       <td class="q">${money2(l.quantity)} ${esc(l.unit)}</td>
       <td class="q">${l.priceSource === 'carrier' || l.priceSource === 'list' || l.priceSource === 'list-other-month' ? '$' + money2(l.unitPrice) : `<input data-price="${id}" type="number" step="0.01" min="0" inputmode="decimal" aria-label="Unit price for ${esc(l.description)}" value="${l.unitPrice == null ? '' : l.unitPrice}" placeholder="price">`}</td>
       <td><button class="ghost small" data-remove="${id}" type="button" aria-label="Remove ${esc(l.description)}">Remove</button></td></tr>`;
-    (S.sup.sLines || []).forEach((l, i) => { if (!S.removed.has('r' + i)) rows.push(row(l, 'r' + i)); });
-    S.extra.forEach((l, i) => { if (!S.removed.has('c' + i)) rows.push(row(l, 'c' + i)); });
+    const shown = allLines(); shown.forEach((l, i) => rows.push(row(l, i)));
     $('supLines').innerHTML = rows.length ? `<table class="sup">${rows.join('')}</table>` : `<span class="muted small">${m ? 'Nothing missing against the measured roof.' : ''}</span>`;
     const unpriced = allLines().filter((l) => l.unitPrice == null).length;
     $('supHand').innerHTML = [unpriced ? `${unpriced} line${unpriced > 1 ? 's have' : ' has'} no price yet: type it once and the app remembers it. Lines without a price are left out of the PDF.` : '',
       ...(S.sup.handCheck || []).map((h) => 'Check by hand: ' + esc(h.description) + '. ' + esc(h.why))].filter(Boolean).map((x) => `<div>${x}</div>`).join('');
     $('supTrades').textContent = `Trades: ${(S.sup.trades || []).join(', ') || 'none found'}. O&P ${S.sup.op ? 'on' : 'off'}.`;
     $('supLines').querySelectorAll('input[data-price]').forEach((inp) => inp.addEventListener('change', () => {
-      const id = inp.dataset.price; const l = id[0] === 'c' ? S.extra[+id.slice(1)] : S.sup.sLines[+id.slice(1)]; const v = inp.value === '' ? null : +inp.value;
+      const l = shown[+inp.dataset.price]; const v = inp.value === '' ? null : +inp.value;
       if (!l || (v != null && !(v >= 0))) return; supSetPrice(l.description, l.unit, v); l.unitPrice = v; l.priceSource = v == null ? null : 'typed';
       setTimeout(refresh, 0);   // not inside the change event: redrawing removes the focused box, whose blur would re-enter here
     }));
-    $('supLines').querySelectorAll('button[data-remove]').forEach((b) => b.addEventListener('click', () => { S.removed.add(b.dataset.remove); refresh(); }));
+    $('supLines').querySelectorAll('button[data-remove]').forEach((b) => b.addEventListener('click', () => { const l = shown[+b.dataset.remove]; if (l) S.removed.add(lid(l)); refresh(); }));
+  }
+  // C1: the lines read must add up to the carrier's printed total before the supplement states a requested amount
+  function rcvNote(k) {
+    if (k && k.ok) return `<div class="muted small">The lines read add up to the carrier's total ($${money2(k.printed)}).</div>`;
+    const got = '$' + money2(k ? k.linesRcv : 0);
+    const want = k && k.printed != null ? "not the carrier's total of $" + money2(k.printed) : "and the carrier's total was not found";
+    return `<div class="small" style="color:#e5484d">The lines read add up to ${got}, ${want}. The supplement will not state a requested amount until this is checked against the PDF.</div>`;
   }
   function showCarrier() {
     const c = S.carrier; const n = c.areas.reduce((s, a) => s + a.lines.length, 0);
     $('supCarrier').innerHTML = `<div class="kv"><span>Carrier</span><b>${esc(c.meta.carrier || 'not named')}</b></div><div class="kv"><span>Claim</span><b>${esc(c.meta.claim || '')}</b></div>
       <div class="kv"><span>Price list</span><b>${esc(c.meta.priceList || 'not stated')}</b></div><div class="kv"><span>Carrier RCV</span><b>${c.meta.rcv != null ? '$' + money2(c.meta.rcv) : 'not stated'}</b></div>
-      <div class="kv"><span>Read</span><b>${n} lines in ${c.areas.length} area${c.areas.length > 1 ? 's' : ''}</b></div>`;
+      <div class="kv"><span>Read</span><b>${n} lines in ${c.areas.length} area${c.areas.length > 1 ? 's' : ''}</b></div>` + rcvNote(c.meta.rcvCheck);
   }
 
   // ---------------------------------------------------------------- upload
@@ -98,7 +105,7 @@
     window.open(url, '_blank', 'noopener');
   }
   function fromClaude() {
-    const { items, errors } = supImportClaude($('supClaudeIn').value);
+    const { items, errors } = supImportClaude($('supClaudeIn').value, { carrier: S.carrier });
     S.extra.push(...items); refresh();
     $('supClaudeMsg').textContent = `${items.length} item${items.length === 1 ? '' : 's'} added.` + (errors.length ? ` ${errors.length} left out: ${errors.join(' ')}` : '');
   }

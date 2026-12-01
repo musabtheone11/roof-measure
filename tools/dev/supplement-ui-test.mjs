@@ -42,6 +42,14 @@ try {
   // measure (restore the illustrative job): S lines appear
   await p.evaluate((d) => { restore(d); state.address = '1 Fixture Lane, Testville, FL 30000'; }, job); await p.waitForFunction((n) => state.facets.length === n, job.facets.length, { timeout: 30000 });
   await p.waitForFunction(() => document.querySelectorAll('#supLines tr.sline').length > 0, null, { timeout: 30000 });
+  // final review I2: a removed line stays removed when the roof changes the number of lines found
+  await p.evaluate(() => { permit.data = Object.assign({}, permit.data, { yearBuilt: 1985 }); recompute(); });
+  const firstRemoved = await p.evaluate(() => { const rows = [...document.querySelectorAll('#supLines tr.sline')]; const ri = rows.findIndex((t) => /Re-nailing/.test(t.textContent)); const tr = rows.slice(ri + 1).reverse().find((t) => !/Re-nailing/.test(t.textContent)) || rows[rows.length - 1]; const d = tr.querySelector('b').textContent; tr.querySelector('button[data-remove]').click(); return d; });
+  await p.evaluate(() => { permit.data = Object.assign({}, permit.data, { yearBuilt: 2010 }); recompute(); });
+  assert.ok(!(await p.textContent('#supLines')).includes(firstRemoved), 'a removed line came back when the re-nail line dropped out: ' + firstRemoved);
+  await p.evaluate(() => { permit.data = Object.assign({}, permit.data, { yearBuilt: 1985 }); recompute(); });
+  assert.ok(!(await p.textContent('#supLines')).includes(firstRemoved), 'a removed line came back: ' + firstRemoved);
+  assert.ok(await p.evaluate(() => /Re-nailing/.test(document.getElementById('supLines').textContent)), 'the re-nail line should be back for a 1985 house');
   // CompanyCam: token saved, project found, 3 photos
   await p.fill('#supCCToken', 'cc-ui-test-token'); await p.click('#supCCSave');
   await p.waitForFunction(() => document.querySelectorAll('#supPhotos img').length === 3, null, { timeout: 15000 });

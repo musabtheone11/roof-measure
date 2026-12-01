@@ -57,7 +57,7 @@
       sLines.push({ key, area: mainArea, section: 'dwelling', description: descOf(key), quantity: r2(quantity), unit: unitOf(key) || unit, unitPrice, priceSource, priceFrom: p.from || null, reason, ...extra });
     };
     const fromCarrier = (key, line, quantity, reason, extra = {}) => sLines.push({ key, area: line.area || mainArea, section: 'dwelling', description: line.description, quantity: r2(quantity), unit: line.unit, unitPrice: line.unitPrice, priceSource: 'carrier', priceFrom: list, reason, carrierLine: line.n, ...extra });
-    if (!m) return { sLines, handCheck, trades: supTrades(all), op: opts.opOverride != null ? !!opts.opOverride : supTrades(all).length >= 2, waiting: true };
+    if (!m) { const tr = supTrades([...all, ...(opts.extra || [])]); return { sLines, handCheck, trades: tr, op: opts.opOverride != null ? !!opts.opOverride : tr.length >= 2, waiting: true }; }
 
     // shingles: like kind (the carrier's own line), waste by roof shape
     const shingles = has(/comp\. shingle roofing|shingle rfg|laminated - comp|3 tab - 25 yr/i, /remove|tear off|haul|starter|ridge|hip \//i);
@@ -144,7 +144,7 @@
     // debris haul-off
     if (!has(/haul|dumpster/i).length) fromList('haul', 1, 'EA', 'The carrier has no haul-off for the roofing tear-off.');
 
-    const trades = supTrades([...all, ...sLines]);
+    const trades = supTrades([...all, ...sLines, ...(opts.extra || [])]);
     return { sLines, handCheck, trades, op: opts.opOverride != null ? !!opts.opOverride : trades.length >= 2, waiting: false };
   }
 
@@ -176,7 +176,12 @@
   const CLAUDE_MAX = 7000;
   function supClaudeURL(packet) { return packet.length <= CLAUDE_MAX ? 'https://claude.ai/new?q=' + encodeURIComponent(packet) : 'https://claude.ai/new'; }
   // Claude's JSON reply -> S lines (prices from the list, the owner's typed prices, or typed in the panel)
-  function supImportClaude(text) {
+  const UNIT_OK = /^[A-Z]{2}$/;
+  let claudeSeq = 0;
+  // SUP_DESC as [description, unit] rows when the price table is not loaded (tests)
+  const SUP_DESC_ITEMS = () => Object.fromEntries(Object.entries(SUP_DESC).map(([k, d]) => [k, [d, null]]));
+  const nd = (x) => (typeof EstimateReader !== 'undefined' ? EstimateReader.normDesc(x) : String(x || '').toLowerCase().replace(/\s+/g, ' ').trim());
+  function supImportClaude(text, opts = {}) {
     const errors = [], items = [];
     let raw = String(text || '').trim(); const fence = /```(?:json)?\s*([\s\S]*?)```/.exec(raw); if (fence) raw = fence[1].trim();
     let arr; try { arr = JSON.parse(raw); } catch (_) { return { items, errors: ['That is not the JSON list Claude was asked for. Paste only the JSON array.'] }; }
@@ -184,10 +189,23 @@
     arr.forEach((o, i) => {
       const q = +o.quantity; const ok = o && typeof o.description === 'string' && o.description.trim() && isFinite(q) && q > 0 && typeof o.unit === 'string' && typeof o.reason === 'string' && o.reason.trim();
       if (!ok) { errors.push(`Item ${i + 1} left out: it needs a description, a quantity above zero, a unit and a reason.`); return; }
-      const unit = o.unit.trim().toUpperCase(); const typed = supPrice(o.description, unit);
-      items.push({ key: 'claude', area: String(o.area || 'Roof').trim(), section: o.section === 'ol' ? 'ol' : 'dwelling', description: o.description.trim(), quantity: r2(q), unit,
-        unitPrice: isFinite(+o.unitPrice) && +o.unitPrice > 0 ? +o.unitPrice : typed, priceSource: isFinite(+o.unitPrice) && +o.unitPrice > 0 ? 'typed' : typed != null ? 'typed' : null,
-        reason: o.reason.trim(), photoIds: Array.isArray(o.photoIds) ? o.photoIds.map(String) : [] });
+      const unit = o.unit.trim().toUpperCase();
+      if (!UNIT_OK.test(unit)) { errors.push(`Item ${i + 1} left out: "${unit.slice(0, 12)}" is not an Xactimate unit (SF, LF, SQ, EA, SY ...).`); return; }
+      // the price: the carrier's line with the same description and unit, then the price list, then a price the owner
+      // typed; a price written by Claude is never used (spec: no price from anywhere else)
+      const want = nd(o.description); let unitPrice = null, priceSource = null, key = 'claude';
+      const cl = opts.carrier ? opts.carrier.areas.flatMap((a) => a.lines).find((l) => nd(l.description) === want && l.unit === unit) : null;
+      if (cl) { unitPrice = cl.unitPrice; priceSource = 'carrier'; }
+      else {
+        const items0 = typeof XM_PRICE_ITEMS !== 'undefined' ? XM_PRICE_ITEMS : SUP_DESC_ITEMS();
+        const k = Object.keys(items0).find((kk) => nd(items0[kk][0]) === want && (!items0[kk][1] || items0[kk][1] === unit));
+        const pf = opts.price || (typeof xmListPrice === 'function' ? xmListPrice : null);
+        const lp = k && pf ? pf(k, opts.carrier && opts.carrier.meta ? opts.carrier.meta.priceList : null) : null;
+        if (lp && lp.price != null) { unitPrice = lp.price; priceSource = lp.fallback ? 'list-other-month' : 'list'; key = k; }
+        else { const typed = supPrice(o.description, unit); if (typed != null) { unitPrice = typed; priceSource = 'typed'; } }
+      }
+      items.push({ key, id: 'c' + (++claudeSeq), area: String(o.area || 'Roof').trim(), section: o.section === 'ol' ? 'ol' : 'dwelling', description: o.description.trim(), quantity: r2(q), unit,
+        unitPrice, priceSource, reason: o.reason.trim(), photoIds: Array.isArray(o.photoIds) ? o.photoIds.map(String) : [] });
     });
     return { items, errors };
   }

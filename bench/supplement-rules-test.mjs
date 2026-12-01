@@ -80,4 +80,18 @@ const imp = plain(ctx.supImportClaude('```json\n[{"description":"Antimicrobial a
 assert.equal(imp.items.length, 1); assert.equal(imp.errors.length, 1);
 assert.deepEqual([imp.items[0].area, imp.items[0].section, imp.items[0].key, imp.items[0].photoIds[0]], ['Bedroom 1', 'dwelling', 'claude', 'p3']);
 assert.equal(plain(ctx.supImportClaude('not json')).errors.length, 1);
+// ---- final review fixes
+// I1: a unit that is not a plain two-letter Xactimate unit is refused (it is printed into the page)
+const evil = plain(ctx.supImportClaude(JSON.stringify([{ description: 'Paint ceiling', quantity: 10, unit: '<img src=x onerror=alert(1)>', area: 'Bedroom 1', reason: 'Photo p1.' }])));
+assert.equal(evil.items.length, 0); assert.equal(evil.errors.length, 1);
+// I5: Claude's own price is never used; the carrier's line with the same description, then the price list, then a typed price
+const C5 = carrierOf(base);
+const imp5 = plain(ctx.supImportClaude(JSON.stringify([
+  { description: 'Drip edge', quantity: 10, unit: 'LF', area: 'House Roof', reason: 'Photo p1 shows the bent edge.', unitPrice: 999999 },
+  { description: 'Apply roofing sealant/cement - per LF', quantity: 5, unit: 'LF', area: 'House Roof', reason: 'Photo p2.' },
+  { description: 'Mystery item', quantity: 1, unit: 'EA', area: 'House Roof', reason: 'Photo p3.', unitPrice: 999999 }]), { carrier: C5, price }));
+assert.deepEqual(imp5.items.map((i) => [i.unitPrice, i.priceSource]), [[3.34, 'carrier'], [0.87, 'list'], [null, null]]);
+// I3: Claude's interior items count as trades for the O&P rule
+const ex3 = [{ description: '1/2" drywall - hung, taped, ready for texture', quantity: 50, unit: 'SF' }, { description: 'Paint the walls - one coat', quantity: 50, unit: 'SF' }];
+assert.equal(plain(ctx.supFind(carrierOf(base), meas, { price, extra: ex3 })).op, true);
 console.log('supplement rules: waste, edges, cement, re-nail, flat, jacks, no duplicates, unit mismatch, carrier O&P, trades');

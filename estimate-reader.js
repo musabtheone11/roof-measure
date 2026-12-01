@@ -261,6 +261,15 @@ function extractEstimate(text, opts = {}) {
       dateOfLoss: isoDate(field(lines, 'Date of Loss')), estimateDate: ex.meta.estimateDate,
       deductible: sumLine('Less Deductible'), rcv: sumLine('Replacement Cost Value'), hasOP: /O&P/.test(hdr),
     };
+    // the reconciliation check: the lines read must add up to the carrier's own printed total (the Line Item Totals row,
+    // which covers every coverage; else the sum of the summaries' Replacement Cost Values), to the cent. A line the
+    // reader could not close, a page cut off, or a second coverage all show up here instead of in the requested amount.
+    const linesRcv = Math.round(areas.reduce((s, a) => s + a.lines.reduce((t, l) => t + (l.rcv || 0), 0), 0) * 100) / 100;
+    let printed = null;
+    const lit = lines.find((l) => /^\s*Line Item Totals?\b/i.test(l));
+    if (lit) { const nums = (lit.match(/\(?\$?[\d,]+\.\d{2}\)?/g) || []).map((t) => money(t)); if (nums.length >= 3) printed = meta.hasOP ? nums[2] : nums[1]; }
+    if (printed == null) { const all = []; for (const l of lines) { const m2 = /^\s*Replacement Cost Value\s+\(?\$?([\d,]+\.\d{2})\)?\s*$/.exec(l); if (m2) all.push(money(m2[1])); } if (all.length) printed = Math.round(all.reduce((s, v) => s + v, 0) * 100) / 100; }
+    meta.rcvCheck = { ok: printed != null && Math.abs(printed - linesRcv) <= 0.011, linesRcv, printed };
     return { meta, areas };
   }
 

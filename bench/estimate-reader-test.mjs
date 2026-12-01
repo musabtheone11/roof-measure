@@ -28,4 +28,12 @@ assert.equal(C.meta.hasOP, true);
 // the price agent's API is unchanged
 assert.equal(R.parsePriceList('FLJA8X_02MAY26').month, '2026-05');
 assert.equal(R.extractEstimate(text).lines.length, 8);
+// the reconciliation check: the lines read add up to the carrier's printed total, to the cent
+assert.deepEqual(C.meta.rcvCheck, { ok: true, linesRcv: 9584.27, printed: 9584.27 });
+// a line the reader cannot close (its total off by a dollar) is not read; the check says so instead of trusting the RCV
+const bad = JSON.parse(JSON.stringify(R.readCarrierEstimate(text.replace('813.91', '814.91'))));
+assert.equal(bad.meta.rcvCheck.ok, false); assert.equal(bad.meta.rcvCheck.printed, 9584.27); assert.equal(bad.meta.rcvCheck.linesRcv, 8770.36);
+// no carrier total printed at all: nothing to reconcile against
+const none = JSON.parse(JSON.stringify(R.readCarrierEstimate(text.split('Line Item Totals')[0])));
+assert.equal(none.meta.rcvCheck.ok, false); assert.equal(none.meta.rcvCheck.printed, null);
 console.log('estimate reader: 2 areas, 8 lines, claim fields, deductible and carrier RCV read from a made-up estimate');
