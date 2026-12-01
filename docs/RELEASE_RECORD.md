@@ -14,6 +14,15 @@ Read this first in every work cycle: resume at **Next unfinished check**.
 
 **Next unfinished check:** verify the commercial, leads and permits outputs. Open owner question: should the cash-estimate builder (`cash/`) also say Diversity Contracting? Owner: integration lead.
 
+## Three estimate paths and the supplement path (2026-12-01)
+
+- Spec: `docs/superpowers/specs/2026-12-01-three-paths-supplement-design.md`; plan: `docs/superpowers/plans/2026-12-01-three-paths-supplement.md`.
+- The property panel starts with three paths: Roof report + cash quote (the existing cash builder), Insurance (Xactimate), Supplement.
+- Supplement: the carrier's estimate PDF is read in the browser (`pdf-text.mjs` + `estimate-reader.js`, the price agent's reader); `supplement.js` finds what the carrier left out or short against the measured roof (S lines with reasons, carrier unit prices for short items, typed contractor prices remembered); `companycam.js` shows the CompanyCam photos with the owner's token; "Check photos with Claude" sends a text packet (no token, no photos) and Claude's JSON items come back into the panel; `xmBuildSupplementHTML` prints the company supplement layout with the reconciliation.
+- Local parity (private PDFs, not committed): the browser reader reads 743 of 745 lines the same as pdftotext on 40 insurer estimates.
+- Tests: `bench/estimate-reader-test.mjs`, `bench/supplement-rules-test.mjs`, `bench/companycam-test.mjs`, `tools/dev/carrier-pdf-test.mjs`, `tools/dev/supplement-doc-test.mjs`, `tools/dev/supplement-ui-test.mjs` (made-up carrier estimate, faked CompanyCam).
+- **Next unfinished check:** the owner's cash quote format (path 1 still opens the existing cash builder); carrier name trimming when the heading line also carries a P.O. box.
+
 ## Agent operations: model fleet repair (2026-11-28)
 
 - The laboratory's paid models were failing for three reasons:

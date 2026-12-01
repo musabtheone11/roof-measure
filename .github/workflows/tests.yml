@@ -77,6 +77,9 @@ jobs:
           node crease-object-test.mjs
           node hidden-zone-test.mjs
           node evidence-audit-test.mjs
+          node estimate-reader-test.mjs
+          node supplement-rules-test.mjs
+          node companycam-test.mjs
         working-directory: bench
       - name: Sketch design check (plan squared to the sheet, outline on the wall directions, no text overlaps, plan fills its window)
         run: node sketch-quality-test.mjs
@@ -129,6 +132,9 @@ jobs:
           node tools/dev/estimate-text-test.mjs
           node tools/dev/solar-selection-recovery-test.mjs
           node tools/dev/one-button-report-test.mjs
+          node tools/dev/carrier-pdf-test.mjs
+          node tools/dev/supplement-doc-test.mjs
+          node tools/dev/supplement-ui-test.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:

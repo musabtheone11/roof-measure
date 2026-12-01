@@ -245,3 +245,16 @@ body.mode-lead .panel.lead-keep { display: block; }
 .av-views { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 6px; }
 .av-views button.active { outline: 1px solid #c9a227; }
 @media (max-width: 900px) { .av-body { flex-direction: column; } #avSide { width: auto; max-height: 42%; border-left: 0; border-top: 1px solid var(--border); } }
+
+/* three paths at the top of the property panel; the supplement panel */
+.paths { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin: 0 0 12px; }
+.paths button { white-space: normal; line-height: 1.2; padding: 8px 6px; font-size: 12px; min-height: 40px; }
+.paths button.on { border-color: var(--accent); color: var(--accent); }
+#panelSup textarea { width: 100%; margin: 6px 0; }
+#panelSup table.sup { width: 100%; border-collapse: collapse; font-size: 12px; }
+#panelSup table.sup td { padding: 4px 3px; vertical-align: top; border-bottom: 1px solid var(--border); }
+#panelSup table.sup td.q { white-space: nowrap; text-align: right; }
+#panelSup table.sup input[data-price] { width: 70px; }
+#panelSup .why { color: var(--muted); font-size: 11px; }
+.sup-photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 4px; margin: 6px 0; }
+.sup-photos a { display: block; } .sup-photos img { width: 100%; height: 72px; object-fit: cover; border-radius: 4px; display: block; }
