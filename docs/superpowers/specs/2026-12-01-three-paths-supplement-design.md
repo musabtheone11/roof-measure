@@ -78,7 +78,7 @@ brackets (e.g. "(additional waste to 15%, hip roof)"), priced at the carrier's o
   "Flat Roof (Low Slope)" area.
 - Prime and paint roof jacks and vents the carrier replaces, when absent.
 - Like-kind shingle: keep the carrier's shingle type (3-tab stays 3-tab).
-- O&P paragraph on the cover when the carrier's scope spans several trades.
+- O&P (lines and cover paragraph) when the job has multiple trades; see Pricing.
 
 Interior items (PVA, paint, antimicrobial, containment, smoke detectors, cleaning, second dumpster) come from Claude's
 photo review, not from app rules, since the app cannot see interior damage **(proposal)**.
@@ -87,7 +87,14 @@ photo review, not from app rules, since the app cannot see interior damage **(pr
 
 - Carrier lines: restated at the carrier's own quantities and unit prices **(reference)**.
 - S lines: the carrier's price list (price agent table) when it has the item; otherwise the nearest month on file with a
-  note; otherwise "contractor price, verify against <list>" as in reference. Never a made-up price.
+  note; otherwise the owner types the price in the app the first time, and the app remembers it for that item (saved
+  in the browser) and prints it as "contractor price, verify against <list>" **(owner: option a)**. Never a made-up
+  price; a line with no price yet is listed in the panel until the owner types one.
+- Overhead and profit (10% + 10%, on every line including the carrier's, with the O&P basis paragraph on the cover)
+  switch on when the job has multiple trades **(owner)**. Builder's definition **(builder's call)**: the carrier's and
+  the S lines together fall in two or more trade categories, counting roofing, drywall, insulation, painting, flooring,
+  ceiling/acoustic, electrical, HVAC, plumbing, framing, gutters and similar, and not counting general demolition,
+  debris removal, cleaning, contents, permits and fees. The panel shows the trades found and lets the owner override.
 
 ### Output (reference layout)
 
