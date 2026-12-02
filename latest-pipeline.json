@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repository": "musabtheone11/roof-measure",
   "workflow": "roof-monitor.yml",
-  "generatedAt": "2026-12-02T11:37:55.169Z",
+  "generatedAt": "2026-12-02T11:38:42.488Z",
   "sourceRevision": "82fd49f76c2b274f62188fe923f628885327789d",
   "run": {
     "id": "46873063157",
@@ -12,17 +12,17 @@
     "pipelineResult": "unknown"
   },
   "status": "running",
-  "heartbeatSequence": 1,
+  "heartbeatSequence": 2,
   "final": false,
   "stages": [
     {
       "id": "generate",
-      "status": "waiting",
+      "status": "running",
       "completed": null,
       "total": null,
       "unit": "reports",
-      "updatedAt": "2026-12-02T11:37:55.169Z",
-      "code": "AWAITING_CYCLE_STEP"
+      "updatedAt": "2026-12-02T11:38:42.488Z",
+      "code": "STEP_GROUPED"
     },
     {
       "id": "compare",
@@ -30,7 +30,7 @@
       "completed": null,
       "total": null,
       "unit": "checks",
-      "updatedAt": "2026-12-02T11:37:55.169Z",
+      "updatedAt": "2026-12-02T11:38:42.488Z",
       "code": "STEP_GROUPED"
     },
     {
@@ -39,7 +39,7 @@
       "completed": null,
       "total": null,
       "unit": "reviews",
-      "updatedAt": "2026-12-02T11:37:55.169Z",
+      "updatedAt": "2026-12-02T11:38:42.488Z",
       "code": "STEP_GROUPED"
     },
     {
@@ -48,7 +48,7 @@
       "completed": null,
       "total": null,
       "unit": "proposals",
-      "updatedAt": "2026-12-02T11:37:55.169Z",
+      "updatedAt": "2026-12-02T11:38:42.488Z",
       "code": "NO_AUTOMATIC_CODE_CHANGE"
     },
     {
@@ -57,7 +57,7 @@
       "completed": null,
       "total": null,
       "unit": "candidates",
-      "updatedAt": "2026-12-02T11:37:55.169Z",
+      "updatedAt": "2026-12-02T11:38:42.488Z",
       "code": "NO_AUTOMATIC_CODE_CHANGE"
     },
     {
@@ -66,7 +66,7 @@
       "completed": null,
       "total": null,
       "unit": "releases",
-      "updatedAt": "2026-12-02T11:37:55.169Z",
+      "updatedAt": "2026-12-02T11:38:42.488Z",
       "code": "NO_AUTOMATIC_CODE_CHANGE"
     }
   ],
