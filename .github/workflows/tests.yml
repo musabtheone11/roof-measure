@@ -137,6 +137,7 @@ jobs:
           node tools/dev/supplement-doc-test.mjs
           node tools/dev/supplement-ui-test.mjs
           node tools/dev/cashquote-ui-test.mjs
+          node tools/dev/install-app-test.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
