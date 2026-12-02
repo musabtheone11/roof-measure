@@ -80,6 +80,7 @@ jobs:
           node estimate-reader-test.mjs
           node supplement-rules-test.mjs
           node companycam-test.mjs
+          node cashquote-test.mjs
         working-directory: bench
       - name: Sketch design check (plan squared to the sheet, outline on the wall directions, no text overlaps, plan fills its window)
         run: node sketch-quality-test.mjs
@@ -135,6 +136,7 @@ jobs:
           node tools/dev/carrier-pdf-test.mjs
           node tools/dev/supplement-doc-test.mjs
           node tools/dev/supplement-ui-test.mjs
+          node tools/dev/cashquote-ui-test.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:

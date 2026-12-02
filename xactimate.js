@@ -226,7 +226,7 @@ const XM_CSS = `
 .xm * { box-sizing: border-box; }
 .xm .xm-page table { font-size: 10pt; border-collapse: collapse; }
 .xm .xm-page th, .xm .xm-page td { background: none; color: #000; border: 0; padding: 1px 3px; font-weight: normal; text-align: left; }
-.xm-page { width: 8.5in; height: 11in; margin: 0 auto; padding: .45in .42in .4in; background: #fff; display: flex; flex-direction: column; position: relative; page-break-after: always; break-after: page; overflow: hidden; font-size: 10.5pt; line-height: 1.22; }
+.xm-page { width: 8.5in; height: 11in; margin: 0 auto; padding: .34in .6in .4in; background: #fff; display: flex; flex-direction: column; position: relative; page-break-after: always; break-after: page; overflow: hidden; font-size: 10.5pt; line-height: 1.22; }
 .xm-page:last-child { page-break-after: auto; break-after: auto; }
 .xm .hd { display: flex; align-items: flex-end; gap: 10px; margin-bottom: .32in; }
 .xm .hd img { height: .44in; width: auto; display: block; }
@@ -265,25 +265,27 @@ const XM_CSS = `
 .xm .recap th { border-bottom: 1px solid #000; } .xm .recap tr.t td { font-weight: bold; border-top: 3px double #000; }
 /* the company's estimate layout (Dec 2026): logo and company block on every page, cover fields in two columns,
    one area per roof section with its measurements line, DWELLING / ORDINANCE AND LAW groups, italic reasons */
-.xm .hd2 { display: flex; align-items: center; gap: 12px; margin-bottom: .28in; font-size: 9.5pt; line-height: 1.25; }
-.xm .hd2 img { height: .62in; width: auto; display: block; }
+.xm .hd2 { display: flex; align-items: center; gap: 14px; margin-bottom: .2in; padding-bottom: 5px; border-bottom: 1.2px solid #000; font-size: 8.5pt; line-height: 1.2; }
+.xm .hd2 img { height: .6in; width: auto; display: block; }
 .xm .hd2 .mark { width: 1.05in; height: .62in; background: #1d2b3a; color: #fff; font: bold 8pt Arial, sans-serif; display: flex; align-items: center; justify-content: center; text-align: center; }
-.xm .hd2 b { font-size: 11pt; }
-.xm .cov { width: 100%; font-size: 10.5pt; } .xm .cov td { padding: 1px 4px; vertical-align: top; }
+.xm .hd2 b { font-size: 10.5pt; }
+.xm .cov { width: 100%; font-size: 8.5pt; } .xm .cov td { padding: 1px 4px; vertical-align: top; }
 .xm .cov td.l { font-weight: bold; white-space: nowrap; width: 1.0in; } .xm .cov td.l2 { font-weight: bold; white-space: nowrap; width: 1.3in; }
 .xm .cov tr.gap td { height: 9px; }
-.xm .plist { margin: 12px 0 10px; font-size: 10pt; } .xm .plist b { display: inline-block; width: 1.0in; padding-left: 4px; }
-.xm .intro { font-size: 10pt; margin: 0 0 8px; text-align: justify; }
-.xm .sect { text-align: center; font-weight: bold; font-size: 11pt; margin: 2px 0 4px; }
-.xm .area { font-weight: bold; font-size: 11pt; margin: 8px 0 1px; }
-.xm .astat { font-size: 9pt; margin: 0 0 3px; display: flex; gap: 18px; flex-wrap: wrap; }
+.xm .plist { margin: 8px 0 14px; font-size: 8.5pt; } .xm .plist b { display: inline-block; width: 1.0in; padding-left: 4px; }
+.xm .intro { font-size: 9pt; margin: 0 0 10px; text-align: left; }
+.xm .sect { text-align: center; font-weight: bold; font-size: 10pt; margin: 4px 0 8px; }
+.xm .area { font-weight: bold; font-size: 9.5pt; margin: 10px 0 0; }
+.xm .astat { font-size: 7.5pt; margin: 0 0 2px; display: flex; gap: 14px; flex-wrap: wrap; }
+.xm .astat1 { font-size: 7.5pt; margin: 0 0 2px; white-space: pre-wrap; }
 .xm .li8 th:nth-child(1) { width: 36%; } .xm .li8 th:nth-child(2) { width: 11.5%; } .xm .li8 th:nth-child(3) { width: 8.5%; } .xm .li8 th:nth-child(4) { width: 7%; }
 .xm .li8 th:nth-child(5) { width: 8.5%; } .xm .li8 th:nth-child(6) { width: 10%; } .xm .li8 th:nth-child(7) { width: 9%; } .xm .li8 th:nth-child(8) { width: 9.5%; }
 .xm .li8 th { white-space: normal; vertical-align: bottom; }
-.xm .li9 th:nth-child(1) { width: 2.5%; } .xm .li9 th:nth-child(2) { width: 40%; } .xm .li9 th:nth-child(3) { width: 10%; } .xm .li9 th:nth-child(4) { width: 7.5%; }
-.xm .li9 th:nth-child(5) { width: 6.5%; } .xm .li9 th:nth-child(6) { width: 7.5%; } .xm .li9 th:nth-child(7) { width: 9%; } .xm .li9 th:nth-child(8) { width: 8.5%; } .xm .li9 th:nth-child(9) { width: 8.5%; }
-.xm .li9 { font-size: 9.5pt; }
-.xm .li9 th { white-space: normal; vertical-align: bottom; } .xm .li9 td:first-child { text-align: left; } .xm .li9 td:nth-child(2) { text-align: left; white-space: normal; } .xm .li9 td.sm { font-weight: bold; }
+.xm .li9 th:nth-child(1) { width: 3%; } .xm .li9 th:nth-child(2) { width: 37%; } .xm .li9 th:nth-child(3) { width: 10%; } .xm .li9 th:nth-child(4) { width: 7%; }
+.xm .li9 th:nth-child(5) { width: 6.5%; } .xm .li9 th:nth-child(6) { width: 8%; } .xm .li9 th:nth-child(7) { width: 10%; } .xm .li9 th:nth-child(8) { width: 9%; } .xm .li9 th:nth-child(9) { width: 9.5%; }
+.xm .li9 { font-size: 8.5pt; }
+.xm .li9 tr.sl td { background: #edf0f4; } .xm .li9 td.xnote3 { white-space: normal; text-align: left; padding: 0 3px 4px 14px; font-style: italic; font-size: 7.5pt; color: #444; }
+.xm .li9 th { white-space: normal; vertical-align: bottom; } .xm .li9 th:nth-child(2) { text-align: left; padding-left: 14px; } .xm .li9 td:first-child { text-align: left; } .xm .li9 td:nth-child(2) { text-align: left; white-space: normal; } .xm .li9 td.sm { font-weight: bold; }
 .xm .li td.grp { font-weight: bold; text-decoration: underline; padding-top: 4px; }
 .xm .li td.xnote2 { white-space: normal; text-align: left; padding: 0 0 5px 20px; font-style: italic; font-size: 9pt; color: #333; }
 .xm .li tr.at td { font-weight: bold; border-top: 1px solid #000; padding-top: 3px; padding-bottom: 8px; }
@@ -303,8 +305,8 @@ function xmCo() {
   return { name, a1, a2, phone: company.phone || '', email: company.email || (nm === 'Diversity Contracting' ? 'jacksonville@diversity-roofing.com' : '') };
 }
 function xmHead() {
-  const logo = localStorage.getItem('rm.logo') || 'assets/logo-black.png'; const c = xmCo();
-  return `<div class="hd2"><img src="${logo}" alt=""><div><b>${esc(c.name)}</b>${[c.a1, c.a2, c.phone, c.email].filter(Boolean).map((x) => '<br>' + esc(x)).join('')}</div></div>`;
+  const saved = localStorage.getItem('rm.logo'); const logo = saved && /^data:image\//.test(saved) ? saved : 'assets/logo-navy.png'; const c = xmCo();
+  return `<div class="hd2"><img src="${esc(logo)}" alt=""><div><b>${esc(c.name)}</b>${[c.a1, c.a2, c.phone, c.email].filter(Boolean).map((x) => '<br>' + esc(x)).join('')}</div></div>`;
 }
 function xmPage(inner, ctx) { ctx.n++; return `<section class="xm-page">${xmHead()}${inner}<div class="ft"><span>${esc(ctx.name)}</span><span>${ctx.date}</span><span>Page: ${ctx.n}</span></div></section>`; }
 
@@ -607,7 +609,7 @@ function xmSupLines(carrier, sup) {
     for (const l of arr) if (!l.s) l.ext = r2(l.rcv - (l.tax || 0) - (l.op || 0));   // the carrier's own amount, cent for cent
     for (const l of arr) if (!l.s && op && !l.op) { l.op = r2((l.ext + (l.tax || 0)) * 0.20); l.rcv = r2(l.rcv + l.op); l.acv = r2(l.acv + l.op); }
     const ordered = [...arr.filter((l) => l.section !== 'ol'), ...arr.filter((l) => l.section === 'ol')];
-    out.push({ name, lines: ordered });
+    const ca = carrier.areas.find((a) => a.name === name); out.push({ name, stat: ca ? ca.stat || null : null, lines: ordered });
   }
   let n = 0; for (const a of out) for (const l of a.lines) l.n = ++n;
   return out;
@@ -635,27 +637,31 @@ function xmBuildSupplementHTML(carrier, sup, opts = {}) {
   const opPara = sup.op ? `<div class="intro">General contractor overhead and profit at 10% and 10% is applied to all lines. Overhead and profit basis: this job combines ${esc((sup.trades || []).join(', '))} work, which must be permitted, sequenced, supervised and warranted together and requires a general contractor's overhead and profit.</div>` : '';
   const cover = xmPage(`<table class="cov">${rows}</table>
     <div class="plist"><b>Price List:</b>${esc(list)} unit prices as published in the carrier estimate. Lines marked S not in the carrier estimate carry contractor unit prices.</div>
-    <div class="intro" style="font-weight:bold;margin-bottom:2px">THIS ESTIMATE IS A SUPPLEMENT TO THE CARRIER'S ESTIMATE DATED ${est || '(date not stated)'}.</div><div class="intro">It restates every line of the carrier's estimate at the carrier's quantities and unit prices, and adds the items required to complete the work. Added or revised lines are marked S in the first column.</div>${opPara}<div style="flex:1"></div>`, ctx);
+    <div class="intro"><b style="margin-right:4pt">THIS ESTIMATE IS A SUPPLEMENT TO THE CARRIER'S ESTIMATE DATED ${est || '(date not stated)'}.</b> It restates every line of the carrier's estimate at the carrier's quantities and unit prices, and adds the items required to complete the work. Added or revised lines are marked S in the first column.</div>${opPara}<div style="flex:1"></div>`, ctx);
   // line pages
   const thead = `<tr><th></th><th>DESCRIPTION</th><th>QTY</th><th>UNIT<br>PRICE</th><th>TAX</th><th>O&amp;P</th><th>RCV</th><th>DEPREC.</th><th>ACV</th></tr>`;
   const cols = 9;
-  const rowHtml = (l) => { const r = `<tr><td class="sm">${l.s ? 'S' : ''}</td><td>${l.n}.&nbsp; ${esc(l.description)}</td><td>${q2(l.quantity)} ${esc(l.unit)}</td><td>${money(l.unitPrice)}</td><td>${money(l.tax || 0)}</td><td>${money(l.op || 0)}</td><td>${money(l.rcv)}</td><td>${paren(l.deprec || 0)}</td><td>${money(l.acv)}</td></tr>`;
-    return l.s && l.reason ? r + `<tr><td></td><td class="xnote2" colspan="${cols - 1}">${esc(l.reason)}</td></tr>` : r; };
+  const rowHtml = (l) => { const r = `<tr${l.s ? ' class="sl"' : ''}><td class="sm">${l.s ? 'S' : ''}</td><td>${l.n}.&nbsp; ${esc(l.description)}</td><td>${q2(l.quantity)} ${esc(l.unit)}</td><td>${money(l.unitPrice)}</td><td>${money(l.tax || 0)}</td><td>${money(l.op || 0)}</td><td>${money(l.rcv)}</td><td>${paren(l.deprec || 0)}</td><td>${money(l.acv)}</td></tr>`;
+    return l.s && l.reason ? r + `<tr class="sl sr"><td></td><td class="xnote3">${esc(l.reason)}</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>` : r; };
   const sum = (its, k) => r2(its.reduce((s2, i) => s2 + (i[k] || 0), 0));
   const tot = (label, its, cls = 'at') => `<tr class="${cls}"><td></td><td>${label}</td><td></td><td></td><td>${money(sum(its, 'tax'))}</td><td>${money(sum(its, 'op'))}</td><td>${money(sum(its, 'rcv'))}</td><td>${money(sum(its, 'deprec'))}</td><td>${money(sum(its, 'acv'))}</td></tr>`;
   const pieces = [];
+  const isRoof = (n) => /roof|shingle|bitumen|low slope/i.test(n);
+  areas.sort((p, q) => (isRoof(p.name) ? 0 : 1) - (isRoof(q.name) ? 0 : 1));
+  let lastGroup = null;
   for (const a of areas) {
-    pieces.push({ kind: 'area', title: a.name });
+    const group = isRoof(a.name) ? 'Roof' : 'Main Level';
+    pieces.push({ kind: 'area', title: a.name, stat: a.stat, group: group !== lastGroup ? group : null }); lastGroup = group;
     let lastSec = null;
     for (const l of a.lines) { const g = l.section !== lastSec ? (l.section === 'ol' ? 'ORDINANCE AND LAW' : 'DWELLING') : null; lastSec = l.section; pieces.push({ kind: 'line', l, grp: g }); }
     pieces.push({ kind: 'tot', html: tot('Totals:&nbsp; ' + esc(a.name), a.lines) });
   }
   const needNote = items.some((l) => l.s && l.priceSource !== 'carrier');
   pieces.push({ kind: 'tot', html: tot('Line Item Totals:&nbsp; ' + esc(ctx.name), items, 'tot') + (needNote ? `<tr><td></td><td class="xnote2" colspan="${cols - 1}">Lines marked S that are not priced in the carrier estimate: contractor price, verify against ${esc(list)}.</td></tr>` : '') });
-  const render = (pg, pi) => { let h = pi === 0 ? '<div class="sect">Supplement</div>' : ''; let open = false;
+  const render = (pg, pi) => { let h = ''; let open = false;
     const openT = () => { h += `<table class="li li9">${thead}`; open = true; };
     for (const pc of pg) {
-      if (pc.kind === 'area') { if (open) { h += '</table>'; open = false; } h += `<div class="area">${esc(pc.title)}</div>`; openT(); continue; }
+      if (pc.kind === 'area') { if (open) { h += '</table>'; open = false; } h += (pc.group ? `<div class="sect">${pc.group}</div>` : '') + `<div class="area">${esc(pc.title)}</div>` + (pc.stat ? `<div class="astat1">${esc(pc.stat)}</div>` : ''); openT(); continue; }
       if (!open) openT();
       if (pc.kind === 'line') { if (pc.grp) h += `<tr><td></td><td class="grp" colspan="${cols - 1}">${pc.grp}</td></tr>`; h += rowHtml(pc.l); } else h += pc.html;
     }
@@ -679,9 +685,9 @@ function xmBuildSupplementHTML(carrier, sup, opts = {}) {
   const rec = tr('Replacement Cost Value, this estimate (Dwelling plus Ordinance and Law)', money(rcv)) + recCarrier + tr('Net claim, this estimate, if depreciation is recovered (Dwelling plus Ordinance and Law)', money(r2(dw.netRecovered + ol.net))) + tr('Prior payment', 'not stated in the carrier estimate');
   const summary = xmPage(`${block('Summary for Dwelling', dw, true)}${ol.count ? block('Summary for Ordinance and Law', ol, false) : ''}<h3>Supplement Reconciliation</h3><table class="sum2">${rec}</table>
     <div class="cosig">${[c.name, c.phone, c.email].filter(Boolean).map(esc).join('<br>')}</div><div style="flex:1"></div>`, ctx);
-  const recapRows = areas.map((a) => [a.name, r2(a.lines.reduce((s2, l) => s2 + ext(l), 0))]); const base = r2(recapRows.reduce((s2, [, v]) => s2 + v, 0));
+  const recapRows = areas.map((a) => [a.name, r2(a.lines.reduce((s2, l) => s2 + ext(l), 0)), isRoof(a.name) ? 'Roof' : 'Main Level']); const base = r2(recapRows.reduce((s2, [, v]) => s2 + v, 0));
   const pct = (v) => (base ? (v / base * 100) : 0).toFixed(2) + '%';
-  const recap = xmPage(`<h3>Recap by Room</h3><table class="recap">${recapRows.map(([l, v]) => `<tr><td style="padding-left:.3in">${esc(l)}</td><td>${money(v)}</td><td>${pct(v)}</td></tr>`).join('')}
+  const recap = xmPage(`<h3>Recap by Room</h3><table class="recap">${['Roof', 'Main Level'].map((g) => { const rs = recapRows.filter((x) => x[2] === g); return rs.length ? `<tr><td colspan="3"><b>Area: ${g}</b></td></tr>` + rs.map(([l, v]) => `<tr><td style="padding-left:.3in">${esc(l)}</td><td>${money(v)}</td><td>${pct(v)}</td></tr>`).join('') : ''; }).join('')}
     <tr class="t"><td>Subtotal of Areas</td><td>${money(base)}</td><td>100.00%</td></tr><tr><td>Material Sales Tax</td><td>${money(r2(dw.tax + ol.tax))}</td><td></td></tr>
     ${dw.overhead + ol.overhead ? `<tr><td>Overhead</td><td>${money(r2(dw.overhead + ol.overhead))}</td><td></td></tr><tr><td>Profit</td><td>${money(r2(dw.profit + ol.profit))}</td><td></td></tr>` : ''}
     <tr class="t"><td>Total</td><td>${money(rcv)}</td><td></td></tr></table><div style="flex:1"></div>`, ctx);

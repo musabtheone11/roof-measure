@@ -67,6 +67,9 @@ try {
   // its price is typed once and kept after a reload
   const inp = p.locator('#supLines tr.sline', { hasText: 'Antimicrobial agent' }).locator('input[data-price]');
   await inp.fill('0.45'); await inp.dispatchEvent('change');
+  // H2: a new carrier PDF starts a new job; Claude's items from the previous one are gone
+  await p.setInputFiles('#supFile', carrierPdf);
+  await p.waitForFunction(() => !/Antimicrobial/.test(document.getElementById('supLines').textContent), null, { timeout: 30000 });
   await p.reload(); await p.evaluate(() => { initMap(); const n = document.getElementById('nokey'); if (n) n.hidden = true; });
   assert.equal(await p.evaluate(() => supPrice('Antimicrobial agent - ceiling cavity', 'SF')), 0.45);
   // the supplement PDF (captured instead of saved)

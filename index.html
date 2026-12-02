@@ -40,7 +40,7 @@
       <summary>Property &amp; report</summary>
       <div class="body">
         <div class="paths residential-only" role="group" aria-label="What to make for this roof">
-          <button id="pathCash" type="button" title="Roof report, then a priced retail quote">Roof report + cash quote</button>
+          <button id="pathCash" type="button" title="Roof report, then the cash Roof Replacement Proposal">Roof report + cash quote</button>
           <button id="pathInsurance" type="button" title="Roof report, then the insurance estimate in Xactimate format">Insurance (Xactimate)</button>
           <button id="pathSupplement" type="button" title="Upload the carrier's estimate; the app finds what is missing against the measured roof and CompanyCam">Supplement</button>
         </div>
@@ -171,7 +171,7 @@
         <div class="row wrap" style="margin-top:8px">
           <span class="muted">Estimate path:</span>
           <button id="btnPathInsurance" title="Insurance claim: the Xactimate-format estimate in panel 7">Insurance claim</button>
-          <button id="btnPathCash" title="Cash job: opens the Diversity estimate builder with this roof's measurements filled in">Cash</button>
+          <button id="btnPathCash" title="Cash job: the Roof Replacement Proposal for this roof">Cash</button>
         </div>
         <div class="row wrap" style="margin-top:8px">
           <button id="btnReportPreview" title="Shows the report on screen. Print and Save in the preview use this same file">Preview report</button>
@@ -214,6 +214,38 @@
       </div>
     </details>
 
+    <details class="panel residential-only" id="panelCash">
+      <summary>Cash quote</summary>
+      <div class="body">
+        <p class="muted small">The Roof Replacement Proposal, made here from the measured roof. The price is the one you type.</p>
+        <div class="grid2">
+          <label>Prepared for <input id="cq_for" type="text" placeholder="Customer name"></label>
+          <label>Prepared by <input id="cq_rep" type="text" placeholder="Your name"></label>
+          <label>Title <input id="cq_title" type="text"></label>
+          <label>Proposal date <input id="cq_date" type="date"></label>
+          <label>Inspection date <input id="cq_inspected" type="date"></label>
+          <label>Proposal no. (that day) <input id="cq_seq" type="number" min="1" step="1" value="1"></label>
+          <label>Shingle <select id="cq_product"><option value="oc-duration">Owens Corning TruDefinition Duration</option><option value="gaf-hdz">GAF Timberline HDZ</option><option value="ct-landmark">CertainTeed Landmark</option></select></label>
+          <label>Existing roof <select id="cq_existing"><option value="lam">Laminated (architectural) shingle</option><option value="tab3">3 tab shingle</option></select></label>
+          <label>Waste % <input id="cq_waste" type="number" min="0" step="1"></label>
+          <label>Pipe flashings <input id="cq_pipes" type="number" min="0" step="1"></label>
+          <label>Box vents <input id="cq_box" type="number" min="0" step="1"></label>
+          <label class="chk"><input type="checkbox" id="cq_chimney"> Chimney</label>
+          <label class="chk"><input type="checkbox" id="cq_ridgeVent"> Ridge vent on ridges</label>
+        </div>
+        <h4>Price</h4>
+        <div class="grid2">
+          <label>Price per installed square ($) <input id="cq_perSq" type="text" inputmode="decimal"></label>
+          <label>Extras ($) <input id="cq_extras" type="text" inputmode="decimal" placeholder="0"></label>
+          <label>Or all-in price ($) <input id="cq_allIn" type="text" inputmode="decimal" placeholder="replaces the two above"></label>
+          <label>Rotted deck, per 4x8 sheet ($) <input id="cq_deck" type="text" inputmode="decimal"></label>
+        </div>
+        <label class="filebtn">Cover photo (front of the house)<input id="cq_photo" type="file" accept="image/*" hidden></label>
+        <div id="cqSummary" class="out" aria-live="polite"></div>
+        <div class="row"><button id="cqPDF" type="button" class="primary">Download proposal (PDF)</button></div>
+        <div id="cqMsg" class="muted small" role="status" aria-live="polite"></div>
+      </div>
+    </details>
     <details class="panel residential-only" id="panelSup">
       <summary>Supplement</summary>
       <div class="body">
@@ -540,6 +572,7 @@
 <script src="cashpath.js"></script>
 <script src="supplement.js"></script>
 <script src="companycam.js"></script>
+<script src="cashquote.js"></script>
 <script src="supplement-ui.js"></script>
 <script src="ai-report.js"></script>
 <script src="ai-trace.js"></script>

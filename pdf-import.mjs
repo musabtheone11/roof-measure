@@ -1,4 +1,5 @@
 // PDF bytes stay in the browser. Only an explicitly consented rendered page enters AI tracing.
+import './pdf-polyfills.mjs';
 import * as pdfjs from './vendor/pdfjs/pdf.mjs';
 pdfjs.GlobalWorkerOptions.workerSrc = new URL('./vendor/pdfjs/pdf.worker.mjs', import.meta.url).href;
 const asset = name => new URL('./vendor/pdfjs/' + name + '/', import.meta.url).href;
