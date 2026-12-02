@@ -15,6 +15,8 @@ try {
   const img = await browser.newPage();
   await img.setContent('<canvas id="c" width="600" height="300"></canvas><script>const g=document.getElementById("c").getContext("2d");g.fillStyle="#333";g.fillRect(20,20,400,200);</script>');
   const imgPdf = await img.pdf({ format: 'Letter' });
+  // H3: iPhones before iOS 17.4 have no Promise.withResolvers, which pdf.js 6 uses
+  await page.evaluate(() => { delete Promise.withResolvers; });
   await page.addScriptTag({ url: '/estimate-reader.js' });
   const res = await page.evaluate(async ([a, b]) => {
     const { pdfToLayoutText } = await import('/pdf-text.mjs');

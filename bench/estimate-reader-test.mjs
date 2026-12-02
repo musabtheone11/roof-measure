@@ -36,4 +36,7 @@ assert.equal(bad.meta.rcvCheck.ok, false); assert.equal(bad.meta.rcvCheck.printe
 // no carrier total printed at all: nothing to reconcile against
 const none = JSON.parse(JSON.stringify(R.readCarrierEstimate(text.split('Line Item Totals')[0])));
 assert.equal(none.meta.rcvCheck.ok, false); assert.equal(none.meta.rcvCheck.printed, null);
+// the carrier's own measurement line under an area heading is kept for the supplement
+assert.match(C.areas[0].stat || '', /^1345\.22 Surface Area\s+149\.00 Total Perimeter Length\s+13\.45 Number of Squares$/);
+assert.equal(C.areas[1].stat, null);
 console.log('estimate reader: 2 areas, 8 lines, claim fields, deductible and carrier RCV read from a made-up estimate');

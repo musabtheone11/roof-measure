@@ -250,8 +250,15 @@ function extractEstimate(text, opts = {}) {
     const areas = [];
     for (const l of ex.lines) {
       const t = totals.find((x) => x.i >= l.lineNo - 1); const name = t ? t.name : 'Roof';
-      let a = areas.find((x) => x.name === name); if (!a) { a = { name, lines: [] }; areas.push(a); }
+      let a = areas.find((x) => x.name === name); if (!a) { a = { name, lines: [], first: l.lineNo - 1, stat: null }; areas.push(a); }
       a.lines.push({ n: l.n, description: l.description, quantity: l.quantity, unit: l.unit, unitPrice: l.unitPrice, tax: l.tax, op: l.op || 0, rcv: l.total, deprec: l.deprec || 0, acv: l.acv == null ? l.total : l.acv, custom: !!l.custom });
+    }
+    // the carrier's measurement line printed under an area heading ("1345.22 Surface Area ...", "Height: 8' 404.33 SF
+    // Walls ..."): the closest one above the area's first line item, never across the previous area's Totals line
+    const STAT = /Surface Area|SF Walls|SF Ceiling|Total Perimeter|Number of Squares|^\s*Height:/;
+    for (const a of areas) {
+      for (let i = a.first - 1; i >= 0 && i >= a.first - 15; i--) { if (/^\s*Totals?:/.test(lines[i])) break; if (STAT.test(lines[i])) { a.stat = lines[i].trim().replace(/\s{2,}/g, '   '); break; } }
+      delete a.first;
     }
     const sumLine = (label) => { for (const l of lines) { const m = new RegExp('^\\s*' + label + '\\s+\\(?\\$?([\\d,]+\\.\\d{2})\\)?\\s*$').exec(l); if (m) return money(m[1]); } return null; };
     const hdr = lines.find((l) => /\bDESCRIPTION\b/.test(l) && /\b(QUANTITY|QTY)\b/.test(l)) || '';

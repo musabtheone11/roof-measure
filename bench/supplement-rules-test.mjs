@@ -94,4 +94,6 @@ assert.deepEqual(imp5.items.map((i) => [i.unitPrice, i.priceSource]), [[3.34, 'c
 // I3: Claude's interior items count as trades for the O&P rule
 const ex3 = [{ description: '1/2" drywall - hung, taped, ready for texture', quantity: 50, unit: 'SF' }, { description: 'Paint the walls - one coat', quantity: 50, unit: 'SF' }];
 assert.equal(plain(ctx.supFind(carrierOf(base), meas, { price, extra: ex3 })).op, true);
+// M4: a null item in Claude's reply is reported, not thrown
+assert.equal(plain(ctx.supImportClaude('[null]')).errors.length, 1);
 console.log('supplement rules: waste, edges, cement, re-nail, flat, jacks, no duplicates, unit mismatch, carrier O&P, trades');

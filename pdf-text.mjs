@@ -2,6 +2,7 @@
 // never leaves it). estimate-reader.js reads those lines; it was built on pdftotext output, so the rebuild keeps
 // what it relies on: one text line per printed line, items in reading order, and columns separated by runs of spaces
 // whose length follows the gap on the page.
+import './pdf-polyfills.mjs';
 import * as pdfjs from './vendor/pdfjs/pdf.mjs';
 pdfjs.GlobalWorkerOptions.workerSrc = new URL('./vendor/pdfjs/pdf.worker.mjs', import.meta.url).href;
 const asset = (name) => new URL('./vendor/pdfjs/' + name + '/', import.meta.url).href;

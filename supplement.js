@@ -187,6 +187,7 @@
     let arr; try { arr = JSON.parse(raw); } catch (_) { return { items, errors: ['That is not the JSON list Claude was asked for. Paste only the JSON array.'] }; }
     if (!Array.isArray(arr)) arr = [arr];
     arr.forEach((o, i) => {
+      if (!o || typeof o !== 'object') { errors.push(`Item ${i + 1} left out: it is not an item.`); return; }
       const q = +o.quantity; const ok = o && typeof o.description === 'string' && o.description.trim() && isFinite(q) && q > 0 && typeof o.unit === 'string' && typeof o.reason === 'string' && o.reason.trim();
       if (!ok) { errors.push(`Item ${i + 1} left out: it needs a description, a quantity above zero, a unit and a reason.`); return; }
       const unit = o.unit.trim().toUpperCase();

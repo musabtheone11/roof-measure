@@ -12,6 +12,11 @@ const fetch = async (url, init = {}) => {
   if (mode === '401') return { ok: false, status: 401, json: async () => ({ errors: ['unauthorized'] }) };
   if (mode === '500') return { ok: false, status: 500, json: async () => ({}) };
   const u = new URL(url);
+  if (mode === 'streets' && u.pathname === '/v2/projects') return { ok: true, status: 200, json: async () => [
+    { id: '31', name: 'Nassau job', address: { street_address_1: '123 Nassau Rd' } }, { id: '33', name: 'Main job', address: { street_address_1: '123 N Main St' } }] };
+  if (mode === 'badphotos') return { ok: true, status: 200, json: async () => [
+    { id: 'p1', uris: [{ type: 'thumbnail', uri: 'javascript:alert(1)' }, { type: 'web', uri: 'javascript:alert(1)' }] },
+    { id: 'p2', uris: [{ type: 'thumbnail', uri: 'https://img.example/p2.jpg' }, { type: 'web', uri: 'http://img.example/p2-plain.jpg' }] }] };
   if (u.pathname === '/v2/projects') return { ok: true, status: 200, json: async () => (mode === 'none' ? [] : [
     { id: '11', name: 'Other job', address: { street_address_1: '12 Fixture Lane', city: 'Testville', state: 'FL' } },
     { id: '22', name: 'Example job', address: { street_address_1: '1 Fixture Lane', city: 'Testville', state: 'FL' } }]) };
@@ -38,4 +43,12 @@ assert.ok(!JSON.stringify([pr, ph]).includes(TOKEN));
 mode = 'none'; assert.equal(await ctx.ccFindProject('1 Fixture Lane, Testville, FL'), null);
 mode = '401'; assert.equal(await code(ctx.ccFindProject('1 Fixture Lane')), 'CC_UNAUTHORIZED');
 mode = '500'; assert.equal(await code(ctx.ccPhotos('22')), 'CC_HTTP');
+// H1: the whole street must match ("123 N Main St" is not "123 Nassau Rd"); a directional or suffix may differ
+mode = 'streets';
+assert.equal(plain(await ctx.ccFindProject('123 N Main St, Testville, FL')).id, '33');   // not Nassau Rd (same first letter)
+assert.equal(await ctx.ccFindProject('123 Maple St, Testville, FL'), null);
+assert.equal(plain(await ctx.ccFindProject('123 Main Street, Testville, FL')).id, '33');
+// security M1: only https photo links are kept
+mode = 'badphotos';
+assert.deepEqual(plain(await ctx.ccPhotos('22')).map((x) => x.id), ['p2']);
 console.log('companycam: token header only, project by house number and street, photos, no-project null, 401 and HTTP errors without the token');

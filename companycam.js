@@ -16,20 +16,26 @@
     if (!r.ok) throw err('CC_HTTP', 'CompanyCam answered with an error (' + r.status + ').');
     return r.json();
   }
-  // "1 Fixture Lane, Testville, FL 30000" -> { num: '1', street: 'fixture lane' }
-  const streetOf = (s) => { const first = String(s || '').split(',')[0].trim().toLowerCase().replace(/\s+/g, ' '); const m = /^(\d+[a-z]?)\s+(.*)$/.exec(first); return m ? { num: m[1], street: m[2].replace(/\b(drive|dr|street|st|lane|ln|road|rd|court|ct|avenue|ave|boulevard|blvd|circle|cir|way|place|pl|terrace|ter|trail|trl)\.?$/, '').trim(), line: first } : { num: null, street: first, line: first }; };
+  // "123 N Main Street, City, FL" -> { num: '123', street: 'main' }: the street name without directionals and the suffix,
+  // so "123 N Main St" and "123 Main Street" match while "123 Nassau Rd" does not
+  const DIR = new Set(['n', 's', 'e', 'w', 'ne', 'nw', 'se', 'sw', 'north', 'south', 'east', 'west']);
+  const SUF = new Set(['drive', 'dr', 'street', 'st', 'lane', 'ln', 'road', 'rd', 'court', 'ct', 'avenue', 'ave', 'boulevard', 'blvd', 'circle', 'cir', 'way', 'place', 'pl', 'terrace', 'ter', 'trail', 'trl', 'parkway', 'pkwy', 'highway', 'hwy']);
+  const streetOf = (s) => { const first = String(s || '').split(',')[0].trim().toLowerCase().replace(/[.#]/g, '').replace(/\s+/g, ' '); const m = /^(\d+[a-z]?)\s+(.*)$/.exec(first);
+    if (!m) return { num: null, street: first }; const w = m[2].split(' ').filter((x) => x && !DIR.has(x)); if (w.length > 1 && SUF.has(w[w.length - 1])) w.pop(); return { num: m[1], street: w.join(' ') }; };
   const addrText = (a) => (a ? [a.street_address_1, a.city, a.state].filter(Boolean).join(', ') : '');
   // the project at this address: same house number and street name; null when there is none
   async function ccFindProject(address) {
     const want = streetOf(address); const q = String(address || '').split(',')[0].trim();
     const list = await ccGet('/projects?' + new URLSearchParams({ query: q, per_page: '25' }).toString());
-    const hit = (Array.isArray(list) ? list : []).find((p) => { const s = streetOf(p.address && p.address.street_address_1); return want.num && s.num === want.num && s.street.startsWith(want.street.split(' ')[0]); });
+    const hits = (Array.isArray(list) ? list : []).filter((p) => { const s = streetOf(p.address && p.address.street_address_1); return want.num && want.street && s.num === want.num && s.street === want.street; });
+    const hit = hits.length === 1 ? hits[0] : null;   // two projects at the same address: show none rather than guess
     return hit ? { id: String(hit.id), name: hit.name || '', address: addrText(hit.address) } : null;
   }
   async function ccPhotos(projectId, page = 1) {
     const list = await ccGet(`/projects/${encodeURIComponent(projectId)}/photos?per_page=50&page=${page}`);
-    const uri = (p, type) => { const u = (p.uris || []).find((x) => x.type === type); return u ? u.uri : null; };
-    return (Array.isArray(list) ? list : []).map((p) => ({ id: String(p.id), thumb: uri(p, 'thumbnail') || uri(p, 'web'), large: uri(p, 'web') || uri(p, 'original'),
+    const https = (u) => { try { return new URL(u).protocol === 'https:' ? u : null; } catch (_) { return null; } };   // only https links reach the page
+    const uri = (p, type) => { const u = (p.uris || []).find((x) => x.type === type); return u ? https(u.uri) : null; };
+    return (Array.isArray(list) ? list : []).filter((p) => uri(p, 'thumbnail') || uri(p, 'web') || uri(p, 'original')).map((p) => ({ id: String(p.id), thumb: uri(p, 'thumbnail') || uri(p, 'web'), large: uri(p, 'web') || uri(p, 'original'),
       capturedAt: p.captured_at ? new Date(p.captured_at * 1000).toISOString().slice(0, 10) : null, tags: (p.tags || []).map((t) => t.display_value || t.value || '').filter(Boolean) }));
   }
   Object.assign(root, { ccToken, ccSetToken, ccFindProject, ccPhotos });

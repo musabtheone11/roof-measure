@@ -77,7 +77,9 @@
       const { pdfToLayoutText } = await import('./pdf-text.mjs');
       const c = EstimateReader.readCarrierEstimate(await pdfToLayoutText(file));
       if (!c.areas.length) { S.carrier = null; $('supCarrier').innerHTML = ''; $('supStatus').textContent = 'No Xactimate line items were found in this PDF. Upload the carrier\'s estimate.'; return; }
-      S.carrier = c; S.removed = new Set(); showCarrier(); refresh(); loadPhotos(false);
+      // a new carrier estimate is a new job: nothing from the previous one carries over
+      S.carrier = c; S.removed = new Set(); S.extra = []; S.project = null; S.photos = []; $('supPhotos').innerHTML = ''; $('supCCMsg').textContent = ''; $('supClaudeMsg').textContent = '';
+      showCarrier(); refresh(); loadPhotos(false);
     } catch (e) { S.carrier = null; $('supCarrier').innerHTML = ''; $('supStatus').textContent = (e && e.message) || 'The PDF could not be read.'; }
   }
 
@@ -112,6 +114,8 @@
 
   async function download() {
     if (!S.carrier) { $('supStatus').textContent = 'Upload the carrier estimate first.'; return; }
+    refresh();   // the latest roof, year built and settings
+    if (S.sup.waiting) { $('supStatus').textContent = 'Measure the roof first: the supplement compares the carrier estimate with it.'; return; }
     const priced = allLines().filter((l) => l.unitPrice != null);
     const b = $('supPDF'); b.disabled = true;
     try { await xmSupplementPDF(S.carrier, { sLines: priced, op: S.sup.op, trades: S.sup.trades, handCheck: S.sup.handCheck }); }
