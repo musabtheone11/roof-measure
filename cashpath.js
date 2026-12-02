@@ -53,7 +53,7 @@
   function wire() {
     const a = document.getElementById('btnPathInsurance'), b = document.getElementById('btnPathCash');
     if (a) a.onclick = openInsurance;
-    if (b) b.onclick = async () => { b.disabled = true; try { await openCash(); } catch (e) { toast('Could not open the cash estimate: ' + e.message, true); } finally { b.disabled = false; } };
+    if (b) b.onclick = () => { if (window.rmOpenCashQuote) window.rmOpenCashQuote(); };   // the proposal is made in the app (cashquote.js)
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wire); else wire();
 })(typeof window !== 'undefined' ? window : globalThis);

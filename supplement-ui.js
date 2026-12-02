@@ -125,7 +125,7 @@
 
   function wire() {
     if (!$('panelSup')) return;
-    $('pathCash').onclick = async () => { choose('cash'); if (window.rmOpenCash) { try { await window.rmOpenCash(); } catch (e) { toast('Could not open the cash estimate: ' + e.message, true); } } };
+    $('pathCash').onclick = () => { choose('cash'); if (window.rmOpenCashQuote) window.rmOpenCashQuote(); };
     $('pathInsurance').onclick = () => { choose('insurance'); if (window.rmOpenInsurance) window.rmOpenInsurance(); };
     $('pathSupplement').onclick = () => { choose('supplement'); openSupplement(); };
     try { const w = localStorage.getItem('rm.path'); if (w) choose(w); } catch (_) { /* storage blocked */ }
