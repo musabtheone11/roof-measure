@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repository": "musabtheone11/roof-measure",
   "workflow": "roof-monitor.yml",
-  "generatedAt": "2026-12-05T05:30:58.196Z",
+  "generatedAt": "2026-12-05T05:31:13.068Z",
   "sourceRevision": "82fd49f76c2b274f62188fe923f628885327789d",
   "run": {
     "id": "47484054643",
@@ -12,35 +12,35 @@
     "pipelineResult": "success"
   },
   "status": "complete",
-  "heartbeatSequence": 3,
-  "final": false,
+  "heartbeatSequence": 4,
+  "final": true,
   "stages": [
     {
       "id": "generate",
-      "status": "unknown",
-      "completed": null,
-      "total": null,
+      "status": "complete",
+      "completed": 98,
+      "total": 98,
       "unit": "reports",
-      "updatedAt": "2026-12-05T05:30:58.196Z",
-      "code": "COMPLETION_COUNTS_UNAVAILABLE"
+      "updatedAt": "2026-12-05T05:31:13.068Z",
+      "code": "REPORTS_GENERATED"
     },
     {
       "id": "compare",
-      "status": "unknown",
-      "completed": null,
-      "total": null,
+      "status": "failed",
+      "completed": 98,
+      "total": 98,
       "unit": "checks",
-      "updatedAt": "2026-12-05T05:30:58.196Z",
-      "code": "COMPLETION_COUNTS_UNAVAILABLE"
+      "updatedAt": "2026-12-05T05:31:13.068Z",
+      "code": "DIAGNOSTIC_REVIEW_REQUIRED"
     },
     {
       "id": "review",
-      "status": "unknown",
-      "completed": null,
-      "total": null,
+      "status": "skipped",
+      "completed": 0,
+      "total": 0,
       "unit": "reviews",
-      "updatedAt": "2026-12-05T05:30:58.196Z",
-      "code": "COMPLETION_COUNTS_UNAVAILABLE"
+      "updatedAt": "2026-12-05T05:31:13.068Z",
+      "code": "DETERMINISTIC_MONITOR_NO_INFERENCE"
     },
     {
       "id": "propose",
@@ -48,7 +48,7 @@
       "completed": null,
       "total": null,
       "unit": "proposals",
-      "updatedAt": "2026-12-05T05:30:58.196Z",
+      "updatedAt": "2026-12-05T05:31:13.068Z",
       "code": "NO_AUTOMATIC_CODE_CHANGE"
     },
     {
@@ -57,7 +57,7 @@
       "completed": null,
       "total": null,
       "unit": "candidates",
-      "updatedAt": "2026-12-05T05:30:58.196Z",
+      "updatedAt": "2026-12-05T05:31:13.068Z",
       "code": "NO_AUTOMATIC_CODE_CHANGE"
     },
     {
@@ -66,13 +66,21 @@
       "completed": null,
       "total": null,
       "unit": "releases",
-      "updatedAt": "2026-12-05T05:30:58.196Z",
+      "updatedAt": "2026-12-05T05:31:13.068Z",
       "code": "NO_AUTOMATIC_CODE_CHANGE"
     }
   ],
   "reportArtifact": {
-    "available": false,
+    "available": true,
     "url": "https://github.com/musabtheone11/roof-measure/actions/runs/47484054643#artifacts"
+  },
+  "evaluation": {
+    "attempted": 98,
+    "generatedCustomerPDFs": 98,
+    "diagnosticPasses": 39,
+    "traceFailures": 0,
+    "pdfChecked": 98,
+    "pdfFailed": 0
   },
   "productionReleaseApproved": false,
   "fieldAccuracyValidated": false,
