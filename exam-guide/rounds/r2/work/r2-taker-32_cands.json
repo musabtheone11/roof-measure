@@ -1,0 +1,600 @@
+[
+ {
+  "n": 1,
+  "q": "What is the purpose of OSHA's Hazard Communication Standard?",
+  "choices": [
+   "fire hazard info",
+   "your right to know about chemical hazards",
+   "communicate hazards to craft labor",
+   "train on carcinogens"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "What does GHS stand for?",
+  "choices": [
+   "Globally Harmonized System",
+   "Good Health Safety",
+   "Global Health Strategies"
+  ],
+  "seen_ratio": 0.913,
+  "seen": true
+ },
+ {
+  "n": 3,
+  "q": "You pour a chemical into a secondary container and do not use it all right away. What must you do?",
+  "choices": [
+   "label the secondary container",
+   "empty it",
+   "put in fireproof cabinet",
+   "tag it danger do not use"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "What are the GHS label signal words?",
+  "choices": [
+   "danger and hazardous",
+   "danger and caution",
+   "danger and warning",
+   "none"
+  ],
+  "seen_ratio": 0.441,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "GHS pictograms on a label or SDS are what?",
+  "choices": [
+   "pictures of hazards",
+   "symbols giving specific hazard information",
+   "graphics of chemicals",
+   "none"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Under GHS, manufacturers pass hazard information on through which document?",
+  "choices": [
+   "Material Safety Data Sheets",
+   "Safety Data Sheets"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "How many sections does the GHS safety data sheet format have?",
+  "choices": [
+   "6",
+   "16",
+   "26",
+   "36"
+  ],
+  "seen_ratio": 0.86,
+  "seen": true
+ },
+ {
+  "n": 8,
+  "q": "Which items appear on every GHS label?",
+  "choices": [
+   "signal words",
+   "supplier identification",
+   "pictograms",
+   "all of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "How can chemicals enter the body?",
+  "choices": [
+   "inhalation",
+   "ingestion",
+   "skin absorption and injection",
+   "all of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Is a written hazard communication program required where employees may be exposed to hazardous chemicals?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Must safety data sheets be available to all employees for all products on site?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Must all containers of hazardous chemicals in the workplace carry an identification label?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Which actions is an employee protected from discrimination for?",
+  "choices": [
+   "report injury",
+   "complain to OSHA",
+   "file complaints",
+   "join safety committees",
+   "join OSHA inspections",
+   "all of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Which label signal word shows the more serious danger?",
+  "choices": [
+   "Warning",
+   "Danger"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "PPE training must cover everything except which item?",
+  "choices": [
+   "when and what PPE is needed",
+   "how to don, wear, maintain, dispose",
+   "PPE limitations",
+   "PPE brand name"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Protective footwear bought after July 5, 1994 must meet which standard?",
+  "choices": [
+   "ANSI Z41-1991",
+   "Red Wing standards",
+   "company standards",
+   "supervisor's say"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Which duties does a company have regarding PPE?",
+  "choices": [
+   "provide some PPE free",
+   "train employees",
+   "monitor and enforce use",
+   "all of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "When is PPE required?",
+  "choices": [
+   "under five years experience",
+   "when raining",
+   "on any jobsite",
+   "where exposure to hazards exists or is determined"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Must an employer assess the workplace for PPE hazards only if an injury occurs?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Can PPE protect employees from all workplace hazards?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Do protective helmets bought after July 5, 1994 need to meet ANSI Z89.1-1986?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Which is a way an employer must respond to a hazard?",
+  "choices": [
+   "eliminate it",
+   "send worker home",
+   "contain it",
+   "provide PPE",
+   "a, c or d",
+   "a, b or c"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Before requiring PPE, which training must the employer give?",
+  "choices": [
+   "when PPE is needed",
+   "type required",
+   "how to wear it",
+   "its limits",
+   "care and disposal",
+   "all of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Safety footwear must meet ANSI standards and standards from which other body?",
+  "choices": [
+   "ASTM",
+   "ICWU",
+   "NFPA",
+   "NSC"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Which employer duties apply to PPE?",
+  "choices": [
+   "hazard assessment",
+   "identify and provide PPE",
+   "train in use and care",
+   "maintain and replace PPE",
+   "review effectiveness",
+   "all of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Must the employer pay for the initial issue of suitable PPE?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Which is not a common safety hazard?",
+  "choices": [
+   "flying sawdust",
+   "hair entanglement",
+   "broken fingernail",
+   "hot water splash",
+   "wet floor"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What should eye protection be?",
+  "choices": [
+   "durable",
+   "not interfere with vision",
+   "kept in good repair",
+   "all of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Is the primary goal of PPE to act as a barrier against hazards?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Do safety glasses with a face shield give the most protection when grinding?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Safety glasses should be marked with which approval?",
+  "choices": [
+   "ANSI Z-87",
+   "LOTO W-40",
+   "NORM L-20",
+   "ROW Y-78"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "How often must a forklift be inspected for safety?",
+  "choices": [
+   "after accidents",
+   "before use each day and each shift",
+   "by licensed mechanic",
+   "weekly"
+  ],
+  "seen_ratio": 0.587,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "What are pedestrians allowed to do around a forklift?",
+  "choices": [
+   "stand under raised forks",
+   "ride it",
+   "be lifted on pallet",
+   "none of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "When should you drive in reverse with the load trailing?",
+  "choices": [
+   "load blocks front view",
+   "uphill",
+   "wet pavement",
+   "unstable load"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "What applies when picking up a load?",
+  "choices": [
+   "forks far under",
+   "stable and within capacity",
+   "tilt back slightly",
+   "all of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "How far should you stay behind a very slow forklift?",
+  "choices": [
+   "pass at intersection",
+   "about 3 truck lengths",
+   "horn",
+   "within 1 length"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "When should a forklift load be tilted forward?",
+  "choices": [
+   "depositing in a rack",
+   "slightly while driving",
+   "on an incline",
+   "to clear overhead"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Can only safety platforms be used to lift people on a forklift?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Rear wheel steering on a forklift does what?",
+  "choices": [
+   "traction in snow",
+   "front swings wide",
+   "back swings wide",
+   "tires wear faster",
+   "none",
+   "all"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "How often must a forklift operator be evaluated at least?",
+  "choices": [
+   "every other year",
+   "every three years",
+   "once a year",
+   "every five years"
+  ],
+  "seen_ratio": 0.348,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Why is a forklift less stable with a raised load?",
+  "choices": [
+   "center of gravity shifts",
+   "front tires lift",
+   "rear wheels elevated",
+   "none"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "How often must operators inspect forklifts at minimum?",
+  "choices": [
+   "hourly",
+   "weekly",
+   "each shift",
+   "monthly"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "When mounting a forklift, which way do you face?",
+  "choices": [
+   "away",
+   "toward it",
+   "comfortable way",
+   "jump"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "What is the first step when changing a forklift battery or refueling?",
+  "choices": [
+   "shut engine",
+   "disconnect lines",
+   "put on PPE",
+   "depends"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "How should a loaded forklift travel down a ramp?",
+  "choices": [
+   "back down loaded",
+   "back up loaded",
+   "always back down",
+   "own judgment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "How soon must forklift repairs be made?",
+  "choices": [
+   "asap",
+   "next maintenance",
+   "before the unit is used",
+   "end of shift"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "How high should a forklift carry a load?",
+  "choices": [
+   "clear bumps",
+   "2-4 inches",
+   "see over",
+   "see under"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Before driving into a trailer, what must you check?",
+  "choices": [
+   "rear wheels chocked",
+   "raise forks",
+   "lighting",
+   "tell supervisor"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "When may you travel with a forklift load raised more than a few inches?",
+  "choices": [
+   "clearance",
+   "smooth floor",
+   "better view",
+   "never"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Who checks trailer security before loading with a forklift?",
+  "choices": [
+   "dock supervisor",
+   "forklift operator",
+   "truck driver",
+   "company designee"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Does training on one forklift type qualify the operator for all company forklifts?",
+  "choices": [
+   "qualifies for that type",
+   "sufficient for all",
+   "every three years",
+   "none"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

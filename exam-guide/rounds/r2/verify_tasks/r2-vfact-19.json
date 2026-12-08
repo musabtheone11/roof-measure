@@ -1,0 +1,338 @@
+[
+ {
+  "ref": "r2-miner-02-106",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Mobile equipment near an excavation edge without a clear view needs a warning system such as barricades, hand signals or stop logs.",
+  "src": "1926.651(f)"
+ },
+ {
+  "ref": "r2-miner-02-150",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Section 11(c) bars retaliation against workers who report an injury, file a complaint or ask for injury records.",
+  "src": "1904.36"
+ },
+ {
+  "ref": "r2-miner-03-004",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Roof tanks over 500 gal: supports above the lowest story must be fire-resistance rated as for Type IA construction.",
+  "src": "FBC 1510.3"
+ },
+ {
+  "ref": "r2-miner-02-003",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Qualified person: has a recognized degree, certificate or professional standing, or extensive knowledge, training and experience, and has shown ability to solve problems in the subject.",
+  "src": "1926.32(m)"
+ },
+ {
+  "ref": "r2-miner-09-040",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Flood test duration in common practice: at least 24 hours, up to 72 hours, when no rain is forecast.",
+  "src": "ASTM D5957 summary (search abstract)"
+ },
+ {
+  "ref": "r2-miner-04-099",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "HVHZ tile fasteners within 1,500 ft landward of mean high tide must be copper, monel, aluminum or stainless steel.",
+  "src": "RAS 118, 119, 120 sec. 2.01 A.1"
+ },
+ {
+  "ref": "r2-miner-02-060",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "LP-Gas containers outside stand upright on firm foundations or are otherwise firmly secured, with flexible connections against settling.",
+  "src": "1926.153(g)"
+ },
+ {
+  "ref": "r2-miner-12-004",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Metal-sheet roofs with supporting structural members are designed under FBC Chapter 22; metal sheets over structural decking must meet Table 1507.4.3(1).",
+  "src": "FBC 1507.4.3"
+ },
+ {
+  "ref": "r2-miner-10-022",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Activity: any significant unit of work inside a WBS work package; there is no single right way to define activities.",
+  "src": "R38 p. 63"
+ },
+ {
+  "ref": "r2-miner-03-054",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Foam plastic roof insulation follows FBC Chapter 26; cellulosic fiberboard roof insulation follows Chapter 23.",
+  "src": "FBC 1508.1 Exc. 1, 1508.1.1"
+ },
+ {
+  "ref": "r2-miner-10-041",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Structural steel: estimate each class separately (column bases, columns, girders, beams, lintels, trusses) because each takes different fabrication and erection labor.",
+  "src": "R38 p. 356"
+ },
+ {
+  "ref": "r2-miner-05-043",
+  "kind": "fact",
+  "ch": 6,
+  "claim": "RC&E covers water-retaining roofs on p. 301 and BUR repairs and reroofing starting p. 315.",
+  "src": "R116 pp. 301, 315"
+ },
+ {
+  "ref": "r2-miner-10-001",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "FUTA worked: 0.6% net rate on the first $7,000 per employee is $42 each; 10 employees cost the employer $420 a year.",
+  "src": "R38 p. 31"
+ },
+ {
+  "ref": "r2-miner-07-049",
+  "kind": "fact",
+  "ch": 11,
+  "claim": "Expansion cap pieces are formed in sections no longer than 10 ft, joined by standing seams held by cleats; continuous flange acts as counterflashing.",
+  "src": "R95 p. 5.2"
+ },
+ {
+  "ref": "r2-miner-09-005",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "If groundwater is lowered and kept at least 6 in below the bottom of the lowest floor, dampproofing (not waterproofing) is enough.",
+  "src": "FBC 1805.1.3"
+ },
+ {
+  "ref": "r2-miner-06-033",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "HVHZ quarry slate: all terminations and intersections flashed in metal per 1517.6 and RAS 111; slates tested per Section 1523.",
+  "src": "FBC 1518.6.2, 1518.6.3"
+ },
+ {
+  "ref": "r2-miner-11-004",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Roof ventilation: natural or mechanical supply or removal of air to attics, cathedral ceilings or other enclosed spaces under a roof assembly.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r2-miner-10-053",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Wood framing into masonry: 1/2 in air space at top, end and sides unless treated or durable; fire-cut so the top edge enters masonry 1 in max.",
+  "src": "FBC 2319.7.1, 2319.7.2"
+ },
+ {
+  "ref": "r2-miner-05-058",
+  "kind": "fact",
+  "ch": 8,
+  "claim": "Some membrane and insulation fasteners are plastic, such as glass-reinforced nylon; metal fasteners act as thermal bridges.",
+  "src": "R157 p. 239"
+ },
+ {
+  "ref": "r2-miner-04-096",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "RAS 117: tapered insulation may replace flat stock listed in the approval; same fastening, approval's minimum thickness.",
+  "src": "RAS 117 sec. 3.10"
+ },
+ {
+  "ref": "r2-miner-12-003",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Metal shingles may not go below 3:12, which the code states as a 25 percent slope.",
+  "src": "FBC 1507.5.2"
+ },
+ {
+  "ref": "r2-miner-04-089",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RAS 115 starter: self-sealing non-laminated shingles with tabs removed, adhesive up at the eave, or approved starter shingles.",
+  "src": "RAS 115 sec. 6.2, 6.3"
+ },
+ {
+  "ref": "r2-miner-03-036",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Retrofit access patch: solid 1 1/2 in lumber backing screwed 3 in apart around the hole, 3/4 in from its edge; patch screwed on a 6 x 6 in grid.",
+  "src": "FBCEB 706.8.1.1"
+ },
+ {
+  "ref": "r2-miner-04-011",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ permit Section A roof types: new roof, repair, maintenance, reroofing, recovering.",
+  "src": "FBC 1525 Section A"
+ },
+ {
+  "ref": "r2-miner-01-107",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Counterweights stay on outrigger beams until the scaffold is disassembled; mason multi-point outriggers may not use counterweights.",
+  "src": "1926.451(d)(3),(d)(3)(v)"
+ },
+ {
+  "ref": "r2-miner-04-013",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "All HVHZ tile and wind calculations must be submitted to the building official at the time of permit application.",
+  "src": "FBC 1525; RAS 127"
+ },
+ {
+  "ref": "r2-miner-02-082",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Powder-actuated tools: no fastening into cast iron, glazed tile, hardened steel, glass block, live rock, face brick or hollow tile, or a spalled area.",
+  "src": "1926.302(e)(7),(9)"
+ },
+ {
+  "ref": "r2-miner-01-074",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Stairrail top edge serving as a handrail: 36 to 37 in above the tread.",
+  "src": "1926.1052(c)(7)"
+ },
+ {
+  "ref": "r2-miner-02-134",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Lead training before job assignment and at least annually for workers at or above the action level on any day.",
+  "src": "1926.62(l)(1)(iii),(iv)"
+ },
+ {
+  "ref": "r2-miner-01-059",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Where no guardrails exist before overhand bricklaying, enlarge the CAZ to enclose all access points, material handling and storage areas.",
+  "src": "1926.502(g)(4)"
+ },
+ {
+  "ref": "r2-miner-02-014",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "First aid kit contents: non-mandatory Appendix A points to ANSI Z308.1-1978 as an example of a minimal generic kit.",
+  "src": "1926.50 App. A"
+ },
+ {
+  "ref": "r2-miner-11-030",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Class A without testing also covers ferrous, copper or metal sheets installed without a deck on noncombustible framing.",
+  "src": "FBC 1505.2 Exc. 2"
+ },
+ {
+  "ref": "r2-miner-01-069",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Pan stairs and skeleton metal stairs: no foot traffic, except during stair construction, until temporary treads of wood or solid material fill them.",
+  "src": "1926.1052(b)(1),(2)"
+ },
+ {
+  "ref": "r2-miner-02-031",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Safety belt lanyard: at least 1/2 in nylon or equal, nominal breaking strength 5,400 lb, length limiting a fall to 6 ft.",
+  "src": "1926.104(d)"
+ },
+ {
+  "ref": "r2-miner-05-011",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Poured gypsum decks: NRCA lists three general requirements on p. 295 (bullets in the book).",
+  "src": "R157 p. 295"
+ },
+ {
+  "ref": "r2-miner-10-005",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Mortgage banker fee: about 1% to 2% of all loans placed, charged on top of the lender's usual closing costs.",
+  "src": "R38 p. 6"
+ },
+ {
+  "ref": "r2-miner-11-016",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "FBC 1503.1: roof coverings are designed per the code and installed per the code and the manufacturer's approved instructions.",
+  "src": "FBC 1503.1"
+ },
+ {
+  "ref": "r2-miner-08-022",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Walker's contracting definitions also include Arbitration, Contract Time, Extras, Final Acceptance, Separate Contract, Shop Drawings, Superintendent, Supplier, Warranty.",
+  "src": "R38 pp. 48-49"
+ },
+ {
+  "ref": "r2-miner-04-117",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "TAS 105 on roofs of 100 squares or less: 10 withdrawal tests, at least 3 in Zone 2 and 3 in Zone 3.",
+  "src": "TAS 105-20 sec. 8.1"
+ },
+ {
+  "ref": "r2-miner-06-024",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "Wood shingles must be naturally durable wood; preservative-treated and fire-retardant-treated shakes and shingles need grade 1 (CSSB).",
+  "src": "FBC 1507.8.5, Table 1507.9.6"
+ },
+ {
+  "ref": "r2-miner-02-113",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Layered soils are classified by the weakest layer; a more stable layer under a weaker one may be classified separately.",
+  "src": "1926 Subpart P App. A(c)(4)"
+ },
+ {
+  "ref": "r2-miner-04-056",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "HVHZ roof insulation needs product approval as a roofing component and physical property testing per TAS 110.",
+  "src": "FBC 1520.1"
+ },
+ {
+  "ref": "r2-miner-11-124",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "RAS 119 gable treatment: choose an underlayment-wrapped gable or a metal finish.",
+  "src": "RAS 119 sec. 3.03"
+ },
+ {
+  "ref": "r2-miner-06-023",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "Wood shingle and shake nails: Type 304 stainless ring shank, Type 316 in coastal areas, at least 3/4 in into sheathing, minimum two per piece.",
+  "src": "FBC 1507.8.6.1, 1507.9.7.1"
+ },
+ {
+  "ref": "r2-miner-09-029",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Wood foundation poly at grade is protected by a treated strip extending about 9 in below grade; poly stops at the footing plate bottom.",
+  "src": "FBCR R406.3.2"
+ },
+ {
+  "ref": "r2-miner-05-066",
+  "kind": "fact",
+  "ch": 9,
+  "claim": "Properly designed and installed roof coatings offer eight listed benefits (R157 p. 260).",
+  "src": "R157 p. 260"
+ },
+ {
+  "ref": "r2-miner-08-009",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Walker's profit: new work 10% to 15% on actual cost, but competitive bids often show only about 5%; a fair profit is 10%.",
+  "src": "R38 p. 34"
+ },
+ {
+  "ref": "r2-miner-12-007",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Lead-coated copper roofing must meet ASTM B101.",
+  "src": "FBC Table 1507.4.3(1)"
+ }
+]

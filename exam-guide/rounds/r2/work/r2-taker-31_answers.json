@@ -1,0 +1,257 @@
+{
+ "1": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Book and code facts, Excavation: benching prohibited in Type C"
+ },
+ "3": {
+  "answer": "90 degrees",
+  "basis": "reasoned",
+  "loc": "14 Below-grade OSHA: no protection needed in stable rock (vertical)"
+ },
+ "4": {
+  "answer": "Undisturbed clay-like soil",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: Type A clay; not Type A if previously disturbed"
+ },
+ "5": {
+  "answer": "Clay-like soil that has been disturbed",
+  "basis": "reasoned",
+  "loc": "14 PPE and health: Type B 0.5 to 1.5 tsf; disturbed soil not Type A"
+ },
+ "6": {
+  "answer": "Sand",
+  "basis": "sheet",
+  "loc": "14 Book and code facts, Excavation: granular soils like sand are Type C"
+ },
+ "7": {
+  "answer": "As the weakest soil",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "8": {
+  "answer": "3000 lbs",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "9": {
+  "answer": "Measures unconfined compressive strength",
+  "basis": "reasoned",
+  "loc": "14 PPE and health: penetrometer reading 0.35 tsf = unconfined compressive strength"
+ },
+ "10": {
+  "answer": "Blades pressed into soil to define strength",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "11": {
+  "answer": "25 ug/m3 8-hour TWA",
+  "basis": "sheet",
+  "loc": "14 Book and code facts: silica limit 50, action level 25"
+ },
+ "12": {
+  "answer": "50 ug/m3 8-hour TWA",
+  "basis": "sheet",
+  "loc": "14 Book and code facts: silica limit 50, action level 25"
+ },
+ "13": {
+  "answer": "Accelerated, chronic, and acute",
+  "basis": "reasoned",
+  "loc": "14 PPE and health: guide names chronic and acute silicosis; others list 'active'"
+ },
+ "14": {
+  "answer": "Engineering, work practice, PPE",
+  "basis": "sheet",
+  "loc": "14 PPE and health: engineering and work practice first, PPE last"
+ },
+ "15": {
+  "answer": "Less expensive initially but costs more over time",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "16": {
+  "answer": "Assigned Protection Factor",
+  "basis": "guess",
+  "loc": "14 PPE and health mentions APF, never spells it out"
+ },
+ "17": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 PPE and health: Table 1 tasks need no respirator outdoors up to 4 hr; engineering first"
+ },
+ "18": {
+  "answer": "Rotating workers",
+  "basis": "reasoned",
+  "loc": "14 PPE and health: engineering = water, ventilation, vacuum"
+ },
+ "20": {
+  "answer": "154",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "21": {
+  "answer": "Unsafe environment, working conditions, equipment (not aluminum wiring)",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "22": {
+  "answer": "False",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "23": {
+  "answer": "True",
+  "basis": "reasoned",
+  "loc": "14 Fall protection: arc flash causes burns; electrocution a Focus Four hazard"
+ },
+ "24": {
+  "answer": "False",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "25": {
+  "answer": "True",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: 1926.21(b)(2) employer duty to instruct; HazCom right to know"
+ },
+ "26": {
+  "answer": "Employers",
+  "basis": "sheet",
+  "loc": "14 Fall protection: employers plan, supply and train"
+ },
+ "27": {
+  "answer": "Conductors are highly resistant to electron movement (b)",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "28": {
+  "answer": "Electrical burns",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "29": {
+  "answer": "At least 35 feet",
+  "basis": "reasoned",
+  "loc": "14 Minimums: crane Table A 35 ft at 750 kV; lines presumed energized"
+ },
+ "30": {
+  "answer": "Heart",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "32": {
+  "answer": "Tag out the drill and notify maintenance",
+  "basis": "sheet",
+  "loc": "14 Fall protection: frayed cords prohibited; 1926.20(b)(3) tag unsafe tools"
+ },
+ "33": {
+  "answer": "Safe to place materials 10 ft away under overhead lines (a)",
+  "basis": "reasoned",
+  "loc": "14 Tools: double-insulated tools, GFCI/AEGCP, hard-service cords; keep clear of lines"
+ },
+ "34": {
+  "answer": "Not safe, assume live",
+  "basis": "sheet",
+  "loc": "14 Fall protection: lines presumed energized until utility confirms"
+ },
+ "35": {
+  "answer": "GFCI",
+  "basis": "reasoned",
+  "loc": "14 Tools, rigging and materials: GFCI is the shock protection device"
+ },
+ "36": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Book and code facts, Excavation: benching prohibited in Type C"
+ },
+ "37": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "38": {
+  "answer": "20 feet",
+  "basis": "reasoned",
+  "loc": "14 Below-grade OSHA: engineer design over 20 ft deep"
+ },
+ "39": {
+  "answer": "A, B and C soils",
+  "basis": "sheet",
+  "loc": "14 Below-grade OSHA: slopes Type A 3/4:1, B 1:1, C 1.5:1"
+ },
+ "40": {
+  "answer": "90 degrees",
+  "basis": "reasoned",
+  "loc": "14 Below-grade OSHA: no protection needed in stable rock"
+ },
+ "41": {
+  "answer": "From the top down",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "42": {
+  "answer": "Adjustable to depths and widths",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: shoring holds walls, so not 'does not support face'"
+ },
+ "43": {
+  "answer": "Designed to protect from cave-ins",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: shield protects workers inside"
+ },
+ "44": {
+  "answer": "Can be stacked",
+  "basis": "reasoned",
+  "loc": "14 Below-grade OSHA: shield extends 18 in above slope, so not level with top"
+ },
+ "45": {
+  "answer": "Placed so it cannot slide or fall back into the excavation",
+  "basis": "reasoned",
+  "loc": "14 Below-grade OSHA: spoil 2 ft back, so not 1 ft or 18 in"
+ },
+ "46": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Book and code facts: inspecting roof exempt from Subpart M (key)"
+ },
+ "49": {
+  "answer": "Center of the back near shoulder level",
+  "basis": "sheet",
+  "loc": "14 Fall protection: harness attachment at center of back"
+ },
+ "50": {
+  "answer": "34 to 39 inches",
+  "basis": "sheet",
+  "loc": "14 Minimums: warning line height 34 to 39 in"
+ },
+ "52": {
+  "answer": "5,000 pounds",
+  "basis": "sheet",
+  "loc": "14 Fall protection: anchor 5,000 lb per worker"
+ },
+ "57": {
+  "answer": "All of the above",
+  "basis": "sheet",
+  "loc": "14 Book and code facts: crane hook anchor conditions"
+ },
+ "58": {
+  "answer": "Not possible or creates a greater hazard",
+  "basis": "sheet",
+  "loc": "14 Fall protection: plan only when conventional infeasible"
+ },
+ "59": {
+  "answer": "Directly above the worker",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: anchor to one side causes swing fall"
+ },
+ "60": {
+  "answer": "2 times the load imposed",
+  "basis": "sheet",
+  "loc": "14 Fall protection: hole covers hold 2x the load"
+ },
+ "62": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: employer must provide prompt rescue, no procedures given"
+ }
+}

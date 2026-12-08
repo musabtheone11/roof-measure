@@ -1,0 +1,352 @@
+[
+ {
+  "ref": "r2-r2-taker-08-03",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Standing seam panels are made with 2-piece or 3-piece seams.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-r2-taker-06-50",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Starter method varies: one maker trims 5 in off the starter, top edge on a 7 in line, 4 nails each.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-r2-taker-08-01",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Galvanized roofing puncture too large to solder: replace the whole sheet.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-r2-taker-46-22",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Class C fires are electrical: use a nonconductive agent such as CO2 or dry chemical, never water.",
+  "src": "1926.150(d)"
+ },
+ {
+  "ref": "r2-taker-50-20",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Face the forklift when mounting or dismounting it; use three points of contact.",
+  "src": "key: osha.gov PIT post-test"
+ },
+ {
+  "ref": "r2-taker-52-33",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Never move, shift or extend a portable ladder while someone is on it.",
+  "src": "1926.1053(b)"
+ },
+ {
+  "ref": "r2-taker-48-29",
+  "kind": "offscope",
+  "question": "Surety pays $12,000 claim on a $25,000 license bond. What happens next?",
+  "key": "B. Contractor reimburses surety in full (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-taker-36-21",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Continuous (wall) flashing quiz answer: at least 9 in wide, formed on a portable brake.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-taker-50-07",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "120 V / 2 A = 60 ohms. Resistance = volts divided by amps.",
+  "src": "key: osha.gov Electrical Theory outline"
+ },
+ {
+  "ref": "r2-r2-taker-32-45",
+  "kind": "offscope",
+  "question": "How high should a forklift carry a load?",
+  "key": "b",
+  "offscope_source": "OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "claim": "Off-scope: comes from OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "src": "OSHA 1910.178 general industry forklift (Harwood SWA test)"
+ },
+ {
+  "ref": "r2-r2-taker-32-42",
+  "kind": "offscope",
+  "question": "What is the first step when changing a forklift battery or refueling?",
+  "key": "c",
+  "offscope_source": "OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "claim": "Off-scope: comes from OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "src": "OSHA 1910.178 general industry forklift (Harwood SWA test)"
+ },
+ {
+  "ref": "r2-r2-taker-31-23",
+  "kind": "offscope",
+  "question": "True or false: every worker has a right to a safe workplace and to report unsafe conditions.",
+  "key": "True",
+  "offscope_source": "OSHA general industry electrical awareness training (farmworker/general), not roofing construction",
+  "claim": "Off-scope: comes from OSHA general industry electrical awareness training (farmworker/general), not roofing construction",
+  "src": "OSHA general industry electrical awareness training (farmworker/general), not roofing construction"
+ },
+ {
+  "ref": "r2-taker-25-34",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "A gable roof has two sloping planes meeting at a central ridge, with triangular gable ends.",
+  "src": "key: brainscape ch11"
+ },
+ {
+  "ref": "r2-r2-taker-42-19",
+  "kind": "offscope",
+  "question": "An uninsured sub's employee is injured: who is responsible?",
+  "key": "General contractor",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-37-39",
+  "kind": "dispute",
+  "question": "What is the maximum voltage for electrical equipment in wet or damp locations?",
+  "key": "120 V",
+  "florida_rule": "No 1926 rule sets a 120 V maximum for wet locations; 1926.404(b)(1) requires GFCI or AEGCP. Key unsupported.",
+  "claim": "The key '120 V' is wrong for Florida: No 1926 rule sets a 120 V maximum for wet locations; 1926.404(b)(1) requires GFCI or AEGCP. Key unsupported.",
+  "src": "No 1926 rule sets a 120 V maximum for wet locations; 1926.404(b)(1) requires GFCI or AEGCP. Key unsupported."
+ },
+ {
+  "ref": "r2-taker-39-12",
+  "kind": "fix",
+  "ch": "14",
+  "claim": "Scaffold poles, legs, posts and frames sit on base plates and mud sills on firm, level, rigid footing that carries the load without settling.",
+  "src": "1926.451(c)(2)"
+ },
+ {
+  "ref": "r2-r2-taker-43-29",
+  "kind": "fix",
+  "ch": 4,
+  "claim": "An arris tile is an L-shaped tile that covers a ridge, hip or rake. Florida usage says hip and ridge tile.",
+  "src": "key: ProProfs"
+ },
+ {
+  "ref": "r2-r2-taker-17-36",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "A window rough opening is framed larger than the unit so it sets plumb, level and square with room for shims and drainage.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-r2-taker-32-41",
+  "kind": "offscope",
+  "question": "When mounting a forklift, which way do you face?",
+  "key": "b",
+  "offscope_source": "OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "claim": "Off-scope: comes from OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "src": "OSHA 1910.178 general industry forklift (Harwood SWA test)"
+ },
+ {
+  "ref": "r2-r2-taker-42-45",
+  "kind": "offscope",
+  "question": "Gross pay at $10/hr: 35 h then 45 h (80 total)?",
+  "key": "$825",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-37-09",
+  "kind": "dispute",
+  "question": "Name the four struck-by hazard categories.",
+  "key": "Swinging; Flying; Crushing; Rolling",
+  "florida_rule": "OSHA Focus Four struck-by categories are flying, falling, swinging and rolling objects; key drops falling and adds crushing (a caught-in hazard).",
+  "claim": "The key 'Swinging; Flying; Crushing; Rolling' is wrong for Florida: OSHA Focus Four struck-by categories are flying, falling, swinging and rolling objects; key drops falling and adds crushing (a caught-in hazard).",
+  "src": "OSHA Focus Four struck-by categories are flying, falling, swinging and rolling objects; key drops falling and adds crushing (a caught-in hazard)."
+ },
+ {
+  "ref": "r2-r2-taker-41-19",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Joist bridging or blocking spreads loads, resists joist twisting and stiffens the floor system.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-taker-35-42",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "NRCA open valley metal: galvanized steel at least 26 gauge.",
+  "src": "key: wayground roofing quiz"
+ },
+ {
+  "ref": "r2-r2-taker-34-24",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: True length hip rafter",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-r2-taker-51-39",
+  "kind": "offscope",
+  "question": "Why wear soft rubber-soled shoes on a roof?",
+  "key": "To ensure good traction and prevent slipping",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-r2-taker-17-27",
+  "kind": "offscope",
+  "question": "Which glazing location requires safety glazing under IRC R308?",
+  "key": "Glazing in a swinging door",
+  "offscope_source": "IRC R308",
+  "claim": "Off-scope: comes from IRC R308",
+  "src": "IRC R308"
+ },
+ {
+  "ref": "r2-taker-50-32",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Same-level falls are more common than falls from heights.",
+  "src": "key: osha.gov YW questionnaire"
+ },
+ {
+  "ref": "r2-r2-taker-51-18",
+  "kind": "offscope",
+  "question": "What does a Marginal roof covering rating mean?",
+  "key": "The roof covering will need replacement within the next 5 years",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-taker-36-17",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "After the vent flange is set in cement, finish by installing the remaining shingles over its upper edge.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-03-12",
+  "kind": "offscope",
+  "question": "Which activity is grouped under Managing Human Resources, not Accounting?",
+  "key": "Completing Form I-9 employment eligibility verification for a new roofing labore",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-taker-52-07",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A steel rigid frame is two columns and a beam or girder joined rigidly; it clears wide spans.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-08-09",
+  "kind": "fix",
+  "ch": 12,
+  "claim": "Minor gutter repairs: refasten hangers and reseal joints.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-r2-taker-46-43",
+  "kind": "offscope",
+  "question": "IBC 1809 footing depth rule beyond 12 inches below undisturbed ground?",
+  "key": "Extending below the local frost line, using an approved frost-protected design, ",
+  "offscope_source": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "claim": "Off-scope: comes from Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "src": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)"
+ },
+ {
+  "ref": "r2-taker-50-31",
+  "kind": "dispute",
+  "question": "Fall protection is required at what height in this training?",
+  "key": "a) 4 feet",
+  "florida_rule": "R46 29 CFR 1926.501(b)(1) sets 6 ft in construction; the 4 ft key is general industry 1910.28",
+  "claim": "The key 'a) 4 feet' is wrong for Florida: R46 29 CFR 1926.501(b)(1) sets 6 ft in construction; the 4 ft key is general industry 1910.28",
+  "src": "R46 29 CFR 1926.501(b)(1) sets 6 ft in construction; the 4 ft key is general industry 1910.28"
+ },
+ {
+  "ref": "r2-taker-19-39",
+  "kind": "offscope",
+  "question": "Under the IBC, a small professional office is which occupancy group?",
+  "key": "Group B, business",
+  "offscope_source": "2021 IBC as used in South Carolina, not FBC 2023",
+  "claim": "Off-scope: comes from 2021 IBC as used in South Carolina, not FBC 2023",
+  "src": "2021 IBC as used in South Carolina, not FBC 2023"
+ },
+ {
+  "ref": "r2-taker-48-40",
+  "kind": "offscope",
+  "question": "$70,000 owed on a community college reroof, prime stopped paying. Remedy?",
+  "key": "C. No lien on public property; payment bond claim and stop payment notice (inferred from page text; key not shown)",
+  "offscope_source": "California Civil Code 9550 public works",
+  "claim": "Off-scope: comes from California Civil Code 9550 public works",
+  "src": "California Civil Code 9550 public works"
+ },
+ {
+  "ref": "r2-taker-40-13",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Control bleeding with a clean dressing and direct pressure, and raise the wound above the heart when possible.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-13-23",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "AIA A701: submit the completed bid form plus any bid security the invitation requires; altering the form makes the bid nonresponsive.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-r2-taker-01-08",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Vapor retarder materials are in two groups: bitumen-based and plastic or film.",
+  "src": "key: Brainscape NRCA Membrane 2023"
+ },
+ {
+  "ref": "r2-r2-taker-51-36",
+  "kind": "offscope",
+  "question": "What do SOPs say about inspecting antennas and satellite dishes?",
+  "key": "The inspector is not required to inspect these accessories.",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-r2-taker-07-37",
+  "kind": "fix",
+  "ch": 4,
+  "claim": "Replacing a tile: apply a 3/8 in bead of adhesive and about one square inch to surrounding tiles.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-r2-taker-43-43",
+  "kind": "dispute",
+  "question": "Best insulation material?",
+  "key": "Kraft paper",
+  "florida_rule": "Kraft paper is a facing, not the insulation; FBC 1502.1 and R157 treat foam, fiberglass and polyiso as insulation.",
+  "claim": "The key 'Kraft paper' is wrong for Florida: Kraft paper is a facing, not the insulation; FBC 1502.1 and R157 treat foam, fiberglass and polyiso as insulation.",
+  "src": "Kraft paper is a facing, not the insulation; FBC 1502.1 and R157 treat foam, fiberglass and polyiso as insulation."
+ },
+ {
+  "ref": "r2-r2-taker-47-09",
+  "kind": "offscope",
+  "question": "Where does the vapor retarder go on externally insulated cooling supply duct?",
+  "key": "A) Outside warm face of insulation, sealed",
+  "offscope_source": "UMC 2018 duct insulation",
+  "claim": "Off-scope: comes from UMC 2018 duct insulation",
+  "src": "UMC 2018 duct insulation"
+ },
+ {
+  "ref": "r2-r2-taker-32-35",
+  "kind": "offscope",
+  "question": "When should a forklift load be tilted forward?",
+  "key": "a",
+  "offscope_source": "OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "claim": "Off-scope: comes from OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "src": "OSHA 1910.178 general industry forklift (Harwood SWA test)"
+ }
+]

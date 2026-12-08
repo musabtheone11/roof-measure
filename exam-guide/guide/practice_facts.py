@@ -9,13 +9,26 @@ d3 = json.load(open(ROOT + '/practice3/merged3.json'))
 rows = [r for r in d['fresh'] + d['retake'] + d3['fresh'] + d3['retake'] if r.get('basis') == 'guess' or r.get('correct') is not True]
 # rounds run in this repo: only A/B misses whose fix a verifier confirmed (rule 6), with the verified source
 import glob as _glob
-for _p in sorted(_glob.glob(ROOT + '/rounds/r*/merged.json')):
+# Since round 1 of this repo, confirmed miss fixes are folded into the chapter rules (fold_facts.py), so they are
+# not repeated here as practice rows. Set INCLUDE_ROUNDS = True to list them again.
+INCLUDE_ROUNDS = False
+for _p in (sorted(_glob.glob(ROOT + '/rounds/r*/merged.json')) if INCLUDE_ROUNDS else []):
     for _r in json.load(open(_p, encoding='utf-8'))['rows']:
         if _r.get('fold') and _r.get('miss_class') in ('A', 'B'):
             rows.append(_r)
+_txt = lambda v: '; '.join(map(str, v)) if isinstance(v, list) else str(v or '')
+# Owner rule (round 2): nothing goes in unless it comes from the 11 books or a practice test made for the Florida
+# roofing contractor exam confirms it. Practice rows therefore come only from Florida roofing exam decks, and never
+# from a key the Florida books dispute.
+import sys as _sys
+_sys.path.insert(0, ROOT + '/tools')
+from source_policy import is_fl_deck, classify as _classify
+_n0 = len(rows)
+rows = [r for r in rows if is_fl_deck(r.get('url'), r.get('source')) and not r.get('key_disputed')]
+print('practice rows from Florida roofing exam decks:', len(rows), 'of', _n0)
 for r in rows:
-    r['q'] = r.get('q') or ''
-    r['key'] = r.get('key') or ''
+    r['q'] = _txt(r.get('q'))
+    r['key'] = _txt(r.get('key'))
 
 
 def norm(t):
@@ -200,6 +213,8 @@ for r in rows:
     q = r['q'].strip()
     q = re.sub(r'^(RC&E|NRCA|SMACNA|FBC|OSHA|Walker\'s)\s*:\s*', lambda m: m.group(0), q)
     b = book(r)
+    if _classify(b)['verdict'] != 'book':
+        b = 'FL key'
     if r.get('fold') and r['fold'].get('src'):
         b = str(r['fold']['src'])[:40]
     if r.get('id') == 'R2-54':
@@ -250,7 +265,8 @@ def _stated(r):
         return True
     return False
 _before = sum(len(v) for subs in res.values() for v in subs.values())
-res = {ch: {st: [r for r in v if not _stated(r)] for st, v in subs.items()} for ch, subs in res.items()}
+_OFFSRC = re.compile(r'inspector|IRC|CA key|NC key|\bIBC\b')  # keys from non-Florida sources: Florida books win
+res = {ch: {st: [r for r in v if not _stated(r) and not _OFFSRC.search(r['b'])] for st, v in subs.items()} for ch, subs in res.items()}
 print('practice rows already stated in the rules, dropped:', _before - sum(len(v) for subs in res.values() for v in subs.values()))
 json.dump(res, open(ROOT + '/guide/pt.json', 'w'), indent=1)
 tot = 0

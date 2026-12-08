@@ -1,0 +1,338 @@
+[
+ {
+  "ref": "r2-miner-03-059",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Terne and terne-coated stainless roofing: terne coating 40 lb per double base box, field painted where the maker calls for it.",
+  "src": "FBC Table 1507.4.3(1)"
+ },
+ {
+  "ref": "r2-miner-01-016",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Dangerous equipment (galvanizing tanks, degreasers, machinery): under 6 ft above it, guardrails or equipment guards; 6 ft or more, guardrail, PFAS or net.",
+  "src": "1926.501(b)(8); 1926.500(b)"
+ },
+ {
+  "ref": "r2-miner-08-082",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Disabling dust stays airborne after dusty work stops, so local exhaust keeps running until the atmosphere is clear.",
+  "src": "1926.57(d)(2)"
+ },
+ {
+  "ref": "r2-miner-08-010",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "On new work, job overhead is included in the actual cost before profit is added.",
+  "src": "R38 p. 34"
+ },
+ {
+  "ref": "r2-miner-01-052",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "App. D positioning device test: 250 lb weight dropped a free fall of 4 ft; fails on any breakage or slippage.",
+  "src": "1926 Subpart M App. D I(a)"
+ },
+ {
+  "ref": "r2-miner-04-080",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "HVHZ tile adhesive foam: compressive 12 psi perpendicular to rise (18 parallel), closed cells 85% min per D2856, vapor transmission 3.1 perms max.",
+  "src": "FBC 1523.6.5.2.17"
+ },
+ {
+  "ref": "r2-miner-01-021",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Face of formwork or reinforcing steel at 6 ft or more: PFAS, safety net or positioning device system.",
+  "src": "1926.501(b)(5)"
+ },
+ {
+  "ref": "r2-miner-02-131",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Lead tasks like lead mortar, lead burning, rivet busting and power tool cleaning without dust collection: assume over 500 ug/m3 until assessed.",
+  "src": "1926.62(d)(2)(iii)"
+ },
+ {
+  "ref": "r2-miner-09-023",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "FBC Residential: dampproof foundation walls from the higher of the footing top or 6 in below the basement floor top, up to finished grade.",
+  "src": "FBCR R406.1"
+ },
+ {
+  "ref": "r2-miner-10-025",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "CPM topics after the network: critical activity, contingency time, resource constraints, monitoring and updating; progress by activities started, finished, percent complete, remaining duration.",
+  "src": "R38 pp. 65 to 66"
+ },
+ {
+  "ref": "r2-miner-10-019",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Fast track: each phase (foundation, masonry, carpentry) is bid separately just before it is needed; work starts before plans are complete.",
+  "src": "R38 p. 47"
+ },
+ {
+  "ref": "r2-miner-12-048",
+  "kind": "fact",
+  "ch": 11,
+  "claim": "SMACNA shingle roof wall flashing must extend up the wall and onto the roof, above the tops of each shingle course.",
+  "src": "R95 p. 4.14"
+ },
+ {
+  "ref": "r2-miner-12-068",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Strip coatings far enough that unstripped metal is not appreciably heated; artificially cooling the surrounding metal can shrink the area to clean.",
+  "src": "1926.354(d)"
+ },
+ {
+  "ref": "r2-miner-11-101",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ: existing rooftop equipment the official judges to give enough clearance for roof work need not meet Table 1522.3.",
+  "src": "FBC 1522.3.3"
+ },
+ {
+  "ref": "r2-miner-12-026",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "RC&E seam pages: flat and flat-locked seams p. 254, standing seams p. 255, batten seams p. 256, cross seams p. 258.",
+  "src": "R116 pp. 254 to 258"
+ },
+ {
+  "ref": "r2-miner-11-088",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ perimeter edge metal fasteners are of similar or compatible material, as set in the product approval.",
+  "src": "FBC 1515.2.3.3"
+ },
+ {
+  "ref": "r2-miner-04-037",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "HVHZ: structural metal panels needing no substrate or underlayment are exempt from 1518.2.1 underlayment rules.",
+  "src": "FBC 1518.2 Exc. 2"
+ },
+ {
+  "ref": "r2-miner-07-008",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Zinc is a soft, self-healing architectural metal valued for aesthetics, design flexibility, malleability and durability; weathers to soft blue-gray patina.",
+  "src": "R160 p. 31"
+ },
+ {
+  "ref": "r2-miner-05-017",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "R157 p. 133 has a table pairing U-factor values with total assembly R-values.",
+  "src": "R157 p. 133"
+ },
+ {
+  "ref": "r2-miner-08-083",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Abrasive blasting enclosures are exhausted so air flows inward at every opening during blasting.",
+  "src": "1926.57(f)(3)(i)"
+ },
+ {
+  "ref": "r2-miner-01-084",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Ladder rungs, cleats and steps must be parallel, level and uniformly spaced in use.",
+  "src": "1926.1053(a)(2)"
+ },
+ {
+  "ref": "r2-miner-12-006",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Cold-rolled copper roof panels: ASTM B370, 16 oz per sq ft minimum, or 12 oz per sq ft high-yield copper for metal-sheet systems.",
+  "src": "FBC Table 1507.4.3(1)"
+ },
+ {
+  "ref": "r2-miner-10-057",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "HVHZ roof framing plans, signed and sealed, show member spacing and spans, bracing, uplift forces, sheathing type, thickness and nailing.",
+  "src": "FBC 2319.10"
+ },
+ {
+  "ref": "r2-miner-12-027",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "RC&E table of metal coefficients of thermal expansion is Figure 9-39.",
+  "src": "R116 p. 267"
+ },
+ {
+  "ref": "r2-miner-11-068",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Existing rooftop equipment the building official judges to leave enough clearance for roof work need not meet Table 1510.10.",
+  "src": "FBC 1510.10 Exc."
+ },
+ {
+  "ref": "r2-miner-02-108",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Excavation below a footing or retaining wall needs underpinning, stable rock, or a registered PE's approval.",
+  "src": "1926.651(i)(2)"
+ },
+ {
+  "ref": "r2-miner-05-069",
+  "kind": "fact",
+  "ch": 9,
+  "claim": "SRI values typically run 0 to 100, but especially dark or highly reflective products can fall outside that range.",
+  "src": "R157 p. 254"
+ },
+ {
+  "ref": "r2-miner-02-119",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Before crane work, identify the work zone: marked boundaries with a range limit, or 360 degrees around the equipment to its maximum working radius.",
+  "src": "1926.1408(a)(1)"
+ },
+ {
+  "ref": "r2-miner-04-014",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ owner's notification: owner's initials show each item was explained; contractor must explain the section's content, not just hand over the permit.",
+  "src": "FBC 1524.1"
+ },
+ {
+  "ref": "r2-miner-04-058",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ: no moisture survey needed for existing lightweight concrete, gypsum or cementitious wood fiber decks; those get TAS 105 withdrawal tests instead.",
+  "src": "FBC 1521.12"
+ },
+ {
+  "ref": "r2-miner-02-136",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Asbestos respirators required for Class II and III work without wet methods, except intact sloped-roof ACM removal with a negative exposure assessment.",
+  "src": "1926.1101(h)(1)(iii)"
+ },
+ {
+  "ref": "r2-miner-08-057",
+  "kind": "fact",
+  "ch": 1,
+  "claim": "No. 15 felt: 32 sq ft per 432 sq ft roll allowed for laps, i.e., 8 sq ft per 100 sq ft.",
+  "src": "R38 p. 485"
+ },
+ {
+  "ref": "r2-miner-10-028",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Bar charts were developed by industrial engineer Gantt to improve factory efficiency, which is why they are called Gantt charts.",
+  "src": "R38 p. 62"
+ },
+ {
+  "ref": "r2-miner-02-074",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Masonry block stacks over 6 ft are tapered back one-half block per tier above 6 ft.",
+  "src": "1926.250(b)(7)"
+ },
+ {
+  "ref": "r2-miner-07-053",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Downspout elbow ends about 1 in above the back of the splash pan.",
+  "src": "R95 p. 1.82"
+ },
+ {
+  "ref": "r2-miner-03-019",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Table 1510.10 clearance is waived for existing rooftop equipment the building official judges has enough clearance to repair, recover or replace the roof.",
+  "src": "FBC 1510.10 Exc."
+ },
+ {
+  "ref": "r2-miner-07-041",
+  "kind": "fact",
+  "ch": 11,
+  "claim": "Apron flashing is shown where a Spanish tile roof abuts a wall (Fig. 4-9).",
+  "src": "R95 p. 4.16"
+ },
+ {
+  "ref": "r2-miner-08-031",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "In arrow diagramming, the circles at the start and end of an activity are nodes; activities are identified by node pairs or letters.",
+  "src": "R38 p. 63"
+ },
+ {
+  "ref": "r2-miner-01-029",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Guardrails must be surfaced to prevent punctures, cuts and snagging of clothing; rail ends must not overhang posts as a projection hazard.",
+  "src": "1926.502(b)(6),(7)"
+ },
+ {
+  "ref": "r2-miner-01-067",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Only the latest fall protection training certification must be kept.",
+  "src": "1926.503(b)(2)"
+ },
+ {
+  "ref": "r2-miner-10-044",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Concrete roof fill on pitched or gable roofs: set screeds closer to keep fill from sliding and add a helper; flat fill is struck off, darbied, floated.",
+  "src": "R38 pp. 190 to 191"
+ },
+ {
+  "ref": "r2-miner-11-003",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Rooftop structure: any structure erected on top of the roof deck or on top of any part of a building.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r2-miner-02-129",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Silica initial medical exam: history, physical, chest X-ray read by a NIOSH B Reader, spirometry, and latent TB test.",
+  "src": "1926.1153(h)(2)"
+ },
+ {
+  "ref": "r2-miner-02-068",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Rigging must carry legible, permanently affixed safe working load markings and is never used without them or loaded past them.",
+  "src": "1926.251(a)(2)"
+ },
+ {
+  "ref": "r2-miner-01-064",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Fall protection plan: after a fall or near miss, investigate and change the plan, practices or training to prevent a repeat.",
+  "src": "1926.502(k)(10)"
+ },
+ {
+  "ref": "r2-miner-12-042",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "SMACNA recommends the underlayment membrane with metal roofing too; see the apron details in Figure 6-16.",
+  "src": "R95 p. 1.16"
+ },
+ {
+  "ref": "r2-miner-02-006",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "The employer is responsible for requiring workers to wear appropriate PPE wherever they are exposed to hazardous conditions.",
+  "src": "1926.28(a)"
+ },
+ {
+  "ref": "r2-miner-10-084",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "RC&E: a sagging deck stretches asphalt shingles, so check the framing before roofing.",
+  "src": "R116 p. 24"
+ }
+]

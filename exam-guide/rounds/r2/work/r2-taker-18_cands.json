@@ -1,0 +1,530 @@
+[
+{
+"n": 1,
+"q": "Cubic yards in a 180 ft by 2.5 ft by 4 ft trench, before swell?",
+"choices": [
+"27 cubic yards",
+"67 cubic yards",
+"90 cubic yards",
+"120 cubic yards"
+],
+"seen_ratio": 0.703,
+"seen": false
+},
+{
+"n": 2,
+"q": "Cubic yards of concrete in a 9 ft by 9 ft slab, 4 in. thick?",
+"choices": [
+"0.75 cubic yard",
+"1.0 cubic yard",
+"1.5 cubic yards",
+"3.0 cubic yards"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 3,
+"q": "Ready-mix to order, 36 by 24 ft slab, 4 in., 8 percent waste?",
+"choices": [
+"8.0 cubic yards",
+"10.7 cubic yards",
+"11.5 cubic yards",
+"14.2 cubic yards"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 4,
+"q": "Concrete to order, 160 ft footing, 24 in. wide, 12 in. thick, 10 percent waste?",
+"choices": [
+"5.9 cubic yards",
+"11.9 cubic yards",
+"13.0 cubic yards",
+"17.8 cubic yards"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 5,
+"q": "What is a concrete slump test mainly used to check?",
+"choices": [
+"28-day compressive strength",
+"Air content of the plastic concrete",
+"Consistency and workability of the batch",
+"Unit weight of the hardened concrete"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 6,
+"q": "Minimum concrete cover over rebar cast against and exposed to earth?",
+"choices": [
+"3/4 inch",
+"1-1/2 inches",
+"2 inches",
+"3 inches"
+],
+"seen_ratio": 0.687,
+"seen": false
+},
+{
+"n": 7,
+"q": "Joint spacing range for a 5 in. slab, 2 to 3 times thickness in feet?",
+"choices": [
+"4 to 6 feet",
+"10 to 15 feet",
+"20 to 25 feet",
+"30 to 36 feet"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 8,
+"q": "Minimum continuous moist curing time for Type I cement concrete under ACI practice?",
+"choices": [
+"24 hours",
+"3 days",
+"7 days",
+"28 days of ponded water only"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 9,
+"q": "At what fall height does OSHA construction require protection at an unprotected edge?",
+"choices": [
+"When the fall distance is 6 feet or more to a lower level",
+"Only when the fall distance is 10 feet or more",
+"Only when the fall distance is 4 feet or more, the general-industry walking-surface trigger",
+"Only when the worker requests fall protection in writing"
+],
+"seen_ratio": 0.573,
+"seen": false
+},
+{
+"n": 10,
+"q": "Required top rail height of an OSHA construction guardrail?",
+"choices": [
+"36 inches, plus or minus 2 inches",
+"42 inches, plus or minus 3 inches",
+"48 inches exactly",
+"30 inches, plus or minus 3 inches"
+],
+"seen_ratio": 0.672,
+"seen": false
+},
+{
+"n": 12,
+"q": "OSHA cover requirements for a floor hole opening?",
+"choices": [
+"The cover may be loose cardboard if someone is posted as a monitor",
+"The cover must support at least twice the weight that may be imposed, be secured against displacement, and be color coded or marked HOLE or COVER",
+"Any plywood scrap is acceptable if it is larger than the hole",
+"The cover must support the live load of the finished floor only and need not be marked"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 13,
+"q": "Ladder reaches a 20 ft landing. How far out is the base set?",
+"choices": [
+"2 feet",
+"5 feet",
+"8 feet",
+"10 feet"
+],
+"seen_ratio": 0.419,
+"seen": false
+},
+{
+"n": 14,
+"q": "Side rail extension above an upper landing for a portable ladder?",
+"choices": [
+"1 foot",
+"2 feet",
+"3 feet",
+"6 feet"
+],
+"seen_ratio": 0.625,
+"seen": false
+},
+{
+"n": 15,
+"q": "Fall protection height on a supported scaffold platform?",
+"choices": [
+"4 feet",
+"6 feet, the same as general construction edges",
+"More than 10 feet",
+"15 feet, the steel-erection trigger"
+],
+"seen_ratio": 0.407,
+"seen": false
+},
+{
+"n": 16,
+"q": "Correct OSHA scaffold load capacity and height-to-base ratio rules?",
+"choices": [
+"The scaffold must support its own weight plus 2 times the intended load, and it may be free-standing at any height",
+"The scaffold must support its own weight plus at least 4 times the maximum intended load, and a height-to-base-width ratio more than 4:1 requires guys, ties, or braces",
+"The scaffold must support 5,000 pounds per bay, and ties are required only above 20 feet",
+"The scaffold must support the intended load with no safety factor if a competent person inspected it"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 17,
+"q": "Anchorage strength per employee for personal fall arrest, with no safety factor of two?",
+"choices": [
+"200 pounds",
+"1,800 pounds",
+"5,000 pounds",
+"10,000 pounds"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 18,
+"q": "When must concrete shoring equipment be inspected during a pour?",
+"choices": [
+"Only after the pour is finished and the crew is stripping",
+"Immediately prior to, during, and immediately after concrete placement",
+"Once, when the forms are first delivered to the site",
+"Only if the pour height exceeds 8 feet"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 19,
+"q": "What happens to R-19 batt value when compressed into a 2x4 cavity?",
+"choices": [
+"The installed R-value stays R-19 because the fiber mass did not change",
+"The installed R-value decreases because trapped air thickness is reduced",
+"The installed R-value increases because the fibers become denser",
+"Compression only matters for rigid foam, not for batts"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 20,
+"q": "Which way does a kraft-faced batt face in an exterior wall?",
+"choices": [
+"Facing toward the exterior sheathing so it sheds any wall-cavity moisture",
+"Facing toward the interior conditioned space, because the kraft paper is a vapor retarder",
+"Facing either way, because kraft paper has no vapor-retarder function",
+"Facing must be stripped off whenever batts are used in Mississippi"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 21,
+"q": "Which way should floor joists be set regarding crown?",
+"choices": [
+"Crown down so the joist will flatten under load",
+"Crown up so live load tends to straighten the joist",
+"Random crowns so the floor averages out",
+"Bark side down regardless of crown"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 22,
+"q": "Board feet in one 2x8 that is 12 ft long?",
+"choices": [
+"12 board feet",
+"16 board feet",
+"18 board feet",
+"24 board feet"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 23,
+"q": "Board feet in thirty 2x6s, each 12 ft long?",
+"choices": [
+"180 board feet",
+"240 board feet",
+"360 board feet",
+"720 board feet"
+],
+"seen_ratio": 0.738,
+"seen": false
+},
+{
+"n": 25,
+"q": "Ladder base distance from wall for a 20 ft working height at 4:1?",
+"choices": [
+"3 feet",
+"4 feet",
+"5 feet",
+"8 feet"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 30,
+"q": "Why does OSHA require GFCI or assured grounding for temporary tools?",
+"choices": [
+"To prevent motors from overheating",
+"To interrupt ground-fault leakage that can electrocute a worker",
+"To increase circuit-breaker trip ratings",
+"To protect electronic devices from static"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 31,
+"q": "OSHA protection required in a 5 ft 6 in. deep trench not in rock?",
+"choices": [
+"Only a hard-hat rule and a spotter",
+"A protective system such as sloping, benching, shoring, or a trench shield",
+"No cave-in protection because the trench is under 8 feet",
+"A confined-space permit instead of cave-in protection"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 32,
+"q": "Minimum vertical height of a toeboard under OSHA 1926.502?",
+"choices": [
+"1-1/2 inches",
+"2 inches",
+"3-1/2 inches",
+"6 inches"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 34,
+"q": "What must be done with protruding rebar employees could fall onto?",
+"choices": [
+"Paint the bars high-visibility orange",
+"Guard the bars to eliminate the impalement hazard",
+"Bend every bar flat before any other trade arrives",
+"Cover only bars taller than 6 feet"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 35,
+"q": "Which practice is prohibited with crane-handled concrete buckets?",
+"choices": [
+"Routing the bucket over the fewest exposed workers practical",
+"Using a bucket with a positive safety latch on a pneumatic gate",
+"Allowing an employee to ride the concrete bucket",
+"Keeping nonessential workers out from under an elevated bucket"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 36,
+"q": "Where may employees stand while a loaded concrete bucket is moved?",
+"choices": [
+"Directly under the bucket to guide it by hand",
+"Anywhere inside the form as long as hard hats are worn",
+"Not under the bucket; they must stay clear of the load path",
+"On the bucket bail to steady the descent"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 37,
+"q": "Required control during post-tensioning operations under OSHA 1926.701?",
+"choices": [
+"Only essential employees may be behind the jack, and signs and barriers must limit access",
+"All trades may watch from behind the jack if they wear eye protection",
+"The jack may be operated without barriers if the tendon is less than 50 feet long",
+"Employees may stand in line with the tendon to check elongation by eye"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 38,
+"q": "PPE required when applying shotcrete through a pneumatic hose?",
+"choices": [
+"Hearing protection only",
+"Protective head and face equipment",
+"A welding hood with a No. 10 filter",
+"No special head or face protection if goggles are in the truck"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 39,
+"q": "When may construction loads go on newly cast concrete?",
+"choices": [
+"As soon as the surface can take a footprint",
+"After any laborer says the concrete looks hard",
+"Only after a person qualified in structural design provides information that the structure can support the loads",
+"After 4 hours regardless of mix or temperature"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 40,
+"q": "Minimum distance of excavation spoil from the edge unless a retaining device is used?",
+"choices": [
+"6 inches",
+"12 inches",
+"2 feet",
+"6 feet"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 41,
+"q": "Maximum lateral travel to an exit in a trench 4 ft or deeper?",
+"choices": [
+"10 feet",
+"15 feet",
+"25 feet",
+"50 feet"
+],
+"seen_ratio": 0.739,
+"seen": false
+},
+{
+"n": 42,
+"q": "When is a cave-in protective system required in an excavation?",
+"choices": [
+"Only when the excavation is deeper than 20 feet",
+"In every excavation 5 feet or deeper, unless it is entirely in stable rock or a competent person finds no cave-in potential in an excavation less than 5 feet deep",
+"Never if the crew will be in the hole less than 15 minutes",
+"Only when groundwater is visible"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 43,
+"q": "What must be located before opening an excavation?",
+"choices": [
+"Only overhead power lines",
+"Underground utility installations such as sewer, telephone, fuel, electric, and water lines",
+"The nearest ready-mix plant",
+"Finished floor elevation only"
+],
+"seen_ratio": 0.737,
+"seen": false
+},
+{
+"n": 44,
+"q": "Maximum slope for Type C soil, simple slope, under 20 ft deep?",
+"choices": [
+"Vertical (90 degrees)",
+"3/4 horizontal to 1 vertical",
+"1 horizontal to 1 vertical",
+"1 1/2 horizontal to 1 vertical"
+],
+"seen_ratio": 0.772,
+"seen": false
+},
+{
+"n": 45,
+"q": "Who inspects an excavation before work and after every rainstorm?",
+"choices": [
+"Any laborer on the crew",
+"The ready-mix driver",
+"A competent person",
+"Only an OSHA compliance officer"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 47,
+"q": "Concrete volume of a 30 by 20 ft slab, 4 in. thick, no waste?",
+"choices": [
+"4.4 cubic yards",
+"7.4 cubic yards",
+"8.9 cubic yards",
+"22.2 cubic yards"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 48,
+"q": "Cement type chosen for high early strength so forms strip sooner?",
+"choices": [
+"Type I",
+"Type II",
+"Type III",
+"Type IV"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 49,
+"q": "Why specify air-entraining admixture for exterior flatwork?",
+"choices": [
+"It increases slump without adding water so the mix can be pumped farther",
+"It creates microscopic air voids that relieve freezing water pressure in the paste",
+"It chemically waterproofs the slab so no joint sealant is required",
+"It replaces the need for a low water-cement ratio"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 50,
+"q": "Correct flashing layer order when flashing a flanged window into the barrier?",
+"choices": [
+"Head flashing, then jamb flashing, then sill flashing",
+"Sill pan or sill flashing first, then jamb flashing, then head flashing, each layer lapped shingle-fashion",
+"Jamb flashing first, then a single piece of tape across head and sill",
+"Head flashing only; sills and jambs rely on sealant"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 51,
+"q": "How to integrate a nail-fin window with housewrap so the wall drains?",
+"choices": [
+"Place the entire window on top of uncut housewrap and caulk the fin on all four sides with no drainage path at the sill",
+"Cut the wrap, install a sill pan or sill flashing, set the window, lap jamb and head wrap/flashing over the fins, and leave the sill detail able to drain",
+"Staple housewrap over the head fin only and leave jambs and sill unflashed",
+"Omit housewrap behind flanged windows because the fin is the weather barrier"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 52,
+"q": "Dowels needed for a 24 ft grade beam, #5 at 12 in. o.c., both ends?",
+"choices": [
+"12",
+"23",
+"24",
+"25"
+],
+"seen_ratio": 0.0,
+"seen": false
+}
+]

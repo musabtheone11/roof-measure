@@ -1,0 +1,306 @@
+[
+ {
+  "ref": "r2-r2-taker-18-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC ch.17 on up.codes; practice4 notes",
+  "note": "No Florida book or code text read supports it; astm.org blocked."
+ },
+ {
+  "ref": "r2-r2-taker-14-14",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.2.7.1, Table 1507.2.7.1",
+  "note": "Same D3161/D7158 wind classes are in FBC 1507.2.7.1, so answerable in scope."
+ },
+ {
+  "ref": "r2-r2-taker-43-30",
+  "kind": "dispute",
+  "verdict": "conflict",
+  "src_checked": "R38 p.404 note; 1926.451; framing glossaries",
+  "note": "Walker's uses lookouts; some framing glossaries call gable overhang extensions outriggers. Books do not settle the term."
+ },
+ {
+  "ref": "r2-taker-36-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "NCCER session objectives; no Florida book match",
+  "note": "Course session trivia, not answerable from Florida books."
+ },
+ {
+  "ref": "r2-taker-49-36",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1503.4.2 overflow scuppers",
+  "note": "FBC sets overflow scuppers 2 to 4 in above roof; answerable in scope."
+ },
+ {
+  "ref": "r2-r2-taker-41-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 notes; Walker's roofing sheet",
+  "note": "No book or code support found for door shimming."
+ },
+ {
+  "ref": "r2-r2-taker-14-05",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.2.2, Table 1507.1.1.1",
+  "note": "FBC also splits 2:12 to under 4:12; 4:12 fits 'without low-slope provisions'."
+ },
+ {
+  "ref": "r2-r2-taker-10-05",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "RC&E p.56 interlayment; FBC 1507.9",
+  "note": "RC&E covers 18 in shake interlayment; answerable from Florida books."
+ },
+ {
+  "ref": "r2-taker-48-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "CSLB RMO rules; not in Florida books",
+  "note": "California qualifier rule, not in Florida books or FBC."
+ },
+ {
+  "ref": "r2-r2-taker-46-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No Florida book match",
+  "note": "Machine shop measuring tool trivia, not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-06-44",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 notes R116/R159/R38",
+  "note": "No book support found for 8d ring shank ridge board nailing."
+ },
+ {
+  "ref": "r2-r2-taker-41-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 notes; Walker's roofing sheet",
+  "note": "No book or code support found for door rough opening size."
+ },
+ {
+  "ref": "r2-taker-05-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 notes; RC&E sheet",
+  "note": "No gambrel definition found in readable book notes."
+ },
+ {
+  "ref": "r2-r2-taker-20-18",
+  "kind": "dispute",
+  "verdict": "conflict",
+  "src_checked": "FBC Table 1507.1.1.1; RC&E p.44; R159 p.42",
+  "note": "FBC and RC&E say 6 in end laps; R159 p.42 recommends 4 in single-layer felt."
+ },
+ {
+  "ref": "r2-r2-taker-09-18",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 notes; source_index",
+  "note": "No source found for T.O.P. as top of parapet."
+ },
+ {
+  "ref": "r2-r2-taker-33-28",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M App C (sharp edges, swing)",
+  "note": "App C: follow manufacturer, avoid sharp-edge tie-offs, minimize swing hazard.",
+  "corrected_fact": "Using an SRL horizontally: follow manufacturer instructions, avoid sharp edges, and check swing-fall hazard (1926 Subpart M App C)."
+ },
+ {
+  "ref": "r2-r2-taker-46-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No Florida book match",
+  "note": "Irish law, not in Florida books or OSHA."
+ },
+ {
+  "ref": "r2-r2-taker-28-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No Florida book match",
+  "note": "North Carolina licensing, not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-13-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FAC 61G4-15; not in the 11 books",
+  "note": "Aluminum specialty scope rule, not in roofing trade books."
+ },
+ {
+  "ref": "r2-taker-39-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No Florida book match",
+  "note": "UK firring carpentry, not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-47-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No Florida book match",
+  "note": "California license class, not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-47-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "8 CCR 342; OSHA 1904.39 differs",
+  "note": "Cal/OSHA rule; federal OSHA gives 24 hours for hospitalization."
+ },
+ {
+  "ref": "r2-taker-48-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No Florida book match",
+  "note": "Insurance certificate detail from California source, not in Florida books."
+ },
+ {
+  "ref": "r2-taker-21-57",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.8.1.1 (Reserved); notes",
+  "note": "FBC reserves solid sheathing rule; 25 F January rule is IRC, not Florida."
+ },
+ {
+  "ref": "r2-taker-29-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926 Subpart M; practice4 notes",
+  "note": "No book or OSHA construction text found defining ergonomics."
+ },
+ {
+  "ref": "r2-r2-taker-17-02",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.2.5",
+  "note": "FBC also requires ASTM D3462; answerable in scope."
+ },
+ {
+  "ref": "r2-r2-taker-20-31",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R159 pp.70-71, 237; R157 p.273",
+  "note": "Flash like chimneys (R159); low-slope curbs give 8 in flashing (R157). 'Framed in place' unverified.",
+  "corrected_fact": "Skylights are often curb-mounted and flashed like chimneys; low-slope curbs allow at least 8 in of flashing."
+ },
+ {
+  "ref": "r2-r2-taker-47-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No Florida book match",
+  "note": "Mechanical code return-air rule, not in the 11 books."
+ },
+ {
+  "ref": "r2-taker-40-21",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R160 p.251; SMACNA Fig 2-3",
+  "note": "Intake vents go at or near soffits at the eave."
+ },
+ {
+  "ref": "r2-r2-taker-20-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 notes; Walker's roofing sheet",
+  "note": "No book support found for birdsmouth definition."
+ },
+ {
+  "ref": "r2-r2-taker-17-07",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1506.2.1",
+  "note": "FBC 1506.2.1 has the same compatibility rule; answerable in scope."
+ },
+ {
+  "ref": "r2-r2-taker-13-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No Florida book match",
+  "note": "Aluminum specialty exam content, not roofing trade books."
+ },
+ {
+  "ref": "r2-r2-taker-04-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FS 713.06; not in the 11 trade books",
+  "note": "Lien law belongs to business and law exam."
+ },
+ {
+  "ref": "r2-r2-taker-07-44",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R158 pp.106-107; R160 low-slope at 3:12",
+  "note": "Flat seams on low-slope roofs (3:12 or less) are soldered to be weathertight.",
+  "corrected_fact": "Solder flat seams on low-slope metal roofs (3:12 or less) to make them watertight."
+ },
+ {
+  "ref": "r2-r2-taker-28-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No Florida book match",
+  "note": "North Carolina exam format, not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-44-01",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 notes; FBC 1507",
+  "note": "Fire-service slope categories not found in Florida books."
+ },
+ {
+  "ref": "r2-taker-36-51",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926 Subpart X; practice4 notes",
+  "note": "Plausible, but no readable book or OSHA text states it; osha.gov blocked."
+ },
+ {
+  "ref": "r2-r2-taker-42-51",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FS ch.713; not in the 11 trade books",
+  "note": "Lien priority is business and law content."
+ },
+ {
+  "ref": "r2-r2-taker-27-12",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 notes; SMACNA, R160 sheets",
+  "note": "No bend allowance content found in readable book notes."
+ },
+ {
+  "ref": "r2-r2-taker-51-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 notes",
+  "note": "Generic opinion; no book source found."
+ },
+ {
+  "ref": "r2-r2-taker-08-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "SMACNA and R116 notes",
+  "note": "No ferrule sizing content found in readable book notes."
+ },
+ {
+  "ref": "r2-r2-taker-46-21",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926.95; practice4 notes",
+  "note": "No book or OSHA construction text names leather gloves for sheet metal."
+ },
+ {
+  "ref": "r2-r2-taker-51-56",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No Florida book match",
+  "note": "Home inspector communication, not in Florida books."
+ }
+]

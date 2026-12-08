@@ -1,0 +1,340 @@
+[
+ {
+  "ref": "r2-miner-10-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2319.12.1",
+  "note": "Hip, valley rafters, ridge boards not less than largest rafter framing in; also must carry loads."
+ },
+ {
+  "ref": "r2-miner-06-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1518.7, 1518.7.3.5",
+  "note": "1518.7: per product approval and RAS 115; 1518.7.3.5: tested per Section 1523."
+ },
+ {
+  "ref": "r2-miner-03-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.3.3",
+  "note": "Unenclosed roof tanks: covers slope toward tank perimeter."
+ },
+ {
+  "ref": "r2-miner-07-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs sheet pp. 12.10-12.18",
+  "note": "Sheet lists cornices 12.10-12.11, formed skylights 12.14, spires 12.18."
+ },
+ {
+  "ref": "r2-miner-12-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs sheet pp. 6.32, 6.40",
+  "note": "Ridge caps p. 6.32; window bay and ornamental roofs p. 6.40."
+ },
+ {
+  "ref": "r2-miner-03-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FPC 2023 1113.1.4",
+  "note": "Gate valve plus full-flow check valve; exception: 1-2 family needs only check valve."
+ },
+ {
+  "ref": "r2-miner-08-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 415",
+  "note": "Long cantilevered truss in three sections; 128 ft overall built."
+ },
+ {
+  "ref": "r2-miner-08-079",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.20(a)(1)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r2-miner-01-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpt M App C II(h)(6)",
+  "note": "Sag under 30 deg amplifies; 15 deg about 2:1, 5 deg about 6:1."
+ },
+ {
+  "ref": "r2-miner-05-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p. 188",
+  "note": "Asphalt properties and use as insulation and surfacing adhesive match."
+ },
+ {
+  "ref": "r2-miner-05-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 sheet p. 199; R116 sheet p. 283",
+  "note": "Strapping above 2:12, also allowed below; back nailing to nailers, Fig. 10-4."
+ },
+ {
+  "ref": "r2-miner-07-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 notes pp. 129-130",
+  "note": "Water and ice-dam membranes prevent premature degradation."
+ },
+ {
+  "ref": "r2-miner-01-103",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(c)(2)(iv),(v)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r2-miner-11-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1505.7, 1505.10",
+  "note": "Both sections read Reserved."
+ },
+ {
+  "ref": "r2-miner-12-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs sheet p. 253",
+  "note": "Riveted soldered seam simplest and strongest job seam, Fig. 9-20."
+ },
+ {
+  "ref": "r2-miner-10-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2319.12.2.1 to .3",
+  "note": "Designed by registered engineer or architect; ridge beam exception; ceiling joists if designed."
+ },
+ {
+  "ref": "r2-miner-08-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 tabs sheet pp. 43-44",
+  "note": "Table 2 p. 43 used for asphalt and coal tar built-up plies."
+ },
+ {
+  "ref": "r2-miner-08-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet pp. 64-65",
+  "note": "Zero total float = critical; p. 65 topics listed match."
+ },
+ {
+  "ref": "r2-miner-03-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.5",
+  "note": "Building official may permit salvaged tile on new work if tested per 1523, installed per 1518.",
+  "corrected_fact": "HVHZ: building official may permit salvaged tile on additions and new construction if tested per FBC 1523 and installed per 1518."
+ },
+ {
+  "ref": "r2-miner-04-110",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "up.codes TAS 100-23 (text not served); FBC AOC",
+  "note": "Could not read TAS 100 8.1.2 text; 2:12 floor unverified."
+ },
+ {
+  "ref": "r2-miner-10-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 16",
+  "note": "Cloth drawings or sepia prints, altered and printed like original tracing."
+ },
+ {
+  "ref": "r2-miner-11-113",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2304.11.1.3",
+  "note": "Every roof girder and every alternate roof beam anchored; forces per Ch. 16."
+ },
+ {
+  "ref": "r2-miner-08-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 47",
+  "note": "Assigned to GC like lump sum, or direct with owner = multiple bidding."
+ },
+ {
+  "ref": "r2-miner-02-116",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.652(f)",
+  "note": "No work on sloped/benched faces above others unless protected."
+ },
+ {
+  "ref": "r2-miner-08-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 49",
+  "note": "Both floaters listed under Insurance, Taxes and Bonds."
+ },
+ {
+  "ref": "r2-miner-07-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 p.172; R160 p.194; R95 p.A.6 sheets",
+  "note": "Fig. 8-4 galvanic fasteners, App. 1 coefficients, Table A-8 all match."
+ },
+ {
+  "ref": "r2-miner-04-120",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Test Protocols Analysis of Changes",
+  "note": "TAS 124 text unread; 2023 adds Table 3 deflection for steel deck roofs, contradicts claim."
+ },
+ {
+  "ref": "r2-miner-07-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs sheet pp. 4.18-4.32",
+  "note": "Valley 4.18, chimney 4.26-4.28, ledge 4.30, dormer head sill 4.32."
+ },
+ {
+  "ref": "r2-miner-08-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 31",
+  "note": "6.0% on $7,000 = $420; 5.4% credit leaves 0.6% = $42."
+ },
+ {
+  "ref": "r2-miner-05-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p. 302",
+  "note": "Different pipe types need different flashing methods; three bullets."
+ },
+ {
+  "ref": "r2-miner-11-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.3.3",
+  "note": "Unenclosed roof tanks: covers slope toward tank perimeter."
+ },
+ {
+  "ref": "r2-miner-05-062",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p. 332",
+  "note": "Field membrane bridges roof-to-wall transition; Fig. 10-17."
+ },
+ {
+  "ref": "r2-miner-04-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1519.16.2",
+  "note": "No overburden: manufacturer-approved for vehicular and/or pedestrian traffic."
+ },
+ {
+  "ref": "r2-miner-01-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(b)(2)(ii)",
+  "note": "Non-leading-edge workers: guardrail, net or PFAS at 6 ft."
+ },
+ {
+  "ref": "r2-miner-07-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs sheet p. 4.22",
+  "note": "Figs. 4-12A, B; 10 ft lengths, lapped minimum 4 in."
+ },
+ {
+  "ref": "r2-miner-01-134",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(p)(3)",
+  "note": "Fiber or synthetic rope blocks: at least one double, one single."
+ },
+ {
+  "ref": "r2-miner-04-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1525 form Section E",
+  "note": "Where-to-obtain table matches; tile dimensions also from product approval."
+ },
+ {
+  "ref": "r2-miner-06-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1518.8.10",
+  "note": "Alternate for 6:12 to 7:12 mortar/adhesive tile; details match."
+ },
+ {
+  "ref": "r2-miner-01-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(g)(1)(iii),(iv)",
+  "note": "Entire edge length, about parallel, connected each side to guardrail or wall."
+ },
+ {
+  "ref": "r2-miner-04-121",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "up.codes TAS 124-20 (text not served)",
+  "note": "Could not read TAS 124 sec. 7.1 text."
+ },
+ {
+  "ref": "r2-miner-11-083",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1514.2.4.1, .2",
+  "note": "Turned down at least 3 in; side lapped at least 4 in."
+ },
+ {
+  "ref": "r2-miner-07-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 notes p. 406",
+  "note": "Two general types: plywood and OSB."
+ },
+ {
+  "ref": "r2-miner-01-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1052(b)(1),(3)",
+  "note": "Solid material, full width and depth; replace when worn below pan top."
+ },
+ {
+  "ref": "r2-miner-04-090",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "up.codes RAS 115 (text not served); FBC AOC",
+  "note": "Could not read RAS 115 6.4; 2023 6.4 is shingles without self-seal strips."
+ },
+ {
+  "ref": "r2-miner-12-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.5.3 to 1507.5.4",
+  "note": "1507.5.3 per 1507.1.1; 1507.5.3.1 and 1507.5.4 Reserved."
+ },
+ {
+  "ref": "r2-miner-10-083",
+  "kind": "fact",
+  "verdict": "conflict",
+  "src_checked": "R116 tabs sheet p. 27",
+  "note": "Sheet says book text reads minimum span; annotator says should be maximum. Grade C-D exterior glue ok."
+ },
+ {
+  "ref": "r2-miner-04-095",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "up.codes RAS 117-20 (text not served)",
+  "note": "Could not read RAS 117 sec. 9.4 text."
+ },
+ {
+  "ref": "r2-miner-11-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1504.8, Table 1504.8",
+  "note": "Table Reserved; 1504.8 also keeps 50% embedment and ASTM D1863 sizing.",
+  "corrected_fact": "Table 1504.8 is Reserved; 1504.8 keeps 3:12 max, 400 lb gravel or 300 lb slag, 50% embedded, ASTM D1863."
+ }
+]

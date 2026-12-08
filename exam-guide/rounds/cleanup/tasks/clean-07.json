@@ -1,0 +1,236 @@
+[
+ {
+  "file": "p2.md",
+  "line": 221,
+  "text": "- **Re-cover over wood shingles or shakes** that leaves a combustible concealed space: cover the old roof with gypsum board, mineral fiber, glass fiber or approved material {FBC 1511.4, FBCEB 706.4}.",
+  "claims": [
+   {
+    "id": "p2.md:221:0",
+    "claim": "- **Re-cover over wood shingles or shakes** that leaves a combustible concealed space: cover the old roof with gypsum board, mineral fiber, glass fiber or approved material",
+    "src": "FBC 1511.4, FBCEB 706.4",
+    "why": "cites FBCEB"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 222,
+  "text": "- **RC&E:** 3 layers is usually the max {p. 400}. Shingles over old roll roofing need 2:12 min. Never shingles over tile, slate or metal. Never roll roofing over any asphalt shingle or over an aggregate-surfaced built-up roof {R116 p. 405}.",
+  "claims": [
+   {
+    "id": "p2.md:222:0",
+    "claim": "- **RC&E:** 3 layers is usually the max",
+    "src": "p. 400",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 225,
+  "text": "- **Venting (code):** net free area **1/150** of the ventilated space, cross ventilated, protected from rain {FBC 1203.2 IBC 1202.2}. **1/300** only when 40 to 50% of vent area is upper vents no more than 3 ft below the ridge, the rest at the eaves {FBC 1203.2}. At least **1 in airspace** between insulation and roof sheathing {FBC 1203.2}. RC&E also allows 1/300 with a warm-side vapor retarder; the FBC does not {RC&E p. 407}. Intake low at the eaves or soffits (soffit = underside of the overhang), exhaust at or near the ridge {R160 pp. 246 to 251; R116 p. 407}.",
+  "claims": [
+   {
+    "id": "p2.md:225:0",
+    "claim": "- **Venting (code):** net free area **1/150** of the ventilated space, cross ventilated, protected from rain",
+    "src": "FBC 1203.2 IBC 1202.2",
+    "why": "cites IBC"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 226,
+  "text": "  - FBC 2023 numbers attic ventilation 1203 (1202 is definitions); the residential code uses R806 {FBC 1202.1, 1203; FRC R806}.",
+  "claims": [
+   {
+    "id": "p2.md:226:0",
+    "claim": "- FBC 2023 numbers attic ventilation 1203 (1202 is definitions); the residential code uses R806",
+    "src": "FBC 1202.1, 1203; FRC R806",
+    "why": "cites FRC"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 246,
+  "text": "**Shingle traps.** Nails: 4 statewide, 6 HVHZ, Walker's 6. Cricket: FBC 30 in vs NRCA 24 in. Layers: FBC tear off at 2, RC&E 3. Valley metal: FBC 16 in vs NRCA 24 in. Valley nails: NRCA 8 in vs RC&E woven 6 in. Venting 1/300: FBC needs high vents, not a vapor retarder. Waste: RC&E 15% hip vs Walker's 20%. 25% rule: statewide (1511.1.1), not only HVHZ.",
+  "claims": [
+   {
+    "id": "p2.md:246:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 270,
+  "text": "| Min slope | IBC/IRC and RC&E p. 160: 3:12; RC&E p. 31: 4:12 over spaced-on-solid sheathing unless 2 x 4 spacers; NRCA: 4:12 (FBC 2023: Reserved) | 4:12 (IBC/IRC and NRCA) | RC&E p. 160, IBC/IRC (FBC 1507.8.2, 1507.9.2 Reserved), R116 p. 31, R159 p. 661 |",
+  "claims": [
+   {
+    "id": "p2.md:270:0",
+    "claim": "",
+    "src": "RC&E p. 160, IBC/IRC (FBC 1507.8.2, 1507.9.2 Reserved), R116 p. 31, R159 p. 661",
+    "why": "cites IBC, IRC"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 271,
+  "text": "| Spacing between pieces | **1/4 to 3/8 in** | **3/8 to 5/8 in** | IBC/IRC numbers; FBC 1507.8, 1507.9 Reserved |",
+  "claims": [
+   {
+    "id": "p2.md:271:0",
+    "claim": "",
+    "src": "IBC/IRC numbers; FBC 1507.8, 1507.9 Reserved",
+    "why": "cites IBC, IRC"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 274,
+  "text": "| Valley flashing (IBC/IRC) | 10 in each way from center | 11 in each way, 26 ga | IBC/IRC numbers; FBC 1507.8, 1507.9 Reserved |",
+  "claims": [
+   {
+    "id": "p2.md:274:0",
+    "claim": "",
+    "src": "IBC/IRC numbers; FBC 1507.8, 1507.9 Reserved",
+    "why": "cites IBC, IRC"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 279,
+  "text": "- **Exposure at 4:12 and up (IBC/IRC tables; FBC tables Reserved):** 16 in No. 1 shingles 5 in; 18 in No. 1 **5½ in**; 18 in No. 2 **4½ in**; 24 in No. 1 7½ in. 18 in shakes **7½ in**; 24 in shakes 10 in.",
+  "claims": [
+   {
+    "id": "p2.md:279:0",
+    "claim": "",
+    "src": "",
+    "why": "cites IBC, IRC"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 280,
+  "text": "- **Nails (FBC):** Type 304 stainless ring shank, **Type 316 in coastal areas** (not tied to treated wood), at least 3/4 in into sheathing, at least 2 per piece {FBC 1507.8.6.1, 1507.9.7.1}. FRC says the same {FRC R905.7 up.codes summary}.",
+  "claims": [
+   {
+    "id": "p2.md:280:1",
+    "claim": ". FRC says the same",
+    "src": "FRC R905.7 up.codes summary",
+    "why": "cites FRC, up.codes summary"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 281,
+  "text": "  - Within 3/4 in of each edge and no more than 1 in above the exposure line are IBC/IRC details; FBC attachment sections are Reserved.",
+  "claims": [
+   {
+    "id": "p2.md:281:0",
+    "claim": "",
+    "src": "",
+    "why": "cites IBC, IRC"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 299,
+  "text": "- Re-cover over wood shingles or shakes creating a combustible concealed space: cover old surface with gypsum board, mineral fiber, glass fiber or approved material. {FBC 1511.4, FBCEB 706.4}",
+  "claims": [
+   {
+    "id": "p2.md:299:0",
+    "claim": "- Re-cover over wood shingles or shakes creating a combustible concealed space: cover old surface with gypsum board, mineral fiber, glass fiber or approved material.",
+    "src": "FBC 1511.4, FBCEB 706.4",
+    "why": "cites FBCEB"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 309,
+  "text": "| Standard and deck | ASTM C406; solidly sheathed deck | FRC R905.6 (up.codes summary), FBC 1507.7.1, 1507.7.5 |",
+  "claims": [
+   {
+    "id": "p2.md:309:0",
+    "claim": "",
+    "src": "FRC R905.6 (up.codes summary), FBC 1507.7.1, 1507.7.5",
+    "why": "cites FRC, up.codes summary"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 310,
+  "text": "| Uplift | product approval states allowable uplift; slate only where that meets the design uplift pressure | FRC R905.6.5, R905.6.7 |",
+  "claims": [
+   {
+    "id": "p2.md:310:0",
+    "claim": "",
+    "src": "FRC R905.6.5, R905.6.7",
+    "why": "cites FRC"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 311,
+  "text": "| Min slope | 4:12 (NRCA recommends 4:12 or more) | FBC 1507.7.2, R159, FRC R905.6, R159 pp. 528, 539 |",
+  "claims": [
+   {
+    "id": "p2.md:311:0",
+    "claim": "",
+    "src": "FBC 1507.7.2, R159, FRC R905.6, R159 pp. 528, 539",
+    "why": "cites FRC"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 315,
+  "text": "| Open valley | FBC **16 in** wide (FRC prints 406 mm; FBC 1507.7.7 prints 381 mm, which is 15 in; answer 16 in); RC&E **15 in** copper or 0.0179 in zinc-coated. Valley and flashing metal: Table 1503.2 thickness, nonferrous or stainless steel | FBC 1507.7.7, FRC R905.6.6, RC&E |",
+  "claims": [
+   {
+    "id": "p2.md:315:0",
+    "claim": "",
+    "src": "FBC 1507.7.7, FRC R905.6.6, RC&E",
+    "why": "cites FRC"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 324,
+  "text": "| Slate felt cap flashing | FRC slate at chimneys, stucco or brick walls: cap flashing of at least two felt plies, a 4 in felt strip in plastic cement, lapping base flashing 2 in. | FRC R905.6.6 |",
+  "claims": [
+   {
+    "id": "p2.md:324:0",
+    "claim": "",
+    "src": "FRC R905.6.6",
+    "why": "cites FRC"
+   }
+  ]
+ },
+ {
+  "file": "p2.md",
+  "line": 338,
+  "text": "Nonasbestos fiber-cement shingles: ASTM **C1225** {FBC 1518.5.1}. Shingles with adhesive at the laps are called **\"sealed\"** {key}; in HVHZ a sealed system (adhesive at head or side laps) needs Chapter 16 load calcs, and every piece gets at least two corrosion-resistant fasteners {FBC 1518.5.2}. HVHZ install per the maker's roofing assembly product approval, nailing as it sets {FBC 1518.5, 1518.5.2}; every intersection flashed in metal per 1517.6 and RAS 111 {FBC 1518.5.3}; tested per Section 1523 {FBC 1518.5.4}: TAS 100, TAS 110, TAS 135 and uplift {FBC 1523.6.5.2.6}.",
+  "claims": [
+   {
+    "id": "p2.md:338:1",
+    "claim": ". Shingles with adhesive at the laps are called **\"sealed\"**",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ }
+]

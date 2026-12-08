@@ -1,0 +1,2 @@
+- blocked host: www.ecfr.gov
+- blocked host: www.osha.gov (403 on direct fetch)

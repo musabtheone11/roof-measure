@@ -1,0 +1,315 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/fl-general-contractor",
+  "title": "OEP Florida General Contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "FL licensing",
+   "Ch 489",
+   "business",
+   "estimating",
+   "FBC"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). Overlaps CILB business exam; also study-guide subpages for fl-general-contractor are unused."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-fl-cilb-building",
+  "title": "OEP CILB Building Contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "takeoff",
+   "waste factor",
+   "crew hours",
+   "bid estimating"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). Estimating and bid math, fits guide ch 1 and 16."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-fl-cilb-residential",
+  "title": "OEP CILB Residential Contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "square-foot estimate",
+   "overhead and profit math",
+   "AIA A701 bids"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). Overhead/profit math questions usable for ch 16."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-fl-cilb-structural-carpentry",
+  "title": "OEP CILB Structural Carpentry practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "wood sheathing",
+   "WRB",
+   "engineered wood"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). Deck and sheathing facts for ch 3/5."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-fl-cilb-window-door-installation",
+  "title": "OEP CILB Window and Door Installation practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "FL licensing",
+   "FBC openings",
+   "wind-borne debris",
+   "NOA"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). HVHZ/NOA and product approval items."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-fl-cilb-rooftop-solar-heating-installation",
+  "title": "OEP CILB Rooftop Solar Heating practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roof penetrations",
+   "flashing",
+   "FBC wind loads",
+   "exam format"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). Roof-mounted attachment and flashing items."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-fl-cilb-solar",
+  "title": "OEP CILB Solar Contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "PV roof mounting",
+   "NEC"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). Mostly electrical; only roof attachment cards useful."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-fl-cilb-structural-steel",
+  "title": "OEP CILB Structural Steel practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "steel deck",
+   "takeoff tonnage"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). Low value, metal deck only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-fl-cilb-structural-masonry",
+  "title": "OEP CILB Structural Masonry practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "masonry",
+   "FL licensing"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). Low value."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-fl-cilb-mechanical",
+  "title": "OEP CILB Mechanical practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "HVAC math"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). Unrelated trade; skip unless math drills wanted."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/haag-roof-inspector",
+  "title": "OEP Haag Roof Inspector practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "shingle damage",
+   "hail and wind",
+   "inspection"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). Roof condition and damage ID; Florida-adjacent."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/internachi-wind-mitigation",
+  "title": "OEP InterNACHI Wind Mitigation practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "FL wind mitigation form",
+   "roof deck attachment",
+   "roof-to-wall",
+   "secondary water resistance"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). Florida form items; home-inspector standard, so FBC outranks it."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/mi-roofing-contractor",
+  "title": "OEP Michigan roofing contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "ice barrier",
+   "underlayment",
+   "fastening"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). Other state; use only generic roofing facts."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/va-roofing-contractor",
+  "title": "OEP Virginia roofing contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing trade"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). Other state."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/mn-roofing-contractor",
+  "title": "OEP Minnesota roofing contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "shingle slope",
+   "IRC"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). Other state, IRC-based."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/ok-roofing-contractor",
+  "title": "OEP Oklahoma roofing contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing trade"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). Other state."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/osha-30",
+  "title": "OEP OSHA 30 practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA",
+   "fall protection"
+  ],
+  "notes": "Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 questions (about 20 shown; more may load via the 'feed' page). practice/osha-30 URL not listed before (osha-30-construction is)."
+ },
+ {
+  "url": "https://open-exam-prep.com/books/fl-roofing-contractor",
+  "title": "OEP FL roofing book page",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [],
+  "notes": "No quiz JSON in page; skip."
+ },
+ {
+  "url": "https://examzify-study-guides.s3.us-east-2.amazonaws.com/florida-roofing-trade-knowledge-practice-test-1773413694-669eb-sample.pdf",
+  "title": "Examzify FL roofing trade sample PDF (AccessDenied 403 from S3)",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "FL roofing"
+  ],
+  "notes": "Examzify FL roofing trade sample PDF (AccessDenied 403 from S3)"
+ },
+ {
+  "url": "https://practicetestgeeks.com/florida-certified-contractors-test",
+  "title": "blocked host (no connection)",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "FL roofing"
+  ],
+  "notes": "blocked host (no connection)"
+ },
+ {
+  "url": "https://1examprep.com/products/florida-state-roofing-contractors-cram-course",
+  "title": "blocked host, paid cram course",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "FL roofing"
+  ],
+  "notes": "blocked host, paid cram course"
+ },
+ {
+  "url": "https://goldcoastschools.com/online/contractor/exam-simulators/roofing-exam-simulator",
+  "title": "blocked host, paid simulator",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "FL roofing"
+  ],
+  "notes": "blocked host, paid simulator"
+ }
+]

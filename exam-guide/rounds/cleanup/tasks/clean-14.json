@@ -1,0 +1,236 @@
+[
+ {
+  "file": "p4.md",
+  "line": 48,
+  "text": "- The table lists **Types I to IV** (names per RC&E {R116 p. 290}). Steeper roof = higher type. Type II where roof temperatures stay under about 125 F {key}. Types are set by softening point, penetration (hardness) and ductility (tensile properties); hot BUR asphalt is oxidized {R157 p. 190}.",
+  "claims": [
+   {
+    "id": "p4.md:48:1",
+    "claim": "). Steeper roof = higher type. Type II where roof temperatures stay under about 125 F",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 51,
+  "text": "- **Heating:** D312-15 caps heating at **550 F** for all four types; a 500 F \"max kettle\" key answer is wrong. 500 F was the old minimum flash point, not a heating limit; flash point min is now **575 F**. NRCA gives no type-specific 475 F limit {R157 p. 191}. RC&E safe heating: Type II 450 F, Type III 475 F. **Fall-back:** overheating lowers the softening point.",
+  "claims": [
+   {
+    "id": "p4.md:51:1",
+    "claim": ". RC&E safe heating: Type II 450 F, Type III 475 F. **Fall-back:** overheating lowers the softening point.",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 76,
+  "text": "| BUR vs shingle felts | BUR felts are perforated so air and asphalt pass through; shingle felts aren't | key |",
+  "claims": [
+   {
+    "id": "p4.md:76:0",
+    "claim": "",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 81,
+  "text": "| Starter widths | 36 ÷ plies (4-ply: 9, 18, 27, 36 in) | key |",
+  "claims": [
+   {
+    "id": "p4.md:81:0",
+    "claim": "",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 83,
+  "text": "| Flood coat | about 60 lb asphalt per square (coal tar about 75) | key |",
+  "claims": [
+   {
+    "id": "p4.md:83:0",
+    "claim": "",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 84,
+  "text": "| Base flashing | 2 felt plies mopped up the wall | key |",
+  "claims": [
+   {
+    "id": "p4.md:84:0",
+    "claim": "",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 126,
+  "text": "- **Parapet base flashing** 8 to 12 in up the wall and at least 5 in out on the roof {RC&E p. 302}. Flashings at least **8 in** above the membrane.",
+  "claims": [
+   {
+    "id": "p4.md:126:1",
+    "claim": ". Flashings at least **8 in** above the membrane.",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 127,
+  "text": "- **Test cut:** **42 × 10 in** (42 in long), taken at right angles to the felt length, results within 15% {RC&E p. 313}. ASTM D3617 test cut: 12 × 12 in {key}.",
+  "claims": [
+   {
+    "id": "p4.md:127:1",
+    "claim": ". ASTM D3617 test cut: 12 × 12 in",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 155,
+  "text": "**BUR traps.** Type III asphalt only to 1:12; NRCA suggests Type V above 1:12. Test cut is 42 × 10 in. No aggregate above 3:12 (RC&E, FBC 1504.8); 2:12 is the ballasted single-ply limit. BUR coatings within 60 days vs SPF coatings 2 to 72 hours. Aluminum coating is brushed.",
+  "claims": [
+   {
+    "id": "p4.md:155:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 168,
+  "text": "- **Reinforcement:** polyester, fiberglass or both; it holds the bitumen, gives tensile strength and allows elongation, the job felts do in BUR {R157 p. 200}. Base sheets come in at least 3 weights.",
+  "claims": [
+   {
+    "id": "p4.md:168:1",
+    "claim": ". Base sheets come in at least 3 weights.",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 195,
+  "text": "- **Self-adhered cap sheets:** 6 in head lap at 1:12 to 2:12 {key}. Bitumen self-adhered flashing won't bond to TPO.",
+  "claims": [
+   {
+    "id": "p4.md:195:0",
+    "claim": "- **Self-adhered cap sheets:** 6 in head lap at 1:12 to 2:12",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 198,
+  "text": "- **Torch safety (CERTA):** trained crews; **two** 4A60BC extinguishers within 10 ft of each lit torch; a lit torch sits only on its stand and is never left alone; never aim a flame where you can't see its path; **fire watch 2 hours** after torching ends (OSHA 1926.352 only says a sufficient time).",
+  "claims": [
+   {
+    "id": "p4.md:198:0",
+    "claim": "",
+    "src": "",
+    "why": "cites CERTA"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 226,
+  "text": "- **Grease:** PVC and KEE resist animal fats and restaurant grease; TPO and EPDM do not {key}. TPO and EPDM are also asphalt-incompatible.",
+  "claims": [
+   {
+    "id": "p4.md:226:0",
+    "claim": "- **Grease:** PVC and KEE resist animal fats and restaurant grease; TPO and EPDM do not",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 227,
+  "text": "- **Adhesive temperatures:** solvent-based bonding adhesive 40 F min {key}; water-based 50 F and rising.",
+  "claims": [
+   {
+    "id": "p4.md:227:0",
+    "claim": "- **Adhesive temperatures:** solvent-based bonding adhesive 40 F min",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 228,
+  "text": "- **Sheets:** non-reinforced for ballasted (loose-laid) roofs; polyester scrim for adhered or fastened. CSPE (Hypalon) is a thermoset; CSPE or PIB sheets: ASTM D5019 {FBC Table 1507.12.2}. Single-ply base flashings need no cant strip.",
+  "claims": [
+   {
+    "id": "p4.md:228:1",
+    "claim": ". Single-ply base flashings need no cant strip.",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 229,
+  "text": "- **FM ratings:** 1-60, 1-90, 1-120 = wind uplift class; MH and SH = hail. FM 4474 and UL 580 are uplift tests. Probe every weld after it cools; roll adhered sheets with a 75 to 100 lb roller.",
+  "claims": [
+   {
+    "id": "p4.md:229:0",
+    "claim": "",
+    "src": "",
+    "why": "cites FM 4, UL 5"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 234,
+  "text": "- **PVC vs TPO:** PVC holds plasticizers for flexibility; TPO is a polyolefin without them. Both hot-air welded {R157 pp. 215-217; NRCA guide via search}. TPO may include flame retardants, pigments, UV absorbers {R157 p. 220}.",
+  "claims": [
+   {
+    "id": "p4.md:234:0",
+    "claim": "- **PVC vs TPO:** PVC holds plasticizers for flexibility; TPO is a polyolefin without them. Both hot-air welded",
+    "src": "R157 pp. 215-217; NRCA guide via search",
+    "why": "cites search"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 297,
+  "text": "| Density | roofing foam about 2.5 to 3.2 pcf; closed-cell wall foam about 2; open-cell about 0.5 | key |",
+  "claims": [
+   {
+    "id": "p4.md:297:0",
+    "claim": "",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ }
+]

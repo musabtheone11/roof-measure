@@ -1,0 +1,748 @@
+[
+ {
+  "id": "r2-miner-08-001",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Walker's: about 90% of the building construction work force is employed by subcontractors (American Subcontractor Association figure).",
+  "src": "R38 p. 3",
+  "conflict": "",
+  "item": "Work force share of subs"
+ },
+ {
+  "id": "r2-miner-08-002",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Owners usually prefer to let one contract and make one firm responsible, though seldom can one firm do every phase; hence GCs and subs.",
+  "src": "R38 p. 3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-003",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Mortgage banker fee for placing loans: a flat fee of about 1% to 2% of all loans placed, on top of the lender's usual closing costs.",
+  "src": "R38 p. 6",
+  "conflict": "",
+  "item": "Mortgage banker fee",
+  "mm": {
+   "item": "Mortgage banker fee",
+   "min": "1%",
+   "max": "2%"
+  }
+ },
+ {
+  "id": "r2-miner-08-004",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Closing-cost charges that cover setting up a loan are called points, origination fees or the discount.",
+  "src": "R38 p. 6",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-005",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Front money (owner equity) needed varies with the type of project, the money market and the owner's reputation.",
+  "src": "R38 p. 9",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-006",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Walker's: an owner with a proven need, debt-free property and an architect's set of plans can usually obtain all the financing needed.",
+  "src": "R38 p. 9",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-007",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Probably the most common reason contractors fail: the estimator cannot produce realistic and profitable estimates. Bonding companies check this before bonding.",
+  "src": "R38 p. 10",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-008",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Home office overhead is also called General and Administrative (G&A) cost; small firms 6% to 15%, larger firms as little as 1% to 2% of annual volume.",
+  "src": "R38 pp. 32-33",
+  "conflict": "",
+  "item": "Overhead, large firms",
+  "mm": {
+   "item": "Overhead, large firms",
+   "min": "1%",
+   "max": "2%"
+  }
+ },
+ {
+  "id": "r2-miner-08-009",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Walker's profit: new work 10% to 15% on actual cost, but competitive bids often show only about 5%; a fair profit is 10%.",
+  "src": "R38 p. 34",
+  "conflict": "",
+  "item": "Competitive bid profit"
+ },
+ {
+  "id": "r2-miner-08-010",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "On new work, job overhead is included in the actual cost before profit is added.",
+  "src": "R38 p. 34",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-011",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Indirect project costs Walker's lists: escalation (cost growth), finance expenses, FUTA, state unemployment tax, workers' comp, liability insurance.",
+  "src": "R38 pp. 30-32",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-012",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "FUTA worked: 10 employees earning over $7,000 each: 10 x $7,000 x 0.6% = $420 net per year with the full 5.4% state credit.",
+  "src": "R38 p. 31",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-013",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "FUTA gross rate 6.0% on first $7,000 = $420 per employee before state credit; full credit cuts it to $42 per employee.",
+  "src": "R38 p. 31",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-014",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Retainage is held by the GC from subs and by the owner from the GC, usually at least 5% to 10%.",
+  "src": "R38 p. 3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-015",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Contractors on a bidding list receive an Invitation to Bid, also called a Bid Notice, for each prospective job.",
+  "src": "R38 p. 42",
+  "conflict": "",
+  "item": "Invitation to Bid"
+ },
+ {
+  "id": "r2-miner-08-016",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Prequalification information usually follows AIA Document A305, Contractor's Qualification Statement; it may be required by governments, organizations or banks.",
+  "src": "R38 p. 42",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-017",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Bid bonds and later performance, material, labor, maintenance, completion, supply and subcontractor bonds are common on public work.",
+  "src": "R38 p. 43",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-018",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Bid bond: if the low bidder refuses to sign the contract or furnish required bonds, it forfeits the bond amount.",
+  "src": "R38 p. 43",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-019",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Performance bond indemnifies the owner if the contractor fails to complete per plans and specs; payment bond guarantees labor, material and other bills.",
+  "src": "R38 p. 46",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-020",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Fast track (design-build variation of a negotiated contract): work starts before plans are complete; each phase is bid just before it is installed.",
+  "src": "R38 p. 47",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-021",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Under fast track, successful phase subs may be assigned to a GC as in a lump-sum contract, or contract directly with the owner (multiple bidding).",
+  "src": "R38 p. 47",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-022",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Walker's contracting definitions also include Arbitration, Contract Time, Extras, Final Acceptance, Separate Contract, Shop Drawings, Superintendent, Supplier, Warranty.",
+  "src": "R38 pp. 48-49",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-023",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Contractor's Equipment Floater and Installation Floater are insurance coverages listed under Insurance, Taxes and Bonds.",
+  "src": "R38 p. 49",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-024",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Cash allowance: when the owner has not decided on an item, the architect states a definite budget amount in the specs to include in the bid.",
+  "src": "R38 p. 50",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-025",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Addenda include changes the architect and owner make after plans and specs are issued but before bids are turned in.",
+  "src": "R38 p. 51",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-026",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Liquidated damages, Punch List and Substantial Completion are defined in Walker's contracting definitions; look them up on pp. 48-49.",
+  "src": "R38 pp. 48-49",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-027",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Walker's lists three methods of construction scheduling (p. 60); bar charts are often called Gantt charts.",
+  "src": "R38 pp. 60, 62",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-028",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Scheduling planning factors: scope and WBS, means and methods, drawings and specs, technology, labor pool, procurement, institutional constraints, phasing and staging, weather.",
+  "src": "R38 pp. 60-62",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-029",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "An activity is any significant unit of work within a WBS work package; there is no single right way to define activities.",
+  "src": "R38 p. 63",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-030",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Precedence diagramming is also called a network diagram; it shows ES, EF, LS and LF for each activity.",
+  "src": "R38 p. 64",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-031",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "In arrow diagramming, the circles at the start and end of an activity are nodes; activities are identified by node pairs or letters.",
+  "src": "R38 p. 63",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-032",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Critical activities have zero total float; other p. 65 topics: contingency time, resource constraints, monitoring and updating.",
+  "src": "R38 pp. 64-65",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-033",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Walker's estimate milestones follow the design milestones and apply to all project types.",
+  "src": "R38 p. 21",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-034",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Drawing types Walker's shows: isometric, orthographic and cabinet drawings, plus a west elevation example.",
+  "src": "R38 pp. 13-15",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-035",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Metric scale is in centimeters and millimeters; 2.54 cm equals one inch.",
+  "src": "R38 p. 16",
+  "conflict": "",
+  "item": "Inch to centimeters"
+ },
+ {
+  "id": "r2-miner-08-036",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "It is an advantage to have architectural, structural and mechanical drawings all at the same scale for a job.",
+  "src": "R38 p. 16",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-037",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Blueprints could be transferred to cloth drawings or sepia prints, which can be altered and printed like an original tracing.",
+  "src": "R38 p. 16",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-038",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Perspective drawings are mainly for studying the building and presenting it to the client; seldom useful on working drawings.",
+  "src": "R38 p. 12",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-039",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Walker's electrical symbol groups: general outlets, convenience outlets, switch outlets, panels and circuits, signaling systems.",
+  "src": "R38 pp. 18-20",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-040",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Roof fill over flat roofs is struck off, darbied and floated; on pitched or gable roofs set screeds closer and add a helper.",
+  "src": "R38 pp. 190-191",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-041",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Estimate each class of structural steel separately (column bases, columns, girders, beams, lintels, trusses): each has different fabrication and erection labor.",
+  "src": "R38 p. 356",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-042",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Junior beams (M shapes): lightweight hot-rolled secondary floor and roof beams for schools, stores, apartments, hospitals; send heavy fabrication to a fabricator.",
+  "src": "R38 p. 372",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-043",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Light gage framing also serves load-bearing partitions, curtain walls, fire walls, parapets, penthouses, trusses, suspended ceilings and mansard roofs.",
+  "src": "R38 p. 379",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-044",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Light gage joist bridging may be stock V units or solid channels.",
+  "src": "R38 p. 380",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-045",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Double Fink truss is also called a Belgian truss in Walker's, spans 36 to 60 ft.",
+  "src": "R38 p. 413",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-046",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Very long cantilevered trusses can be made in three sections; 128 ft overall trusses have been built this way.",
+  "src": "R38 p. 415",
+  "conflict": "",
+  "item": "Longest truss example"
+ },
+ {
+  "id": "r2-miner-08-047",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Glued laminated beams: kiln-dried wood glued under controlled heat and pressure; used where price is not controlling (schools, churches, auditoriums, stores, ranch homes).",
+  "src": "R38 p. 445",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-048",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Glulam three-hinged arch is supported from floor level and combines column and beam in one piece.",
+  "src": "R38 p. 445",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-049",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Over glulam decks, roof insulation is standard insulating board laid on the deck and covered with roofing.",
+  "src": "R38 p. 445",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-050",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Walker's roofing nails: long enough to penetrate 3/4 in into wood deck lumber or completely through plywood decking.",
+  "src": "R38 p. 389",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-051",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Box nails: same length as common nails but slightly smaller diameter.",
+  "src": "R38 p. 388",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-052",
+  "ch": 16,
+  "section": "Book and code facts",
+  "fact": "Walker's Waterproofing tab is p. 479; selective demolition for dampproofing and waterproofing p. 477; membrane waterproofing felt quantity p. 484.",
+  "src": "R38 pp. 477-484",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-053",
+  "ch": 16,
+  "section": "Book and code facts",
+  "fact": "Gravel is embedded in a heavy top pouring of asphalt or pitch: about 400 lb gravel or 300 lb slag per 100 sq ft.",
+  "src": "R38 p. 522",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-054",
+  "ch": 16,
+  "section": "Book and code facts",
+  "fact": "Walker's spells EPDM as Ethylene Propylene Diene Methylene; made reinforced or non-reinforced, in colors including black.",
+  "src": "R38 p. 524",
+  "conflict": "Usual name ends in Monomer"
+ },
+ {
+  "id": "r2-miner-08-055",
+  "ch": 16,
+  "section": "Book and code facts",
+  "fact": "Glossary of Construction Terms starts p. 873; index p. 965; mensuration p. 853; decimal feet table p. 862; metric conversions pp. 869-871.",
+  "src": "R38 pp. 853-965",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-056",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "No. 30 felt: double thickness, 216 sq ft per 60 lb roll; No. 15 is 432 sq ft (4 squares) per 60 lb roll.",
+  "src": "R38 p. 485",
+  "conflict": "",
+  "item": "No. 30 felt roll"
+ },
+ {
+  "id": "r2-miner-08-057",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "No. 15 felt: 32 sq ft per 432 sq ft roll allowed for laps, i.e., 8 sq ft per 100 sq ft.",
+  "src": "R38 p. 485",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-058",
+  "ch": 1,
+  "section": "Quick worked ones",
+  "fact": "Walker's stud example: 13 pcs 2x4x8 ft (104 ft) plus 2 pcs 2x4x16 ft (32 ft) = 136 lin ft = (2x4x136)/12 = 90.67 bd ft.",
+  "src": "R38 p. 400",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-059",
+  "ch": 1,
+  "section": "Quick worked ones",
+  "fact": "FUTA: $35,000 wages counts only the first $7,000; net 0.6% = $42 per employee; 10 roofers = $420.",
+  "src": "R38 p. 31",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-060",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Gable roof (Walker's): ridge length x rafter length = one side; multiply by 2 for total; divide by 100 for squares.",
+  "src": "R38 p. 497",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-061",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Flat roofs: measure from outside of walls on all four sides to allow for flashing up walls, usually 8 in to 1 ft high.",
+  "src": "R38 p. 521",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-062",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "Wood shingles sold by the square: enough to lay 100 sq ft at 5 in to the weather, 4 bundles per square.",
+  "src": "R38 p. 508",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-063",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "Concrete roof fill 2 to 3 in thick: 2 cement masons and a helper place 1,500 to 1,700 sq ft per 8-hour day.",
+  "src": "R38 pp. 190-191",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-064",
+  "ch": 13,
+  "section": "Testing and job rules",
+  "fact": "NRCA lists 7 purposes a pre-bid conference can serve; held when drawings and specs exist and 2 or more waterproofing contractors submit sealed bids.",
+  "src": "R161 p. 12",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-065",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "NRCA recommends all horizontal waterproofing over habitable space be designed and built for positive drainage, with complete positive drainage provisions.",
+  "src": "R161 p. 17",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-066",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "NRCA material list counts: planters 9; fountains, pools, tanks with concrete, masonry or wood substrates 9; with earthen substrates 5.",
+  "src": "R161 pp. 38-39",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-067",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "R161 section 2.5 lists the 7 most common waterproofing substrate types.",
+  "src": "R161 p. 39",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-068",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Built-up waterproofing plies set by hydrostatic head: one Table 2 (p. 43) serves both asphalt and coal tar membranes.",
+  "src": "R161 pp. 43-44",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-069",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Wearing surface or backfill over EPDM and PVC sheet goes on within 24 to 72 hours after the system is complete, not a flat 24 hours.",
+  "src": "R161 pp. 50-51",
+  "conflict": "Practice key says 24 hours in hot weather; R161 gives 24 to 72 hours"
+ },
+ {
+  "id": "r2-miner-08-070",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Bentonite confinement: backfill compacted to 85% modified Proctor density, or concrete or shotcrete. R161 gives 85%, not an 85 to 90% range.",
+  "src": "R161 p. 53",
+  "conflict": "Practice key says 85 to 90% for earth or drainage rock"
+ },
+ {
+  "id": "r2-miner-08-071",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Butyl rubber waterproofing membranes: factory-fabricated sheets or reinforced butyl rubber.",
+  "src": "R161 p. 49",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-072",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Crystalline waterproofing is appropriate for rehabilitation of existing structures (repairs section 2.8.1).",
+  "src": "R161 p. 67",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-073",
+  "ch": 13,
+  "section": "Joints, waterstops and grout",
+  "fact": "Acrylamide gel grout forms a dense water-impermeable mass in the earth opposite the leak; chemical grout crack injection seals the concrete itself.",
+  "src": "R161 p. 67",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-074",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Dampproofing: treatment of a surface to resist moisture passage in the absence of hydrostatic pressure.",
+  "src": "R161 p. 68",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-075",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Waterproofing: treatment of a surface or structure to prevent passage of water under hydrostatic pressure; water weighs 62.4 lb per cu ft.",
+  "src": "R161 p. 30",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-076",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Solvent-based dampproofing mastic: below-grade foundation walls with no hydrostatic pressure, or interior side of above-grade masonry walls.",
+  "src": "R161 p. 69",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-077",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Walker's: waterproofing felt in 4-square rolls of 432 sq ft at 60 lb; saturated fabric by 50 sq yd roll or by the square yard.",
+  "src": "R38 p. 485",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-078",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "The employer is responsible for initiating and maintaining the safety and health programs needed to comply with Part 1926.",
+  "src": "1926.20(b)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-079",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "No contractor or subcontractor may require any worker to work in surroundings that are unsanitary, hazardous or dangerous to health or safety.",
+  "src": "1926.20(a)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-080",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "1926.15(b) ties Part 1926 to the Walsh-Healey Public Contracts Act for workers performing covered public contracts.",
+  "src": "1926.15(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-081",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Clean air: air pure enough that breathing it for long periods causes no harm or discomfort.",
+  "src": "1926.57(f)(1)(vi)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-082",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Disabling dust stays airborne after dusty work stops, so local exhaust keeps running until the atmosphere is clear.",
+  "src": "1926.57(d)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-083",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Abrasive blasting enclosures are exhausted so air flows inward at every opening during blasting.",
+  "src": "1926.57(f)(3)(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-084",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "MDA (4,4' methylenedianiline): contaminated clothing and equipment leave in sealed impermeable bags or closed containers; employer writes a compliance program to reach PELs.",
+  "src": "1926.60(j)(2)(iv), (h)(5)(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-085",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Escape-only respirator: used only to get out of an emergency, never for working in the hazard.",
+  "src": "1910.134(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-086",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Lead monitoring: if initial monitoring shows exposure at or above the action level, keep monitoring at the frequency in (d)(6), unless (d)(7) allows stopping.",
+  "src": "1926.62(d)(6)(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-087",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Machines usually needing point of operation guards are listed in (A) to (I); look up the list for a which-machine question.",
+  "src": "1926.300(b)(4)(iv)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-088",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Grinding machines have safety guards meeting the ANSI abrasive wheel code.",
+  "src": "1926.303(b)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-089",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Electrical working space in front of equipment and height of unguarded live parts: Tables K-1 to K-3.",
+  "src": "1926.403(i)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-090",
+  "ch": 14,
+  "section": "Records and reporting (1904)",
+  "fact": "Recordkeeping forms (300, 300A, 301) follow 1904.46 in the tabbed book; inspections and citations are Part 1903 (1903.3, 1903.14).",
+  "src": "R46 tab sheet, 1903.3, 1904.46",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-08-091",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Material dropped more than 20 ft outside exterior walls goes through an enclosed chute of wood or equivalent.",
+  "src": "1926.252(a)",
+  "conflict": ""
+ }
+]

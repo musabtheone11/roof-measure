@@ -1,0 +1,15 @@
+- blocked host: careeremployer.com
+- blocked host: contractorpracticeexam.com
+- blocked host: dfwexcel.com
+- blocked host: floridagcprep.com
+- blocked host: flroofprep.com
+- blocked host: oneexamprep.com
+- blocked host: practicethebusiness.com
+- blocked host: quizlet.com
+- blocked host: www.estatepass.ai
+- blocked host: www.jcrproductions.com
+- blocked host: www.pixelsunset.com
+- blocked host: www.docsity.com (403)
+- blocked host: projul.com (403)
+- blocked host: www.mrslumber.com (403)
+- 1examprep.com / theexampros.com: paid Walker's 100-question tests (31st ed.), paywall

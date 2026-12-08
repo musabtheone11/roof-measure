@@ -8,6 +8,8 @@
   python3 tools/jobs.py editors r1              # one editor per guide/pN.md
 """
 import json, os, sys, glob, random, re, shutil
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from source_policy import classify, is_fl_deck
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODEL = {'scout': 'sonnet', 'taker': 'sonnet', 'miner': 'opus', 'verifier': 'opus', 'editor': 'opus'}
@@ -27,7 +29,7 @@ SCOUT_SLICES = [
     'Brainscape, ProProfs, Wayground/Quizizz roofing and construction safety quizzes',
     'Sheet metal (SMACNA), sealant and below-grade waterproofing quizzes and apprenticeship tests',
     'Construction estimating and math quizzes (roof area, pitch, squares, board feet, Walkers estimating), contractor business-trade math',
-    'Florida Building Code and ICC exam prep free samples: FBC chapter 15, HVHZ, roof drains (plumbing code chapter 11), wind loads, test protocols',
+    'Florida Building Code and ICC exam prep free samples: FBC chapter 15, HVHZ, roof drains (FBC 1502 and 1503), wind loads, test protocols',
 ]
 
 
@@ -108,7 +110,15 @@ def verify(r, per, only='', tag='verify'):
             mc = (x.get('miss_class') or '').upper()[:1]
             fx = x.get('fix') if isinstance(x.get('fix'), dict) else None
             if mc in ('A', 'B') and fx and fx.get('fact'):
-                tasks.append({'ref': x.get('id'), 'kind': 'fix', 'ch': fx.get('ch'), 'claim': fx['fact'], 'src': fx.get('src', '')})
+                # owner rule: only book sources, or a Florida roofing exam deck key, may go in the guide
+                v = classify(str(fx.get('src', '')))['verdict']
+                fl = is_fl_deck(x.get('url'), x.get('source'))
+                if v == 'flkey' and fl:
+                    tasks.append({'ref': x.get('id'), 'kind': 'fix', 'ch': fx.get('ch'), 'claim': fx['fact'], 'src': 'FL key',
+                                  'question': x.get('q'), 'key': x.get('key')})
+                elif v in ('book', 'mixed') or (fl and v != 'nonbook'):
+                    tasks.append({'ref': x.get('id'), 'kind': 'fix', 'ch': fx.get('ch'), 'claim': fx['fact'], 'src': fx.get('src', ''),
+                                  **({'question': x.get('q'), 'key': x.get('key')} if fl else {})})
             if mc == 'C':
                 tasks.append({'ref': x.get('id'), 'kind': 'dispute', 'question': x.get('q'), 'key': x.get('key'),
                               'florida_rule': x.get('dispute_note', ''), 'claim': f"The key '{x.get('key')}' is wrong for Florida: {x.get('dispute_note','')}", 'src': x.get('dispute_note', '')})
@@ -117,7 +127,7 @@ def verify(r, per, only='', tag='verify'):
                             'offscope_source': x.get('offscope_source', ''), 'claim': f"Off-scope: comes from {x.get('offscope_source','')}", 'src': x.get('offscope_source', '')})
     random.seed(r)
     random.shuffle(off)
-    tasks += off[:max(1, (len(off) + 4) // 5)] if off else []
+    tasks += off  # every off-scope label is audited (round 1 showed 25% of them were wrong)
     random.shuffle(tasks)
     k = max(1, -(-len(tasks) // per))
     jobs = []
@@ -128,7 +138,7 @@ def verify(r, per, only='', tag='verify'):
         jobs.append({'name': n, 'role': 'verifier', 'model': MODEL['verifier'], 'desc': f'{len(part)} claims', 'timeout_s': 3600,
                      'out': f'rounds/{r}/verify/{n}.json',
                      'prompt': prompt(n, 'verifier', r, f'Your task list: rounds/{r}/verify_tasks/{n}.json ({len(part)} tasks).')})
-    print('tasks', len(tasks), 'offscope audited', min(len(off), (len(off) + 4) // 5), 'of', len(off))
+    print('tasks', len(tasks), 'offscope audited', len(off))
     dump(r, tag, jobs)
 
 

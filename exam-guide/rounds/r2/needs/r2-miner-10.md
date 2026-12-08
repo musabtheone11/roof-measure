@@ -1,0 +1,2 @@
+- blocked host: en.wikipedia.org
+- blocked host: www.csiresources.org

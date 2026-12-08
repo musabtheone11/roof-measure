@@ -31,6 +31,22 @@ Sources that need your login or are blocked, and decisions only you can make. Ag
 - https://www.rocketcert.com/books/arizona-cr-42-roofing-bundle-detail: RocketCert AZ CR-42 bundle (590+ questions) (paywall, ~590 q, FL med)
 - https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RWC-Exam-Study-Guide.pdf: 2025 IIBEC RWC Exam Study Guide (login, ~0 q, FL med)
 - https://www.docsity.com/en/docs/ct-roofing-contractor-exam-questions-and-correct-answers-verified-answers-plus-rationa-1/20054954/: CT Roofing Contractor Exam Q&A (Docsity) (paywall, ~0 q, FL med)
+- https://buildersbook.com/c-39-roofing-contractor-exam-quickpass-flash-cards-online-access-key.html: C-39 QuickPass flash cards (paywall, ~370 q, FL med)
+- https://rocketcert.com/books/california-c-39-roofing-exam-prep-detail: RocketCert CA C-39 exam prep (paywall, ~0 q, FL med)
+- https://www.docsity.com/en/docs/roofing-materials-and-installation-practices/11666235/: Docsity roofing materials exam (login, ~0 q, FL med)
+- https://1examprep.com/products/louisiana-roofing-sheet-metal-and-siding-contractor-exam-online-practice-questions: 1examprep LA roofing (paywall, ~0 q, FL med)
+- https://www.stuvia.com/doc/11771051/louisiana-la-7-803-residential-roofing-exam-comprehensive-practice-question-bank-200-realistic-questions-with-verified-answers-and-rationales20252026-edition-instant-pdf-download: Stuvia LA 7-803 residential roofing bank (paywall, ~200 q, FL med)
+- https://iibec.org/wp-content/uploads/2026/05/2026-IIBEC-RRC-Handbook-Exam-Study-Guide.pdf: 2026 IIBEC RRC Handbook Exam Study Guide (login, ~0 q, FL med)
+- https://iibec.org/wp-content/uploads/2026/05/2026-IIBEC-Registered-Waterproofing-Consultant-Handbook-1.pdf: 2026 IIBEC Registered Waterproofing Consultant Handbook (login, ~0 q, FL med)
+- https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRO-Exam-Study-Guide.pdf: 2025 IIBEC RRO Exam Study Guide (login, ~0 q, FL med)
+- https://rocketcert.com/books/florida-roofing-exam-prep-detail: RocketCert Florida roofing prep (paywall, ~0 q, FL high)
+- https://www.lulu.com/shop/mike-yu/florida-construction-license-exam-roofing-practice-review-questions/paperback/product-95kpj4j.html: Lulu: Florida Construction License Exam Roofing Practice Review Questi (paywall, ~0 q, FL high)
+- https://bookscloud.io/products/california-roofing-license-exam-c39-practice-review-questions-paperback-1: C39 Practice Review Questions paperback (paywall, ~0 q, FL med)
+- https://rocketcert.com/construction/arizona/cr-42-roofing-license: RocketCert AZ CR-42 (paywall, ~0 q, FL med)
+- https://goldcoastschools.com/online/construction-ce/wind-mitigation-methodologies: Gold Coast Schools: Wind Mitigation Methodologies (CE) (paywall, ~0 q, FL med)
+- https://www.rocketcert.com/books/arizona-cr-42-roofing-bundle-detail: RocketCert AZ CR-42 bundle (590+ questions) (paywall, ~590 q, FL med)
+- https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RWC-Exam-Study-Guide.pdf: 2025 IIBEC RWC Exam Study Guide (login, ~0 q, FL med)
+- https://www.docsity.com/en/docs/ct-roofing-contractor-exam-questions-and-correct-answers-verified-answers-plus-rationa-1/20054954/: CT Roofing Contractor Exam Q&A (Docsity) (paywall, ~0 q, FL med)
 
 ## Notes from agents
 
@@ -209,6 +225,29 @@ Sources that need your login or are blocked, and decisions only you can make. Ag
 - blocked host: web-ded.uta.edu
 - blocked host: codes.iccsafe.org (no content returned)
 - blocked host: www.osha.gov (403 from proxy; CPL 02-00-124, silica and PV pages unread)
+- blocked host: codes.iccsafe.org (403; used up.codes instead)
+- https://up.codes/viewer/florida/fl-test-protocols-2023: full 2023 RAS and TAS text (RAS 109 to 150, TAS 100 to 301), needs login
+- blocked host: codes.iccsafe.org (403 to automated fetch)
+- blocked host: professionalroofing.net
+- blocked host: gsa.gov
+- blocked host: cedarbureau.org
+- blocked host: inspectapedia.com
+- blocked host: asphaltroofing.org
+- https://iibec.org/wp-content/uploads/2006-04-Schaack.pdf: steep-slope underlayment purposes (temporary protection, separation layer), needs login
+- blocked host: copper.org (CDA Copper in Architecture handbook: loose-lock seams, long pans)
+- blocked host: www.astm.org
+- blocked host: store.astm.org
+- blocked host: www.wbdg.org
+- blocked host: uh.edu
+- blocked host: roofingcanada.com
+- blocked host: intertek.com
+- https://codes.iccsafe.org/content/FLBC2023P1/chapter-18-soils-and-foundations: FBC ch. 18, returned 403 (used up.codes instead)
+- blocked host: en.wikipedia.org
+- blocked host: www.csiresources.org
+- blocked host: codes.iccsafe.org (403 on FL Test Protocols 2023; wanted RAS 137 single-ply attachment text)
+- blocked host: codes.iccsafe.org (HTTP 403 for FLBC2023P1 ch. 15 and FLTEST2023P1)
+- https://up.codes/viewer/florida/fl-test-protocols-2023 (RAS 133 metal roof systems full text): needs login
+- blocked host: www.ecfr.gov (redirects to unblock.federalregister.gov; used osha.gov copies)
 - blocked host: goldcoastschools.com
 - examzify S3 florida-roofing sample PDF: HTTP 403
 - https://1examprep.com/products/florida-state-roofing-contractors-cram-course: Florida roofing practice, paid
@@ -235,7 +274,6 @@ Sources that need your login or are blocked, and decisions only you can make. Ag
 - https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRO-Exam-Study-Guide.pdf: 2025 RRO study guide, needs login
 - blocked host: nrcawebstorage.blob.core.windows.net (NRCA Foreman example questions PDF, official answers)
 - blocked host: examzify-study-guides.s3.us-east-2.amazonaws.com (403 on RRC/GCK samples)
-- blocked host: www.csiresources.org
 - blocked host: goconqr.com (CertainTeed Self-Test sections 2 and 5, https://goconqr.com/quiz/20249956/certainteed-self-test-section-2, cdn.goconqr.com/quiz/20250393/...)
 - blocked host: practicetestgeeks.com (GAF Certified Contractor question sets, many pages)
 - blocked host: rooferscoffeeshop.com (CertainTeed quiz post, credential program post)
@@ -273,3 +311,91 @@ Sources that need your login or are blocked, and decisions only you can make. Ag
 - blocked host: www.nyc.gov
 - blocked host: ibhs.org
 - https://cdn11.bigcommerce.com/s-die3xeedyr/content/Architect/Course_PDF/Florida_Building_Code_8th_Edition.pdf: FBC 8th ed CE course with review questions and answers, blocked host (owner may open by hand)
+- https://open-exam-prep.com/practice/us-fl-cilb-specialty-structure: questions 11 to 100 load client-side (not in HTML), needs a browser or the quiz API
+- https://open-exam-prep.com/practice/us-fl-cilb-structural-aluminum-screen-enclosure: full 100+ bank loads client-side/behind quiz, feed pages list ~44 questions without keys; keys need the interactive quiz
+- blocked host: www.oshaoutreachcourses.com
+- https://up.codes/viewer/florida/fl-test-protocols-2023/chapter/roof_app_std_no-111-20_/roofing-application-standard-ras-no-111-20-standard-requirements-for-attachment: RAS 111-20 full text, needs login
+- https://up.codes/viewer/florida/fl-test-protocols-2023/chapter/testing_app_std_124-20_/testing-application-standard-tas-124-20-test-procedure-for-field-uplift-resistan: TAS 124-20 full text, needs login
+- blocked host: www.astm.org, store.astm.org
+- https://up.codes/viewer/florida/fl-test-protocols-2023 : full RAS 115 and TAS 114 (App. C, J) text, needs login
+- https://up.codes/viewer/florida/fl-test-protocols-2023 (TAS 105-20 sec. 8.6): section text not shown, likely needs login
+- https://up.codes/viewer/florida/fl-test-protocols-2023 (RAS 137 chapter): full RAS 137 text incl. sec. 5.1.1.1, needs login
+- https://up.codes/viewer/florida/fl-test-protocols-2023: RAS 111, 117, 118 to 120 and TAS 114 full text, needs login
+- blocked host: astm.org
+- blocked host: www.ecfr.gov
+- blocked host: floridabuilding.org
+- https://up.codes/viewer/florida/fl-test-protocols-2023 (RAS 137, RAS 127 full text): Florida test protocols, needs login
+- https://up.codes/viewer/florida/fl-test-protocols-2023: TAS/RAS section text not served to plain fetch
+- https://up.codes/viewer/florida/fl-test-protocols-2023 (RAS 111, RAS 115 chapters): RAS 111 Table 2 and RAS 115 sec. 5.3 text, needs login
+- https://up.codes/viewer/florida/fl-test-protocols-2023: RAS/TAS full text, needs login
+- blocked host: codes.iccsafe.org (403 on FLTEST2023P1)
+- blocked host: www.astm.org (proxy refused)
+- blocked host: rgcmanual.rcabc.org (proxy refused)
+- https://up.codes/viewer/florida/fl-test-protocols-2023: TAS/RAS section text (TAS 105, 114, 124, RAS 117-128), needs login
+- https://up.codes/viewer/florida/fl-test-protocols-2023 (RAS 137, TAS 124-20 text): full text needs paid login
+- blocked host: mutcd.fhwa.dot.gov
+- blocked host: www.legis.state.fl.us
+- blocked host: up.codes
+- blocked host: www.osha.gov (regulation pages)
+- blocked host: www.osha.gov (fetch returned no usable page)
+- blocked host: osha.oregon.gov
+- blocked host: www.osha.gov (403 on direct fetch)
+- blocked host: www.cedarbureau.org
+- blocked host: www.ecfr.gov (redirects to unblock.federalregister.gov; used osha.gov)
+- blocked host: www.epa.gov
+- blocked host: www.osha.gov (publications PDF returned 403)
+- examzify-study-guides.s3.us-east-2.amazonaws.com FL roofing sample PDF: AccessDenied (403)
+- 1examprep.com and goldcoastschools.com: paid FL roofing simulators, need purchase
+- https://buildersbook.com/c-39-roofing-contractor-exam-quickpass-flash-cards-online-access-key.html: 370+ C-39 cards, needs paid key
+- https://rocketcert.com/books/california-c-39-roofing-exam-prep-detail: C-39 prep, paywall
+- blocked host: cslb.ca.gov (PDF fetches refused via proxy this run)
+- https://rocketcert.com/construction/nevada/c-15-roofing-and-siding-contractor-license: prep course, needs payment
+- https://1examprep.com/products/arizona-cr-42-roofing-residential-commercial: prep course, needs payment
+- https://tertulia.com/book/arizona-cr-42-roofing-exam-practice-review-questions-mike-yu/9798326625335: practice book, paid
+- blocked host: lslbc.louisiana.gov (candidate bulletin PDF, outline only)
+- blocked host: files.constantcontact.com
+- https://www.stuvia.com (LA 7-803 banks): paid user uploads, unverified
+- blocked host: tn.gov
+- blocked host: examzify-study-guides.s3.us-east-2.amazonaws.com (403)
+- https://www.nascla.org: not checked, no free NASCLA exam sample found with keys beyond already-used OEP nascla-contractor pages
+- Note: Utah S280 roofing and Washington have no trade exam; Oregon CCB is business/law only. No state roofing bank on OEP for UT, GA, TN, OR, WA.
+- blocked host: hsi.com
+- blocked host: www.chhs.colostate.edu
+- https://osha.gov/harwoodgrants/grantmaterials/fy2014/sh-26317-sh4: NRCA roofing fall protection pre/post test with answer key, blocked 403 for fetch, try via browser
+- https://wayground.com/admin/quiz/67fbbdb8d11c42ac35fc96c6/osha-30-test-practice: 30 q, key may be in page data, body did not load
+- https://iibec.org/wp-content/uploads/2026/05/2026-IIBEC-RRC-Handbook-Exam-Study-Guide.pdf: 2026 RRC study guide with sample questions, needs login (redirect loop)
+- https://iibec.org/wp-content/uploads/2026/05/2026-IIBEC-Registered-Waterproofing-Consultant-Handbook-1.pdf: 2026 RWC handbook with study guide, needs login (redirect loop)
+- https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRO-Exam-Study-Guide.pdf: 2025 RRO guide, needs login (redirect loop)
+- blocked host: examzify-study-guides.s3.us-east-2.amazonaws.com (403 on GCK/RRC and CDT samples)
+- blocked host: www.carlislesyntec.com
+- blocked host: certainteed.com
+- no public quizzes found for Owens Corning, Holcim/Elevate, Johns Manville, Firestone, Sika Sarnafil, Tremco (training is private/login)
+- blocked host: archive.org
+- blocked host: constructionknowledge.net
+- blocked host: nccer.org, discountpdh.com, gov.mb.ca, docsity.com (403)
+- https://www.goodheartwillcox.com/ (Modern Carpentry test banks): chapter tests, needs instructor login
+- Navy Builder 3&2 vol 2 and Army Carpentry II (public domain, review questions with keys): best leads, need a network that allows these hosts
+- blocked host: quizlet.com (HTTP 403 on every deck, curl and WebFetch)
+- blocked host: cram-support.zendesk.com (Cram redirect target refused by proxy)
+- https://quizlet.com/813362629/florida-roofing-trade-knowledge-test-prep-gcs-flash-cards/: 117 Florida roofing cards, needs browser/login
+- https://quizlet.com/575631622/roofing-practice-exam-2-flash-cards/: cites HVHZ, RC&E, NRCA, needs browser/login
+- https://quizlet.com/990953273/g14-roofing-contrctor-exam-flash-cards/: short Florida-style set, needs browser/login
+- https://quizlet.com/820204655/roofing-contractor-license-flash-cards/: Florida lien law and bookkeeping, needs browser/login
+- ProProfs quiz pages: answer keys not in static HTML, need browser play-through (open, no login)
+- blocked host: www.roofingcontractor.com (no response)
+- blocked host: proprofs.com via curl (no response)
+- blocked host: continuingeducation.bnpmedia.com (no response)
+- blocked host: contractorpracticeexam.com
+- blocked host: dfwexcel.com
+- blocked host: floridagcprep.com
+- blocked host: flroofprep.com
+- blocked host: practicethebusiness.com
+- blocked host: quizlet.com
+- blocked host: www.jcrproductions.com
+- blocked host: www.pixelsunset.com
+- blocked host: projul.com (403)
+- blocked host: www.mrslumber.com (403)
+- 1examprep.com / theexampros.com: paid Walker's 100-question tests (31st ed.), paywall
+- blocked host: cdn11.bigcommerce.com (FBC CE course PDFs with answers to review questions)
+- blocked host: www.spri.org
+- blocked host: www8.miamidade.gov

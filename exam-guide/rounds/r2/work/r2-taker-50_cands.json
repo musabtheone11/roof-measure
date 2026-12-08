@@ -1,0 +1,638 @@
+[
+ {
+  "n": 1,
+  "q": "An electric circuit is made up of which parts?",
+  "choices": [
+   "power source",
+   "conductors",
+   "load",
+   "all of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Ohm's Law shows the relationship between which circuit quantities?",
+  "choices": [
+   "intensity",
+   "EMF",
+   "resistance",
+   "all of these"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "120 V across a 225 ohm load: what is the current?",
+  "choices": [
+   ".60 A",
+   ".53 A",
+   "1.75 A",
+   "none of these"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "120 V and 10 A of current: what is the resistance?",
+  "choices": [
+   "10 ohms",
+   "13 ohms",
+   "11 ohms",
+   "12 ohms"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "A 10 ohm load carries 12 A. What is the voltage?",
+  "choices": [
+   "100 V",
+   "110 V",
+   "120 V",
+   "125 V"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "A circuit has 50 V and 5 ohms. What is the current?",
+  "choices": [
+   "10 A",
+   "45 A",
+   "55 A",
+   "250 A"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "A motor on 120 V draws 2 A. What is its resistance?",
+  "choices": [
+   "60 ohms",
+   "118 ohms",
+   "122 ohms",
+   "240 ohms"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "A 20 ohm circuit carries 6 A. What voltage is applied?",
+  "choices": [
+   "3 1/3 V",
+   "14 V",
+   "26 V",
+   "120 V"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "How often must a forklift get a safety inspection?",
+  "choices": [
+   "only after an accident",
+   "before each day's use, and each shift if round-the-clock",
+   "by a licensed mechanic",
+   "once a week at most"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Pedestrians are allowed to do which of these around a forklift?",
+  "choices": [
+   "stand under raised forks to help",
+   "ride on the forklift",
+   "be lifted on a strong pallet",
+   "none of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "When should you drive a forklift in reverse with the load trailing?",
+  "choices": [
+   "load blocks forward view",
+   "carrying load uphill",
+   "pavement wet or oily",
+   "unstable load"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "When picking up a load, you should:",
+  "choices": [
+   "place forks under it as far as possible",
+   "make sure it is stable and within capacity",
+   "tilt forks back slightly before driving",
+   "all of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "When driving behind a very slow forklift, what should you do?",
+  "choices": [
+   "pass at next intersection",
+   "stay about 3 truck lengths behind",
+   "sound the horn",
+   "stay within 1 truck length"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "When should a forklift load be tilted forward?",
+  "choices": [
+   "when depositing it in a rack",
+   "slightly while driving",
+   "when crossing an incline",
+   "to avoid overhead obstacles"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Only safety platforms may be used to lift people. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Rear-wheel steering on an industrial truck causes what?",
+  "choices": [
+   "good snow traction",
+   "front end swings wide",
+   "back end swings wide",
+   "faster rear tire wear"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "How often must a forklift operator be evaluated at least?",
+  "choices": [
+   "every other year",
+   "every three years",
+   "once a year",
+   "every five years"
+  ],
+  "seen_ratio": 0.348,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Why is a forklift less stable with a raised load?",
+  "choices": [
+   "center of gravity shifts when raised",
+   "front tires lift",
+   "rear wheels elevated",
+   "none of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "At minimum, how often must operators inspect their forklifts?",
+  "choices": [
+   "hourly",
+   "weekly",
+   "each shift",
+   "monthly"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "When mounting or dismounting a forklift, which way do you face?",
+  "choices": [
+   "away from it",
+   "toward it",
+   "most comfortable way",
+   "jump on or off"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "What is the first thing to do when changing a forklift battery or refueling?",
+  "choices": [
+   "shut off the engine",
+   "disconnect fuel lines or battery cables",
+   "put on proper PPE",
+   "depends on the unit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "How should a loaded forklift travel down a ramp or incline?",
+  "choices": [
+   "back down when loaded",
+   "back up when loaded",
+   "always back down",
+   "own judgment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "How soon should forklift repairs be made?",
+  "choices": [
+   "as soon as possible",
+   "next scheduled maintenance",
+   "before the unit is used",
+   "end of shift"
+  ],
+  "seen_ratio": 0.526,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "How high should a forklift load be carried?",
+  "choices": [
+   "just clear bumps",
+   "2 to 4 inches",
+   "low enough to see over",
+   "high enough to see under"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Before driving a forklift into a trailer, what must you do?",
+  "choices": [
+   "check trailer rear wheels are chocked",
+   "raise forks over dock plate",
+   "turn on lighting",
+   "tell dock supervisor"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "When may you travel with a load raised more than a few inches?",
+  "choices": [
+   "when clearance is enough",
+   "when floor is smooth",
+   "when it improves visibility",
+   "never"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Who is responsible for checking trailer security before loading or unloading?",
+  "choices": [
+   "dock supervisor",
+   "forklift operator",
+   "truck driver",
+   "whoever company designates"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Training on one type of forklift does what?",
+  "choices": [
+   "qualifies operator for that type",
+   "suffices for all company forklifts",
+   "should be done every three years",
+   "none of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Which statement about lockout/tagout is true?",
+  "choices": [
+   "each person has own lock and key",
+   "everyone shares a lock",
+   "only supervisors have locks",
+   "someone else removes your lock"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Which is NOT a potential consequence of electrical hazards?",
+  "choices": [
+   "electrocution",
+   "engulfment",
+   "explosion",
+   "fire"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Fall protection is required at what height in this training?",
+  "choices": [
+   "4 feet",
+   "8 feet",
+   "20 feet",
+   "50 feet"
+  ],
+  "seen_ratio": 0.706,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Falls from heights are more common than same-level falls. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Which is a common electrical hazard?",
+  "choices": [
+   "breaker box",
+   "frayed electrical cord",
+   "auger guards",
+   "switching lights quickly"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "When climbing a ladder, you must do all EXCEPT which?",
+  "choices": [
+   "carry tools in one hand",
+   "face the rungs",
+   "stay centered",
+   "use 3 points of contact"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Which document tells what to do to create safe electrical work practices?",
+  "choices": [
+   "NFPA 70E",
+   "OSHA",
+   "NFPA 70",
+   "NEC",
+   "IFC"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Which standard tells how to meet OSHA and match the NEC?",
+  "choices": [
+   "NFPA 70E",
+   "OSHA",
+   "ANSI",
+   "ASTM",
+   "IFC"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "The National Electrical Code is also known as what?",
+  "choices": [
+   "NFPA 70E",
+   "OSHA",
+   "NFPA 70",
+   "ANSI",
+   "IFC"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "A worker trained and proven skilled on electrical equipment is what kind of person?",
+  "choices": [
+   "qualified",
+   "competent",
+   "authorized",
+   "approved",
+   "designated"
+  ],
+  "seen_ratio": 0.735,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Covering a large PV array in daylight removes the electrical hazard. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "During PV installation, energized circuits are common so caution is enough. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Touching a metal PV rack during a ground fault exposes you to what?",
+  "choices": [
+   "falling",
+   "wires",
+   "arc flash",
+   "shock",
+   "arc fault"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Opening a transformer cabinet to test live circuits mainly risks what?",
+  "choices": [
+   "falling",
+   "arc flash",
+   "circuit breakers",
+   "wires",
+   "ground fault"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "An unqualified escorted worker with PPE may cross the restricted approach boundary. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "An unqualified escorted worker with PPE may cross the limited approach boundary. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Shock hazard boundaries are found using which tables?",
+  "choices": [
+   "NEC",
+   "NFPA 70E",
+   "ASTM",
+   "ANSI",
+   "OSHA"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "An arc flash boundary marks exposure to at least which injury?",
+  "choices": [
+   "first degree burns",
+   "shock",
+   "third degree burns",
+   "second degree burns",
+   "ventricular fibrillation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Lockout/tagout: which is NOT an employer responsibility?",
+  "choices": [
+   "provide equipment",
+   "apply the lockout device",
+   "establish a program",
+   "provide training",
+   "audit annually"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Tagout without a lock is acceptable if a tag gives equal safety. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Who may remove a lockout lock?",
+  "choices": [
+   "worker's supervisor",
+   "a nearby supervisor",
+   "same person who installed it",
+   "employer",
+   "a different person"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 50,
+  "q": "Which multimeter category is needed inside an exterior service entrance?",
+  "choices": [
+   "CAT I",
+   "CAT II",
+   "CAT III",
+   "CAT IV",
+   "CAT V"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "What is the most dangerous electrical task for a PV technician?",
+  "choices": [
+   "pulling wires",
+   "connecting modules in series",
+   "wiring a combiner box",
+   "wiring an inverter",
+   "testing energized circuits"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "What confirms no current before opening a non-load-break device?",
+  "choices": [
+   "volt meter",
+   "utility meter",
+   "NEM meter",
+   "clamp-on amp meter",
+   "smart meter"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "On a grid-tied PV system, which is the AC power source?",
+  "choices": [
+   "utility grid",
+   "PV array",
+   "inverter",
+   "transformer",
+   "combiner panel"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

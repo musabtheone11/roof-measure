@@ -1,0 +1,6 @@
+- blocked host: professionalroofing.net
+- blocked host: gsa.gov
+- blocked host: cedarbureau.org
+- blocked host: inspectapedia.com
+- blocked host: asphaltroofing.org
+- https://iibec.org/wp-content/uploads/2006-04-Schaack.pdf: steep-slope underlayment purposes (temporary protection, separation layer), needs login

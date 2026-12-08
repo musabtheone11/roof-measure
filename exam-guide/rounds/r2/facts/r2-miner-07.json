@@ -1,0 +1,615 @@
+[
+ {
+  "id": "r2-miner-07-001",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "R95 SMACNA Architectural Sheet Metal Manual covers architectural sheet metal: gutters, edges, copings, flashing, expansion joints, metal roofs and walls, penetrations, louvers. It is not the HVAC duct standard.",
+  "src": "R95 chapter tabs ch. 1 to 12",
+  "conflict": "Guide practice row says SMACNA standard is for HVAC duct systems [R95]; that is SMACNA's duct manual, not R95.",
+  "item": "R95 scope"
+ },
+ {
+  "id": "r2-miner-07-002",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "SMACNA chapters: 1 drainage, 2 roof edges, 3 copings, 4 flashing, 5 expansion joints, 6 metal roofs, 7 walls, 8 penetrations, 9 louvers, 10 interior, 11 other, 12 restoration.",
+  "src": "R95 tabs pp. 1.1 to 12.1",
+  "conflict": "",
+  "item": "R95 chapter map"
+ },
+ {
+  "id": "r2-miner-07-003",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "SMACNA ch. 11 Other Metal Elements covers roof scuttles, smoke hatches, cornerstone boxes and snow guards.",
+  "src": "R95 pp. 11.2 to 11.10",
+  "conflict": "",
+  "item": "SMACNA ch. 11 items"
+ },
+ {
+  "id": "r2-miner-07-004",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "SMACNA ch. 10 interior sheet metal: column covers, corner guards, partition closures, linen and trash chutes.",
+  "src": "R95 pp. 10.2 to 10.18",
+  "conflict": "",
+  "item": "SMACNA ch. 10 items"
+ },
+ {
+  "id": "r2-miner-07-005",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "SMACNA ch. 12 historical restoration details include cornices, formed skylights and spires.",
+  "src": "R95 pp. 12.10 to 12.18",
+  "conflict": "",
+  "item": "SMACNA ch. 12 items"
+ },
+ {
+  "id": "r2-miner-07-006",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "SMACNA appendixes: D sheet metal roof test report, E custom metal roof specs, F envelope moisture and maintenance (F.5 air leakage), G scupper sizing, H 1929 reprints.",
+  "src": "R95 App. D to I",
+  "conflict": "",
+  "item": "SMACNA appendixes D to I"
+ },
+ {
+  "id": "r2-miner-07-007",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Lead-coated copper was developed in the early 1900s to give lead's look and corrosion resistance at less cost and weight than solid lead.",
+  "src": "R160 p. 28",
+  "conflict": "",
+  "item": "Lead-coated copper origin"
+ },
+ {
+  "id": "r2-miner-07-008",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Zinc is a soft, self-healing architectural metal valued for aesthetics, design flexibility, malleability and durability; weathers to soft blue-gray patina.",
+  "src": "R160 p. 31",
+  "conflict": "",
+  "item": "Zinc traits"
+ },
+ {
+  "id": "r2-miner-07-009",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Metallic-coated metals: carbon steel base with a corrosion-resistant metallic coating (galvanized, Galvalume, aluminized); the most prevalent roof accessory metal.",
+  "src": "R160 p. 19",
+  "conflict": "",
+  "item": "Metallic-coated metal"
+ },
+ {
+  "id": "r2-miner-07-010",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Galvanized steel is soldered or welded only after zinc is removed from the joint surfaces; zinc and lead may only be soldered, never welded.",
+  "src": "R158 p. 98",
+  "conflict": "",
+  "item": "Solder prep by metal"
+ },
+ {
+  "id": "r2-miner-07-011",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Joining metals without solder (prepainted, Galvalume): crimp and lock the laps; the coating will not accept solder or a weld.",
+  "src": "R160 p. 49",
+  "conflict": "",
+  "item": "Crimp and lock"
+ },
+ {
+  "id": "r2-miner-07-012",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Mechanical fastening (screws, bolts, rivets) is the simplest and most common way to join two pieces of sheet metal.",
+  "src": "R160 p. 48",
+  "conflict": "",
+  "item": "Simplest joinery"
+ },
+ {
+  "id": "r2-miner-07-013",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "NRCA seam list includes the Pittsburgh lock, drive cleat, S cleat and double S cleat, the duct-style seams that also appear in roofing sheet metal.",
+  "src": "R160 pp. 51 to 53",
+  "conflict": "",
+  "item": "Duct-style seams in R160"
+ },
+ {
+  "id": "r2-miner-07-014",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "NRCA Metal Panel manual addresses 6 types of structural substrates for metal panel roofs.",
+  "src": "R158 p. 43",
+  "conflict": "",
+  "item": "Metal panel substrates"
+ },
+ {
+  "id": "r2-miner-07-015",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Flat-seam metal panel roof systems are adaptable to many types of surfaces.",
+  "src": "R158 p. 106",
+  "conflict": "",
+  "item": "Flat seam use"
+ },
+ {
+  "id": "r2-miner-07-016",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Flat seam panels: nonsoldered pans overlap shingle fashion and shed water; on low-slope roofs the flat seams are soldered to be weatherproof.",
+  "src": "R158 pp. 106 to 107",
+  "conflict": "",
+  "item": "Flat seam soldered vs not"
+ },
+ {
+  "id": "r2-miner-07-017",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Water and ice-dam protection membranes may be used under architectural metal panels to prevent premature degradation.",
+  "src": "R158 pp. 129 to 130",
+  "conflict": "",
+  "item": "Ice-dam membrane under panels"
+ },
+ {
+  "id": "r2-miner-07-018",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "SMACNA recommends the eave ice-dam membrane also with metal roofing; see apron details Figure 6-16.",
+  "src": "R95 p. 1.16",
+  "conflict": "",
+  "item": "Eave membrane with metal roof"
+ },
+ {
+  "id": "r2-miner-07-019",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "SMACNA metal roof eave details split into eaves not subject to ice dams (pp. 6.28 to 6.29) and eaves subject to ice dams (pp. 6.30 to 6.31).",
+  "src": "R95 pp. 6.28 to 6.31",
+  "conflict": "",
+  "item": "SMACNA eave details"
+ },
+ {
+  "id": "r2-miner-07-020",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "SMACNA gives vented and non-vented ridge cap details for metal roofs, plus window bay and ornamental roofs.",
+  "src": "R95 pp. 6.32, 6.40",
+  "conflict": "",
+  "item": "SMACNA ridge caps"
+ },
+ {
+  "id": "r2-miner-07-021",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Bermuda roof starts at the eave; the first pan hooks over a continuous cleat (Detail 2, Fig. 6-12); gauges and pan widths in Table 6-2.",
+  "src": "R95 p. 6.22",
+  "conflict": "",
+  "item": "Bermuda roof start"
+ },
+ {
+  "id": "r2-miner-07-022",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Standing seam pans 30 ft or longer in continuous run need expansion cleats; fixed cleats go at mid span with 5 to 10 ft spacing.",
+  "src": "R95 p. 6.2",
+  "conflict": "",
+  "item": "Expansion cleats",
+  "mm": {
+   "item": "Standing seam run needing expansion cleats",
+   "min": "30 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-07-023",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "NRCA reroofing chapter defines 5 terms: reroofing, re-covering, replacement, roof assembly and roof system (same 5 in the SPF reroofing chapter).",
+  "src": "R158 pp. 177, 453",
+  "conflict": "",
+  "item": "Reroof definitions"
+ },
+ {
+  "id": "r2-miner-07-024",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Re-cover with new metal panels: NRCA lists 9 design considerations; old edge metal is never used as cleats or anchorage.",
+  "src": "R158 pp. 190, 193",
+  "conflict": "",
+  "item": "Metal re-cover guidelines"
+ },
+ {
+  "id": "r2-miner-07-025",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Architectural and structural panel roofs must give localized positive drainage; NRCA lists 9 sheet-metal flashing design factors for each.",
+  "src": "R158 pp. 137, 157",
+  "conflict": "",
+  "item": "Panel flashing design"
+ },
+ {
+  "id": "r2-miner-07-026",
+  "ch": 10,
+  "section": "Galvanic action and expansion",
+  "fact": "Copper nails are not recommended for galvanized steel roof panels, even though the less noble panel has the larger area.",
+  "src": "R95 App. C p. C.1",
+  "conflict": "",
+  "item": "Copper nails on galvanized"
+ },
+ {
+  "id": "r2-miner-07-027",
+  "ch": 10,
+  "section": "Galvanic action and expansion",
+  "fact": "Fastener choice by galvanic action: R158 Figure 8-4; metal expansion coefficients: R160 Appendix 1 p. 194; building materials: SMACNA Table A-8.",
+  "src": "R158 p. 172; R160 p. 194; R95 p. A.6",
+  "conflict": "",
+  "item": "Galvanic and expansion tables"
+ },
+ {
+  "id": "r2-miner-07-028",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "Fascia metal accessories may be used along with the perimeter edge metal, depending on the roof edge design.",
+  "src": "R160 p. 65",
+  "conflict": "",
+  "item": "Fascia accessories"
+ },
+ {
+  "id": "r2-miner-07-029",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "Gravel stop joint: 1/4 in opening between sections, covered by a 6 in cover plate formed to the gravel-stop profile (Fig. 2-5A).",
+  "src": "R95 p. 2.8",
+  "conflict": "",
+  "item": "Gravel stop joint",
+  "mm": {
+   "item": "Gravel stop cover plate width",
+   "min": "6 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-07-030",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "SMACNA edge figures: roof-fascia-soffit transitions Fig. 2-3, fascia and soffit data Fig. 2-4, cap fascia installation Fig. 2-6.",
+  "src": "R95 pp. 2.6 to 2.11",
+  "conflict": "",
+  "item": "SMACNA edge figures"
+ },
+ {
+  "id": "r2-miner-07-031",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "Roof paver edges and paver scupper drains are SMACNA Figs. 2-14 to 2-16; follow each paver maker's specific requirements.",
+  "src": "R95 pp. 2.26 to 2.31",
+  "conflict": "",
+  "item": "Paver edge details"
+ },
+ {
+  "id": "r2-miner-07-032",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "Drip edge vertical laps at least 1 in to limit wind-driven water entry.",
+  "src": "R95 p. 2.2",
+  "conflict": "",
+  "item": "Drip edge vertical lap",
+  "mm": {
+   "item": "Drip edge vertical lap",
+   "min": "1 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-07-033",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "Horizontal edge cleats run continuous, in lengths up to 10 ft, with 1/4 in clearance between ends.",
+  "src": "R95 p. 2.2",
+  "conflict": "",
+  "item": "Edge cleat lengths",
+  "mm": {
+   "item": "Edge cleat length",
+   "min": "",
+   "max": "10 ft"
+  }
+ },
+ {
+  "id": "r2-miner-07-034",
+  "ch": 11,
+  "section": "Copings",
+  "fact": "SMACNA coping profiles: typical formed copings Fig. 3-4, curved Fig. 3-5, with flashing, dual walls Fig. 3-8, parapet wall covering Fig. 3-9.",
+  "src": "R95 pp. 3.9 to 3.19",
+  "conflict": "",
+  "item": "SMACNA coping figures"
+ },
+ {
+  "id": "r2-miner-07-035",
+  "ch": 11,
+  "section": "Copings",
+  "fact": "SMACNA copings: single lap joints at least 3 in; back-up plates 6 in wide; cover plates at least 6 in wide.",
+  "src": "R95 p. 3.1",
+  "conflict": "",
+  "item": "Coping joint plates",
+  "mm": {
+   "item": "Coping single lap joint",
+   "min": "3 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-07-036",
+  "ch": 11,
+  "section": "Copings",
+  "fact": "Coping forming guide limits are on SMACNA p. 3.4; coping design Table 3-1 p. 3.3.",
+  "src": "R95 pp. 3.3 to 3.4",
+  "conflict": "",
+  "item": "Coping tables"
+ },
+ {
+  "id": "r2-miner-07-037",
+  "ch": 11,
+  "section": "Counterflashing and reglets",
+  "fact": "Counterflashing receivers sit at least 10 in above the finished roof; lower edge of metal counterflashing at least 1 in above the cant.",
+  "src": "R95 p. 4.6",
+  "conflict": "",
+  "item": "Counterflashing receiver height",
+  "mm": {
+   "item": "Counterflashing receiver above roof",
+   "min": "10 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-07-038",
+  "ch": 11,
+  "section": "Counterflashing and reglets",
+  "fact": "Existing masonry wall: cut a reglet in the mortar joint at least 1 1/2 in deep for counterflashing (Fig. 4-4E).",
+  "src": "R95 p. 4.6",
+  "conflict": "",
+  "item": "Reglet in existing masonry",
+  "mm": {
+   "item": "Reglet depth, existing masonry",
+   "min": "1 1/2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-07-039",
+  "ch": 11,
+  "section": "Counterflashing and reglets",
+  "fact": "NRCA: counterflashing overlaps about 3 in and sealed; covers base flashing about 2 in with a 1/2 in minimum drip.",
+  "src": "R160 pp. 66, 115",
+  "conflict": "SMACNA uses 4 in laps (p. 4.12).",
+  "item": "NRCA counterflashing laps"
+ },
+ {
+  "id": "r2-miner-07-040",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "Shingle roof wall flashing extends up the wall and onto the roof, above the top of each shingle course.",
+  "src": "R95 p. 4.14",
+  "conflict": "",
+  "item": "Step flashing per course"
+ },
+ {
+  "id": "r2-miner-07-041",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "Apron flashing is shown where a Spanish tile roof abuts a wall (Fig. 4-9).",
+  "src": "R95 p. 4.16",
+  "conflict": "",
+  "item": "Apron flashing at tile wall"
+ },
+ {
+  "id": "r2-miner-07-042",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "SMACNA flashing chapter details: valley installation p. 4.18, chimney pp. 4.26 to 4.28, ledge p. 4.30, dormer head and sill p. 4.32.",
+  "src": "R95 pp. 4.18 to 4.32",
+  "conflict": "",
+  "item": "SMACNA flashing details"
+ },
+ {
+  "id": "r2-miner-07-043",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "Through-wall flashing extends to within 1/2 in of the exterior face and goes wherever water could enter the structure.",
+  "src": "R95 p. 4.2",
+  "conflict": "",
+  "item": "Through-wall flashing reach"
+ },
+ {
+  "id": "r2-miner-07-044",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "Shingle roof ridge flashing (Figs. 4-12A, B) is formed in 10 ft lengths lapped at least 4 in; it caps the ridge.",
+  "src": "R95 p. 4.22",
+  "conflict": "",
+  "item": "Ridge flashing",
+  "mm": {
+   "item": "Ridge flashing lap",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-07-045",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "Where a sloped roof meets a sidewall, NRCA uses step flashing or channel flashing (detail SW-1 for step flashing).",
+  "src": "R160 pp. 113, 181",
+  "conflict": "",
+  "item": "Sidewall flashing types"
+ },
+ {
+  "id": "r2-miner-07-046",
+  "ch": 11,
+  "section": "Penetrations, expansion joints, dividers",
+  "fact": "SMACNA ch. 8: roof panel penetrations pp. 8.1 to 8.7, wall penetrations, pipe penetrations, structural steel p. 8.20, equipment supports p. 8.22.",
+  "src": "R95 pp. 8.1 to 8.22",
+  "conflict": "",
+  "item": "SMACNA penetration details"
+ },
+ {
+  "id": "r2-miner-07-047",
+  "ch": 11,
+  "section": "Penetrations, expansion joints, dividers",
+  "fact": "SMACNA ch. 5 details: expansion joint intersection p. 5.5, roof joints Fig. 5-5, wall joints Fig. 5-7, slab joints Fig. 5-8.",
+  "src": "R95 pp. 5.5 to 5.17",
+  "conflict": "",
+  "item": "SMACNA expansion joint details"
+ },
+ {
+  "id": "r2-miner-07-048",
+  "ch": 11,
+  "section": "Penetrations, expansion joints, dividers",
+  "fact": "SMACNA louver blade and frame construction is Table 9-1; plastic skylights are on p. 9.24.",
+  "src": "R95 pp. 9.4, 9.24",
+  "conflict": "",
+  "item": "Louver table"
+ },
+ {
+  "id": "r2-miner-07-049",
+  "ch": 11,
+  "section": "Penetrations, expansion joints, dividers",
+  "fact": "Expansion cap pieces are formed in sections no longer than 10 ft, joined by standing seams held by cleats; continuous flange acts as counterflashing.",
+  "src": "R95 p. 5.2",
+  "conflict": "",
+  "item": "Expansion cap sections",
+  "mm": {
+   "item": "Expansion cap section length",
+   "min": "",
+   "max": "10 ft"
+  }
+ },
+ {
+  "id": "r2-miner-07-050",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "Gutter sizing starts with SMACNA Table 1-1, a multiplier on the design area of pitched roofs; Florida falls in 3 rainfall zones.",
+  "src": "R95 pp. 1.1 to 1.2",
+  "conflict": "",
+  "item": "Pitched roof multiplier"
+ },
+ {
+  "id": "r2-miner-07-051",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "If no built-in overflow, set the top of the conductor head 1 in below the scupper so it overflows outside.",
+  "src": "R95 p. 1.60",
+  "conflict": "",
+  "item": "Conductor head top"
+ },
+ {
+  "id": "r2-miner-07-052",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "Downspouts 10 ft or shorter get two support straps; longer downspouts are strapped at 10 ft maximum intervals.",
+  "src": "R95 p. 1.80",
+  "conflict": "",
+  "item": "Downspout straps",
+  "mm": {
+   "item": "Downspout strap spacing",
+   "min": "",
+   "max": "10 ft"
+  }
+ },
+ {
+  "id": "r2-miner-07-053",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "Downspout elbow ends about 1 in above the back of the splash pan.",
+  "src": "R95 p. 1.82",
+  "conflict": "",
+  "item": "Elbow above splash pan"
+ },
+ {
+  "id": "r2-miner-07-054",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "NRCA steep-slope chapter: gutters and downspouts control drainage; size, style, attachment, location and construction must give adequate drainage and strength.",
+  "src": "R160 p. 98",
+  "conflict": "",
+  "item": "Gutter design factors"
+ },
+ {
+  "id": "r2-miner-07-055",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "Externally attached gutters use 2 common supports: brackets and straps; built-in gutters are mainly a steep-slope detail.",
+  "src": "R160 pp. 93, 100",
+  "conflict": "",
+  "item": "Hanging gutter supports"
+ },
+ {
+  "id": "r2-miner-07-056",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "NRCA does not recommend internal drains or built-in gutters with drains on architectural or structural metal panel roofs.",
+  "src": "R158 pp. 137, 157",
+  "conflict": "",
+  "item": "No internal drains, metal"
+ },
+ {
+  "id": "r2-miner-07-057",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "NRCA SPF deck types: cementitious wood fiber, lightweight insulating concrete, steel, structural concrete, wood panels, wood planks and boards.",
+  "src": "R158 pp. 388 to 410",
+  "conflict": "",
+  "item": "SPF deck types"
+ },
+ {
+  "id": "r2-miner-07-058",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "Two general types of wood panels used as SPF roof decks: plywood and oriented strand board.",
+  "src": "R158 p. 406",
+  "conflict": "",
+  "item": "Wood panel decks"
+ },
+ {
+  "id": "r2-miner-07-059",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "Structural concrete decks under SPF are normal-weight or lightweight structural concrete.",
+  "src": "R158 p. 400",
+  "conflict": "",
+  "item": "Structural concrete types"
+ },
+ {
+  "id": "r2-miner-07-060",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "Optimum SPF lift thickness is 1/2 in to 1 1/2 in.",
+  "src": "R158 p. 429",
+  "conflict": "",
+  "item": "SPF lift",
+  "mm": {
+   "item": "SPF lift thickness",
+   "min": "1/2 in",
+   "max": "1 1/2 in"
+  }
+ },
+ {
+  "id": "r2-miner-07-061",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "Best UV protection for SPF: apply the base coat of protective coating the same day the foam goes on.",
+  "src": "R158 p. 433",
+  "conflict": "",
+  "item": "SPF UV prevention"
+ },
+ {
+  "id": "r2-miner-07-062",
+  "ch": 9,
+  "section": "Roof coatings",
+  "fact": "SPF protective coatings must meet 5 requirements; NRCA lists 6 coating types; minimum dry film thickness is Figure 6-4.",
+  "src": "R158 pp. 436 to 443",
+  "conflict": "",
+  "item": "SPF coating rules"
+ }
+]

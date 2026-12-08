@@ -1,0 +1,368 @@
+[
+ {
+  "ref": "r2-r2-taker-31-21",
+  "kind": "offscope",
+  "question": "True or false: electricity can burn tissue and organs.",
+  "key": "True",
+  "offscope_source": "OSHA general industry electrical awareness training (farmworker/general), not roofing construction",
+  "claim": "Off-scope: comes from OSHA general industry electrical awareness training (farmworker/general), not roofing construction",
+  "src": "OSHA general industry electrical awareness training (farmworker/general), not roofing construction"
+ },
+ {
+  "ref": "r2-r2-taker-51-22",
+  "kind": "offscope",
+  "question": "What flashing conditions should an inspector report?",
+  "key": "Rust, UV damage, bending, looseness, leaks, improper installation, or missing co",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-r2-taker-51-11",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "EPDM is used mainly on commercial low-slope roofs; it is rare on houses per key.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-taker-05-09",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Shed roof: a single sloping plane, no ridge.",
+  "src": "key: Brainscape Roof (Day 2 Exam)"
+ },
+ {
+  "ref": "r2-taker-50-41",
+  "kind": "offscope",
+  "question": "Touching a metal PV rack during a ground fault exposes you to what?",
+  "key": "shock",
+  "offscope_source": "PV ground-fault training, Solar Energy International",
+  "claim": "Off-scope: comes from PV ground-fault training, Solar Energy International",
+  "src": "PV ground-fault training, Solar Energy International"
+ },
+ {
+  "ref": "r2-r2-taker-10-22",
+  "kind": "offscope",
+  "question": "Minimum continuous roof insulation R-value, Arizona Climate Zone 2, insulation above deck?",
+  "key": "Continuous R-30",
+  "offscope_source": "Arizona climate zone, IECC/ASHRAE 90.1 energy code",
+  "claim": "Off-scope: comes from Arizona climate zone, IECC/ASHRAE 90.1 energy code",
+  "src": "Arizona climate zone, IECC/ASHRAE 90.1 energy code"
+ },
+ {
+  "ref": "r2-taker-45-19",
+  "kind": "offscope",
+  "question": "What is the smallest mark on a tape measure?",
+  "key": "1/16 inch",
+  "offscope_source": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "claim": "Off-scope: comes from ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "src": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book"
+ },
+ {
+  "ref": "r2-taker-11-14",
+  "kind": "offscope",
+  "question": "What may a roofer who is not a public adjuster do during an insurance inspection in Louisiana?",
+  "key": "A",
+  "offscope_source": "Louisiana R.S. 37:2159.1",
+  "claim": "Off-scope: comes from Louisiana R.S. 37:2159.1",
+  "src": "Louisiana R.S. 37:2159.1"
+ },
+ {
+  "ref": "r2-taker-36-08",
+  "kind": "dispute",
+  "question": "What is the recommended distance for nailing the shingles to the roof?",
+  "key": "2 inches from the top edge",
+  "florida_rule": "RC&E: nails 5 3/8 in above butt on a 12 in shingle (about 6 5/8 in from top edge); NRCA 5/8 in above cutouts. Key 2 in from top edge matches neither.",
+  "claim": "The key '2 inches from the top edge' is wrong for Florida: RC&E: nails 5 3/8 in above butt on a 12 in shingle (about 6 5/8 in from top edge); NRCA 5/8 in above cutouts. Key 2 in from top edge matches neither.",
+  "src": "RC&E: nails 5 3/8 in above butt on a 12 in shingle (about 6 5/8 in from top edge); NRCA 5/8 in above cutouts. Key 2 in from top edge matches neither."
+ },
+ {
+  "ref": "r2-taker-50-26",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Do not travel with the load raised more than a few inches; carry it low.",
+  "src": "key: osha.gov PIT post-test"
+ },
+ {
+  "ref": "r2-taker-48-33",
+  "kind": "offscope",
+  "question": "Which lien waiver to sign with a progress billing before the check clears?",
+  "key": "B. Conditional progress (inferred from page text; key not shown)",
+  "offscope_source": "California B&P / Civil Code",
+  "claim": "Off-scope: comes from California B&P / Civil Code",
+  "src": "California B&P / Civil Code"
+ },
+ {
+  "ref": "r2-taker-15-33",
+  "kind": "offscope",
+  "question": "What separates Certified from Registered roofing contractors?",
+  "key": "Certified is statewide, Registered is local",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-taker-29-29",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Carbon monoxide binds hemoglobin about 200 times more strongly than oxygen.",
+  "src": "key: osha.gov excavation post-test"
+ },
+ {
+  "ref": "r2-r2-taker-14-47",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Pittsburgh lock: edge folded into a female pocket, male flange hooked in, then flattened; a strong longitudinal seam (R160 lists it among 14 seams).",
+  "src": "R160 pp. 51-53; key: us-fl-cilb-sheet-metal"
+ },
+ {
+  "ref": "r2-taker-15-28",
+  "kind": "offscope",
+  "question": "What is the most common commercial HVAC duct material?",
+  "key": "Galvanized steel",
+  "offscope_source": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "claim": "Off-scope: comes from SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "src": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing"
+ },
+ {
+  "ref": "r2-r2-taker-30-31",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Ergonomics is the study of how work and environmental factors affect the body.",
+  "src": "key: osha.gov pre-test"
+ },
+ {
+  "ref": "r2-taker-50-39",
+  "kind": "offscope",
+  "question": "Covering a large PV array in daylight removes the electrical hazard. True or false?",
+  "key": "False",
+  "offscope_source": "PV array training, Solar Energy International",
+  "claim": "Off-scope: comes from PV array training, Solar Energy International",
+  "src": "PV array training, Solar Energy International"
+ },
+ {
+  "ref": "r2-r2-taker-22-07",
+  "kind": "offscope",
+  "question": "Bonding capacity at 10 times working capital: assets 250,000, liabilities 180,000?",
+  "key": "$700,000",
+  "offscope_source": "NC Contractor Exam (site/concrete/payroll math, not roofing)",
+  "claim": "Off-scope: comes from NC Contractor Exam (site/concrete/payroll math, not roofing)",
+  "src": "NC Contractor Exam (site/concrete/payroll math, not roofing)"
+ },
+ {
+  "ref": "r2-taker-50-23",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A forklift that is unsafe must be taken out of service until repaired; repairs are made before it is used.",
+  "src": "1910.178(q)(1)"
+ },
+ {
+  "ref": "r2-r2-taker-51-19",
+  "kind": "offscope",
+  "question": "When is the Poor roof covering rating used?",
+  "key": "When the roof covering needs to be replaced immediately or within the next year",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-taker-48-21",
+  "kind": "offscope",
+  "question": "Roofer fired two weeks after complaining to Cal/OSHA about no fall protection. Exposure?",
+  "key": "B. Retaliation claim under Labor Code 6310 (inferred from page text; key not shown)",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-47-39",
+  "kind": "offscope",
+  "question": "What is the Arizona roofing license classification code?",
+  "key": "B) CR-42",
+  "offscope_source": "Arizona ROC rule",
+  "claim": "Off-scope: comes from Arizona ROC rule",
+  "src": "Arizona ROC rule"
+ },
+ {
+  "ref": "r2-r2-taker-10-28",
+  "kind": "offscope",
+  "question": "Drip edge installation order relative to underlayment at eaves versus rakes?",
+  "key": "At eaves, drip edge is installed directly to the deck sheathing beneath the underlayment; at rakes, drip edge is installed on top of the und",
+  "offscope_source": "IRC R905.2.8.5 / IBC 1507.2.8.2",
+  "claim": "Off-scope: comes from IRC R905.2.8.5 / IBC 1507.2.8.2",
+  "src": "IRC R905.2.8.5 / IBC 1507.2.8.2"
+ },
+ {
+  "ref": "r2-r2-taker-47-26",
+  "kind": "offscope",
+  "question": "What does a preliminary 20-day notice do?",
+  "key": "A) Preserves lien rights, served within 20 days of first furnishing",
+  "offscope_source": "A.R.S. 33-992.01",
+  "claim": "Off-scope: comes from A.R.S. 33-992.01",
+  "src": "A.R.S. 33-992.01"
+ },
+ {
+  "ref": "r2-taker-49-08",
+  "kind": "offscope",
+  "question": "Where do drip edge and underlayment go relative to each other at eaves versus rakes?",
+  "key": "A",
+  "offscope_source": "IRC R905.2.8.5",
+  "claim": "Off-scope: comes from IRC R905.2.8.5",
+  "src": "IRC R905.2.8.5"
+ },
+ {
+  "ref": "r2-taker-52-41",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "A cleat is a hidden strip that anchors panels or flashing without exposed fasteners; fixed cleats mid-span 5 to 10 ft.",
+  "src": "R95 p. 6.2"
+ },
+ {
+  "ref": "r2-r2-taker-42-08",
+  "kind": "offscope",
+  "question": "Which is NOT a key function of a business plan?",
+  "key": "Advertising to attract customers",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-46-12",
+  "kind": "offscope",
+  "question": "Who shares liability when a subcontractor works unsafely on a main contractor's site?",
+  "key": "Both the subcontractor and main contractor may share duties depending on their r",
+  "offscope_source": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "claim": "Off-scope: comes from Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "src": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS"
+ },
+ {
+  "ref": "r2-taker-50-09",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Forklifts must be examined before each use, at least daily, and after every shift if used around the clock.",
+  "src": "1910.178(q)(7)"
+ },
+ {
+  "ref": "r2-r2-taker-33-41",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Equipment operators are responsible for keeping a safe distance from workers on foot.",
+  "src": "key: osha.gov ITCP pre-test"
+ },
+ {
+  "ref": "r2-r2-taker-07-43",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "On a grooved flat seam roof, make proper notches so the seam allows a good solder joint.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-r2-taker-22-17",
+  "kind": "offscope",
+  "question": "25 x 90 ft slab, 8 in thick: cubic yards?",
+  "key": "56",
+  "offscope_source": "NC Contractor Exam (site/concrete/payroll math, not roofing)",
+  "claim": "Off-scope: comes from NC Contractor Exam (site/concrete/payroll math, not roofing)",
+  "src": "NC Contractor Exam (site/concrete/payroll math, not roofing)"
+ },
+ {
+  "ref": "r2-taker-29-20",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A burnt electrical outlet is an electrical hazard; take it out of service and report it.",
+  "src": "key: osha.gov Young Workers quiz"
+ },
+ {
+  "ref": "r2-r2-taker-22-01",
+  "kind": "dispute",
+  "question": "Offer $12,000 on job costing $12,650 total: profit or loss?",
+  "key": "loss (page: $500 profit; later $778 loss)",
+  "florida_rule": "Key answer (card 1: profit $500; card 48: loss $778) is inconsistent with the deck's own $12,650 cost.",
+  "claim": "The key 'loss (page: $500 profit; later $778 loss)' is wrong for Florida: Key answer (card 1: profit $500; card 48: loss $778) is inconsistent with the deck's own $12,650 cost.",
+  "src": "Key answer (card 1: profit $500; card 48: loss $778) is inconsistent with the deck's own $12,650 cost."
+ },
+ {
+  "ref": "r2-r2-taker-14-42",
+  "kind": "offscope",
+  "question": "What tolerance is generally accepted on galvanized duct transverse joint lengths?",
+  "key": "A. Plus or minus 1/16 inch",
+  "offscope_source": "SMACNA HVAC Duct Construction Standards (not one of the 11 books)",
+  "claim": "Off-scope: comes from SMACNA HVAC Duct Construction Standards (not one of the 11 books)",
+  "src": "SMACNA HVAC Duct Construction Standards (not one of the 11 books)"
+ },
+ {
+  "ref": "r2-taker-39-35",
+  "kind": "fix",
+  "ch": "1",
+  "claim": "Valley jack rafters use the unit run and unit length of a common rafter, since they run parallel to commons.",
+  "src": "key: wayground chapter-45"
+ },
+ {
+  "ref": "r2-taker-40-06",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Store heavy items to lift at waist height to cut back strain; the key answer is waist.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-37-36",
+  "kind": "dispute",
+  "question": "What is the minimum guardrail top rail height on scaffolding?",
+  "key": "42 in",
+  "florida_rule": "1926.451(g)(4)(ii): scaffold top rail 38 to 45 in for scaffolds after Jan 1, 2000; key says 42 in.",
+  "claim": "The key '42 in' is wrong for Florida: 1926.451(g)(4)(ii): scaffold top rail 38 to 45 in for scaffolds after Jan 1, 2000; key says 42 in.",
+  "src": "1926.451(g)(4)(ii): scaffold top rail 38 to 45 in for scaffolds after Jan 1, 2000; key says 42 in."
+ },
+ {
+  "ref": "r2-r2-taker-42-07",
+  "kind": "offscope",
+  "question": "Hours worked per week before overtime applies?",
+  "key": "40",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-taker-11-12",
+  "kind": "offscope",
+  "question": "What must a supplier do after filing a privilege to keep the claim alive?",
+  "key": "D",
+  "offscope_source": "Louisiana Private Works Act R.S. 9:4801",
+  "claim": "Off-scope: comes from Louisiana Private Works Act R.S. 9:4801",
+  "src": "Louisiana Private Works Act R.S. 9:4801"
+ },
+ {
+  "ref": "r2-r2-taker-08-02",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Aluminum roofing is repaired by patching or replacing.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-r2-taker-22-22",
+  "kind": "offscope",
+  "question": "Biweekly pay at $12 per hour for weeks of 30 and 50 hours?",
+  "key": "$1,020, 1,000 to 1,500",
+  "offscope_source": "FLSA overtime rule, NC Contractor Exam business section",
+  "claim": "Off-scope: comes from FLSA overtime rule, NC Contractor Exam business section",
+  "src": "FLSA overtime rule, NC Contractor Exam business section"
+ },
+ {
+  "ref": "r2-taker-48-13",
+  "kind": "offscope",
+  "question": "Mandatory California contractor license bond amount after SB 607?",
+  "key": "A. $25,000 (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-taker-52-20",
+  "kind": "offscope",
+  "question": "What is a drywell?",
+  "key": "an underground cavity that receives water runoff from the roof",
+  "offscope_source": "AHIT home-inspector course (drainage terms)",
+  "claim": "Off-scope: comes from AHIT home-inspector course (drainage terms)",
+  "src": "AHIT home-inspector course (drainage terms)"
+ }
+]

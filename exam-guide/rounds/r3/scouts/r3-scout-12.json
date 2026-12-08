@@ -1,0 +1,343 @@
+[
+ {
+  "url": "https://wayground.com/admin/quiz/660d5c89fc4e2032dd87337c/residential-roof-coverings",
+  "title": "Wayground Residential Roof Coverings",
+  "type": "quiz",
+  "est_count": 15,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "shingles",
+   "flat roof membranes",
+   "coverings"
+  ],
+  "notes": "JSON-LD Question/acceptedAnswer in page HTML; fetch with curl"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/65671a3d82039d25babcdb17/flat-roofs-quiz",
+  "title": "Wayground Flat Roofs Quiz (10 Q)",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "low-slope",
+   "flat roofs"
+  ],
+  "notes": "Different deck from used 67bdbce9 flat-roofs; short, may be basic"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/64a193bdb63a38001e2de8fe/building-technology-services",
+  "title": "Wayground Building Technology Services",
+  "type": "quiz",
+  "est_count": 32,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "building services",
+   "roof drainage"
+  ],
+  "notes": "27 of 32 have keys; mostly general building services, low value"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/6555adcfdc015a75e2b58c78/osha-fall-protection-quiz",
+  "title": "Wayground OSHA Fall Protection Quiz",
+  "type": "quiz",
+  "est_count": 8,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA fall protection",
+   "PFAS"
+  ],
+  "notes": "JSON-LD Question/acceptedAnswer in page HTML; fetch with curl"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/67fe6b1c4a44b1a250f276e3/osha-10-fall-protection",
+  "title": "Wayground OSHA 10 Fall Protection",
+  "type": "quiz",
+  "est_count": 25,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA 1926 Subpart M",
+   "fall protection"
+  ],
+  "notes": "JSON-LD Question/acceptedAnswer in page HTML; fetch with curl"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/697248f205453f7f0754e001/fall-protection-in-construction-quiz",
+  "title": "Wayground Fall Protection in Construction",
+  "type": "quiz",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA fall protection"
+  ],
+  "notes": "Question list present but no acceptedAnswer tags; key may need page data check"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/6579bc0b03b2e12e5a5b5432/working-at-height-quiz",
+  "title": "Wayground Working at Height",
+  "type": "quiz",
+  "est_count": 14,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "fall protection",
+   "ladders"
+  ],
+  "notes": "May be UK-flavored"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/68524b9e2f002206b989066f/steel-erection-safety",
+  "title": "Wayground Steel Erection Safety",
+  "type": "quiz",
+  "est_count": 15,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA Subpart R"
+  ],
+  "notes": "Low roofing relevance"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/6914ff774707ccbbdc23e7b7/osha-standards-quiz-main",
+  "title": "Wayground OSHA Standards Quiz Main",
+  "type": "quiz",
+  "est_count": 12,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA standards citations",
+   "1926.501"
+  ],
+  "notes": "Different from used osha-standards-quiz 66b52068"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/5f50f640502c11001bb2d09c/construction-site-safety",
+  "title": "Wayground Construction Site Safety",
+  "type": "quiz",
+  "est_count": 15,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "construction safety",
+   "PPE"
+  ],
+  "notes": "JSON-LD Question/acceptedAnswer in page HTML; fetch with curl"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/65df5e7abcb8c4eabc146175/scaffolding-safety-quiz",
+  "title": "Wayground Scaffolding Safety Quiz",
+  "type": "quiz",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "scaffolds",
+   "Subpart L"
+  ],
+  "notes": "Search noted one explanation contradicts its answer; cross-check vs eCFR"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/656a34959a0221ae1c524e04/construction-safety-quiz",
+  "title": "Wayground Construction Safety Quiz",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "construction safety"
+  ],
+  "notes": "JSON-LD Question/acceptedAnswer in page HTML; fetch with curl"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/5f6a39c3e3bf4b001b3c5d4e/access-equipment-ladders-and-scaffolding-safety",
+  "title": "Wayground Access equipment ladders and scaffolding",
+  "type": "quiz",
+  "est_count": 15,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "ladders",
+   "scaffolds"
+  ],
+  "notes": "May be UK-flavored; cross-check heights vs OSHA"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/6a05ab281e13c7f97d7dbaa7/intro-excavations",
+  "title": "Wayground Intro: Excavations",
+  "type": "quiz",
+  "est_count": 8,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "excavation Subpart P"
+  ],
+  "notes": "JSON-LD Question/acceptedAnswer in page HTML; fetch with curl"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/5fb34d5f82f3d2001b9f3b3f/excavations-in-construction",
+  "title": "Wayground Excavations in Construction",
+  "type": "quiz",
+  "est_count": 6,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "excavation Subpart P"
+  ],
+  "notes": "JSON-LD Question/acceptedAnswer in page HTML; fetch with curl"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/5c0c354f34c469001be50916/nccer-basic-safety-quiz-3",
+  "title": "Wayground NCCER Basic Safety Quiz #3",
+  "type": "quiz",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "construction basic safety",
+   "NCCER"
+  ],
+  "notes": "JSON-LD Question/acceptedAnswer in page HTML; fetch with curl"
+ },
+ {
+  "url": "https://www.brainscape.com/flashcards/roofing-607410/packs/1211368",
+  "title": "Brainscape ROOFING (J O, Xactimate collection)",
+  "type": "flashcards",
+  "est_count": 44,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing terms",
+   "estimating"
+  ],
+  "notes": "44 cards, back side visible in HTML; not in known lists"
+ },
+ {
+  "url": "https://www.brainscape.com/flashcards/roof-inspection-9673396/packs/17133504",
+  "title": "Brainscape Roof Inspection (Holly Ferris, NACHI)",
+  "type": "flashcards",
+  "est_count": 21,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roof inspection",
+   "coverings"
+  ],
+  "notes": "Home-inspector content, low priority"
+ },
+ {
+  "url": "https://www.proprofs.com/quiz-school/story.php?title=odi3odkxwbbp",
+  "title": "ProProfs The NRCA Roofing Manual: Steep Slope Roof Systems",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "steep-slope",
+   "NRCA"
+  ],
+  "notes": "Page loads (200) but answers/question JSON not in static HTML; likely revealed only in quiz play. Highest topical fit, would need a browser run."
+ },
+ {
+  "url": "https://www.proprofs.com/quiz-school/story.php?title=njeynzu3",
+  "title": "ProProfs OSHA: Fall Protection in Construction",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "fall protection"
+  ],
+  "notes": "Same: key not in static HTML"
+ },
+ {
+  "url": "https://www.proprofs.com/quiz-school/story.php?title=Fall-Protection-Quiz3-1-tharrold",
+  "title": "ProProfs Fall Protection Quiz (tharrold)",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "fall protection"
+  ],
+  "notes": "Key not in static HTML"
+ },
+ {
+  "url": "https://www.proprofs.com/quiz-school/story.php?title=construction-safety-standards-stairways-ladders-tharrold",
+  "title": "ProProfs 3.3 Construction Safety Standards Stairways and Ladders",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "ladders",
+   "stairways"
+  ],
+  "notes": "Key not in static HTML"
+ },
+ {
+  "url": "https://www.proprofs.com/quiz-school/story.php?title=mtezmzm2na4u0x",
+  "title": "ProProfs OSHA Quiz: Ladder Safety",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "ladders"
+  ],
+  "notes": "Key not in static HTML"
+ },
+ {
+  "url": "https://www.proprofs.com/quiz-school/story.php?title=introduction-to-osha",
+  "title": "ProProfs Construction Safety Standards Intro to OSHA",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "OSHA basics"
+  ],
+  "notes": "Key not in static HTML"
+ },
+ {
+  "url": "https://www.wayground.com/admin/quiz/6847da6477ebd328f4df7604/roofing-knowledge-test",
+  "title": "Wayground Roofing Knowledge Test (30 Q)",
+  "type": "quiz",
+  "est_count": 30,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roofing general"
+  ],
+  "notes": "Fetch returned 404 (UK-flavored anyway)"
+ }
+]

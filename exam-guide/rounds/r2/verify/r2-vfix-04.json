@@ -1,0 +1,313 @@
+[
+ {
+  "ref": "r2-r2-taker-34-25",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "studystack framing card; RC&E pp.13-14",
+  "note": "Claim names no term or definition; no book source found."
+ },
+ {
+  "ref": "r2-r2-taker-32-17",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1910.132(d)(1); 1926.95(a)",
+  "note": "Assessment required where hazards are present or likely, not only after injury. 1926.95 has no assessment paragraph.",
+  "corrected_fact": "1910.132(d)(1): employer assesses for hazards present or likely; 1926.95(a) requires PPE wherever hazards exist."
+ },
+ {
+  "ref": "r2-taker-39-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E pp.13-14 rafter list (tabs sheet)",
+  "note": "RC&E defines six rafter types; no hip-valley cripple jack in any Florida book notes."
+ },
+ {
+  "ref": "r2-taker-15-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 trade books; practice4/src search",
+  "note": "Chapter 489 license designations are business and law exam, not in trade books."
+ },
+ {
+  "ref": "r2-r2-taker-28-25",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "Walker's mensuration; guide ch 1 math",
+  "note": "Stretch-out is circumference, pi x d; answerable with Florida math chapter."
+ },
+ {
+  "ref": "r2-taker-19-08",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.757(c)(2)",
+  "note": "Matches: joists over 60 ft, both ends attached and (d) bridging met before cables released."
+ },
+ {
+  "ref": "r2-r2-taker-47-17",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Table 1604.3 (same as IBC)",
+  "note": "FBC Building 2023 carries the same deflection table; in scope via R200."
+ },
+ {
+  "ref": "r2-r2-taker-07-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.187; RC&E pp.319-329 notes",
+  "note": "No Florida book text found naming this as the first single-ply step."
+ },
+ {
+  "ref": "r2-taker-50-27",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1910.178(k)(1),(k)(3)",
+  "note": "Brakes set, wheel chocks, fixed jacks for uncoupled trailers. Cite is 1910.178(k), not construction.",
+  "corrected_fact": "1910.178(k): set truck brakes, chock rear wheels, fixed jacks under uncoupled semitrailers before forklift boards."
+ },
+ {
+  "ref": "r2-taker-19-34",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1011.5.2, 1014.2 (same as IBC)",
+  "note": "FBC Building 2023 has the same riser, tread and handrail limits."
+ },
+ {
+  "ref": "r2-r2-taker-27-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95, R160 notes; practice4/src search",
+  "note": "HVAC duct material not in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-37-03",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1977.15(d)(1)",
+  "note": "11(c) complaint within 30 days; key 15 days is wrong."
+ },
+ {
+  "ref": "r2-r2-taker-07-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 p.70, R160 pp.19-26 notes",
+  "note": "No book text found comparing cost and strength to aluminum and copper."
+ },
+ {
+  "ref": "r2-r2-taker-03-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 trade books; practice4/src search",
+  "note": "Licensure experience rules (489.111) are business and law exam material."
+ },
+ {
+  "ref": "r2-r2-taker-13-20",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's business notes (overhead, profit)",
+  "note": "No fixed versus variable cost text found in Walker's notes."
+ },
+ {
+  "ref": "r2-r2-taker-34-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "studystack framing card",
+  "note": "Claim gives a definition with no term; no book source found."
+ },
+ {
+  "ref": "r2-taker-05-23",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R116 notes; practice4/src search",
+  "note": "Imbrication not found in any Florida book notes."
+ },
+ {
+  "ref": "r2-r2-taker-32-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.602(c)(1)(vi); 1910.178(q)",
+  "note": "Repair rule is 1910.178(q); 1926.602 cites ANSI B56.1, not 1910.178(q)."
+ },
+ {
+  "ref": "r2-taker-45-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "RC&E, Walker's notes; practice4/src search",
+  "note": "Squaring layout trivia not found in Florida books."
+ },
+ {
+  "ref": "r2-taker-39-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src search",
+  "note": "UK flat roof carpentry usage; not a Florida book topic."
+ },
+ {
+  "ref": "r2-taker-05-51",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R201 RAS 118-120 notes",
+  "note": "Tilting fillet is a UK tile term; not found in Florida books."
+ },
+ {
+  "ref": "r2-taker-11-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src search",
+  "note": "Louisiana program; not in Florida books or FBC."
+ },
+ {
+  "ref": "r2-taker-19-32",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Table 1004.5, 1006.3 (same as IBC)",
+  "note": "FBC Building 2023 has same 150 gross business load and exit counts."
+ },
+ {
+  "ref": "r2-r2-taker-07-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src search",
+  "note": "Air Force roof inspection program; not in Florida books."
+ },
+ {
+  "ref": "r2-taker-11-28",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R159 p.584 (R159.md note)",
+  "note": "1/8 in panel gap is for expansion; gaps over 1/4 in are filled for tile."
+ },
+ {
+  "ref": "r2-taker-45-07",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R46 1926.302(b) notes",
+  "note": "Pneumatic tools run on compressed air; covered by OSHA 1926.302(b)."
+ },
+ {
+  "ref": "r2-taker-40-01",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.1053(b)(15)-(17)",
+  "note": "Competent person periodic and post-incident inspection; defective ladders tagged Do Not Use, withdrawn."
+ },
+ {
+  "ref": "r2-taker-11-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src search",
+  "note": "Louisiana lien law; not Florida."
+ },
+ {
+  "ref": "r2-taker-52-52",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 steep-slope notes; R116 p.229",
+  "note": "No slate nail-head wording found in Florida book notes."
+ },
+ {
+  "ref": "r2-taker-48-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Walker's bonds notes (bid security, Miller Act)",
+  "note": "Surety capacity question not in Walker's notes; out-of-state business exam."
+ },
+ {
+  "ref": "r2-taker-29-18",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA 3075 Controlling Electrical Hazards",
+  "note": "Current, path, duration; OSHA also lists frequency.",
+  "corrected_fact": "Shock severity depends on current amount, path through the body, time in the circuit and frequency."
+ },
+ {
+  "ref": "r2-taker-45-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src search",
+  "note": "Wall framing term; not in Florida roofing books."
+ },
+ {
+  "ref": "r2-taker-45-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Walker's pp.398-401 notes",
+  "note": "General carpentry trivia; Walker's tables only assume 16 in o.c."
+ },
+ {
+  "ref": "r2-r2-taker-31-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src search",
+  "note": "BLS statistic; not in Florida books or OSHA 1926."
+ },
+ {
+  "ref": "r2-taker-50-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 notes; practice4/src search",
+  "note": "Limited approach boundary is NFPA 70E, not OSHA 1926."
+ },
+ {
+  "ref": "r2-taker-50-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 notes; practice4/src search",
+  "note": "Restricted approach boundary is NFPA 70E, not OSHA 1926."
+ },
+ {
+  "ref": "r2-r2-taker-46-49",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC ch 19 defers to ACI 318",
+  "note": "Rebar cover lives in ACI 318, not in FBC text or roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-34-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "studystack framing card",
+  "note": "Claim names no term; no book source found."
+ },
+ {
+  "ref": "r2-r2-taker-34-35",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "studystack framing card",
+  "note": "Claim names no term; no book source found."
+ },
+ {
+  "ref": "r2-r2-taker-42-21",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 1926.1101(g)(8)(ii) notes",
+  "note": "Roofing asbestos removal is Class II work by trained crews; no certified abatement contractor rule."
+ },
+ {
+  "ref": "r2-taker-35-24",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E pp.338-342 (R116 notes)",
+  "note": "RC&E lists loose fill and blown as separate tables; cellulose not found."
+ },
+ {
+  "ref": "r2-r2-taker-43-06",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R201 RAS 111 12.3.1; SMACNA gutter joints",
+  "note": "FL: lapped, sealant and rivets. Vulcaseal brand appears in no Florida book."
+ },
+ {
+  "ref": "r2-r2-taker-07-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157, R116 notes; practice4/src search",
+  "note": "No Florida book text found on single-ply repair priority."
+ },
+ {
+  "ref": "r2-r2-taker-46-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 notes; practice4/src search",
+  "note": "Snip selection not in SMACNA or Florida book notes."
+ }
+]

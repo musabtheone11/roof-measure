@@ -1,0 +1,1075 @@
+[
+ {
+  "id": "r2-miner-11-001",
+  "ch": 15,
+  "section": "Code definitions (Ch. 2)",
+  "fact": "Penthouse (Ch. 2): enclosed, unoccupied rooftop structure sheltering mechanical and electrical equipment, tanks, elevators and machinery, and vertical shaft openings.",
+  "src": "FBC 202",
+  "conflict": "Guide quotes the 1502.1 wording (structure other than a tank, tower, spire, dome cupola or bulkhead)",
+  "item": "Penthouse definition"
+ },
+ {
+  "id": "r2-miner-11-002",
+  "ch": 15,
+  "section": "Code definitions (Ch. 2)",
+  "fact": "Mechanical equipment screen (Ch. 2): a rooftop structure not covered by a roof, used to hide plumbing, electrical or mechanical equipment from view.",
+  "src": "FBC 202",
+  "conflict": "Guide says 'partially enclosed' (1502.1 wording)",
+  "item": "Equipment screen definition"
+ },
+ {
+  "id": "r2-miner-11-003",
+  "ch": 15,
+  "section": "Code definitions (Ch. 2)",
+  "fact": "Rooftop structure: any structure erected on top of the roof deck or on top of any part of a building.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Rooftop structure"
+ },
+ {
+  "id": "r2-miner-11-004",
+  "ch": 15,
+  "section": "Code definitions (Ch. 2)",
+  "fact": "Roof ventilation: natural or mechanical supply or removal of air to attics, cathedral ceilings or other enclosed spaces under a roof assembly.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Roof ventilation"
+ },
+ {
+  "id": "r2-miner-11-005",
+  "ch": 15,
+  "section": "Code definitions (Ch. 2)",
+  "fact": "Vapor permeable: permeance of 5 perms or more by ASTM E96 Procedure A or B.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Vapor permeable",
+  "mm": {
+   "item": "Vapor permeable rating",
+   "min": "5 perms",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-11-006",
+  "ch": 15,
+  "section": "Code definitions (Ch. 2)",
+  "fact": "Vapor retarder classes use the ASTM E96 desiccant method: Class I 0.1 perm or less; Class II over 0.1 to 1.0; Class III over 1.0 to 10.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Vapor retarder classes"
+ },
+ {
+  "id": "r2-miner-11-007",
+  "ch": 15,
+  "section": "Code definitions (Ch. 2)",
+  "fact": "Threshold building (F.S.): over 3 stories or 50 ft high, or assembly occupancy over 5,000 sq ft with more than 500 occupants.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Threshold building"
+ },
+ {
+  "id": "r2-miner-11-008",
+  "ch": 15,
+  "section": "Code definitions (Ch. 2)",
+  "fact": "Fire-retardant-treated wood: wood impregnated with chemicals by pressure or during manufacture so it has reduced surface burning and resists fire spread.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "FRT wood"
+ },
+ {
+  "id": "r2-miner-11-009",
+  "ch": 15,
+  "section": "Code definitions (Ch. 2)",
+  "fact": "Attic (Ch. 2): the space between the ceiling beams of the top story and the roof rafters.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Attic"
+ },
+ {
+  "id": "r2-miner-11-010",
+  "ch": 15,
+  "section": "Code definitions (Ch. 2)",
+  "fact": "Fire wall: rated wall with protected openings, continuous from foundation to or through the roof, stable enough that collapse on either side leaves it standing.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Fire wall"
+ },
+ {
+  "id": "r2-miner-11-011",
+  "ch": 15,
+  "section": "Code definitions (Ch. 2)",
+  "fact": "Draftstop: material or construction that restricts air movement in concealed spaces such as crawl spaces, floor/ceiling and roof/ceiling assemblies and attics.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Draftstop"
+ },
+ {
+  "id": "r2-miner-11-012",
+  "ch": 15,
+  "section": "Code definitions (Ch. 2)",
+  "fact": "Photovoltaic shingles: a roof covering resembling shingles that incorporates photovoltaic modules; a PV panel is modules fastened and wired as one field-installable unit.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "PV shingles"
+ },
+ {
+  "id": "r2-miner-11-013",
+  "ch": 15,
+  "section": "Code definitions (Ch. 2)",
+  "fact": "Reflective plastic core insulation: rolls under 1/2 in thick, at least one low-emittance (0.1 or less) face, core with voids or cells.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Reflective core insulation"
+ },
+ {
+  "id": "r2-miner-11-014",
+  "ch": 15,
+  "section": "Code definitions (Ch. 2)",
+  "fact": "Thermoplastic material softens repeatedly with heat and hardens when cooled; thermosetting material cures into a substantially nonreformable product.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Thermoplastic vs thermoset"
+ },
+ {
+  "id": "r2-miner-11-015",
+  "ch": 15,
+  "section": "Code definitions (Ch. 2)",
+  "fact": "Grade plane: reference plane at the average finished ground level next to the exterior walls; building height is measured from it.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Grade plane"
+ },
+ {
+  "id": "r2-miner-11-016",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "FBC 1503.1: roof coverings are designed per the code and installed per the code and the manufacturer's approved instructions.",
+  "src": "FBC 1503.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-017",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Attic ventilation follows FBC 1203.2 and the vent product manufacturer's installation instructions.",
+  "src": "FBC 1503.5",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-018",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Crickets: unit skylights installed per 2405.5 and flashed per the maker may go without a cricket or saddle.",
+  "src": "FBC 1503.6 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-019",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Roof-covering materials must meet the listed standards; with no standard or doubtful suitability, the official requires testing by an approved agency.",
+  "src": "FBC 1506.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-020",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Roof coverings are applied per Chapter 15 and the manufacturer's installation instructions, and installed per Section 1507.",
+  "src": "FBC 1506.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-021",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Metal panel exception: cold-formed steel roofs where the deck is the covering may be designed and tested per the structural standard of FBC 2210.1.",
+  "src": "FBC 1504.3.2 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-022",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Table 1504.3.3 Vasd equivalents: Vult 110, 116, 129 mph equal Vasd 85, 90, 100 (Class D or F); Vult 142 and up equals Vasd 110 and up (Class F only).",
+  "src": "FBC Table 1504.3.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-023",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Metal shingles tested to ASTM D3161: packaging must carry a label showing D3161 compliance and the required class.",
+  "src": "FBC 1504.3.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-024",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Ballasted low-slope (under 2:12) single-ply coverings installed under 1507.12 and 1507.13 are designed per ANSI/SPRI RP-4.",
+  "src": "FBC 1504.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-025",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "FBC 2023 Table 1504.8 (max mean roof height for aggregate roofs outside hurricane-prone regions) is Reserved; only the 3:12, 400 lb gravel, 300 lb slag rules remain.",
+  "src": "FBC 1504.8, Table 1504.8",
+  "conflict": "Old IBC key: 15 ft at 100 mph Exposure C; not in FBC 2023",
+  "item": "Aggregate height table"
+ },
+ {
+  "id": "r2-miner-11-026",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Roof aggregate must be dry, free of dirt and sized per ASTM D1863; the building official may request a compliance test.",
+  "src": "FBC 1504.8",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-027",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Fire classes: Class A resists severe fire test exposure, B moderate, C light; each must be listed and identified by an approved testing agency.",
+  "src": "FBC 1505.2, 1505.3, 1505.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-028",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Class A roof assemblies may be used on buildings of all construction types.",
+  "src": "FBC 1505.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-029",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Fire class exemption: skylights and sloped glazing complying with Chapter 24 or Section 2610 need not meet 1505.1.",
+  "src": "FBC 1505.1 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-030",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Class A without testing also covers ferrous, copper or metal sheets installed without a deck on noncombustible framing.",
+  "src": "FBC 1505.2 Exc. 2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-031",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Fire-retardant shakes and shingles are treated by full-cell vacuum-pressure impregnation per AWPA C1.",
+  "src": "FBC 1505.6",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-032",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "FBC 2023 1505.7 Special purpose roofs and 1505.10 Roof gardens and landscaped roofs are Reserved.",
+  "src": "FBC 1505.7, 1505.10",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-033",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Table 1507.4.3(1) standards: steel ASTM A924, prepainted steel A755, lead-coated copper B101, cold-rolled copper B370, stainless A240 300 series.",
+  "src": "FBC Table 1507.4.3(1)",
+  "conflict": "",
+  "item": "Metal roof standards"
+ },
+ {
+  "id": "r2-miner-11-034",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Terne and terne-coated stainless roofing: terne coating of 40 lb per double base box, field painted where the maker requires.",
+  "src": "FBC Table 1507.4.3(1)",
+  "conflict": "",
+  "item": "Terne coating"
+ },
+ {
+  "id": "r2-miner-11-035",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Zinc roofing: 0.027 in minimum, 99.995% electrolytic high grade zinc alloyed with copper, titanium and aluminum.",
+  "src": "FBC Table 1507.4.3(1)",
+  "conflict": "",
+  "item": "Zinc roofing"
+ },
+ {
+  "id": "r2-miner-11-036",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Copper roofing: 16 oz/sq ft for metal-sheet systems (12 oz high-yield copper allowed); 12 oz/sq ft for preformed metal shingle systems.",
+  "src": "FBC Table 1507.4.3(1)",
+  "conflict": "",
+  "item": "Copper weight"
+ },
+ {
+  "id": "r2-miner-11-037",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "ASTM A755 prepainted steel must be painted over a corrosion-resistant coating to A792, A875, A463 or A653.",
+  "src": "FBC Table 1507.4.3(2) note a",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-038",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Metal panels must be factory or field made under a quality assurance program audited by a third-party entity approved by the Florida Building Commission.",
+  "src": "FBC 1507.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-039",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Metal panels go on a solid or closely fitted deck unless designed for spaced supports; supporting-member systems are designed per Chapter 22.",
+  "src": "FBC 1507.4.1, 1507.4.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-040",
+  "ch": 10,
+  "section": "Metal shingles",
+  "fact": "Metal roof shingles: solid or closely fitted deck unless designed for spaced sheathing; attached per the maker's approved instructions.",
+  "src": "FBC 1507.5.1, 1507.5.6",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-041",
+  "ch": 10,
+  "section": "Metal shingles",
+  "fact": "Metal shingle materials follow Table 1507.4.3(1) and corrosion resistance per Table 1507.4.3(2); underlayment per 1507.1.1.",
+  "src": "FBC 1507.5.3, 1507.5.5",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-042",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Mineral-surfaced roll roofing: solidly sheathed deck, ASTM D3909 or D6380 Class M or WS, underlayment per 1507.1.1.",
+  "src": "FBC 1507.6.1, 1507.6.5",
+  "conflict": "",
+  "item": "Roll roofing standard"
+ },
+ {
+  "id": "r2-miner-11-043",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Building-integrated PV shingles (statewide): listed to UL 1703, attached per maker, wind tested to ASTM D3161 or TAS 107 and labeled with the Table 1507.2.7.1 class.",
+  "src": "FBC 1507.17.6 to 1507.17.8",
+  "conflict": "",
+  "item": "BIPV shingles"
+ },
+ {
+  "id": "r2-miner-11-044",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Roof-mounted solar PV panels must meet the FBC and the Florida Fire Prevention Code; supporting structure meets Table 601.",
+  "src": "FBC 1507.18.1, 1507.18.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-045",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "FBC 2023 Section 1507.13 (thermoplastic single-ply in the IBC) is Reserved; TPO, PVC and KEE standards are in Table 1507.12.2.",
+  "src": "FBC 1507.13, Table 1507.12.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-046",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Cellulosic fiberboard roof insulation follows the material and installation rules of Chapter 23.",
+  "src": "FBC 1508.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-047",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Above-deck insulation needs no NFPA 276 or UL 1256 test over concrete or composite metal-concrete decks when covered by an approved roof covering.",
+  "src": "FBC 1508.1 Exc. 2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-048",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Composite insulation boards: ASTM C1289 Type III, IV, V or VI (polyiso board alone is Type I or II).",
+  "src": "FBC Table 1508.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-049",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Roof coatings: silicone ASTM D6694 and moisture-cured polyurethane D6947 are also listed in Table 1509.2.",
+  "src": "FBC Table 1509.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-050",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Penthouses meeting 1510.2.1 to 1510.2.5 count as part of the story below; any other penthouse counts as an additional story.",
+  "src": "FBC 1510.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-051",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Penthouse height is measured to the average height of the penthouse roof.",
+  "src": "FBC 1510.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-052",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Penthouses and enclosed rooftop structures are not counted in building area or stories (503.1) or fire area (901.7).",
+  "src": "FBC 1510.2.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-053",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Penthouses need louvers, louver blades or flashing to protect equipment and the building interior from weather.",
+  "src": "FBC 1510.2.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-054",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Penthouse walls, floors and roofs match the building's construction type; Type I penthouses 5 to 20 ft from lines may be 1-hour, 20 ft or more unrated.",
+  "src": "FBC 1510.2.5 Exc. 1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-055",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Roof tanks: quick-opening valve and drain at or near the bottom; never over or near a stair or elevator shaft without a solid floor below.",
+  "src": "FBC 1510.3.1, 1510.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-056",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Unenclosed roof tanks must have covers sloping toward the tank perimeter.",
+  "src": "FBC 1510.3.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-057",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Roof tank supports inside the building above the lowest story must be fire-resistance rated as for Type IA construction.",
+  "src": "FBC 1510.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-058",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Cooling tower exception: drip boards and enclosure may be wood at least 1 in nominal if covered outside with noncombustible material.",
+  "src": "FBC 1510.4 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-059",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Towers, spires, domes, cupolas over 85 ft above grade plane and over 200 sq ft or not ornamental: Type I or II construction.",
+  "src": "FBC 1510.5",
+  "conflict": "",
+  "item": "Tower Type I/II trigger",
+  "mm": {
+   "item": "Tower height needing Type I or II",
+   "min": "over 85 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-11-060",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Towers or spires over 60 ft above the roof contact, over 200 sq ft, non-ornamental, or on buildings over 50 ft: noncombustible.",
+  "src": "FBC 1510.5.1",
+  "conflict": "",
+  "item": "Tower noncombustible trigger",
+  "mm": {
+   "item": "Tower height above roof needing noncombustible",
+   "min": "over 60 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-11-061",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Spire roof covering must be at least the same fire class required for the building it sits on.",
+  "src": "FBC 1510.5.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-062",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Mechanical equipment screens use exterior wall materials for the construction type; more than 5 ft fire separation, no rating needed.",
+  "src": "FBC 1510.6",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-063",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Combustible equipment screens on Type I to IV: 20 ft fire separation and 4 ft max height, or FRT wood, or panels with flame spread 25 or less.",
+  "src": "FBC 1510.6.2",
+  "conflict": "",
+  "item": "Combustible screen limits",
+  "mm": {
+   "item": "Combustible screen height (20 ft FSD)",
+   "min": "",
+   "max": "4 ft"
+  }
+ },
+ {
+  "id": "r2-miner-11-064",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Rooftop PV systems: wind design per ASCE 7; installed per manufacturer; panels listed and labeled to UL 1703.",
+  "src": "FBC 1510.7.1, 1510.7.3, 1510.7.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-065",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Bulkheads sheltering equipment or shafts are treated as penthouses; bulkheads for other uses count as an added story.",
+  "src": "FBC 1510.8.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-066",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Dormers match the construction type of the roof or exterior walls; rooftop fences are treated as mechanical equipment screens.",
+  "src": "FBC 1510.8.3, 1510.8.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-067",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Structure supporting any rooftop structure meets Table 601; the Table 601 note a roof fire-resistance reduction does not apply.",
+  "src": "FBC 1510.9",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-068",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Existing rooftop equipment the building official judges to leave enough clearance for roof work need not meet Table 1510.10.",
+  "src": "FBC 1510.10 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-069",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "No cable or raceway may be concealed in a corrugated metal deck roof; rooftop wiring not in concrete is supported above the roof.",
+  "src": "FBC 1510.11",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-070",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Reroof materials and application methods must comply with Chapter 15.",
+  "src": "FBC 1511.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-071",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Reroof tear-off condition 1 is water-soaked or deteriorated roofing; existing wood shake, slate, clay, cement or asbestos-cement tile is condition 2.",
+  "src": "FBC 1511.3",
+  "conflict": "Guide line cites water-soaked roofing as 1511.3 item 2"
+ },
+ {
+  "id": "r2-miner-11-072",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Reroof flashings are rebuilt per the approved manufacturer's instructions or RAS 111.",
+  "src": "FBC 1511.6",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-073",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: innovative products outside Chapter 15 may get a product approval based on performance testing; its conditions then prevail.",
+  "src": "FBC 1512.2.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-074",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: all roofing work must be done by a qualified contractor licensed to perform roofing.",
+  "src": "FBC 1512.2.5",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-075",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ permits are required for application, repair or maintenance of any roofing component or assembly except as Section 105 allows.",
+  "src": "FBC 1512.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-076",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: one or more inspections may be combined at the roofing contractor's request or when feasible.",
+  "src": "FBC 1512.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-077",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ definition: architectural metal panel is a water-shedding (hydrokinetic) panel fastened to a roof deck.",
+  "src": "FBC 1513.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-078",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ definition: net free ventilating area is the smallest gross plane area of a vent reduced by the percent of physical obstruction.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "NFVA"
+ },
+ {
+  "id": "r2-miner-11-079",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: roofing coatings, adhesives and mastics may not contain asbestos.",
+  "src": "FBC 1513.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-080",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ definition: fire-resistant roof covering is any Class A, B or C system on the right deck within its listed slope.",
+  "src": "FBC 1513.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-081",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: Class A, B and C assemblies are classified with roof slope by an approved agency with listing and follow-up service, per E108 or UL 790.",
+  "src": "FBC 1513.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-082",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ definition: prepared roof covering is a manufactured top layer of a discontinuous system on a sloped roof.",
+  "src": "FBC 1513.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-083",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ counterflashing is turned down over base flashing at least 3 in and side lapped at least 4 in.",
+  "src": "FBC 1514.2.4.1, 1514.2.4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-084",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ counterflashing used as the seal (vented system): set in sealant, top flange adhered, joints sealed and lapped 4 in.",
+  "src": "FBC 1514.2.4.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-085",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ membrane flashings are embedded in hot bitumen or approved adhesive.",
+  "src": "FBC 1514.2.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-086",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: every roofing assembly must be in the fire class required for the structure; only approval-listed components are used.",
+  "src": "FBC 1515.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-087",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: fasteners for insulation, anchor sheet or coverings are tested per FBC 1523.",
+  "src": "FBC 1515.1.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-088",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ perimeter edge metal fasteners are of similar or compatible material, as set in the product approval.",
+  "src": "FBC 1515.2.3.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-089",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: every roofing component meets its ASTM standard and bears the testing logo; the certification agency randomly tests labeled products.",
+  "src": "FBC 1517.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-090",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ steel decks are welded or mechanically attached to resist Chapter 16 HVHZ design pressures.",
+  "src": "FBC 1519.7.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-091",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: composite wood and insulation panels over steel decks are fastened per the insulation approval and meet sheathing minimums.",
+  "src": "FBC 1519.7.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-092",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: mineral surfaced cap sheets need no added surfacing unless the assembly's fire class requires it.",
+  "src": "FBC 1519.12.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-093",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ BUR valleys follow the maker's high-wind literature and the product approval detail.",
+  "src": "FBC 1519.9",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-094",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ waterproofing with no wearing surface must be approved by the maker for vehicle or pedestrian traffic.",
+  "src": "FBC 1519.16.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-095",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ insulation, membrane fasteners and stress plates: component approval; tested per RAS 117 Appendices A to C, TAS 110 and TAS 114 App. E Sec. 3.",
+  "src": "FBC 1520.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-096",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: insulation set in cold adhesive must follow the product approval and the required fire classification.",
+  "src": "FBC 1520.5.5",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-097",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: structural concrete decks dry before D41, D43 or proprietary primer where base sheet or insulation is bonded.",
+  "src": "FBC 1521.6",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-098",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: a PUF roof with inadequate adhesion for design pressures is removed and replaced; another inspection follows.",
+  "src": "FBC 1521.18.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-099",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: lightweight insulating concrete may go over existing roofing only if that assembly is verified and tested adequate.",
+  "src": "FBC 1521.20",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-100",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: equipment moved during reroof, recover, repair or maintenance must be reset to Table 1522.3 clearances.",
+  "src": "FBC 1522.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-101",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: existing rooftop equipment the official judges to give enough clearance for roof work need not meet Table 1522.3.",
+  "src": "FBC 1522.3.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-102",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "HVHZ: all roofing products are tested for physical properties, water infiltration, uplift and fire resistance, by an approved testing laboratory.",
+  "src": "FBC 1523.1, 1523.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-103",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "HVHZ: the certification agency may withdraw a product approval when the manufacturer fails code or approval requirements.",
+  "src": "FBC 1523.6.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-104",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "HVHZ: SPF systems tested per RAS 109, TAS 110 and TAS 114; liquid-applied membranes per TAS 114, TAS 110 and fire tests.",
+  "src": "FBC 1523.6.2.1, 1523.6.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-105",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Annual facility permit: in lieu of individual permits, covers alterations to existing electrical, gas, mechanical, plumbing or interior nonstructural systems for routine service and minor renovation.",
+  "src": "FBC 105.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-106",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Termite treatment certificate is posted on a weather-resistant job-site posting board.",
+  "src": "FBC 105.10",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-107",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Special inspector confirms a shoring-design engineer inspected shoring and reshoring on threshold buildings.",
+  "src": "R200 110.8.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-108",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Temporary stage platforms in use 30 days or less may be any code-permitted material.",
+  "src": "R200 410.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-109",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Group H-1 roofs: lightweight construction with suitable thermal insulation.",
+  "src": "R200 415.7",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-110",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Cornices, eave overhangs and balconies are limited by FBC Table 705.2 based on fire separation distance.",
+  "src": "R200 705.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-111",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ aluminum roof sheets fastened max 8 in o.c., side laps max 12 in o.c.; aluminum cladding needs an approved membrane plus edge interlock, overlap or seam.",
+  "src": "R200 2003.8.2.3, 2003.8.2.6",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-112",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ structural metal siding and roof panels: minimum 24 gauge.",
+  "src": "R200 2222.4.3",
+  "conflict": "",
+  "item": "HVHZ structural panel gauge",
+  "mm": {
+   "item": "HVHZ structural metal roof panel",
+   "min": "24 ga",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-11-113",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Every roof girder and at least every other roof beam must be anchored to its supporting member.",
+  "src": "R200 2304.11.1.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-114",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ notches: no deeper than 1/6 of member depth and no longer than 1/3 of depth.",
+  "src": "R200 2319.5.1.1",
+  "conflict": "Guide gives depth 1/6 and middle-third rule only"
+ },
+ {
+  "id": "r2-miner-11-115",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ roof truss minimum design loads: 30 psf live, 15 psf top chord dead, 10 psf bottom chord dead.",
+  "src": "R200 2319.17.2.1.3",
+  "conflict": "",
+  "item": "HVHZ truss loads"
+ },
+ {
+  "id": "r2-miner-11-116",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Foam plastic in a roof is separated from the interior by wood structural panel sheathing at least 0.47 in thick or equivalent.",
+  "src": "R200 2603.4.1.5",
+  "conflict": "",
+  "item": "Foam plastic thermal barrier",
+  "mm": {
+   "item": "Sheathing over roof foam plastic",
+   "min": "0.47 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-11-117",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Foam plastic insulation packages carry an approved agency label with the manufacturer's name.",
+  "src": "R200 2603.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-118",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 111: woodblocking fastener lab withdrawal values are reduced by the Table 1 margin of safety before design.",
+  "src": "RAS 111 sec. 3.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-119",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 111: concrete anchors for woodblocking are at least 0.250 in (1/4 in) nominal diameter; expansion bolts replacing 1/2 in cast-in bolts at least 3/8 in.",
+  "src": "RAS 111 sec. 3.5.2, 3.6.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-120",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 111: edge metal fasteners use 5/8 in bonded sealing washers.",
+  "src": "RAS 111 sec. 5.2.7",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-121",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 111 weep trays: weep holes at least 1/2 in diameter, max 12 in o.c., treated against corrosion.",
+  "src": "RAS 111 sec. 8.1.4",
+  "conflict": "",
+  "item": "Weep tray holes",
+  "mm": {
+   "item": "RAS 111 weep hole diameter",
+   "min": "1/2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-11-122",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 111 stucco counterflashing: anchors max 12 in apart through slotted or oversized holes; on studs, at least a #8 fastener at each stud.",
+  "src": "RAS 111 sec. 7.5.4.1, 7.5.4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-123",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "RAS 119 horizontal batten tile underlayment options include hot mop 30/90 and 43/90; RAS 120 lists hot mop 30/90 only.",
+  "src": "RAS 119 sec. 3.01, RAS 120 sec. 3.01",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-124",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "RAS 119 gable treatment: choose an underlayment-wrapped gable or a metal finish.",
+  "src": "RAS 119 sec. 3.03",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-125",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 128: Table 1 gives minimum ASD uplift for Exposure C, Table 2 for Exposure D, Risk Category II, slope under 1 1/2:12, by height range.",
+  "src": "RAS 128 sec. 3.2, Tables 1 and 2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-11-126",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 130: wood shingles and shakes may not be installed on roofs with mean height over 33 ft.",
+  "src": "RAS 130 sec. 3.3",
+  "conflict": ""
+ }
+]

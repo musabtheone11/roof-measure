@@ -1,0 +1,341 @@
+[
+ {
+  "ref": "r2-miner-02-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.152(c)(2),(3),(4)(ii)",
+  "note": "Matches; portable tank access way is (c)(4)(ii)."
+ },
+ {
+  "ref": "r2-miner-04-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1524.1",
+  "note": "All three items marked Reserved."
+ },
+ {
+  "ref": "r2-miner-11-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 definitions",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r2-miner-12-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1517.6.2.5",
+  "note": "Cover and splice plates same material; per RAS 111; 4 in lap."
+ },
+ {
+  "ref": "r2-miner-02-115",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.652(g)(1)(iv)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-03-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.8.1.2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-08-080",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.15(b)",
+  "note": "(b) only describes Walsh-Healey; says its conditions do not cover construction work.",
+  "corrected_fact": "1926.15(b) describes Walsh-Healey; its listed working conditions are not meant for construction work."
+ },
+ {
+  "ref": "r2-miner-05-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p. 172, 4.15",
+  "note": "Two other advantages highlighted; new and reroofing projects."
+ },
+ {
+  "ref": "r2-miner-10-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1203.3 items 1 to 3",
+  "note": "Matches first three conditions; more conditions follow."
+ },
+ {
+  "ref": "r2-miner-11-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.5.3, 1507.5.5",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1052(a)(1)",
+  "note": "Landing rule is for temporary stairs, every 12 ft rise."
+ },
+ {
+  "ref": "r2-miner-01-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.500(b) Roof",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-09-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 tabs sheet p. 17, sec. 10",
+  "note": "Also specify 1/8:12 minimum slope."
+ },
+ {
+  "ref": "r2-miner-02-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.153(h)(3),(6),(7)",
+  "note": "Matches; excess flow valve rule is (h)(3)."
+ },
+ {
+  "ref": "r2-miner-11-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 ch. 2 Vapor Retarder Class",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-03-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 ch. 1 Sec. 113,114,116",
+  "note": "All three shown RESERVED."
+ },
+ {
+  "ref": "r2-miner-05-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p. 278, 9.1",
+  "note": "Five terms match."
+ },
+ {
+  "ref": "r2-miner-07-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs sheet p. 49",
+  "note": "Book says prepainted and nonsolderable metals; Galvalume is an example, not named.",
+  "corrected_fact": "Prepainted and nonsolderable metals are joined by crimping and locking laps; the coating will not take solder or a weld."
+ },
+ {
+  "ref": "r2-miner-09-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FRC 2023 R406.3.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-07-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet ch. 8",
+  "note": "Page list matches."
+ },
+ {
+  "ref": "r2-miner-12-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet ch. 5",
+  "note": "Page and figure list matches."
+ },
+ {
+  "ref": "r2-miner-06-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet pp. 392-393, 398-399",
+  "note": "8 maintenance tips, 7 re-roofing pointers."
+ },
+ {
+  "ref": "r2-miner-05-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p. 273, 8.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-11-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1503.6 Exception",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1515.1.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-10-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2319.17.1.1",
+  "note": "Steel wood connectors, 20 gage, ASTM A924; PE or architect design."
+ },
+ {
+  "ref": "r2-miner-09-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.3.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-06-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.9.3",
+  "note": "FBC confirmed; FRC R905.2.8.5 not separately checked."
+ },
+ {
+  "ref": "r2-miner-02-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.56 Table D-3",
+  "note": "3 foot-candle row matches."
+ },
+ {
+  "ref": "r2-miner-04-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1515.2.3.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-07-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs sheet pp. 113, 181",
+  "note": "3.7 sidewall flashing; SW-1 step flashing detail."
+ },
+ {
+  "ref": "r2-miner-12-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1517.6.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.500(b) Walking/working",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-08-090",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R46 tabs sheet; eCFR 1903.3, 1903.14",
+  "note": "Forms tab after 1904.46; 1903.3 inspection, 1903.14 citations."
+ },
+ {
+  "ref": "r2-miner-03-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FPC 2023 1113.1.4",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-103",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.651(a)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-072",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1052(a)(7)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-03-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1506.5",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-08-069",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 tabs sheet pp. 50-51, 2.6.7.1, 2.6.8.1",
+  "note": "Matches for EPDM and PVC."
+ },
+ {
+  "ref": "r2-miner-04-109",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "up.codes RAS 137 (login wall); R201 tabs",
+  "note": "Could not read RAS 137 sec. 5.1.1.1; not checked in public text."
+ },
+ {
+  "ref": "r2-miner-07-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs sheet p. 98, 3.2",
+  "note": "Book says some steep-slope systems; otherwise matches."
+ },
+ {
+  "ref": "r2-miner-11-095",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1520.4",
+  "note": "Matches; TAS 114 App. E Sec. 3 is for corrosion."
+ },
+ {
+  "ref": "r2-miner-11-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 ch. 2 Fire Wall",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-08-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 42",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-142",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1904.7(b)(7)",
+  "note": "Applies to work-related cases at diagnosis.",
+  "corrected_fact": "Always record work-related cancer, chronic irreversible disease, fractured or cracked bone, or punctured eardrum at diagnosis."
+ },
+ {
+  "ref": "r2-miner-09-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 361",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.651(c)(1)(i)",
+  "note": "Matches; worker ramps are those used solely by employees."
+ },
+ {
+  "ref": "r2-miner-04-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1516.2",
+  "note": "Matches."
+ }
+]

@@ -17,6 +17,10 @@ Guide-backed = found in the guide and right, no guessing. As graded = a guess co
 | Round | Agent runs | New q | In-scope | Coverage | Acc. when covered | Guide-backed | In-scope as graded | Strict | All q as graded | Off-scope share | Disputed (C) | Pages |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | r1 | 160 | 2689 | 2330 | 70.1% | 97.5% | 68.3% | **77.9%** | 75.8% | 71.8% | 12.3% | 28 | 139 |
+| r2 | 132 | 2188 | 1762 | 69.9% | 96.8% | 67.6% | **76.7%** | 75.1% | 68.2% | 17.3% | 49 | 150 |
+
+Pages = the guide built at the end of that round (the next round answers from it).
+- r2: After round 2 the owner set the book-only rule: nothing stays unless it comes from the 11 books or a Florida roofing exam deck confirms it. Checkers re-verified 482 flagged guide lines: 291 claims removed, 165 re-cited to a book, 24 kept on Florida deck keys (FL key). Practice rows cut to Florida decks (199). The R2 guide (150 pages) is the cleaned one. Rounds 1 and 2 were scored on guides that still held non-book facts.
 
 ### Round r1 by area (in-scope)
 
@@ -36,3 +40,22 @@ Blueprint-weighted: as graded 82.7%, guide-backed 75.1%, strict 80.8%. Miss clas
 | Mod bit | 49 | 81.6% | 81.6% | 87.8% | 86.2% |
 | Drains/gutters | 32 | 90.6% | 90.6% | 90.6% | 93.0% |
 | Single-ply | 66 | 86.4% | 86.4% | 90.9% | 89.8% |
+
+### Round r2 by area (in-scope)
+
+Blueprint-weighted: as graded 76.6%, guide-backed 70.3%, strict 76.9%. Miss classes: {'A': 556, 'B': 15, 'D': 352, 'C': 49}. Off-scope labels audited: 432, rejected (moved back in scope): 53.
+
+| Area | n | Coverage | Guide-backed | As graded | Strict |
+|---|---|---|---|---|---|
+| General | 363 | 42.7% | 41.3% | 57.0% | 55.6% |
+| Tile | 26 | 57.7% | 57.7% | 61.5% | 68.3% |
+| Drains/gutters | 33 | 75.8% | 69.7% | 69.7% | 75.8% |
+| Single-ply | 56 | 73.2% | 71.4% | 71.4% | 78.1% |
+| Metal | 68 | 67.6% | 66.2% | 72.1% | 74.3% |
+| Code/HVHZ | 42 | 59.5% | 57.1% | 76.2% | 67.3% |
+| Waterproofing | 39 | 74.4% | 69.2% | 79.5% | 75.6% |
+| Mod bit | 15 | 66.7% | 60.0% | 80.0% | 68.3% |
+| Shingles | 339 | 81.1% | 76.4% | 80.2% | 81.1% |
+| BUR | 69 | 84.1% | 81.2% | 82.6% | 85.1% |
+| Safety | 484 | 74.8% | 73.8% | 84.3% | 80.1% |
+| Math/estimating | 228 | 83.3% | 81.6% | 89.5% | 85.7% |

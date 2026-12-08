@@ -1,0 +1,316 @@
+[
+ {
+  "ref": "r2-r2-taker-07-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of the 11 books",
+  "note": "Air Force roof color categories are not in the Florida books or FBC."
+ },
+ {
+  "ref": "r2-r2-taker-28-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FS 713 (Florida lien law)",
+  "note": "North Carolina lien deadline; Florida uses 90 days, and business law is a separate exam."
+ },
+ {
+  "ref": "r2-r2-taker-38-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src all sheets, knife/score",
+  "note": "No Florida book source found for shingle cutting tools."
+ },
+ {
+  "ref": "r2-taker-15-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 sheet, R95.md: no bend allowance",
+  "note": "Bend allowance not covered in the SMACNA architectural manual notes."
+ },
+ {
+  "ref": "r2-r2-taker-46-47",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1907.1 (R200)",
+  "note": "FBC 2023 1907.1 has the same 6-mil poly, 6 in lap rule, so FBC answers it."
+ },
+ {
+  "ref": "r2-r2-taker-33-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 sheet, osha.gov not found",
+  "note": "No book or regulation support for 'single biggest hazard' ranking."
+ },
+ {
+  "ref": "r2-r2-taker-07-35",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R116 sheets: weathering",
+  "note": "Not found in Florida books."
+ },
+ {
+  "ref": "r2-taker-15-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of the 11 books",
+  "note": "Aluminum specialty scope is a rule, not in the roofing trade books."
+ },
+ {
+  "ref": "r2-taker-15-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 sheet, R95.md: no triangulation",
+  "note": "Duct pattern development is not in the Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-20-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159 sheets",
+  "note": "Not found in Florida books."
+ },
+ {
+  "ref": "r2-taker-39-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of the 11 books",
+  "note": "UK firring terms do not appear in the Florida books."
+ },
+ {
+  "ref": "r2-taker-48-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of the 11 books",
+  "note": "California contract law, not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-03-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of the 11 trade books",
+  "note": "Workers' comp premium math is on the business and law exam."
+ },
+ {
+  "ref": "r2-r2-taker-06-32",
+  "kind": "dispute",
+  "verdict": "conflict",
+  "src_checked": "RAS 115 s6.1; RC&E sheet",
+  "note": "RAS 115 caps HVHZ overhang at 1/4 in; RC&E 1/4 to 3/8 in not found; key matches typical practice."
+ },
+ {
+  "ref": "r2-taker-35-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E sheet p.325 repair",
+  "note": "RC&E says make the patch 6 in wider than the area; 8 in not found.",
+  "corrected_fact": "RC&E: make a repair patch 6 in wider than the damaged area."
+ },
+ {
+  "ref": "r2-r2-taker-34-21",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38, R116 sheets: seat cut",
+  "note": "Framing term not found in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-13-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FS 489; not in trade books",
+  "note": "License designation is a business and law topic."
+ },
+ {
+  "ref": "r2-r2-taker-17-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src: sill pan, door",
+  "note": "Door installation not found in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-28-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 sheet: no true length",
+  "note": "Pattern development not in the Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-08-35",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RAS 150 s4.3.4, Table 1",
+  "note": "RAS 150 spacing varies by height above grade per Table 1; no fixed 12 in.",
+  "corrected_fact": "RAS 150: anchor sheet fastener spacing per Table 1, based on height above grade."
+ },
+ {
+  "ref": "r2-taker-25-44",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.197; R161 p.51",
+  "note": "Books cover liquid flashing for odd shapes, not domes.",
+  "corrected_fact": "R157: liquid-applied flashings suit irregular penetrations a sheet cannot fit."
+ },
+ {
+  "ref": "r2-taker-52-39",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "R159 p.63-65 valley sheet",
+  "note": "Rule cited says 8.5 in falls inside the key's range; key is acceptable."
+ },
+ {
+  "ref": "r2-r2-taker-30-23",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov/trenching/hazards",
+  "note": "OSHA: trench collapses (cave-ins) pose the greatest risk to workers' lives."
+ },
+ {
+  "ref": "r2-taker-45-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of the 11 books",
+  "note": "General carpentry tool trivia, not in Florida books."
+ },
+ {
+  "ref": "r2-taker-29-36",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA trench training (TDI, Oregon OSHA)",
+  "note": "One cubic yard of soil can weigh about 3,000 lb, as much as a car."
+ },
+ {
+  "ref": "r2-taker-50-52",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of the 11 books",
+  "note": "PV electrical testing, not in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-10-24",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R160 p.212; R157 sheet",
+  "note": "Books state vapor diffusion high to low pressure; reverse drive wording not found.",
+  "corrected_fact": "R160: vapor diffuses from high to low vapor pressure through materials."
+ },
+ {
+  "ref": "r2-r2-taker-32-48",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 sheet: no 1910.178",
+  "note": "General industry forklift rule is not in the OSHA construction book."
+ },
+ {
+  "ref": "r2-r2-taker-23-02",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1910.28(b)(1); 1926.501(b)(1)",
+  "note": "Question asks general industry: 4 ft. 6 ft is the construction trigger."
+ },
+ {
+  "ref": "r2-r2-taker-04-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FS 489.1425; not in trade books",
+  "note": "Recovery Fund notice is a business and law topic."
+ },
+ {
+  "ref": "r2-r2-taker-41-05",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "40 CFR 745.82, 745.103",
+  "note": "RRP covers pre-1978 target housing and child-occupied facilities.",
+  "corrected_fact": "EPA RRP rule covers work disturbing paint in pre-1978 homes and child-occupied facilities."
+ },
+ {
+  "ref": "r2-taker-52-23",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p.132 thermal insulation",
+  "note": "Insulation's primary function is thermal resistance, slowing heat flow both ways."
+ },
+ {
+  "ref": "r2-taker-45-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of the 11 books",
+  "note": "General carpentry trivia, not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-37-43",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(c)(1)",
+  "note": "Max is 30 ft below the work surface; 10 ft is wrong."
+ },
+ {
+  "ref": "r2-r2-taker-04-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FS 713.08; not in trade books",
+  "note": "Lien law is a business and law topic."
+ },
+ {
+  "ref": "r2-taker-50-53",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of the 11 books",
+  "note": "PV system theory, not in Florida roofing books."
+ },
+ {
+  "ref": "r2-taker-29-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "osha.gov search, R46 sheet",
+  "note": "65 percent under 20 ft statistic not found."
+ },
+ {
+  "ref": "r2-taker-35-50",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "R159 p.202 underlayment",
+  "note": "Asphalt-saturated cellulose felt is the common underlayment; key is consistent."
+ },
+ {
+  "ref": "r2-r2-taker-33-03",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA construction eTool, electrical",
+  "note": "Severity depends on current amount, path and duration."
+ },
+ {
+  "ref": "r2-r2-taker-06-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p.62; RAS 115",
+  "note": "Book says hip/ridge shingles nailed as you go; 2 and 4 nail counts not found."
+ },
+ {
+  "ref": "r2-r2-taker-34-38",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38, R116 sheets: fly rafter",
+  "note": "Framing term not found in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-24-10",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.34(a)-(c)",
+  "note": "Free egress, no locks against exit, exits marked, kept free of obstructions."
+ },
+ {
+  "ref": "r2-taker-29-22",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "1910.147(b) definitions",
+  "note": "LOTO also isolates, locks and releases stored energy; key False is defensible."
+ },
+ {
+  "ref": "r2-r2-taker-30-22",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart P App. A (c)(3)",
+  "note": "Layered soil classed by weakest layer; layers may be classed separately only if stabler layer is below.",
+  "corrected_fact": "Layered soil is classed by its weakest layer, unless a more stable layer lies under a less stable one."
+ }
+]

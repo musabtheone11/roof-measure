@@ -1,0 +1,342 @@
+[
+ {
+  "ref": "r2-miner-05-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs sheet p. 286 Roofing Membranes",
+  "note": "Sheet: most makers recommend long dimension perpendicular to slope."
+ },
+ {
+  "ref": "r2-miner-08-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet p. 400 wood stud example",
+  "note": "Numbers match: 104 + 32 = 136 lin ft, 90.67 bd ft."
+ },
+ {
+  "ref": "r2-miner-01-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(h)(4)",
+  "note": "Employees in CAZ directed to comply promptly with monitor warnings."
+ },
+ {
+  "ref": "r2-miner-02-137",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1101(k)(7)(ii)(A)",
+  "note": "Legend matches exactly."
+ },
+ {
+  "ref": "r2-miner-01-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.500(b) definitions",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r2-miner-02-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.151(c)(2),(6)",
+  "note": "15 ft driveways, 50x150 ft grid, 2A within 100 ft travel."
+ },
+ {
+  "ref": "r2-miner-01-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(c)(4)(ii)",
+  "note": "Employer or competent person certifies; record has net ID, date, signature."
+ },
+ {
+  "ref": "r2-miner-01-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpart M App. C Part I(d)",
+  "note": "220 lb, 6 ft free fall, 1,260 belt, 2,520 harness."
+ },
+ {
+  "ref": "r2-miner-11-122",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R201 tabs sheet RAS 111 7.5.4.1, 7.5.4.2",
+  "note": "12 in max, slotted or oversized holes, #8 at each stud."
+ },
+ {
+  "ref": "r2-miner-09-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.2.2",
+  "note": "All four options listed; code also allows other approved methods."
+ },
+ {
+  "ref": "r2-miner-11-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Ch. 2 Draftstop",
+  "note": "Definition matches; code says open spaces of concealed areas."
+ },
+ {
+  "ref": "r2-miner-11-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1508.1.1",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r2-miner-01-108",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(d)(7),(8)",
+  "note": "Repaired wire rope prohibited; joined only by eye splice thimbles with shackles or coverplates and bolts."
+ },
+ {
+  "ref": "r2-miner-02-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.25(b)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-05-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p. 271 Ch. 8",
+  "note": "Five bullets match."
+ },
+ {
+  "ref": "r2-miner-04-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 Underlayment",
+  "note": "Definition states primary purpose is water shedding layer with prepared roof covering."
+ },
+ {
+  "ref": "r2-miner-08-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet pp. 30 to 32",
+  "note": "Escalation, finance, FUTA, state unemployment, workers comp, liability all listed."
+ },
+ {
+  "ref": "r2-miner-06-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs sheet p. 150",
+  "note": "Rigid, extremely resistant to uplift, up to 130 mph."
+ },
+ {
+  "ref": "r2-miner-08-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet p. 413",
+  "note": "Double Fink also called Belgian, 36 to 60 ft."
+ },
+ {
+  "ref": "r2-miner-12-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.5.6",
+  "note": "Secured per approved manufacturer's instructions; no nail count."
+ },
+ {
+  "ref": "r2-miner-03-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.6.2",
+  "note": "FRT wood option also needs 20 ft separation; panels flame spread 25 or less plus NFPA 285.",
+  "corrected_fact": "Combustible screens on Type I to IV: 20 ft separation plus 4 ft max height, or 20 ft separation plus FRT wood; panels need flame spread 25 or less."
+ },
+ {
+  "ref": "r2-miner-11-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.6.2",
+  "note": "Three options right; FRT wood option also needs 20 ft separation.",
+  "corrected_fact": "Combustible equipment screens on Type I to IV: 20 ft separation with 4 ft max height, or 20 ft separation with FRT wood; panels flame spread 25 or less."
+ },
+ {
+  "ref": "r2-miner-04-118",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "TAS 105-20 sec. 8.6 (up.codes paywalled)",
+  "note": "Could not read TAS 105 8.6 text; not in local sheets."
+ },
+ {
+  "ref": "r2-miner-05-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p. 228 Adhered",
+  "note": "Liquid contact adhesive; fleece-backed allows hot asphalt or low-rise foam."
+ },
+ {
+  "ref": "r2-miner-04-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1518.8.5, 1518.8.6",
+  "note": "Mf >= Mr and F' >= Fr per RAS 127."
+ },
+ {
+  "ref": "r2-miner-04-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1515.1.2",
+  "note": "Fastening devices and assemblies tested per 1523."
+ },
+ {
+  "ref": "r2-miner-02-141",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1904.7(b)(5)(ii),(iii)",
+  "note": "Splints for transport are first aid; rigid immobilizing devices are medical treatment.",
+  "corrected_fact": "First aid list is complete; sutures, staples, rigid immobilizing devices, prescription-strength medicine and physical therapy count as medical treatment."
+ },
+ {
+  "ref": "r2-miner-03-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.3 Exc. 1",
+  "note": "HVHZ buildings follow FBC 1512 to 1525."
+ },
+ {
+  "ref": "r2-miner-09-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1519.16",
+  "note": "Decks designed for pedestrian or vehicular traffic; min slope 1/4:12 new."
+ },
+ {
+  "ref": "r2-miner-11-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1505.1 Exception",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r2-miner-11-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.5",
+  "note": "Over 85 ft and (over 200 sq ft or not belfry/ornament): Type I or II."
+ },
+ {
+  "ref": "r2-miner-04-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 Counterflashing",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r2-miner-12-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs sheet pp. 7.6, 7.8, 7.12 to 7.14",
+  "note": "Page numbers match."
+ },
+ {
+  "ref": "r2-miner-01-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpt M App. C II(f); 502(d)(20)",
+  "note": "Rescue personnel and equipment evaluated; descent self-rescue devices may be desirable."
+ },
+ {
+  "ref": "r2-miner-05-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p. 194 Ply Sheets",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-099",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(b)(8)",
+  "note": "Angled platform laid first, right-angle platform on top."
+ },
+ {
+  "ref": "r2-miner-11-093",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1519.9",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1052(a)(5)",
+  "note": "Secured before filling with concrete or other material."
+ },
+ {
+  "ref": "r2-miner-12-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs sheet pp. 4.26 to 4.32",
+  "note": "Chimney 4.26 to 4.28; dormer head sill (frame) 4.32."
+ },
+ {
+  "ref": "r2-miner-10-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs pp. 13 to 14; study guide",
+  "note": "Six rafter definitions on pp. 13 to 14; jack runs match study notes."
+ },
+ {
+  "ref": "r2-miner-08-086",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.62(d)(6)(ii)",
+  "note": "(ii): at or above AL but at or below PEL, monitor every 6 months until two readings below AL.",
+  "corrected_fact": "Lead: initial exposure at or above action level but at or below PEL, monitor at least every 6 months until two readings 7 days apart are below action level."
+ },
+ {
+  "ref": "r2-miner-04-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1521.20",
+  "note": "Existing assembly must be verified adequate and comply with testing."
+ },
+ {
+  "ref": "r2-miner-04-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1519.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-10-094",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs sheet pp. 430 to 432",
+  "note": "Appendix A, B, C contents match."
+ },
+ {
+  "ref": "r2-miner-02-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.251(a)(6)",
+  "note": "Daily competent person inspection; damaged slings removed immediately."
+ },
+ {
+  "ref": "r2-miner-12-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs sheet pp. 2.2, 2.6, 2.7",
+  "note": "Fig. 2-3 p. 2.6, Fig. 2-4 p. 2.7, soffit covers note."
+ },
+ {
+  "ref": "r2-miner-01-077",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1052(c)(12)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.51(b)(1),(2)",
+  "note": "Matches."
+ }
+]

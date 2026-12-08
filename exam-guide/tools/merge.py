@@ -17,6 +17,8 @@ Scoring (rule 2 of the project brief):
   all questions as graded = every new question, off-scope and disputed included, correct vs the key.
 """
 import json, glob, re, collections, difflib, os, sys, argparse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from source_policy import classify, is_fl_deck
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W = {'BUR': 15, 'Shingles': 15, 'Single-ply': 15, 'Mod bit': 15, 'Metal': 10, 'Tile': 10,
@@ -58,6 +60,9 @@ def truthy(v):
 
 
 def clean_row(r):
+    for k in ('q', 'key', 'answer'):
+        if isinstance(r.get(k), list):
+            r[k] = '; '.join(map(str, r[k]))
     r['basis'] = (r.get('basis') or 'guess').strip().lower()
     if r['basis'] not in ('sheet', 'reasoned', 'guess'):
         r['basis'] = 'guess'
@@ -70,7 +75,7 @@ def clean_row(r):
     if not r['in_scope'] and not (r.get('offscope_source') or '').strip():
         r['in_scope'] = True  # rule 5: off-scope only when the agent names the non-Florida source
         r['offscope_unnamed'] = True
-    mc = (r.get('miss_class') or '').strip().upper()[:1]
+    mc = str(r.get('miss_class') or '').strip().upper()[:1]
     needs = (not r['correct']) or r['basis'] == 'guess'
     if not needs:
         mc = ''
@@ -219,6 +224,23 @@ def main():
             if fx.get('fact') and fx.get('src') and str(fx.get('ch', '')).isdigit():
                 fold.append({'id': r['id'], 'ch': int(fx['ch']), 'section': fx.get('section', ''), 'fact': fx['fact'],
                              'src': fx['src'], 'conflict': '', 'origin': 'miss', 'mm': fx.get('mm')})
+    # owner rule: only book sources, or a Florida roofing exam deck key, may go in the guide
+    rowsrc = {r['id']: r for r in rows}
+    kept, dropped = [], []
+    for f in fold:
+        c = classify(str(f.get('src', '')))
+        r0 = rowsrc.get(f.get('id'), {})
+        if c['verdict'] == 'book':
+            kept.append(f)
+        elif c['verdict'] == 'mixed':
+            kept.append(f | {'src': ', '.join(dict.fromkeys(c['book']))[:60]})
+        elif c['verdict'] == 'flkey' and is_fl_deck(r0.get('url'), r0.get('source')):
+            kept.append(f | {'src': 'FL key'})
+        else:
+            dropped.append(f)
+    print('fold gate: kept', len(kept), 'dropped (no book source)', len(dropped))
+    json.dump(dropped, open(os.path.join(RD, 'fold_dropped_nonbook.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    fold = kept
     json.dump(fold, open(os.path.join(RD, 'fold_input.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 
     # reports

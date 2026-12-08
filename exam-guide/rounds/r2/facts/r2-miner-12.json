@@ -1,0 +1,564 @@
+[
+ {
+  "id": "r2-miner-12-001",
+  "ch": 10,
+  "section": "Slopes",
+  "fact": "FBC metal panel slopes as percents: lapped without sealant 3:12 is 25 percent, lapped with sealant 1/2:12 is 4 percent, standing seam 1/4:12 is 2 percent.",
+  "src": "FBC 1507.4.2",
+  "conflict": "",
+  "item": "Panel slopes in percent"
+ },
+ {
+  "id": "r2-miner-12-002",
+  "ch": 10,
+  "section": "Slopes",
+  "fact": "Lapped, nonsoldered metal panels at the 1/2:12 minimum need applied lap sealant installed per the approved manufacturer's instructions.",
+  "src": "FBC 1507.4.2 item 2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-003",
+  "ch": 10,
+  "section": "Slopes",
+  "fact": "Metal shingles may not go below 3:12, which the code states as a 25 percent slope.",
+  "src": "FBC 1507.5.2",
+  "conflict": "",
+  "mm": {
+   "item": "Metal shingle slope (statewide)",
+   "min": "3:12 (25%)",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-12-004",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Metal-sheet roofs with supporting structural members are designed under FBC Chapter 22; metal sheets over structural decking must meet Table 1507.4.3(1).",
+  "src": "FBC 1507.4.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-005",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Roof metals must be naturally corrosion resistant or meet the coating minimums of Table 1507.4.3(2) (G-90, AZ50, GF60, T2 65, A755 paint).",
+  "src": "FBC 1507.4.3, 1507.5.5",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-006",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Cold-rolled copper roof panels: ASTM B370, 16 oz per sq ft minimum, or 12 oz per sq ft high-yield copper for metal-sheet systems.",
+  "src": "FBC Table 1507.4.3(1)",
+  "conflict": "",
+  "item": "Copper roofing (code)",
+  "mm": {
+   "item": "Copper metal-sheet roofing",
+   "min": "16 oz/sq ft (12 oz high-yield)",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-12-007",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Lead-coated copper roofing must meet ASTM B101.",
+  "src": "FBC Table 1507.4.3(1)",
+  "conflict": "",
+  "item": "Lead-coated copper standard"
+ },
+ {
+  "id": "r2-miner-12-008",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Prepainted steel roofing must meet ASTM A755; that paint system goes over steel coated per A792, A875, A463 or A653.",
+  "src": "FBC Table 1507.4.3(1), 1507.4.3(2) note 1",
+  "conflict": "",
+  "item": "Prepainted steel standard"
+ },
+ {
+  "id": "r2-miner-12-009",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Stainless steel roofing: ASTM A240, 300 Series alloys. Plain steel roofing sheet: ASTM A924.",
+  "src": "FBC Table 1507.4.3(1)",
+  "conflict": "",
+  "item": "Stainless and steel standards"
+ },
+ {
+  "id": "r2-miner-12-010",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Terne and terne-coated stainless roofing: terne coating of 40 lb per double base box, field painted where applicable.",
+  "src": "FBC Table 1507.4.3(1)",
+  "conflict": "",
+  "item": "Terne coating weight"
+ },
+ {
+  "id": "r2-miner-12-011",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Zinc roofing: 0.027 in minimum, 99.995 percent electrolytic high-grade zinc alloyed with copper 0.08 to 0.20, titanium 0.07 to 0.12, aluminum 0.015 percent.",
+  "src": "FBC Table 1507.4.3(1)",
+  "conflict": "",
+  "item": "Zinc roofing alloy"
+ },
+ {
+  "id": "r2-miner-12-012",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "FBC 1507.4.5 (metal panel underlayment and high wind) is Reserved; metal panel underlayment simply follows 1507.1.1.",
+  "src": "FBC 1507.4.5, 1507.4.5.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-013",
+  "ch": 10,
+  "section": "Metal shingles",
+  "fact": "Metal shingle underlayment follows 1507.1.1; 1507.5.3.1 (high wind) and 1507.5.4 (ice barrier) are both Reserved in Florida.",
+  "src": "FBC 1507.5.3, 1507.5.3.1, 1507.5.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-014",
+  "ch": 10,
+  "section": "Metal shingles",
+  "fact": "Metal shingle materials meet Table 1507.4.3(1), and must be naturally corrosion resistant or meet Table 1507.4.3(2).",
+  "src": "FBC 1507.5.5",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-015",
+  "ch": 10,
+  "section": "Metal shingles",
+  "fact": "Metal shingles are secured per the approved manufacturer's installation instructions; the code sets no nail count.",
+  "src": "FBC 1507.5.6",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-016",
+  "ch": 10,
+  "section": "Metal shingles",
+  "fact": "Metal shingle valley flashing: same metal as the covering, or any metal in Table 1507.4.3(1).",
+  "src": "FBC 1507.5.7",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-017",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Exception: a cold-formed steel roof deck that is also the roof covering may be designed and tested per the structural standard in Section 2210.1.",
+  "src": "FBC 1504.3.2 exception",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-018",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ definitions in 1513.1 take preference for 1512 to 1525: metal roof panel is 3 sq ft or more per sheet; 1513.1 also defines metal profile and architectural metal panel.",
+  "src": "FBC 1513.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-019",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ metal roof product approval must cover the whole system: panel or shingle, underlayment and accessories.",
+  "src": "FBC 1518.9",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-020",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ metal: other metals besides steel and aluminum need equivalent weight to 26 ga G-90 steel or 0.025 in aluminum.",
+  "src": "FBC 1518.9",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-021",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ metal roofs are applied per the product approval and RAS 133; intersections are flashed in metal per 1517.6, RAS 111 and the approval.",
+  "src": "FBC 1518.9.2, 1518.9.5",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-022",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "Metal roof accessories may be manufactured, shop-fabricated or field-fabricated, all per RAS 111 (HVHZ).",
+  "src": "FBC 1517.6.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-023",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "HVHZ gravel stop and drip edge splice plates must be the same material as the edge metal.",
+  "src": "FBC 1517.6.2.5",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-024",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "HVHZ gravel stop or drip edge goes on after the roofing felts, or per product approval.",
+  "src": "FBC 1517.6.2.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-025",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "RC&E: the riveted soldered seam is the simplest and strongest job-fabricated metal seam (Fig. 9-20).",
+  "src": "R116 p. 253",
+  "conflict": "",
+  "item": "Strongest job seam"
+ },
+ {
+  "id": "r2-miner-12-026",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "RC&E seam pages: flat and flat-locked seams p. 254, standing seams p. 255, batten seams p. 256, cross seams p. 258.",
+  "src": "R116 pp. 254 to 258",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-027",
+  "ch": 10,
+  "section": "Galvanic action and expansion",
+  "fact": "RC&E table of metal coefficients of thermal expansion is Figure 9-39.",
+  "src": "R116 p. 267",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-028",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "RC&E metal roofing types: terne, Monel and lead p. 269; chrome-nickel stainless and zinc p. 270; copper p. 271; copper-bearing steel p. 272.",
+  "src": "R116 pp. 269 to 272",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-029",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "RC&E estimating metal roofing and siding starts p. 259; waste factors and panel type illustrations are Figures 9-32 to 9-37.",
+  "src": "R116 pp. 259 to 265",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-030",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Walker's metal roofing nail tables (rubber washer and silicone washer nails) are on p. 393.",
+  "src": "R38 p. 393",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-031",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Walker's sheet metal pages: copper and standing seam roofing p. 528, steel sheet covering capacity table pp. 529 to 530, flat seam p. 532, flashing and trim p. 535.",
+  "src": "R38 pp. 528 to 535",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-032",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "NRCA: flat-seam metal panel systems adapt to many surface types; shingle-fashion nonsoldered on steeper slopes, soldered on low slopes.",
+  "src": "R158 pp. 106 to 107",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-033",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "NRCA: metal panel profiles vary with the forming method; Figure 6-7 shows seam types for common architectural panels.",
+  "src": "R158 p. 132",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-034",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "NRCA lists 9 factors designers weigh when detailing sheet-metal flashings for architectural and for structural metal panel roofs.",
+  "src": "R158 pp. 137, 157",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-035",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "NRCA lists 9 design considerations for re-covering an existing roof with a new metal panel roof system.",
+  "src": "R158 p. 190",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-036",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "NRCA Metal Panel manual addresses 6 types of structural substrates.",
+  "src": "R158 p. 43",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-037",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "NRCA covers water and ice-dam protection membranes under architectural metal panels to prevent premature degradation; Florida code has no ice barrier rule for metal.",
+  "src": "R158 pp. 129 to 130; FBC 1507.5.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-038",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "NRCA Metal Panel 10.1 defines reroofing, re-covering, replacement, roof assembly and roof system.",
+  "src": "R158 p. 177",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-039",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "NRCA support penetrations for architectural metal panel roofs are on p. 144; structural panel clearance chart p. 162.",
+  "src": "R158 pp. 144, 162",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-040",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "SMACNA metal roof eave details: eaves not subject to ice dams pp. 6.28 to 6.29; eaves subject to ice dams pp. 6.30 to 6.31.",
+  "src": "R95 pp. 6.28 to 6.31",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-041",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "SMACNA vented and non-vented ridge caps are on p. 6.32; window bay and ornamental roofs p. 6.40.",
+  "src": "R95 pp. 6.32, 6.40",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-042",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "SMACNA recommends the underlayment membrane with metal roofing too; see the apron details in Figure 6-16.",
+  "src": "R95 p. 1.16",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-043",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "SMACNA Chapter 11 other metal elements: roof scuttles p. 11.2, smoke hatches p. 11.4, cornerstone boxes p. 11.8, snow guards p. 11.10.",
+  "src": "R95 pp. 11.2 to 11.10",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-044",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "SMACNA appendixes: D sheet metal roof test report, E custom fabricated metal roof specifications, F moisture and maintenance (F.5 air leakage), H 1929 standards reprint.",
+  "src": "R95 App. D to H",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-045",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "SMACNA front matter shows a typical metal roof plan (p. RP.2) and a typical shingle, tile and slate roof plan (p. RP.4).",
+  "src": "R95 pp. RP.2, RP.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-046",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "SMACNA p. 6.4 has the pre-painted metals commentary: the most common liquid paints are sold for coil application only.",
+  "src": "R95 p. 6.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-047",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "SMACNA: flashing should be used wherever there is any possibility of water entering the structure, extended to within 1/2 in of the exterior face.",
+  "src": "R95 p. 4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-048",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "SMACNA shingle roof wall flashing must extend up the wall and onto the roof, above the tops of each shingle course.",
+  "src": "R95 p. 4.14",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-049",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "SMACNA Figure 4-9: apron flashing where a Spanish tile roof abuts a wall.",
+  "src": "R95 p. 4.16",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-050",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "SMACNA chimney flashing pp. 4.26 to 4.28; dormer head and sill flashing (frame) p. 4.32.",
+  "src": "R95 pp. 4.26 to 4.32",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-051",
+  "ch": 11,
+  "section": "Copings",
+  "fact": "SMACNA coping figures: profiles Fig. 3-4 (p. 3.9), curved Fig. 3-5 (p. 3.11), dual walls Fig. 3-8 (p. 3.17), parapet wall covering Fig. 3-9 (p. 3.19).",
+  "src": "R95 pp. 3.9 to 3.19",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-052",
+  "ch": 11,
+  "section": "Copings",
+  "fact": "NRCA guide for sheet-metal copings is Figure 4-2.",
+  "src": "R160 p. 126",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-053",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "SMACNA roof-fascia-soffit transitions Fig. 2-3 (p. 2.6); fascia and soffit design Fig. 2-4 (p. 2.7); metal soffit covers solid, exposed or concealed fasteners.",
+  "src": "R95 pp. 2.2, 2.6, 2.7",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-054",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "SMACNA roof paver system edges Fig. 2-14 (p. 2.27) and paver scupper drain Fig. 2-16 (p. 2.31).",
+  "src": "R95 pp. 2.26 to 2.31",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-055",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "NRCA: fascia metal accessories may be used along with the perimeter edge metal, depending on the roof edge design.",
+  "src": "R160 p. 65",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-056",
+  "ch": 11,
+  "section": "Penetrations, expansion joints, dividers",
+  "fact": "SMACNA building expansion joints: intersection p. 5.5, roof Fig. 5-5 (p. 5.11), wall Fig. 5-7 (p. 5.15), slabs Fig. 5-8 (p. 5.17).",
+  "src": "R95 pp. 5.5 to 5.17",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-057",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "SMACNA metal wall details: head, soffit and sill flashing p. 7.6; wall to roof flashing p. 7.8; wall panel corners pp. 7.12 to 7.14.",
+  "src": "R95 pp. 7.6 to 7.14",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-058",
+  "ch": 11,
+  "section": "Penetrations, expansion joints, dividers",
+  "fact": "SMACNA penetrations: wall pp. 8.8 to 8.14, roof pipes pp. 8.16 to 8.19, structural steel p. 8.20, equipment supports p. 8.22.",
+  "src": "R95 pp. 8.8 to 8.22",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-059",
+  "ch": 11,
+  "section": "Penetrations, expansion joints, dividers",
+  "fact": "SMACNA louver blade and frame details are Table 9-1 (p. 9.4); plastic skylights p. 9.24.",
+  "src": "R95 pp. 9.4, 9.24",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-060",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Welding, cutting or torch burning where lead coatings are present: presume exposure over 2,500 micrograms per cubic meter (50 times PEL) until monitored.",
+  "src": "1926.62(d)(2)(iv)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-061",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Lead burning (and lead-containing mortar) is presumed over 500 micrograms per cubic meter until monitoring shows otherwise.",
+  "src": "1926.62(d)(2)(iii)(A)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-062",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Lead: manual scraping, manual sanding or heat gun on lead paint is presumed above the PEL (up to 10 times) until monitored.",
+  "src": "1926.62(d)(2)(i)(A)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-063",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Lead: protective clothing is cleaned at least weekly, and daily when exposure tops 200 micrograms per cubic meter without a respirator.",
+  "src": "1926.62(g)(2)(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-064",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "No food, drink, tobacco or cosmetics in areas where lead exceeds the PEL.",
+  "src": "1926.62(i)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-065",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Welding lead-coated or lead-containing metals in enclosed spaces needs local exhaust or airline respirators, not just general ventilation.",
+  "src": "1926.353(c)(2)(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-066",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Other workers in the same atmosphere as toxic-metal welding get the same protection as the welder.",
+  "src": "1926.353(c)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-067",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Ordinary welding normally needs no mechanical ventilation or respirators unless unusual conditions build up contaminants.",
+  "src": "1926.353(e)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-12-068",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Strip coatings far enough that unstripped metal is not appreciably heated; artificially cooling the surrounding metal can shrink the area to clean.",
+  "src": "1926.354(d)",
+  "conflict": ""
+ }
+]

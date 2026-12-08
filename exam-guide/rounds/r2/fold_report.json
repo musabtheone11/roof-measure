@@ -1,0 +1,963 @@
+{
+ "counts": {
+  "bullet": 159,
+  "dup": 14,
+  "minmax_row": 2
+ },
+ "placed": [
+  {
+   "id": "r2-r2-taker-01-03",
+   "ch": 7,
+   "section": "What it is",
+   "fact": "BUR reinforcement categories (R157 p. 193): base sheets, ply sheets, mineral-surfaced cap sheets. Adhesive sheets are not one."
+  },
+  {
+   "id": "r2-r2-taker-01-16",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "Cement board adds no significant R-value to a roof assembly; it is a substrate or cover board, not insulation."
+  },
+  {
+   "id": "r2-r2-taker-01-31",
+   "ch": 8,
+   "section": "Thermoset vs thermoplastic",
+   "fact": "PVC alloy categories do not include polyestene (PYT); alloys are copolymer, ethylene interpolymer, nitrile."
+  },
+  {
+   "id": "r2-r2-taker-01-41",
+   "ch": 5,
+   "section": "Decks",
+   "fact": "Insulated deck: roof components go directly over rigid board insulation."
+  },
+  {
+   "id": "r2-r2-taker-02-02",
+   "ch": 16,
+   "section": "Scheduling and drawings",
+   "fact": "CPM (from the 1950s) gives each activity early start, early finish, late start and late finish; total float = LS minus ES; zero float is the critical path."
+  },
+  {
+   "id": "r2-r2-taker-02-06",
+   "ch": 16,
+   "section": "Scheduling and drawings",
+   "fact": "Walker's pp. 13-15: isometric (verticals true, horizontals at 30 degrees), orthographic and cabinet drawings."
+  },
+  {
+   "id": "r2-r2-taker-02-09",
+   "ch": 16,
+   "section": "Bids, contracts and bonds",
+   "fact": "Negotiated contract: the owner picks the general contractor directly, keeping control of selection, instead of an open competitive bid."
+  },
+  {
+   "id": "r2-r2-taker-02-10",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "Closing costs after loan approval include points, origination fees or discount (R38 p. 6); interest is not one."
+  },
+  {
+   "id": "r2-r2-taker-02-13",
+   "ch": 16,
+   "section": "Scheduling and drawings",
+   "fact": "Traditional scheduling methods are bar (Gantt) charts, CPM and PERT; 'project schedule' is the product, not a method."
+  },
+  {
+   "id": "r2-r2-taker-02-23",
+   "ch": 16,
+   "section": "Scheduling and drawings",
+   "fact": "CPM (1950s) schedules activities; zero total float activities form the critical path [R38 pp. 63 to 65]."
+  },
+  {
+   "id": "r2-r2-taker-03-27",
+   "ch": 13,
+   "section": "The basics",
+   "fact": "Positive (water) side is preferred; negative-side systems let water into the wall and are pushed off by pressure."
+  },
+  {
+   "id": "r2-taker-05-05",
+   "ch": 2,
+   "section": "The shingle itself",
+   "fact": "Hip roof: all sides slope and meet at inclined hips. Hip = projecting angle where two sloping sides join; ridge cap covers it."
+  },
+  {
+   "id": "r2-taker-05-24",
+   "ch": 2,
+   "section": "Laying it out",
+   "fact": "Break joints: stagger vertical joints so joints in adjacent courses do not line up."
+  },
+  {
+   "id": "r2-taker-05-37",
+   "ch": 3,
+   "section": "Wood shingles vs shakes",
+   "fact": "Red cedar shingle grades: No. 1 Blue Label is best (clear, edge grain), No. 2 Red Label is intermediate, No. 3 Black Label is utility."
+  },
+  {
+   "id": "r2-taker-05-38",
+   "ch": 3,
+   "section": "Wood shingles vs shakes",
+   "fact": "Red Label is the No. 2 grade of red cedar shingle: some flat grain and sapwood allowed."
+  },
+  {
+   "id": "r2-taker-05-56",
+   "ch": 6,
+   "section": "Surfacing",
+   "fact": "Wearing surface: a protective layer over a waterproofing membrane, such as pavers or topping, that takes traffic and weather."
+  },
+  {
+   "id": "r2-taker-05-60",
+   "ch": 6,
+   "section": "What BUR is",
+   "fact": "Cold-process BUR uses cold-applied asphalt adhesives (cutbacks or emulsions), not hot asphalt (R157 p. 188; R116 p. 291)."
+  },
+  {
+   "id": "r2-r2-taker-06-02",
+   "ch": 2,
+   "section": "Reroofing and venting",
+   "fact": "Attic ventilation helps prevent condensation in steep-slope assemblies; NRCA wants 1:150 net free area [R160 p. 238, 246]."
+  },
+  {
+   "id": "r2-r2-taker-06-03",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Roofing on low-slope roofs with edges 6 ft or more above lower levels needs fall protection [1926.501(b)(10)]."
+  },
+  {
+   "id": "r2-r2-taker-06-25",
+   "ch": 2,
+   "section": "Flashing at walls, chimneys and penetrations",
+   "fact": "Cap/counterflashing laps base at least 3 in (RC&E p. 96; FBC 1514.2.4.1); 4 in is the side lap (1514.2.4.2)."
+  },
+  {
+   "id": "r2-r2-taker-06-34",
+   "ch": 2,
+   "section": "Nails and fastening",
+   "fact": "Shingle nails: 12 ga shank, 3/8 in head, penetrate 3/4 in into deck or through it (FBC 1507.2.6)."
+  },
+  {
+   "id": "r2-r2-taker-06-46",
+   "ch": 4,
+   "section": "Tile materials and weights",
+   "fact": "Concrete tile weighs about 900 lb per square, several times shingles; check the structure first [RC&E p. 187]."
+  },
+  {
+   "id": "r2-r2-taker-07-29",
+   "ch": 2,
+   "section": "The shingle itself",
+   "fact": "The two common types of composition asphalt shingles are organic (felt) and fiberglass."
+  },
+  {
+   "id": "r2-r2-taker-07-40",
+   "ch": 10,
+   "section": "Panels",
+   "fact": "Batten, standing and grooved (flat) seams are all secured with cleats."
+  },
+  {
+   "id": "r2-r2-taker-07-44",
+   "ch": 10,
+   "section": "Panels",
+   "fact": "Solder flat seams on low-slope metal roofs (3:12 or less) to make them watertight."
+  },
+  {
+   "id": "r2-r2-taker-08-03",
+   "ch": 10,
+   "section": "Panels",
+   "fact": "Standing seams join two panel legs (snap-lock, mechanical) or add a separate snap-on cap or batten [R158 pp. 107-110]."
+  },
+  {
+   "id": "r2-r2-taker-08-04",
+   "ch": 12,
+   "section": "SMACNA gutters and downspouts",
+   "fact": "Gutters and downspouts are galvanized steel, stainless steel, copper or aluminum."
+  },
+  {
+   "id": "r2-r2-taker-08-06",
+   "ch": 12,
+   "section": "SMACNA gutters and downspouts",
+   "fact": "Downspout elbows make offsets and turns."
+  },
+  {
+   "id": "r2-r2-taker-08-12",
+   "ch": 2,
+   "section": "Reroofing and venting",
+   "fact": "Vent with intake low at the eaves or soffits and exhaust at or near the ridge."
+  },
+  {
+   "id": "r2-r2-taker-08-15",
+   "ch": 7,
+   "section": "What it is",
+   "fact": "APP means atactic polypropylene (plastic modifier); SBS means styrene-butadiene-styrene (rubber)."
+  },
+  {
+   "id": "r2-r2-taker-08-27",
+   "ch": 11,
+   "section": "Counterflashing and reglets",
+   "fact": "Two-piece counterflashing: upper part set permanently in the wall, lower part removable."
+  },
+  {
+   "id": "r2-r2-taker-09-39",
+   "ch": 15,
+   "section": "Reroofing (1511)",
+   "fact": "Asphalt roofing products over 1% asbestos are Category I nonfriable ACM; sanding, grinding, cutting or abrading makes them RACM."
+  },
+  {
+   "id": "r2-r2-taker-10-30",
+   "ch": 2,
+   "section": "Drip edge: four books, four answers",
+   "fact": "Drip edge laps at least 3 in, extends 2 in onto roof, nailed max 12 in o.c. (4 in in high wind) [FBC 1507.2.9.3]."
+  },
+  {
+   "id": "r2-taker-11-28",
+   "ch": 2,
+   "section": "Slope and deck",
+   "fact": "Leave a 1/8 in gap at panel ends and edges so wet panels can expand without buckling or ridging."
+  },
+  {
+   "id": "r2-r2-taker-13-29",
+   "ch": 16,
+   "section": "Bids, contracts and bonds",
+   "fact": "Changes issued before bids are addenda and go to all bidders (Walker's pp. 48-49)."
+  },
+  {
+   "id": "r2-r2-taker-14-26",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "Break-even units = fixed costs divided by contribution margin per unit: $50,000 / ($25 - $15) = 5,000 units."
+  },
+  {
+   "id": "r2-r2-taker-14-36",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "Break-even houses = fixed costs / contribution margin per house: $48,000 / $6,000 = 8."
+  },
+  {
+   "id": "r2-r2-taker-14-37",
+   "ch": 16,
+   "section": "Bids, contracts and bonds",
+   "fact": "Cost-plus-fixed-fee pays actual cost plus the fixed fee: $315,000 + $27,000 = $342,000. The fee does not rise with cost."
+  },
+  {
+   "id": "r2-r2-taker-14-47",
+   "ch": 10,
+   "section": "The metals",
+   "fact": "Pittsburgh lock: edge folded into a female pocket, male flange hooked in, then flattened; a strong longitudinal seam (R160 lists it among 14 seams)."
+  },
+  {
+   "id": "r2-r2-taker-14-49",
+   "ch": 16,
+   "section": "Bids, contracts and bonds",
+   "fact": "Lump-sum contract: contractor bears the risk that actual cost exceeds the fixed price; unit-price contracts leave quantity risk with the owner."
+  },
+  {
+   "id": "r2-r2-taker-18-06",
+   "ch": 5,
+   "section": "Decks",
+   "fact": "Concrete cast against and permanently exposed to earth needs 3 in of cover over rebar (ACI 318)."
+  },
+  {
+   "id": "r2-r2-taker-18-17",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Erected concrete shoring is inspected immediately before, during and immediately after concrete placement."
+  },
+  {
+   "id": "r2-r2-taker-18-27",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Protruding reinforcing steel employees could fall onto must be guarded to eliminate the impalement hazard."
+  },
+  {
+   "id": "r2-r2-taker-18-28",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "No employee may ride a concrete bucket."
+  },
+  {
+   "id": "r2-r2-taker-18-29",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "No employee may work under a concrete bucket while it is raised or lowered into position."
+  },
+  {
+   "id": "r2-r2-taker-18-30",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Post-tensioning: only essential workers behind the jack during tensioning; signs and barriers limit access to the area."
+  },
+  {
+   "id": "r2-r2-taker-18-31",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Anyone applying cement, sand and water through a pneumatic hose (shotcrete) must wear head and face protection."
+  },
+  {
+   "id": "r2-r2-taker-18-32",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "No construction loads on new concrete until a person qualified in structural design says it can carry them."
+  },
+  {
+   "id": "r2-taker-19-01",
+   "ch": 16,
+   "section": "Framing and trusses",
+   "fact": "Each K-series joist end: two 1/8 in fillet welds 1 in long, or two 1/2 in bolts, or equivalent."
+  },
+  {
+   "id": "r2-taker-19-03",
+   "ch": 16,
+   "section": "Framing and trusses",
+   "fact": "Each steel joist is attached at one end, both sides of the seat, as soon as it is set and before more joists are placed."
+  },
+  {
+   "id": "r2-taker-19-08",
+   "ch": 16,
+   "section": "Framing and trusses",
+   "fact": "Joists over 60 ft: both ends attached and the erection-bridging rules met before hoisting cables are released."
+  },
+  {
+   "id": "r2-taker-19-10",
+   "ch": 16,
+   "section": "Framing and trusses",
+   "fact": "Where required, bolted diagonal erection bridging is installed and anchored before hoisting cables are released [1926.757(d)]."
+  },
+  {
+   "id": "r2-taker-19-11",
+   "ch": 16,
+   "section": "Framing and trusses",
+   "fact": "K-joist ends: two 1/8 in fillet welds 1 in long or two 1/2 in bolts [(b)(1)]; attach at least one end on both sides of seat at once [(b)(3)]."
+  },
+  {
+   "id": "r2-taker-19-13",
+   "ch": 11,
+   "section": "Walls, ridges and through-wall flashing",
+   "fact": "A weather-resistive barrier sheds water that gets behind cladding and protects the sheathing; it does not replace flashing."
+  },
+  {
+   "id": "r2-taker-21-03",
+   "ch": 2,
+   "section": "Reroofing and venting",
+   "fact": "A soffit is the underside of a roof overhang; it carries the intake vents that feed attic ventilation."
+  },
+  {
+   "id": "r2-taker-21-14",
+   "ch": 2,
+   "section": "Valleys",
+   "fact": "The valley rafter is the principal framing member of a valley; the open or closed valley covering sits over it."
+  },
+  {
+   "id": "r2-taker-21-36",
+   "ch": 2,
+   "section": "Valleys",
+   "fact": "Avoid an open valley where the roofs differ much in slope; if needed, use metal valley flashing with a center splash diverter."
+  },
+  {
+   "id": "r2-taker-21-39",
+   "ch": 2,
+   "section": "Valleys",
+   "fact": "Unequal-slope open valley that cannot be avoided: metal flashing with a splash diverter and water guards."
+  },
+  {
+   "id": "r2-r2-taker-23-06",
+   "ch": 14,
+   "section": "Scaffolds (Subpart L)",
+   "fact": "Supported scaffold poles, legs and frames bear on base plates and mud sills or other adequate firm foundation."
+  },
+  {
+   "id": "r2-r2-taker-23-13",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Worn or frayed electric cords or cables must not be used [1926.416(e)(1)]."
+  },
+  {
+   "id": "r2-r2-taker-23-34",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Caught-in/between injuries come from missing or removed guards and poorly maintained machines. Guard moving parts and lock out equipment before servicing."
+  },
+  {
+   "id": "r2-r2-taker-24-02",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "OSHA covers most private-sector employers and workers; federal workers are under their own program, and state or local workers only in state-plan states."
+  },
+  {
+   "id": "r2-r2-taker-24-04",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "An OSHA inspection opens with credentials, purpose and scope; employer and employee reps may join the walkaround (1903.8)."
+  },
+  {
+   "id": "r2-r2-taker-24-10",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Exit routes must be unobstructed, clearly marked and never locked against exit while workers are inside."
+  },
+  {
+   "id": "r2-taker-25-40",
+   "ch": 5,
+   "section": "Decks",
+   "fact": "NRCA: boards thinner than nominal 1 in can't carry roof loads; planks 2 to 5 in, boards under 2 in."
+  },
+  {
+   "id": "r2-r2-taker-26-02",
+   "ch": 13,
+   "section": "The basics",
+   "fact": "Dampproofing suits below-grade walls and under-slab floors without water pressure; FBC 1805.2 requires dampproofing floors under slabs, using 6-mil polyethylene or similar."
+  },
+  {
+   "id": "r2-r2-taker-26-06",
+   "ch": 13,
+   "section": "Systems",
+   "fact": "Dampproofing goes on the exterior of below-grade walls, over parging on masonry, only where no hydrostatic pressure [FBC 1805.2.2]."
+  },
+  {
+   "id": "r2-r2-taker-26-26",
+   "ch": 16,
+   "section": "Framing and trusses",
+   "fact": "Small firms usually carry a higher overhead percentage than large firms because costs spread over less volume; Walker's range is 6 to 15 percent."
+  },
+  {
+   "id": "r2-taker-29-02",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "1926.25: keep scrap and debris cleared from work areas, passageways and stairs; remove combustible scrap regularly; covered containers for oily or hazardous waste."
+  },
+  {
+   "id": "r2-taker-29-18",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Shock severity depends on current amount, path through the body, time in the circuit and frequency."
+  },
+  {
+   "id": "r2-taker-29-30",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Normal air is about 21% oxygen; safe range 19.5 to 23.5%."
+  },
+  {
+   "id": "r2-taker-29-36",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Soil weighs about 3,000 lb per cubic yard, a heavy cave-in load."
+  },
+  {
+   "id": "r2-taker-29-37",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "BLS data cited by NIOSH: 271 workers died in trench or excavation cave-ins, 2000 to 2006."
+  },
+  {
+   "id": "r2-taker-29-38",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Four main electrical injuries: falls, shocks, burns, electrocution."
+  },
+  {
+   "id": "r2-taker-29-41",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Voltage is the pressure that pushes current through a conductor."
+  },
+  {
+   "id": "r2-r2-taker-30-05",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Install trench boxes to restrict lateral movement (backfill if needed), never load beyond design, and keep safe entry and exit."
+  },
+  {
+   "id": "r2-r2-taker-30-06",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "The two main types of shoring are timber and hydraulic."
+  },
+  {
+   "id": "r2-r2-taker-30-11",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Hydraulic shoring (aluminum hydraulic cylinders) is an accepted protective system in Subpart P."
+  },
+  {
+   "id": "r2-r2-taker-30-17",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Type A (1.5 tsf) is penetrated by thumb only with very great effort; Type C (0.5 tsf) easily several inches [App. A (d)(2)(iii)]."
+  },
+  {
+   "id": "r2-r2-taker-30-19",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Pocket penetrometer and shearvane both estimate soil unconfined compressive strength in the field (App. A)."
+  },
+  {
+   "id": "r2-r2-taker-30-22",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Layered soil is classed by its weakest layer, unless a more stable layer lies under a less stable one."
+  },
+  {
+   "id": "r2-r2-taker-30-32",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Hydraulic shoring can be pre-loaded: cylinders are pressurized against the walls to hold soil before work starts."
+  },
+  {
+   "id": "r2-r2-taker-30-34",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Timber shoring is still acceptable; Subpart P App. C gives timber tables for it."
+  },
+  {
+   "id": "r2-r2-taker-30-38",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Remove support systems starting from the bottom of the excavation [1926.652(e)(1)]."
+  },
+  {
+   "id": "r2-r2-taker-31-06",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Layered soil is classified by its weakest layer, for example type B over type C is treated as type C."
+  },
+  {
+   "id": "r2-r2-taker-31-15",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "APF means Assigned Protection Factor: half mask 10, full-face 50. Max use concentration = APF x exposure limit."
+  },
+  {
+   "id": "r2-r2-taker-31-28",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Current across the chest, through the heart, is the most dangerous path through the body."
+  },
+  {
+   "id": "r2-r2-taker-31-34",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Hydraulic shoring is accepted; App. D gives tables for aluminum hydraulic cylinders with uprights or wales."
+  },
+  {
+   "id": "r2-r2-taker-31-38",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Install support as trench is dug [652(e)(2)(i)]; removal begins at and progresses from the bottom [652(e)(1)(v)]."
+  },
+  {
+   "id": "r2-r2-taker-32-13",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "PPE training covers when and what PPE is needed, how to wear and care for it, and its limits; the brand name is not a training topic."
+  },
+  {
+   "id": "r2-r2-taker-32-21",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Train on when and what PPE, how to don, doff, adjust and wear, limits, and care, life and disposal."
+  },
+  {
+   "id": "r2-r2-taker-32-22",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Safety-toe footwear: 1926.96 requires ANSI Z41.1-1967; 1910.136 accepts ASTM F2412 and F2413. EH marking means electrical hazard protection."
+  },
+  {
+   "id": "r2-r2-taker-32-26",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Eye protectors: adequate, comfortable, snug without unduly hindering movement, durable, cleanable, disinfectable; meet ANSI Z87.1 [1926.102]."
+  },
+  {
+   "id": "r2-r2-taker-32-28",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "For grinding, wear safety glasses plus a face shield; glasses alone do not protect the face from flying grit."
+  },
+  {
+   "id": "r2-r2-taker-32-49",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Forklift training is truck-type specific; an operator is qualified only for the type of truck trained on."
+  },
+  {
+   "id": "r2-r2-taker-33-02",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Shock happens when the body completes a circuit: touching a live wire and ground, a live-energized metal part while grounded, or both wires."
+  },
+  {
+   "id": "r2-r2-taker-33-03",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Shock severity depends on current amount, its path through the body and duration; the source of the current is not a factor."
+  },
+  {
+   "id": "r2-r2-taker-33-26",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Preferred order: eliminate or engineer out the hazard first, then fall restraint or passive guardrails, with personal fall arrest as the last resort."
+  },
+  {
+   "id": "r2-r2-taker-33-28",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Using an SRL horizontally: follow manufacturer instructions, avoid sharp edges, and check swing-fall hazard (1926 Subpart M App C)."
+  },
+  {
+   "id": "r2-r2-taker-33-30",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Reduce suspension trauma with a prompt rescue plan; a suspended worker should move legs and push against footholds."
+  },
+  {
+   "id": "r2-r2-taker-33-37",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "A hazard is an unsafe condition or practice that could cause employee injury or illness."
+  },
+  {
+   "id": "r2-taker-35-14",
+   "ch": 2,
+   "section": "Flashing at walls, chimneys and penetrations",
+   "fact": "Skylight flashing is like chimney flashing: apron, step flashing, backer or cricket, then counterflashing [R159 p. 70-71]."
+  },
+  {
+   "id": "r2-taker-35-18",
+   "ch": 16,
+   "section": "Framing and trusses",
+   "fact": "A lookout (outrigger) is a horizontal member cantilevered past the wall to carry the roof overhang [R38 p. 404]."
+  },
+  {
+   "id": "r2-taker-35-36",
+   "ch": 1,
+   "section": "Quick worked ones",
+   "fact": "Measure complex roofs by splitting them into sections or planes, computing each and adding (RC&E pp. 5-21)."
+  },
+  {
+   "id": "r2-taker-35-38",
+   "ch": 1,
+   "section": "Quick worked ones",
+   "fact": "Accurate shingle quantity comes from a measured roof plus waste, not a guess from house size."
+  },
+  {
+   "id": "r2-taker-35-42",
+   "ch": 2,
+   "section": "Valleys",
+   "fact": "Open valley metal at least 16 in wide; galvanized steel at least 26 ga (0.0179 in, G90) [FBC 1507.2.9.2, Table 1503.2]."
+  },
+  {
+   "id": "r2-taker-35-44",
+   "ch": 2,
+   "section": "Underlayment",
+   "fact": "FBC 2023 has no ice barrier rule (1507.x.4 Reserved). NRCA's 36 in figure was not verified."
+  },
+  {
+   "id": "r2-taker-36-13",
+   "ch": 2,
+   "section": "Flashing at walls, chimneys and penetrations",
+   "fact": "Vent pipe: shingle up to the pipe, set the flange in roofing cement over lower shingles, then cut upper shingles around the pipe over the flange."
+  },
+  {
+   "id": "r2-taker-36-17",
+   "ch": 2,
+   "section": "Flashing at walls, chimneys and penetrations",
+   "fact": "Lower flange sits on the shingles; courses above lap over the flange's upper edge [RC&E p. 390]."
+  },
+  {
+   "id": "r2-r2-taker-37-18",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Employers must train workers on harmful substances and provide PPE wherever hazards exist (1926.21(b)(3), 1926.95(a))."
+  },
+  {
+   "id": "r2-r2-taker-37-34",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Fall protection training covers recognizing fall hazards, procedures to erect, maintain, disassemble and inspect the systems, and proper equipment use; repairing equipment is not a training topic."
+  },
+  {
+   "id": "r2-r2-taker-38-09",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Permit-required confined space has a hazardous atmosphere, an engulfment hazard, a trapping or asphyxiating shape, or another serious hazard."
+  },
+  {
+   "id": "r2-r2-taker-38-25",
+   "ch": 14,
+   "section": "Ladders and stairs (Subpart X)",
+   "fact": "Stairrails before Mar 15, 1991: 30 to 34 in; after: at least 36 in [1926.1052(c)(3)]."
+  },
+  {
+   "id": "r2-r2-taker-38-43",
+   "ch": 2,
+   "section": "Drip edge: four books, four answers",
+   "fact": "Drip edge is metal at roof edges that gives a finished edge and sheds water clear of the fascia and sheathing."
+  },
+  {
+   "id": "r2-taker-39-07",
+   "ch": 14,
+   "section": "Scaffolds (Subpart L)",
+   "fact": "OSHA groups scaffolds as supported, suspended and aerial lifts; Subpart L covers all, with aerial lift criteria only in 1926.453."
+  },
+  {
+   "id": "r2-taker-39-09",
+   "ch": 14,
+   "section": "Scaffolds (Subpart L)",
+   "fact": "Supported scaffold: one or more platforms held up by outrigger beams, brackets, poles, legs, uprights, posts, frames or similar rigid support."
+  },
+  {
+   "id": "r2-taker-39-12",
+   "ch": 14,
+   "section": "Scaffolds (Subpart L)",
+   "fact": "Scaffold poles, legs, posts and frames sit on base plates and mud sills on firm, level, rigid footing that carries the load without settling."
+  },
+  {
+   "id": "r2-taker-40-01",
+   "ch": 14,
+   "section": "Ladders and stairs (Subpart X)",
+   "fact": "Ladders get a competent-person visual check periodically and after any incident; tag defective ones Do Not Use. Quiz keys say check before each use."
+  },
+  {
+   "id": "r2-taker-40-02",
+   "ch": 14,
+   "section": "Ladders and stairs (Subpart X)",
+   "fact": "Portable ladders must meet the 1926.1053 strength and rung specs; the key says ladders are approved to ANSI standards (ANSI A14)."
+  },
+  {
+   "id": "r2-taker-40-03",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Hard hats are required where a head can be hurt by falling or flying objects, striking something, or electrical shock; all three reasons apply."
+  },
+  {
+   "id": "r2-taker-40-04",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Hearing program required when exposure exceeds 1926.52 Table D-2 (90 dBA, 8 hr); raise-voice-at-3-ft is OSHA guidance."
+  },
+  {
+   "id": "r2-taker-40-08",
+   "ch": 14,
+   "section": "Fire and hot work (Subpart F)",
+   "fact": "Class A: wood, paper, cloth. Class B: flammable liquids. Class C: energized electrical equipment. Class D: combustible metals."
+  },
+  {
+   "id": "r2-taker-40-12",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Hypothermia is a drop in core body temperature; wet clothes, wind and cold speed it. The key picks reduced core body temperature."
+  },
+  {
+   "id": "r2-taker-40-37",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "Before the plan starts, designate and train enough people to help evacuate [1926.35(e)(1)]; plan elements in (b)."
+  },
+  {
+   "id": "r2-taker-40-38",
+   "ch": 14,
+   "section": "Fire and hot work (Subpart F)",
+   "fact": "The ABC multipurpose dry-chemical extinguisher is the common site choice because it fights ordinary combustibles, flammable liquids and electrical fires."
+  },
+  {
+   "id": "r2-taker-40-41",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Site cords need listed equipment, an intact ground prong (or tag and remove), intact insulation, and GFCI or an assured grounding program on 120 V temporary outlets."
+  },
+  {
+   "id": "r2-r2-taker-41-05",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "EPA RRP rule covers work disturbing paint in pre-1978 homes and child-occupied facilities."
+  },
+  {
+   "id": "r2-r2-taker-41-16",
+   "ch": 16,
+   "section": "Framing and trusses",
+   "fact": "Wall studs in residential wood framing are usually spaced 16 in on center; 24 in is used in some walls."
+  },
+  {
+   "id": "r2-r2-taker-42-10",
+   "ch": 16,
+   "section": "Bids, contracts and bonds",
+   "fact": "Traditional delivery is single prime: one general contractor holds the owner contract and subs under it; CM, fast track and multiple bidding are variations."
+  },
+  {
+   "id": "r2-r2-taker-42-20",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Before renovating pre-1978 housing, give the owner and occupants the EPA lead pamphlet (Renovate Right); firms must be lead-safe certified."
+  },
+  {
+   "id": "r2-r2-taker-42-35",
+   "ch": 16,
+   "section": "Scheduling and drawings",
+   "fact": "In CPM, the time an individual task needs is its duration."
+  },
+  {
+   "id": "r2-r2-taker-42-38",
+   "ch": 16,
+   "section": "Bids, contracts and bonds",
+   "fact": "Liquidated damages are the agreed daily charge for late finish; 10 days at $500 is $5,000, and no extra actual damages are added."
+  },
+  {
+   "id": "r2-r2-taker-43-14",
+   "ch": 13,
+   "section": "The basics",
+   "fact": "EPDM resists some acids and alkalis but not oils or solvents; check the maker's chemical resistance list [R157 p. 216]."
+  },
+  {
+   "id": "r2-r2-taker-43-27",
+   "ch": 16,
+   "section": "Book and code facts",
+   "fact": "Bridging stiffens joists: center of spans to 14 ft, third points 14 to 20 ft, quarter points 26 to 32 ft."
+  },
+  {
+   "id": "r2-r2-taker-44-15",
+   "ch": 6,
+   "section": "Surfacing",
+   "fact": "Gravel surfacing on a BUR protects the membrane from sun, UV and weather, and adds traffic and hail resistance."
+  },
+  {
+   "id": "r2-r2-taker-44-28",
+   "ch": 15,
+   "section": "Fire classification and fire walls",
+   "fact": "FBC 1505.1: Class A, B, C roof assemblies tested per ASTM E108 or UL 790."
+  },
+  {
+   "id": "r2-r2-taker-44-35",
+   "ch": 5,
+   "section": "Drainage and slope",
+   "fact": "Low-slope roofs drain slowly, so they need waterproof membranes; steep roofs can use water-shedding coverings."
+  },
+  {
+   "id": "r2-taker-45-24",
+   "ch": 2,
+   "section": "Slope and deck",
+   "fact": "Plywood clips (H-clips) sit between roof framing members to support unsupported panel edges, so 48/24 sheathing spans 48 in with edge support."
+  },
+  {
+   "id": "r2-taker-49-01",
+   "ch": 1,
+   "section": "Slope, pitch and the factor tables",
+   "fact": "Plan scale 1/4 in = 1 ft: multiply inches measured on the drawing by 4 for feet. An 11-1/2 in ridge is 46 ft."
+  },
+  {
+   "id": "r2-taker-49-05",
+   "ch": 6,
+   "section": "Asphalt (ASTM D312) and coal tar",
+   "fact": "Coal-tar BUR minimum slope 1/8:12 (FBC 1507.10.1); coal tar tolerates standing water."
+  },
+  {
+   "id": "r2-taker-50-06",
+   "ch": 1,
+   "section": "Formulas that get asked",
+   "fact": "50 V / 5 ohms = 10 A. Current = volts divided by ohms."
+  },
+  {
+   "id": "r2-taker-50-09",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Forklifts must be examined before each use, at least daily, and after every shift if used around the clock."
+  },
+  {
+   "id": "r2-taker-50-12",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Before driving, check the load is stable and within truck capacity, and tilt forks back slightly. Forks go in as far as possible."
+  },
+  {
+   "id": "r2-taker-50-13",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Stay about 3 truck lengths behind a forklift ahead; do not pass at intersections or blind spots."
+  },
+  {
+   "id": "r2-taker-50-16",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Forklifts steer with the rear wheels, so the back end swings wide in a turn."
+  },
+  {
+   "id": "r2-taker-50-19",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Forklift operators inspect their trucks every shift at a minimum (daily, each shift if round-the-clock)."
+  },
+  {
+   "id": "r2-taker-50-25",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Before a forklift enters a trailer, set the truck brakes and chock the rear wheels."
+  },
+  {
+   "id": "r2-taker-50-27",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "1910.178(k): set truck brakes, chock rear wheels, fixed jacks under uncoupled semitrailers before forklift boards."
+  },
+  {
+   "id": "r2-taker-50-28",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Training on one forklift type qualifies the operator only for that type; each type needs its own training."
+  },
+  {
+   "id": "r2-taker-50-48",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Tagout alone is allowed if the device cannot take a lock, or the employer shows a tag gives equal protection."
+  },
+  {
+   "id": "r2-taker-52-23",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "Roof insulation cuts winter heat loss and summer heat gain."
+  },
+  {
+   "id": "r2-taker-52-25",
+   "ch": 16,
+   "section": "Framing and trusses",
+   "fact": "The ridge (ridge board or ridge rafter) is the horizontal member at the peak where common rafters meet [R116 p. 13]."
+  },
+  {
+   "id": "r2-taker-52-27",
+   "ch": 16,
+   "section": "Framing and trusses",
+   "fact": "Wall plates sit on top of the walls; rafters fasten to them and spread roof loads along the wall."
+  },
+  {
+   "id": "r2-taker-52-30",
+   "ch": 16,
+   "section": "Framing and trusses",
+   "fact": "Purlins are horizontal framing members spanning between rafters, trusses or frames that support the deck or panels."
+  },
+  {
+   "id": "r2-taker-52-33",
+   "ch": 14,
+   "section": "Ladders and stairs (Subpart X)",
+   "fact": "Never move, shift or extend a ladder while it is occupied [1926.1053(b)(11)]."
+  },
+  {
+   "id": "r2-taker-52-40",
+   "ch": 2,
+   "section": "Underlayment",
+   "fact": "The key wants a 36 in ice and water membrane from the eave on slopes under 4:12. Florida code has no ice barrier rule."
+  },
+  {
+   "id": "r2-taker-52-41",
+   "ch": 11,
+   "section": "Walls, ridges and through-wall flashing",
+   "fact": "A cleat is a hidden strip that anchors panels or flashing without exposed fasteners; fixed cleats mid-span 5 to 10 ft."
+  },
+  {
+   "id": "r2-taker-52-50",
+   "ch": 3,
+   "section": "Slate",
+   "fact": "FBC 1507.7.6: slate shingles secured with two fasteners per slate."
+  },
+  {
+   "id": "r2-taker-52-51",
+   "ch": 3,
+   "section": "Slate",
+   "fact": "Tile hangs on battens by head lugs; counter-battens raise battens so water drains under them."
+  }
+ ]
+}

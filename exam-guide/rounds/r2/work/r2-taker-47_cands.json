@@ -1,0 +1,506 @@
+[
+ {
+  "n": 1,
+  "q": "Which work is excluded from a sheet metal (C-21C) license: HVAC ducts or equipment with integral refrigeration?",
+  "choices": [
+   "HVAC ducts, flashings, metal roofs but not integral-refrigeration equipment",
+   "Refrigeration condensing units and piping",
+   "Refrigerant charging",
+   "Compressor replacement"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Why is lock-forming galvanized steel typical for low-pressure supply and return ducts?",
+  "choices": [
+   "Listed as grease duct",
+   "Forms Pittsburgh and snap-lock seams, resists corrosion, meets SMACNA",
+   "Approved dryer exhaust liner",
+   "Usable as masonry flue liner"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Which formula gives airflow (CFM) from duct size and velocity?",
+  "choices": [
+   "Static pressure times gauge",
+   "Perimeter times velocity",
+   "Area in sq ft times velocity in fpm",
+   "Length times aspect ratio"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "What is the standard shop-formed longitudinal seam on rectangular galvanized duct?",
+  "choices": [
+   "Pittsburgh lock",
+   "Butt weld",
+   "Soldered flat lock",
+   "Standing-seam clip"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "What forms the ordinary transverse joint on low-pressure rectangular duct?",
+  "choices": [
+   "Cricket and saddle",
+   "Storm collar and firestop spacer",
+   "Conductor head and expansion joint",
+   "S-slip on long sides and drive cleats on short ends"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Which listing standard covers factory-made flexible air ducts under the mechanical code?",
+  "choices": [
+   "UL 1978",
+   "UL 181 Class 0 or 1",
+   "ASTM E108",
+   "UL 103"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Where does the mechanical code prohibit taking return air?",
+  "choices": [
+   "Living room",
+   "Egress corridor",
+   "Bathroom, toilet room, kitchen, closet or garage",
+   "Interior hallway"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What may factory-made flexible duct not do?",
+  "choices": [
+   "Short ceiling diffuser runout",
+   "Be an elbow at a terminal",
+   "Be UL 181 Class 1",
+   "Penetrate a fire-resistance-rated assembly"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Where does the vapor retarder go on externally insulated cooling supply duct?",
+  "choices": [
+   "Outside warm face of insulation, sealed",
+   "Against cold metal under insulation",
+   "Inside liner only",
+   "Omit it"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "What device is needed where galvanized duct crosses a fire-rated wall or floor?",
+  "choices": [
+   "Listed fire damper with access door",
+   "Type B vent spacer",
+   "Grease duct panel",
+   "Standing-seam clip"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "What work does a C-4F sheet-metal stud license cover?",
+  "choices": [
+   "Nonstructural sheet-metal stud ceiling framing and partitions",
+   "Wood studs and structural steel",
+   "Welding wide-flange columns",
+   "Taping drywall only"
+  ],
+  "seen_ratio": 0.554,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Which framing is outside the C-4F sheet-metal stud classification?",
+  "choices": [
+   "25-gauge drywall studs",
+   "Steel ceiling furring channels",
+   "Wood studs or structural steel framing",
+   "Nonstructural 3-5/8 in studs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Under IBC 2018 2211.2, which standard governs nonstructural cold-formed steel members?",
+  "choices": [
+   "AISI S240",
+   "AISC 360",
+   "AISI S100 only",
+   "AISI S220"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Under IBC 2018 2211.1, which standard governs structural cold-formed steel framing like bearing walls?",
+  "choices": [
+   "AISI S220",
+   "ASTM C645 only",
+   "AISI S240",
+   "GA-216"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "What minimum horizontal load applies to interior partitions over 6 ft tall (IBC 1607.15)?",
+  "choices": [
+   "5 psf",
+   "15 psf",
+   "20 psf",
+   "40 psf"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What deflection limit applies to an interior partition with brittle finish other than plaster?",
+  "choices": [
+   "L/120",
+   "L/180",
+   "L/240",
+   "L/480"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "What deflection limit applies to a plaster or stucco interior partition?",
+  "choices": [
+   "L/120",
+   "L/240",
+   "L/360",
+   "L/600"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What deflection limit applies to an interior partition with a flexible finish?",
+  "choices": [
+   "L/120",
+   "L/240",
+   "L/360",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What is the maximum horizontal fireblocking interval in concealed stud wall spaces?",
+  "choices": [
+   "4 ft",
+   "8 ft",
+   "10 ft",
+   "25 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Besides the horizontal interval, where is fireblocking required in concealed wall spaces?",
+  "choices": [
+   "Vertically at ceiling and floor levels",
+   "Mid-height of studs only",
+   "At electrical boxes only",
+   "Bearing walls only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "What roofing experience does a qualifying party need under the Arizona ROC rules?",
+  "choices": [
+   "4 years, at least 2 in last 10",
+   "4 years all in last 10",
+   "2 years supervisory in last 5",
+   "5 general, 1 roofing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "What happens to the license when the Recovery Fund pays a claim, and what is the cap per claimant?",
+  "choices": [
+   "$15,000, 30 days",
+   "$30,000, automatic suspension until repaid with interest",
+   "$30,000, permanent revocation",
+   "$200,000, bond forfeited"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "What timelines apply when a qualifying party disassociates from a licensee?",
+  "choices": [
+   "5 and 30 days",
+   "10 and 45",
+   "15 days notice and 60 to requalify",
+   "30 and 90"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Which advertisement violates license-number posting rules?",
+  "choices": [
+   "Billboard with URL to page showing number",
+   "Bid showing ROC number",
+   "Member-only directory",
+   "Social ad with name and phone, no number or link"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "What are the homeowner complaint window after a reroof and the contractor answer period?",
+  "choices": [
+   "1 year, 30 days",
+   "5 years, 15 days",
+   "2 years, 10 days",
+   "3 years, 20 days"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "What does a preliminary 20-day notice do?",
+  "choices": [
+   "Preserves lien rights, served within 20 days of first furnishing",
+   "Demands final payment",
+   "Waives lien rights for deposit",
+   "Reports defects after storm"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "How does a manufacturer no-dollar-limit warranty differ from a standard product warranty?",
+  "choices": [
+   "Primers only",
+   "GC-issued, $10,000 cap",
+   "Replacement rolls only",
+   "Covers full labor and material leak repair, no cap"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Which lien waiver goes with an unpaid $25,000 progress billing?",
+  "choices": [
+   "Unconditional Final",
+   "Conditional Progress",
+   "Unconditional Progress",
+   "Conditional Final"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Who owes sales tax on $22,000 of concrete tile installed on a residence by a contractor?",
+  "choices": [
+   "Contractor collects from homeowner",
+   "Exempt",
+   "Contractor is consumer, pays tax on purchase, no tax charged on material",
+   "Labor only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What sets how often federal payroll tax deposits are due?",
+  "choices": [
+   "Employee count",
+   "Salaried ratio",
+   "Years in business",
+   "Tax liability from a lookback period"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "What entity-level obligation does a California LLC with a small loss still have?",
+  "choices": [
+   "$800 annual tax plus fee if thresholds met",
+   "Nothing",
+   "Only $800 corporate minimum",
+   "1.5% of gross receipts"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Cost-to-cost: $400,000 contract, $320,000 estimated cost, $208,000 spent. What revenue is earned?",
+  "choices": [
+   "$208,000",
+   "$200,000",
+   "$320,000",
+   "$260,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Billed $290,000 against $260,000 earned. How is the $30,000 reported?",
+  "choices": [
+   "Billings in excess of costs and earnings, a liability",
+   "Extra gross profit",
+   "Retention receivable",
+   "Reduction of job cost"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "What is annual straight-line depreciation on a $54,000 truck, $9,000 salvage, 5 years?",
+  "choices": [
+   "$10,800",
+   "$9,000",
+   "$12,600",
+   "$45,000"
+  ],
+  "seen_ratio": 0.808,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "How often must crew safety (tailgate) meetings be held under Cal construction safety orders?",
+  "choices": [
+   "Quarterly",
+   "At least every 10 working days",
+   "Only for new hires",
+   "Project start only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "A worker is hospitalized after a fall. When must serious injury be reported to Cal/OSHA?",
+  "choices": [
+   "Nothing",
+   "Form 300 only",
+   "Within 8 hours of knowing",
+   "Written report in 10 days"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "When is the OSHA 300A annual summary posted and who certifies it?",
+  "choices": [
+   "Jan 1 to Dec 31, safety coordinator",
+   "Within 7 days, physician",
+   "Only injury years, supervisor",
+   "Feb 1 to Apr 30, company executive"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Which materials dominate steep-slope residential roofs in the desert Southwest?",
+  "choices": [
+   "Built-up",
+   "TPO",
+   "Concrete tile or asphalt shingles",
+   "EPDM"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "What is the Arizona roofing license classification code?",
+  "choices": [
+   "CR-40",
+   "CR-42",
+   "CR-44",
+   "CR-46"
+  ],
+  "seen_ratio": 0.789,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "What is the California roofing license classification?",
+  "choices": [
+   "C-17",
+   "C-33",
+   "C-39",
+   "C-43"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "What is the maximum home improvement down payment in California?",
+  "choices": [
+   "$500 or 5%",
+   "$1,000 or 10% whichever less",
+   "$2,000 or 15%",
+   "$5,000 or 20%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "What is the California subcontractor preliminary notice deadline?",
+  "choices": [
+   "10 days",
+   "15 days",
+   "20 days",
+   "30 days"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

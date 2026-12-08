@@ -1,0 +1,212 @@
+{
+ "1": {
+  "answer": "C",
+  "basis": "guess",
+  "loc": "1 Math, Slope, pitch and the factor tables (scale not stated; arithmetic)"
+ },
+ "2": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "1 Math, Slope, pitch and the factor tables"
+ },
+ "3": {
+  "answer": "D",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, Underlayment"
+ },
+ "4": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "6 BUR, Asphalt (ASTM D312) and coal tar"
+ },
+ "5": {
+  "answer": "C",
+  "basis": "guess",
+  "loc": "6 BUR, Slope / coal tar (ponding not stated)"
+ },
+ "6": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "6 BUR, Surfacing"
+ },
+ "7": {
+  "answer": "C",
+  "basis": "guess",
+  "loc": "16 Business, Bids, contracts and bonds (allowances not stated)"
+ },
+ "8": {
+  "answer": "A",
+  "basis": "reasoned",
+  "loc": "2 Asphalt shingles, Drip edge: four books, four answers (IRC eave order plus FBC over underlayment)"
+ },
+ "9": {
+  "answer": "C",
+  "basis": "guess",
+  "loc": "2 Asphalt shingles, Drip edge: four books, four answers (laps 3 in; others wrong)"
+ },
+ "10": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, Drip edge: four books, four answers"
+ },
+ "11": {
+  "answer": "C",
+  "basis": "sheet",
+  "loc": "1 Math, Formulas that get asked (price = cost / (1 - margin))"
+ },
+ "12": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "16 Business (balance sheet not stated)"
+ },
+ "13": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "12 Gutters and drains, Code"
+ },
+ "14": {
+  "answer": "C",
+  "basis": "sheet",
+  "loc": "12 Gutters and drains, SMACNA gutters and downspouts"
+ },
+ "15": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "12 Gutters and drains, Code (R801.3 not stated)"
+ },
+ "16": {
+  "answer": "B",
+  "basis": "reasoned",
+  "loc": "2 Asphalt shingles, Nails and fastening (high nailing lowers uplift)"
+ },
+ "17": {
+  "answer": "D",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, Nails and fastening"
+ },
+ "18": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "16 Business (statutory employer not stated)"
+ },
+ "19": {
+  "answer": "D",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Records and reporting (1904)"
+ },
+ "20": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "1 Math, Formulas that get asked (price = cost / (1 - margin))"
+ },
+ "21": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Ladders and stairs (Subpart X)"
+ },
+ "22": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Ladders and stairs (Subpart X)"
+ },
+ "23": {
+  "answer": "C",
+  "basis": "reasoned",
+  "loc": "1 Math, Step by step (15% hip waste, 3 bundles per square)"
+ },
+ "24": {
+  "answer": "B",
+  "basis": "reasoned",
+  "loc": "2 Asphalt shingles, Underlayment (24 in inside wall line plus overhang times slope factor)"
+ },
+ "25": {
+  "answer": "C",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, Nails and fastening (min 4 per strip)"
+ },
+ "26": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "10 Metal roofing, Slopes"
+ },
+ "27": {
+  "answer": "D",
+  "basis": "reasoned",
+  "loc": "10 Metal roofing, Galvanic action and expansion (long pans need expansion cleats, fixed zone mid span)"
+ },
+ "28": {
+  "answer": "D",
+  "basis": "sheet",
+  "loc": "7 Modified bitumen, Application rules"
+ },
+ "29": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "7 Modified bitumen, Application rules (bleed-out 1/8 to 1/4; mineral end laps not stated)"
+ },
+ "30": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection (Subpart M)"
+ },
+ "31": {
+  "answer": "C",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection (Subpart M)"
+ },
+ "32": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection (Subpart M)"
+ },
+ "33": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "13 Waterproofing / none (tarping not stated)"
+ },
+ "34": {
+  "answer": "D",
+  "basis": "reasoned",
+  "loc": "16 Business, Scheduling and drawings (zero float = critical path)"
+ },
+ "35": {
+  "answer": "D",
+  "basis": "sheet",
+  "loc": "15 Code and HVHZ, Reroofing (1511) (tear off at 2 or more layers)"
+ },
+ "36": {
+  "answer": "A",
+  "basis": "reasoned",
+  "loc": "5 Low-slope basics, Drainage and slope (overflow scupper 2 to 4 in above roof; opening min 4 in)"
+ },
+ "37": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "1 Math, Formulas (1 in ponding = 5.2 psf)"
+ },
+ "38": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "8 Single-ply, Thermoset vs thermoplastic"
+ },
+ "39": {
+  "answer": "C",
+  "basis": "sheet",
+  "loc": "8 Single-ply, Thermoset vs thermoplastic"
+ },
+ "40": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "8 Single-ply (RP-4 not stated; ballast slope max 2:12)"
+ },
+ "41": {
+  "answer": "D",
+  "basis": "sheet",
+  "loc": "1 Math, Slope, pitch and the factor tables (hip factor 8:12 = 1.563)"
+ },
+ "42": {
+  "answer": "A",
+  "basis": "reasoned",
+  "loc": "1 Math, Step by step (footprint x slope factor)"
+ }
+}

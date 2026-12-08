@@ -1,0 +1,2 @@
+- https://up.codes/viewer/florida/fl-test-protocols-2023: full 2023 RAS and TAS text (RAS 109 to 150, TAS 100 to 301), needs login
+- blocked host: codes.iccsafe.org (403 to automated fetch)

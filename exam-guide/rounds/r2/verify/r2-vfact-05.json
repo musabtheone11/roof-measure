@@ -1,0 +1,348 @@
+[
+ {
+  "ref": "r2-miner-02-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.97(c)(2)(vii)(A)-(D)",
+  "note": "Also (C): any class one class higher may skip protectors if damage risk small.",
+  "corrected_fact": "Protector gloves go over insulating gloves; limited dexterity exceptions for Class 0, Class 00 (to 250 V ac), or a glove one class higher."
+ },
+ {
+  "ref": "r2-miner-02-147",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1904.40(a)",
+  "note": "Four business hours, copies of records."
+ },
+ {
+  "ref": "r2-miner-12-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1507.4.3(1)",
+  "note": "Table lists A240 300 Series stainless and A924 steel."
+ },
+ {
+  "ref": "r2-miner-10-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet p. 10",
+  "note": "Bonding checklist bullets and unrealistic estimates as most common failure cause."
+ },
+ {
+  "ref": "r2-miner-02-095",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.403(i)(1), Table K-1, (i)(1)(v)",
+  "note": "3 ft min; 4 ft at 151-600 V condition (c); 30 in wide; 6 ft 3 in headroom."
+ },
+ {
+  "ref": "r2-miner-01-133",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(l)(2),(3); Subpart L App. A (l)",
+  "note": "Matches rule text and appendix one-employee limit."
+ },
+ {
+  "ref": "r2-miner-12-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.4.3, Table 1507.4.3(2), 1507.5.5",
+  "note": "Table lists AZ50, GF60, T2 65, G-90, A755 paint."
+ },
+ {
+  "ref": "r2-miner-06-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.8 to 1507.8.8",
+  "note": "1507.8.8 is titled Flashing (Reserved), not valley flashing; 1507.8.6 attachment also Reserved.",
+  "corrected_fact": "FBC 2023 marks wood shingle deck, slope, attachment, application, exposure table and flashing Reserved; install per maker, CSSB manual or RAS 130."
+ },
+ {
+  "ref": "r2-miner-06-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs p. 130; explained guide",
+  "note": "19 in selvage on p. 130; 17 in exposure follows from 36 in sheet."
+ },
+ {
+  "ref": "r2-miner-04-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1513.1 definition",
+  "note": "Definition of roofing coatings, adhesives and mastics bars asbestos."
+ },
+ {
+  "ref": "r2-miner-02-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.24; 1926.150(a)(1)",
+  "note": "Wording matches 1926.24."
+ },
+ {
+  "ref": "r2-miner-04-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1521.6",
+  "note": "Matches: dried before D41/D43 or proprietary primer when bonded."
+ },
+ {
+  "ref": "r2-miner-01-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(j)(7)(i)",
+  "note": "Rule says unless guardrails at edge; warning line not mentioned, so it does not substitute."
+ },
+ {
+  "ref": "r2-miner-12-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs pp. 106-107",
+  "note": "Matches flat seam nonsoldered and soldered text."
+ },
+ {
+  "ref": "r2-miner-05-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p. 114",
+  "note": "Seven terms listed match."
+ },
+ {
+  "ref": "r2-miner-04-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1519.7",
+  "note": "Matches; panel listed in assembly approval, RAS 117."
+ },
+ {
+  "ref": "r2-miner-09-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs p. 365 Fig. 12-32",
+  "note": "Fig. 12-32 plies of membrane required."
+ },
+ {
+  "ref": "r2-miner-02-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.51(c)(2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-09-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBCR 2023 R405.1",
+  "note": "Gravel one sieve size larger than tile joint opening or perforation."
+ },
+ {
+  "ref": "r2-miner-05-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p. 215",
+  "note": "Matches 5.4 text."
+ },
+ {
+  "ref": "r2-miner-06-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1518.5.3, 1518.5.4",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-08-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs p. 51",
+  "note": "Matches Addenda definition."
+ },
+ {
+  "ref": "r2-miner-08-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 tabs p. 53",
+  "note": "85% modified Proctor, concrete or shotcrete."
+ },
+ {
+  "ref": "r2-miner-02-114",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.652(e)(1)(v),(vi),(e)(2)(i)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-09-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBCR 2023 R406.2",
+  "note": "All listed items appear in R406.2 list."
+ },
+ {
+  "ref": "r2-miner-11-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1504.3.3",
+  "note": "Table is metal roof shingle ASTM D3161 classes; values match.",
+  "corrected_fact": "Table 1504.3.3 (metal shingles, ASTM D3161): Vult 110/116/129 = Vasd 85/90/100, Class D or F; Vult 142+ = Vasd 110+, Class F."
+ },
+ {
+  "ref": "r2-miner-08-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs p. 3",
+  "note": "ASA claims 90% of workforce employed by subs."
+ },
+ {
+  "ref": "r2-miner-11-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.5.1, 1507.5.6",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-10-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 2319.17.2.1.3",
+  "note": "30 live, 15 top chord dead, 10 bottom chord dead, Ch. 16 wind."
+ },
+ {
+  "ref": "r2-miner-08-062",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs p. 508",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.51(i)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-111",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "TAS 100(A) text not found online; local tabs sheet",
+  "note": "Could not find TAS 100(A) section 8.1 text to verify 3.5 in gap or slopes."
+ },
+ {
+  "ref": "r2-miner-10-082",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1203.3 item 5.1 alternative",
+  "note": "45 F monthly average, 68 F interior assumed."
+ },
+ {
+  "ref": "r2-miner-06-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.9.2 item 1",
+  "note": "16 in wide, Table 1503.2 metals, before shingles."
+ },
+ {
+  "ref": "r2-miner-09-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 tabs 2.5 Substrates (p. 39)",
+  "note": "Seven bullets for most common substrates."
+ },
+ {
+  "ref": "r2-miner-10-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs p. 415",
+  "note": "128 ft trusses made in three sections."
+ },
+ {
+  "ref": "r2-miner-03-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1510.11",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1518.5.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-06-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.3.1; FBCR R905.3.1",
+  "note": "FBCR version cites Chapter 16 FBC-B, not 1609.6.2."
+ },
+ {
+  "ref": "r2-miner-01-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(b)(7)(i),(ii)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1522.3.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-03-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.3.2, 1507.3.3",
+  "note": "1507.3.2 refers to FRSA/TRI 7th ed., no slope number."
+ },
+ {
+  "ref": "r2-miner-06-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1518.5, 1518.5.2",
+  "note": "Also min two corrosion-resistant fasteners per component."
+ },
+ {
+  "ref": "r2-miner-02-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.153(d)(3)",
+  "note": "5 ft in any direction."
+ },
+ {
+  "ref": "r2-miner-05-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet index",
+  "note": "589 Bldg Code Compliance, 597 Thermal Bridges."
+ },
+ {
+  "ref": "r2-miner-12-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 sheet front matter",
+  "note": "RP.2 and RP.4 titles match."
+ },
+ {
+  "ref": "r2-miner-12-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs p. 65",
+  "note": "Fascia Metal Accessories text matches."
+ },
+ {
+  "ref": "r2-miner-05-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs p. 283; R116.md",
+  "note": "Back nailing definition, Fig. 10-4 nailer placement."
+ },
+ {
+  "ref": "r2-miner-08-084",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.60(j)(2)(iv), (h)(5)(i)",
+  "note": "Written compliance program to reduce exposure to or below PELs."
+ }
+]

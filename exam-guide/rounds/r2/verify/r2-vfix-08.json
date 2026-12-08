@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "r2-r2-taker-30-29",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "R46 notes; OSHA 1926 Subpart K",
+  "note": "No Florida book gives a shock current threshold; key not shown wrong."
+ },
+ {
+  "ref": "r2-r2-taker-42-46",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38/R46 notes, FBC tabs: no FLSA",
+  "note": "Federal wage law, business and finance exam topic, not in trade books."
+ },
+ {
+  "ref": "r2-r2-taker-18-20",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 Walker's tabs, R116 notes",
+  "note": "No Florida book states crown-up joist rule."
+ },
+ {
+  "ref": "r2-r2-taker-24-03",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.20, 1926.21",
+  "note": "1926 has no report-to-employer-first rule; OSH Act rights not in books."
+ },
+ {
+  "ref": "r2-r2-taker-47-16",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Table 1604.3",
+  "note": "FBC Table 1604.3 has the same L/240 row; answerable from R200."
+ },
+ {
+  "ref": "r2-r2-taker-06-53",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R116, Walker's notes",
+  "note": "No book gives replacement wood shingle width or gaps."
+ },
+ {
+  "ref": "r2-r2-taker-31-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 Subpart P notes; osha.gov",
+  "note": "Soil weight not in R46; osha.gov unreachable to check."
+ },
+ {
+  "ref": "r2-r2-taker-42-48",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38/R46 notes: no payroll tax",
+  "note": "Federal payroll tax rate, business and finance exam, not trade books."
+ },
+ {
+  "ref": "r2-taker-52-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R116, R159 chimney notes",
+  "note": "Home-inspector reporting language; Florida roofing books do not cover it."
+ },
+ {
+  "ref": "r2-r2-taker-32-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 notes; 1926.602",
+  "note": "Forklift steering is 1910.178 operator training, not 1926 content."
+ },
+ {
+  "ref": "r2-r2-taker-18-31",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.701(f)",
+  "note": "Text matches: pneumatic hose cement work needs head and face protection."
+ },
+ {
+  "ref": "r2-taker-15-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 Walker's tabs and notes",
+  "note": "No crew-hour definition found in Walker's or RC&E notes."
+ },
+ {
+  "ref": "r2-r2-taker-08-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R160 p. 251; R116 p. 407",
+  "note": "General rule: intake low at eaves or soffits, exhaust near ridge; not hip-specific.",
+  "corrected_fact": "Vent with intake low at the eaves or soffits and exhaust at or near the ridge."
+ },
+ {
+  "ref": "r2-taker-49-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p. 585; R46 notes",
+  "note": "No book gives this emergency tarp method."
+ },
+ {
+  "ref": "r2-r2-taker-03-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R200, R46, R38 notes",
+  "note": "Chapter 440 exemption is business and law exam content."
+ },
+ {
+  "ref": "r2-r2-taker-37-28",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.95(a)",
+  "note": "1926.95(a) covers extremities protection, so gloves are PPE; key is wrong."
+ },
+ {
+  "ref": "r2-taker-25-28",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "Arithmetic: 13.25 ft x 0.02",
+  "note": "0.265 ft = 3.18 in, about 3-3/16 in; 4 in key is wrong."
+ },
+ {
+  "ref": "r2-r2-taker-13-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R200, R38 notes: no 61G4-15.100",
+  "note": "Specialty license scope rule, not in the 11 books."
+ },
+ {
+  "ref": "r2-r2-taker-47-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R160 p. 51-53; R95 contents",
+  "note": "HVAC duct seam question; Pittsburgh lock listed in R160 but not duct rules."
+ },
+ {
+  "ref": "r2-r2-taker-47-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL 489 not in books; AZ source",
+  "note": "Arizona recovery fund rule; Florida values differ."
+ },
+ {
+  "ref": "r2-r2-taker-17-09",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1504.1.1, 1507.2.7; guide",
+  "note": "FBC also uses ASTM D7158 classes D, G, H; in scope."
+ },
+ {
+  "ref": "r2-r2-taker-20-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's tabs; R95 p. 12.10",
+  "note": "Cornice named but not defined in the books."
+ },
+ {
+  "ref": "r2-r2-taker-26-39",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "R116 p. 38; R159 p. 525-554",
+  "note": "No Florida book gives slate life in years; key not shown wrong."
+ },
+ {
+  "ref": "r2-taker-52-04",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's p. 412-415",
+  "note": "Walker's names bowstring trusses but does not describe chord shape."
+ },
+ {
+  "ref": "r2-taker-48-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No California law in books",
+  "note": "California payroll rule, not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-13-21",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's, RC&E notes",
+  "note": "No takeoff definition found in book notes."
+ },
+ {
+  "ref": "r2-r2-taker-14-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R200, R38 notes: no Ch. 489",
+  "note": "Unlicensed contracting penalty is business and law exam content."
+ },
+ {
+  "ref": "r2-r2-taker-43-09",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 p. 118; R157 notes",
+  "note": "No book covers polycarbonate panel gaps."
+ },
+ {
+  "ref": "r2-r2-taker-42-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's tabs and R38 notes",
+  "note": "Bid peddling not found in book notes."
+ },
+ {
+  "ref": "r2-taker-48-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No California law in books",
+  "note": "California final pay rule, not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-20-09",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's p. 398-401; R38 notes",
+  "note": "No rafter vs joist definition found."
+ },
+ {
+  "ref": "r2-r2-taker-10-01",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1518.8.10; RAS 120",
+  "note": "Code allows adhesive set tile; no source for these benefit claims."
+ },
+ {
+  "ref": "r2-taker-49-01",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Walker's p. 16 architect's scale",
+  "note": "Math checks: 11.5 x 4 = 46 ft at 1/4 in = 1 ft."
+ },
+ {
+  "ref": "r2-taker-48-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No California law in books",
+  "note": "California Civil Code lien deadline, not Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-43-21",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R160 p. 48 joinery",
+  "note": "p. 48 says rivets are simple and common; nothing on blind rivets or waterproofing."
+ },
+ {
+  "ref": "r2-r2-taker-51-09",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "None found",
+  "note": "Marketing claim, no book support."
+ },
+ {
+  "ref": "r2-r2-taker-37-18",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.21(b)(3), 1926.95(a)",
+  "note": "Training and PPE where hazards exist supported; monitoring not stated generally.",
+  "corrected_fact": "Employers must train workers on harmful substances and provide PPE wherever hazards exist (1926.21(b)(3), 1926.95(a))."
+ },
+ {
+  "ref": "r2-r2-taker-47-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38/R46 notes: no IRS rules",
+  "note": "IRS deposit schedule, business and finance content."
+ },
+ {
+  "ref": "r2-r2-taker-04-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No Ch. 713 in trade books",
+  "note": "Florida lien law is business and law exam content."
+ },
+ {
+  "ref": "r2-r2-taker-07-26",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 notes and tabs",
+  "note": "No single-ply repair first-step rule found."
+ },
+ {
+  "ref": "r2-taker-15-23",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R200 2222.4.3 note; R95 gauges",
+  "note": "Gauge meaning appears in Florida book notes; in scope."
+ },
+ {
+  "ref": "r2-r2-taker-17-35",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95 p. 7.6; R160 notes",
+  "note": "Sill, jamb, head order not found in books."
+ },
+ {
+  "ref": "r2-r2-taker-42-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's, R38 notes",
+  "note": "Just-in-time delivery not found."
+ },
+ {
+  "ref": "r2-r2-taker-14-22",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's, RC&E notes",
+  "note": "No quantity takeoff definition found."
+ }
+]

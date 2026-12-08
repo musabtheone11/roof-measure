@@ -1,0 +1,236 @@
+[
+ {
+  "file": "p3.md",
+  "line": 18,
+  "text": "| Tile deck minimum (code) | solid sheathing unless designed and tested for spaced boards (FBC 1609.6.2); at least nominal 1 in lumber or 15/32 in plywood | FBC 1507.3.1; FRSA/TRI manual 6th ed. p. 4 |",
+  "claims": [
+   {
+    "id": "p3.md:18:0",
+    "claim": "",
+    "src": "FBC 1507.3.1; FRSA/TRI manual 6th ed. p. 4",
+    "why": "cites FRSA, TRI"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 19,
+  "text": "| Wet surfaces, repairs | no underlayment over wet surfaces; repair damaged underlayment, flashing or battens at once with like materials | FRSA/TRI manual 6th ed. p. 3 |",
+  "claims": [
+   {
+    "id": "p3.md:19:0",
+    "claim": "",
+    "src": "FRSA/TRI manual 6th ed. p. 3",
+    "why": "cites FRSA, TRI"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 20,
+  "text": "| Loading tile | uniform stacks spread over the roof, never concentrated; temporary battens may help load; RC&E Fig. 2-17: avoid rafter mid-span, about 1 ft between stacks | FRSA/TRI manual 6th ed. p. 3; R116 pp. 33 to 34 |",
+  "claims": [
+   {
+    "id": "p3.md:20:0",
+    "claim": "",
+    "src": "FRSA/TRI manual 6th ed. p. 3; R116 pp. 33 to 34",
+    "why": "cites FRSA, TRI"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 21,
+  "text": "| Attic ventilation | code attic ventilation (FBC 1203, FRC R806) or a sealed attic; vents meet ICC-ES AC132 | FRSA/TRI manual 6th ed. p. 3 |",
+  "claims": [
+   {
+    "id": "p3.md:21:0",
+    "claim": "",
+    "src": "FRSA/TRI manual 6th ed. p. 3",
+    "why": "cites FRSA, TRI"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 35,
+  "text": "| End closures | stop water, wind-driven rain and pests at the eave | key |",
+  "claims": [
+   {
+    "id": "p3.md:35:0",
+    "claim": "",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 38,
+  "text": "| Tile profile classes | flat or low profile rise 1/2 in or less; medium over 1/2 in with rise-to-width 1:5 or less; high profile over 1:5 | FRSA/TRI manual 6th ed. glossary pp. 51 to 52 |",
+  "claims": [
+   {
+    "id": "p3.md:38:0",
+    "claim": "",
+    "src": "FRSA/TRI manual 6th ed. glossary pp. 51 to 52",
+    "why": "cites FRSA, TRI"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 40,
+  "text": "| Foam paddy | polyurethane foam adhesive mix that sticks a tile to the underlayment; a mortar paddy does the same with mortar | FRSA/TRI manual 6th ed. glossary pp. 51 to 52 |",
+  "claims": [
+   {
+    "id": "p3.md:40:0",
+    "claim": "",
+    "src": "FRSA/TRI manual 6th ed. glossary pp. 51 to 52",
+    "why": "cites FRSA, TRI"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 41,
+  "text": "| Bedding | setting tile in mortar or a foam paddy; structural. Point-up mortar only fills voids, not structural | FRSA/TRI manual 6th ed. glossary pp. 50, 52 |",
+  "claims": [
+   {
+    "id": "p3.md:41:0",
+    "claim": "",
+    "src": "FRSA/TRI manual 6th ed. glossary pp. 50, 52",
+    "why": "cites FRSA, TRI"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 42,
+  "text": "| Cross bond vs straight bond | cross (staggered): side laps offset from the course below. Straight: side laps in line; not recommended for flat or low profile tile | FRSA/TRI manual 6th ed. p. 12, glossary |",
+  "claims": [
+   {
+    "id": "p3.md:42:0",
+    "claim": "",
+    "src": "FRSA/TRI manual 6th ed. p. 12, glossary",
+    "why": "cites FRSA, TRI"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 43,
+  "text": "| Storm clip | hurricane clip at or near the tile nose that resists wind uplift | FRSA/TRI manual 6th ed. glossary p. 53 |",
+  "claims": [
+   {
+    "id": "p3.md:43:0",
+    "claim": "",
+    "src": "FRSA/TRI manual 6th ed. glossary p. 53",
+    "why": "cites FRSA, TRI"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 44,
+  "text": "| Tile adhesive | FBC Product Approval, tested to SSTD 11-99; foam adhesives meet listed ASTM property tests | FRSA/TRI manual 6th ed. pp. 4, 52 |",
+  "claims": [
+   {
+    "id": "p3.md:44:0",
+    "claim": "",
+    "src": "FRSA/TRI manual 6th ed. pp. 4, 52",
+    "why": "cites FRSA, TRI"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 53,
+  "text": "- **RC&E:** 43 lb coated base sheet {p. 46}. Three basic tile underlayment systems: one-ply non-sealed, one-ply sealed, two-ply sealed {R116 p. 189}. Terms: 30/90 hot-mop, 2-ply sealed system, walking in {R116 p. 48}.",
+  "claims": [
+   {
+    "id": "p3.md:53:0",
+    "claim": "- **RC&E:** 43 lb coated base sheet",
+    "src": "p. 46",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 54,
+  "text": "- **NRCA:** tile is water-shedding; NRCA addresses 4 tile underlayment configurations {R159 p. 205}. Mod bit sometimes used under tile {R159 p. 204}; low to moderate wind: two-ply hot-mopped or self-adhered D1970.",
+  "claims": [
+   {
+    "id": "p3.md:54:2",
+    "claim": "; low to moderate wind: two-ply hot-mopped or self-adhered D1970.",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 55,
+  "text": "- **Valleys:** heavyweight felt is not recommended as the valley underlayment {R159}. Options: a 36 in sheet centered in the valley (center cut), or weave every course past the centerline (full weave) {FRSA/TRI manual 6th ed. pp. 7 to 8}.",
+  "claims": [
+   {
+    "id": "p3.md:55:1",
+    "claim": ". Options: a 36 in sheet centered in the valley (center cut), or weave every course past the centerline (full weave)",
+    "src": "FRSA/TRI manual 6th ed. pp. 7 to 8",
+    "why": "cites FRSA, TRI"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 59,
+  "text": "- Single-ply tile system: a self-adhered underlayment, minimum 40 mil (SBS, APP or equal, ASTM D1970), applied directly to the deck. {FRSA/TRI manual 6th ed. pp. 4, 7}",
+  "claims": [
+   {
+    "id": "p3.md:59:0",
+    "claim": "- Single-ply tile system: a self-adhered underlayment, minimum 40 mil (SBS, APP or equal, ASTM D1970), applied directly to the deck.",
+    "src": "FRSA/TRI manual 6th ed. pp. 4, 7",
+    "why": "cites FRSA, TRI"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 60,
+  "text": "- Self-adhered tile underlayment must survive at least 90 days of UV exposure in testing. {FRSA/TRI manual 6th ed. p. 4}",
+  "claims": [
+   {
+    "id": "p3.md:60:0",
+    "claim": "- Self-adhered tile underlayment must survive at least 90 days of UV exposure in testing.",
+    "src": "FRSA/TRI manual 6th ed. p. 4",
+    "why": "cites FRSA, TRI"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 61,
+  "text": "- Single-ply: run horizontally, backnail 12 in o.c. near top edge, 4 in headlap, 6 in side laps, 4 in up walls, 6 in over hips and ridges. {FRSA/TRI manual 6th ed. p. 7}",
+  "claims": [
+   {
+    "id": "p3.md:61:0",
+    "claim": "- Single-ply: run horizontally, backnail 12 in o.c. near top edge, 4 in headlap, 6 in side laps, 4 in up walls, 6 in over hips and ridges.",
+    "src": "FRSA/TRI manual 6th ed. p. 7",
+    "why": "cites FRSA, TRI"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 62,
+  "text": "- Two-ply base sheet: self-adhered or nailed with tin tags or cap nails; 6 in side laps, 4 in headlaps, 4 in up vertical surfaces. {FRSA/TRI manual 6th ed. p. 8}",
+  "claims": [
+   {
+    "id": "p3.md:62:0",
+    "claim": "- Two-ply base sheet: self-adhered or nailed with tin tags or cap nails; 6 in side laps, 4 in headlaps, 4 in up vertical surfaces.",
+    "src": "FRSA/TRI manual 6th ed. p. 8",
+    "why": "cites FRSA, TRI"
+   }
+  ]
+ }
+]

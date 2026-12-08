@@ -1,0 +1,602 @@
+[
+ {
+  "n": 1,
+  "q": "OSHA construction: fall protection needed at what height to a lower level?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "8 ft",
+   "10 ft"
+  ],
+  "seen_ratio": 0.794,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Recommended base-to-height ratio for setting a non-self-supporting extension ladder?",
+  "choices": [
+   "1:1",
+   "2:1",
+   "4:1",
+   "6:1"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Supported scaffold platform over 10 ft: primary fall protection requirement?",
+  "choices": [
+   "Hard hats only",
+   "Guardrails, personal fall arrest or equivalent",
+   "Tag line",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Why is GFCI protection required for temporary power tools on site?",
+  "choices": [
+   "Motor overheating",
+   "Ground-fault shock from damaged cords or wet conditions",
+   "Nuisance trips",
+   "Static discharge"
+  ],
+  "seen_ratio": 0.852,
+  "seen": true
+ },
+ {
+  "n": 5,
+  "q": "Which federal rule governs disturbing paint in pre-1978 homes during renovation?",
+  "choices": [
+   "OSHA silica",
+   "EPA RRP Rule",
+   "NEC",
+   "Clean Water Act"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Primary OSHA airborne hazard when dry-cutting concrete, brick or stone?",
+  "choices": [
+   "Carbon monoxide",
+   "Respirable crystalline silica",
+   "Ozone",
+   "Radon"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "6 ft deep trench in Type B soil: what protection does OSHA require?",
+  "choices": [
+   "None under 8 ft",
+   "Protective system at 5 ft or deeper unless stable rock",
+   "Warning sign",
+   "Hard hats"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Best practice to reduce struck-by hazards with powder-actuated tools?",
+  "choices": [
+   "Fire into soft concrete unchecked",
+   "Correct charge and fastener, suitable substrate, area clear",
+   "Remove eye protection",
+   "Hold tool angled"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "When is a hard hat generally required on a remodel site?",
+  "choices": [
+   "Only when owner present",
+   "Danger of falling or flying objects or overhead electrical contact",
+   "Only outdoors",
+   "Only under age 21"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Cutting a joist from a platform 12 ft up: what fall protection?",
+  "choices": [
+   "Handhold on joist",
+   "Guardrails, PFAS or other compliant system",
+   "None if experienced",
+   "Unsecured stepladder"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Rough opening width for a prehung exterior door versus the unit width?",
+  "choices": [
+   "Same as slab",
+   "1/2 to 1 in wider",
+   "2 in narrower",
+   "Equal to casing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Correct sequence for flashing a window head, jambs and sill?",
+  "choices": [
+   "Head, sides, sill last",
+   "Sill first, then jambs, then head, shingle-fashion",
+   "Head only",
+   "Jambs only with caulk"
+  ],
+  "seen_ratio": 0.66,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Where should shims go when installing a prehung door?",
+  "choices": [
+   "Head center only",
+   "Behind hinges and strike, plus as needed",
+   "Random",
+   "Under threshold only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Main purpose of a sill pan under a replacement window?",
+  "choices": [
+   "Raise glass R-value",
+   "Catch incidental water and direct it outside",
+   "Support drywall",
+   "Replace the WRB"
+  ],
+  "seen_ratio": 0.579,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Which condition shows an installed exterior door is out of square?",
+  "choices": [
+   "Equal reveal",
+   "Uneven margin, binding corner, latch misaligned with strike",
+   "Paint scuffs",
+   "Threshold in tolerance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Most common on-center stud spacing in residential wood-frame walls?",
+  "choices": [
+   "12 in",
+   "16 in",
+   "24 in only",
+   "30 in"
+  ],
+  "seen_ratio": 0.558,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "In a framed opening, which members support the header ends?",
+  "choices": [
+   "Cripples above",
+   "Jack (trimmer) studs",
+   "Sill plates",
+   "King studs alone"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Why use pressure-treated lumber for sill plates on concrete?",
+  "choices": [
+   "R-value",
+   "Resist decay and insects from moisture contact",
+   "Skip anchor bolts",
+   "Fireproof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Primary structural purpose of floor joist bridging or blocking?",
+  "choices": [
+   "Ceiling finish",
+   "Distribute loads, reduce twisting, stiffen floor",
+   "Replace subfloor",
+   "Firestop"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Why must wall sheathing panel edges land on framing or blocking?",
+  "choices": [
+   "Paint adhesion",
+   "Edge support for shear transfer and nailing",
+   "Skip housewrap",
+   "Skip stud spacing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "OSHA 1926.501: roofers on unprotected edges must be protected from what height?",
+  "choices": [
+   "6 ft",
+   "4 ft",
+   "10 ft",
+   "15 ft"
+  ],
+  "seen_ratio": 0.512,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "OSHA 1926.500 defines low-slope roof as what maximum slope?",
+  "choices": [
+   "2 in 12",
+   "3 in 12",
+   "4 in 12",
+   "6 in 12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Low-slope roofing, no mechanical equipment: minimum warning-line distance from edge?",
+  "choices": [
+   "6 ft",
+   "4 ft",
+   "10 ft",
+   "15 ft"
+  ],
+  "seen_ratio": 0.859,
+  "seen": true
+ },
+ {
+  "n": 24,
+  "q": "Erected OSHA warning line must stay between what heights, including sag?",
+  "choices": [
+   "21 to 28 in",
+   "30 to 34 in",
+   "34 to 39 in",
+   "39 to 45 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Shingling a 6:12 roof 18 ft up: which fall protection is permitted?",
+  "choices": [
+   "Warning line plus monitor",
+   "Monitor alone",
+   "Guardrail, safety net or PFAS",
+   "Controlled access zone"
+  ],
+  "seen_ratio": 0.488,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "What load must a cover over a 2 ft by 2 ft skylight opening support?",
+  "choices": [
+   "Twice the imposed weight",
+   "One employee",
+   "500 lb",
+   "5,000 lb"
+  ],
+  "seen_ratio": 0.784,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Personal fall-arrest anchorage minimum strength per employee attached?",
+  "choices": [
+   "1,800 lb",
+   "3,000 lb",
+   "5,000 lb",
+   "10,000 lb"
+  ],
+  "seen_ratio": 0.727,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "When may a safety monitor be used alone on a low-slope roof?",
+  "choices": [
+   "Roof 50 ft or less wide",
+   "Any roof with competent person",
+   "Roofs over 4:12",
+   "With mechanical equipment"
+  ],
+  "seen_ratio": 0.922,
+  "seen": true
+ },
+ {
+  "n": 29,
+  "q": "Asphalt shingles must be fastened to what kind of deck (IBC 1507.2.1)?",
+  "choices": [
+   "Solidly sheathed",
+   "Spaced 1x4",
+   "Open purlins",
+   "Gypsum formboard"
+  ],
+  "seen_ratio": 0.893,
+  "seen": true
+ },
+ {
+  "n": 30,
+  "q": "How much roof area is one roofing square?",
+  "choices": [
+   "10 sq ft",
+   "50 sq ft",
+   "100 sq ft",
+   "144 sq ft"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 31,
+  "q": "Heated building, vented attic: which side of insulation does the vapor retarder go?",
+  "choices": [
+   "Warm-in-winter side",
+   "Cold exterior face",
+   "Under shingles",
+   "Never used"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "What does IBC Chapter 15 count as part of a roof assembly?",
+  "choices": [
+   "Covering, deck, retarder, insulation",
+   "Membrane only",
+   "Joists only",
+   "HVAC only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Usual rigid above-deck insulation board on low-slope roofs?",
+  "choices": [
+   "Polyiso",
+   "Loose fiberglass batt",
+   "Roll roofing",
+   "No. 30 felt"
+  ],
+  "seen_ratio": 0.945,
+  "seen": true
+ },
+ {
+  "n": 34,
+  "q": "Foam plastic insulation over steel deck: what extra code check besides roofing chapter?",
+  "choices": [
+   "Thermal and ignition barrier chapter",
+   "Plumbing chapter",
+   "Egress chapter",
+   "None"
+  ],
+  "seen_ratio": 0.471,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Level steel deck must meet 1/4:12 design slope: how is slope created?",
+  "choices": [
+   "Tapered insulation or sloped fill",
+   "Extra gravel",
+   "Ignore for reroofs",
+   "Coal-tar BUR at zero slope"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "First substrate check on an existing deck before new roofing?",
+  "choices": [
+   "Dry, sound, holds fasteners and load",
+   "Paint deck",
+   "Cover wet plywood",
+   "Skip inspection"
+  ],
+  "seen_ratio": 0.852,
+  "seen": true
+ },
+ {
+  "n": 37,
+  "q": "Main job of a cover board over roof insulation?",
+  "choices": [
+   "Protect insulation, resist puncture, stiffen substrate",
+   "Replace membrane",
+   "Vapor retarder",
+   "Create slope"
+  ],
+  "seen_ratio": 0.917,
+  "seen": true
+ },
+ {
+  "n": 38,
+  "q": "Insulation over fluted steel deck: how must boards and fasteners relate to flutes?",
+  "choices": [
+   "Fasteners in top flange, boards bear continuously",
+   "Boards cantilever freely",
+   "Fasteners miss steel",
+   "Steel cannot be fastened"
+  ],
+  "seen_ratio": 0.362,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Gravel spreader travels parallel to edge: warning line distance from perpendicular edge?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "10 ft",
+   "15 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Which is NOT allowed on a steep roof 6 ft or more up?",
+  "choices": [
+   "Guardrails",
+   "Safety net",
+   "PFAS",
+   "Warning line plus monitor"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Which warning-line hardware set matches 1926.502(f)?",
+  "choices": [
+   "10 ft flags, 200 lb",
+   "6 ft flags, 500 lb line, 16 lb stanchions",
+   "Yellow cable, 5,000 lb",
+   "Corner flags, 50 lb"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Extension ladder to 16 ft eave: base distance out and rail extension above?",
+  "choices": [
+   "2 ft, 2 ft",
+   "4 ft, at least 3 ft",
+   "8 ft, flush",
+   "16 ft, 6 ft"
+  ],
+  "seen_ratio": 0.784,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Primary purpose of a cant strip at base of BUR or mod bit wall flashing?",
+  "choices": [
+   "Replace counterflashing",
+   "45-degree transition, no sharp bend",
+   "Vent insulation",
+   "Coping nailer"
+  ],
+  "seen_ratio": 0.818,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Flat 40 by 50 ft roof: how many squares of membrane before waste?",
+  "choices": [
+   "2",
+   "20",
+   "45",
+   "200"
+  ],
+  "seen_ratio": 0.382,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Open metal valley on shingles: minimum clear channel width at center?",
+  "choices": [
+   "3 in at top, widening 1/8 in per ft",
+   "6 in constant",
+   "Full metal width",
+   "1 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Difference between closed-cut and woven shingle valleys?",
+  "choices": [
+   "Closed-cut trims one plane over centerline; woven alternates courses",
+   "Closed-cut has no metal",
+   "Woven for high wind",
+   "Closed-cut over 12:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Step flashing piece size at a sidewall?",
+  "choices": [
+   "Exposure plus 2 in tall, 4 in onto deck",
+   "Full shingle height no overlap",
+   "6 by 6 in",
+   "One continuous piece"
+  ],
+  "seen_ratio": 0.741,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Function of counterflashing?",
+  "choices": [
+   "Covers top of step flashing",
+   "At drip edge",
+   "Replaces valley metal",
+   "Seals ridge vent"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Where to nail hip and ridge cap shingles per NRCA?",
+  "choices": [
+   "Head end, covered by next piece",
+   "Center",
+   "1 in from butt",
+   "Both sides"
+  ],
+  "seen_ratio": 0.647,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Temperature below which shingle sealant strips may not self-seal, per NRCA?",
+  "choices": [
+   "40 F",
+   "32 F",
+   "50 F",
+   "20 F"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

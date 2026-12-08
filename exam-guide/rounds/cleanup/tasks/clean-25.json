@@ -1,0 +1,236 @@
+[
+ {
+  "file": "p6.md",
+  "line": 1076,
+  "text": "- Multi-employer policy: the creating employer caused the hazard and can be cited even when only other employers' workers are exposed; the others are exposing, correcting and controlling (GC) employers. A GC can be cited for a sub's fall hazard. {osha.gov CPL 02-00-124}",
+  "claims": [
+   {
+    "id": "p6.md:1076:0",
+    "claim": "ti-employer policy: the creating employer caused the hazard and can be cited even when only other employers' workers are exposed; the others are exposing, correcting and controlling (GC) employers. A GC can be cited for a sub's fall hazard.",
+    "src": "osha.gov CPL 02-00-124",
+    "why": "cites CPL, osha.gov"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1077,
+  "text": "- Controlling employer: general supervisory authority over the site, usually the general contractor; can correct or require correction of hazards and must use reasonable care to prevent and detect violations. {OSHA CPL 02-00-124}",
+  "claims": [
+   {
+    "id": "p6.md:1077:0",
+    "claim": "- Controlling employer: general supervisory authority over the site, usually the general contractor; can correct or require correction of hazards and must use reasonable care to prevent and detect violations.",
+    "src": "OSHA CPL 02-00-124",
+    "why": "cites CPL, OSHA CPL"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1078,
+  "text": "- Employers with more than 10 employees need a written emergency action plan with escape routes and a loud, distinctive alarm, inspected periodically. {29 CFR 1926.35e3; 1910.165b,d}",
+  "claims": [
+   {
+    "id": "p6.md:1078:0",
+    "claim": "- Employers with more than 10 employees need a written emergency action plan with escape routes and a loud, distinctive alarm, inspected periodically.",
+    "src": "29 CFR 1926.35e3; 1910.165b,d",
+    "why": "cites 1910.165"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1079,
+  "text": "- Accident investigation aims to find root causes and prevent repeats, not to assign blame. {osha.gov incident investigation page}",
+  "claims": [
+   {
+    "id": "p6.md:1079:0",
+    "claim": "- Accident investigation aims to find root causes and prevent repeats, not to assign blame.",
+    "src": "osha.gov incident investigation page",
+    "why": "cites osha.gov"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1080,
+  "text": "- OSHA exists to assure safe and healthful working conditions for working men and women. {osha.gov OSH Act complete text sec 2b}",
+  "claims": [
+   {
+    "id": "p6.md:1080:0",
+    "claim": "- OSHA exists to assure safe and healthful working conditions for working men and women.",
+    "src": "osha.gov OSH Act complete text sec 2b",
+    "why": "cites OSH Act, osha.gov"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1081,
+  "text": "- Serious violation: substantial probability of death or serious physical harm where the employer knew, or with reasonable diligence should have known, of the hazard. {OSH Act sec. 17k}",
+  "claims": [
+   {
+    "id": "p6.md:1081:0",
+    "claim": "- Serious violation: substantial probability of death or serious physical harm where the employer knew, or with reasonable diligence should have known, of the hazard.",
+    "src": "OSH Act sec. 17k",
+    "why": "cites OSH Act"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1082,
+  "text": "- TRIR = recordable cases x 200,000 divided by total hours worked by all employees. {BLS incidence rate method bls.gov}",
+  "claims": [
+   {
+    "id": "p6.md:1082:0",
+    "claim": "- TRIR = recordable cases x 200,000 divided by total hours worked by all employees.",
+    "src": "BLS incidence rate method bls.gov",
+    "why": "cites BLS, bls.gov"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1083,
+  "text": "- Violation types: willful, serious, other-than-serious, de minimis (no penalty), repeat, failure to abate. No Type I or II. {OSH Act sec. 17; 1903.15c; FS-3783}",
+  "claims": [
+   {
+    "id": "p6.md:1083:0",
+    "claim": "- Violation types: willful, serious, other-than-serious, de minimis (no penalty), repeat, failure to abate. No Type I or II.",
+    "src": "OSH Act sec. 17; 1903.15c; FS-3783",
+    "why": "cites FS-3, OSH Act"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1086,
+  "text": "- Max penalties (assessed after Jan. 15, 2026): serious, other-than-serious and posting $16,550 each; failure to abate $16,550 per day; willful or repeated $165,514. {1903.15d; osha.gov/penalties}",
+  "claims": [
+   {
+    "id": "p6.md:1086:0",
+    "claim": "- Max penalties (assessed after Jan. 15, 2026): serious, other-than-serious and posting $16,550 each; failure to abate $16,550 per day; willful or repeated $165,514.",
+    "src": "1903.15d; osha.gov/penalties",
+    "why": "cites osha.gov"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1087,
+  "text": "- OSHA Job Safety and Health poster must hang where employees can easily see it, not in a rarely used room. {osha.gov 29 CFR 1903.2a1}",
+  "claims": [
+   {
+    "id": "p6.md:1087:0",
+    "claim": "- OSHA Job Safety and Health poster must hang where employees can easily see it, not in a rarely used room.",
+    "src": "osha.gov 29 CFR 1903.2a1",
+    "why": "cites osha.gov"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1088,
+  "text": "- Inspections normally have no advance notice (1903.6); refusal of entry can bring a warrant (1903.4); credentials, opening conference, walkaround with an employer representative (1903.8), closing conference. {1903.4, 1903.7, 1903.8; FS-3783}",
+  "claims": [
+   {
+    "id": "p6.md:1088:0",
+    "claim": "- Inspections normally have no advance notice (1903.6); refusal of entry can bring a warrant (1903.4); credentials, opening conference, walkaround with an employer representative (1903.8), closing conference.",
+    "src": "1903.4, 1903.7, 1903.8; FS-3783",
+    "why": "cites FS-3"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1089,
+  "text": "- OSHA is the federal agency in the Department of Labor created by the 1970 OSH Act; it sets and enforces workplace standards. {OSH Act 1970, 29 USC 651 et seq.}",
+  "claims": [
+   {
+    "id": "p6.md:1089:0",
+    "claim": "- OSHA is the federal agency in the Department of Labor created by the 1970 OSH Act; it sets and enforces workplace standards.",
+    "src": "OSH Act 1970, 29 USC 651 et seq.",
+    "why": "cites 29 USC, OSH Act"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1090,
+  "text": "- Inspection priority: 1 imminent danger, 2 fatalities and severe injuries, 3 worker complaints, 4 referrals, 5 targeted high-hazard, 6 follow-ups. {OSHA FOM ch. 2; FS-3783}",
+  "claims": [
+   {
+    "id": "p6.md:1090:0",
+    "claim": "- Inspection priority: 1 imminent danger, 2 fatalities and severe injuries, 3 worker complaints, 4 referrals, 5 targeted high-hazard, 6 follow-ups.",
+    "src": "OSHA FOM ch. 2; FS-3783",
+    "why": "cites FOM, FS-3, OSHA FOM"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1091,
+  "text": "- Willful: intentional disregard or plain indifference. Repeated: same or similar violation within 5 years of prior final order. Failure to abate: penalty per day. {OSHA FOM ch. 4; OSH Act 17d}",
+  "claims": [
+   {
+    "id": "p6.md:1091:0",
+    "claim": "- Willful: intentional disregard or plain indifference. Repeated: same or similar violation within 5 years of prior final order. Failure to abate: penalty per day.",
+    "src": "OSHA FOM ch. 4; OSH Act 17d",
+    "why": "cites FOM, OSH Act, OSHA FOM"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1127,
+  "text": "- Section 5(a)(1) General Duty Clause: keep the workplace free of recognized hazards causing or likely to cause death or serious harm. 5(a)(2): obey OSHA standards. {OSH Act sec. 5 osha.gov/laws-regs/oshact/section5-duties}",
+  "claims": [
+   {
+    "id": "p6.md:1127:0",
+    "claim": "- Section 5(a)(1) General Duty Clause: keep the workplace free of recognized hazards causing or likely to cause death or serious harm. 5(a)(2): obey OSHA standards.",
+    "src": "OSH Act sec. 5 osha.gov/laws-regs/oshact/section5-duties",
+    "why": "cites OSH Act, osha.gov"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1129,
+  "text": "- Low-priority complaints may be handled by phone or fax; the employer must answer in writing within 5 working days. {OSHA Inspections fact sheet FS-3783}",
+  "claims": [
+   {
+    "id": "p6.md:1129:0",
+    "claim": "- Low-priority complaints may be handled by phone or fax; the employer must answer in writing within 5 working days.",
+    "src": "OSHA Inspections fact sheet FS-3783",
+    "why": "cites FS-3, OSHA Inspections, fact sheet"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1130,
+  "text": "- OSHA must issue a citation and proposed penalty within 6 months of the violation. {OSHA Inspections fact sheet FS-3783}",
+  "claims": [
+   {
+    "id": "p6.md:1130:0",
+    "claim": "- OSHA must issue a citation and proposed penalty within 6 months of the violation.",
+    "src": "OSHA Inspections fact sheet FS-3783",
+    "why": "cites FS-3, OSHA Inspections, fact sheet"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1132,
+  "text": "- Penalties weigh business size, gravity, good faith and history. No good-faith reduction for willful violations. {1903.15b; OSHA fact sheet FS-3783}",
+  "claims": [
+   {
+    "id": "p6.md:1132:0",
+    "claim": "- Penalties weigh business size, gravity, good faith and history. No good-faith reduction for willful violations.",
+    "src": "1903.15b; OSHA fact sheet FS-3783",
+    "why": "cites FS-3, OSHA fact sheet, fact sheet"
+   }
+  ]
+ }
+]

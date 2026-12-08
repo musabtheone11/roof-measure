@@ -1,0 +1,339 @@
+[
+ {
+  "ref": "r2-miner-03-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1508.1 Exc. 2",
+  "note": "Exception covers concrete or composite metal-concrete deck with approved covering."
+ },
+ {
+  "ref": "r2-miner-12-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p. 6.4 area",
+  "note": "Pre-painted metals commentary, coil application only, sits with p. 6.4 entries."
+ },
+ {
+  "ref": "r2-miner-08-089",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.403(i)(1), (j)(3)",
+  "note": "K-1 is in (i)(1) for 600 V or less; K-2 and K-3 are in (j)(3), over 600 V.",
+  "corrected_fact": "Working space and unguarded live-part height: Table K-1 (1926.403(i)(1)); Tables K-2, K-3 over 600 V (1926.403(j)(3))."
+ },
+ {
+  "ref": "r2-miner-06-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.3.2",
+  "note": "FBC 1507.3.2 points to FRSA/TRI 7th ed., no slope number."
+ },
+ {
+  "ref": "r2-miner-12-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 sheet pp. 137, 157 (6.9, 7.8)",
+  "note": "Both sections list 9 design factors for sheet-metal flashings."
+ },
+ {
+  "ref": "r2-miner-11-094",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1519.16.2",
+  "note": "No overburden or wearing surface: maker approval for vehicular and/or pedestrian traffic."
+ },
+ {
+  "ref": "r2-miner-02-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.51(a)(5)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-08-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 43",
+  "note": "Bidder who does not honor bid forfeits bond amount."
+ },
+ {
+  "ref": "r2-miner-08-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 445",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-08-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 46",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-07-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 sheet p. 19 metallic-coated metals",
+  "note": "Matches; examples galvanized, Galvalume, aluminized per R160 notes."
+ },
+ {
+  "ref": "r2-miner-06-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet pp. 203 to 216",
+  "note": "All five page numbers match."
+ },
+ {
+  "ref": "r2-miner-06-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1507.7.7; FRC 2023 R905.6.6",
+  "note": "FBC prints 16 in (381 mm); FRC prints 16 in (406 mm). Answer 16 in."
+ },
+ {
+  "ref": "r2-miner-09-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 366",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-11-098",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1521.18.3",
+  "note": "Remove and replace with adequate-adhesion system; additional inspection required."
+ },
+ {
+  "ref": "r2-miner-06-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.9 to 1507.9.9",
+  "note": "Those subsections Reserved; 1507.9 cites maker, CSSB manual or RAS 130."
+ },
+ {
+  "ref": "r2-miner-05-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 319",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-12-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet pp. 3.9 to 3.19",
+  "note": "All four figures and pages match."
+ },
+ {
+  "ref": "r2-miner-04-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1512.2.5",
+  "note": "Licensed roofing contractor; product approval, else maker's instructions, else building official."
+ },
+ {
+  "ref": "r2-miner-04-081",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "RAS 111 Table 2 (title only in local sheet)",
+  "note": "Table values not readable; up.codes needs login, ICC blocked."
+ },
+ {
+  "ref": "r2-miner-10-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 418",
+  "note": "Steps 1 to 6 each for first truss and first group of 3 to 6."
+ },
+ {
+  "ref": "r2-miner-08-072",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 sheet p. 67, 2.8.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-11-104",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1523.6.2.1, 1523.6.3",
+  "note": "SPF: RAS 109, TAS 110, TAS 114; liquid membranes: TAS 114, TAS 110, fire."
+ },
+ {
+  "ref": "r2-miner-06-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1507.6.5; FRC R905.5.4",
+  "note": "Both print D3909 or D6380 Class M or Class WS."
+ },
+ {
+  "ref": "r2-miner-05-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet pp. 291 to 297",
+  "note": "All page numbers match; p. 292 is cold-applied coatings, resaturant."
+ },
+ {
+  "ref": "r2-miner-03-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.7.1.1",
+  "note": "Boards up to 12 in, two 8d nails per member crossed is sufficient."
+ },
+ {
+  "ref": "r2-miner-08-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet pp. 32 to 33",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.152(d)(4)",
+  "note": "At least one 20-B:C on tank trucks transporting or dispensing."
+ },
+ {
+  "ref": "r2-miner-08-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 380",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1521.17.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-117",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.652(d)(3)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-03-062",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC Table 1507.4.3(2) note a",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-11-082",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 definitions",
+  "note": "Manufactured or processed top layer of discontinuous system on sloped roof."
+ },
+ {
+  "ref": "r2-miner-11-121",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC TP tabs sheet RAS 111 8.1.4",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1523.6.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.502(g)(5)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpart M App. C (c)",
+  "note": "300 lb, 6 ft lanyard, 7.5 ft free fall; 2 ft-limiting devices 4 ft fall."
+ },
+ {
+  "ref": "r2-miner-04-092",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "R201 notes RAS 115 5.3; up.codes needs login",
+  "note": "Local notes give 4 in laps, 12 ga nails 4 in o.c.; no nail-material rule found."
+ },
+ {
+  "ref": "r2-miner-02-133",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.62(j)(2)(i)(A),(B)",
+  "note": "Matches; 2-month schedule continues until two results below 40."
+ },
+ {
+  "ref": "r2-miner-07-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 sheet pp. 137, 157 (6.8, 7.7)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-05-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 sheet p. 317",
+  "note": "Batten bar or plates about 6 to 12 in from edges, sumps, curbs, penetrations."
+ },
+ {
+  "ref": "r2-miner-08-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 521",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-09-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 sheet p. 61, 2.6.16.2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-10-072",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1607.1, 1607.4",
+  "note": "300 lb; 1607.4 default area 2-1/2 x 2-1/2 ft."
+ },
+ {
+  "ref": "r2-miner-04-084",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "RAS 111 Table 2 (title only in local sheet)",
+  "note": "Table values not readable; up.codes needs login, ICC blocked."
+ },
+ {
+  "ref": "r2-miner-12-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.4.5, 1507.4.5.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.502(c)(4)(i)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1518.8.2",
+  "note": "Matches."
+ }
+]

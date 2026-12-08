@@ -1,0 +1,314 @@
+[
+ {
+  "ref": "r2-r2-taker-22-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38/R116 notes; source_index",
+  "note": "No book source found for job cost history as best labor source."
+ },
+ {
+  "ref": "r2-r2-taker-34-22",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.13-14 rafters; R38 notes",
+  "note": "Edge cut not found in any Florida book notes."
+ },
+ {
+  "ref": "r2-taker-40-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA tabs 1926.1053(a)(1),(a)(3)(i)",
+  "note": "Load and 10 to 14 in rung rules confirmed; 1926.1053 itself cites no ANSI A14."
+ },
+ {
+  "ref": "r2-r2-taker-09-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books/FBC; source_index",
+  "note": "Arizona recovery fund rule; not in Florida trade books."
+ },
+ {
+  "ref": "r2-r2-taker-22-44",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "arithmetic: 8x16 nominal = 0.889 sq ft",
+  "note": "800 / 0.889 = 900 blocks (112.5 per 100 sq ft); 880 not derivable."
+ },
+ {
+  "ref": "r2-taker-52-09",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp.413-415, 441 (source_index)",
+  "note": "Walker's lists Howe, Warren, bowstring, crescent, Fink, Belgian; no Pratt or scissors; p.441 covers arches.",
+  "corrected_fact": "Walker's trusses: crescent, Belgian, bowstring, Fink, double Fink, flattop, Howe, Warren, W-type, kingpost, clerestory [R38 pp.413-415]."
+ },
+ {
+  "ref": "r2-taker-29-41",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov Basic Electricity Safety training",
+  "note": "OSHA training calls voltage the pressure pushing current."
+ },
+ {
+  "ref": "r2-taker-39-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books notes; source_index",
+  "note": "'Fall' for slope is UK usage; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-28-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC/Florida books; source_index",
+  "note": "North Carolina license threshold; not Florida."
+ },
+ {
+  "ref": "r2-taker-15-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida roofing books; source_index",
+  "note": "Aluminum structures specialty topic, not in roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-02-26",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 roofing-only notes",
+  "note": "Walker's pp.873-874 not in readable notes; jack arch figures unverified."
+ },
+ {
+  "ref": "r2-taker-29-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 1926.1052(c); OSHA tabs",
+  "note": "'Structural restraint' term not in OSHA construction; agriculture deck."
+ },
+ {
+  "ref": "r2-r2-taker-46-58",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "up.codes FBC 2023 1404.4, 1405.4.2",
+  "note": "FBC 1404.4 is masonry general; 1405.4.2 gives weep location, no 3/16 in or 33 in."
+ },
+ {
+  "ref": "r2-r2-taker-43-34",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 pp.13-14 (RC&E tabs; study guide)",
+  "note": "RC&E: valley jack runs valley to ridge. Cripple jack not in RC&E list.",
+  "corrected_fact": "RC&E rafters: common, ridge, hip, valley, hip jack (eave to hip), valley jack (valley to ridge)."
+ },
+ {
+  "ref": "r2-r2-taker-42-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 p.44 Contract Documents",
+  "note": "Walker's calls this set Contract Documents, not contract provisions.",
+  "corrected_fact": "Contract Documents: agreement, general and supplementary conditions, drawings, specs, addenda [R38 p.44]."
+ },
+ {
+  "ref": "r2-taker-19-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.102; R38 p.380 notes",
+  "note": "Only prestressed concrete camber found; no joist camber source."
+ },
+ {
+  "ref": "r2-taker-45-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 nail tables pp.386-394 (index)",
+  "note": "18d for 2x6 joints not in Florida book notes; carpentry trivia."
+ },
+ {
+  "ref": "r2-r2-taker-06-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116/R38 notes",
+  "note": "No 75% labor share found in RC&E or Walker's notes."
+ },
+ {
+  "ref": "r2-r2-taker-51-52",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books; source_index",
+  "note": "Home inspector standard topic; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-12-38",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.9.3 (FBC tabs)",
+  "note": "FBC 1507.2.9.3 covers drip edge at eaves and gables; answerable from FBC."
+ },
+ {
+  "ref": "r2-r2-taker-47-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books; source_index",
+  "note": "Arizona ROC qualifying party rule; not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-08-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "SMACNA 11.10 snow guards (heading)",
+  "note": "No avalanche guard roof types found in readable notes."
+ },
+ {
+  "ref": "r2-r2-taker-42-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida trade books; source_index",
+  "note": "Entity taxation is business and finance exam, not trade books."
+ },
+ {
+  "ref": "r2-taker-11-41",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC tabs 1517.5.1, 2322; source_index",
+  "note": "FORTIFIED not in FBC or the books; nail spacing unverified."
+ },
+ {
+  "ref": "r2-r2-taker-46-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "SMACNA notes; source_index",
+  "note": "Vixen file not in SMACNA or other Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-26-54",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p.307; R157 p.82 notes",
+  "note": "Locations listed, but no 100-150/200 ft spacing found."
+ },
+ {
+  "ref": "r2-taker-45-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books notes",
+  "note": "Generic saw term; not tested from Florida roofing books."
+ },
+ {
+  "ref": "r2-taker-48-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida law; source_index",
+  "note": "California waiting-time penalty; not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-33-01",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov Electrical Hazards in Construction",
+  "note": "OSHA lists electrocution, shock, burns and falls."
+ },
+ {
+  "ref": "r2-taker-45-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books notes",
+  "note": "Generic gutter tool trivia; not in Florida books."
+ },
+ {
+  "ref": "r2-taker-40-23",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 p.452 tab; R159/R160 notes",
+  "note": "No book definition of fascia found; only fascia metal and carpentry heading."
+ },
+ {
+  "ref": "r2-r2-taker-44-28",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1505.1",
+  "note": "FBC 1505.1: test per ASTM E108 or UL 790; NFPA 256 not cited.",
+  "corrected_fact": "FBC 1505.1: Class A, B, C roof assemblies tested per ASTM E108 or UL 790."
+ },
+ {
+  "ref": "r2-r2-taker-51-59",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books; source_index",
+  "note": "Home inspector practice; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-14-26",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "arithmetic check",
+  "note": "50,000 / (25 - 15) = 5,000 units; formula correct."
+ },
+ {
+  "ref": "r2-r2-taker-01-31",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 pp.216, 218",
+  "note": "PVC alloys: copolymer alloy, ethylene interpolymer, nitrile alloy."
+ },
+ {
+  "ref": "r2-taker-48-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida law; source_index",
+  "note": "California B&P 7125 rule; not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-08-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "SMACNA/R160 gutter notes",
+  "note": "No gutter drop rule found in readable notes."
+ },
+ {
+  "ref": "r2-taker-39-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books notes",
+  "note": "UK flat roof lifespan trivia; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-18-30",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.701(c)(1),(2) (govinfo/Cornell)",
+  "note": "Only essential workers behind jack; signs and barriers limit access."
+ },
+ {
+  "ref": "r2-r2-taker-10-16",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 pp.60-62 traffic coatings",
+  "note": "No ICRI profile or ASTM F1869/F2170 prep steps in R161 notes."
+ },
+ {
+  "ref": "r2-r2-taker-31-28",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov electrical training materials",
+  "note": "OSHA: current through heart most dangerous; across chest injures heart."
+ },
+ {
+  "ref": "r2-r2-taker-32-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 notes; OSHA tabs",
+  "note": "Forklift inspection is 1910.178(q)(7), general industry; not in R46 tabs."
+ },
+ {
+  "ref": "r2-taker-48-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida law; source_index",
+  "note": "California DE 34 new-hire rule; not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-17-05",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "up.codes FBC 2023 1505.1",
+  "note": "FBC 1505.1 also requires ASTM E108 or UL 790; in scope."
+ }
+]

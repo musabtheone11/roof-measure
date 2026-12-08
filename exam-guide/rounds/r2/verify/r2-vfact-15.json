@@ -1,0 +1,341 @@
+[
+ {
+  "ref": "r2-miner-03-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.4.3(1)",
+  "note": "Terne row matches table text."
+ },
+ {
+  "ref": "r2-miner-01-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(b)(8); 1926.500(b) definition",
+  "note": "Matches both paragraphs."
+ },
+ {
+  "ref": "r2-miner-08-082",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.57(d)(2)",
+  "note": "Rule says keep exhaust running after work stops to remove harmful elements.",
+  "corrected_fact": "Disabling dust stays suspended for hours, so local exhaust keeps running after the work stops until the harmful dust is removed."
+ },
+ {
+  "ref": "r2-miner-08-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 34 (Profit)",
+  "note": "New work: 10 to 15% on actual cost, job overhead included."
+ },
+ {
+  "ref": "r2-miner-01-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpart M App. D, positioning test (a)",
+  "note": "250 lb +/- 3, 4 ft free fall; failure is breakage or slippage letting weight fall free.",
+  "corrected_fact": "App. D positioning device test: 250 lb weight dropped a 4 ft free fall; fails if breakage or slippage lets the weight fall free."
+ },
+ {
+  "ref": "r2-miner-04-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1523.6.5.2.17.1, .5, .7",
+  "note": "12 psi perpendicular, 18 parallel; 85% D2856; 3.1 perms E96."
+ },
+ {
+  "ref": "r2-miner-01-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(b)(5)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-131",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.62(d)(2)(iii)(A),(B)",
+  "note": "Matches; (B) tasks apply where lead coatings or paint present."
+ },
+ {
+  "ref": "r2-miner-09-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCR 2023 R406.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-10-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet pp. 65 to 66",
+  "note": "Headings match tabs sheet."
+ },
+ {
+  "ref": "r2-miner-10-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 47 (fast track)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-12-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p. 4.14",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-12-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.354(d)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-11-101",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1522.3.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-12-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet pp. 254 to 258",
+  "note": "Page list matches."
+ },
+ {
+  "ref": "r2-miner-11-088",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1515.2.3.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1518.2, second exception",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-07-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA arch metal flashing tabs sheet p. 31",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-05-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 133",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-08-083",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.57(f)(3)(i)",
+  "note": "Continuous inward air flow at all openings during blasting."
+ },
+ {
+  "ref": "r2-miner-01-084",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-12-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.4.3(1)",
+  "note": "Matches cold-rolled copper row."
+ },
+ {
+  "ref": "r2-miner-10-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2319.10",
+  "note": "Sealed by registered PE or architect of record; matches."
+ },
+ {
+  "ref": "r2-miner-12-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 267",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-11-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1510.10 Exception",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-108",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.651(i)(2)",
+  "note": "PE approves that structure is far enough away or unaffected; else support or stable rock.",
+  "corrected_fact": "Digging below a footing or retaining wall needs a support system such as underpinning, stable rock, or a registered PE's approval."
+ },
+ {
+  "ref": "r2-miner-05-069",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 254 (SRI)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-119",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1408(a)(1)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1524.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1521.12 and 1521.7",
+  "note": "Matches; tests per 1521.7 use TAS 105."
+ },
+ {
+  "ref": "r2-miner-02-136",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1101(h)(1)(iii)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-08-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 458 (waterproofing felt)",
+  "note": "Fact right; page is 458, not 485."
+ },
+ {
+  "ref": "r2-miner-10-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 62",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-074",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.250(b)(7)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-07-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p. 1.82 item 6",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-03-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1510.10 Exception",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-07-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p. 4.16",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-08-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 63",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(b)(6),(7)",
+  "note": "Overhang allowed only where it is no projection hazard."
+ },
+ {
+  "ref": "r2-miner-01-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.503(b)(2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-10-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet pp. 190 to 191",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-11-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Ch. 2 definitions",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r2-miner-02-129",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153(h)(2)",
+  "note": "Matches; exam within 30 days of assignment."
+ },
+ {
+  "ref": "r2-miner-02-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.251(a)(2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(k)(10)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-12-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p. 1.16",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.28(a)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-10-084",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 24",
+  "note": "Matches."
+ }
+]

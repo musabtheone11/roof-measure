@@ -1,0 +1,8 @@
+- blocked host: pressbooks.pub
+- blocked host: archive.org
+- blocked host: constructionknowledge.net
+- blocked host: inspectapedia.com
+- blocked host: highered.mheducation.com
+- blocked host: nccer.org, discountpdh.com, gov.mb.ca, docsity.com (403)
+- https://www.goodheartwillcox.com/ (Modern Carpentry test banks): chapter tests, needs instructor login
+- Navy Builder 3&2 vol 2 and Army Carpentry II (public domain, review questions with keys): best leads, need a network that allows these hosts

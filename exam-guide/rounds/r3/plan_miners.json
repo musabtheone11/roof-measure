@@ -1,0 +1,50 @@
+[
+ {
+  "name": "r3-miner-01",
+  "assign": "THIRD PASS. First read misses_r2.md: for rows in your chapters (classes A and B, especially verdict reject or unverified), find real book or code support for the tested fact and add it. Then mine your sources for anything the guide still lacks.\nGLOSSARY, roofing terms: build definitions the guide lacks from the glossaries and term sections in practice4/src (NRCA membrane, steep-slope, metal, waterproofing tabs sheets and R157/R159/R160/R161 notes, RC&E notes and tabs, explained_study_guide.txt) and FBC 202 definitions (rounds/cache/fbc_ch2.txt). Roof shapes (gable, hip, shed, mansard, gambrel), framing members (rafter, ridge board, knee wall, collar tie, purlin, lookout), deck and membrane terms. Put each in the chapter where a reader would look (ch 1 to 13; general terms in ch 5 or 16) with item = the term. Book sources only (agents/common.md, Allowed sources)."
+ },
+ {
+  "name": "r3-miner-02",
+  "assign": "THIRD PASS. First read misses_r2.md: for rows in your chapters (classes A and B, especially verdict reject or unverified), find real book or code support for the tested fact and add it. Then mine your sources for anything the guide still lacks.\nOSHA DEFINITIONS AND BASICS: eCFR 1926.32 (competent person, qualified person and other general definitions), 1926.450(b), 1926.500(b), 1926.1050(b), 1926.650(b), 1926.1101(b), 1926.1200 to 1213 confined spaces basics, plus OSHA Act basics quizzes ask: employer and employee duties (1926.20, 1926.21 training), OSHA 10 topics (Focus Four, PPE hierarchy of controls), fire extinguisher classes A B C D K and ratings (1926.150, 1926.151). Guide chapter 14 (item = the term). Book sources only (agents/common.md, Allowed sources)."
+ },
+ {
+  "name": "r3-miner-03",
+  "assign": "THIRD PASS. First read misses_r2.md: for rows in your chapters (classes A and B, especially verdict reject or unverified), find real book or code support for the tested fact and add it. Then mine your sources for anything the guide still lacks.\nOSHA SUBPARTS NOT YET MINED, from eCFR: N cranes and hoists and 1926.553 base-mounted drum hoists, material hoists 1926.552, O motor vehicles and mechanized equipment (1926.600 to 606), Q concrete and masonry (1926.700 to 706, limited access zones), R steel erection (1926.750 to 761: bridging, decking, controlled decking zone), T demolition (1926.850 to 860, chutes 1926.852, removal of materials through floor openings 1926.853), V power transmission (1926.950s basics), AA confined spaces (1926.1203 to 1213). Guide chapter 14. Book sources only (agents/common.md, Allowed sources)."
+ },
+ {
+  "name": "r3-miner-04",
+  "assign": "THIRD PASS. First read misses_r2.md: for rows in your chapters (classes A and B, especially verdict reject or unverified), find real book or code support for the tested fact and add it. Then mine your sources for anything the guide still lacks.\nOSHA SUBPARTS M, L, X COMPLETENESS PASS: go paragraph by paragraph through 1926.501, 502, 503, Appendix C and D of Subpart M, 1926.451, 452, 453, 454, and 1926.1051 to 1053, 1060. For every numeric requirement or rule not already in guide chapter 14, add it. Source eCFR. Book sources only (agents/common.md, Allowed sources)."
+ },
+ {
+  "name": "r3-miner-05",
+  "assign": "THIRD PASS. First read misses_r2.md: for rows in your chapters (classes A and B, especially verdict reject or unverified), find real book or code support for the tested fact and add it. Then mine your sources for anything the guide still lacks.\nSTEEP-SLOPE PRACTICE: shingle, slate, wood and tile installation practice from practice4/src steep-slope-2025.txt, R159.md, RC&E notes and tabs (R116.md): valley types (open, closed-cut, woven) and their laps, drip edge and rake, starter course, step flashing, kickout, chimney crickets, reroof tear-off vs overlay, nailing patterns, slate (nail, hole punching, hooks, batten), wood shake interlayment, ventilation balance. Guide chapters 2, 3. Book sources only (agents/common.md, Allowed sources)."
+ },
+ {
+  "name": "r3-miner-06",
+  "assign": "THIRD PASS. First read misses_r2.md: for rows in your chapters (classes A and B, especially verdict reject or unverified), find real book or code support for the tested fact and add it. Then mine your sources for anything the guide still lacks.\nTILE (weakest area in round 2): FBC 1507.3 (all), RAS 118, 119, 120 (HVHZ tile: mortar set, adhesive set, mechanical), TAS 101 and 102 (through FBC 1512 to 1525 text and the test protocol notes in practice4/src), NRCA steep-slope tile chapter (steep-slope-2025.txt, R159.md): underlayment, battens, fastening by wind speed, mortar paddies, hip and ridge, valleys, eave closure, weather block, foam adhesive. Guide chapter 4. Book sources only (agents/common.md, Allowed sources)."
+ },
+ {
+  "name": "r3-miner-07",
+  "assign": "THIRD PASS. First read misses_r2.md: for rows in your chapters (classes A and B, especially verdict reject or unverified), find real book or code support for the tested fact and add it. Then mine your sources for anything the guide still lacks.\nDRAINS AND GUTTERS (weak in round 2): SMACNA chapter 1 tables (smacna-USE-THIS.txt, R95.md), R157 drainage, R160 gutters and scuppers (arch-metal-flashing-2022.txt), FBC 1502, 1503 and 1611 (rounds/cache/fbc15.txt, fbc_ch16.txt). Not the Plumbing Code: it is not one of the books. Guide chapter 12. Book sources only (agents/common.md, Allowed sources)."
+ },
+ {
+  "name": "r3-miner-08",
+  "assign": "THIRD PASS. First read misses_r2.md: for rows in your chapters (classes A and B, especially verdict reject or unverified), find real book or code support for the tested fact and add it. Then mine your sources for anything the guide still lacks.\nSINGLE-PLY AND MOD BIT (weak in round 2): NRCA membrane tabs sheet and R157.md: EPDM, TPO, PVC, KEE (thickness, seams, adhesives, primers, ballast, fully adhered, mechanically attached, induction welding), SBS and APP mod bit (torch, cold process, hot mopped, laps, cap sheets), FBC 1507.12 to 1507.13, RAS 117, 137, TAS 114, 124. Guide chapters 7, 8. Book sources only (agents/common.md, Allowed sources)."
+ },
+ {
+  "name": "r3-miner-09",
+  "assign": "THIRD PASS. First read misses_r2.md: for rows in your chapters (classes A and B, especially verdict reject or unverified), find real book or code support for the tested fact and add it. Then mine your sources for anything the guide still lacks.\nMETAL AND SHEET METAL: R160.md, arch-metal-flashing-2022.txt, R95.md, smacna-USE-THIS.txt, R158.md, nrca-metal-panel-spf-2024.txt: everything numeric not yet in chapters 10 and 11 (gauges, cleat spacing, seam heights, expansion joints, coping and gravel stop details, counterflashing laps, reglets, solder, galvanic chart). Book sources only (agents/common.md, Allowed sources)."
+ },
+ {
+  "name": "r3-miner-10",
+  "assign": "THIRD PASS. First read misses_r2.md: for rows in your chapters (classes A and B, especially verdict reject or unverified), find real book or code support for the tested fact and add it. Then mine your sources for anything the guide still lacks.\nBUR, SPF, COATINGS, INSULATION, DECKS: R157.md and the NRCA membrane tabs (BUR plies, asphalt types, EVT, felts, mopping weights, cants, SPF densities and thickness, coatings mils, insulation types and R-values, cover boards, vapor retarders, steel deck gauges and fastening, LWIC, gypsum, wood plank decks), FBC 1507.10, 1507.14, 1508, RAS 117, TAS 110. Guide chapters 5, 6, 9. Book sources only (agents/common.md, Allowed sources)."
+ },
+ {
+  "name": "r3-miner-11",
+  "assign": "THIRD PASS. First read misses_r2.md: for rows in your chapters (classes A and B, especially verdict reject or unverified), find real book or code support for the tested fact and add it. Then mine your sources for anything the guide still lacks.\nWATERPROOFING AND WALKER'S: R161.md and nrca-waterproofing tabs (all), R38.md and Walker's tabs (estimating, labor, overhead, profit, bonds, depreciation as Walker's covers it, roofing quantities, material weights). Guide chapters 13, 16, 1. Book sources only (agents/common.md, Allowed sources)."
+ },
+ {
+  "name": "r3-miner-12",
+  "assign": "THIRD PASS. First read misses_r2.md: for rows in your chapters (classes A and B, especially verdict reject or unverified), find real book or code support for the tested fact and add it. Then mine your sources for anything the guide still lacks.\nCODE AND HVHZ: FBC 1501 to 1525 sections not yet in the guide (rounds/cache/fbc15.txt), FBC chapter 1 permits and inspections and FBC 202 definitions including NOA and product approval terms (rounds/cache/fbc_ch1.txt, fbc_ch2.txt), RAS 111, 115, 127, 128, 133, 150 and TAS 100, 103, 105, 106, 124, 125, 126 as the FBC text and practice4/src FBC and test protocol notes state them. Not FBC Existing Building, Rule 61G20 or flrules.org: they are not books. Guide chapter 15 and HVHZ boxes in roof chapters. Book sources only (agents/common.md, Allowed sources)."
+ }
+]

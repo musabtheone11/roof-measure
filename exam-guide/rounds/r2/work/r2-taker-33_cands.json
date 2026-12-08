@@ -1,0 +1,495 @@
+[
+ {
+  "n": 1,
+  "q": "Four main types of electrical injuries are?",
+  "choices": [
+   "RF radiation, chemical burns, heat, falls",
+   "Death, hypothermia, mesothelioma, silicosis",
+   "Falls, shocks, burns, electrocution",
+   "Metal fume fever, siderosis, manganism, carpal tunnel"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Typically, electric shock occurs when:",
+  "choices": [
+   "Touching one energized wire and ground",
+   "Touching metal in contact with energized wire while grounded",
+   "Touching both wires of a circuit",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Which factor does not affect severity of electric shock?",
+  "choices": [
+   "Amount of current",
+   "Path of current",
+   "Duration of current",
+   "Source of current"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "What is the force that makes electricity flow through a conductor?",
+  "choices": [
+   "Voltage",
+   "Current",
+   "Resistance",
+   "Ground"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "OSHA's threshold voltage for guarding live parts?",
+  "choices": [
+   "50 volts",
+   "110 volts",
+   "240 volts",
+   "600 volts"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "What determines a substance's resistance to electric flow?",
+  "choices": [
+   "What it is made of",
+   "Size and length",
+   "Temperature",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Overhead power line coating counts as insulation making lines safe to touch.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Ground fault protection is required on which construction site outlets?",
+  "choices": [
+   "Only repaired extension cords",
+   "All 120V 15/20A outlets",
+   "120V 15/20A outlets not part of permanent wiring",
+   "After someone is shocked"
+  ],
+  "seen_ratio": 0.539,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Fall protection is generally needed above how many feet from the ground?",
+  "choices": [
+   "6",
+   "8",
+   "12",
+   "16"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Fall anchorage must support how many pounds, absent a qualified person's design?",
+  "choices": [
+   "300",
+   "500",
+   "3000",
+   "5000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Correct top rail height of a guardrail system?",
+  "choices": [
+   "36 inches",
+   "38 inches",
+   "42 inches",
+   "None of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Force the guardrail top rail must withstand?",
+  "choices": [
+   "200 lbs",
+   "150 lbs",
+   "100 lbs",
+   "50 lbs"
+  ],
+  "seen_ratio": 0.867,
+  "seen": true
+ },
+ {
+  "n": 13,
+  "q": "Maximum flagging spacing when wire rope is used as guardrail?",
+  "choices": [
+   "6 feet",
+   "8 feet",
+   "12 feet",
+   "18 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Smallest floor hole diameter OSHA requires covered?",
+  "choices": [
+   "1 inch",
+   "2 inches",
+   "6 inches",
+   "12 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "How must floor hole covers be marked?",
+  "choices": [
+   "Word cover",
+   "Word hole",
+   "Color coded",
+   "Any of the above"
+  ],
+  "seen_ratio": 0.909,
+  "seen": true
+ },
+ {
+  "n": 16,
+  "q": "Guardrail top rail may not deflect to a height under 39 inches.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Which use of body belts is not acceptable?",
+  "choices": [
+   "Positioning device",
+   "Personal fall arrest system",
+   "Restraint system",
+   "All the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "PFAS snap hooks must be double locking to prevent rollout.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Typical clearance needed for fall arrest with foot-level anchorage?",
+  "choices": [
+   "6 ft",
+   "8 ft",
+   "10 ft",
+   "19 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "With lanyards, never:",
+  "choices": [
+   "Tie two together",
+   "Tie back to itself unless designed",
+   "Tie a knot in it",
+   "All the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Positioning devices must limit a fall to 2 feet.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "A full body harness must not allow free fall over six feet.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Barricade tape six feet from the edge is acceptable fall protection.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Minimum warning line distance from exposed edge in roofing work?",
+  "choices": [
+   "2 feet",
+   "3 feet",
+   "4 feet",
+   "6 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Maximum flagging spacing on a warning line?",
+  "choices": [
+   "6 feet",
+   "8 feet",
+   "12 feet",
+   "16 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Which trade may use a safety monitor system?",
+  "choices": [
+   "Electricians",
+   "Painters",
+   "Roofers",
+   "Masons"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Employer must keep written certification of fall arrest training.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Preferred order of fall protection?",
+  "choices": [
+   "Arrest, restraint, engineer out",
+   "Restraint, engineer out, arrest",
+   "Engineer out, restraint, arrest"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "You can tie off to wire rope guardrail with 3 U-bolt clamps each end.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Self-retracting lifeline used horizontally: you must:",
+  "choices": [
+   "Check with manufacturer",
+   "Avoid unpadded sharp edges",
+   "Evaluate swing fall",
+   "All the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "When securing a vertical lifeline, you should:",
+  "choices": [
+   "Use a pass-through device",
+   "Tie a double knot around anchorage"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "To delay suspension trauma after a fall:",
+  "choices": [
+   "Move legs, push footholds",
+   "Special stirrups",
+   "Prompt rescue plan",
+   "All the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Fall training should include hands-on sessions covering:",
+  "choices": [
+   "Proper anchorage",
+   "Wearing and using equipment",
+   "Connecting to anchorage",
+   "All the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Internal traffic control plans protect workers who are:",
+  "choices": [
+   "On foot",
+   "At the office",
+   "On the water",
+   "Home sick"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "More construction workers are killed by:",
+  "choices": [
+   "Motorists",
+   "Construction equipment",
+   "Bee stings",
+   "Drunk drivers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Where are basic temporary traffic control requirements found?",
+  "choices": [
+   "ANSI",
+   "ASME",
+   "29 CFR 1910",
+   "MUTCD"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "If you can't see the equipment operator, they can't:",
+  "choices": [
+   "Operate equipment",
+   "See you",
+   "Get paid",
+   "Back without spotter"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Hi-viz safety apparel must meet which standards?",
+  "choices": [
+   "MUTCD",
+   "NIOSH",
+   "OSHA",
+   "ANSI"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "An unsafe condition that could cause injury or illness is a:",
+  "choices": [
+   "Hazard",
+   "Exposure",
+   "Violation",
+   "Recordable injury"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "All workers exposed to moving equipment and vehicles must wear hi-viz apparel.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Worker-on-foot and equipment interaction is not the single biggest site hazard.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Temporary traffic control devices must follow which document?",
+  "choices": [
+   "MUTCD",
+   "ANSI",
+   "TCOC",
+   "NIOSH"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Who keeps a safe distance from workers on foot?",
+  "choices": [
+   "Supervisor",
+   "General contractor",
+   "Equipment operators",
+   "OSHA"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

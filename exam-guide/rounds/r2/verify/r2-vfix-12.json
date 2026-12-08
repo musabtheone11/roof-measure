@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "r2-taker-35-44",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.x.4 Ice Barrier (up.codes)",
+  "note": "FBC ice barrier sections are Reserved; NRCA 36 in figure not found in notes.",
+  "corrected_fact": "FBC 2023 has no ice barrier rule (1507.x.4 Reserved). NRCA's 36 in figure was not verified."
+ },
+ {
+  "ref": "r2-r2-taker-34-48",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.13-14, R38 notes; no rafter tail term",
+  "note": "Rafter tail/overhang term not found in Florida book notes or FBC."
+ },
+ {
+  "ref": "r2-r2-taker-12-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 notes and NRCA membrane tabs sheet",
+  "note": "No bleed-out width or hot-trowel granule embedding found in R157 notes."
+ },
+ {
+  "ref": "r2-r2-taker-51-63",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida book notes, OSHA 1926",
+  "note": "Home inspector customer-safety item; not in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-46-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA notes; no trammel/divider entry",
+  "note": "Shop layout tool trivia; not in SMACNA notes or other Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-07-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R201 RAS 111 §5, RAS 115 §6.1",
+  "note": "Drip edge flange is 2 in min; shingles overhang drip edge 1/4 in max, not 4-6 in."
+ },
+ {
+  "ref": "r2-r2-taker-51-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida book notes",
+  "note": "Home inspector tool advice; not in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-34-23",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.13-14 rafter definitions",
+  "note": "Cripple rafter term not found in RC&E notes or other Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-06-04",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes, osha-nsc tabs sheet",
+  "note": "No book or OSHA text found on walking slippery sloped decks with a second person."
+ },
+ {
+  "ref": "r2-taker-40-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA cold stress guide (search result)",
+  "note": "OSHA: hypothermia when body temp falls to 95 F or less; wetness and wind speed heat loss."
+ },
+ {
+  "ref": "r2-r2-taker-28-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida book notes",
+  "note": "North Carolina lien agent rule; not Florida, not in the 11 books."
+ },
+ {
+  "ref": "r2-taker-15-05",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Sec 202 Sunroom, Screen Enclosure",
+  "note": "FBC Building 202 defines both terms, so answerable from R200."
+ },
+ {
+  "ref": "r2-taker-39-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida book notes",
+  "note": "UK carpentry terms (fall, firring); not in Florida books."
+ },
+ {
+  "ref": "r2-taker-39-42",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 App. A slope factors; hip uses 17 in run",
+  "note": "Hip plumb cut uses 17 in unit run, common uses 12; ridge cuts differ."
+ },
+ {
+  "ref": "r2-taker-49-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Ch 15, R200 notes",
+  "note": "IRC residential drainage rule; not in FBC Building or the 11 books."
+ },
+ {
+  "ref": "r2-r2-taker-33-26",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA fall training outline/OTM (search)",
+  "note": "OSHA training: eliminate first, prevention (guardrail, restraint) before fall arrest."
+ },
+ {
+  "ref": "r2-r2-taker-42-35",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 Walker's p.63 CPM",
+  "note": "Walker's p.63: activities and their durations shown on nodes."
+ },
+ {
+  "ref": "r2-r2-taker-09-43",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p.58-59 nailing notes",
+  "note": "Notes only say laminates have own nailing zone; bond-zone mechanism not found."
+ },
+ {
+  "ref": "r2-r2-taker-17-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.x.4 Ice Barrier Reserved",
+  "note": "FBC reserves ice barrier sections; IRC 24 in rule not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-30-28",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.651(g)(1)(i)-(ii) eCFR",
+  "note": "eCFR: below 19.5 percent oxygen is deficient. 20.9% normal air not stated there."
+ },
+ {
+  "ref": "r2-r2-taker-04-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida book notes",
+  "note": "Chapter 558 is Florida statute, business and law exam; not in trade books."
+ },
+ {
+  "ref": "r2-taker-39-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida book notes",
+  "note": "UK timber joist regulations; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-42-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida book notes",
+  "note": "EIN tax rule; business exam, not in trade books."
+ },
+ {
+  "ref": "r2-taker-05-24",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R159 p.58; R201 RAS 115 §6.5",
+  "note": "Offset/staggered joints so courses do not line up; supported."
+ },
+ {
+  "ref": "r2-r2-taker-38-41",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R159 p.56, p.224 roof cement",
+  "note": "NRCA uses asphalt flashing or lap cement for shingles; silicone not given."
+ },
+ {
+  "ref": "r2-r2-taker-47-18",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Table 1604.3 (up.codes)",
+  "note": "FBC Table 1604.3 lists interior partitions flexible finish L/120; in scope."
+ },
+ {
+  "ref": "r2-r2-taker-42-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida book notes",
+  "note": "Payroll overtime math; business exam, not trade books."
+ },
+ {
+  "ref": "r2-r2-taker-06-45",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.213-214 blister notes",
+  "note": "Notes cover blister causes only; leave-alone repair advice not found."
+ },
+ {
+  "ref": "r2-r2-taker-23-13",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.416(e)(1) eCFR",
+  "note": "Worn or frayed cords shall not be used; tape/report advice is practice.",
+  "corrected_fact": "Worn or frayed electric cords or cables must not be used [1926.416(e)(1)]."
+ },
+ {
+  "ref": "r2-r2-taker-34-42",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38, R116 notes; no sub-fascia term",
+  "note": "Sub-fascia/nailer term not found in Florida book notes."
+ },
+ {
+  "ref": "r2-taker-05-22",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.13-14, R38 p.426 notes",
+  "note": "Bird's mouth not found in Florida book notes."
+ },
+ {
+  "ref": "r2-r2-taker-51-47",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida book notes, 1926.1053",
+  "note": "Inspector ladder length; not in Florida books or OSHA."
+ },
+ {
+  "ref": "r2-r2-taker-42-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida book notes",
+  "note": "Accounting principle; business exam, not trade books."
+ },
+ {
+  "ref": "r2-taker-35-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p.70-71, R116 p.388 chimney notes",
+  "note": "Books cover chimney flashing and leaks, not a chimney definition."
+ },
+ {
+  "ref": "r2-r2-taker-32-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.602 eCFR",
+  "note": "Forklift inspection interval is 1910.178(q)(7), general industry."
+ },
+ {
+  "ref": "r2-taker-45-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 1926.300 notes",
+  "note": "Kickback trivia; not in OSHA construction text or Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-30-32",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA Protective Systems Training Outline",
+  "note": "OSHA outline: most hydraulic systems can be preloaded to use soil cohesion."
+ },
+ {
+  "ref": "r2-taker-48-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida book notes",
+  "note": "California meal period law; not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-32-28",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.102(a)(1)-(2) eCFR",
+  "note": "Eye or face protection for flying particles; face shields are worn over glasses."
+ },
+ {
+  "ref": "r2-r2-taker-22-15",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R38 Walker's p.400 board feet",
+  "note": "8 ft studs: 166 lf = 110.67 bf = $57.55; key's 112 bf not reproduced."
+ },
+ {
+  "ref": "r2-taker-05-05",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 pp.13-14; R38 p.426 hip roofs",
+  "note": "RC&E defines hip rafter forming the hip; hips covered by hip and ridge caps."
+ },
+ {
+  "ref": "r2-taker-29-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926.452(k), (j)(1) eCFR",
+  "note": "Ladder jack rules have no brace material rule; metal braces are pump jack (j)(1)."
+ },
+ {
+  "ref": "r2-r2-taker-34-46",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 p.404 lookout estimate notes",
+  "note": "Lookout listed, but this band/false fascia term not defined in notes."
+ },
+ {
+  "ref": "r2-r2-taker-41-32",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Sec 202 Roof Assembly",
+  "note": "FBC 202 defines roof assembly the same way; in scope."
+ }
+]

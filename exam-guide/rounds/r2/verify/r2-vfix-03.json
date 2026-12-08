@@ -1,0 +1,314 @@
+[
+ {
+  "ref": "r2-r2-taker-22-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Site paving volume, NC exam",
+  "note": "Asphalt paving pad volume; no roofing book covers site paving."
+ },
+ {
+  "ref": "r2-r2-taker-08-31",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R116, R157, Walker's sheets: no BUR life",
+  "note": "No Florida book sets a 10-year BUR life; key is a home-inspection figure."
+ },
+ {
+  "ref": "r2-r2-taker-03-43",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R116 p. 407 attic ventilation (FHA 1:300)",
+  "note": "RC&E p. 407 covers 1:150 vs 1:300 with 40 to 50% upper vents; in scope."
+ },
+ {
+  "ref": "r2-taker-50-01",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 NSC sheet, guide; no Ohm law",
+  "note": "True physics, but no Florida book or code source found."
+ },
+ {
+  "ref": "r2-r2-taker-46-51",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Concrete testing; not in roofing books",
+  "note": "Concrete cylinder strength testing is outside the 11 roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-34-04",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's, R116 sheets",
+  "note": "Claim names no term; studystack only, no book support found."
+ },
+ {
+  "ref": "r2-taker-52-30",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 82, R158 metal panel: purlins",
+  "note": "Books list purlins as framing members supporting deck or panels.",
+  "corrected_fact": "Purlins are horizontal framing members spanning between rafters, trusses or frames that support the deck or panels."
+ },
+ {
+  "ref": "r2-r2-taker-34-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's, R116 sheets",
+  "note": "Claim is meaningless as written; no book support."
+ },
+ {
+  "ref": "r2-taker-50-22",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1910.178(n)(7)(i), osha.gov",
+  "note": "Rule applies on grades over 10 percent; general industry rule.",
+  "corrected_fact": "On grades over 10 percent, loaded trucks drive with the load upgrade (back down a ramp when loaded)."
+ },
+ {
+  "ref": "r2-r2-taker-42-49",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No tax law in the 11 books",
+  "note": "Federal tax deadline is business/law exam material, not trade."
+ },
+ {
+  "ref": "r2-r2-taker-24-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSH Act sec 3(5), osha.gov complete act",
+  "note": "Employer definition excludes the United States and states and political subdivisions."
+ },
+ {
+  "ref": "r2-r2-taker-30-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "osha.gov CO factsheet, NIOSH CO page",
+  "note": "Could not find the 200 times figure in any readable source."
+ },
+ {
+  "ref": "r2-r2-taker-03-44",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p. 49 self-seal strips; R201 RAS 115",
+  "note": "No 40 F hand-seal rule found in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-20-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp. 403 to 404 lookout estimate",
+  "note": "Walker's shows lookouts but no 12 in overhang threshold."
+ },
+ {
+  "ref": "r2-taker-50-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 NSC sheet; NFPA 70E not a book",
+  "note": "NFPA 70E is not among the 11 books or construction regs."
+ },
+ {
+  "ref": "r2-r2-taker-46-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Irish CSCS card; not Florida",
+  "note": "Irish card scheme, not in any Florida book."
+ },
+ {
+  "ref": "r2-r2-taker-43-27",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 380 joist bridging",
+  "note": "Mid-span bridging only for spans up to 14 ft; more rows on longer spans.",
+  "corrected_fact": "Bridging stiffens joists: center of spans to 14 ft, third points 14 to 20 ft, quarter points 26 to 32 ft."
+ },
+ {
+  "ref": "r2-taker-52-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp. 413 to 415 trusses",
+  "note": "Walker's covers wood truss spans; no steel-for-large-span statement found."
+ },
+ {
+  "ref": "r2-r2-taker-02-09",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 42, 47 bidding vs negotiation",
+  "note": "Walker's: contracts awarded by competitive bid or negotiation."
+ },
+ {
+  "ref": "r2-r2-taker-14-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA Arch manual, not HVAC duct",
+  "note": "Duct seal classes are in the HVAC duct standard, not R95."
+ },
+ {
+  "ref": "r2-r2-taker-32-46",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1910.178(m)(7); R46 NSC sheet",
+  "note": "General industry forklift rule, not in the NSC construction book."
+ },
+ {
+  "ref": "r2-r2-taker-51-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Home inspector course; not Florida",
+  "note": "Home inspector business trivia, not in any Florida book."
+ },
+ {
+  "ref": "r2-r2-taker-28-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA Arch sheet",
+  "note": "Gore pattern development is not in R95 or other books."
+ },
+ {
+  "ref": "r2-r2-taker-37-26",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.451(b)(1)(i), osha.gov",
+  "note": "Max gap is 1 in, so 2 in is wrong; cite is (b)(1)(i), not (b)(4)(i)."
+ },
+ {
+  "ref": "r2-r2-taker-14-36",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Arithmetic check",
+  "note": "48,000 / 6,000 = 8; break-even math is correct."
+ },
+ {
+  "ref": "r2-r2-taker-32-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1910.178 (m)(12) reserved; R46 sheet",
+  "note": "General industry forklift item, not in the construction books."
+ },
+ {
+  "ref": "r2-taker-40-10",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.150 fire protection; NFPA 10 classes",
+  "note": "Standard extinguisher classes A, B, C as stated."
+ },
+ {
+  "ref": "r2-r2-taker-47-19",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC Building 718.2.2 (R200)",
+  "note": "FBC 718.2.2 matches IBC; answerable from FBC Building, in scope."
+ },
+ {
+  "ref": "r2-r2-taker-13-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 p. 50 cash allowance; p. 65 contingency",
+  "note": "Walker's contingency is schedule time; no priced contingency line found."
+ },
+ {
+  "ref": "r2-r2-taker-43-45",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "R160 Figs 3-5, 3-12; R116 p. 409",
+  "note": "No Florida source shows gutters thinner or equal; key not shown wrong."
+ },
+ {
+  "ref": "r2-r2-taker-33-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "MUTCD 6D/6E pages, host blocked",
+  "note": "Could not read MUTCD; not in NSC sheet."
+ },
+ {
+  "ref": "r2-taker-11-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Louisiana statute; not Florida",
+  "note": "Louisiana contract law is not in any Florida book."
+ },
+ {
+  "ref": "r2-r2-taker-04-02",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC-P 2023 1106.1, 1108.3 (up.codes)",
+  "note": "Secondary sized on primary rate, 100-year hourly; no 15-minute duration."
+ },
+ {
+  "ref": "r2-r2-taker-08-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95, R160, R116 sheets",
+  "note": "No lead flashing life figure found in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-18-06",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "ACI 318 cover table, via FBC Ch. 19",
+  "note": "3 in cover for concrete cast against and exposed to earth."
+ },
+ {
+  "ref": "r2-r2-taker-06-18",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p. 66 closed-cut valleys",
+  "note": "R159 says other side cut about 2 in short; 12 and 10 in not found."
+ },
+ {
+  "ref": "r2-taker-52-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R160 p. 107 valley fastener placement",
+  "note": "R160 only says keep fasteners 8 in from center; tearing cause not stated."
+ },
+ {
+  "ref": "r2-taker-50-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1910.178(o)(1) to (o)(6), osha.gov",
+  "note": "Stable loads, rated capacity, forks under load fully, tilt back to stabilize."
+ },
+ {
+  "ref": "r2-taker-45-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "General carpentry trivia",
+  "note": "Woodworking tool question, not in any Florida roofing book."
+ },
+ {
+  "ref": "r2-r2-taker-14-37",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Arithmetic check; R38 pp. 48 to 49",
+  "note": "315,000 + 27,000 = 342,000; fixed fee does not change."
+ },
+ {
+  "ref": "r2-r2-taker-32-25",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 NSC sheet, Subpart E",
+  "note": "Harwood test item; no Florida book source found."
+ },
+ {
+  "ref": "r2-r2-taker-47-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Nevada license class; not Florida",
+  "note": "Nevada license classification, not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-42-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "No accounting terms in trade books",
+  "note": "Balance-sheet term is business/law exam material."
+ },
+ {
+  "ref": "r2-r2-taker-44-15",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 253 Chapter 7 Surfacings",
+  "note": "Surfacing protects membrane from sun, UV, weather; adds traffic and hail resistance.",
+  "corrected_fact": "Gravel surfacing on a BUR protects the membrane from sun, UV and weather, and adds traffic and hail resistance."
+ }
+]

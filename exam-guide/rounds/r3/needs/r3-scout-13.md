@@ -1,0 +1,6 @@
+- blocked host: red-seal.ca
+- blocked host: tradesecrets.alberta.ca
+- blocked host: www.gov.mb.ca
+- blocked host: www.roofingcontractor.com (no response)
+- blocked host: proprofs.com via curl (no response)
+- blocked host: continuingeducation.bnpmedia.com (no response)

@@ -1,0 +1,236 @@
+[
+ {
+  "file": "p6.md",
+  "line": 959,
+  "text": "- Reassess silica exposure when production, process, control equipment, personnel or work practices change in a way that may add exposure at or above the action level. {osha.gov 1926.1153d2iv}",
+  "claims": [
+   {
+    "id": "p6.md:959:0",
+    "claim": "- Reassess silica exposure when production, process, control equipment, personnel or work practices change in a way that may add exposure at or above the action level.",
+    "src": "osha.gov 1926.1153d2iv",
+    "why": "cites osha.gov"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 960,
+  "text": "- Employees get assessment results in writing within 5 working days. If above the PEL, the notice must describe corrective action to get to or below it. {1926.1153d2viA,B osha.gov}",
+  "claims": [
+   {
+    "id": "p6.md:960:0",
+    "claim": "- Employees get assessment results in writing within 5 working days. If above the PEL, the notice must describe corrective action to get to or below it.",
+    "src": "1926.1153d2viA,B osha.gov",
+    "why": "cites osha.gov"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 961,
+  "text": "- Respirable silica particles are at least 100 times smaller than sand, too fine to see; they reach the lungs. {osha.gov/silica-crystalline}",
+  "claims": [
+   {
+    "id": "p6.md:961:0",
+    "claim": "- Respirable silica particles are at least 100 times smaller than sand, too fine to see; they reach the lungs.",
+    "src": "osha.gov/silica-crystalline",
+    "why": "cites osha.gov"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 965,
+  "text": "- Crystalline silica is in stone, rock, sand, concrete, brick, block and mortar. {OSHA silica page search summary}",
+  "claims": [
+   {
+    "id": "p6.md:965:0",
+    "claim": "- Crystalline silica is in stone, rock, sand, concrete, brick, block and mortar.",
+    "src": "OSHA silica page search summary",
+    "why": "cites OSHA silica, search"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 966,
+  "text": "- Cutting, sawing, grinding and drilling stone, concrete, brick, block and mortar create respirable crystalline silica dust. {OSHA silica construction page search summary}",
+  "claims": [
+   {
+    "id": "p6.md:966:0",
+    "claim": "- Cutting, sawing, grinding and drilling stone, concrete, brick, block and mortar create respirable crystalline silica dust.",
+    "src": "OSHA silica construction page search summary",
+    "why": "cites OSHA silica, search"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 967,
+  "text": "- Tasks beside, above or below you can give equal or higher respirable silica exposure than your own task. {1926.1153; OSHA silica construction guide}",
+  "claims": [
+   {
+    "id": "p6.md:967:0",
+    "claim": "- Tasks beside, above or below you can give equal or higher respirable silica exposure than your own task.",
+    "src": "1926.1153; OSHA silica construction guide",
+    "why": "cites OSHA silica"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 970,
+  "text": "- Hierarchy of controls, best to worst: elimination, substitution, engineering, administrative, PPE. {cdc.gov/niosh hierarchy-of-controls}",
+  "claims": [
+   {
+    "id": "p6.md:970:0",
+    "claim": "- Hierarchy of controls, best to worst: elimination, substitution, engineering, administrative, PPE.",
+    "src": "cdc.gov/niosh hierarchy-of-controls",
+    "why": "cites cdc.gov"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 972,
+  "text": "- Workers may request an OSHA inspection if they believe a violation threatens harm, and cannot be punished for it. {OSH Act sec. 8f1, 11c}",
+  "claims": [
+   {
+    "id": "p6.md:972:0",
+    "claim": "- Workers may request an OSHA inspection if they believe a violation threatens harm, and cannot be punished for it.",
+    "src": "OSH Act sec. 8f1, 11c",
+    "why": "cites OSH Act"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 973,
+  "text": "- Management shows safety leadership by providing resources, training and time to find and fix hazards, not by leaving safety to workers. {OSHA Recommended Practices, Management Leadership}",
+  "claims": [
+   {
+    "id": "p6.md:973:0",
+    "claim": "- Management shows safety leadership by providing resources, training and time to find and fix hazards, not by leaving safety to workers.",
+    "src": "OSHA Recommended Practices, Management Leadership",
+    "why": "cites OSHA Recommended"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 974,
+  "text": "- Worker involvement improves hazard reporting, since workers often spot hazards first. {OSHA Recommended Practices, Worker Participation}",
+  "claims": [
+   {
+    "id": "p6.md:974:0",
+    "claim": "- Worker involvement improves hazard reporting, since workers often spot hazards first.",
+    "src": "OSHA Recommended Practices, Worker Participation",
+    "why": "cites OSHA Recommended"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 977,
+  "text": "- Heat stroke prevention: drink water about every 15 minutes, wear light clothing, work in shade or take shade rest. Dark clothing raises heat load. {OSHA water-rest-shade; DOL 2017 heat release}",
+  "claims": [
+   {
+    "id": "p6.md:977:0",
+    "claim": "- Heat stroke prevention: drink water about every 15 minutes, wear light clothing, work in shade or take shade rest. Dark clothing raises heat load.",
+    "src": "OSHA water-rest-shade; DOL 2017 heat release",
+    "why": "cites DOL, OSHA water"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 984,
+  "text": "- Heat illness: train on symptoms, give water, rest and shade, acclimatize new workers; schedule changes also help. {osha.gov heat pages via search results}",
+  "claims": [
+   {
+    "id": "p6.md:984:0",
+    "claim": "- Heat illness: train on symptoms, give water, rest and shade, acclimatize new workers; schedule changes also help.",
+    "src": "osha.gov heat pages via search results",
+    "why": "cites osha.gov, search"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1001,
+  "text": "- Hard hats are required where there is possible danger of head injury from impact, falling or flying objects, or electrical shock and burns. {1926.100a; 29 CFR 1926.100a LII}",
+  "claims": [
+   {
+    "id": "p6.md:1001:0",
+    "claim": "- Hard hats are required where there is possible danger of head injury from impact, falling or flying objects, or electrical shock and burns.",
+    "src": "1926.100a; 29 CFR 1926.100a LII",
+    "why": "cites LII"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1039,
+  "text": "- Normal air is about 21% oxygen; safe range 19.5 to 23.5%. {29 CFR 1926.1202 definitions LII}",
+  "claims": [
+   {
+    "id": "p6.md:1039:0",
+    "claim": "- Normal air is about 21% oxygen; safe range 19.5 to 23.5%.",
+    "src": "29 CFR 1926.1202 definitions LII",
+    "why": "cites LII"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1042,
+  "text": "- A hazard is an unsafe condition or practice that could cause employee injury or illness. {OSHA FOM Ch 4, 5a1 hazard definition}",
+  "claims": [
+   {
+    "id": "p6.md:1042:0",
+    "claim": "- A hazard is an unsafe condition or practice that could cause employee injury or illness.",
+    "src": "OSHA FOM Ch 4, 5a1 hazard definition",
+    "why": "cites FOM, OSHA FOM"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1043,
+  "text": "- Hearing program required when exposure exceeds 1926.52 Table D-2 (90 dBA, 8 hr); raise-voice-at-3-ft is OSHA guidance. {29 CFR 1926.52 Table D-2; osha.gov noise}",
+  "claims": [
+   {
+    "id": "p6.md:1043:0",
+    "claim": "- Hearing program required when exposure exceeds 1926.52 Table D-2 (90 dBA, 8 hr); raise-voice-at-3-ft is OSHA guidance.",
+    "src": "29 CFR 1926.52 Table D-2; osha.gov noise",
+    "why": "cites osha.gov"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1044,
+  "text": "- Hypothermia is a drop in core body temperature; wet clothes, wind and cold speed it. The key picks reduced core body temperature. {OSHA cold stress guide search result}",
+  "claims": [
+   {
+    "id": "p6.md:1044:0",
+    "claim": "- Hypothermia is a drop in core body temperature; wet clothes, wind and cold speed it. The key picks reduced core body temperature.",
+    "src": "OSHA cold stress guide search result",
+    "why": "cites OSHA cold, search"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1045,
+  "text": "- Before renovating pre-1978 housing, give the owner and occupants the EPA lead pamphlet (Renovate Right); firms must be lead-safe certified. {40 CFR 745.84a law.cornell.edu}",
+  "claims": [
+   {
+    "id": "p6.md:1045:0",
+    "claim": "- Before renovating pre-1978 housing, give the owner and occupants the EPA lead pamphlet (Renovate Right); firms must be lead-safe certified.",
+    "src": "40 CFR 745.84a law.cornell.edu",
+    "why": "cites 40 CFR"
+   }
+  ]
+ }
+]

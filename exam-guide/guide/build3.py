@@ -59,9 +59,9 @@ def minmax_md(n):
     return '\n'.join(out) + '\n'
 
 
-PT_INTRO = ("Every question from the 22-agent practice run that the sheet above missed or didn't cover, with the answer-key answer. "
-            "**Where** names the book when the key cites one; otherwise the deck it came from (FL key = Florida 11-book deck). "
-            "If a key disagrees with the Florida book rule above, the book wins.")
+PT_INTRO = ("Questions from Florida roofing exam practice decks (Tim Pulice Florida pack, J Williams pack, Open Exam Prep Florida) "
+            "that the rules above don't state, with the deck's answer. **Where** names the book when the question cites one; "
+            "otherwise FL key. If a key disagrees with the Florida book rule above, the book wins.")
 
 
 def pt_markdown(n):
@@ -157,7 +157,7 @@ h3::before { content: ''; display:inline-block; width: 7pt; height: 7pt; border-
 ul, ol { margin: 2pt 0 5pt; padding-left: 15pt; }
 li { margin: 1.6pt 0; }
 li::marker { color: var(--acc); }
-ul.bcf { columns: 2; column-gap: 16pt; font-size: 9.6pt; line-height: 1.26; margin-top: 1pt; }
+ul.bcf { columns: 2; column-gap: 14pt; font-size: 9.3pt; line-height: 1.22; margin-top: 1pt; }
 ul.bcf li { break-inside: avoid; margin: 0 0 1.6pt; }
 h3.bcfh { font-size: 9.8pt; color:#555; margin-top: 5pt; }
 strong { font-weight: 600; color:#000; }
@@ -207,7 +207,9 @@ td.srccol, th.srccol { color:#666; font-size: 8.6pt; white-space: nowrap; }
 .thead .tn { background: var(--acc); color:#fff; font: 700 11pt 'Inter'; padding: 1pt 6pt; border-radius: 3pt; }
 .thead .tt { font: 700 12.5pt 'Inter'; font-feature-settings: 'calt' 0, 'case' 0; color: var(--acc); }
 .thead .tl { font: 600 8pt 'Inter'; text-transform: uppercase; letter-spacing:.06em; color:#777; }
-.tblock { margin: 4pt 0 7pt; }
+.tblock { margin: 3pt 0 6pt; }
+.tblock table { font-size: 9.2pt; line-height: 1.22; }
+.tblock th, .tblock td { padding: 1.6pt 4pt; }
 .tblock table thead { display: table-header-group; }
 .tcap { font: 600 9.6pt 'Inter'; font-feature-settings: 'calt' 0, 'case' 0; color:#222; margin: 0 0 1pt; break-after: avoid; }
 .tcap .tno { color: var(--acc); font-weight: 700; margin-right: 3pt; }
@@ -242,7 +244,7 @@ def front(chs, cpages, spages, tstart=None, tgroups=None):
             f"<div class='meta'>Musab Alraddad · {TODAY} · Every fact sits under its roof type: code, HVHZ, NRCA, RC&amp;E, math and OSHA together. "
             f"Start on page 2. Bold numbers = page. <b>Every roof chapter opens with its Minimums and maximums and ends with its Practice-test questions.</b> A to Z word index at the back.</div>"
             f"<div class='legend'><span class='lg hv'>HVHZ only</span><span class='lg tr'>Trap or book conflict</span><span class='lg sf'>OSHA for that work</span>"
-            f"<span class='src'>R159 p. 64</span> = book and page &nbsp; <span class='src'>key</span> = from a practice-test answer key, check the book</div></div>"
+            f"<span class='src'>R159 p. 64</span> = book and page &nbsp; <span class='src'>FL key</span> = confirmed by a Florida roofing exam practice deck, no book page found yet. Every other fact comes from the 11 books</div></div>"
             f"<table class='toc'><tbody>{rows}</tbody></table></section>")
 
 

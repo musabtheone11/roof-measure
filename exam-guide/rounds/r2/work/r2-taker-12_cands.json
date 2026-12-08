@@ -1,0 +1,542 @@
+[
+ {
+  "n": 1,
+  "q": "Technical result of nailing laminated shingles too high in a high-wind event?",
+  "choices": [
+   "Nails hit attic conduit",
+   "Nails miss backing strip; tabs delaminate and blow off",
+   "Warranty doubles",
+   "Mat too stiff for deck expansion"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Under IBC 1507.2.5, which fastener is code-compliant for shingles on 7/16 OSB?",
+  "choices": [
+   "16-gauge smooth brad",
+   "1-inch staple parallel to ridge",
+   "10-gauge aluminum spike, 2 in into rafters",
+   "Corrosion-resistant 12-gauge nail, 3/8 in head, through sheathing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Cold overcast weather before a storm: what do manufacturers call for on shingle sealing?",
+  "choices": [
+   "Torch the edges",
+   "Hand seal with quarter-sized asphalt cement dabs",
+   "Continuous silicone bead",
+   "Spray sealer on every third course"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Minimum Elmendorf tear strength under ASTM D3462 for fiberglass shingles?",
+  "choices": [
+   "900 g",
+   "1,200 g",
+   "1,700 g",
+   "2,500 g"
+  ],
+  "seen_ratio": 0.797,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "What defines a UL 2218 Class 4 impact rating?",
+  "choices": [
+   "1.25 in ball from 12 ft",
+   "2.0 in ball from 20 ft, twice, no backside cracking",
+   "1.0 in ice pellets at 90 mph",
+   "10-lb dart from 10 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Why do 3-tab shingles tear off in wind more than laminated shingles?",
+  "choices": [
+   "No granules",
+   "Laminated use organic mats",
+   "3-tab cutouts make independent tabs that flutter and fatigue",
+   "Laminated are bolted"
+  ],
+  "seen_ratio": 0.823,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Under 2021 IBC, underlayment for asphalt shingles at 2:12 to 4:12 slope?",
+  "choices": [
+   "Single D226 Type I, 2 in headlap",
+   "Two layers: 19 in eave strip, then 36 in sheets lapped 19 in",
+   "None if Class A",
+   "Rosin paper with staples"
+  ],
+  "seen_ratio": 0.488,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Which fastener do synthetic underlayment makers prohibit, also barred by IBC at 140 mph or more?",
+  "choices": [
+   "Plastic cap nails",
+   "Metal cap nails",
+   "Bare staples without caps",
+   "21-gauge cap staples"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "What sets ASTM D1970 self-adhering underlayment apart from mechanically attached synthetics?",
+  "choices": [
+   "Tear strength over 5,000 g",
+   "Organic cellulose",
+   "Min 40-mil modified bitumen that self-seals around nails",
+   "Transparent"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Typical overhang of starter and first course past the drip edge?",
+  "choices": [
+   "Flush",
+   "About 1/4 to 3/4 in",
+   "1-1/2 to 2 in",
+   "At least 3 in"
+  ],
+  "seen_ratio": 0.583,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Result of laminated shingle nails placed 1-1/2 in above the nail line?",
+  "choices": [
+   "Fails Class A burning brand test",
+   "Misses common bond; lowers wind resistance; voids wind warranty",
+   "Nails corrode",
+   "Tabs curl in 24 hours"
+  ],
+  "seen_ratio": 0.791,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "How should pneumatic nails be driven into wood decking under shingles?",
+  "choices": [
+   "45 degrees upslope",
+   "Countersunk 1/8 in",
+   "Perpendicular to deck, flush, without cutting the mat",
+   "1/16 in shank exposed"
+  ],
+  "seen_ratio": 0.672,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Rule for fasteners near a shingle valley centerline?",
+  "choices": [
+   "Every 6 in in the trough",
+   "Within 2 in if siliconed",
+   "None within 6 in of centerline",
+   "Through the diverter rib"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Why do manufacturers generally disallow woven valleys with laminated shingles?",
+  "choices": [
+   "Fire hazard",
+   "Thick shingles bridge the valley, leaving voids that trap debris",
+   "Too brittle above 4:12",
+   "Corrodes valley metal"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Where do ridge caps start and what nails are used?",
+  "choices": [
+   "Facing the wind, 1 in staples",
+   "Center outward, wire brads",
+   "Opposite the prevailing wind, nails about 1-1/2 to 1-3/4 in",
+   "After silicone, drywall screws"
+  ],
+  "seen_ratio": 0.742,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Minimum slope for standing-seam metal panels under IBC 1507.4.2?",
+  "choices": [
+   "1/4:12",
+   "1/2:12",
+   "1:12",
+   "3:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "A 60 ft steel panel run with a 140 F swing: movement and clip approach?",
+  "choices": [
+   "0.25 in, fixed clips",
+   "0.35 in, through-fasten",
+   "1.15 in, cut into 10 ft pieces",
+   "0.68 in, floating clips with one fixed zone"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Why keep copper runoff off Galvalume, galvanized or aluminum panels?",
+  "choices": [
+   "Copper ions deposit and start galvanic corrosion cells",
+   "Copper expands and crushes seams",
+   "Reacts with asphalt",
+   "Too heavy"
+  ],
+  "seen_ratio": 0.828,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Minimum slope for clay and concrete tile under IBC 1507.3.2?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "2-1/2:12",
+   "4:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Main advantage of counter-batten tile over direct-to-deck?",
+  "choices": [
+   "No sheathing needed",
+   "3D drainage and ventilation above sheathing cutting heat gain",
+   "Doubles breaking strength",
+   "Neutralizes copper"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Replacing shingles with clay barrel tile: what before the permit?",
+  "choices": [
+   "Show felt has 5 years left",
+   "Coat tile white",
+   "Verify framing for the heavier dead load",
+   "Reframe to 8:12"
+  ],
+  "seen_ratio": 0.764,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Which ASTM C406 slate grade has 75+ year life and 0.25% max absorption?",
+  "choices": [
+   "S1",
+   "S2",
+   "S3",
+   "Class 4"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Exposure for 18 in slates on 6:12 roof with 4 in headlap?",
+  "choices": [
+   "6.0 in",
+   "7.0 in",
+   "7.5 in",
+   "8.5 in"
+  ],
+  "seen_ratio": 0.509,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Why punch slate from the back and avoid overdriving nails?",
+  "choices": [
+   "Keeps nails from greening",
+   "Smooth for nailers",
+   "Screws required",
+   "Back-punch leaves face countersink; overdriving cracks slate"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Minimum slope for wood shakes under IBC 1507.9.2?",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Max exposure for 18 in No. 1 wood shingles on a 5:12 roof?",
+  "choices": [
+   "4.25 in",
+   "5 in",
+   "7.5 in",
+   "5.5 in"
+  ],
+  "seen_ratio": 0.964,
+  "seen": true
+ },
+ {
+  "n": 27,
+  "q": "Fastener for cedar shakes near salt water on the Gulf coast?",
+  "choices": [
+   "Type 316 stainless, 3/4 in penetration",
+   "Electro-galvanized staples",
+   "Aluminum nails",
+   "Bright common nails"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What defines equiviscous temperature for BUR asphalt and its tolerance?",
+  "choices": [
+   "Flash point, within 50 F",
+   "Temp giving 125 cP, applied within EVT plus or minus 25 F",
+   "525 F max",
+   "Softening point exactly"
+  ],
+  "seen_ratio": 0.75,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Why use ASTM D450 coal-tar pitch on a dead-level ponding deck, and its limit?",
+  "choices": [
+   "Rigid ceramic",
+   "Synthetic rubber",
+   "Tolerates ponding, self-heals, but migrates on steeper slopes; min 1/8:12",
+   "Needs 2:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Flood coat and gravel per square for aggregate-surfaced asphalt BUR?",
+  "choices": [
+   "About 60 lb asphalt, 400 lb gravel",
+   "20 lb, 150 lb",
+   "100 lb, 800 lb slag",
+   "35 lb, 200 lb"
+  ],
+  "seen_ratio": 0.756,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Main difference between SBS and APP modified bitumen?",
+  "choices": [
+   "SBS plastic, APP coal tar",
+   "SBS ballasted",
+   "SBS stretch and cold flexibility; APP high softening point and UV resistance",
+   "SBS torched only"
+  ],
+  "seen_ratio": 0.905,
+  "seen": true
+ },
+ {
+  "n": 32,
+  "q": "Which torch-safety set matches CERTA guidance?",
+  "choices": [
+   "5-lb water extinguisher, 15 min watch",
+   "Extinguisher optional, 30 min",
+   "CO2 within 50 ft, 45 min",
+   "No torching on combustible decks; ABC extinguisher per torch; 2 hr fire watch"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Quality check on mod bit laps and end-lap prep on mineral caps?",
+  "choices": [
+   "Zero bleed-out, water primer",
+   "2 in puddle, nail every 2 in",
+   "Foil butyl tape",
+   "1/4 to 1/2 in bleed-out bead; embed granules in 6 in end lap with hot trowel"
+  ],
+  "seen_ratio": 0.523,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Best membrane for a roof with restaurant grease exhaust?",
+  "choices": [
+   "EPDM",
+   "PVC, resists grease that swells EPDM and many TPO",
+   "Non-reinforced TPO",
+   "Coal-tar single-ply"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Main difference seaming TPO/PVC versus EPDM?",
+  "choices": [
+   "Thermoplastics latex-glued",
+   "Barbed staples",
+   "Thermoplastics hot-air fuse; EPDM uses primer and tape",
+   "No seams"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "What does the IBC require for ballasted low-slope single-ply?",
+  "choices": [
+   "Banned above 115 mph",
+   "Exactly 20 psf",
+   "Any river rock",
+   "Design per ANSI/SPRI RP-4; stone per ASTM D448 or D7655"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "What does 2021 IECC require for continuous roof insulation above the deck?",
+  "choices": [
+   "One thick layer",
+   "At least two layers, staggered joints, except tapered at drains",
+   "Two layers over 10,000 sq ft",
+   "No joint rules"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Why use a cover board between polyiso and a fully adhered membrane?",
+  "choices": [
+   "Absorbs leaks",
+   "Replaces R-value",
+   "Dissolves adhesive",
+   "High compressive strength resists hail and traffic, firm substrate"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Is a separate thermal barrier needed under polyiso on steel deck in a Class A assembly passing UL 1256?",
+  "choices": [
+   "Yes, 5/8 Type X always",
+   "Yes unless sprinklered",
+   "No, if assembly passes NFPA 276 or UL 1256",
+   "No, exempt from Chapter 26"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Drip edge and underlayment order at eaves versus rakes per IRC R905.2.8.5?",
+  "choices": [
+   "Eaves: underlayment over edge; rakes: edge over underlayment",
+   "Eaves: edge over; rakes: under over",
+   "Edge over both",
+   "Underlayment under deck"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Which drip edge install meets IBC 1507.2.8.3 on shingles?",
+  "choices": [
+   "Eaves only, 1 in lap",
+   "Rakes only",
+   "Eaves and rakes, 2 in lap, 1/4 in below sheathing, 2 in onto deck, fastened 12 in o.c.",
+   "Cement only"
+  ],
+  "seen_ratio": 0.88,
+  "seen": true
+ },
+ {
+  "n": 42,
+  "q": "How does FORTIFIED Roof drip edge differ from IBC minimum?",
+  "choices": [
+   "No difference",
+   "Over underlayment at eaves too, 3 in laps, nailed 4 in o.c. staggered, sealed eave",
+   "Left off rakes",
+   "Glued only"
+  ],
+  "seen_ratio": 0.821,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "When is a cricket required behind a chimney per IBC 1503.5?",
+  "choices": [
+   "Wider than 24 in along slope",
+   "More than 48 in above ridge",
+   "Within 10 ft of rake",
+   "More than 30 in wide perpendicular to the slope"
+  ],
+  "seen_ratio": 0.819,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "How is step flashing fastened at a roof-to-sidewall?",
+  "choices": [
+   "One nail into deck near top corner, none into wall",
+   "Two nails in studs, two in deck",
+   "Caulk only",
+   "Lag screws"
+  ],
+  "seen_ratio": 0.804,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "What does kick-out flashing do at an eave-sidewall junction?",
+  "choices": [
+   "Holds gutter",
+   "Attic intake",
+   "Diverts step-flashing runoff into the gutter, away from the wall",
+   "Grounds drip edge"
+  ],
+  "seen_ratio": 0.81,
+  "seen": false
+ }
+]

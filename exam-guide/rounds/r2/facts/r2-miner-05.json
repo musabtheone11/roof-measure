@@ -1,0 +1,593 @@
+[
+ {
+  "id": "r2-miner-05-001",
+  "ch": 5,
+  "section": "The assembly, bottom up",
+  "fact": "NRCA describes four common low-slope membrane types: built-up, polymer-modified bitumen sheet, single-ply and liquid-applied.",
+  "src": "R157 p. 185",
+  "conflict": "",
+  "item": "Four membrane types"
+ },
+ {
+  "id": "r2-miner-05-002",
+  "ch": 5,
+  "section": "The assembly, bottom up",
+  "fact": "NRCA construction details (ch. 10) cover five membrane types: built-up, mod bit, EPDM, thermoplastic and liquid-applied; index of details starts p. 350.",
+  "src": "R157 p. 305, p. 350",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-003",
+  "ch": 5,
+  "section": "The assembly, bottom up",
+  "fact": "R157 appendix tabs: wind uplift p. 571, chemical composition of membranes p. 581, temporary roof systems p. 585, flood testing p. 587.",
+  "src": "R157 tabs sheet pp. 571 to 587",
+  "conflict": "",
+  "item": "R157 appendix pages"
+ },
+ {
+  "id": "r2-miner-05-004",
+  "ch": 5,
+  "section": "The assembly, bottom up",
+  "fact": "R157 also tabs building code compliance at p. 589 and thermal bridges and gaps in insulation at p. 597.",
+  "src": "R157 tabs sheet pp. 589, 597",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-005",
+  "ch": 5,
+  "section": "Roof accessories",
+  "fact": "NRCA lists five premanufactured membrane roof accessories: equipment curbs, expansion joint covers, skylights and roof/smoke hatches, prefabricated pipe flashings, pipe support systems.",
+  "src": "R157 p. 271",
+  "conflict": "",
+  "item": "Five roof accessories"
+ },
+ {
+  "id": "r2-miner-05-006",
+  "ch": 5,
+  "section": "Roof accessories",
+  "fact": "On reroofing jobs the roofing contractor is commonly responsible for installing the pipe support systems; plan and price it.",
+  "src": "R157 p. 274",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-007",
+  "ch": 5,
+  "section": "Roof accessories",
+  "fact": "Pre-molded pipe flashings, called flashing boots or collars, are common in single-ply systems for pipes and irregular penetrations; flash them 8 in above the membrane.",
+  "src": "R157 pp. 273 to 274",
+  "conflict": "",
+  "mm": {
+   "item": "Pipe flashing height",
+   "min": "8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-05-008",
+  "ch": 5,
+  "section": "Roof accessories",
+  "fact": "Skylights and roof or smoke hatches go on curbs tall enough for an 8 in vertical flashing height.",
+  "src": "R157 p. 273",
+  "conflict": "",
+  "mm": {
+   "item": "Skylight/hatch flashing height",
+   "min": "8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-05-009",
+  "ch": 5,
+  "section": "Roof accessories",
+  "fact": "NRCA clearance guidelines for equipment support stands are a figure on p. 302 (sheet calls it Fig. 9-4 and 9-5).",
+  "src": "R157 p. 302",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-010",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Wood plank and board decks are solid-sawn lumber carried on wood beams, glue-laminated timber (glulams) or solid joists or purlins.",
+  "src": "R157 p. 109",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-011",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Poured gypsum decks: NRCA lists three general requirements on p. 295 (bullets in the book).",
+  "src": "R157 p. 295",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-012",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Normal-weight structural concrete decks are reinforced with steel bars and/or welded wire mesh; about 150 pcf.",
+  "src": "R157 p. 100",
+  "conflict": "Guide cites pp. 99 to 100 for the concrete densities; the sheet puts them on p. 100."
+ },
+ {
+  "id": "r2-miner-05-013",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "RC&E lists lightweight insulating deck types on p. 279 and a mechanical fastener figure (Fig. 10-1) on p. 280.",
+  "src": "R116 pp. 279 to 280",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-014",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Insulation fastener spacing is usually a multiple of 6 in because steel deck ribs are typically 6 in on center.",
+  "src": "R157 p. 241",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-015",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "NRCA lists 9 properties of cellular glass (p. 139), 7 of EPS (p. 141) and 7 of XPS (p. 145).",
+  "src": "R157 pp. 139, 141, 145",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-016",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Properly installed roof insulation serves six listed purposes (R157 p. 129); its two basic jobs are membrane substrate and thermal resistance.",
+  "src": "R157 p. 129",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-017",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "R157 p. 133 has a table pairing U-factor values with total assembly R-values.",
+  "src": "R157 p. 133",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-018",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Besides slope and drainage, tapered insulation has two other listed advantages (R157 p. 172); it serves new and reroof work.",
+  "src": "R157 p. 172",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-019",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "XPS is typically used over low-temperature interior spaces such as refrigeration rooms.",
+  "src": "R157 p. 145",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-020",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "RC&E R-value tables: fiberglass batts Fig. 12-4, loose fill Fig. 12-6, blown Fig. 12-9, rigid insulation Fig. 12-12, rigid perimeter Fig. 12-13.",
+  "src": "R116 pp. 338 to 342",
+  "conflict": "",
+  "item": "RC&E R-value figures"
+ },
+ {
+  "id": "r2-miner-05-021",
+  "ch": 5,
+  "section": "Vapor and air retarders",
+  "fact": "NRCA's seven air retarder terms: air leakage, air infiltration, air retarder, air retarder system, continuity, air retarder accessory, air leakage rate.",
+  "src": "R157 p. 114",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-022",
+  "ch": 5,
+  "section": "Vapor and air retarders",
+  "fact": "Air retarder reduces air leakage into or through the opaque envelope; vapor retarder significantly impedes water vapor transmission under specified conditions.",
+  "src": "R157 p. 113",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-023",
+  "ch": 5,
+  "section": "Vapor and air retarders",
+  "fact": "Replacement roof design: NRCA lists four condensation-control considerations for water vapor transport (R157 p. 300).",
+  "src": "R157 p. 300",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-024",
+  "ch": 5,
+  "section": "Inspection and moisture surveys",
+  "fact": "NRCA lists eleven other building components that can be leak sources besides the roof (R157 p. 285).",
+  "src": "R157 p. 285",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-025",
+  "ch": 5,
+  "section": "Inspection and moisture surveys",
+  "fact": "NRCA gives five general recommendations for re-covering with BUR, mod bit, single-ply or liquid-applied (section 9.6).",
+  "src": "R157 p. 298",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-026",
+  "ch": 5,
+  "section": "Inspection and moisture surveys",
+  "fact": "NRCA 9.1 defines five reroofing terms: reroofing, re-covering, replacement, roof assembly, roof system.",
+  "src": "R157 p. 278",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-027",
+  "ch": 5,
+  "section": "Inspection and moisture surveys",
+  "fact": "Pipe penetrations on reroofs: different pipe types need different flashing methods; NRCA lists three (R157 p. 302).",
+  "src": "R157 p. 302",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-028",
+  "ch": 6,
+  "section": "What BUR is",
+  "fact": "Asphalt has excellent moisture resistance, good weathering resistance and excellent cohesive and adhesive traits, so it also adheres insulation and surfacings.",
+  "src": "R157 p. 188",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-029",
+  "ch": 6,
+  "section": "What BUR is",
+  "fact": "RC&E: asphalt and coal-tar pitch are the two most widely used hot bitumens in roofing.",
+  "src": "R116 p. 289",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-030",
+  "ch": 6,
+  "section": "Slope",
+  "fact": "Strapping the plies means laying felts parallel to the slope (considered above 2:12, allowed below). Back nailing is different: nailing plies to wood nailers.",
+  "src": "R157 p. 199; R116 p. 283",
+  "conflict": "Guide treats strapping and back nailing as one thing ('strap (back nail) plies above 2:12').",
+  "item": "Strapping vs back nailing"
+ },
+ {
+  "id": "r2-miner-05-031",
+  "ch": 6,
+  "section": "Slope",
+  "fact": "RC&E: back nailing fastens BUR plies to wood nailers so they don't slide; nailer placement chart is Fig. 10-4.",
+  "src": "R116 p. 283",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-032",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "ASTM D312-15 caps asphalt heating at 550 F; 500 F was the old minimum flash point, not a heating limit.",
+  "src": "R157 p. 191",
+  "conflict": "Guide lists a key answer of 500 F max kettle temperature for BUR asphalt.",
+  "item": "D312 max heating",
+  "mm": {
+   "item": "D312 asphalt heating",
+   "min": "",
+   "max": "550 F"
+  }
+ },
+ {
+  "id": "r2-miner-05-033",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "Kettle and bitumen heating rules: NRCA lists seven bitumen heating guidelines on R157 p. 199. Kettle questions go there.",
+  "src": "R157 p. 199",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-034",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "SEBS = styrene ethylene butadiene styrene; hot polymer-modified asphalt made by adding SEBS to roofing asphalt (ASTM D6152).",
+  "src": "R157 p. 192",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-035",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "Ply sheets go directly over base sheets or over rigid insulation as interply sheets; historically fiberglass-mat or organic-mat reinforced.",
+  "src": "R157 p. 194",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-036",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "RC&E exposure formula: the 34 in is the 36 in felt width minus a 2 in edge lap, divided by the number of plies.",
+  "src": "R116 p. 287",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-037",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "RC&E describes three-ply BUR on p. 288 and four-ply BUR on p. 289 (two bullets each).",
+  "src": "R116 pp. 288 to 289",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-038",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "Most manufacturers want roll material laid with its long dimension perpendicular to the roof slope.",
+  "src": "R116 p. 286",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-039",
+  "ch": 6,
+  "section": "Surfacing",
+  "fact": "NRCA lists seven reasons for aggregate surfacing on BUR (p. 255) and an ASTM gradation table (p. 256).",
+  "src": "R157 pp. 255 to 256",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-040",
+  "ch": 6,
+  "section": "Surfacing",
+  "fact": "RC&E BUR pages: cold-applied bitumens p. 291, resaturant p. 292, aggregate p. 293, smooth-surface p. 294, cap sheets p. 295, aluminum coatings p. 296, phasing p. 297.",
+  "src": "R116 pp. 291 to 297",
+  "conflict": "",
+  "item": "RC&E BUR pages"
+ },
+ {
+  "id": "r2-miner-05-041",
+  "ch": 6,
+  "section": "Flashing, test cuts and repairs",
+  "fact": "RC&E lists four conditions that create the voids behind BUR blisters (p. 316).",
+  "src": "R116 p. 316",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-042",
+  "ch": 6,
+  "section": "Flashing, test cuts and repairs",
+  "fact": "RC&E: wider rooftop equipment needs more support legs (Fig. 10-23); roof drain detail is Fig. 10-25.",
+  "src": "R116 p. 306",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-043",
+  "ch": 6,
+  "section": "Flashing, test cuts and repairs",
+  "fact": "RC&E covers water-retaining roofs on p. 301 and BUR repairs and reroofing starting p. 315.",
+  "src": "R116 pp. 301, 315",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-044",
+  "ch": 6,
+  "section": "Estimating",
+  "fact": "RC&E tabs Estimating BUR Systems at p. 311; the opening deduction rule is on p. 310 and test cuts on p. 313.",
+  "src": "R116 pp. 310 to 313",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-045",
+  "ch": 7,
+  "section": "What it is",
+  "fact": "SBS = styrene butadiene styrene (book term). SBS base sheets serve as flashing plies in BUR and as base plies in mod bit systems.",
+  "src": "R157 p. 196",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-046",
+  "ch": 7,
+  "section": "What it is",
+  "fact": "All mod bit cap sheets are factory-coated on one or both sides with polymer-modified bitumen.",
+  "src": "R157 p. 207",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-047",
+  "ch": 7,
+  "section": "What it is",
+  "fact": "Asphalt core board goes over structural decks, rigid insulation or existing membranes as substrate for torched, mopped, cold-adhesive or self-adhering sheets.",
+  "src": "R157 p. 210",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-048",
+  "ch": 7,
+  "section": "What it is",
+  "fact": "RC&E lists modified bitumen asphalt (MBA) among roll roofing types, next to selvage, single and double coverage and pattern-edge.",
+  "src": "R116 p. 122",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-049",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "Thermoset and thermoplastic name how sheets behave when heated, from their different molecular arrangements and chemistry.",
+  "src": "R157 p. 215",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-050",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "EPDM = ethylene propylene diene terpolymer, a synthetic rubber.",
+  "src": "R157 p. 216",
+  "conflict": "Practice key calls EPDM ethylene propylene diene monomer."
+ },
+ {
+  "id": "r2-miner-05-051",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "EPDM has good low-temperature flexibility and abrasion resistance; solvents, animal or vegetable oils and petroleum products make it swell and distort.",
+  "src": "R157 p. 216",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-052",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "EPDM's most common thicknesses are 45 and 60 mil; R157 gives no 90 mil maximum (Walker's gives 30 to 90 mil).",
+  "src": "R157 p. 216; R38 p. 524",
+  "conflict": "Guide MIN/MAX box gives EPDM 45 to 90 mil and cites R157.",
+  "item": "EPDM common thickness"
+ },
+ {
+  "id": "r2-miner-05-053",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "PVC resists bacterial growth, many industrial chemical atmospheres and plant-root penetration; properly formulated, it is fire-resistant and hot-air weldable.",
+  "src": "R157 p. 217",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-054",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "RC&E covers CPE elastomeric roofing on p. 328 and PVC elastomeric roofing on p. 329.",
+  "src": "R116 pp. 328 to 329",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-055",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "RC&E: petroleum-based materials such as bitumen or coal-tar pitch harm PVC membranes.",
+  "src": "R116 p. 319",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-056",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "Loose-laid ballasted single-ply uses rounded aggregate or concrete roof pavers as surfacing; ballasted roofs are generally limited to 2:12 or less.",
+  "src": "R157 p. 256",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-057",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "Adhered single-ply is generally set in a liquid contact adhesive; fleece-backed sheets allow hot asphalt or low-rise foam instead.",
+  "src": "R157 p. 228",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-058",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "Some membrane and insulation fasteners are plastic, such as glass-reinforced nylon; metal fasteners act as thermal bridges.",
+  "src": "R157 p. 239",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-059",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "Induction-weld plates are polymer-coated metal disks that also fasten the insulation, then are heat-welded to the thermoplastic sheet's underside.",
+  "src": "R157 p. 222",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-060",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "RC&E: loosely laid EPDM is compatible with lightweight concrete decks if four listed conditions are met.",
+  "src": "R116 pp. 324 to 325",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-061",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "RC&E lists 6 tips for fully adhered EPDM (pp. 325 to 326) and 7 for mechanically fastened EPDM (pp. 326 to 327).",
+  "src": "R116 pp. 325 to 327",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-062",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "EPDM inside corners: run the field membrane up to bridge the roof-to-wall transition as continuous wall flashing; steps in Fig. 10-17.",
+  "src": "R157 p. 332, pp. 337 to 339",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-063",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "RC&E covers flashings for elastomeric roofs on p. 333 and estimating elastomeric roofing on p. 334.",
+  "src": "R116 pp. 333 to 334",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-064",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "For mechanically attached single-ply, NRCA suggests independent securement (peel-stop), using batten bars or plates.",
+  "src": "R157 p. 317",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-065",
+  "ch": 9,
+  "section": "Roof coatings",
+  "fact": "A roof coating is a fluid applied in the field as a film; it shields the membrane from sun, heat and moisture and sets its radiative properties.",
+  "src": "R157 p. 258",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-066",
+  "ch": 9,
+  "section": "Roof coatings",
+  "fact": "Properly designed and installed roof coatings offer eight listed benefits (R157 p. 260).",
+  "src": "R157 p. 260",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-067",
+  "ch": 9,
+  "section": "Roof coatings",
+  "fact": "Primer prepares the surface and improves coating adhesion; the top coat provides the coating system's primary characteristic.",
+  "src": "R157 pp. 260 to 261",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-068",
+  "ch": 9,
+  "section": "Roof coatings",
+  "fact": "Figure 7-5 is NRCA's general guide for choosing primer and coating.",
+  "src": "R157 p. 267",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-069",
+  "ch": 9,
+  "section": "Roof coatings",
+  "fact": "SRI values typically run 0 to 100, but especially dark or highly reflective products can fall outside that range.",
+  "src": "R157 p. 254",
+  "conflict": "Guide says SRI is usually 0 to 100 without the exception."
+ },
+ {
+  "id": "r2-miner-05-070",
+  "ch": 9,
+  "section": "Roof coatings",
+  "fact": "RC&E has a separate Roof Coatings chapter tabbed at p. 369; aluminum roof coatings are on p. 296.",
+  "src": "R116 pp. 296, 369",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-05-071",
+  "ch": 9,
+  "section": "Roof coatings",
+  "fact": "Liquid-applied membrane resin comes as one or two components and goes on in two coats; a primer is usually required.",
+  "src": "R157 p. 232",
+  "conflict": ""
+ }
+]

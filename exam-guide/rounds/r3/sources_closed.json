@@ -1,0 +1,432 @@
+[
+ {
+  "url": "https://buildersbook.com/c-39-roofing-contractor-exam-quickpass-flash-cards-online-access-key.html",
+  "title": "C-39 QuickPass flash cards",
+  "type": "flashcards",
+  "est_count": 370,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "yes",
+  "areas": [
+   "C-39"
+  ],
+  "notes": "Paid access key. Already in needs_musab.",
+  "scout": "r3-scout-02"
+ },
+ {
+  "url": "https://rocketcert.com/books/california-c-39-roofing-exam-prep-detail",
+  "title": "RocketCert CA C-39 exam prep",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "yes",
+  "areas": [
+   "C-39"
+  ],
+  "notes": "Paid. Host blocked earlier.",
+  "scout": "r3-scout-02"
+ },
+ {
+  "url": "https://www.docsity.com/en/docs/roofing-materials-and-installation-practices/11666235/",
+  "title": "Docsity roofing materials exam",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "login",
+  "key_included": "yes",
+  "areas": [
+   "roofing materials"
+  ],
+  "notes": "Already in needs_musab.",
+  "scout": "r3-scout-02"
+ },
+ {
+  "url": "https://rocketcert.com/construction/nevada/c-15-roofing-and-siding-contractor-license",
+  "title": "RocketCert NV C-15",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "C-15 prep"
+  ],
+  "notes": "Sales page ($299 course). Lists C-15 60 q/45 pass, C-15A 50 q/38 pass, open book. Not fetched.",
+  "scout": "r3-scout-03"
+ },
+ {
+  "url": "https://1examprep.com/products/arizona-cr-42-roofing-residential-commercial",
+  "title": "1 Exam Prep AZ CR-42 course",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "CR-42 prep"
+  ],
+  "notes": "Paid course ($250). Also sells NV C-15/C-15A courses. Closed.",
+  "scout": "r3-scout-03"
+ },
+ {
+  "url": "https://tertulia.com/book/arizona-cr-42-roofing-exam-practice-review-questions-mike-yu/9798326625335",
+  "title": "Mike Yu, AZ CR-42 Roofing Exam Practice Review Questions (book)",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "yes",
+  "areas": [
+   "CR-42"
+  ],
+  "notes": "Paid book; no free preview confirmed.",
+  "scout": "r3-scout-03"
+ },
+ {
+  "url": "https://1examprep.com/products/louisiana-roofing-sheet-metal-and-siding-contractor-exam-online-practice-questions",
+  "title": "1examprep LA roofing",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "LA roofing"
+  ],
+  "notes": "Blocked by the proxy (403) and paid ($79.99). Do not use.",
+  "scout": "r3-scout-04"
+ },
+ {
+  "url": "https://www.stuvia.com/doc/11771051/louisiana-la-7-803-residential-roofing-exam-comprehensive-practice-question-bank-200-realistic-questions-with-verified-answers-and-rationales20252026-edition-instant-pdf-download",
+  "title": "Stuvia LA 7-803 residential roofing bank",
+  "type": "PDF key",
+  "est_count": 200,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "LA residential roofing"
+  ],
+  "notes": "Paid user-uploaded document with unverified answers, 'realistic' questions that may be recalled. Skip.",
+  "scout": "r3-scout-04"
+ },
+ {
+  "url": "https://payhip.com/b/LrEXb",
+  "title": "Paid OSHA final exam answer keys",
+  "type": "forum",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "yes",
+  "areas": [],
+  "notes": "Sells exam answer keys for provider finals. Do not use.",
+  "scout": "r3-scout-07"
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2026/05/2026-IIBEC-RRC-Handbook-Exam-Study-Guide.pdf",
+  "title": "2026 IIBEC RRC Handbook Exam Study Guide",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "login",
+  "key_included": "yes",
+  "areas": [
+   "roof consultant",
+   "roofing standards"
+  ],
+  "notes": "Newer than the 2025 RRC guide already used. Fetch and curl both end in a redirect loop (302, empty body), so it appears to need a login or session. Musab may download it manually.",
+  "scout": "r3-scout-08"
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2026/05/2026-IIBEC-Registered-Waterproofing-Consultant-Handbook-1.pdf",
+  "title": "2026 IIBEC Registered Waterproofing Consultant Handbook",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "login",
+  "key_included": "yes",
+  "areas": [
+   "waterproofing consultant",
+   "below-grade",
+   "plaza decks"
+  ],
+  "notes": "Redirect loop, same as above. Search summary says it has an exam study guide section. 2024 RWC guide is already used.",
+  "scout": "r3-scout-08"
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRO-Exam-Study-Guide.pdf",
+  "title": "2025 IIBEC RRO Exam Study Guide",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "login",
+  "key_included": "yes",
+  "areas": [
+   "roof observer",
+   "accessories",
+   "insulation",
+   "decks"
+  ],
+  "notes": "Already in needs_musab as login. Redirect loop confirmed again. 2024 RRO guide is already used.",
+  "scout": "r3-scout-08"
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2026/02/RWC-Overview-1.pdf",
+  "title": "IIBEC RWC Overview",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "login",
+  "key_included": "no",
+  "areas": [
+   "exam format"
+  ],
+  "notes": "Redirect loop. Overview of the RWC exam (60 questions), not a question source.",
+  "scout": "r3-scout-08"
+ },
+ {
+  "url": "https://usa.sika.com/sarnafil/en/find-a-roofing-contractor.html",
+  "title": "Sika Sarnafil contractor training info",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "login",
+  "key_included": "no",
+  "areas": [
+   "PVC single-ply"
+  ],
+  "notes": "Training is private, no public quiz found.",
+  "scout": "r3-scout-09"
+ },
+ {
+  "url": "https://www.goodheartwillcox.com/",
+  "title": "Goodheart-Willcox Modern Carpentry teacher slides/test banks",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "login",
+  "key_included": "no",
+  "areas": [
+   "carpentry roofing"
+  ],
+  "notes": "Publisher slides carry a no-public-posting notice, tests need instructor login. No public Quizlet set found by search. Pearson and Delmar chapter quizzes likewise instructor-only.",
+  "scout": "r3-scout-10"
+ },
+ {
+  "url": "https://rocketcert.com/books/florida-roofing-exam-prep-detail",
+  "title": "RocketCert Florida roofing prep",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "Florida roofing"
+  ],
+  "notes": "Paid, not fetched.",
+  "scout": "r2-scout-01"
+ },
+ {
+  "url": "https://www.lulu.com/shop/mike-yu/florida-construction-license-exam-roofing-practice-review-questions/paperback/product-95kpj4j.html",
+  "title": "Lulu: Florida Construction License Exam Roofing Practice Review Questions",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "Florida roofing"
+  ],
+  "notes": "Paid book, not fetched.",
+  "scout": "r2-scout-01"
+ },
+ {
+  "url": "https://bookscloud.io/products/california-roofing-license-exam-c39-practice-review-questions-paperback-1",
+  "title": "C39 Practice Review Questions paperback",
+  "type": "forum",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "roofing"
+  ],
+  "notes": "Paid book listing only.",
+  "scout": "r2-scout-02"
+ },
+ {
+  "url": "https://rocketcert.com/construction/arizona/cr-42-roofing-license",
+  "title": "RocketCert AZ CR-42",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "estimating",
+   "plan reading"
+  ],
+  "notes": "Paid simulator. Also RocketCert NV C-15.",
+  "scout": "r2-scout-03"
+ },
+ {
+  "url": "https://1examprep.com/products/north-carolina-roofing-contractor-exam-online-practice-questions",
+  "title": "1ExamPrep NC Roofing practice questions",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "NC roofing"
+  ],
+  "notes": "Paid product (about $80), also LA residential and LA roofing/sheet metal/siding sets. Not used.",
+  "scout": "r2-scout-04"
+ },
+ {
+  "url": "https://www.stuvia.com/doc/11727020/",
+  "title": "Stuvia NASCLA commercial practice guide (115 questions)",
+  "type": "PDF key",
+  "est_count": 115,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "yes",
+  "areas": [
+   "NASCLA commercial"
+  ],
+  "notes": "Paid and answer quality doubtful. Not opened.",
+  "scout": "r2-scout-05"
+ },
+ {
+  "url": "https://www.udemy.com/course/nascla-commercial-building-contractor-practice-tests/",
+  "title": "Udemy NASCLA commercial practice tests",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "yes",
+  "areas": [
+   "NASCLA commercial"
+  ],
+  "notes": "Paid course. Not opened.",
+  "scout": "r2-scout-05"
+ },
+ {
+  "url": "https://jobtestprep.com/sheetmetal-apprentice-exam",
+  "title": "JobTestPrep sheet metal apprentice aptitude",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "math, spatial, mechanical aptitude"
+  ],
+  "notes": "Paywalled premium. Aptitude only, not roofing.",
+  "scout": "r2-scout-13"
+ },
+ {
+  "url": "https://goldcoastschools.com/online/construction-ce/wind-mitigation-methodologies",
+  "title": "Gold Coast Schools: Wind Mitigation Methodologies (CE)",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "wind mitigation"
+  ],
+  "notes": "Paid CE course.",
+  "scout": "r2-scout-15"
+ },
+ {
+  "url": "https://www.rocketcert.com/books/arizona-cr-42-roofing-bundle-detail",
+  "title": "RocketCert AZ CR-42 bundle (590+ questions)",
+  "type": "practice test",
+  "est_count": 590,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "roofing"
+  ],
+  "notes": "Paid $299 bundle; not used.",
+  "scout": "r1-scout-03"
+ },
+ {
+  "url": "RCAT (Roofing Contractors Association of Texas) exam",
+  "title": "Texas RCAT roofing license exam",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "login",
+  "key_included": "no",
+  "areas": [
+   "roofing"
+  ],
+  "notes": "No free Texas practice questions found. Voluntary credential, questions come from NRCA Roofing Manual; practice test reportedly sold by RCAT, not verified",
+  "scout": "r1-scout-04"
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RWC-Exam-Study-Guide.pdf",
+  "title": "2025 IIBEC RWC Exam Study Guide",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "login",
+  "key_included": "no",
+  "areas": [
+   "roof waterproofing consultant"
+  ],
+  "notes": "Redirect loop (too many redirects), likely same auth-check gate. 2024 RWC already used.",
+  "scout": "r1-scout-08"
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/69270269ba3a2d96fadfe275/k25-26-roof-installation-techniques-quiz",
+  "title": "Roof Installation Techniques Quiz (Wayground)",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "login",
+  "key_included": "no",
+  "areas": [
+   "cut roofs",
+   "ridge board",
+   "warm and cold flat roofs",
+   "falls",
+   "condensation"
+  ],
+  "notes": "Preview only, full quiz needs free account. UK style content.",
+  "scout": "r1-scout-10"
+ },
+ {
+  "url": "https://www.scribd.com/document/1024822774/Testbank-for-Residential-Construction-Academy-Carpentry-3rd-Edition-by-Floyd-Vogt",
+  "title": "Delmar RCA Carpentry test bank (Scribd)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "yes",
+  "areas": [
+   "roof framing",
+   "roofing"
+  ],
+  "notes": "Unofficial copyrighted test bank on Scribd, login needed. Skip.",
+  "scout": "r1-scout-10"
+ },
+ {
+  "url": "https://www.docsity.com/en/docs/ct-roofing-contractor-exam-questions-and-correct-answers-verified-answers-plus-rationa-1/20054954/",
+  "title": "CT Roofing Contractor Exam Q&A (Docsity)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "yes",
+  "areas": [
+   "roofing trade"
+  ],
+  "notes": "Paid download, other states (CO, AR, SC) similar. Skip.",
+  "scout": "r1-scout-10"
+ }
+]

@@ -1,0 +1,248 @@
+{
+ "1": {
+  "answer": "Polyurethane foam eliminates thousands of mechanical fastener penetrations through the waterproof underlayment while providing...",
+  "idx": 2,
+  "basis": "guess",
+  "loc": "guide silent on foam advantage; ch4 only defines foam paddy"
+ },
+ "2": {
+  "answer": "Every tile must be secured with two approved corrosion-resistant fasteners, plus nose clips or...",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "4 Clay and concrete tile, Fastening"
+ },
+ "3": {
+  "answer": "Aluminum expands at approximately twice the rate of carbon steel, requiring two-piece sliding (floating)...",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "10 Galvanic action and expansion: aluminum 1.55 vs steel 0.67 in/100ft; clip type inferred"
+ },
+ "4": {
+  "answer": "The copper runoff carries noble copper ions that establish an electrochemical galvanic cell, causing...",
+  "idx": 3,
+  "basis": "sheet",
+  "loc": "10 Galvanic action and expansion"
+ },
+ "5": {
+  "answer": "A minimum 18-inch wide strip of #30 asphalt-saturated felt interlayment must be installed between...",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "3 Wood shingles, shakes: interlayment 18 in, 30 lb"
+ },
+ "6": {
+  "answer": "7.5 inches of weather exposure",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "1 Math: slate exposure (length - headlap)/2"
+ },
+ "10": {
+  "answer": "A continuous 2-hour fire watch using an infrared thermal scanner, and at least one...",
+  "idx": 0,
+  "basis": "reasoned",
+  "loc": "7 Mod bit: fire watch 2 hours CERTA; extinguisher detail not matched"
+ },
+ "11": {
+  "answer": "APP is a plastomeric thermoplastic polymer with a softening point exceeding 300\u00b0F installed predominantly...",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "7 Mod bit, What it is: APP plastic, SBS rubber"
+ },
+ "12": {
+  "answer": "A continuous 1/8-inch to 1/4-inch compound bleed-out along all seam edges, with a 45-degree...",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "guide silent on bleed-out size"
+ },
+ "14": {
+  "answer": "Polyvinyl Chloride (PVC), because its plasticized formulation delivers exceptional resistance to animal fats and...",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "8 Single-ply: PVC and KEE resist animal fats"
+ },
+ "15": {
+  "answer": "Cohesive failure (film-tearing bond), where the membrane polymer or internal polyester scrim tears before...",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "8 Single-ply: cohesive film-tearing failure"
+ },
+ "16": {
+  "answer": "Core density of 2.5 to 3.0 lb/cu ft and R-6.5 per inch; must be...",
+  "idx": 3,
+  "basis": "sheet",
+  "loc": "9 SPF basics: density 2.5 to 3.2 pcf, R 6 to 7; UV coating"
+ },
+ "17": {
+  "answer": "Field seams are bonded using double-sided butyl seam tape over primed surfaces, while pipe...",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "8 Single-ply: EPDM adhesive or seam tape, never welded"
+ },
+ "18": {
+  "answer": "After the waterproofing membrane is complete and cured, but before the protection course, drainage...",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "13 Plaza decks: flood test after membrane before protection"
+ },
+ "19": {
+  "answer": "A crystalline cementitious system that grows into the concrete's capillary structure",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "13 Systems: crystalline works on the negative side (inside)"
+ },
+ "20": {
+  "answer": "Mechanically profile the concrete by shot blasting or grinding to the specified ICRI profile,...",
+  "idx": 2,
+  "basis": "guess",
+  "loc": "guide silent on traffic coating prep"
+ },
+ "21": {
+  "answer": "Water reaches the drain along two separate paths \u2014 across the wearing surface and...",
+  "idx": 3,
+  "basis": "sheet",
+  "loc": "13 Plaza decks: two-level drain"
+ },
+ "23": {
+  "answer": "Remove and replace the saturated insulation and membrane in the wet areas first, then...",
+  "idx": 2,
+  "basis": "reasoned",
+  "loc": "5 Inspection: wet insulation removed and replaced before recover"
+ },
+ "24": {
+  "answer": "EPDM, TPO and PVC each require a manufacturer-specified primer, and a previously siliconized roof...",
+  "idx": 3,
+  "basis": "guess",
+  "loc": "guide silent on recoating single-ply"
+ },
+ "25": {
+  "answer": "Generally as maintenance rather than a roof recover, so the recover limits of IBC...",
+  "idx": 0,
+  "basis": "reasoned",
+  "loc": "9 Roof coatings: recoating SPF is maintenance, not recover"
+ },
+ "27": {
+  "answer": "Extruded Polystyrene (XPS) conforming to ASTM C578",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "5 Insulation: XPS for protected membrane roofs"
+ },
+ "28": {
+  "answer": "Continuous R-25",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "guide has no IECC R-values"
+ },
+ "31": {
+  "answer": "Convective air leakage through unsealed penetrations transports 50 to 100 times more moisture volume...",
+  "idx": 0,
+  "basis": "reasoned",
+  "loc": "5 Vapor and air retarders: air barrier stops air leakage; others obviously wrong"
+ },
+ "32": {
+  "answer": "Solar radiation heats wet or humid roof surfaces up to 180\u00b0F, creating extreme exterior...",
+  "idx": 3,
+  "basis": "guess",
+  "loc": "guide silent on reverse vapor drive"
+ },
+ "34": {
+  "answer": "1-1/4 inches into sound concrete inside a pre-drilled pilot hole",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "5 Insulation, HVHZ RAS 117: 1-1/4 in into concrete"
+ },
+ "35": {
+  "answer": "Flow separation at sharp windward building edges that accelerates wind speed and creates intense...",
+  "idx": 3,
+  "basis": "sheet",
+  "loc": "5 Drainage and slope/Q list: flow separation suction vortices"
+ },
+ "36": {
+  "answer": "The screw must penetrate through the top flute and extend at least 3/4 inch...",
+  "idx": 0,
+  "basis": "guess",
+  "loc": "guide gives only HVHZ 1/2 in into steel deck"
+ },
+ "37": {
+  "answer": "Drip edge must be installed on top of the underlayment along both eaves and...",
+  "idx": 3,
+  "basis": "sheet",
+  "loc": "2 Drip edge: FBC installs over underlayment"
+ },
+ "38": {
+  "answer": "The continuous cleat must be fabricated from metal that is at least one gauge...",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "guide silent on cleat thickness"
+ },
+ "39": {
+  "answer": "Fasteners spaced 4 to 8 inches on center in a staggered pattern on the...",
+  "idx": 3,
+  "basis": "guess",
+  "loc": "guide: nails 12 in o.c., laps 3 in; no staggered 4 to 8 in"
+ },
+ "40": {
+  "answer": "Crickets are mandatory on the ridge side of any chimney or penetration wider than...",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "2 Flashing: cricket over 30 in wide (FBC)"
+ },
+ "41": {
+  "answer": "Minimum 8 inches above the finished roof membrane surface",
+  "idx": 3,
+  "basis": "sheet",
+  "loc": "6 BUR Flashing: at least 8 in above membrane"
+ },
+ "42": {
+  "answer": "Minimum 24-inch wide metal sheet with a central W-profile splash rib at least 1...",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "2 Valleys: 24 in metal, 1 in center rib"
+ },
+ "44": {
+  "answer": "A minimum vertical opening height of 4 inches, with the bottom invert set between...",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "12 Roof drains and overflows: scupper 4 in, 2 to 4 in above roof"
+ },
+ "45": {
+  "answer": "Every 30 to 50 feet along continuous gutter runs",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "12 SMACNA gutters: expansion joints max 50 ft"
+ },
+ "52": {
+  "answer": "24 squares",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "1 Math: square = 100 sq ft"
+ },
+ "53": {
+  "answer": "4 layers of felt with 5 applications of bitumen",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "6 BUR Felts and plies: 4 felts, 5 bitumen applications"
+ },
+ "58": {
+  "answer": "Bond plies and waterproof the felts",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "6 BUR Felts and plies: bitumen between felts bonds them"
+ },
+ "59": {
+  "answer": "Type I",
+  "idx": 0,
+  "basis": "reasoned",
+  "loc": "6 BUR Asphalt: Type III only to 1:12, higher types steeper, so Type I lowest"
+ },
+ "60": {
+  "answer": "Stable noncombustible base with extinguisher and fire watch",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "6 BUR/OSHA: kettle setback, extinguisher, attendant"
+ },
+ "61": {
+  "answer": "400 lb gravel or 300 lb slag",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "6 BUR Surfacing: 400 lb gravel or 300 lb slag per square"
+ }
+}

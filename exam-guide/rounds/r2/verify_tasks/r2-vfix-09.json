@@ -1,0 +1,356 @@
+[
+ {
+  "ref": "r2-taker-45-28",
+  "kind": "offscope",
+  "question": "Most commonly used nail size in framing?",
+  "key": "16d",
+  "offscope_source": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "claim": "Off-scope: comes from ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "src": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book"
+ },
+ {
+  "ref": "r2-r2-taker-51-17",
+  "kind": "offscope",
+  "question": "What does a Satisfactory roof covering rating mean?",
+  "key": "The roof covering is expected to last more than 5 years",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-r2-taker-28-26",
+  "kind": "offscope",
+  "question": "Why find true length of lines in triangulation?",
+  "key": "Because lines that slope away from the viewer appear foreshortened in the plan and elevation views",
+  "offscope_source": "South African sheet metalworker trade test, pattern development",
+  "claim": "Off-scope: comes from South African sheet metalworker trade test, pattern development",
+  "src": "South African sheet metalworker trade test, pattern development"
+ },
+ {
+  "ref": "r2-taker-45-02",
+  "kind": "offscope",
+  "question": "Which tool cuts crown molding?",
+  "key": "miter saw",
+  "offscope_source": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "claim": "Off-scope: comes from ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "src": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book"
+ },
+ {
+  "ref": "r2-r2-taker-13-13",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A crew hour is one hour of the whole crew at its combined wage rate; labor cost = crew hours x blended rate.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-r2-taker-32-22",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Safety-toe footwear meets ANSI Z41 and is tested to ASTM F2412/F2413 standards; EH marking shows electrical hazard protection.",
+  "src": "key: osha.gov Harwood PPE test"
+ },
+ {
+  "ref": "r2-r2-taker-51-10",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "TPO is most common on condominiums and some commercial roofs per key; its seams are heat-welded.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-03-11",
+  "kind": "offscope",
+  "question": "Crew rinses asphalt emulsion tools into a storm inlet. What is the compliance assessment?",
+  "key": "A prohibited stormwater discharge risk under NPDES/environmental rules; stop the",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-taker-39-16",
+  "kind": "offscope",
+  "question": "What roof pitch in degrees defines a flat roof?",
+  "key": "0-5 degrees",
+  "offscope_source": "UK-style flat roof carpentry deck (firring, fall, underfelt), not Florida books",
+  "claim": "Off-scope: comes from UK-style flat roof carpentry deck (firring, fall, underfelt), not Florida books",
+  "src": "UK-style flat roof carpentry deck (firring, fall, underfelt), not Florida books"
+ },
+ {
+  "ref": "r2-r2-taker-03-07",
+  "kind": "offscope",
+  "question": "An applicant has a 620 credit score. What satisfies CILB financial responsibility?",
+  "key": "Completing a board-approved 14-hour financial responsibility course or posting a",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-46-27",
+  "kind": "offscope",
+  "question": "Cross-peen hammer peen shape and use?",
+  "key": "The peen is wedge-shaped and runs perpendicular to the handle; used for bending ",
+  "offscope_source": "India ITI sheet metal trade shop syllabus",
+  "claim": "Off-scope: comes from India ITI sheet metal trade shop syllabus",
+  "src": "India ITI sheet metal trade shop syllabus"
+ },
+ {
+  "ref": "r2-r2-taker-51-25",
+  "kind": "offscope",
+  "question": "Purpose of a chimney chase?",
+  "key": "To enclose the chimney flue and protect it",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-r2-taker-13-04",
+  "kind": "offscope",
+  "question": "What sets post and beam spacing for aluminum in Florida high wind?",
+  "key": "B",
+  "offscope_source": "FL aluminum screen specialty exam, not roofing trade",
+  "claim": "Off-scope: comes from FL aluminum screen specialty exam, not roofing trade",
+  "src": "FL aluminum screen specialty exam, not roofing trade"
+ },
+ {
+  "ref": "r2-taker-39-09",
+  "kind": "fix",
+  "ch": "14",
+  "claim": "Supported scaffold: one or more platforms held up by rigid load-bearing members such as poles, legs, frames or outriggers.",
+  "src": "1926.450(b)"
+ },
+ {
+  "ref": "r2-taker-05-56",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "Wear course: a protective layer, such as gravel, over a membrane that takes traffic and weather.",
+  "src": "key: Brainscape Roof (Day 2 Exam)"
+ },
+ {
+  "ref": "r2-r2-taker-51-14",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "EPDM is rarely used on residential buildings; it is mostly a commercial roof membrane per key.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-34-40",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: Trim where eaves meet the top of outside walls",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-r2-taker-30-05",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Backfill may be needed behind a trench box to prevent lateral movement. Egress is still required; boxes never exceed design load.",
+  "src": "key: osha.gov post-test"
+ },
+ {
+  "ref": "r2-taker-25-47",
+  "kind": "dispute",
+  "question": "Typical slate life expectancy?",
+  "key": "150 years",
+  "florida_rule": "No Florida book fixes slate life at 150 years; guide key line says 80 years max. Source is a fire service text.",
+  "claim": "The key '150 years' is wrong for Florida: No Florida book fixes slate life at 150 years; guide key line says 80 years max. Source is a fire service text.",
+  "src": "No Florida book fixes slate life at 150 years; guide key line says 80 years max. Source is a fire service text."
+ },
+ {
+  "ref": "r2-r2-taker-14-46",
+  "kind": "offscope",
+  "question": "Where is a drive cleat (S-cleat) transverse joint most appropriate?",
+  "key": "A. Low-pressure rectangular duct joints 2 in. w.g. and below",
+  "offscope_source": "SMACNA HVAC Duct Construction Standards (not one of the 11 books)",
+  "claim": "Off-scope: comes from SMACNA HVAC Duct Construction Standards (not one of the 11 books)",
+  "src": "SMACNA HVAC Duct Construction Standards (not one of the 11 books)"
+ },
+ {
+  "ref": "r2-r2-taker-07-40",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Batten, standing and grooved (flat) seams are all secured with cleats.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-taker-50-50",
+  "kind": "offscope",
+  "question": "Which multimeter category is needed inside an exterior service entrance?",
+  "key": "CAT IV",
+  "offscope_source": "Multimeter CAT ratings, not roofing/construction",
+  "claim": "Off-scope: comes from Multimeter CAT ratings, not roofing/construction",
+  "src": "Multimeter CAT ratings, not roofing/construction"
+ },
+ {
+  "ref": "r2-r2-taker-03-42",
+  "kind": "offscope",
+  "question": "At 1:300, how much net free vent area does a 1,500 sq ft attic need?",
+  "key": "60 square inches (half intake, half exhaust)",
+  "offscope_source": "IRC R806.2",
+  "claim": "Off-scope: comes from IRC R806.2",
+  "src": "IRC R806.2"
+ },
+ {
+  "ref": "r2-r2-taker-46-39",
+  "kind": "offscope",
+  "question": "Accessory used with a height gauge to hold work upright on a surface plate?",
+  "key": "Angle plate",
+  "offscope_source": "India ITI sheet metal trade shop syllabus",
+  "claim": "Off-scope: comes from India ITI sheet metal trade shop syllabus",
+  "src": "India ITI sheet metal trade shop syllabus"
+ },
+ {
+  "ref": "r2-taker-50-08",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "6 A x 20 ohms = 120 V. Voltage = amps times ohms.",
+  "src": "key: osha.gov Electrical Theory outline"
+ },
+ {
+  "ref": "r2-r2-taker-34-43",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: Horizontal trim at the tail ends of roof rafters",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-taker-50-02",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "Ohm's law links voltage (EMF), current (intensity) and resistance. Voltage = current x resistance.",
+  "src": "key: osha.gov Electrical Theory outline"
+ },
+ {
+  "ref": "r2-taker-52-27",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Wall plates sit on top of the walls; rafters fasten to them and spread roof loads along the wall.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-07-04",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "A solvent test is the reliable way to tell whether an existing built-up roof is asphalt or coal tar pitch.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-taker-39-38",
+  "kind": "fix",
+  "ch": "1",
+  "claim": "Minor span is the width of a building wing or extension; major span is the width of the main building.",
+  "src": "key: wayground chapter-45"
+ },
+ {
+  "ref": "r2-taker-48-25",
+  "kind": "offscope",
+  "question": "Eight employees, two foremen. What California harassment training is required?",
+  "key": "A. 2 hours foremen, 1 hour others, every two years (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-r2-taker-43-23",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A knee wall is a short wall that supports rafters at a point between the eave and the ridge.",
+  "src": "key: ProProfs"
+ },
+ {
+  "ref": "r2-r2-taker-51-57",
+  "kind": "offscope",
+  "question": "How does customer presence aid education?",
+  "key": "It enables the customer to observe the inspection process and understand the fin",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-r2-taker-13-43",
+  "kind": "offscope",
+  "question": "A 24 ft by 30 ft aluminum utility shed: within the specialty scope?",
+  "key": "A",
+  "offscope_source": "FAC 61G4-15.100 aluminum specialty scope",
+  "claim": "Off-scope: comes from FAC 61G4-15.100 aluminum specialty scope",
+  "src": "FAC 61G4-15.100 aluminum specialty scope"
+ },
+ {
+  "ref": "r2-taker-36-11",
+  "kind": "offscope",
+  "question": "What is the performance task for Session Eight in the roofing applications module?",
+  "key": "Properly cut and install the ridge cap using composition shingles",
+  "offscope_source": "NCCER module 27202-08 session trivia, not trade exam content",
+  "claim": "Off-scope: comes from NCCER module 27202-08 session trivia, not trade exam content",
+  "src": "NCCER module 27202-08 session trivia, not trade exam content"
+ },
+ {
+  "ref": "r2-r2-taker-42-32",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Past bid sheets are the best source of labor hours, waste factors and job costs for a new bid.",
+  "src": "key: brainscape contractor test"
+ },
+ {
+  "ref": "r2-taker-49-24",
+  "kind": "offscope",
+  "question": "5:12 roof with 16-inch overhang: how far up must the Michigan ice barrier extend?",
+  "key": "B",
+  "offscope_source": "Michigan Residential Code ice barrier",
+  "claim": "Off-scope: comes from Michigan Residential Code ice barrier",
+  "src": "Michigan Residential Code ice barrier"
+ },
+ {
+  "ref": "r2-taker-25-37",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "A butterfly roof is V-shaped: two shed roofs sloping down to a central valley.",
+  "src": "key: brainscape ch11"
+ },
+ {
+  "ref": "r2-r2-taker-43-32",
+  "kind": "dispute",
+  "question": "Member spanning truss to truss or carrying rafters?",
+  "key": "Girder",
+  "florida_rule": "Key says Girder. A girder carries trusses; purlins span between trusses or rafters (R116, guide ch 16). Check wording.",
+  "claim": "The key 'Girder' is wrong for Florida: Key says Girder. A girder carries trusses; purlins span between trusses or rafters (R116, guide ch 16). Check wording.",
+  "src": "Key says Girder. A girder carries trusses; purlins span between trusses or rafters (R116, guide ch 16). Check wording."
+ },
+ {
+  "ref": "r2-r2-taker-44-35",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Flat roofs drain slowly, so they need more complex coverings than pitched roofs.",
+  "src": "key: brainscape ch11 Roofs"
+ },
+ {
+  "ref": "r2-r2-taker-08-06",
+  "kind": "fix",
+  "ch": 12,
+  "claim": "Downspout elbows make offsets and turns.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-r2-taker-33-30",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Reduce suspension trauma with a prompt rescue plan, trauma straps or stirrups, and moving legs against footholds while hanging.",
+  "src": "OSHA SHIB 03-24-2004"
+ },
+ {
+  "ref": "r2-taker-45-17",
+  "kind": "offscope",
+  "question": "Which hammer is commonly chosen for trim work?",
+  "key": "16 oz wood-handle curved claw",
+  "offscope_source": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "claim": "Off-scope: comes from ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "src": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book"
+ },
+ {
+  "ref": "r2-r2-taker-06-41",
+  "kind": "dispute",
+  "question": "Nail placement for wood shingles",
+  "key": "3/4 in from edge, 1 1/2 in above exposure line",
+  "florida_rule": "FBC 1507.8.7 says nails no more than 1 in above the exposure line",
+  "claim": "The key '3/4 in from edge, 1 1/2 in above exposure line' is wrong for Florida: FBC 1507.8.7 says nails no more than 1 in above the exposure line",
+  "src": "FBC 1507.8.7 says nails no more than 1 in above the exposure line"
+ }
+]

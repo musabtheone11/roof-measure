@@ -1,0 +1,316 @@
+[
+ {
+  "ref": "r2-r2-taker-13-42",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src R116, R157, R158 notes",
+  "note": "No book or FBC support for mobile home aluminum roof-over found."
+ },
+ {
+  "ref": "r2-r2-taker-26-53",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.87 notes; NRCA membrane tabs",
+  "note": "Separator mentioned for fiber decks; no source for movement or vapor-venting purpose."
+ },
+ {
+  "ref": "r2-r2-taker-07-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Ch 15; R157; R46 sheet",
+  "note": "Air Force roof category program; not in Florida books or OSHA construction."
+ },
+ {
+  "ref": "r2-r2-taker-32-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.602(d); 1910.178",
+  "note": "1926.602(d) covers only operator training; stability theory is general industry 1910.178."
+ },
+ {
+  "ref": "r2-r2-taker-06-38",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R159 p.63-64; R160 p.107",
+  "note": "NRCA: fasteners at least 8 in from valley center; key 6 in is wrong."
+ },
+ {
+  "ref": "r2-taker-36-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src R159, R116 sheets",
+  "note": "No chalk line rule found in Florida book notes."
+ },
+ {
+  "ref": "r2-r2-taker-37-31",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926 Subpart P App B, B-1.3",
+  "note": "Type B: max allowable slope 1:1 for excavations 20 ft or less; 1.5:1 is Type C."
+ },
+ {
+  "ref": "r2-taker-11-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src R157, R159, R200 notes",
+  "note": "24 in wide, two-bay deck patch rule not found in Florida books or FBC."
+ },
+ {
+  "ref": "r2-r2-taker-06-14",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R95 App C p.C.1; standard galvanic series",
+  "note": "Zinc is more anodic than aluminum in standard series; key order is wrong."
+ },
+ {
+  "ref": "r2-r2-taker-12-24",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "steep-slope-2025.txt slate pp.525-610",
+  "note": "Back-punched hole and overdriving rule not found in R159 notes."
+ },
+ {
+  "ref": "r2-r2-taker-31-15",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1910.134(b), Table 1",
+  "note": "Air-purifying half mask APF 10, full facepiece 50; MUC from APF and exposure limit."
+ },
+ {
+  "ref": "r2-r2-taker-06-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "steep-slope-2025.txt p.115; R160 notes",
+  "note": "No 1 in sheathing cutback rule for ridge vents found."
+ },
+ {
+  "ref": "r2-r2-taker-22-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Walker's roofing-only sheet; R38 notes",
+  "note": "Masonry block count for walls; not roofing, not in Florida trade books."
+ },
+ {
+  "ref": "r2-r2-taker-08-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R95 p.1.11 Table 1-5; R116 p.409",
+  "note": "Gutter gage tables cover galvanized, copper, aluminum, stainless; RC&E 28 ga or 16 oz copper."
+ },
+ {
+  "ref": "r2-r2-taker-28-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023; R46; Walker's sheets",
+  "note": "NC exam administrator is North Carolina licensing, not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-07-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Ch 15; R157 notes",
+  "note": "Air Force roof category scheme; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-31-26",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 Subpart K sheet; 1926.400-449",
+  "note": "No burn-injury statement in OSHA construction or Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-38-43",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R160 p.97 §3.1; R159 p.63",
+  "note": "Drip edge is the finished roof edge metal that sheds water clear of the fascia.",
+  "corrected_fact": "Drip edge is metal at roof edges that gives a finished edge and sheds water clear of the fascia and sheathing."
+ },
+ {
+  "ref": "r2-r2-taker-51-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157 p.271-273; R159 p.70-71",
+  "note": "Books cover skylight flashing, not inspection signs; home inspector source."
+ },
+ {
+  "ref": "r2-r2-taker-46-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA sheet; R160 notes",
+  "note": "Snip tool use is shop syllabus content, not in Florida books."
+ },
+ {
+  "ref": "r2-taker-39-07",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.450(a), 1926.453",
+  "note": "Correction: 1926.453 is inside Subpart L; aerial lift criteria are set out only there.",
+  "corrected_fact": "OSHA groups scaffolds as supported, suspended and aerial lifts; Subpart L covers all, with aerial lift criteria only in 1926.453."
+ },
+ {
+  "ref": "r2-r2-taker-07-22",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157, R116 notes; NRCA membrane tabs",
+  "note": "Air Force study deck wording; no Florida book source found."
+ },
+ {
+  "ref": "r2-taker-50-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926 Subpart K; R46 sheet",
+  "note": "NFPA 70E shock boundary tables not in Florida books or OSHA construction."
+ },
+ {
+  "ref": "r2-r2-taker-28-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA sheet; R201 notes",
+  "note": "Parallel line pattern development not covered in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-47-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023; Walker's; R46 sheets",
+  "note": "California B&P 7159 down payment rule; not Florida."
+ },
+ {
+  "ref": "r2-taker-50-03",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R38 notes; R46 Subpart K",
+  "note": "Arithmetic right (0.53 A) but Ohm's law not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-43-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159 notes",
+  "note": "Generic quiz advice; no Florida book source."
+ },
+ {
+  "ref": "r2-taker-21-36",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 p.63 Closed and Open Valleys",
+  "note": "RC&E covers open valleys on roofs of differing slope; diverter per FBC 1507.5.7.",
+  "corrected_fact": "Avoid an open valley where the roofs differ much in slope; if needed, use metal valley flashing with a center splash diverter."
+ },
+ {
+  "ref": "r2-taker-29-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 Subpart K sheet",
+  "note": "Shock pathways not stated in OSHA construction or Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-17-13",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.5.2 tabs sheet",
+  "note": "In scope: FBC 1507.5.2 also requires metal shingles at 3:12 minimum."
+ },
+ {
+  "ref": "r2-r2-taker-46-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 sheet; 29 CFR 1926 Subpart C",
+  "note": "Irish construction regs; not Florida or OSHA construction."
+ },
+ {
+  "ref": "r2-r2-taker-33-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 Subpart K sheet",
+  "note": "Conductor resistance factors not in Florida books or OSHA construction."
+ },
+ {
+  "ref": "r2-r2-taker-17-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161, R160 notes",
+  "note": "Window nail-fin install sequence not in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-17-10",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.6 tabs sheet",
+  "note": "In scope: FBC 1507.2.6 requires shingle fasteners at least 3/4 in into sheathing."
+ },
+ {
+  "ref": "r2-r2-taker-01-16",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p.166 §4.12 Cement Board",
+  "note": "Book supports no significant R-value; tensile strength reason not found, dropped.",
+  "corrected_fact": "Cement board adds no significant R-value to a roof assembly; it is a substrate or cover board, not insulation."
+ },
+ {
+  "ref": "r2-taker-40-08",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1910.155(c)(8)-(11)",
+  "note": "Classes defined in 1910.155; 1926.150 only requires extinguisher ratings.",
+  "corrected_fact": "Class A: wood, paper, cloth. Class B: flammable liquids. Class C: energized electrical equipment. Class D: combustible metals."
+ },
+ {
+  "ref": "r2-r2-taker-24-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1903.7(a), 1903.8(a)",
+  "note": "Walkaround rights for employee rep are in 1903.8(a), not 1903.7(b).",
+  "corrected_fact": "An OSHA inspection opens with credentials, purpose and scope; employer and employee reps may join the walkaround (1903.8)."
+ },
+ {
+  "ref": "r2-taker-36-01",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R116 notes",
+  "note": "No 20-year asphalt service life found in Florida books."
+ },
+ {
+  "ref": "r2-taker-25-41",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157, R116 notes",
+  "note": "Omits modified bitumen; no book grouping of these three found."
+ },
+ {
+  "ref": "r2-r2-taker-46-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA sheet; R160 notes",
+  "note": "Shop tool question; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-26-24",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 Walker's sheet; R116 notes",
+  "note": "Take-off definition not found in Walker's or RC&E notes."
+ },
+ {
+  "ref": "r2-taker-49-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 notes; NRCA membrane tabs",
+  "note": "Bleed-out and end lap granule rule not found in notes."
+ },
+ {
+  "ref": "r2-r2-taker-03-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC; R38; FL Admin Code 61G4-15",
+  "note": "Florida business and law exam topic, not in the 11 trade books."
+ },
+ {
+  "ref": "r2-r2-taker-46-54",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Ch 15; R38 notes",
+  "note": "Slab contraction joints are concrete work, not roofing books."
+ }
+]

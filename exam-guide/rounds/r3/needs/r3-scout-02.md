@@ -1,0 +1,6 @@
+- https://buildersbook.com/c-39-roofing-contractor-exam-quickpass-flash-cards-online-access-key.html: 370+ C-39 cards, needs paid key
+- https://rocketcert.com/books/california-c-39-roofing-exam-prep-detail: C-39 prep, paywall
+- blocked host: the9thfloor.com
+- blocked host: practicetestgeeks.com
+- blocked host: www.stuvia.com
+- blocked host: cslb.ca.gov (PDF fetches refused via proxy this run)

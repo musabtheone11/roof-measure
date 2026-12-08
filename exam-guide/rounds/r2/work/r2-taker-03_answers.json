@@ -1,0 +1,278 @@
+{
+ "1": {
+  "answer": "June 30th of every even-numbered year | Aug 31 of even-numbered years",
+  "basis": "guess",
+  "loc": "guide silent",
+  "idx": 1
+ },
+ "2": {
+  "answer": "1 hr Workplace Safety, 1 hr Workers' Comp, 1 hr Business Pra | 1 hr each of six topics plus 8 general",
+  "basis": "guess",
+  "loc": "guide silent",
+  "idx": 3
+ },
+ "3": {
+  "answer": "The contract is unenforceable in law or equity by the unlice | Unenforceable by the unlicensed contractor",
+  "basis": "guess",
+  "loc": "guide silent; other options implausible",
+  "idx": 0
+ },
+ "4": {
+  "answer": "1 year of experience as a foreman or supervisor out of 4 tot | 1 year supervisory of 4 total",
+  "basis": "guess",
+  "loc": "guide silent",
+  "idx": 0
+ },
+ "5": {
+  "answer": "The primary qualifying agent has unlimited personal responsi | Unlimited personal responsibility",
+  "basis": "guess",
+  "loc": "guide silent",
+  "idx": 1
+ },
+ "6": {
+  "answer": "Installing roof decking, underlayments, roof insulation, fla | Decking, underlayment, insulation, flashing, gutters, waterproofing",
+  "basis": "guess",
+  "loc": "guide silent; other options not roofing work",
+  "idx": 2
+ },
+ "7": {
+  "answer": "Completing a board-approved 14-hour financial responsibility | 14-hour course or $10,000 bond",
+  "basis": "guess",
+  "loc": "guide silent",
+  "idx": 3
+ },
+ "8": {
+  "answer": "\\$100,000 public liability and \\$25,000 property damage | $100,000 and $25,000",
+  "basis": "guess",
+  "loc": "guide silent",
+  "idx": 0
+ },
+ "9": {
+  "answer": "Up to 3 officers/members, provided each owns at least 10% of | Up to 3 at 10 percent",
+  "basis": "guess",
+  "loc": "guide silent",
+  "idx": 1
+ },
+ "10": {
+  "answer": "Content Area F \u2013 Complying with Government Regulations | Content Area F",
+  "basis": "guess",
+  "loc": "guide silent",
+  "idx": 3
+ },
+ "11": {
+  "answer": "A prohibited stormwater discharge risk under NPDES/environme | Prohibited stormwater discharge risk; stop and contain",
+  "basis": "reasoned",
+  "loc": "guide silent on NPDES; dumping emulsion into a storm drain is plainly wrong",
+  "idx": 1
+ },
+ "12": {
+  "answer": "Completing Form I-9 employment eligibility verification for  | Form I-9 verification",
+  "basis": "guess",
+  "loc": "guide silent",
+  "idx": 1
+ },
+ "13": {
+  "answer": "Documenting sealed transfer of the specimen from collector t | Sealed transfer with custody records at each handoff",
+  "basis": "guess",
+  "loc": "guide silent; others plainly poor practice",
+  "idx": 1
+ },
+ "14": {
+  "answer": "3 corporate officers | 3 officers",
+  "basis": "guess",
+  "loc": "guide silent",
+  "idx": 2
+ },
+ "15": {
+  "answer": "\\$67,500 | $67,500",
+  "basis": "guess",
+  "loc": "guide silent on EMR",
+  "idx": 3
+ },
+ "16": {
+  "answer": "\\$50,000 for third-party property damage (inventory and dryw | $50,000 third-party damage, not the flashing repair",
+  "basis": "guess",
+  "loc": "guide silent",
+  "idx": 0
+ },
+ "17": {
+  "answer": "6 feet | 6 feet",
+  "basis": "sheet",
+  "loc": "Ch 14 Fall protection (Subpart M), 1926.501",
+  "idx": 0
+ },
+ "18": {
+  "answer": "42 inches (\u00b13 inches) height and 200 pounds outward/downward | 42 in plus or minus 3 in, 200 lb",
+  "basis": "sheet",
+  "loc": "Ch 14 Fall protection, guardrail 39 to 45 in, 200 lb",
+  "idx": 1
+ },
+ "19": {
+  "answer": "10 feet from the roof edge | 10 ft from the roof edge",
+  "basis": "reasoned",
+  "loc": "Ch 5 minimums: warning line 6 ft, 10 ft in equipment path",
+  "idx": 2
+ },
+ "20": {
+  "answer": "Repairing, replacing, or recovering more than 25% of the tot | More than 25 percent of roof section in 12 months",
+  "basis": "sheet",
+  "loc": "Ch 15 Reroofing (1511), 25% rule",
+  "idx": 2
+ },
+ "21": {
+  "answer": "Tested performance capabilities, allowable design uplift pre | Tested performance, uplift pressures, install details, limits",
+  "basis": "reasoned",
+  "loc": "Ch 2 and 15: product approval sets exposure and uplift resistance",
+  "idx": 3
+ },
+ "22": {
+  "answer": "1/4 unit vertical in 12 units horizontal (1/4:12 or 2%) | 1/4:12",
+  "basis": "sheet",
+  "loc": "Ch 10 Slopes, standing seam min 1/4:12",
+  "idx": 0
+ },
+ "23": {
+  "answer": "TAS 105 | TAS 105",
+  "basis": "reasoned",
+  "loc": "Ch 5 Decks: TAS 105 field withdrawal test (HVHZ)",
+  "idx": 1
+ },
+ "25": {
+  "answer": "A two-ply system consisting of a mechanically fastened base  | Two-ply: fastened base sheet plus adhered or mopped cap sheet",
+  "basis": "reasoned",
+  "loc": "Ch 4 Underlayment: two-ply systems and HVHZ tile",
+  "idx": 3
+ },
+ "26": {
+  "answer": "Waterproofing prevents water penetration under continuous hy | Waterproofing resists hydrostatic pressure; dampproofing does not",
+  "basis": "sheet",
+  "loc": "Ch 13 The basics",
+  "idx": 0
+ },
+ "27": {
+  "answer": "The clay must be installed under continuous confinement pres | Continuous confinement pressure",
+  "basis": "reasoned",
+  "loc": "Ch 13 Systems: bentonite needs confinement (85% Proctor)",
+  "idx": 1
+ },
+ "28": {
+  "answer": "Negative-side waterproofing allows water to enter the concre | Water enters the concrete; substrate left vulnerable",
+  "basis": "guess",
+  "loc": "Ch 13: positive side is best; other options implausible",
+  "idx": 2
+ },
+ "29": {
+  "answer": "1/2-inch OSB | 1/2 in (15/32)",
+  "basis": "sheet",
+  "loc": "Ch 2 Slope and deck: NRCA min 15/32 in; 7/16 below NRCA minimum",
+  "idx": 2
+ },
+ "30": {
+  "answer": "ASTM D226 Type II | ASTM D226 Type II",
+  "basis": "sheet",
+  "loc": "Ch 2 Underlayment: D226 Type II = No. 30",
+  "idx": 0
+ },
+ "31": {
+  "answer": "Eaves, valleys, and all penetrations in cold climates | Eaves, valleys and penetrations in cold climates",
+  "basis": "sheet",
+  "loc": "Ch 2 Underlayment, ice barrier",
+  "idx": 0
+ },
+ "32": {
+  "answer": "Drip edge first (under the underlayment) at the eave | Drip edge under underlayment at the eave",
+  "basis": "sheet",
+  "loc": "Ch 2 Drip edge: RC&E felt over drip edge noted; FBC 1507.2.9.3",
+  "idx": 0
+ },
+ "33": {
+  "answer": "To seal the eave edge and provide backing for the first cour | Seals eave edge, backs first course",
+  "basis": "sheet",
+  "loc": "Ch 2 Laying it out, starter",
+  "idx": 0
+ },
+ "34": {
+  "answer": "In the nail zone just above the adhesive strip, below the to | Nail zone above the adhesive strip",
+  "basis": "reasoned",
+  "loc": "Ch 2 Nails: nail zone, high-nailing lowers uplift",
+  "idx": 0
+ },
+ "35": {
+  "answer": "Low-nailing places fasteners in the manufacturer's nail zone | Nail zone vs above it, lowering uplift resistance",
+  "basis": "sheet",
+  "loc": "Ch 2 Nails and fastening",
+  "idx": 0
+ },
+ "36": {
+  "answer": "6 nails per shingle | 6 nails",
+  "basis": "sheet",
+  "loc": "Ch 2 Nails: NRCA 6 in high-wind areas",
+  "idx": 0
+ },
+ "38": {
+  "answer": "5 to 6 inches | 5 to 6 in",
+  "basis": "sheet",
+  "loc": "Ch 2 Laying it out, vertical joint offset",
+  "idx": 0
+ },
+ "39": {
+  "answer": "At least 3 inches wide at the top, expanding 1/8 inch per fo | 3 in wide at top, widening 1/8 in per ft",
+  "basis": "reasoned",
+  "loc": "Ch 2 Valleys: open valley widens 1/8 in per ft",
+  "idx": 0
+ },
+ "40": {
+  "answer": "In a closed-cut valley, shingles from one roof plane extend  | Closed-cut trims one plane; woven alternates courses",
+  "basis": "reasoned",
+  "loc": "Ch 2 Valleys: closed-cut vs woven (laced)",
+  "idx": 0
+ },
+ "41": {
+  "answer": "At least as tall as the shingle exposure plus 2 inches, and  | Exposure plus 2 in tall, 4 in onto deck",
+  "basis": "reasoned",
+  "loc": "Ch 2 Flashing: step flashing 4 in on roof, exposure + 3 in",
+  "idx": 0
+ },
+ "42": {
+  "answer": "Counterflashing covers the top of step flashing to prevent w | Covers the top of step flashing",
+  "basis": "sheet",
+  "loc": "Ch 2 Flashing: counterflashing over top edges",
+  "idx": 0
+ },
+ "43": {
+  "answer": "At the head of the cap shingle, within 1 inch of the end tha | Near the covered end of the cap",
+  "basis": "reasoned",
+  "loc": "Ch 2 Laying it out: ridge cap nail 1 in from edge, 5 1/2 in from exposed end",
+  "idx": 0
+ },
+ "44": {
+  "answer": "720 sq in; none of the options fit",
+  "basis": "reasoned",
+  "loc": "Ch 2 ventilation: 1/300 of floor area; IRC question",
+  "idx": null
+ },
+ "45": {
+  "answer": "At least 50% of the required ventilation area is provided at | Half or more of vents at eaves, rest upper",
+  "basis": "reasoned",
+  "loc": "Ch 2 Venting: 1/300 only with 40 to 50 percent upper vents",
+  "idx": 0
+ },
+ "46": {
+  "answer": "Below 40\u00b0F (4\u00b0C) | Below 40 F",
+  "basis": "guess",
+  "loc": "Ch 2 says self-seal may fail in cold, no temperature",
+  "idx": 0
+ },
+ "47": {
+  "answer": "Store shingles in a heated space and handle gently to preven | Store warm, handle gently",
+  "basis": "reasoned",
+  "loc": "Ch 2: cold weather, roll roofing warmed (45 F)",
+  "idx": 0
+ },
+ "48": {
+  "answer": "Tear-off removes all existing shingles and underlayment to t | Tear-off to deck; reroof over existing",
+  "basis": "sheet",
+  "loc": "Ch 15 Reroofing: roof recover vs replacement definitions",
+  "idx": 0
+ }
+}

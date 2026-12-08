@@ -1,0 +1,267 @@
+{
+ "1": {
+  "answer": "13 sheets (400 sq ft of form / 32)",
+  "basis": "reasoned",
+  "loc": "1 Formulas (plywood sheet = 32 sq ft)"
+ },
+ "2": {
+  "answer": "36 ft (3 + 2 x 1.5 x 11)",
+  "basis": "sheet",
+  "loc": "14 Fall protection... trench Type C 1.5H:1V"
+ },
+ "3": {
+  "answer": "27",
+  "basis": "sheet",
+  "loc": "1 Practice-test, cubic feet in a cubic yard"
+ },
+ "4": {
+  "answer": "$2,112 (net 1,920 x 1.10)",
+  "basis": "reasoned",
+  "loc": "1 Markups arithmetic"
+ },
+ "5": {
+  "answer": "15.88 hr (245x350x0.5/27/100)",
+  "basis": "reasoned",
+  "loc": "1 Quick worked ones"
+ },
+ "6": {
+  "answer": "78.54 ft (140/8 = 17.5 in = 1.46 ft)",
+  "basis": "reasoned",
+  "loc": "1 Slope, pitch"
+ },
+ "7": {
+  "answer": "1.67%",
+  "basis": "reasoned",
+  "loc": "1 Percent slope"
+ },
+ "8": {
+  "answer": "47 (1,477 sq ft / 32, round up)",
+  "basis": "reasoned",
+  "loc": "1 Plywood sheets formula"
+ },
+ "9": {
+  "answer": "$112 (224 lf, 149.33 bd ft x 0.75)",
+  "basis": "sheet",
+  "loc": "1 Board feet formula"
+ },
+ "10": {
+  "answer": "29.96%",
+  "basis": "reasoned",
+  "loc": "1 Percent slope"
+ },
+ "11": {
+  "answer": "$22,750",
+  "basis": "reasoned",
+  "loc": "1 arithmetic"
+ },
+ "12": {
+  "answer": "$625",
+  "basis": "reasoned",
+  "loc": "1 arithmetic"
+ },
+ "13": {
+  "answer": "$700,000",
+  "basis": "reasoned",
+  "loc": "1 arithmetic"
+ },
+ "14": {
+  "answer": "$5,000",
+  "basis": "reasoned",
+  "loc": "16 Numbers"
+ },
+ "15": {
+  "answer": "42 sq ft",
+  "basis": "reasoned",
+  "loc": "1 arithmetic"
+ },
+ "16": {
+  "answer": "98 kips",
+  "basis": "reasoned",
+  "loc": "1 arithmetic"
+ },
+ "17": {
+  "answer": "5",
+  "basis": "reasoned",
+  "loc": "1 arithmetic"
+ },
+ "18": {
+  "answer": "$40",
+  "basis": "reasoned",
+  "loc": "1 arithmetic"
+ },
+ "19": {
+  "answer": "1,333.33 cu yd",
+  "basis": "sheet",
+  "loc": "1 Practice-test, 27 cu ft per cu yd"
+ },
+ "20": {
+  "answer": "25.83 ft",
+  "basis": "reasoned",
+  "loc": "1 Percent slope"
+ },
+ "22": {
+  "answer": "18.27 cu yd",
+  "basis": "reasoned",
+  "loc": "1 27 cu ft per cu yd"
+ },
+ "23": {
+  "answer": "$95,150",
+  "basis": "reasoned",
+  "loc": "1 Markups compound"
+ },
+ "24": {
+  "answer": "$10,566",
+  "basis": "reasoned",
+  "loc": "1 arithmetic"
+ },
+ "25": {
+  "answer": "29.7%",
+  "basis": "reasoned",
+  "loc": "1 arithmetic"
+ },
+ "26": {
+  "answer": "$275",
+  "basis": "reasoned",
+  "loc": "1 arithmetic"
+ },
+ "27": {
+  "answer": "18 ft",
+  "basis": "reasoned",
+  "loc": "16 Scheduling and drawings"
+ },
+ "28": {
+  "answer": "$1,020",
+  "basis": "reasoned",
+  "loc": "1 arithmetic"
+ },
+ "29": {
+  "answer": "3-3/16 in (13.25 ft x 0.02)",
+  "basis": "reasoned",
+  "loc": "1 Percent slope"
+ },
+ "30": {
+  "answer": "$50,700",
+  "basis": "reasoned",
+  "loc": "1 arithmetic"
+ },
+ "31": {
+  "answer": "3:12 or less",
+  "basis": "sheet",
+  "loc": "2 Slope and deck (low slope <= 3:12)"
+ },
+ "32": {
+  "answer": "4:12 up to 12:12",
+  "basis": "reasoned",
+  "loc": "2 Slope and deck (4:12 and up)"
+ },
+ "33": {
+  "answer": "45 degrees (rise equals run)",
+  "basis": "reasoned",
+  "loc": "1 Slope factor 12:12"
+ },
+ "34": {
+  "answer": "Shed roof",
+  "basis": "guess",
+  "loc": ""
+ },
+ "35": {
+  "answer": "Gable roof",
+  "basis": "guess",
+  "loc": ""
+ },
+ "36": {
+  "answer": "Hip roof",
+  "basis": "reasoned",
+  "loc": "1 Hip roof area (four faces)"
+ },
+ "37": {
+  "answer": "Gambrel",
+  "basis": "guess",
+  "loc": ""
+ },
+ "38": {
+  "answer": "Butterfly",
+  "basis": "guess",
+  "loc": ""
+ },
+ "39": {
+  "answer": "Deck",
+  "basis": "reasoned",
+  "loc": "5 Decks"
+ },
+ "40": {
+  "answer": "5/8 in at 24 in (RC&E 1/2 in at 24 under BUR)",
+  "basis": "sheet",
+  "loc": "5 Decks"
+ },
+ "41": {
+  "answer": "2 in up to 5 in (boards under 2 in)",
+  "basis": "sheet",
+  "loc": "2 Slope and deck (plank vs board)"
+ },
+ "42": {
+  "answer": "Built-up, mod bit, single-ply",
+  "basis": "reasoned",
+  "loc": "6 to 8"
+ },
+ "43": {
+  "answer": "Built-up (BUR)",
+  "basis": "sheet",
+  "loc": "6 What BUR is"
+ },
+ "44": {
+  "answer": "20 years",
+  "basis": "sheet",
+  "loc": "6 Surfacing"
+ },
+ "45": {
+  "answer": "Single-ply",
+  "basis": "guess",
+  "loc": ""
+ },
+ "46": {
+  "answer": "Protects from sun, weather and impact/traffic",
+  "basis": "reasoned",
+  "loc": "6 Surfacing (R157 p. 253)"
+ },
+ "47": {
+  "answer": "12 x 36 in",
+  "basis": "sheet",
+  "loc": "2 The shingle itself"
+ },
+ "48": {
+  "answer": "80 years max (slate and tile)",
+  "basis": "sheet",
+  "loc": "3 Slate"
+ },
+ "49": {
+  "answer": "Corrosion-resistant (galvanized) nails",
+  "basis": "reasoned",
+  "loc": "2 Nails and fastening"
+ },
+ "50": {
+  "answer": "Underlayment",
+  "basis": "sheet",
+  "loc": "2 Underlayment"
+ },
+ "51": {
+  "answer": "A severe, B moderate, C light",
+  "basis": "sheet",
+  "loc": "15 Fire classification"
+ },
+ "52": {
+  "answer": "Re-roof or recover",
+  "basis": "guess",
+  "loc": ""
+ },
+ "53": {
+  "answer": "ASTM E108 or UL 790",
+  "basis": "sheet",
+  "loc": "15 Fire classification"
+ },
+ "54": {
+  "answer": "36 in wide, 3 to 4 plies",
+  "basis": "reasoned",
+  "loc": "6 Felts and plies"
+ }
+}

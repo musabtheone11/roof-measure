@@ -1,0 +1,480 @@
+[
+ {
+  "n": 1,
+  "q": "Offer $12,000 on job costing $12,650 total: profit or loss?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Plywood sheets to form 8 ft high, 24 ft long, 12 in thick wall, with ends?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Concrete cubic feet to cubic yards: divide by what?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Change order: add $3,200, deduct $1,280, 10% markup and give-back: net billed?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "48 x 28 ft house, 8:12 gable, 96 in walls: wall sheathing 4x8 sheets?",
+  "choices": [],
+  "seen_ratio": 0.43,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Workers comp: $125,000 at $1.20 plus $250,000 at $8.50 per $100?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Bonding capacity at 10 times working capital: assets 250,000, liabilities 180,000?",
+  "choices": [],
+  "seen_ratio": 0.348,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Two workers take 5 days at 8 hours; finish in 2 days: workers?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "4 1/2 in on a 1/4 in = 1 ft drawing is how many feet?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "4 1/2 in on a 3/16 in = 1 ft drawing is how many feet?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Edge form 2 in pine around a 24 x 52 ft slab: board feet?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "$60,000 bid plus 10% overhead then 8% profit on all costs?",
+  "choices": [],
+  "seen_ratio": 0.66,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Tile upgrade $2.25 per sq ft on 2,500 sq ft with 20% markup?",
+  "choices": [],
+  "seen_ratio": 0.414,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "80 x 36 ft gable, rafters 32 in on center: total rafters?",
+  "choices": [],
+  "seen_ratio": 0.583,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "18 ft 2x4 fir wall, fourteen studs, double top plate, $520 per MBF: cost?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "24 ft 2x4 fir wall, 19 studs, $750 per MBF: lumber cost?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "25 x 90 ft slab, 8 in thick: cubic yards?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Asphalt for 20 x 15 ft pad, 6 in thick: cubic yards?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Paint both sides of 40 x 10 ft wall, 400 sq ft per $20 gallon?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "1,600 sq ft courtyard of 4 x 8 in pavers with 5% waste: pavers?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "5 gal sealer covers 250 sq ft; slab 200 x 125 ft: buckets?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Biweekly pay at $12 per hour for weeks of 30 and 50 hours?",
+  "choices": [
+   "under 1,000",
+   "1,000 to 1,500",
+   "1,500 to 2,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Excavation 50 x 80 x 9 ft: cubic yards?",
+  "choices": [],
+  "seen_ratio": 0.919,
+  "seen": true
+ },
+ {
+  "n": 24,
+  "q": "45 cu yd excavated compacts to 36 cu yd: percent shrinkage?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Grade for 83 ft vertical over 277 ft horizontal?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Maximum heating temperature for Type II asphalt?",
+  "choices": [],
+  "seen_ratio": 0.989,
+  "seen": true
+ },
+ {
+  "n": 27,
+  "q": "Most common leak on a wood shingle roof?",
+  "choices": [],
+  "seen_ratio": 0.523,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Which agency rates fire classification of asphalt shingles?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Drip edge and underlayment order at eaves and rakes?",
+  "choices": [],
+  "seen_ratio": 0.889,
+  "seen": true
+ },
+ {
+  "n": 30,
+  "q": "Minimum thickness of galvanized metal roofing?",
+  "choices": [],
+  "seen_ratio": 0.938,
+  "seen": true
+ },
+ {
+  "n": 31,
+  "q": "Weather exposure for 18 in No. 2 wood shingles on 6:12?",
+  "choices": [],
+  "seen_ratio": 0.935,
+  "seen": true
+ },
+ {
+  "n": 32,
+  "q": "Weight of coated vapor retarder for BUR per square?",
+  "choices": [],
+  "seen_ratio": 0.909,
+  "seen": true
+ },
+ {
+  "n": 33,
+  "q": "Side lap or offset for wood shingles?",
+  "choices": [],
+  "seen_ratio": 0.867,
+  "seen": true
+ },
+ {
+  "n": 34,
+  "q": "Head lap for 3-tab shingles at 5 in exposure?",
+  "choices": [],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 35,
+  "q": "Slope factor for 5:12?",
+  "choices": [],
+  "seen_ratio": 0.857,
+  "seen": true
+ },
+ {
+  "n": 36,
+  "q": "Life expectancy of aggregate-surfaced BUR?",
+  "choices": [],
+  "seen_ratio": 0.863,
+  "seen": true
+ },
+ {
+  "n": 37,
+  "q": "Underlayment end lap for asphalt shingles?",
+  "choices": [],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 38,
+  "q": "Ridge cap shingle nail placement?",
+  "choices": [],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 39,
+  "q": "Roll roofing starter overhang?",
+  "choices": [],
+  "seen_ratio": 0.353,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Closed valley nails stay how far from centerline?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Eave drip edge fastening spacing?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Minimum slope for asphalt shingles?",
+  "choices": [],
+  "seen_ratio": 0.944,
+  "seen": true
+ },
+ {
+  "n": 43,
+  "q": "Underlayment layers for asphalt shingles on 2:12 to 4:12?",
+  "choices": [],
+  "seen_ratio": 0.885,
+  "seen": true
+ },
+ {
+  "n": 44,
+  "q": "Open valley metal lining minimum width?",
+  "choices": [],
+  "seen_ratio": 0.347,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Closed valley smooth roll roofing minimum width?",
+  "choices": [],
+  "seen_ratio": 0.931,
+  "seen": true
+ },
+ {
+  "n": 46,
+  "q": "Metal shingles minimum slope?",
+  "choices": [],
+  "seen_ratio": 0.4,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Mineral-surfaced roll roofing minimum slope?",
+  "choices": [],
+  "seen_ratio": 0.644,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Slate shingles minimum slope?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "BUR minimum design slope for drainage?",
+  "choices": [],
+  "seen_ratio": 0.892,
+  "seen": true
+ },
+ {
+  "n": 50,
+  "q": "Coal tar BUR minimum design slope?",
+  "choices": [],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 51,
+  "q": "Concrete tile valley flashing gauge?",
+  "choices": [],
+  "seen_ratio": 0.568,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Concrete tile valley flashing: width each side of centerline?",
+  "choices": [],
+  "seen_ratio": 0.965,
+  "seen": true
+ },
+ {
+  "n": 53,
+  "q": "Roll roofing lap with 17 in exposure?",
+  "choices": [],
+  "seen_ratio": 0.973,
+  "seen": true
+ },
+ {
+  "n": 54,
+  "q": "Exposure of 18 in taper-sawn No. 1 shakes?",
+  "choices": [],
+  "seen_ratio": 0.875,
+  "seen": true
+ },
+ {
+  "n": 55,
+  "q": "Minimum sheathing for wood shingles?",
+  "choices": [],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 56,
+  "q": "Surface emulsion rate under 4:12 per square?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "Battens required on slopes of what or steeper?",
+  "choices": [],
+  "seen_ratio": 0.731,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "Double coverage underlayment beyond exterior wall for ice dam?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "Open valley with two plies of roll roofing: widths?",
+  "choices": [],
+  "seen_ratio": 0.942,
+  "seen": true
+ },
+ {
+  "n": 60,
+  "q": "Lump sum $200,000, 10% retainage, 90% complete: amount owed?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "Most accurate estimating method?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 62,
+  "q": "Best source for labor cost estimating?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 63,
+  "q": "Board feet in a 2x4x12?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 64,
+  "q": "Sixteen 2x6x8 ft: board feet?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 65,
+  "q": "Sheets of 4x8 plywood for room 8 x 24 x 12 ft high?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 66,
+  "q": "8x8x16 blocks needed for 800 sq ft wall?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 67,
+  "q": "Bundles of 3-tab shingles per square?",
+  "choices": [],
+  "seen_ratio": 0.909,
+  "seen": true
+ }
+]

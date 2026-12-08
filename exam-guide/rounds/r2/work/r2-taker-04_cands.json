@@ -1,0 +1,794 @@
+[
+ {
+  "n": 1,
+  "q": "FBC height of secondary overflow scupper invert above the lowest roof surface?",
+  "choices": [
+   "Flush with the roof deck surface",
+   "Exactly 0.5 inches above the roof surface",
+   "Exactly 1.0 inch above the roof surface",
+   "Exactly 2.0 inches above the roof surface"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Purpose of a conductor head at an overflow scupper and downspout?",
+  "choices": [
+   "It provides an atmospheric air break to prevent vacuum lo...",
+   "It filters out small sediment particles to purify rainwat...",
+   "It heats incoming roof water to prevent ice dam formation...",
+   "It seals the downspout system under airtight pressure to ..."
+  ],
+  "seen_ratio": 0.855,
+  "seen": true
+ },
+ {
+  "n": 3,
+  "q": "Secondary overflow drainage sizing rainfall versus primary drainage sizing?",
+  "choices": [
+   "Secondary systems are sized for a 10-year 24-hour rainfal...",
+   "Secondary systems are sized for a 100-year 15-minute rain...",
+   "Secondary systems are sized for half the capacity of the ...",
+   "Secondary systems do not require hydraulic sizing calcula..."
+  ],
+  "seen_ratio": 0.522,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Deadline for a subcontractor to serve a Notice to Owner under 713.06?",
+  "choices": [
+   "Before commencing work or within 45 days of first furnish...",
+   "Within 90 days of completing the final roofing permit ins...",
+   "Within 15 days after recording a Claim of Lien in county ...",
+   "Within 1 year from the initial date of roofing contract e..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Does warranty work after completion extend the 90-day claim of lien recording deadline?",
+  "choices": [
+   "90 days from November 15th, because warranty work resets ...",
+   "90 days from October 1st, because corrective or warranty ...",
+   "60 days from October 1st, provided a Notice of Commenceme...",
+   "1 year from the date the initial roofing permit was issued"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Effect of a recorded Notice of Contest of Lien on the time to sue?",
+  "choices": [
+   "It extends the enforcement window from 1 year to 2 years ...",
+   "It immediately extinguishes the lien without requiring an...",
+   "It shortens the enforcement timeframe from 1 year to 60 d...",
+   "It reduces the enforcement window to 20 days under a cler..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Minimum days before suit a homeowner serves Chapter 558 Notice of Claim?",
+  "choices": [
+   "At least 15 days prior to filing suit",
+   "At least 30 days prior to filing suit",
+   "At least 60 days prior to filing suit",
+   "At least 120 days prior to filing suit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Florida statute of repose for latent construction defects after revision?",
+  "choices": [
+   "4 years from the date of final permit inspection",
+   "5 years from contract execution",
+   "10 years from the date of initial installation",
+   "7 years from the earliest of completion, certificate of o..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Days a contractor has to respond to a 558 Notice of Claim?",
+  "choices": [
+   "Within 45 days of receiving the Notice of Claim",
+   "Within 30 days of receiving the Notice of Claim",
+   "Within 60 days of receiving the Notice of Claim",
+   "Within 90 days of receiving the Notice of Claim"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Which practice does 489.147 prohibit toward a residential owner?",
+  "choices": [
+   "Requiring a written signed change order before performing...",
+   "Including a mandatory Construction Lien Law warning notic...",
+   "Providing a written warranty for workmanship and roofing ...",
+   "Offering to pay or absorb the homeowner's property insura..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Contract amount that triggers the Recovery Fund disclosure in 489.1425?",
+  "choices": [
+   "Contracts exceeding \\$2,500",
+   "Contracts exceeding \\$5,000",
+   "Contracts exceeding \\$10,000",
+   "Contracts exceeding \\$25,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Deadline to apply for permit after taking deposit under 489.126?",
+  "choices": [
+   "Within 10 business days of receiving the initial deposit",
+   "Within 30 days of receiving the initial deposit",
+   "Within 60 days of executing the written contract agreement",
+   "Within 90 days from the date of the first material delivery"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "CCC exam result with 69.6% trade and 88% business score?",
+  "choices": [
+   "Both parts pass because 69.6% rounds to 70%",
+   "Trade fails and Business & Finance passes; the candidate ...",
+   "Both parts fail because each part must exceed 75%",
+   "The higher score is averaged with the lower score to prod..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Number of scored questions and session length on the DBPR roofing trade exam?",
+  "choices": [
+   "50 scored questions in 2.5 hours",
+   "80 scored questions in 5 hours",
+   "120 scored questions in 6.5 hours",
+   "130 scored questions in 7.5 hours"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "OSHA 1926.501 fall protection trigger height for roofing workers?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.933,
+  "seen": true
+ },
+ {
+  "n": 16,
+  "q": "Minimum warning line distance from low-slope roof edge without mechanical equipment?",
+  "choices": [
+   "3 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.772,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Condition under which a safety monitoring system is permitted as fall protection?",
+  "choices": [
+   "On any roof regardless of slope",
+   "On low-slope roofs, often combined with a warning line sy...",
+   "On steep-slope roofs above 4:12",
+   "Only when scaffolds are present"
+  ],
+  "seen_ratio": 0.609,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Purpose of the deceleration device in a personal fall arrest system?",
+  "choices": [
+   "To increase the worker's free-fall distance",
+   "To limit the arresting forces on the body during a fall",
+   "To anchor the lifeline to the deck",
+   "To connect two lanyards together"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 19,
+  "q": "Minimum anchorage strength per worker attached for personal fall arrest?",
+  "choices": [
+   "1,000 pounds",
+   "3,000 pounds",
+   "5,000 pounds",
+   "10,000 pounds"
+  ],
+  "seen_ratio": 0.932,
+  "seen": true
+ },
+ {
+  "n": 20,
+  "q": "Why is heat stress a significant roofing hazard?",
+  "choices": [
+   "Roofing is performed only at night",
+   "Dark roof surfaces and reflected sun greatly raise roofto...",
+   "Roofing materials release coolant gases",
+   "Roofers wear no protective clothing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Greatest immediate hazard to a hot asphalt kettle operator?",
+  "choices": [
+   "Electrical shock",
+   "Severe burns from hot bitumen and flash fires",
+   "Silica inhalation",
+   "Hearing loss"
+  ],
+  "seen_ratio": 0.885,
+  "seen": true
+ },
+ {
+  "n": 22,
+  "q": "Correct response when a torch flame enters an eave or fascia void?",
+  "choices": [
+   "Continue torching to dry the area",
+   "Stop, inspect for concealed fire, and keep a fire watch a...",
+   "Pour water into all roof drains",
+   "Ignore it because bitumen is non-combustible"
+  ],
+  "seen_ratio": 0.984,
+  "seen": true
+ },
+ {
+  "n": 23,
+  "q": "Force a guardrail top rail must withstand?",
+  "choices": [
+   "100 pounds",
+   "150 pounds",
+   "200 pounds",
+   "400 pounds"
+  ],
+  "seen_ratio": 0.914,
+  "seen": true
+ },
+ {
+  "n": 24,
+  "q": "How far an extension ladder must extend above the upper landing?",
+  "choices": [
+   "1 foot",
+   "3 feet",
+   "5 feet",
+   "8 feet"
+  ],
+  "seen_ratio": 0.852,
+  "seen": true
+ },
+ {
+  "n": 25,
+  "q": "Why warning lines and monitors alone are not allowed on steep-slope roofs?",
+  "choices": [
+   "They are too expensive",
+   "The slope prevents a worker from self-arresting before re...",
+   "They block drainage",
+   "They are only for metal roofs"
+  ],
+  "seen_ratio": 0.957,
+  "seen": true
+ },
+ {
+  "n": 26,
+  "q": "Respiratory hazard from power-cutting concrete or clay tile?",
+  "choices": [
+   "Carbon monoxide",
+   "Respirable crystalline silica dust",
+   "Asbestos fibers",
+   "Ammonia vapor"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 27,
+  "q": "Action for the crew when lightning approaches the jobsite?",
+  "choices": [
+   "Continue working until rain begins",
+   "Stop work and move the crew off the roof to a safe location",
+   "Stand near the metal kettle for grounding",
+   "Hold metal tools up to dissipate charge"
+  ],
+  "seen_ratio": 0.871,
+  "seen": true
+ },
+ {
+  "n": 28,
+  "q": "Required protection for a skylight or hatch opening a worker could fall through?",
+  "choices": [
+   "A painted warning circle only",
+   "A cover, guardrail, or personal fall arrest system",
+   "Caution tape strung across it",
+   "Nothing if it is smaller than 6 feet"
+  ],
+  "seen_ratio": 0.94,
+  "seen": true
+ },
+ {
+  "n": 29,
+  "q": "What does a Safety Data Sheet give the worker?",
+  "choices": [
+   "The product's retail price",
+   "Hazard, handling, PPE, and first-aid information for the ...",
+   "The manufacturer's stock levels",
+   "Installation warranty terms only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Minimum approach distance to overhead lines up to 50 kV?",
+  "choices": [
+   "3 feet",
+   "10 feet",
+   "20 feet",
+   "35 feet"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 31,
+  "q": "Why crews inspect harnesses, lanyards and lifelines daily?",
+  "choices": [
+   "To record warranty serial numbers",
+   "To detect cuts, frays, chemical damage, or deployed indic...",
+   "To clean the hardware for appearance",
+   "To adjust the color coding"
+  ],
+  "seen_ratio": 0.974,
+  "seen": true
+ },
+ {
+  "n": 32,
+  "q": "Meaning of a 4:12 roof slope?",
+  "choices": [
+   "4 inches of run for every 12 inches of rise",
+   "4 inches of vertical rise for every 12 inches of horizont...",
+   "A 4-foot by 12-foot roof section",
+   "4 plies over 12 inches of insulation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Common industry definition of a low-slope roof?",
+  "choices": [
+   "Less than 1:12",
+   "2:12 or less",
+   "Less than 3:12 (often stated as 4:12 or less)",
+   "Greater than 6:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Purpose of a vapor retarder below insulation on a low-slope roof?",
+  "choices": [
+   "To increase the roof's slope",
+   "To restrict the movement of water vapor from the building...",
+   "To provide the wearing surface",
+   "To act as the structural deck"
+  ],
+  "seen_ratio": 0.941,
+  "seen": true
+ },
+ {
+  "n": 35,
+  "q": "First step in a foreman's job plan before starting a roofing project?",
+  "choices": [
+   "Ordering all materials without reviewing the plans",
+   "Reviewing the contract documents, drawings, and specifica...",
+   "Assigning crew tasks based on yesterday's schedule",
+   "Starting work immediately to maximize productivity"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Squares to order for a 2,400 sq ft deck at 10% waste?",
+  "choices": [
+   "24 squares",
+   "26.4 squares",
+   "28 squares",
+   "22 squares"
+  ],
+  "seen_ratio": 0.777,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Subpart M height at which roofing employees need fall protection?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.422,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Site-specific hazard to cover in a torch-applied mod bit toolbox talk?",
+  "choices": [
+   "Ladder angle ratios only",
+   "Fire watch procedures and combustible material clearance",
+   "Shingle nailing patterns only",
+   "Crane load charts"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Ladder angle ratio of base distance to working length under 1926.1053?",
+  "choices": [
+   "1:2 (base to working length)",
+   "1:4 (base to working length)",
+   "1:6 (base to working length)",
+   "1:3 (base to working length)"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Foreman finds soft spongy sheathing at pre-installation inspection: correct action?",
+  "choices": [
+   "Install the new roofing over the soft sheathing and note ...",
+   "Stop work, document the defect, and notify the contractor...",
+   "Fasten the decking more tightly with additional nails and...",
+   "Cover the soft area with self-adhered membrane to reinfor..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Coverage area of one square of asphalt shingles?",
+  "choices": [
+   "50 square feet",
+   "100 square feet",
+   "150 square feet",
+   "200 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Fall protection method combining a warning line with a safety monitoring system?",
+  "choices": [
+   "Personal fall arrest system only",
+   "Sliding warning system",
+   "Warning line system with a safety monitor on roofs with s...",
+   "Guardrail system at all roof edges"
+  ],
+  "seen_ratio": 0.3,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Most critical factor when staging material on a steep-slope roof?",
+  "choices": [
+   "Crew preference for where to work",
+   "Structural load capacity of the roof deck and framing",
+   "The color of the shingles being installed",
+   "The delivery truck's schedule"
+  ],
+  "seen_ratio": 0.897,
+  "seen": true
+ },
+ {
+  "n": 44,
+  "q": "PPE required when mixing or applying hot asphalt on BUR?",
+  "choices": [
+   "Hard hat only",
+   "Safety glasses and standard work gloves",
+   "Face shield, heat-resistant gloves, and appropriate footwear",
+   "Dust mask and safety glasses only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Document required on site for each hazardous chemical under HazCom?",
+  "choices": [
+   "OSHA 300 log",
+   "Safety Data Sheet (SDS)",
+   "Incident investigation report",
+   "NRCA application guideline"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Primary function of ice-and-water shield at shingle roof eaves?",
+  "choices": [
+   "To provide a walking surface for workers during installation",
+   "To protect against water infiltration from ice dams and w...",
+   "To replace the need for metal drip edge flashing",
+   "To reduce the thermal mass of the roof assembly"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Immediate response to a worker showing heat exhaustion signs?",
+  "choices": [
+   "Have the worker continue at a slower pace and drink water",
+   "Move the worker to a cool place, provide cool water, and ...",
+   "Instruct the worker to rest for 10 minutes on the roof an...",
+   "Apply ice directly to the worker's skin immediately"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Foreman's role with the general contractor's superintendent on a multi-trade job?",
+  "choices": [
+   "Issue change orders independently without informing the r...",
+   "Communicate project status, coordinate access, and report...",
+   "Avoid all communication and work only from written documents",
+   "Direct other trades' work to ensure the roofing schedule ..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Minimum OSHA ladder extension above the roof edge access point?",
+  "choices": [
+   "1 foot above the roofline",
+   "3 feet above the roof edge",
+   "5 feet above the roof edge",
+   "2 feet above the roofline"
+  ],
+  "seen_ratio": 0.639,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Foreman's documentation duty when the owner adds parapet flashing by change order?",
+  "choices": [
+   "Proceed with the work and document nothing since the owne...",
+   "Record the change order number, scope of added work, date...",
+   "Ignore the change order and install standard flashing per...",
+   "Require the owner to sign a waiver before any additional ..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Method that permanently bonds TPO field seams?",
+  "choices": [
+   "Cold-applied adhesive and roller pressure",
+   "Nails driven through the seam overlap",
+   "Hot-air welding with an automatic or hand welder",
+   "Torch-applied heat from a propane torch"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Respiratory protection for cutting fiber cement or applying VOC adhesives?",
+  "choices": [
+   "No respiratory protection is required for cutting or adhe...",
+   "A dust mask (N95 respirator) for silica dust; an organic ...",
+   "A full-face SCBA for all cutting operations",
+   "A standard paper dust mask is adequate for all roofing re..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "What a foreman's daily report should include?",
+  "choices": [
+   "Crew hours worked, weather conditions, work completed, an...",
+   "Only the total number of squares installed",
+   "A copy of the project contract only",
+   "Only the weather forecast for the next week"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "When to mate EPDM with water-based bonding adhesive?",
+  "choices": [
+   "The adhesive must be wet and shiny",
+   "The adhesive must be dry to the touch on both surfaces be...",
+   "The adhesive must be applied to the membrane only, not th...",
+   "The adhesive must still be tacky and not fully cured"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "Dampproofing versus waterproofing: the main functional difference?",
+  "choices": [
+   "Waterproofing prevents water penetration under continuous hydrostat...",
+   "Dampproofing is designed for continuous immersion under high water ...",
+   "Waterproofing relies solely on asphalt emulsions applied at 10 mils...",
+   "Dampproofing protects against dynamic structural cracking, whereas ..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "Required installation condition for sodium bentonite waterproofing?",
+  "choices": [
+   "The clay must remain completely dry and exposed to free air circula...",
+   "The clay must be installed under continuous confinement pressure of...",
+   "The clay panels must be applied using hot-asphalt mopping over solv...",
+   "The clay must be installed without any drainage mats or perimeter d..."
+  ],
+  "seen_ratio": 0.537,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "Why negative-side waterproofing is less desirable than positive-side?",
+  "choices": [
+   "Negative-side waterproofing requires complete exterior excavation o...",
+   "Negative-side waterproofing prevents water from entering the substr...",
+   "Negative-side waterproofing allows water to enter the concrete wall...",
+   "Negative-side waterproofing cannot be applied to interior basement ..."
+  ],
+  "seen_ratio": 0.832,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "TAS covering field pull-out testing of fasteners in HVHZ decks?",
+  "choices": [
+   "TAS 101",
+   "TAS 105",
+   "TAS 106",
+   "TAS 110"
+  ],
+  "seen_ratio": 0.756,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "Why HVHZ perimeter and corner zones need denser fasteners?",
+  "choices": [
+   "Solar radiation is significantly higher at the building edges than ...",
+   "Drainage water flows faster along roof perimeters, requiring mechan...",
+   "Wind vortex aerodynamics create uplift forces in corners and perime...",
+   "Parapet walls shield corners from wind, requiring heavier fasteners..."
+  ],
+  "seen_ratio": 0.55,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "FBC 1518.2 HVHZ underlayment requirement for tile roofing?",
+  "choices": [
+   "A single layer of unfastened #15 asphalt felt laid loosely over the...",
+   "Direct application of concrete mortar over bare plywood sheathing",
+   "One layer of synthetic underlayment fastened at 24 inches on center...",
+   "A two-ply system consisting of a mechanically fastened base sheet p..."
+  ],
+  "seen_ratio": 0.482,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "Reroof percentage that triggers full code compliance for the roof section?",
+  "choices": [
+   "Replacing more than 10% of the roof section in a 24-month period",
+   "Repairing more than 15% of the roof area in a 6-month period",
+   "Repairing, replacing, or recovering more than 25% of the total roof...",
+   "Installing any new gutter or downspout assembly regardless of perce..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 62,
+  "q": "What a Florida Product Approval or Miami-Dade NOA establishes?",
+  "choices": [
+   "The exact retail pricing and wholesale distribution rights for roof...",
+   "The architectural color palette options permitted within historical...",
+   "The structural warranty coverage issued by the local municipal buil...",
+   "Tested performance capabilities, allowable design uplift pressures,..."
+  ],
+  "seen_ratio": 0.944,
+  "seen": true
+ },
+ {
+  "n": 63,
+  "q": "Minimum FBC slope for standing seam metal panels without lap sealant?",
+  "choices": [
+   "1/4 unit vertical in 12 units horizontal (1/4:12 or 2%)",
+   "2 units vertical in 12 units horizontal (2:12)",
+   "4 units vertical in 12 units horizontal (4:12)",
+   "6 units vertical in 12 units horizontal (6:12)"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 64,
+  "q": "Why high-temperature underlayment is specified under standing seam metal?",
+  "choices": [
+   "Standard asphalt underlayments melt and flow at metal surface tempe...",
+   "HT underlayments convert heat energy into electricity to power atti...",
+   "Slip-sheets are required to absorb water leakage and expand into a ...",
+   "Standard underlayments reflect UV radiation back into the metal pan..."
+  ],
+  "seen_ratio": 0.758,
+  "seen": false
+ },
+ {
+  "n": 65,
+  "q": "Aluminum panels near copper chimney flashing: required isolation?",
+  "choices": [
+   "Aluminum and copper can remain in direct contact as long as silicon...",
+   "Direct contact between copper and aluminum must be strictly avoided...",
+   "Copper must be fastened directly to aluminum using zinc-plated carb...",
+   "Aluminum is more noble than copper, so the copper flashing will cor..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 66,
+  "q": "How a metal panel is secured at the eave with a starter cleat?",
+  "choices": [
+   "By driving 3-inch nails through the top surface of the panel pan in...",
+   "By gluing the panel to the eave board using solvent contact adhesive",
+   "By folding a 180-degree hem along the panel end that hooks continuo...",
+   "By welding the panel directly to the aluminum gutter apron"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

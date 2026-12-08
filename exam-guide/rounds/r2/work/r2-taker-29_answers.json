@@ -1,0 +1,227 @@
+{
+ "1": {
+  "answer": "True",
+  "basis": "reasoned",
+  "loc": "14 Tools, rigging and materials: GFCI on temporary-power receptacles"
+ },
+ "2": {
+  "answer": "Reminds you to clean your house",
+  "basis": "guess",
+  "loc": ""
+ },
+ "3": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Tools, rigging and materials: cords continuous, no splice"
+ },
+ "5": {
+  "answer": "a",
+  "basis": "reasoned",
+  "loc": "14 PPE and health: Class C has no electrical protection, so 0 V"
+ },
+ "6": {
+  "answer": "a",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M): opening 18 in or wider"
+ },
+ "7": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 PPE and health: eye protection for flying-object hazards"
+ },
+ "8": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Fall protection (Subpart M): residential plan option implies Subpart M applies"
+ },
+ "9": {
+  "answer": "Metal",
+  "basis": "guess",
+  "loc": ""
+ },
+ "10": {
+  "answer": "e",
+  "basis": "sheet",
+  "loc": "14 PPE and health: competent person recognizes hazards and has authority to fix"
+ },
+ "11": {
+  "answer": "4",
+  "basis": "sheet",
+  "loc": "14 Ladders and stairs (Subpart X): angle 4:1"
+ },
+ "12": {
+  "answer": "20",
+  "basis": "guess",
+  "loc": ""
+ },
+ "13": {
+  "answer": "structural",
+  "basis": "guess",
+  "loc": ""
+ },
+ "14": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": ""
+ },
+ "15": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: duty rating covers one worker plus tools"
+ },
+ "16": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Fall protection (Subpart M): prevent falls before arresting them"
+ },
+ "17": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Ladders and stairs (Subpart X): stepladder needs locking spreader"
+ },
+ "18": {
+  "answer": "electric spark",
+  "basis": "guess",
+  "loc": ""
+ },
+ "19": {
+  "answer": "duration",
+  "basis": "guess",
+  "loc": ""
+ },
+ "21": {
+  "answer": "c",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: stay in cab on power line contact"
+ },
+ "22": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": ""
+ },
+ "23": {
+  "answer": "True",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: electrocution means death by shock"
+ },
+ "24": {
+  "answer": "True",
+  "basis": "reasoned",
+  "loc": "14 PPE and health: lockout isolates energy, verify zero energy"
+ },
+ "25": {
+  "answer": "True",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: cave-in caught-in hazard"
+ },
+ "26": {
+  "answer": "True",
+  "basis": "reasoned",
+  "loc": "14 Tools, rigging and materials: competent person inspects, plus after rain"
+ },
+ "27": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Tools, rigging and materials: atmospheric tests in excavations"
+ },
+ "28": {
+  "answer": "True",
+  "basis": "reasoned",
+  "loc": "14 Tools, rigging and materials: accumulating water rule"
+ },
+ "29": {
+  "answer": "c",
+  "basis": "sheet",
+  "loc": "14 Book and code facts: spoil setback 2 ft"
+ },
+ "30": {
+  "answer": "d",
+  "basis": "reasoned",
+  "loc": "14: inspection prevents, does not cause, cave-ins"
+ },
+ "31": {
+  "answer": "b",
+  "basis": "guess",
+  "loc": ""
+ },
+ "32": {
+  "answer": "c",
+  "basis": "guess",
+  "loc": ""
+ },
+ "33": {
+  "answer": "d",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: fibrillation starts near 50 to 100 mA"
+ },
+ "34": {
+  "answer": "b",
+  "basis": "sheet",
+  "loc": "14 Tools, rigging and materials: ladder within 25 ft in trench 4 ft deep"
+ },
+ "35": {
+  "answer": "c",
+  "basis": "guess",
+  "loc": ""
+ },
+ "36": {
+  "answer": "d",
+  "basis": "reasoned",
+  "loc": "14: vibration destabilizes soil, so d is the false cause"
+ },
+ "37": {
+  "answer": "a",
+  "basis": "reasoned",
+  "loc": "14 Tools, rigging and materials: sloping, benching, shoring, shield"
+ },
+ "38": {
+  "answer": "a",
+  "basis": "guess",
+  "loc": ""
+ },
+ "39": {
+  "answer": "c",
+  "basis": "guess",
+  "loc": ""
+ },
+ "40": {
+  "answer": "c",
+  "basis": "guess",
+  "loc": ""
+ },
+ "41": {
+  "answer": "d",
+  "basis": "guess",
+  "loc": ""
+ },
+ "42": {
+  "answer": "d",
+  "basis": "guess",
+  "loc": ""
+ },
+ "43": {
+  "answer": "a",
+  "basis": "guess",
+  "loc": ""
+ },
+ "44": {
+  "answer": "a",
+  "basis": "guess",
+  "loc": ""
+ },
+ "45": {
+  "answer": "d",
+  "basis": "guess",
+  "loc": ""
+ },
+ "46": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: overhead lines treated as energized"
+ },
+ "47": {
+  "answer": "c",
+  "basis": "sheet",
+  "loc": "14 Tools, rigging and materials: GFCI on non-permanent wiring"
+ }
+}

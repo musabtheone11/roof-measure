@@ -1,0 +1,4 @@
+- blocked host: test-takers.psiexams.com
+- https://rocketcert.com/construction/nevada/c-15-roofing-and-siding-contractor-license: prep course, needs payment
+- https://1examprep.com/products/arizona-cr-42-roofing-residential-commercial: prep course, needs payment
+- https://tertulia.com/book/arizona-cr-42-roofing-exam-practice-review-questions-mike-yu/9798326625335: practice book, paid

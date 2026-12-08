@@ -1,0 +1,542 @@
+[
+ {
+  "n": 1,
+  "q": "Aluminum screen wall: what is diagonal corner cable bracing for?",
+  "choices": [
+   "Resist racking and wind by tension",
+   "Carry gravity load",
+   "Decoration",
+   "Align posts"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "12 ft screen wall, posts 4 ft on center with end posts: how many posts?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Which fastener suits a screen wall post base on an existing slab?",
+  "choices": [
+   "Drywall screws",
+   "Expansion or screw anchors rated for uplift and shear",
+   "Caulk only",
+   "Finish nails"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "What sets post and beam spacing for aluminum in Florida high wind?",
+  "choices": [
+   "Brochure",
+   "Guide to Aluminum Construction in High Wind Areas",
+   "Vinyl siding manual",
+   "Concrete guide"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "24 ft wall, posts 6 ft on center with end posts: how many posts?",
+  "choices": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Tying aluminum framing to steel: what matters beyond load for fasteners?",
+  "choices": [
+   "Color",
+   "Galvanic corrosion of dissimilar metals",
+   "Magnetism",
+   "Thread pitch"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "What governs fastener spacing along composite metal panel edges?",
+  "choices": [
+   "Installer preference",
+   "Manufacturer edge schedule for design wind load",
+   "Uniform 24 in",
+   "Masonry handbook"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What is a framed solid metal wall in specialty structure work?",
+  "choices": [
+   "Wood stud wall",
+   "Aluminum frame with solid or glass infill",
+   "Concrete retaining wall",
+   "CMU kneewall"
+  ],
+  "seen_ratio": 0.214,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Fasteners every 12 in along a 96 in track, one at each end: how many?",
+  "choices": [
+   "7",
+   "8",
+   "9",
+   "12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Before hanging a screen door, what must be verified?",
+  "choices": [
+   "Heaviest door",
+   "Opening plumb, level, square, swing clear",
+   "Color match",
+   "Door before framing"
+  ],
+  "seen_ratio": 0.62,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Quantity takeoff is best described as what?",
+  "choices": [
+   "Measuring and counting all material and labor items from plans",
+   "Applying overhead",
+   "Final markup",
+   "Setting schedule"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "What does a waste factor account for?",
+  "choices": [
+   "Cutting, breakage, off-cuts",
+   "Drawing errors",
+   "Weather delays",
+   "Overhead and profit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "What does a crew hour mean?",
+  "choices": [
+   "One hour of the whole crew at combined rate",
+   "One laborer",
+   "Mobilization",
+   "Overhead per hour"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Most important factor in equipment cost for a bid?",
+  "choices": [
+   "Ownership or lease plus operating, maintenance, mobilization over duration",
+   "Price over project length",
+   "Daily rental quote",
+   "Book value"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Overhead $240,000 on $1,200,000 revenue; job direct cost $85,000. Allocated overhead?",
+  "choices": [
+   "$17,000",
+   "$20,000",
+   "$24,000",
+   "$85,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "How does a unit-price bid differ from lump sum?",
+  "choices": [
+   "Pays installed quantities at bid unit rates",
+   "Fixed total",
+   "GMP ceiling",
+   "Cost plus fee"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Most critical check before submitting a bid?",
+  "choices": [
+   "All addenda incorporated",
+   "Owner financing",
+   "Architect insurance",
+   "Competitor qualifications"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Liquidated damages $750 per day, 15 days late. Total?",
+  "choices": [
+   "$11,250",
+   "$7,500",
+   "$15,000",
+   "$22,500"
+  ],
+  "seen_ratio": 0.869,
+  "seen": true
+ },
+ {
+  "n": 19,
+  "q": "Markup versus margin: which statement is right?",
+  "choices": [
+   "Markup is percent of cost, margin is percent of price",
+   "Reverse",
+   "Identical",
+   "Markup only labor"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "How do fixed costs differ from variable costs?",
+  "choices": [
+   "Do not change with volume",
+   "Rise with volume",
+   "Arise after award",
+   "Always overhead"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "What is the purpose of a takeoff in estimating?",
+  "choices": [
+   "Convert plan quantities to material quantities and costs",
+   "Set schedule",
+   "Verify financing",
+   "Count subs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Square-foot estimate: 2,400 sq ft at $185 per sq ft?",
+  "choices": [
+   "$444,000",
+   "$432,000",
+   "$478,000",
+   "$396,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "AIA A701: what must a bidder submit with the bid form?",
+  "choices": [
+   "Form plus required bid security",
+   "Sub list",
+   "Comp policy",
+   "CPM schedule"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "12% overhead and 8% profit on $325,000 direct cost, not compounded: total?",
+  "choices": [
+   "$390,000",
+   "$383,500",
+   "$402,000",
+   "$351,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Typical bid bond amount on a private residential bid?",
+  "choices": [
+   "5% to 10% of bid, paid if bidder won't sign",
+   "Full bid",
+   "Guarantee through construction",
+   "Retainage"
+  ],
+  "seen_ratio": 0.556,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Liquidated damages $750 per day, 18 days late, actual cost $11,000: amount?",
+  "choices": [
+   "$13,500",
+   "$11,000",
+   "$7,500",
+   "$21,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Why include a contingency line in an estimate?",
+  "choices": [
+   "Cover unknown or undefined costs",
+   "Hidden profit",
+   "Comp premium",
+   "Owner allowance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Performance bond at 1.5% on a $420,000 contract?",
+  "choices": [
+   "$6,300",
+   "$4,200",
+   "$8,400",
+   "$5,250"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Bidder finds an apparent error before the deadline. What to do?",
+  "choices": [
+   "Written clarification request before opening",
+   "Bid favorable reading",
+   "Withdraw after opening",
+   "Claim after award"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Add 150 LF at $28 per LF unit price. Cost?",
+  "choices": [
+   "$4,200",
+   "$3,360",
+   "$5,040",
+   "$2,800"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Which agency, through CILB, licenses certified roofing contractors?",
+  "choices": [
+   "DOT",
+   "DBPR",
+   "Health",
+   "Revenue"
+  ],
+  "seen_ratio": 0.829,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "What is the designation for a Certified Roofing Contractor?",
+  "choices": [
+   "CGC",
+   "CCC",
+   "CBC",
+   "CRC"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "What passing score is needed on each part of the CCC exam?",
+  "choices": [
+   "60%",
+   "65%",
+   "70%",
+   "75%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "How does a Certified roofing contractor differ from a Registered one?",
+  "choices": [
+   "Certified one county",
+   "Registered statewide",
+   "Certified statewide, Registered local",
+   "None"
+  ],
+  "seen_ratio": 0.657,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "FBC minimum roof slope for asphalt shingles?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 36,
+  "q": "Which counties make up the HVHZ?",
+  "choices": [
+   "Miami-Dade, Broward, Palm Beach",
+   "Miami-Dade and Broward",
+   "All coastal",
+   "Monroe plus three"
+  ],
+  "seen_ratio": 0.886,
+  "seen": true
+ },
+ {
+  "n": 37,
+  "q": "Which roof uses multiple layers of bitumen and reinforcing fabric?",
+  "choices": [
+   "Single-ply",
+   "BUR",
+   "Standing seam",
+   "Concrete tile"
+  ],
+  "seen_ratio": 0.838,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "What is the purpose of a roof cricket or saddle?",
+  "choices": [
+   "Attic ventilation",
+   "Divert water around chimneys and penetrations",
+   "Ridge support",
+   "Secure tile"
+  ],
+  "seen_ratio": 0.949,
+  "seen": true
+ },
+ {
+  "n": 39,
+  "q": "HVHZ reroof underlayment under FBC: how is it selected?",
+  "choices": [
+   "15 lb felt only",
+   "30 lb felt only",
+   "System permitted by 1518.2 and product approval",
+   "Any unlisted synthetic"
+  ],
+  "seen_ratio": 0.692,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "OSHA fall protection trigger height for low-slope roofing?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "10 ft",
+   "15 ft"
+  ],
+  "seen_ratio": 0.937,
+  "seen": true
+ },
+ {
+  "n": 41,
+  "q": "Which job is outside the aluminum screen enclosure specialty scope?",
+  "choices": [
+   "Vinyl window enclosure",
+   "Mobile home roof-over",
+   "Structural steel mezzanine",
+   "Screened pool enclosure"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "What is a mobile home aluminum panel roof-over for?",
+  "choices": [
+   "More floor area",
+   "Second story",
+   "Secondary roof over existing for weather and insulation",
+   "Replace tie-downs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "A 24 ft by 30 ft aluminum utility shed: within the specialty scope?",
+  "choices": [
+   "Yes, 720 sq ft is the max",
+   "No, under 500",
+   "No, sheet metal",
+   "Yes, no limit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "What carries loads in a screen pool enclosure: mesh or frame?",
+  "choices": [
+   "Mesh carries roof loads",
+   "Mesh is infill, frame carries wind and gravity",
+   "Mesh is shear panel",
+   "Mesh resists uplift"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "What woodwork is allowed in the aluminum specialty?",
+  "choices": [
+   "Incidental blocking or furring only",
+   "Full load-bearing addition",
+   "Trusses and OSB",
+   "Freestanding deck"
+  ],
+  "seen_ratio": 0.447,
+  "seen": false
+ }
+]

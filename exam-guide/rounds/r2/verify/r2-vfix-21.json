@@ -1,0 +1,316 @@
+[
+ {
+  "ref": "r2-r2-taker-03-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL Ch. 440 WC exemption; none of 11 books",
+  "note": "Business and law topic (s.440.02); not in trade books or FBC."
+ },
+ {
+  "ref": "r2-taker-19-35",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38/R116 notes; no takeoff definition found",
+  "note": "Definition plausible but no book text found to support it."
+ },
+ {
+  "ref": "r2-r2-taker-51-54",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Home inspector SOP; not in FL books",
+  "note": "Home inspection client practice; no Florida roofing book covers it."
+ },
+ {
+  "ref": "r2-r2-taker-51-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Home inspector SOP; not in FL books",
+  "note": "Chimney flue inspection recommendation, home inspector material."
+ },
+ {
+  "ref": "r2-r2-taker-47-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "8 CCR 1509; 1926 has no 10-day rule",
+  "note": "Cal/OSHA tailgate rule; federal 1926 sets no meeting interval."
+ },
+ {
+  "ref": "r2-taker-15-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Exam candidate info; not in 11 books",
+  "note": "Exam administration fact, not trade content in the books."
+ },
+ {
+  "ref": "r2-taker-48-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Cal B&P 7125; not in FL books",
+  "note": "California licensing law; not answerable from Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-14-16",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157/R200/R116 notes: no deck moisture %",
+  "note": "No 19% or 15% wood deck moisture limit found in Florida books or FBC notes."
+ },
+ {
+  "ref": "r2-r2-taker-51-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Home inspector SOP; not in FL books",
+  "note": "Remaining life estimate is home inspector practice, not trade exam."
+ },
+ {
+  "ref": "r2-taker-11-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Louisiana LDI Reg 136; not FL",
+  "note": "Louisiana insurance rule; not in Florida books or FBC."
+ },
+ {
+  "ref": "r2-r2-taker-09-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38/R157 notes: no NDL warranty text",
+  "note": "No book or code source for NDL warranty terms found."
+ },
+ {
+  "ref": "r2-taker-48-46",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL business/law topic; not in 11 books",
+  "note": "Employee classification is business and law content."
+ },
+ {
+  "ref": "r2-r2-taker-46-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "SMACNA/R160 notes: no snips entry",
+  "note": "ITI shop syllabus item; Florida books do not cover snip types."
+ },
+ {
+  "ref": "r2-taker-39-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.13-14 rafter defs (tabs only)",
+  "note": "RC&E defines valley rafters; shortened valley rafter detail not found."
+ },
+ {
+  "ref": "r2-taker-11-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Louisiana IRC amendment; not FBC",
+  "note": "Louisiana amendment to IRC; Florida uses FBC 2023."
+ },
+ {
+  "ref": "r2-r2-taker-02-10",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 6 Mortgage Loans, closing costs",
+  "note": "Walker's lists points, origination fees, discount as closing costs; interest is not.",
+  "corrected_fact": "Closing costs after loan approval include points, origination fees or discount (R38 p. 6); interest is not one."
+ },
+ {
+  "ref": "r2-r2-taker-06-47",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p.43, p.130; RAS 118-120 notes",
+  "note": "19 in lap is RC&E roll roofing double coverage; tile underlayment systems differ."
+ },
+ {
+  "ref": "r2-r2-taker-09-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp.21-32 labor burden notes",
+  "note": "Formula and 1.55 burden multiplier not found in Walker's notes."
+ },
+ {
+  "ref": "r2-r2-taker-09-39",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "40 CFR 61.141 defs (Cornell LII)",
+  "note": "Cat I includes asphalt roofing; RACM if sanded, ground, cut or abraded. Spudding not listed.",
+  "corrected_fact": "Asphalt roofing products over 1% asbestos are Category I nonfriable ACM; sanding, grinding, cutting or abrading makes them RACM."
+ },
+ {
+  "ref": "r2-taker-29-42",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.403(i)(2)(i) (Cornell LII)",
+  "note": "Live parts at 50 volts or more must be guarded against accidental contact."
+ },
+ {
+  "ref": "r2-r2-taker-10-31",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1503.6 (up.codes)",
+  "note": "FBC 1503.6 has the same 30 in cricket rule; in scope."
+ },
+ {
+  "ref": "r2-r2-taker-31-25",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "Question options not available",
+  "note": "Key's pick c is truly false; second false option cannot be checked."
+ },
+ {
+  "ref": "r2-r2-taker-42-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Federal I-9 rule; not in 11 books",
+  "note": "Employment paperwork, business and law content."
+ },
+ {
+  "ref": "r2-r2-taker-47-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "A.R.S. 33-1008; not in FL books",
+  "note": "Arizona lien waiver statute; Florida uses Ch. 713."
+ },
+ {
+  "ref": "r2-r2-taker-09-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Arizona TPT; not in FL books",
+  "note": "Arizona tax rule, not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-34-20",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 rafter notes; no plumb cut entry",
+  "note": "Claim has no fact, only a term; no book support found."
+ },
+ {
+  "ref": "r2-r2-taker-32-13",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1910.132(f)(1) (Cornell LII)",
+  "note": "Training: when, what, don/doff/adjust/wear, limits, care, life, disposal. No brand topic."
+ },
+ {
+  "ref": "r2-taker-15-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL aluminum specialty scope; not in books",
+  "note": "Aluminum specialty contractor scope, not roofing trade."
+ },
+ {
+  "ref": "r2-r2-taker-04-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926.1153 Table 1 (iii) (Cornell LII)",
+  "note": "Table 1: outdoor saw with dust collector, no respirator. No N95 default; no VOC cartridge rule.",
+  "corrected_fact": "Fiber-cement cutting: handheld saw outdoors with dust collector (99% filter), no respirator required (1926.1153 Table 1)."
+ },
+ {
+  "ref": "r2-r2-taker-20-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38/R116 notes: no ceiling joist text",
+  "note": "No ceiling joist design text found in the Florida books or notes."
+ },
+ {
+  "ref": "r2-r2-taker-03-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Ch. 489 qualifier duty; business/law",
+  "note": "Qualifier financial responsibility is business and law content."
+ },
+ {
+  "ref": "r2-taker-45-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "NEC/carpentry; not in FL roofing books",
+  "note": "Stud boring rule is electrical code, not in the 11 books."
+ },
+ {
+  "ref": "r2-r2-taker-51-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Home inspector SOP; not in FL books",
+  "note": "Home inspector reasons for flashing inspection, not trade content."
+ },
+ {
+  "ref": "r2-r2-taker-38-28",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.9.3 (up.codes)",
+  "note": "Drip edge max 12 in o.c.; 4 in o.c. if Vasd 110+ or height over 33 ft.",
+  "corrected_fact": "Drip edge fastened max 12 in o.c.; 4 in o.c. where Vasd is 110 mph or more or mean roof height exceeds 33 ft."
+ },
+ {
+  "ref": "r2-r2-taker-08-27",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "SMACNA 4.6 receivers; R159 p.476 reglets",
+  "note": "Receiver or reglet fixed in wall; counterflashing piece inserted, so removable."
+ },
+ {
+  "ref": "r2-r2-taker-46-52",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "IBC concrete; not in FL roofing books",
+  "note": "Concrete freeze-thaw design, not in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-01-28",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp.190-192 D312 types",
+  "note": "NRCA: Type III at 1:12 or less, higher type above; no 'seldom used' statement.",
+  "corrected_fact": "NRCA: ASTM D312 Type III for interply mopping at 1:12 or less; a stiffer type above 1:12 (R157 p. 192)."
+ },
+ {
+  "ref": "r2-r2-taker-37-34",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.503(a)(2) (Cornell LII)",
+  "note": "Training list covers hazards, erect/maintain/disassemble/inspect, system use; no repair item."
+ },
+ {
+  "ref": "r2-taker-40-37",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.35(b),(e)(1) (Cornell LII)",
+  "note": "Training rule is 1926.35(e)(1); elements list is (b).",
+  "corrected_fact": "Before the plan starts, designate and train enough people to help evacuate [1926.35(e)(1)]; plan elements in (b)."
+ },
+ {
+  "ref": "r2-taker-15-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL aluminum specialty scope; not in books",
+  "note": "Aluminum versus glazing scope, not roofing trade content."
+ },
+ {
+  "ref": "r2-taker-52-18",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159/R116 notes; no rake definition",
+  "note": "Rake definition is standard but no book glossary text found."
+ },
+ {
+  "ref": "r2-r2-taker-22-06",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R38 p. 32 workers comp by trade",
+  "note": "Payroll WC math fits Walker's labor burden; answerable in scope."
+ },
+ {
+  "ref": "r2-taker-29-17",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "OSHA notes: no ignition source definition",
+  "note": "Not in OSHA construction regs; too broad as stated."
+ },
+ {
+  "ref": "r2-r2-taker-38-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159/R116/RAS 115 notes",
+  "note": "No book rule on cutting shingle ends every 6 rows."
+ }
+]

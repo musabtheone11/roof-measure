@@ -1,0 +1,340 @@
+[
+ {
+  "ref": "r2-miner-02-106",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.651(f)",
+  "note": "Matches: barricades, hand or mechanical signals, stop logs."
+ },
+ {
+  "ref": "r2-miner-02-150",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1904.36",
+  "note": "Matches 11(c) protections incl. access to Part 1904 records."
+ },
+ {
+  "ref": "r2-miner-03-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.3 Tanks",
+  "note": "Matches; supports masonry, concrete, steel or heavy timber."
+ },
+ {
+  "ref": "r2-miner-02-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.32(m)",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r2-miner-09-040",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "practice4 R161/NRCA WP notes; no D5957 text",
+  "note": "No Florida book or code source found for 24 to 72 h flood test."
+ },
+ {
+  "ref": "r2-miner-04-099",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC TP supplement RAS 118/119/120 2.01A1",
+  "note": "Text: within 1500 ft landward of mean high tide; copper, monel, aluminum, stainless."
+ },
+ {
+  "ref": "r2-miner-02-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.153(g)",
+  "note": "Matches: upright on firm foundations, flexible connection or special fitting."
+ },
+ {
+  "ref": "r2-miner-12-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.4.3",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-10-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "practice4 R38.md p. 63",
+  "note": "Matches Walker's activity definition note."
+ },
+ {
+  "ref": "r2-miner-03-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1508.1 Exc. 1, 1508.1.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-10-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 356; R38.md",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-05-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet pp. 301, 315",
+  "note": "Water-retaining roofs p. 301; BUR repairs and re-roofing p. 315."
+ },
+ {
+  "ref": "r2-miner-10-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 31 FUTA",
+  "note": "6.0% less 5.4% credit = 0.6% on first $7,000; math correct."
+ },
+ {
+  "ref": "r2-miner-07-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA sheet 5.2; R95.md p. 5.2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-09-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.1.3",
+  "note": "Matches: dampproof per 1805.2."
+ },
+ {
+  "ref": "r2-miner-06-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1518.6.2, 1518.6.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-11-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Ch. 2 Roof Ventilation",
+  "note": "Matches; air may be conditioned or unconditioned."
+ },
+ {
+  "ref": "r2-miner-10-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2319.7.1, 2319.7.2",
+  "note": "Matches; alt: self-releasing wall plate boxes or approved hangers."
+ },
+ {
+  "ref": "r2-miner-05-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane sheet p. 239; R157.md",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC TP supplement RAS 117 sec. 3.10",
+  "note": "Matches; polyiso tapered also needs 1 in min average thickness per panel."
+ },
+ {
+  "ref": "r2-miner-12-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.5.2",
+  "note": "Matches: 3:12 (25-percent slope)."
+ },
+ {
+  "ref": "r2-miner-04-089",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "RAS 115 tabs sheet (6.1, 6.5 only)",
+  "note": "Could not find RAS 115 sec. 6.2/6.3 text; up.codes TP needs login."
+ },
+ {
+  "ref": "r2-miner-03-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.8.1.1",
+  "note": "Matches; #8 x 1 1/4 in screws, min 3 in spacing, at least 2 patch screws."
+ },
+ {
+  "ref": "r2-miner-04-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1525 form Section A",
+  "note": "Roof Type checkboxes match."
+ },
+ {
+  "ref": "r2-miner-01-107",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.451(d)(3), (d)(3)(v)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1525 form Section E",
+  "note": "Form states all calculations submitted at permit application."
+ },
+ {
+  "ref": "r2-miner-02-082",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.302(e)(7),(9)",
+  "note": "Matches; it is surface-hardened steel; list is not exhaustive.",
+  "corrected_fact": "Powder-actuated tools: no fastening into cast iron, glazed tile, surface-hardened steel, glass block, live rock, face brick, hollow tile or a spalled area."
+ },
+ {
+  "ref": "r2-miner-01-074",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.1052(c)(7)",
+  "note": "Matches: 36 to 37 in."
+ },
+ {
+  "ref": "r2-miner-02-134",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.62(l)(1)(ii)-(iv)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.502(g)(4)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.50 App. A",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-11-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1505.2 Exc. 2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-069",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.1052(b)(1),(2)",
+  "note": "Pan fill to top of pan; skeleton stairs need secured temporary treads covering tread.",
+  "corrected_fact": "Pan stairs: no foot traffic (except during construction) until filled with wood or solid material to pan top; skeleton stairs need secured full-cover temporary treads."
+ },
+ {
+  "ref": "r2-miner-02-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.104(d)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-05-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane sheet p. 295; source_index",
+  "note": "Three general requirements, highlight all three bullets."
+ },
+ {
+  "ref": "r2-miner-10-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 6 Mortgage Banker",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-11-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1503.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-08-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet pp. 48-49",
+  "note": "All listed terms appear in the definitions list."
+ },
+ {
+  "ref": "r2-miner-04-117",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC TP supplement TAS 105 sec. 8.1",
+  "note": "Matches; remainder in Zones 1 and 1'."
+ },
+ {
+  "ref": "r2-miner-06-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.8.5, Table 1507.9.6",
+  "note": "Matches; treated shakes and shingles grade 1 CSSB."
+ },
+ {
+  "ref": "r2-miner-02-113",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpart P App. A (c)(4)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1520.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-11-124",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "TP tabs sheet RAS 119 sec. 3.03",
+  "note": "Choose underlayment wrapped gable or metal finish."
+ },
+ {
+  "ref": "r2-miner-06-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.8.6.1, 1507.9.7.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-09-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCR 2023 R406.3.2",
+  "note": "Matches; 6-mil poly, not into gravel footing."
+ },
+ {
+  "ref": "r2-miner-05-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane sheet p. 260",
+  "note": "Eight bullet points on coating characteristics."
+ },
+ {
+  "ref": "r2-miner-08-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 34",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-12-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.4.3(1)",
+  "note": "Lead-coated copper ASTM B101."
+ }
+]

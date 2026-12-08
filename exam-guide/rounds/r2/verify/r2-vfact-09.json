@@ -1,0 +1,348 @@
+[
+ {
+  "ref": "r2-miner-02-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.105(e),(f)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-07-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs sheet pp. 6.28 to 6.31",
+  "note": "Pages and split match."
+ },
+ {
+  "ref": "r2-miner-07-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs sheet pp. 383 to 410, sec. 2.2 to 2.7",
+  "note": "Six deck types listed, matches."
+ },
+ {
+  "ref": "r2-miner-02-079",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.300(b)(4)(iv)",
+  "note": "Matches; list also includes milling machines and calenders."
+ },
+ {
+  "ref": "r2-miner-12-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 definitions",
+  "note": "Matches; panel is 3 sq ft or more installed weather exposure."
+ },
+ {
+  "ref": "r2-miner-01-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(b)(14)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-02-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.50(e)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-03-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.4.3(1)",
+  "note": "Matches zinc row."
+ },
+ {
+  "ref": "r2-miner-12-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1517.6.2.4",
+  "note": "Section names gravel stops only, not drip edge.",
+  "corrected_fact": "HVHZ gravel stops go on after all roofing felts are applied, or per the product approval."
+ },
+ {
+  "ref": "r2-miner-10-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet p. 43",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-08-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet p. 21",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-06-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 tabs sheet pp. 63, 65, 230",
+  "note": "7 tile, 8 shingle valley, 8 drip edge bullets."
+ },
+ {
+  "ref": "r2-miner-10-075",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1607.13.4.1 exception",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-03-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.251(c)(2),(3)",
+  "note": "Facts right; strands rule is (c)(2), knots rule is (c)(3)."
+ },
+ {
+  "ref": "r2-miner-01-104",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(c)(1)(iii)",
+  "note": "Matches; outriggers also allowed."
+ },
+ {
+  "ref": "r2-miner-11-116",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC tabs sheet 2603.4.1.5",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-112",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(e)(6)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-09-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.1.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-12-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.62(g)(2)(i)",
+  "note": "Rule is provided clean and dry, not cleaned.",
+  "corrected_fact": "Lead protective clothing is provided clean and dry at least weekly, daily if exposure over 200 ug/m3 without regard to respirator."
+ },
+ {
+  "ref": "r2-miner-02-110",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.651(k)(1)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-03-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1503.2",
+  "note": "Matches table entries."
+ },
+ {
+  "ref": "r2-miner-07-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs sheet pp. 2.6, 2.7, 2.11",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-12-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs sheet pp. 2.26 to 2.31",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-139",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1101(f)(2)(i)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-11-092",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1519.12.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-05-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet pp. 221 to 222",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.152(e)(1)",
+  "note": "Matches; also 25 ft or 1-hour separation."
+ },
+ {
+  "ref": "r2-miner-01-141",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.454(a)(1) to (4)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(17)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.105(b),(d)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-130",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "up.codes TAS 114 and App. F (text not shown)",
+  "note": "Could not read TAS 114 hail section text anywhere free."
+ },
+ {
+  "ref": "r2-miner-11-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Ch. 2 Penthouse",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1512.2.2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-12-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet pp. 527 to 535",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 Air permeable",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-07-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs sheet pp. 3.9 to 3.19",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-08-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet p. 42",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-09-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.2, 1805.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(13)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1517.5.1, 1517.5.2",
+  "note": "Matches; caps also need TAS 114 corrosion test."
+ },
+ {
+  "ref": "r2-miner-07-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs sheet pp. 190, 193",
+  "note": "Book says not recommended, not never.",
+  "corrected_fact": "Metal panel re-cover: NRCA lists 9 design considerations; reusing old edge metal as cleats or anchorage is not recommended."
+ },
+ {
+  "ref": "r2-miner-11-062",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.6",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-01-110",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(d)(16),(17)",
+  "note": "Matches; brake engages on momentum change or overspeed."
+ },
+ {
+  "ref": "r2-miner-02-107",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.651(g)(2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-072",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.250(a)(3),(4)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-11-090",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1519.7.2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-10-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2303.4.1.3",
+  "note": "Matches; owner or owner's agent contracts."
+ },
+ {
+  "ref": "r2-miner-02-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.107(b),(c)",
+  "note": "Matches."
+ }
+]

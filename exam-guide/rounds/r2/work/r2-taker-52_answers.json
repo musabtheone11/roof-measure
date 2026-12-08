@@ -1,0 +1,302 @@
+{
+ "1": {
+  "answer": "1/4\" per foot (1:50)",
+  "basis": "sheet",
+  "loc": "ch 8 and ch 5, membrane slope MIN 1/4:12 [FBC 1507.10 to .15]"
+ },
+ "2": {
+  "answer": "Roll or continuous membrane roofing",
+  "basis": "reasoned",
+  "loc": "ch 5 low-slope: weatherproof membranes at 3:12 or less"
+ },
+ "3": {
+  "answer": "To serve as a sheltering element for interior spaces",
+  "basis": "reasoned",
+  "loc": "ch 5 low-slope: roofs shed or waterproof the building"
+ },
+ "4": {
+  "answer": "Bowstring trusses",
+  "basis": "guess",
+  "loc": ""
+ },
+ "5": {
+  "answer": "To shed rainwater",
+  "basis": "reasoned",
+  "loc": "ch 5 membrane = weatherproofing layer"
+ },
+ "6": {
+  "answer": "Wood or steel rafters and sheathing",
+  "basis": "reasoned",
+  "loc": "ch 1 rafters and ch 2 deck/sheathing"
+ },
+ "7": {
+  "answer": "They consist of two columns and a beam or girder",
+  "basis": "guess",
+  "loc": ""
+ },
+ "8": {
+  "answer": "Steel trusses",
+  "basis": "guess",
+  "loc": ""
+ },
+ "9": {
+  "answer": "Arch truss",
+  "basis": "guess",
+  "loc": ""
+ },
+ "10": {
+  "answer": "Structural integrity and bracing",
+  "basis": "reasoned",
+  "loc": "ch 15 truss bracing [FBC 2319.17.1.2]"
+ },
+ "11": {
+  "answer": "they are too tightly nailed",
+  "basis": "guess",
+  "loc": ""
+ },
+ "12": {
+  "answer": "a second (upper) layer of flashing that covers a bottom layer of flash",
+  "basis": "reasoned",
+  "loc": "ch 2 Flashing at walls: counterflashing covers top edges"
+ },
+ "13": {
+  "answer": "Asphalt shingles",
+  "basis": "sheet",
+  "loc": "ch 2 Nails and fastening: hip and ridge units are shingles"
+ },
+ "14": {
+  "answer": "one where the flashing is visible",
+  "basis": "reasoned",
+  "loc": "ch 2 valleys: open valley leaves space, metal shows"
+ },
+ "15": {
+  "answer": "Flashing",
+  "basis": "reasoned",
+  "loc": "ch 2 Flashing at walls: cricket diverts water around chimney"
+ },
+ "16": {
+  "answer": "probe through the tar to see what's underneath",
+  "basis": "guess",
+  "loc": ""
+ },
+ "17": {
+  "answer": "at the edge of eave and rake",
+  "basis": "guess",
+  "loc": ""
+ },
+ "18": {
+  "answer": "the overhang at the gable end of the roof",
+  "basis": "guess",
+  "loc": ""
+ },
+ "19": {
+  "answer": "a safety hazard",
+  "basis": "guess",
+  "loc": ""
+ },
+ "20": {
+  "answer": "an underground cavity that receives water runoff from the roof",
+  "basis": "guess",
+  "loc": ""
+ },
+ "21": {
+  "answer": "copper",
+  "basis": "reasoned",
+  "loc": "ch 11 copper longest roofing history [R95 p. 12.1]"
+ },
+ "22": {
+  "answer": "4/12",
+  "basis": "guess",
+  "loc": ""
+ },
+ "23": {
+  "answer": "To reduce heat loss and prevent excessive heat gain",
+  "basis": "guess",
+  "loc": ""
+ },
+ "24": {
+  "answer": "To support the roof by spanning between the wall plate and the ridge",
+  "basis": "reasoned",
+  "loc": "ch 1 rafter run times factor, eave to ridge"
+ },
+ "25": {
+  "answer": "To connect pairs of common rafters at the apex of the roof",
+  "basis": "guess",
+  "loc": ""
+ },
+ "26": {
+  "answer": "Valley rafters",
+  "basis": "reasoned",
+  "loc": "ch 1 hip or valley factor; valley = inside angle between planes"
+ },
+ "27": {
+  "answer": "To fix the roof members and distribute loads evenly over the walls",
+  "basis": "guess",
+  "loc": ""
+ },
+ "28": {
+  "answer": "To prevent the common rafters from spreading outwards",
+  "basis": "guess",
+  "loc": ""
+ },
+ "29": {
+  "answer": "To remove water vapor and prevent condensation",
+  "basis": "reasoned",
+  "loc": "ch 2 Venting: net free area, cross ventilation"
+ },
+ "30": {
+  "answer": "To provide support to the rafters",
+  "basis": "guess",
+  "loc": ""
+ },
+ "31": {
+  "answer": "To reduce the amount of moisture reaching the roof",
+  "basis": "reasoned",
+  "loc": "ch 5 vapor retarder slows diffusion"
+ },
+ "32": {
+  "answer": "6 feet or higher",
+  "basis": "sheet",
+  "loc": "ch 14 Fall protection: 6 ft [1926.501(b)]"
+ },
+ "33": {
+  "answer": "The ladder should never be moved when a person is on it.",
+  "basis": "guess",
+  "loc": ""
+ },
+ "34": {
+  "answer": "Metal caps to weatherproof the top of the parapet wall.",
+  "basis": "reasoned",
+  "loc": "ch 11 Copings: metal edge caps"
+ },
+ "35": {
+  "answer": "Bitumen or Cold-Applied Adhesive",
+  "basis": "reasoned",
+  "loc": "ch 6 BUR: bitumen is the weatherproofing layer"
+ },
+ "36": {
+  "answer": "Embedded between layers of waterproofing material",
+  "basis": "reasoned",
+  "loc": "ch 5 reinforcement within plies, base/ply/cap sheet [R157 p. 193]"
+ },
+ "37": {
+  "answer": "Metal valley flashing is used to carry runoff water",
+  "basis": "sheet",
+  "loc": "ch 2 and 3 valleys: metal valley flashing 10 to 11 in each way"
+ },
+ "38": {
+  "answer": "26ga",
+  "basis": "reasoned",
+  "loc": "ch 3 valley 26 ga [FBC 1507.8, 1507.9]; RC&E 26 or 29 ga"
+ },
+ "39": {
+  "answer": "8-10 inches",
+  "basis": "reasoned",
+  "loc": "ch 2 open valley widens 1/8 in per ft: 20 ft = +2.5 in, 8.5 in at eave"
+ },
+ "40": {
+  "answer": "A minimum of 24 inches from the inside exterior wall of the building",
+  "basis": "guess",
+  "loc": "ch 2 Underlayment: 24 in rule is IRC/IBC, FL has none"
+ },
+ "41": {
+  "answer": "Cleat",
+  "basis": "guess",
+  "loc": ""
+ },
+ "42": {
+  "answer": "2.5 pounds",
+  "basis": "sheet",
+  "loc": "ch 2 Nails: about 2.5 lb per square"
+ },
+ "43": {
+  "answer": "3 feet",
+  "basis": "sheet",
+  "loc": "ch 14 Ladders: 3 ft above landing [1926.1053]"
+ },
+ "44": {
+  "answer": "39 inches or higher",
+  "basis": "reasoned",
+  "loc": "ch 14 guardrail top rail MIN 39 in [1926.502(b)]"
+ },
+ "45": {
+  "answer": "6 feet",
+  "basis": "sheet",
+  "loc": "ch 14 warning line MIN 6 ft [1926.502(f)]"
+ },
+ "46": {
+  "answer": "1 foot out for every 4 feet vertically",
+  "basis": "sheet",
+  "loc": "ch 14 ladder base 1/4 of height [1926.1053]"
+ },
+ "47": {
+  "answer": "Exposure plus 3 Inches in length",
+  "basis": "sheet",
+  "loc": "ch 2 Flashing at walls: exposure plus 3 in"
+ },
+ "48": {
+  "answer": "3:12",
+  "basis": "sheet",
+  "loc": "ch 5 low-slope MAX 3:12 [R157 p. 13]"
+ },
+ "50": {
+  "answer": "3:12 and higher",
+  "basis": "reasoned",
+  "loc": "ch 2 steep slope = over 3:12 [FBC 202, R160]"
+ },
+ "51": {
+  "answer": "3",
+  "basis": "guess",
+  "loc": ""
+ },
+ "52": {
+  "answer": "Batten system",
+  "basis": "guess",
+  "loc": ""
+ },
+ "53": {
+  "answer": "Just touch the nail head to the slate",
+  "basis": "guess",
+  "loc": ""
+ },
+ "54": {
+  "answer": "exposure",
+  "basis": "reasoned",
+  "loc": "ch 2 exposure used throughout (4 in exposure)"
+ },
+ "55": {
+  "answer": "drip edge flashing, underlayment, starter strip, and finish roof mater",
+  "basis": "reasoned",
+  "loc": "ch 2 Drip edge: RC&E puts drip edge under felt; FBC puts it over (book conflict)"
+ },
+ "56": {
+  "answer": "linear feet and inches",
+  "basis": "guess",
+  "loc": ""
+ },
+ "57": {
+  "answer": "2 in 12",
+  "basis": "sheet",
+  "loc": "ch 2 Slope and deck: 2:12 min with double underlayment [FBC 1507.2.2]"
+ },
+ "58": {
+  "answer": "to bend flashing materials",
+  "basis": "reasoned",
+  "loc": "ch 11 brake forming of sheet metal"
+ },
+ "59": {
+  "answer": "mineral granules",
+  "basis": "sheet",
+  "loc": "ch 2 granules (slate, rock, ceramic) [RC&E p. 72]"
+ },
+ "60": {
+  "answer": "16.25",
+  "basis": "reasoned",
+  "loc": "ch 1 factor 5:12 = 1.083; 1500 sq ft x 1.083 = 1624.5 = 16.25 sq"
+ },
+ "61": {
+  "answer": "help protect from water entry",
+  "basis": "reasoned",
+  "loc": "ch 10 panels overlapped, interlocked to be weatherproof [R158 p. 106]"
+ }
+}

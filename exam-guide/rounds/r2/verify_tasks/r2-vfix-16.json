@@ -1,0 +1,358 @@
+[
+ {
+  "ref": "r2-r2-taker-07-17",
+  "kind": "offscope",
+  "question": "A roof that keeps leaking despite repairs falls in which roof category?",
+  "key": "Red",
+  "offscope_source": "Air Force CDC 3E351B3 roof category inspection program",
+  "claim": "Off-scope: comes from Air Force CDC 3E351B3 roof category inspection program",
+  "src": "Air Force CDC 3E351B3 roof category inspection program"
+ },
+ {
+  "ref": "r2-r2-taker-28-39",
+  "kind": "offscope",
+  "question": "NC deadline to file a claim of lien after last furnishing?",
+  "key": "120 days",
+  "offscope_source": "North Carolina licensing/lien rules, not Florida",
+  "claim": "Off-scope: comes from North Carolina licensing/lien rules, not Florida",
+  "src": "North Carolina licensing/lien rules, not Florida"
+ },
+ {
+  "ref": "r2-r2-taker-38-37",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Cut shingles with a utility knife, hook blade or snips, scoring the back.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-taker-15-29",
+  "kind": "offscope",
+  "question": "What does bend allowance represent?",
+  "key": "Material length along the neutral axis through the bend",
+  "offscope_source": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "claim": "Off-scope: comes from SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "src": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing"
+ },
+ {
+  "ref": "r2-r2-taker-46-47",
+  "kind": "offscope",
+  "question": "IBC 1907.1 vapor retarder under a slab on ground?",
+  "key": "6-mil polyethylene with joints lapped not less than 6 inches",
+  "offscope_source": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "claim": "Off-scope: comes from Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "src": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)"
+ },
+ {
+  "ref": "r2-r2-taker-33-39",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Interaction between workers on foot and construction equipment is the single biggest hazard on a work site.",
+  "src": "key: osha.gov ITCP pre-test"
+ },
+ {
+  "ref": "r2-r2-taker-07-35",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Weathering of composition shingles depends on direction of exposure, climate and roof slope.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-taker-15-08",
+  "kind": "offscope",
+  "question": "What woodwork is permitted under the aluminum specialty scope?",
+  "key": "Only woodwork incidental to aluminum construction, like blocking or furring",
+  "offscope_source": "FL aluminum structures specialty exam, not roofing trade",
+  "claim": "Off-scope: comes from FL aluminum structures specialty exam, not roofing trade",
+  "src": "FL aluminum structures specialty exam, not roofing trade"
+ },
+ {
+  "ref": "r2-taker-15-21",
+  "kind": "offscope",
+  "question": "Which pattern method suits a rectangular-to-round transition?",
+  "key": "Triangulation",
+  "offscope_source": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "claim": "Off-scope: comes from SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "src": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing"
+ },
+ {
+  "ref": "r2-r2-taker-20-34",
+  "kind": "fix",
+  "ch": "2 Asphalt shingles",
+  "claim": "Roof covering is chosen for longevity, waterproofing, fire resistance and appearance.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-taker-39-28",
+  "kind": "offscope",
+  "question": "Parallel firring pieces are nailed in what direction to the fall?",
+  "key": "The firrings are nailed at right angles to the fall of the roof.",
+  "offscope_source": "UK-style flat roof carpentry deck (firring, fall, underfelt), not Florida books",
+  "claim": "Off-scope: comes from UK-style flat roof carpentry deck (firring, fall, underfelt), not Florida books",
+  "src": "UK-style flat roof carpentry deck (firring, fall, underfelt), not Florida books"
+ },
+ {
+  "ref": "r2-taker-48-01",
+  "kind": "offscope",
+  "question": "Max down payment on a $14,000 CA home improvement contract?",
+  "key": "D. $1,000 (inferred from page text; key not shown)",
+  "offscope_source": "California B&P / Civil Code",
+  "claim": "Off-scope: comes from California B&P / Civil Code",
+  "src": "California B&P / Civil Code"
+ },
+ {
+  "ref": "r2-r2-taker-03-15",
+  "kind": "offscope",
+  "question": "Class code rate $18 per $100, EMR 0.75, payroll $500,000. What is the premium?",
+  "key": "\\$67,500",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-06-32",
+  "kind": "dispute",
+  "question": "Typical starter course overhang at eave",
+  "key": "1/4 in to 3/4 in",
+  "florida_rule": "RC&E ch. 4 says 1/4 to 3/8 in overhang; HVHZ RAS 115 max 1/4 in",
+  "claim": "The key '1/4 in to 3/4 in' is wrong for Florida: RC&E ch. 4 says 1/4 to 3/8 in overhang; HVHZ RAS 115 max 1/4 in",
+  "src": "RC&E ch. 4 says 1/4 to 3/8 in overhang; HVHZ RAS 115 max 1/4 in"
+ },
+ {
+  "ref": "r2-taker-35-40",
+  "kind": "fix",
+  "ch": 7,
+  "claim": "Low-slope mod bit patch: key says extend at least 8 in past the defect in all directions.",
+  "src": "key: wayground roofing quiz"
+ },
+ {
+  "ref": "r2-r2-taker-34-21",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: Seat cut",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-r2-taker-13-32",
+  "kind": "offscope",
+  "question": "What is the designation for a Certified Roofing Contractor?",
+  "key": "B",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-17-37",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "Replacement exterior door: use a sloped, flashed sill or threshold pan tied into the weather barrier, and shim the unit plumb.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-r2-taker-28-27",
+  "kind": "offscope",
+  "question": "A true-length diagram triangle uses which two sides?",
+  "key": "The plan length of the line and the vertical height difference between its ends",
+  "offscope_source": "South African sheet metalworker trade test, pattern development",
+  "claim": "Off-scope: comes from South African sheet metalworker trade test, pattern development",
+  "src": "South African sheet metalworker trade test, pattern development"
+ },
+ {
+  "ref": "r2-r2-taker-08-35",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "Membrane securement on BUR: fasteners 12 in apart (deck-specific; follow RAS 150).",
+  "src": "key: Brainscape Flat Roofing"
+ },
+ {
+  "ref": "r2-taker-25-44",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "Fluid-applied membranes suit domes and curved surfaces, since they need no seams or sheet fitting.",
+  "src": "key: brainscape ch11"
+ },
+ {
+  "ref": "r2-taker-52-39",
+  "kind": "dispute",
+  "question": "An open valley that is 20 feet long and 6 inches wide at the ridge should be how wide at the eaves?",
+  "key": "8-12 inches",
+  "florida_rule": "R159: open valley widens 1/8 in per ft, so 20 ft adds 2.5 in and 6 in becomes 8.5 in, inside both the 8-10 and 8-12 ranges. Key picks 8-12.",
+  "claim": "The key '8-12 inches' is wrong for Florida: R159: open valley widens 1/8 in per ft, so 20 ft adds 2.5 in and 6 in becomes 8.5 in, inside both the 8-10 and 8-12 ranges. Key picks 8-12.",
+  "src": "R159: open valley widens 1/8 in per ft, so 20 ft adds 2.5 in and 6 in becomes 8.5 in, inside both the 8-10 and 8-12 ranges. Key picks 8-12."
+ },
+ {
+  "ref": "r2-r2-taker-30-23",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Cave-ins are the greatest excavation risk; the most deadly hazard in trench work.",
+  "src": "key: osha.gov pre-test"
+ },
+ {
+  "ref": "r2-taker-45-13",
+  "kind": "offscope",
+  "question": "Best tool to drive a three-inch screw?",
+  "key": "cordless drill",
+  "offscope_source": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "claim": "Off-scope: comes from ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "src": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book"
+ },
+ {
+  "ref": "r2-taker-29-36",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Soil weighs about 3,000 lb per cubic yard, a heavy cave-in load.",
+  "src": "key: osha.gov excavation post-test"
+ },
+ {
+  "ref": "r2-taker-50-52",
+  "kind": "offscope",
+  "question": "What confirms no current before opening a non-load-break device?",
+  "key": "clamp-on amp meter",
+  "offscope_source": "PV electrical testing, Solar Energy International",
+  "claim": "Off-scope: comes from PV electrical testing, Solar Energy International",
+  "src": "PV electrical testing, Solar Energy International"
+ },
+ {
+  "ref": "r2-r2-taker-10-24",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Reverse vapor drive: hot sun on wet or humid roof surfaces pushes moisture inward toward the cooler conditioned interior.",
+  "src": "key: open-exam-prep AZ roofing"
+ },
+ {
+  "ref": "r2-r2-taker-32-48",
+  "kind": "offscope",
+  "question": "Who checks trailer security before loading with a forklift?",
+  "key": "b",
+  "offscope_source": "OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "claim": "Off-scope: comes from OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "src": "OSHA 1910.178 general industry forklift (Harwood SWA test)"
+ },
+ {
+  "ref": "r2-r2-taker-23-02",
+  "kind": "dispute",
+  "question": "At what height must a personal fall arrest system (PFAS) be used in general industry?",
+  "key": "6 feet",
+  "florida_rule": "FBC/OSHA: 1926.501(b)(1) construction trigger is 6 ft; 4 ft is general industry 1910.28(b)(1). Key mixes them.",
+  "claim": "The key '6 feet' is wrong for Florida: FBC/OSHA: 1926.501(b)(1) construction trigger is 6 ft; 4 ft is general industry 1910.28(b)(1). Key mixes them.",
+  "src": "FBC/OSHA: 1926.501(b)(1) construction trigger is 6 ft; 4 ft is general industry 1910.28(b)(1). Key mixes them."
+ },
+ {
+  "ref": "r2-r2-taker-04-10",
+  "kind": "offscope",
+  "question": "Contract amount that triggers the Recovery Fund disclosure in 489.1425?",
+  "key": "0: Contracts exceeding \\$2,500",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-41-05",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "EPA RRP (lead-safe work rule) governs renovation, repair and painting that disturbs paint in homes built before 1978.",
+  "src": "EPA 40 CFR 745 subpart E"
+ },
+ {
+  "ref": "r2-taker-52-23",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Roof insulation cuts winter heat loss and summer heat gain.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-taker-45-09",
+  "kind": "offscope",
+  "question": "Which saw is best for cutting a 2x4?",
+  "key": "circular saw",
+  "offscope_source": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "claim": "Off-scope: comes from ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "src": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book"
+ },
+ {
+  "ref": "r2-r2-taker-37-43",
+  "kind": "dispute",
+  "question": "At what maximum distance below the working surface must safety nets be installed?",
+  "key": "10 ft",
+  "florida_rule": "1926.502(c)(1): nets as close as practicable under the work, never more than 30 ft below; no 10 ft minimum exists.",
+  "claim": "The key '10 ft' is wrong for Florida: 1926.502(c)(1): nets as close as practicable under the work, never more than 30 ft below; no 10 ft minimum exists.",
+  "src": "1926.502(c)(1): nets as close as practicable under the work, never more than 30 ft below; no 10 ft minimum exists."
+ },
+ {
+  "ref": "r2-r2-taker-04-04",
+  "kind": "offscope",
+  "question": "Does warranty work after completion extend the 90-day claim of lien recording deadline?",
+  "key": "1: 90 days from October 1st, because corrective or warranty ...",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-taker-50-53",
+  "kind": "offscope",
+  "question": "On a grid-tied PV system, which is the AC power source?",
+  "key": "utility grid",
+  "offscope_source": "PV grid-tied systems, Solar Energy International",
+  "claim": "Off-scope: comes from PV grid-tied systems, Solar Energy International",
+  "src": "PV grid-tied systems, Solar Energy International"
+ },
+ {
+  "ref": "r2-taker-29-13",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "About 65% of falls happen from heights under 20 ft.",
+  "src": "key: osha.gov Young Workers quiz"
+ },
+ {
+  "ref": "r2-taker-35-50",
+  "kind": "dispute",
+  "question": "Most used material for asphalt roof underlayment?",
+  "key": "Wood and other cellulose fiber felts",
+  "florida_rule": "R159 p. 202 says asphalt-saturated felt is the most common steep-slope underlayment; key's cellulose felt is the same base.",
+  "claim": "The key 'Wood and other cellulose fiber felts' is wrong for Florida: R159 p. 202 says asphalt-saturated felt is the most common steep-slope underlayment; key's cellulose felt is the same base.",
+  "src": "R159 p. 202 says asphalt-saturated felt is the most common steep-slope underlayment; key's cellulose felt is the same base."
+ },
+ {
+  "ref": "r2-r2-taker-33-03",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Shock severity depends on current amount, its path through the body and duration; the source of the current is not a factor.",
+  "src": "key: osha.gov Electrical Safety post-test"
+ },
+ {
+  "ref": "r2-r2-taker-06-39",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Ridge cap shingles take 2 nails each, 4 on the last cap.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-r2-taker-34-38",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: End rafter on a gable end that becomes part of the overhang",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-r2-taker-24-10",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Exit routes must be unobstructed, clearly marked and never locked against exit while workers are inside.",
+  "src": "1926.34(a),(c)"
+ },
+ {
+  "ref": "r2-taker-29-22",
+  "kind": "dispute",
+  "question": "LOTO means all energy sources are shut off.",
+  "key": "False",
+  "florida_rule": "1926.417 and 1910.147: lockout isolates and holds all energy sources off; key False is debatable",
+  "claim": "The key 'False' is wrong for Florida: 1926.417 and 1910.147: lockout isolates and holds all energy sources off; key False is debatable",
+  "src": "1926.417 and 1910.147: lockout isolates and holds all energy sources off; key False is debatable"
+ },
+ {
+  "ref": "r2-r2-taker-30-22",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Layered soil is classified by its weakest layer, unless each layer is treated on its own.",
+  "src": "key: osha.gov post-test"
+ }
+]

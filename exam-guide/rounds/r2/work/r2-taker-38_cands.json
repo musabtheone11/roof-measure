@@ -1,0 +1,566 @@
+[
+ {
+  "n": 1,
+  "q": "What does OSHA stand for?",
+  "choices": [
+   "Occupational Safety and Health Administration",
+   "Occupational Safety and Health Association",
+   "Occupational Safety and Health Agency",
+   "Occupational Safety and Health Alliance"
+  ],
+  "seen_ratio": 0.894,
+  "seen": true
+ },
+ {
+  "n": 2,
+  "q": "Which of the following is NOT a primary focus of OSHA 10 for construction?",
+  "choices": [
+   "Fall protection",
+   "Electrical safety",
+   "Hazard communication",
+   "Financial management"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What is the maximum height at which fall protection is required in the construction industry according to OSHA?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Which of the following is a common type of personal protective equipment (PPE) used in construction?",
+  "choices": [
+   "Hard hats",
+   "Safety glasses",
+   "Gloves",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "What is the primary purpose of a Material Safety Data Sheet (MSDS)?",
+  "choices": [
+   "To provide financial information about a company",
+   "To provide safety information about chemicals",
+   "To provide marketing information about products",
+   "To provide employment information"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Which of the following is a common hazard associated with scaffolding?",
+  "choices": [
+   "Falls",
+   "Electrocution",
+   "Collapse",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "What is the minimum clearance distance from power lines for equipment operating near them?",
+  "choices": [
+   "5 feet",
+   "10 feet",
+   "15 feet",
+   "20 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Which of the following is NOT a type of fall protection system?",
+  "choices": [
+   "Guardrails",
+   "Safety nets",
+   "Personal fall arrest systems",
+   "Fire extinguishers"
+  ],
+  "seen_ratio": 0.384,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "What is the primary purpose of OSHA's Hazard Communication Standard?",
+  "choices": [
+   "To ensure that all chemicals are properly labeled",
+   "To ensure that workers are trained on chemical hazards",
+   "To ensure that Material Safety Data Sheets are available",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Which of the following is a requirement for a confined space to be considered a permit-required confined space?",
+  "choices": [
+   "Contains or has the potential to contain a hazardous atmosphere",
+   "Contains a material that has the potential for engulfing an entrant",
+   "Has an internal configuration that could trap or asphyxiate an entrant",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "What is the primary purpose of a lockout/tagout (LOTO) procedure?",
+  "choices": [
+   "To prevent unauthorized access to a construction site",
+   "To ensure that machinery is properly maintained",
+   "To prevent the accidental release of hazardous energy",
+   "To ensure that workers are properly trained"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Which of the following is a common cause of trenching and excavation accidents?",
+  "choices": [
+   "Cave-ins",
+   "Falls",
+   "Hazardous atmospheres",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "What is the maximum allowable slope for an excavation less than 20 feet deep in Type B soil?",
+  "choices": [
+   "1:1",
+   "1.5:1",
+   "2:1",
+   "3:1"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Which of the following is NOT a component of a personal fall arrest system?",
+  "choices": [
+   "Anchorage",
+   "Body harness",
+   "Lanyard",
+   "Hard hat"
+  ],
+  "seen_ratio": 0.87,
+  "seen": true
+ },
+ {
+  "n": 15,
+  "q": "What is the primary purpose of OSHA's General Duty Clause?",
+  "choices": [
+   "To ensure that employers provide a workplace free from recognized hazards",
+   "To ensure that workers are paid fairly",
+   "To ensure that employers provide health insurance",
+   "To ensure that workers receive proper training"
+  ],
+  "seen_ratio": 0.561,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Who should inspect a ladder for structural damage, split rungs, or other contaminants?",
+  "choices": [
+   "A competent person",
+   "A supervisor",
+   "A coworker",
+   "An engineer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "What should be done if a ladder is found to be defective?",
+  "choices": [
+   "It should be repaired immediately",
+   "It should be marked with 'Do Not Use'",
+   "It should be used with caution",
+   "It should be discarded"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What is the minimum clear distance between the sides of individual rung ladders/step ladders and the nearest permanent object? (fixed ladder)",
+  "choices": [
+   "24 inches",
+   "30 inches",
+   "42 inches",
+   "16 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "A fixed ladder should be equipped with ladder safety devices, self-retracting lifelines, and rest platforms when the ladder exceeds what length/height?",
+  "choices": [
+   "20 feet",
+   "24 feet",
+   "30 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Each step or rung of a fixed ladder must be able to support what minimum load applied in the middle of the step or rung?",
+  "choices": [
+   "200 lbs",
+   "300 lbs",
+   "250 lbs",
+   "350 lbs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "A landing platform must be provided if the step across distance is greater than what distance?",
+  "choices": [
+   "2 feet",
+   "3 feet",
+   "18 inches",
+   "12 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "The standard guardrail system for the unprotected sides and edges of stairway landings must be what height?",
+  "choices": [
+   "35 inches",
+   "3 feet",
+   "42 inches",
+   "21 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Handrails at the top rails of the stair rail systems must be able to withstand what minimum weight?",
+  "choices": [
+   "200 lbs",
+   "300 lbs",
+   "150 lbs",
+   "50 lbs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "When portable ladders are used for access to an upper landing surface, the side rails must extend at least _________ above the upper landing surface?",
+  "choices": [
+   "3 feet",
+   "2 feet",
+   "1 foot",
+   "4 feet"
+  ],
+  "seen_ratio": 0.493,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Extra heavy-duty type 1A metal or plastic ladders must sustain ____________ times the max intended load? (portable ladders)",
+  "choices": [
+   "4",
+   "3.3",
+   "4.3",
+   "3"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Non-self-supporting and self-supporting portable ladders must support at least ______ times the max intended load?",
+  "choices": [
+   "3",
+   "3.3",
+   "4.5",
+   "4"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "What is the required height of the top edge of a stair rail installed before March 15, 1991?",
+  "choices": [
+   "4 feet",
+   "2 feet",
+   "36 inches",
+   "30 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What tool is used to cut the drip edge?",
+  "choices": [
+   "Utility knife",
+   "Tin snips",
+   "Hacksaw",
+   "Circular saw"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "How far up the rake should the drip edge extend?",
+  "choices": [
+   "1 inch",
+   "2 inches",
+   "3 inches",
+   "4 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Where is the drip edge nailed to the roof deck?",
+  "choices": [
+   "Every 12 inches",
+   "Every 18 inches",
+   "Every 24 inches",
+   "Every 36 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "What is the main safety concern when working with building paper?",
+  "choices": [
+   "It tears easily",
+   "It is slippery",
+   "It melts in the sun",
+   "It is too heavy"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "How far apart should nails be placed along the edges of the building paper?",
+  "choices": [
+   "6 inches",
+   "12 inches",
+   "18 inches",
+   "24 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Where is the rake drip edge installed relative to the building paper?",
+  "choices": [
+   "Under it",
+   "On top of it",
+   "Parallel to it",
+   "Perpendicular to it"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "How should the building paper be cut before installing the rake drip edge?",
+  "choices": [
+   "1 inch beyond the fascia",
+   "Flush with the fascia board",
+   "Overlapping the fascia board",
+   "At a 45-degree angle"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "How far apart are horizontal alignment marks placed on the building paper?",
+  "choices": [
+   "6 inches",
+   "9 inches",
+   "12 inches",
+   "15 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "What is the purpose of starter strips?",
+  "choices": [
+   "To secure the building paper",
+   "To prevent water leakage at the eave edge",
+   "To protect the fascia board",
+   "To reduce roof weight"
+  ],
+  "seen_ratio": 0.861,
+  "seen": true
+ },
+ {
+  "n": 37,
+  "q": "How much overhang should the starter strip have over the drip edge?",
+  "choices": [
+   "1/4 inch",
+   "3/8 inch",
+   "1/2 inch",
+   "3/4 inch"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "How many nails are used per shingle?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "How should shingles be offset in each row?",
+  "choices": [
+   "4 inches",
+   "6 inches",
+   "8 inches",
+   "10 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "What tool is used to cut the ends of shingles?",
+  "choices": [
+   "Tin snips",
+   "Circular saw",
+   "Utility knife",
+   "Jigsaw"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "What is used to burnish the cut edge of shingles?",
+  "choices": [
+   "Roofing nail",
+   "Scrap asphalt roofing",
+   "Sandpaper",
+   "Hammer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "How many rows are installed in each set before cutting the shingle ends?",
+  "choices": [
+   "4 rows",
+   "5 rows",
+   "6 rows",
+   "7 rows"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "What material is used for the ridge cap?",
+  "choices": [
+   "Asphalt shingles",
+   "Metal flashing",
+   "Wood trim",
+   "Plastic sheeting"
+  ],
+  "seen_ratio": 0.525,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "What should be applied to the ridge cap edges to prevent water leakage?",
+  "choices": [
+   "Roofing nails",
+   "Roofing mastic",
+   "Silicone sealant",
+   "Caulking compound"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Why is a 6-inch offset important when installing shingles?",
+  "choices": [
+   "To reduce installation time",
+   "To prevent water from running between joints",
+   "To increase roof ventilation",
+   "To align with alignment marks"
+  ],
+  "seen_ratio": 0.393,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "What is the primary function of drip edges?",
+  "choices": [
+   "To protect the shingles from UV damage",
+   "To divert moisture away from the roof edge",
+   "To secure the fascia board",
+   "To make installation easier"
+  ],
+  "seen_ratio": 0.805,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "What type of nails are best for securing building paper?",
+  "choices": [
+   "Roofing nails with plastic caps",
+   "Galvanized steel nails",
+   "Aluminum nails",
+   "Stainless steel nails"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

@@ -1,0 +1,2 @@
+- blocked host: codes.iccsafe.org
+- https://up.codes/viewer/florida/fl-test-protocols-2023: TAS/RAS section text not served to plain fetch

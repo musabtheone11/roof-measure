@@ -1,0 +1,475 @@
+[
+ {
+  "id": "r2-miner-06-001",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "FBC 1507.2.2 states only the 2:12 (17 percent) minimum for asphalt shingles; the 2:12 to under 4:12 two-layer underlayment rule is in 1507.1.1.1 item 3.",
+  "src": "FBC 1507.2.2, 1507.1.1.1",
+  "conflict": "Guide MIN/MAX table cites FBC 1507.2.2 for double underlayment 2:12 to under 4:12."
+ },
+ {
+  "id": "r2-miner-06-002",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "FBC 1507.2.5: asphalt shingles must have self-seal strips or be interlocking, and comply with ASTM D3462.",
+  "src": "FBC 1507.2.5",
+  "conflict": "Guide says D3462 with self-sealing strips; omits the interlocking option.",
+  "item": "Self-seal or interlocking"
+ },
+ {
+  "id": "r2-miner-06-003",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "HVHZ asphalt shingles must be tested per FBC Section 1523; layout, alignment and nail placement follow the product approval and RAS 115.",
+  "src": "FBC 1518.7, 1518.7.3.5",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-004",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "FBC drip edge goes over the underlayment at both eaves and gables (rakes); only ASTM D1970 self-adhered underlayment may lap over a primed flange.",
+  "src": "FBC 1507.2.9.3; FRC R905.2.8.5",
+  "conflict": "",
+  "item": "Drip edge vs underlayment"
+ },
+ {
+  "id": "r2-miner-06-005",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "FBC and FRC set drip edge laps at 3 in minimum; 2 in is the distance back onto the roof, not the lap.",
+  "src": "FBC 1507.2.9.3; FRC R905.2.8.5",
+  "conflict": "",
+  "item": "Drip edge lap",
+  "mm": {
+   "item": "Drip edge piece overlap (FBC/FRC)",
+   "min": "3 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-06-006",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "FRC: flashing against a vertical sidewall is by the step flashing method or the continuous L-flashing method; continuous flashing is an option, not a requirement.",
+  "src": "FRC R905.2.8.3",
+  "conflict": "",
+  "item": "Sidewall flashing methods"
+ },
+ {
+  "id": "r2-miner-06-007",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "FBC L-flashing: continuous metal, at least 4 x 4 in, set in flashing cement flush to the wall over underlayment; both flanges nailed 6 in o.c.",
+  "src": "FBC 1507.2.9.1 item 3",
+  "conflict": "",
+  "mm": {
+   "item": "L-flashing leg size (FBC)",
+   "min": "4 x 4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-06-008",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "FBC base flashing metal thickness comes from Table 1503.2; the code prints no 0.019 in figure. Roll roofing base flashing: at least 77 lb per 100 sq ft.",
+  "src": "FBC 1507.2.9.1",
+  "conflict": "",
+  "item": "Base flashing material"
+ },
+ {
+  "id": "r2-miner-06-009",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "FRC: front wall, soil stack, vent pipe and chimney flashing on shingle roofs follow the shingle manufacturer's instructions; the code sets no apron height.",
+  "src": "FRC R905.2.8.4",
+  "conflict": "Guide gives apron 5 in up the wall from a practice key only.",
+  "item": "Front wall flashing rule"
+ },
+ {
+  "id": "r2-miner-06-010",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "Mineral-surfaced roll roofing must meet ASTM D3909 or ASTM D6380 Class M or Class WS.",
+  "src": "FBC 1507.6.5; FRC R905.5.4",
+  "conflict": "",
+  "item": "Roll roofing standard"
+ },
+ {
+  "id": "r2-miner-06-011",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E double-coverage roll roofing: 19 in selvage, 17 in exposure, so each 36 in sheet gives two layers.",
+  "src": "R116 p. 130",
+  "conflict": "",
+  "item": "Double-coverage exposure"
+ },
+ {
+  "id": "r2-miner-06-012",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E lists 6 rules for installing mineral-surfaced roll roofing on pp. 123 to 124; exposed-nail method p. 124, concealed-nail method p. 127.",
+  "src": "R116 pp. 123 to 127",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-013",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E course count: slope length in inches divided by exposure, rounded up, plus one starter course. A 20 ft slope at 5 in = 48 courses plus starter.",
+  "src": "R116 p. 105",
+  "conflict": "",
+  "item": "Number of courses"
+ },
+ {
+  "id": "r2-miner-06-014",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E head lap = top lap minus exposure; top lap = shingle height minus exposure. 12 in shingle at 5 in: top lap 7 in, head lap 2 in.",
+  "src": "R116 p. 108",
+  "conflict": "",
+  "item": "Head lap formula"
+ },
+ {
+  "id": "r2-miner-06-015",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "RC&E: a No. 15 felt roll covers about 400 sq ft, so 1,382 sq ft of underlayment needs 4 rolls (Fig. 3-26 covering capacity).",
+  "src": "R116 p. 51",
+  "conflict": "",
+  "item": "No. 15 roll coverage"
+ },
+ {
+  "id": "r2-miner-06-016",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "RC&E: never put roll roofing over any asphalt shingle or over an aggregate-surfaced built-up roof.",
+  "src": "R116 p. 405",
+  "conflict": "Guide says only no roll roofing over shingles.",
+  "item": "Roll roofing re-roof limit"
+ },
+ {
+  "id": "r2-miner-06-017",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "RC&E pp. 398 to 399 give 7 pointers for re-roofing situations; pp. 392 to 393 give 8 roof maintenance tips.",
+  "src": "R116 pp. 392 to 399",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-018",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "NRCA p. 461 lists 16 roof covering conditions that may hurt a steep-slope roof's water-shedding function when evaluating it for reroofing.",
+  "src": "R159 p. 461",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-019",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "FBC open metal valley lining: at least 16 in wide, any Table 1503.2 corrosion-resistant metal; installed per maker's instructions before the shingles.",
+  "src": "FBC 1507.2.9.2 item 1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-020",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "HVHZ Table 1518.2.1 single layer at 4:12+: 12 ga x 1-1/4 in ring shank nails through 32 ga x 1-5/8 in tin caps; 1/8 in through sheathing.",
+  "src": "FBC Table 1518.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-021",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "FBC 2023 1507.8 marks wood shingle deck, slope, application, exposure table and valley flashing Reserved; install per maker, CSSB manual or RAS 130.",
+  "src": "FBC 1507.8, 1507.8.1 to 1507.8.8",
+  "conflict": "Guide cites FBC 1507.8 for 1/4 to 3/8 in spacing, 3/4 in edge nails, 10 in valley and exposure table; FBC 2023 has none of these.",
+  "item": "Wood shingle code source"
+ },
+ {
+  "id": "r2-miner-06-022",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "FBC 2023 1507.9 marks shake deck, slope, interlayment, exposure table and valley flashing Reserved; shakes follow maker, CSSB manual or RAS 130.",
+  "src": "FBC 1507.9, 1507.9.1 to 1507.9.9",
+  "conflict": "Guide cites FBC 1507.9 for 3/8 to 5/8 in gap, 11 in 26 ga valley and 4:12 slope.",
+  "item": "Wood shake code source"
+ },
+ {
+  "id": "r2-miner-06-023",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "Wood shingle and shake nails: Type 304 stainless ring shank, Type 316 in coastal areas, at least 3/4 in into sheathing, minimum two per piece.",
+  "src": "FBC 1507.8.6.1, 1507.9.7.1",
+  "conflict": "Guide says treated wood takes 316 stainless; code ties 316 to coastal areas.",
+  "item": "Wood nails (FBC)"
+ },
+ {
+  "id": "r2-miner-06-024",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "Wood shingles must be naturally durable wood; preservative-treated and fire-retardant-treated shakes and shingles need grade 1 (CSSB).",
+  "src": "FBC 1507.8.5, Table 1507.9.6",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-025",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "Preservative-treated taper-sawn Southern pine shakes (AWPA U1) are allowed in grade 1 or 2, graded by Texas Forest Service (TFS) rules, not CSSB.",
+  "src": "FBC Table 1507.9.6",
+  "conflict": "",
+  "item": "Southern pine shakes"
+ },
+ {
+  "id": "r2-miner-06-026",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "Wood shingles are allowed only where the product approval's allowable uplift resistance equals or exceeds the design uplift pressure per 1504.1.",
+  "src": "FBC 1507.8",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-027",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RC&E: wood shingles and shakes are rigid, so they resist wind uplift very well, up to about 130 mph.",
+  "src": "R116 p. 150",
+  "conflict": "",
+  "item": "Wood wind uplift"
+ },
+ {
+  "id": "r2-miner-06-028",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "HVHZ wood shingle and shake systems install per RAS 130, are limited to 33 ft mean roof height and must be tested per Section 1523.",
+  "src": "FBC 1518.10, 1518.10.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-029",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RC&E: wood shingles over rigid insulation use a false deck (pp. 161 to 162); over a metal deck, any vapor barrier goes under the rigid insulation.",
+  "src": "R116 pp. 161 to 163",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-030",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "FRC slate at chimneys, stucco or brick walls: cap flashing of at least two felt plies, a 4 in felt strip in plastic cement, lapping base flashing 2 in.",
+  "src": "FRC R905.6.6",
+  "conflict": "",
+  "item": "Slate felt cap flashing"
+ },
+ {
+  "id": "r2-miner-06-031",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "Slate valley flashing is 16 in wide: FRC prints 406 mm; FBC 1507.7.7 prints 381 mm, which is 15 in. Answer 16 in.",
+  "src": "FRC R905.6.6; FBC 1507.7.7",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-032",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "FBC: slate flashing and counterflashing must be sheet metal, nonferrous or stainless steel, at Table 1503.2 thickness.",
+  "src": "FBC 1507.7.7",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-033",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "HVHZ quarry slate: all terminations and intersections flashed in metal per 1517.6 and RAS 111; slates tested per Section 1523.",
+  "src": "FBC 1518.6.2, 1518.6.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-034",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "Slate product approval states allowable uplift; slate is limited to roofs where that resistance meets the design uplift pressure.",
+  "src": "FRC R905.6.5, R905.6.7",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-035",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "NRCA Fig. 4-1 gives slate weight by thickness, Fig. 4-2 sizes, slates per square and exposures, Fig. 4-3 physical requirements for roofing slate.",
+  "src": "R159 pp. 549 to 550",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-036",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "RC&E slate head lap is determined on p. 226; nailing strip spacing is Fig. 8-11 (p. 229); weights are Figs. 8-4 and 8-5.",
+  "src": "R116 pp. 225 to 229",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-037",
+  "ch": 3,
+  "section": "Fiber-cement shingles",
+  "fact": "HVHZ fiber-cement shingles: every intersection flashed in metal per 1517.6 and RAS 111; shingles tested per Section 1523.",
+  "src": "FBC 1518.5.3, 1518.5.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-038",
+  "ch": 3,
+  "section": "Fiber-cement shingles",
+  "fact": "HVHZ fiber-cement shingles install per the maker's roofing assembly product approval, with nailing as that approval sets.",
+  "src": "FBC 1518.5, 1518.5.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-039",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "FBC 2023 1507.3.2 prints no tile slope number; slope follows the FRSA/TRI manual, 7th ed. The 2-1/2:12 and double underlayment figures are IBC wording.",
+  "src": "FBC 1507.3.2",
+  "conflict": "Guide MIN/MAX table lists 'Slope (code): MIN 2-1/2:12 [FBC 1507.3.2]' and double underlayment to 4:12, contradicting its own text.",
+  "item": "Tile slope (FBC)"
+ },
+ {
+  "id": "r2-miner-06-040",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "FBC 1507.3.7 sends tile attachment to Section 1609 or the FRSA/TRI manual, Sixth Edition; slope, underlayment and application sections cite the Seventh Edition.",
+  "src": "FBC 1507.3.7, 1507.3.2, 1507.3.8",
+  "conflict": "",
+  "item": "FRSA/TRI edition trap"
+ },
+ {
+  "id": "r2-miner-06-041",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "FRC: hip and ridge tiles install per the FRSA/TRI manual, 7th ed.; flashing and counterflashing at vertical surfaces per maker or FRSA/TRI.",
+  "src": "FRC R905.3.7.1, R905.3.8",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-042",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "HVHZ tile over an insulated deck: install a nailable substrate per 1520.5.6 and 1520.5.7 over the insulation before underlayment and tile.",
+  "src": "FBC 1518.8.12",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-043",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "HVHZ tile product approval must state the slope requirement for each tile and underlayment system, per Table 1515.2.",
+  "src": "FBC 1518.8.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-044",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "HVHZ tile may be clay, concrete or composition material; all tile, tile systems and tile fasteners are tested per Section 1523.",
+  "src": "FBC 1518.8, 1518.8.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-045",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "HVHZ tile systems that combine mechanical fastening with mortar or adhesive are acceptable.",
+  "src": "FBC 1518.8.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-046",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "HVHZ non-air-permeable tile: attachment characteristic force F' must meet or exceed required uplift Fr per RAS 127; air-permeable tile compares moments Mf and Mr.",
+  "src": "FBC 1518.8.5, 1518.8.6",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-047",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "HVHZ 6:12 to 7:12 first-course fastening of mortar or adhesive tile applies to the pan only on two-piece barrel tile; seal every fastener hole with flashing cement.",
+  "src": "FBC 1518.8.10",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-048",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "HVHZ wire mesh alternate for the first course: 20 ga galvanized, openings 1/2 to 1-1/2 in, minimum 12 in exposure, fastened through underlayment with tin caps.",
+  "src": "FBC 1518.8.10",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ first-course mesh opening",
+   "min": "1/2 in",
+   "max": "1-1/2 in"
+  }
+ },
+ {
+  "id": "r2-miner-06-049",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "FBC tile deck: solid sheathing only, unless the covering is designed and tested per 1609.6.2 for structural spaced sheathing boards.",
+  "src": "FBC 1507.3.1; FRC R905.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-050",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "RC&E Fig. 2-17 shows loading tile stacks on a gable roof: avoid rafter mid-span and leave about 1 ft between stacks.",
+  "src": "R116 pp. 33 to 34",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-051",
+  "ch": 4,
+  "section": "Estimating",
+  "fact": "RC&E tile look-ups: valleys p. 203, vertical wall flashing p. 207, soil stacks and vents p. 210, estimating quantities p. 215, mortar p. 216.",
+  "src": "R116 pp. 203 to 216",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-052",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "RC&E rake tile nails go at least 3/4 in into the framing.",
+  "src": "R116 p. 198",
+  "conflict": "",
+  "item": "Rake tile nail depth",
+  "mm": {
+   "item": "Rake tile nail into framing (RC&E)",
+   "min": "3/4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-06-053",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "NRCA tile valley metal: 7 listed metal types with minimum thicknesses; NRCA shingle valley metal and drip edge lists have 8 each.",
+  "src": "R159 pp. 63, 65, 230",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-06-054",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "NRCA covers 4 tile underlayment configurations; RC&E names 3 basic systems: one-ply non-sealed, one-ply sealed, two-ply sealed.",
+  "src": "R159 p. 205; R116 p. 189",
+  "conflict": ""
+ }
+]

@@ -1,0 +1,736 @@
+[
+ {
+  "n": 1,
+  "q": "Benching is an acceptable protective system in Type C soil.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "At what trench depth is a protective system required?",
+  "choices": [
+   "3 ft",
+   "4 ft",
+   "5 ft",
+   "10 ft"
+  ],
+  "seen_ratio": 0.893,
+  "seen": true
+ },
+ {
+  "n": 3,
+  "q": "What is the excavation angle for stable rock?",
+  "choices": [
+   "45",
+   "65",
+   "75",
+   "90 degrees"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Type A soil is:",
+  "choices": [
+   "Solid rock",
+   "Undisturbed clay-like soil",
+   "Sand",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Type B soil is:",
+  "choices": [
+   "Solid rock",
+   "Disturbed clay-like soil",
+   "Sand",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Type C soil is:",
+  "choices": [
+   "Solid rock",
+   "Clay-like soil",
+   "Sand",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Layered soil, such as type B over type C, is classified as:",
+  "choices": [
+   "The strongest soil",
+   "The weakest soil",
+   "Class C only",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "About how much does one cubic yard of soil weigh?",
+  "choices": [
+   "3000 lb",
+   "1000 lb",
+   "500 lb",
+   "10000 lb"
+  ],
+  "seen_ratio": 0.747,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "What is a penetrometer?",
+  "choices": [
+   "Blades pressed into soil",
+   "Measures unconfined compressive strength",
+   "Identifies hazardous materials",
+   "None"
+  ],
+  "seen_ratio": 0.55,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "What is a shearvane?",
+  "choices": [
+   "Blades pressed into soil to find strength",
+   "Measures unconfined compressive strength",
+   "Identifies hazardous materials",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "The OSHA action level for respirable crystalline silica is:",
+  "choices": [
+   "25 mg/m3",
+   "25 ug/m3",
+   "50 ug/m3",
+   "50 mg/m3"
+  ],
+  "seen_ratio": 0.804,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "The OSHA permissible exposure limit for respirable crystalline silica is:",
+  "choices": [
+   "25 mg/m3",
+   "25 ug/m3",
+   "50 ug/m3",
+   "50 mg/m3"
+  ],
+  "seen_ratio": 0.514,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "The three types of silicosis are:",
+  "choices": [
+   "Active, acute, chronic",
+   "Chronic, active, accelerated",
+   "Accelerated, chronic, acute",
+   "Acute, active, accelerated"
+  ],
+  "seen_ratio": 0.647,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Which lists the hierarchy of controls in order of preference?",
+  "choices": [
+   "PPE, work practice, engineering",
+   "Engineering, PPE, work practice",
+   "Work practice, PPE, engineering",
+   "Engineering, work practice, PPE"
+  ],
+  "seen_ratio": 0.6,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Which is NOT an advantage of engineering controls?",
+  "choices": [
+   "Control dust at source",
+   "Reliable and consistent",
+   "Less prone to human error than PPE",
+   "Cheaper at first but costs more over time"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What does APF stand for in respirator use?",
+  "choices": [
+   "American Protection Fund",
+   "Assigned Protection Factor",
+   "Associated Protection for-all",
+   "American Protection Foundation"
+  ],
+  "seen_ratio": 0.568,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "True or false: workers must always wear respirators for silica because engineering controls never protect alone.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Which is NOT an engineering control for silica?",
+  "choices": [
+   "Wet delivery system",
+   "Vacuum dust collection",
+   "Enclosed operator cab",
+   "Rotating workers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What does OSHA stand for?",
+  "choices": [
+   "Occupational System Helping America",
+   "Occupational Safety and Health of America",
+   "Occupational Safety and Health Administration",
+   "Outside Safety and Health Administration"
+  ],
+  "seen_ratio": 0.894,
+  "seen": true
+ },
+ {
+  "n": 20,
+  "q": "BLS average yearly US deaths from electrical contact, 1992 to 2006?",
+  "choices": [
+   "73",
+   "154",
+   "283",
+   "16"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Which factors can cause an electrical accident? Mark all that apply.",
+  "choices": [
+   "Unsafe environment",
+   "Aluminum wiring",
+   "Unsafe working conditions",
+   "Unsafe equipment and installation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "True or false: a shock victim's general physical condition has no bearing on the effect.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "True or false: electricity can burn tissue and organs.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "True or false: age has nothing to do with electrical burn survival rates.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "True or false: every worker has a right to a safe workplace and to report unsafe conditions.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Who is responsible for providing necessary safety training to employees?",
+  "choices": [
+   "OSHA",
+   "Employers",
+   "Employees",
+   "Labor union"
+  ],
+  "seen_ratio": 0.443,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Which electrical statement is false?",
+  "choices": [
+   "Current always flows through the minimum resistance path",
+   "Conductors are highly resistant to electron movement",
+   "Wet wood is an insulator",
+   "Opening the path stops current"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Most common injury from electrical shock?",
+  "choices": [
+   "High fever",
+   "Electrocution",
+   "Electrical burns",
+   "Electrical fire",
+   "Explosion",
+   "Arc flash"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Safe walking distance from fallen power lines, voltage up to 750 kV?",
+  "choices": [
+   "5 ft",
+   "10 ft",
+   "20 ft",
+   "35 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Most dangerous path for electric current through the body?",
+  "choices": [
+   "Head",
+   "Heart",
+   "Feet",
+   "Belly"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Which two extinguishers suit an electrical fire?",
+  "choices": [
+   "Dry chemical powder",
+   "Water",
+   "Carbon dioxide",
+   "Foam"
+  ],
+  "seen_ratio": 0.871,
+  "seen": true
+ },
+ {
+  "n": 32,
+  "q": "A drill's cord insulation is broken. What should you do?",
+  "choices": [
+   "Power on to test",
+   "Wrap tape on it",
+   "Hold cord by hand",
+   "Tag out and report for repair"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Which statement is false?",
+  "choices": [
+   "Safe to place materials 10 ft under overhead power lines",
+   "Double-insulated tools reduce ground-fault risk",
+   "Visually inspect electrical equipment before use",
+   "Flexible cords must be hard or extra-hard rated"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Is it safe to touch a downed power line by hand?",
+  "choices": [
+   "Safe, usually de-energized",
+   "Safe, open circuit",
+   "Not safe, assume live",
+   "Safe, insulated jacket"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Which device checks for imbalanced current going out and returning?",
+  "choices": [
+   "Circuit breaker",
+   "Fuse",
+   "GFCI",
+   "Three-prong plug"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Benching can be used in Type C soils.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "True or false: hydraulic is one acceptable type of shoring.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.467,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Deepest excavation where benching or sloping can be used?",
+  "choices": [
+   "12 ft",
+   "15 ft",
+   "20 ft",
+   "No limit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Sloping can be used in which soil types?",
+  "choices": [
+   "A only",
+   "A and B only",
+   "A, B and C",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Sloping angle for a stable rock excavation?",
+  "choices": [
+   "90",
+   "45",
+   "53",
+   "34 degrees"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Shoring should be installed:",
+  "choices": [
+   "Top down",
+   "Bottom up",
+   "Around loose material only",
+   "None"
+  ],
+  "seen_ratio": 0.475,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Which describes shoring?",
+  "choices": [
+   "Timber only",
+   "Does not support face",
+   "Only used with sloping",
+   "Adjustable to depth and width"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Shielding is:",
+  "choices": [
+   "Designed for lateral movement",
+   "Designed to protect from cave-ins",
+   "Can take loads above design",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Trench boxes:",
+  "choices": [
+   "Can be stacked",
+   "Highly adjustable",
+   "Soil must be level with top",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Spoil piles must be:",
+  "choices": [
+   "1 ft from edge",
+   "18 in from edge",
+   "Placed so they cannot slide or fall back in",
+   "Taken off site"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Workers inspecting or assessing a roof before work need fall protection.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.753,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "OSHA construction fall protection is required at what height?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "7.5 ft",
+   "10 ft"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 48,
+  "q": "Scaffold fall protection is required above what height?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "10 ft",
+   "20 ft"
+  ],
+  "seen_ratio": 0.891,
+  "seen": true
+ },
+ {
+  "n": 49,
+  "q": "Where must a PFA harness attachment point be located?",
+  "choices": [
+   "Wherever D-rings are",
+   "Waist front",
+   "Chest front",
+   "Center of back near shoulder level"
+  ],
+  "seen_ratio": 0.58,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Warning line height on a roof to comply with OSHA?",
+  "choices": [
+   "No limit",
+   "39 to 45 in",
+   "34 to 39 in",
+   "42 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Maximum number of workers one safety monitor may monitor?",
+  "choices": [
+   "No stated maximum",
+   "8",
+   "10",
+   "12"
+  ],
+  "seen_ratio": 0.903,
+  "seen": true
+ },
+ {
+  "n": 52,
+  "q": "Anchor strength per employee attached for PFA equipment?",
+  "choices": [
+   "900 lb",
+   "1,800 lb",
+   "3,500 lb",
+   "5,000 lb"
+  ],
+  "seen_ratio": 0.639,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Guardrail top edge must withstand how many pounds of force?",
+  "choices": [
+   "200",
+   "500",
+   "1,000",
+   "5,000"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 54,
+  "q": "A safety monitor must be on the same working level as the workers.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.903,
+  "seen": true
+ },
+ {
+  "n": 55,
+  "q": "Mechanical equipment may not be used or stored where a safety monitor protects low-slope roofers.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.929,
+  "seen": true
+ },
+ {
+  "n": 56,
+  "q": "Ladder top must extend how far above the upper landing?",
+  "choices": [
+   "1 ft",
+   "3 ft",
+   "4 ft",
+   "5 ft"
+  ],
+  "seen_ratio": 0.885,
+  "seen": true
+ },
+ {
+  "n": 57,
+  "q": "A crane hook can be a PFA anchor if:",
+  "choices": [
+   "Qualified person says 5,000 lb",
+   "Operator informed",
+   "No load on the line",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "A written fall-protection plan in residential work is allowed when conventional fall protection:",
+  "choices": [
+   "Not possible or creates greater hazard",
+   "Too costly",
+   "Limits production",
+   "Not in training"
+  ],
+  "seen_ratio": 0.77,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "To prevent swing falls, anchors should be placed:",
+  "choices": [
+   "As close as possible",
+   "Directly above the worker",
+   "30 degrees off",
+   "Below the worker"
+  ],
+  "seen_ratio": 0.484,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "Roof hole covers must support:",
+  "choices": [
+   "200 lb",
+   "500 lb",
+   "2 times the load imposed",
+   "10 times the load"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "Ladders on slippery surfaces must be:",
+  "choices": [
+   "Not extend above landing",
+   "Held with one hand",
+   "On level ground",
+   "Secured or have slip-resistant feet"
+  ],
+  "seen_ratio": 0.935,
+  "seen": true
+ },
+ {
+  "n": 62,
+  "q": "OSHA construction rules give detailed rescue procedures for a fallen worker in PFA.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.83,
+  "seen": false
+ },
+ {
+  "n": 63,
+  "q": "First step in any rescue emergency?",
+  "choices": [
+   "Alert supervisor",
+   "Contact building owner",
+   "Call 911",
+   "Call victim's family"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ }
+]

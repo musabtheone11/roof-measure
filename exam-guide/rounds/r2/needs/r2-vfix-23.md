@@ -1,0 +1,2 @@
+- blocked host: www.astm.org
+- blocked host: www.osha.gov (publications PDF returned 403)

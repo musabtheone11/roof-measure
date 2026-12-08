@@ -1,0 +1,7 @@
+# r2-miner-01: OSHA Subparts M, X, L (eCFR, current text)
+
+- 145 facts, all chapter 14: Subpart M 67, Subpart L 51, Subpart X 27. Source: eCFR versioner XML for 29 CFR 1926 Subparts L, M, X including appendices.
+- misses_r1 support: the 20 in "roof walkway" key has no OSHA basis; the real rule is scaffold platforms and walkways 18 in min (1926.451(b)(2)). Stockpile with a warning line: 6 ft rule (502(j)(7)) plus an access path of two warning lines to storage areas (502(f)(1)(iii)). Trigger 6 ft confirmed (501(b)(1)). App. E sample plan caps one safety monitor at 6 workers (the rule sets no max).
+- Biggest gaps filled: Subpart M definitions (roofing work excludes deck construction, infeasible, free fall and deceleration distance), the App. C and D test numbers (300 lb, 220 lb, 1,260 and 2,520 lb, 250 lb at 4 ft), the 42 in minimum net drop height, the body belt 900 lb and 1 5/8 in limits, the pan and skeleton stair rules, the fixed ladder extras (cable guides 25 to 40 ft, parapet ladders), suspension scaffold hardware, aerial lift use rules (1926.453).
+- Guide error: the key list line "Minimum width of a construction stairway? -> 22 in [1926.1052(a)(1)]" is wrong. 1052(a)(1) sets landings at 22 in wide; OSHA sets no stair width (the guide's own Subpart X bullet says so).
+- Out of scope, no regulatory support in M/X/L: hard hat colors, 400 F asphalt, ergonomics and safety program items in misses_r1 (no row added).

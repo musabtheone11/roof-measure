@@ -1,0 +1,6 @@
+- blocked host: quizlet.com (HTTP 403 on every deck, curl and WebFetch)
+- blocked host: cram-support.zendesk.com (Cram redirect target refused by proxy)
+- https://quizlet.com/813362629/florida-roofing-trade-knowledge-test-prep-gcs-flash-cards/: 117 Florida roofing cards, needs browser/login
+- https://quizlet.com/575631622/roofing-practice-exam-2-flash-cards/: cites HVHZ, RC&E, NRCA, needs browser/login
+- https://quizlet.com/990953273/g14-roofing-contrctor-exam-flash-cards/: short Florida-style set, needs browser/login
+- https://quizlet.com/820204655/roofing-contractor-license-flash-cards/: Florida lien law and bookkeeping, needs browser/login

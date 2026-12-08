@@ -1,0 +1,8 @@
+# r2-miner-05: low-slope second pass (R157, R116 low-slope parts)
+
+- Facts: 71 total. Ch 5: 27, ch 6: 17, ch 7: 4, ch 8: 16, ch 9: 7.
+- Sources: R157 tabs sheet and gap notes, R116 tabs sheet and gap notes, source_index R157 section, explained_study_guide. Most of the facts in these local notes are already in the guide, so many new rows are "which page" pointers for exam-day lookups.
+- misses_r1 support found: SBS spelled out (R157 p. 196), EPDM = ethylene propylene diene terpolymer (R157 p. 216; the key says "monomer"), kettle and bitumen heating rules point to R157 p. 199 (7 bullets, content only in the book), max heating 550 F vs the key's 500 F (R157 p. 191), aggregate purposes (R157 p. 255), EPDM inside corners (R157 p. 332).
+- No book support in these sources for: 30 in copper drain flashing, stirring with a wood stick, kettle lid direction, Type III 375 to 450 F, TPO weld temps, EPDM black only, SPF 12 mph wind and 50 F deck, 20 mil coating DFT, night seal removal. These need R158, R46 or another book.
+- Guide errors: (1) it treats "strapping" and "back nailing" as the same thing. Strapping = plies laid parallel to the slope (R157 p. 199). Back nailing = nailing plies to wood nailers (R116 p. 283). (2) The EPDM MIN/MAX row of 45 to 90 mil cites R157, but R157 only says 45 and 60 mil are the most common thicknesses. (3) The 500 F kettle key conflicts with D312's 550 F maximum heating temperature.
+- Biggest remaining gap: the list contents that R157 and R116 only point to ("highlight N bullets") aren't printed in the notes. Someone with the books needs to fill them in.

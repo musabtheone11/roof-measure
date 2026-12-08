@@ -1,0 +1,692 @@
+[
+ {
+  "id": "r2-miner-03-028",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Reroofs: recover or replace per FBC Chapter 15 or FBC Residential Chapter 9; roof repairs follow the FBC Existing Building.",
+  "src": "FBCEB 706.1",
+  "conflict": "",
+  "agent": "r2-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-03-029",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "FBCEB tear-off rules exempt HVHZ buildings, which follow FBC 1512 to 1525 instead.",
+  "src": "FBCEB 706.3 Exc. 1",
+  "conflict": "",
+  "agent": "r2-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-03-030",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ: building official may permit salvaged tile on additions and new construction if tested per FBC 1523 and installed per 1518.",
+  "src": "FBCEB 706.5",
+  "conflict": "",
+  "agent": "r2-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-03-031",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Board or plank decking up to 12 in wide with two 8d nails at each framing member is sufficiently connected; otherwise add nails to reach two per member.",
+  "src": "FBCEB 706.7.1.1",
+  "conflict": "",
+  "mm": {
+   "item": "Plank width for 2-nail rule",
+   "min": "",
+   "max": "12 in"
+  },
+  "agent": "r2-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-03-032",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Table 706.7.1.2: staples or 6d nails at any spacing get supplemental ring shanks at 6 in o.c.; 8d at 6 in or less need none, 8d wider need 6 in.",
+  "src": "FBCEB Table 706.7.1.2",
+  "conflict": "",
+  "agent": "r2-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-03-033",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Roof-to-wall retrofit not required if code adoption and permit dates show those connections were required at original construction.",
+  "src": "FBCEB 706.8.1 Exc. 1",
+  "conflict": "",
+  "agent": "r2-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-03-034",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "If only part of a strap is visible and that part is properly fastened, the hidden part is presumed compliant.",
+  "src": "FBCEB 706.8.1.2",
+  "conflict": "",
+  "agent": "r2-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-03-035",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Gable retrofit: where accessible, connect top plates to studs with 500 lb connectors; rafter-to-stud straps allowed if offset is 1 1/2 in or less.",
+  "src": "FBCEB 706.8.1.3",
+  "conflict": "",
+  "mm": {
+   "item": "Rafter-to-stud strap offset",
+   "min": "",
+   "max": "1 1/2 in"
+  },
+  "agent": "r2-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-03-036",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Retrofit access patch: solid 1 1/2 in lumber backing screwed 3 in apart around the hole, 3/4 in from its edge; patch screwed on a 6 x 6 in grid.",
+  "src": "FBCEB 706.8.1.1",
+  "conflict": "",
+  "agent": "r2-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-03-066",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Secondary roof drains are sized per FPC 1106 on the same rainfall rate as the primary system (100-year, 1-hour).",
+  "src": "FPC 1108.3, 1106.1",
+  "conflict": "Guide key says secondary uses 100-yr 15-min rate, primary 100-yr 1-hr.",
+  "agent": "r2-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-03-067",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Sump pump discharge piping needs a gate valve and a full-flow check valve; one- and two-family homes need only the check valve.",
+  "src": "FPC 1113.1.4",
+  "conflict": "",
+  "agent": "r2-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-03-068",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Sump pump discharge pipe and fittings are the same size as or larger than the pump discharge tapping.",
+  "src": "FPC 1113.1.4",
+  "conflict": "",
+  "agent": "r2-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-03-069",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Inside above-ground storm conductors use Table 702.1 materials; underground building storm drain uses Table 702.2; storm sewer uses Table 1102.4.",
+  "src": "FPC 1102.2 to 1102.4",
+  "conflict": "",
+  "agent": "r2-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-03-070",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Controlled-flow roof drains are an engineered system per FPC 316.1, designed on the 1106.1 rainfall rate; the roof is built to store the water.",
+  "src": "FPC 1110.1",
+  "conflict": "",
+  "agent": "r2-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-06-006",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "FRC: flashing against a vertical sidewall is by the step flashing method or the continuous L-flashing method; continuous flashing is an option, not a requirement.",
+  "src": "FRC R905.2.8.3",
+  "conflict": "",
+  "item": "Sidewall flashing methods",
+  "agent": "r2-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-06-009",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "FRC: front wall, soil stack, vent pipe and chimney flashing on shingle roofs follow the shingle manufacturer's instructions; the code sets no apron height.",
+  "src": "FRC R905.2.8.4",
+  "conflict": "Guide gives apron 5 in up the wall from a practice key only.",
+  "item": "Front wall flashing rule",
+  "agent": "r2-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-06-030",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "FRC slate at chimneys, stucco or brick walls: cap flashing of at least two felt plies, a 4 in felt strip in plastic cement, lapping base flashing 2 in.",
+  "src": "FRC R905.6.6",
+  "conflict": "",
+  "item": "Slate felt cap flashing",
+  "agent": "r2-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-06-034",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "Slate product approval states allowable uplift; slate is limited to roofs where that resistance meets the design uplift pressure.",
+  "src": "FRC R905.6.5, R905.6.7",
+  "conflict": "",
+  "agent": "r2-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-06-041",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "FRC: hip and ridge tiles install per the FRSA/TRI manual, 7th ed.; flashing and counterflashing at vertical surfaces per maker or FRSA/TRI.",
+  "src": "FRC R905.3.7.1, R905.3.8",
+  "conflict": "",
+  "agent": "r2-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-09-023",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "FBC Residential: dampproof foundation walls from the higher of the footing top or 6 in below the basement floor top, up to finished grade.",
+  "src": "FBCR R406.1",
+  "conflict": "Guide says top of footing to finished grade (IRC)",
+  "item": "Residential dampproofing extent",
+  "agent": "r2-miner-09",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-09-024",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "FBCR masonry foundation dampproofing: 3/8 in portland cement parging, then bituminous coat, 3 lb/sq yd acrylic modified cement or 1/8 in surface-bonding cement.",
+  "src": "FBCR R406.1",
+  "conflict": "",
+  "agent": "r2-miner-09",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-09-025",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "FBCR waterproofing list adds 55 lb roll roofing, 6-mil polyethylene, 1/8 in cement-based fiber-reinforced coating to the felts, PVC and polymer options.",
+  "src": "FBCR R406.2",
+  "conflict": "Guide cites IRC R406.2; Florida FBCR R406.2 matches",
+  "agent": "r2-miner-09",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-09-026",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "On ICF walls with EPS forms, do not use organic-solvent waterproofing (hydrocarbons, chlorinated hydrocarbons, ketones, esters).",
+  "src": "FBCR R406.2 Exception",
+  "conflict": "",
+  "agent": "r2-miner-09",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-09-027",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Foundation waterproofing asphalt must be ASTM D449 Type C; hot asphalt applied below 200 F; membrane joints lapped and sealed with compatible adhesive.",
+  "src": "FBCR R406.2",
+  "conflict": "",
+  "item": "Hot asphalt for foundations",
+  "mm": {
+   "item": "Hot asphalt application temperature",
+   "min": "",
+   "max": "200 F"
+  },
+  "agent": "r2-miner-09",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-09-028",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Wood foundation moisture barrier: 6-mil polyethylene over the below-grade wall, joints lapped 6 in and sealed with adhesive, before backfill.",
+  "src": "FBCR R406.3.2",
+  "conflict": "",
+  "item": "Wood foundation barrier",
+  "mm": {
+   "item": "Wood foundation poly laps",
+   "min": "6 in",
+   "max": ""
+  },
+  "agent": "r2-miner-09",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-09-029",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Wood foundation poly at grade is protected by a treated strip extending about 9 in below grade; poly stops at the footing plate bottom.",
+  "src": "FBCR R406.3.2",
+  "conflict": "",
+  "agent": "r2-miner-09",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-09-030",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "Wood foundation porous fill: 1 ft above footing on well-drained sites, half the backfill height on poorly drained sites; covered with 30 lb asphalt paper or 6-mil poly.",
+  "src": "FBCR R406.3.3",
+  "conflict": "",
+  "item": "Wood foundation porous fill",
+  "agent": "r2-miner-09",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-09-031",
+  "ch": 13,
+  "section": "JOINTS, WATERSTOPS AND GROUT",
+  "fact": "Precast concrete foundation panel joints: sealant ASTM C920 Type S or M, Grade NS, Class 25, Use NT, M or A, full height.",
+  "src": "FBCR R406.4.1",
+  "conflict": "",
+  "item": "Precast panel joint sealant",
+  "agent": "r2-miner-09",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-09-032",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "FBCR foundation drains: open drain tile joints covered with building paper; gravel at least one sieve size larger than the perforations.",
+  "src": "FBCR R405.1",
+  "conflict": "",
+  "agent": "r2-miner-09",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-09-033",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "No foundation drain needed on well-drained ground or Group I sand-gravel soils (Unified Soil Classification).",
+  "src": "FBCR R405.1 Exception",
+  "conflict": "",
+  "agent": "r2-miner-09",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-09-038",
+  "ch": 13,
+  "section": "TESTING AND JOB RULES",
+  "fact": "ASTM D5957 covers horizontal decks sloped no more than 1/4 in per ft (2%), like plazas and garages; not for roofing systems.",
+  "src": "ASTM D5957-98(2021) scope",
+  "conflict": "",
+  "item": "D5957 slope limit",
+  "mm": {
+   "item": "D5957 deck slope",
+   "min": "",
+   "max": "1/4 in per ft"
+  },
+  "agent": "r2-miner-09",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-miner-10-002",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Florida workers' compensation: construction employers must cover one or more employees; most other private employers only at four or more.",
+  "src": "Fla. Stat. 440.02(20)(b)2",
+  "conflict": "",
+  "item": "FL workers' comp threshold",
+  "mm": {
+   "item": "Construction employees before workers' comp required",
+   "min": "1",
+   "max": ""
+  },
+  "agent": "r2-miner-10",
+  "origin": "miner"
+ },
+ {
+  "id": "r2-r2-taker-09-39",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Asphalt roofing products over 1% asbestos are Category I nonfriable ACM; sanding, grinding, cutting or abrading makes them RACM.",
+  "src": "40 CFR 61.141 defs (Cornell LII)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-14-26",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Break-even units = fixed costs divided by contribution margin per unit: $50,000 / ($25 - $15) = 5,000 units.",
+  "src": "arithmetic check",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-14-36",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Break-even houses = fixed costs / contribution margin per house: $48,000 / $6,000 = 8.",
+  "src": "Arithmetic check",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-24-02",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "OSHA covers most private-sector employers and workers; federal workers are under their own program, and state or local workers only in state-plan states.",
+  "src": "OSH Act sec 3(5), osha.gov complete act",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-29-18",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Shock severity depends on current amount, path through the body, time in the circuit and frequency.",
+  "src": "OSHA 3075 Controlling Electrical Hazards",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-29-36",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Soil weighs about 3,000 lb per cubic yard, a heavy cave-in load.",
+  "src": "OSHA trench training (TDI, Oregon OSHA)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-29-37",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "BLS data cited by NIOSH: 271 workers died in trench or excavation cave-ins, 2000 to 2006.",
+  "src": "NIOSH trenching page citing BLS CFOI",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-29-38",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Four main electrical injuries: falls, shocks, burns, electrocution.",
+  "src": "OSHA Focus Four electrocution",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-29-40",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Shock severity depends on current amount, its path through the body, time in the circuit and frequency [OSHA 3075].",
+  "src": "OSHA 3075 Controlling Electrical Hazards p.5",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-29-41",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Voltage is the pressure that pushes current through a conductor.",
+  "src": "osha.gov Basic Electricity Safety training",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-30-20",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Pocket penetrometer and hand-operated shearvane both estimate soil unconfined compressive strength [1926 Subpart P App. A (d)(2)(iv)].",
+  "src": "1926 Subpt P App A (d)(2)(iv) eCFR",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-30-32",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Hydraulic shoring can be pre-loaded: cylinders are pressurized against the walls to hold soil before work starts.",
+  "src": "OSHA Protective Systems Training Outline",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-31-28",
+  "ch": 14,
+  "section": "BOOK AND CODE FACTS",
+  "fact": "Current across the chest, through the heart, is the most dangerous path through the body.",
+  "src": "osha.gov electrical training materials",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-32-13",
+  "ch": 14,
+  "section": "PPE, health and hazard communication",
+  "fact": "PPE training covers when and what PPE is needed, how to wear and care for it, and its limits; the brand name is not a training topic.",
+  "src": "29 CFR 1910.132(f)(1) (Cornell LII)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-32-21",
+  "ch": 14,
+  "section": "PPE, health and hazard communication",
+  "fact": "Train on when and what PPE, how to don, doff, adjust and wear, limits, and care, life and disposal.",
+  "src": "1910.132(f)(1)(i)-(v) eCFR",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-32-49",
+  "ch": 14,
+  "section": "Records, training and OSHA rules",
+  "fact": "Forklift training is truck-type specific; an operator is qualified only for the type of truck trained on.",
+  "src": "1910.178(l)(3)(i)(A), (l)(4)(ii)(D)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-33-02",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Shock happens when the body completes a circuit: touching a live wire and ground, a live-energized metal part while grounded, or both wires.",
+  "src": "osha.gov Electrical Safety (construction)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-33-03",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Shock severity depends on current amount, its path through the body and duration; the source of the current is not a factor.",
+  "src": "OSHA construction eTool, electrical",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-33-26",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Preferred order: eliminate or engineer out the hazard first, then fall restraint or passive guardrails, with personal fall arrest as the last resort.",
+  "src": "OSHA fall training outline/OTM (search)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-33-30",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Reduce suspension trauma with a prompt rescue plan; a suspended worker should move legs and push against footholds.",
+  "src": "OSHA SHIB 03-24-2004 (osha.gov page 404)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-33-37",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "A hazard is an unsafe condition or practice that could cause employee injury or illness.",
+  "src": "OSHA FOM Ch 4, 5(a)(1) hazard definition",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-40-08",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Class A: wood, paper, cloth. Class B: flammable liquids. Class C: energized electrical equipment. Class D: combustible metals.",
+  "src": "29 CFR 1910.155(c)(8)-(11)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-40-12",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Hypothermia is a drop in core body temperature; wet clothes, wind and cold speed it. The key picks reduced core body temperature.",
+  "src": "OSHA cold stress guide (search result)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-41-05",
+  "ch": 14,
+  "section": "PPE, health and hazard communication",
+  "fact": "EPA RRP rule covers work disturbing paint in pre-1978 homes and child-occupied facilities.",
+  "src": "40 CFR 745.82, 745.103",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-r2-taker-42-20",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Before renovating pre-1978 housing, give the owner and occupants the EPA lead pamphlet (Renovate Right); firms must be lead-safe certified.",
+  "src": "40 CFR 745.84(a) (law.cornell.edu)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-50-06",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "50 V / 5 ohms = 10 A. Current = volts divided by ohms.",
+  "src": "Ohm's law arithmetic",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-50-09",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Forklifts must be examined before each use, at least daily, and after every shift if used around the clock.",
+  "src": "eCFR 1910.178(q)(7)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-50-12",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Before driving, check the load is stable and within truck capacity, and tilt forks back slightly. Forks go in as far as possible.",
+  "src": "1910.178(o)(1) to (o)(6), osha.gov",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-50-13",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Stay about 3 truck lengths behind a forklift ahead; do not pass at intersections or blind spots.",
+  "src": "osha.gov PIT eTool, Safe travel practices",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-50-16",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Forklifts steer with the rear wheels, so the back end swings wide in a turn.",
+  "src": "osha.gov PIT eTool, Traveling and Maneuvering",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-50-19",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Forklift operators inspect their trucks every shift at a minimum (daily, each shift if round-the-clock).",
+  "src": "osha.gov 1910.178(q)(7)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-50-25",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Before a forklift enters a trailer, set the truck brakes and chock the rear wheels.",
+  "src": "29 CFR 1910.178(k)(1)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r2-taker-50-27",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "1910.178(k): set truck brakes, chock rear wheels, fixed jacks under uncoupled semitrailers before forklift boards.",
+  "src": "osha.gov 1910.178(k)(1),(k)(3)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ }
+]

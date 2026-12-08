@@ -1,0 +1,222 @@
+{
+"1": {
+"answer": "B: 67 cubic yards",
+"basis": "reasoned",
+"loc": "Ch1 formulas; 27 cu ft per cu yd: 180x2.5x4=1800 cu ft"
+},
+"2": {
+"answer": "B: 1.0 cubic yard",
+"basis": "reasoned",
+"loc": "Ch1; 9x9x(4/12)=27 cu ft with 27 cu ft per cu yd"
+},
+"3": {
+"answer": "C: 11.5 cubic yards",
+"basis": "reasoned",
+"loc": "Ch1; 288 cu ft=10.7 cy x1.08"
+},
+"4": {
+"answer": "C: 13.0 cubic yards",
+"basis": "reasoned",
+"loc": "Ch1; 320 cu ft=11.85 cy x1.10"
+},
+"5": {
+"answer": "C: Consistency and workability of the batch",
+"basis": "guess",
+"loc": "guide silent on slump test"
+},
+"6": {
+"answer": "D: 3 inches",
+"basis": "guess",
+"loc": "guide silent on rebar cover to earth"
+},
+"7": {
+"answer": "B: 10 to 15 feet",
+"basis": "reasoned",
+"loc": "question rule: 5 in x2 to 3 = 10 to 15 ft"
+},
+"8": {
+"answer": "C: 7 days",
+"basis": "guess",
+"loc": "guide silent on curing time"
+},
+"9": {
+"answer": "A: When the fall distance is 6 feet or more to a lower level",
+"basis": "sheet",
+"loc": "Ch14 Fall protection, trigger 6 ft"
+},
+"10": {
+"answer": "B: 42 inches, plus or minus 3 inches",
+"basis": "sheet",
+"loc": "Ch14 Fall protection, top rail 42 in +/-3"
+},
+"12": {
+"answer": "B: The cover must support at least twice the weight that may be imposed, be secured against displacement, and be color coded or marked HOLE or COVER",
+"basis": "sheet",
+"loc": "Ch14 Fall protection, Holes and covers"
+},
+"13": {
+"answer": "B: 5 feet",
+"basis": "sheet",
+"loc": "Ch14 Ladders and stairs, angle 4:1"
+},
+"14": {
+"answer": "C: 3 feet",
+"basis": "sheet",
+"loc": "Ch14 Ladders and stairs, 3 ft above landing"
+},
+"15": {
+"answer": "C: More than 10 feet",
+"basis": "sheet",
+"loc": "Ch14 Scaffolds, fall protection over 10 ft"
+},
+"16": {
+"answer": "B: The scaffold must support its own weight plus at least 4 times the maximum intended load, and a height-to-base-width ratio more than 4:1 requires guys, ties, or braces",
+"basis": "sheet",
+"loc": "Ch14 Scaffolds, capacity 4x and ties over 4x base"
+},
+"17": {
+"answer": "C: 5,000 pounds",
+"basis": "sheet",
+"loc": "Ch14 Fall protection, anchor 5,000 lb"
+},
+"18": {
+"answer": "B: Immediately prior to, during, and immediately after concrete placement",
+"basis": "guess",
+"loc": "guide silent on concrete shoring inspection"
+},
+"19": {
+"answer": "B: The installed R-value decreases because trapped air thickness is reduced",
+"basis": "guess",
+"loc": "guide silent on batt compression"
+},
+"20": {
+"answer": "B: Facing toward the interior conditioned space, because the kraft paper is a vapor retarder",
+"basis": "guess",
+"loc": "guide silent on batt facing orientation"
+},
+"21": {
+"answer": "B: Crown up so live load tends to straighten the joist",
+"basis": "guess",
+"loc": "guide silent on joist crown"
+},
+"22": {
+"answer": "B: 16 board feet",
+"basis": "reasoned",
+"loc": "Ch1 board feet formula W x T x L / 12: 2x8x12/12=16"
+},
+"23": {
+"answer": "C: 360 board feet",
+"basis": "reasoned",
+"loc": "Ch1 board feet formula: 12 bd ft each x30"
+},
+"25": {
+"answer": "C: 5 feet",
+"basis": "sheet",
+"loc": "Ch14 Ladders and stairs, base out 1/4 of working length"
+},
+"30": {
+"answer": "B: To interrupt ground-fault leakage that can electrocute a worker",
+"basis": "reasoned",
+"loc": "Ch14 electrical: GFCI/AEGCP is ground-fault protection"
+},
+"31": {
+"answer": "B: A protective system such as sloping, benching, shoring, or a trench shield",
+"basis": "sheet",
+"loc": "Ch14 excavation, protective system at 5 ft"
+},
+"32": {
+"answer": "C: 3-1/2 inches",
+"basis": "sheet",
+"loc": "Ch14 Fall protection, toeboard 3.5 in"
+},
+"34": {
+"answer": "B: Guard the bars to eliminate the impalement hazard",
+"basis": "guess",
+"loc": "guide silent on rebar impalement"
+},
+"35": {
+"answer": "C: Allowing an employee to ride the concrete bucket",
+"basis": "guess",
+"loc": "guide silent on concrete buckets"
+},
+"36": {
+"answer": "C: Not under the bucket; they must stay clear of the load path",
+"basis": "guess",
+"loc": "guide silent on concrete buckets"
+},
+"37": {
+"answer": "A: Only essential employees may be behind the jack, and signs and barriers must limit access",
+"basis": "guess",
+"loc": "guide silent on post-tensioning"
+},
+"38": {
+"answer": "B: Protective head and face equipment",
+"basis": "guess",
+"loc": "guide silent on shotcrete PPE"
+},
+"39": {
+"answer": "C: Only after a person qualified in structural design provides information that the structure can support the loads",
+"basis": "guess",
+"loc": "guide silent on loads on new concrete"
+},
+"40": {
+"answer": "C: 2 feet",
+"basis": "sheet",
+"loc": "Ch14 excavation, spoil setback 2 ft"
+},
+"41": {
+"answer": "C: 25 feet",
+"basis": "sheet",
+"loc": "Ch14 excavation, ladder within 25 ft of travel"
+},
+"42": {
+"answer": "B: In every excavation 5 feet or deeper, unless it is entirely in stable rock or a competent person finds no cave-in potential in an excavation less than 5 feet deep",
+"basis": "sheet",
+"loc": "Ch14 excavation, protective system at 5 ft unless stable rock"
+},
+"43": {
+"answer": "B: Underground utility installations such as sewer, telephone, fuel, electric, and water lines",
+"basis": "sheet",
+"loc": "Ch14 excavation, locate utilities before opening"
+},
+"44": {
+"answer": "D: 1 1/2 horizontal to 1 vertical",
+"basis": "sheet",
+"loc": "Ch14 practice keys, Type C 1-1/2:1"
+},
+"45": {
+"answer": "C: A competent person",
+"basis": "sheet",
+"loc": "Ch14 excavation, competent person inspects; after rainstorms"
+},
+"47": {
+"answer": "B: 7.4 cubic yards",
+"basis": "reasoned",
+"loc": "Ch1; 30x20x(1/3)=200 cu ft /27"
+},
+"48": {
+"answer": "C: Type III",
+"basis": "guess",
+"loc": "guide silent on cement types"
+},
+"49": {
+"answer": "B: It creates microscopic air voids that relieve freezing water pressure in the paste",
+"basis": "guess",
+"loc": "guide silent on air entrainment"
+},
+"50": {
+"answer": "B: Sill pan or sill flashing first, then jamb flashing, then head flashing, each layer lapped shingle-fashion",
+"basis": "guess",
+"loc": "guide only says integrate with WRB, Ch11 window/door head flashing"
+},
+"51": {
+"answer": "B: Cut the wrap, install a sill pan or sill flashing, set the window, lap jamb and head wrap/flashing over the fins, and leave the sill detail able to drain",
+"basis": "guess",
+"loc": "guide silent on nail-fin window integration"
+},
+"52": {
+"answer": "D: 25",
+"basis": "reasoned",
+"loc": "24 ft/1 ft spacing = 24 spaces, plus end dowel = 25"
+}
+}

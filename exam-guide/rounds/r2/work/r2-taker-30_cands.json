@@ -1,0 +1,460 @@
+[
+ {
+  "n": 1,
+  "q": "Benching can be used in type C soil.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Hydraulic shoring is an acceptable type of shoring.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Excavations deeper than 20 ft need an engineer-designed protective system.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Hydraulic shoring can be pre-loaded.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Timber is no longer acceptable for shoring.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Maximum excavation depth where benching or sloping may be used?",
+  "choices": [
+   "12 ft",
+   "15 ft",
+   "20 ft",
+   "No depth limit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Sloping can be used on which soil types?",
+  "choices": [
+   "A only",
+   "A and B only",
+   "A, B and C",
+   "None of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Sloping angle for a stable rock excavation?",
+  "choices": [
+   "90 deg",
+   "45 deg",
+   "53 deg",
+   "34 deg"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Shoring should be installed from which direction?",
+  "choices": [
+   "Top down",
+   "Bottom up",
+   "Around loose material only",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Which statement about shoring is correct?",
+  "choices": [
+   "Only timber",
+   "Does not support the face",
+   "Only used with sloping",
+   "Adjustable to various depths and widths"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Shielding is which of these?",
+  "choices": [
+   "Designed to take lateral movement",
+   "Designed to protect from cave-ins",
+   "Can take loads above its design",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Which statement about trench boxes is correct?",
+  "choices": [
+   "Can be stacked",
+   "Highly adjustable to depth and width",
+   "Soil must be level with box top",
+   "None"
+  ],
+  "seen_ratio": 0.867,
+  "seen": true
+ },
+ {
+  "n": 13,
+  "q": "Spoil piles need to be:",
+  "choices": [
+   "No closer than 1 ft from the edge",
+   "No closer than 18 in. from the edge",
+   "Placed so they cannot slide or fall back in",
+   "Taken off site"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "When using trench boxes:",
+  "choices": [
+   "Backfill may be needed to stop lateral movement",
+   "Only one box of exact excavation height",
+   "Egress not required",
+   "Can take twice the rated load"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "The main types of shoring are:",
+  "choices": [
+   "Timber",
+   "Hydraulic",
+   "Both A and B",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Benching is acceptable protection in type C soil.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.516,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Sloping is the only acceptable protection in an excavation.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.544,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "A visual test alone is enough to decide the soil type.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "In stable rock such as granite or sandstone, walls can be vertical.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "At what trench depth is a protective system required?",
+  "choices": [
+   "3 ft",
+   "4 ft",
+   "5 ft",
+   "10 ft"
+  ],
+  "seen_ratio": 0.893,
+  "seen": true
+ },
+ {
+  "n": 21,
+  "q": "Excavation angle for stable rock?",
+  "choices": [
+   "45 deg",
+   "65 deg",
+   "75 deg",
+   "90 deg"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Type A soil is:",
+  "choices": [
+   "Solid rock",
+   "Clay-like soil",
+   "Sand",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Stable rock is:",
+  "choices": [
+   "Solid mineral that stays intact with vertical sides while exposed",
+   "Same as type A",
+   "Same as type B",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Type B soil is:",
+  "choices": [
+   "Solid rock",
+   "Disturbed clay-like soil",
+   "Sand",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Type C soil is:",
+  "choices": [
+   "Solid rock",
+   "Clay-like soil",
+   "Sand",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Thumb makes an indentation only with great difficulty. Soil is probably:",
+  "choices": [
+   "Type A",
+   "Type B",
+   "Type C",
+   "Stable rock"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "About how much does a cubic yard of soil weigh?",
+  "choices": [
+   "3000 lb",
+   "1000 lb",
+   "500 lb",
+   "10000 lb"
+  ],
+  "seen_ratio": 0.784,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What is a penetrometer?",
+  "choices": [
+   "Blades pressed into soil to measure strength",
+   "Measures unconfined compressive strength",
+   "Identifies hazardous materials in soil",
+   "None"
+  ],
+  "seen_ratio": 0.55,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "What is a shearvane?",
+  "choices": [
+   "Blades pressed into soil to measure strength",
+   "Measures unconfined compressive strength",
+   "Identifies hazardous materials in soil",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Layered soils must be classified as:",
+  "choices": [
+   "The strongest soil",
+   "The weakest soil",
+   "Class C only",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "The greatest risk from excavations is cave-ins.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "A competent person must inspect trenches daily.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.624,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "How far back must spoil piles be kept?",
+  "choices": [
+   "5 ft",
+   "8 ft",
+   "2 ft",
+   "10 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "All of these can cause a cave-in except:",
+  "choices": [
+   "Water",
+   "Heavy equipment nearby",
+   "Spoil pile too close",
+   "Inspection by competent person"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Carbon monoxide bonds to hemoglobin how strongly compared to oxygen?",
+  "choices": [
+   "Same",
+   "200 times stronger",
+   "20 times tighter",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Normal room oxygen content is:",
+  "choices": [
+   "23%",
+   "19.5%",
+   "21%",
+   "25%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Current that can cause cardiac arrest?",
+  "choices": [
+   "1 A",
+   "50 mA",
+   "4 A",
+   "75 mA"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Safe access and egress in excavations is required:",
+  "choices": [
+   "Within 50 ft",
+   "Within 25 ft",
+   "Within 10 ft",
+   "Every 40 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Ergonomics is:",
+  "choices": [
+   "Study of soil",
+   "Classification of soil",
+   "How environmental factors affect the body",
+   "All the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Equipment near excavations can cause all but which?",
+  "choices": [
+   "Carbon monoxide buildup",
+   "Cave-in",
+   "Equipment falling in",
+   "Stabilizing the wall by vibration"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

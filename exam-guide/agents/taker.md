@@ -23,20 +23,24 @@ Inputs: `rounds/<round>/guide.txt` (the ONLY reference you may answer from), you
    - sheet or reasoned: correct if it matches the key in substance.
    - guess: correct ONLY if choices were shown AND the guide's facts or obviously wrong distractors lead to the key.
      A guess on a flashcard with no choices is wrong.
-6. Scope. in_scope = true unless the question comes from a named non-Florida source: IRC section, another state's
-   law or licensing rule, a home-inspector standard (InterNACHI, ASHI), OSHA general industry not used in construction.
-   in_scope = false REQUIRES "offscope_source" naming it (e.g. "IRC R905.2.8.5", "Arizona ROC rule", "InterNACHI SOP").
-   Business/law questions about Florida (lien law, workers comp, 489 F.S.) are in scope only if a roofing trade book
-   covers them; otherwise mark offscope_source "FL business and law exam, not trade".
+6. Scope. A question is in scope if the 11 Florida books, the FBC (with HVHZ, RAS, TAS) or OSHA construction rules
+   (29 CFR 1926 and 1904) can answer it. That includes roofing terms, steep- and low-slope practice, sheet metal,
+   waterproofing, estimating math, OSHA construction safety and Florida code. in_scope = true by default.
+   in_scope = false ONLY when you can name the non-Florida source the question comes from AND no Florida book, FBC or
+   OSHA construction rule covers the fact. Examples: "IRC R905.2.8.5", "Arizona ROC rule", "InterNACHI SOP",
+   "Georgia residential exam: concrete curing (ACI), not in the Florida roofing books", "FL business and law exam,
+   not trade". Write that in "offscope_source". When unsure, keep it in scope. Every off-scope label is audited.
 7. Classify every question that is wrong OR answered by guess:
    - A = the guide lacks the fact. B = the guide states it wrong. C = the key is wrong or disagrees with the Florida
      books/FBC (dispute_note names the Florida rule and section, e.g. "FBC 1507.2.9.3 says 2 in"). D = off-scope.
    - For A and B give "fix": {"ch", "section" (an existing `##` section name in that chapter of guide.txt),
      "fact" (30 words max, your words, with the number), "src" (book code + page, or code/regulation section, e.g.
-     "FBC 1507.3.9", "1926.502(d)(16)", "RAS 120 sec. 3", "R157 p. 191"; if only the answer key supports it, write
-     "key: <site>"), "item" (optional 2 to 6 word label for a table row), "mm" (optional {"item","min","max"} when the
-     fact is a minimum or maximum)}. Look the fact up when you can (eCFR for OSHA, up.codes or codes.iccsafe.org or
-     floridabuilding.org for FBC, practice4/src notes for the books).
+     "FBC 1507.3.9", "1926.502(d)(16)", "RAS 120 sec. 3", "R157 p. 191"; book sources only, see agents/common.md
+     "Allowed sources". If no book text you can read supports it and your source is a Florida roofing exam deck
+     (Tim Pulice FL pack, J Williams pack, Open Exam Prep fl-roofing-contractor), write "FL key"; otherwise set
+     "fix": null, the miss is still logged), "item" (optional 2 to 6 word label for a table row), "mm" (optional {"item","min","max"} when the
+     fact is a minimum or maximum)}. Look the fact up in book text: `rounds/cache/osha_book_cfr.txt` for OSHA,
+     `rounds/cache/fbc15.txt` and `fbc_ch*.txt` (or up.codes FBC 2023) for FBC, practice4/src notes for the books.
 
 ## Output
 `rounds/<round>/results/<name>.json`: list of objects, one per NEW question:

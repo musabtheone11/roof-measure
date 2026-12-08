@@ -1,0 +1,7 @@
+- https://iibec.org/wp-content/uploads/2026/05/2026-IIBEC-RRC-Handbook-Exam-Study-Guide.pdf: 2026 RRC study guide with sample questions, needs login (redirect loop)
+- https://iibec.org/wp-content/uploads/2026/05/2026-IIBEC-Registered-Waterproofing-Consultant-Handbook-1.pdf: 2026 RWC handbook with study guide, needs login (redirect loop)
+- https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRO-Exam-Study-Guide.pdf: 2025 RRO guide, needs login (redirect loop)
+- blocked host: nrca.net
+- blocked host: prometric.com
+- blocked host: practicetestgeeks.com
+- blocked host: examzify-study-guides.s3.us-east-2.amazonaws.com (403 on GCK/RRC and CDT samples)

@@ -1,0 +1,316 @@
+[
+ {
+  "ref": "r2-taker-45-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Searched all 11 book notes, practice4/src",
+  "note": "General carpentry nail trivia; no Florida roofing book covers it."
+ },
+ {
+  "ref": "r2-r2-taker-51-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Searched all 11 book notes, practice4/src",
+  "note": "Home inspector rating language; not in Florida books, FBC or OSHA."
+ },
+ {
+  "ref": "r2-r2-taker-28-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA notes; practice4/src grep",
+  "note": "Pattern development triangulation is not covered by the 11 books."
+ },
+ {
+  "ref": "r2-taker-45-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Searched all 11 book notes, practice4/src",
+  "note": "Finish carpentry tool trivia; not roofing exam content."
+ },
+ {
+  "ref": "r2-r2-taker-13-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 Walker's and R116 notes, labor rate pages",
+  "note": "No book note defines crew hour this way; key-only source."
+ },
+ {
+  "ref": "r2-r2-taker-32-22",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA 1926.96; 1910.136(b)(1)",
+  "note": "Construction rule cites ANSI Z41.1-1967; 1910.136 accepts ASTM F2412/F2413 or ANSI Z41.",
+  "corrected_fact": "Safety-toe footwear: 1926.96 requires ANSI Z41.1-1967; 1910.136 accepts ASTM F2412 and F2413. EH marking means electrical hazard protection."
+ },
+ {
+  "ref": "r2-r2-taker-51-10",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p. 215 to 220 notes",
+  "note": "Heat-welded seams supported; condominium use claim has no book support."
+ },
+ {
+  "ref": "r2-r2-taker-03-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Searched all 11 book notes, OSHA tabs",
+  "note": "Stormwater/NPDES compliance is business and law content, not trade books."
+ },
+ {
+  "ref": "r2-taker-39-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Ch 15 tabs; R157 notes",
+  "note": "UK degree-based flat roof definition; Florida books use slope ratios."
+ },
+ {
+  "ref": "r2-r2-taker-03-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Searched all 11 book notes",
+  "note": "CILB credit and financial responsibility is business and law exam content."
+ },
+ {
+  "ref": "r2-r2-taker-46-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95, R160 notes",
+  "note": "Hand tool shop trivia; not in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-51-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Searched all 11 book notes",
+  "note": "Home inspector chimney term; not in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-13-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Ch 15 tabs; R200 notes",
+  "note": "Aluminum screen enclosure design is a specialty exam topic, not roofing."
+ },
+ {
+  "ref": "r2-taker-39-09",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA 1926.450(b) definitions",
+  "note": "Definition matches; wording is 'similar rigid support'.",
+  "corrected_fact": "Supported scaffold: one or more platforms held up by outrigger beams, brackets, poles, legs, uprights, posts, frames or similar rigid support."
+ },
+ {
+  "ref": "r2-taker-05-56",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R161 NRCA Waterproofing 2.6.7.1, 2.6.8.1",
+  "note": "NRCA term is wearing surface, placed over the waterproofing membrane.",
+  "corrected_fact": "Wearing surface: a protective layer over a waterproofing membrane, such as pavers or topping, that takes traffic and weather."
+ },
+ {
+  "ref": "r2-r2-taker-51-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p. 215 to 216 notes",
+  "note": "No book says EPDM is rarely residential; key-only opinion."
+ },
+ {
+  "ref": "r2-r2-taker-34-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159 notes; practice4/src grep",
+  "note": "No book note defines this framing trim term (frieze); key-only source."
+ },
+ {
+  "ref": "r2-r2-taker-30-05",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA 1926.652(g)(1)(i) to (iv)",
+  "note": "Shields must not exceed design loads and must restrict lateral movement; egress still required.",
+  "corrected_fact": "Install trench boxes to restrict lateral movement (backfill if needed), never load beyond design, and keep safe entry and exit."
+ },
+ {
+  "ref": "r2-taker-25-47",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "R159 slate pp. 525 to 554; R116 p. 38 notes",
+  "note": "No Florida book gives a slate life figure, so the key is not shown wrong."
+ },
+ {
+  "ref": "r2-r2-taker-14-46",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95, R160 notes (seam types)",
+  "note": "Duct pressure class joints are SMACNA HVAC, not the architectural manual."
+ },
+ {
+  "ref": "r2-r2-taker-07-40",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA ch 6 roofing; p. 6.2",
+  "note": "SMACNA flat, standing and batten seam roofing all attach pans with cleats."
+ },
+ {
+  "ref": "r2-taker-50-50",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Searched all 11 book notes",
+  "note": "Multimeter category ratings are electrical, not roofing or OSHA construction books."
+ },
+ {
+  "ref": "r2-r2-taker-03-42",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "RC&E p. 407 ventilation, guide notes",
+  "note": "1:300 attic venting is in RC&E; key wrong: 1,500/300 = 5 sq ft (720 sq in)."
+ },
+ {
+  "ref": "r2-r2-taker-46-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Searched all 11 book notes",
+  "note": "Machine shop layout tool; not in Florida roofing books."
+ },
+ {
+  "ref": "r2-taker-50-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Searched all 11 book notes",
+  "note": "Math is right but no Florida book covers Ohm's law; off-scope."
+ },
+ {
+  "ref": "r2-r2-taker-34-43",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159, R160 notes; grep fascia",
+  "note": "Notes cover fascia edge metal only, not rafter-tail trim definition."
+ },
+ {
+  "ref": "r2-taker-50-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Searched all 11 book notes",
+  "note": "Ohm's law is not in any Florida book; off-scope electrical theory."
+ },
+ {
+  "ref": "r2-taker-52-27",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2308.7 rafter framing; 2304.11.1.3 tabs",
+  "note": "Rafters bear on and anchor to the top (wall) plate, which carries roof loads to the wall."
+ },
+ {
+  "ref": "r2-r2-taker-07-04",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157, R116 notes; explained study guide",
+  "note": "Books say asphalt and coal tar don't mix; no solvent test found."
+ },
+ {
+  "ref": "r2-taker-39-38",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R38 notes; practice4/src grep",
+  "note": "No book defines minor and major span; key-only source."
+ },
+ {
+  "ref": "r2-taker-48-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Searched all 11 book notes",
+  "note": "California harassment training law; not Florida trade content."
+ },
+ {
+  "ref": "r2-r2-taker-43-23",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159 notes; practice4/src grep",
+  "note": "Knee wall not defined in any book note; key-only source."
+ },
+ {
+  "ref": "r2-r2-taker-51-57",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Searched all 11 book notes",
+  "note": "Home inspection customer education; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-13-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Searched all 11 book notes",
+  "note": "Aluminum specialty contractor scope; not roofing trade content."
+ },
+ {
+  "ref": "r2-taker-36-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Searched all 11 book notes",
+  "note": "NCCER curriculum session trivia; not exam content."
+ },
+ {
+  "ref": "r2-r2-taker-42-32",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 Walker's tabs notes, labor pages",
+  "note": "No Walker's note found saying past bid sheets are best source."
+ },
+ {
+  "ref": "r2-taker-49-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Ch 15 tabs; R200 notes",
+  "note": "Michigan ice barrier rule; Florida code has no ice barrier requirement."
+ },
+ {
+  "ref": "r2-taker-25-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R116, R38 notes; grep roof types",
+  "note": "No book note defines a butterfly roof; key-only source."
+ },
+ {
+  "ref": "r2-r2-taker-43-32",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R157 deck support notes; R158 p. 104, 149",
+  "note": "Book usage: purlins span between framing members; girders carry trusses. Key Girder is wrong."
+ },
+ {
+  "ref": "r2-r2-taker-44-35",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 roof system categories; R160 glossary",
+  "note": "NRCA: low-slope systems are waterproof; steep-slope are water-shedding.",
+  "corrected_fact": "Low-slope roofs drain slowly, so they need waterproof membranes; steep roofs can use water-shedding coverings."
+ },
+ {
+  "ref": "r2-r2-taker-08-06",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA ch 1 downspouts, p. 1.82",
+  "note": "SMACNA downspout details use elbows for offsets and turns."
+ },
+ {
+  "ref": "r2-r2-taker-33-30",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA SHIB 03-24-2004 (osha.gov page 404)",
+  "note": "Bulletin known to stress prompt rescue and leg movement; page not reachable to recheck.",
+  "corrected_fact": "Reduce suspension trauma with a prompt rescue plan; a suspended worker should move legs and push against footholds."
+ },
+ {
+  "ref": "r2-taker-45-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Searched all 11 book notes",
+  "note": "Carpentry hammer trivia; not roofing exam content."
+ },
+ {
+  "ref": "r2-r2-taker-06-41",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.8.6, 1507.8.7 (up.codes)",
+  "note": "1507.8.7 is Reserved; no 1 in rule. FBC defers to CSSB/RAS 130; key fine."
+ }
+]

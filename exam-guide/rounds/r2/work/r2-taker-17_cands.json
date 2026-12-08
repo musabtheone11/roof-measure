@@ -1,0 +1,482 @@
+[
+{
+"n": 2,
+"q": "How many bundles of standard asphalt shingles cover one square?",
+"choices": [
+"2",
+"3",
+"4",
+"5"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 3,
+"q": "Which material standard must asphalt shingles meet under IRC R905.2.4?",
+"choices": [
+"ASTM D226",
+"ASTM D1970",
+"ASTM D3462",
+"ASTM E108"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 5,
+"q": "An IRC ice barrier must extend inside the exterior wall line by how far?",
+"choices": [
+"12 in",
+"18 in",
+"24 in",
+"36 in along eave only"
+],
+"seen_ratio": 0.75,
+"seen": false
+},
+{
+"n": 6,
+"q": "Self-adhering ice barrier underlayment must be labeled to which ASTM standard?",
+"choices": [
+"D226 Type I",
+"D1970",
+"D4869 Type I",
+"D6757"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 7,
+"q": "Which test standards apply to Class A, B or C roof coverings in the IRC?",
+"choices": [
+"D7158 or D3161",
+"E108 or UL 790",
+"D3462 or D3909",
+"UL 2218 or FM 4473"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 8,
+"q": "One roll of No. 15 felt is taken off as how many squares?",
+"choices": [
+"1",
+"2",
+"4",
+"10"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 9,
+"q": "What must roof assembly materials be under IRC R904.2?",
+"choices": [
+"Lowest cost",
+"Compatible with each other and the building",
+"Same manufacturer",
+"Unlabeled bulk"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 10,
+"q": "How is underlayment applied under asphalt shingles on a 3:12 roof, no wind design?",
+"choices": [
+"One layer, 2 in lap",
+"Two layers, 19 in eave strip then 36 in sheets",
+"None below 4:12",
+"One 30 lb layer rake to rake"
+],
+"seen_ratio": 0.771,
+"seen": false
+},
+{
+"n": 11,
+"q": "Asphalt shingle wind resistance classes in the IRC are tested to which standard?",
+"choices": [
+"ASTM D7158",
+"ASTM C1167",
+"ASTM D226 Type II",
+"AWPA C1"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 12,
+"q": "How far must asphalt shingle nails penetrate the sheathing under the IRC?",
+"choices": [
+"1/2 in",
+"3/4 in or through the sheathing if thinner",
+"Only into the shingle",
+"1-1/2 in into rafter"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 13,
+"q": "What is the minimum slope for mineral-surfaced roll roofing in the IRC?",
+"choices": [
+"1/4:12",
+"1:12",
+"2:12",
+"4:12"
+],
+"seen_ratio": 0.561,
+"seen": false
+},
+{
+"n": 14,
+"q": "What is the minimum slope for wood shingles in the IRC?",
+"choices": [
+"2:12",
+"2-1/2:12",
+"3:12",
+"4:12"
+],
+"seen_ratio": 0.847,
+"seen": false
+},
+{
+"n": 16,
+"q": "What is the minimum slope for metal roof shingles in the IRC?",
+"choices": [
+"1/4:12",
+"1:12",
+"2:12",
+"3:12"
+],
+"seen_ratio": 0.821,
+"seen": false
+},
+{
+"n": 19,
+"q": "What is the minimum design slope for modified bitumen in the IRC?",
+"choices": [
+"1/8:12",
+"1/4:12",
+"1:12",
+"2:12"
+],
+"seen_ratio": 0.582,
+"seen": false
+},
+{
+"n": 20,
+"q": "A 40 by 30 ft plan with 6:12 slope (factor 1.118): roof squares before waste?",
+"choices": [
+"12.0",
+"13.4",
+"15.0",
+"18.0"
+],
+"seen_ratio": 0.847,
+"seen": false
+},
+{
+"n": 21,
+"q": "At what height does OSHA require fall protection on a construction edge?",
+"choices": [
+"4 ft",
+"6 ft",
+"10 ft",
+"only above 4:12 slope"
+],
+"seen_ratio": 0.779,
+"seen": false
+},
+{
+"n": 22,
+"q": "A 20 ft extension ladder with 4:1 setup: how far out is the base?",
+"choices": [
+"3 ft",
+"4 ft",
+"5 ft",
+"8 ft"
+],
+"seen_ratio": 0.79,
+"seen": false
+},
+{
+"n": 23,
+"q": "Scaffold fall protection under OSHA 1926.451 is required above what height?",
+"choices": [
+"4 ft",
+"6 ft",
+"10 ft",
+"15 ft"
+],
+"seen_ratio": 0.486,
+"seen": false
+},
+{
+"n": 24,
+"q": "How far must extension ladder side rails extend above the upper landing?",
+"choices": [
+"1 ft",
+"2 ft",
+"3 ft",
+"5 ft"
+],
+"seen_ratio": 0.803,
+"seen": false
+},
+{
+"n": 25,
+"q": "What are the OSHA top rail height and strength criteria for guardrails?",
+"choices": [
+"36 in, 50 lb",
+"42 in plus or minus 3, 200 lb",
+"48 in, 500 lb",
+"30 in, none"
+],
+"seen_ratio": 0.497,
+"seen": false
+},
+{
+"n": 26,
+"q": "How far from an excavation edge must spoils be kept, absent a retaining device?",
+"choices": [
+"6 in",
+"12 in",
+"2 ft",
+"5 ft"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 27,
+"q": "Why does OSHA require GFCI or an assured grounding program on site?",
+"choices": [
+"Prevent motor overheating",
+"Interrupt ground-fault leakage that can electrocute",
+"Raise breaker ratings",
+"Protect electronics"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 28,
+"q": "What does OSHA require for a competent person in a 5.5 ft trench, not in rock?",
+"choices": [
+"Hard hat and spotter",
+"A protective system: sloping, benching, shoring or shield",
+"None under 8 ft",
+"Confined-space permit"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 29,
+"q": "What is the OSHA minimum height of a toeboard?",
+"choices": [
+"1-1/2 in",
+"2 in",
+"3-1/2 in",
+"6 in"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 30,
+"q": "What load must a personal fall arrest anchorage support per employee?",
+"choices": [
+"1,000 lb",
+"2,000 lb",
+"5,000 lb",
+"10,000 lb"
+],
+"seen_ratio": 0.718,
+"seen": false
+},
+{
+"n": 31,
+"q": "When is glazing near a bathtub a hazardous location needing safety glazing (IRC R308)?",
+"choices": [
+"Pane over 9 sq ft only",
+"Bottom edge under 60 in above floor",
+"Operable only",
+"Never"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 32,
+"q": "Which glazing location requires safety glazing under IRC R308?",
+"choices": [
+"Transom 7 ft up",
+"Glazing in a swinging door",
+"Picture window sill 30 in, far from door",
+"Hopper window not egress"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 33,
+"q": "What are the actual dressed dimensions of a 2x4 stud?",
+"choices": [
+"2 by 4 in",
+"1-1/2 by 3-1/2 in",
+"1-3/4 by 3-3/4 in",
+"1-1/4 by 3-1/4 in"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 35,
+"q": "What top-edge height must an OSHA guardrail system have?",
+"choices": [
+"36 in plus or minus 3",
+"39 in",
+"42 in plus or minus 3",
+"48 in plus or minus 2"
+],
+"seen_ratio": 0.554,
+"seen": false
+},
+{
+"n": 37,
+"q": "What does OSHA require of a cover over a 24 by 24 in floor hole?",
+"choices": [
+"Marked drywall",
+"Hold 2x load, secured, marked HOLE or COVER",
+"One worker weight, unsecured",
+"None with spotter"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 38,
+"q": "At what excavation depth is protection required unless in stable rock?",
+"choices": [
+"2 ft",
+"4 ft",
+"5 ft unless no cave-in indication",
+"10 ft only"
+],
+"seen_ratio": 0.565,
+"seen": false
+},
+{
+"n": 39,
+"q": "What protects workers on 120-volt temporary outlets under OSHA?",
+"choices": [
+"Household breakers",
+"GFCIs or assured grounding program",
+"Two-prong adapters",
+"Short ungrounded cords"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 40,
+"q": "When must a construction stairway have a stair rail or handrail?",
+"choices": [
+"After occupancy",
+"4 or more risers or over 30 in",
+"8 or more risers",
+"Exterior only"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 41,
+"q": "What OSHA approach limits silica exposure when cutting brick and grinding concrete?",
+"choices": [
+"Paper dust mask",
+"1926.1153 Table 1 methods like wet cutting or HEPA vacuum",
+"Open windows, dry cut",
+"Only high-rise work"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 42,
+"q": "What flashing order for a nail-fin window keeps water shedding out?",
+"choices": [
+"Head, jambs, sill",
+"Sill, then jambs, then head, lapped shingle-fashion",
+"Caulk fin only",
+"Wrap over head, sill bare"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 43,
+"q": "Why is a window rough opening framed larger than the unit?",
+"choices": [
+"Plumb, level, square, with shim and drain space",
+"Omit nail fin",
+"Skip flashing",
+"Headers oversized 4 in"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 44,
+"q": "What detail matters most when replacing an exterior door?",
+"choices": [
+"Caulk interior casing",
+"Sloped flashed sill tied into the barrier, shimmed plumb",
+"Set on untreated sheathing",
+"Omit threshold"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 45,
+"q": "What force must an OSHA guardrail top rail resist?",
+"choices": [
+"50 lb",
+"100 lb",
+"200 lb",
+"5,000 lb"
+],
+"seen_ratio": 0.551,
+"seen": false
+},
+{
+"n": 49,
+"q": "How is a nail-fin window integrated with housewrap so the wall drains?",
+"choices": [
+"Over uncut wrap, caulk all fins",
+"Cut wrap, sill flashing, set, lap jamb and head over fins",
+"Staple head only",
+"Omit housewrap"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 50,
+"q": "Frame 35-1/2 by 47-1/2 in, rough opening 1/2 in larger: what opening?",
+"choices": [
+"35-1/2 by 47-1/2",
+"36 by 48",
+"36-1/2 by 48-1/2",
+"37-1/2 by 49-1/2"
+],
+"seen_ratio": 0.0,
+"seen": false
+}
+]

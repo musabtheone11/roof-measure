@@ -1,0 +1,1 @@
+- blocked host: copper.org (CDA Copper in Architecture handbook: loose-lock seams, long pans)

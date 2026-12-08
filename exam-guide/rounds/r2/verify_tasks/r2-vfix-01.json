@@ -1,0 +1,348 @@
+[
+ {
+  "ref": "r2-r2-taker-13-42",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "A mobile home aluminum roof-over is a secondary aluminum roof over the existing roof for weather protection and insulation.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-r2-taker-26-53",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "A separator sheet sits between deck and membrane so roof and structure can move independently; some types let water vapor escape.",
+  "src": "key: brainscape single-ply deck"
+ },
+ {
+  "ref": "r2-r2-taker-07-18",
+  "kind": "offscope",
+  "question": "How often is a red-category low-slope roof inspected?",
+  "key": "Annually",
+  "offscope_source": "Air Force CDC 3E351B3 roof category inspection program",
+  "claim": "Off-scope: comes from Air Force CDC 3E351B3 roof category inspection program",
+  "src": "Air Force CDC 3E351B3 roof category inspection program"
+ },
+ {
+  "ref": "r2-r2-taker-32-39",
+  "kind": "offscope",
+  "question": "Why is a forklift less stable with a raised load?",
+  "key": "a",
+  "offscope_source": "OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "claim": "Off-scope: comes from OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "src": "OSHA 1910.178 general industry forklift (Harwood SWA test)"
+ },
+ {
+  "ref": "r2-r2-taker-06-38",
+  "kind": "dispute",
+  "question": "Distance of nails from valley centerline when laying shingles",
+  "key": "6 in (5 in open valley)",
+  "florida_rule": "R159 p. 64 to 65: nails 8 in from valley center; RC&E woven 6 in",
+  "claim": "The key '6 in (5 in open valley)' is wrong for Florida: R159 p. 64 to 65: nails 8 in from valley center; RC&E woven 6 in",
+  "src": "R159 p. 64 to 65: nails 8 in from valley center; RC&E woven 6 in"
+ },
+ {
+  "ref": "r2-taker-36-06",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Snap chalk lines to keep shingle courses and exposure aligned straight across the roof.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-37-31",
+  "kind": "dispute",
+  "question": "What is the maximum slope for an excavation under 20 ft deep in Type B soil?",
+  "key": "1.5:1",
+  "florida_rule": "1926 Subpart P App. B Table B-1: Type B max slope 1:1 (45 degrees); 1.5:1 is Type C. Key wrong.",
+  "claim": "The key '1.5:1' is wrong for Florida: 1926 Subpart P App. B Table B-1: Type B max slope 1:1 (45 degrees); 1.5:1 is Type C. Key wrong.",
+  "src": "1926 Subpart P App. B Table B-1: Type B max slope 1:1 (45 degrees); 1.5:1 is Type C. Key wrong."
+ },
+ {
+  "ref": "r2-taker-11-33",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Deck patch: cut back to framing centerlines, panel at least 24 in wide over two or more bays, strength axis across rafters.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-r2-taker-06-14",
+  "kind": "dispute",
+  "question": "Galvanic series order of metals from anodic to cathodic",
+  "key": "aluminum, zinc, steel, iron, nickel, tin, lead, copper, stainless",
+  "florida_rule": "R95 galvanic chart puts zinc more anodic than aluminum; key order is odd",
+  "claim": "The key 'aluminum, zinc, steel, iron, nickel, tin, lead, copper, stainless' is wrong for Florida: R95 galvanic chart puts zinc more anodic than aluminum; key order is odd",
+  "src": "R95 galvanic chart puts zinc more anodic than aluminum; key order is odd"
+ },
+ {
+  "ref": "r2-r2-taker-12-24",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "Slate is nailed through back-punched holes (countersink on the face); do not overdrive nails or the slate cracks.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-r2-taker-31-15",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "APF means Assigned Protection Factor: half mask 10, full-face 50. Max use concentration = APF x exposure limit.",
+  "src": "1910.134 Table 1"
+ },
+ {
+  "ref": "r2-r2-taker-06-40",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "For a ridge vent, cut the sheathing back at least 1 in each side of the ridge.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-r2-taker-22-44",
+  "kind": "offscope",
+  "question": "8x8x16 blocks needed for 800 sq ft wall?",
+  "key": "880",
+  "offscope_source": "NC Contractor Exam (site/concrete/payroll math, not roofing)",
+  "claim": "Off-scope: comes from NC Contractor Exam (site/concrete/payroll math, not roofing)",
+  "src": "NC Contractor Exam (site/concrete/payroll math, not roofing)"
+ },
+ {
+  "ref": "r2-r2-taker-08-04",
+  "kind": "fix",
+  "ch": 12,
+  "claim": "Gutters and downspouts are galvanized steel, stainless steel, copper or aluminum.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-r2-taker-28-33",
+  "kind": "offscope",
+  "question": "Who administers the NC roofing contractor exam?",
+  "key": "PSI",
+  "offscope_source": "North Carolina licensing/lien rules, not Florida",
+  "claim": "Off-scope: comes from North Carolina licensing/lien rules, not Florida",
+  "src": "North Carolina licensing/lien rules, not Florida"
+ },
+ {
+  "ref": "r2-r2-taker-07-19",
+  "kind": "offscope",
+  "question": "Which category is a roof under warranty or contractual performance agreement?",
+  "key": "Yellow",
+  "offscope_source": "Air Force CDC 3E351B3 roof category inspection program",
+  "claim": "Off-scope: comes from Air Force CDC 3E351B3 roof category inspection program",
+  "src": "Air Force CDC 3E351B3 roof category inspection program"
+ },
+ {
+  "ref": "r2-r2-taker-31-26",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Electrical burns are the most common electric shock injury; arc flash gives at least second-degree burns.",
+  "src": "key: osha.gov Harwood electrical safety"
+ },
+ {
+  "ref": "r2-r2-taker-38-43",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Drip edge diverts water off the roof edge away from the fascia and sheathing.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-51-34",
+  "kind": "offscope",
+  "question": "What signs show skylight glazing problems?",
+  "key": "Cracked or broken glazing, condensation between panes, or bubbles",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-r2-taker-46-25",
+  "kind": "offscope",
+  "question": "Main use of bent snips?",
+  "key": "Cutting along circular or curved layout lines",
+  "offscope_source": "India ITI sheet metal trade shop syllabus",
+  "claim": "Off-scope: comes from India ITI sheet metal trade shop syllabus",
+  "src": "India ITI sheet metal trade shop syllabus"
+ },
+ {
+  "ref": "r2-taker-39-07",
+  "kind": "fix",
+  "ch": "14",
+  "claim": "OSHA groups scaffolds as supported, suspended and aerial lifts; aerial lifts are covered by 1926.453, scaffolds by Subpart L.",
+  "src": "1926.450, 1926.453"
+ },
+ {
+  "ref": "r2-r2-taker-07-22",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "Eroded bituminous surface: foot traffic patterns, scoured corners and bare spots, or deteriorated felt from bitumen loss by chemical or physical attack.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-taker-50-45",
+  "kind": "offscope",
+  "question": "Shock hazard boundaries are found using which tables?",
+  "key": "NFPA 70E",
+  "offscope_source": "NFPA 70E tables",
+  "claim": "Off-scope: comes from NFPA 70E tables",
+  "src": "NFPA 70E tables"
+ },
+ {
+  "ref": "r2-r2-taker-28-24",
+  "kind": "offscope",
+  "question": "What is the stretch-out line in parallel line development?",
+  "key": "A line equal to the true outside perimeter (circumference) of the object laid out straight",
+  "offscope_source": "South African sheet metalworker trade test, pattern development",
+  "claim": "Off-scope: comes from South African sheet metalworker trade test, pattern development",
+  "src": "South African sheet metalworker trade test, pattern development"
+ },
+ {
+  "ref": "r2-r2-taker-47-41",
+  "kind": "offscope",
+  "question": "What is the maximum home improvement down payment in California?",
+  "key": "B) $1,000 or 10% whichever less",
+  "offscope_source": "California B&P 7159",
+  "claim": "Off-scope: comes from California B&P 7159",
+  "src": "California B&P 7159"
+ },
+ {
+  "ref": "r2-taker-50-03",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "120 V / 225 ohms = 0.53 A. Current = volts divided by ohms.",
+  "src": "key: osha.gov Electrical Theory outline"
+ },
+ {
+  "ref": "r2-r2-taker-43-02",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Steep slopes shed debris and snow best, so a steep gable suits wooded sites. Generic quiz advice, not a code rule.",
+  "src": "key: ProProfs"
+ },
+ {
+  "ref": "r2-taker-21-36",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Avoid an open valley where the two roofs differ a lot in slope; if you cannot, use metal valley flashing with a splash diverter and water guards.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r2-taker-29-39",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Shock occurs touching one wire and ground, a live-touching metal part while grounded, or both wires.",
+  "src": "key: osha.gov SH-31209-SH7"
+ },
+ {
+  "ref": "r2-r2-taker-17-13",
+  "kind": "offscope",
+  "question": "What is the minimum slope for metal roof shingles in the IRC?",
+  "key": "3:12",
+  "offscope_source": "IRC 2021 metal shingle slope",
+  "claim": "Off-scope: comes from IRC 2021 metal shingle slope",
+  "src": "IRC 2021 metal shingle slope"
+ },
+ {
+  "ref": "r2-r2-taker-46-08",
+  "kind": "offscope",
+  "question": "When must a cladding site risk assessment be revised?",
+  "key": "When there is a significant change in the work or new hazards arise",
+  "offscope_source": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "claim": "Off-scope: comes from Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "src": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS"
+ },
+ {
+  "ref": "r2-r2-taker-33-06",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Resistance to current depends on material, size and length, and temperature of the conductor or body.",
+  "src": "key: osha.gov Electrical Safety post-test"
+ },
+ {
+  "ref": "r2-r2-taker-17-39",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "Nail-fin window: cut the wrap, set a sill pan, set the window, lap jamb and head wrap over the fins, keep the sill draining.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-r2-taker-17-10",
+  "kind": "offscope",
+  "question": "How far must asphalt shingle nails penetrate the sheathing under the IRC?",
+  "key": "Through the roofing materials and not less than 3/4 inch into the sheathing, or through the sheathing if it is less than 3/4 inch thick",
+  "offscope_source": "IRC R905.2.5",
+  "claim": "Off-scope: comes from IRC R905.2.5",
+  "src": "IRC R905.2.5"
+ },
+ {
+  "ref": "r2-r2-taker-01-16",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Cement board is not suited to roof assemblies because of its tensile strength; it has no significant R-value.",
+  "src": "key: Brainscape NRCA Membrane 2023"
+ },
+ {
+  "ref": "r2-taker-40-08",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Class A fire: wood, paper, cloth, trash. Class B: flammable liquids. Class C: energized electrical equipment. Class D: combustible metals.",
+  "src": "1926.150; NFPA 10"
+ },
+ {
+  "ref": "r2-r2-taker-24-04",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "An OSHA inspection starts with an opening conference with the employer; an employee representative may join the walkaround.",
+  "src": "29 CFR 1903.7(a),(b)"
+ },
+ {
+  "ref": "r2-taker-36-01",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Typical asphalt roof lifespan quiz answer: about 20 years before replacement.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-taker-25-41",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "Roof membranes are grouped as built-up, single-ply and fluid-applied.",
+  "src": "key: brainscape ch11"
+ },
+ {
+  "ref": "r2-r2-taker-46-37",
+  "kind": "offscope",
+  "question": "Tool to check sheet flatness and 90 degree sheared edges?",
+  "key": "Try square",
+  "offscope_source": "India ITI sheet metal trade shop syllabus",
+  "claim": "Off-scope: comes from India ITI sheet metal trade shop syllabus",
+  "src": "India ITI sheet metal trade shop syllabus"
+ },
+ {
+  "ref": "r2-r2-taker-26-24",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Take-off: measuring areas and counting quantities from the plans before pricing; it feeds labor and material estimates.",
+  "src": "key: brainscape estimating deck"
+ },
+ {
+  "ref": "r2-taker-49-29",
+  "kind": "fix",
+  "ch": 7,
+  "claim": "Check for continuous bitumen bleed-out along all cap sheet side and end laps; on mineral-surfaced sheets, embed or remove granules at end laps so the lap fuses.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-r2-taker-03-08",
+  "kind": "offscope",
+  "question": "Minimum public liability and property damage insurance for a Division 2 roofing contractor?",
+  "key": "\\$100,000 public liability and \\$25,000 property damage",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-46-54",
+  "kind": "offscope",
+  "question": "Typical saw-cut contraction joint spacing in a 4 in slab?",
+  "key": "8 to 12 feet on center",
+  "offscope_source": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "claim": "Off-scope: comes from Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "src": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)"
+ }
+]

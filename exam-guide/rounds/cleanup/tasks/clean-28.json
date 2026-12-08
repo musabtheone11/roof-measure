@@ -1,0 +1,236 @@
+[
+ {
+  "file": "p6.md",
+  "line": 1525,
+  "text": "- If only part of a strap is visible and that part is properly fastened, the hidden part is presumed compliant. {FBCEB 706.8.1.2}",
+  "claims": [
+   {
+    "id": "p6.md:1525:0",
+    "claim": "- If only part of a strap is visible and that part is properly fastened, the hidden part is presumed compliant.",
+    "src": "FBCEB 706.8.1.2",
+    "why": "cites FBCEB"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1526,
+  "text": "- Gable retrofit: where accessible, connect top plates to studs with 500 lb connectors; rafter-to-stud straps allowed if offset is 1 1/2 in or less. {FBCEB 706.8.1.3}",
+  "claims": [
+   {
+    "id": "p6.md:1526:0",
+    "claim": "- Gable retrofit: where accessible, connect top plates to studs with 500 lb connectors; rafter-to-stud straps allowed if offset is 1 1/2 in or less.",
+    "src": "FBCEB 706.8.1.3",
+    "why": "cites FBCEB"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1527,
+  "text": "- Retrofit access patch: solid 1 1/2 in lumber backing screwed 3 in apart around the hole, 3/4 in from its edge; patch screwed on a 6 x 6 in grid. {FBCEB 706.8.1.1}",
+  "claims": [
+   {
+    "id": "p6.md:1527:0",
+    "claim": "- Retrofit access patch: solid 1 1/2 in lumber backing screwed 3 in apart around the hole, 3/4 in from its edge; patch screwed on a 6 x 6 in grid.",
+    "src": "FBCEB 706.8.1.1",
+    "why": "cites FBCEB"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1532,
+  "text": "- Asphalt roofing products over 1% asbestos are Category I nonfriable ACM; sanding, grinding, cutting or abrading makes them RACM. {40 CFR 61.141 defs Cornell LII}",
+  "claims": [
+   {
+    "id": "p6.md:1532:0",
+    "claim": "- Asphalt roofing products over 1% asbestos are Category I nonfriable ACM; sanding, grinding, cutting or abrading makes them RACM.",
+    "src": "40 CFR 61.141 defs Cornell LII",
+    "why": "cites 40 CFR, Cornell, LII"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1538,
+  "text": "HVHZ = Miami-Dade and Broward {FBC 202}. HVHZ rules (1512 to 1525, RAS, TAS) also apply where a local jurisdiction adopts them under F.S. 553.73 {FBC 1512.2}. If the question doesn't say HVHZ, stay statewide. Roof-specific HVHZ rules sit in the red boxes of each roof chapter.",
+  "claims": [
+   {
+    "id": "p6.md:1538:2",
+    "claim": ". If the question doesn't say HVHZ, stay statewide. Roof-specific HVHZ rules sit in the red boxes of each roof chapter.",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1626,
+  "text": "| RAS 127 | steep-slope (tile) wind design: moment Mr = Pasd x lambda - Mg, or uplift Fr = (Pasd l w - W) cos theta; approval Mf or F' must meet it; tables for 175 mph, Risk Cat II, Exposure C or D, gable or hip with overhang (else sealed calcs) |",
+  "claims": [
+   {
+    "id": "p6.md:1626:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1627,
+  "text": "| RAS 128 | low-slope wind design: slope 1 1/2:12 or less, Risk Category II, Exposure C or D, eave height 60 ft or less |",
+  "claims": [
+   {
+    "id": "p6.md:1627:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1634,
+  "text": "| TAS 106 | tile uplift field QC test (within 30 days of mortar tile), not the design approval test |",
+  "claims": [
+   {
+    "id": "p6.md:1634:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1635,
+  "text": "| TAS 100 / 100(A) | wind-driven water infiltration for discontinuous systems / ridge vents |",
+  "claims": [
+   {
+    "id": "p6.md:1635:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1636,
+  "text": "| TAS 101 | static uplift for mortar or adhesive set tile (TAS 102 or 102(A) for fastened tile) |",
+  "claims": [
+   {
+    "id": "p6.md:1636:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1637,
+  "text": "| TAS 103 / 104 | self-adhered / nail-on tile underlayments (bituminous self-adhered under 60 mils average fails) |",
+  "claims": [
+   {
+    "id": "p6.md:1637:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1638,
+  "text": "| TAS 108 | wind characteristics of air permeable tile (after TAS 116); gives the aerodynamic multiplier |",
+  "claims": [
+   {
+    "id": "p6.md:1638:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1639,
+  "text": "| TAS 110 / 112 | physical properties of all roofing products / concrete tile (quarterly reports) |",
+  "claims": [
+   {
+    "id": "p6.md:1639:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1640,
+  "text": "| TAS 124 | field uplift QC test (bell chamber or bonded pull); mechanically attached single-ply exempt from its deflection limit |",
+  "claims": [
+   {
+    "id": "p6.md:1640:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1641,
+  "text": "| TAS 126 | moisture survey of an existing roof before recover |",
+  "claims": [
+   {
+    "id": "p6.md:1641:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1674,
+  "text": "- Existing-roof rules are in FBC Existing Building 706; materials for recover or replacement follow FBC Building Ch. 15 or FBC Residential Ch. 9. {FBCEB 706.1}",
+  "claims": [
+   {
+    "id": "p6.md:1674:0",
+    "claim": "- Existing-roof rules are in FBC Existing Building 706; materials for recover or replacement follow FBC Building Ch. 15 or FBC Residential Ch. 9.",
+    "src": "FBCEB 706.1",
+    "why": "cites FBCEB"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1675,
+  "text": "- 706.7 mitigation applies when a roof covering is removed and replaced on an existing building with a sawn lumber, plank or wood structural panel deck. {FBCEB 706.7}",
+  "claims": [
+   {
+    "id": "p6.md:1675:0",
+    "claim": "- 706.7 mitigation applies when a roof covering is removed and replaced on an existing building with a sawn lumber, plank or wood structural panel deck.",
+    "src": "FBCEB 706.7",
+    "why": "cites FBCEB"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1676,
+  "text": "- Mitigation has two parts the roofing contractor may perform: roof deck attachment (706.7.1) and a secondary water barrier (706.7.2). {FBCEB 706.7}",
+  "claims": [
+   {
+    "id": "p6.md:1676:0",
+    "claim": "- Mitigation has two parts the roofing contractor may perform: roof deck attachment (706.7.1) and a secondary water barrier (706.7.2).",
+    "src": "FBCEB 706.7",
+    "why": "cites FBCEB"
+   }
+  ]
+ }
+]

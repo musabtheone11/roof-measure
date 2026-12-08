@@ -1,0 +1,345 @@
+[
+ {
+  "ref": "r2-miner-08-036",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "It is an advantage to have architectural, structural and mechanical drawings all at the same scale for a job.",
+  "src": "R38 p. 16"
+ },
+ {
+  "ref": "r2-miner-01-018",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Leading edge, precast and residential work: OSHA presumes conventional protection is feasible; the employer carries the burden of proving a fall protection plan is needed.",
+  "src": "1926.501(b)(2),(12),(13) Notes"
+ },
+ {
+  "ref": "r2-miner-07-060",
+  "kind": "fact",
+  "ch": 9,
+  "claim": "Optimum SPF lift thickness is 1/2 in to 1 1/2 in.",
+  "src": "R158 p. 429"
+ },
+ {
+  "ref": "r2-miner-11-086",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ: every roofing assembly must be in the fire class required for the structure; only approval-listed components are used.",
+  "src": "FBC 1515.1.1"
+ },
+ {
+  "ref": "r2-miner-10-024",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Precedence diagramming is also called a network diagram; it shows ES, EF, LS and LF for each activity on the network logic diagram.",
+  "src": "R38 p. 64"
+ },
+ {
+  "ref": "r2-miner-10-079",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Crawl space ventilation: 1 sq ft net per 150 sq ft; reducible to 1/1,500 when the ground has a Class I vapor retarder and cross ventilation.",
+  "src": "FBC 1203.4.1, 1203.4.2"
+ },
+ {
+  "ref": "r2-miner-04-057",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "HVHZ insulation set in cold adhesive per the product approval and the required fire classification.",
+  "src": "FBC 1520.5.5"
+ },
+ {
+  "ref": "r2-miner-04-091",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RAS 115 shingle nails: six per shingle, 12 ga by 1 1/4 in corrosion-resistant ring shank.",
+  "src": "RAS 115 sec. 3.3"
+ },
+ {
+  "ref": "r2-miner-08-059",
+  "kind": "fact",
+  "ch": 1,
+  "claim": "FUTA: $35,000 wages counts only the first $7,000; net 0.6% = $42 per employee; 10 roofers = $420.",
+  "src": "R38 p. 31"
+ },
+ {
+  "ref": "r2-miner-03-015",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Rooftop PV systems: wind design per ASCE 7, same fire class as the roof, installed per the maker, panels listed to UL 1703.",
+  "src": "FBC 1510.7.1 to 1510.7.4"
+ },
+ {
+  "ref": "r2-miner-12-001",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "FBC metal panel slopes as percents: lapped without sealant 3:12 is 25 percent, lapped with sealant 1/2:12 is 4 percent, standing seam 1/4:12 is 2 percent.",
+  "src": "FBC 1507.4.2"
+ },
+ {
+  "ref": "r2-miner-01-140",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Aerial lift field modifications need written certification from the manufacturer or an equal entity such as a testing lab.",
+  "src": "1926.453(a)(2)"
+ },
+ {
+  "ref": "r2-miner-08-065",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "NRCA recommends all horizontal waterproofing over habitable space be designed and built for positive drainage, with complete positive drainage provisions.",
+  "src": "R161 p. 17"
+ },
+ {
+  "ref": "r2-miner-10-091",
+  "kind": "fact",
+  "ch": 1,
+  "claim": "Walker's p. 409 gives a worked example of finding roof area for any pitch: flat area times the slope factor.",
+  "src": "R38 pp. 409, 499 to 500"
+ },
+ {
+  "ref": "r2-miner-10-077",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Foam plastic is separated from the building interior by a thermal barrier such as 1/2 in gypsum wallboard.",
+  "src": "FBC 2603.4"
+ },
+ {
+  "ref": "r2-miner-06-035",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "NRCA Fig. 4-1 gives slate weight by thickness, Fig. 4-2 sizes, slates per square and exposures, Fig. 4-3 physical requirements for roofing slate.",
+  "src": "R159 pp. 549 to 550"
+ },
+ {
+  "ref": "r2-miner-11-051",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Penthouse height is measured to the average height of the penthouse roof.",
+  "src": "FBC 1510.2.1"
+ },
+ {
+  "ref": "r2-miner-04-021",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ net free ventilating area (NFVA): gross area of the vent's smallest plane, reduced by the percent of physical obstruction.",
+  "src": "FBC 1513.1"
+ },
+ {
+  "ref": "r2-miner-01-118",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Welding from suspended scaffolds: insulated thimbles, rope insulated 4 ft above the hoist, hoists covered, scaffold grounded to the structure.",
+  "src": "1926.451(f)(17)"
+ },
+ {
+  "ref": "r2-miner-01-117",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Debris may not accumulate on scaffold platforms; use tag lines on swinging loads near scaffolds.",
+  "src": "1926.451(f)(9),(13)"
+ },
+ {
+  "ref": "r2-miner-02-086",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Portable circular saw lower guard covers the teeth and returns automatically and instantly to cover the blade when withdrawn.",
+  "src": "1926.304(d)"
+ },
+ {
+  "ref": "r2-miner-04-018",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ Class A, B or C roofing assembly: classified with its roof slope by an approved agency per ASTM E108 or UL 790, with listing and follow-up service.",
+  "src": "FBC 1513.1"
+ },
+ {
+  "ref": "r2-miner-11-043",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Building-integrated PV shingles (statewide): listed to UL 1703, attached per maker, wind tested to ASTM D3161 or TAS 107 and labeled with the Table 1507.2.7.1 class.",
+  "src": "FBC 1507.17.6 to 1507.17.8"
+ },
+ {
+  "ref": "r2-miner-05-054",
+  "kind": "fact",
+  "ch": 8,
+  "claim": "RC&E covers CPE elastomeric roofing on p. 328 and PVC elastomeric roofing on p. 329.",
+  "src": "R116 pp. 328 to 329"
+ },
+ {
+  "ref": "r2-miner-04-106",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "RAS 133: metal roof eaves end with drip edge flashing or a gutter; rake flashings sized and attached per RAS 111.",
+  "src": "RAS 133 sec. 7.1, 7.3.2"
+ },
+ {
+  "ref": "r2-miner-07-047",
+  "kind": "fact",
+  "ch": 11,
+  "claim": "SMACNA ch. 5 details: expansion joint intersection p. 5.5, roof joints Fig. 5-5, wall joints Fig. 5-7, slab joints Fig. 5-8.",
+  "src": "R95 pp. 5.5 to 5.17"
+ },
+ {
+  "ref": "r2-miner-02-027",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Hard hats are required where there is possible danger of head injury from impact, falling or flying objects, or electrical shock and burns.",
+  "src": "1926.100(a)"
+ },
+ {
+  "ref": "r2-miner-11-100",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ: equipment moved during reroof, recover, repair or maintenance must be reset to Table 1522.3 clearances.",
+  "src": "FBC 1522.3.2"
+ },
+ {
+  "ref": "r2-miner-12-037",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "NRCA covers water and ice-dam protection membranes under architectural metal panels to prevent premature degradation; Florida code has no ice barrier rule for metal.",
+  "src": "R158 pp. 129 to 130; FBC 1507.5.4"
+ },
+ {
+  "ref": "r2-miner-12-002",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Lapped, nonsoldered metal panels at the 1/2:12 minimum need applied lap sealant installed per the approved manufacturer's instructions.",
+  "src": "FBC 1507.4.2 item 2"
+ },
+ {
+  "ref": "r2-miner-01-097",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Boatswains' chairs have no minimum width.",
+  "src": "1926.451(b)(2)(i)"
+ },
+ {
+  "ref": "r2-miner-11-055",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Roof tanks: quick-opening valve and drain at or near the bottom; never over or near a stair or elevator shaft without a solid floor below.",
+  "src": "FBC 1510.3.1, 1510.3.2"
+ },
+ {
+  "ref": "r2-miner-01-030",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Holes used to pass materials: removable guardrail sections on no more than two sides; cover or fully guard the hole when not in use.",
+  "src": "1926.502(b)(12)"
+ },
+ {
+  "ref": "r2-miner-07-048",
+  "kind": "fact",
+  "ch": 11,
+  "claim": "SMACNA louver blade and frame construction is Table 9-1; plastic skylights are on p. 9.24.",
+  "src": "R95 pp. 9.4, 9.24"
+ },
+ {
+  "ref": "r2-miner-03-012",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "A spire's roof covering must be at least the same fire class as required for the building below it.",
+  "src": "FBC 1510.5.2"
+ },
+ {
+  "ref": "r2-miner-01-005",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Construction fall protection trigger is 6 ft for unprotected sides and edges; 4 ft is the general industry rule, not construction.",
+  "src": "1926.501(b)(1)"
+ },
+ {
+  "ref": "r2-miner-01-125",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Scaffold falling object protection: hard hat plus toeboards, screens, guardrails, debris nets, catch platforms or canopies.",
+  "src": "1926.451(h)(1)"
+ },
+ {
+  "ref": "r2-miner-10-054",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "HVHZ roof joist cantilever: max half the joist length inside the building; over 3 ft of tail joist cantilever, the header roof joist is doubled.",
+  "src": "FBC 2319.11"
+ },
+ {
+  "ref": "r2-miner-01-032",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Manila, plastic or synthetic rope top rails and midrails must be inspected as often as needed to keep the 200 lb strength.",
+  "src": "1926.502(b)(15)"
+ },
+ {
+  "ref": "r2-miner-05-039",
+  "kind": "fact",
+  "ch": 6,
+  "claim": "NRCA lists seven reasons for aggregate surfacing on BUR (p. 255) and an ASTM gradation table (p. 256).",
+  "src": "R157 pp. 255 to 256"
+ },
+ {
+  "ref": "r2-miner-07-033",
+  "kind": "fact",
+  "ch": 11,
+  "claim": "Horizontal edge cleats run continuous, in lengths up to 10 ft, with 1/4 in clearance between ends.",
+  "src": "R95 p. 2.2"
+ },
+ {
+  "ref": "r2-miner-04-083",
+  "kind": "fact",
+  "ch": 11,
+  "claim": "RAS 111 copper edge metal: 16 oz up to 3.5 in face, 20 oz 6 in, 24 oz 8 in, 32 oz 10 in.",
+  "src": "RAS 111 Table 2"
+ },
+ {
+  "ref": "r2-miner-04-066",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ: every roofing product is tested for physical properties, water infiltration, uplift and fire resistance by an approved lab.",
+  "src": "FBC 1523.1, 1523.3"
+ },
+ {
+  "ref": "r2-miner-09-016",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Waterproofed walls must be concrete or masonry built for hydrostatic and lateral loads; membrane materials must bridge nonstructural cracks; joints lapped and sealed.",
+  "src": "FBC 1805.3.2"
+ },
+ {
+  "ref": "r2-miner-02-112",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Type C includes granular soils (gravel, sand, loamy sand), submerged or freely seeping soil, and layers dipping in at 4H:1V or steeper.",
+  "src": "1926 Subpart P App. A(b)"
+ },
+ {
+  "ref": "r2-miner-10-017",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Walker's insurance terms: contractor's equipment floater and installation floater, listed under Insurance, Taxes and Bonds.",
+  "src": "R38 p. 49"
+ },
+ {
+  "ref": "r2-miner-05-019",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "XPS is typically used over low-temperature interior spaces such as refrigeration rooms.",
+  "src": "R157 p. 145"
+ },
+ {
+  "ref": "r2-miner-11-042",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Mineral-surfaced roll roofing: solidly sheathed deck, ASTM D3909 or D6380 Class M or WS, underlayment per 1507.1.1.",
+  "src": "FBC 1507.6.1, 1507.6.5"
+ },
+ {
+  "ref": "r2-miner-03-048",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "FBC 2023 Reserves wood shingle and shake slope, exposure, spacing and flashing tables; install per CSSB New Roof Construction Manual or RAS 130 with approved uplift resistance.",
+  "src": "FBC 1507.8, 1507.9, Tables 1507.8.7, 1507.9.8"
+ }
+]

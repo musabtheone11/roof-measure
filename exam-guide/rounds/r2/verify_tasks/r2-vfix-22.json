@@ -1,0 +1,343 @@
+[
+ {
+  "ref": "r2-r2-taker-47-24",
+  "kind": "offscope",
+  "question": "Which advertisement violates license-number posting rules?",
+  "key": "D) Social ad with name and phone, no number or link",
+  "offscope_source": "A.R.S. 32-1124",
+  "claim": "Off-scope: comes from A.R.S. 32-1124",
+  "src": "A.R.S. 32-1124"
+ },
+ {
+  "ref": "r2-r2-taker-33-02",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Shock happens when the body completes a circuit: touching a live wire and ground, a live-energized metal part while grounded, or both wires.",
+  "src": "key: osha.gov Electrical Safety post-test"
+ },
+ {
+  "ref": "r2-r2-taker-02-38",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Major arch is also called a Gothic arch; the jack arch is the minor, flat type.",
+  "src": "R38 pp. 873-874 (key: brainscape Walker's deck)"
+ },
+ {
+  "ref": "r2-taker-11-16",
+  "kind": "offscope",
+  "question": "What minimum liability coverage must a Louisiana Residential Roofing licensee carry from August 2026?",
+  "key": "C",
+  "offscope_source": "Louisiana Act 757 of 2026",
+  "claim": "Off-scope: comes from Louisiana Act 757 of 2026",
+  "src": "Louisiana Act 757 of 2026"
+ },
+ {
+  "ref": "r2-r2-taker-28-03",
+  "kind": "offscope",
+  "question": "Work authorized under Nevada C-15A Roofing (NAC 624.320)?",
+  "key": "Installation, application, alteration, and repair of watertight roofing materials, including photovoltaic roof tiles that replace roofing",
+  "offscope_source": "Nevada NAC 624.320",
+  "claim": "Off-scope: comes from Nevada NAC 624.320",
+  "src": "Nevada NAC 624.320"
+ },
+ {
+  "ref": "r2-r2-taker-09-31",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "New cast-in-place concrete cures about 28 days before a hot-mopped or adhered membrane goes over it.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-r2-taker-43-31",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A sprocket is a short piece fixed on the rafter at the eave that flattens the pitch of the overhang.",
+  "src": "key: ProProfs"
+ },
+ {
+  "ref": "r2-r2-taker-20-35",
+  "kind": "fix",
+  "ch": "2 Asphalt shingles",
+  "claim": "Shingles age from UV, heat and thermal shock, wind, rain, snow, hail, ice and tree debris.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-taker-05-04",
+  "kind": "dispute",
+  "question": "Roof slope stated as inches of rise per foot of run?",
+  "key": "Pitch",
+  "florida_rule": "NRCA/R159 and the guide: slope = rise per 12 in of run; pitch = rise / span. Card uses 'pitch' loosely.",
+  "claim": "The key 'Pitch' is wrong for Florida: NRCA/R159 and the guide: slope = rise per 12 in of run; pitch = rise / span. Card uses 'pitch' loosely.",
+  "src": "NRCA/R159 and the guide: slope = rise per 12 in of run; pitch = rise / span. Card uses 'pitch' loosely."
+ },
+ {
+  "ref": "r2-r2-taker-04-09",
+  "kind": "offscope",
+  "question": "Which practice does 489.147 prohibit toward a residential owner?",
+  "key": "3: Offering to pay or absorb the homeowner's property insura...",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-taker-11-02",
+  "kind": "offscope",
+  "question": "Two same-week contracts on one roof, $4,200 decking and $5,100 shingles: how does LSLBC value the project?",
+  "key": "C",
+  "offscope_source": "Louisiana LSLBC rule (Act 422)",
+  "claim": "Off-scope: comes from Louisiana LSLBC rule (Act 422)",
+  "src": "Louisiana LSLBC rule (Act 422)"
+ },
+ {
+  "ref": "r2-r2-taker-41-50",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "NRCA: shingle sealant strips may not self-seal below about 40 F (4 C); hand-seal tabs with roof cement dabs in cold weather.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-taker-40-04",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Rule of thumb: if you must raise your voice to be heard at 3 ft, noise is likely too loud; hearing program starts at 90 dBA over 8 hr.",
+  "src": "1926.52; key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-08-22",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "PVC is UV resistant and needs no gravel unless ballasted.",
+  "src": "key: Brainscape Flat Roofing"
+ },
+ {
+  "ref": "r2-r2-taker-38-12",
+  "kind": "dispute",
+  "question": "What is the maximum allowable slope for an excavation less than 20 feet deep in Type B soil?",
+  "key": "1.5:1",
+  "florida_rule": "FBC/OSHA 1926 Subpart P App. B Table B-1: Type B max 1:1 (45 deg); 1.5:1 is Type C. Key mixes them up.",
+  "claim": "The key '1.5:1' is wrong for Florida: FBC/OSHA 1926 Subpart P App. B Table B-1: Type B max 1:1 (45 deg); 1.5:1 is Type C. Key mixes them up.",
+  "src": "FBC/OSHA 1926 Subpart P App. B Table B-1: Type B max 1:1 (45 deg); 1.5:1 is Type C. Key mixes them up."
+ },
+ {
+  "ref": "r2-taker-35-08",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Scaffold tags: green means inspected and safe, yellow means caution or does not meet all standards, red means do not use.",
+  "src": "key: wayground roofing materials"
+ },
+ {
+  "ref": "r2-r2-taker-44-39",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "General single-ply sheets run about 0.03 to 0.10 in (30 to 100 mil) thick, 10 or 20 ft wide.",
+  "src": "key: brainscape ch11 Roofs"
+ },
+ {
+  "ref": "r2-r2-taker-28-37",
+  "kind": "offscope",
+  "question": "NC subcontractor step to preserve lien rights?",
+  "key": "Serve a Notice to Lien Agent within 15 days of first furnishing labor or materials",
+  "offscope_source": "North Carolina licensing/lien rules, not Florida",
+  "claim": "Off-scope: comes from North Carolina licensing/lien rules, not Florida",
+  "src": "North Carolina licensing/lien rules, not Florida"
+ },
+ {
+  "ref": "r2-taker-25-36",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "A gambrel roof has two slopes per side, steeper below, typical of barns.",
+  "src": "key: brainscape ch11"
+ },
+ {
+  "ref": "r2-r2-taker-04-32",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Foreman talks with the GC superintendent: reports job status, coordinates roof access and flags issues that affect the roofing schedule.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-r2-taker-38-38",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Key says sandpaper burnishes cut shingle edges; not in the Florida books, low confidence.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-taker-35-22",
+  "kind": "fix",
+  "ch": 4,
+  "claim": "Clay roof tile is also called Spanish tile.",
+  "src": "key: wayground roofs"
+ },
+ {
+  "ref": "r2-taker-52-55",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Flashing and starter strips are ordered by linear feet; shingles by squares of 100 sq ft.",
+  "src": "R116"
+ },
+ {
+  "ref": "r2-taker-21-47",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Hip and ridge shingles: taper the lap portion for a neat look; salvaged scraps may be used.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r2-taker-48-24",
+  "kind": "offscope",
+  "question": "Under the ABC test, which prong most clearly defeats treating roof installers as contractors?",
+  "key": "D. Prong B, roofing is the company's usual business (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-r2-taker-47-27",
+  "kind": "offscope",
+  "question": "How does a manufacturer no-dollar-limit warranty differ from a standard product warranty?",
+  "key": "D) Covers full labor and material leak repair, no cap",
+  "offscope_source": "Arizona warranty practice",
+  "claim": "Off-scope: comes from Arizona warranty practice",
+  "src": "Arizona warranty practice"
+ },
+ {
+  "ref": "r2-taker-05-20",
+  "kind": "fix",
+  "ch": 12,
+  "claim": "Shoe: the curved bottom outlet of a downspout that turns water away from the wall.",
+  "src": "key: Brainscape Roof (Day 2 Exam)"
+ },
+ {
+  "ref": "r2-taker-15-04",
+  "kind": "offscope",
+  "question": "What is the main purpose of a mobile home aluminum panel roof-over?",
+  "key": "Add a secondary aluminum roof for weather protection and insulation",
+  "offscope_source": "FL aluminum structures specialty exam, not roofing trade",
+  "claim": "Off-scope: comes from FL aluminum structures specialty exam, not roofing trade",
+  "src": "FL aluminum structures specialty exam, not roofing trade"
+ },
+ {
+  "ref": "r2-taker-05-45",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "Diminishing courses: slate exposure (and often width) gets smaller from eaves up to the ridge.",
+  "src": "key: Brainscape Roof (Day 2 Exam)"
+ },
+ {
+  "ref": "r2-r2-taker-46-35",
+  "kind": "offscope",
+  "question": "Least count of a standard metric vernier caliper?",
+  "key": "0.02 mm",
+  "offscope_source": "India ITI sheet metal trade shop syllabus",
+  "claim": "Off-scope: comes from India ITI sheet metal trade shop syllabus",
+  "src": "India ITI sheet metal trade shop syllabus"
+ },
+ {
+  "ref": "r2-taker-40-19",
+  "kind": "dispute",
+  "question": "What is the purpose of felt underlayment on a roof?",
+  "key": "To provide a base for shingles",
+  "florida_rule": "Key says base for shingles. Underlayment is a water-shedding secondary layer (FBC 1507.1.1); the deck is the base. Question is ambiguous.",
+  "claim": "The key 'To provide a base for shingles' is wrong for Florida: Key says base for shingles. Underlayment is a water-shedding secondary layer (FBC 1507.1.1); the deck is the base. Question is ambiguous.",
+  "src": "Key says base for shingles. Underlayment is a water-shedding secondary layer (FBC 1507.1.1); the deck is the base. Question is ambiguous."
+ },
+ {
+  "ref": "r2-r2-taker-46-50",
+  "kind": "offscope",
+  "question": "Surface on which footing concrete must not be placed?",
+  "key": "Frozen soil, ice, or frost",
+  "offscope_source": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "claim": "Off-scope: comes from Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "src": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)"
+ },
+ {
+  "ref": "r2-taker-48-22",
+  "kind": "offscope",
+  "question": "Unlicensed installers signed independent contractor agreements and got 1099s. Classification?",
+  "key": "B. Employees under Labor Code 2750.5 (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-r2-taker-46-56",
+  "kind": "offscope",
+  "question": "Minimum moist curing time for Type I cement concrete unless specified?",
+  "key": "7 days",
+  "offscope_source": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "claim": "Off-scope: comes from Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "src": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)"
+ },
+ {
+  "ref": "r2-r2-taker-34-44",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: Trim where soffit and wall siding meet",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-taker-48-07",
+  "kind": "offscope",
+  "question": "When is an unlicensed handyman's ad for roof leak repair lawful in California?",
+  "key": "C. Only if under $500 total and ad says not licensed (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-r2-taker-03-06",
+  "kind": "offscope",
+  "question": "Which task falls within the Florida Certified Roofing Contractor scope of work?",
+  "key": "Installing roof decking, underlayments, roof insulation, flashing, gutters, down",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-28-30",
+  "kind": "offscope",
+  "question": "Stretch-out of a round object divided into 12: how is the plan circle divided?",
+  "key": "12 equal parts so each division can be projected across",
+  "offscope_source": "South African sheet metalworker trade test, pattern development",
+  "claim": "Off-scope: comes from South African sheet metalworker trade test, pattern development",
+  "src": "South African sheet metalworker trade test, pattern development"
+ },
+ {
+  "ref": "r2-taker-35-28",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "Training key: 2:12 is low slope, 5:12 medium, 8:12 high. Code and OSHA use different cutoffs.",
+  "src": "key: wayground roofs"
+ },
+ {
+  "ref": "r2-taker-15-22",
+  "kind": "offscope",
+  "question": "What is the circumference of a 24 in round duct?",
+  "key": "75.40 in",
+  "offscope_source": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "claim": "Off-scope: comes from SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "src": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing"
+ },
+ {
+  "ref": "r2-r2-taker-42-33",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "The architect certifies percent complete for each progress payment.",
+  "src": "key: brainscape contractor test"
+ },
+ {
+  "ref": "r2-r2-taker-41-38",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Over a fluted steel deck, fasteners must hit the top flange and boards need continuous bearing; boards cannot span open flutes.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-taker-35-23",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Fiberglass insulation made in rolls is called blankets; cut lengths are batts.",
+  "src": "key: wayground roofs"
+ }
+]

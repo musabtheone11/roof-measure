@@ -1,0 +1,344 @@
+[
+ {
+  "ref": "r2-miner-11-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1520.5.5",
+  "note": "Cold adhesive per product approval and required fire classification."
+ },
+ {
+  "ref": "r2-miner-09-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs p. 367 Bituminous Dampproofing",
+  "note": "Emulsified asphalt ok for dampproofing; not in cold weather."
+ },
+ {
+  "ref": "r2-miner-09-041",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "R161 pp. 50-51 2.6.7.1, 2.6.8.1",
+  "note": "R161 says wearing surface or backfill within 24 to 72 h; 24 h hot-weather rule not found."
+ },
+ {
+  "ref": "r2-miner-01-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.501(b)(4)(i)-(iii)",
+  "note": "PFAS, covers or guardrails over 6 ft; covers for tripping and falling objects."
+ },
+ {
+  "ref": "r2-miner-05-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs pp. 139, 141, 145 (4.2-4.4)",
+  "note": "Cellular glass 9 bullets, EPS 7, XPS 7."
+ },
+ {
+  "ref": "r2-miner-07-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA tabs Appendix D to I",
+  "note": "D test report, E custom roof specs, F moisture (F.5 air leakage), G scuppers, H and I 1929 reprints.",
+  "corrected_fact": "SMACNA appendixes: D sheet metal roof test report, E custom metal roof specs, F envelope moisture and maintenance (F.5 air leakage), G scupper sizing, H and I 1929 reprints."
+ },
+ {
+  "ref": "r2-miner-04-119",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "TAS 105/124 (up.codes login); local tabs",
+  "note": "Test Protocols text needs login; local tabs lack this detail. Not verified."
+ },
+ {
+  "ref": "r2-miner-10-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2319.9.2, 2319.9.3",
+  "note": "Over 10 ft laterally supported at midspan; no rafter loads unless designed."
+ },
+ {
+  "ref": "r2-miner-11-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1511.3 tabs; explained guide reroofing",
+  "note": "Conditions listed match: water-soaked/deteriorated; wood shake, slate, clay or concrete tile."
+ },
+ {
+  "ref": "r2-miner-04-097",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "RAS 117 tabs sec. 9.1.2; up.codes login",
+  "note": "Test Protocols text needs login; local tabs lack this detail. Not verified."
+ },
+ {
+  "ref": "r2-miner-04-129",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "TAS 114 (up.codes login); local tabs",
+  "note": "Test Protocols text needs login; local tabs lack this detail. Not verified."
+ },
+ {
+  "ref": "r2-miner-04-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1522.3.2, Table 1522.3",
+  "note": "Moved equipment supports must meet Table 1522.3 clearances."
+ },
+ {
+  "ref": "r2-miner-01-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.502(c)(5)",
+  "note": "Weekly and after any occurrence affecting net integrity."
+ },
+ {
+  "ref": "r2-miner-06-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 steep-slope tabs p. 461; source_index",
+  "note": "p. 461 lists 16 roof covering conditions affecting water shedding."
+ },
+ {
+  "ref": "r2-miner-07-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs p. 28 Lead-coated Copper",
+  "note": "Matches: early 1900s, lead look and corrosion resistance, less cost and weight."
+ },
+ {
+  "ref": "r2-miner-10-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 Walker's tabs p. 372 Junior Steel Beams",
+  "note": "M shapes, secondary floor and roof beams, light occupancy; sub bid for much fabrication."
+ },
+ {
+  "ref": "r2-miner-04-104",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "RAS 120 tabs Table 1; up.codes login",
+  "note": "Tabs only say highlight Table 1; ply details not verified."
+ },
+ {
+  "ref": "r2-miner-10-092",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs pp. 10-11 Example 1-4",
+  "note": "Slope = rise/run x 12; 5/15 x 12 = 4:12; rise = run x slope/12."
+ },
+ {
+  "ref": "r2-miner-08-076",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 tabs p. 69 sec. 3.2.1",
+  "note": "Below-grade walls without hydrostatic pressure, or interior side of above-grade masonry."
+ },
+ {
+  "ref": "r2-miner-03-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 Table 706.7.1.2",
+  "note": "Rows match; 8d over 6 in o.c. also needs 6 in o.c. supplemental.",
+  "corrected_fact": "Table 706.7.1.2: staples or 6d nails at any spacing get supplemental ring shanks at 6 in o.c.; 8d at 6 in or less need none, 8d wider need 6 in."
+ },
+ {
+  "ref": "r2-miner-01-095",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.451(b)(1) and Exception",
+  "note": "Exception is for platforms used solely as walkways or solely by erectors.",
+  "corrected_fact": "Each scaffold platform fully planked between front uprights and guardrail supports; platforms used solely as walkways or solely by erectors are exempt."
+ },
+ {
+  "ref": "r2-miner-07-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 pp. 106-107 Flat Seam",
+  "note": "Nonsoldered overlapped shingle fashion; soldered on low-slope to be weatherproof."
+ },
+ {
+  "ref": "r2-miner-09-039",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "ASTM D5957 scope (host blocked)",
+  "note": "Non-Florida source; could not read it, no Florida book support found."
+ },
+ {
+  "ref": "r2-miner-02-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.152(e)(2)",
+  "note": "Transfer allowed only when containers are electrically interconnected (bonded)."
+ },
+ {
+  "ref": "r2-miner-02-090",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.404(b)(1)(iii)(C)",
+  "note": "Daily visual check for deformed or missing pins, insulation damage, internal damage."
+ },
+ {
+  "ref": "r2-miner-12-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.353(c)(2)(i)",
+  "note": "Enclosed spaces: local exhaust or airline respirators."
+ },
+ {
+  "ref": "r2-miner-05-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p. 274 sec. 8.5",
+  "note": "Roofing contractor commonly installs pipe supports on reroofs."
+ },
+ {
+  "ref": "r2-miner-08-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 Walker's tabs p. 372",
+  "note": "Schools, stores, apartments, hospitals; refer heavy fabrication to local fabricator for sub bid."
+ },
+ {
+  "ref": "r2-miner-02-081",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.302(a)(2), (b)(6)",
+  "note": "No hoisting or lowering tools by electric cords or hoses."
+ },
+ {
+  "ref": "r2-miner-03-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.4",
+  "note": "Over 250 sq ft base or 15 ft high, roof over 50 ft above grade plane."
+ },
+ {
+  "ref": "r2-miner-06-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC tabs 1507.2.5",
+  "note": "Self-seal strips or interlocking, ASTM D3462."
+ },
+ {
+  "ref": "r2-miner-04-098",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "RAS 117 1.2, RAS 128 1.1 (up.codes login)",
+  "note": "Test Protocols text needs login; local tabs lack this detail. Not verified."
+ },
+ {
+  "ref": "r2-miner-02-148",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1904.2(a)(1); 1904.39",
+  "note": "All employers report fatality, inpatient stay, amputation, eye loss; construction not in App. A."
+ },
+ {
+  "ref": "r2-miner-10-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1209.1",
+  "note": "At least one access opening, not less than 18 x 24 in."
+ },
+ {
+  "ref": "r2-miner-09-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.4",
+  "note": "Dampproofing, floor base course, perimeter foundation drain."
+ },
+ {
+  "ref": "r2-miner-11-107",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC tabs 110.8.2",
+  "note": "Special inspector determines shoring-design PE inspected shoring and reshoring."
+ },
+ {
+  "ref": "r2-miner-02-093",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.405(a)(2)(i), (ii)(B)",
+  "note": "Removed immediately on completion; no branch-circuit conductors on floor."
+ },
+ {
+  "ref": "r2-miner-01-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.502(f)(1)(iii)",
+  "note": "Access path formed by two warning lines."
+ },
+ {
+  "ref": "r2-miner-02-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.153(d)(1)",
+  "note": "Discharge at least 5 ft horizontally from building opening below."
+ },
+ {
+  "ref": "r2-miner-03-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1504.8, Table 1504.8",
+  "note": "Table 1504.8 marked Reserved in FBC 2023."
+ },
+ {
+  "ref": "r2-miner-08-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 389 nails table; source_index",
+  "note": "Nails 3/4 in into board deck lumber or fully through plywood."
+ },
+ {
+  "ref": "r2-miner-01-106",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.451(d)(3)(vii), (x)",
+  "note": "Equal strength to suspension ropes; perpendicular or opposing angle; single angled prohibited."
+ },
+ {
+  "ref": "r2-miner-11-125",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 128 tabs sec. 3.2, Tables 1, 2",
+  "note": "Table 1 Exposure C, Table 2 Exposure D, Risk Cat II, slope under 1.5:12, by height range."
+ },
+ {
+  "ref": "r2-miner-12-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1518.9",
+  "note": "Complete system approval: panel or shingle, underlayment, all accessories."
+ },
+ {
+  "ref": "r2-miner-02-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.300(d)(1)",
+  "note": "Hand-held tools listed; jigsaws with blade shanks 1/4 in wide or less.",
+  "corrected_fact": "Hand-held platen sanders, grinders (wheels 2 in or less), routers, planers, laminate trimmers, nibblers, shears, scroll saws, small jigsaws may have only a positive on-off switch."
+ },
+ {
+  "ref": "r2-miner-01-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.503(a)(2)(i)-(viii)",
+  "note": "Eight items; claim omits role in fall protection plans.",
+  "corrected_fact": "Fall training: hazards, erecting and inspecting systems, each system's use, monitor role, low-slope equipment limits, material handling, fall protection plan role, Subpart M standards."
+ },
+ {
+  "ref": "r2-miner-03-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.4.3(1)",
+  "note": "Numbers right; B370 and high-yield option are on the cold-rolled copper row.",
+  "corrected_fact": "Copper: 16 oz sheet systems, 12 oz preformed shingles. Cold-rolled copper row: ASTM B370 16 oz min, 12 oz high-yield allowed for sheets."
+ },
+ {
+  "ref": "r2-miner-11-077",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1",
+  "note": "Water shedding (hydrokinetic) roof panel fastened to a roof deck."
+ }
+]

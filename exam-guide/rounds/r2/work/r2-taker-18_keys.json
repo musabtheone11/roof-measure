@@ -1,0 +1,324 @@
+{
+"1": {
+"key": 1,
+"letter": "B",
+"text": "67 cubic yards",
+"exp": "Convert width to 2.5 feet and multiply length \u00d7 width \u00d7 depth: 180 \u00d7 2.5 \u00d7 4 = 1,800 cubic feet. Divide by 27 cubic feet per cubic yard to get 66.7 cubic yards, which rounds to 67 cubic yards of bank ",
+"oepid": "us-ms-contractors-building-construction-002"
+},
+"2": {
+"key": 1,
+"letter": "B",
+"text": "1.0 cubic yard",
+"exp": "Volume is 9 \u00d7 9 \u00d7 (4/12) = 27 cubic feet. One cubic yard equals 27 cubic feet, so the slab is exactly 1.0 cubic yard. This 9-by-9-by-4-inch relationship is a useful field check when converting slab ta",
+"oepid": "us-ms-contractors-building-construction-009"
+},
+"3": {
+"key": 2,
+"letter": "C",
+"text": "11.5 cubic yards",
+"exp": "Net volume is 36 \u00d7 24 \u00d7 (4/12) = 288 cubic feet, or 288 / 27 = 10.67 cubic yards. Adding 8 percent gives 10.67 \u00d7 1.08 = 11.52 cubic yards, so the order is 11.5 cubic yards. Ordering the net volume alo",
+"oepid": "us-ms-contractors-building-construction-010"
+},
+"4": {
+"key": 2,
+"letter": "C",
+"text": "13.0 cubic yards",
+"exp": "Convert the section to feet: 160 \u00d7 2.0 \u00d7 1.0 = 320 cubic feet. 320 / 27 = 11.85 cubic yards net. With 10 percent waste, 11.85 \u00d7 1.10 = 13.0 cubic yards. Leaving width in inches without converting to f",
+"oepid": "us-ms-contractors-building-construction-011"
+},
+"5": {
+"key": 2,
+"letter": "C",
+"text": "Consistency and workability of the batch",
+"exp": "Slump measures the consistency of fresh concrete and is a field check that the batch is as plastic as specified. It does not measure strength, air content, or hardened unit weight. Those properties ar",
+"oepid": "us-ms-contractors-building-construction-014"
+},
+"6": {
+"key": 3,
+"letter": "D",
+"text": "3 inches",
+"exp": "Bars cast against the ground and left permanently exposed to earth need 3 inches of cover. The extra cover protects the steel from moisture and soil chemicals and accounts for irregular excavation sur",
+"oepid": "us-ms-contractors-building-construction-015"
+},
+"7": {
+"key": 1,
+"letter": "B",
+"text": "10 to 15 feet",
+"exp": "A widely used slab-on-grade rule is to space contraction joints at 24 to 36 times the slab thickness, which is 2 to 3 times the thickness in inches expressed in feet. For a 5-inch slab that is 10 to 1",
+"oepid": "us-ms-contractors-building-construction-017"
+},
+"8": {
+"key": 2,
+"letter": "C",
+"text": "7 days",
+"exp": "ACI 308 guidance for Type I cement is to maintain moisture and a favorable temperature for at least 7 days. Curing allows continued hydration, which develops strength and durability. Stopping at one t",
+"oepid": "us-ms-contractors-building-construction-019"
+},
+"9": {
+"key": 0,
+"letter": "A",
+"text": "When the fall distance is 6 feet or more to a lower level",
+"exp": "OSHA 1926.501 requires fall protection on construction walking/working surfaces with an unprotected side or edge 6 feet or more above a lower level. Guardrail systems, safety nets, or personal fall ar",
+"oepid": "us-ms-contractors-carpentry-001"
+},
+"10": {
+"key": 1,
+"letter": "B",
+"text": "42 inches, plus or minus 3 inches",
+"exp": "OSHA 1926.502(b) requires the top edge of a guardrail to be 42 inches, plus or minus 3 inches, above the walking/working level. Midrails are installed about halfway between the top rail and the surfac",
+"oepid": "us-ms-contractors-carpentry-002"
+},
+"11": {
+"key": 2,
+"letter": "C",
+"text": "200 pounds",
+"exp": "OSHA 1926.502(b)(3) requires a guardrail system to withstand at least 200 pounds applied within 2 inches of the top edge, outward or downward, at any point along the top. After that downward load, the",
+"oepid": "us-ms-contractors-carpentry-003"
+},
+"12": {
+"key": 1,
+"letter": "B",
+"text": "The cover must support at least twice the weight that may be imposed, be secured against displacement, and be color coded or marked HOLE or COVER",
+"exp": "OSHA 1926.502(i) requires hole covers to support at least twice the weight of employees, equipment, and materials that may be imposed; to be secured against wind, equipment, or workers displacing them",
+"oepid": "us-ms-contractors-carpentry-004"
+},
+"13": {
+"key": 1,
+"letter": "B",
+"text": "5 feet",
+"exp": "OSHA 1926.1053 requires a non-self-supporting ladder to be used so the horizontal distance from the top support to the foot is about one-quarter of the working length\u2014the 4-to-1 rule. For a 20-foot wo",
+"oepid": "us-ms-contractors-carpentry-005"
+},
+"14": {
+"key": 2,
+"letter": "C",
+"text": "3 feet",
+"exp": "OSHA 1926.1053 requires portable-ladder side rails to extend at least 3 feet above the upper landing surface used for access. That projection gives the worker a handhold while stepping on or off. Shor",
+"oepid": "us-ms-contractors-carpentry-006"
+},
+"15": {
+"key": 2,
+"letter": "C",
+"text": "More than 10 feet",
+"exp": "OSHA 1926.451(g)(1) requires each employee on a scaffold more than 10 feet above a lower level to be protected from falling. That scaffold-specific trigger is higher than the 6-foot Subpart M rule for",
+"oepid": "us-ms-contractors-carpentry-007"
+},
+"16": {
+"key": 1,
+"letter": "B",
+"text": "The scaffold must support its own weight plus at least 4 times the maximum intended load, and a height-to-base-width ratio more than 4:1 requires guys, ties, or braces",
+"exp": "OSHA 1926.451 requires each scaffold and component to support its own weight and at least four times the maximum intended load. Supported scaffolds with a height-to-base-width ratio greater than 4:1 m",
+"oepid": "us-ms-contractors-carpentry-008"
+},
+"17": {
+"key": 2,
+"letter": "C",
+"text": "5,000 pounds",
+"exp": "OSHA 1926.502(d)(15) requires a personal-fall-arrest anchorage to support at least 5,000 pounds per employee attached, or to be designed, installed, and used as part of a complete system that maintain",
+"oepid": "us-ms-contractors-carpentry-009"
+},
+"18": {
+"key": 1,
+"letter": "B",
+"text": "Immediately prior to, during, and immediately after concrete placement",
+"exp": "OSHA 1926.703 requires erected shoring to be inspected immediately prior to, during, and immediately after concrete placement. Damaged or displaced equipment must be immediately repaired or reinforced",
+"oepid": "us-ms-contractors-carpentry-010"
+},
+"19": {
+"key": 1,
+"letter": "B",
+"text": "The installed R-value decreases because trapped air thickness is reduced",
+"exp": "Batt insulation gets most of its R-value from still air held in the fiber matrix. Compressing R-19, which is manufactured for a 2x6 (5-1/2-inch) cavity, into a 3-1/2-inch 2x4 stud space reduces thickn",
+"oepid": "us-ms-contractors-carpentry-011"
+},
+"20": {
+"key": 1,
+"letter": "B",
+"text": "Facing toward the interior conditioned space, because the kraft paper is a vapor retarder",
+"exp": "Kraft facing is a vapor retarder. In heating conditions it is installed toward the interior (warm-in-winter) side so interior moisture is slowed before it reaches cold sheathing. Installing the facing",
+"oepid": "us-ms-contractors-carpentry-012"
+},
+"21": {
+"key": 1,
+"letter": "B",
+"text": "Crown up so live load tends to straighten the joist",
+"exp": "Joists and rafters are set crown up. Floor and roof loads then tend to straighten the member rather than increase the sag. Mixing crowns, or setting crowns down, produces a wavy floor or roof and can ",
+"oepid": "us-ms-contractors-carpentry-018"
+},
+"22": {
+"key": 1,
+"letter": "B",
+"text": "16 board feet",
+"exp": "Board feet = (nominal thickness in inches \u00d7 nominal width in inches \u00d7 length in feet) \u00f7 12. For a 2x8x12: (2 \u00d7 8 \u00d7 12) \u00f7 12 = 16 board feet. Use nominal, not actual, dimensions for this takeoff.",
+"oepid": "us-ms-contractors-carpentry-019"
+},
+"23": {
+"key": 2,
+"letter": "C",
+"text": "360 board feet",
+"exp": "One 2x6x12 = (2 \u00d7 6 \u00d7 12) \u00f7 12 = 12 board feet. Thirty pieces = 30 \u00d7 12 = 360 board feet. Combined: (2 \u00d7 6 \u00d7 12 \u00d7 30) \u00f7 12 = 360.",
+"oepid": "us-ms-contractors-carpentry-020"
+},
+"25": {
+"key": 2,
+"letter": "C",
+"text": "5 feet",
+"exp": "The 4:1 rule places the base 1 foot out for every 4 feet of working ladder height. 20 \u00f7 4 = 5 feet from the wall. A steeper setup can tip backward; a shallower angle lets the base slide out.",
+"oepid": "us-ms-contractors-residential-remodeler-002"
+},
+"30": {
+"key": 1,
+"letter": "B",
+"text": "To interrupt ground-fault leakage that can electrocute a worker",
+"exp": "A GFCI opens the circuit when it senses small leakage current to ground, cutting off shock from cut cords, wet slabs, or defective tools. OSHA 1926.404 requires GFCI protection or an assured grounding",
+"oepid": "us-ms-contractors-residential-remodeler-007"
+},
+"31": {
+"key": 1,
+"letter": "B",
+"text": "A protective system such as sloping, benching, shoring, or a trench shield",
+"exp": "OSHA 1926.652 requires an adequate cave-in protective system in excavations 5 feet or deeper unless the excavation is entirely in stable rock. A competent person may allow no system below 5 feet only ",
+"oepid": "us-ms-contractors-residential-remodeler-008"
+},
+"32": {
+"key": 2,
+"letter": "C",
+"text": "3-1/2 inches",
+"exp": "OSHA 1926.502(j) requires toeboards used as falling-object protection to be at least 3-1/2 inches high, with no more than 1/4 inch clearance at the walking surface. They must also resist a 50-pound fo",
+"oepid": "us-ms-contractors-residential-remodeler-009"
+},
+"34": {
+"key": 1,
+"letter": "B",
+"text": "Guard the bars to eliminate the impalement hazard",
+"exp": "OSHA 1926.701(b) requires all protruding reinforcing steel, onto and into which employees could fall, to be guarded to eliminate the impalement hazard. Typical controls are mushroom caps rated for imp",
+"oepid": "us-ms-contractors-concrete-001"
+},
+"35": {
+"key": 2,
+"letter": "C",
+"text": "Allowing an employee to ride the concrete bucket",
+"exp": "OSHA 1926.701(d) states that no employee shall be permitted to ride concrete buckets. 1926.701(e) also forbids working under buckets being raised or lowered and requires routing elevated buckets to li",
+"oepid": "us-ms-contractors-concrete-002"
+},
+"36": {
+"key": 2,
+"letter": "C",
+"text": "Not under the bucket; they must stay clear of the load path",
+"exp": "OSHA 1926.701(e)(1) prohibits employees from working under concrete buckets while the buckets are being elevated or lowered into position. Elevated buckets must be routed, to the extent practical, so ",
+"oepid": "us-ms-contractors-concrete-003"
+},
+"37": {
+"key": 0,
+"letter": "A",
+"text": "Only essential employees may be behind the jack, and signs and barriers must limit access",
+"exp": "OSHA 1926.701(c) allows only employees essential to the post-tensioning operation behind the jack and requires signs and barriers to limit access during tensioning. A broken tendon or failed anchorage",
+"oepid": "us-ms-contractors-concrete-004"
+},
+"38": {
+"key": 1,
+"letter": "B",
+"text": "Protective head and face equipment",
+"exp": "OSHA 1926.701(f) prohibits applying a cement, sand, and water mixture through a pneumatic hose unless the employee is wearing protective head and face equipment. Shotcrete and similar pneumatic applic",
+"oepid": "us-ms-contractors-concrete-008"
+},
+"39": {
+"key": 2,
+"letter": "C",
+"text": "Only after a person qualified in structural design provides information that the structure can support the loads",
+"exp": "OSHA 1926.701(a) allows construction loads on a concrete structure only when the employer determines, based on information from a person qualified in structural design, that the structure or portion c",
+"oepid": "us-ms-contractors-concrete-011"
+},
+"40": {
+"key": 2,
+"letter": "C",
+"text": "2 feet",
+"exp": "OSHA 1926.651(j)(2) requires excavated materials and equipment that could fall or roll into an excavation to be kept at least 2 feet from the edge, or retained by a device that prevents them from fall",
+"oepid": "us-ms-contractors-concrete-013"
+},
+"41": {
+"key": 2,
+"letter": "C",
+"text": "25 feet",
+"exp": "OSHA 1926.651(c)(2) requires a stairway, ladder, ramp, or other safe means of egress in trench excavations that are 4 feet or more in depth, located so employees need no more than 25 feet of lateral t",
+"oepid": "us-ms-contractors-concrete-014"
+},
+"42": {
+"key": 1,
+"letter": "B",
+"text": "In every excavation 5 feet or deeper, unless it is entirely in stable rock or a competent person finds no cave-in potential in an excavation less than 5 feet deep",
+"exp": "OSHA 1926.652(a) requires an adequate protective system except when the excavation is entirely in stable rock, or it is less than 5 feet deep and a competent person finds no indication of a potential ",
+"oepid": "us-ms-contractors-concrete-015"
+},
+"43": {
+"key": 1,
+"letter": "B",
+"text": "Underground utility installations such as sewer, telephone, fuel, electric, and water lines",
+"exp": "OSHA 1926.651(b) requires the estimated location of underground installations\u2014sewer, telephone, fuel, electric, water, or other utilities\u2014to be determined before opening an excavation. Utility owners ",
+"oepid": "us-ms-contractors-concrete-016"
+},
+"44": {
+"key": 3,
+"letter": "D",
+"text": "1 1/2 horizontal to 1 vertical",
+"exp": "OSHA 1926 Subpart P Appendix B lists maximum allowable slopes for excavations less than 20 feet deep: stable rock vertical, Type A 3/4:1, Type B 1:1, and Type C 1 1/2:1 (about 34 degrees from horizont",
+"oepid": "us-ms-contractors-concrete-017"
+},
+"45": {
+"key": 2,
+"letter": "C",
+"text": "A competent person",
+"exp": "OSHA 1926.651(k) requires a competent person to inspect excavations, adjacent areas, and protective systems daily before work, as needed during the shift, and after every rainstorm or other hazard-inc",
+"oepid": "us-ms-contractors-concrete-018"
+},
+"46": {
+"key": 2,
+"letter": "C",
+"text": "27",
+"exp": "A cubic yard is 3 feet by 3 feet by 3 feet, which is 27 cubic feet. Ready-mix is ordered in cubic yards, so field quantities in cubic feet must be divided by 27. Forgetting that conversion is the most",
+"oepid": "us-ms-contractors-concrete-019"
+},
+"47": {
+"key": 1,
+"letter": "B",
+"text": "7.4 cubic yards",
+"exp": "Convert thickness to feet: 4/12 = 0.333 ft. Volume = 30 \u00d7 20 \u00d7 4/12 = 200 cubic feet. Divide by 27: 200/27 = 7.41, which rounds to 7.4 cubic yards. A 5-inch or 6-inch thickness would order more concre",
+"oepid": "us-ms-contractors-concrete-020"
+},
+"48": {
+"key": 2,
+"letter": "C",
+"text": "Type III",
+"exp": "Type III is high-early-strength portland cement. It gains strength faster than Type I and is used when early form removal, cold-weather protection time, or early loading matters. Type I is general-pur",
+"oepid": "us-ms-contractors-building-construction-012"
+},
+"49": {
+"key": 1,
+"letter": "B",
+"text": "It creates microscopic air voids that relieve freezing water pressure in the paste",
+"exp": "Entrained air forms a system of tiny, well-distributed voids that give freezing water a place to expand, reducing scaling and internal damage. Exterior slabs, walks, and driveways in freeze-thaw expos",
+"oepid": "us-ms-contractors-building-construction-013"
+},
+"50": {
+"key": 1,
+"letter": "B",
+"text": "Sill pan or sill flashing first, then jamb flashing, then head flashing, each layer lapped shingle-fashion",
+"exp": "Window flashing is installed shingle-fashion so each upper layer laps over the layer below and water is directed out. The sill pan or sill flashing goes first, jamb flashing laps over the sill, and he",
+"oepid": "us-ms-contractors-carpentry-013"
+},
+"51": {
+"key": 1,
+"letter": "B",
+"text": "Cut the wrap, install a sill pan or sill flashing, set the window, lap jamb and head wrap/flashing over the fins, and leave the sill detail able to drain",
+"exp": "The window must sit in a drained opening. After the wrap is cut, sill flashing or a pan goes down first; the unit is set; then jamb and head wrap or flashing lap over the fins so water from above cann",
+"oepid": "us-ms-contractors-carpentry-016"
+},
+"52": {
+"key": 3,
+"letter": "D",
+"text": "25",
+"exp": "Bars spaced at a stated on-center interval include a bar at each end, so the count is (length / spacing) + 1. 24 feet / 1 foot + 1 = 25 dowels. Forgetting the extra end bar is the most common takeoff ",
+"oepid": "us-ms-contractors-building-construction-016"
+}
+}

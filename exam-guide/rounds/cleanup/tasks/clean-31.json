@@ -1,0 +1,79 @@
+[
+ {
+  "file": "p6.md",
+  "line": 1863,
+  "text": "- **Gantt** = bar chart. **PERT** = Project Evaluation and Review Technique in Walker's, developed by the U.S. Navy for Polaris {R38 p. 63}. **CPM** uses arrow or precedence diagrams. **Total float = LS − ES**; zero float = critical path.",
+  "claims": [
+   {
+    "id": "p6.md:1863:1",
+    "claim": ". **CPM** uses arrow or precedence diagrams. **Total float = LS − ES**; zero float = critical path.",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1902,
+  "text": "- **Trusses** usually 2 ft o.c. (4 ft to 4 ft 10 in for light loads with no ceiling) {p. 412}. Fink 16 to 46 ft; W-type (most popular) 18 to 40 ft, slopes 2:12 to 6:12 and up (a Fink has W-shaped webs); Double Fink 36 to 60; kingpost to 26; pitched Warren 30 to 70 at 2 to 8 ft o.c.; triple-W to 80, 3:12 and up, 2 to 20 ft o.c.; crescent and Belgian 20 to 85; flattop under 65; cantilever to 1/4 span. Wood trusses span 25 to 200 ft overall {pp. 412 to 415}. Bracing 2 × 4 × 10 ft with two 16d nails {p. 419}.",
+  "claims": [
+   {
+    "id": "p6.md:1902:0",
+    "claim": "- **Trusses** usually 2 ft o.c. (4 ft to 4 ft 10 in for light loads with no ceiling)",
+    "src": "p. 412",
+    "why": "no book source"
+   },
+   {
+    "id": "p6.md:1902:1",
+    "claim": "; Double Fink 36 to 60; kingpost to 26; pitched Warren 30 to 70 at 2 to 8 ft o.c.; triple-W to 80, 3:12 and up, 2 to 20 ft o.c.; crescent and Belgian 20 to 85; flattop under 65; cantilever to 1/4 span. Wood trusses span 25 to 200 ft overall",
+    "src": "pp. 412 to 415",
+    "why": "no book source"
+   },
+   {
+    "id": "p6.md:1902:2",
+    "claim": ". Bracing 2 × 4 × 10 ft with two 16d nails",
+    "src": "p. 419",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1903,
+  "text": "- **Plywood nails** (Walker's) 6 in edges, 12 in field; 6d to 1/2 in, 8d thicker {p. 439}. FBC roof sheathing is stricter: 8d at 6 in edges and 6 in intermediate supports {FBC Table 2304.10.1}. Insulating decking nails 4 to 6 in apart, 1½ in into supports {p. 440}.",
+  "claims": [
+   {
+    "id": "p6.md:1903:0",
+    "claim": "- **Plywood nails** (Walker's) 6 in edges, 12 in field; 6d to 1/2 in, 8d thicker",
+    "src": "p. 439",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1958,
+  "text": "- Joists over 60 ft: both ends attached and the erection-bridging rules met before hoisting cables are released. {osha.gov 1926.757c2}",
+  "claims": [
+   {
+    "id": "p6.md:1958:0",
+    "claim": "- Joists over 60 ft: both ends attached and the erection-bridging rules met before hoisting cables are released.",
+    "src": "osha.gov 1926.757c2",
+    "why": "cites osha.gov"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1960,
+  "text": "- K-joist ends: two 1/8 in fillet welds 1 in long or two 1/2 in bolts [(b)(1)]; attach at least one end on both sides of seat at once [(b)(3)]. {osha.gov 1926.757b1 and b3}",
+  "claims": [
+   {
+    "id": "p6.md:1960:0",
+    "claim": "- K-joist ends: two 1/8 in fillet welds 1 in long or two 1/2 in bolts [(b)(1)]; attach at least one end on both sides of seat at once [(b)(3)].",
+    "src": "osha.gov 1926.757b1 and b3",
+    "why": "cites osha.gov"
+   }
+  ]
+ }
+]

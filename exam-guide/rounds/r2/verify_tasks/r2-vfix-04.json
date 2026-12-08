@@ -1,0 +1,358 @@
+[
+ {
+  "ref": "r2-r2-taker-34-25",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: True length valley rafter",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-r2-taker-32-17",
+  "kind": "dispute",
+  "question": "Must an employer assess the workplace for PPE hazards only if an injury occurs?",
+  "key": "a",
+  "florida_rule": "1910.132(d)(1) and 1926.95 require the employer to assess hazards present or likely, not only after an injury. Key says True.",
+  "claim": "The key 'a' is wrong for Florida: 1910.132(d)(1) and 1926.95 require the employer to assess hazards present or likely, not only after an injury. Key says True.",
+  "src": "1910.132(d)(1) and 1926.95 require the employer to assess hazards present or likely, not only after an injury. Key says True."
+ },
+ {
+  "ref": "r2-taker-39-34",
+  "kind": "fix",
+  "ch": "1",
+  "claim": "A hip valley cripple jack rafter runs between a hip rafter and a valley rafter; it touches neither wall plate nor ridge.",
+  "src": "key: wayground chapter-45"
+ },
+ {
+  "ref": "r2-taker-15-31",
+  "kind": "offscope",
+  "question": "Which designation is a Certified Roofing Contractor license under Chapter 489?",
+  "key": "CCC",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-28-25",
+  "kind": "offscope",
+  "question": "Stretch-out length for a 100 mm diameter cylinder?",
+  "key": "314.2 mm",
+  "offscope_source": "South African sheet metalworker trade test, pattern development",
+  "claim": "Off-scope: comes from South African sheet metalworker trade test, pattern development",
+  "src": "South African sheet metalworker trade test, pattern development"
+ },
+ {
+  "ref": "r2-taker-19-08",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Joists over 60 ft: both ends attached and the erection-bridging rules met before hoisting cables are released.",
+  "src": "1926.757(c)(2)"
+ },
+ {
+  "ref": "r2-r2-taker-47-17",
+  "kind": "offscope",
+  "question": "What deflection limit applies to a plaster or stucco interior partition?",
+  "key": "C) L/360",
+  "offscope_source": "IBC 2018 Table 1604.3",
+  "claim": "Off-scope: comes from IBC 2018 Table 1604.3",
+  "src": "IBC 2018 Table 1604.3"
+ },
+ {
+  "ref": "r2-r2-taker-07-13",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "First step in installing single-ply: make sure the deck is clean and the substrate is clean, smooth and dry.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-taker-50-27",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "The forklift operator checks that the trailer is secured (chocked, jacks) before loading or unloading.",
+  "src": "key: osha.gov PIT post-test"
+ },
+ {
+  "ref": "r2-taker-19-34",
+  "kind": "offscope",
+  "question": "Which IBC commercial stair geometry applies: riser, tread, and handrail height?",
+  "key": "Maximum 7-inch riser, minimum 11-inch tread, and handrails 34 to 38 inches above the nosing",
+  "offscope_source": "2021 IBC as used in South Carolina, not FBC 2023",
+  "claim": "Off-scope: comes from 2021 IBC as used in South Carolina, not FBC 2023",
+  "src": "2021 IBC as used in South Carolina, not FBC 2023"
+ },
+ {
+  "ref": "r2-r2-taker-27-11",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Galvanized steel sheet (G90) is the usual material for commercial HVAC supply and return duct.",
+  "src": "key: open-exam-prep.com FL sheet metal"
+ },
+ {
+  "ref": "r2-r2-taker-37-03",
+  "kind": "dispute",
+  "question": "How long does a worker have to file an OSHA retaliation complaint after being punished?",
+  "key": "15 days",
+  "florida_rule": "29 CFR 1977.15(d): 11(c) complaint within 30 days of the retaliation; key says 15 days.",
+  "claim": "The key '15 days' is wrong for Florida: 29 CFR 1977.15(d): 11(c) complaint within 30 days of the retaliation; key says 15 days.",
+  "src": "29 CFR 1977.15(d): 11(c) complaint within 30 days of the retaliation; key says 15 days."
+ },
+ {
+  "ref": "r2-r2-taker-07-39",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Galvanized steel roofing costs less and is stronger than aluminum or copper roofing.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-r2-taker-03-04",
+  "kind": "offscope",
+  "question": "What experience is the minimum for a Certified Roofing Contractor applicant?",
+  "key": "1 year of experience as a foreman or supervisor out of 4 total years of experien",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-13-20",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Fixed costs (rent, insurance) do not change with volume; variable costs (materials, direct labor) do.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-r2-taker-34-02",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: Horizontal distance between inside faces of opposite exterior stud walls",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-taker-05-23",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Imbrication: overlapping of shingles or tiles so each course sheds water onto the one below.",
+  "src": "key: Brainscape Roof (Day 2 Exam)"
+ },
+ {
+  "ref": "r2-r2-taker-32-44",
+  "kind": "offscope",
+  "question": "How soon must forklift repairs be made?",
+  "key": "c",
+  "offscope_source": "OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "claim": "Off-scope: comes from OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "src": "OSHA 1910.178 general industry forklift (Harwood SWA test)"
+ },
+ {
+  "ref": "r2-taker-45-40",
+  "kind": "offscope",
+  "question": "Least acceptable method for squaring a large rectangle?",
+  "key": "6-8-10 method",
+  "offscope_source": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "claim": "Off-scope: comes from ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "src": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book"
+ },
+ {
+  "ref": "r2-taker-39-17",
+  "kind": "offscope",
+  "question": "A flat roof is generally used on what kind of structure?",
+  "key": "garages",
+  "offscope_source": "UK-style flat roof carpentry deck (firring, fall, underfelt), not Florida books",
+  "claim": "Off-scope: comes from UK-style flat roof carpentry deck (firring, fall, underfelt), not Florida books",
+  "src": "UK-style flat roof carpentry deck (firring, fall, underfelt), not Florida books"
+ },
+ {
+  "ref": "r2-taker-05-51",
+  "kind": "fix",
+  "ch": 4,
+  "claim": "Tilting fillet (arris fillet): triangular wood strip under the first course that lifts the eaves course to match the tile pitch.",
+  "src": "key: Brainscape Roof (Day 2 Exam)"
+ },
+ {
+  "ref": "r2-taker-11-42",
+  "kind": "offscope",
+  "question": "What happens if the homeowner applies to Louisiana Fortify Homes after tear-off begins?",
+  "key": "A",
+  "offscope_source": "Louisiana Fortify Homes Program",
+  "claim": "Off-scope: comes from Louisiana Fortify Homes Program",
+  "src": "Louisiana Fortify Homes Program"
+ },
+ {
+  "ref": "r2-taker-19-32",
+  "kind": "offscope",
+  "question": "12,000 sf Group B office at 150 sf per person: occupants and exits required?",
+  "key": "80 occupants and at least two exits",
+  "offscope_source": "2021 IBC as used in South Carolina, not FBC 2023",
+  "claim": "Off-scope: comes from 2021 IBC as used in South Carolina, not FBC 2023",
+  "src": "2021 IBC as used in South Carolina, not FBC 2023"
+ },
+ {
+  "ref": "r2-r2-taker-07-20",
+  "kind": "offscope",
+  "question": "In what season is the detailed inspection of a green-category roof?",
+  "key": "Spring",
+  "offscope_source": "Air Force CDC 3E351B3 roof category inspection program",
+  "claim": "Off-scope: comes from Air Force CDC 3E351B3 roof category inspection program",
+  "src": "Air Force CDC 3E351B3 roof category inspection program"
+ },
+ {
+  "ref": "r2-taker-11-28",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Leave a 1/8 in gap at panel ends and edges so wet panels can expand without buckling or ridging.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-taker-45-07",
+  "kind": "offscope",
+  "question": "What powers a pneumatic tool?",
+  "key": "air",
+  "offscope_source": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "claim": "Off-scope: comes from ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "src": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book"
+ },
+ {
+  "ref": "r2-taker-40-01",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Ladders get a competent-person visual check periodically and after any incident; tag defective ones Do Not Use. Quiz keys say check before each use.",
+  "src": "1926.1053(b)(15)-(17); key: wayground"
+ },
+ {
+  "ref": "r2-taker-11-10",
+  "kind": "offscope",
+  "question": "How long does an unpaid roofing subcontractor have to file a privilege after the owner's notice of termination?",
+  "key": "B",
+  "offscope_source": "Louisiana Private Works Act R.S. 9:4801",
+  "claim": "Off-scope: comes from Louisiana Private Works Act R.S. 9:4801",
+  "src": "Louisiana Private Works Act R.S. 9:4801"
+ },
+ {
+  "ref": "r2-taker-52-52",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "NRCA slate nailing: drive each nail so its head only touches the slate, never tight, so the slate hangs free.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-taker-48-42",
+  "kind": "offscope",
+  "question": "Largest completed job $250,000; seeking bonds for a $3,000,000 public reroof. Likely obstacle?",
+  "key": "A. Surety capacity (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-taker-29-18",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Shock severity depends on current amount, path through the body and duration of exposure.",
+  "src": "key: osha.gov Young Workers quiz"
+ },
+ {
+  "ref": "r2-taker-45-16",
+  "kind": "offscope",
+  "question": "What is a king stud?",
+  "key": "full-height studs beside a window or door opening",
+  "offscope_source": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "claim": "Off-scope: comes from ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "src": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book"
+ },
+ {
+  "ref": "r2-taker-45-14",
+  "kind": "offscope",
+  "question": "What is the most common stud spacing, in inches?",
+  "key": "16",
+  "offscope_source": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "claim": "Off-scope: comes from ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "src": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book"
+ },
+ {
+  "ref": "r2-r2-taker-31-18",
+  "kind": "offscope",
+  "question": "BLS average yearly US deaths from electrical contact, 1992 to 2006?",
+  "key": "154",
+  "offscope_source": "OSHA general industry electrical awareness training (farmworker/general), not roofing construction",
+  "claim": "Off-scope: comes from OSHA general industry electrical awareness training (farmworker/general), not roofing construction",
+  "src": "OSHA general industry electrical awareness training (farmworker/general), not roofing construction"
+ },
+ {
+  "ref": "r2-taker-50-44",
+  "kind": "offscope",
+  "question": "An unqualified escorted worker with PPE may cross the limited approach boundary. True or false?",
+  "key": "True",
+  "offscope_source": "NFPA 70E approach boundaries",
+  "claim": "Off-scope: comes from NFPA 70E approach boundaries",
+  "src": "NFPA 70E approach boundaries"
+ },
+ {
+  "ref": "r2-taker-50-43",
+  "kind": "offscope",
+  "question": "An unqualified escorted worker with PPE may cross the restricted approach boundary. True or false?",
+  "key": "False",
+  "offscope_source": "NFPA 70E approach boundaries",
+  "claim": "Off-scope: comes from NFPA 70E approach boundaries",
+  "src": "NFPA 70E approach boundaries"
+ },
+ {
+  "ref": "r2-r2-taker-46-49",
+  "kind": "offscope",
+  "question": "Minimum concrete cover for rebar cast against and exposed to earth?",
+  "key": "3 inches",
+  "offscope_source": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "claim": "Off-scope: comes from Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "src": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)"
+ },
+ {
+  "ref": "r2-r2-taker-34-34",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: Complete freedom of design",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-r2-taker-34-35",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: An upturned parasol",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-r2-taker-42-21",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Suspected asbestos: stop work, have it tested, and use a certified asbestos abatement contractor to remove it before roofing continues.",
+  "src": "40 CFR 61.145; key: brainscape"
+ },
+ {
+  "ref": "r2-taker-35-24",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Loose-fill insulation is blown in; cellulose fiber and loose fiberglass are both blown-in types.",
+  "src": "key: wayground roofs"
+ },
+ {
+  "ref": "r2-r2-taker-43-06",
+  "kind": "dispute",
+  "question": "Material used to seal and waterproof galvanized gutter joints?",
+  "key": "Vulcaseal",
+  "florida_rule": "Vulcaseal is a Philippine brand; not in any Florida book. FL joints: sealant plus rivets, RAS 111 sec. 12.3 (HVHZ) and SMACNA.",
+  "claim": "The key 'Vulcaseal' is wrong for Florida: Vulcaseal is a Philippine brand; not in any Florida book. FL joints: sealant plus rivets, RAS 111 sec. 12.3 (HVHZ) and SMACNA.",
+  "src": "Vulcaseal is a Philippine brand; not in any Florida book. FL joints: sealant plus rivets, RAS 111 sec. 12.3 (HVHZ) and SMACNA."
+ },
+ {
+  "ref": "r2-r2-taker-07-27",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "The most important factor in a good single-ply repair, on any membrane, is a clean surface.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-r2-taker-46-29",
+  "kind": "offscope",
+  "question": "Tool to cut internal holes or curves from a pilot hole?",
+  "key": "Circular (aviation curve) snips",
+  "offscope_source": "India ITI sheet metal trade shop syllabus",
+  "claim": "Off-scope: comes from India ITI sheet metal trade shop syllabus",
+  "src": "India ITI sheet metal trade shop syllabus"
+ }
+]

@@ -1,0 +1,518 @@
+[
+ {
+  "id": "r2-miner-09-001",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "FBC: below-grade walls that retain earth and enclose interior space, and floors below grade, must be waterproofed or dampproofed.",
+  "src": "FBC 1805.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-002",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "Exception: spaces with occupancies other than residential and institutional may omit it where omission does not harm the building or occupancy.",
+  "src": "FBC 1805.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-003",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "Basement counted as a story above grade with ground below its floor for 25% or more of the perimeter: dampproof floor and walls and add a foundation drain.",
+  "src": "FBC 1805.1.1",
+  "conflict": "",
+  "item": "Basement story above grade",
+  "mm": {
+   "item": "Perimeter below floor, triggers dampproof plus drain",
+   "min": "25%",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-09-004",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "Crawl space ground may not be below the bottom of the footings; if groundwater rises within 6 in of outside grade, crawl ground must match outside grade unless drained.",
+  "src": "FBC 1805.1.2",
+  "conflict": "",
+  "mm": {
+   "item": "Groundwater near grade trigger",
+   "min": "",
+   "max": "6 in"
+  }
+ },
+ {
+  "id": "r2-miner-09-005",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "If groundwater is lowered and kept at least 6 in below the bottom of the lowest floor, dampproofing (not waterproofing) is enough.",
+  "src": "FBC 1805.1.3",
+  "conflict": "",
+  "item": "Ground-water control",
+  "mm": {
+   "item": "Lowered groundwater below lowest floor",
+   "min": "6 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-09-006",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "A soil investigation must find whether groundwater is above or within 5 ft below the lowest below-grade floor; not needed if waterproofing per 1805 is provided.",
+  "src": "FBC 1803.5.4",
+  "conflict": "",
+  "item": "Ground-water investigation",
+  "mm": {
+   "item": "Groundwater investigation depth below floor",
+   "min": "",
+   "max": "5 ft"
+  }
+ },
+ {
+  "id": "r2-miner-09-007",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "Code rule of choice: no hydrostatic pressure means dampproof (1805.2); hydrostatic pressure without a groundwater control system means waterproof (1805.3).",
+  "src": "FBC 1805.2, 1805.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-008",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "Wood foundation systems are not dampproofed under 1805.2; they are built per AWC PWF (Permanent Wood Foundation).",
+  "src": "FBC 1805.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-009",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Floor dampproofing goes between the floor and the base course; under the slab use at least 6-mil polyethylene with joints lapped at least 6 in.",
+  "src": "FBC 1805.2.1",
+  "conflict": "",
+  "item": "Under-slab dampproofing",
+  "mm": {
+   "item": "Under-slab poly dampproofing",
+   "min": "6 mil, 6 in laps",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-09-010",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Floor dampproofing placed on top of the slab: mopped-on bitumen or at least 4-mil polyethylene, joints lapped and sealed per the maker.",
+  "src": "FBC 1805.2.1",
+  "conflict": "",
+  "item": "On-slab dampproofing",
+  "mm": {
+   "item": "On-slab poly dampproofing",
+   "min": "4 mil",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-09-011",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Wall dampproofing goes on the exterior surface (positive side), from the top of the footing to above ground level.",
+  "src": "FBC 1805.2.2",
+  "conflict": "Guide row r1 36-02 lacked a code basis for positive side",
+  "item": "Wall dampproofing extent"
+ },
+ {
+  "id": "r2-miner-09-012",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Wall dampproofing options: bituminous material, 3 lb per sq yd acrylic modified cement, 1/8 in surface-bonding mortar (ASTM C887), or any 1805.3.2 waterproofing material.",
+  "src": "FBC 1805.2.2",
+  "conflict": "",
+  "item": "Wall dampproofing materials",
+  "mm": {
+   "item": "Acrylic modified cement dampproofing",
+   "min": "3 lb/sq yd",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-09-013",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Before dampproofing concrete walls, seal form-tie holes and recesses with bituminous material or other approved method.",
+  "src": "FBC 1805.2.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-014",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Parging of unit masonry is not required where a material is approved for direct application to the masonry.",
+  "src": "FBC 1805.2.2.1 Exception",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-015",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Floors that must be waterproofed must be concrete designed for the hydrostatic pressure; the membrane goes under the slab.",
+  "src": "FBC 1805.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-016",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Waterproofed walls must be concrete or masonry built for hydrostatic and lateral loads; membrane materials must bridge nonstructural cracks; joints lapped and sealed.",
+  "src": "FBC 1805.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-017",
+  "ch": 13,
+  "section": "JOINTS, WATERSTOPS AND GROUT",
+  "fact": "Joints in walls and floors, wall-to-floor joints and penetrations must be made watertight with approved methods and materials.",
+  "src": "FBC 1805.3.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-018",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "Where no hydrostatic pressure exists: dampproof, put a base course under the floor, and install a perimeter foundation drain.",
+  "src": "FBC 1805.4",
+  "conflict": "",
+  "item": "Subsoil drainage system"
+ },
+ {
+  "id": "r2-miner-09-019",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "Basement floor base course: at least 4 in of gravel or crushed stone with no more than 10% passing a No. 4 sieve; not needed in well-drained gravel soils.",
+  "src": "FBC 1805.4.1",
+  "conflict": "",
+  "item": "Floor base course",
+  "mm": {
+   "item": "Basement floor base course",
+   "min": "4 in",
+   "max": "10% fines"
+  }
+ },
+ {
+  "id": "r2-miner-09-020",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "Foundation drain: extends at least 12 in beyond footing edge, top at least 6 in above footing top, covered with filter membrane.",
+  "src": "FBC 1805.4.2",
+  "conflict": "Guide cites IRC R405.1; FBC Building 1805.4.2 is the Florida section",
+  "item": "Foundation drain size",
+  "mm": {
+   "item": "Foundation drain beyond footing / above footing",
+   "min": "12 in / 6 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-09-021",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "Drain pipe or tile invert may not be higher than the floor; set on at least 2 in of gravel and covered with at least 6 in.",
+  "src": "FBC 1805.4.2",
+  "conflict": "Guide gives 'about 2 in' from a key only",
+  "item": "Drain pipe bedding",
+  "mm": {
+   "item": "Gravel under / over drain pipe",
+   "min": "2 in / 6 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-09-022",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "Floor base and perimeter drain discharge by gravity or mechanical means into an approved system per FBC Plumbing.",
+  "src": "FBC 1805.4.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-023",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "FBC Residential: dampproof foundation walls from the higher of the footing top or 6 in below the basement floor top, up to finished grade.",
+  "src": "FBCR R406.1",
+  "conflict": "Guide says top of footing to finished grade (IRC)",
+  "item": "Residential dampproofing extent"
+ },
+ {
+  "id": "r2-miner-09-024",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "FBCR masonry foundation dampproofing: 3/8 in portland cement parging, then bituminous coat, 3 lb/sq yd acrylic modified cement or 1/8 in surface-bonding cement.",
+  "src": "FBCR R406.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-025",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "FBCR waterproofing list adds 55 lb roll roofing, 6-mil polyethylene, 1/8 in cement-based fiber-reinforced coating to the felts, PVC and polymer options.",
+  "src": "FBCR R406.2",
+  "conflict": "Guide cites IRC R406.2; Florida FBCR R406.2 matches"
+ },
+ {
+  "id": "r2-miner-09-026",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "On ICF walls with EPS forms, do not use organic-solvent waterproofing (hydrocarbons, chlorinated hydrocarbons, ketones, esters).",
+  "src": "FBCR R406.2 Exception",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-027",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Foundation waterproofing asphalt must be ASTM D449 Type C; hot asphalt applied below 200 F; membrane joints lapped and sealed with compatible adhesive.",
+  "src": "FBCR R406.2",
+  "conflict": "",
+  "item": "Hot asphalt for foundations",
+  "mm": {
+   "item": "Hot asphalt application temperature",
+   "min": "",
+   "max": "200 F"
+  }
+ },
+ {
+  "id": "r2-miner-09-028",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Wood foundation moisture barrier: 6-mil polyethylene over the below-grade wall, joints lapped 6 in and sealed with adhesive, before backfill.",
+  "src": "FBCR R406.3.2",
+  "conflict": "",
+  "item": "Wood foundation barrier",
+  "mm": {
+   "item": "Wood foundation poly laps",
+   "min": "6 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-09-029",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Wood foundation poly at grade is protected by a treated strip extending about 9 in below grade; poly stops at the footing plate bottom.",
+  "src": "FBCR R406.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-030",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "Wood foundation porous fill: 1 ft above footing on well-drained sites, half the backfill height on poorly drained sites; covered with 30 lb asphalt paper or 6-mil poly.",
+  "src": "FBCR R406.3.3",
+  "conflict": "",
+  "item": "Wood foundation porous fill"
+ },
+ {
+  "id": "r2-miner-09-031",
+  "ch": 13,
+  "section": "JOINTS, WATERSTOPS AND GROUT",
+  "fact": "Precast concrete foundation panel joints: sealant ASTM C920 Type S or M, Grade NS, Class 25, Use NT, M or A, full height.",
+  "src": "FBCR R406.4.1",
+  "conflict": "",
+  "item": "Precast panel joint sealant"
+ },
+ {
+  "id": "r2-miner-09-032",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "FBCR foundation drains: open drain tile joints covered with building paper; gravel at least one sieve size larger than the perforations.",
+  "src": "FBCR R405.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-033",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "No foundation drain needed on well-drained ground or Group I sand-gravel soils (Unified Soil Classification).",
+  "src": "FBCR R405.1 Exception",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-034",
+  "ch": 13,
+  "section": "PLAZA DECKS AND HORIZONTAL WORK",
+  "fact": "FBC 1519.16 waterproofing in lieu of roofing applies to sloped or horizontal traffic decks over occupied or unoccupied space.",
+  "src": "FBC 1519.16",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-035",
+  "ch": 13,
+  "section": "PLAZA DECKS AND HORIZONTAL WORK",
+  "fact": "HVHZ traffic deck with no overburden or wearing surface: the waterproofing maker must approve it for pedestrian or vehicular traffic.",
+  "src": "FBC 1519.16.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-036",
+  "ch": 13,
+  "section": "PLAZA DECKS AND HORIZONTAL WORK",
+  "fact": "HVHZ waterproofing flashings follow the maker's published specs and RAS 111 material and attachment standards.",
+  "src": "FBC 1519.16.5",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-037",
+  "ch": 13,
+  "section": "TESTING AND JOB RULES",
+  "fact": "ASTM D5957 flood test uses a short-term ponded head of no more than 4 in (100 mm) unless a structural engineer approves more.",
+  "src": "ASTM D5957-98(2021) scope",
+  "conflict": "",
+  "item": "D5957 max water head",
+  "mm": {
+   "item": "D5957 flood test head",
+   "min": "",
+   "max": "4 in"
+  }
+ },
+ {
+  "id": "r2-miner-09-038",
+  "ch": 13,
+  "section": "TESTING AND JOB RULES",
+  "fact": "ASTM D5957 covers horizontal decks sloped no more than 1/4 in per ft (2%), like plazas and garages; not for roofing systems.",
+  "src": "ASTM D5957-98(2021) scope",
+  "conflict": "",
+  "item": "D5957 slope limit",
+  "mm": {
+   "item": "D5957 deck slope",
+   "min": "",
+   "max": "1/4 in per ft"
+  }
+ },
+ {
+  "id": "r2-miner-09-039",
+  "ch": 13,
+  "section": "TESTING AND JOB RULES",
+  "fact": "D5957: no flood testing in the first 24 hours after installing system materials, nor when freezing is expected; have an engineer check the structure.",
+  "src": "ASTM D5957-98(2021) scope",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-040",
+  "ch": 13,
+  "section": "TESTING AND JOB RULES",
+  "fact": "Flood test duration in common practice: at least 24 hours, up to 72 hours, when no rain is forecast.",
+  "src": "ASTM D5957 summary (search abstract)",
+  "conflict": "",
+  "mm": {
+   "item": "Flood test duration",
+   "min": "24 h",
+   "max": "72 h"
+  }
+ },
+ {
+  "id": "r2-miner-09-041",
+  "ch": 13,
+  "section": "TESTING AND JOB RULES",
+  "fact": "In extremely hot weather or sun exposure, install the protection course and backfill within 24 hours of the waterproofing.",
+  "src": "Canadian Roofing Reference Manual 12.1.5; R161 pp. 50-51 (24 to 72 h)",
+  "conflict": "Supports r1 taker-02-02 key of 24 hours",
+  "item": "Hot weather cover time",
+  "mm": {
+   "item": "Hot weather protection and backfill",
+   "min": "",
+   "max": "24 h"
+  }
+ },
+ {
+  "id": "r2-miner-09-042",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Hot liquid-applied polymer-modified asphalt must not be left in prolonged sunlight; cover it against UV.",
+  "src": "Canadian Roofing Reference Manual 12.1.5",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-043",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "NRCA lists 9 suitable membranes for planters and 9 for fountains, pools and tanks on concrete, masonry or wood; 5 for earthen substrates.",
+  "src": "R161 pp. 38-39",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-044",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "NRCA lists 7 most common waterproofing substrates.",
+  "src": "R161 p. 39",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-045",
+  "ch": 13,
+  "section": "PLAZA DECKS AND HORIZONTAL WORK",
+  "fact": "Between-slab membranes: waterproofing placed between the structural slab and a topping slab, for slabs at or above grade (8 suitable materials).",
+  "src": "R161 p. 38",
+  "conflict": "Supports r1 taker-57-42 (between slab and topping)"
+ },
+ {
+  "id": "r2-miner-09-046",
+  "ch": 13,
+  "section": "PLAZA DECKS AND HORIZONTAL WORK",
+  "fact": "NRCA: all horizontal waterproofing over habitable space must give positive drainage, with complete positive drainage provisions in the design.",
+  "src": "R161 p. 17",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-047",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Vehicular elastomeric traffic coatings have their own section (2.6.16.2), separate from pedestrian traffic coatings.",
+  "src": "R161 p. 61",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-048",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "Butyl rubber waterproofing membranes are factory-fabricated sheets of reinforced butyl rubber.",
+  "src": "R161 p. 49",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-049",
+  "ch": 13,
+  "section": "THE BASICS",
+  "fact": "RC&E: hydrostatic head is the pressure of the weight of liquid water against foundation walls and slabs; waterproofing seals it out.",
+  "src": "R116 p. 361",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-050",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "RC&E Fig. 12-32 gives the number of membrane plies required for built-up waterproofing.",
+  "src": "R116 p. 365",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-09-051",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "RC&E: emulsified asphalt can be used for dampproofing but should not be applied in cold weather.",
+  "src": "R116 p. 367",
+  "conflict": "",
+  "item": "Emulsion dampproofing limit"
+ },
+ {
+  "id": "r2-miner-09-052",
+  "ch": 13,
+  "section": "SYSTEMS",
+  "fact": "RC&E: use dampproofing materials only where there is no hydrostatic head.",
+  "src": "R116 p. 366",
+  "conflict": ""
+ }
+]

@@ -1,0 +1,316 @@
+[
+ {
+  "ref": "r2-r2-taker-42-30",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R38 p.21 estimate milestones",
+  "note": "Walker's: estimates sharpen from budget to construction documents; conceptual is least exact."
+ },
+ {
+  "ref": "r2-r2-taker-20-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "grep practice4/src overhang; FBC tabs 705.2",
+  "note": "No Florida book or code source for overhang climate claim."
+ },
+ {
+  "ref": "r2-taker-40-17",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R160 p.251 intake at eave/soffit; FBC 1507.2.9.3",
+  "note": "Books treat eave as roof's low edge, soffit as separate underside."
+ },
+ {
+  "ref": "r2-taker-50-21",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1910.178(g) battery changing (LII)",
+  "note": "No PPE-first sequence rule in 1910.178(g); facilities, hoists, acid handling only."
+ },
+ {
+  "ref": "r2-taker-19-38",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Ch.5 Table 504.4 (in R200 book)",
+  "note": "Story limits by type and group are in FBC Building Table 504.4, so in scope."
+ },
+ {
+  "ref": "r2-r2-taker-06-27",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R160 p.246 NRCA 1:150 at attic floor",
+  "note": "Base ratio is 1:150; 1:300 only conditional. FBC 2023 section is 1202.2.1.",
+  "corrected_fact": "Attic net free vent area: 1 sq ft per 150 sq ft of attic floor; 1/300 only under code exceptions (FBC 1202.2.1)."
+ },
+ {
+  "ref": "r2-r2-taker-34-03",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's tabs: Exterior Wood Cornices",
+  "note": "Term with no definition; no close cornice definition found in books."
+ },
+ {
+  "ref": "r2-taker-36-13",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "RC&E p.101 vent pipe flange in cement",
+  "note": "Flange set in roofing cement supported; order corrected: flange over lower shingles.",
+  "corrected_fact": "Vent pipe: shingle up to the pipe, set the flange in roofing cement over lower shingles, then cut upper shingles around the pipe over the flange."
+ },
+ {
+  "ref": "r2-taker-50-14",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1910.178(o)(6) (LII)",
+  "note": "Elevated load tilted forward only in deposit position over a rack or stack."
+ },
+ {
+  "ref": "r2-r2-taker-33-32",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "osha.gov ITCP page 404; 1926 Subpart G",
+  "note": "Could not find ITCP text on readable OSHA or code source."
+ },
+ {
+  "ref": "r2-r2-taker-47-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a: Arizona ROC rule",
+  "note": "Arizona contractor complaint rule; not in Florida books, FBC or OSHA."
+ },
+ {
+  "ref": "r2-taker-40-24",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.9.2 valleys; R159 valleys",
+  "note": "Valley is the internal angle that drains water; key describes a soffit."
+ },
+ {
+  "ref": "r2-taker-29-30",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1202 definitions (LII)",
+  "note": "Hazardous atmosphere: oxygen below 19.5% or above 23.5%."
+ },
+ {
+  "ref": "r2-r2-taker-20-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 p.403-406 headers, lookouts",
+  "note": "No flat roof framing parts list found in books."
+ },
+ {
+  "ref": "r2-r2-taker-51-62",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a: home inspector SOP",
+  "note": "Home inspection customer rule; not in Florida roofing books or OSHA 1926."
+ },
+ {
+  "ref": "r2-r2-taker-46-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep R95/SMACNA tabs: no punches",
+  "note": "Shop tool trivia not in SMACNA or other Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-47-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a: California FTB",
+  "note": "California LLC tax; not in any Florida trade book."
+ },
+ {
+  "ref": "r2-r2-taker-42-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep R38 tabs: no accounting methods",
+  "note": "Accounting method; FL business and law exam topic, not trade books."
+ },
+ {
+  "ref": "r2-r2-taker-42-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep R38 tabs: contract award only",
+  "note": "Contract law elements not in trade books; business and law exam."
+ },
+ {
+  "ref": "r2-taker-50-40",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926.416(a)(1) (LII)",
+  "note": "OSHA construction requires deenergizing or guarding near live circuits; answerable.",
+  "corrected_fact": "Caution alone is not enough near live circuits; deenergize and ground or guard them (1926.416(a)(1))."
+ },
+ {
+  "ref": "r2-taker-40-03",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.100(a) (LII)",
+  "note": "Helmets where impact, falling or flying objects, or electrical shock and burns."
+ },
+ {
+  "ref": "r2-r2-taker-26-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R161 p.66 Waterstops 2.7.3",
+  "note": "Cold joint placement supported; dumbbell shape not in notes, removed.",
+  "corrected_fact": "Waterstops go in concrete cold joints: wall to slab, wall to footing and vertical joints; not too near the wall edge."
+ },
+ {
+  "ref": "r2-r2-taker-07-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "grep R160/R159/SMACNA: subflashing",
+  "note": "No subflashing definition found in books."
+ },
+ {
+  "ref": "r2-r2-taker-51-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a: home inspector SOP",
+  "note": "Inspection report categories; not in Florida roofing books."
+ },
+ {
+  "ref": "r2-taker-05-38",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "RC&E p.152 Red Cedar Shingles No. 2",
+  "note": "RC&E gives No. 2 grade; Red Label name not on tabs sheet."
+ },
+ {
+  "ref": "r2-taker-19-23",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 2512.1.2 not reachable (up.codes, ICC blocked)",
+  "note": "Could not read code text; not in local FBC tabs."
+ },
+ {
+  "ref": "r2-taker-49-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a: business exam allowance",
+  "note": "Allowance and change order accounting; not in trade books."
+ },
+ {
+  "ref": "r2-r2-taker-34-10",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's tabs: Exterior Wood Cornices",
+  "note": "Term with no definition; no open cornice definition found in books."
+ },
+ {
+  "ref": "r2-r2-taker-23-17",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.404(b)(1)(iii)(D),(E) (LII)",
+  "note": "Visual check before each day's use; tests at most every 3 months."
+ },
+ {
+  "ref": "r2-r2-taker-51-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a: home inspector SOP",
+  "note": "Skylight inspection criteria; not in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-46-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep R95/SMACNA tabs: no punches",
+  "note": "Shop tool trivia not in SMACNA or other Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-47-15",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1607 live loads (R200)",
+  "note": "FBC Building carries the 5 psf interior wall load (1607.16), in scope."
+ },
+ {
+  "ref": "r2-r2-taker-42-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "grep R38 tabs: scope of work",
+  "note": "No book source for GC scope duty statement."
+ },
+ {
+  "ref": "r2-r2-taker-46-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep R95/SMACNA tabs: no mallet",
+  "note": "Shop practice trivia not in SMACNA or other Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-33-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926.503(a)(2)(i)-(viii) (LII)",
+  "note": "Rule lists hazard, procedures, system use topics; no hands-on or anchorage wording.",
+  "corrected_fact": "1926.503(a)(2): competent person trains on fall hazards, system setup and inspection, system use, monitor role, and handling materials."
+ },
+ {
+  "ref": "r2-r2-taker-18-42",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "grep SMACNA ch.7, steep-slope: window",
+  "note": "No window flashing order found in books or readable code."
+ },
+ {
+  "ref": "r2-r2-taker-41-18",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 2304.12 not reachable; local tabs",
+  "note": "Could not read code text; not in local notes."
+ },
+ {
+  "ref": "r2-r2-taker-28-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep R95/SMACNA tabs: no pattern dev",
+  "note": "Pattern development theory not in SMACNA tabs or other Florida books."
+ },
+ {
+  "ref": "r2-taker-15-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a: FL aluminum specialty scope",
+  "note": "Specialty license scope; not in roofing trade books."
+ },
+ {
+  "ref": "r2-r2-taker-18-18",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.338-342 R-value tables (tabs)",
+  "note": "No statement on compressed batts found in books."
+ },
+ {
+  "ref": "r2-taker-50-18",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1910.178 App. A-7.1, (n)(7)(iii)",
+  "note": "Lifting shifts center of gravity and cuts stability; carry loads low.",
+  "corrected_fact": "Raising a load shifts the combined center of gravity and reduces stability; travel with the load low (1910.178)."
+ },
+ {
+  "ref": "r2-taker-45-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep all src: vestibule",
+  "note": "General trivia; not in any Florida roofing book."
+ },
+ {
+  "ref": "r2-r2-taker-28-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep R95/SMACNA tabs: no pattern dev",
+  "note": "Pattern development seam rule not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-13-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158/NRCA metal panel tabs; FBC tabs 1507.4",
+  "note": "Only two fasteners per clip found; no wind schedule rule."
+ }
+]

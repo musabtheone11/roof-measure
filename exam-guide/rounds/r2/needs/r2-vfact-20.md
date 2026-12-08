@@ -1,0 +1,4 @@
+- blocked host: codes.iccsafe.org (403 on FLTEST2023P1)
+- blocked host: www.astm.org (proxy refused)
+- blocked host: rgcmanual.rcabc.org (proxy refused)
+- https://up.codes/viewer/florida/fl-test-protocols-2023: TAS/RAS section text (TAS 105, 114, 124, RAS 117-128), needs login

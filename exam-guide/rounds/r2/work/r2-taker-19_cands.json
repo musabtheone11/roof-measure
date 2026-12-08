@@ -1,0 +1,494 @@
+[
+ {
+  "n": 1,
+  "q": "Which Steel Joist Institute joist type is common for short-span roofs and floors?",
+  "choices": [
+   "K-series joists",
+   "W-shape wide-flange beams",
+   "HSS tube columns",
+   "cold-formed C-joists only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "What is the main purpose of bridging on open-web steel joists?",
+  "choices": [
+   "provide lateral stability to the joist chords during erection and i...",
+   "increase the specified 28-day concrete strength of the slab",
+   "replace the need to weld or bolt the joist seats to the supporting ...",
+   "serve as the hanging system for mechanical equipment"
+  ],
+  "seen_ratio": 0.559,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "OSHA 1926.757: after a joist is set, what must be done before the next joists are placed?",
+  "choices": [
+   "attach at least one end on both sides of the seat to the supporting...",
+   "leave both ends loose so the joist can be shifted later",
+   "weld the bottom chord to the column web only",
+   "remove all bridging so deck can be placed"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "When welding horizontal bridging to K-series joists, where is it welded?",
+  "choices": [
+   "weld bridging to the joist chords, not to the web members",
+   "weld the bridging only to the joist web members",
+   "tack-weld bridging to the metal deck instead of the joist",
+   "skip welding if the bridging wires are twisted tight by hand"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Joists 5 ft on center, 40 psf live plus 15 psf dead, 30 ft span: plf per joist?",
+  "choices": [
+   "55 plf",
+   "165 plf",
+   "275 plf",
+   "825 plf"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "How should shop camber in an open-web joist be handled?",
+  "choices": [
+   "forced out with come-alongs so the top chord sits dead flat before ...",
+   "ignored because K-series joists are camber-free by specification",
+   "cut out of the bottom chord at midspan",
+   "left in place; the joist is fabricated with camber to offset dead-l..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "What is steel roof or floor deck designed to do on joists?",
+  "choices": [
+   "span between joists and act as a diaphragm once properly fastened",
+   "replace all joist bridging",
+   "be set with zero sidelap fasteners in a high-wind coastal county",
+   "be welded only to masonry veneer ties"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "For joists over 60 ft, what does OSHA require before hoisting cables are released?",
+  "choices": [
+   "only one end needs any connection",
+   "a concrete slab must already be placed",
+   "the metal deck must already be fully welded",
+   "both ends shall be attached as specified and the erection-bridging ..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "What does the joist designation 18K4 identify?",
+  "choices": [
+   "18 feet long with a 4-inch chord",
+   "an LH-series joist 18 feet deep",
+   "18 ksi steel with 4 webs per panel",
+   "18 inches deep, K-series, chord section 4"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "When must bolted diagonal erection bridging be installed?",
+  "choices": [
+   "after the concrete slab has cured 7 days",
+   "after all roofing is complete",
+   "only on every fourth joist",
+   "before the hoisting cables are released from the joists that requir..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "How are K-series joist seats usually connected to supporting steel?",
+  "choices": [
+   "friction only, with no weld or bolt",
+   "construction adhesive",
+   "powder-actuated pins into masonry veneer",
+   "a fillet weld on each side of the seat, or the specified bolted con..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "How do load-bearing cold-formed steel studs differ from nonstructural studs?",
+  "choices": [
+   "paint color chosen by the architect",
+   "substitution of wood 2x4s without a revised drawing",
+   "being always 25 gage regardless of load",
+   "thicker steel (lower gage number), structural designation, and an e..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "What is the purpose of a weather-resistive barrier on an exterior wall?",
+  "choices": [
+   "replace flashing at windows and doors",
+   "increase the fire-resistance rating of Type IB construction",
+   "serve as the interior vapor retarder in all climates",
+   "shed water that gets behind the cladding and protect the sheathing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "In roofing takeoff, how many square feet is one square?",
+  "choices": [
+   "10 square feet",
+   "27 square feet",
+   "100 square feet",
+   "1,000 square feet"
+  ],
+  "seen_ratio": 0.716,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "When may asphalt shingles go on a 2:12 slope?",
+  "choices": [
+   "no underlayment is used so the deck can dry",
+   "the manufacturer and IBC low-slope provisions are followed, typical...",
+   "the slope is first built down to 1:12 with tapered insulation",
+   "staples are substituted for nails in the high-wind zone"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Where is kickout flashing required?",
+  "choices": [
+   "meets a vertical wall, to divert water out of the wall and into the...",
+   "stops at a ridge vent",
+   "is finished with a gravel stop on a dead-level built-up roof",
+   "is covered with interior gypsum"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Gable roof 48 by 32 ft plan, 6:12, factor 1.118, 12% waste: squares to order?",
+  "choices": [
+   "15 squares",
+   "17 squares",
+   "20 squares",
+   "26 squares"
+  ],
+  "seen_ratio": 0.55,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "When is foundation waterproofing required instead of dampproofing?",
+  "choices": [
+   "the wall is an interior partition",
+   "hydrostatic pressure or a high water table will act against the bas...",
+   "the building is only one story",
+   "the backfill is clean gravel and it never rains in South Carolina"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Where is drip edge installed on an asphalt shingle roof?",
+  "choices": [
+   "only on the ridge, under the cap shingles",
+   "at eaves and rakes to shed water off the edge and protect the deck",
+   "between the gypsum ceiling and the insulation",
+   "as a substitute for valley metal"
+  ],
+  "seen_ratio": 0.716,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "When is ice-barrier underlayment at eaves required by the IBC?",
+  "choices": [
+   "the building official's Table R301.2/climate data or IBC Chapter 15...",
+   "the roof slope is steeper than 12:12",
+   "the building is in Climate Zone 1 and never freezes",
+   "the roof is a dead-level TPO membrane"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Where is a vapor retarder placed in a framed wall in a heating climate?",
+  "choices": [
+   "on the exterior face, outside the WRB",
+   "on the warm-in-winter (interior) side of the insulation",
+   "in the middle of the stud cavity with no sealing",
+   "under the asphalt shingles"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Walls 40 by 60 ft plan, 3 stories at 12 ft, minus 15% openings: sq ft of WRB?",
+  "choices": [
+   "4,080 square feet",
+   "6,120 square feet",
+   "7,200 square feet",
+   "8,640 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Why must a stucco weep screed sit 4 in above earth and 2 in above pavement?",
+  "choices": [
+   "the stucco can wick groundwater into the stud cavity",
+   "the drainage plane can discharge and the stucco is kept out of cont...",
+   "the WRB can be omitted behind the stucco",
+   "control joints are no longer required"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "OSHA 1926.501: fall protection is required at an unprotected edge at what height?",
+  "choices": [
+   "4 feet or more",
+   "6 feet or more",
+   "10 feet or more",
+   "15 feet or more"
+  ],
+  "seen_ratio": 0.578,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Extension ladder to a landing: extends 3 ft above and is set at what slope?",
+  "choices": [
+   "1:1 (45 degrees)",
+   "4:1 (1 foot out for each 4 feet of working length)",
+   "8:1, the same as a job-built stair",
+   "vertical (0:1)"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "OSHA Subpart P: what is required for a 6 ft deep trench?",
+  "choices": [
+   "no protection, because the trench is less than 8 feet deep",
+   "a protective system (sloping, benching, shoring, or shielding) unle...",
+   "only a warning tape at the top of the cut",
+   "protection only if a competent person is absent"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "What is the maximum simple slope for Type C soil, 20 ft or less deep?",
+  "choices": [
+   "3/4 horizontal to 1 vertical (53 degrees)",
+   "1 horizontal to 1 vertical (45 degrees)",
+   "1-1/2 horizontal to 1 vertical (34 degrees)",
+   "vertical (90 degrees)"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Type C trench 8 ft deep, 3 ft bottom, sloped 1.5:1 both sides: top width?",
+  "choices": [
+   "8 feet",
+   "15 feet",
+   "27 feet",
+   "32 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "OSHA spoil setback distance, and scaffold fall protection height?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "20 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Plan scale is 1/4 in = 1 ft. A room is 3-1/2 in long. Actual length?",
+  "choices": [
+   "7 feet",
+   "10 feet",
+   "14 feet",
+   "28 feet"
+  ],
+  "seen_ratio": 0.75,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "6,000 sf Group B office at 150 sf per person: occupant load?",
+  "choices": [
+   "30 occupants",
+   "40 occupants",
+   "60 occupants",
+   "100 occupants"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "12,000 sf Group B office at 150 sf per person: occupants and exits required?",
+  "choices": [
+   "49 occupants and one exit",
+   "60 occupants and one exit",
+   "80 occupants and at least two exits",
+   "120 occupants and one exit if the travel distance is under 200 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "IBC Table 1607.1 minimum uniform live load for offices?",
+  "choices": [
+   "40 psf",
+   "50 psf",
+   "80 psf",
+   "100 psf"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Which IBC commercial stair geometry applies: riser, tread, and handrail height?",
+  "choices": [
+   "Maximum 7-3/4-inch riser and minimum 10-inch tread (IRC dwelling ge...",
+   "Maximum 7-inch riser, minimum 11-inch tread, and handrails 34 to 38...",
+   "Maximum 8-inch riser and no handrails if the stair is under 5 feet ...",
+   "Any geometry the carpenter prefers if the total rise is under 12 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "What best describes a quantity takeoff?",
+  "choices": [
+   "applying overhead and profit to a lump-sum bid",
+   "measuring and counting the material and labor items shown on the dr...",
+   "preparing the critical-path schedule",
+   "the building official's certificate of occupancy"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Why is a waste factor added to a material takeoff?",
+  "choices": [
+   "the contractor's profit margin",
+   "cutting, breakage, laps, and unusable off-cuts during installation",
+   "liquidated damages in the owner-contractor agreement",
+   "sales tax, which is never estimated separately"
+  ],
+  "seen_ratio": 0.757,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "36 by 30 ft slab, 6 in thick, $180 per cubic yard, 10% waste: material cost?",
+  "choices": [
+   "USD 3,240",
+   "USD 3,600",
+   "USD 3,960",
+   "USD 4,320"
+  ],
+  "seen_ratio": 0.292,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "3-story unsprinklered Group B in Type V: which IBC height statement is correct?",
+  "choices": [
+   "Type V-B unsprinklered Group B is generally limited to 2 stories, s...",
+   "Type V-B may be any number of stories if the contractor is Limited ...",
+   "Type I-A is required for every 3-story building in South Carolina",
+   "Construction type is chosen by the excavator after the pad is poured"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Under the IBC, a small professional office is which occupancy group?",
+  "choices": [
+   "Group A-2, assembly",
+   "Group B, business",
+   "Group H-1, high hazard",
+   "Group R-1, hotel"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Guard required above 30 in drop: 42 in high with openings that stop which sphere?",
+  "choices": [
+   "2-inch sphere",
+   "4-inch sphere",
+   "6-inch sphere",
+   "8-inch sphere"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "24 by 36 ft floor at 50 psf live load: total load?",
+  "choices": [
+   "17,280 pounds",
+   "34,560 pounds",
+   "43,200 pounds",
+   "86,400 pounds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

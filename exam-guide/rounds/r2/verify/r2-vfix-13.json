@@ -1,0 +1,315 @@
+[
+ {
+  "ref": "r2-r2-taker-26-06",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1805.2.2; R161 p. 68",
+  "note": "Exterior face and parging per FBC 1805.2.2; crack note not in code.",
+  "corrected_fact": "Dampproofing goes on the exterior of below-grade walls, over parging on masonry, only where no hydrostatic pressure [FBC 1805.2.2]."
+ },
+ {
+  "ref": "r2-taker-29-43",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 Subpart K; 1926.449 definitions",
+  "note": "No resistance or ohm content in OSHA 1926 or the Florida books."
+ },
+ {
+  "ref": "r2-taker-50-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926.449; practice4 notes, no Ohm's law",
+  "note": "Math is right, but no Florida book or code source states Ohm's law."
+ },
+ {
+  "ref": "r2-taker-48-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38, R200 105.3.5; no wage-law content",
+  "note": "Wage and overtime liability is business-and-law, not in trade books."
+ },
+ {
+  "ref": "r2-r2-taker-13-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "F.S. 489 licensing; not in 11 trade books",
+  "note": "DBPR/CILB licensing is business-and-law exam content."
+ },
+ {
+  "ref": "r2-taker-11-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Louisiana R.S. 37:2156.4",
+  "note": "Louisiana licensing threshold; no Florida book covers it."
+ },
+ {
+  "ref": "r2-taker-48-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 contract terms; NRCA manuals",
+  "note": "Closeout warranty-registration judgment is not in the trade books."
+ },
+ {
+  "ref": "r2-taker-19-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.757(b)(1) and (b)(3)",
+  "note": "Welds/bolts right; both-sides-of-seat rule is (b)(3), not (b)(1).",
+  "corrected_fact": "K-joist ends: two 1/8 in fillet welds 1 in long or two 1/2 in bolts [(b)(1)]; attach at least one end on both sides of seat at once [(b)(3)]."
+ },
+ {
+  "ref": "r2-taker-19-40",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1015.2, 1015.3, 1015.4",
+  "note": "FBC Building 1015 is IBC-based with the same guard rules; in scope."
+ },
+ {
+  "ref": "r2-taker-19-33",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Table 1607.1",
+  "note": "FBC Table 1607.1 gives offices 50 psf; answerable from FBC."
+ },
+ {
+  "ref": "r2-taker-11-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Louisiana R.S. 37:2158",
+  "note": "Louisiana advertising rule; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-41-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 tabs; practice4 notes, no door content",
+  "note": "No Florida book or code source on door squareness found."
+ },
+ {
+  "ref": "r2-r2-taker-51-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Home inspector course; no trade-book match",
+  "note": "Inspector vehicle choice is not in any Florida trade book."
+ },
+ {
+  "ref": "r2-taker-45-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4 notes; no wire gauge content",
+  "note": "Wire gauge trivia not in Florida roofing books or OSHA 1926."
+ },
+ {
+  "ref": "r2-r2-taker-34-01",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 Cornices, Exterior index; R200 705.2",
+  "note": "Term only, no definition to check; no source defines box cornice."
+ },
+ {
+  "ref": "r2-r2-taker-32-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926.602(c); 1910.178 text",
+  "note": "Forklift following distance is training lore, not in 1926."
+ },
+ {
+  "ref": "r2-r2-taker-17-11",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.6 roll roofing",
+  "note": "FBC gives the same 1:12 minimum for mineral-surfaced roll roofing."
+ },
+ {
+  "ref": "r2-r2-taker-46-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Irish SHWW Act 2005",
+  "note": "Irish statute; not Florida or OSHA."
+ },
+ {
+  "ref": "r2-taker-48-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "California CSLB qualifier rules",
+  "note": "California CSLB duty; Florida books do not cover it."
+ },
+ {
+  "ref": "r2-taker-21-41",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 pp. 65 to 67",
+  "note": "Non-metal 12 in upper-over-lower lap confirmed; 6 in metal lap not found.",
+  "corrected_fact": "Non-metal valley strips: lap upper over lower at least 12 in, bond with roofing cement [R116 pp. 65-66]."
+ },
+ {
+  "ref": "r2-r2-taker-44-09",
+  "kind": "dispute",
+  "verdict": "conflict",
+  "src_checked": "R159 p. 32; R157 p. 294",
+  "note": "R159: planks 2 to 5 in; R157: boards under nominal 1 in too weak."
+ },
+ {
+  "ref": "r2-taker-48-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 and R200 105.3.5; no EMR content",
+  "note": "Experience mod meaning is CA/business content; not in trade books."
+ },
+ {
+  "ref": "r2-taker-49-34",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R38 pp. 63 to 64 CPM",
+  "note": "Walker's covers CPM; zero float = critical path, so in scope."
+ },
+ {
+  "ref": "r2-r2-taker-32-26",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.102(a)(5), (b)(1)",
+  "note": "Durable yes; text says not unduly interfere with movement; Z87.1.",
+  "corrected_fact": "Eye protectors: adequate, comfortable, snug without unduly hindering movement, durable, cleanable, disinfectable; meet ANSI Z87.1 [1926.102]."
+ },
+ {
+  "ref": "r2-r2-taker-47-20",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 718.2.2",
+  "note": "FBC 718.2.2 has the same fireblocking rule; in scope."
+ },
+ {
+  "ref": "r2-r2-taker-28-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "NC licensing board rules",
+  "note": "NC exam passing score; not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-23-43",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.20(b)(2); OSH Act 8(f)(1), 11(c)",
+  "note": "1926.20(b)(2) is competent-person inspections, not hazard reporting.",
+  "corrected_fact": "Workers may request an OSHA inspection [OSH Act 8(f)(1)]; retaliation is barred [11(c)]."
+ },
+ {
+  "ref": "r2-taker-21-39",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 p. 63; FBC 1507.5.7",
+  "note": "R116 p. 63 covers unequal-slope open valleys; diverter rib in FBC."
+ },
+ {
+  "ref": "r2-r2-taker-46-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA notes; no scriber content",
+  "note": "Shop layout technique from India ITI syllabus; not in books."
+ },
+ {
+  "ref": "r2-r2-taker-41-16",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 400 to 401 stud tables",
+  "note": "Walker's stud tables use 16 in on center."
+ },
+ {
+  "ref": "r2-r2-taker-01-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 notes and tabs sheet",
+  "note": "No NRCA membrane 40 F limit found; 40 F is R161 butyl only."
+ },
+ {
+  "ref": "r2-taker-45-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4 notes; no adhesive brands",
+  "note": "Product trivia, not in Florida books."
+ },
+ {
+  "ref": "r2-taker-50-37",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 2701.1",
+  "note": "FBC 2701.1 references NFPA 70; answerable from FBC."
+ },
+ {
+  "ref": "r2-r2-taker-47-13",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 2211.2",
+  "note": "FBC 2211.2 also cites AISI S220; in scope."
+ },
+ {
+  "ref": "r2-r2-taker-14-49",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 50 unit prices, lump sum",
+  "note": "Unit prices used when quantity is in doubt; fits the claim."
+ },
+ {
+  "ref": "r2-r2-taker-44-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp. 116 to 117, 13",
+  "note": "NRCA lists built-up, mod bit and single-ply; no fire-service grouping."
+ },
+ {
+  "ref": "r2-r2-taker-22-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.3; 1518.8.10",
+  "note": "No 7:12 batten rule; 1518.8.10 above 7:12 is mechanical fastening."
+ },
+ {
+  "ref": "r2-r2-taker-46-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Irish Construction Regs 2013",
+  "note": "Irish regs; not Florida or OSHA."
+ },
+ {
+  "ref": "r2-r2-taker-42-38",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 48 to 49 definitions",
+  "note": "Liquidated damages listed in Walker's terms; 10 x $500 = $5,000."
+ },
+ {
+  "ref": "r2-r2-taker-18-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 notes; no ASTM C150 types",
+  "note": "Cement types not in Florida books or FBC roofing text."
+ },
+ {
+  "ref": "r2-r2-taker-03-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "F.S. 489.115 CE; not in trade books",
+  "note": "CE hour split is business-and-law content."
+ },
+ {
+  "ref": "r2-r2-taker-41-17",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 ch. 23 (2308 not reached); R38",
+  "note": "Could not reach a Florida source on jack and king studs."
+ },
+ {
+  "ref": "r2-r2-taker-23-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes; 1926 Subpart C",
+  "note": "No Florida book or OSHA 1926 rule found for this rescue claim."
+ },
+ {
+  "ref": "r2-r2-taker-06-17",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.9.2; R159 p. 65",
+  "note": "FBC metal lining 16 in min, NRCA 24 in; 9 to 12 in is wrong."
+ }
+]

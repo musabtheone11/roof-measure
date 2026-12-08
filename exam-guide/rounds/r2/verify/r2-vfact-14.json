@@ -1,0 +1,340 @@
+[
+ {
+  "ref": "r2-miner-01-127",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(h)(3)(ii)",
+  "note": "Canopy on suspension scaffold: independent lines equal in number to points supported, equal strength."
+ },
+ {
+  "ref": "r2-miner-02-077",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.252(c),(d)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-08-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 10",
+  "note": "Failure cause matches; bonding-company checklist is on same page.",
+  "corrected_fact": "Most common reason contractors fail: estimator cannot produce realistic, profitable estimates. Bonding company considerations listed on same page."
+ },
+ {
+  "ref": "r2-miner-09-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1803.5.4 (up.codes)",
+  "note": "Matches; exception when waterproofing per Section 1805."
+ },
+ {
+  "ref": "r2-miner-10-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Fla. Stat. 440.02(20)(b)2 (flsenate.gov)",
+  "note": "Construction one or more employees; other private employment four or more."
+ },
+ {
+  "ref": "r2-miner-08-088",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.303(b)(1)",
+  "note": "Guards per ANSI B7.1-1970 abrasive wheel code."
+ },
+ {
+  "ref": "r2-miner-08-075",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 tabs sheet p. 30, sec. 2.1",
+  "note": "Definition and 62.4 lb per cu ft match."
+ },
+ {
+  "ref": "r2-miner-02-100",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.417(a),(c)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-10-081",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1203.3 (up.codes)",
+  "note": "R-5 for zones 1, 2A, 2B, 3A to 3C; 2B/3B tile none."
+ },
+ {
+  "ref": "r2-miner-11-108",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 410.4.1; FBC tabs sheet",
+  "note": "Not more than 30 days, any code-permitted material."
+ },
+ {
+  "ref": "r2-miner-11-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1519.7.3 (up.codes)",
+  "note": "Mechanically attached to steel decks per product approval; meet sheathing minimums."
+ },
+ {
+  "ref": "r2-miner-03-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 105.4.1.5 (up.codes)",
+  "note": "Matches; must cite specific code chapters and sections in writing."
+ },
+ {
+  "ref": "r2-miner-03-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1110.1 (up.codes)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-04-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 127-20 sec. 1 (floridabuilding.org draft)",
+  "note": "Tables at 175 mph, Risk Cat II, Exp C or D; other steep systems allowed."
+ },
+ {
+  "ref": "r2-miner-12-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet, Appendix D to H",
+  "note": "D, E, F, F.5, H 1929 reprints match."
+ },
+ {
+  "ref": "r2-miner-08-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 379",
+  "note": "Matches list."
+ },
+ {
+  "ref": "r2-miner-01-093",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(10)",
+  "note": "Exception for portable ladders reaching fixed ladders; else offset with platform."
+ },
+ {
+  "ref": "r2-miner-06-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs p. 105; explained guide",
+  "note": "Course count heading p. 105; 240/5 = 48 plus starter."
+ },
+ {
+  "ref": "r2-miner-05-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet TOC and p. 296",
+  "note": "Roof Coatings tab 369; aluminum coatings p. 296."
+ },
+ {
+  "ref": "r2-miner-01-136",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(x)(5),(9),(11)",
+  "note": "Matches all three paragraphs."
+ },
+ {
+  "ref": "r2-miner-11-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1505.2 to 1505.4",
+  "note": "Severe, moderate, light; listed and identified by approved testing agency."
+ },
+ {
+  "ref": "r2-miner-10-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet pp. 30 to 32",
+  "note": "All seven items listed on pp. 31 to 32."
+ },
+ {
+  "ref": "r2-miner-03-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1501.1 Exception (up.codes)",
+  "note": "Matches text exactly."
+ },
+ {
+  "ref": "r2-miner-08-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 6",
+  "note": "Flat fee about 1% to 2%, plus lender closing costs."
+ },
+ {
+  "ref": "r2-miner-06-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.2; Table 1507.1.1.1",
+  "note": "Table sends 2:12 to under 4:12 to item 3 two-layer method.",
+  "corrected_fact": "FBC 1507.2.2 sets only the 2:12 minimum; Table 1507.1.1.1 sends 2:12 to under 4:12 to 1507.1.1.1 item 3 (two layers)."
+ },
+ {
+  "ref": "r2-miner-01-102",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(c)(2),(3)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-02-087",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.305(d)(1)(iv),(vi)",
+  "note": "Matches; 6 months for constant or intermittent use at one locality."
+ },
+ {
+  "ref": "r2-miner-04-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1517.1 (up.codes)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-02-076",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.252(b)",
+  "note": "42 in high, 6 ft back from projected edge of opening."
+ },
+ {
+  "ref": "r2-miner-02-125",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153 Table 1 item (x)",
+  "note": "Matches for both water and shroud options."
+ },
+ {
+  "ref": "r2-miner-02-138",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1101(e)(5),(6)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-02-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.154(b)(4)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-07-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet pp. 3.3, 3.4",
+  "note": "Table 3-1 p. 3.3; forming guide limits p. 3.4."
+ },
+ {
+  "ref": "r2-miner-04-107",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "RAS 137 sec. 4.2 (up.codes, login-gated)",
+  "note": "Could not read RAS 137 text on any free source."
+ },
+ {
+  "ref": "r2-miner-02-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.102(c)(2)",
+  "note": "Matches; label lists wavelengths, optical density, visible light transmission."
+ },
+ {
+  "ref": "r2-miner-12-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.5.7 (up.codes)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-06-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1518.8, 1518.8.3 (up.codes)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-09-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBCR 2023 R406.4.1 (up.codes)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-02-099",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.416(b)(2),(d)",
+  "note": "Fuses with one or both terminals energized need insulated tools."
+ },
+ {
+  "ref": "r2-miner-03-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.4.3 (up.codes)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-08-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 16",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-02-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.150(c)(2)(iii)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-10-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 46",
+  "note": "Matches; Miller Act needs two separate bonds."
+ },
+ {
+  "ref": "r2-miner-10-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 2303.4.5 (up.codes)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-01-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(1),(2)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r2-miner-11-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Ch. 2 definition (up.codes)",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r2-miner-05-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 298, 9.6",
+  "note": "Five highlighted bullets for re-cover guidelines."
+ },
+ {
+  "ref": "r2-miner-07-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p. 1.80",
+  "note": "Matches text."
+ }
+]

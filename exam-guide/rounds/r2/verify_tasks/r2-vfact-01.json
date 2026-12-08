@@ -1,0 +1,345 @@
+[
+ {
+  "ref": "r2-miner-06-008",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "FBC base flashing metal thickness comes from Table 1503.2; the code prints no 0.019 in figure. Roll roofing base flashing: at least 77 lb per 100 sq ft.",
+  "src": "FBC 1507.2.9.1"
+ },
+ {
+  "ref": "r2-miner-02-059",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Filling vehicle fuel containers from LP-Gas bulk storage: 10 ft from masonry-walled buildings, 25 ft from other buildings and from any building opening.",
+  "src": "1926.153(e)(1)"
+ },
+ {
+  "ref": "r2-miner-04-103",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "RAS 120 anchor or base sheet under tile: 12 in grid in two staggered rows, 6 in o.c. at laps; end laps 6 in min.",
+  "src": "RAS 120 sec. 3.01 D"
+ },
+ {
+  "ref": "r2-miner-02-091",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Temporary portable lighting in wet or conductive locations like tanks and drums: 12 V or less, or 120 V on GFCI.",
+  "src": "1926.405(a)(2)(ii)(G)"
+ },
+ {
+  "ref": "r2-miner-08-078",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "The employer is responsible for initiating and maintaining the safety and health programs needed to comply with Part 1926.",
+  "src": "1926.20(b)(1)"
+ },
+ {
+  "ref": "r2-miner-04-094",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "RAS 117: insulation panel overlapping into a higher pressure zone takes the stricter fastener density for the whole panel.",
+  "src": "RAS 117 sec. 9.3"
+ },
+ {
+  "ref": "r2-miner-08-047",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Glued laminated beams: kiln-dried wood glued under controlled heat and pressure; used where price is not controlling (schools, churches, auditoriums, stores, ranch homes).",
+  "src": "R38 p. 445"
+ },
+ {
+  "ref": "r2-miner-03-009",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Cooling tower base area may not exceed one-third of the supporting roof deck; drip boards may be 1 in nominal wood covered outside with noncombustible material.",
+  "src": "FBC 1510.4"
+ },
+ {
+  "ref": "r2-miner-01-031",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Guarded holes used as access points, such as ladderways, need a gate or an offset so nobody walks straight into the hole.",
+  "src": "1926.502(b)(13)"
+ },
+ {
+  "ref": "r2-miner-10-032",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Perspective drawings are mainly for studying the design and presenting it to the client; they are seldom useful on working drawings.",
+  "src": "R38 p. 12"
+ },
+ {
+  "ref": "r2-miner-07-032",
+  "kind": "fact",
+  "ch": 11,
+  "claim": "Drip edge vertical laps at least 1 in to limit wind-driven water entry.",
+  "src": "R95 p. 2.2"
+ },
+ {
+  "ref": "r2-miner-12-028",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "RC&E metal roofing types: terne, Monel and lead p. 269; chrome-nickel stainless and zinc p. 270; copper p. 271; copper-bearing steel p. 272.",
+  "src": "R116 pp. 269 to 272"
+ },
+ {
+  "ref": "r2-miner-01-054",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Warning line must go around all sides of the roof work area.",
+  "src": "1926.502(f)(1)"
+ },
+ {
+  "ref": "r2-miner-11-026",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Roof aggregate must be dry, free of dirt and sized per ASTM D1863; the building official may request a compliance test.",
+  "src": "FBC 1504.8"
+ },
+ {
+  "ref": "r2-miner-01-121",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Overhand bricklaying from supported scaffolds: PFAS or guardrail on all open sides and ends except the wall side.",
+  "src": "1926.451(g)(1)(vi)"
+ },
+ {
+  "ref": "r2-miner-09-028",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Wood foundation moisture barrier: 6-mil polyethylene over the below-grade wall, joints lapped 6 in and sealed with adhesive, before backfill.",
+  "src": "FBCR R406.3.2"
+ },
+ {
+  "ref": "r2-miner-11-031",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Fire-retardant shakes and shingles are treated by full-cell vacuum-pressure impregnation per AWPA C1.",
+  "src": "FBC 1505.6"
+ },
+ {
+  "ref": "r2-miner-04-114",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "TAS 103 and 104 tile slippage: tile stacks on decks at 4:12, 5:12 and 6:12, 165 F, 36 hours; any slip fails.",
+  "src": "TAS 103-20 sec. 19; TAS 104-20 sec. 17"
+ },
+ {
+  "ref": "r2-miner-11-005",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Vapor permeable: permeance of 5 perms or more by ASTM E96 Procedure A or B.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r2-miner-07-050",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Gutter sizing starts with SMACNA Table 1-1, a multiplier on the design area of pitched roofs; Florida falls in 3 rainfall zones.",
+  "src": "R95 pp. 1.1 to 1.2"
+ },
+ {
+  "ref": "r2-miner-11-067",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Structure supporting any rooftop structure meets Table 601; the Table 601 note a roof fire-resistance reduction does not apply.",
+  "src": "FBC 1510.9"
+ },
+ {
+  "ref": "r2-miner-04-073",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "HVHZ asphalt shingle makers need a quality control program by an independent listing agency with unannounced follow-up visits.",
+  "src": "FBC 1523.6.5.1"
+ },
+ {
+  "ref": "r2-miner-08-004",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Closing-cost charges that cover setting up a loan are called points, origination fees or the discount.",
+  "src": "R38 p. 6"
+ },
+ {
+  "ref": "r2-miner-02-009",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Emergency action plan needs an employee alarm system per 1926.159, with a distinctive signal for each purpose, and stated types of evacuation.",
+  "src": "1926.35(c),(d)"
+ },
+ {
+  "ref": "r2-miner-10-039",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Glued laminated beams: kiln-dried structural wood glued under controlled heat and pressure; used where price is not controlling (schools, churches, auditoriums, stores, ranch homes).",
+  "src": "R38 p. 445"
+ },
+ {
+  "ref": "r2-miner-08-029",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "An activity is any significant unit of work within a WBS work package; there is no single right way to define activities.",
+  "src": "R38 p. 63"
+ },
+ {
+  "ref": "r2-miner-11-076",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ: one or more inspections may be combined at the roofing contractor's request or when feasible.",
+  "src": "FBC 1512.4.1"
+ },
+ {
+  "ref": "r2-miner-02-111",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Type A unsupported vertical lower portion: 3 1/2 ft max, in cuts up to 12 ft deep. Type B and C vertical portions need support extending 18 in above.",
+  "src": "1926 Subpart P App. B, B-1.1 to B-1.3"
+ },
+ {
+  "ref": "r2-miner-04-035",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ metal accessories may be manufactured, shop-fabricated or field-fabricated if sized and installed per RAS 111.",
+  "src": "FBC 1517.6.1"
+ },
+ {
+  "ref": "r2-miner-05-041",
+  "kind": "fact",
+  "ch": 6,
+  "claim": "RC&E lists four conditions that create the voids behind BUR blisters (p. 316).",
+  "src": "R116 p. 316"
+ },
+ {
+  "ref": "r2-miner-02-135",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Lead work areas above the PEL post: DANGER, LEAD WORK AREA, MAY DAMAGE FERTILITY OR THE UNBORN CHILD, DO NOT EAT, DRINK OR SMOKE.",
+  "src": "1926.62(m)(1)(i)"
+ },
+ {
+  "ref": "r2-miner-01-012",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Infeasible means it is impossible to do the work with guardrails, nets or personal fall arrest, or technologically impossible to use any of them.",
+  "src": "1926.500(b)"
+ },
+ {
+  "ref": "r2-miner-05-060",
+  "kind": "fact",
+  "ch": 8,
+  "claim": "RC&E: loosely laid EPDM is compatible with lightweight concrete decks if four listed conditions are met.",
+  "src": "R116 pp. 324 to 325"
+ },
+ {
+  "ref": "r2-miner-08-085",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Escape-only respirator: used only to get out of an emergency, never for working in the hazard.",
+  "src": "1910.134(b)"
+ },
+ {
+  "ref": "r2-miner-02-102",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Trench: narrow excavation, generally deeper than wide, 15 ft or less wide at the bottom. Excavation: any man-made cut, cavity, trench or depression.",
+  "src": "1926.650(b)"
+ },
+ {
+  "ref": "r2-miner-11-009",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Attic (Ch. 2): the space between the ceiling beams of the top story and the roof rafters.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r2-miner-02-092",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Extension cords for portable tools: three-wire type rated hard or extra-hard usage (e.g. S, ST, SO, SJ, SJO, SJT).",
+  "src": "1926.405(a)(2)(ii)(J)"
+ },
+ {
+  "ref": "r2-miner-11-111",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "HVHZ aluminum roof sheets fastened max 8 in o.c., side laps max 12 in o.c.; aluminum cladding needs an approved membrane plus edge interlock, overlap or seam.",
+  "src": "R200 2003.8.2.3, 2003.8.2.6"
+ },
+ {
+  "ref": "r2-miner-10-071",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Roof live loads: roofs used for assembly 100 psf; occupied roofs for other uses same as the occupancy served; unoccupied vegetative roofs 20 psf.",
+  "src": "FBC Table 1607.1"
+ },
+ {
+  "ref": "r2-miner-08-051",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Box nails: same length as common nails but slightly smaller diameter.",
+  "src": "R38 p. 388"
+ },
+ {
+  "ref": "r2-miner-01-003",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Unused warning line access path: close it with a rope, wire or chain barricade equal in strength and height to the warning line, or offset the path.",
+  "src": "1926.502(f)(1)(iv)"
+ },
+ {
+  "ref": "r2-miner-08-081",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Clean air: air pure enough that breathing it for long periods causes no harm or discomfort.",
+  "src": "1926.57(f)(1)(vi)"
+ },
+ {
+  "ref": "r2-miner-12-062",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Lead: manual scraping, manual sanding or heat gun on lead paint is presumed above the PEL (up to 10 times) until monitored.",
+  "src": "1926.62(d)(2)(i)(A)"
+ },
+ {
+  "ref": "r2-miner-10-030",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Metric scale reads in centimeters and millimeters; 2.54 cm equals one inch.",
+  "src": "R38 p. 16"
+ },
+ {
+  "ref": "r2-miner-10-026",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Schedule planning factors: scope and WBS, means and methods, drawings and specs, technology, labor pool, procurement, institutional constraints, phasing and staging, weather.",
+  "src": "R38 pp. 60 to 62"
+ },
+ {
+  "ref": "r2-miner-02-101",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "GFCI: deenergizes a circuit when current to ground exceeds a set value lower than needed to trip the overcurrent device.",
+  "src": "1926.449"
+ },
+ {
+  "ref": "r2-miner-05-033",
+  "kind": "fact",
+  "ch": 6,
+  "claim": "Kettle and bitumen heating rules: NRCA lists seven bitumen heating guidelines on R157 p. 199. Kettle questions go there.",
+  "src": "R157 p. 199"
+ },
+ {
+  "ref": "r2-miner-07-021",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Bermuda roof starts at the eave; the first pan hooks over a continuous cleat (Detail 2, Fig. 6-12); gauges and pan widths in Table 6-2.",
+  "src": "R95 p. 6.22"
+ },
+ {
+  "ref": "r2-miner-10-062",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "HVHZ: anyone manufacturing or fabricating wood truss assemblies needs a certificate of competency from the authority having jurisdiction.",
+  "src": "FBC 2314.3.2"
+ }
+]

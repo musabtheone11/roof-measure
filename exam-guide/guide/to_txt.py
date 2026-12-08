@@ -91,7 +91,7 @@ o = ['FLORIDA ROOFING TRADE EXAM GUIDE, BY ROOF TYPE', 'Musab Alraddad · Dec 8,
      'Plain-text copy of the PDF guide. Search it with Find (Ctrl+F / Cmd+F).',
      'Every roof chapter opens with MINIMUMS AND MAXIMUMS and ends with PRACTICE-TEST QUESTIONS.',
      '[HVHZ ONLY] = Miami-Dade and Broward only. [TRAP] = trap or book conflict. [OSHA] = OSHA rule for that work.',
-     'Square brackets = book and page. "key" = from a practice-test answer key: check the book. If a key disagrees with a Florida book rule, the book wins.',
+     'Square brackets = book and page. "FL key" = confirmed by a Florida roofing exam practice deck, no book page found yet. Every other fact comes from the 11 books; if a key disagrees with a book, the book wins.',
      '', 'CONTENTS', '========']
 for c in chs:
     secs = [s for s in c['secs'] if not s.startswith('Practice-test') and s != 'Minimums and maximums']

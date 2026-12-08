@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "r2-r2-taker-31-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 OSHA tabs sheet, Subpart K",
+  "note": "General electrical physiology trivia, not tied to any Florida book."
+ },
+ {
+  "ref": "r2-r2-taker-51-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R159, R160 tabs sheets",
+  "note": "Home inspector reporting standard; no Florida book covers inspector reporting."
+ },
+ {
+  "ref": "r2-r2-taker-51-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p. 215-216, R116 p. 324, R38 p. 524",
+  "note": "Books describe EPDM but never say it is rare on houses."
+ },
+ {
+  "ref": "r2-taker-05-09",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 tabs pp. 6-21, R159, R38 notes",
+  "note": "No shed roof definition found in the books."
+ },
+ {
+  "ref": "r2-taker-50-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 Subpart K tabs sheet",
+  "note": "Solar PV ground-fault training; not in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-10-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC tabs sheet, R200 notes",
+  "note": "Arizona IECC energy question; FBC Energy not among the 11 books."
+ },
+ {
+  "ref": "r2-taker-45-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt, all tabs sheets",
+  "note": "Carpentry trivia; no Florida book answers it."
+ },
+ {
+  "ref": "r2-taker-11-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "Louisiana statute; not in Florida books."
+ },
+ {
+  "ref": "r2-taker-36-08",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R159 p. 58-59 (3-tab nails 5/8 in over cutouts)",
+  "note": "Key 2 in from top edge contradicts NRCA; RC&E 5 3/8 in not verified."
+ },
+ {
+  "ref": "r2-taker-50-26",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1910.178(n),(o)",
+  "note": "Reg text has no load-height-in-travel rule; eTool only."
+ },
+ {
+  "ref": "r2-taker-48-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "California lien waiver law; Florida books do not cover it."
+ },
+ {
+  "ref": "r2-taker-15-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "Ch. 489 licensing is business and law exam, not the 11 trade books."
+ },
+ {
+  "ref": "r2-taker-29-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 tabs sheet, practice4/src grep",
+  "note": "No book or code source for the 200 times figure."
+ },
+ {
+  "ref": "r2-r2-taker-14-47",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R160 pp. 51-53, 14 seam types list",
+  "note": "Pittsburgh lock is listed among R160's 14 seams."
+ },
+ {
+  "ref": "r2-taker-15-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt, R95 notes",
+  "note": "HVAC duct topic; R95 is architectural sheet metal only."
+ },
+ {
+  "ref": "r2-r2-taker-30-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 tabs sheet, practice4/src grep",
+  "note": "No ergonomics definition in the books or construction regs."
+ },
+ {
+  "ref": "r2-taker-50-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 Subpart K tabs sheet",
+  "note": "Solar PV training; not in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-22-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 Walker's roofing tabs sheet",
+  "note": "Bonding capacity is NC business math, not in the trade books."
+ },
+ {
+  "ref": "r2-taker-50-23",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.178(q)(1)",
+  "note": "Unsafe truck removed from service; repairs only by authorized personnel.",
+  "corrected_fact": "A powered industrial truck not in safe condition is removed from service; only authorized personnel make repairs."
+ },
+ {
+  "ref": "r2-r2-taker-51-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "Home inspector rating scale; not in Florida books."
+ },
+ {
+  "ref": "r2-taker-48-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "Actually California Labor Code 6310; non-Florida, not in the books."
+ },
+ {
+  "ref": "r2-r2-taker-47-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "Arizona ROC license class; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-10-28",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.2.9.3 drip edge; R159 drip edge",
+  "note": "FBC drip edge rule: underlayment over drip edge at eaves, under at rakes."
+ },
+ {
+  "ref": "r2-r2-taker-47-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "Arizona lien notice statute; not in Florida books."
+ },
+ {
+  "ref": "r2-taker-49-08",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.2.9.3 drip edge; R159 drip edge",
+  "note": "Same drip edge order is in FBC Building; answerable in Florida."
+ },
+ {
+  "ref": "r2-taker-52-41",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R95 p. 6.2; source_index p. 2.2",
+  "note": "Fixed cleats mid-span at 5 to 10 ft confirmed."
+ },
+ {
+  "ref": "r2-r2-taker-42-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "Business plan theory; business and law exam, not trade books."
+ },
+ {
+  "ref": "r2-r2-taker-46-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "Irish safety law; not Florida or US OSHA."
+ },
+ {
+  "ref": "r2-taker-50-09",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.178(q)(7)",
+  "note": "Examined before service, at least daily, after each shift if round-the-clock."
+ },
+ {
+  "ref": "r2-r2-taker-33-41",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.600, 1910.178; R46 tabs",
+  "note": "No reg puts this duty on operators in those words."
+ },
+ {
+  "ref": "r2-r2-taker-07-43",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 p. 106-107; R95, R160 notes",
+  "note": "Soldered flat seams confirmed; notching for solder not found."
+ },
+ {
+  "ref": "r2-r2-taker-22-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 Walker's roofing tabs sheet",
+  "note": "Concrete slab math from NC exam; not in roofing books."
+ },
+ {
+  "ref": "r2-taker-29-20",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 Subpart K tabs sheet",
+  "note": "No book or reg text on burnt outlets."
+ },
+ {
+  "ref": "r2-r2-taker-22-01",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "arithmetic: 12,000 minus 12,650",
+  "note": "Key 'loss' is right; the amount is a $650 loss.",
+  "corrected_fact": "Offer $12,000 on a $12,650 job: $650 loss."
+ },
+ {
+  "ref": "r2-r2-taker-14-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt, R95 notes",
+  "note": "HVAC duct standard, not one of the 11 books."
+ },
+ {
+  "ref": "r2-taker-39-35",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 13-14 rafter definitions",
+  "note": "Valley jack defined; unit run/length rule not found."
+ },
+ {
+  "ref": "r2-taker-40-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 tabs sheet, practice4/src grep",
+  "note": "No book or reg source for waist height storage."
+ },
+ {
+  "ref": "r2-r2-taker-37-36",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(g)(4)(ii)",
+  "note": "Toprail 38 to 45 in after Jan 1, 2000; minimum is 38, not 42."
+ },
+ {
+  "ref": "r2-r2-taker-42-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "FLSA overtime is business and law, not trade books."
+ },
+ {
+  "ref": "r2-taker-11-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "Louisiana Private Works Act; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-08-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158, R160, R95 notes",
+  "note": "No book source on aluminum roof repair method."
+ },
+ {
+  "ref": "r2-r2-taker-22-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "FLSA payroll math from NC exam; not trade books."
+ },
+ {
+  "ref": "r2-taker-48-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "California CSLB bond rule; not Florida."
+ },
+ {
+  "ref": "r2-taker-52-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC tabs sheet, R200 notes",
+  "note": "Home inspector drainage term; not in Florida roofing books."
+ }
+]

@@ -1,0 +1,262 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/la-general-contractor",
+  "title": "OEP Louisiana General Contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "business and law",
+   "contracts",
+   "safety",
+   "building basics"
+  ],
+  "notes": "20 inline questions with correctAnswer and explanation in page JSON (initialQuestions). Not in known_sources4 or sources_master. Law content is Louisiana-only; use only the safety and construction-basics cards."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nc-general-contractor",
+  "title": "OEP NC General Contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "business and law",
+   "NC licensing",
+   "construction basics"
+  ],
+  "notes": "20 inline questions with keys in page JSON. Only the flashcards page (?card=1) is listed as used, not this practice page. Mostly NC law, low Florida value."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/osha-30-construction",
+  "title": "OEP OSHA 30 Construction practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA construction",
+   "fall protection",
+   "scaffolds",
+   "ladders"
+  ],
+  "notes": "20 keyed questions in page JSON. Check known_sources4 for overlap before use; matches Ch 14 and R46."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nccer-roofing",
+  "title": "OEP NCCER Roofing practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing basics",
+   "OSHA 1926.501",
+   "low-slope",
+   "flashing"
+  ],
+  "notes": "Already in sources_master (r2). Listed only to confirm the page is still open with 20 keyed questions."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/la-roofing-contractor",
+  "title": "OEP LA Roofing practice (139 claimed)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "Act 422",
+   "wind",
+   "shingles",
+   "OSHA",
+   "estimating"
+  ],
+  "notes": "USED in r1. Page serves only 20 initialQuestions with correctAnswer and explanation; the other 119 are not in the HTML (no API found). Do not rescan."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nc-roofing-contractor",
+  "title": "OEP NC Roofing practice (100 claimed)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "steep roofing",
+   "BUR",
+   "flashing",
+   "OSHA",
+   "liens"
+  ],
+  "notes": "USED in r1. Same limit: only 20 questions in the HTML. The study-guides/nc-roofing-contractor URL redirects to this page."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/la-roofing-contractor",
+  "title": "OEP LA Roofing study guide, 39 lessons",
+  "type": "quiz",
+  "est_count": 117,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "all roofing areas",
+   "wind",
+   "law",
+   "OSHA"
+  ],
+  "notes": "All 39 lesson URLs appear in known lists, but many were barely mined. Taken counts per lesson: 0 for step-flashing-chimney-crickets, fortified-roof-standards-ldi, louisiana-wind-zones-lsucc, act-239, act-422, lslbc-enforcement, insurance-financial-recordkeeping, private-works-act-liens, residential-roofing-contracts, heat-illness-louisiana-controls, osha-subpart-m-fall-protection, post-storm-tarping-insurance, material-takeoff-wastage-costing. Most are pre-listed in sources_master from r1/r2, so check the log first. Best unused: osha-subpart-m-fall-protection, step-flashing-chimney-crickets, material-takeoff-wastage-costing, louisiana-wind-zones-lsucc. Low counts (1 to 3 taken): shingle-application-mechanics, single-ply-tpo-pv-epdm, tile-roofing-assemblies, ladder-scaffolding-safety, ppe-tools-hazardous-materials. Each lesson has about 3 to 6 FAQ questions with answers."
+ },
+ {
+  "url": "https://open-exam-prep.com/feed/la-roofing-contractor",
+  "title": "OEP LA Roofing feed",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "roofing"
+  ],
+  "notes": "Checked. Only lists question titles with no answer data in the HTML. Not useful."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/exams/trades/roofing-contractor",
+  "title": "OEP roofing contractor hub (2300+ claimed)",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "index"
+  ],
+  "notes": "Hub that links state pages (AL, AZ, FL, HI, IL, LA, MA, MI, MN, MS, NC, NM, NV, OK, RI, SC, VA, WV). No Texas page. Use it to find other states' 20-question practice pages."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/tx-general-contractor",
+  "title": "OEP Texas page (guessed URL)",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "none"
+  ],
+  "notes": "Returns 404. OEP has no Texas roofing or general contractor page. tx-roofing-contractor also 404."
+ },
+ {
+  "url": "https://www.servicetitan.com/licensing/roofing/texas",
+  "title": "ServiceTitan Texas roofing licensing guide",
+  "type": "forum",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "licensing info"
+  ],
+  "notes": "Info only, no questions. Texas has no state roofing license; RCAT offers a voluntary one: 50 questions, 90 minutes, open book on the NRCA manual. No public sample questions found."
+ },
+ {
+  "url": "https://tdi.texas.gov/wind/faqroof.html",
+  "title": "TDI windstorm roofing FAQ",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "windstorm roofing",
+   "TDI WPI-8"
+  ],
+  "notes": "Not a question bank. Windstorm roofing rules for coastal Texas counties; only useful for the facts in Ch 15."
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRC-Exam-Study-Guide.pdf",
+  "title": "IIBEC RRC Exam Study Guide 2025",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "roof consultant",
+   "membranes",
+   "moisture"
+  ],
+  "notes": "Study guide, not Q and A. IIBEC pages appear in known_sources4 (12 hits), so check overlap. Not in my slice; passed to the IIBEC scout."
+ },
+ {
+  "url": "https://lslbc.louisiana.gov/wp-content/uploads/cib/cib_com_roofing_sheet_metal.pdf",
+  "title": "LSLBC Roofing and Sheet Metal candidate bulletin",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "exam outline",
+   "reference list"
+  ],
+  "notes": "Host blocked by the network proxy (403). Has the exam content outline and book list only, no questions."
+ },
+ {
+  "url": "https://test-takers.psiexams.com/api/content/bulletin/451",
+  "title": "PSI NC bulletin 451",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "NC exam outline"
+  ],
+  "notes": "Blocked (403). Outline only."
+ },
+ {
+  "url": "https://rocketcert.com/construction/national/f-series-roofing",
+  "title": "RocketCert roofing",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "timed sims"
+  ],
+  "notes": "Blocked (403), and likely paid."
+ },
+ {
+  "url": "https://1examprep.com/products/louisiana-roofing-sheet-metal-and-siding-contractor-exam-online-practice-questions",
+  "title": "1examprep LA roofing",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "LA roofing"
+  ],
+  "notes": "Blocked by the proxy (403) and paid ($79.99). Do not use."
+ },
+ {
+  "url": "https://www.stuvia.com/doc/11771051/louisiana-la-7-803-residential-roofing-exam-comprehensive-practice-question-bank-200-realistic-questions-with-verified-answers-and-rationales20252026-edition-instant-pdf-download",
+  "title": "Stuvia LA 7-803 residential roofing bank",
+  "type": "PDF key",
+  "est_count": 200,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "LA residential roofing"
+  ],
+  "notes": "Paid user-uploaded document with unverified answers, 'realistic' questions that may be recalled. Skip."
+ }
+]

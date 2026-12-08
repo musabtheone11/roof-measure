@@ -1,0 +1,309 @@
+[
+ {
+  "ref": "r2-r2-taker-47-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "A.R.S. 32-1124; no FL book covers it",
+  "note": "Arizona advertising statute; not in the 11 trade books, FBC or OSHA."
+ },
+ {
+  "ref": "r2-r2-taker-33-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov Electrical Safety (construction)",
+  "note": "OSHA: body becomes part of circuit via both wires, wire and ground, or energized metal."
+ },
+ {
+  "ref": "r2-r2-taker-02-38",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 p.873 glossary; masonry arch terms",
+  "note": "Gothic is one kind of major arch, not a synonym; jack arch is a flat minor arch.",
+  "corrected_fact": "Major arch: span over 6 ft (Gothic, semicircular); minor arch: up to 6 ft, e.g. flat jack arch."
+ },
+ {
+  "ref": "r2-taker-11-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Louisiana Act 757; not in FL books",
+  "note": "Louisiana licensing insurance rule; not answerable from Florida books, FBC or OSHA."
+ },
+ {
+  "ref": "r2-r2-taker-28-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Nevada NAC 624.320",
+  "note": "Nevada license classification scope; not in Florida trade books."
+ },
+ {
+  "ref": "r2-r2-taker-09-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp.101-103 structural concrete",
+  "note": "NRCA lists curing and drying as design factors; no fixed 28-day rule found in notes."
+ },
+ {
+  "ref": "r2-r2-taker-43-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 glossary, R116, R159 notes",
+  "note": "Sprocket not found in any Florida book note; key-site only."
+ },
+ {
+  "ref": "r2-r2-taker-20-35",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R157 notes",
+  "note": "No Florida book source found listing these shingle aging causes."
+ },
+ {
+  "ref": "r2-taker-05-04",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R116 pp.10-11; guide ch.1 slope vs pitch",
+  "note": "Books: rise per 12 in run is slope; pitch is rise over span. Key wrong."
+ },
+ {
+  "ref": "r2-r2-taker-04-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "F.S. 489.147; not in 11 trade books",
+  "note": "Chapter 489 is the business and law exam, not the trade books."
+ },
+ {
+  "ref": "r2-taker-11-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Louisiana LSLBC rules",
+  "note": "Louisiana project valuation rule; not answerable from Florida sources."
+ },
+ {
+  "ref": "r2-r2-taker-41-50",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p.49 self-sealing strips",
+  "note": "Notes cover self-seal strips only; no 40 F hand-seal rule found."
+ },
+ {
+  "ref": "r2-taker-40-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.52 Table D-2; osha.gov noise",
+  "note": "90 dBA 8 hr limit triggers hearing program; voice rule is OSHA web guidance, not reg.",
+  "corrected_fact": "Hearing program required when exposure exceeds 1926.52 Table D-2 (90 dBA, 8 hr); raise-voice-at-3-ft is OSHA guidance."
+ },
+ {
+  "ref": "r2-r2-taker-08-22",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp.215-217 PVC",
+  "note": "Notes cover PVC fire, chemical, root resistance; no UV/no-gravel statement found."
+ },
+ {
+  "ref": "r2-r2-taker-38-12",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart P App. B Table B-1",
+  "note": "Type B max slope 1:1 (45 deg); 1.5:1 is Type C. Key wrong."
+ },
+ {
+  "ref": "r2-taker-35-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926.451; R46 notes",
+  "note": "Color scaffold tags are industry practice, not in OSHA 1926 or R46."
+ },
+ {
+  "ref": "r2-r2-taker-44-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp.215-220; R116 p.325",
+  "note": "Only .045 in for ballasted EPDM found; no 30-100 mil, 10/20 ft range."
+ },
+ {
+  "ref": "r2-r2-taker-28-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "NC lien law; not in FL books",
+  "note": "North Carolina Notice to Lien Agent rule; not Florida."
+ },
+ {
+  "ref": "r2-taker-25-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159 notes",
+  "note": "Gambrel not found in Florida book notes; key-site only."
+ },
+ {
+  "ref": "r2-r2-taker-04-32",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's, R116 notes",
+  "note": "Foreman duties not found in Florida book notes."
+ },
+ {
+  "ref": "r2-r2-taker-38-38",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R116 notes",
+  "note": "Sandpaper burnishing not found in any Florida book."
+ },
+ {
+  "ref": "r2-taker-35-22",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p.217 Fig 4-2 clay tile profiles",
+  "note": "Spanish (S) is a clay tile profile, not another name for all clay tile.",
+  "corrected_fact": "Spanish or S-tile is one clay tile profile (NRCA Fig. 4-2)."
+ },
+ {
+  "ref": "r2-taker-52-55",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.112-117 shingle estimating",
+  "note": "Starter counted in bundles (Example 4-12), not LF; flashing LF rule not found.",
+  "corrected_fact": "Shingles ordered by squares/bundles; R116 Example 4-12 counts starter course in bundles."
+ },
+ {
+  "ref": "r2-taker-21-47",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p.62 hip and ridge",
+  "note": "Notes only say hip/ridge shingles butted and nailed; taper and scraps not found."
+ },
+ {
+  "ref": "r2-taker-48-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Cal. Labor Code 2775 ABC test",
+  "note": "California worker classification test; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-47-27",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R157, R116 notes; NDL warranties",
+  "note": "NDL warranty is general roofing, not Arizona-specific; not clearly off-scope.",
+  "corrected_fact": "NDL warranty covers leak repair labor and material with no dollar cap."
+ },
+ {
+  "ref": "r2-taker-05-20",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95, R160 downspout notes",
+  "note": "Shoe not found in SMACNA or NRCA notes; key-site only."
+ },
+ {
+  "ref": "r2-taker-15-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL aluminum specialty; not roofing books",
+  "note": "Mobile home roof-over is the aluminum specialty exam topic."
+ },
+ {
+  "ref": "r2-taker-05-45",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 slate pp.548-554; R116 slate",
+  "note": "Diminishing courses not found in Florida book notes."
+ },
+ {
+  "ref": "r2-r2-taker-46-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "ITI syllabus; no FL book",
+  "note": "Vernier caliper least count is a machine shop topic, not Florida roofing."
+ },
+ {
+  "ref": "r2-taker-40-19",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.1.1; R159 underlayment",
+  "note": "Underlayment is a secondary weather barrier; the deck is the base. Key wrong."
+ },
+ {
+  "ref": "r2-r2-taker-46-50",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Building 1809.5",
+  "note": "FBC 1809.5: foundations shall not bear on frozen soil; answerable from FBC."
+ },
+ {
+  "ref": "r2-taker-48-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Cal. Labor Code 2750.5",
+  "note": "California classification rule; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-46-56",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "ACI 308 curing; not in FBC roofing",
+  "note": "Type I 7-day moist cure is ACI concrete practice, not Florida roofing."
+ },
+ {
+  "ref": "r2-r2-taker-34-44",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 p.873 glossary; book notes",
+  "note": "Frieze not found in Florida book notes; key-site only."
+ },
+ {
+  "ref": "r2-taker-48-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Cal. B&P 7027.2 (handyman $500)",
+  "note": "California handyman exemption; not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-03-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "F.S. 489.105(3); not trade books",
+  "note": "Contractor scope definitions are in Ch. 489, the business and law exam."
+ },
+ {
+  "ref": "r2-r2-taker-28-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA notes; no stretch-out",
+  "note": "Round pattern development is sheet metal trade test, not Florida roofing books."
+ },
+ {
+  "ref": "r2-taker-35-28",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, FBC 1507, OSHA 1926.500",
+  "note": "2:12/5:12/8:12 tiers not in Florida books; code low slope is under 2:12."
+ },
+ {
+  "ref": "r2-taker-15-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "SMACNA HVAC duct; not R95 arch manual",
+  "note": "Duct circumference is the CILB sheet metal specialty topic."
+ },
+ {
+  "ref": "r2-r2-taker-42-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp.48-49 contracting definitions",
+  "note": "Architect certification of progress payments not found in notes."
+ },
+ {
+  "ref": "r2-r2-taker-41-38",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RAS 117 4.1; R157 p.92 steel deck",
+  "note": "Boards do span flutes; fasteners into top flange at least 1/2 in.",
+  "corrected_fact": "Over steel deck, insulation must be thick enough to span flutes; fasteners penetrate top flange at least 1/2 in."
+ },
+ {
+  "ref": "r2-taker-35-23",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.338-342 R-value tables",
+  "note": "Batts table Fig. 12-4 found; blanket vs batt definitions not found."
+ }
+]

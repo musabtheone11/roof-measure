@@ -1,0 +1,503 @@
+[
+ {
+  "n": 1,
+  "q": "Add 1/4 inch and 1/4. What is the total?",
+  "choices": [
+   "too small to calculate",
+   "1/8 inch",
+   "1/2 inch",
+   "3/4 inch"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Which tool cuts crown molding?",
+  "choices": [
+   "circular saw",
+   "miter saw",
+   "hammer",
+   "planer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What are joist hangers used for?",
+  "choices": [
+   "supporting joists against beams",
+   "keeping joists straight during delivery",
+   "inspection",
+   "no such thing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Which tool shaves off the thickness of lumber?",
+  "choices": [
+   "circular saw",
+   "planer",
+   "band saw",
+   "hammer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Which number is greatest: .245, .08, .3, .07?",
+  "choices": [
+   ".245",
+   ".08",
+   ".3",
+   ".07"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Best tool to cut nails?",
+  "choices": [
+   "reciprocating saw",
+   "hammer",
+   "chisel",
+   "circular saw"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "What powers a pneumatic tool?",
+  "choices": [
+   "electricity",
+   "air",
+   "water",
+   "you"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What is the most common roofing underlayment?",
+  "choices": [
+   "asphalt felt",
+   "plastic",
+   "none",
+   "silicone"
+  ],
+  "seen_ratio": 0.795,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Which saw is best for cutting a 2x4?",
+  "choices": [
+   "table saw",
+   "circular saw",
+   "saber saw",
+   "band saw"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Best tool to install shingles?",
+  "choices": [
+   "drill",
+   "pneumatic nailer",
+   "staple gun",
+   "screwdriver"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Best tool for shaping wood?",
+  "choices": [
+   "circular saw",
+   "router",
+   "drill",
+   "miter saw"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "What is the path a saw blade cuts called?",
+  "choices": [
+   "waste",
+   "kerf",
+   "clearance",
+   "set"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Best tool to drive a three-inch screw?",
+  "choices": [
+   "hammer",
+   "cordless drill",
+   "screwdriver",
+   "wrench"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What is the most common stud spacing, in inches?",
+  "choices": [
+   "16",
+   "11",
+   "15",
+   "19",
+   "12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "How many 22 1/2 in blocks come from an 8 ft 2x4?",
+  "choices": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What is a king stud?",
+  "choices": [
+   "beam under the house",
+   "full-height stud beside a window or door opening",
+   "Mr. King"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Which hammer is commonly chosen for trim work?",
+  "choices": [
+   "framing hatchet",
+   "28 oz waffle head",
+   "20 oz straight claw",
+   "16 oz wood-handle curved claw"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Sub A: 16 hr at $133. Sub B: 14 hr at $153. A has the lower bid. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What is the smallest mark on a tape measure?",
+  "choices": [
+   "millimeter",
+   "1/16 inch",
+   "1/4 inch",
+   "1/2 inch"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Greatest of 9/16, 5/8, 3/16, 3/4, 47/64, 1/2 inch?",
+  "choices": [
+   "9/16",
+   "3/4",
+   "5/8",
+   "47/64"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "808 four-penny nails per pound. How many in 22 3/4 pounds?",
+  "choices": [
+   "17,776",
+   "18,180",
+   "18,382",
+   "18,584"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "What is PL-400?",
+  "choices": [
+   "drill bit size",
+   "construction adhesive",
+   "hacksaw tooth count",
+   "plywood spec"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Best door for a 4, 5, or 6 foot closet?",
+  "choices": [
+   "bifold doors",
+   "sliding closet doors",
+   "hinged doors"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What are plywood clips used for?",
+  "choices": [
+   "straightening floor sheathing",
+   "keeping plywood straight in stacks",
+   "supporting roof sheathing edges between trusses",
+   "no such thing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Perimeter of a square with 9 ft 6 in sides?",
+  "choices": [
+   "36 ft 2 in",
+   "38 ft",
+   "38 ft 6 in",
+   "40 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "A right triangle with 10 ft legs has an area of 50 sq ft. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "How many pieces of 1 1/2 in lumber cover 42 inches?",
+  "choices": [
+   "24",
+   "26",
+   "28",
+   "30"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Most commonly used nail size in framing?",
+  "choices": [
+   "16d",
+   "14d",
+   "18d",
+   "12d"
+  ],
+  "seen_ratio": 0.65,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "What does vestibule mean?",
+  "choices": [
+   "enclosed house entrance",
+   "matched boarding on lower wall",
+   "ribband",
+   "clear space in a stairway",
+   "groove for stair housings"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "58,500 cu ft basement, remove 3,950, 9,325, 6,581 and 4,873 cu ft. What remains?",
+  "choices": [
+   "31,071",
+   "33,771",
+   "33,861",
+   "34,131"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Lot sides 112'5\", 88'3\", 97'6\", 114'2\". What is the perimeter?",
+  "choices": [
+   "412 ft 4 in",
+   "412 ft 10 in",
+   "414 ft",
+   "420 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Where should you drill wiring holes in a stud?",
+  "choices": [
+   "1 1/4 in from front edge",
+   "3/4 in from back edge",
+   "1/4 in from center"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Keeping a circular saw blade sharp is the best way to prevent kickback. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Current in a 120 V, 90 W circuit?",
+  "choices": [
+   "24 A",
+   "0.24 A",
+   "10,800 A",
+   "0.75 A"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Nail size for 2x6 joints?",
+  "choices": [
+   "10d",
+   "18d",
+   "30d",
+   "42d"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Which two tools help fix guttering?",
+  "choices": [
+   "cordless screwdriver",
+   "block plane",
+   "string line",
+   "marking gauge",
+   "25 mm chisel",
+   "claw hammer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "9 1/16 in minus 3 15/32 in?",
+  "choices": [
+   "5 19/32",
+   "5 15/16",
+   "6",
+   "6 19/32"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Half of 23 ft 11 9/16 in?",
+  "choices": [
+   "10 ft 11 15/16 in",
+   "11 ft 9 25/32 in",
+   "11 ft 10 in",
+   "11 ft 11 25/32 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Most-used residential wire gauge?",
+  "choices": [
+   "12/2",
+   "14/2",
+   "18/2",
+   "12/3"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Least acceptable method for squaring a large rectangle?",
+  "choices": [
+   "6-8-10 method",
+   "calculating a diagonal",
+   "measuring both diagonals",
+   "framing square"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "A wood auger bit marked 10 drills what diameter?",
+  "choices": [
+   "1 in",
+   "1/3 in",
+   "5/8 in",
+   "10/32 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Wire gauge for an electric oven?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "A cantilever is a beam or joist not supported at one end. Fill the blank.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

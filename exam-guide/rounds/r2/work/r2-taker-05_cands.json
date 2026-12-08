@@ -1,0 +1,457 @@
+[
+ {
+  "n": 1,
+  "q": "Roof with no slope or a slight pitch, so water drains off?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Vertical height of a sloping roof from eaves to ridge?",
+  "choices": [],
+  "seen_ratio": 0.48,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Horizontal distance from eaves to ridge of a sloping roof?",
+  "choices": [],
+  "seen_ratio": 0.295,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Roof slope stated as inches of rise per foot of run?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Roof whose ends and sides all slope and meet at inclined angles?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Roof with two slopes per side, steeper lower slope, flatter upper slope (mansard)?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Ridged roof with shallow upper slope over steeper lower slope each side?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Roof with two slopes that descend inward to a central low point?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Roof with a single slope?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Horizontal line where two sloping roof planes meet at the top?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Where two inclined roof surfaces meet and water flows?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Projecting angle where two adjacent sloping roof sides join?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Inclined, usually projecting edge of a sloping roof?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Overhanging lower edge of a roof?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Small roof that diverts water around a chimney?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Projecting roof structure that houses a vertical window?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Gutter built into the roof slope above the cornice?",
+  "choices": [],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 18,
+  "q": "Opening through a parapet or wall to drain roof water?",
+  "choices": [],
+  "seen_ratio": 0.832,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Boxlike head that receives water from a scupper into a downspout?",
+  "choices": [],
+  "seen_ratio": 0.621,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Vertical pipe carrying roof water to the ground?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Curved-out base of a downspout that directs water from the wall?",
+  "choices": [],
+  "seen_ratio": 0.305,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Concrete block at a downspout base that spreads water?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Right-angle notch cut under a rafter to sit on the plate?",
+  "choices": [],
+  "seen_ratio": 0.661,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Overlapping shingles or tiles forming a weathertight cover?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Offsetting units so vertical joints do not line up in adjacent courses?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Boards or panels fastened to framing as a roofing base?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Weather-resistant layer on the deck under shingles?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Buildup of snow and ice along the eaves?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Amount a shingle overlaps the one directly below, called what?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Part of a shingle's length left exposed to weather?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Amount a shingle overlaps the course two below it?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Roofing unit equal to 100 square feet of coverage?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Valley formed by weaving shingle courses across it?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Course of material covering the ridge?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "First course along the eaves, laid before the first regular course?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Metal edge that lets water drip clear of the fascia at eaves and rakes?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Valley left uncovered by shingles, showing metal lining?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Premium grade red cedar shingle, clear edge-grain heartwood?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Intermediate grade red cedar shingle, some flat grain and sapwood?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Utility grade red cedar shingle?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Thick shingle split from a short log into tapered radial sections?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Thick exposed lower end of a wood shingle or shake?",
+  "choices": [],
+  "seen_ratio": 0.56,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Spaced roofing boards that ventilate wood shingles?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Weaving shingles together at the hip or ridge?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Copper nail with large flat head used to fix slate?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Slate course whose exposure shrinks from eaves toward ridge?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Tile covering the main expanse of the roof?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Twisted wire running eaves to ridge that secures tiles?",
+  "choices": [],
+  "seen_ratio": 0.817,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Tapered half-round tile laid convex side up?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Tapered half-round tile laid concave side up?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Horizontal wood strip to hang tiles or slates?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Triangular wood strip raising a double eaves course?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Slight waviness in sheet metal panels?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Metal strip that holds aggregate at a roof edge?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "Roof with membrane under insulation and ballast?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "Granule-free edge of roll roofing?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "Gravel layer protecting a membrane?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "Mineral-surfaced top ply of a built-up roof?",
+  "choices": [],
+  "seen_ratio": 0.582,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "First ply of a built-up roof, impregnated with asphalt?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "Alternating felt and bitumen plies on a flat roof?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "Felt bonded with cold asphalt mastic?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 62,
+  "q": "Viscous black liquid from coal distillation used in roofing?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 63,
+  "q": "Brownish-black bitumen mixture used in roofing?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 64,
+  "q": "Extra underlayment layer at eaves guarding against ice backup?",
+  "choices": [],
+  "seen_ratio": 0.683,
+  "seen": false
+ },
+ {
+  "n": 65,
+  "q": "Sheet metal edge stiffened by rolling?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "n": 1,
+  "q": "Which Florida agency licenses certified roofing contractors?",
+  "choices": [
+   "FDOT",
+   "DBPR via CILB",
+   "Dept. of Health",
+   "Dept. of Revenue"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 2,
+  "q": "What designation marks a Florida certified roofing contractor license?",
+  "choices": [
+   "CGC",
+   "CCC",
+   "CBC",
+   "CRC"
+  ],
+  "seen_ratio": 0.791,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Minimum passing score on each part of the CCC exam?",
+  "choices": [
+   "60%",
+   "65%",
+   "70%",
+   "75%"
+  ],
+  "seen_ratio": 0.904,
+  "seen": true
+ },
+ {
+  "n": 4,
+  "q": "How does a certified roofing contractor differ from a registered one?",
+  "choices": [
+   "Certified one county",
+   "Registered statewide",
+   "Certified statewide, registered local",
+   "No difference"
+  ],
+  "seen_ratio": 0.657,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Minimum roof slope for asphalt shingles under the FBC?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 6,
+  "q": "Which counties make up the High Velocity Hurricane Zone?",
+  "choices": [
+   "Miami-Dade, Broward, Palm Beach",
+   "Miami-Dade and Broward only",
+   "All coastal counties",
+   "Monroe plus three"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Roof system of alternating bitumen layers and reinforcing fabric is called what?",
+  "choices": [
+   "Single-ply",
+   "BUR",
+   "Standing seam",
+   "Concrete tile"
+  ],
+  "seen_ratio": 0.605,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What is the purpose of a roof cricket?",
+  "choices": [
+   "Attic ventilation",
+   "Divert water around chimneys and penetrations",
+   "Ridge support",
+   "Secure tiles"
+  ],
+  "seen_ratio": 0.75,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "HVHZ reroof underlayment requirement under FBC 8th edition?",
+  "choices": [
+   "15 lb felt only",
+   "30 lb felt only",
+   "System permitted by FBC 1518.2 and product approval",
+   "Any unlisted synthetic"
+  ],
+  "seen_ratio": 0.833,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Fall protection height on low-slope roofs under OSHA?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "10 ft",
+   "15 ft"
+  ],
+  "seen_ratio": 0.832,
+  "seen": false
+ }
+]

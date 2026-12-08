@@ -1,0 +1,356 @@
+[
+ {
+  "ref": "r2-r2-taker-03-01",
+  "kind": "offscope",
+  "question": "When does a Florida certified roofing contractor license expire if not renewed?",
+  "key": "August 31st of every even-numbered year",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-20-32",
+  "kind": "fix",
+  "ch": "16 Business, contracts and estimating (Walker's)",
+  "claim": "Trusses are prefabricated and fast to install but web members block attic space and they can buckle if mishandled.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-taker-52-25",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "The ridge board is the horizontal member at the peak where pairs of common rafters meet.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-44-25",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Asphalt shingles are combustible, drip and run in fire and give heavy black smoke; tile and slate do not burn.",
+  "src": "key: brainscape ch11 Roofs"
+ },
+ {
+  "ref": "r2-taker-05-16",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Dormer: a structure projecting from a sloping roof, usually holding a vertical window. Cheek walls need step flashing.",
+  "src": "key: Brainscape Roof (Day 2 Exam)"
+ },
+ {
+  "ref": "r2-r2-taker-13-44",
+  "kind": "offscope",
+  "question": "What carries loads in a screen pool enclosure: mesh or frame?",
+  "key": "B",
+  "offscope_source": "FL aluminum screen specialty exam, not roofing trade",
+  "claim": "Off-scope: comes from FL aluminum screen specialty exam, not roofing trade",
+  "src": "FL aluminum screen specialty exam, not roofing trade"
+ },
+ {
+  "ref": "r2-r2-taker-51-46",
+  "kind": "offscope",
+  "question": "Benefit of a Little Giant ladder for inspections?",
+  "key": "It can function both as an extension ladder and as a stepladder.",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-r2-taker-51-49",
+  "kind": "offscope",
+  "question": "What should drive the choice of inspection ladder?",
+  "key": "Local market conditions and client or realtor expectations.",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-r2-taker-02-11",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Two points above prime means the loan rate is 2 percent over the bank's prime rate.",
+  "src": "R38 p. 9 (key: brainscape Walker's deck)"
+ },
+ {
+  "ref": "r2-taker-19-04",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Horizontal bridging on K-series joists is welded to the joist chords, not the web members (SJI guidance).",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-taker-40-14",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "To prevent shock: loosen tight clothing, raise the legs, keep the victim calm and reassured.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-08-08",
+  "kind": "fix",
+  "ch": 12,
+  "claim": "After the chalkline, install hangers first, starting at the high end.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-r2-taker-38-34",
+  "kind": "dispute",
+  "question": "How much overhang should the starter strip have over the drip edge?",
+  "key": "1/2 inch",
+  "florida_rule": "RC&E ch. 4 and FBC 1518.7.3.3: shingles overhang drip edge 1/4 to 3/8 in (HVHZ 1/4 in max). 1/2 in is too much.",
+  "claim": "The key '1/2 inch' is wrong for Florida: RC&E ch. 4 and FBC 1518.7.3.3: shingles overhang drip edge 1/4 to 3/8 in (HVHZ 1/4 in max). 1/2 in is too much.",
+  "src": "RC&E ch. 4 and FBC 1518.7.3.3: shingles overhang drip edge 1/4 to 3/8 in (HVHZ 1/4 in max). 1/2 in is too much."
+ },
+ {
+  "ref": "r2-taker-19-10",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Required bolted diagonal erection bridging goes in before the hoisting cables are released.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-taker-35-38",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "Accurate shingle quantity comes from a measured roof plus waste, not a guess from house size.",
+  "src": "key: wayground construction tech"
+ },
+ {
+  "ref": "r2-r2-taker-51-55",
+  "kind": "offscope",
+  "question": "Main role of the customer's presence at an inspection?",
+  "key": "To facilitate better understanding and communication of the inspection findings.",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-r2-taker-44-21",
+  "kind": "dispute",
+  "question": "Slate weight per square foot range?",
+  "key": "8 to 36 lb",
+  "florida_rule": "R116 gives slate 700 to 8,000 lb per square (about 7 to 80 psf); key range is narrower",
+  "claim": "The key '8 to 36 lb' is wrong for Florida: R116 gives slate 700 to 8,000 lb per square (about 7 to 80 psf); key range is narrower",
+  "src": "R116 gives slate 700 to 8,000 lb per square (about 7 to 80 psf); key range is narrower"
+ },
+ {
+  "ref": "r2-taker-05-49",
+  "kind": "fix",
+  "ch": 4,
+  "claim": "Tegula: tapered half-round tile laid concave side up, covered by the imbrex.",
+  "src": "key: Brainscape Roof (Day 2 Exam)"
+ },
+ {
+  "ref": "r2-r2-taker-14-30",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "GMP contract: the contractor pays costs above the guaranteed maximum price; savings below it are usually shared with the owner.",
+  "src": "key: open-exam-prep.com us-fl-cilb-building"
+ },
+ {
+  "ref": "r2-r2-taker-06-52",
+  "kind": "dispute",
+  "question": "Minimum insulation depth for R-30",
+  "key": "8 in",
+  "florida_rule": "R-30 batt is about 9 to 10 in, loose fill about 8 to 12 in, depends on material",
+  "claim": "The key '8 in' is wrong for Florida: R-30 batt is about 9 to 10 in, loose fill about 8 to 12 in, depends on material",
+  "src": "R-30 batt is about 9 to 10 in, loose fill about 8 to 12 in, depends on material"
+ },
+ {
+  "ref": "r2-r2-taker-20-03",
+  "kind": "fix",
+  "ch": "1 Roofing math and estimating",
+  "claim": "Flat roof slope is 0:12 to 1:12 in this deck's slope classes; low slope 2:12 to 4:12; conventional 4:12 and steeper.",
+  "src": "key: Brainscape Roof Design and Framing"
+ },
+ {
+  "ref": "r2-taker-25-51",
+  "kind": "fix",
+  "ch": 15,
+  "claim": "A rain roof is a second roof built over an existing roof.",
+  "src": "key: brainscape ch11"
+ },
+ {
+  "ref": "r2-taker-11-17",
+  "kind": "offscope",
+  "question": "What is a general contractor's position when its uninsured roofing subcontractor's worker is injured in Louisiana?",
+  "key": "B",
+  "offscope_source": "Louisiana R.S. 23:1061",
+  "claim": "Off-scope: comes from Louisiana R.S. 23:1061",
+  "src": "Louisiana R.S. 23:1061"
+ },
+ {
+  "ref": "r2-r2-taker-42-10",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Traditional delivery is single prime: one general contractor holds the owner contract and subs under it; CM, fast track and multiple bidding are variations.",
+  "src": "key: brainscape contractor test"
+ },
+ {
+  "ref": "r2-r2-taker-09-03",
+  "kind": "offscope",
+  "question": "Qualifying party leaves: days to notify ROC and days to replace?",
+  "key": "C) 15; 60",
+  "offscope_source": "Arizona ROC QP rule",
+  "claim": "Off-scope: comes from Arizona ROC QP rule",
+  "src": "Arizona ROC QP rule"
+ },
+ {
+  "ref": "r2-r2-taker-03-16",
+  "kind": "offscope",
+  "question": "CGL completed operations: bad flashing leak damages inventory and drywall. Covered amount?",
+  "key": "\\$50,000 for third-party property damage (inventory and drywall), excluding the ",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-09-01",
+  "kind": "offscope",
+  "question": "Trade experience a CR-42 qualifying party must document under the Arizona statute?",
+  "key": "A) 4 yrs, 2 in last 10",
+  "offscope_source": "Arizona ROC rule A.R.S. 32-1122",
+  "claim": "Off-scope: comes from Arizona ROC rule A.R.S. 32-1122",
+  "src": "Arizona ROC rule A.R.S. 32-1122"
+ },
+ {
+  "ref": "r2-r2-taker-46-36",
+  "kind": "offscope",
+  "question": "Least count of a standard metric outside micrometer?",
+  "key": "0.01 mm",
+  "offscope_source": "India ITI sheet metal trade shop syllabus",
+  "claim": "Off-scope: comes from India ITI sheet metal trade shop syllabus",
+  "src": "India ITI sheet metal trade shop syllabus"
+ },
+ {
+  "ref": "r2-r2-taker-46-04",
+  "kind": "offscope",
+  "question": "Which body enforces safety law on Irish cladding sites?",
+  "key": "The Health and Safety Authority (HSA)",
+  "offscope_source": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "claim": "Off-scope: comes from Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "src": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS"
+ },
+ {
+  "ref": "r2-r2-taker-26-29",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Production standards (labor units per task) come from timing and tracking crews on past jobs; adjust them when equipment or methods change.",
+  "src": "key: brainscape estimating deck"
+ },
+ {
+  "ref": "r2-r2-taker-17-14",
+  "kind": "offscope",
+  "question": "What is the minimum design slope for modified bitumen in the IRC?",
+  "key": "1/4:12 (2-percent slope)",
+  "offscope_source": "IRC R905.11.1",
+  "claim": "Off-scope: comes from IRC R905.11.1",
+  "src": "IRC R905.11.1"
+ },
+ {
+  "ref": "r2-taker-48-08",
+  "kind": "offscope",
+  "question": "Licensed roofer pays four unlicensed workers as 1099 subs; one is hurt. Their status under Labor Code 2750.5?",
+  "key": "D. Conclusively presumed employees (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-r2-taker-09-16",
+  "kind": "offscope",
+  "question": "Which waiver form fits an unpaid interim progress billing of $25,000?",
+  "key": "B) Conditional, progress",
+  "offscope_source": "Arizona A.R.S. 33-1008",
+  "claim": "Off-scope: comes from Arizona A.R.S. 33-1008",
+  "src": "Arizona A.R.S. 33-1008"
+ },
+ {
+  "ref": "r2-r2-taker-47-11",
+  "kind": "offscope",
+  "question": "What work does a C-4F sheet-metal stud license cover?",
+  "key": "A) Nonstructural sheet-metal stud ceiling framing and partitions",
+  "offscope_source": "Nevada NAC 624.220",
+  "claim": "Off-scope: comes from Nevada NAC 624.220",
+  "src": "Nevada NAC 624.220"
+ },
+ {
+  "ref": "r2-taker-50-33",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A frayed electrical cord is a common electrical hazard; remove it from service.",
+  "src": "key: osha.gov YW questionnaire"
+ },
+ {
+  "ref": "r2-r2-taker-10-30",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Drip edge laps 2 to 3 in set in sealant, flange nails staggered; FBC 1507.2.9.3 limits nails to 12 in o.c. (4 in in high wind).",
+  "src": "FBC 1507.2.9.3; key: open-exam-prep AZ roofing"
+ },
+ {
+  "ref": "r2-taker-49-09",
+  "kind": "dispute",
+  "question": "Which drip edge installation meets IBC 1507.2.8.3 on an asphalt shingle roof?",
+  "key": "C",
+  "florida_rule": "FBC 1507.2.9.3 says drip edge laps min 3 in; key follows IBC 1507.2.8.3 (2 in)",
+  "claim": "The key 'C' is wrong for Florida: FBC 1507.2.9.3 says drip edge laps min 3 in; key follows IBC 1507.2.8.3 (2 in)",
+  "src": "FBC 1507.2.9.3 says drip edge laps min 3 in; key follows IBC 1507.2.8.3 (2 in)"
+ },
+ {
+  "ref": "r2-r2-taker-31-19",
+  "kind": "offscope",
+  "question": "Which factors can cause an electrical accident? Mark all that apply.",
+  "key": "Unsafe environment, unsafe working conditions, unsafe equipment and installation (not aluminum wiring)",
+  "offscope_source": "OSHA general industry electrical awareness training (farmworker/general), not roofing construction",
+  "claim": "Off-scope: comes from OSHA general industry electrical awareness training (farmworker/general), not roofing construction",
+  "src": "OSHA general industry electrical awareness training (farmworker/general), not roofing construction"
+ },
+ {
+  "ref": "r2-taker-19-07",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Steel roof deck spans between joists and acts as a diaphragm once fastened.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-r2-taker-47-14",
+  "kind": "offscope",
+  "question": "Under IBC 2018 2211.1, which standard governs structural cold-formed steel framing like bearing walls?",
+  "key": "C) AISI S240",
+  "offscope_source": "IBC 2018 2211.1",
+  "claim": "Off-scope: comes from IBC 2018 2211.1",
+  "src": "IBC 2018 2211.1"
+ },
+ {
+  "ref": "r2-taker-52-49",
+  "kind": "dispute",
+  "question": "What is a common slope for a steep slope roof?",
+  "key": "4:12 and higher",
+  "florida_rule": "FBC 202 and NRCA R160 call a slope over 3:12 steep. The key uses OSHA 4:12 (1926.500), which is a fall rule, not the roofing definition.",
+  "claim": "The key '4:12 and higher' is wrong for Florida: FBC 202 and NRCA R160 call a slope over 3:12 steep. The key uses OSHA 4:12 (1926.500), which is a fall rule, not the roofing definition.",
+  "src": "FBC 202 and NRCA R160 call a slope over 3:12 steep. The key uses OSHA 4:12 (1926.500), which is a fall rule, not the roofing definition."
+ },
+ {
+  "ref": "r2-r2-taker-51-26",
+  "kind": "offscope",
+  "question": "Why document where the chimney was viewed from?",
+  "key": "To ensure the inspector’s safety and accuracy in reporting",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-taker-21-14",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "The valley rafter is the principal framing member of a valley; the open or closed valley covering sits over it.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r2-taker-35-18",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A lookout is a horizontal member cantilevered from the wall plate to carry the overhang.",
+  "src": "key: wayground roofing components"
+ }
+]

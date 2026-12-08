@@ -1,0 +1,252 @@
+{
+ "1": {
+  "answer": "hydrostatic water pressure",
+  "basis": "sheet",
+  "loc": "13 The basics: dampproofing has no water pressure"
+ },
+ "2": {
+  "answer": "below-grade foundation walls with no water pressure (guide says not slabs)",
+  "basis": "sheet",
+  "loc": "13 The basics"
+ },
+ "3": {
+  "answer": "water-repellent (silicone) coating",
+  "basis": "sheet",
+  "loc": "13 Joints/Testing keys: best dampproofing above-grade concrete wall"
+ },
+ "4": {
+  "answer": "it expands as it oxidizes, tightening the coating",
+  "basis": "sheet",
+  "loc": "13 Systems"
+ },
+ "5": {
+  "answer": "cracks that form after application",
+  "basis": "sheet",
+  "loc": "13 Testing keys: bituminous dampproofing limitation"
+ },
+ "6": {
+  "answer": "exterior side (guess)",
+  "basis": "guess",
+  "loc": "13: guide silent"
+ },
+ "7": {
+  "answer": "portland cement mortar or parge coat",
+  "basis": "reasoned",
+  "loc": "13 The basics (parge coat) and FBC 1805.2.2.1 portland cement parging"
+ },
+ "8": {
+  "answer": "under hydrostatic pressure, because pressure means waterproofing",
+  "basis": "reasoned",
+  "loc": "13 The basics/TRAP: Pressure = waterproofing"
+ },
+ "10": {
+  "answer": "bituminous (asphalt or coal tar) with saturated felt or ply sheets",
+  "basis": "sheet",
+  "loc": "13 Systems: Built-up"
+ },
+ "11": {
+  "answer": "puncture and damage from backfill, so a protection course goes over it",
+  "basis": "sheet",
+  "loc": "13 Testing and job rules: protection course"
+ },
+ "12": {
+  "answer": "rubber strip (guess)",
+  "basis": "guess",
+  "loc": "13 Joints, waterstops and grout: shape not given"
+ },
+ "13": {
+  "answer": "clay swells when wet (guess)",
+  "basis": "guess",
+  "loc": "13: bentonite swelling mechanism not stated"
+ },
+ "15": {
+  "answer": "selvage roofing (split-sheet)",
+  "basis": "sheet",
+  "loc": "2 Reroofing: roll roofing types"
+ },
+ "16": {
+  "answer": "3 in 12 (code and RC&E; NRCA says 4:12)",
+  "basis": "sheet",
+  "loc": "3 Wood shingles vs shakes"
+ },
+ "17": {
+  "answer": "direct costs, overhead and profit",
+  "basis": "reasoned",
+  "loc": "16: estimate has labor, materials, equipment, overhead, then profit added"
+ },
+ "18": {
+  "answer": "direct cost plus overhead (price = (direct+overhead)/(1-margin))",
+  "basis": "reasoned",
+  "loc": "16 Minimums and maximums: net margin formula"
+ },
+ "19": {
+  "answer": "what is left after direct cost and overhead are covered",
+  "basis": "reasoned",
+  "loc": "16: profit is added after overhead"
+ },
+ "20": {
+  "answer": "general business costs such as office rent, admin pay, advertising, not tied to one job",
+  "basis": "reasoned",
+  "loc": "16: company overhead"
+ },
+ "21": {
+  "answer": "employer-paid taxes and insurance added on top of wages",
+  "basis": "sheet",
+  "loc": "16 Minimums and maximums: labor burden"
+ },
+ "22": {
+  "answer": "payroll taxes (FICA, unemployment), workers comp, general liability",
+  "basis": "reasoned",
+  "loc": "16: burdened wage formula, FUTA"
+ },
+ "23": {
+  "answer": "estimated labor and material cost",
+  "basis": "reasoned",
+  "loc": "16: contractors fail from unrealistic estimates; estimate = labor, materials"
+ },
+ "24": {
+  "answer": "guess: a list of quantities from plans",
+  "basis": "guess",
+  "loc": "16: take-off not defined"
+ },
+ "25": {
+  "answer": "guess: labor and materials",
+  "basis": "guess",
+  "loc": "16: dual overhead rate not in guide"
+ },
+ "26": {
+  "answer": "guess: higher",
+  "basis": "guess",
+  "loc": "16: only 6 to 15% range for small firms"
+ },
+ "27": {
+  "answer": "one specific job (materials and labor)",
+  "basis": "sheet",
+  "loc": "16: direct costs tie to one job"
+ },
+ "28": {
+  "answer": "general business expenses such as office and insurance",
+  "basis": "sheet",
+  "loc": "16: indirect costs"
+ },
+ "29": {
+  "answer": "guess: crews doing the work",
+  "basis": "guess",
+  "loc": "16: not in guide"
+ },
+ "30": {
+  "answer": "the zero-float path of tasks",
+  "basis": "reasoned",
+  "loc": "16 Scheduling: zero float = critical path"
+ },
+ "31": {
+  "answer": "guess: final drawings of the work",
+  "basis": "guess",
+  "loc": "16: as-builts not in guide"
+ },
+ "35": {
+  "answer": "guess: when earned",
+  "basis": "guess",
+  "loc": "16: accounting methods not in guide"
+ },
+ "38": {
+  "answer": "Grade 1 shakes",
+  "basis": "reasoned",
+  "loc": "3: wood shakes grade 1"
+ },
+ "39": {
+  "answer": "about 80 years",
+  "basis": "sheet",
+  "loc": "3 Slate: max lifespan key"
+ },
+ "40": {
+  "answer": "3:12 for lapped panels without sealant",
+  "basis": "sheet",
+  "loc": "10 Minimums and maximums"
+ },
+ "41": {
+  "answer": "guess: 12 in on center",
+  "basis": "guess",
+  "loc": "10/11: no sheet metal cleat spacing given"
+ },
+ "43": {
+  "answer": "rosin paper, because asphalt can react with tin",
+  "basis": "sheet",
+  "loc": "10 The metals: terne"
+ },
+ "44": {
+  "answer": "3 or 4 plies (4 common)",
+  "basis": "reasoned",
+  "loc": "6 Felts and plies: ply count"
+ },
+ "45": {
+  "answer": "overflow scuppers or drains",
+  "basis": "reasoned",
+  "loc": "5 Drainage and 12 Roof drains: overflow drains or scuppers"
+ },
+ "46": {
+  "answer": "cant strip",
+  "basis": "sheet",
+  "loc": "6 Flashing: cant strip"
+ },
+ "48": {
+  "answer": "EPDM and CSPE (Hypalon)",
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic"
+ },
+ "49": {
+  "answer": "PVC, TPO and KEE",
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic"
+ },
+ "50": {
+  "answer": "guess: EPDM",
+  "basis": "guess",
+  "loc": "8: 'most common single-ply' not stated"
+ },
+ "51": {
+  "answer": "CSPE chlorosulfonated polyethylene",
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic"
+ },
+ "53": {
+  "answer": "guess: isolates membrane from the substrate",
+  "basis": "guess",
+  "loc": "5 Decks: separator before single-ply, purpose not stated"
+ },
+ "54": {
+  "answer": "guess: every 100 ft",
+  "basis": "guess",
+  "loc": "11 Penetrations, expansion joints: masonry spacing not given"
+ },
+ "55": {
+  "answer": "depth equals width",
+  "basis": "sheet",
+  "loc": "13 Joints keys: sealant depth"
+ },
+ "57": {
+  "answer": "controls sealant depth and prevents three-sided adhesion",
+  "basis": "sheet",
+  "loc": "13 Joints: backer rod"
+ },
+ "58": {
+  "answer": "24 in on center, lowest brick course",
+  "basis": "sheet",
+  "loc": "11 Walls: weep hole spacing key"
+ },
+ "59": {
+  "answer": "about 8 in up the wall",
+  "basis": "reasoned",
+  "loc": "11/16: flashing 8 in up"
+ },
+ "61": {
+  "answer": "protected membrane roofs and below-grade insulation (XPS)",
+  "basis": "sheet",
+  "loc": "5 Insulation / 13 Systems"
+ },
+ "62": {
+  "answer": "guess: about 10 percent",
+  "basis": "guess",
+  "loc": "5 Insulation: settling not given"
+ }
+}

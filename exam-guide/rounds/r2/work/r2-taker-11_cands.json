@@ -1,0 +1,542 @@
+[
+ {
+  "n": 1,
+  "q": "Can a contractor with only a Home Improvement registration bid an $11,400 Louisiana shingle replacement?",
+  "choices": [
+   "It is allowed because Home Improvement registrations cover residential projects from $7,50",
+   "It violates R.S. 37:2156.4, because bidding residential roof work of $7,500 or more requir",
+   "It is allowed as long as the contractor subcontracts the shingle installation to a crew wi",
+   "It is allowed because the roofing classification applies only to commercial buildings of m"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Two same-week contracts on one roof, $4,200 decking and $5,100 shingles: how does LSLBC value the project?",
+  "choices": [
+   "As two separate projects, each below the $7,500 threshold.",
+   "Only the larger contract counts because decking is carpentry, not roofing.",
+   "The contracts are treated as one $9,300 scope of work, so the licensing threshold is met.",
+   "The value is set by the homeowner's insurance estimate rather than the contracts."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What are the format, time limit and passing score of the PSI Louisiana Residential Roofing exam?",
+  "choices": [
+   "100 closed-book questions in 3 hours, with a passing score of 75%.",
+   "115 questions combining trade knowledge and business law, with the 2024 IRC as the code re",
+   "50 questions in 90 minutes, closed book, scored pass/fail with no set passing number.",
+   "50 open-book questions in 120 minutes, with 35 correct answers (70%) needed to pass and th"
+  ],
+  "seen_ratio": 0.554,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Which code chapters govern Louisiana reroof permits and inspections for a one-family dwelling under Act 239?",
+  "choices": [
+   "International Residential Code Chapters 8 and 9, as adopted by the state code body.",
+   "International Building Code Chapter 15 only.",
+   "NFPA 1 fire code chapters for roof coverings.",
+   "No code applies to reroofing; permits cover new construction only."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Which Louisiana provision is violated by understating a reroof's value and starting before the permit issues?",
+  "choices": [
+   "None, because permit applications are a local matter outside the LSLBC's authority.",
+   "R.S. 37:2159.1, which covers only insurance-claim practices.",
+   "R.S. 37:2158(A)(18), which covers beginning work before a permit issues and misrepresentin",
+   "Only the IRC, which the LSLBC does not enforce."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Which nail must attach roof sheathing under Louisiana's IRC Table R602.3(1) amendment where wind design applies?",
+  "choices": [
+   "An 8d common smooth-shank nail, 2-1/2 in. by 0.131 in.",
+   "An RSRS-01 roof sheathing ring-shank nail, 2-3/8 in. by 0.113 in.",
+   "A 16-gauge wire staple.",
+   "A 6d box nail at 12 inches on center."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "What is the maximum LSLBC civil fine on a $30,000 roofing contract?",
+  "choices": [
+   "$500 per day, with no link to the contract value.",
+   "3 percent of the contract ($900), with no costs recoverable.",
+   "A flat $100 administrative fee.",
+   "Up to 10 percent of the contract ($3,000), plus administrative costs and attorney fees for"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Can an unlicensed roofer who needed a license file a Louisiana Private Works Act lien?",
+  "choices": [
+   "Yes, because lien rights attach to any work that improves an immovable.",
+   "No. R.S. 37:2159(D) bars a contractor who failed to obtain a required license from filing ",
+   "Yes, but only after paying a $500 late-license fee.",
+   "Yes, if the lien is filed within 60 days of substantial completion."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Is advertising 'State Licensed Roofer' with only a parish occupational license lawful in Louisiana?",
+  "choices": [
+   "The ad violates the rules against publishing a misleading or false claim about license sta",
+   "The ad is lawful because an occupational license is a state license.",
+   "The ad is lawful if it is removed within 30 days of a complaint.",
+   "Only print advertising is regulated; digital ads are exempt."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "How long does an unpaid roofing subcontractor have to file a privilege after the owner's notice of termination?",
+  "choices": [
+   "60 days after the notice of termination is filed.",
+   "30 days after the notice of termination is filed.",
+   "One year after the last materials were delivered.",
+   "7 months after substantial completion, regardless of the notice of termination."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "With no notice of contract filed, what is the general lien filing deadline after substantial completion?",
+  "choices": [
+   "30 days after substantial completion.",
+   "6 months after substantial completion.",
+   "60 days after substantial completion or abandonment.",
+   "There is no deadline until a notice of termination is filed."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "What must a supplier do after filing a privilege to keep the claim alive?",
+  "choices": [
+   "Re-record the statement every six months.",
+   "Send a demand letter to the owner's mortgage lender within 30 days.",
+   "File a complaint with the LSLBC.",
+   "File suit against the owner within one year after filing the statement of claim or privile"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Which item must a Louisiana residential roofing contract contain under R.S. 37:2159(A)?",
+  "choices": [
+   "A statement of the homeowner's insurance policy limits.",
+   "The contractor's full names, addresses, and license number, plus current workers' compensa",
+   "A clause assigning the homeowner's insurance benefits to the contractor.",
+   "A notarized affidavit from the shingle manufacturer."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What may a roofer who is not a public adjuster do during an insurance inspection in Louisiana?",
+  "choices": [
+   "The roofer may point out the physical damage and give an itemized repair estimate, but may",
+   "The roofer may negotiate the payout if the homeowner signs a written consent.",
+   "The roofer may interpret the exclusion as long as no fee is charged for the advice.",
+   "The roofer may act as the homeowner's public adjuster on this claim if it also does the ro"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Can a Louisiana roofer advertise as an 'Insurance Claims Specialist' that handles everything with insurers?",
+  "choices": [
+   "It is allowed because door hangers are not considered advertising.",
+   "It is allowed if the company also holds a Residential Roofing classification.",
+   "It is prohibited: contractors may not advertise or solicit as insurance claims specialists",
+   "It is allowed as long as the homeowner pays the deductible."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What minimum liability coverage must a Louisiana Residential Roofing licensee carry from August 2026?",
+  "choices": [
+   "$100,000, the amount in the pre-2026 statute.",
+   "$250,000, with the certificate held by the parish permit office.",
+   "$500,000, with proof from the agent, broker, or insurer naming the LSLBC as certificate ho",
+   "$2,000,000 aggregate, with the contractor submitting its own certificate."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "What is a general contractor's position when its uninsured roofing subcontractor's worker is injured in Louisiana?",
+  "choices": [
+   "It has no exposure because the injured worker was not its employee.",
+   "It is the statutory employer: it owes workers' compensation benefits, receives tort immuni",
+   "It is liable only in tort and may be sued for negligence without limit.",
+   "The Louisiana Workforce Commission pays all benefits from a state fund."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "How long must an employer keep the OSHA Form 300 injury log?",
+  "choices": [
+   "One year after the injury.",
+   "Until the employee leaves the company.",
+   "Three years from the date of the injury.",
+   "Five years following the end of the calendar year the records cover."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "A ridge measures 11-1/2 inches on a 1/4 inch = 1 foot plan. What is its true length?",
+  "choices": [
+   "23 feet 0 inches",
+   "34 feet 6 inches",
+   "46 feet 0 inches",
+   "57 feet 6 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "A building spans 32 feet with an 8 foot rise. What are the pitch and slope?",
+  "choices": [
+   "1/4 pitch and 6:12 slope",
+   "1/4 pitch and 8:12 slope",
+   "1/2 pitch and 6:12 slope",
+   "1/3 pitch and 8:12 slope"
+  ],
+  "seen_ratio": 0.825,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "What underlayment does the IBC require for asphalt shingles on a 3:12 roof?",
+  "choices": [
+   "A single layer of standard #15 felt with a standard 2-inch headlap.",
+   "Asphalt shingles are prohibited on any slope below 4:12.",
+   "No underlayment is required if the shingles are self-sealing.",
+   "Two layers: a 19-inch strip along the eave, then 36-inch-wide sheets overlapping successiv"
+  ],
+  "seen_ratio": 0.623,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "A 4,000 sq ft footprint at 5:12 slope: how many roofing squares?",
+  "choices": [
+   "40.00 squares",
+   "43.33 squares",
+   "44.72 squares",
+   "48.08 squares"
+  ],
+  "seen_ratio": 0.842,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "What is the true length of a hip rafter on an 8:12 roof with 15 foot run?",
+  "choices": [
+   "18.03 feet",
+   "20.25 feet",
+   "21.65 feet",
+   "23.45 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Why do a hip and a gable roof with equal footprint and slope have equal surface area?",
+  "choices": [
+   "Because every square foot of flat projected horizontal area on both roofs is tilted at the",
+   "Because hip roofs use steeper pitches at the ends to compensate for reduced eave lengths.",
+   "Because gable rakes create triangular waste planes that cancel out the hip rafters.",
+   "Because hip roofs do not have horizontal ridgelines, allowing equal surface distribution."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "3,600 sq ft net roof, 15% waste, 3 bundles per square: how many bundles to order?",
+  "choices": [
+   "108 bundles",
+   "114 bundles",
+   "125 bundles",
+   "135 bundles"
+  ],
+  "seen_ratio": 0.895,
+  "seen": true
+ },
+ {
+  "n": 26,
+  "q": "A 35-square job uses 480 nails per square and 7,200-nail boxes. How many boxes?",
+  "choices": [
+   "2 boxes",
+   "3 boxes",
+   "4 boxes",
+   "5 boxes"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "160 ft of eave, 10 ft drip edge pieces, 10% allowance: how many pieces are ordered?",
+  "choices": [
+   "16 pieces",
+   "17 pieces",
+   "18 pieces",
+   "20 pieces"
+  ],
+  "seen_ratio": 0.865,
+  "seen": true
+ },
+ {
+  "n": 28,
+  "q": "On an APA Rated Sheathing 32/16 stamp, what does the 32 mean?",
+  "choices": [
+   "The panel has a minimum fastener withdrawal resistance rating of 32 pounds per linear inch",
+   "The panel is rated for a maximum allowable center-to-center support span of 32 inches when",
+   "The panel must be fastened with 8d nails spaced exactly 3.2 inches on center along all edg",
+   "The panel possesses a total thickness tolerance of 32/64 of an inch."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Old 1x6 board sheathing has 3/8 to 1/2 inch gaps. What must be done before new shingles?",
+  "choices": [
+   "Leave the gaps and use heavier #30 felt underlayment.",
+   "Fill the gaps with expanding foam and shingle over them.",
+   "Overlay the boards with wood structural panels (or replace them) to provide the solidly sh",
+   "Drive extra nails into the gaps to tighten the boards together."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Why does APA recommend a 1/8 inch gap at plywood and OSB roof sheathing edges and ends?",
+  "choices": [
+   "To let attic air vent up through the deck into the underlayment.",
+   "To make room for drip edge between the panels.",
+   "To reduce the dead load of the deck.",
+   "To let panels expand as they absorb moisture without buckling or ridging."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "A roof has two shingle layers. Under IBC 1512 what must the new roof include?",
+  "choices": [
+   "A third layer may be added if 2-inch ring-shank nails are used.",
+   "Only the top layer must be removed; the original layer can stay as a substrate.",
+   "A recover is allowed if the owner signs a waiver.",
+   "Both existing layers must be removed down to the deck, because a recover is not permitted "
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "What long-term risk does a 3.2 psf overlay add to lightly framed 2x4 rafters?",
+  "choices": [
+   "Sustained added dead load can cause rafter creep: sagging ridges and roof planes, and crac",
+   "Thermal shock will shear the rafters at the birdsmouth within days.",
+   "Added weight raises the roof's wind-uplift rating above its design value.",
+   "The sheathing will shrink and pull free of the rafters."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Which condition of the existing roof prohibits a recover under IBC 1512 even with one layer?",
+  "choices": [
+   "The roof slope is 5:12.",
+   "The existing covering is clay or concrete tile, or the existing roof is water-soaked or de",
+   "The attic is vented with a ridge vent.",
+   "The existing shingles have fiberglass rather than organic mats."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "How must an existing wood panel roof deck be re-nailed in a FORTIFIED Roof reroof?",
+  "choices": [
+   "With added 0.113-in. by 2-3/8-in. ring-shank nails at 4 inches on center, penetrating at l",
+   "With 8d smooth common nails at 6 inches on edges and 12 inches in the field.",
+   "With 16-gauge staples at 4 inches on center.",
+   "With 10d box nails at 8 inches on center."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "What is good practice for a replacement piece of 7/16 inch OSB on rafters at 24 inches?",
+  "choices": [
+   "Nail a 6-by-12-inch scrap between rafters on 2x2 cleats.",
+   "Use a 12-inch-wide strip with unsupported butt joints.",
+   "Cut back to framing centerlines, use a piece at least 24 inches wide spanning two or more ",
+   "Install an 18-inch piece with its strength axis parallel to the rafters."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Why are ring-shank nails overdriven 1/8 inch below plywood sheathing a problem?",
+  "choices": [
+   "Overdriven nails make the plywood waterproof.",
+   "The sunken heads cut into the face plies, reducing the panel's resistance to pulling over ",
+   "Overdriven nails cause galvanic corrosion at truss plates.",
+   "Overdriven nails split the rafter lengthwise every time."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Under IBC and IRC definitions, which site is in a wind-borne debris region?",
+  "choices": [
+   "Any site within 50 miles of Baton Rouge, regardless of wind speed.",
+   "Only sites within 500 feet of a tidal bayou where wind speed exceeds 100 mph.",
+   "A site in a hurricane-prone region where Vult is 140 mph or more, or within 1 mile of the ",
+   "Any agricultural parcel where Vasd exceeds 75 mph."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "In ASCE 7 component and cladding analysis, which roof zone sees the highest suction?",
+  "choices": [
+   "Zone 3: Corners, hip intersections, and ridge terminations.",
+   "Zone 1: The central interior field of the roof plane.",
+   "Zone 2: The interior field immediately adjacent to plumbing pipe boots.",
+   "Zone 1: The mid-span rafter zone midway between eaves and ridge."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "How does raising slope from 3:12 to 9:12 change wind pressure on the windward plane?",
+  "choices": [
+   "It increases negative uplift suction across the entire windward slope to double the perime",
+   "It eliminates all wind forces because steep slopes allow hurricane winds to glide smoothly",
+   "It converts all leeward wind forces into positive downward pressure, completely eliminatin",
+   "It transitions windward forces from negative uplift suction to positive downward pressure,"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "At 150 mph basic wind speed with single-layer underlayment under shingles, which IBC requirement applies?",
+  "choices": [
+   "Any ASTM D226 Type I felt fastened with bare staples at 18 inches.",
+   "D226 Type II, D4869 Type IV, or D6757 underlayment with all laps at least 4 inches, attach",
+   "No underlayment is required if the shingles are rated ASTM D7158 Class H.",
+   "Underlayment must be fully adhered ASTM D1970 over the entire deck."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Which option does IBC 1507.1.1 list as an alternative to standard high-wind underlayment?",
+  "choices": [
+   "Two layers of #15 felt stapled with bare staples.",
+   "A single layer of synthetic underlayment with no fasteners.",
+   "Minimum 4-inch strips of ASTM D1970 self-adhering membrane over all deck joints, covered b",
+   "Spray foam applied to the underside of the deck."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Why verify attic ventilation when a full self-adhered membrane covers the whole deck?",
+  "choices": [
+   "The membrane acts as a vapor retarder on the outside of the deck, so moisture in the attic",
+   "The membrane expands in summer and bows the rafters downward.",
+   "Self-adhered membranes dissolve asphalt shingles when attic humidity is above 60 percent.",
+   "Code prohibits shingles over self-adhered membranes unless the attic has powered fans."
+  ],
+  "seen_ratio": 0.795,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "How must new wood structural panel sheathing be nailed on a FORTIFIED Roof?",
+  "choices": [
+   "8d smooth common nails at 6 inches on edges and 12 inches in the field.",
+   "16-gauge staples at 4 inches on center.",
+   "Minimum RSRS-01 ring-shank nails (0.113 in. by 2-3/8 in.) at 4 inches on center, maximum, ",
+   "10d box nails at 6 inches on center with construction adhesive."
+  ],
+  "seen_ratio": 0.507,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "What happens if the homeowner applies to Louisiana Fortify Homes after tear-off begins?",
+  "choices": [
+   "The project is not eligible, because LDI does not fund homeowners who begin work before re",
+   "The grant is paid in full as long as the roof later earns a FORTIFIED designation.",
+   "The grant is reduced by 50 percent for starting early.",
+   "The contractor can apply for the grant on the homeowner's behalf after completion."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "What hurricane-premium discount applies to a FORTIFIED Roof in LDI's South zone under Regulation 136?",
+  "choices": [
+   "10 percent of the total premium.",
+   "16 percent of the hurricane portion.",
+   "49 percent of the total premium.",
+   "29 percent of the hurricane portion."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

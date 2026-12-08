@@ -1,0 +1,4 @@
+- blocked host: www.osha.gov
+- blocked host: osha.oregon.gov
+- blocked host: obis.osha.gov
+- blocked host: codes.iccsafe.org

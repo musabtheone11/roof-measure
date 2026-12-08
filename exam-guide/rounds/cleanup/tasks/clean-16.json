@@ -1,0 +1,236 @@
+[
+ {
+  "file": "p5.md",
+  "line": 79,
+  "text": "- **Expansion per 100 ft per 100 F:** aluminum about 1.55 in, copper about 1.1 in, steel about 0.67 in {key}. Zinc and aluminum move the most.",
+  "claims": [
+   {
+    "id": "p5.md:79:0",
+    "claim": "- **Expansion per 100 ft per 100 F:** aluminum about 1.55 in, copper about 1.1 in, steel about 0.67 in",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 95,
+  "text": "| Re-cover without tear-off | standing-seam system that carries loads to the structure without the old roof may go over existing coverings | FBC 1511.3 Exc. 1, FBCEB 706.3 |",
+  "claims": [
+   {
+    "id": "p5.md:95:0",
+    "claim": "",
+    "src": "FBC 1511.3 Exc. 1, FBCEB 706.3",
+    "why": "cites FBCEB"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 156,
+  "text": "- **Fire rating:** a UL 790 Class A rating applies to the tested assembly (deck and underlayment), not the metal alone.",
+  "claims": [
+   {
+    "id": "p5.md:156:0",
+    "claim": "",
+    "src": "",
+    "why": "cites UL 7"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 167,
+  "text": "**Metal traps.** Lower gauge = thicker. Panels: 3:12 lapped, 1/2:12 with sealant, 1/4:12 standing seam. NRCA structural panels 1/2:12 even if the maker allows 1/4:12. Metal shingles 3:12 statewide vs 4:12 HVHZ and NRCA. Galvalume can't be soldered.",
+  "claims": [
+   {
+    "id": "p5.md:167:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 200,
+  "text": "| End laps | lap, cover plate or splice plate all acceptable | key |",
+  "claims": [
+   {
+    "id": "p5.md:200:0",
+    "claim": "",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 256,
+  "text": "| Copper cleats | 24 in o.c. max | key |",
+  "claims": [
+   {
+    "id": "p5.md:256:0",
+    "claim": "",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 263,
+  "text": "- Reroofing: flashings rebuilt per manufacturer or RAS 111; metal flashing receiving bitumen must be primed first. {FBC 1511.6, FBCEB 706.6}",
+  "claims": [
+   {
+    "id": "p5.md:263:0",
+    "claim": "- Reroofing: flashings rebuilt per manufacturer or RAS 111; metal flashing receiving bitumen must be primed first.",
+    "src": "FBC 1511.6, FBCEB 706.6",
+    "why": "cites FBCEB"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 273,
+  "text": "- **Ridge flashing** caps the ridge, in 10 ft pieces with 4 in laps (Figs. 4-12A, B) {SMACNA 4.22; R95 p. 4.22}. Valley flashing end laps **8 in** in the direction of flow.",
+  "claims": [
+   {
+    "id": "p5.md:273:1",
+    "claim": ". Valley flashing end laps **8 in** in the direction of flow.",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 327,
+  "text": "**Flashing traps.** Counterflashing height: SMACNA 10 in vs RAS 111 8 in. Termination bar: RAS 111 6 in o.c. vs NRCA practice key 12 in. Pitch pan is 2 in clear **per side**. Gravel stop (3 in flange, set back 1/2 in) vs coping.",
+  "claims": [
+   {
+    "id": "p5.md:327:0",
+    "claim": "",
+    "src": "",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 357,
+  "text": "- Storm water may not drain into a sewer meant for sewage only. {FBC-P 1101.3; FPC 1101.3}",
+  "claims": [
+   {
+    "id": "p5.md:357:0",
+    "claim": "- Storm water may not drain into a sewer meant for sewage only.",
+    "src": "FBC-P 1101.3; FPC 1101.3",
+    "why": "cites FBC-P, FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 358,
+  "text": "- One- and two-family dwellings may, where approved, discharge storm water onto flat areas like lawns if it flows away from the building. {FBC-P 1101.2}",
+  "claims": [
+   {
+    "id": "p5.md:358:0",
+    "claim": "- One- and two-family dwellings may, where approved, discharge storm water onto flat areas like lawns if it flows away from the building.",
+    "src": "FBC-P 1101.2",
+    "why": "cites FBC-P"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 359,
+  "text": "- Leaders and storm drains on a storm sewer need no trap; on a combined sewer, trap each conductor branch or put one trap in the main storm drain. {FBC-P 1103.1; FPC 1103.1}",
+  "claims": [
+   {
+    "id": "p5.md:359:0",
+    "claim": "- Leaders and storm drains on a storm sewer need no trap; on a combined sewer, trap each conductor branch or put one trap in the main storm drain.",
+    "src": "FBC-P 1103.1; FPC 1103.1",
+    "why": "cites FBC-P, FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 360,
+  "text": "- Storm traps match the pipe material and are the same size as the horizontal drain they connect to; a cleanout goes on the building side of the trap. {FBC-P 1103.2 to 1103.4}",
+  "claims": [
+   {
+    "id": "p5.md:360:0",
+    "claim": "- Storm traps match the pipe material and are the same size as the horizontal drain they connect to; a cleanout goes on the building side of the trap.",
+    "src": "FBC-P 1103.2 to 1103.4",
+    "why": "cites FBC-P"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 361,
+  "text": "- Storm drain pipe size may not be reduced in the direction of flow. {FBC-P 1101.5; FPC 1101.5}",
+  "claims": [
+   {
+    "id": "p5.md:361:0",
+    "claim": "- Storm drain pipe size may not be reduced in the direction of flow.",
+    "src": "FBC-P 1101.5; FPC 1101.5",
+    "why": "cites FBC-P, FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 362,
+  "text": "- Subsoil drains: open-jointed, split or perforated pipe (PVC, PE, cast iron, vitrified clay, 316L stainless) at least 4 in; discharge to a trapped area drain, sump, dry well or approved place. {FBC-P 1111.1; FPC 1102.5}",
+  "claims": [
+   {
+    "id": "p5.md:362:0",
+    "claim": "- Subsoil drains: open-jointed, split or perforated pipe (PVC, PE, cast iron, vitrified clay, 316L stainless) at least 4 in; discharge to a trapped area drain, sump, dry well or approved place.",
+    "src": "FBC-P 1111.1; FPC 1102.5",
+    "why": "cites FBC-P, FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 363,
+  "text": "- A subsoil drain subject to backwater needs an accessible backwater valve; its sump needs no gas-tight cover or vent. {FPC 1111.1}",
+  "claims": [
+   {
+    "id": "p5.md:363:0",
+    "claim": "- A subsoil drain subject to backwater needs an accessible backwater valve; its sump needs no gas-tight cover or vent.",
+    "src": "FPC 1111.1",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 364,
+  "text": "- Floor drains may not connect to a storm drain. {FBC-P 1104.2}",
+  "claims": [
+   {
+    "id": "p5.md:364:0",
+    "claim": "- Floor drains may not connect to a storm drain.",
+    "src": "FBC-P 1104.2",
+    "why": "cites FBC-P"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 366,
+  "text": "- FPC 1101.2: roof rainwater and paved-area storm water must drain to an approved place of disposal. {FPC 1101.2}",
+  "claims": [
+   {
+    "id": "p5.md:366:0",
+    "claim": "- FPC 1101.2: roof rainwater and paved-area storm water must drain to an approved place of disposal.",
+    "src": "FPC 1101.2",
+    "why": "cites FPC"
+   }
+  ]
+ }
+]

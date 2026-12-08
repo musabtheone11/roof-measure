@@ -1,0 +1,4 @@
+- blocked host: obis.osha.gov
+- blocked host: www.chhs.colostate.edu
+- https://osha.gov/harwoodgrants/grantmaterials/fy2014/sh-26317-sh4: NRCA roofing fall protection pre/post test with answer key, blocked 403 for fetch, try via browser
+- https://wayground.com/admin/quiz/67fbbdb8d11c42ac35fc96c6/osha-30-test-practice: 30 q, key may be in page data, body did not load

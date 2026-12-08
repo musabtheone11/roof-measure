@@ -1,0 +1,86 @@
+[
+ {
+  "file": "p4.md",
+  "line": 298,
+  "text": "| R per inch | closed-cell about 6 to 7; open-cell about 3.6 | key |",
+  "claims": [
+   {
+    "id": "p4.md:298:0",
+    "claim": "",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 299,
+  "text": "| Air and vapor | both open and closed cell are air barriers; closed-cell is a Class II vapor retarder at about 1½ to 2 in | key |",
+  "claims": [
+   {
+    "id": "p4.md:299:0",
+    "claim": "",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 315,
+  "text": "**Surface textures** (NRCA uses 6 terms {R158 p. 429}): smooth, orange peel, coarse orange peel, **verge of popcorn** = acceptable; popcorn and tree bark = not acceptable.",
+  "claims": [
+   {
+    "id": "p4.md:315:1",
+    "claim": "): smooth, orange peel, coarse orange peel, **verge of popcorn** = acceptable; popcorn and tree bark = not acceptable.",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 339,
+  "text": "- Apply at 40 to 100 F, wind preferably under 6 mph {R157 p. 268}. **1 gal per square = 16 wet mils**; dry film = wet × solids.",
+  "claims": [
+   {
+    "id": "p4.md:339:1",
+    "claim": ". **1 gal per square = 16 wet mils**; dry film = wet × solids.",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 340,
+  "text": "- **Recoating SPF** is maintenance, not a re-cover; no tear-off needed {FBC 1511.3.1; FBC 1511.3 Exc. 3, FBCEB 706.3 Exc. 4}. Coatings over existing asphalt shingles follow the shingle maker's instructions {FBCEB 706.3 Exc. 5}.",
+  "claims": [
+   {
+    "id": "p4.md:340:0",
+    "claim": "- **Recoating SPF** is maintenance, not a re-cover; no tear-off needed",
+    "src": "FBC 1511.3.1; FBC 1511.3 Exc. 3, FBCEB 706.3 Exc. 4",
+    "why": "cites FBCEB"
+   },
+   {
+    "id": "p4.md:340:1",
+    "claim": ". Coatings over existing asphalt shingles follow the shingle maker's instructions",
+    "src": "FBCEB 706.3 Exc. 5",
+    "why": "cites FBCEB"
+   }
+  ]
+ },
+ {
+  "file": "p4.md",
+  "line": 343,
+  "text": "- **Acrylic:** water-based, weak under ponding water; ASTM D6083 (Type II low-temperature flexibility at -10 C). **Silicone:** holds up under ponding water. **Urethane:** foot traffic.",
+  "claims": [
+   {
+    "id": "p4.md:343:0",
+    "claim": "",
+    "src": "",
+    "why": "cites ASTM"
+   }
+  ]
+ }
+]

@@ -1,0 +1,343 @@
+[
+ {
+  "ref": "r2-miner-09-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.4.3",
+  "note": "Matches drainage discharge text; exception for well-drained gravel soils."
+ },
+ {
+  "ref": "r2-miner-06-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.9.1 item 3",
+  "note": "Text matches: 4x4 L, set in cement flush to wall over underlayment, 6 in o.c."
+ },
+ {
+  "ref": "r2-miner-01-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(d)(13)-(15)",
+  "note": "Matches: (13) lab-tested hoists, (14) no gasoline, (15) gears/brakes enclosed."
+ },
+ {
+  "ref": "r2-miner-02-128",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153(c)(2)(i),(ii)",
+  "note": "Matches exhaust indoors and wet-method water flow wording."
+ },
+ {
+  "ref": "r2-miner-04-077",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1523.6.5.2.7",
+  "note": "Quarry roof slate tested per TAS 100 and TAS 110."
+ },
+ {
+  "ref": "r2-miner-05-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p. 192",
+  "note": "SEBS hot polymer-modified asphalt, ASTM D6152, 500 F min flash point."
+ },
+ {
+  "ref": "r2-miner-04-115",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC TP supplement (floridabuilding) TAS 103-20",
+  "note": "Sec 17.1.1, 21.1.3.2/3, 22.1.1 match; 4.9 applies to aged or UV specimens.",
+  "corrected_fact": "TAS 103 peel adhesion min 6.5 lbf/ft conditioned, 4.9 aged or UV; granule loss max 0.75 g; no flow below 220 F."
+ },
+ {
+  "ref": "r2-miner-01-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpart M App. E",
+  "note": "Sample plan: max six workers per safety monitor; 1926.502(h) sets no number."
+ },
+ {
+  "ref": "r2-miner-12-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs sheet p. 132",
+  "note": "Panel profiles vary by forming method; Fig. 6-7 seam types."
+ },
+ {
+  "ref": "r2-miner-12-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs sheet pp. 259, 262, 265",
+  "note": "Estimating metal roofing p. 259; Figs 9-32 to 9-37 waste and panel types."
+ },
+ {
+  "ref": "r2-miner-02-126",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153 Table 1 row (xi)",
+  "note": "Tuckpointing grinder: 25 cfm per inch wheel, APF 10 up to 4 hr, APF 25 over."
+ },
+ {
+  "ref": "r2-miner-04-102",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC TP supplement RAS 118/120 sec 3.06 A,B",
+  "note": "Cement and nailing confirmed; 2 in above tile is a wall flashing note, not pipes.",
+  "corrected_fact": "RAS tile pipe flashing: plastic roof cement under flange and around base; nail all sides within 1 in of edge, 6 in o.c."
+ },
+ {
+  "ref": "r2-miner-02-073",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.250(b)(3),(5)",
+  "note": "Matches segregation and scaffold/runway storage limits."
+ },
+ {
+  "ref": "r2-miner-02-140",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1904.7(b)(5)(ii)(A)-(K)",
+  "note": "All listed items are on the first aid list."
+ },
+ {
+  "ref": "r2-miner-04-122",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC TP supplement 2019 TAS 124 sec. 9.1.8",
+  "note": "15 psf increments, each held 1 min, until failure or design pressure held 1 min."
+ },
+ {
+  "ref": "r2-miner-11-118",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R201 tabs sheet RAS 111-20 sec 3.2.1",
+  "note": "Lab withdrawal values get Table 1 margin of safety."
+ },
+ {
+  "ref": "r2-miner-08-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet p. 3",
+  "note": "Retainage at least 5% to 10%, GC to subs and owner to GC."
+ },
+ {
+  "ref": "r2-miner-11-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.2.2",
+  "note": "Excluded from 503.1 area/stories and 901.7 fire area; aggregate max 1/3 roof."
+ },
+ {
+  "ref": "r2-miner-05-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p. 207",
+  "note": "All mod bit coated sheets factory-coated one or both sides."
+ },
+ {
+  "ref": "r2-miner-11-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Ch. 2 definitions",
+  "note": "Both definitions match."
+ },
+ {
+  "ref": "r2-miner-10-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2319.5.1.2",
+  "note": "Matches: middle third, max 1/6 depth, spacing at least joist depth."
+ },
+ {
+  "ref": "r2-miner-04-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1512.3",
+  "note": "HVHZ permit for all application, repair, maintenance except per Section 105."
+ },
+ {
+  "ref": "r2-miner-12-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.4.3(1)",
+  "note": "Terne coating 40 lb per double base box, field painted where applicable."
+ },
+ {
+  "ref": "r2-miner-05-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p. 113",
+  "note": "Book says opaque wall, not opaque envelope.",
+  "corrected_fact": "Air retarder reduces air leakage into or through the opaque wall; vapor retarder significantly impedes water vapor transmission under specified conditions."
+ },
+ {
+  "ref": "r2-miner-01-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.500(b) definitions",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r2-miner-11-114",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2319.5.1.1",
+  "note": "Matches; also not in middle third of span, end notches max 1/4 depth."
+ },
+ {
+  "ref": "r2-miner-07-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 smacna tabs sheet App. C, C.1",
+  "note": "Copper nails not recommended for galvanized steel panels."
+ },
+ {
+  "ref": "r2-miner-01-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(c)(9)",
+  "note": "Matches: as strong as integral net components, max 6 in apart."
+ },
+ {
+  "ref": "r2-miner-10-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet p. 3",
+  "note": "American Subcontractor Association: 90% employed by subcontractors."
+ },
+ {
+  "ref": "r2-miner-01-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(16)(i),(ii) and (d) intro",
+  "note": "900 lb belt limit still in text; belts unacceptable for PFAS from 1/1/1998.",
+  "corrected_fact": "PFAS arresting force limit: 900 lb with body belt, 1,800 lb with harness. Body belts not acceptable for fall arrest since Jan 1, 1998."
+ },
+ {
+  "ref": "r2-miner-07-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs sheet pp. 177, 453",
+  "note": "Both chapters define the same five terms."
+ },
+ {
+  "ref": "r2-miner-09-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.2.2.1 Exception",
+  "note": "Exception text matches."
+ },
+ {
+  "ref": "r2-miner-04-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1512.4.2, 1512.4.2.1",
+  "note": "Code says discontinuous systems, during or after base/anchor sheet/underlayment; no 'dry-in' wording.",
+  "corrected_fact": "HVHZ discontinuous roofs: inspection during or after application of the base sheet, anchor sheet or underlayment."
+ },
+ {
+  "ref": "r2-miner-10-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 notes pp. 42 to 43",
+  "note": "Invitation to Bid/Bid Notice p. 42; Instructions to Bidders p. 43."
+ },
+ {
+  "ref": "r2-miner-10-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 notes pp. 13 to 15",
+  "note": "Isometric, orthographic, cabinet examples plus West elevation."
+ },
+ {
+  "ref": "r2-miner-02-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.50(c)",
+  "note": "Matches certificate sources and documentary evidence."
+ },
+ {
+  "ref": "r2-miner-02-083",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.302(e)(1),(10)",
+  "note": "Trained on particular tool (1); not in explosive/flammable atmospheres (10)."
+ },
+ {
+  "ref": "r2-miner-03-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.6.1",
+  "note": "Fastened to solidly sheathed roofs."
+ },
+ {
+  "ref": "r2-miner-09-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.2.2.1",
+  "note": "Form-tie holes sealed with bituminous material or approved method."
+ },
+ {
+  "ref": "r2-miner-03-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.8, 1507.2.9.3",
+  "note": "Drip edge 1507.2.9.3; 1507.2.8 is underlayment application."
+ },
+ {
+  "ref": "r2-miner-09-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.2",
+  "note": "Wood foundation systems excluded; built per AWC PWF."
+ },
+ {
+  "ref": "r2-miner-03-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1506.4",
+  "note": "Testing by approved agency required by building official."
+ },
+ {
+  "ref": "r2-miner-10-078",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2603.4.1.5",
+  "note": "Matches items 1 and 2."
+ },
+ {
+  "ref": "r2-miner-03-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1506.2.1",
+  "note": "Compatibility text matches."
+ },
+ {
+  "ref": "r2-miner-10-093",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs sheet pp. 8, 17",
+  "note": "Eq. 1-2 level roof perimeter p. 8; sloped roof perimeter p. 17."
+ },
+ {
+  "ref": "r2-miner-03-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.6",
+  "note": "Matches; no fire rating where separation over 5 ft."
+ },
+ {
+  "ref": "r2-miner-11-087",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1515.1.2",
+  "note": "Fasteners tested per Section 1523."
+ },
+ {
+  "ref": "r2-miner-11-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.8.2",
+  "note": "Matches."
+ }
+]

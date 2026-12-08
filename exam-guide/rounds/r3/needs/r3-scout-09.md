@@ -1,0 +1,5 @@
+- blocked host: goconqr.com
+- blocked host: practicetestgeeks.com
+- blocked host: www.carlislesyntec.com
+- blocked host: certainteed.com
+- no public quizzes found for Owens Corning, Holcim/Elevate, Johns Manville, Firestone, Sika Sarnafil, Tremco (training is private/login)

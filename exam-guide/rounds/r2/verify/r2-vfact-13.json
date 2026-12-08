@@ -1,0 +1,341 @@
+[
+ {
+  "ref": "r2-miner-10-069",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1209.2",
+  "note": "20 x 30 in opening, 30 in headroom; matches."
+ },
+ {
+  "ref": "r2-miner-08-074",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 tabs sheet p. 68, sec. 3.1",
+  "note": "Definition matches book wording."
+ },
+ {
+  "ref": "r2-miner-03-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC Table 1507.4.3(1) + note a",
+  "note": "Row says A653 G-90; note a gives G-60 for Group U; no thickness."
+ },
+ {
+  "ref": "r2-miner-09-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1519.16.5",
+  "note": "Waterproofing maker's published specs plus RAS 111."
+ },
+ {
+  "ref": "r2-miner-10-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2319.5.1.1",
+  "note": "End notches 1/4 depth; others 1/6 deep, 1/3 long, not middle third."
+ },
+ {
+  "ref": "r2-miner-04-100",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "RAS 118-120 sec. 2.07 (up.codes, gated)",
+  "note": "Could not read RAS 2.07 text; tabs sheet lacks batten sizes."
+ },
+ {
+  "ref": "r2-miner-01-073",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.1052(c)(3)(ii)",
+  "note": "30 to 34 in for pre-Mar 15 1991 stairrails."
+ },
+ {
+  "ref": "r2-miner-08-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet pp. 853-965",
+  "note": "Page numbers all match the tab list."
+ },
+ {
+  "ref": "r2-miner-06-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC tabs sheet 1507.3.7, 1507.3.8",
+  "note": "Sheet shows 6th ed. at 1507.3.7, 7th at 1507.3.8; 1507.3.3 not on sheet."
+ },
+ {
+  "ref": "r2-miner-02-078",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.300(b)(4)(i),(ii)",
+  "note": "Area on a machine where work is done; operator's body out of danger zone.",
+  "corrected_fact": "Point of operation: area on a machine where work is done on material; guard keeps operator's body out of the danger zone."
+ },
+ {
+  "ref": "r2-miner-06-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs sheet pp. 33-34, Fig. 2-17",
+  "note": "Mid-span overload p. 33; 1 ft between stacks p. 34."
+ },
+ {
+  "ref": "r2-miner-11-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC tabs sheet 415.7",
+  "note": "Lightweight roof with thermal insulation; matches."
+ },
+ {
+  "ref": "r2-miner-11-085",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1514.2.2.1",
+  "note": "Hot bitumen or approved adhesive; matches."
+ },
+ {
+  "ref": "r2-miner-08-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 9",
+  "note": "Project type, money market, owner's reputation."
+ },
+ {
+  "ref": "r2-miner-04-087",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "RAS 111 sec. 5 (up.codes, gated)",
+  "note": "RAS text unreadable; FBC 1514.2.3.1 has D41/D43 priming but no quick-dry note."
+ },
+ {
+  "ref": "r2-miner-02-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.102(c)(1) Table E-1",
+  "note": "Shades match; table is a guide."
+ },
+ {
+  "ref": "r2-miner-01-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.502(f)(2)(v)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r2-miner-12-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 393",
+  "note": "Rubber and silicone washer nail tables p. 393."
+ },
+ {
+  "ref": "r2-miner-01-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.502(k)(8)",
+  "note": "Safety monitoring system per 502(h); matches."
+ },
+ {
+  "ref": "r2-miner-02-069",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.251(b)(3)",
+  "note": "Under alloy steel chains heading; hooks, links, makeshift fasteners banned."
+ },
+ {
+  "ref": "r2-miner-08-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 16",
+  "note": "Cloth and sepia prints; matches."
+ },
+ {
+  "ref": "r2-miner-02-146",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1904.31(a),(b)(1)",
+  "note": "Payroll plus supervised temps; self-employed and owners excluded."
+ },
+ {
+  "ref": "r2-miner-04-093",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "RAS 117 secs. 8.1, 9.2 (up.codes, gated)",
+  "note": "Could not read RAS 117 8.1 or 9.2; numbers unverified."
+ },
+ {
+  "ref": "r2-miner-08-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.252(a)",
+  "note": "Over 20 ft outside exterior walls, enclosed chute."
+ },
+ {
+  "ref": "r2-miner-04-128",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "TAS 114 sec. 8.3.1.2 (up.codes, gated)",
+  "note": "Could not read TAS 114 text."
+ },
+ {
+  "ref": "r2-miner-11-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.18.1, 1507.18.1.1",
+  "note": "FBC plus Fire Prevention Code; Table 601 for structure."
+ },
+ {
+  "ref": "r2-miner-02-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.651(j)(1)",
+  "note": "Scaling, barricades on face, or equivalent."
+ },
+ {
+  "ref": "r2-miner-11-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1508.2",
+  "note": "C1289 Types III-VI composite; I or II polyiso."
+ },
+ {
+  "ref": "r2-miner-02-120",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.1408(d)(1),(d)(2)",
+  "note": "Employer must confirm utility deenergized and visibly grounded; exceptions in (d)(2).",
+  "corrected_fact": "No equipment, load line or load below a power line unless employer confirms utility deenergized and visibly grounded it; limited exceptions."
+ },
+ {
+  "ref": "r2-miner-02-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.32(f)",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r2-miner-05-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs sheet p. 122",
+  "note": "MBA listed with selvage, coverage and pattern-edge."
+ },
+ {
+  "ref": "r2-miner-11-072",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.6",
+  "note": "Manufacturer's instructions or RAS 111; read from page summary only."
+ },
+ {
+  "ref": "r2-miner-05-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs sheet p. 306",
+  "note": "Fig. 10-23 legs, Fig. 10-25 drain."
+ },
+ {
+  "ref": "r2-miner-06-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs sheet pp. 123-127",
+  "note": "6 bullets pp. 123-124; exposed p. 124; concealed p. 127."
+ },
+ {
+  "ref": "r2-miner-05-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p. 129",
+  "note": "Six bullets; purpose is substrate and thermal resistance."
+ },
+ {
+  "ref": "r2-miner-05-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs sheet pp. 333-334",
+  "note": "Flashings p. 333, estimating p. 334."
+ },
+ {
+  "ref": "r2-miner-07-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 notes p. 98",
+  "note": "Free of zinc before solder/weld; lead and zinc only soldered."
+ },
+ {
+  "ref": "r2-miner-09-037",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "ASTM D5957 scope (astm.org blocked)",
+  "note": "Could not read scope; FBC 1519.16.6 cites D5957 without head limit."
+ },
+ {
+  "ref": "r2-miner-02-062",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.153(h)(8)",
+  "note": "Flame-failure shutoff; over 50,000 Btu/hr proved pilot or electric ignition."
+ },
+ {
+  "ref": "r2-miner-01-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.501(b)(6)",
+  "note": "Guardrail systems, 6 ft; matches."
+ },
+ {
+  "ref": "r2-miner-02-149",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1904.41(a)(2); Subpart E App. B",
+  "note": "100+ employees; NAICS 2381 listed."
+ },
+ {
+  "ref": "r2-miner-11-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC tabs sheet 1510.2",
+  "note": "Qualifying penthouses part of story below."
+ },
+ {
+  "ref": "r2-miner-04-015",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "FBC 1524.1 list (text not reachable)",
+  "note": "Could not read 1524.1 list; tabs sheet only shows permit duty."
+ },
+ {
+  "ref": "r2-miner-08-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 50",
+  "note": "Architect states definite budget amount in specs."
+ },
+ {
+  "ref": "r2-miner-05-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p. 100, sec. 2.5",
+  "note": "Bars and/or wire mesh; about 150 pcf."
+ },
+ {
+  "ref": "r2-miner-03-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.8.1 Exc. 1",
+  "note": "Shown by code adoption and permit date records.",
+  "corrected_fact": "Roof-to-wall retrofit not required if code adoption and permit dates show those connections were required at original construction."
+ },
+ {
+  "ref": "r2-miner-02-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.251(a)(1)",
+  "note": "Each shift and as needed; defective removed."
+ },
+ {
+  "ref": "r2-miner-10-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 445",
+  "note": "Arch and insulating board text match."
+ }
+]

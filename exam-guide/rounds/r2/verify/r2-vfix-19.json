@@ -1,0 +1,316 @@
+[
+ {
+  "ref": "r2-r2-taker-51-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "InterNACHI/ASHI SOP; FL book notes searched",
+  "note": "home inspector SOP topic; not in FL books"
+ },
+ {
+  "ref": "r2-r2-taker-18-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.103-105 curing notes; practice4/src",
+  "note": "No book or FBC text found for 7-day moist cure; key site only."
+ },
+ {
+  "ref": "r2-r2-taker-37-45",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.1053(a)(18),(a)(19),(b)(1)",
+  "note": "1926.1053 has no portable ladder length cap; 24 ft is fixed-ladder climb, (a)(18)-(19)."
+ },
+ {
+  "ref": "r2-r2-taker-51-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "InterNACHI/ASHI SOP; FL book notes searched",
+  "note": "home inspector SOP topic; not in FL books"
+ },
+ {
+  "ref": "r2-r2-taker-46-57",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes; RC&E p.216 tile mortar only",
+  "note": "CMU foundation mortar is general building, not roofing books or OSHA."
+ },
+ {
+  "ref": "r2-r2-taker-06-51",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src R116, R159 notes",
+  "note": "No book source for 12 in chalkline offset found."
+ },
+ {
+  "ref": "r2-r2-taker-51-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "InterNACHI/ASHI SOP; FL book notes searched",
+  "note": "home inspector SOP topic; not in FL books"
+ },
+ {
+  "ref": "r2-r2-taker-27-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all trade book notes",
+  "note": "FS 489 sheet metal scope is business/law book, not trade books."
+ },
+ {
+  "ref": "r2-r2-taker-09-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes",
+  "note": "Arizona ROC rule; Florida books silent."
+ },
+ {
+  "ref": "r2-r2-taker-28-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt; R95.md",
+  "note": "Pattern development not in SMACNA arch manual notes."
+ },
+ {
+  "ref": "r2-taker-48-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes",
+  "note": "California CSLB bonding rule; not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-13-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38.md; walkers tabs; RC&E tabs",
+  "note": "Takeoff definition not found in Walker's or RC&E notes."
+ },
+ {
+  "ref": "r2-taker-36-05",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "RAS 115 sec 6.1; RC&E p.44",
+  "note": "RAS 115 6.1 caps shingle overhang at 1/4 in; RC&E 3/8 in is felt, not shingles.",
+  "corrected_fact": "HVHZ: shingles overhang eave and rake drip no more than 1/4 in (RAS 115 sec. 6.1). RC&E p.44 3/8 in is felt over drip edge."
+ },
+ {
+  "ref": "r2-r2-taker-22-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes",
+  "note": "Concrete formwork math; not in roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-22-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38.md; walkers tabs",
+  "note": "No book source ranking takeoff as most accurate method."
+ },
+ {
+  "ref": "r2-r2-taker-46-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes",
+  "note": "Machine shop chisel angle; not in Florida books."
+ },
+ {
+  "ref": "r2-taker-48-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes",
+  "note": "California RME/RMO rule; not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-07-10",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157.md; RC&E tabs",
+  "note": "No single-ply 20-year life figure in R157 or RC&E notes."
+ },
+ {
+  "ref": "r2-r2-taker-20-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E p.13-14 rafters; SMACNA 4.32",
+  "note": "No dormer type definitions found in books."
+ },
+ {
+  "ref": "r2-taker-39-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E tabs; walkers tabs",
+  "note": "No ridgeboard length rule found in RC&E or Walker's notes."
+ },
+ {
+  "ref": "r2-r2-taker-51-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "InterNACHI/ASHI SOP; FL book notes searched",
+  "note": "home inspector SOP topic; not in FL books"
+ },
+ {
+  "ref": "r2-taker-50-30",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46.md Subpart K; osha-nsc tabs",
+  "note": "Training-quiz fact; no OSHA reg or book text found."
+ },
+ {
+  "ref": "r2-taker-39-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157.md; RC&E tabs",
+  "note": "UK underfelt practice; FL books use BUR ply terms."
+ },
+ {
+  "ref": "r2-r2-taker-17-28",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38.md; walkers tabs; RC&E tabs",
+  "note": "Dressed lumber sizes not found in book notes."
+ },
+ {
+  "ref": "r2-r2-taker-42-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "walkers tabs; R38.md",
+  "note": "Accounting basis is business/law book topic."
+ },
+ {
+  "ref": "r2-r2-taker-31-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46.md; osha-nsc tabs Subpart K",
+  "note": "Burn survival trivia; not in 1926 or books."
+ },
+ {
+  "ref": "r2-taker-11-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes",
+  "note": "Louisiana statute; not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-06-34",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.6; R200.md",
+  "note": "FBC sets 12 ga shank, 3/8 head, 3/4 in into deck or through; no fixed length.",
+  "corrected_fact": "Shingle nails: 12 ga shank, 3/8 in head, penetrate 3/4 in into deck or through it (FBC 1507.2.6)."
+ },
+ {
+  "ref": "r2-r2-taker-07-25",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157.md; RC&E tabs",
+  "note": "No book source for permanent repair definition."
+ },
+ {
+  "ref": "r2-taker-49-05",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.10.1; explained guide",
+  "note": "Code slope 1/8:12 and ponding tolerance supported; cold-flow/creep not in notes.",
+  "corrected_fact": "Coal-tar BUR minimum slope 1/8:12 (FBC 1507.10.1); coal tar tolerates standing water."
+ },
+ {
+  "ref": "r2-r2-taker-13-29",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Walker's pp.44, 48-49",
+  "note": "Walker's: addenda are pre-bid changes; clarification-request step unsupported.",
+  "corrected_fact": "Changes issued before bids are addenda and go to all bidders (Walker's pp. 48-49)."
+ },
+ {
+  "ref": "r2-taker-25-40",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p.294; R159 p.32",
+  "note": "NRCA: boards under nominal 1 in too weak; planks 2 to 5 in.",
+  "corrected_fact": "NRCA: boards thinner than nominal 1 in can't carry roof loads; planks 2 to 5 in, boards under 2 in."
+ },
+ {
+  "ref": "r2-r2-taker-09-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src; astm.org blocked",
+  "note": "Not in books; astm.org blocked, titles unverified."
+ },
+ {
+  "ref": "r2-taker-15-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38.md; walkers tabs; RC&E tabs",
+  "note": "Takeoff definition not found in Walker's or RC&E notes."
+ },
+ {
+  "ref": "r2-taker-19-01",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.757(b)(1)",
+  "note": "Weld and bolt sizes match (b)(1); 'usual short-span' wording unsupported.",
+  "corrected_fact": "Each K-series joist end: two 1/8 in fillet welds 1 in long, or two 1/2 in bolts, or equivalent."
+ },
+ {
+  "ref": "r2-r2-taker-51-61",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "InterNACHI/ASHI SOP; FL book notes searched",
+  "note": "home inspector SOP topic; not in FL books"
+ },
+ {
+  "ref": "r2-r2-taker-28-11",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.1 tabs sheet",
+  "note": "FBC 1507.2.1 has the same rule: shingles on solidly sheathed decks."
+ },
+ {
+  "ref": "r2-r2-taker-06-19",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E pp.64-67; FBC 1507.2.9.2",
+  "note": "Books give non-metal valley 12 in lap; no 8 to 9 in metal lap found."
+ },
+ {
+  "ref": "r2-r2-taker-44-24",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 slate pp.548-554; RC&E slate",
+  "note": "Slate nail-hang practice not found in R159 or RC&E notes."
+ },
+ {
+  "ref": "r2-r2-taker-42-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's pp.63-64 CPM",
+  "note": "Walker's CPM notes do not address free float requirement."
+ },
+ {
+  "ref": "r2-taker-50-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1910.178(n)(4)",
+  "note": "Travel with load trailing if load obstructs forward view."
+ },
+ {
+  "ref": "r2-taker-50-19",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1910.178(q)(7)",
+  "note": "Examine before service, at least daily; after each shift if round-the-clock."
+ },
+ {
+  "ref": "r2-r2-taker-34-28",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E pp.13-14 rafter definitions",
+  "note": "No 'seat cut jack rafter' term; RC&E defines hip and valley jacks."
+ },
+ {
+  "ref": "r2-r2-taker-33-04",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46.md Subpart K; osha-nsc tabs",
+  "note": "Electrical theory definition; no reg or book text found."
+ }
+]

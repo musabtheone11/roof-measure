@@ -1,0 +1,585 @@
+[
+ {
+  "n": 1,
+  "q": "What is the primary purpose of a guardrail system on a construction site?",
+  "choices": [
+   "To mark boundaries",
+   "To prevent falls",
+   "To support workers\u2019 tools",
+   "To improve site aesthetics"
+  ],
+  "seen_ratio": 0.571,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "At what height must a personal fall arrest system (PFAS) be used in general industry?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.556,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What is the maximum allowable free fall distance for a PFAS?",
+  "choices": [
+   "2 feet",
+   "4 feet",
+   "6 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.636,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Which of the following is NOT a component of a PFAS?",
+  "choices": [
+   "Harness",
+   "Lanyard",
+   "Safety net",
+   "Anchorage"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "What is a common fall hazard on scaffolding?",
+  "choices": [
+   "Unstable base",
+   "Properly installed guardrails",
+   "Correct use of harnesses",
+   "Use of safety nets"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "What is the recommended ratio for setting up an extension ladder?",
+  "choices": [
+   "1 to 12",
+   "Not needed",
+   "90 degrees",
+   "4 to 1 Ratio"
+  ],
+  "seen_ratio": 0.591,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What should you do if you find a damaged ladder?",
+  "choices": [
+   "Use it anyway",
+   "Repair it yourself",
+   "Tag it out of service and report it"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "What is a key safety feature to check on a roof before working on it?",
+  "choices": [
+   "Roof color",
+   "Roof pitch",
+   "Proper anchorage points for fall protection",
+   "Roof material"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "What should be done if you are working near an unprotected edge?",
+  "choices": [
+   "Move closer to the edge for better view",
+   "Use a fall protection system",
+   "Ignore the risk",
+   "Use only a warning line"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "What does \u201cLockout/Tagout\u201d ensure in electrical work?",
+  "choices": [
+   "Equipment is running correctly",
+   "Equipment is properly shut off and cannot be turned on",
+   "Equipment is cleaned regularly",
+   "Equipment is recharged"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "What is the main purpose of using ground-fault circuit interrupters (GFCIs)?",
+  "choices": [
+   "To increase power supply",
+   "To prevent electrical fires",
+   "To detect and prevent ground faults",
+   "To enhance electrical efficiency"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "What should you do if you discover exposed wires?",
+  "choices": [
+   "Cover them with tape",
+   "Report them immediately and avoid the area",
+   "Insulate them with plastic",
+   "Continue working as usual"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What is a common electrical hazard associated with portable tools?",
+  "choices": [
+   "Poor performance",
+   "Lack of proper grounding",
+   "Overuse of extension cords",
+   "Heavy weight"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "When working near electrical lines, what should you always do?",
+  "choices": [
+   "Keep equipment away from the lines",
+   "Work quickly to minimize risk",
+   "Use non-conductive tools",
+   "Ignore the risk if the lines are insulated"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What type of PPE is essential when working on live electrical circuits?",
+  "choices": [
+   "Insulated gloves and tools",
+   "Safety glasses",
+   "Hard hat",
+   "Hearing protection"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "How often should electrical equipment be inspected?",
+  "choices": [
+   "Every month",
+   "Every 6 months",
+   "Every year",
+   "Every 5 years"
+  ],
+  "seen_ratio": 0.694,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What is an important step before beginning work on an electrical circuit?",
+  "choices": [
+   "Test the circuit for power",
+   "Use rubber gloves",
+   "Inspect the circuit's insulation",
+   "Turn off the power and use lockout/tagout procedures"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What is one way to reduce the risk of electrocution in wet conditions?",
+  "choices": [
+   "Use non-insulated tools",
+   "Ensure equipment is properly grounded",
+   "Operate equipment quickly",
+   "Use standard extension cords"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "What is a key precaution when working with overhead power lines?",
+  "choices": [
+   "Increase the distance between the lines and equipment",
+   "Work only during dry conditions",
+   "Increase the voltage to improve safety",
+   "Use wooden ladders"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "What type of PPE is most effective against falling objects?",
+  "choices": [
+   "Safety glasses",
+   "Hard hat",
+   "Earplugs",
+   "Safety harness"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "When operating a crane, what is crucial for preventing struck-by incidents?",
+  "choices": [
+   "Regularly check the crane\u2019s color",
+   "Ensure clear communication with the signal person",
+   "Use the crane without a signal person",
+   "Work only during daylight hours"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "What is a proper way to handle materials on a construction site?",
+  "choices": [
+   "Throw materials to the ground",
+   "Ensure materials are securely stored and handled carefully",
+   "Stack materials haphazardly",
+   "Avoid using lifting equipment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What should be done if you see a load being lifted near workers?",
+  "choices": [
+   "Stand directly under the load",
+   "Ensure workers are clear of the area",
+   "Continue working without concern",
+   "Increase the load size"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "What is an important consideration when working around moving equipment?",
+  "choices": [
+   "Stand as close as possible to the equipment",
+   "Ensure clear visibility and communication"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "What is the main purpose of a barricade around a construction site?",
+  "choices": [
+   "To prevent unauthorized access",
+   "To mark the site\u2019s boundaries",
+   "To protect workers from struck-by hazards",
+   "To enhance the site's appearance"
+  ],
+  "seen_ratio": 0.534,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "What is a common struck-by hazard in a vehicle maintenance area?",
+  "choices": [
+   "Slippery floors",
+   "Moving vehicles",
+   "Overhead electrical lines",
+   "Inadequate lighting"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "How should tools and equipment be stored to prevent struck-by injuries?",
+  "choices": [
+   "Leave them on the ground",
+   "Secure them in designated storage areas",
+   "Place them on scaffolding",
+   "Lean them against walls"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "What should be done to avoid being struck by a falling tool or equipment?",
+  "choices": [
+   "Wear safety glasses",
+   "Avoid standing under overhead loads",
+   "Increase the tool\u2019s weight",
+   "Use tools without guards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What is the purpose of a safety zone around excavation work?",
+  "choices": [
+   "To mark the area for unauthorized personnel",
+   "To prevent falling objects from hitting workers",
+   "To increase excavation speed",
+   "To improve site aesthetics"
+  ],
+  "seen_ratio": 0.365,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "What is a key safety measure to prevent being caught in machinery?",
+  "choices": [
+   "Disabling safety guards",
+   "Ensuring proper maintenance and using safety guards",
+   "Operating machinery without training",
+   "Avoiding use of machinery"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "When working in trenches, what is a primary concern to prevent cave-ins?",
+  "choices": [
+   "Working quickly",
+   "Proper shoring or trench box use",
+   "Ignoring weather conditions",
+   "Using lighter equipment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "What type of PPE is essential when working with machinery that has moving parts?",
+  "choices": [
+   "Insulated gloves",
+   "Hard hat",
+   "Safety harness",
+   "Safety guards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "What is a common cause of caught-in/between injuries?",
+  "choices": [
+   "Slippery floors",
+   "Improper machine maintenance",
+   "Inadequate lighting",
+   "Electrical faults"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "How should equipment be locked out when undergoing maintenance?",
+  "choices": [
+   "Use standard keys",
+   "Follow lockout/tagout procedures",
+   "Turn off the equipment",
+   "Inform nearby workers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "What is the purpose of machine guards?",
+  "choices": [
+   "To enhance the machine's appearance",
+   "To prevent access to moving parts",
+   "To improve machine performance",
+   "To reduce machine noise"
+  ],
+  "seen_ratio": 0.75,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "What should be done if a worker becomes caught in machinery?",
+  "choices": [
+   "Try to free them immediately",
+   "Call for emergency assistance",
+   "Continue working",
+   "Ignore the incident"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "What is a preventive measure to avoid being caught in/between equipment?",
+  "choices": [
+   "Operating equipment without supervision",
+   "Ensuring proper training and using safety devices",
+   "Working with loose clothing",
+   "Using outdated equipment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "When working with heavy machinery, what is a key safety precaution?",
+  "choices": [
+   "Ignore the machine's load capacity",
+   "Ensure clear communication and maintain safety zones",
+   "Use the machinery without training",
+   "Increase the machine's speed"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "What is an important step when setting up a confined space for work?",
+  "choices": [
+   "Ensure proper ventilation and access",
+   "Ignore safety regulations",
+   "Work quickly to finish",
+   "Avoid using safety equipment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "What is the role of OSHA in workplace safety?",
+  "choices": [
+   "To enforce safety regulations and provide guidelines",
+   "To increase productivity",
+   "To enhance company profits",
+   "To manage employee schedules"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Who is responsible for maintaining a safe work environment?",
+  "choices": [
+   "Only the employer",
+   "Both employer and employees"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "How should hazards be reported in the workplace?",
+  "choices": [
+   "Verbally to a coworker",
+   "Ignored if not severe",
+   "Reported to a supervisor or through established reporting systems",
+   "Only if it results in injury"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "What is the purpose of safety training?",
+  "choices": [
+   "To meet regulatory requirements",
+   "To ensure employees are aware of and can prevent hazards",
+   "To improve employee morale",
+   "To increase job efficiency"
+  ],
+  "seen_ratio": 0.767,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "How often should safety equipment be inspected?",
+  "choices": [
+   "Once a year",
+   "Before each use",
+   "Monthly",
+   "Quarterly"
+  ],
+  "seen_ratio": 0.638,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "What is the most effective way to prevent workplace accidents?",
+  "choices": [
+   "Regularly update equipment",
+   "Implement and follow a comprehensive safety program",
+   "Increase work speed",
+   "Reduce safety training"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "What should be done immediately after an accident occurs?",
+  "choices": [
+   "Continue working and report later",
+   "Notify a supervisor, provide first aid if necessary, and document the incident",
+   "Leave the scene",
+   "Ignore the incident if no one is injured"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "What is the key component of an effective lockout/tagout program?",
+  "choices": [
+   "Regularly changing locks",
+   "Properly tagging and locking out equipment to prevent accidental startup",
+   "Ignoring equipment maintenance",
+   "Using generic tags"
+  ],
+  "seen_ratio": 0.516,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "What should workers do if they are unsure about how to perform a task safely?",
+  "choices": [
+   "Proceed with the task and learn as they go",
+   "Ask for clarification and training from a supervisor or safety expert",
+   "Skip the task",
+   "Work quickly to avoid delays"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "What is the purpose of a safety audit?",
+  "choices": [
+   "To increase production speed",
+   "To identify and correct safety hazards in the workplace",
+   "To improve company profits",
+   "To evaluate employee performance"
+  ],
+  "seen_ratio": 0.806,
+  "seen": false
+ }
+]

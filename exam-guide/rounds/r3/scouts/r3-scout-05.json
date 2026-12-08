@@ -1,0 +1,277 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/us-tn-contractors-bc-combined",
+  "title": "OEP TN BC combined practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing/siding/insulation 6%",
+   "OSHA 6%",
+   "general code 12%",
+   "estimating"
+  ],
+  "notes": "New. 10 samples with explanations in page HTML; full bank is a JS quiz (fetch quiz JSON). Roofing samples: roof squares, rafter length."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-tn-contractors-bc-b-commercial",
+  "title": "OEP TN BC-B commercial practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing 6%",
+   "OSHA 6%",
+   "IBC code 12%"
+  ],
+  "notes": "New. 10 samples visible; one cites IBC Table 1004.5. Rest in JS quiz."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-tn-contractors-bc-b-c",
+  "title": "OEP TN BC-B,C practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing 6%",
+   "OSHA 6%",
+   "code 12%"
+  ],
+  "notes": "New. 10 samples visible, none roofing/OSHA; low yield, take last."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-tn-contractors-bc-a-b-sm",
+  "title": "OEP TN BC-A,b(sm) practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing/siding/insulation 10%",
+   "OSHA 8%",
+   "general code 8%",
+   "carpentry",
+   "concrete"
+  ],
+  "notes": "New (only bc-a-residential used before). Highest roofing share of the TN banks. 10 samples visible, rest JS quiz."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-tn-business-law",
+  "title": "OEP TN Business and Law practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "TN licensing law",
+   "OSHA 10%"
+  ],
+  "notes": "New. Samples cite Tenn. Code Ann. Title 62. Low Florida use, OSHA items only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-ga-business-law",
+  "title": "OEP GA Business and Law practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "GA licensing (O.C.G.A. 43)",
+   "OSHA/safety 10%"
+  ],
+  "notes": "New. 6 of 10 samples are GA statutes; skip except OSHA items."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/ga-general-contractor",
+  "title": "OEP GA general contractor practice",
+  "type": "practice test",
+  "est_count": 221,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "GA licensing",
+   "OSHA 3%",
+   "roofing 2%"
+  ],
+  "notes": "New. 0/10 samples roofing or OSHA. Low yield."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/ut-general-contractor",
+  "title": "OEP UT general contractor practice",
+  "type": "practice test",
+  "est_count": 136,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "UOSH/OSHA safety",
+   "estimating",
+   "contracts",
+   "lien law"
+  ],
+  "notes": "New. No roofing. Only OSHA and estimating math items useful. Study guide https://open-exam-prep.com/study-guides/ut-general-contractor has chapter 10 safety, no keys."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/wa-general-contractor",
+  "title": "OEP WA general contractor practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "safety and codes 20%",
+   "project mgmt",
+   "financial"
+  ],
+  "notes": "New. No roofing. WA has no state roofing exam, so this is only generic GC; use OSHA and math items only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/al-roofing-contractor",
+  "title": "OEP AL roofing contractor practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing systems 25%",
+   "materials 20%",
+   "code 15%",
+   "OSHA 15%"
+  ],
+  "notes": "Already in known_sources4. 60 q exam, 70%. Check how many of the 100 cards were taken before reusing; page shows only 10 samples, rest in JS quiz."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/sc-roofing-contractor",
+  "title": "OEP SC roofing contractor practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing 25%",
+   "materials 20%",
+   "code 15%",
+   "OSHA 15%"
+  ],
+  "notes": "Already listed once. SC exam is 50 trade plus 50 Business and Law. Check unused cards."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/ms-roofing-contractor",
+  "title": "OEP MS roofing contractor practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "built-up and elastomeric roofing",
+   "OSHA 15%",
+   "code 15%"
+  ],
+  "notes": "Already listed. Check unused cards."
+ },
+ {
+  "url": "https://open-exam-prep.com/blog/free-roofing-contractor-practice-test-by-state-2026",
+  "title": "OEP free roofing practice by state 2026 (hub)",
+  "type": "index",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "index of 19 state roofing banks"
+  ],
+  "notes": "Index only, no questions. Lists AZ, CA, FL, HI, IL, LA, MA, MI, MN, NC, NM, NV, OK, RI, VA, WV plus AL, MS, SC. Useful to pick unused states: hi, ma, wv, nc, va, ok, ri, nv, nm, mn roofing banks. No UT, GA, TN, OR, WA roofing bank exists."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/or-ccb-contractor",
+  "title": "OEP Oregon CCB (guessed slug)",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "OR business and law"
+  ],
+  "notes": "404. Oregon exam is CCB business/law only (open book, NASCLA guide); no roofing section. Not found on OEP."
+ },
+ {
+  "url": "https://examzify-study-guides.s3.us-east-2.amazonaws.com/utah-contractor-practice-exam-1772750063-c41f6-sample.pdf",
+  "title": "Examzify Utah contractor sample PDF",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "UT contractor"
+  ],
+  "notes": "HTTP 403 forbidden. Other Utah sample PDFs (1768378480-ea742, 1774364122-169bb, 1769475181-b5b67) not tried."
+ },
+ {
+  "url": "https://examzify-study-guides.s3.us-east-2.amazonaws.com/oregon-construction-contractors-ccb-practice-test-1780450154-c0645-sample.pdf",
+  "title": "Examzify Oregon CCB sample PDF",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "OR business law"
+  ],
+  "notes": "HTTP 403 forbidden."
+ },
+ {
+  "url": "https://examzify-study-guides.s3.us-east-2.amazonaws.com/tennessee-residential-contractor-practice-exam-1768382480-da116-sample.pdf",
+  "title": "Examzify TN residential sample PDF",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "TN residential"
+  ],
+  "notes": "HTTP 403 forbidden."
+ },
+ {
+  "url": "https://www.tn.gov/commerce/regboards/contractor/supplemental-resources.html",
+  "title": "TN Contractors Board supplemental resources",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "TN candidate info"
+  ],
+  "notes": "Proxy refused (blocked host tn.gov). Exam is open book, based on NASCLA TN manual; no free sample questions found."
+ },
+ {
+  "url": "https://www.oregon.gov/ccb/pages/contractor-tools.aspx",
+  "title": "Oregon CCB contractor tools",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "OR exam prep"
+  ],
+  "notes": "Proxy refused (blocked host oregon.gov)."
+ }
+]

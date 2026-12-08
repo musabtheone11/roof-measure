@@ -1,0 +1,7 @@
+- blocked host: test-takers.psiexams.com
+- blocked host: lslbc.louisiana.gov (candidate bulletin PDF, outline only)
+- blocked host: rocketcert.com
+- blocked host: 1examprep.com
+- blocked host: www.examprep.org
+- blocked host: files.constantcontact.com
+- https://www.stuvia.com (LA 7-803 banks): paid user uploads, unverified

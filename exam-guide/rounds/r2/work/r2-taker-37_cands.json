@@ -1,0 +1,460 @@
+[
+ {
+  "n": 1,
+  "q": "Who is responsible for monitoring hazards, keeping injury records and providing PPE under OSHA?",
+  "choices": [
+   "Worker",
+   "Co-workers",
+   "Employer",
+   "Government"
+  ]
+ },
+ {
+  "n": 2,
+  "q": "Do OSHA rules give a worker the right to see their exposure records?",
+  "choices": [
+   "Yes",
+   "No"
+  ]
+ },
+ {
+  "n": 3,
+  "q": "How long does a worker have to file an OSHA retaliation complaint after being punished?",
+  "choices": [
+   "3 days",
+   "10 days",
+   "15 days",
+   "30 days"
+  ]
+ },
+ {
+  "n": 4,
+  "q": "How can falls from ladders be prevented?",
+  "choices": [
+   "Tie off top and bottom to fixed points",
+   "Carry tools in your hands while climbing",
+   "Use the ladder your co-worker uses",
+   "Choose the right ladder for the job"
+  ]
+ },
+ {
+  "n": 5,
+  "q": "Who may inspect a scaffold?",
+  "choices": [
+   "Any employee with a checklist",
+   "Only a city inspector",
+   "Only the supervisor",
+   "Only a competent person"
+  ]
+ },
+ {
+  "n": 6,
+  "q": "Why are overhead and buried power lines especially hazardous?",
+  "choices": [
+   "Very heavy",
+   "Carry bloodborne pathogens",
+   "Carry extremely high voltage",
+   "Conceal sharp edges"
+  ]
+ },
+ {
+  "n": 7,
+  "q": "Which is a power tool safety tip?",
+  "choices": [
+   "Keep cords away from heat, oil, sharp edges, water",
+   "Use single-insulated tools",
+   "Replace damaged equipment at end of shift",
+   "Skip PPE with power tools"
+  ]
+ },
+ {
+  "n": 8,
+  "q": "Which procedure protects against electrocution?",
+  "choices": [
+   "Isolation",
+   "Handwashing",
+   "Lockout/Tagout",
+   "Safe driving"
+  ]
+ },
+ {
+  "n": 9,
+  "q": "Name the four struck-by hazard categories.",
+  "choices": [
+   "Falling",
+   "Swinging",
+   "Flying",
+   "Crushing",
+   "Rolling"
+  ]
+ },
+ {
+  "n": 10,
+  "q": "Which are safe practices around heavy equipment and vehicles?",
+  "choices": [
+   "Stand near equipment",
+   "Drive in reverse with obstructed view",
+   "Be sure operators can see you",
+   "Use equipment correctly",
+   "Stay away if not the operator"
+  ]
+ },
+ {
+  "n": 11,
+  "q": "How can you reduce struck-by accidents?",
+  "choices": [
+   "Rely on co-workers",
+   "Store tools correctly",
+   "Use materials correctly",
+   "Maintain tools"
+  ]
+ },
+ {
+  "n": 12,
+  "q": "Which objects can contribute to caught-in or caught-between incidents?",
+  "choices": [
+   "Vehicles",
+   "Machinery",
+   "Equipment",
+   "Heavy materials"
+  ]
+ },
+ {
+  "n": 13,
+  "q": "What avoids caught-in accidents in a trench?",
+  "choices": [
+   "Wear loose clothing",
+   "Never work in an unprotected trench over five feet deep",
+   "Climb the trench walls to enter",
+   "Work in unprotected trenches over five feet deep"
+  ]
+ },
+ {
+  "n": 14,
+  "q": "Who is responsible for keeping a worker safe from a caught-between machine hazard?",
+  "choices": [
+   "The worker",
+   "The employer",
+   "Co-workers"
+  ]
+ },
+ {
+  "n": 15,
+  "q": "What PPE protects the eyes from chemical splashes?",
+  "choices": [
+   "Steel-toed boots",
+   "Goggles or safety glasses",
+   "Leather palm gloves",
+   "Respirator"
+  ]
+ },
+ {
+  "n": 16,
+  "q": "Who must train a new employee on PPE use?",
+  "choices": [
+   "Himself",
+   "A co-worker",
+   "OSHA",
+   "His employer"
+  ]
+ },
+ {
+  "n": 17,
+  "q": "When is hearing damage most likely?",
+  "choices": [
+   "Long exposure to low noise",
+   "Short exposure to low noise",
+   "Long exposure to high noise"
+  ]
+ },
+ {
+  "n": 18,
+  "q": "Besides training, what should employers do to protect workers from chemical hazards?",
+  "choices": [
+   "Watch for unwell workers",
+   "PPE only after an incident",
+   "Cut ventilation costs",
+   "Actively monitor for chemical hazards"
+  ]
+ },
+ {
+  "n": 19,
+  "q": "Besides heat, AC, ventilation and shade, what else protects workers from temperature extremes?",
+  "choices": [
+   "Water",
+   "Ear plugs",
+   "Sound barriers",
+   "Respirators"
+  ]
+ },
+ {
+  "n": 20,
+  "q": "Which work signals a likely biological hazard on a construction site?",
+  "choices": [
+   "Welding steel",
+   "Heavy loads",
+   "Framing",
+   "Demolition"
+  ]
+ },
+ {
+  "n": 21,
+  "q": "What is the greatest risk at an excavation site?",
+  "choices": [
+   "Cave-ins",
+   "Fire",
+   "Toxic inhalation",
+   "Moving machinery"
+  ]
+ },
+ {
+  "n": 22,
+  "q": "Which is NOT a way to protect workers from cave-ins?",
+  "choices": [
+   "Shields",
+   "Shoring",
+   "Sloping",
+   "Digging deeper trenches"
+  ]
+ },
+ {
+  "n": 23,
+  "q": "What should you do before digging to protect against utility hazards?",
+  "choices": [
+   "Call 811",
+   "Check for toxic materials",
+   "Inspect machinery",
+   "Wear protective gear"
+  ]
+ },
+ {
+  "n": 24,
+  "q": "At what height is fall protection required for construction workers under 1926?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "8 ft",
+   "10 ft"
+  ]
+ },
+ {
+  "n": 25,
+  "q": "Which is NOT a fall protection system type in 1926?",
+  "choices": [
+   "Guardrail systems",
+   "Safety net systems",
+   "Personal fall arrest systems",
+   "Ladder safety systems"
+  ]
+ },
+ {
+  "n": 26,
+  "q": "What is the maximum allowable gap between scaffold planks?",
+  "choices": [
+   "1 in",
+   "2 in",
+   "3 in",
+   "4 in"
+  ]
+ },
+ {
+  "n": 27,
+  "q": "What load must scaffolding support, as a multiple of the intended load?",
+  "choices": [
+   "2 times",
+   "3 times",
+   "4 times",
+   "5 times"
+  ]
+ },
+ {
+  "n": 28,
+  "q": "Which is NOT considered PPE under 1926?",
+  "choices": [
+   "Hard hats",
+   "Safety glasses",
+   "Earplugs",
+   "Work gloves"
+  ]
+ },
+ {
+  "n": 29,
+  "q": "What is the main purpose of a safety data sheet (formerly MSDS)?",
+  "choices": [
+   "Material cost",
+   "Chemical hazards",
+   "Material availability",
+   "Supplier of materials"
+  ]
+ },
+ {
+  "n": 30,
+  "q": "How often must a competent person inspect excavations?",
+  "choices": [
+   "Daily",
+   "Weekly",
+   "Monthly",
+   "Annually"
+  ]
+ },
+ {
+  "n": 31,
+  "q": "What is the maximum slope for an excavation under 20 ft deep in Type B soil?",
+  "choices": [
+   "1:1",
+   "1.5:1",
+   "2:1",
+   "3:1"
+  ]
+ },
+ {
+  "n": 32,
+  "q": "Which is an electrical safety requirement under 1926?",
+  "choices": [
+   "Double-insulated tools",
+   "Wooden ladders",
+   "Rubber gloves",
+   "Plastic tools"
+  ]
+ },
+ {
+  "n": 33,
+  "q": "What is the minimum clearance for equipment operating near overhead power lines?",
+  "choices": [
+   "5 ft",
+   "10 ft",
+   "15 ft",
+   "20 ft"
+  ]
+ },
+ {
+  "n": 34,
+  "q": "Which is NOT part of required fall protection training?",
+  "choices": [
+   "Recognizing fall hazards",
+   "Erecting fall protection systems",
+   "Using fall protection equipment",
+   "Repairing fall protection equipment"
+  ]
+ },
+ {
+  "n": 35,
+  "q": "What is the maximum scaffold height without guardrails?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "10 ft",
+   "12 ft"
+  ]
+ },
+ {
+  "n": 36,
+  "q": "What is the minimum guardrail top rail height on scaffolding?",
+  "choices": [
+   "36 in",
+   "38 in",
+   "42 in",
+   "48 in"
+  ]
+ },
+ {
+  "n": 37,
+  "q": "What is the main purpose of hazard communication?",
+  "choices": [
+   "Workers know the hazards they face",
+   "Workers know material cost",
+   "Workers know the supplier",
+   "Workers know availability"
+  ]
+ },
+ {
+  "n": 38,
+  "q": "Which is NOT an excavation safety requirement?",
+  "choices": [
+   "Protective systems at 5 ft or deeper",
+   "Daily competent person inspection",
+   "Warning systems for mobile equipment",
+   "Wooden shoring for all excavations"
+  ]
+ },
+ {
+  "n": 39,
+  "q": "What is the maximum voltage for electrical equipment in wet or damp locations?",
+  "choices": [
+   "120 V",
+   "240 V",
+   "480 V",
+   "600 V"
+  ]
+ },
+ {
+  "n": 40,
+  "q": "Which is NOT a scaffold safety requirement?",
+  "choices": [
+   "Proper access",
+   "Guardrails",
+   "Toeboards",
+   "Wooden planks only"
+  ]
+ },
+ {
+  "n": 41,
+  "q": "How far must spoil piles stay from an excavation edge, at minimum?",
+  "choices": [
+   "1 ft",
+   "2 ft",
+   "3 ft",
+   "4 ft"
+  ]
+ },
+ {
+  "n": 42,
+  "q": "Which is NOT a PPE requirement under 1926?",
+  "choices": [
+   "Provided at no cost",
+   "Kept sanitary and reliable",
+   "Used only for specific tasks",
+   "Properly fitted"
+  ]
+ },
+ {
+  "n": 43,
+  "q": "At what maximum distance below the working surface must safety nets be installed?",
+  "choices": [
+   "10 ft",
+   "15 ft",
+   "20 ft",
+   "25 ft"
+  ]
+ },
+ {
+  "n": 44,
+  "q": "Which is NOT a hazard communication requirement?",
+  "choices": [
+   "Labels on hazardous chemicals",
+   "Safety data sheets",
+   "Employee training",
+   "Monthly safety meetings"
+  ]
+ },
+ {
+  "n": 45,
+  "q": "What is the maximum length of a single-section portable ladder?",
+  "choices": [
+   "16 ft",
+   "20 ft",
+   "24 ft",
+   "30 ft"
+  ]
+ },
+ {
+  "n": 46,
+  "q": "Which is NOT an electrical safety requirement?",
+  "choices": [
+   "Grounding equipment",
+   "Use of GFCI",
+   "Use of metal ladders",
+   "Lockout/tagout"
+  ]
+ }
+]

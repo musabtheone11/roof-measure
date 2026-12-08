@@ -1,0 +1,267 @@
+{
+ "1": {
+  "answer": "Up to 3:12",
+  "basis": "guess",
+  "loc": ""
+ },
+ "2": {
+  "answer": "4:12 to 12:12",
+  "basis": "guess",
+  "loc": ""
+ },
+ "3": {
+  "answer": "45 degrees",
+  "basis": "reasoned",
+  "loc": "1 Slope, pitch: 12:12 means rise equals run (factor 1.414)"
+ },
+ "4": {
+  "answer": "Gable",
+  "basis": "guess",
+  "loc": ""
+ },
+ "5": {
+  "answer": "Hip",
+  "basis": "guess",
+  "loc": ""
+ },
+ "6": {
+  "answer": "Gambrel",
+  "basis": "guess",
+  "loc": ""
+ },
+ "7": {
+  "answer": "Butterfly",
+  "basis": "guess",
+  "loc": ""
+ },
+ "8": {
+  "answer": "Sawtooth",
+  "basis": "guess",
+  "loc": ""
+ },
+ "9": {
+  "answer": "2 in",
+  "basis": "guess",
+  "loc": ""
+ },
+ "10": {
+  "answer": "5/8 in at 24 in o.c.",
+  "basis": "sheet",
+  "loc": "2 Slope and deck: plywood or OSB thickness"
+ },
+ "11": {
+  "answer": "Cast-in-place concrete",
+  "basis": "reasoned",
+  "loc": "5 Decks: structural concrete is nonnailable"
+ },
+ "12": {
+  "answer": "Limits moisture moving into insulation",
+  "basis": "reasoned",
+  "loc": "5 Vapor and air retarders"
+ },
+ "13": {
+  "answer": "BUR, mod bit and single-ply",
+  "basis": "guess",
+  "loc": ""
+ },
+ "14": {
+  "answer": "Fluid-applied",
+  "basis": "guess",
+  "loc": ""
+ },
+ "15": {
+  "answer": "Gravel surfacing",
+  "basis": "guess",
+  "loc": ""
+ },
+ "16": {
+  "answer": "Hot asphalt",
+  "basis": "reasoned",
+  "loc": "6 Asphalt: hot asphalt bonds plies"
+ },
+ "17": {
+  "answer": "36 in",
+  "basis": "reasoned",
+  "loc": "2 Underlayment: 36 in rolls"
+ },
+ "18": {
+  "answer": "20 years",
+  "basis": "sheet",
+  "loc": "6 Felts and plies, aggregate BUR life"
+ },
+ "19": {
+  "answer": "12 x 36 in",
+  "basis": "sheet",
+  "loc": "2 The shingle itself"
+ },
+ "20": {
+  "answer": "100 years",
+  "basis": "guess",
+  "loc": ""
+ },
+ "21": {
+  "answer": "7 to 80 psf",
+  "basis": "reasoned",
+  "loc": "3 Slate weight 700 to 8,000 lb per square"
+ },
+ "22": {
+  "answer": "Corrosion-resistant nails",
+  "basis": "reasoned",
+  "loc": "2 Nails and fastening; 4 Fastening"
+ },
+ "23": {
+  "answer": "Underlayment",
+  "basis": "sheet",
+  "loc": "2 Underlayment"
+ },
+ "24": {
+  "answer": "Nailed through punched holes, nail snug",
+  "basis": "guess",
+  "loc": ""
+ },
+ "25": {
+  "answer": "Combustible, burns",
+  "basis": "guess",
+  "loc": ""
+ },
+ "26": {
+  "answer": "Noncombustible",
+  "basis": "guess",
+  "loc": ""
+ },
+ "27": {
+  "answer": "4 ft",
+  "basis": "guess",
+  "loc": ""
+ },
+ "28": {
+  "answer": "UL 790",
+  "basis": "guess",
+  "loc": ""
+ },
+ "29": {
+  "answer": "Severe",
+  "basis": "sheet",
+  "loc": "2 The shingle itself: Class A severe"
+ },
+ "30": {
+  "answer": "Moderate",
+  "basis": "sheet",
+  "loc": "2 The shingle itself: B moderate"
+ },
+ "31": {
+  "answer": "Light",
+  "basis": "sheet",
+  "loc": "2 The shingle itself: C light"
+ },
+ "32": {
+  "answer": "Reroof",
+  "basis": "guess",
+  "loc": ""
+ },
+ "33": {
+  "answer": "30 psf",
+  "basis": "guess",
+  "loc": ""
+ },
+ "34": {
+  "answer": "Fire hazard",
+  "basis": "guess",
+  "loc": ""
+ },
+ "35": {
+  "answer": "They have slope problems",
+  "basis": "guess",
+  "loc": ""
+ },
+ "36": {
+  "answer": "16 in",
+  "basis": "guess",
+  "loc": ""
+ },
+ "37": {
+  "answer": "Red cedar and redwood",
+  "basis": "sheet",
+  "loc": "3 Wood shingles vs shakes: cedar and redwood resist decay"
+ },
+ "39": {
+  "answer": "30 to 90 mil",
+  "basis": "reasoned",
+  "loc": "1 EPDM 30 to 90 mil (Walker's); 8 45 and 60 mil"
+ },
+ "40": {
+  "answer": "24 gauge",
+  "basis": "guess",
+  "loc": ""
+ },
+ "41": {
+  "answer": "The roof covering",
+  "basis": "reasoned",
+  "loc": "5 The assembly, bottom up: membrane or covering on top"
+ },
+ "42": {
+  "answer": "The membrane",
+  "basis": "reasoned",
+  "loc": "5 The assembly, bottom up"
+ },
+ "43": {
+  "answer": "Bowstring truss",
+  "basis": "guess",
+  "loc": ""
+ },
+ "44": {
+  "answer": "Ceiling joists",
+  "basis": "guess",
+  "loc": ""
+ },
+ "45": {
+  "answer": "Dormer",
+  "basis": "guess",
+  "loc": ""
+ },
+ "46": {
+  "answer": "Mansard",
+  "basis": "guess",
+  "loc": ""
+ },
+ "47": {
+  "answer": "Vapor retarder needed",
+  "basis": "sheet",
+  "loc": "5 Vapor and air retarders: Jan mean under 40 F, 45% RH"
+ },
+ "48": {
+  "answer": "Shed",
+  "basis": "guess",
+  "loc": ""
+ },
+ "49": {
+  "answer": "Monitor",
+  "basis": "guess",
+  "loc": ""
+ },
+ "50": {
+  "answer": "To drain water",
+  "basis": "reasoned",
+  "loc": "5 Drainage and slope"
+ },
+ "51": {
+  "answer": "The surface the covering rests on",
+  "basis": "reasoned",
+  "loc": "5 Decks"
+ },
+ "52": {
+  "answer": "10 ft",
+  "basis": "guess",
+  "loc": ""
+ },
+ "53": {
+  "answer": "Concrete tile",
+  "basis": "reasoned",
+  "loc": "4 Clay and concrete tile"
+ },
+ "54": {
+  "answer": "Mission tile",
+  "basis": "sheet",
+  "loc": "4 Tile materials and weights: mission tile"
+ }
+}

@@ -1,0 +1,309 @@
+[
+ {
+  "ref": "r2-taker-48-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL books/FBC/OSHA",
+  "note": "California prevailing wage rule; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-04-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38/Walker's, R116 notes searched",
+  "note": "No Florida book source found for foreman daily report contents."
+ },
+ {
+  "ref": "r2-taker-48-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL books/FBC/OSHA",
+  "note": "California contract cancellation law; not in Florida books."
+ },
+ {
+  "ref": "r2-taker-52-40",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.8.2 (up.codes)",
+  "note": "FBC 1507.2.8.2 Ice Barrier is Reserved; Florida has no ice barrier rule."
+ },
+ {
+  "ref": "r2-r2-taker-30-20",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpt P App A (d)(2)(iv) eCFR",
+  "note": "Reg says both pocket penetrometer and shearvane estimate unconfined compressive strength.",
+  "corrected_fact": "Pocket penetrometer and hand-operated shearvane both estimate soil unconfined compressive strength [1926 Subpart P App. A (d)(2)(iv)]."
+ },
+ {
+  "ref": "r2-taker-15-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL roofing books",
+  "note": "Aluminum structures specialty scope, not roofing trade books."
+ },
+ {
+  "ref": "r2-r2-taker-03-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL roofing books",
+  "note": "Drug testing chain of custody is business/law, not trade books."
+ },
+ {
+  "ref": "r2-taker-15-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL roofing books",
+  "note": "Sheet metal specialty license scope, not roofing trade books."
+ },
+ {
+  "ref": "r2-r2-taker-26-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 p. 53-54 (2.6.10) notes",
+  "note": "Swelling and backfill confinement supported; kraft paper panels not in R161 notes.",
+  "corrected_fact": "Bentonite swells when wet; needs a solid void-free surface and confinement by backfill, concrete or shotcrete [R161 p. 53]."
+ },
+ {
+  "ref": "r2-r2-taker-08-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159/R157 notes searched",
+  "note": "No book source found for this eave protection priority list."
+ },
+ {
+  "ref": "r2-r2-taker-03-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL roofing books",
+  "note": "Business and Finance exam content outline, not trade books."
+ },
+ {
+  "ref": "r2-r2-taker-31-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926 OSHA construction; NSC tabs",
+  "note": "Electrical shock physiology quiz; not in 1926 construction text."
+ },
+ {
+  "ref": "r2-r2-taker-41-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RAS 111 §8; R116, R159 notes",
+  "note": "Window sill pan not covered; RAS 111 sill flashing is metal panel."
+ },
+ {
+  "ref": "r2-r2-taker-16-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL roofing books",
+  "note": "License designation is Chapter 489 business/law material."
+ },
+ {
+  "ref": "r2-taker-11-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL books/FBC/OSHA",
+  "note": "Louisiana licensing fine law; not Florida."
+ },
+ {
+  "ref": "r2-taker-45-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL roofing books",
+  "note": "Generic electrical math (I = P/V); no Florida roofing book covers it."
+ },
+ {
+  "ref": "r2-r2-taker-37-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926 Subpart C, NSC tabs searched",
+  "note": "No book or reg source for this struck-by tip list."
+ },
+ {
+  "ref": "r2-taker-52-17",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R159 p. 68; FBC 1507.2.9.3",
+  "note": "Step flashing at walls/chimneys; drip edge at eaves and gables. Key wrong."
+ },
+ {
+  "ref": "r2-taker-35-26",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159, FBC 1507 notes",
+  "note": "Training-deck slope bands; no Florida book source supports them."
+ },
+ {
+  "ref": "r2-taker-11-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL books/FBC/OSHA",
+  "note": "Louisiana Private Works Act; not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-34-30",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src all searched",
+  "note": "No book source for seat cut purlin term."
+ },
+ {
+  "ref": "r2-r2-taker-16-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL roofing books",
+  "note": "Certified vs registered is Chapter 489 business/law material."
+ },
+ {
+  "ref": "r2-r2-taker-08-18",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 EPDM notes",
+  "note": "No book statement found that EPDM fails most at seams and flashings."
+ },
+ {
+  "ref": "r2-taker-35-14",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R159 p. 70-71, p. 237",
+  "note": "Books treat skylight flashing like chimney flashing; curb not always required.",
+  "corrected_fact": "Skylight flashing is like chimney flashing: apron, step flashing, backer or cricket, then counterflashing [R159 p. 70-71]."
+ },
+ {
+  "ref": "r2-r2-taker-10-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RAS 117 §4.1 (R201 tabs)",
+  "note": "No Florida source for 3/4 in; RAS 117 requires at least 1/2 in through top flange.",
+  "corrected_fact": "Insulation fasteners penetrate the steel deck top flange at least 1/2 in [RAS 117 §4.1]."
+ },
+ {
+  "ref": "r2-r2-taker-06-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R160 p. 238 and 246 (3.1, 3.2)",
+  "note": "Ventilation is a condensation control; ice dam part is cold-climate only.",
+  "corrected_fact": "Attic ventilation helps prevent condensation in steep-slope assemblies; NRCA wants 1:150 net free area [R160 p. 238, 246]."
+ },
+ {
+  "ref": "r2-r2-taker-46-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL roofing books",
+  "note": "India ITI shop syllabus; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-23-03",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926.502(d)(16)(iii) eCFR",
+  "note": "Reg: free fall no more than 6 ft. Key of 4 ft is wrong."
+ },
+ {
+  "ref": "r2-r2-taker-38-09",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.1202 definitions, eCFR",
+  "note": "Definition lists these four characteristics; matches claim."
+ },
+ {
+  "ref": "r2-r2-taker-46-55",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL roofing books",
+  "note": "Concrete mix design; not in the 11 roofing books."
+ },
+ {
+  "ref": "r2-taker-40-39",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "OSHA 3071; FL books searched",
+  "note": "No Florida book covers JHA; key not contradicted by any Florida source."
+ },
+ {
+  "ref": "r2-r2-taker-31-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926.1153; NSC tabs",
+  "note": "Cost comparison claim not in reg or books; silica quiz only."
+ },
+ {
+  "ref": "r2-r2-taker-46-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL roofing books",
+  "note": "Irish CSCS card fee; not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-46-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL roofing books",
+  "note": "Irish 2005 Act duty; not Florida."
+ },
+ {
+  "ref": "r2-taker-52-28",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R200 FBC tabs, practice4 notes",
+  "note": "No Florida book source found for collar tie placement."
+ },
+ {
+  "ref": "r2-r2-taker-37-20",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926; NSC tabs searched",
+  "note": "No book or reg source for biological hazard site types."
+ },
+ {
+  "ref": "r2-r2-taker-06-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926.452(h); R46 notes",
+  "note": "Roof bracket scaffold rules give no 8 ft spacing or 10 ft plank."
+ },
+ {
+  "ref": "r2-r2-taker-43-37",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "R159 p. 214-218 (Fig. 4-6)",
+  "note": "Pantile is a valid S-shaped tile name; key not wrong, books say S-tile."
+ },
+ {
+  "ref": "r2-taker-36-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R116 notes searched",
+  "note": "No book source on curling or granule loss as replacement signs."
+ },
+ {
+  "ref": "r2-r2-taker-43-35",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 ch. 15 (up.codes)",
+  "note": "FBC sets no roof warranty minimum; 5-year item is not a Florida rule."
+ },
+ {
+  "ref": "r2-r2-taker-28-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL books/FBC/OSHA",
+  "note": "North Carolina exam fee; not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-47-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in FL roofing books",
+  "note": "UMC duct rule; not in the 11 roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-06-03",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.501(b)(10) eCFR",
+  "note": "Low-slope roofing at 6 ft or more needs fall protection; 'high-hazard' not in reg.",
+  "corrected_fact": "Roofing on low-slope roofs with edges 6 ft or more above lower levels needs fall protection [1926.501(b)(10)]."
+ }
+]

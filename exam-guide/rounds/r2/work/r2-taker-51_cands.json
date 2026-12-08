@@ -1,0 +1,770 @@
+[
+ {
+  "n": 1,
+  "q": "Main job of a roofing system?",
+  "choices": [
+   "To support the house structure",
+   "To provide a decorative cover for the house",
+   "To keep the water out",
+   "To insulate the house"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "What protects the most vulnerable roof areas?",
+  "choices": [
+   "Shingles",
+   "Leak barrier",
+   "Roof deck protection",
+   "Metal drip edge"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Traditional material for roof deck protection?",
+  "choices": [
+   "Rubberized compound",
+   "Roof felt",
+   "High-performance felts",
+   "Metal sheets"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "What keeps water off the roof edges?",
+  "choices": [
+   "Starter strips",
+   "Shingles",
+   "Metal drip edge",
+   "Ridge vent"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Purpose of starter strips?",
+  "choices": [
+   "To provide a clean finished look",
+   "To lock the first row of shingles in place",
+   "To insulate the attic",
+   "To collect rainwater"
+  ],
+  "seen_ratio": 0.862,
+  "seen": true
+ },
+ {
+  "n": 6,
+  "q": "What at the roof top lets hot moist air out?",
+  "choices": [
+   "Ridge cap shingle",
+   "Soffit vents",
+   "Ridge vent",
+   "Leak barrier"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "What gives a finished look and matches shingle performance at hips and ridges?",
+  "choices": [
+   "Ridge cap shingle",
+   "Metal drip edge",
+   "Starter strips",
+   "Roof deck protection"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Why must a contractor install every component of a roofing system?",
+  "choices": [
+   "To make the roof look nice",
+   "To cut costs",
+   "To ensure long-term protection and performance",
+   "To speed up the installation process"
+  ],
+  "seen_ratio": 0.541,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Result of skipping roofing system components?",
+  "choices": [
+   "It will be more cost-effective",
+   "The installation will be faster",
+   "It can lead to trouble down the road",
+   "The roof will have a unique look"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Benefit of a complete roofing system?",
+  "choices": [
+   "Reduces the need for attic insulation",
+   "Increases the comfort of your home",
+   "Makes the house structure stronger",
+   "Eliminates the need for gutters"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Where is TPO roofing most often used?",
+  "choices": [
+   "Residential homes",
+   "Condominiums and some commercial applications",
+   "Agricultural buildings",
+   "Industrial warehouses"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Main use of EPDM roofing?",
+  "choices": [
+   "Residential buildings",
+   "Commercial roofing",
+   "Decorative roofing",
+   "Green roofing"
+  ],
+  "seen_ratio": 0.731,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Which membrane has heat-welded seams and UV-resistant coating?",
+  "choices": [
+   "TPO",
+   "EPDM",
+   "PVC",
+   "Modified Bitumen"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What distinguishes PVC roofing from other membranes?",
+  "choices": [
+   "It is often used with a gravel ballast",
+   "It features heat-welded seams and a UV-resistant coating",
+   "It is made from recycled materials",
+   "It is commonly installed with adhesive"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "How common is EPDM on residential homes?",
+  "choices": [
+   "It is commonly found in residential homes",
+   "It is rarely used in residential buildings",
+   "It is often used in residential areas due to",
+   "It is used exclusively in high-end residential properties"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Extra service customers expect from a home inspector about the roof covering?",
+  "choices": [
+   "A detailed history of roof repairs",
+   "An estimate of the roof covering’s remaining useful life",
+   "Information on the roof's installation date",
+   "A list of recommended roofing contractors"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "How is roof covering life reported in the inspection app?",
+  "choices": [
+   "Through a detailed written description",
+   "Using a color-coded system",
+   "By a simple system of categories: Satisfactory, Marginal, Poor",
+   "By specifying exact years remaining"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What does a Satisfactory roof covering rating mean?",
+  "choices": [
+   "The roof covering needs replacement within the next year",
+   "The roof covering will last for 1-3 more years",
+   "The roof covering is expected to last more than",
+   "The roof covering should be inspected more frequently"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What does a Marginal roof covering rating mean?",
+  "choices": [
+   "The roof covering will need replacement immediately",
+   "The roof covering will need replacement within the next",
+   "The roof covering is in good condition for over",
+   "The roof covering is brand new"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "When is the Poor roof covering rating used?",
+  "choices": [
+   "When the roof covering has less than 3 years",
+   "When the roof covering needs to be replaced immediately",
+   "When the roof covering has 5-7 years of life",
+   "When the roof covering is in excellent condition"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Main function of flashings?",
+  "choices": [
+   "To enhance the roof's appearance",
+   "To protect areas where roof sections meet and around",
+   "To provide additional insulation",
+   "To support the weight of the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Which flashing materials do home inspection standards list?",
+  "choices": [
+   "Wood, ceramic, fiberglass",
+   "Copper, aluminum, plastic, rubber, galvanized steel",
+   "Vinyl, cement, clay",
+   "Stainless steel, composite, asphalt"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "What flashing conditions should an inspector report?",
+  "choices": [
+   "The aesthetic color of the flashings",
+   "Rust, UV damage, bending, looseness, leaks, improper installation, or",
+   "The brand of the flashing materials",
+   "The age of the flashings"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "How should an inspector treat tar-covered flashings?",
+  "choices": [
+   "Report them as in good condition",
+   "Ignore them as they are not relevant",
+   "Note that they are not visible or potentially not",
+   "Assess the condition based solely on the tar layer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Which is NOT a reason to inspect flashings?",
+  "choices": [
+   "To check for rust or UV damage",
+   "To ensure the flashings are properly installed",
+   "To evaluate the aesthetic design of the flashings",
+   "To verify there are no leaks or loose sections"
+  ],
+  "seen_ratio": 0.736,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Purpose of a chimney chase?",
+  "choices": [
+   "To provide a decorative element on the roof",
+   "To enclose the chimney flue and protect it",
+   "To serve as an access point for chimney cleaning",
+   "To support the structural integrity of the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Why document where the chimney was viewed from?",
+  "choices": [
+   "To ensure the inspector’s safety and accuracy in reporting",
+   "To provide a record of the inspector's personal preferences",
+   "To estimate the cost of chimney repairs",
+   "To check for alignment with the building's aesthetic"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What to look for on a chimney chase?",
+  "choices": [
+   "The color and texture of the chase material",
+   "Signs of rust, deteriorating mortar, and structural leaning",
+   "The brand name of the chase material",
+   "The manufacturer’s warranty details"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Purpose of the chimney cap or crown?",
+  "choices": [
+   "To enhance the aesthetic appeal of the chimney",
+   "To prevent rust and damage to the chase",
+   "To protect the chimney flue from weather and debris",
+   "To increase the chimney’s height"
+  ],
+  "seen_ratio": 0.758,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What to recommend if a spark arrestor blocks flue access?",
+  "choices": [
+   "Replacing the spark arrestor or rain cap with a",
+   "Cleaning and further evaluating the flue",
+   "Removing the spark arrestor or rain cap entirely",
+   "Ignoring the obstruction if it does not affect chimney"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Why inspect chimney flashings?",
+  "choices": [
+   "To verify their decorative value",
+   "To ensure they are functioning correctly and not damaged",
+   "To estimate their replacement cost",
+   "To check for compliance with building codes"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "What is checked around roof penetrations like vents and skylights?",
+  "choices": [
+   "The color and design of the roofing material",
+   "The structural integrity of the roof trusses",
+   "The flashings for water tightness",
+   "The overall aesthetic appearance of the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "What problems to look for in skylights?",
+  "choices": [
+   "The brand name of the skylight",
+   "The presence of any cracked or broken glazing, condensation",
+   "The skylight's alignment with the roof pitch",
+   "The energy efficiency rating of the skylight"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Why check flashings around roof penetrations?",
+  "choices": [
+   "To ensure they match the color of the roof",
+   "To verify they are watertight and prevent leaks",
+   "To estimate the cost of future repairs",
+   "To confirm compliance with local aesthetic standards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "What signs show skylight glazing problems?",
+  "choices": [
+   "Discoloration of the roof shingles",
+   "Cracked or broken glazing, condensation between panes, or bubbles",
+   "The presence of missing roof tiles",
+   "Uneven roof pitch around the skylight"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "What to check to judge whether a skylight works?",
+  "choices": [
+   "The type of frame used for the skylight",
+   "The condition of the glazing and any signs of",
+   "The skylight’s manufacturer warranty",
+   "The surrounding landscaping and its impact on the skylight"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "What do SOPs say about inspecting antennas and satellite dishes?",
+  "choices": [
+   "The inspector must fully assess and report on all",
+   "The inspector is not required to inspect these accessories.",
+   "The inspector should only report on the aesthetic impact",
+   "The inspector must ensure that these accessories are operational."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "When should an inspector report on attached accessories like dishes or solar panels?",
+  "choices": [
+   "When they are aesthetically displeasing",
+   "When they have a detrimental effect on the roof",
+   "When they require maintenance or repair",
+   "When they are outdated or non-functional"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Which tool serves as a probe on a roof inspection?",
+  "choices": [
+   "Hammer",
+   "Tape measure",
+   "Screwdriver or awl",
+   "Level"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Why wear soft rubber-soled shoes on a roof?",
+  "choices": [
+   "To protect the roof surface",
+   "To ensure good traction and prevent slipping",
+   "To avoid damaging the ladder",
+   "To match the roof color"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "What should inspectors consider when flying a drone over a roof?",
+  "choices": [
+   "The cost of the drone",
+   "FAA regulations and legal compliance",
+   "The color of the drone",
+   "The drone's battery life"
+  ],
+  "seen_ratio": 0.45,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Why do home inspectors carry minimal tools?",
+  "choices": [
+   "To reduce vehicle weight",
+   "To avoid bulky or space-consuming equipment",
+   "To comply with local regulations",
+   "To ensure faster inspections"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "What vehicle do home inspectors commonly use?",
+  "choices": [
+   "A large truck",
+   "A personal vehicle with good gas mileage",
+   "A specialized inspection van",
+   "A luxury car"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Which inspector tool needs extra consideration?",
+  "choices": [
+   "A flashlight",
+   "A measuring tape",
+   "A ladder",
+   "A laptop"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Why should the ladder not dictate the vehicle choice?",
+  "choices": [
+   "Ladders are not commonly used in inspections",
+   "Ladders are not essential for most inspections",
+   "A ladder of sufficient length can be accommodated in",
+   "The ladder does not impact the inspection process"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Key consideration when choosing an inspector's vehicle?",
+  "choices": [
+   "The color of the vehicle",
+   "The type of tires",
+   "The fuel efficiency",
+   "The vehicle's brand"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Benefit of a Little Giant ladder for inspections?",
+  "choices": [
+   "It is specifically designed for use on multi-story buildings.",
+   "It can function both as an extension ladder and",
+   "It is the only ladder that meets safety standards.",
+   "It is the cheapest ladder available."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Ladder length for a typical single-story roof?",
+  "choices": [
+   "10 feet",
+   "17 feet",
+   "20 feet",
+   "25 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Why might an inspector need a longer ladder in older urban areas?",
+  "choices": [
+   "To comply with new regulations.",
+   "To meet client preferences for more advanced equipment.",
+   "To reach the higher roofs of older two- and",
+   "To match the height of the tallest homes in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "What should drive the choice of inspection ladder?",
+  "choices": [
+   "The color and brand of the ladder.",
+   "Local market conditions and client or realtor expectations.",
+   "The weight of the ladder and its ease of",
+   "The ladder's warranty period."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Essential safety point when buying a ladder?",
+  "choices": [
+   "The ladder’s appearance and color.",
+   "Ensuring it fits securely in or on your vehicle",
+   "The brand reputation alone.",
+   "The length of the ladder only."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Why is it good for the customer to attend the inspection?",
+  "choices": [
+   "It allows the inspector to charge more for the",
+   "It provides the customer with an opportunity to follow",
+   "It ensures that the inspection is completed faster.",
+   "It reduces the need for a written report."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "What is helpful but not required during an inspection?",
+  "choices": [
+   "Having the customer present throughout the inspection.",
+   "Using the latest technology for inspection.",
+   "Completing the inspection within a specific time frame.",
+   "Providing a detailed written report immediately after the inspection."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Main advantage of the customer attending the inspection?",
+  "choices": [
+   "It ensures the inspector does not miss any details.",
+   "It helps in building a better rapport with the",
+   "It facilitates direct communication of the findings and ensures",
+   "It allows the inspector to receive immediate feedback on"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "What if the customer cannot attend the inspection?",
+  "choices": [
+   "The inspection should be rescheduled.",
+   "The inspector should complete the inspection as usual and",
+   "The inspection should be conducted without any documentation.",
+   "The inspector should perform a less thorough inspection."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "Main role of the customer's presence at an inspection?",
+  "choices": [
+   "To oversee the inspector’s work.",
+   "To ensure the inspector adheres to local regulations.",
+   "To facilitate better understanding and communication of the inspection",
+   "To provide immediate payment for the inspection services."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "Why is on-site communication better than later communication?",
+  "choices": [
+   "It allows the inspector to complete the inspection more",
+   "It provides immediate discussion and clarification of findings.",
+   "It enables the customer to avoid paying for the",
+   "It ensures that the inspector does not need to"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "How does customer presence aid education?",
+  "choices": [
+   "It allows the customer to critique the inspector’s methods.",
+   "It enables the customer to observe the inspection process",
+   "It reduces the time needed to complete the inspection.",
+   "It ensures that the customer pays for additional services."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "Key benefit of the customer attending?",
+  "choices": [
+   "It ensures that the inspection is conducted without any",
+   "It allows for direct discussion and clarification of any",
+   "It speeds up the inspection process.",
+   "It eliminates the need for a final inspection report."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "Why have the customer observe the inspection?",
+  "choices": [
+   "To ensure the inspector follows a strict checklist.",
+   "To provide the customer with a better understanding of",
+   "To help the inspector complete the inspection more quickly.",
+   "To allow the customer to provide immediate feedback on"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "Advantage of immediate discussion over later communication?",
+  "choices": [
+   "It ensures that the inspection report is completed faster.",
+   "It helps address any concerns or questions on the",
+   "It allows the inspector to perform a less thorough",
+   "It avoids the need for a detailed inspection report."
+  ],
+  "seen_ratio": 0.566,
+  "seen": false
+ },
+ {
+  "n": 62,
+  "q": "Inspector's main role when the customer tags along?",
+  "choices": [
+   "To complete the inspection more quickly.",
+   "To help the customer understand the inspection process and",
+   "To provide a discount on the inspection fee.",
+   "To perform additional repairs on the property."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 63,
+  "q": "Key safety rule for customers at an inspection?",
+  "choices": [
+   "The customer can use the ladder if they have",
+   "The customer should never climb the ladder or access",
+   "The customer should assist in setting up the ladder.",
+   "The customer can observe the roof inspection from the"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 64,
+  "q": "Why keep customers off the ladder and roof?",
+  "choices": [
+   "To avoid delays in the inspection.",
+   "To maintain the professionalism of the inspection.",
+   "To ensure the customer’s safety and avoid potential accidents.",
+   "To reduce the cost of the inspection."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

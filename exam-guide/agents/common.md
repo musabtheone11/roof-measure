@@ -12,6 +12,20 @@ Guide chapters (guide.txt): 1 Math, 2 Asphalt shingles, 3 Wood/slate, 4 Tile, 5 
 retarders, drainage), 6 BUR, 7 Mod bit, 8 Single-ply, 9 SPF and coatings, 10 Metal roofing, 11 Flashing and edge metal,
 12 Gutters and drains, 13 Waterproofing, 14 OSHA, 15 Code and HVHZ, 16 Walker's/business.
 
+## Allowed sources (owner's rule, binding)
+Nothing goes into the guide unless it comes straight from the 11 books, or a practice test made for the Florida roofing
+contractor exam confirms it.
+- Book text you can read: FBC Building 2023 (R200, any chapter; cached in `rounds/cache/fbc15.txt` and
+  `rounds/cache/fbc_ch*.txt`, more on up.codes), RAS and TAS (R201), 29 CFR 1926, 1903, 1904 and only 1910.12, .134,
+  .147, .1020, .1200 (R46; cached in `rounds/cache/osha_book_cfr.txt`), and the local book notes for NRCA, RC&E,
+  SMACNA and Walker's in `practice4/src/`.
+- Florida keys: Brainscape Tim Pulice Florida Exams pack (trade decks), Brainscape J Williams Roofing pack, Open Exam
+  Prep fl-roofing-contractor pages. Their keyed questions are in `rounds/cache/fl_keys.tsv`. Tag `{FL key}`.
+- NOT sources: FBC Existing Building, FBC Plumbing, FBC Residential, FBC Energy, IRC, IBC, IFC, NFPA, Rule 61G20,
+  Florida Statutes, FRSA/TRI tile manual, ASTM or ANSI text alone, UL, FM, manufacturers, OSHA web pages, fact
+  sheets, eTools and training guides, the OSH Act, other 1910 parts, 40 CFR, other states, home inspector standards,
+  any other answer key. Such facts are never written, even if true.
+
 Book-derived notes you may read (local only, never quote them at length): `practice4/src/` (R*.md gap notes per book,
 tabs-and-highlights sheets per book, explained_study_guide.txt, source_index.txt).
 
@@ -27,7 +41,7 @@ tabs-and-highlights sheets per book, explained_study_guide.txt, source_index.txt
    network/host error, note the host in your needs file (`- blocked host: <host>`) and use another source. Do not retry
    a blocked host.
 6. Florida books win. FBC 2023 (8th ed.) and the 11 books outrank IRC, other states, home-inspector standards and
-   generic training decks.
+   generic training decks. Every fact you write cites a book source from "Allowed sources" (or `FL key`).
 7. Write only your own output files. Never edit guide/, bank/, tools/ or another agent's files.
 8. Valid JSON (UTF-8, double quotes). Check it with `python3 -c "import json;json.load(open('<file>'))"` before you finish.
 9. Finish with a one-line reply: your output path and counts. Nothing else.

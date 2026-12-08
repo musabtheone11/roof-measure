@@ -1,0 +1,8 @@
+- blocked host: www.astm.org
+- blocked host: store.astm.org
+- blocked host: cdn.standards.iteh.ai
+- blocked host: www.wbdg.org
+- blocked host: uh.edu
+- blocked host: roofingcanada.com
+- blocked host: intertek.com
+- https://codes.iccsafe.org/content/FLBC2023P1/chapter-18-soils-and-foundations: FBC ch. 18, returned 403 (used up.codes instead)

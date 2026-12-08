@@ -1,0 +1,350 @@
+[
+ {
+  "ref": "r2-r2-taker-22-18",
+  "kind": "offscope",
+  "question": "Asphalt for 20 x 15 ft pad, 6 in thick: cubic yards?",
+  "key": "5.55 (6)",
+  "offscope_source": "NC Contractor Exam (site/concrete/payroll math, not roofing)",
+  "claim": "Off-scope: comes from NC Contractor Exam (site/concrete/payroll math, not roofing)",
+  "src": "NC Contractor Exam (site/concrete/payroll math, not roofing)"
+ },
+ {
+  "ref": "r2-r2-taker-08-31",
+  "kind": "dispute",
+  "question": "Life expectancy of a built-up roof per this deck?",
+  "key": "10 years",
+  "florida_rule": "Guide gives about 20 years for aggregate BUR; deck figure of 10 years is a home-inspection style number, no Florida book fixes one life",
+  "claim": "The key '10 years' is wrong for Florida: Guide gives about 20 years for aggregate BUR; deck figure of 10 years is a home-inspection style number, no Florida book fixes one life",
+  "src": "Guide gives about 20 years for aggregate BUR; deck figure of 10 years is a home-inspection style number, no Florida book fixes one life"
+ },
+ {
+  "ref": "r2-r2-taker-03-43",
+  "kind": "offscope",
+  "question": "Under IRC R806.2, what condition allows the 1:300 ratio instead of 1:150?",
+  "key": "At least 50% of the required ventilation area is provided at the eave or below t",
+  "offscope_source": "IRC R806.2",
+  "claim": "Off-scope: comes from IRC R806.2",
+  "src": "IRC R806.2"
+ },
+ {
+  "ref": "r2-taker-50-01",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "A circuit has a power source, conductors and a load. Ohm law: volts = amps x ohms.",
+  "src": "key: osha.gov Electrical Theory outline"
+ },
+ {
+  "ref": "r2-r2-taker-46-51",
+  "kind": "offscope",
+  "question": "Standard age for testing concrete cylinders for f'c?",
+  "key": "28 days",
+  "offscope_source": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "claim": "Off-scope: comes from Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "src": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)"
+ },
+ {
+  "ref": "r2-r2-taker-34-04",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: Roof overhang at the eave connecting roof and side walls",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-taker-52-30",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Purlins run across rafters or trusses and carry the rafters or decking between supports.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-34-36",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: Limitless in design",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-taker-50-22",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Loaded forklifts travel on grades with the load facing uphill, so back down a ramp when loaded.",
+  "src": "1910.178(n)(7)(i)"
+ },
+ {
+  "ref": "r2-r2-taker-42-49",
+  "kind": "offscope",
+  "question": "Federal return due Sunday April 30: deadline?",
+  "key": "Monday, May 1",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-24-02",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "OSHA covers most private-sector employers and workers; federal workers are under their own program, and state or local workers only in state-plan states.",
+  "src": "OSH Act sec 4, 29 CFR 1975.1"
+ },
+ {
+  "ref": "r2-r2-taker-30-27",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Carbon monoxide binds hemoglobin about 200 times more strongly than oxygen does.",
+  "src": "key: osha.gov pre-test"
+ },
+ {
+  "ref": "r2-r2-taker-03-44",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Below about 40 F sealant strips may not self-seal, so hand-seal tabs with roof cement dabs.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-r2-taker-20-37",
+  "kind": "fix",
+  "ch": "16 Business, contracts and estimating (Walker's)",
+  "claim": "A gable rake overhang wider than 12 in needs lookouts cantilevered over the wall.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-taker-50-36",
+  "kind": "offscope",
+  "question": "Which standard tells how to meet OSHA and match the NEC?",
+  "key": "NFPA 70E",
+  "offscope_source": "NFPA 70E",
+  "claim": "Off-scope: comes from NFPA 70E",
+  "src": "NFPA 70E"
+ },
+ {
+  "ref": "r2-r2-taker-46-18",
+  "kind": "offscope",
+  "question": "Typical validity of a CSCS Roofing card?",
+  "key": "5 years",
+  "offscope_source": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "claim": "Off-scope: comes from Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "src": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS"
+ },
+ {
+  "ref": "r2-r2-taker-43-27",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Bridging is the stiffener set between joists or chords at mid-span to keep them from rolling.",
+  "src": "R38 p. 380"
+ },
+ {
+  "ref": "r2-taker-52-08",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Steel trusses are the usual roof framing for large clear spans; wood rafters suit short residential spans.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-02-09",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Negotiated contract: the owner picks the general contractor directly, keeping control of selection, instead of an open competitive bid.",
+  "src": "R38 p. 49 (key: brainscape Walker's deck)"
+ },
+ {
+  "ref": "r2-r2-taker-14-45",
+  "kind": "offscope",
+  "question": "Minimum SMACNA seal class for duct at 3 in. w.g.?",
+  "key": "A. Seal Class B",
+  "offscope_source": "SMACNA HVAC Duct Construction Standards (not one of the 11 books)",
+  "claim": "Off-scope: comes from SMACNA HVAC Duct Construction Standards (not one of the 11 books)",
+  "src": "SMACNA HVAC Duct Construction Standards (not one of the 11 books)"
+ },
+ {
+  "ref": "r2-r2-taker-32-46",
+  "kind": "offscope",
+  "question": "Before driving into a trailer, what must you check?",
+  "key": "a",
+  "offscope_source": "OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "claim": "Off-scope: comes from OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "src": "OSHA 1910.178 general industry forklift (Harwood SWA test)"
+ },
+ {
+  "ref": "r2-r2-taker-51-42",
+  "kind": "offscope",
+  "question": "What vehicle do home inspectors commonly use?",
+  "key": "A personal vehicle with good gas mileage",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-r2-taker-28-29",
+  "kind": "offscope",
+  "question": "Gore pieces in a four-piece 90-degree elbow?",
+  "key": "Two full pieces and two half (end) pieces",
+  "offscope_source": "South African sheet metalworker trade test, pattern development",
+  "claim": "Off-scope: comes from South African sheet metalworker trade test, pattern development",
+  "src": "South African sheet metalworker trade test, pattern development"
+ },
+ {
+  "ref": "r2-r2-taker-37-26",
+  "kind": "dispute",
+  "question": "What is the maximum allowable gap between scaffold planks?",
+  "key": "2 in",
+  "florida_rule": "1926.451(b)(4)(i): gaps between planks and uprights max 1 in; key says 2 in.",
+  "claim": "The key '2 in' is wrong for Florida: 1926.451(b)(4)(i): gaps between planks and uprights max 1 in; key says 2 in.",
+  "src": "1926.451(b)(4)(i): gaps between planks and uprights max 1 in; key says 2 in."
+ },
+ {
+  "ref": "r2-r2-taker-14-36",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Break-even houses = fixed costs / contribution margin per house: $48,000 / $6,000 = 8.",
+  "src": "key: open-exam-prep.com us-fl-cilb-residential"
+ },
+ {
+  "ref": "r2-r2-taker-32-36",
+  "kind": "offscope",
+  "question": "Can only safety platforms be used to lift people on a forklift?",
+  "key": "a",
+  "offscope_source": "OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "claim": "Off-scope: comes from OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "src": "OSHA 1910.178 general industry forklift (Harwood SWA test)"
+ },
+ {
+  "ref": "r2-taker-40-10",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Class C fire: energized electrical equipment; use a nonconductive agent (C-rated extinguisher). Class A is ordinary combustibles, B flammable liquids.",
+  "src": "1926.150; NFPA 10"
+ },
+ {
+  "ref": "r2-r2-taker-47-19",
+  "kind": "offscope",
+  "question": "What is the maximum horizontal fireblocking interval in concealed stud wall spaces?",
+  "key": "C) 10 ft",
+  "offscope_source": "IBC 2018 718.2.2",
+  "claim": "Off-scope: comes from IBC 2018 718.2.2",
+  "src": "IBC 2018 718.2.2"
+ },
+ {
+  "ref": "r2-r2-taker-13-27",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A contingency line is a priced allowance for unknown or undefined costs when scope is uncertain; it shrinks as scope firms up.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-r2-taker-43-45",
+  "kind": "dispute",
+  "question": "Gutter and roof accessories thickness compared with roofing sheet?",
+  "key": "Thicker than roof",
+  "florida_rule": "No Florida rule found; FBC Table 1503.2 sets flashing and gutter metal minimums separately from panels.",
+  "claim": "The key 'Thicker than roof' is wrong for Florida: No Florida rule found; FBC Table 1503.2 sets flashing and gutter metal minimums separately from panels.",
+  "src": "No Florida rule found; FBC Table 1503.2 sets flashing and gutter metal minimums separately from panels."
+ },
+ {
+  "ref": "r2-r2-taker-33-36",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "High-visibility safety apparel must meet ANSI/ISEA 107 standards; MUTCD Part 6 requires that class for flaggers.",
+  "src": "key: osha.gov ITCP pre-test; MUTCD 6D"
+ },
+ {
+  "ref": "r2-taker-11-13",
+  "kind": "offscope",
+  "question": "Which item must a Louisiana residential roofing contract contain under R.S. 37:2159(A)?",
+  "key": "B",
+  "offscope_source": "Louisiana R.S. 37:2159(A)",
+  "claim": "Off-scope: comes from Louisiana R.S. 37:2159(A)",
+  "src": "Louisiana R.S. 37:2159(A)"
+ },
+ {
+  "ref": "r2-r2-taker-04-02",
+  "kind": "dispute",
+  "question": "Secondary overflow drainage sizing rainfall versus primary drainage sizing?",
+  "key": "1: Secondary systems are sized for a 100-year 15-minute rain...",
+  "florida_rule": "FBC-P 1108.3 sizes secondary drains on the same rainfall rate as primary (100-yr 1-hr, FBC-P 1106.1); the key's 15-minute rate is wrong.",
+  "claim": "The key '1: Secondary systems are sized for a 100-year 15-minute rain...' is wrong for Florida: FBC-P 1108.3 sizes secondary drains on the same rainfall rate as primary (100-yr 1-hr, FBC-P 1106.1); the key's 15-minute rate is wrong.",
+  "src": "FBC-P 1108.3 sizes secondary drains on the same rainfall rate as primary (100-yr 1-hr, FBC-P 1106.1); the key's 15-minute rate is wrong."
+ },
+ {
+  "ref": "r2-r2-taker-08-33",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "Lead flashing life about 30 years.",
+  "src": "key: Brainscape Flat Roofing"
+ },
+ {
+  "ref": "r2-r2-taker-18-06",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Concrete cast against and permanently exposed to earth needs 3 in of cover over rebar (ACI 318).",
+  "src": "key: open-exam-prep.com; ACI 318"
+ },
+ {
+  "ref": "r2-r2-taker-06-18",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Closed-cut valley: shingles run about 12 in past the valley center; no end joint within 10 in of center.",
+  "src": "R159 p. 64"
+ },
+ {
+  "ref": "r2-taker-52-11",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Torn or split valley metal usually means it was nailed too tightly across the valley and could not move.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-taker-50-12",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Before driving, check the load is stable and within truck capacity, and tilt forks back slightly. Forks go in as far as possible.",
+  "src": "key: osha.gov PIT pre-test"
+ },
+ {
+  "ref": "r2-taker-45-04",
+  "kind": "offscope",
+  "question": "Which tool shaves off the thickness of lumber?",
+  "key": "planer",
+  "offscope_source": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "claim": "Off-scope: comes from ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "src": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book"
+ },
+ {
+  "ref": "r2-r2-taker-14-37",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Cost-plus-fixed-fee pays actual cost plus the fixed fee: $315,000 + $27,000 = $342,000. The fee does not rise with cost.",
+  "src": "key: open-exam-prep.com us-fl-cilb-residential"
+ },
+ {
+  "ref": "r2-r2-taker-32-25",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Common safety hazards include flying particles, entanglement, hot splashes and wet floors; a broken fingernail is an injury, not a hazard.",
+  "src": "key: osha.gov Harwood PPE post test"
+ },
+ {
+  "ref": "r2-r2-taker-47-12",
+  "kind": "offscope",
+  "question": "Which framing is outside the C-4F sheet-metal stud classification?",
+  "key": "C) Wood studs or structural steel framing",
+  "offscope_source": "Nevada NAC 624.220",
+  "claim": "Off-scope: comes from Nevada NAC 624.220",
+  "src": "Nevada NAC 624.220"
+ },
+ {
+  "ref": "r2-r2-taker-42-24",
+  "kind": "offscope",
+  "question": "What is a long-term (noncurrent) liability?",
+  "key": "Debt extending longer than 1 year",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-44-15",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "A wear course (gravel on tar and gravel roofs) protects the membrane from mechanical abrasion.",
+  "src": "key: brainscape ch11 Roofs"
+ }
+]

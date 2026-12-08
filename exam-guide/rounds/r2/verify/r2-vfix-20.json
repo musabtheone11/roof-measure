@@ -1,0 +1,313 @@
+[
+ {
+  "ref": "r2-taker-29-40",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA 3075 Controlling Electrical Hazards p.5",
+  "note": "OSHA lists current amount, path, time in circuit and frequency.",
+  "corrected_fact": "Shock severity depends on current amount, its path through the body, time in the circuit and frequency [OSHA 3075]."
+ },
+ {
+  "ref": "r2-r2-taker-06-15",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.9.3 (FBC tabs sheet)",
+  "note": "Key 18 in is wrong; FBC says 12 in o.c., 4 in o.c. over 33 ft mean height.",
+  "corrected_fact": "FBC 1507.2.9.3: drip edge fastened max 12 in o.c.; 4 in o.c. where mean roof height exceeds 33 ft."
+ },
+ {
+  "ref": "r2-r2-taker-26-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38/R116 notes, source_index",
+  "note": "Term not found in any Florida book notes."
+ },
+ {
+  "ref": "r2-r2-taker-20-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp. 411-412 truss notes",
+  "note": "Walker notes cover truss plates and spans, not this cost claim."
+ },
+ {
+  "ref": "r2-r2-taker-20-42",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38, R116, FBC tabs sheets",
+  "note": "Raised heel truss not found in any book notes."
+ },
+ {
+  "ref": "r2-r2-taker-07-29",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 p. 37, p. 71 (RC&E tabs sheet)",
+  "note": "RC&E covers organic shingles/felts and fiberglass; supports two mat types."
+ },
+ {
+  "ref": "r2-r2-taker-06-01",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159 notes",
+  "note": "Generic statement; no book support found."
+ },
+ {
+  "ref": "r2-taker-50-16",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov PIT eTool, Traveling and Maneuvering",
+  "note": "Rear wheel steering makes the rear swing out on turns."
+ },
+ {
+  "ref": "r2-taker-48-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books, FBC, OSHA notes",
+  "note": "California home improvement salesperson rule; not in Florida sources."
+ },
+ {
+  "ref": "r2-r2-taker-46-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books, OSHA notes",
+  "note": "Irish statutory instrument; not in Florida sources."
+ },
+ {
+  "ref": "r2-r2-taker-34-09",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "n/a",
+  "note": "Claim incomplete, no term named; cannot be checked."
+ },
+ {
+  "ref": "r2-r2-taker-51-48",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books notes",
+  "note": "Home inspector practice, not in Florida books."
+ },
+ {
+  "ref": "r2-taker-50-51",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 OSHA notes, Florida books",
+  "note": "PV technician training, not in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-42-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 p. 12, R38 notes",
+  "note": "Only pre-bid conference definition found; life cycle claim unsupported."
+ },
+ {
+  "ref": "r2-r2-taker-47-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books, FBC",
+  "note": "Arizona ROC licensing rule; not in Florida sources."
+ },
+ {
+  "ref": "r2-r2-taker-46-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books, OSHA notes",
+  "note": "Irish HSA code of practice; not in Florida sources."
+ },
+ {
+  "ref": "r2-r2-taker-18-29",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.701(e)(1), osha.gov",
+  "note": "No work under buckets being elevated or lowered into position."
+ },
+ {
+  "ref": "r2-r2-taker-13-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida roofing books",
+  "note": "Screen enclosure specialty topic, not roofing."
+ },
+ {
+  "ref": "r2-r2-taker-26-62",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 Fig. 12-6, R157 insulation notes",
+  "note": "Settling percentages not found in book notes."
+ },
+ {
+  "ref": "r2-taker-35-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R38 notes",
+  "note": "Generic statement; no book support found."
+ },
+ {
+  "ref": "r2-r2-taker-33-35",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.601(b)(4), osha.gov struck-by",
+  "note": "No reversing with obstructed view unless alarm or observer signals.",
+  "corrected_fact": "Do not back a vehicle with an obstructed rear view unless it has a reverse alarm or a worker signals it is safe [1926.601(b)(4)]."
+ },
+ {
+  "ref": "r2-r2-taker-46-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books, OSHA notes",
+  "note": "Irish PSCS role; not in Florida sources."
+ },
+ {
+  "ref": "r2-r2-taker-18-32",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.701(a), osha.gov",
+  "note": "Matches: qualified structural design person must determine capacity."
+ },
+ {
+  "ref": "r2-r2-taker-17-26",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC Building 2406.4.5 (R200)",
+  "note": "FBC Building 2406 has the same bathtub glazing rule; in scope."
+ },
+ {
+  "ref": "r2-r2-taker-08-15",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 196 (NRCA membrane tabs sheet)",
+  "note": "SBS spelled out in R157; APP is atactic polypropylene, standard term."
+ },
+ {
+  "ref": "r2-r2-taker-02-28",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker tabs sheet, R38 notes",
+  "note": "p. 824 content not in book notes; cannot verify."
+ },
+ {
+  "ref": "r2-r2-taker-02-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker glossary p. 873 (tabs sheet)",
+  "note": "Glossary exists but jack arch entry not readable; unverified."
+ },
+ {
+  "ref": "r2-taker-50-13",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov PIT eTool, Safe travel practices",
+  "note": "About three truck lengths; no passing at intersections or blind spots."
+ },
+ {
+  "ref": "r2-taker-52-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC, R116, R159 notes",
+  "note": "Local Dallas practice; Florida books give minimum slopes only."
+ },
+ {
+  "ref": "r2-taker-48-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books, OSHA notes",
+  "note": "California Labor Code 3706; not in Florida sources."
+ },
+ {
+  "ref": "r2-taker-48-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books, OSHA notes",
+  "note": "California DIR public works registration; not Florida."
+ },
+ {
+  "ref": "r2-taker-21-03",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R160 p. 251 (R160 notes)",
+  "note": "Intake vents go at or near soffits along the eave."
+ },
+ {
+  "ref": "r2-r2-taker-10-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RAS 111 Table 2 (R201 tabs sheet)",
+  "note": "Florida sets cleat thickness by RAS 111 Table 2, not one gauge heavier."
+ },
+ {
+  "ref": "r2-r2-taker-22-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38, R116 notes",
+  "note": "Paver math, not roofing; not in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-51-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books notes",
+  "note": "Home inspector reporting practice, not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-47-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95, R38 notes",
+  "note": "HVAC duct airflow, not in Florida roofing books."
+ },
+ {
+  "ref": "r2-taker-48-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books, OSHA notes",
+  "note": "California daily overtime rule; not Florida."
+ },
+ {
+  "ref": "r2-taker-40-38",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.151 Table F-1 (R46)",
+  "note": "Table F-1 rates multipurpose dry chemical for Class A, B, C fires."
+ },
+ {
+  "ref": "r2-taker-15-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 notes, smacna sheet",
+  "note": "HVAC duct fabrication, not architectural sheet metal."
+ },
+ {
+  "ref": "r2-r2-taker-07-16",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p. 122 (R116 notes)",
+  "note": "Single/double coverage are roll roofing types, not pipe flashing methods."
+ },
+ {
+  "ref": "r2-r2-taker-42-20",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "40 CFR 745.84(a) (law.cornell.edu)",
+  "note": "Firm must give owner the pamphlet before renovation; certification in 745.81."
+ },
+ {
+  "ref": "r2-r2-taker-09-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books, FBC",
+  "note": "Arizona lien notice; not in Florida sources."
+ },
+ {
+  "ref": "r2-r2-taker-43-28",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95, R158, R160 notes",
+  "note": "Overcloak/undercloak terms not in any book notes."
+ },
+ {
+  "ref": "r2-r2-taker-44-20",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R116 slate notes",
+  "note": "No slate life figure found in book notes."
+ }
+]

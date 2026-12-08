@@ -1,0 +1,791 @@
+[
+ {
+  "n": 1,
+  "q": "Trim board along the lower roof edge, installed before roofing, is called what?",
+  "choices": [
+   "Gutter",
+   "Drip edge",
+   "Fascia",
+   "Starter strip"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "What diverts water and prevents ice buildup behind a chimney?",
+  "choices": [
+   "Saddle",
+   "Fascia",
+   "Drip edge",
+   "Starter strip"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What is a soffit?",
+  "choices": [
+   "Keeps water off windows",
+   "Carries load over openings",
+   "Adjusts door fit",
+   "Underside of roof overhang"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Underlayment's function under shingles?",
+  "choices": [
+   "Protects sheathing until shingles laid",
+   "Extra wind-driven rain protection",
+   "Separates shingles from resinous sheathing",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Minimum nails per strip for three-tab shingles?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "6"
+  ],
+  "seen_ratio": 0.828,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "OSHA defines a steep roof as slope above what?",
+  "choices": [
+   "4:12",
+   "6:12",
+   "8:12",
+   "10:12"
+  ],
+  "seen_ratio": 0.688,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Where are three-in-one tab shingles most commonly used?",
+  "choices": [
+   "Flat roofs",
+   "Roofs over 3:12",
+   "Over cedar shakes",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "How many square feet in one roofing square?",
+  "choices": [
+   "10",
+   "100",
+   "25",
+   "250"
+  ],
+  "seen_ratio": 0.976,
+  "seen": true
+ },
+ {
+  "n": 9,
+  "q": "Besides cost, durability, appearance and application, what influences material selection?",
+  "choices": [
+   "Number of eaves",
+   "Slope of roof",
+   "Eave flashing",
+   "Climate"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Standard spacing between wood shingles for expansion?",
+  "choices": [
+   "1/8 in",
+   "1/4 to 3/8 in",
+   "9/16 in",
+   "1/2 in"
+  ],
+  "seen_ratio": 0.75,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Where a roof meets a vertical wall, what is used?",
+  "choices": [
+   "Shingle up to wall",
+   "Metal step flashing",
+   "Felt paper",
+   "Nothing"
+  ],
+  "seen_ratio": 0.805,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Portion of strip shingle that gives triple coverage is called?",
+  "choices": [
+   "Coverage",
+   "Exposure",
+   "Head lap",
+   "Shingle butt"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Cornice classifications are?",
+  "choices": [
+   "Gable, hip, flat",
+   "Boxed, close, open",
+   "Crown, lap, drip",
+   "Rake, box, eave"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Fascia is what?",
+  "choices": [
+   "Boxed cornice at soffit/wall junction",
+   "Wood member on outer face of boxed cornice",
+   "Interior trim",
+   "Small ceiling joist"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Principal member of valley roof construction?",
+  "choices": [
+   "Valley rafter",
+   "Hip rafter",
+   "Valley beam",
+   "Valley jack"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Usual asphalt shingle size?",
+  "choices": [
+   "16 x 36 in",
+   "12 x 36 in",
+   "100 sq ft",
+   "6 x 12 in"
+  ],
+  "seen_ratio": 0.867,
+  "seen": true
+ },
+ {
+  "n": 17,
+  "q": "Most common wood shingle grades?",
+  "choices": [
+   "No. 1, 2, 3",
+   "A, B, C",
+   "Standard, utility, premium",
+   "Short, medium, long"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Minimum pitch for asphalt shingles with single underlayment?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "Flat only"
+  ],
+  "seen_ratio": 0.952,
+  "seen": true
+ },
+ {
+  "n": 19,
+  "q": "Roof part most likely to leak from water or snow pressure?",
+  "choices": [
+   "Flashing",
+   "Gutter",
+   "Valley",
+   "Ridge"
+  ],
+  "seen_ratio": 0.871,
+  "seen": true
+ },
+ {
+  "n": 20,
+  "q": "What is a roof rake?",
+  "choices": [
+   "Sloped end overhanging gable",
+   "Part over drip-edge walls",
+   "Leaf tool",
+   "Not part of roof"
+  ],
+  "seen_ratio": 0.842,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Minimum pitch for asphalt shingles with double underlayment?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "3:12",
+   "4:12"
+  ],
+  "seen_ratio": 0.887,
+  "seen": true
+ },
+ {
+  "n": 22,
+  "q": "How many bundles of shingles per square?",
+  "choices": [
+   "Two",
+   "Three",
+   "Six",
+   "Eight"
+  ],
+  "seen_ratio": 0.892,
+  "seen": true
+ },
+ {
+  "n": 23,
+  "q": "Which cannot be used as solid sheathing for wood shingles?",
+  "choices": [
+   "Asphalt rolls",
+   "Matched 1 in boards",
+   "Unmatched boards",
+   "Plywood"
+  ],
+  "seen_ratio": 0.915,
+  "seen": true
+ },
+ {
+  "n": 24,
+  "q": "Asphalt shingle nails are usually what type?",
+  "choices": [
+   "Cement coated",
+   "Copper",
+   "Iron",
+   "Galvanized"
+  ],
+  "seen_ratio": 0.688,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "At the eave, ice and water shield must extend how far?",
+  "choices": [
+   "One row high",
+   "12 in inside wall line",
+   "24 in inside interior wall line",
+   "Two rows high"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "When nailing shingles to 5/8 in sheathing, nails should do what?",
+  "choices": [
+   "Penetrate through sheathing",
+   "Be 5/8 in long",
+   "Not penetrate",
+   "Be ring-shank"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Wood shingles or shakes may not be used below what slope?",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "5:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Minimum overlap for felt paper courses?",
+  "choices": [
+   "3 in",
+   "8 in",
+   "4 in",
+   "2 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "First layer of a built-up roof over a wood deck?",
+  "choices": [
+   "Heat",
+   "Nail down felt paper",
+   "Hot tar",
+   "Ice and water shield"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Difference between wood shingles and cedar shakes?",
+  "choices": [
+   "Shakes rough-sawed or hand split",
+   "Shingles man-made",
+   "Shakes machine-made",
+   "Shingles one size"
+  ],
+  "seen_ratio": 0.826,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Minimum sheet metal width in open valley, 1-2 family dwelling?",
+  "choices": [
+   "18 in",
+   "20 in",
+   "22 in",
+   "24 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Minimum pitch for metal panels, unsoldered seams, no lap sealant?",
+  "choices": [
+   "2/12",
+   "3/12",
+   "4/12",
+   "5/12"
+  ],
+  "seen_ratio": 0.516,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Minimum slope of coal tar built-up roof?",
+  "choices": [
+   "1 in 12",
+   "1/2 in 12",
+   "1/4 in 12",
+   "1/8 in 12"
+  ],
+  "seen_ratio": 0.795,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "What is often used for base flashing around chimneys?",
+  "choices": [
+   "Asphalt sheeting",
+   "Sheet metal",
+   "Cap flashing",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Lower edge of a shingle is called?",
+  "choices": [
+   "Exposure",
+   "Head lap",
+   "Side lap",
+   "Shingle butt"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Distance between one course's edge and the next course's edge?",
+  "choices": [
+   "Exposure",
+   "Head lap",
+   "Coverage",
+   "Shingle butt"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Third layer of overlapping shingles gives what protection?",
+  "choices": [
+   "Head lap",
+   "Side lap",
+   "Coverage",
+   "Exposure"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "When roof pitch is under 4:12, what applies?",
+  "choices": [
+   "Use aluminum nails",
+   "Ice dams don't form",
+   "Roll roofing prohibited",
+   "Roll roofing recommended"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Maximum number of asphalt shingle layers on a roof?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "As needed"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Acceptable open valley material?",
+  "choices": [
+   "Metal",
+   "3-in-1 tab shingles",
+   "Ice and water shield",
+   "Double felt"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Minimum air space between insulation and sheathing at eave?",
+  "choices": [
+   "1/2 in",
+   "1 in",
+   "1 1/2 in",
+   "2 in"
+  ],
+  "seen_ratio": 0.848,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Minimum rough opening for attic access?",
+  "choices": [
+   "20 x 32 in",
+   "24 x 34 in",
+   "20 x 30 in",
+   "22 x 30 in"
+  ],
+  "seen_ratio": 0.874,
+  "seen": true
+ },
+ {
+  "n": 43,
+  "q": "Can asphalt shingles go on 2:12 or 3:12 pitch?",
+  "choices": [
+   "Yes",
+   "No",
+   "Yes, with layers of 15 lb felt",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Avoid open valley where the two roofs have very different slopes. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Keep nails how far from valley centerline when shingling near a valley?",
+  "choices": [
+   "3 in",
+   "4 in",
+   "5 in",
+   "6 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Woven closed valley is recommended only with which shingles?",
+  "choices": [
+   "No-cutout",
+   "3-tab",
+   "Multi-thickness",
+   "Laminated"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Open valley unavoidable with different slopes: use metal with diverter and water guards. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Non-metal valley lap joint: upper section laps lower by at least?",
+  "choices": [
+   "6 in",
+   "8 in",
+   "10 in",
+   "12 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Metal valley lap joint: upper over lower by at least?",
+  "choices": [
+   "6 in",
+   "8 in",
+   "10 in",
+   "12 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Step flashing is also base flashing. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.714,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Chimneys need both base flashing and counter flashing. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.379,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Cricket recommended when chimney width exceeds how many inches (code is 30)?",
+  "choices": [
+   "18",
+   "20",
+   "24",
+   "26"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Which fire-resistance class is highest?",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "seen_ratio": 0.477,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Most common asphalt shingle exposure?",
+  "choices": [
+   "4 in",
+   "5 in",
+   "6 in",
+   "7 in"
+  ],
+  "seen_ratio": 0.822,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "Taper lap portion of hip and ridge shingles for neat look. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "Where roof meets wall, underlayment goes up 3 to 4 in and what is used?",
+  "choices": [
+   "Cap flashing",
+   "Step flashing",
+   "Counter flashing",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "Asphalt shingles have felt or fiberglass base mat. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "Wood shingle drip edge should extend past the fascia how far?",
+  "choices": [
+   "1/2 in",
+   "3/4 in",
+   "1 in",
+   "1 1/2 in"
+  ],
+  "seen_ratio": 0.532,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "Wood shake spacing for expansion?",
+  "choices": [
+   "1/4-3/8 in",
+   "3/8-1/2 in",
+   "3/8-5/8 in",
+   "1/2-3/4 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "Wood shingle or shake width range?",
+  "choices": [
+   "2-6 in",
+   "2-7 in",
+   "3-8 in",
+   "5-10 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "Side lap for wood shingles/shakes at least?",
+  "choices": [
+   "1 in",
+   "1 1/2 in",
+   "2 in",
+   "2 1/2 in"
+  ],
+  "seen_ratio": 0.742,
+  "seen": false
+ },
+ {
+  "n": 62,
+  "q": "Wood shingle valley flashing extends how far from centerline each side (slopes 12:12 or less)?",
+  "choices": [
+   "7 in",
+   "9 in",
+   "10 in",
+   "12 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 63,
+  "q": "Wood shake valley flashing extends how far from centerline each side?",
+  "choices": [
+   "8 in",
+   "10 in",
+   "11 in",
+   "12 in"
+  ],
+  "seen_ratio": 0.857,
+  "seen": true
+ },
+ {
+  "n": 64,
+  "q": "Recommended minimum slope for shakes (code prohibits below 3:12)?",
+  "choices": [
+   "3 1/2:12",
+   "4:12",
+   "5:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 65,
+  "q": "Drip edge goes under underlayment at eave and over it at rake. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 66,
+  "q": "Solid sheathing required for wood shingles when January mean temperature is?",
+  "choices": [
+   "40F or less",
+   "30F or less",
+   "25F or less",
+   "20F or less"
+  ],
+  "seen_ratio": 0.539,
+  "seen": false
+ },
+ {
+  "n": 67,
+  "q": "Except in hail areas, asphalt shingle roofs may be recovered how many times?",
+  "choices": [
+   "Once",
+   "Twice",
+   "Three times",
+   "All"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

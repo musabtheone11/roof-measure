@@ -14,17 +14,21 @@ Each fact: {id, ch, section, fact, src, item?, mm?: {item, min, max}, conflict?}
   they are still folded when a verifier confirmed them (the book wins).
 Writes rounds/<r>/fold_report.json.
 """
-import json, re, os, sys, glob, difflib, collections
+import json, re, os, sys, glob, difflib, collections, functools
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from source_policy import classify
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GUIDE = os.path.join(ROOT, 'guide')
 STOP = set('the a an and or of to in on for with at by from is are be as it its that this than then into per each any all not no must shall may can use used under over'.split())
 
 
+@functools.lru_cache(maxsize=None)
 def words(t):
     return {w for w in re.findall(r'[a-z][a-z\-]+', t.lower()) if w not in STOP and len(w) > 3}
 
 
+@functools.lru_cache(maxsize=None)
 def nums(t):
     return set(re.findall(r'\d+(?:[./]\d+)?', t))
 
@@ -55,6 +59,7 @@ def chapter_span(src, ch):
 
 def is_dup(fact, text_lines):
     fn, fw = nums(fact), words(fact)
+    fw = set(fw)
     if not fw:
         return True
     for l in text_lines:
@@ -188,6 +193,11 @@ def main():
     path = sys.argv[1]
     dry = '--dry' in sys.argv
     facts = json.load(open(path, encoding='utf-8'))
+    # owner rule: only book sources or a Florida exam deck key ('FL key', set by merge.py after its deck check)
+    ok = [f for f in facts if classify(str(f.get('src', ''))) ['verdict'] in ('book', 'flkey')]
+    if len(ok) < len(facts):
+        print('source gate: skipped', len(facts) - len(ok), 'facts without a book source')
+    facts = ok
     rep, placed, conflicts = fold(facts, dry)
     rd = os.path.dirname(os.path.abspath(path))
     json.dump({'counts': rep, 'placed': placed}, open(os.path.join(rd, 'fold_report.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)

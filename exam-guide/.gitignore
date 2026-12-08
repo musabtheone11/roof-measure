@@ -9,3 +9,5 @@ ruflo/.claude-flow/
 ruflo/*.db
 rounds/*/logs/
 __pycache__/
+# public code text cached for checkers (FBC from up.codes, eCFR): local only
+rounds/cache/

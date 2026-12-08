@@ -1,0 +1,300 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/nv-roofing-contractor",
+  "title": "OEP Nevada Roofing Contractor practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "NRS/NAC 624",
+   "steep slope",
+   "low slope",
+   "flashing",
+   "OSHA"
+  ],
+  "notes": "Site claims 100 questions; 10 samples render with explanations naming the answer (listed in sources_master r1 as 20). Quiz JSON may hold more; check page data for unused ones."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-nv-contractors-c15-roofing-siding",
+  "title": "OEP NV C-15 Roofing and Siding practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing",
+   "siding",
+   "OSHA fall protection",
+   "NAC 624"
+  ],
+  "notes": "10 visible questions, explanations state answer, 100 claimed. Already listed r1; not in known_sources4, so likely mostly unused."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/az-roofing-contractor",
+  "title": "OEP Arizona Roofing Contractor practice",
+  "type": "practice test",
+  "est_count": 120,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "licensing",
+   "roofing systems",
+   "safety",
+   "estimating"
+  ],
+  "notes": "10 samples visible with explanations, 120 claimed (interactive quiz did not render in fetch). Listed r1."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-azroc-cr42-roofing",
+  "title": "OEP AZ ROC CR-42 Roofing practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA",
+   "roofing systems",
+   "estimating",
+   "ROC rules"
+  ],
+  "notes": "Only 1 question taken in earlier rounds (known_sources4 'sample 10'); most unused."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-nv-contractors-c15a-roofing",
+  "title": "OEP NV C-15A Roofing practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "steep slope",
+   "BUR",
+   "safety"
+  ],
+  "notes": "2 taken earlier; 10 samples visible, rest unused if quiz data is reachable."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/safety-osha-reroofing-repairs/electrical-material-handling-hazcom-respiratory",
+  "title": "AZ guide 8.4 electrical, material handling, HazCom, respirators",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "OSHA",
+   "HazCom",
+   "electrical"
+  ],
+  "notes": "4 MCQs with Check Answer button; key not in fetched text (answers derivable from page text). Earlier rounds took 0 from it."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/az-roc-licensing-codes/az-building-codes-ibc-irc",
+  "title": "AZ guide 1.2 IBC/IRC codes",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "IBC ch 15",
+   "IRC roofing",
+   "wind"
+  ],
+  "notes": "4 MCQs with Check Answer button; key not in fetched text (answers derivable from page text). Earlier rounds took 0 from it."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/estimating-plan-reading-geometry/labor-production-bid-assembly-job-costing",
+  "title": "AZ guide 2.4 labor, production, bid assembly",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "estimating",
+   "job costing"
+  ],
+  "notes": "4 MCQs with Check Answer button; key not in fetched text (answers derivable from page text). Earlier rounds took 0 from it."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/estimating-plan-reading-geometry/architectural-plan-reading-roof-plans",
+  "title": "AZ guide 2.1 plan reading, roof plans",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "plan reading"
+  ],
+  "notes": "4 MCQs with Check Answer button; key not in fetched text (answers derivable from page text). Earlier rounds took 0 from it."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/az-roc-licensing-codes/contractor-contracts-workmanship-warranties",
+  "title": "AZ guide 1.3 contracts and warranties",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "contracts",
+   "warranties"
+  ],
+  "notes": "4 MCQs with Check Answer button; key not in fetched text (answers derivable from page text). Earlier rounds took 0 from it."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/az-roc-licensing-codes/az-roc-licensing-cr42-scope",
+  "title": "AZ guide 1.1 CR-42 scope and SRE",
+  "type": "quiz",
+  "est_count": 5,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "licensing"
+  ],
+  "notes": "4 MCQs with Check Answer button; key not in fetched text (answers derivable from page text). Earlier rounds took 0 from it."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/steep-slope-roofing-systems/asphalt-shingles-high-wind-nailing",
+  "title": "AZ guide 4.1 asphalt shingles, high-wind nailing",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "shingles",
+   "nailing"
+  ],
+  "notes": "4 MCQs with Check Answer button; key not in fetched text (answers derivable from page text). Earlier rounds took 1 from it."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/roofing-components-flashing-drainage/roof-drains-scuppers-overflow-gutters",
+  "title": "AZ guide 7.3 drains, scuppers, overflow",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "drainage"
+  ],
+  "notes": "4 MCQs with Check Answer button; key not in fetched text (answers derivable from page text). Earlier rounds took 1 from it."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/safety-osha-reroofing-repairs/osha-fall-protection-subpart-m",
+  "title": "AZ guide 8.1 OSHA fall protection",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "OSHA 1926 Subpart M"
+  ],
+  "notes": "4 MCQs with Check Answer button; key not in fetched text (answers derivable from page text). Earlier rounds took 1 from it."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/low-slope-membrane-systems/single-ply-membranes-spf-systems",
+  "title": "AZ guide 5.3 single-ply and SPF",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "single-ply",
+   "SPF"
+  ],
+  "notes": "4 MCQs with Check Answer button; key not in fetched text (answers derivable from page text). Earlier rounds took 1 from it."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/roof-substrates-surface-preparation/tear-off-hazardous-materials-remediation",
+  "title": "AZ guide 3.3 tear-off, hazmat",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "tear-off",
+   "asbestos"
+  ],
+  "notes": "4 MCQs with Check Answer button; key not in fetched text (answers derivable from page text). Earlier rounds took 1 from it."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/estimating-plan-reading-geometry/material-takeoffs-square-counting-waste",
+  "title": "AZ guide 2.3 takeoffs, squares, waste",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "math",
+   "estimating"
+  ],
+  "notes": "4 MCQs with Check Answer button; key not in fetched text (answers derivable from page text). Earlier rounds took 1 from it."
+ },
+ {
+  "url": "https://test-takers.psiexams.com/api/content/bulletin/297",
+  "title": "PSI Nevada contractor candidate bulletin",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "C-15/C-15A outline"
+  ],
+  "notes": "Fetch proxy refused the host. Not retried."
+ },
+ {
+  "url": "https://rocketcert.com/construction/nevada/c-15-roofing-and-siding-contractor-license",
+  "title": "RocketCert NV C-15",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "C-15 prep"
+  ],
+  "notes": "Sales page ($299 course). Lists C-15 60 q/45 pass, C-15A 50 q/38 pass, open book. Not fetched."
+ },
+ {
+  "url": "https://1examprep.com/products/arizona-cr-42-roofing-residential-commercial",
+  "title": "1 Exam Prep AZ CR-42 course",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "CR-42 prep"
+  ],
+  "notes": "Paid course ($250). Also sells NV C-15/C-15A courses. Closed."
+ },
+ {
+  "url": "https://tertulia.com/book/arizona-cr-42-roofing-exam-practice-review-questions-mike-yu/9798326625335",
+  "title": "Mike Yu, AZ CR-42 Roofing Exam Practice Review Questions (book)",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "yes",
+  "areas": [
+   "CR-42"
+  ],
+  "notes": "Paid book; no free preview confirmed."
+ }
+]

@@ -1,0 +1,396 @@
+[
+ {
+  "n": 1,
+  "q": "Main job of a roof",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Why ventilate an attic or roof deck",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "True or false: roofing is one of the safest trades",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Safest way to walk on a sloped roof deck",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Share of a roofing job's cost that is labor",
+  "choices": [
+   "25%",
+   "50%",
+   "75%",
+   "90%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Spacing of skip-sheathing boards for wood shingles",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Plywood sheathing thickness for 24 in rafter spacing",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Plywood sheathing panel orientation to rafters",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Purpose of H-clips between plywood panels",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Two common felt underlayment weights",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Coverage of a 3 ft wide 15 lb felt roll",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Horizontal lap for felt courses on steep roofs",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "What is self-adhering waterproof shingle underlayment for",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Galvanic series order of metals from anodic to cathodic",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Nail spacing for drip edge",
+  "choices": [],
+  "seen_ratio": 0.414,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Two basic valley types",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Typical width of a roofing valley",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "How far shingles extend past valley center in a closed valley",
+  "choices": [],
+  "seen_ratio": 0.384,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Minimum lap of sections of metal valley flashing",
+  "choices": [],
+  "seen_ratio": 0.72,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Standard gauge of prefabricated metal valley flashing",
+  "choices": [
+   "22",
+   "24",
+   "26",
+   "30"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Should nails go through metal valley flashing",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Collar material on integral vent pipe flashing",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Purpose of counterflashing at a chimney",
+  "choices": [],
+  "seen_ratio": 0.843,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Minimum chimney apron overlap on shingles",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Minimum counterflashing overlap over base flashing",
+  "choices": [],
+  "seen_ratio": 0.808,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Minimum clearance of siding above a roof surface",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Attic vent area rule: net vent per attic floor area",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Vent area needed for a 2,500 sq ft attic at 1:300",
+  "choices": [],
+  "seen_ratio": 0.755,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Standard three-tab shingle dimensions",
+  "choices": [],
+  "seen_ratio": 0.914,
+  "seen": true
+ },
+ {
+  "n": 30,
+  "q": "Typical exposure of a three-tab shingle",
+  "choices": [],
+  "seen_ratio": 0.829,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Bundles of asphalt shingles per square",
+  "choices": [],
+  "seen_ratio": 0.882,
+  "seen": true
+ },
+ {
+  "n": 32,
+  "q": "Typical starter course overhang at eave",
+  "choices": [],
+  "seen_ratio": 0.816,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Standard nails per shingle and in high wind areas",
+  "choices": [],
+  "seen_ratio": 0.763,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Typical nail length for new shingle roofing",
+  "choices": [],
+  "seen_ratio": 0.691,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Minimum distance of first and last nail from shingle edge",
+  "choices": [],
+  "seen_ratio": 0.495,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Maximum jack spacing for roofing jack planks",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Minimum width of trimmed shingle in pyramid pattern",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Distance of nails from valley centerline when laying shingles",
+  "choices": [],
+  "seen_ratio": 0.333,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Nails per ridge cap shingle",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Sheathing cut-back each side of ridge for ridge vent",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Nail placement for wood shingles",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Exposure for 24 in wood shingles",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Treatment of first shingle course at eaves",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Ridge board nailing fasteners",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "What to do with an intact blister with no leak below",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Weight of tile versus asphalt shingles",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Underlayment for tile roof laps",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Most common flat roof system today",
+  "choices": [],
+  "seen_ratio": 0.64,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Primary cause of flat roof failure",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Starter shingle trim and alignment line",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Chalkline distance above control line",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Minimum insulation depth for R-30",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Replacement wood shingle width versus opening",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Nails when copper nails bend on hard sheathing",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

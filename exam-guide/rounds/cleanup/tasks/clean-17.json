@@ -1,0 +1,236 @@
+[
+ {
+  "file": "p5.md",
+  "line": 367,
+  "text": "- Storm connections and direction changes use drainage-type fittings that do not retard flow: no ledges, shoulders or reductions; threaded fittings recessed drainage type. {FPC 1101.6, 1102.7}",
+  "claims": [
+   {
+    "id": "p5.md:367:0",
+    "claim": "- Storm connections and direction changes use drainage-type fittings that do not retard flow: no ledges, shoulders or reductions; threaded fittings recessed drainage type.",
+    "src": "FPC 1101.6, 1102.7",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 368,
+  "text": "- FPC 1101.8: storm drainage systems need cleanouts, same rules as sanitary drainage cleanouts; subsurface drainage systems are exempt. {FPC 1101.8}",
+  "claims": [
+   {
+    "id": "p5.md:368:0",
+    "claim": "- FPC 1101.8: storm drainage systems need cleanouts, same rules as sanitary drainage cleanouts; subsurface drainage systems are exempt.",
+    "src": "FPC 1101.8",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 369,
+  "text": "- FPC 1101.9: storm drainage systems get backwater valves where sanitary systems would need them (FPC Section 714). {FPC 1101.9}",
+  "claims": [
+   {
+    "id": "p5.md:369:0",
+    "claim": "- FPC 1101.9: storm drainage systems get backwater valves where sanitary systems would need them (FPC Section 714).",
+    "src": "FPC 1101.9",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 370,
+  "text": "- FPC 1101.4: conductors and the building storm drain are tested per FPC Section 312. {FPC 1101.4}",
+  "claims": [
+   {
+    "id": "p5.md:370:0",
+    "claim": "- FPC 1101.4: conductors and the building storm drain are tested per FPC Section 312.",
+    "src": "FPC 1101.4",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 371,
+  "text": "- FPC 1104.1: conductors may not serve as soil, waste or vent pipes, and those pipes may not serve as conductors. {FPC 1104.1}",
+  "claims": [
+   {
+    "id": "p5.md:371:0",
+    "claim": "- FPC 1104.1: conductors may not serve as soil, waste or vent pipes, and those pipes may not serve as conductors.",
+    "src": "FPC 1104.1",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 372,
+  "text": "- FPC 1109.1: where the public sewer is combined sanitary and storm, the storm sewer connects to it independently. {FPC 1109.1}",
+  "claims": [
+   {
+    "id": "p5.md:372:0",
+    "claim": "- FPC 1109.1: where the public sewer is combined sanitary and storm, the storm sewer connects to it independently.",
+    "src": "FPC 1109.1",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 373,
+  "text": "- FPC 1113.1.2: sump pit at least 18 in diameter and 24 in deep unless approved, with a removable cover and solid floor. {FPC 1113.1.2}",
+  "claims": [
+   {
+    "id": "p5.md:373:0",
+    "claim": "- FPC 1113.1.2: sump pit at least 18 in diameter and 24 in deep unless approved, with a removable cover and solid floor.",
+    "src": "FPC 1113.1.2",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 375,
+  "text": "- Inside above-ground storm conductors use Table 702.1 materials; underground building storm drain uses Table 702.2; storm sewer uses Table 1102.4. {FPC 1102.2 to 1102.4}",
+  "claims": [
+   {
+    "id": "p5.md:375:0",
+    "claim": "- Inside above-ground storm conductors use Table 702.1 materials; underground building storm drain uses Table 702.2; storm sewer uses Table 1102.4.",
+    "src": "FPC 1102.2 to 1102.4",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 384,
+  "text": "| Conductor heads / downspouts | 40 ft max apart (practice key; not found in SMACNA) | key |",
+  "claims": [
+   {
+    "id": "p5.md:384:0",
+    "claim": "",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 395,
+  "text": "| Leader sizing | vertical leaders sized on gutter flow or max roof drain flow, Table 1106.3 | FBC-P 1106.3, FPC 1106.3 |",
+  "claims": [
+   {
+    "id": "p5.md:395:0",
+    "claim": "",
+    "src": "FBC-P 1106.3, FPC 1106.3",
+    "why": "cites FBC-P, FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 396,
+  "text": "| Round leader capacity | Table 1106.3 round leader capacities: 2 in 30 gpm, 3 in 92, 4 in 192, 5 in 360, 6 in 563, 8 in 1,208 gpm. | FBC-P Table 1106.3 |",
+  "claims": [
+   {
+    "id": "p5.md:396:0",
+    "claim": "",
+    "src": "FBC-P Table 1106.3",
+    "why": "cites FBC-P"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 397,
+  "text": "| Rectangular leader capacity | Table 1106.3 rectangular leaders: 2x2 in 30 gpm, 2x4 92, 3x4-1/4 192, 4x5 360, 5x6 563, 6x8 1,208 gpm. | FBC-P Table 1106.3 |",
+  "claims": [
+   {
+    "id": "p5.md:397:0",
+    "claim": "",
+    "src": "FBC-P Table 1106.3",
+    "why": "cites FBC-P"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 398,
+  "text": "| Gutter sizing table | Horizontal gutters sized from roof flow, not over Table 1106.6 gpm by size and slope; sizes are width by depth, one number = semicircle diameter | FBC-P 1106.6, FPC Table 1106.6 note |",
+  "claims": [
+   {
+    "id": "p5.md:398:0",
+    "claim": "",
+    "src": "FBC-P 1106.6, FPC Table 1106.6 note",
+    "why": "cites FBC-P, FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 399,
+  "text": "| Rectangular gutter capacity | 3x5 in: 157 gpm at 1/4 in/ft, 225 at 1/2; 4-1/2x6 at 1/4: 348; 5x8 at 1/4: 651; 4x10 at 1/2: 1,055 gpm | FBC-P 1106.6, FPC Table 1106.6 |",
+  "claims": [
+   {
+    "id": "p5.md:399:0",
+    "claim": "",
+    "src": "FBC-P 1106.6, FPC Table 1106.6",
+    "why": "cites FBC-P, FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 400,
+  "text": "| Gutter capacity | FPC Table 1106.6 semicircular gutters at 1/8 in/ft: 4 in 39 gpm; 5 in 74; 6 in 110; 8 in 247; 10 in 472. At 1/16 in/ft: 8 in 172, 10 in 331. | FPC Table 1106.6 |",
+  "claims": [
+   {
+    "id": "p5.md:400:0",
+    "claim": "",
+    "src": "FPC Table 1106.6",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 450,
+  "text": "**Gutter traps.** 50 ft of gutter per downspout vs 40 ft conductor head spacing (key only). Gutter joint 1 in (SMACNA) vs 4 in (HVHZ). Downspout seams are lock seams. Overflow 2 to 4 in is statewide, not HVHZ only. Secondary drains use the primary rainfall rate, not the 15-min storm. FPC 1105 has no strainer height or inlet-area rules.",
+  "claims": [
+   {
+    "id": "p5.md:450:0",
+    "claim": "",
+    "src": "",
+    "why": "cites FPC, key"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 455,
+  "text": "- FPC 2023 Section 1105 has only 1105.1 (installation: per manufacturer, membrane must not block the drain opening) and 1105.2 (flow rate); no strainer height or inlet-area rules. {FPC 1105, 1105.1}",
+  "claims": [
+   {
+    "id": "p5.md:455:0",
+    "claim": "- FPC 2023 Section 1105 has only 1105.1 (installation: per manufacturer, membrane must not block the drain opening) and 1105.2 (flow rate); no strainer height or inlet-area rules.",
+    "src": "FPC 1105, 1105.1",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 456,
+  "text": "- FPC 1105.2: size storm piping from the drain maker's published flow rate at the maximum anticipated ponding head at the drain. {FPC 1105.2}",
+  "claims": [
+   {
+    "id": "p5.md:456:0",
+    "claim": "- FPC 1105.2: size storm piping from the drain maker's published flow rate at the maximum anticipated ponding head at the drain.",
+    "src": "FPC 1105.2",
+    "why": "cites FPC"
+   }
+  ]
+ }
+]

@@ -1,0 +1,319 @@
+[
+ {
+  "ref": "r2-r2-taker-34-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 13-14 rafter definitions",
+  "note": "Books define valley rafter, not edge or seat cuts; term only, nothing checkable."
+ },
+ {
+  "ref": "r2-r2-taker-34-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R38 Walker's tabs; source_index",
+  "note": "Siding batten strip is not a roofing-book topic; no support found."
+ },
+ {
+  "ref": "r2-taker-19-13",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1402.2, 1403.2, 1404.4",
+  "note": "FBC wall envelope needs a water-resistive barrier plus flashing; barrier does not replace flashing."
+ },
+ {
+  "ref": "r2-taker-36-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 101, 132-134; R159 notes",
+  "note": "Books cover vent flanges, but no 'mold flange snug' step found."
+ },
+ {
+  "ref": "r2-r2-taker-51-58",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL books, FBC, OSHA tab sheets",
+  "note": "Home inspection client-attendance topic; not in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-07-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 288-289; R157 p. 188-193",
+  "note": "Books give 3-ply and 4-ply systems, no guarantee-period ply rule."
+ },
+ {
+  "ref": "r2-r2-taker-51-53",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL books, FBC, OSHA tab sheets",
+  "note": "Home inspection SOP topic; not in Florida roofing books."
+ },
+ {
+  "ref": "r2-taker-48-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL books, FBC, OSHA tab sheets",
+  "note": "California CSLB licensing rule; not Florida."
+ },
+ {
+  "ref": "r2-r2-taker-01-03",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 193",
+  "note": "BUR reinforcement: base sheets, ply sheets, mineral-surfaced cap sheet; no adhesive sheet.",
+  "corrected_fact": "BUR reinforcement categories (R157 p. 193): base sheets, ply sheets, mineral-surfaced cap sheets. Adhesive sheets are not one."
+ },
+ {
+  "ref": "r2-r2-taker-38-32",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p. 63; RAS 115; R201 notes",
+  "note": "No book support for cutting paper flush at fascia before rake drip edge."
+ },
+ {
+  "ref": "r2-r2-taker-03-27",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R161 positive vs negative side; guide notes",
+  "note": "Positive side preferred; negative side lets water into wall. Corrosion detail not in notes.",
+  "corrected_fact": "Positive (water) side is preferred; negative-side systems let water into the wall and are pushed off by pressure."
+ },
+ {
+  "ref": "r2-taker-35-21",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R116, FBC 1507.2 notes",
+  "note": "Trade synonym, but no Florida book or FBC text found using 'composition'."
+ },
+ {
+  "ref": "r2-r2-taker-23-06",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.451(c)(2)",
+  "note": "Supported scaffold legs bear on base plates and mud sills or other firm foundation.",
+  "corrected_fact": "Supported scaffold poles, legs and frames bear on base plates and mud sills or other adequate firm foundation."
+ },
+ {
+  "ref": "r2-r2-taker-38-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, RAS 115, R201 notes",
+  "note": "No 12 in alignment-mark rule found in Florida books."
+ },
+ {
+  "ref": "r2-taker-19-03",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.757(b)(3)",
+  "note": "Matches: one end, both sides of seat, before more joists placed."
+ },
+ {
+  "ref": "r2-r2-taker-07-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 313-317 BUR repair",
+  "note": "Books cover voids, fishmouths, patches; no 'cut off and start over' rule."
+ },
+ {
+  "ref": "r2-r2-taker-02-06",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 13-15 drawing types",
+  "note": "Drawing types on pp. 13-15, not p. 12; definitions standard drafting.",
+  "corrected_fact": "Walker's pp. 13-15: isometric (verticals true, horizontals at 30 degrees), orthographic and cabinet drawings."
+ },
+ {
+  "ref": "r2-r2-taker-51-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL books, FBC, OSHA tab sheets",
+  "note": "Home inspector SOP skylight checklist; not in Florida roofing books."
+ },
+ {
+  "ref": "r2-taker-29-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M; OSHA tab sheet",
+  "note": "Agriculture young-worker guidance; construction uses 6 ft fall rule."
+ },
+ {
+  "ref": "r2-r2-taker-44-10",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 107; R158 pp. 406-407",
+  "note": "NRCA: 5/8 in at 24 in o.c.; 1/2 in is for 16 in spacing."
+ },
+ {
+  "ref": "r2-r2-taker-14-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL trade books, FBC tab sheets",
+  "note": "Wetlands/DEP permitting is business and law content, not trade books."
+ },
+ {
+  "ref": "r2-taker-05-37",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "CSSB Certigrade; FBC T1507.8.5 grades",
+  "note": "CSSB: No.1 Blue, No.2 Red, No.3 Black Label; FBC cites CSSB grades."
+ },
+ {
+  "ref": "r2-r2-taker-04-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL trade books; F.S. ch. 558",
+  "note": "Chapter 558 notice is business and law exam content, not trade books."
+ },
+ {
+  "ref": "r2-r2-taker-34-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 13-14 rafter definitions",
+  "note": "No cripple rafter or seat cut definition found; term only."
+ },
+ {
+  "ref": "r2-taker-29-38",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA Focus Four electrocution",
+  "note": "OSHA lists electrocution, electric shock, burns and falls."
+ },
+ {
+  "ref": "r2-taker-35-36",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 pp. 5-21 measuring roofs",
+  "note": "RC&E measures by sections and adds; software part not in books.",
+  "corrected_fact": "Measure complex roofs by splitting them into sections or planes, computing each and adding (RC&E pp. 5-21)."
+ },
+ {
+  "ref": "r2-r2-taker-30-19",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart P App. A(b), (d)",
+  "note": "Both estimate unconfined compressive strength in the field.",
+  "corrected_fact": "Pocket penetrometer and shearvane both estimate soil unconfined compressive strength in the field (App. A)."
+ },
+ {
+  "ref": "r2-r2-taker-51-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 component notes",
+  "note": "Generic advice from a quiz site; no specific book statement found."
+ },
+ {
+  "ref": "r2-taker-45-25",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "Arithmetic, R116 p. 8 perimeter",
+  "note": "4 x 9.5 ft = 38 ft; key 38 ft 6 in is wrong."
+ },
+ {
+  "ref": "r2-r2-taker-34-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 13-14 rafter definitions",
+  "note": "Valley rafter defined; seat cut detail not in Florida books."
+ },
+ {
+  "ref": "r2-taker-45-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL books, FBC tab sheets",
+  "note": "General carpentry trivia, not in any Florida roofing book."
+ },
+ {
+  "ref": "r2-r2-taker-34-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 pp. 13-14",
+  "note": "RC&E defines common, ridge, hip, valley and jack rafters.",
+  "corrected_fact": "RC&E pp. 13-14 define common, ridge, hip, valley, hip jack and valley jack rafters."
+ },
+ {
+  "ref": "r2-taker-40-33",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R116 pp. 13-14; FBC ch. 23 notes",
+  "note": "Crown molding is not a roof framing member in the books."
+ },
+ {
+  "ref": "r2-taker-50-28",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1910.178(l)(3); 1926.602(d)",
+  "note": "Training covers the truck types the operator uses; 1926.602(d) applies it."
+ },
+ {
+  "ref": "r2-r2-taker-04-44",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R201 RAS 118-120 §3.01; FBC 1518",
+  "note": "Tile underlayment is choose-one (hot mop 30/90, anchor/base plus self-adhered, others), not one system.",
+  "corrected_fact": "HVHZ tile underlayment: choose one RAS 118-120 §3.01 system, e.g. hot mop 30/90 or anchor/base sheet plus self-adhered."
+ },
+ {
+  "ref": "r2-r2-taker-26-41",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95 pp. 2.2, 6.2; R160 pp. 43-44",
+  "note": "No 12 in cleat spacing found in notes for pan roofing."
+ },
+ {
+  "ref": "r2-taker-45-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL books, FBC tab sheets",
+  "note": "Woodworking trivia, not in any Florida roofing book."
+ },
+ {
+  "ref": "r2-r2-taker-28-20",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R157 p. 84; FBC 1507 slope rules",
+  "note": "In scope: NRCA lists slope via framing/deck, tapered insulation, fill."
+ },
+ {
+  "ref": "r2-r2-taker-03-28",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 107",
+  "note": "NRCA minimum is 15/32 in OSB at 16 in; 7/16 in is not NRCA."
+ },
+ {
+  "ref": "r2-r2-taker-08-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95 p. 1.34 Table 1-8",
+  "note": "SMACNA Table 1-8 gives bracket sizes; 30/24 in spacing not found."
+ },
+ {
+  "ref": "r2-r2-taker-24-09",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.25(a)",
+  "note": "Debris kept cleared from work areas, passageways, stairs; 'dry' not in text.",
+  "corrected_fact": "Keep form and scrap lumber, nails and other debris cleared from work areas, passageways and stairs (1926.25(a))."
+ },
+ {
+  "ref": "r2-taker-50-06",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Ohm's law arithmetic",
+  "note": "I = V / R = 50 / 5 = 10 A."
+ },
+ {
+  "ref": "r2-r2-taker-46-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "OSHA 1926 tab sheet",
+  "note": "Irish safety law and CSCS; not Florida or OSHA construction."
+ },
+ {
+  "ref": "r2-r2-taker-14-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507, 1518 tab sheets",
+  "note": "Louisiana code question; Florida uses FBC and RAS."
+ }
+]

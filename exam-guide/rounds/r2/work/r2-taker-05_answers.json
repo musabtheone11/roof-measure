@@ -1,0 +1,322 @@
+{
+ "1": {
+  "answer": "Flat roof",
+  "basis": "reasoned",
+  "loc": "5 Drainage and slope (flat under 10 degrees)"
+ },
+ "2": {
+  "answer": "Rise",
+  "basis": "reasoned",
+  "loc": "1 Slope, pitch and the factor tables (rise per 12 in of run)"
+ },
+ "3": {
+  "answer": "Run",
+  "basis": "reasoned",
+  "loc": "1 Slope, pitch and the factor tables"
+ },
+ "4": {
+  "answer": "Slope",
+  "basis": "sheet",
+  "loc": "1 Slope, pitch and the factor tables (slope = rise per 12 in run; pitch = rise / span)"
+ },
+ "5": {
+  "answer": "Hip roof",
+  "basis": "guess",
+  "loc": ""
+ },
+ "6": {
+  "answer": "Mansard roof",
+  "basis": "guess",
+  "loc": "2 mentions mansards only for fastening"
+ },
+ "7": {
+  "answer": "Gambrel roof",
+  "basis": "guess",
+  "loc": ""
+ },
+ "8": {
+  "answer": "Butterfly roof",
+  "basis": "guess",
+  "loc": ""
+ },
+ "9": {
+  "answer": "Shed roof",
+  "basis": "guess",
+  "loc": ""
+ },
+ "10": {
+  "answer": "Ridge",
+  "basis": "reasoned",
+  "loc": "2 Laying it out (ridge cap, hip and ridge)"
+ },
+ "11": {
+  "answer": "Valley",
+  "basis": "sheet",
+  "loc": "2 Valleys"
+ },
+ "12": {
+  "answer": "Hip",
+  "basis": "guess",
+  "loc": ""
+ },
+ "13": {
+  "answer": "Rake",
+  "basis": "reasoned",
+  "loc": "2 Laying it out (gable rakes)"
+ },
+ "14": {
+  "answer": "Eaves",
+  "basis": "reasoned",
+  "loc": "2 Underlayment (eave starter, eave edge)"
+ },
+ "15": {
+  "answer": "Cricket (saddle)",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls, chimneys and penetrations"
+ },
+ "16": {
+  "answer": "Dormer",
+  "basis": "guess",
+  "loc": ""
+ },
+ "18": {
+  "answer": "Scupper",
+  "basis": "sheet",
+  "loc": "12 Roof drains, sumps and overflows"
+ },
+ "19": {
+  "answer": "Leader head (conductor head)",
+  "basis": "sheet",
+  "loc": "12 Roof drains, sumps and overflows"
+ },
+ "20": {
+  "answer": "Downspout (leader)",
+  "basis": "sheet",
+  "loc": "12 Code"
+ },
+ "21": {
+  "answer": "Shoe",
+  "basis": "guess",
+  "loc": ""
+ },
+ "22": {
+  "answer": "Splash block",
+  "basis": "sheet",
+  "loc": "12 Code, FBC 1503.7"
+ },
+ "23": {
+  "answer": "Bird's mouth",
+  "basis": "guess",
+  "loc": ""
+ },
+ "24": {
+  "answer": "Imbrication",
+  "basis": "guess",
+  "loc": ""
+ },
+ "25": {
+  "answer": "Break joints",
+  "basis": "guess",
+  "loc": ""
+ },
+ "26": {
+  "answer": "Sheathing",
+  "basis": "reasoned",
+  "loc": "2 Nails and fastening (sheathing)"
+ },
+ "27": {
+  "answer": "Underlayment",
+  "basis": "sheet",
+  "loc": "2 Underlayment"
+ },
+ "28": {
+  "answer": "Ice dam",
+  "basis": "sheet",
+  "loc": "2 Underlayment, ice dams"
+ },
+ "29": {
+  "answer": "Top lap",
+  "basis": "reasoned",
+  "loc": "2 The shingle itself (12 in shingle, 5 in exposure = 7 in top lap)"
+ },
+ "30": {
+  "answer": "Exposure",
+  "basis": "sheet",
+  "loc": "2 The shingle itself"
+ },
+ "31": {
+  "answer": "Head lap",
+  "basis": "reasoned",
+  "loc": "2 The shingle itself (12 in shingle at 5 in exposure = 2 in head lap)"
+ },
+ "32": {
+  "answer": "Square",
+  "basis": "sheet",
+  "loc": "1 Step by step (a square = 100 sq ft)"
+ },
+ "33": {
+  "answer": "Woven (laced) valley",
+  "basis": "sheet",
+  "loc": "2 Valleys"
+ },
+ "34": {
+  "answer": "Ridge cap",
+  "basis": "reasoned",
+  "loc": "2 Nails and fastening (ridge cap shingles)"
+ },
+ "35": {
+  "answer": "Starter course (starter strip)",
+  "basis": "reasoned",
+  "loc": "2 Underlayment, starter strips"
+ },
+ "36": {
+  "answer": "Drip edge",
+  "basis": "sheet",
+  "loc": "2 Drip edge: four books, four answers"
+ },
+ "37": {
+  "answer": "Open valley",
+  "basis": "sheet",
+  "loc": "2 Valleys"
+ },
+ "38": {
+  "answer": "Blue label",
+  "basis": "guess",
+  "loc": ""
+ },
+ "39": {
+  "answer": "Red label",
+  "basis": "guess",
+  "loc": ""
+ },
+ "40": {
+  "answer": "Black label",
+  "basis": "guess",
+  "loc": ""
+ },
+ "41": {
+  "answer": "Shake",
+  "basis": "reasoned",
+  "loc": "3 Wood shingles vs shakes"
+ },
+ "42": {
+  "answer": "Butt",
+  "basis": "reasoned",
+  "loc": "2 Nails and fastening (nail line above the butt)"
+ },
+ "43": {
+  "answer": "Spaced sheathing",
+  "basis": "sheet",
+  "loc": "3 Wood shingles vs shakes"
+ },
+ "44": {
+  "answer": "Boston hip",
+  "basis": "guess",
+  "loc": ""
+ },
+ "45": {
+  "answer": "Slating nail",
+  "basis": "sheet",
+  "loc": "3 Slate (copper or stainless slating nails)"
+ },
+ "46": {
+  "answer": "Diminishing course",
+  "basis": "guess",
+  "loc": ""
+ },
+ "47": {
+  "answer": "Field tile",
+  "basis": "sheet",
+  "loc": "4 Laps, valleys and flashing"
+ },
+ "48": {
+  "answer": "Tile tie",
+  "basis": "sheet",
+  "loc": "4 Fastening"
+ },
+ "49": {
+  "answer": "Imbrex",
+  "basis": "guess",
+  "loc": ""
+ },
+ "50": {
+  "answer": "Tegula",
+  "basis": "guess",
+  "loc": ""
+ },
+ "51": {
+  "answer": "Batten",
+  "basis": "sheet",
+  "loc": "4 Battens"
+ },
+ "52": {
+  "answer": "Tilting fillet",
+  "basis": "guess",
+  "loc": ""
+ },
+ "53": {
+  "answer": "Oil canning",
+  "basis": "sheet",
+  "loc": "10 Panels"
+ },
+ "54": {
+  "answer": "Gravel stop",
+  "basis": "sheet",
+  "loc": "11 Edge metal and gravel stops"
+ },
+ "55": {
+  "answer": "Protected membrane roof",
+  "basis": "sheet",
+  "loc": "5 Insulation"
+ },
+ "56": {
+  "answer": "Selvage",
+  "basis": "sheet",
+  "loc": "2 Shingle itself, roll roofing (selvage)"
+ },
+ "57": {
+  "answer": "Wear course",
+  "basis": "guess",
+  "loc": ""
+ },
+ "58": {
+  "answer": "Cap sheet",
+  "basis": "sheet",
+  "loc": "6 Felts and plies"
+ },
+ "59": {
+  "answer": "Base sheet",
+  "basis": "sheet",
+  "loc": "6 Felts and plies"
+ },
+ "60": {
+  "answer": "Built-up roofing",
+  "basis": "sheet",
+  "loc": "6 What BUR is"
+ },
+ "61": {
+  "answer": "Cold-process roofing",
+  "basis": "guess",
+  "loc": ""
+ },
+ "62": {
+  "answer": "Coal tar",
+  "basis": "sheet",
+  "loc": "6 Asphalt (ASTM D312) and coal tar"
+ },
+ "63": {
+  "answer": "Asphalt",
+  "basis": "reasoned",
+  "loc": "6 Asphalt (ASTM D312) and coal tar"
+ },
+ "64": {
+  "answer": "Eaves flashing",
+  "basis": "sheet",
+  "loc": "2 Underlayment"
+ },
+ "65": {
+  "answer": "Bead",
+  "basis": "guess",
+  "loc": ""
+ }
+}

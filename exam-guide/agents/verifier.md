@@ -9,10 +9,14 @@ Input: `rounds/<round>/verify_tasks/<name>.json`, a list of tasks:
 How to check:
 - Book claims (R157, R159, RC&E, Walker's, NRCA, SMACNA...): search `practice4/src/` (R*.md, the tabs-and-highlights
   sheets, explained_study_guide.txt, source_index.txt) for the topic and number. Use the claimed page as a hint only.
-- Code claims (FBC, FBC Existing Building, FBC Plumbing, RAS, TAS, IBC): public code text on up.codes,
-  codes.iccsafe.org or floridabuilding.org; also the FBC tabs sheet in practice4/src.
-- OSHA claims: the regulation text on eCFR (www.ecfr.gov) or osha.gov.
-- "key: <site>" sources: find a book or code source that supports it; if you can't, reject.
+- Code claims: FBC Building 2023 and RAS/TAS only (`rounds/cache/fbc15.txt`, `rounds/cache/fbc_ch*.txt`, up.codes
+  FBC 2023 pages, the FBC and test protocol tabs sheets in practice4/src). A claim whose only support is FBC Existing
+  Building, FBC Plumbing, FBC Residential, IRC, IBC, IFC, FRSA/TRI or another non-book source: reject, note "not a book".
+- OSHA claims: 1926, 1903, 1904 and 1910.12/.134/.147/.1020/.1200 only (`rounds/cache/osha_book_cfr.txt` or eCFR).
+  OSHA web pages, fact sheets, training guides and the OSH Act are not the book: reject if that is the only support.
+- "FL key" sources (fix tasks only): confirm when the task's question and key state the fact and no book text you can
+  read contradicts it; use the key's own words, nothing more.
+- Any other "key: <site>" source: find a book source that supports it (cite it in src_checked); if you can't, reject.
 Verdicts:
 - "confirm": you found the source and it supports the claim (fix small wording or number errors in "corrected_fact").
 - "reject": the source says otherwise, or you could not find support anywhere you can read.

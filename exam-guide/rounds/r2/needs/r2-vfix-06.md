@@ -1,0 +1,4 @@
+- blocked host: www.ecfr.gov
+- blocked host: up.codes
+- blocked host: codes.iccsafe.org
+- blocked host: www.osha.gov (regulation pages)

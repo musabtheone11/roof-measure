@@ -1,0 +1,349 @@
+[
+ {
+  "ref": "r2-taker-48-38",
+  "kind": "offscope",
+  "question": "Basic wage $38.10 plus fringes $9.40, $7.85, $2.10, $0.85. What must be paid hourly?",
+  "key": "A. $58.30 total, fringes cash or plans (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-r2-taker-04-37",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A foreman's daily report records crew hours, weather, work completed, delays and problems, and any change order work.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-taker-48-02",
+  "kind": "offscope",
+  "question": "Cancellation period for a home improvement contract with a homeowner aged 65 or older (CA)?",
+  "key": "C. 5 business days (inferred from page text; key not shown)",
+  "offscope_source": "California B&P / Civil Code",
+  "claim": "Off-scope: comes from California B&P / Civil Code",
+  "src": "California B&P / Civil Code"
+ },
+ {
+  "ref": "r2-taker-52-40",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "The key wants a 36 in ice and water membrane from the eave on slopes under 4:12. Florida code has no ice barrier rule.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-30-20",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A shearvane presses blades into the soil to estimate strength; a penetrometer measures unconfined compressive strength.",
+  "src": "1926 Subpart P App. A(b)"
+ },
+ {
+  "ref": "r2-taker-15-02",
+  "kind": "offscope",
+  "question": "Which project is outside the aluminum enclosure specialty scope?",
+  "key": "Structural steel warehouse mezzanine",
+  "offscope_source": "FL aluminum structures specialty exam, not roofing trade",
+  "claim": "Off-scope: comes from FL aluminum structures specialty exam, not roofing trade",
+  "src": "FL aluminum structures specialty exam, not roofing trade"
+ },
+ {
+  "ref": "r2-r2-taker-03-13",
+  "kind": "offscope",
+  "question": "Which post-accident drug testing practice satisfies chain of custody?",
+  "key": "Documenting sealed transfer of the specimen from collector to laboratory with id",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-taker-15-20",
+  "kind": "offscope",
+  "question": "What is the heaviest gauge a certified sheet metal contractor may work, per the page?",
+  "key": "No. 10 or lighter",
+  "offscope_source": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "claim": "Off-scope: comes from SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "src": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing"
+ },
+ {
+  "ref": "r2-r2-taker-26-13",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Bentonite panels are bentonite clay in kraft paper packages; the paper rots after backfill and the clay swells when wet, forming the barrier.",
+  "src": "R161 p. 53; key: brainscape"
+ },
+ {
+  "ref": "r2-r2-taker-08-36",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Eave protection priority per one deck: mod bit, metal sheathing, polyethylene, felts, roll roofing.",
+  "src": "key: Brainscape Flat Roofing"
+ },
+ {
+  "ref": "r2-r2-taker-03-10",
+  "kind": "offscope",
+  "question": "Which Business and Finance content area lists NPDES and environmental law?",
+  "key": "Content Area F – Complying with Government Regulations",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-31-20",
+  "kind": "offscope",
+  "question": "True or false: a shock victim's general physical condition has no bearing on the effect.",
+  "key": "False",
+  "offscope_source": "OSHA general industry electrical awareness training (farmworker/general), not roofing construction",
+  "claim": "Off-scope: comes from OSHA general industry electrical awareness training (farmworker/general), not roofing construction",
+  "src": "OSHA general industry electrical awareness training (farmworker/general), not roofing construction"
+ },
+ {
+  "ref": "r2-r2-taker-41-14",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A sill pan or sill flashing catches incidental water at a window opening and drains it to the exterior.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-r2-taker-16-02",
+  "kind": "offscope",
+  "question": "What designation marks a Florida certified roofing contractor license?",
+  "key": "B",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-taker-11-07",
+  "kind": "offscope",
+  "question": "What is the maximum LSLBC civil fine on a $30,000 roofing contract?",
+  "key": "D",
+  "offscope_source": "Louisiana R.S. 37:2164",
+  "claim": "Off-scope: comes from Louisiana R.S. 37:2164",
+  "src": "Louisiana R.S. 37:2164"
+ },
+ {
+  "ref": "r2-taker-45-34",
+  "kind": "offscope",
+  "question": "Current in a 120 V, 90 W circuit?",
+  "key": "0.75 A",
+  "offscope_source": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "claim": "Off-scope: comes from ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "src": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book"
+ },
+ {
+  "ref": "r2-r2-taker-37-11",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Reduce struck-by risk: store tools correctly, use materials correctly and maintain tools. Do not rely on co-workers alone to keep you safe.",
+  "src": "key: wayground OSHA quiz"
+ },
+ {
+  "ref": "r2-taker-52-17",
+  "kind": "dispute",
+  "question": "Where should step flashing be used?",
+  "key": "at the edge of eave and rake",
+  "florida_rule": "R159 p. 68: step flashing goes at side walls and chimneys, not eave or rake. Eave and rake edges use drip edge, FBC 1507.2.9.3. Key is wrong.",
+  "claim": "The key 'at the edge of eave and rake' is wrong for Florida: R159 p. 68: step flashing goes at side walls and chimneys, not eave or rake. Eave and rake edges use drip edge, FBC 1507.2.9.3. Key is wrong.",
+  "src": "R159 p. 68: step flashing goes at side walls and chimneys, not eave or rake. Eave and rake edges use drip edge, FBC 1507.2.9.3. Key is wrong."
+ },
+ {
+  "ref": "r2-taker-35-26",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "Training key: 2:12 is low slope, 5:12 medium, 8:12 high. Code and OSHA use different cutoffs.",
+  "src": "key: wayground roofs"
+ },
+ {
+  "ref": "r2-taker-11-08",
+  "kind": "offscope",
+  "question": "Can an unlicensed roofer who needed a license file a Louisiana Private Works Act lien?",
+  "key": "B",
+  "offscope_source": "Louisiana R.S. 37:2159(D)",
+  "claim": "Off-scope: comes from Louisiana R.S. 37:2159(D)",
+  "src": "Louisiana R.S. 37:2159(D)"
+ },
+ {
+  "ref": "r2-r2-taker-34-30",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: Seat cut purlin",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-r2-taker-16-04",
+  "kind": "offscope",
+  "question": "How does a certified roofing contractor differ from a registered one?",
+  "key": "C",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-08-18",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "Most common EPDM failures are at seams and flashings.",
+  "src": "key: Brainscape Flat Roofing"
+ },
+ {
+  "ref": "r2-taker-35-14",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "A skylight is a window set into the roof; it needs its own curb and flashing.",
+  "src": "key: wayground roofing components"
+ },
+ {
+  "ref": "r2-r2-taker-10-27",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Insulation screws pass through the top flute of a steel deck and extend about 3/4 in below the metal (HVHZ RAS 117 says 1/2 in).",
+  "src": "key: open-exam-prep AZ roofing"
+ },
+ {
+  "ref": "r2-r2-taker-06-02",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Attic venting prevents moisture condensation, mold and rot in the attic and roof deck, and helps with ice dams in cold climates.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-r2-taker-46-33",
+  "kind": "offscope",
+  "question": "Point angle of a standard center punch?",
+  "key": "90 degrees",
+  "offscope_source": "India ITI sheet metal trade shop syllabus",
+  "claim": "Off-scope: comes from India ITI sheet metal trade shop syllabus",
+  "src": "India ITI sheet metal trade shop syllabus"
+ },
+ {
+  "ref": "r2-r2-taker-23-03",
+  "kind": "dispute",
+  "question": "What is the maximum allowable free fall distance for a PFAS?",
+  "key": "4 feet",
+  "florida_rule": "1926.502(d)(16)(iii) caps free fall at 6 ft; 4 ft is not the limit.",
+  "claim": "The key '4 feet' is wrong for Florida: 1926.502(d)(16)(iii) caps free fall at 6 ft; 4 ft is not the limit.",
+  "src": "1926.502(d)(16)(iii) caps free fall at 6 ft; 4 ft is not the limit."
+ },
+ {
+  "ref": "r2-r2-taker-38-09",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Permit-required confined space has a hazardous atmosphere, an engulfment hazard, a trapping or asphyxiating shape, or another serious hazard.",
+  "src": "1926.1202"
+ },
+ {
+  "ref": "r2-r2-taker-46-55",
+  "kind": "offscope",
+  "question": "Effect of a higher water-cement ratio on concrete?",
+  "key": "Decreases compressive strength and increases permeability",
+  "offscope_source": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "claim": "Off-scope: comes from Nevada B-2 contractor exam (IBC 2018 concrete and foundations)",
+  "src": "Nevada B-2 contractor exam (IBC 2018 concrete and foundations)"
+ },
+ {
+  "ref": "r2-taker-40-39",
+  "kind": "dispute",
+  "question": "When creating a Job Hazard Analysis (JHA) what is the first step?",
+  "key": "Observing employees and or co-workers’ tasks and recording improvements needed",
+  "florida_rule": "Key says observe tasks first. OSHA 3071 (JHA): first pick the job, then break it into steps; no Florida roofing book covers JHA.",
+  "claim": "The key 'Observing employees and or co-workers’ tasks and recording improvements needed' is wrong for Florida: Key says observe tasks first. OSHA 3071 (JHA): first pick the job, then break it into steps; no Florida roofing book covers JHA.",
+  "src": "Key says observe tasks first. OSHA 3071 (JHA): first pick the job, then break it into steps; no Florida roofing book covers JHA."
+ },
+ {
+  "ref": "r2-r2-taker-31-14",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Engineering controls cost more at first but cost less over time; they protect everyone near the source and rely less on workers.",
+  "src": "key: osha.gov silica pre/post test"
+ },
+ {
+  "ref": "r2-r2-taker-46-17",
+  "kind": "offscope",
+  "question": "SOLAS CSCS Roofing card fee?",
+  "key": "€32",
+  "offscope_source": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "claim": "Off-scope: comes from Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "src": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS"
+ },
+ {
+  "ref": "r2-r2-taker-46-09",
+  "kind": "offscope",
+  "question": "Employee duty for own safety under the Irish 2005 Act?",
+  "key": "Take reasonable care for their own safety and that of others affected by their a",
+  "offscope_source": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "claim": "Off-scope: comes from Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "src": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS"
+ },
+ {
+  "ref": "r2-taker-52-28",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Collar ties join opposite rafters in the upper third to stop them spreading outward.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-37-20",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Demolition, groundwork and refurbishment are signs a construction site is more likely to have biological hazards (mold, sewage, animal and bird waste).",
+  "src": "key: wayground OSHA quiz"
+ },
+ {
+  "ref": "r2-r2-taker-06-36",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Roof jack pairs are spaced about 8 ft apart, spanned by 10 ft planks.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-r2-taker-43-37",
+  "kind": "dispute",
+  "question": "Tile with S-shaped cross section?",
+  "key": "Pantile",
+  "florida_rule": "Florida tile trade (FRSA/TRI) calls the one-piece Spanish profile S-tile; Pantile is a UK term.",
+  "claim": "The key 'Pantile' is wrong for Florida: Florida tile trade (FRSA/TRI) calls the one-piece Spanish profile S-tile; Pantile is a UK term.",
+  "src": "Florida tile trade (FRSA/TRI) calls the one-piece Spanish profile S-tile; Pantile is a UK term."
+ },
+ {
+  "ref": "r2-taker-36-02",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Curling shingles and heavy granule loss are both signs a roof needs replacement.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-43-35",
+  "kind": "dispute",
+  "question": "Minimum warranty item: which has a 5-year minimum warranty?",
+  "key": "Roof deck waterproofing",
+  "florida_rule": "Not a Florida rule; 5-year figure is a Philippine contractor norm. FBC sets no warranty minimum.",
+  "claim": "The key 'Roof deck waterproofing' is wrong for Florida: Not a Florida rule; 5-year figure is a Philippine contractor norm. FBC sets no warranty minimum.",
+  "src": "Not a Florida rule; 5-year figure is a Philippine contractor norm. FBC sets no warranty minimum."
+ },
+ {
+  "ref": "r2-r2-taker-28-35",
+  "kind": "offscope",
+  "question": "Fee for the NC roofing contractor exam?",
+  "key": "$$60",
+  "offscope_source": "North Carolina licensing/lien rules, not Florida",
+  "claim": "Off-scope: comes from North Carolina licensing/lien rules, not Florida",
+  "src": "North Carolina licensing/lien rules, not Florida"
+ },
+ {
+  "ref": "r2-r2-taker-47-08",
+  "kind": "offscope",
+  "question": "What may factory-made flexible duct not do?",
+  "key": "D) Penetrate a fire-resistance-rated assembly",
+  "offscope_source": "UMC 2018 603.4",
+  "claim": "Off-scope: comes from UMC 2018 603.4",
+  "src": "UMC 2018 603.4"
+ },
+ {
+  "ref": "r2-r2-taker-06-03",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Roofing is a high-hazard trade; OSHA fall protection applies at 6 ft in construction.",
+  "src": "1926.501(b)(10)"
+ }
+]

@@ -1,0 +1,315 @@
+[
+ {
+  "ref": "r2-r2-taker-08-03",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R158 pp. 107-110 seaming methods",
+  "note": "Snap-lock/mechanical join two panel legs; snap-on adds a separate cap (third piece).",
+  "corrected_fact": "Standing seams join two panel legs (snap-lock, mechanical) or add a separate snap-on cap or batten [R158 pp. 107-110]."
+ },
+ {
+  "ref": "r2-r2-taker-06-50",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 steep-slope sheet; RAS 115; RC&E starter",
+  "note": "No book or code support found; key site only. No 5 in trim or 7 in line rule."
+ },
+ {
+  "ref": "r2-r2-taker-08-01",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 p. 98; RC&E ch. 9 and repair ch.",
+  "note": "No book or code support found; key site only. Books cover soldering prep only."
+ },
+ {
+  "ref": "r2-r2-taker-46-22",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.150 full text",
+  "note": "Cited (d) is sprinklers/standpipes. Table F-1 is an image I could not read; recheck."
+ },
+ {
+  "ref": "r2-taker-50-20",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.602(c) industrial trucks",
+  "note": "1926.602(c) has no mounting or three-point rule; key site only."
+ },
+ {
+  "ref": "r2-taker-52-33",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(b)(11)",
+  "note": "Exact rule is (b)(11): not moved, shifted or extended while occupied.",
+  "corrected_fact": "Never move, shift or extend a ladder while it is occupied [1926.1053(b)(11)]."
+ },
+ {
+  "ref": "r2-taker-48-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Walker's, FBC, R46 sheets; no surety bond rule",
+  "note": "California license bond question; not in Florida trade books."
+ },
+ {
+  "ref": "r2-taker-36-21",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p. 68; RC&E p. 97 step flashing",
+  "note": "No book or code support found; key site only. No 9 in portable brake rule found."
+ },
+ {
+  "ref": "r2-taker-50-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src all sheets (ohm)",
+  "note": "Arithmetic is right (120/2=60), but no book or code source covers Ohm's law."
+ },
+ {
+  "ref": "r2-r2-taker-32-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.602(c); R46 sheet",
+  "note": "Load carry height is 1910.178 operator training; 1926.602(c) silent."
+ },
+ {
+  "ref": "r2-r2-taker-32-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.602(c); R46 sheet",
+  "note": "Battery change/refuel steps are 1910.178(g)/(p); not in 1926 roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-31-23",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R46 sheet: Part 1903 inspections/complaints",
+  "note": "R46 includes Part 1903 worker complaint rights; answerable from OSHA book."
+ },
+ {
+  "ref": "r2-taker-25-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E pp. 6-17; R38 roof area",
+  "note": "No book or code support found; key site only. Gable defined nowhere in the sheets."
+ },
+ {
+  "ref": "r2-r2-taker-42-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38, R46, FBC sheets",
+  "note": "Workers comp liability for uninsured subs is FL business law, not trade books."
+ },
+ {
+  "ref": "r2-r2-taker-37-39",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.404(b)(1), (f)",
+  "note": "No 120 V wet-location maximum in Subpart K; GFCI/AEGCP rule applies."
+ },
+ {
+  "ref": "r2-taker-39-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(c)(2), (c)(2)(i)",
+  "note": "Text matches: base plates and mud sills; footings level, sound, rigid."
+ },
+ {
+  "ref": "r2-r2-taker-43-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 tile pages; RAS 118-120; FBC 1507.3",
+  "note": "No book or code support found; key site only. Arris not in any sheet."
+ },
+ {
+  "ref": "r2-r2-taker-17-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src all sheets (rough opening)",
+  "note": "No book or code support found; key site only. Window framing not covered."
+ },
+ {
+  "ref": "r2-r2-taker-32-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.602(c)",
+  "note": "Facing truck when mounting is forklift training, not in 1926 or books."
+ },
+ {
+  "ref": "r2-r2-taker-42-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 sheet; R46 sheet",
+  "note": "Overtime pay is FLSA payroll, business and law exam material."
+ },
+ {
+  "ref": "r2-r2-taker-37-09",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "OSHA Focus Four struck-by (osha.gov 403)",
+  "note": "Focus Four is flying, falling, swinging, rolling; crushing is caught-in. Page not fetchable."
+ },
+ {
+  "ref": "r2-r2-taker-41-19",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 p. 380 joist bridging",
+  "note": "Walker's gives bridging spacing only, not its purpose."
+ },
+ {
+  "ref": "r2-taker-35-42",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.9.2, Table 1503.2 (up.codes)",
+  "note": "FBC open valley metal per Table 1503.2: galvanized 26 ga (0.0179 in) G90.",
+  "corrected_fact": "Open valley metal at least 16 in wide; galvanized steel at least 26 ga (0.0179 in, G90) [FBC 1507.2.9.2, Table 1503.2]."
+ },
+ {
+  "ref": "r2-r2-taker-34-24",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E pp. 13-14 rafter definitions",
+  "note": "Claim too vague; no true length hip rafter term found."
+ },
+ {
+  "ref": "r2-r2-taker-51-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46, RC&E, R159 sheets (shoes)",
+  "note": "No footwear rule in Florida books; home inspector course."
+ },
+ {
+  "ref": "r2-r2-taker-17-27",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 2406.4 hazardous locations",
+  "note": "FBC Building 2406.4 also lists swinging door glazing; answerable from FBC."
+ },
+ {
+  "ref": "r2-taker-50-32",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 sheet; eCFR 1926.501",
+  "note": "No book or code support found; key site only."
+ },
+ {
+  "ref": "r2-r2-taker-51-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R159, R116, FBC sheets",
+  "note": "Inspection condition ratings are home inspector material."
+ },
+ {
+  "ref": "r2-taker-36-17",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "RC&E p. 390 vent flashings",
+  "note": "Shingles go under the flashing's lower end, so upper courses lap its top.",
+  "corrected_fact": "Lower flange sits on the shingles; courses above lap over the flange's upper edge [RC&E p. 390]."
+ },
+ {
+  "ref": "r2-r2-taker-03-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38, R46 sheets",
+  "note": "I-9 and HR functions are business and law exam material."
+ },
+ {
+  "ref": "r2-taker-52-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp. 355-380 structural metal",
+  "note": "No rigid frame definition found in the sheets."
+ },
+ {
+  "ref": "r2-r2-taker-08-09",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R160 p. 90; R95 p. 1.34; RC&E p. 409",
+  "note": "No book or code support found; key site only."
+ },
+ {
+  "ref": "r2-r2-taker-46-43",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1809.4, 1809.5",
+  "note": "FBC Building keeps 1809 footing depth and frost rules; answerable from FBC."
+ },
+ {
+  "ref": "r2-taker-50-31",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(b)(1)",
+  "note": "Construction trigger is 6 ft; 4 ft is general industry."
+ },
+ {
+  "ref": "r2-taker-19-39",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 304.1 Group B",
+  "note": "FBC Building Chapter 3 has the same Group B business office rule."
+ },
+ {
+  "ref": "r2-taker-48-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38, FBC sheets",
+  "note": "California public works payment bond law; not in Florida trade books."
+ },
+ {
+  "ref": "r2-taker-40-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 1926.50, App. A",
+  "note": "No book or code support found; key site only. 1926.50 has no bleeding procedure."
+ },
+ {
+  "ref": "r2-r2-taker-13-23",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp. 43-49 bonds and bids",
+  "note": "No book or code support found; key site only. Walker's covers bid bonds, not AIA A701."
+ },
+ {
+  "ref": "r2-r2-taker-01-08",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 122 (3.2)",
+  "note": "Book names bituminous and plastic sheet or film.",
+  "corrected_fact": "Vapor retarders fall in two categories: bituminous, and plastic sheet or film [R157 p. 122]."
+ },
+ {
+  "ref": "r2-r2-taker-51-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R159, R116 sheets",
+  "note": "Inspector SOP scope is home inspector material."
+ },
+ {
+  "ref": "r2-r2-taker-07-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 tile; RAS 118-120; RC&E ch. 7",
+  "note": "No book or code support found; key site only. No tile adhesive bead rule found."
+ },
+ {
+  "ref": "r2-r2-taker-43-43",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R157 pp. 129-143 rigid board insulation",
+  "note": "Kraft paper is a facer; R157 lists polyiso, EPS, XPS, fiberglass etc."
+ },
+ {
+  "ref": "r2-r2-taker-47-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Building, R157 sheets",
+  "note": "Duct insulation is UMC/FBC Mechanical, not in the 11 books."
+ },
+ {
+  "ref": "r2-r2-taker-32-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.602(c)",
+  "note": "Load tilt practice is forklift operator training, not 1926 roofing books."
+ }
+]

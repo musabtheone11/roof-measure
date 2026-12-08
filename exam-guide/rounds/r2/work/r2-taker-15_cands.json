@@ -1,0 +1,470 @@
+[
+ {
+  "n": 1,
+  "q": "Which work is within the aluminum structures (screen enclosure) specialty scope?",
+  "choices": [
+   "Aluminum and pool enclosures, panel roofs, mobile home roof-overs, small storage, incidental woodwork",
+   "Structural steel I-beam framing",
+   "Gunite pools and plumbing",
+   "Asphalt shingle roofing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Which project is outside the aluminum enclosure specialty scope?",
+  "choices": [
+   "Vinyl panel window enclosure",
+   "Mobile home aluminum panel roof-over",
+   "Structural steel warehouse mezzanine",
+   "Screened pool enclosure"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What is the structural job of screen mesh in a pool enclosure?",
+  "choices": [
+   "Carries roof loads to footings",
+   "Keeps out insects and debris, allows airflow",
+   "Acts as a lateral shear panel",
+   "Gives primary uplift resistance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "What is the main purpose of a mobile home aluminum panel roof-over?",
+  "choices": [
+   "Increase floor area",
+   "Add a second story",
+   "Add a secondary aluminum roof for weather protection and insulation",
+   "Replace the chassis and tie-downs"
+  ],
+  "seen_ratio": 0.553,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "How does a sunroom differ from a screen enclosure?",
+  "choices": [
+   "Sunroom has solid glazed or vinyl walls and may be conditioned; screen uses mesh and is not",
+   "Sunroom is always freestanding",
+   "Sunroom carries no wind load",
+   "Sunroom is wood only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Is a 24 ft by 30 ft self-contained aluminum utility shed within scope?",
+  "choices": [
+   "Yes, 720 sq ft is the single-story maximum",
+   "No, storage must be under 500 sq ft",
+   "No, needs a Sheet Metal license",
+   "Yes, no size limit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "What describes a pre-formed panel post-and-beam roof?",
+  "choices": [
+   "Field-welded steel beams on concrete deck",
+   "Aluminum posts and beams with pre-formed aluminum roof panels",
+   "Wood trusses at 24 in with plywood",
+   "Tilt-up concrete panels"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What woodwork is permitted under the aluminum specialty scope?",
+  "choices": [
+   "Only woodwork incidental to aluminum construction, like blocking or furring",
+   "Full structural wood framing of an addition",
+   "Wood roof trusses and OSB for a house",
+   "Freestanding wood deck"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "A client wants a 400 sq ft standalone concrete patio with no enclosure. What applies?",
+  "choices": [
+   "Pour it, concrete is always in scope",
+   "Decline, concrete is only incidental to an enclosure or footings",
+   "Pour it if stamped and sealed",
+   "Pour it with a roofing license"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "How does the aluminum scope on residential window-door enclosures differ from Glass and Glazing?",
+  "choices": [
+   "Aluminum covers residential enclosures as part of an aluminum structure; glazing covers storefront and curtain wall",
+   "Aluminum covers only commercial storefronts",
+   "Scopes are identical",
+   "Glazing covers only exterior paint"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "What is a quantity takeoff?",
+  "choices": [
+   "Measuring and counting every material and labor item from plans",
+   "Applying unit prices to overhead",
+   "Final markup",
+   "Critical path schedule"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "What does the waste factor in a material takeoff cover?",
+  "choices": [
+   "Cutting, breakage and off-cuts",
+   "Drawing errors",
+   "Weather delays",
+   "Overhead and profit"
+  ],
+  "seen_ratio": 0.889,
+  "seen": true
+ },
+ {
+  "n": 13,
+  "q": "What is a crew hour?",
+  "choices": [
+   "One hour of the whole crew at combined wage rate",
+   "One laborer for one hour",
+   "Mobilization time",
+   "Overhead per hour"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What matters most for equipment cost in a bid?",
+  "choices": [
+   "Ownership or lease plus operating, maintenance and mobilization over the duration",
+   "Purchase price divided by project length",
+   "Daily rental rate only",
+   "Book value"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Overhead is $240,000 on $1,200,000 revenue. Direct cost is $85,000. What overhead is allocated?",
+  "choices": [
+   "$17,000",
+   "$20,000",
+   "$24,000",
+   "$85,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "How does a unit-price bid differ from a lump-sum bid?",
+  "choices": [
+   "Pays actual installed quantities at bid rates",
+   "Fixed total regardless of quantity",
+   "GMP ceiling",
+   "Cost plus fixed fee"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "What is the most critical bid-document check?",
+  "choices": [
+   "All addenda received and incorporated",
+   "Owner's financing disclosed",
+   "Architect's insurance limits",
+   "Competitors' qualifications"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Liquidated damages are $750 per day and the job is 15 days late. What is owed?",
+  "choices": [
+   "$11,250",
+   "$7,500",
+   "$15,000",
+   "$22,500"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What is the difference between markup and margin?",
+  "choices": [
+   "Markup is added to cost; margin is profit as a share of price",
+   "Reversed",
+   "Identical",
+   "Markup on labor only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "What is the heaviest gauge a certified sheet metal contractor may work, per the page?",
+  "choices": [
+   "No. 10 or lighter",
+   "No. 8",
+   "No. 12",
+   "No. 14"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Which pattern method suits a rectangular-to-round transition?",
+  "choices": [
+   "Triangulation",
+   "Parallel line",
+   "Radial line",
+   "Single-line projection"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "What is the circumference of a 24 in round duct?",
+  "choices": [
+   "75.40 in",
+   "62.83 in",
+   "452.39 in",
+   "37.70 in"
+  ],
+  "seen_ratio": 0.742,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "In steel sheet gauge, what does a higher number mean?",
+  "choices": [
+   "Thinner",
+   "Thicker",
+   "No relation",
+   "Doubles thickness"
+  ],
+  "seen_ratio": 0.444,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "When hand-cutting to a layout line, what allowance is needed?",
+  "choices": [
+   "Add kerf outside the layout line",
+   "Subtract kerf",
+   "Ignore kerf",
+   "Add kerf on inside cuts only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "On a drawing, what does the label 24 x 12 with an airflow arrow mean?",
+  "choices": [
+   "24 in wide by 12 in deep, arrow is airflow",
+   "24 ft by 12 ft",
+   "Reversed dimensions",
+   "Elevation and branch"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "What is verified in the field before fabrication?",
+  "choices": [
+   "Actual clearances, offsets and interferences",
+   "Pressure class",
+   "Seal class",
+   "License number"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "What is the purpose of sheet metal shop drawings?",
+  "choices": [
+   "Show fabrication and installation at field dimensions",
+   "Replace contract drawings",
+   "Restate specs",
+   "Serve as permit application"
+  ],
+  "seen_ratio": 0.735,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What is the most common commercial HVAC duct material?",
+  "choices": [
+   "Galvanized steel",
+   "Aluminum",
+   "Stainless",
+   "Black steel"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "What does bend allowance represent?",
+  "choices": [
+   "Material length along the neutral axis through the bend",
+   "Brake opening angle",
+   "Springback correction",
+   "Die clearance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Which state agency licenses certified roofing contractors?",
+  "choices": [
+   "FDOT",
+   "DBPR through CILB",
+   "Dept of Health",
+   "Dept of Revenue"
+  ],
+  "seen_ratio": 0.914,
+  "seen": true
+ },
+ {
+  "n": 31,
+  "q": "Which designation is a Certified Roofing Contractor license under Chapter 489?",
+  "choices": [
+   "CGC",
+   "CCC",
+   "CBC",
+   "CRC"
+  ],
+  "seen_ratio": 0.663,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "What is the minimum passing score on each exam portion, per the page?",
+  "choices": [
+   "60%",
+   "65%",
+   "70%",
+   "75%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "What separates Certified from Registered roofing contractors?",
+  "choices": [
+   "Certified is one county",
+   "Registered is statewide",
+   "Certified is statewide, Registered is local",
+   "No difference"
+  ],
+  "seen_ratio": 0.701,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "What is the FBC minimum slope for asphalt shingles?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.785,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Which counties make up the HVHZ?",
+  "choices": [
+   "Miami-Dade, Broward, Palm Beach",
+   "Miami-Dade and Broward only",
+   "All coastal counties",
+   "Monroe, Miami-Dade, Broward, Palm Beach"
+  ],
+  "seen_ratio": 0.886,
+  "seen": true
+ },
+ {
+  "n": 36,
+  "q": "Which roof has multiple bitumen layers with reinforcing fabrics?",
+  "choices": [
+   "Single-ply",
+   "Built-up roofing",
+   "Standing seam metal",
+   "Concrete tile"
+  ],
+  "seen_ratio": 0.891,
+  "seen": true
+ },
+ {
+  "n": 37,
+  "q": "What is the main purpose of a roof cricket?",
+  "choices": [
+   "Attic ventilation",
+   "Divert water around chimneys and penetrations",
+   "Ridge support",
+   "Secure tiles in hurricanes"
+  ],
+  "seen_ratio": 0.894,
+  "seen": true
+ },
+ {
+  "n": 38,
+  "q": "How is HVHZ reroof underlayment chosen under FBC 8th Edition?",
+  "choices": [
+   "15-lb felt only",
+   "30-lb felt only",
+   "A system permitted by FBC 1518.2 with product approval",
+   "Any unlisted synthetic"
+  ],
+  "seen_ratio": 0.919,
+  "seen": true
+ },
+ {
+  "n": 39,
+  "q": "At what height does OSHA require fall protection on low-slope roofs?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "10 ft",
+   "15 ft"
+  ],
+  "seen_ratio": 0.833,
+  "seen": false
+ }
+]

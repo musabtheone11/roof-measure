@@ -1,0 +1,3 @@
+- blocked host: codes.iccsafe.org (HTTP 403 for FLBC2023P1 ch. 15 and FLTEST2023P1)
+- https://up.codes/viewer/florida/fl-test-protocols-2023 (RAS 133 metal roof systems full text): needs login
+- blocked host: www.ecfr.gov (redirects to unblock.federalregister.gov; used osha.gov copies)

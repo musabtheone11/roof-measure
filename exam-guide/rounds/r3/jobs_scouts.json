@@ -1,0 +1,137 @@
+[
+ {
+  "name": "r3-scout-01",
+  "role": "scout",
+  "model": "sonnet",
+  "desc": "Florida CCC roofing exam prep: free sample questions and practice pages from any prep vendor (open-exam-prep Florida pages, Florida-specific decks)",
+  "timeout_s": 2400,
+  "out": "rounds/r3/scouts/r3-scout-01.json",
+  "prompt": "You are agent \"r3-scout-01\", role scout, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/scout.md, and follow them exactly. Use <round> = r3 and <name> = r3-scout-01 in every path.\n\nYOUR ASSIGNMENT:\nFlorida CCC roofing exam prep: free sample questions and practice pages from any prep vendor (open-exam-prep Florida pages, Florida-specific decks)\n"
+ },
+ {
+  "name": "r3-scout-02",
+  "role": "scout",
+  "model": "sonnet",
+  "desc": "California C-39 roofing exam (CSLB) practice questions and study guides",
+  "timeout_s": 2400,
+  "out": "rounds/r3/scouts/r3-scout-02.json",
+  "prompt": "You are agent \"r3-scout-02\", role scout, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/scout.md, and follow them exactly. Use <round> = r3 and <name> = r3-scout-02 in every path.\n\nYOUR ASSIGNMENT:\nCalifornia C-39 roofing exam (CSLB) practice questions and study guides\n"
+ },
+ {
+  "name": "r3-scout-03",
+  "role": "scout",
+  "model": "sonnet",
+  "desc": "Arizona (ROC) and Nevada roofing contractor exam practice questions",
+  "timeout_s": 2400,
+  "out": "rounds/r3/scouts/r3-scout-03.json",
+  "prompt": "You are agent \"r3-scout-03\", role scout, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/scout.md, and follow them exactly. Use <round> = r3 and <name> = r3-scout-03 in every path.\n\nYOUR ASSIGNMENT:\nArizona (ROC) and Nevada roofing contractor exam practice questions\n"
+ },
+ {
+  "name": "r3-scout-04",
+  "role": "scout",
+  "model": "sonnet",
+  "desc": "North Carolina, Louisiana and Texas roofing contractor exam practice questions",
+  "timeout_s": 2400,
+  "out": "rounds/r3/scouts/r3-scout-04.json",
+  "prompt": "You are agent \"r3-scout-04\", role scout, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/scout.md, and follow them exactly. Use <round> = r3 and <name> = r3-scout-04 in every path.\n\nYOUR ASSIGNMENT:\nNorth Carolina, Louisiana and Texas roofing contractor exam practice questions\n"
+ },
+ {
+  "name": "r3-scout-05",
+  "role": "scout",
+  "model": "sonnet",
+  "desc": "Utah, NASCLA, Georgia, South Carolina, Alabama, Mississippi, Tennessee, Oregon, Washington roofing or specialty contractor exams",
+  "timeout_s": 2400,
+  "out": "rounds/r3/scouts/r3-scout-05.json",
+  "prompt": "You are agent \"r3-scout-05\", role scout, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/scout.md, and follow them exactly. Use <round> = r3 and <name> = r3-scout-05 in every path.\n\nYOUR ASSIGNMENT:\nUtah, NASCLA, Georgia, South Carolina, Alabama, Mississippi, Tennessee, Oregon, Washington roofing or specialty contractor exams\n"
+ },
+ {
+  "name": "r3-scout-06",
+  "role": "scout",
+  "model": "sonnet",
+  "desc": "OSHA 10-hour construction quizzes and tests with answer keys (falls, ladders, scaffolds, electrical, struck-by, caught-in)",
+  "timeout_s": 2400,
+  "out": "rounds/r3/scouts/r3-scout-06.json",
+  "prompt": "You are agent \"r3-scout-06\", role scout, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/scout.md, and follow them exactly. Use <round> = r3 and <name> = r3-scout-06 in every path.\n\nYOUR ASSIGNMENT:\nOSHA 10-hour construction quizzes and tests with answer keys (falls, ladders, scaffolds, electrical, struck-by, caught-in)\n"
+ },
+ {
+  "name": "r3-scout-07",
+  "role": "scout",
+  "model": "sonnet",
+  "desc": "OSHA 30-hour construction quizzes, OSHA Harwood (Susan Harwood) grant training materials with answer keys, OSHA outreach tests",
+  "timeout_s": 2400,
+  "out": "rounds/r3/scouts/r3-scout-07.json",
+  "prompt": "You are agent \"r3-scout-07\", role scout, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/scout.md, and follow them exactly. Use <round> = r3 and <name> = r3-scout-07 in every path.\n\nYOUR ASSIGNMENT:\nOSHA 30-hour construction quizzes, OSHA Harwood (Susan Harwood) grant training materials with answer keys, OSHA outreach tests\n"
+ },
+ {
+  "name": "r3-scout-08",
+  "role": "scout",
+  "model": "sonnet",
+  "desc": "NRCA ProCert, IIBEC (RRC, RRO, RWC, CDT) sample exams and study questions",
+  "timeout_s": 2400,
+  "out": "rounds/r3/scouts/r3-scout-08.json",
+  "prompt": "You are agent \"r3-scout-08\", role scout, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/scout.md, and follow them exactly. Use <round> = r3 and <name> = r3-scout-08 in every path.\n\nYOUR ASSIGNMENT:\nNRCA ProCert, IIBEC (RRC, RRO, RWC, CDT) sample exams and study questions\n"
+ },
+ {
+  "name": "r3-scout-09",
+  "role": "scout",
+  "model": "sonnet",
+  "desc": "Manufacturer certification and training quizzes: GAF, Owens Corning, CertainTeed, Carlisle, Holcim/Elevate, Johns Manville, Firestone, Sika Sarnafil, ",
+  "timeout_s": 2400,
+  "out": "rounds/r3/scouts/r3-scout-09.json",
+  "prompt": "You are agent \"r3-scout-09\", role scout, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/scout.md, and follow them exactly. Use <round> = r3 and <name> = r3-scout-09 in every path.\n\nYOUR ASSIGNMENT:\nManufacturer certification and training quizzes: GAF, Owens Corning, CertainTeed, Carlisle, Holcim/Elevate, Johns Manville, Firestone, Sika Sarnafil, Tremco\n"
+ },
+ {
+  "name": "r3-scout-10",
+  "role": "scout",
+  "model": "sonnet",
+  "desc": "Textbook chapter quizzes: construction materials and methods, carpentry and roofing chapters (Goodheart-Willcox, Pearson, Delmar), trade school roofin",
+  "timeout_s": 2400,
+  "out": "rounds/r3/scouts/r3-scout-10.json",
+  "prompt": "You are agent \"r3-scout-10\", role scout, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/scout.md, and follow them exactly. Use <round> = r3 and <name> = r3-scout-10 in every path.\n\nYOUR ASSIGNMENT:\nTextbook chapter quizzes: construction materials and methods, carpentry and roofing chapters (Goodheart-Willcox, Pearson, Delmar), trade school roofing courses\n"
+ },
+ {
+  "name": "r3-scout-11",
+  "role": "scout",
+  "model": "sonnet",
+  "desc": "Quizlet, Cram and StudyStack decks that open without login: roofing, Florida Building Code, waterproofing, sheet metal",
+  "timeout_s": 2400,
+  "out": "rounds/r3/scouts/r3-scout-11.json",
+  "prompt": "You are agent \"r3-scout-11\", role scout, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/scout.md, and follow them exactly. Use <round> = r3 and <name> = r3-scout-11 in every path.\n\nYOUR ASSIGNMENT:\nQuizlet, Cram and StudyStack decks that open without login: roofing, Florida Building Code, waterproofing, sheet metal\n"
+ },
+ {
+  "name": "r3-scout-12",
+  "role": "scout",
+  "model": "sonnet",
+  "desc": "Brainscape, ProProfs, Wayground/Quizizz roofing and construction safety quizzes",
+  "timeout_s": 2400,
+  "out": "rounds/r3/scouts/r3-scout-12.json",
+  "prompt": "You are agent \"r3-scout-12\", role scout, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/scout.md, and follow them exactly. Use <round> = r3 and <name> = r3-scout-12 in every path.\n\nYOUR ASSIGNMENT:\nBrainscape, ProProfs, Wayground/Quizizz roofing and construction safety quizzes\n"
+ },
+ {
+  "name": "r3-scout-13",
+  "role": "scout",
+  "model": "sonnet",
+  "desc": "Sheet metal (SMACNA), sealant and below-grade waterproofing quizzes and apprenticeship tests",
+  "timeout_s": 2400,
+  "out": "rounds/r3/scouts/r3-scout-13.json",
+  "prompt": "You are agent \"r3-scout-13\", role scout, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/scout.md, and follow them exactly. Use <round> = r3 and <name> = r3-scout-13 in every path.\n\nYOUR ASSIGNMENT:\nSheet metal (SMACNA), sealant and below-grade waterproofing quizzes and apprenticeship tests\n"
+ },
+ {
+  "name": "r3-scout-14",
+  "role": "scout",
+  "model": "sonnet",
+  "desc": "Construction estimating and math quizzes (roof area, pitch, squares, board feet, Walkers estimating), contractor business-trade math",
+  "timeout_s": 2400,
+  "out": "rounds/r3/scouts/r3-scout-14.json",
+  "prompt": "You are agent \"r3-scout-14\", role scout, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/scout.md, and follow them exactly. Use <round> = r3 and <name> = r3-scout-14 in every path.\n\nYOUR ASSIGNMENT:\nConstruction estimating and math quizzes (roof area, pitch, squares, board feet, Walkers estimating), contractor business-trade math\n"
+ },
+ {
+  "name": "r3-scout-15",
+  "role": "scout",
+  "model": "sonnet",
+  "desc": "Florida Building Code and ICC exam prep free samples: FBC chapter 15, HVHZ, roof drains (plumbing code chapter 11), wind loads, test protocols",
+  "timeout_s": 2400,
+  "out": "rounds/r3/scouts/r3-scout-15.json",
+  "prompt": "You are agent \"r3-scout-15\", role scout, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/scout.md, and follow them exactly. Use <round> = r3 and <name> = r3-scout-15 in every path.\n\nYOUR ASSIGNMENT:\nFlorida Building Code and ICC exam prep free samples: FBC chapter 15, HVHZ, roof drains (plumbing code chapter 11), wind loads, test protocols\n"
+ }
+]

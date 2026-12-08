@@ -1,0 +1,207 @@
+{
+ "1": {
+  "answer": "Bid bond",
+  "basis": "sheet",
+  "loc": "16 Bids, contracts and bonds"
+ },
+ "2": {
+  "answer": "Critical Path Method; early start and late start",
+  "basis": "guess",
+  "loc": ""
+ },
+ "5": {
+  "answer": "11,632 sq ft",
+  "basis": "reasoned",
+  "loc": "1 Slope factor table (1/4 pitch = 6:12 = 1.118); 102x102 ft with overhang"
+ },
+ "6": {
+  "answer": "Performance bond",
+  "basis": "sheet",
+  "loc": "16 Bids, contracts and bonds"
+ },
+ "7": {
+  "answer": "Critical activity",
+  "basis": "sheet",
+  "loc": "16 Scheduling and drawings"
+ },
+ "8": {
+  "answer": "Isometric",
+  "basis": "guess",
+  "loc": ""
+ },
+ "9": {
+  "answer": "Orthographic projection",
+  "basis": "sheet",
+  "loc": "16 Scheduling and drawings"
+ },
+ "11": {
+  "answer": "71 lb",
+  "basis": "sheet",
+  "loc": "1 Calculations and estimating numbers"
+ },
+ "12": {
+  "answer": "Negotiated",
+  "basis": "guess",
+  "loc": ""
+ },
+ "13": {
+  "answer": "Interest",
+  "basis": "guess",
+  "loc": ""
+ },
+ "14": {
+  "answer": "2% over prime",
+  "basis": "guess",
+  "loc": ""
+ },
+ "15": {
+  "answer": "Specifications",
+  "basis": "sheet",
+  "loc": "16 Drawings, scheduling and contracts"
+ },
+ "16": {
+  "answer": "Project schedule",
+  "basis": "guess",
+  "loc": ""
+ },
+ "17": {
+  "answer": "200 ft",
+  "basis": "sheet",
+  "loc": "16 Framing and trusses"
+ },
+ "18": {
+  "answer": "Addenda",
+  "basis": "sheet",
+  "loc": "16 Bids, contracts and bonds"
+ },
+ "19": {
+  "answer": "Bid cost estimate",
+  "basis": "guess",
+  "loc": ""
+ },
+ "21": {
+  "answer": "Miller Act",
+  "basis": "sheet",
+  "loc": "16 Bids, contracts and bonds"
+ },
+ "22": {
+  "answer": "Maintenance bond",
+  "basis": "sheet",
+  "loc": "16 Bids, contracts and bonds"
+ },
+ "23": {
+  "answer": "Office overhead",
+  "basis": "sheet",
+  "loc": "16 Bids, contracts and bonds"
+ },
+ "25": {
+  "answer": "Gantt chart",
+  "basis": "sheet",
+  "loc": "16 Scheduling and drawings"
+ },
+ "26": {
+  "answer": "Scheduling",
+  "basis": "reasoned",
+  "loc": "16 Scheduling and drawings (Gantt, PERT, CPM)"
+ },
+ "27": {
+  "answer": "Cash flow",
+  "basis": "sheet",
+  "loc": "16 Drawings, scheduling and contracts"
+ },
+ "28": {
+  "answer": "Critical Path Method",
+  "basis": "guess",
+  "loc": ""
+ },
+ "31": {
+  "answer": "Lessor (owner) pays",
+  "basis": "sheet",
+  "loc": "16 Equipment and labor"
+ },
+ "32": {
+  "answer": "460.5 lb",
+  "basis": "sheet",
+  "loc": "1 Calculations and estimating numbers"
+ },
+ "33": {
+  "answer": "Jack arch",
+  "basis": "guess",
+  "loc": ""
+ },
+ "34": {
+  "answer": "Structural",
+  "basis": "reasoned",
+  "loc": "16 Scheduling and drawings: sheet prefix S = structural; framing plans are structural"
+ },
+ "35": {
+  "answer": "Hourly rate for interest and replacement",
+  "basis": "guess",
+  "loc": ""
+ },
+ "36": {
+  "answer": "48,600 sq ft",
+  "basis": "reasoned",
+  "loc": "1 Formulas; 15.0x12=180 ft by 22.5x12=270 ft"
+ },
+ "37": {
+  "answer": "Total float",
+  "basis": "sheet",
+  "loc": "16 Scheduling and drawings"
+ },
+ "39": {
+  "answer": "2,600 sq ft",
+  "basis": "reasoned",
+  "loc": "1 Slope factor 5:12 = 1.083 x 2,400 footprint"
+ },
+ "40": {
+  "answer": "Float is not found by subtracting EF from ES; total float = LS minus ES",
+  "basis": "reasoned",
+  "loc": "16 Scheduling and drawings"
+ },
+ "41": {
+  "answer": "Jack arch",
+  "basis": "guess",
+  "loc": ""
+ },
+ "42": {
+  "answer": "Elevation",
+  "basis": "sheet",
+  "loc": "16 Drawings, scheduling and contracts"
+ },
+ "43": {
+  "answer": "20%",
+  "basis": "sheet",
+  "loc": "1 Calculations and estimating numbers"
+ },
+ "44": {
+  "answer": "90 sheets",
+  "basis": "sheet",
+  "loc": "1 Calculations and estimating numbers"
+ },
+ "45": {
+  "answer": "50 pieces",
+  "basis": "reasoned",
+  "loc": "1 Formulas: board feet = W x T x L / 12 (8 bf each, 400 bf for $100)"
+ },
+ "47": {
+  "answer": "Gothic",
+  "basis": "guess",
+  "loc": ""
+ },
+ "48": {
+  "answer": "Latest start without delaying project end",
+  "basis": "sheet",
+  "loc": "16 Other estimating facts"
+ },
+ "49": {
+  "answer": "3,600 lb",
+  "basis": "sheet",
+  "loc": "1 Calculations and estimating numbers"
+ },
+ "50": {
+  "answer": "20%",
+  "basis": "sheet",
+  "loc": "1 Formulas: hip roof waste 20%"
+ }
+}

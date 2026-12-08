@@ -1,0 +1,348 @@
+[
+ {
+  "ref": "r2-miner-08-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 16",
+  "note": "Sheet says same scale for all drawings is an advantage."
+ },
+ {
+  "ref": "r2-miner-01-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(b)(2)(i),(b)(12),(b)(13) Notes",
+  "note": "Notes presume conventional systems feasible; employer bears burden for plan."
+ },
+ {
+  "ref": "r2-miner-07-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA metal panel/SPF tabs p. 429",
+  "note": "Optimum lift thickness 1/2 in to 1 1/2 in."
+ },
+ {
+  "ref": "r2-miner-11-086",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1515.1.1",
+  "note": "Fire class required for the structure; only components in product approval.",
+  "corrected_fact": "HVHZ: roofing assemblies must meet the fire class required for the structure; only components listed in the assembly product approval may be used."
+ },
+ {
+  "ref": "r2-miner-10-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 64",
+  "note": "Precedence diagramming also called network diagram; ES, EF, LS, LF listed."
+ },
+ {
+  "ref": "r2-miner-10-079",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1203.4.1, 1203.4.2",
+  "note": "1/150 net; 1/1,500 with Class I retarder and cross ventilation."
+ },
+ {
+  "ref": "r2-miner-04-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1520.5.5",
+  "note": "Cold adhesive per product approval and required fire classification."
+ },
+ {
+  "ref": "r2-miner-04-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 115 tabs sheet sec. 3.3, 7.1",
+  "note": "Six nails is sec. 7.1; 3.3 excerpt truncated but consistent.",
+  "corrected_fact": "RAS 115: six nails per shingle (sec. 7.1), 12 ga by 1 1/4 in corrosion-resistant ring shank (sec. 3.3); 3/4 in allowed for appearance."
+ },
+ {
+  "ref": "r2-miner-08-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 31 FUTA",
+  "note": "First $7,000 at 0.6% net = $42; worked example arithmetic correct."
+ },
+ {
+  "ref": "r2-miner-03-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.7.1 to 1510.7.4",
+  "note": "ASCE 7 wind, roof fire class per 1505, maker install, UL 1703."
+ },
+ {
+  "ref": "r2-miner-12-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.4.2",
+  "note": "25, 4 and 2 percent slopes match code text."
+ },
+ {
+  "ref": "r2-miner-01-140",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.453(a)(2)",
+  "note": "Written certification by maker or equivalent entity such as NRTL."
+ },
+ {
+  "ref": "r2-miner-08-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA waterproofing tabs p. 17 sec. 10",
+  "note": "Positive drainage recommended over habitable spaces; last clause redundant.",
+  "corrected_fact": "NRCA recommends all horizontal waterproofing over habitable spaces be designed and built to provide positive drainage."
+ },
+ {
+  "ref": "r2-miner-10-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet pp. 409, 500",
+  "note": "p. 409 any-pitch roof area example; p. 500 slope factor table."
+ },
+ {
+  "ref": "r2-miner-10-077",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2603.4",
+  "note": "1/2 in gypsum wallboard thermal barrier, except per 2603.4.1, 2603.9."
+ },
+ {
+  "ref": "r2-miner-06-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Steep-slope tabs pp. 549 to 550",
+  "note": "Figs. 4-1, 4-2 on p. 549; Fig. 4-3 on p. 550."
+ },
+ {
+  "ref": "r2-miner-11-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.2.1",
+  "note": "Measured to average height of penthouse roof (non Type I, 18 ft max)."
+ },
+ {
+  "ref": "r2-miner-04-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 NFVA definition",
+  "note": "Smallest plane area reduced by percent physical obstruction."
+ },
+ {
+  "ref": "r2-miner-01-118",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(f)(17)(i) to (iv)",
+  "note": "Insulated thimble, 4 ft insulation, hoist covers, grounding conductor."
+ },
+ {
+  "ref": "r2-miner-01-117",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(f)(9), (f)(13)",
+  "note": "(13) debris, (9) tag lines on swinging loads."
+ },
+ {
+  "ref": "r2-miner-02-086",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.304(d)",
+  "note": "Lower guard returns automatically and instantly when withdrawn."
+ },
+ {
+  "ref": "r2-miner-04-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 Class A/B/C defs",
+  "note": "Approved testing agency, slope, listing and follow-up, E108/UL 790."
+ },
+ {
+  "ref": "r2-miner-11-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.17.6 to 1507.17.8",
+  "note": "UL 1703, maker attachment, D3161 or TAS 107, Table 1507.2.7.1."
+ },
+ {
+  "ref": "r2-miner-05-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet pp. 328, 329",
+  "note": "CPE p. 328; PVC p. 329."
+ },
+ {
+  "ref": "r2-miner-04-106",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "RAS 133 tabs sheet (secs 5, 8, 9 only)",
+  "note": "Sec. 7 text not found in local notes or public sources."
+ },
+ {
+  "ref": "r2-miner-07-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs pp. 5.5, 5.11, 5.15, 5.17",
+  "note": "Intersection p. 5.5; Figs 5-5, 5-7, 5-8 roof, wall, slab."
+ },
+ {
+  "ref": "r2-miner-02-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.100(a)",
+  "note": "Matches: impact, falling or flying objects, shock and burns."
+ },
+ {
+  "ref": "r2-miner-11-100",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1522.3.2",
+  "note": "Moved equipment reset to Table 1522.3 clearances."
+ },
+ {
+  "ref": "r2-miner-12-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA metal/SPF tabs pp. 129-130; FBC 1507.5.4",
+  "note": "NRCA ice-dam membranes; FBC 1507.5.4 Ice Barrier is Reserved."
+ },
+ {
+  "ref": "r2-miner-12-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.4.2",
+  "note": "Lap sealant per approved manufacturer instructions at 1/2:12."
+ },
+ {
+  "ref": "r2-miner-01-097",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(b)(2)(i)",
+  "note": "No minimum width requirement for boatswains' chairs."
+ },
+ {
+  "ref": "r2-miner-11-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.3.1, 1510.3.2",
+  "note": "Quick-opening valve at or near bottom; solid roof or floor beneath."
+ },
+ {
+  "ref": "r2-miner-01-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(b)(12)",
+  "note": "Removable sections on max two sides; cover or guard all sides."
+ },
+ {
+  "ref": "r2-miner-07-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs pp. 9.4, 9.24",
+  "note": "Table 9-1 louver blade and frame; plastic skylights p. 9.24."
+ },
+ {
+  "ref": "r2-miner-03-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.5.2",
+  "note": "Spire roof covering at least same class as building below."
+ },
+ {
+  "ref": "r2-miner-01-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(b)(1)",
+  "note": "6 ft construction trigger; 4 ft is general industry 1910.28."
+ },
+ {
+  "ref": "r2-miner-01-125",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(h)(1)",
+  "note": "Hardhats plus toeboards, screens, guardrails, nets, catch platforms, canopies."
+ },
+ {
+  "ref": "r2-miner-10-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2319.11",
+  "note": "Half the inside length; header doubled over 3 ft tail cantilever."
+ },
+ {
+  "ref": "r2-miner-01-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(b)(15), (b)(3)",
+  "note": "Inspect as often as needed to keep (b)(3) 200 lb strength."
+ },
+ {
+  "ref": "r2-miner-05-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs pp. 255, 256",
+  "note": "Seven reasons p. 255; gradation table p. 256."
+ },
+ {
+  "ref": "r2-miner-07-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs p. 2.2 item 5",
+  "note": "Continuous cleats, max 10 ft lengths, 1/4 in between ends."
+ },
+ {
+  "ref": "r2-miner-04-083",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "RAS 111 tabs sheet Table 2 (title only)",
+  "note": "Copper values not in local notes; public RAS text not reachable."
+ },
+ {
+  "ref": "r2-miner-04-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1523.1",
+  "note": "Physical, water infiltration, uplift, fire resistance testing."
+ },
+ {
+  "ref": "r2-miner-09-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.3.2",
+  "note": "Concrete or masonry walls; bridge nonstructural cracks; joints lapped, sealed."
+ },
+ {
+  "ref": "r2-miner-02-112",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpart P App. A (b) Type C",
+  "note": "Granular, submerged or seeping, layers dipping 4H:1V or steeper."
+ },
+ {
+  "ref": "r2-miner-10-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 49",
+  "note": "Equipment floater and installation floater listed."
+ },
+ {
+  "ref": "r2-miner-05-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs p. 145 sec. 4.4",
+  "note": "XPS typical over low-temperature interior spaces."
+ },
+ {
+  "ref": "r2-miner-11-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.6.1, .3, .5",
+  "note": "Solid sheathing; D3909 or D6380 M/WS; underlayment per 1507.1.1 (1507.6.3)."
+ },
+ {
+  "ref": "r2-miner-03-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.8, 1507.9 tables",
+  "note": "Tables and details Reserved; CSSB manual or RAS 130, uplift in approval."
+ }
+]

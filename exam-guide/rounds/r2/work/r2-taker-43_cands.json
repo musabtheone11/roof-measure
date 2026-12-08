@@ -1,0 +1,554 @@
+[
+ {
+  "n": 1,
+  "q": "Steel coated with zinc is also called what?",
+  "choices": [
+   "Galvanized",
+   "Powder coated",
+   "Die-cast aluminum",
+   "Anodized"
+  ],
+  "seen_ratio": 0.293,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Which roof type suits a forested area with falling debris?",
+  "choices": [
+   "Steep gable",
+   "Gable",
+   "Butterfly",
+   "Long overhang"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Name for vertical and diagonal members of a truss.",
+  "choices": [
+   "Web members",
+   "Struts",
+   "Diagonal bracing",
+   "Expansion bolt"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Opening in a parapet wall for draining rainwater is called?",
+  "choices": [
+   "Scupper",
+   "Roof drain",
+   "Gutter",
+   "Gargoyle"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "What is used to attach an aluminum gutter section joint?",
+  "choices": [
+   "Rivets",
+   "Screw",
+   "Umbrella nails",
+   "Weld"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Material used to seal and waterproof galvanized gutter joints?",
+  "choices": [
+   "Rivets",
+   "Vulcaseal",
+   "Contact cement",
+   "Liquid cement"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Distance between two structural supports is the?",
+  "choices": [
+   "Bay",
+   "Effective length",
+   "Span",
+   "Center to center"
+  ],
+  "seen_ratio": 0.792,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "How is a truss top chord connected to the bottom chord?",
+  "choices": [
+   "Rivets only",
+   "Screws",
+   "Welded",
+   "Gusset plate"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Why is a gap left in polycarbonate roofing?",
+  "choices": [
+   "Vibration cracks",
+   "Thermal expansion",
+   "Sealant space",
+   "Grain"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Where is waterproofing installed in a floor slab build-up?",
+  "choices": [
+   "Between slab and toppings",
+   "Above finished floor level",
+   "Under the slab",
+   "Above floor topping"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Main reason waterproofing or paint fails to adhere?",
+  "choices": [
+   "Product quality",
+   "Surface preparation",
+   "Weather",
+   "Application procedure"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Fastener used to connect galvanized roofing to steel purlin?",
+  "choices": [
+   "Self tapping screw",
+   "Umbrella nail",
+   "Machine bolt",
+   "Expansion bolt"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Which is not a truss part?",
+  "choices": [
+   "Girder",
+   "Top chord",
+   "Girt",
+   "Purlin"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Waterproofing is damaged or made ineffective by?",
+  "choices": [
+   "Acids and alkali",
+   "Moisture",
+   "Temperature",
+   "Wet surface at application"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Right-angled notch cut on underside of rafter over a plate?",
+  "choices": [
+   "Dragon tie",
+   "Bird's mouth",
+   "Dragon beam",
+   "Seat cut"
+  ],
+  "seen_ratio": 0.617,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Rubber washer type on self-drilling screws for steel purlins?",
+  "choices": [
+   "Neoprene",
+   "Rubber band",
+   "Gasket",
+   "PVC washer"
+  ],
+  "seen_ratio": 0.721,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Member supporting upper ends of rafters at the ridge?",
+  "choices": [
+   "Collar beam",
+   "Couple beam",
+   "Dragon beam",
+   "Ridge beam"
+  ],
+  "seen_ratio": 0.705,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Which is NOT a reason roof deck waterproofing leaks?",
+  "choices": [
+   "Corners unsealed",
+   "No flashing protection",
+   "Installation defects",
+   "Melts in the rain"
+  ],
+  "seen_ratio": 0.442,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Minimum side lap for corrugated galvanized roofing?",
+  "choices": [
+   "1 1/2 in",
+   "2 in",
+   "2 1/2 in",
+   "3 in"
+  ],
+  "seen_ratio": 0.952,
+  "seen": true
+ },
+ {
+  "n": 20,
+  "q": "Minimum end lap for corrugated galvanized roofing?",
+  "choices": [
+   "50 cm",
+   "40 cm",
+   "30 cm",
+   "25 cm"
+  ],
+  "seen_ratio": 0.904,
+  "seen": true
+ },
+ {
+  "n": 21,
+  "q": "Fastener for aluminum roofing with pin head and long shank?",
+  "choices": [
+   "Blind rivet",
+   "Pin rivet",
+   "Bolt",
+   "Tek screw"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "In waterproofing, what is provided where horizontal meets vertical surface?",
+  "choices": [
+   "Cant",
+   "Sealer",
+   "Dry pack grout",
+   "Polyvinylbutyl"
+  ],
+  "seen_ratio": 0.631,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Short wall supporting rafters at an intermediate point?",
+  "choices": [
+   "Knee wall",
+   "Cripple stud",
+   "Collar beam",
+   "Cripple wall"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Jack rafter running from a valley rafter to the ridge?",
+  "choices": [
+   "Valley rafter",
+   "Valley jack",
+   "Jack rafter",
+   "Ridge jack"
+  ],
+  "seen_ratio": 0.862,
+  "seen": true
+ },
+ {
+  "n": 25,
+  "q": "Common waterproofing type for a roof deck?",
+  "choices": [
+   "Polymer",
+   "Sahara",
+   "Plybond",
+   "Elastomeric"
+  ],
+  "seen_ratio": 0.764,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "What supports purlins on a wooden roof frame?",
+  "choices": [
+   "Cleat",
+   "Joist",
+   "Rafter",
+   "Top chord"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Stiffener between two bottom chords of a truss span?",
+  "choices": [
+   "Cross bracing",
+   "Box strut",
+   "Bridging",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Part of a metal roof sheet lapping over the sheet beneath at a seam?",
+  "choices": [
+   "Cleat",
+   "Undercloak",
+   "Overcloak",
+   "Hold-down clip"
+  ],
+  "seen_ratio": 0.742,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "L-shaped tile covering ridge, hip or rake?",
+  "choices": [
+   "Rake tile",
+   "Arris tile",
+   "Eaves course tile",
+   "Barge course tile"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "End rafter projecting past a gable wall?",
+  "choices": [
+   "Dragon tie",
+   "Fly",
+   "Outrigger",
+   "Lookout"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Strip at the eave that flattens the roof pitch at the overhang?",
+  "choices": [
+   "Rafter tail",
+   "Sprocket",
+   "Open cornice",
+   "Fascia"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Member spanning truss to truss or carrying rafters?",
+  "choices": [
+   "Floor joist",
+   "Purlin",
+   "Girt",
+   "Girder"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Smallest common gutter size?",
+  "choices": [
+   "6 in",
+   "8 in",
+   "12 in",
+   "24 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Rafter joining a hip rafter to a valley rafter?",
+  "choices": [
+   "Hip jack",
+   "Cripple jack",
+   "Hip rafter",
+   "Valley rafter"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Minimum warranty item: which has a 5-year minimum warranty?",
+  "choices": [
+   "Roof deck waterproofing",
+   "Pool membrane",
+   "Asphalt shingles",
+   "Granite floor"
+  ],
+  "seen_ratio": 0.576,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Which roofing has strips that soften in sun and bond into one roof?",
+  "choices": [
+   "Sheathing",
+   "Polycarbonate",
+   "Metal shakes",
+   "Asphalt shingles"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Tile with S-shaped cross section?",
+  "choices": [
+   "Mission tile",
+   "Pantile",
+   "Roman tile",
+   "S tile"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Tapered semi-cylinder tile laid alternately convex and concave?",
+  "choices": [
+   "Roman",
+   "Pantile",
+   "S tile",
+   "Mission"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Best placement of reflective insulation under a metal roof sheet?",
+  "choices": [
+   "Sheet, air space, then foil",
+   "Foil directly under sheet",
+   "Insulation on purlins",
+   "Double insulation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Nail type for asphalt shingles?",
+  "choices": [
+   "Finishing nails",
+   "Elastomeric",
+   "Thumb tacks",
+   "Staple wires"
+  ],
+  "seen_ratio": 0.836,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Fastener holding horizontal batten over corrugated sheet?",
+  "choices": [
+   "Corrugated sheet",
+   "Batten nail",
+   "Vertical batten",
+   "Bead"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Roof with four sloping sides?",
+  "choices": [
+   "Gable",
+   "Mansard",
+   "Hip",
+   "Lean-to"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Best insulation material?",
+  "choices": [
+   "Felt paper",
+   "Kraft paper",
+   "Foil",
+   "PP foam"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Galvanized roofing is zinc coated on which sides?",
+  "choices": [
+   "1 side",
+   "2 sides",
+   "all sides",
+   "any side"
+  ],
+  "seen_ratio": 0.941,
+  "seen": true
+ },
+ {
+  "n": 45,
+  "q": "Gutter and roof accessories thickness compared with roofing sheet?",
+  "choices": [
+   "Thicker",
+   "Thinner",
+   "Equal",
+   "Varies thinner"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Gutter figure: roof valley trough carrying water down between slopes?",
+  "choices": [
+   "Valley gutter",
+   "Eave gutter",
+   "Butterfly gutter",
+   "Hip gutter"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

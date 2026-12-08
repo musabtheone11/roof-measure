@@ -1,0 +1,242 @@
+[
+ {
+  "file": "p6.md",
+  "line": 1695,
+  "text": "- Roof-to-wall uplift tables are per linear ft at 12 in framing; multiply by 1.33 for 16 in o.c., by 2 for 24 in o.c. {FBCEB Table 706.8.1 note a}",
+  "claims": [
+   {
+    "id": "p6.md:1695:0",
+    "claim": "- Roof-to-wall uplift tables are per linear ft at 12 in framing; multiply by 1.33 for 16 in o.c., by 2 for 24 in o.c.",
+    "src": "FBCEB Table 706.8.1 note a",
+    "why": "cites FBCEB"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1696,
+  "text": "- Also evaluate roof-to-wall connections; replace or strengthen if under 75% of FBC wind loads. {FBCEB 707.3.2}",
+  "claims": [
+   {
+    "id": "p6.md:1696:0",
+    "claim": "- Also evaluate roof-to-wall connections; replace or strengthen if under 75% of FBC wind loads.",
+    "src": "FBCEB 707.3.2",
+    "why": "cites FBCEB"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1697,
+  "text": "- Reroof dead load raising member force 5% or less needs no gravity upgrade; a second layer of 3 psf or less over one layer needs no gravity check. {FBCEB 707.2 Exc. 1 to 3}",
+  "claims": [
+   {
+    "id": "p6.md:1697:0",
+    "claim": "- Reroof dead load raising member force 5% or less needs no gravity upgrade; a second layer of 3 psf or less over one layer needs no gravity check.",
+    "src": "FBCEB 707.2 Exc. 1 to 3",
+    "why": "cites FBCEB"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1726,
+  "text": "- Florida product approval categories: panel walls, exterior doors, roofing, skylights, windows, shutters, impact protective systems, structural components [F.S. 553.842(5), 61G20-3.001]. {61G20-3.0011}",
+  "claims": [
+   {
+    "id": "p6.md:1726:0",
+    "claim": "- Florida product approval categories: panel walls, exterior doors, roofing, skylights, windows, shutters, impact protective systems, structural components [F.S. 553.842(5), 61G20-3.001].",
+    "src": "61G20-3.0011",
+    "why": "cites 61G20"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1727,
+  "text": "- Product approval covers the building envelope and structural frame for the structural requirements of the FBC. {61G20-3.0012}",
+  "claims": [
+   {
+    "id": "p6.md:1727:0",
+    "claim": "- Product approval covers the building envelope and structural frame for the structural requirements of the FBC.",
+    "src": "61G20-3.0012",
+    "why": "cites 61G20"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1728,
+  "text": "- Prescriptive products made to code specification standards under quality assurance are deemed approved (e.g., DOC product standard components). {61G20-3.0031}",
+  "claims": [
+   {
+    "id": "p6.md:1728:0",
+    "claim": "- Prescriptive products made to code specification standards under quality assurance are deemed approved (e.g., DOC product standard components).",
+    "src": "61G20-3.0031",
+    "why": "cites 61G20"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1729,
+  "text": "- Method 1 compliance: certification mark or listing, test report from approved lab, evaluation report from entity, or sealed FL PE/architect report. {61G20-3.0051}",
+  "claims": [
+   {
+    "id": "p6.md:1729:0",
+    "claim": "- Method 1 compliance: certification mark or listing, test report from approved lab, evaluation report from entity, or sealed FL PE/architect report.",
+    "src": "61G20-3.0051",
+    "why": "cites 61G20"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1730,
+  "text": "- Method 2: products with no standard test show compliance with the code's intent by an evaluation report. {61G20-3.0052}",
+  "claims": [
+   {
+    "id": "p6.md:1730:0",
+    "claim": "- Method 2: products with no standard test show compliance with the code's intent by an evaluation report.",
+    "src": "61G20-3.0052",
+    "why": "cites 61G20"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1731,
+  "text": "- Rational engineering analysis cannot replace a standard test the code requires, except local project-specific approval. {61G20-3.0051e}",
+  "claims": [
+   {
+    "id": "p6.md:1731:0",
+    "claim": "- Rational engineering analysis cannot replace a standard test the code requires, except local project-specific approval.",
+    "src": "61G20-3.0051e",
+    "why": "cites 61G20"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1732,
+  "text": "- Approved products must be made under a quality assurance program audited by an approved quality assurance entity. {61G20-3.0053}",
+  "claims": [
+   {
+    "id": "p6.md:1732:0",
+    "claim": "- Approved products must be made under a quality assurance program audited by an approved quality assurance entity.",
+    "src": "61G20-3.0053",
+    "why": "cites 61G20"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1733,
+  "text": "- Product approvals by certification mark, listing or evaluation report: administrator verifies within 10 business days; Program Oversight Committee ratifies. {61G20-3.0071d}",
+  "claims": [
+   {
+    "id": "p6.md:1733:0",
+    "claim": "- Product approvals by certification mark, listing or evaluation report: administrator verifies within 10 business days; Program Oversight Committee ratifies.",
+    "src": "61G20-3.0071d",
+    "why": "cites 61G20"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1734,
+  "text": "- Approval valid until a product change decreasing performance, a code standard change, or suspension, revocation or supersession; code changes don't void installed products. {61G20-3.0071e}",
+  "claims": [
+   {
+    "id": "p6.md:1734:0",
+    "claim": "- Approval valid until a product change decreasing performance, a code standard change, or suspension, revocation or supersession; code changes don't void installed products.",
+    "src": "61G20-3.0071e",
+    "why": "cites 61G20"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1735,
+  "text": "- State product approval fee: $500 per subcategory; editorial revision $150; new-code affirmation $100. {61G20-3.0072}",
+  "claims": [
+   {
+    "id": "p6.md:1735:0",
+    "claim": "- State product approval fee: $500 per subcategory; editorial revision $150; new-code affirmation $100.",
+    "src": "61G20-3.0072",
+    "why": "cites 61G20"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1736,
+  "text": "- Applications are filed through the Building Codes Information System (BCIS) at floridabuilding.org. {61G20-3.0073}",
+  "claims": [
+   {
+    "id": "p6.md:1736:0",
+    "claim": "- Applications are filed through the Building Codes Information System (BCIS) at floridabuilding.org.",
+    "src": "61G20-3.0073",
+    "why": "cites 61G20"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1741,
+  "text": "- Attic height is measured from the top of the ceiling framing to the underside of the roof framing. {FBC/IBC 1209.2 attic access}",
+  "claims": [
+   {
+    "id": "p6.md:1741:0",
+    "claim": "- Attic height is measured from the top of the ceiling framing to the underside of the roof framing.",
+    "src": "FBC/IBC 1209.2 attic access",
+    "why": "cites IBC"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1776,
+  "text": "Retainage 5 to 10%, cut 50% at 50% complete, fully released only at substantial completion {p. 3}.",
+  "claims": [
+   {
+    "id": "p6.md:1776:0",
+    "claim": "Retainage 5 to 10%, cut 50% at 50% complete, fully released only at substantial completion",
+    "src": "p. 3",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1807,
+  "text": "- Florida workers' compensation: construction employers must cover one or more employees; most other private employers only at four or more. {Fla. Stat. 440.0220b2}",
+  "claims": [
+   {
+    "id": "p6.md:1807:0",
+    "claim": "- Florida workers' compensation: construction employers must cover one or more employees; most other private employers only at four or more.",
+    "src": "Fla. Stat. 440.0220b2",
+    "why": "cites Fla. Stat"
+   }
+  ]
+ },
+ {
+  "file": "p6.md",
+  "line": 1820,
+  "text": "- License or permit bonds guarantee compliance with local codes; routine ones go in office overhead {pp. 46 to 47}. Equipment and installation **floaters** are insurance.",
+  "claims": [
+   {
+    "id": "p6.md:1820:0",
+    "claim": "- License or permit bonds guarantee compliance with local codes; routine ones go in office overhead",
+    "src": "pp. 46 to 47",
+    "why": "no book source"
+   },
+   {
+    "id": "p6.md:1820:1",
+    "claim": ". Equipment and installation **floaters** are insurance.",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ }
+]

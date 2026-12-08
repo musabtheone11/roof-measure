@@ -1,0 +1,1240 @@
+[
+ {
+  "id": "r2-miner-01-001",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "OSHA 1926 sets no 20 in roofing walkway width. The only walkway width rule is scaffold platforms and walkways at least 18 in wide.",
+  "src": "1926.451(b)(2)",
+  "conflict": "Practice key says 20 in; guide says 18 in for platforms only",
+  "item": "Scaffold walkway width",
+  "mm": {
+   "item": "Scaffold platform or walkway width",
+   "min": "18 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-01-002",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "With a warning line, storage areas, hoisting areas, material handling areas and access points connect to the work area by a path formed by two warning lines.",
+  "src": "1926.502(f)(1)(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-003",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Unused warning line access path: close it with a rope, wire or chain barricade equal in strength and height to the warning line, or offset the path.",
+  "src": "1926.502(f)(1)(iv)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-004",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Roofing materials and equipment may not be stored within 6 ft of a roof edge unless guardrails are up at that edge, even when a warning line is used.",
+  "src": "1926.502(j)(7)(i)",
+  "conflict": "",
+  "item": "Roof edge storage setback",
+  "mm": {
+   "item": "Material storage from roof edge without guardrail",
+   "min": "6 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-01-005",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Construction fall protection trigger is 6 ft for unprotected sides and edges; 4 ft is the general industry rule, not construction.",
+  "src": "1926.501(b)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-006",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Sample fall protection plan (App. E): one safety monitor watches no more than six workers. The rule itself sets no maximum.",
+  "src": "1926 Subpart M App. E",
+  "conflict": "",
+  "item": "Workers per safety monitor (sample plan)",
+  "mm": {
+   "item": "Workers per safety monitor, App. E sample",
+   "min": "",
+   "max": "6"
+  }
+ },
+ {
+  "id": "r2-miner-01-007",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Roofing work means hoisting, storing, applying and removing roofing materials and equipment, including insulation, sheet metal and vapor barrier work, but not building the roof deck.",
+  "src": "1926.500(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-008",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Low-slope roof: slope 4 in 12 or less. Steep roof: slope greater than 4 in 12.",
+  "src": "1926.500(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-009",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Roof means the exterior top surface of a building; floors or formwork temporarily on top of an unfinished building do not count as a roof.",
+  "src": "1926.500(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-010",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Walking/working surface includes floors, roofs, ramps, formwork and rebar, but not ladders, vehicles or trailers.",
+  "src": "1926.500(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-011",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Leading edge: the edge of a floor, roof or deck that moves as sections are added; it is an unprotected edge whenever not actively under construction.",
+  "src": "1926.500(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-012",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Infeasible means it is impossible to do the work with guardrails, nets or personal fall arrest, or technologically impossible to use any of them.",
+  "src": "1926.500(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-013",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Free fall distance excludes deceleration distance and lanyard stretch but includes deceleration device slide and self-retracting line extension before it locks.",
+  "src": "1926.500(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-014",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Deceleration distance: the extra vertical travel after the deceleration device starts working, excluding lifeline stretch and free fall.",
+  "src": "1926.500(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-015",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Positioning device system: belt or harness rigged so a worker can hang on a vertical surface such as a wall and work with both hands free while leaning.",
+  "src": "1926.500(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-016",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Dangerous equipment (galvanizing tanks, degreasers, machinery): under 6 ft above it, guardrails or equipment guards; 6 ft or more, guardrail, PFAS or net.",
+  "src": "1926.501(b)(8); 1926.500(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-017",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Subpart M does not cover scaffolds (L), ladders and stairs (X), cranes (CC) or steel erection (R); those subparts set their own fall rules.",
+  "src": "1926.500(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-018",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Leading edge, precast and residential work: OSHA presumes conventional protection is feasible; the employer carries the burden of proving a fall protection plan is needed.",
+  "src": "1926.501(b)(2),(12),(13) Notes",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-019",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Workers on a surface where leading edges are being built, but not doing that work, still need guardrail, net or PFAS at 6 ft.",
+  "src": "1926.501(b)(2)(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-020",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Holes: PFAS, covers or guardrails against falls over 6 ft; covers also against tripping into holes and objects falling through them.",
+  "src": "1926.501(b)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-021",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Face of formwork or reinforcing steel at 6 ft or more: PFAS, safety net or positioning device system.",
+  "src": "1926.501(b)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-022",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Ramps, runways and walkways 6 ft or more above lower levels need guardrail systems.",
+  "src": "1926.501(b)(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-023",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Excavation edges 6 ft deep hidden by plants: guardrails, fences or barricades. Wells, pits and shafts 6 ft deep: guardrails, fences, barricades or covers.",
+  "src": "1926.501(b)(7)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-024",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Wall opening protection applies when the outside bottom edge is 6 ft or more up and the inside bottom edge is under 39 in above the floor.",
+  "src": "1926.501(b)(14)",
+  "conflict": "",
+  "item": "Wall opening sill",
+  "mm": {
+   "item": "Wall opening inside sill height needing protection",
+   "min": "",
+   "max": "under 39 in"
+  }
+ },
+ {
+  "id": "r2-miner-01-025",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Employer must install all required fall protection before the worker starts the work that needs it.",
+  "src": "1926.502(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-026",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Guardrail top edge may exceed 45 in when conditions warrant, if all other guardrail criteria are met.",
+  "src": "1926.502(b)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-027",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Workers on stilts: raise the guardrail top edge by the height of the stilts.",
+  "src": "1926.502(b)(1) Note; 1926.452(y)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-028",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Screens and mesh used as guardrail infill run from the top rail to the walking level along the whole opening between supports.",
+  "src": "1926.502(b)(2)(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-029",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Guardrails must be surfaced to prevent punctures, cuts and snagging of clothing; rail ends must not overhang posts as a projection hazard.",
+  "src": "1926.502(b)(6),(7)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-030",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Holes used to pass materials: removable guardrail sections on no more than two sides; cover or fully guard the hole when not in use.",
+  "src": "1926.502(b)(12)",
+  "conflict": "",
+  "item": "Removable sides at material hole",
+  "mm": {
+   "item": "Removable guardrail sides at material-passing hole",
+   "min": "",
+   "max": "2"
+  }
+ },
+ {
+  "id": "r2-miner-01-031",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Guarded holes used as access points, such as ladderways, need a gate or an offset so nobody walks straight into the hole.",
+  "src": "1926.502(b)(13)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-032",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Manila, plastic or synthetic rope top rails and midrails must be inspected as often as needed to keep the 200 lb strength.",
+  "src": "1926.502(b)(15)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-033",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Safety net drop test: 400 lb sand bag dropped from the highest work surface, but never less than 42 in above it.",
+  "src": "1926.502(c)(4)(i)",
+  "conflict": "",
+  "item": "Net drop test height",
+  "mm": {
+   "item": "Net drop test height above work level",
+   "min": "42 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-01-034",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "If a net drop test is unreasonable, a competent person writes a certification record before use: net identified, date, and signer.",
+  "src": "1926.502(c)(4)(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-035",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Safety nets need enough clearance below that the drop test load cannot hit the surface or structures under them.",
+  "src": "1926.502(c)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-036",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Connections between safety net panels must be as strong as the net and spaced no more than 6 in apart.",
+  "src": "1926.502(c)(9)",
+  "conflict": "",
+  "item": "Net panel connection spacing",
+  "mm": {
+   "item": "Net panel connection spacing",
+   "min": "",
+   "max": "6 in"
+  }
+ },
+ {
+  "id": "r2-miner-01-037",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Safety nets must also be inspected after any event that could affect them, besides the weekly inspection.",
+  "src": "1926.502(c)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-038",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Body belt arresting force limit was 900 lb; harness limit is 1,800 lb. Body belts banned for fall arrest since Jan 1, 1998.",
+  "src": "1926.502(d)(16)(i),(ii)",
+  "conflict": "",
+  "item": "Arresting force, body belt",
+  "mm": {
+   "item": "Arresting force with body belt",
+   "min": "",
+   "max": "900 lb"
+  }
+ },
+ {
+  "id": "r2-miner-01-039",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Body belts must be at least 1 5/8 in wide.",
+  "src": "1926.502(d)(22)",
+  "conflict": "",
+  "item": "Body belt width",
+  "mm": {
+   "item": "Body belt width",
+   "min": "1 5/8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-01-040",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Body belt attachment point: center of the wearer's back.",
+  "src": "1926.502(d)(17)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-041",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "PFAS connectors: drop forged, pressed or formed steel or equal, corrosion-resistant finish, smooth edges.",
+  "src": "1926.502(d)(1),(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-042",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "On suspended scaffolds where a horizontal lifeline can become vertical, connecting devices must lock in both directions.",
+  "src": "1926.502(d)(7)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-043",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Ripstitch, tearing and deforming lanyards need 5,000 lb tensile strength, same as self-retracting lines that do not limit free fall to 2 ft.",
+  "src": "1926.502(d)(13)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-044",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "PFAS at a hoist area must be rigged so the worker can move only as far as the edge of the walking/working surface.",
+  "src": "1926.502(d)(24)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-045",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Positioning device systems: inspect before each use; connectors drop forged or pressed steel; locking snaphooks only since 1998; D-rings proof-tested 3,600 lb.",
+  "src": "1926.502(e)(3)-(9)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-046",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "App. C strength test: 300 lb weight, 6 ft lanyard, free fall 7.5 ft; self-retracting devices limiting fall to 2 ft are tested with a 4 ft fall.",
+  "src": "1926 Subpart M App. C I(c)",
+  "conflict": "",
+  "item": "PFAS strength test weight",
+  "mm": {
+   "item": "PFAS strength test weight",
+   "min": "300 lb",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-01-047",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "App. C force test: 220 lb weight, 6 ft free fall; fails if force exceeds 1,260 lb with a belt or 2,520 lb with a harness.",
+  "src": "1926 Subpart M App. C I(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-048",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Rope-grab test: moved 1,000 times along the lifeline at least 1 ft each time and must lock every time.",
+  "src": "1926 Subpart M App. C I(e)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-049",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Horizontal lifeline sag under 30 degrees amplifies force: about 2:1 at 15 degrees sag and 6:1 at 5 degrees.",
+  "src": "1926 Subpart M App. C II(h)(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-050",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Sliding hitch (prusik) knots cut lifeline strength up to 70%; only in emergencies; never the one-and-one knot; three-and-three preferred.",
+  "src": "1926 Subpart M App. C II(h)(8)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-051",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "PFAS rescue: employer evaluates rescue personnel, ladders and equipment; self-rescue devices with descent capability may be desirable.",
+  "src": "1926 Subpart M App. C II(f); 1926.502(d)(20)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-052",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "App. D positioning device test: 250 lb weight dropped a free fall of 4 ft; fails on any breakage or slippage.",
+  "src": "1926 Subpart M App. D I(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-053",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "App. B wood guardrail: posts 2x4 at 8 ft max, top rail 2x4, midrail 1x6, lumber 1,500 lb-ft/in2 stress grade.",
+  "src": "1926 Subpart M App. B(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-054",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Warning line must go around all sides of the roof work area.",
+  "src": "1926.502(f)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-055",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Warning line attaches at each stanchion so pulling one section does not take slack from the next before the stanchion tips.",
+  "src": "1926.502(f)(2)(v)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-056",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Warning lines are ropes, wires or chains on stanchions; control lines may be ropes, wires, tapes or equal.",
+  "src": "1926.502(f)(2); 1926.502(g)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-057",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "CAZ control line runs the full length of the edge, roughly parallel to it, and ties into a guardrail or wall at each end.",
+  "src": "1926.502(g)(1)(iii),(iv)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-058",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Where guardrails must come down for bricklaying or leading edge work, remove only the part needed for that day's work.",
+  "src": "1926.502(g)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-059",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Where no guardrails exist before overhand bricklaying, enlarge the CAZ to enclose all access points, material handling and storage areas.",
+  "src": "1926.502(g)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-060",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Each worker in a controlled access zone must promptly obey fall hazard warnings from the safety monitor.",
+  "src": "1926.502(h)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-061",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Tools or materials piled above the toeboard: add paneling or screening from the toeboard up to the top rail or midrail.",
+  "src": "1926.502(j)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-062",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Guardrails used as falling object protection need openings small enough to stop falling objects; canopies must resist collapse and penetration.",
+  "src": "1926.502(j)(5),(8)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-063",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Fall protection plan must name each worker allowed in controlled access zones; locations where conventional protection fails become CAZs.",
+  "src": "1926.502(k)(7),(9)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-064",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Fall protection plan: after a fall or near miss, investigate and change the plan, practices or training to prevent a repeat.",
+  "src": "1926.502(k)(10)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-065",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Fall protection plan with no other measure: employer must use a safety monitoring system.",
+  "src": "1926.502(k)(8)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-066",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Fall training covers the hazards, erecting and inspecting systems, each system's use, the monitor role, mechanical equipment limits on low-slope roofs, material handling, and the standards.",
+  "src": "1926.503(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-067",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Only the latest fall protection training certification must be kept.",
+  "src": "1926.503(b)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-068",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Stairway landings 30 in deep by 22 in wide; OSHA 1926 sets no stair width. 22 in is a landing width, not a stair width.",
+  "src": "1926.1052(a)(1)",
+  "conflict": "Guide key list says minimum stairway width 22 in [1926.1052(a)(1)]"
+ },
+ {
+  "id": "r2-miner-01-069",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Pan stairs and skeleton metal stairs: no foot traffic, except during stair construction, until temporary treads of wood or solid material fill them.",
+  "src": "1926.1052(b)(1),(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-070",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Temporary stair treads must be wood or other solid material, full width and depth of the stair; replace when worn below the pan top.",
+  "src": "1926.1052(b)(1),(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-071",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Metal pan landings and treads must be secured before filling with concrete.",
+  "src": "1926.1052(a)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-072",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Slippery conditions on stairways must be removed before the stairs are used.",
+  "src": "1926.1052(a)(7)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-073",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Stairrails installed before Mar 15, 1991: 30 to 34 in high.",
+  "src": "1926.1052(c)(3)(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-074",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Stairrail top edge serving as a handrail: 36 to 37 in above the tread.",
+  "src": "1926.1052(c)(7)",
+  "conflict": "",
+  "item": "Stairrail used as handrail height",
+  "mm": {
+   "item": "Stairrail serving as handrail",
+   "min": "36 in",
+   "max": "37 in"
+  }
+ },
+ {
+  "id": "r2-miner-01-075",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Stairrail systems need a midrail (midway) or other infill; balusters or openings no more than 19 in.",
+  "src": "1926.1052(c)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-076",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Winding and spiral stairs need a handrail offset to keep users off treads narrower than 6 in.",
+  "src": "1926.1052(c)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-077",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Unprotected sides and edges of stairway landings need guardrails meeting Subpart M.",
+  "src": "1926.1052(c)(12)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-078",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Step stool: self-supporting, foldable, 32 in or less overall, flat steps, no pail shelf, made to stand on the top cap.",
+  "src": "1926.1050(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-079",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Point of access includes doorways, passageways, stairway openings, studded walls and other openings used for travel between areas.",
+  "src": "1926.1050(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-080",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed ladder pitch: no more than 90 degrees from horizontal, measured to the back side of the ladder.",
+  "src": "1926.1053(b)(5)(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-081",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Keep ladders free of oil, grease and other slipping hazards; use them only for their designed purpose.",
+  "src": "1926.1053(b)(2),(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-082",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Top of a non-self-supporting ladder: both rails supported equally unless it has a single support attachment.",
+  "src": "1926.1053(b)(10)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-083",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladder repairs must restore the original design criteria before the ladder goes back in use.",
+  "src": "1926.1053(b)(18)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-084",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladder rungs, cleats and steps must be parallel, level and uniformly spaced in use.",
+  "src": "1926.1053(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-085",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Spliced side rails must equal a one-piece rail of the same material in strength.",
+  "src": "1926.1053(a)(9)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-086",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Individual-rung ladders: rungs shaped so feet cannot slide off the ends; extend 42 in above the landing by rungs or grab bars.",
+  "src": "1926.1053(a)(5),(27)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-087",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed ladder with climb under 24 ft but top more than 24 ft above lower levels still needs a cage, well, safety device or self-retracting lifeline.",
+  "src": "1926.1053(a)(18)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-088",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Cage bottom flared at least 4 in all around between the bottom two bands.",
+  "src": "1926.1053(a)(20)(vii)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-089",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Flexible carrier ladder safety device in wind: cable guides 25 ft min to 40 ft max apart.",
+  "src": "1926.1053(a)(23)(ii)",
+  "conflict": "",
+  "item": "Cable guide spacing",
+  "mm": {
+   "item": "Flexible carrier cable guide spacing",
+   "min": "25 ft",
+   "max": "40 ft"
+  }
+ },
+ {
+  "id": "r2-miner-01-090",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Parapet ladder: access level is the roof if the parapet is cut through, or the parapet top if continuous; rails extend 42 in above it.",
+  "src": "1926.1053(a)(24)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-091",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Through fixed ladder extension: rungs omitted, rails flared 24 to 30 in apart (36 in max with a ladder safety device).",
+  "src": "1926.1053(a)(25)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-092",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "App. A ladder standards: ANSI A14.1 wood, A14.2 metal, A14.3 fixed, A14.4 job-made, A14.5 plastic.",
+  "src": "1926 Subpart X App. A",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-093",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Portable ladder extending to reach a fixed ladder may be used without an offset landing; otherwise separate ladders are offset with a platform.",
+  "src": "1926.1053(a)(10)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-094",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladder and stair fall protection must be installed before workers begin the work that needs them.",
+  "src": "1926.1051(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-095",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Each scaffold platform must be fully planked between front uprights and guardrail supports; walkways and erector platforms are exempt.",
+  "src": "1926.451(b)(1) and Exception",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-096",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Where scaffold space is too narrow for 18 in, make platforms as wide as feasible and protect workers with guardrails or PFAS.",
+  "src": "1926.451(b)(2)(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-097",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Boatswains' chairs have no minimum width.",
+  "src": "1926.451(b)(2)(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-098",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Plank end overhang: at least 6 in past the support centerline unless cleated or hooked.",
+  "src": "1926.451(b)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-099",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "At a scaffold corner, lay the platform resting at an angle first, then the right-angle platform on top of it.",
+  "src": "1926.451(b)(8)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-100",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Wood platforms: no opaque finish; edges may be marked; preservative, fire-retardant and slip-resistant coatings allowed if wood stays visible.",
+  "src": "1926.451(b)(9)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-101",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold parts from different makers are not intermixed unless they fit without force; dissimilar metals only if a competent person rules out galvanic weakening.",
+  "src": "1926.451(b)(10),(11)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-102",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Supported scaffold legs bear on base plates and mud sills or firm foundation; never on unstable objects; plumb and braced.",
+  "src": "1926.451(c)(2),(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-103",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Front-end loaders may not support scaffold platforms unless designed for it; forklifts only with the whole platform attached and no travel while occupied.",
+  "src": "1926.451(c)(2)(iv),(v)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-104",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Ties, guys or braces also required whenever an eccentric load, such as a cantilevered platform, acts on a supported scaffold.",
+  "src": "1926.451(c)(1)(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-105",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Suspension scaffold direct connections are checked by a competent person before use; mason multi-point connections need an engineer.",
+  "src": "1926.451(d)(3)(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-106",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Outrigger beam tiebacks: equal in strength to suspension ropes, perpendicular to the face or opposing pairs; single angled tiebacks prohibited.",
+  "src": "1926.451(d)(3)(vii),(x)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-107",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Counterweights stay on outrigger beams until the scaffold is disassembled; mason multi-point outriggers may not use counterweights.",
+  "src": "1926.451(d)(3),(d)(3)(v)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-108",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Suspension rope safety: no repaired wire rope; ropes joined only by eye splice thimbles with shackles or cover plates.",
+  "src": "1926.451(d)(7),(8)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-109",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "No gasoline-powered equipment or hoists on suspension scaffolds; hoist gears and brakes enclosed; hoists tested by a qualified lab.",
+  "src": "1926.451(d)(13)-(15)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-110",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Suspension hoists need a second brake or locking pawl that engages on overspeed; manual hoists need positive crank force to descend.",
+  "src": "1926.451(d)(16),(17)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-111",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Adjustable suspension ropes: 6 times the load at hoist rated load or 2 times the stall load, whichever is greater.",
+  "src": "1926.451(a)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-112",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Integral scaffold access frames: rungs at least 8 in long; under 11.5 in not a work platform without fall protection; 16 3/4 in spacing max.",
+  "src": "1926.451(e)(6)",
+  "conflict": "",
+  "item": "Access frame rung length",
+  "mm": {
+   "item": "Integral access frame rung length",
+   "min": "8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-01-113",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Stair tower risers and treads uniform within 1/4 in per flight; handrails 3 in from other objects; guardrails on landing open sides.",
+  "src": "1926.451(e)(4)(vi),(xii)-(xiv)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-114",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Cross braces on tubular welded frame scaffolds may never be used for access or egress.",
+  "src": "1926.451(e)(9)(iv)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-115",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold loads may not exceed maximum intended load or rated capacity, whichever is less.",
+  "src": "1926.451(f)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-116",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Damaged scaffold parts: repair, replace or brace immediately, or remove from service.",
+  "src": "1926.451(f)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-117",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Debris may not accumulate on scaffold platforms; use tag lines on swinging loads near scaffolds.",
+  "src": "1926.451(f)(9),(13)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-118",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Welding from suspended scaffolds: insulated thimbles, rope insulated 4 ft above the hoist, hoists covered, scaffold grounded to the structure.",
+  "src": "1926.451(f)(17)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-119",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold power line clearance over 50 kV: 10 ft plus 0.4 in per kV over 50, or twice the insulator length, never under 10 ft.",
+  "src": "1926.451(f)(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-120",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Self-contained adjustable scaffold: guardrail when platform rests on the frame; guardrail plus PFAS when hung by ropes.",
+  "src": "1926.451(g)(1)(iv)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-121",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Overhand bricklaying from supported scaffolds: PFAS or guardrail on all open sides and ends except the wall side.",
+  "src": "1926.451(g)(1)(vi)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-122",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold PFAS: vertical lifelines, independent support lines and suspension ropes never share anchors or attachment points.",
+  "src": "1926.451(g)(3)(iv)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-123",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold guardrails must be installed before the scaffold is released to anyone other than the erection crew.",
+  "src": "1926.451(g)(4)(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-124",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Hoists and non-walk-through stirrups may serve as end guardrails if no worker can pass between them and the side rail.",
+  "src": "1926.451(g)(4)(x)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-125",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold falling object protection: hard hat plus toeboards, screens, guardrails, debris nets, catch platforms or canopies.",
+  "src": "1926.451(h)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-126",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Float scaffold edging of 3/4 x 1 1/2 in wood may replace toeboards.",
+  "src": "1926.451(h)(2)(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-127",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold canopy on suspension scaffold: add independent support lines equal in number and strength to the suspension ropes.",
+  "src": "1926.451(h)(3)(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-128",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Pole scaffold wood splices: splice plates on two adjacent sides extending at least 2 ft each side; braces, bearers and runners never spliced between poles.",
+  "src": "1926.452(a)(8),(9)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-129",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Tube and coupler: X bracing at ends and every third set of posts and fourth runner; couplers drop-forged or malleable, never gray cast iron.",
+  "src": "1926.452(b)(2),(9)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-130",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Tiered horses: each tier crossbraced and legs nailed down or secured.",
+  "src": "1926.452(f)(3),(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-131",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Roof bracket scaffolds: brackets fit the roof pitch and give a level platform support.",
+  "src": "1926.452(h)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-132",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Outrigger scaffold platforms are nailed or bolted to outriggers; scaffold designed by a registered professional engineer.",
+  "src": "1926.452(i)(7),(8)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-133",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Window jack scaffold: only for work at its own window; no planks between jacks; App. A one worker at a time.",
+  "src": "1926.452(l); App. A 2(l)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-134",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Two-point (swing stage) fiber rope blocks: at least one double and one single block.",
+  "src": "1926.452(p)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-135",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Mobile scaffold: casters pinned; screw jacks for leveling; no forklifts or trucks to propel unless designed for it.",
+  "src": "1926.452(w)(4),(8),(9)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-136",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Repair bracket scaffolds: PFAS anchor wire rope at least 5/16 in; erection goes in one direction only; no U-bolt clips.",
+  "src": "1926.452(x)(5),(9),(11)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-137",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Stilts only on large area scaffolds; surface flat and clear; alterations approved by the maker.",
+  "src": "1926.452(y)(1),(3),(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-138",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Aerial lifts: controls tested daily; only authorized operators; no belting off to adjacent poles or structures; stand on the basket floor.",
+  "src": "1926.453(b)(2)(i)-(iv)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-139",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Aerial lifts: no climbers worn; brakes set, outriggers on pads; wheel chocks on inclines; boom cradled before travel.",
+  "src": "1926.453(b)(2)(vii),(x),(xii)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-140",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Aerial lift field modifications need written certification from the manufacturer or an equal entity such as a testing lab.",
+  "src": "1926.453(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-141",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold user training covers electrical, fall and falling object hazards, proper use and material handling, and load capacities.",
+  "src": "1926.454(a)(1)-(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-142",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "App. A scaffold guardrail: toprail and posts 2x4, midrail 1x6, toeboard 1x4, posts 8 ft max; overhead protection 2 in planks or 3/4 in plywood.",
+  "src": "1926 Subpart L App. A 1(d),(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-143",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Competent person: can identify existing and predictable hazards and is authorized to take prompt corrective action.",
+  "src": "1926.450(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-144",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Qualified: has a recognized degree, certificate or standing, or extensive knowledge and experience, and has shown ability to solve the problems.",
+  "src": "1926.450(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-01-145",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Open sides and ends: platform edges more than 14 in from a sturdy wall, floor or access point (18 in for plastering and lathing).",
+  "src": "1926.450(b)",
+  "conflict": ""
+ }
+]

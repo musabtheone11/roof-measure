@@ -1,0 +1,262 @@
+{
+ "1": {
+  "answer": "d",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "2": {
+  "answer": "d",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "3": {
+  "answer": "b",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "4": {
+  "answer": "d",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "5": {
+  "answer": "c",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "6": {
+  "answer": "a",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "7": {
+  "answer": "a",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "8": {
+  "answer": "d",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "9": {
+  "answer": "b",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "10": {
+  "answer": "d",
+  "basis": "reasoned",
+  "loc": "14 Tools, rigging and materials: no riders, personnel on forks need a platform"
+ },
+ "11": {
+  "answer": "a",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "12": {
+  "answer": "d",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "13": {
+  "answer": "b",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "14": {
+  "answer": "a",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "15": {
+  "answer": "True",
+  "basis": "reasoned",
+  "loc": "14 Tools, rigging and materials: personnel on forks need a secured platform"
+ },
+ "16": {
+  "answer": "c",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "17": {
+  "answer": "b",
+  "basis": "sheet",
+  "loc": "14 Tools, rigging and materials: operators evaluated every 3 years"
+ },
+ "18": {
+  "answer": "a",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "19": {
+  "answer": "c",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "20": {
+  "answer": "b",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "21": {
+  "answer": "a",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "22": {
+  "answer": "a",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "23": {
+  "answer": "c",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "24": {
+  "answer": "a",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "25": {
+  "answer": "a",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "26": {
+  "answer": "d",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "27": {
+  "answer": "b",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "28": {
+  "answer": "a",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "29": {
+  "answer": "a",
+  "basis": "reasoned",
+  "loc": "14 Tools, rigging and materials: only the person who applied a lock removes it"
+ },
+ "30": {
+  "answer": "b",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "31": {
+  "answer": "b",
+  "basis": "reasoned",
+  "loc": "14 Fall protection: protection at 6 ft; smallest listed height at or over 6 ft"
+ },
+ "32": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "33": {
+  "answer": "b",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "34": {
+  "answer": "a",
+  "basis": "sheet",
+  "loc": "14 Ladders and stairs: face the ladder, carry nothing that could unbalance you"
+ },
+ "35": {
+  "answer": "OSHA",
+  "basis": "reasoned",
+  "loc": "14: guide treats OSHA rules as the what-to-do source"
+ },
+ "36": {
+  "answer": "NFPA 70E",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "37": {
+  "answer": "NFPA 70",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "38": {
+  "answer": "qualified",
+  "basis": "sheet",
+  "loc": "14 Tools, rigging and materials: qualified person quiz line"
+ },
+ "39": {
+  "answer": "False",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "40": {
+  "answer": "False",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "41": {
+  "answer": "shock",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "42": {
+  "answer": "arc flash",
+  "basis": "reasoned",
+  "loc": "14: guide lists arc flash boundary under energized work"
+ },
+ "43": {
+  "answer": "False",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "44": {
+  "answer": "False",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "45": {
+  "answer": "NFPA 70E",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "46": {
+  "answer": "second degree burns",
+  "basis": "sheet",
+  "loc": "14 Tools, rigging and materials: arc flash boundary minimum injury second-degree"
+ },
+ "47": {
+  "answer": "apply the lockout device",
+  "basis": "reasoned",
+  "loc": "14: the person who applies a lock also removes it, so applying is a worker task"
+ },
+ "48": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "50": {
+  "answer": "CAT III",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "51": {
+  "answer": "testing energized circuits",
+  "basis": "reasoned",
+  "loc": "14: energized work is the electrical hazard"
+ },
+ "52": {
+  "answer": "volt meter",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "53": {
+  "answer": "utility grid",
+  "basis": "guess",
+  "loc": "none"
+ }
+}

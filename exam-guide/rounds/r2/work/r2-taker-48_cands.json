@@ -1,0 +1,554 @@
+[
+ {
+  "n": 1,
+  "q": "Max down payment on a $14,000 CA home improvement contract?",
+  "choices": [
+   "$1,400",
+   "$2,500",
+   "$500",
+   "$1,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Cancellation period for a home improvement contract with a homeowner aged 65 or older (CA)?",
+  "choices": [
+   "3 business days",
+   "7 business days",
+   "5 business days",
+   "14 calendar days"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Dry rot found on decking: what must the contractor do before replacing it and billing?",
+  "choices": [
+   "Document with photos and bill",
+   "Written change order signed by both parties",
+   "Notify building department, suspend 10 days",
+   "Verbal approval in field log"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Gutter job has 5 days float, deck inspection is critical path; both slip a day. Effect on completion?",
+  "choices": [
+   "Two days",
+   "Only the deck inspection delay pushes completion",
+   "Neither",
+   "Gutter delay is worse"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Owner failed to approve a tile color submittal in time, delaying 4 days. Delay type?",
+  "choices": [
+   "Non-excusable",
+   "Excusable, non-compensable",
+   "Excusable and compensable, subject to notice",
+   "Concurrent, split"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Which closeout item is most often missed and causes coverage problems years later?",
+  "choices": [
+   "Magnetic sweep",
+   "Dumpster removal",
+   "Final invoice",
+   "Registering the manufacturer warranty on time"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "When is an unlicensed handyman's ad for roof leak repair lawful in California?",
+  "choices": [
+   "With $25,000 liability insurance",
+   "Residential only",
+   "Only if under $500 total and ad says not licensed",
+   "Never"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Licensed roofer pays four unlicensed workers as 1099 subs; one is hurt. Their status under Labor Code 2750.5?",
+  "choices": [
+   "Independent contractors",
+   "Employees only if price over $500",
+   "Depends on control",
+   "Conclusively presumed employees"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "What must canvassers who sign reroof contracts at kitchen tables be in California?",
+  "choices": [
+   "Registered Home Improvement Salespersons",
+   "Nothing extra",
+   "Each hold a C-39 license",
+   "Each bonded $25,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "A roofing LLC with four personnel of record: what filings does CSLB require?",
+  "choices": [
+   "Only $25,000 bond",
+   "$25,000 bond and $15,000 LLC bond",
+   "$100,000 bond and $5M insurance",
+   "$25,000 bond, $100,000 LLC worker bond, $1M liability insurance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "A qualifier is RMO for one roofing corporation; an unrelated second firm asks him to qualify it. Allowed?",
+  "choices": [
+   "Not allowed without common ownership or related officers",
+   "Allowed, three-firm limit not reached",
+   "Only if permanent employee 32 hours",
+   "Unlimited with BQI"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "What distinguishes an RME from an RMO?",
+  "choices": [
+   "RME must be an officer",
+   "RME is a bona fide permanent employee, 32 hours/week or 80% of hours, files $25,000 BQI",
+   "RME exempt from BQI",
+   "RME qualifies unlimited firms"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Mandatory California contractor license bond amount after SB 607?",
+  "choices": [
+   "$25,000",
+   "$15,000",
+   "$10,000",
+   "$50,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What workers' comp rule applies to C-39 roofers under B&P 7125?",
+  "choices": [
+   "Under three employees may file exemption",
+   "Must carry comp even with no employees",
+   "Only if revenue over $100,000",
+   "$10,000 CGL rider substitutes"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Deadline to replace a disassociated CSLB qualifier before automatic suspension?",
+  "choices": [
+   "30 days",
+   "60 days",
+   "90 days",
+   "180 days"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "A roofer works 13 hours in one day in California. How is pay split?",
+  "choices": [
+   "13 straight",
+   "8 straight, 5 at 1.5x",
+   "8 straight, 4 at 1.5x, 1 at 2x",
+   "8 straight, 5 at 2x"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Foreman keeps crew working through lunch with no meal period. What is owed per employee?",
+  "choices": [
+   "Nothing",
+   "Double time for shift",
+   "30 minutes' pay",
+   "One extra hour at regular rate"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "A roofer works 10 hours on the seventh consecutive day. How is it paid?",
+  "choices": [
+   "First 8 at 1.5x, last 2 at 2x",
+   "All 10 at 2x",
+   "All 10 at 1.5x",
+   "8 straight, 2 at 1.5x"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Crew member laid off Friday at end of shift. When is the final paycheck due?",
+  "choices": [
+   "Next payday",
+   "Within 72 hours",
+   "Within 7 days",
+   "Immediately"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Roofer at $28/hour, 8-hour day, quits; final wages paid ten days late. Waiting-time penalty?",
+  "choices": [
+   "$2,240",
+   "$224",
+   "$6,720",
+   "Nothing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Roofer fired two weeks after complaining to Cal/OSHA about no fall protection. Exposure?",
+  "choices": [
+   "None, at will",
+   "Retaliation claim under Labor Code 6310",
+   "Only with written contract",
+   "Only if cited"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Unlicensed installers signed independent contractor agreements and got 1099s. Classification?",
+  "choices": [
+   "Independent contractors",
+   "Employees under Labor Code 2750.5",
+   "Depends on supervision",
+   "Contractors with own GL"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Deadlines for I-9 Section 2 and DE 34 new-hire report after a roofer starts?",
+  "choices": [
+   "I-9 before offer; DE 34 end of quarter",
+   "30 and 45 days",
+   "I-9 within 3 business days; DE 34 within 20 days",
+   "20 days and 3 days"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Under the ABC test, which prong most clearly defeats treating roof installers as contractors?",
+  "choices": [
+   "Prong A",
+   "Test does not apply",
+   "Prong C",
+   "Prong B, roofing is the company's usual business"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Eight employees, two foremen. What California harassment training is required?",
+  "choices": [
+   "2 hours foremen, 1 hour others, every two years",
+   "None, under 50",
+   "One hour once",
+   "Two hours annually for all"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Foreman tells a roofer to clock out and finish the ridge cap. Employer exposure?",
+  "choices": [
+   "None under 30 minutes",
+   "Unpaid wage, overtime, wage statement and waiting-time liability",
+   "Only Cal/OSHA",
+   "Only if complaint in pay period"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "How does a CSLB qualifier's supervision duty differ from a foreman's?",
+  "choices": [
+   "Same",
+   "Only jobs over $500",
+   "Licensing duty stays with qualifier even when foreman directs work",
+   "Foreman becomes qualifier"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Occurrence CGL with products-completed operations: $60,000 tenant inventory loss and $40,000 to replace defective roof?",
+  "choices": [
+   "Pays $60,000, excludes replacing own work",
+   "Pays both",
+   "Neither",
+   "Only $40,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Surety pays $12,000 claim on a $25,000 license bond. What happens next?",
+  "choices": [
+   "Surety absorbs",
+   "Contractor reimburses surety in full",
+   "Limit drops permanently",
+   "CSLB fund pays"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "On an $850,000 CA public works roof, which bond protects subs and suppliers?",
+  "choices": [
+   "Bid bond",
+   "Performance bond",
+   "Payment bond, required over $25,000",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Sub's lien deadline after a valid NOC recorded within 15 days of completion?",
+  "choices": [
+   "30 days from NOC recording",
+   "60 days from NOC",
+   "90 days from completion",
+   "20 days from final billing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Deadline to file a lien foreclosure suit after recording (Civ. Code 8460)?",
+  "choices": [
+   "30 days",
+   "60 days",
+   "120 days",
+   "90 days"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Which lien waiver to sign with a progress billing before the check clears?",
+  "choices": [
+   "Unconditional progress",
+   "Conditional progress",
+   "Conditional final",
+   "Unconditional final"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Sole-proprietor roofer with no employees and no comp policy: licensing consequence?",
+  "choices": [
+   "None",
+   "License suspended by law (B&P 7125)",
+   "File exemption in 30 days",
+   "Only above $100k revenue"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Uninsured employer, worker seriously injured: change in civil exposure?",
+  "choices": [
+   "Nothing",
+   "Exhaust appeal first",
+   "Employee may sue, negligence presumed (LC 3706)",
+   "GL responds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "$500,000 payroll, $30.00 rate per $100, 1.20 mod: premium and meaning of mod?",
+  "choices": [
+   "$150,000, applies to first $100,000",
+   "$500,000",
+   "$18,000 flat surcharge",
+   "$180,000, mod reflects own claim history"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "$240,000 school reroof in California: what registration is required?",
+  "choices": [
+   "None beyond CSLB",
+   "Labor Commissioner, per project",
+   "CSLB division",
+   "DIR registration by fiscal year, $400/yr"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Basic wage $38.10 plus fringes $9.40, $7.85, $2.10, $0.85. What must be paid hourly?",
+  "choices": [
+   "$58.30 total, fringes cash or plans",
+   "$38.10 only",
+   "Basic plus training",
+   "Normal pay above minimum"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Correct prevailing wages paid, but no certified payroll filed. Exposure?",
+  "choices": [
+   "None",
+   "Per-day penalties and withholding from progress payments",
+   "Warning letter",
+   "Only if worker complains"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "$70,000 owed on a community college reroof, prime stopped paying. Remedy?",
+  "choices": [
+   "Record a lien",
+   "Wait for insolvency",
+   "No lien on public property; payment bond claim and stop payment notice",
+   "Sue prime only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "To confirm primary/non-contributory additional insured with waiver of subrogation, what must the COI show?",
+  "choices": [
+   "Named in description box",
+   "Claims-made form",
+   "Limits only",
+   "Endorsement form numbers; certificate is evidence, not coverage"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Largest completed job $250,000; seeking bonds for a $3,000,000 public reroof. Likely obstacle?",
+  "choices": [
+   "Surety capacity",
+   "Premium only",
+   "Nothing",
+   "CSLB approval"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "A bid left the required Addendum 2 acknowledgment blank. How is it viewed?",
+  "choices": [
+   "Potentially nonresponsive",
+   "Automatic winner",
+   "Complete",
+   "Cured verbally"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Owner asks for an extra skylight after contract signing. First step?",
+  "choices": [
+   "Proceed, invoice later",
+   "Refuse",
+   "Written change order for scope, price, time",
+   "Update schedule only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Estimate material $8,000, labor $4,000; actual $8,100 and $5,200. What does job costing show?",
+  "choices": [
+   "Materials primary overrun",
+   "Labor overrun is primary",
+   "No variance",
+   "Overhead alone"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Which statement reflects correct employee classification awareness?",
+  "choices": [
+   "Sub label removes payroll taxes",
+   "No records after final payment",
+   "Only corporations withhold",
+   "Control facts decide; misclassification risks penalties"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

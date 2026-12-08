@@ -1,0 +1,320 @@
+[
+ {
+  "ref": "r2-r2-taker-46-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "SMACNA sheet; R95/R160 notes",
+  "note": "Drift pin not in any Florida book or note; shop tool trivia."
+ },
+ {
+  "ref": "r2-r2-taker-32-49",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1910.178(l)(3)(i)(A), (l)(4)(ii)(D)",
+  "note": "Training covers truck types authorized; new truck type triggers retraining."
+ },
+ {
+  "ref": "r2-taker-52-50",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.7.6 (up.codes)",
+  "note": "FBC requires two fasteners per slate; key's 4 copper not supported.",
+  "corrected_fact": "FBC 1507.7.6: slate shingles secured with two fasteners per slate."
+ },
+ {
+  "ref": "r2-r2-taker-42-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 p. 65 Contingency Time (tab only)",
+  "note": "Walker's text on contingency for subs not readable; no support found."
+ },
+ {
+  "ref": "r2-r2-taker-30-17",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart P App. A (d)(2)(iii)",
+  "note": "Type A only with very great effort, Type C easily; App A gives no Type B thumb rule.",
+  "corrected_fact": "Type A (1.5 tsf) is penetrated by thumb only with very great effort; Type C (0.5 tsf) easily several inches [App. A (d)(2)(iii)]."
+ },
+ {
+  "ref": "r2-r2-taker-22-11",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R38 p. 397 board feet; Walker's concrete",
+  "note": "Board feet formula is in Walker's; answerable in scope."
+ },
+ {
+  "ref": "r2-r2-taker-06-25",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "RC&E p. 96; FBC 1514.2.4.1; R160 p. 66",
+  "note": "Books say 3 in overlap over base; 4 in is HVHZ side lap.",
+  "corrected_fact": "Cap/counterflashing laps base at least 3 in (RC&E p. 96; FBC 1514.2.4.1); 4 in is the side lap (1514.2.4.2)."
+ },
+ {
+  "ref": "r2-taker-11-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1504/1609 notes; R200.md",
+  "note": "Slope pressure behavior is ASCE 7 detail; no readable Florida source found."
+ },
+ {
+  "ref": "r2-r2-taker-51-12",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp. 216-219 (tabs)",
+  "note": "PVC heat-welds and resists chemicals; grease resistance is KEE in R157; UV coating unsupported.",
+  "corrected_fact": "PVC is thermoplastic, hot-air welded, resists bacteria, chemicals and roots (R157 p. 217)."
+ },
+ {
+  "ref": "r2-r2-taker-13-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Ch. 489 not in 11 books; notes searched",
+  "note": "License classes are FL business and law, not the trade books."
+ },
+ {
+  "ref": "r2-r2-taker-18-43",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC/R160 notes searched",
+  "note": "No Florida book or code source found for nail-fin window flashing."
+ },
+ {
+  "ref": "r2-taker-05-60",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 188 cold-applied adhesives; R116 p. 291",
+  "note": "Cold-applied asphalt adhesives (cutbacks) bond plies without heating.",
+  "corrected_fact": "Cold-process BUR uses cold-applied asphalt adhesives (cutbacks or emulsions), not hot asphalt (R157 p. 188; R116 p. 291)."
+ },
+ {
+  "ref": "r2-r2-taker-31-34",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart P App. D (a); 1926.650(b)",
+  "note": "App D covers aluminum hydraulic cylinders; steel not named there.",
+  "corrected_fact": "Hydraulic shoring is accepted; App. D gives tables for aluminum hydraulic cylinders with uprights or wales."
+ },
+ {
+  "ref": "r2-r2-taker-07-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Notes searched; no category inspection",
+  "note": "Air Force roof category program is not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-18-19",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157/R160 vapor retarder notes",
+  "note": "No book source on kraft batt facing direction found."
+ },
+ {
+  "ref": "r2-r2-taker-26-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Notes searched; no accrual accounting",
+  "note": "Accounting basis is FL business and law, not trade books."
+ },
+ {
+  "ref": "r2-r2-taker-47-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "SMACNA sheet; notes searched",
+  "note": "HVAC duct joints not covered in SMACNA architectural manual."
+ },
+ {
+  "ref": "r2-r2-taker-20-41",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R160 pp. 246, 251 (arch metal sheet)",
+  "note": "Intake at or near soffits, exhaust at ridge confirmed; harm list not checked.",
+  "corrected_fact": "Intake vents at the lowest eave or soffit, exhaust at or near the ridge (R160 p. 251)."
+ },
+ {
+  "ref": "r2-r2-taker-34-32",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Notes searched",
+  "note": "Garbled term; no source found."
+ },
+ {
+  "ref": "r2-taker-45-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Notes searched",
+  "note": "Auger bit sizing not in any Florida roofing book."
+ },
+ {
+  "ref": "r2-taker-49-25",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.2.7 (notes)",
+  "note": "FBC also requires 4 fasteners per strip shingle; answerable in Florida."
+ },
+ {
+  "ref": "r2-r2-taker-08-10",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R160 gutter notes; RC&E sheet",
+  "note": "No book source found for gutter water test."
+ },
+ {
+  "ref": "r2-r2-taker-32-47",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926.602(d); OSHA NSC notes",
+  "note": "Construction adopts only 1910.178(l) training; travel rules are general industry."
+ },
+ {
+  "ref": "r2-r2-taker-38-25",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.1052(c)(3)(i)-(ii) eCFR",
+  "note": "Pre-1991 rail is 30 to 34 in, not exactly 30.",
+  "corrected_fact": "Stairrails before Mar 15, 1991: 30 to 34 in; after: at least 36 in [1926.1052(c)(3)]."
+ },
+ {
+  "ref": "r2-r2-taker-34-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Notes searched",
+  "note": "Term not named; cannot verify definition."
+ },
+ {
+  "ref": "r2-r2-taker-22-38",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R38 p. 3 retainage; Walker's notes",
+  "note": "Retainage math is covered in Walker's; in scope."
+ },
+ {
+  "ref": "r2-r2-taker-01-41",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 16 substrate types",
+  "note": "NRCA lists insulated deck as substrate type: membrane over insulation."
+ },
+ {
+  "ref": "r2-r2-taker-14-09",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 pp. 49-61 notes",
+  "note": "Books cover laminated nailing, not market share; unsupported."
+ },
+ {
+  "ref": "r2-r2-taker-30-34",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart P App. C (a)",
+  "note": "App. C gives timber shoring tables for trenches to 20 ft."
+ },
+ {
+  "ref": "r2-taker-05-64",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "SMACNA sheet; notes searched",
+  "note": "No book definition of bead found."
+ },
+ {
+  "ref": "r2-taker-05-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 wood shingle notes; CSSB blocked",
+  "note": "No readable source for cedar grade labels."
+ },
+ {
+  "ref": "r2-r2-taker-31-38",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.652(e)(1)(v), (e)(2)(i)",
+  "note": "Removal from the bottom confirmed; install coordinated with digging.",
+  "corrected_fact": "Install support as trench is dug [652(e)(2)(i)]; removal begins at and progresses from the bottom [652(e)(1)(v)]."
+ },
+ {
+  "ref": "r2-r2-taker-47-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Notes searched; SMACNA sheet",
+  "note": "Mechanical code duct listing not in Florida roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-26-26",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 33 (source_index, tabs)",
+  "note": "Walker's: small firms 6 to 15 percent, large as low as 1 to 2."
+ },
+ {
+  "ref": "r2-r2-taker-14-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.9.1 notes; no ice barrier",
+  "note": "Ice-dam underlayment is a cold-climate rule absent from FBC."
+ },
+ {
+  "ref": "r2-r2-taker-08-25",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R160 p. 66; RAS 111 9.2",
+  "note": "Counterflashing covers base flashing fasteners; RAS 111 bars at 6 in o.c."
+ },
+ {
+  "ref": "r2-r2-taker-32-21",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1910.132(f)(1)(i)-(v) eCFR",
+  "note": "Matches the five training topics.",
+  "corrected_fact": "Train on when and what PPE, how to don, doff, adjust and wear, limits, and care, life and disposal."
+ },
+ {
+  "ref": "r2-r2-taker-32-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926.602(d); OSHA NSC notes",
+  "note": "Pedestrian rules are 1910.178 general industry, not construction."
+ },
+ {
+  "ref": "r2-taker-21-12",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's tabs (cornices, tab only)",
+  "note": "Walker's text on cornice types not readable; unsupported."
+ },
+ {
+  "ref": "r2-r2-taker-42-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Notes searched; R38 lien definitions",
+  "note": "Lien release practice is FL business and law, not trade books."
+ },
+ {
+  "ref": "r2-r2-taker-26-28",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "R38 p. 30 Indirect Project Costs",
+  "note": "Walker's calls them project costs; key fits Walker's."
+ },
+ {
+  "ref": "r2-taker-21-56",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.9.3 (up.codes); RC&E p. 41",
+  "note": "FBC: drip edge over underlayment; RC&E says under felt at eaves, code wins."
+ },
+ {
+  "ref": "r2-r2-taker-14-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.9.1 notes; no ice barrier",
+  "note": "Ice-dam underlayment rule absent from FBC; non-Florida."
+ },
+ {
+  "ref": "r2-r2-taker-27-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p. 196 kerfed battens only",
+  "note": "No book source on layout kerf allowance."
+ }
+]

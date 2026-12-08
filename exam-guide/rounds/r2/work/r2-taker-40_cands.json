@@ -1,0 +1,528 @@
+[
+ {
+  "n": 1,
+  "q": "You should inspect ladders at least",
+  "choices": [
+   "Hourly",
+   "Daily",
+   "Monthly",
+   "Before each use"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "All ladders shall be approved by",
+  "choices": [
+   "The UL (Underwriters Laboratory).",
+   "The NEC (National Electrical Code).",
+   "The OSHA (Occupational Safety and Health Administration).",
+   "The ANSI (American National Standards Institute)."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "A hard hat must be worn when",
+  "choices": [
+   "There is the potential of being struck by a falling object.",
+   "There is the possibility of striking your head on something.",
+   "There is a potential for an electrical shock to the head.",
+   "All of the above."
+  ],
+  "seen_ratio": 0.762,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "As a general rule if you are ___ feet from someone and need to raise your voice to communicate, the surrounding noise level is too high.",
+  "choices": [
+   "10",
+   "6",
+   "3",
+   "5"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Federal OSHA requires the use of a fall protection system at a working height of ____ feet or more.",
+  "choices": [
+   "4",
+   "10",
+   "6",
+   "8"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Heavy items which may require lifting should be stored at ____ height.",
+  "choices": [
+   "Floor",
+   "Shoulder",
+   "Waist",
+   "Knee"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Materials shall not be stored within _____ of a fire door.",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "2 feet",
+   "3 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "A class “A” fire includes",
+  "choices": [
+   "Electrical equipment",
+   "Wood, paper, and trash containing burning embers",
+   "Flammable liquids such as gasoline, oil, paint or grease",
+   "Combustible metals"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "A class “B” fire includes",
+  "choices": [
+   "Electrical equipment",
+   "Flammable liquids such as gasoline, oil, paint or grease",
+   "Wood, paper and trash containing burning embers",
+   "Combustible metals"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "A class “C” fire includes",
+  "choices": [
+   "Wood, paper and trash containing burning embers",
+   "Flammable liquids such as gasoline, oil, paint or grease",
+   "Combustible metals",
+   "Electrical equipment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "A type of heat-related illness is",
+  "choices": [
+   "Heat exhaustion",
+   "Heatstroke",
+   "Heat cramps",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "The greatest cause of hypothermia is",
+  "choices": [
+   "Lack of sunlight",
+   "Wet clothes",
+   "Reduced core body temperature",
+   "Sitting idle"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "To control bleeding you should",
+  "choices": [
+   "Apply clean and sterile dressing.",
+   "Apply pressure directly over the wound.",
+   "Elevate above the heart when possible.",
+   "All the above."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "To prevent shock you should",
+  "choices": [
+   "Loosen restrictive clothing.",
+   "Elevate legs above the heart.",
+   "Remain calm and reassure victim.",
+   "All the above."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "The key to minimizing the damaging effects of a fracture is to",
+  "choices": [
+   "Immobilize the distorted member until medical expert can assess and treat.",
+   "Reset bones and straighten fracture, then wait for medical expert.",
+   "Leave alone and evacuate immediately.",
+   "All the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What is the purpose of flashing on a roof?",
+  "choices": [
+   "To prevent leakage",
+   "To provide insulation",
+   "To support the structure",
+   "To enhance the appearance"
+  ],
+  "seen_ratio": 0.524,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "What is the eave of a roof?",
+  "choices": [
+   "The slanting edge of a gable roof",
+   "The area that encloses the underside of the roof",
+   "The lower edge of the roof",
+   "The top edge of the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What is the ridge of a roof?",
+  "choices": [
+   "The area that encloses the underside of the roof",
+   "The external angle at which adjacent sloping sides of a roof meet",
+   "The lower edge of the roof",
+   "The horizontal line at the top edge of two sloping roof planes"
+  ],
+  "seen_ratio": 0.75,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What is the purpose of felt underlayment on a roof?",
+  "choices": [
+   "To provide a base for shingles",
+   "To support the structure",
+   "To prevent leakage",
+   "To provide insulation"
+  ],
+  "seen_ratio": 0.708,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "What is the purpose of a drip edge gutter on a roof?",
+  "choices": [
+   "To enhance the appearance",
+   "To support the structure",
+   "To provide insulation",
+   "To prevent rainwater from curling around the shingles back onto the wooden portion of the house"
+  ],
+  "seen_ratio": 0.926,
+  "seen": true
+ },
+ {
+  "n": 21,
+  "q": "What is the purpose of plywood sheathing on a roof?",
+  "choices": [
+   "To provide insulation",
+   "To prevent leakage",
+   "To support the structure",
+   "To provide a base for shingles"
+  ],
+  "seen_ratio": 0.766,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "What is the purpose of a soffit on a roof?",
+  "choices": [
+   "To provide insulation",
+   "To prevent leakage",
+   "To enclose the underside of the roof",
+   "To enhance the appearance"
+  ],
+  "seen_ratio": 0.598,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "What is the hip of a roof?",
+  "choices": [
+   "The slanting edge of a gable roof",
+   "The area that encloses the underside of the roof",
+   "The external angle at which adjacent sloping sides of a roof meet",
+   "The lower edge of the roof"
+  ],
+  "seen_ratio": 0.741,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What is the purpose of a fascia on a roof?",
+  "choices": [
+   "To provide insulation",
+   "To prevent leakage",
+   "To enhance the appearance",
+   "To extend down from the roof edge either at the eave or at the rake"
+  ],
+  "seen_ratio": 0.598,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "What is the purpose of a valley on a roof?",
+  "choices": [
+   "To prevent rainwater from curling around the shingles back onto the wooden portion of the house",
+   "To provide insulation",
+   "To enhance the appearance",
+   "To enclose the underside of the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "What is the purpose of hip and valley roof framing?",
+  "choices": [
+   "To provide structural support and create a visually appealing roof design",
+   "To provide shade for the windows",
+   "To increase the resale value of the house",
+   "To attract birds to the roof"
+  ],
+  "seen_ratio": 0.681,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Explain the difference between hip and valley roof framing.",
+  "choices": [
+   "Hip roof framing involves the intersection of two roof planes at an internal angle",
+   "Valley roof framing involves the intersection of two sloping roof planes",
+   "Hip roof framing involves the intersection of three sloping roof planes",
+   "Hip roof framing involves the intersection of two sloping roof planes, while valley roof framing involves the intersection of two roof planes at an internal angle."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What are the key components of hip and valley roof framing?",
+  "choices": [
+   "Shingles, gutters, and flashing",
+   "Concrete, steel, and glass",
+   "Hip rafters, valley rafters, and common rafters",
+   "Siding, windows, and doors"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "How do you calculate the length of hip and valley rafters?",
+  "choices": [
+   "By counting the number of shingles needed",
+   "Measuring the distance from the roof to the ground",
+   "Using the Fibonacci sequence",
+   "Using the Pythagorean theorem"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What are some common challenges faced in hip and valley roof framing?",
+  "choices": [
+   "Complex angles, proper support and bracing, and water drainage",
+   "Electrical wiring, plumbing installation, and insulation",
+   "Paint color selection, roof tile material, and window placement",
+   "Furniture arrangement, wall decor, and flooring type"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Describe the process of laying out hip and valley rafters.",
+  "choices": [
+   "Measuring the width and height of the rafters and cutting them to size",
+   "Assembling the rafters without any prior planning or layout",
+   "Determining the length and angle of the rafters, marking the top and bottom cuts, and then cutting and installing the rafters according to the layout.",
+   "Using a random assortment of rafters without any specific measurements"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "What are some important safety considerations when working on hip and valley roof framing?",
+  "choices": [
+   "Wearing flip flops and loose clothing",
+   "Not using any safety equipment",
+   "Proper bracing, safety harnesses, and careful handling of materials",
+   "Ignoring safety regulations"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Discuss the importance of proper bracing in hip and valley roof framing.",
+  "choices": [
+   "To provide shade and insulation to the roof",
+   "To attract birds and other wildlife to the roof",
+   "To create a decorative pattern on the roof",
+   "To provide structural support and stability to the roof, preventing sagging, shifting, and potential collapse."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Explain the concept of crown molding in hip and valley roof framing.",
+  "choices": [
+   "Crown molding is used to secure the roof to the walls",
+   "Crown molding is a type of insulation for the roof",
+   "Crown molding is a decorative feature for the interior of the roof",
+   "Crown molding in hip and valley roof framing is the trim installed at the intersection of the sloping planes of the roof."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "What are some best practices for ensuring the structural integrity of hip and valley roof framing?",
+  "choices": [
+   "Using proper bracing, installing collar ties or rafter ties, and ensuring proper load distribution",
+   "Leaving the framing unsupported and hoping for the best",
+   "Ignoring load distribution and focusing only on aesthetics",
+   "Using duct tape to hold the framing together"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "How long shall the 300 log be filed for?",
+  "choices": [
+   "10 years",
+   "5 Years",
+   "2 Years"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "What is the employer's responsibility in respect to training?",
+  "choices": [
+   "The employer is not responsible for training",
+   "The employer shall instruct each employee in the recognition and avoidance of unsafe conditions related to their work",
+   "OSHA 30 hour is enough training for employees"
+  ],
+  "seen_ratio": 0.407,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "What is the first step before implementing an Emergency Action Plan?",
+  "choices": [
+   "Look at the layout of area",
+   "Designate and train a sufficient number of persons to assist in the safe and orderly emergency evacuation of employees’",
+   "Post emergency numbers for fire, police and hospitals"
+  ],
+  "seen_ratio": 0.415,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "What is the most commonly used Fire Extinguisher in the Construction industry?",
+  "choices": [
+   "Class A- Wood, cloth, paper, rubber and many plastics",
+   "Class B- Flammable liquids, combustible liquids, petroleum greases, tars, oils, oil base paints, solvents, lacquers, alcohols, and flammable gases",
+   "Class C- Fires that involve energized electrical equipment",
+   "Class ABC- Does all the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "When creating a Job Hazard Analysis (JHA) what is the first step?",
+  "choices": [
+   "Training",
+   "Tracking of near misses",
+   "Observing employees and or co-workers’ tasks and recording improvements needed",
+   "Doing a hazard assessment of the work area."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "What are the three most common uses of fall protection in construction?",
+  "choices": [
+   "Safety nets, guardrails and fall arrest",
+   "Ladders, scaffolds and aerial lifts",
+   "Stairs, elevators and man baskets",
+   "Hand rails, grip tape and ice melt"
+  ],
+  "seen_ratio": 0.758,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "What is the requirement for construction sites in respect to electrical plug in power when using extension cords?",
+  "choices": [
+   "All extension cords need to meet UL testing requirements",
+   "Cords need to be double insulated",
+   "All extension cords need to be used with a GFCI (Ground Fault Circuit Interrupter)",
+   "All cords need to have a ground prong intact or be tagged and removed from the worksite property",
+   "All the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "What is the deepest you can dig before you need shoring, sloping or benching?",
+  "choices": [
+   "10 feet",
+   "4 feet",
+   "5 feet",
+   "Sloping, benching or shoring is only required on commercial projects"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "When must a crane plan be reviewed and developed?",
+  "choices": [
+   "If the crane is going to be on the worksite for more than 1 day",
+   "Only if you never worked with the company that is using the crane",
+   "For every crane, every company and every lift required for project",
+   "You only need to review and submit a representative amount of crane plans onsite"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

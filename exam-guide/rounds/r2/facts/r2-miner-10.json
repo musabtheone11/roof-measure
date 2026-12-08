@@ -1,0 +1,854 @@
+[
+ {
+  "id": "r2-miner-10-001",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "FUTA worked: 0.6% net rate on the first $7,000 per employee is $42 each; 10 employees cost the employer $420 a year.",
+  "src": "R38 p. 31",
+  "conflict": "",
+  "item": "FUTA per employee"
+ },
+ {
+  "id": "r2-miner-10-002",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Florida workers' compensation: construction employers must cover one or more employees; most other private employers only at four or more.",
+  "src": "Fla. Stat. 440.02(20)(b)2",
+  "conflict": "",
+  "item": "FL workers' comp threshold",
+  "mm": {
+   "item": "Construction employees before workers' comp required",
+   "min": "1",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-10-003",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "About 90% of the building construction work force is employed by subcontractors (American Subcontractor Association figure in Walker's).",
+  "src": "R38 p. 3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-004",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Owners usually prefer one contract and one responsible firm, though no single firm can do every phase; that is why general contractors subcontract.",
+  "src": "R38 p. 3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-005",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Mortgage banker fee: about 1% to 2% of all loans placed, charged on top of the lender's usual closing costs.",
+  "src": "R38 p. 6",
+  "conflict": "",
+  "item": "Mortgage banker fee",
+  "mm": {
+   "item": "Mortgage banker fee",
+   "min": "1%",
+   "max": "2%"
+  }
+ },
+ {
+  "id": "r2-miner-10-006",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Owner's front money (equity) varies with project type, the money market and the owner's reputation; proven need, debt-free land and plans can finance everything.",
+  "src": "R38 p. 9",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-007",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Larger firms may run home office overhead as low as 1% to 2% of annual volume (small firms 6% to 15%).",
+  "src": "R38 p. 33",
+  "conflict": "",
+  "item": "Overhead, larger firms",
+  "mm": {
+   "item": "Overhead, larger firms",
+   "min": "1%",
+   "max": "2%"
+  }
+ },
+ {
+  "id": "r2-miner-10-008",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Walker's: competitive bids often show only about 5% profit instead of 10% to 15%; 10% is a fair profit, but getting it is another matter.",
+  "src": "R38 p. 34",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-009",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "On new work the 10% to 15% profit is figured on actual cost with job overhead already included in that cost.",
+  "src": "R38 p. 34",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-010",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Home office overhead is also called General and Administrative (G&A) cost.",
+  "src": "R38 p. 32",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-011",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Indirect project costs in Walker's: escalation (cost growth), finance expenses, FUTA, state unemployment tax, workers' compensation, liability insurance, home office overhead.",
+  "src": "R38 pp. 30 to 32",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-012",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Workers' comp rates vary by state and trade; where state medical benefits are limited, carry full or extra-legal medical coverage.",
+  "src": "R38 p. 32",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-013",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "A contractor on a bidding list receives an Invitation to Bid (Bid Notice) for each job, often with Instructions to Bidders.",
+  "src": "R38 pp. 42 to 43",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-014",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Bid bond guarantees the bidder, if awarded, signs the contract and furnishes performance and payment bonds; refusing forfeits the bond amount.",
+  "src": "R38 p. 43",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-015",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Bid, performance, labor, material, maintenance, completion, supply and subcontractor bonds: common on public work, often waived on private work.",
+  "src": "R38 p. 43",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-016",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Performance bond indemnifies the owner if the work is not completed per plans and specs; payment bond guarantees bills for labor and materials are paid.",
+  "src": "R38 p. 46",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-017",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Walker's insurance terms: contractor's equipment floater and installation floater, listed under Insurance, Taxes and Bonds.",
+  "src": "R38 p. 49",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-018",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Cash allowance: the architect writes a definite budget amount into the specification for undecided items so it is included in the lump sum bid.",
+  "src": "R38 p. 50",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-019",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Fast track: each phase (foundation, masonry, carpentry) is bid separately just before it is needed; work starts before plans are complete.",
+  "src": "R38 p. 47",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-020",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Walker's definitions list (pp. 48 to 49) also includes Arbitration, Certificate of Occupancy, Contract Time, Extras, Final Acceptance, Liens, Separate Contract, Shop Drawings, Warranty.",
+  "src": "R38 pp. 48 to 49",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-021",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Bonding companies review a checklist of the applicant's qualifications before bonding; poor estimating is the most common cause of contractor failure.",
+  "src": "R38 p. 10",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-022",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Activity: any significant unit of work inside a WBS work package; there is no single right way to define activities.",
+  "src": "R38 p. 63",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-023",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Arrow diagram: activities on arrows, named by node pairs or letters. Precedence diagram: activities and durations on nodes, arrows show sequence; precedence dominates.",
+  "src": "R38 p. 63",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-024",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Precedence diagramming is also called a network diagram; it shows ES, EF, LS and LF for each activity on the network logic diagram.",
+  "src": "R38 p. 64",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-025",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "CPM topics after the network: critical activity, contingency time, resource constraints, monitoring and updating; progress by activities started, finished, percent complete, remaining duration.",
+  "src": "R38 pp. 65 to 66",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-026",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Schedule planning factors: scope and WBS, means and methods, drawings and specs, technology, labor pool, procurement, institutional constraints, phasing and staging, weather.",
+  "src": "R38 pp. 60 to 62",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-027",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "General requirements items in Walker's: project staff, mobilization, temporary utilities, temporary buildings and construction, demobilization, outside services.",
+  "src": "R38 pp. 59, 68 to 69",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-028",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Bar charts were developed by industrial engineer Gantt to improve factory efficiency, which is why they are called Gantt charts.",
+  "src": "R38 p. 62",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-029",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Engineer's scale (tenths) is sometimes used for structural work or site plans; having architectural, structural and mechanical drawings at one scale is an advantage.",
+  "src": "R38 p. 16",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-030",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Metric scale reads in centimeters and millimeters; 2.54 cm equals one inch.",
+  "src": "R38 p. 16",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-031",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Old reproduction: blueprints could be transferred to cloth drawings or sepia prints, which could be altered and printed like an original tracing.",
+  "src": "R38 p. 16",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-032",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Perspective drawings are mainly for studying the design and presenting it to the client; they are seldom useful on working drawings.",
+  "src": "R38 p. 12",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-033",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Orthographic projection uses lines perpendicular to the drawing plane, so all dimensions on the drawing are true.",
+  "src": "R38 p. 12",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-034",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Walker's electrical symbol groups: general outlets, convenience outlets, switch outlets, panels and circuits, signaling systems.",
+  "src": "R38 pp. 18 to 20",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-035",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Walker's drawing type examples: isometric, orthographic and cabinet drawings, plus a West elevation.",
+  "src": "R38 pp. 13 to 15",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-036",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Truss erection: set the first truss with a ground bracing system, then brace the first group of three to six trusses in a six-step sequence.",
+  "src": "R38 p. 418",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-037",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Extremely long cantilevered trusses can be built in three sections; trusses 128 ft overall have been made this way.",
+  "src": "R38 p. 415",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-038",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "The Double Fink truss is also called a Belgian truss; used for spans of 36 to 60 ft.",
+  "src": "R38 pp. 413, 415",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-039",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Glued laminated beams: kiln-dried structural wood glued under controlled heat and pressure; used where price is not controlling (schools, churches, auditoriums, stores, ranch homes).",
+  "src": "R38 p. 445",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-040",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Glulam three-hinged arch: supported from floor level, combining column and beam in one piece; roof insulated with boards on the deck under the roofing.",
+  "src": "R38 p. 445",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-041",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Structural steel: estimate each class separately (column bases, columns, girders, beams, lintels, trusses) because each takes different fabrication and erection labor.",
+  "src": "R38 p. 356",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-042",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Junior beams (M shapes) are secondary floor and roof beams in light occupancy buildings; send heavy fabrication to a local fabricator for a sub bid.",
+  "src": "R38 p. 372",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-043",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Light gage framing also serves parapets, penthouses, trusses, curtain walls, fire separation walls, suspended ceilings and mansard roofs.",
+  "src": "R38 p. 379",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-044",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Concrete roof fill on pitched or gable roofs: set screeds closer to keep fill from sliding and add a helper; flat fill is struck off, darbied, floated.",
+  "src": "R38 pp. 190 to 191",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-045",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "RC&E rafters: common runs plate to ridge; hip runs corner to ridge; hip jack runs plate to hip; valley jack runs valley to ridge.",
+  "src": "R116 pp. 13 to 14",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-046",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "FBC Building Section 2308 (conventional light-frame) is RESERVED in Florida; rafter tie, purlin and joist span rules come from FBC Residential, not R200.",
+  "src": "FBC 2308",
+  "conflict": "",
+  "item": "FBC 2308 reserved"
+ },
+ {
+  "id": "r2-miner-10-047",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Hip rafters, valley rafters and ridge boards must be no smaller than the largest rafter framing into them (HVHZ).",
+  "src": "FBC 2319.12.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-048",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: joists and rafters need at least 3 in of bearing on wood, metal, grout-filled masonry or concrete.",
+  "src": "FBC 2319.3.1",
+  "conflict": "Guide (NC key) says 1-1/2 in on wood, 3 in on masonry",
+  "item": "Joist and rafter bearing",
+  "mm": {
+   "item": "HVHZ joist/rafter bearing",
+   "min": "3 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-10-049",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ ceiling joists spanning more than 10 ft need lateral support at midspan; they may not carry rafter loads unless designed for them.",
+  "src": "FBC 2319.9.2, 2319.9.3",
+  "conflict": "",
+  "item": "Ceiling joist midspan support",
+  "mm": {
+   "item": "Ceiling joist span before midspan support",
+   "min": "",
+   "max": "10 ft"
+  }
+ },
+ {
+  "id": "r2-miner-10-050",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Bored holes: in the middle third of depth and length, no larger than 1/6 of depth, spaced at least one joist depth apart.",
+  "src": "FBC 2319.5.1.2",
+  "conflict": "",
+  "item": "Bored holes in joists",
+  "mm": {
+   "item": "Hole in bending member",
+   "min": "",
+   "max": "1/6 depth"
+  }
+ },
+ {
+  "id": "r2-miner-10-051",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Notches at the ends over bearings: max 1/4 of member depth; other notches max 1/6 deep and 1/3 of depth long.",
+  "src": "FBC 2319.5.1.1",
+  "conflict": "",
+  "item": "End notch over bearing",
+  "mm": {
+   "item": "End notch at bearing",
+   "min": "",
+   "max": "1/4 depth"
+  }
+ },
+ {
+  "id": "r2-miner-10-052",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ openings: double joists where more than one joist is cut; headers same size as joists, doubled when carrying more than one joist.",
+  "src": "FBC 2319.6.1, 2319.6.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-053",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Wood framing into masonry: 1/2 in air space at top, end and sides unless treated or durable; fire-cut so the top edge enters masonry 1 in max.",
+  "src": "FBC 2319.7.1, 2319.7.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-054",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ roof joist cantilever: max half the joist length inside the building; over 3 ft of tail joist cantilever, the header roof joist is doubled.",
+  "src": "FBC 2319.11",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-055",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ collar ties are designed by an engineer or architect; not needed if the ridge is a designed beam; ceiling joists may serve as collar ties.",
+  "src": "FBC 2319.12.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-056",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: roof and ceiling dead load may resist uplift, but no more than 10 psf combined dead load may be counted.",
+  "src": "FBC 2319.12.3",
+  "conflict": "",
+  "item": "Dead load counted against uplift",
+  "mm": {
+   "item": "Dead load counted against uplift",
+   "min": "",
+   "max": "10 psf"
+  }
+ },
+ {
+  "id": "r2-miner-10-057",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ roof framing plans, signed and sealed, show member spacing and spans, bracing, uplift forces, sheathing type, thickness and nailing.",
+  "src": "FBC 2319.10",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-058",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ roof trusses: design for 30 psf live, 15 psf top chord dead and 10 psf bottom chord dead load, plus Chapter 16 wind.",
+  "src": "FBC 2319.17.2.1.3",
+  "conflict": "",
+  "item": "HVHZ truss design loads"
+ },
+ {
+  "id": "r2-miner-10-059",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ trusses 1-1/2:12 or steeper with no parapets or inward drainage may use 20 psf live load with 45 psf minimum total load.",
+  "src": "FBC 2319.17.2.1.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-060",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ ceiling under trusses: 1 x 4 continuous lateral bracing on the bottom chord at panel points, max 10 ft apart, restrained at ends and every 20 ft.",
+  "src": "FBC 2319.17.1.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-061",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ steel truss connectors: at least 20 gage, zinc coated per ASTM A924, with product approval or engineered design.",
+  "src": "FBC 2319.17.1.1",
+  "conflict": "",
+  "item": "Steel wood connectors",
+  "mm": {
+   "item": "HVHZ steel connector",
+   "min": "20 gage",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-10-062",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: anyone manufacturing or fabricating wood truss assemblies needs a certificate of competency from the authority having jurisdiction.",
+  "src": "FBC 2314.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-063",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Truss design drawings go to the building official before installation and ship with the trusses to the job site.",
+  "src": "FBC 2303.4.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-064",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Truss design drawings show slope, span, spacing, bearing widths, top and bottom chord live and dead loads, uplift reactions, plate sizes, member species and grade.",
+  "src": "FBC 2303.4.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-065",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Trusses with clear spans of 60 ft or more: the owner hires a registered design professional to design temporary and permanent bracing.",
+  "src": "FBC 2303.4.1.3",
+  "conflict": "",
+  "item": "Truss span needing bracing design",
+  "mm": {
+   "item": "Truss clear span needing bracing design",
+   "min": "60 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-10-066",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "The truss manufacturer provides a truss placement diagram locating each truss; it ships with the trusses and is part of the submittal package.",
+  "src": "FBC 2303.4.2, 2303.4.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-067",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "No added loads on trusses (HVAC, piping, extra roofing or insulation) without verifying the truss can carry them.",
+  "src": "FBC 2303.4.5",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-068",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Anchorage of each truss to its supports is the registered design professional's responsibility.",
+  "src": "FBC 2303.4.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-069",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Attic access: opening at least 20 x 30 in for any attic over 30 in clear height, with 30 in headroom above it.",
+  "src": "FBC 1209.2",
+  "conflict": "Practice key says 22 x 30 in, the residential code size",
+  "item": "Attic access opening",
+  "mm": {
+   "item": "Attic access opening",
+   "min": "20 x 30 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-10-070",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Crawl space access: at least one opening, not less than 18 x 24 in.",
+  "src": "FBC 1209.1",
+  "conflict": "",
+  "item": "Crawl space access",
+  "mm": {
+   "item": "Crawl space access",
+   "min": "18 x 24 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-10-071",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Roof live loads: roofs used for assembly 100 psf; occupied roofs for other uses same as the occupancy served; unoccupied vegetative roofs 20 psf.",
+  "src": "FBC Table 1607.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-072",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Concentrated live load: all roof surfaces subject to maintenance workers 300 lb, applied over a 2-1/2 x 2-1/2 ft area.",
+  "src": "FBC Table 1607.1, 1607.4",
+  "conflict": "",
+  "item": "Roof concentrated load",
+  "mm": {
+   "item": "Roof concentrated maintenance load",
+   "min": "300 lb",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-10-073",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Dead loads are permanent loads; use actual material weights, and include fixed service equipment with its maximum contents.",
+  "src": "FBC 1606.1 to 1606.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-074",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Roof member deflection: plaster ceiling L/360 live, L/240 dead plus live; nonplaster ceiling L/240, L/180; no ceiling L/180, L/120.",
+  "src": "FBC Table 1604.3",
+  "conflict": "",
+  "item": "Roof deflection limits"
+ },
+ {
+  "id": "r2-miner-10-075",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "PV systems: roof live load need not be applied under panels where clear space between panels and roof is 24 in or less.",
+  "src": "FBC 1607.13.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-076",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Foam plastic insulation: flame spread index 75 max and smoke-developed index 450 max, tested per ASTM E84 or UL 723 at maximum thickness.",
+  "src": "FBC 2603.3",
+  "conflict": "",
+  "item": "Foam plastic E84 limits",
+  "mm": {
+   "item": "Foam plastic flame spread index",
+   "min": "",
+   "max": "75"
+  }
+ },
+ {
+  "id": "r2-miner-10-077",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Foam plastic is separated from the building interior by a thermal barrier such as 1/2 in gypsum wallboard.",
+  "src": "FBC 2603.4",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-078",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "No thermal barrier needed for foam in a Class A, B or C roof over 0.47 in exterior-glue wood panels with edge support, or passing NFPA 276/UL 1256.",
+  "src": "FBC 2603.4.1.5",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-079",
+  "ch": 5,
+  "section": "Vapor and air retarders",
+  "fact": "Crawl space ventilation: 1 sq ft net per 150 sq ft; reducible to 1/1,500 when the ground has a Class I vapor retarder and cross ventilation.",
+  "src": "FBC 1203.4.1, 1203.4.2",
+  "conflict": "",
+  "item": "Crawl space venting",
+  "mm": {
+   "item": "Crawl space vent ratio",
+   "min": "1/150",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-10-080",
+  "ch": 5,
+  "section": "Vapor and air retarders",
+  "fact": "Unvented attic allowed only if inside the thermal envelope, no Class I vapor retarder on the ceiling side, and shakes get 1/4 in vented airspace.",
+  "src": "FBC 1203.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-081",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Unvented attic condensation control: air-impermeable insulation at least R-5 in climate zones 1, 2A, 2B, 3 (Florida); none required for 2B/3B tile roofs.",
+  "src": "FBC Table 1203.3",
+  "conflict": "",
+  "item": "Unvented attic foam R-value",
+  "mm": {
+   "item": "Air-impermeable insulation, zones 1 to 3",
+   "min": "R-5",
+   "max": ""
+  }
+ },
+ {
+  "id": "r2-miner-10-082",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Unvented attic option: rigid board above the sheathing keeps the sheathing underside above 45 F monthly average (68 F inside assumed).",
+  "src": "FBC 1203.3",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-083",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "RC&E plywood sheathing: minimum grade C-D with exterior glue; the span index (32) is the maximum, not minimum, span over supports.",
+  "src": "R116 p. 27",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-084",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "RC&E: a sagging deck stretches asphalt shingles, so check the framing before roofing.",
+  "src": "R116 p. 24",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-085",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "RC&E: on nailable decks, nail penetration flanges on 3 in centers.",
+  "src": "R116 pp. 305 to 306",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-086",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "RC&E: lay roofing roll material with its long dimension perpendicular to the roof slope, per most manufacturers.",
+  "src": "R116 p. 286",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-087",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Organic felts deteriorate from oxidation and wicking; fiberglass felts do not rot or absorb water.",
+  "src": "R116 p. 37",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-088",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "When a long-life roof (tile, slate, metal) fails, it is usually the flashing or underlayment that failed, not the covering.",
+  "src": "R116 p. 38",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-089",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E shingle patterns: 4 in pattern only on 2:12 to 3:12; 5 in pattern often on hip roofs (random look); 6 in pattern on gable roofs.",
+  "src": "R116 pp. 79 to 81",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-090",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "Walker's mensuration: formulas p. 853, areas and volumes p. 854, feet-and-inches-to-decimals table p. 862, metric conversions pp. 869 to 871.",
+  "src": "R38 pp. 853 to 871",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-091",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "Walker's p. 409 gives a worked example of finding roof area for any pitch: flat area times the slope factor.",
+  "src": "R38 pp. 409, 499 to 500",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-092",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "RC&E Example 1-4: slope = rise / run x 12; a 5 ft rise over 15 ft run is 4:12. Rise = run x slope / 12.",
+  "src": "R116 pp. 10 to 11",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-093",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "RC&E Equation 1-2: perimeter of a level roof = 2 x (length + width); a sloped roof perimeter is worked separately on p. 17.",
+  "src": "R116 pp. 8, 17",
+  "conflict": ""
+ },
+ {
+  "id": "r2-miner-10-094",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "RC&E Appendix A: roof-slope factors for common, jack, hip and valley rafters; Appendix B valley length factors; Appendix C lists every equation.",
+  "src": "R116 pp. 430 to 432",
+  "conflict": ""
+ }
+]

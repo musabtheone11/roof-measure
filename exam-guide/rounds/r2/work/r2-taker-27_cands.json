@@ -1,0 +1,146 @@
+[
+ {
+  "n": 1,
+  "q": "How many 4x10 ft sheets make 300 ft of gutter with a 13 in stretch-out?",
+  "choices": [
+   "8",
+   "10",
+   "15",
+   "20"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Which tool attaches an end cap on a 5 in ogee gutter?",
+  "choices": [
+   "hand seamer",
+   "crimper",
+   "snap lock punch",
+   "caulk gun"
+  ],
+  "seen_ratio": 0.824,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What seam is used for a downspout made on a cornice brake?",
+  "choices": [
+   "butt",
+   "standing",
+   "lap",
+   "lock"
+  ],
+  "seen_ratio": 0.8,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Florida sheet metal contractor scope is limited to metal of what maximum gauge?",
+  "choices": [
+   "No. 10 or lighter",
+   "No. 8 or lighter",
+   "No. 12 or lighter",
+   "No. 14 or lighter"
+  ],
+  "seen_ratio": 0.779,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Which pattern development method suits a rectangular-to-round transition?",
+  "choices": [
+   "triangulation",
+   "parallel line",
+   "radial line",
+   "single-line projection"
+  ],
+  "seen_ratio": 0.809,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "What is the circumference of a 24 in round duct?",
+  "choices": [
+   "75.40 in",
+   "62.83 in",
+   "452.39 in",
+   "37.70 in"
+  ],
+  "seen_ratio": 0.742,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "How does a higher sheet steel gauge number affect thickness?",
+  "choices": [
+   "thinner",
+   "thicker",
+   "no relation",
+   "doubles"
+  ],
+  "seen_ratio": 0.8,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "When shearing along a layout line, how is kerf allowed for?",
+  "choices": [
+   "added outside the line",
+   "subtracted",
+   "ignored",
+   "only inside cuts"
+  ],
+  "seen_ratio": 0.629,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "What must a sheet metal contractor verify in the field before fabricating that drawings cannot guarantee?",
+  "choices": [
+   "clearances, offsets, interferences",
+   "pressure class",
+   "seal class",
+   "license number"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "What is the main purpose of sheet metal shop drawings?",
+  "choices": [
+   "show fabrication and install in field dimensions",
+   "replace contract drawings",
+   "restate specs",
+   "serve as permit application"
+  ],
+  "seen_ratio": 0.566,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "What is the usual material for commercial HVAC supply and return duct?",
+  "choices": [
+   "galvanized steel",
+   "aluminum",
+   "stainless",
+   "black steel"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "In bending sheet metal, what is bend allowance?",
+  "choices": [
+   "neutral axis arc length through the bend",
+   "brake opening angle",
+   "springback correction",
+   "die clearance"
+  ],
+  "seen_ratio": 0.452,
+  "seen": false
+ }
+]

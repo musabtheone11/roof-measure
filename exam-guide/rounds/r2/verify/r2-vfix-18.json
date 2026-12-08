@@ -1,0 +1,317 @@
+[
+ {
+  "ref": "r2-r2-taker-34-19",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src all R*.md, tabs sheets",
+  "note": "No Florida book or code source found for this term."
+ },
+ {
+  "ref": "r2-taker-48-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38.md, Walker's tabs (insurance p.49)",
+  "note": "CGL claim payout not covered in the trade books; origin unverified but out of scope."
+ },
+ {
+  "ref": "r2-r2-taker-31-09",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart P App. A (c)(2)(iv)",
+  "note": "App. A lists pocket penetrometer and hand shearvane for unconfined compressive strength (tsf).",
+  "corrected_fact": "Pocket penetrometer or hand shearvane estimates soil unconfined compressive strength, in tsf [1926 Subpart P App. A]."
+ },
+ {
+  "ref": "r2-taker-19-09",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38.md, Walker's tabs",
+  "note": "No SJI joist designation found in the Florida books."
+ },
+ {
+  "ref": "r2-taker-45-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38.md, Walker's tabs, RC&E tabs",
+  "note": "Generic carpentry trivia; no roofing book covers joist hangers."
+ },
+ {
+  "ref": "r2-r2-taker-30-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.652(c)(1); Subpart P App. D",
+  "note": "Aluminum hydraulic shoring designs allowed via App. D or maker's tabulated data."
+ },
+ {
+  "ref": "r2-r2-taker-47-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95.md, smacna-USE-THIS.txt",
+  "note": "R95 is architectural sheet metal; HVAC duct seams not covered."
+ },
+ {
+  "ref": "r2-r2-taker-51-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95/R116/R159 notes, source_index",
+  "note": "Home-inspector chimney inspection, not in Florida roofing books."
+ },
+ {
+  "ref": "r2-taker-45-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "all practice4/src notes",
+  "note": "Electrical wire gauge trivia; no Florida roofing book covers it."
+ },
+ {
+  "ref": "r2-r2-taker-43-42",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 423, 498 hip roof framing",
+  "note": "Books treat hip roof as sloping on all four sides; mansard key is ambiguous at best."
+ },
+ {
+  "ref": "r2-taker-05-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116.md, R159.md, tabs sheets",
+  "note": "No butterfly roof definition found in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-43-14",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 216, 219",
+  "note": "EPDM resists only some acids and alkalis; check membrane chemical resistance.",
+  "corrected_fact": "EPDM resists some acids and alkalis but not oils or solvents; check the maker's chemical resistance list [R157 p. 216]."
+ },
+ {
+  "ref": "r2-taker-21-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.2 (R200 notes)",
+  "note": "FBC allows asphalt shingles at 2:12 and up; 2:12 to under 4:12 needs double underlayment.",
+  "corrected_fact": "Asphalt shingles: 2:12 minimum; slopes 2:12 to under 4:12 need double underlayment [FBC 1507.2.2]."
+ },
+ {
+  "ref": "r2-r2-taker-02-13",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 60 to 62 (R38.md line 54)",
+  "note": "Three highlighted methods: bar (Gantt), CPM, PERT."
+ },
+ {
+  "ref": "r2-r2-taker-47-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "all practice4/src notes",
+  "note": "Nevada C-21C license scope; not in Florida books."
+ },
+ {
+  "ref": "r2-taker-50-04",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "all practice4/src notes",
+  "note": "Math correct but no Florida book source for Ohm's law."
+ },
+ {
+  "ref": "r2-taker-50-24",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "osha-nsc tabs; 1926 notes",
+  "note": "Forklift carry height not found in R46 construction regs."
+ },
+ {
+  "ref": "r2-r2-taker-34-47",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R160 p. 251, SMACNA tabs",
+  "note": "Claim lacks the term; soffit mentioned but not defined in books."
+ },
+ {
+  "ref": "r2-r2-taker-26-50",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 215",
+  "note": "R157 says EPDM is the only common thermoset; 'most common' and cost unsupported.",
+  "corrected_fact": "EPDM is the only common thermoset single-ply; TPO, PVC and KEE are thermoplastic [R157 p. 215]."
+ },
+ {
+  "ref": "r2-r2-taker-42-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp. 48-49 definitions list",
+  "note": "Superintendent defined in R38, but punch-list duty not visible in notes."
+ },
+ {
+  "ref": "r2-r2-taker-06-46",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "RC&E p. 187; R159 p. 584",
+  "note": "Concrete tile about 900 lb per square; heavy, check structure before tile reroof.",
+  "corrected_fact": "Concrete tile weighs about 900 lb per square, several times shingles; check the structure first [RC&E p. 187]."
+ },
+ {
+  "ref": "r2-taker-11-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "all practice4/src notes",
+  "note": "Louisiana lien deadline; Florida books do not cover it."
+ },
+ {
+  "ref": "r2-r2-taker-30-06",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.652(c)(1); App. C and D",
+  "note": "Subpart P tables cover timber and aluminum hydraulic shoring."
+ },
+ {
+  "ref": "r2-r2-taker-26-25",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38.md, explained_study_guide",
+  "note": "No dual overhead rate method found in Walker's notes."
+ },
+ {
+  "ref": "r2-r2-taker-46-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "all practice4/src notes",
+  "note": "Irish workplace safety law; not Florida or OSHA."
+ },
+ {
+  "ref": "r2-r2-taker-43-26",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p. 109; R158 notes",
+  "note": "Books show purlins carried by beams or joists, not rafters."
+ },
+ {
+  "ref": "r2-taker-50-48",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1910.147(c)(2)(i)-(ii), (c)(3)",
+  "note": "Tagout if device can't be locked, or employer shows full protection."
+ },
+ {
+  "ref": "r2-r2-taker-51-51",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "all practice4/src notes",
+  "note": "Home-inspection client practice; not in Florida books."
+ },
+ {
+  "ref": "r2-taker-45-24",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "RC&E p. 28, Fig. 2-6",
+  "note": "Panel clip tables give clips per span; clips support panel edges between framing."
+ },
+ {
+  "ref": "r2-taker-40-43",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926.1408(a)(2)",
+  "note": "No every-lift plan rule; 20 ft Option 2 applies to lines up to 350 kV.",
+  "corrected_fact": "Crane near power lines: deenergize, keep 20 ft (lines up to 350 kV), or Table A distance [1926.1408]."
+ },
+ {
+  "ref": "r2-r2-taker-08-19",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157.md, R116.md, R38.md",
+  "note": "No EPDM service life figure found in Florida books."
+ },
+ {
+  "ref": "r2-taker-11-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "all practice4/src notes",
+  "note": "Louisiana Act 239 reroof permits; not in Florida books."
+ },
+ {
+  "ref": "r2-taker-36-25",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R200 1507.2.9.2; RC&E pp. 63-66",
+  "note": "No rule found that dormer valley lining runs past the eave."
+ },
+ {
+  "ref": "r2-r2-taker-30-38",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.652(e)(1)(ii),(v)",
+  "note": "Removal from the bottom is in the rule; top-down install not stated in text.",
+  "corrected_fact": "Remove support systems starting from the bottom of the excavation [1926.652(e)(1)]."
+ },
+ {
+  "ref": "r2-r2-taker-18-41",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "all practice4/src notes",
+  "note": "No air-entraining admixture text in Florida books notes."
+ },
+ {
+  "ref": "r2-r2-taker-51-60",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "all practice4/src notes",
+  "note": "Home-inspector communication soft skill; not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-51-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "all practice4/src notes",
+  "note": "Drone/FAA inspection topic; not in Florida books."
+ },
+ {
+  "ref": "r2-taker-05-43",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p. 175, R159 notes",
+  "note": "No Boston hip definition found; R116 lists weave patterns only."
+ },
+ {
+  "ref": "r2-r2-taker-46-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "all practice4/src notes",
+  "note": "Irish CSCS card rule; not Florida or OSHA."
+ },
+ {
+  "ref": "r2-r2-taker-43-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E p. 13-14 rafter defs, R38",
+  "note": "Bird's mouth not found in notes."
+ },
+ {
+  "ref": "r2-r2-taker-23-34",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.300(b)(2)-(3); 1926.417",
+  "note": "Moving parts guarded; deenergized circuits tagged and made inoperative."
+ },
+ {
+  "ref": "r2-taker-15-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95.md, smacna-USE-THIS.txt",
+  "note": "Hand-cutting kerf allowance not in architectural sheet metal manual notes."
+ },
+ {
+  "ref": "r2-r2-taker-41-34",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2603.4.1.5 (R200 notes)",
+  "note": "FBC Ch. 26 foam plastic roofing rule is in R200; in scope."
+ },
+ {
+  "ref": "r2-taker-49-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38.md, Walker's tabs",
+  "note": "Balance sheet is business-and-law exam content, not trade books."
+ }
+]

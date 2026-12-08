@@ -1,0 +1,149 @@
+{
+ "round": "r2",
+ "agents": 52,
+ "raw_rows": 2308,
+ "dropped_seen_before": 9,
+ "dropped_dup_in_round": 111,
+ "new_questions": 2188,
+ "in_scope": 1762,
+ "disputed_C": 49,
+ "offscope_D_rows": 379,
+ "offscope_share": 17.3,
+ "offscope_audit": {
+  "audited": 432,
+  "rejected": 53
+ },
+ "in_scope_scores": {
+  "n": 1762,
+  "coverage": 69.9,
+  "acc_when_covered": 96.8,
+  "guide_backed": 67.6,
+  "as_graded": 76.7,
+  "strict": 75.1,
+  "guide_backed_80": 54.1
+ },
+ "in_scope_weighted": {
+  "as_graded": 76.6,
+  "strict": 76.9,
+  "guide_backed": 70.3
+ },
+ "all_questions_as_graded": 68.2,
+ "miss_classes": {
+  "A": 556,
+  "B": 15,
+  "D": 352,
+  "C": 49
+ },
+ "pages": 0,
+ "by_area": {
+  "BUR": {
+   "n": 69,
+   "coverage": 84.1,
+   "acc_when_covered": 96.6,
+   "guide_backed": 81.2,
+   "as_graded": 82.6,
+   "strict": 85.1,
+   "guide_backed_80": 64.9
+  },
+  "Code/HVHZ": {
+   "n": 42,
+   "coverage": 59.5,
+   "acc_when_covered": 96.0,
+   "guide_backed": 57.1,
+   "as_graded": 76.2,
+   "strict": 67.3,
+   "guide_backed_80": 45.7
+  },
+  "Drains/gutters": {
+   "n": 33,
+   "coverage": 75.8,
+   "acc_when_covered": 92.0,
+   "guide_backed": 69.7,
+   "as_graded": 69.7,
+   "strict": 75.8,
+   "guide_backed_80": 55.8
+  },
+  "General": {
+   "n": 363,
+   "coverage": 42.7,
+   "acc_when_covered": 96.8,
+   "guide_backed": 41.3,
+   "as_graded": 57.0,
+   "strict": 55.6,
+   "guide_backed_80": 33.1
+  },
+  "Math/estimating": {
+   "n": 228,
+   "coverage": 83.3,
+   "acc_when_covered": 97.9,
+   "guide_backed": 81.6,
+   "as_graded": 89.5,
+   "strict": 85.7,
+   "guide_backed_80": 65.3
+  },
+  "Metal": {
+   "n": 68,
+   "coverage": 67.6,
+   "acc_when_covered": 97.8,
+   "guide_backed": 66.2,
+   "as_graded": 72.1,
+   "strict": 74.3,
+   "guide_backed_80": 52.9
+  },
+  "Mod bit": {
+   "n": 15,
+   "coverage": 66.7,
+   "acc_when_covered": 90.0,
+   "guide_backed": 60.0,
+   "as_graded": 80.0,
+   "strict": 68.3,
+   "guide_backed_80": 48.0
+  },
+  "Safety": {
+   "n": 484,
+   "coverage": 74.8,
+   "acc_when_covered": 98.6,
+   "guide_backed": 73.8,
+   "as_graded": 84.3,
+   "strict": 80.1,
+   "guide_backed_80": 59.0
+  },
+  "Shingles": {
+   "n": 339,
+   "coverage": 81.1,
+   "acc_when_covered": 94.2,
+   "guide_backed": 76.4,
+   "as_graded": 80.2,
+   "strict": 81.1,
+   "guide_backed_80": 61.1
+  },
+  "Single-ply": {
+   "n": 56,
+   "coverage": 73.2,
+   "acc_when_covered": 97.6,
+   "guide_backed": 71.4,
+   "as_graded": 71.4,
+   "strict": 78.1,
+   "guide_backed_80": 57.1
+  },
+  "Tile": {
+   "n": 26,
+   "coverage": 57.7,
+   "acc_when_covered": 100.0,
+   "guide_backed": 57.7,
+   "as_graded": 61.5,
+   "strict": 68.3,
+   "guide_backed_80": 46.2
+  },
+  "Waterproofing": {
+   "n": 39,
+   "coverage": 74.4,
+   "acc_when_covered": 93.1,
+   "guide_backed": 69.2,
+   "as_graded": 79.5,
+   "strict": 75.6,
+   "guide_backed_80": 55.4
+  }
+ }
+}
+fold_input 1245 conflicts 48

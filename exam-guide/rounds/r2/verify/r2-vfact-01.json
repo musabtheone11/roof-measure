@@ -1,0 +1,349 @@
+[
+ {
+  "ref": "r2-miner-06-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.9.1 (up.codes 2023)",
+  "note": "Metal per Table 1503.2 or 77 lb/100 sf mineral roll roofing; text matches."
+ },
+ {
+  "ref": "r2-miner-02-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.153(e)(1)",
+  "note": "Matches: 10 ft masonry, 25 ft other buildings, 25 ft from any opening."
+ },
+ {
+  "ref": "r2-miner-04-103",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC TP supplement, RAS 3.01 D text",
+  "note": "12 in grid staggered two rows, 6 in o.c. at laps, end laps 6 in min."
+ },
+ {
+  "ref": "r2-miner-02-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.405(a)(2)(ii)(G)",
+  "note": "Matches: 12 V or less, or 120 V with GFCI."
+ },
+ {
+  "ref": "r2-miner-08-078",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.20(b)(1)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r2-miner-04-094",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 117 sec. 9.3 (FBC TP supplement)",
+  "note": "Overlapping panel takes the more stringent density for the entire panel."
+ },
+ {
+  "ref": "r2-miner-08-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 445",
+  "note": "Matches book highlight."
+ },
+ {
+  "ref": "r2-miner-03-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1510.4 (up.codes 2023)",
+  "note": "One-third base area and 1 in nominal wood drip boards with noncombustible cover confirmed."
+ },
+ {
+  "ref": "r2-miner-01-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(b)(13)",
+  "note": "Matches: gate or offset at access holes."
+ },
+ {
+  "ref": "r2-miner-10-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 12",
+  "note": "Matches book highlight."
+ },
+ {
+  "ref": "r2-miner-07-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p. 2.2 item 6",
+  "note": "At least 1 in to minimize wind-driven water entry."
+ },
+ {
+  "ref": "r2-miner-12-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet pp. 269 to 272",
+  "note": "Page list matches."
+ },
+ {
+  "ref": "r2-miner-01-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(f)(1)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-11-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1504.8 (up.codes 2023)",
+  "note": "Dry, dirt free, ASTM D1863 sizing; official may request test."
+ },
+ {
+  "ref": "r2-miner-01-121",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(g)(1)(vi)",
+  "note": "Matches; guardrail needs 200 lb toprail capacity."
+ },
+ {
+  "ref": "r2-miner-09-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBCR 2023 R406.3.2 (up.codes)",
+  "note": "Matches: 6-mil poly, 6 in laps sealed with adhesive, before backfill."
+ },
+ {
+  "ref": "r2-miner-11-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1505.6 (up.codes 2023)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-114",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "TAS 103 sec.19, TAS 104 sec.17 (FBC supplement)",
+  "note": "4, 5, 6:12 decks, 165 F, 36 hours min, any slippage fails.",
+  "corrected_fact": "TAS 103 and 104 slippage: tile stacks on 4:12, 5:12, 6:12 decks at 165 F for at least 36 hours; any slip fails."
+ },
+ {
+  "ref": "r2-miner-11-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Vapor Permeable (up.codes)",
+  "note": "5 perms or more, ASTM E96 Procedure A or B."
+ },
+ {
+  "ref": "r2-miner-07-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet pp. 1.1, 1.2",
+  "note": "Table 1-1 multiplier; Florida has 3 rainfall zones."
+ },
+ {
+  "ref": "r2-miner-11-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1510.9 (up.codes 2023)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-04-073",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.1 (up.codes 2023)",
+  "note": "QC testing program by independent listing agency with unannounced follow-up visit."
+ },
+ {
+  "ref": "r2-miner-08-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 6",
+  "note": "Matches book highlight."
+ },
+ {
+  "ref": "r2-miner-02-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.35(c),(d)",
+  "note": "Alarm per 1926.159, distinct signals, evacuation types stated."
+ },
+ {
+  "ref": "r2-miner-10-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 445",
+  "note": "Matches book highlight."
+ },
+ {
+  "ref": "r2-miner-08-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 63",
+  "note": "Matches book highlight."
+ },
+ {
+  "ref": "r2-miner-11-076",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1512.4.1 (up.codes 2023)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-111",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpart P App. B, B-1.1 to B-1.3",
+  "note": "Type A 3.5 ft vertical, 8 to 12 ft adds slope limit; B and C 18 in."
+ },
+ {
+  "ref": "r2-miner-04-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1517.6.1 (up.codes 2023)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-05-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 316",
+  "note": "Voids happen if: 4 bullets."
+ },
+ {
+  "ref": "r2-miner-02-135",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.62(m)(1)(i)",
+  "note": "Sign also includes CAUSES DAMAGE TO THE CENTRAL NERVOUS SYSTEM line.",
+  "corrected_fact": "Lead areas above PEL post: DANGER, LEAD WORK AREA, MAY DAMAGE FERTILITY OR THE UNBORN CHILD, CAUSES DAMAGE TO THE CENTRAL NERVOUS SYSTEM, DO NOT EAT, DRINK OR SMOKE IN THIS AREA."
+ },
+ {
+  "ref": "r2-miner-01-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.500(b) Infeasible",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r2-miner-05-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet pp. 324 to 325",
+  "note": "Compatible with lightweight concrete provided 4 bullets."
+ },
+ {
+  "ref": "r2-miner-08-085",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.134(b) Escape-only respirator",
+  "note": "Used only for emergency exit."
+ },
+ {
+  "ref": "r2-miner-02-102",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.650(b)",
+  "note": "Matches both definitions."
+ },
+ {
+  "ref": "r2-miner-11-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Attic (up.codes 2023)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-02-092",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.405(a)(2)(ii)(J)",
+  "note": "Three-wire, hard or extra-hard usage confirmed; cord type letters not in this paragraph.",
+  "corrected_fact": "Extension cords for portable tools: three-wire type, designed for hard or extra-hard usage."
+ },
+ {
+  "ref": "r2-miner-11-111",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2003.8.2.3, 2003.8.2.6 (up.codes)",
+  "note": "8 in and 12 in confirmed; membrane OR edge interlock, not both.",
+  "corrected_fact": "HVHZ aluminum sheets fastened max 8 in o.c., side laps max 12 in o.c.; aluminum cladding needs an approved membrane or a continuous edge interlock, overlap or seam."
+ },
+ {
+  "ref": "r2-miner-10-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1607.1 roofs (up.codes)",
+  "note": "Assembly 100, other occupancy same as served, vegetative unoccupied 20 psf."
+ },
+ {
+  "ref": "r2-miner-08-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 388",
+  "note": "Matches book highlight."
+ },
+ {
+  "ref": "r2-miner-01-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(f)(1)(iv)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r2-miner-08-081",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.57(f)(1)(vi)",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r2-miner-12-062",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.62(d)(2)(i)(A)",
+  "note": "Treated as above PEL but not over 10x PEL until assessed."
+ },
+ {
+  "ref": "r2-miner-10-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 16",
+  "note": "Matches book highlight."
+ },
+ {
+  "ref": "r2-miner-10-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet pp. 60 to 62",
+  "note": "Factor list matches."
+ },
+ {
+  "ref": "r2-miner-02-101",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.449 GFCI definition",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r2-miner-05-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 199",
+  "note": "Bitumen heating: seven bullet guidelines."
+ },
+ {
+  "ref": "r2-miner-07-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p. 6.22",
+  "note": "Matches; Table 6-2 gauges and pan widths."
+ },
+ {
+  "ref": "r2-miner-10-062",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2314.3.2 (up.codes 2023)",
+  "note": "Matches."
+ }
+]

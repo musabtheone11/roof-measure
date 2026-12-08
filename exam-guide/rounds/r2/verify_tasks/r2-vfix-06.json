@@ -1,0 +1,356 @@
+[
+ {
+  "ref": "r2-r2-taker-42-30",
+  "kind": "dispute",
+  "question": "Which estimating method is most accurate?",
+  "key": "Conceptual estimate method",
+  "florida_rule": "Walker's R38 p. 21: estimates grow more exact from Budget to Schematic to Construction Documents; a detailed takeoff is the most accurate, not a conceptual one.",
+  "claim": "The key 'Conceptual estimate method' is wrong for Florida: Walker's R38 p. 21: estimates grow more exact from Budget to Schematic to Construction Documents; a detailed takeoff is the most accurate, not a conceptual one.",
+  "src": "Walker's R38 p. 21: estimates grow more exact from Budget to Schematic to Construction Documents; a detailed takeoff is the most accurate, not a conceptual one."
+ },
+ {
+  "ref": "r2-r2-taker-20-36",
+  "kind": "fix",
+  "ch": "2 Asphalt shingles",
+  "claim": "Overhangs shade walls in summer and keep water off walls; they are not needed in dry climates.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-taker-40-17",
+  "kind": "dispute",
+  "question": "What is the eave of a roof?",
+  "key": "The area that encloses the underside of the roof",
+  "florida_rule": "Key says the eave is the area enclosing the underside; that is the soffit. Eave = lower edge of the roof (R159 and FBC use eave as the low edge, FBC 1507.2.9.3 eaves and rakes).",
+  "claim": "The key 'The area that encloses the underside of the roof' is wrong for Florida: Key says the eave is the area enclosing the underside; that is the soffit. Eave = lower edge of the roof (R159 and FBC use eave as the low edge, FBC 1507.2.9.3 eaves and rakes).",
+  "src": "Key says the eave is the area enclosing the underside; that is the soffit. Eave = lower edge of the roof (R159 and FBC use eave as the low edge, FBC 1507.2.9.3 eaves and rakes)."
+ },
+ {
+  "ref": "r2-taker-50-21",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Before changing a battery or refueling, put on the proper PPE first, then shut off and disconnect.",
+  "src": "key: osha.gov PIT post-test"
+ },
+ {
+  "ref": "r2-taker-19-38",
+  "kind": "offscope",
+  "question": "3-story unsprinklered Group B in Type V: which IBC height statement is correct?",
+  "key": "Type V-B unsprinklered Group B is generally limited to 2 stories, so Type V-A (1-hour) or a better type, or sprinklers, is typically required to reach 3 stories",
+  "offscope_source": "2021 IBC as used in South Carolina, not FBC 2023",
+  "claim": "Off-scope: comes from 2021 IBC as used in South Carolina, not FBC 2023",
+  "src": "2021 IBC as used in South Carolina, not FBC 2023"
+ },
+ {
+  "ref": "r2-r2-taker-06-27",
+  "kind": "dispute",
+  "question": "Attic vent area rule: net vent per attic floor area",
+  "key": "1 sq ft per 300 sq ft",
+  "florida_rule": "FBC 1203.2 base ratio is 1/150; 1/300 only with conditions",
+  "claim": "The key '1 sq ft per 300 sq ft' is wrong for Florida: FBC 1203.2 base ratio is 1/150; 1/300 only with conditions",
+  "src": "FBC 1203.2 base ratio is 1/150; 1/300 only with conditions"
+ },
+ {
+  "ref": "r2-r2-taker-34-03",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: Close cornice",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-taker-36-13",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Vent-stack flashing: lay shingles up to the pipe, cut and fit them around it, then set the flange in roofing cement.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-taker-50-14",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Tilt a load forward only when it is over its rack or stack and ready to be set down.",
+  "src": "key: osha.gov PIT pre-test"
+ },
+ {
+  "ref": "r2-r2-taker-33-32",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "An internal traffic control plan (ITCP) protects workers on foot by separating them from equipment and vehicles on the site.",
+  "src": "key: osha.gov ITCP pre-test"
+ },
+ {
+  "ref": "r2-r2-taker-47-25",
+  "kind": "offscope",
+  "question": "What are the homeowner complaint window after a reroof and the contractor answer period?",
+  "key": "C) 2 years, 10 days",
+  "offscope_source": "Arizona ROC rule",
+  "claim": "Off-scope: comes from Arizona ROC rule",
+  "src": "Arizona ROC rule"
+ },
+ {
+  "ref": "r2-taker-40-24",
+  "kind": "dispute",
+  "question": "What is the purpose of a valley on a roof?",
+  "key": "To enclose the underside of the roof",
+  "florida_rule": "Key says valley encloses the underside of the roof, which is a soffit. A valley is the internal angle where two planes meet and carries water down (guide ch 4 Q&A; FBC 1507.2.9.2).",
+  "claim": "The key 'To enclose the underside of the roof' is wrong for Florida: Key says valley encloses the underside of the roof, which is a soffit. A valley is the internal angle where two planes meet and carries water down (guide ch 4 Q&A; FBC 1507.2.9.2).",
+  "src": "Key says valley encloses the underside of the roof, which is a soffit. A valley is the internal angle where two planes meet and carries water down (guide ch 4 Q&A; FBC 1507.2.9.2)."
+ },
+ {
+  "ref": "r2-taker-29-30",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Normal air is about 21% oxygen; safe range 19.5 to 23.5%.",
+  "src": "1926.1202"
+ },
+ {
+  "ref": "r2-r2-taker-20-29",
+  "kind": "fix",
+  "ch": "16 Business, contracts and estimating (Walker's)",
+  "claim": "Flat roof framing parts are common joists, double trimmer, lookout and header.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-r2-taker-51-62",
+  "kind": "offscope",
+  "question": "Key safety rule for customers at an inspection?",
+  "key": "The customer should never climb the ladder or access the roof.",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-r2-taker-46-32",
+  "kind": "offscope",
+  "question": "Point angle of a prick punch?",
+  "key": "30 degrees",
+  "offscope_source": "India ITI sheet metal trade shop syllabus",
+  "claim": "Off-scope: comes from India ITI sheet metal trade shop syllabus",
+  "src": "India ITI sheet metal trade shop syllabus"
+ },
+ {
+  "ref": "r2-r2-taker-47-31",
+  "kind": "offscope",
+  "question": "What entity-level obligation does a California LLC with a small loss still have?",
+  "key": "A) $800 annual tax plus fee if thresholds met",
+  "offscope_source": "California FTB LLC tax",
+  "claim": "Off-scope: comes from California FTB LLC tax",
+  "src": "California FTB LLC tax"
+ },
+ {
+  "ref": "r2-r2-taker-42-25",
+  "kind": "offscope",
+  "question": "Advantage of the percentage-of-completion method?",
+  "key": "Shows income over the project's life",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-42-41",
+  "kind": "offscope",
+  "question": "Required elements of a contract?",
+  "key": "Offer and acceptance, consideration, competent parties, legal purpose",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-taker-50-40",
+  "kind": "offscope",
+  "question": "During PV installation, energized circuits are common so caution is enough. True or false?",
+  "key": "False",
+  "offscope_source": "PV installation training, Solar Energy International",
+  "claim": "Off-scope: comes from PV installation training, Solar Energy International",
+  "src": "PV installation training, Solar Energy International"
+ },
+ {
+  "ref": "r2-taker-40-03",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Hard hats are required where a head can be hurt by falling or flying objects, striking something, or electrical shock; all three reasons apply.",
+  "src": "1926.100(a)"
+ },
+ {
+  "ref": "r2-r2-taker-26-12",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Waterstops are dumbbell-shaped continuous rubber or neoprene extrusions set in cold joints, half in the first pour and half in the second.",
+  "src": "key: brainscape moisture-protection deck"
+ },
+ {
+  "ref": "r2-r2-taker-07-08",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "Subflashing is the flashing installed around anything that penetrates or protrudes through the roof surface, under the final pipe or curb flashing.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-r2-taker-51-16",
+  "kind": "offscope",
+  "question": "How is roof covering life reported in the inspection app?",
+  "key": "By a simple system of categories: Satisfactory, Marginal, Poor",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-taker-05-38",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "Red Label is the No. 2 grade of red cedar shingle: some flat grain and sapwood allowed.",
+  "src": "key: Brainscape Roof (Day 2 Exam)"
+ },
+ {
+  "ref": "r2-taker-19-23",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "Stucco weep screed sits 4 in above earth and 2 in above paving so the wall drains and stucco stays out of grade moisture.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-taker-49-07",
+  "kind": "offscope",
+  "question": "A $2,000 skylight allowance, installed cost $2,640, no markup allowed: what should happen?",
+  "key": "C",
+  "offscope_source": "Michigan change-order practice / FL business exam, not trade",
+  "claim": "Off-scope: comes from Michigan change-order practice / FL business exam, not trade",
+  "src": "Michigan change-order practice / FL business exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-34-10",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: Open cornice",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-r2-taker-23-17",
+  "kind": "dispute",
+  "question": "How often should electrical equipment be inspected?",
+  "key": "Every year",
+  "florida_rule": "1926.404(b)(1)(iii): visual check each day, cord tests at most every 3 months; no yearly rule.",
+  "claim": "The key 'Every year' is wrong for Florida: 1926.404(b)(1)(iii): visual check each day, cord tests at most every 3 months; no yearly rule.",
+  "src": "1926.404(b)(1)(iii): visual check each day, cord tests at most every 3 months; no yearly rule."
+ },
+ {
+  "ref": "r2-r2-taker-51-35",
+  "kind": "offscope",
+  "question": "What to check to judge whether a skylight works?",
+  "key": "The condition of the glazing and any signs of condensation or bubbles",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-r2-taker-46-40",
+  "kind": "offscope",
+  "question": "Dot punch point angle and use?",
+  "key": "60 degrees; used to create witness marks along scribed layout lines",
+  "offscope_source": "India ITI sheet metal trade shop syllabus",
+  "claim": "Off-scope: comes from India ITI sheet metal trade shop syllabus",
+  "src": "India ITI sheet metal trade shop syllabus"
+ },
+ {
+  "ref": "r2-r2-taker-47-15",
+  "kind": "offscope",
+  "question": "What minimum horizontal load applies to interior partitions over 6 ft tall (IBC 1607.15)?",
+  "key": "A) 5 psf",
+  "offscope_source": "IBC 2018 1607.15",
+  "claim": "Off-scope: comes from IBC 2018 1607.15",
+  "src": "IBC 2018 1607.15"
+ },
+ {
+  "ref": "r2-r2-taker-42-29",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "The general contractor must confirm every project detail is covered in the scope of work, including subcontractor scopes.",
+  "src": "key: brainscape contractor test"
+ },
+ {
+  "ref": "r2-r2-taker-46-23",
+  "kind": "offscope",
+  "question": "Why use a bossing mallet instead of a steel hammer on sheet metal?",
+  "key": "To prevent stretching the metal and leaving tool marks or dents",
+  "offscope_source": "India ITI sheet metal trade shop syllabus",
+  "claim": "Off-scope: comes from India ITI sheet metal trade shop syllabus",
+  "src": "India ITI sheet metal trade shop syllabus"
+ },
+ {
+  "ref": "r2-r2-taker-33-31",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Fall training must be hands-on: proper anchorage, how to wear and use equipment, and how to connect to an anchorage.",
+  "src": "1926.503(a)(2); key: osha.gov"
+ },
+ {
+  "ref": "r2-r2-taker-18-42",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "Window flashing is lapped shingle-fashion: sill first, then jambs, then head, so water sheds out over the barrier.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-r2-taker-41-18",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Sill plates on concrete or masonry are pressure-treated to resist decay and insects from moisture contact.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-r2-taker-28-22",
+  "kind": "offscope",
+  "question": "Radial line development suits which object?",
+  "key": "A right cone",
+  "offscope_source": "South African sheet metalworker trade test, pattern development",
+  "claim": "Off-scope: comes from South African sheet metalworker trade test, pattern development",
+  "src": "South African sheet metalworker trade test, pattern development"
+ },
+ {
+  "ref": "r2-taker-15-09",
+  "kind": "offscope",
+  "question": "A client wants a 400 sq ft standalone concrete patio with no enclosure. What applies?",
+  "key": "Decline, concrete is only incidental to an enclosure or footings",
+  "offscope_source": "FL aluminum structures specialty exam, not roofing trade",
+  "claim": "Off-scope: comes from FL aluminum structures specialty exam, not roofing trade",
+  "src": "FL aluminum structures specialty exam, not roofing trade"
+ },
+ {
+  "ref": "r2-r2-taker-18-18",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Compressing a fiberglass batt into a thinner cavity lowers its installed R-value because trapped air thickness drops.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-taker-50-18",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A raised load shifts the truck's center of gravity upward and forward, making it less stable.",
+  "src": "key: osha.gov PIT pre-test"
+ },
+ {
+  "ref": "r2-taker-45-29",
+  "kind": "offscope",
+  "question": "What does vestibule mean?",
+  "key": "an enclosed house entrance",
+  "offscope_source": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "claim": "Off-scope: comes from ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "src": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book"
+ },
+ {
+  "ref": "r2-r2-taker-28-28",
+  "kind": "offscope",
+  "question": "Why put the pattern seam on the shortest element line?",
+  "key": "To use the least amount of joining and welding/soldering material",
+  "offscope_source": "South African sheet metalworker trade test, pattern development",
+  "claim": "Off-scope: comes from South African sheet metalworker trade test, pattern development",
+  "src": "South African sheet metalworker trade test, pattern development"
+ },
+ {
+  "ref": "r2-r2-taker-13-07",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Metal panel fastener spacing follows the panel maker's wind-load schedule, not one flat spacing.",
+  "src": "key: open-exam-prep"
+ }
+]

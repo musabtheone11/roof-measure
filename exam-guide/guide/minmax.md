@@ -26,14 +26,13 @@
 | Drip edge laps | 3 in (HVHZ 4 in) | – | FBC, RAS 115 |
 | Drip edge nail spacing | – | 12 in o.c. (HVHZ 4 in) | FBC, RAS 115 |
 | Shingle overhang past drip edge | 1/4 in | 3/8 in | RC&E ch. 4 |
-| Rake tab width | 3 in | – | key |
 | Valley metal width | 24 in (HVHZ 16 in) | – | R159, RAS 115 |
 | Valley metal piece length | – | 10 ft | R159 p. 64 |
 | Woven valley slope | 3:12 | – | RC&E |
 | Penetration from valley center | 18 in | – | R159 |
 | End joints from closed-cut valley center | 10 in | – | R159 |
 | Step flashing | 4 in on roof, 4 in up wall | – | R159 |
-| Apron (front wall) flashing up the wall | 5 in | – | key |
+| Apron (front wall) flashing up the wall | 5 in | – | FL key |
 | Chimney width needing a cricket | over 30 in (FBC); over 24 in (NRCA, RC&E) | – | FBC 1503.6 |
 | Hold-back at steep-to-low-slope change | 10 in | – | R159 |
 | Existing layers before tear-off | – | 1 (tear off at 2); RC&E: 3 usually max | FBC 1511.3, RC&E p. 400 |
@@ -47,12 +46,11 @@
 | Plastic cap edge thickness | 0.035 in | – | FBC 1507.1.1.1 item 3 |
 | Ring shank cap nail shank | 0.083 in | – | FBC 1507.1.1.1 item 3 |
 | Single-layer side lap, 4:12+ | 4 in | – | FBC Table 1507.1.1.1 |
-| Deck joint tape width (FBC) | 3-3/4 in | – | FBC 1507.1.1.1 (up.codes summary) |
-| Plastic underlayment cap thickness | 0.035 in | – | FBC 1507.1.1.1 (up.codes summary) |
-| D3462 tear strength | 1,700 g | – | ASTM D3462 Table 1 |
+| Deck joint tape width (FBC) | 3-3/4 in | – | FBC 1507.1.1.1 |
+| Plastic underlayment cap thickness | 0.035 in | – | FBC 1507.1.1.1 |
 | Drip edge nails, high wind statewide | – | 4 in o.c. | FBC 1507.2.9.3; R201 RAS 111 notes |
-| FBC open shingle valley metal | 16 in | – | FBC 1507.2.9.2 (up.codes summary) |
-| FBC closed valley lining | 36 in | – | FBC 1507.2.9.2 (up.codes summary) |
+| FBC open shingle valley metal | 16 in | – | FBC 1507.2.9.2 |
+| FBC closed valley lining | 36 in | – | FBC 1507.2.9.2 |
 | Attic vent opening size | 1/16 in | 1/4 in | FBC 1203.2.1 |
 | Wood roof vented airspace (unvented attic) | 1/4 in | – | FBC 1203.3 item 3 |
 | Cap nail shank diameter | 0.083 in | – | FBC 1507.1.1.1 item 3 |
@@ -82,9 +80,12 @@
 | RC&E tin cap diameter | 1 5/8 in | – | R116 p. 44 |
 | HVHZ end shingle length | 12 in valley, 6 in rake | – | RAS 115 sec. 6.7 |
 | Repair in 12 months (statewide) | – | 25% | FBC 1511.1.1 |
-| Attic net free vent area | 1/150 | – | FBC 1203.2 (IBC 1202.2) |
+| Attic net free vent area | 1/150 | – | FBC 1203.2 |
 | Insulation to sheathing airspace | 1 in | – | FBC 1203.2 |
 | Unvented attic air-impermeable insul. (CZ 1-3) | R-5 | – | FBC Table 1203.3 |
+| Sidewall L-flashing legs | 4 x 4 in | – | FBC 1507.2.9.1 item 3 |
+| Two-layer starter strip (36 in roll) | 18 in | – | FBC 1507.1.1.1 item 3 |
+| Counterflash lap | 4.0 | – | RC&E p. 96; FBC 1514.2.4.1; R160 p. 66 |
 
 @@ 3
 | Wood shingle slope | 3:12 | – | RC&E p. 160 |
@@ -112,6 +113,7 @@
 | Repair vs replace threshold (RC&E) | – | 80% of replacement | R116 p. 396 |
 | Wood shingle and shake slope (NRCA) | 4:12 | – | R159 p. 661 |
 | Slate slope (NRCA) | 4:12 | – | R159 pp. 528, 539 |
+| Wood shingle nail penetration | 3/4 in | – | FBC 1507.8.6.1, 1507.9.7.1 |
 
 @@ 4
 | Slope (code) | **2½:12** | – | FBC 1507.3.2 |
@@ -136,23 +138,11 @@
 | Concrete tile weight | 9 psf | 12 psf | R159 |
 | Clay tile weight | 7 psf | 10 psf | R159 |
 | Concrete tile absorption | 3% | 20% | R159 |
-| One fastener per tile | tile under 9 psf | – | key |
-| Tile deck plywood thickness | 15/32 in | – | FBC 1507.3.1; FRSA/TRI manual 6th ed. p. 4 |
 | NRCA tile reroof panel thickness | 5/8 in | – | R159 pp. 582, 584 |
 | Tile deck gap before filling | – | 1/4 in | R159 p. 584 |
-| Self-adhered tile underlayment thickness | 40 mil | – | FRSA/TRI manual 6th ed. pp. 4, 7 |
-| Self-adhered underlayment UV exposure rating | 90 days | – | FRSA/TRI manual 6th ed. p. 4 |
-| Cold-process cap sheet spot nails | – | 3 ft o.c. | FRSA/TRI manual 6th ed. p. 8 |
-| Tin tag diameter | 1-5/8 in | 2 in | FRSA/TRI manual 6th ed. p. 5 |
-| Slope allowing tile battens | 4:12 | – | FRSA/TRI manual 6th ed. pp. 6, 12 |
-| Batten fastener spacing (nails) | – | 24 in o.c. | FRSA/TRI manual 6th ed. p. 12 |
-| Tile eave overhang (statewide) | 3/4 in | 2 in | FRSA/TRI manual 6th ed. p. 12 |
-| Tile attaching wire | 0.083 in | – | FBC 1507.3.6; FRC R905.3.6 |
-| Tile flashing metal joint lap | 6 in | – | FRSA/TRI manual 6th ed. p. 9 |
-| Rolled tile valley metal | 16 in | – | FRSA/TRI manual 6th ed. p. 10 |
-| Open tile valley gap each side | 2 in | – | FRSA/TRI manual 6th ed. p. 13 |
-| Wall metal past eave | 1 in | – | FRSA/TRI manual 6th ed. p. 10 |
-| Tile counterflashing lap | 2-1/2 in | – | FRSA/TRI manual 6th ed. p. 11 |
+| Tin tag diameter (HVHZ) | 1-5/8 in | 2 in | FBC 1517.5.2 |
+| Tile attaching wire | 0.083 in | – | FBC 1507.3.6 |
+| Preformed closed tile valley metal width | 16 in | – | RAS 119 §3.04 A |
 | HVHZ tile apron onto tile | 4 in | – | RAS 119 sec. 3.07 A |
 | Tile head lap (FBC 1609.6.3 method) | 2 in | – | FBC 1609.6.3 |
 | HVHZ tile head lap | 2 in mortar/adhesive; 3 in mechanical | – | FBC 1518.8.11 |
@@ -162,6 +152,9 @@
 | HVHZ loose tiles per square | – | 2 | FBC 1518.8.13 |
 | Tile wood panel deck (NRCA) | 5/8 in nominal | – | R159 p. 584 |
 | Penetration width needing cricket (NRCA) | 24 in | – | R159 p. 588 |
+| Wire mesh exposure, first tile course | 12 in | – | FBC 1518.8.10 |
+| Underlayment exposure limit | – | 180 days | TAS 110; TAS 104-20 sec. 20 |
+| HVHZ first-course mesh opening | 1/2 in | 1-1/2 in | FBC 1518.8.10 |
 
 @@ 5
 | Slope, membranes (code) | **1/4:12** | – | FBC 1507.10 to .15 |
@@ -183,7 +176,6 @@
 | HVHZ hot-set panels | – | 4 ft | FBC 1520.5.2 |
 | Vapor retarder needed | Jan mean under 40 F and inside RH 45%+ | – | R157 |
 | Perm class I / II / III | – | 0.1 / 1 / 10 | R157 |
-| FX-1 pull tests | 10 up to 50,000 sq ft, +1 per 10,000 | – | ANSI/SPRI FX-1 |
 | Warning line from edge | 6 ft (10 ft in equipment path) | – | 1926.502(f) |
 | Warning line height | 34 in | 39 in | 1926.502(f) |
 | Safety monitor alone | – | roofs 50 ft wide | 1926.501(b)(10) |
@@ -206,6 +198,11 @@
 | Air retarder material permeance | – | 0.004 cfm/sq ft at 0.3 in w.c. | R157 p. 115 |
 | Foam air retarder thickness | 1-1/2 in | – | R157 p. 116 |
 | Low-slope membrane roof | – | 3:12 | R157 p. 13 tabs sheet |
+| Pipe flashing height | 8 in | – | R157 pp. 273 to 274 |
+| Skylight/hatch flashing height | 8 in | – | R157 p. 273 |
+| Crawl space vent ratio | 1/150 | – | FBC 1203.4.1, 1203.4.2 |
+| Air-impermeable insulation, zones 1 to 3 | R-5 | – | FBC Table 1203.3 |
+| plank deck thickness | 1 in nominal | – | R157 p.294; R159 p.32 |
 
 @@ 6
 | Slope | 1/4:12 (coal tar 1/8:12) | – | FBC 1507.10 |
@@ -214,7 +211,7 @@
 | Application temperature | EVT − 25 F | EVT + 25 F | R157 p. 191 |
 | Heating temperature | – | 550 F and 25 F below flash point (RC&E: Type II 450 F, Type III 475 F) | R157, RC&E |
 | Flash point | 575 F | – | R157 p. 191 |
-| Softening point I / II / III / IV | 135 / 158 / 185 / 210 F | 151 / 176 / 205 / 225 F | ASTM D312 |
+| Softening point I / II / III / IV | 135 / 158 / 185 / 210 F | 151 / 176 / 205 / 225 F | R157 p. 190 |
 | Ply exposure | 34 ÷ plies (3-ply 11⅓ in, 4-ply 8½ in) | – | RC&E p. 287 |
 | Base sheet nails on wood | – | 9 in o.c. at laps, 18 in in the field | R157 |
 | Gravel / slag | 400 lb / 300 lb per square | – | Walker's p. 522 |
@@ -233,7 +230,6 @@
 
 @@ 7
 | Slope | 1/4:12 | – | FBC 1507.11 |
-| Fire watch after torching | 2 hours | – | CERTA |
 | Oxygen from fuel gas | 20 ft (or a 5 ft wall, 1/2-hour rated) | – | 1926.350 |
 | Torching on combustible decks | – | never, even with a thermal barrier | R157 p. 212 |
 
@@ -264,7 +260,6 @@
 | Coating after foam | 2 hours | 72 hours (NRCA: same day) | FBC 1507.14.3 |
 | Ponding | 1/2 in left after 24 hours = ponding | – | RAS 109 |
 | Coating air temperature | 40 F | 100 F | R157 |
-| Roofing foam density | 2.5 pcf | 3.2 pcf | key |
 | Aluminum coating | 1 gal/sq | 2 gal/sq | RC&E |
 | Liquid-applied roofing slope | 1/4:12 | – | FBC 1507.15.1, 1507.15.2 |
 | HVHZ PUF certification after completion | – | 30 days | FBC 1521.18.2 |
@@ -273,6 +268,7 @@
 | SPF roof slope | 1/4:12 | – | R158 p. 385 |
 | New SPF over large UV-damaged areas | 1 in | – | R158 p. 434 |
 | LWIC deck thickness | 2 in | – | R158 pp. 389, 392 |
+| SPF lift thickness | 1/2 in | 1 1/2 in | R158 p. 429 |
 
 @@ 10
 | Lapped panels, no sealant | 3:12 | – | FBC 1507.4.2 |
@@ -305,6 +301,10 @@
 | Fixed cleat spacing at mid span | 5 ft | 10 ft | R95 p. 6.2 |
 | Batten seam copper | 16 oz | – | R95 p. 6.18 |
 | Copper flashing weight (oz) | 16 | – | FBC 1517.6; R95 pp.4.8-4.10 |
+| Copper metal shingles | 12 oz/sq ft | – | FBC Table 1507.4.3(1) |
+| HVHZ structural metal roof panel | 24 ga | – | R200 2222.4.3 |
+| Metal shingle slope (statewide) | 3:12 (25%) | – | FBC 1507.5.2 |
+| Copper metal-sheet roofing | 16 oz/sq ft (12 oz high-yield) | – | FBC Table 1507.4.3(1) |
 
 @@ 11
 | Gravel stop flange | 3 in, set back 1/2 in | – | R160 |
@@ -319,7 +319,6 @@
 | Reglet depth / into mortar joint | 1½ in / 1 in | – | SMACNA |
 | Reglet fastening to forms | – | 12 in o.c. | SMACNA |
 | Counterflashing laps | 3 in (R160) or 4 in (SMACNA) | – | |
-| Copper counterflashing cleats | – | 24 in o.c. | key |
 | Through-wall flashing laps | 4 in | – | R160 |
 | Ridge flashing | 4 in laps | 10 ft pieces | SMACNA 4.22 |
 | Valley flashing end laps | 8 in | – | SMACNA |
@@ -350,10 +349,14 @@
 | Louver blade width before stiffener | – | 36 in | R95 p. 9.2 |
 | Louver support spacing | – | 60 in | R95 p. 9.16 |
 | Corrosion-resistant metal flashing thickness | 0.019 in | – | FBC 2023 Table 1503.2, 1503.2.1 |
+| Drip edge vertical lap | 1 in | – | R95 p. 2.2 |
+| Coping single lap joint | 3 in | – | R95 p. 3.1 |
+| Counterflashing receiver above roof | 10 in | – | R95 p. 4.6 |
+| Reglet depth, existing masonry | 1 1/2 in | – | R95 p. 4.6 |
 
 @@ 12
 | Gutter length per downspout | – | 50 ft | SMACNA |
-| Conductor head or downspout spacing | – | 40 ft | key |
+| Conductor head or downspout spacing | – | 40 ft | FL key |
 | Gutter expansion joint spacing | – | 50 ft | SMACNA |
 | Gutter joint lap | 1 in (HVHZ 4 in) | – | SMACNA, RAS 111 |
 | Gutter rivets | – | 2 in o.c. | SMACNA |
@@ -367,25 +370,22 @@
 | HVHZ overflow above the low point | 2 in | 4 in | FBC 1514.4.2 |
 | Gutters required | eave overhang under 6 in | – | FBC 1503.7 |
 | Overflow scupper above roof | 2 in | 4 in | FBC 1503.4.2.1 |
-| Scupper opening height | 4 in | – | FBC-P 1106.5, 1108.3 |
-| Subsoil drain diameter | 4 in | – | FBC-P 1111.1 |
-| Controlled-flow drains, roof over 10,000 sq ft | 4 | – | FPC 1110.3, 1110.4 |
+| Overflow scupper opening, any dimension (HVHZ) | 4 in | – | FBC 1514.4.2 |
 | HVHZ gutter length | – | 50 ft | RAS 111 sec. 12.3.2 |
 | Outlet flange width | 3/8 in | – | R95 p. 1.76 |
 | Drain sump size | bowl diameter + 24 in | – | R157 p. 324 |
+| Downspout strap spacing | – | 10 ft | R95 p. 1.80 |
 
 @@ 13
-| Slope over occupied space | 1/8:12 (NRCA); 1/4 in per ft (ASTM C981) | – | R161, key |
+| Slope over occupied space | 1/8:12 (NRCA) | – | R161 p. 17 |
 | Base flashing above the topping | 4 in | – | R161 |
 | Butyl and crystalline application | 40 F | – | R161 |
 | Cover EPDM and PVC sheet | 24 hours | 72 hours | R161 |
 | Bentonite confinement | 85% Proctor | – | R161 |
 | Hydrostatic pressure | 62.4 psf per ft of depth | – | |
-| Vegetated roof ballast strip | 4 ft | – | key |
 | Trench needing a protective system | 5 ft deep | – | 1926.652 |
 | Trench ladder | at 4 ft deep, within 25 ft of travel | – | 1926.651 |
 | Spoil pile setback | 2 ft | – | 1926.651 |
-| Sealant depth | 1/4 in | 1/2 in | Pecora 300 SL data sheet |
 | Wall waterproofing above groundwater | 12 in | – | FBC 1805.3.2 |
 | Under-slab PVC membrane lap | 6 in | – | FBC 1805.3.1 |
 | Masonry parging | 3/8 in | – | FBC 1805.2.2.1 |
@@ -393,6 +393,15 @@
 | Below-slab substrate slab thickness (example) | 4 in | – | R161 p. 37 |
 | Shield above slope | 18 in | – | 1926 Subpart P App B, B-1.2(3), B-1.3(2) |
 | Grade fall in first 10 ft | 6 in | – | FBC 2023 1804.4 (up.codes ch. 18) |
+| Perimeter below floor, triggers dampproof plus drain | 25% | – | FBC 1805.1.1 |
+| Groundwater near grade trigger | – | 6 in | FBC 1805.1.2 |
+| Lowered groundwater below lowest floor | 6 in | – | FBC 1805.1.3 |
+| Groundwater investigation depth below floor | – | 5 ft | FBC 1803.5.4 |
+| Under-slab poly dampproofing | 6 mil, 6 in laps | – | FBC 1805.2.1 |
+| Acrylic modified cement dampproofing | 3 lb/sq yd | – | FBC 1805.2.2 |
+| Basement floor base course | 4 in | 10% fines | FBC 1805.4.1 |
+| Foundation drain beyond footing / above footing | 12 in / 6 in | – | FBC 1805.4.2 |
+| Gravel under / over drain pipe | 2 in / 6 in | – | FBC 1805.4.2 |
 
 @@ 14
 | Fall protection trigger | 6 ft (scaffolds 10 ft) | – | 1926.501, .451 |
@@ -456,11 +465,6 @@
 | AEGCP test interval | – | 3 months | 1926.404(b)(1)(iii)(E) |
 | Small roof ACM repair | – | under 25 sq ft | 1926.1101(g)(8)(ii)(H) |
 | Lead action level | 30 µg/m³ action level | 50 µg/m³ PEL | 1926.62(b),(c)(1) |
-| Kettle extinguisher | 40-B:C within 25 ft | – | IFC 303.5 |
-| Kettle setback | 20 ft | – | IFC 303.2 |
-| Kettle attendant distance | – | 100 ft | IFC 303.4 |
-| Fuel container to burner | 10 ft (2 ft insulated) | – | IFC 303.3 |
-| Hi-boy capacity | – | 55 gal | IFC 303.7, 303.9 |
 | Wall or guardrail to count as protected | 39 in | – | 1926.500(b) |
 | Bricklayer reach below surface before protection | – | 10 in | 1926.501(b)(9)(ii) |
 | Parapet height that replaces midrail | 21 in | – | 1926.502(b)(2) |
@@ -520,9 +524,7 @@
 | Arc cable splice-free from holder | 10 ft | – | 1926.351(b)(2) |
 | Chlorinated solvents from MIG arc | 200 ft | – | 1926.353(d)(1)(i) |
 | Label update after new hazard info | – | 6 months | 1910.1200(f)(11) |
-| Employer reply to phone/fax inquiry | – | 5 working days | OSHA Inspections fact sheet FS-3783 |
-| Citation issued after violation | – | 6 months | OSHA Inspections fact sheet FS-3783 |
-| Serious violation penalty | – | $16,550 | 1903.15(d); osha.gov/penalties |
+| Serious violation penalty | – | $16,550 | 1903.15(d)(3) |
 | Willful violation penalty | $11,823 | $165,514 | 1903.15(d)(1) |
 | Citation posting time | 3 working days or until abated | – | 1903.16(a), (b) |
 | Abatement certification | – | 10 calendar days | 1903.19(c)(1), (d)(1) |
@@ -531,6 +533,25 @@
 | Type A slope, short-term, 12 ft deep or less | – | 1/2:1 | 1926 Subpart P App. B, Table B-1, Fig B-1.1 |
 | Platform width | 18 in | – | 29 CFR 1926.451(b)(2) |
 | Clearance, 6 ft lanyard | 18 | – | eCFR 1926.502(d)(16)(iii),(iv) |
+| Scaffold platform or walkway width | 18 in | – | 1926.451(b)(2) |
+| Material storage from roof edge without guardrail | 6 ft | – | 1926.502(j)(7)(i) |
+| Workers per safety monitor, App. E sample | – | 6 | 1926 Subpart M App. E |
+| Wall opening inside sill height needing protection | – | under 39 in | 1926.501(b)(14) |
+| Removable guardrail sides at material-passing hole | – | 2 | 1926.502(b)(12) |
+| Net drop test height above work level | 42 in | – | 1926.502(c)(4)(i) |
+| Net panel connection spacing | – | 6 in | 1926.502(c)(9) |
+| Arresting force with body belt | – | 900 lb | 1926.502(d)(16)(i),(ii) |
+| Body belt width | 1 5/8 in | – | 1926.502(d)(22) |
+| PFAS strength test weight | 300 lb | – | 1926 Subpart M App. C I(c) |
+| Stairrail serving as handrail | 36 in | 37 in | 1926.1052(c)(7) |
+| Flexible carrier cable guide spacing | 25 ft | 40 ft | 1926.1053(a)(23)(ii) |
+| Integral access frame rung length | 8 in | – | 1926.451(e)(6) |
+| Illumination, excavation or active storage | 3 foot-candles | – | 1926.56 Table D-3 |
+| Rubber insulating glove retest interval | – | 6 months | 1926.97 Table E-5 |
+| Driveway between combustible piles | 15 ft | – | 1926.151(c)(2),(6) |
+| Ignition sources from flammable liquid use | 50 ft | – | 1926.152(f)(1),(3) |
+| Debris drop zone barricade | 42 in high, 6 ft back | – | 1926.252(b) |
+| Provide 1904 records to OSHA | – | 4 business hours | 1904.40(a) |
 
 @@ 15
 | Penthouse height | – | 18 ft (28 ft for tanks or elevators) | FBC 1510.2 |
@@ -568,25 +589,14 @@
 | Sets of construction documents | 2 | – | FBC 107.1 |
 | Retain approved plans | 180 days | – | FBC 107.5 |
 | Temporary structure permit | – | 180 days | FBC 108.1, 108.4 |
-| Roof repaired in 12 months without full compliance | – | 25% | FBC 1511.1.1, FBCEB 706.1.1 |
+| Roof repaired in 12 months without full compliance | – | 25% | FBC 1511.1.1 |
 | Positive drainage, roof dry within | – | 48 hours | FBC 202 |
-| Existing 8d nail length | 2 1/4 in | – | FBCEB 706.7.1 |
-| 8d nails per rafter, plank deck | 2 | – | FBCEB 706.7.1.1 |
-| Supplemental deck nail length | 2 3/8 in | – | FBCEB 706.7.1.2 |
-| Building value triggering roof-to-wall retrofit | $300,000 | – | FBCEB 706.8 |
-| Roof-to-wall retrofit cost | – | 15% of reroof cost | FBCEB 706.8, 706.8.1 Exc. 2 |
-| Gable-end corner zone | – | 6 ft | FBCEB 706.8.1.3, 706.8.1.4 |
-| Retrofit connector uplift | 500 lb | – | FBCEB 706.8.1.3 |
-| Roof diaphragm removed | – | 30% | FBCEB 707.3.2 |
 | HVHZ board sheathing | 5/8 in at 24; 3/4 in at 28 | – | FBC 2322.2.2 |
 | Approved inspection to stay active | – | 180 days | FBC 105.4.1.3 |
 | Group U fire separation | 6 ft | – | FBC Table 1505.1 note |
 | Roof tank needing rated supports | 500 gal | – | FBC 1510.3 |
 | Combustible aerial support height | – | 12 ft | FBC 1510.8.1, 1510.8.5 |
 | Mechanical equipment screen height | – | 18 ft | FBC 1510.6.1 |
-| 8d nails per rafter, board decking | 2 | – | FBCEB 706.7.1.1 |
-| Adhesive deck retrofit uplift | 200 psf | – | FBCEB 706.7.1.2 |
-| Retrofit strap uplift capacity | 500 lb | – | FBCEB 706.8.1.3 |
 | HVHZ roof area for inspection waiver | – | under 1,500 sq ft | FBC 1512.4.3.2 |
 | HVHZ fastener test vs approval | 80% | – | FBC 1521.7.1 |
 | HVHZ recover systems over original | – | 1 | FBC 1521.9 |
@@ -601,9 +611,16 @@
 | Exposure D upwind fetch | 5,000 ft or 20h | – | FBC 1609.4.3 |
 | HVHZ utility shed wind load | 15 psf | – | FBC 1620.5 |
 | Roof sheathing nails near edges | – | 4 in o.c. | FBC Table 2304.10.1 note |
-| Admin verification of application | – | 10 business days | 61G20-3.007(1)(d) |
 | HVHZ gutter length | – | 50 ft | RAS 111 sec. 12.3.2 |
 | Ordinary roof live load | 20 psf | – | FBC Table 1607.1 roofs ordinary |
+| Cooling tower base area | – | 1/3 of roof deck | FBC 1510.4 |
+| Tower height above roof before noncombustible | – | 60 ft | FBC 1510.5.1 |
+| Combustible equipment screen height (20 ft separation) | – | 4 ft | FBC 1510.6.2 |
+| Roof concentrated maintenance load | 300 lb | – | FBC Table 1607.1, 1607.4 |
+| Foam plastic flame spread index | – | 75 | FBC 2603.3 |
+| Vapor permeable rating | 5 perms | – | FBC 202 |
+| Sheathing over roof foam plastic | 0.47 in | – | R200 2603.4.1.5 |
+| RAS 111 weep hole diameter | 1/2 in | – | RAS 111 sec. 8.1.4 |
 
 @@ 16
 | Retainage | 5% | 10% | Walker's p. 3 |
@@ -614,9 +631,20 @@
 | Fink / Warren truss span | 16 ft / 30 ft | 46 ft / 70 ft | Walker's |
 | Plywood nails | – | 6 in edges, 12 in field | Walker's p. 439 |
 | Drawing scale, plans and elevations | 1/8 in = 1 ft | – | Walker's |
-| Equipment rental basis | 176 hr per month | – | key |
+| Equipment rental basis | 176 hr per month | – | FL key |
 | Mortgage points | 1% | 3% (7% usury states) | R38 p. 6 |
 | Wood roof truss span | 25 ft | 200 ft | R38 p. 412 |
 | Howe truss span | 16 ft | 18 ft | R38 p. 413 |
 | Clerestory truss span | – | 60 ft | R38 p. 414 |
+| Mortgage banker fee | 1% | 2% | R38 p. 6 |
+| Overhead, large firms | 1% | 2% | R38 pp. 32-33 |
+| HVHZ joist/rafter bearing | 3 in | – | FBC 2319.3.1 |
+| Ceiling joist span before midspan support | – | 10 ft | FBC 2319.9.2, 2319.9.3 |
+| Hole in bending member | – | 1/6 depth | FBC 2319.5.1.2 |
+| End notch at bearing | – | 1/4 depth | FBC 2319.5.1.1 |
+| Dead load counted against uplift | – | 10 psf | FBC 2319.12.3 |
+| HVHZ steel connector | 20 gage | – | FBC 2319.17.1.1 |
+| Truss clear span needing bracing design | 60 ft | – | FBC 2303.4.1.3 |
+| Attic access opening | 20 x 30 in | – | FBC 1209.2 |
+| Crawl space access | 18 x 24 in | – | FBC 1209.1 |
 

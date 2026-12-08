@@ -1,0 +1,338 @@
+[
+ {
+  "ref": "r2-miner-10-047",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Hip rafters, valley rafters and ridge boards must be no smaller than the largest rafter framing into them (HVHZ).",
+  "src": "FBC 2319.12.1"
+ },
+ {
+  "ref": "r2-miner-06-003",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "HVHZ asphalt shingles must be tested per FBC Section 1523; layout, alignment and nail placement follow the product approval and RAS 115.",
+  "src": "FBC 1518.7, 1518.7.3.5"
+ },
+ {
+  "ref": "r2-miner-03-007",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Unenclosed roof tanks need covers sloping toward the tank perimeter.",
+  "src": "FBC 1510.3.3"
+ },
+ {
+  "ref": "r2-miner-07-005",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "SMACNA ch. 12 historical restoration details include cornices, formed skylights and spires.",
+  "src": "R95 pp. 12.10 to 12.18"
+ },
+ {
+  "ref": "r2-miner-12-041",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "SMACNA vented and non-vented ridge caps are on p. 6.32; window bay and ornamental roofs p. 6.40.",
+  "src": "R95 pp. 6.32, 6.40"
+ },
+ {
+  "ref": "r2-miner-03-067",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Sump pump discharge piping needs a gate valve and a full-flow check valve; one- and two-family homes need only the check valve.",
+  "src": "FPC 1113.1.4"
+ },
+ {
+  "ref": "r2-miner-08-046",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Very long cantilevered trusses can be made in three sections; 128 ft overall trusses have been built this way.",
+  "src": "R38 p. 415"
+ },
+ {
+  "ref": "r2-miner-08-079",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "No contractor or subcontractor may require any worker to work in surroundings that are unsanitary, hazardous or dangerous to health or safety.",
+  "src": "1926.20(a)(1)"
+ },
+ {
+  "ref": "r2-miner-01-049",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Horizontal lifeline sag under 30 degrees amplifies force: about 2:1 at 15 degrees sag and 6:1 at 5 degrees.",
+  "src": "1926 Subpart M App. C II(h)(6)"
+ },
+ {
+  "ref": "r2-miner-05-028",
+  "kind": "fact",
+  "ch": 6,
+  "claim": "Asphalt has excellent moisture resistance, good weathering resistance and excellent cohesive and adhesive traits, so it also adheres insulation and surfacings.",
+  "src": "R157 p. 188"
+ },
+ {
+  "ref": "r2-miner-05-030",
+  "kind": "fact",
+  "ch": 6,
+  "claim": "Strapping the plies means laying felts parallel to the slope (considered above 2:12, allowed below). Back nailing is different: nailing plies to wood nailers.",
+  "src": "R157 p. 199; R116 p. 283"
+ },
+ {
+  "ref": "r2-miner-07-017",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Water and ice-dam protection membranes may be used under architectural metal panels to prevent premature degradation.",
+  "src": "R158 pp. 129 to 130"
+ },
+ {
+  "ref": "r2-miner-01-103",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Front-end loaders may not support scaffold platforms unless designed for it; forklifts only with the whole platform attached and no travel while occupied.",
+  "src": "1926.451(c)(2)(iv),(v)"
+ },
+ {
+  "ref": "r2-miner-11-032",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "FBC 2023 1505.7 Special purpose roofs and 1505.10 Roof gardens and landscaped roofs are Reserved.",
+  "src": "FBC 1505.7, 1505.10"
+ },
+ {
+  "ref": "r2-miner-12-025",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "RC&E: the riveted soldered seam is the simplest and strongest job-fabricated metal seam (Fig. 9-20).",
+  "src": "R116 p. 253"
+ },
+ {
+  "ref": "r2-miner-10-055",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "HVHZ collar ties are designed by an engineer or architect; not needed if the ridge is a designed beam; ceiling joists may serve as collar ties.",
+  "src": "FBC 2319.12.2"
+ },
+ {
+  "ref": "r2-miner-08-068",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Built-up waterproofing plies set by hydrostatic head: one Table 2 (p. 43) serves both asphalt and coal tar membranes.",
+  "src": "R161 pp. 43-44"
+ },
+ {
+  "ref": "r2-miner-08-032",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Critical activities have zero total float; other p. 65 topics: contingency time, resource constraints, monitoring and updating.",
+  "src": "R38 pp. 64-65"
+ },
+ {
+  "ref": "r2-miner-03-030",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ salvaged tile on new work must be tested per FBC 1523 and installed per 1518.",
+  "src": "FBCEB 706.5"
+ },
+ {
+  "ref": "r2-miner-04-110",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "TAS 100 test deck set at the HVHZ minimum slope for the system, never below 2:12.",
+  "src": "TAS 100-23 sec. 8.1.2"
+ },
+ {
+  "ref": "r2-miner-10-031",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Old reproduction: blueprints could be transferred to cloth drawings or sepia prints, which could be altered and printed like an original tracing.",
+  "src": "R38 p. 16"
+ },
+ {
+  "ref": "r2-miner-11-113",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Every roof girder and at least every other roof beam must be anchored to its supporting member.",
+  "src": "R200 2304.11.1.3"
+ },
+ {
+  "ref": "r2-miner-08-021",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Under fast track, successful phase subs may be assigned to a GC as in a lump-sum contract, or contract directly with the owner (multiple bidding).",
+  "src": "R38 p. 47"
+ },
+ {
+  "ref": "r2-miner-02-116",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "No work on sloped or benched faces above other workers unless those below are protected from falling or rolling material.",
+  "src": "1926.652(f)"
+ },
+ {
+  "ref": "r2-miner-08-023",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Contractor's Equipment Floater and Installation Floater are insurance coverages listed under Insurance, Taxes and Bonds.",
+  "src": "R38 p. 49"
+ },
+ {
+  "ref": "r2-miner-07-027",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Fastener choice by galvanic action: R158 Figure 8-4; metal expansion coefficients: R160 Appendix 1 p. 194; building materials: SMACNA Table A-8.",
+  "src": "R158 p. 172; R160 p. 194; R95 p. A.6"
+ },
+ {
+  "ref": "r2-miner-04-120",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "TAS 124 is not used on roof assemblies over steel decks.",
+  "src": "TAS 124 sec. 1.2"
+ },
+ {
+  "ref": "r2-miner-07-042",
+  "kind": "fact",
+  "ch": 11,
+  "claim": "SMACNA flashing chapter details: valley installation p. 4.18, chimney pp. 4.26 to 4.28, ledge p. 4.30, dormer head and sill p. 4.32.",
+  "src": "R95 pp. 4.18 to 4.32"
+ },
+ {
+  "ref": "r2-miner-08-013",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "FUTA gross rate 6.0% on first $7,000 = $420 per employee before state credit; full credit cuts it to $42 per employee.",
+  "src": "R38 p. 31"
+ },
+ {
+  "ref": "r2-miner-05-027",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Pipe penetrations on reroofs: different pipe types need different flashing methods; NRCA lists three (R157 p. 302).",
+  "src": "R157 p. 302"
+ },
+ {
+  "ref": "r2-miner-11-056",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Unenclosed roof tanks must have covers sloping toward the tank perimeter.",
+  "src": "FBC 1510.3.3"
+ },
+ {
+  "ref": "r2-miner-05-062",
+  "kind": "fact",
+  "ch": 8,
+  "claim": "EPDM inside corners: run the field membrane up to bridge the roof-to-wall transition as continuous wall flashing; steps in Fig. 10-17.",
+  "src": "R157 p. 332, pp. 337 to 339"
+ },
+ {
+  "ref": "r2-miner-04-054",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "HVHZ exposed waterproofing with no overburden must be manufacturer-approved for vehicular or pedestrian traffic.",
+  "src": "FBC 1519.16.2"
+ },
+ {
+  "ref": "r2-miner-01-019",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Workers on a surface where leading edges are being built, but not doing that work, still need guardrail, net or PFAS at 6 ft.",
+  "src": "1926.501(b)(2)(ii)"
+ },
+ {
+  "ref": "r2-miner-07-044",
+  "kind": "fact",
+  "ch": 11,
+  "claim": "Shingle roof ridge flashing (Figs. 4-12A, B) is formed in 10 ft lengths lapped at least 4 in; it caps the ridge.",
+  "src": "R95 p. 4.22"
+ },
+ {
+  "ref": "r2-miner-01-134",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Two-point (swing stage) fiber rope blocks: at least one double and one single block.",
+  "src": "1926.452(p)(3)"
+ },
+ {
+  "ref": "r2-miner-04-012",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ tile calcs: aerodynamic multiplier, Mg, Mf, F' and average tile weight come from the product approval; mean roof height and slope from the job site.",
+  "src": "FBC 1525 Section E"
+ },
+ {
+  "ref": "r2-miner-06-048",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "HVHZ wire mesh alternate for the first course: 20 ga galvanized, openings 1/2 to 1-1/2 in, minimum 12 in exposure, fastened through underlayment with tin caps.",
+  "src": "FBC 1518.8.10"
+ },
+ {
+  "ref": "r2-miner-01-057",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "CAZ control line runs the full length of the edge, roughly parallel to it, and ties into a guardrail or wall at each end.",
+  "src": "1926.502(g)(1)(iii),(iv)"
+ },
+ {
+  "ref": "r2-miner-04-121",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "TAS 124 over existing roofs: half the tests in Zones 2 and 3, half in Zone 1; count per TAS 124 Table 1.",
+  "src": "TAS 124-20 sec. 7.1"
+ },
+ {
+  "ref": "r2-miner-11-083",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ counterflashing is turned down over base flashing at least 3 in and side lapped at least 4 in.",
+  "src": "FBC 1514.2.4.1, 1514.2.4.2"
+ },
+ {
+  "ref": "r2-miner-07-058",
+  "kind": "fact",
+  "ch": 9,
+  "claim": "Two general types of wood panels used as SPF roof decks: plywood and oriented strand board.",
+  "src": "R158 p. 406"
+ },
+ {
+  "ref": "r2-miner-01-070",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Temporary stair treads must be wood or other solid material, full width and depth of the stair; replace when worn below the pan top.",
+  "src": "1926.1052(b)(1),(3)"
+ },
+ {
+  "ref": "r2-miner-04-090",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RAS 115 starter nailing: line no higher than 4 in above the eave, nails 6 in o.c. max.",
+  "src": "RAS 115 sec. 6.4"
+ },
+ {
+  "ref": "r2-miner-12-013",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Metal shingle underlayment follows 1507.1.1; 1507.5.3.1 (high wind) and 1507.5.4 (ice barrier) are both Reserved in Florida.",
+  "src": "FBC 1507.5.3, 1507.5.3.1, 1507.5.4"
+ },
+ {
+  "ref": "r2-miner-10-083",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "RC&E plywood sheathing: minimum grade C-D with exterior glue; the span index (32) is the maximum, not minimum, span over supports.",
+  "src": "R116 p. 27"
+ },
+ {
+  "ref": "r2-miner-04-095",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "RAS 117 multilayer insulation: use the top panel's fastener density; if the top layer is hot-mopped, use the base layer's density.",
+  "src": "RAS 117 sec. 9.4"
+ },
+ {
+  "ref": "r2-miner-11-025",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "FBC 2023 Table 1504.8 (max mean roof height for aggregate roofs outside hurricane-prone regions) is Reserved; only the 3:12, 400 lb gravel, 300 lb slag rules remain.",
+  "src": "FBC 1504.8, Table 1504.8"
+ }
+]

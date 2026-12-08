@@ -1,0 +1,7 @@
+- blocked host: cdn11.bigcommerce.com (FBC CE course PDFs with answers to review questions)
+- blocked host: www.floridaroof.com
+- blocked host: www.slideshare.net
+- blocked host: www.spri.org
+- blocked host: rooferscoffeeshop.com
+- blocked host: www8.miamidade.gov
+- blocked host: shop.iccsafe.org

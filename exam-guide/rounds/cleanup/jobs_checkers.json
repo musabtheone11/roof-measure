@@ -1,0 +1,281 @@
+[
+ {
+  "name": "clean-01",
+  "role": "checker",
+  "model": "opus",
+  "desc": "minmax.md lines 29..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-01.json",
+  "prompt": "You are agent \"clean-01\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-01. Your task file is rounds/cleanup/tasks/clean-01.json (18 lines of guide/minmax.md). Write rounds/cleanup/out/clean-01.json.\n"
+ },
+ {
+  "name": "clean-02",
+  "role": "checker",
+  "model": "opus",
+  "desc": "minmax.md lines 155..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-02.json",
+  "prompt": "You are agent \"clean-02\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-02. Your task file is rounds/cleanup/tasks/clean-02.json (18 lines of guide/minmax.md). Write rounds/cleanup/out/clean-02.json.\n"
+ },
+ {
+  "name": "clean-03",
+  "role": "checker",
+  "model": "opus",
+  "desc": "minmax.md lines 428..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-03.json",
+  "prompt": "You are agent \"clean-03\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-03. Your task file is rounds/cleanup/tasks/clean-03.json (18 lines of guide/minmax.md). Write rounds/cleanup/out/clean-03.json.\n"
+ },
+ {
+  "name": "clean-04",
+  "role": "checker",
+  "model": "opus",
+  "desc": "minmax.md lines 633..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-04.json",
+  "prompt": "You are agent \"clean-04\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-04. Your task file is rounds/cleanup/tasks/clean-04.json (8 lines of guide/minmax.md). Write rounds/cleanup/out/clean-04.json.\n"
+ },
+ {
+  "name": "clean-05",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p1.md lines 49..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-05.json",
+  "prompt": "You are agent \"clean-05\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-05. Your task file is rounds/cleanup/tasks/clean-05.json (6 lines of guide/p1.md). Write rounds/cleanup/out/clean-05.json.\n"
+ },
+ {
+  "name": "clean-06",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p2.md lines 50..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-06.json",
+  "prompt": "You are agent \"clean-06\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-06. Your task file is rounds/cleanup/tasks/clean-06.json (18 lines of guide/p2.md). Write rounds/cleanup/out/clean-06.json.\n"
+ },
+ {
+  "name": "clean-07",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p2.md lines 221..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-07.json",
+  "prompt": "You are agent \"clean-07\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-07. Your task file is rounds/cleanup/tasks/clean-07.json (18 lines of guide/p2.md). Write rounds/cleanup/out/clean-07.json.\n"
+ },
+ {
+  "name": "clean-08",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p2.md lines 345..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-08.json",
+  "prompt": "You are agent \"clean-08\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-08. Your task file is rounds/cleanup/tasks/clean-08.json (1 lines of guide/p2.md). Write rounds/cleanup/out/clean-08.json.\n"
+ },
+ {
+  "name": "clean-09",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p3.md lines 18..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-09.json",
+  "prompt": "You are agent \"clean-09\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-09. Your task file is rounds/cleanup/tasks/clean-09.json (18 lines of guide/p3.md). Write rounds/cleanup/out/clean-09.json.\n"
+ },
+ {
+  "name": "clean-10",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p3.md lines 63..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-10.json",
+  "prompt": "You are agent \"clean-10\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-10. Your task file is rounds/cleanup/tasks/clean-10.json (18 lines of guide/p3.md). Write rounds/cleanup/out/clean-10.json.\n"
+ },
+ {
+  "name": "clean-11",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p3.md lines 108..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-11.json",
+  "prompt": "You are agent \"clean-11\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-11. Your task file is rounds/cleanup/tasks/clean-11.json (18 lines of guide/p3.md). Write rounds/cleanup/out/clean-11.json.\n"
+ },
+ {
+  "name": "clean-12",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p3.md lines 155..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-12.json",
+  "prompt": "You are agent \"clean-12\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-12. Your task file is rounds/cleanup/tasks/clean-12.json (18 lines of guide/p3.md). Write rounds/cleanup/out/clean-12.json.\n"
+ },
+ {
+  "name": "clean-13",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p3.md lines 272..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-13.json",
+  "prompt": "You are agent \"clean-13\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-13. Your task file is rounds/cleanup/tasks/clean-13.json (13 lines of guide/p3.md). Write rounds/cleanup/out/clean-13.json.\n"
+ },
+ {
+  "name": "clean-14",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p4.md lines 48..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-14.json",
+  "prompt": "You are agent \"clean-14\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-14. Your task file is rounds/cleanup/tasks/clean-14.json (18 lines of guide/p4.md). Write rounds/cleanup/out/clean-14.json.\n"
+ },
+ {
+  "name": "clean-15",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p4.md lines 298..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-15.json",
+  "prompt": "You are agent \"clean-15\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-15. Your task file is rounds/cleanup/tasks/clean-15.json (6 lines of guide/p4.md). Write rounds/cleanup/out/clean-15.json.\n"
+ },
+ {
+  "name": "clean-16",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p5.md lines 79..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-16.json",
+  "prompt": "You are agent \"clean-16\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-16. Your task file is rounds/cleanup/tasks/clean-16.json (18 lines of guide/p5.md). Write rounds/cleanup/out/clean-16.json.\n"
+ },
+ {
+  "name": "clean-17",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p5.md lines 367..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-17.json",
+  "prompt": "You are agent \"clean-17\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-17. Your task file is rounds/cleanup/tasks/clean-17.json (18 lines of guide/p5.md). Write rounds/cleanup/out/clean-17.json.\n"
+ },
+ {
+  "name": "clean-18",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p5.md lines 457..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-18.json",
+  "prompt": "You are agent \"clean-18\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-18. Your task file is rounds/cleanup/tasks/clean-18.json (18 lines of guide/p5.md). Write rounds/cleanup/out/clean-18.json.\n"
+ },
+ {
+  "name": "clean-19",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p5.md lines 481..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-19.json",
+  "prompt": "You are agent \"clean-19\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-19. Your task file is rounds/cleanup/tasks/clean-19.json (11 lines of guide/p5.md). Write rounds/cleanup/out/clean-19.json.\n"
+ },
+ {
+  "name": "clean-20",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p6.md lines 37..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-20.json",
+  "prompt": "You are agent \"clean-20\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-20. Your task file is rounds/cleanup/tasks/clean-20.json (18 lines of guide/p6.md). Write rounds/cleanup/out/clean-20.json.\n"
+ },
+ {
+  "name": "clean-21",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p6.md lines 123..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-21.json",
+  "prompt": "You are agent \"clean-21\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-21. Your task file is rounds/cleanup/tasks/clean-21.json (18 lines of guide/p6.md). Write rounds/cleanup/out/clean-21.json.\n"
+ },
+ {
+  "name": "clean-22",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p6.md lines 602..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-22.json",
+  "prompt": "You are agent \"clean-22\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-22. Your task file is rounds/cleanup/tasks/clean-22.json (18 lines of guide/p6.md). Write rounds/cleanup/out/clean-22.json.\n"
+ },
+ {
+  "name": "clean-23",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p6.md lines 847..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-23.json",
+  "prompt": "You are agent \"clean-23\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-23. Your task file is rounds/cleanup/tasks/clean-23.json (18 lines of guide/p6.md). Write rounds/cleanup/out/clean-23.json.\n"
+ },
+ {
+  "name": "clean-24",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p6.md lines 959..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-24.json",
+  "prompt": "You are agent \"clean-24\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-24. Your task file is rounds/cleanup/tasks/clean-24.json (18 lines of guide/p6.md). Write rounds/cleanup/out/clean-24.json.\n"
+ },
+ {
+  "name": "clean-25",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p6.md lines 1076..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-25.json",
+  "prompt": "You are agent \"clean-25\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-25. Your task file is rounds/cleanup/tasks/clean-25.json (18 lines of guide/p6.md). Write rounds/cleanup/out/clean-25.json.\n"
+ },
+ {
+  "name": "clean-26",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p6.md lines 1142..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-26.json",
+  "prompt": "You are agent \"clean-26\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-26. Your task file is rounds/cleanup/tasks/clean-26.json (18 lines of guide/p6.md). Write rounds/cleanup/out/clean-26.json.\n"
+ },
+ {
+  "name": "clean-27",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p6.md lines 1431..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-27.json",
+  "prompt": "You are agent \"clean-27\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-27. Your task file is rounds/cleanup/tasks/clean-27.json (18 lines of guide/p6.md). Write rounds/cleanup/out/clean-27.json.\n"
+ },
+ {
+  "name": "clean-28",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p6.md lines 1525..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-28.json",
+  "prompt": "You are agent \"clean-28\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-28. Your task file is rounds/cleanup/tasks/clean-28.json (18 lines of guide/p6.md). Write rounds/cleanup/out/clean-28.json.\n"
+ },
+ {
+  "name": "clean-29",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p6.md lines 1677..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-29.json",
+  "prompt": "You are agent \"clean-29\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-29. Your task file is rounds/cleanup/tasks/clean-29.json (18 lines of guide/p6.md). Write rounds/cleanup/out/clean-29.json.\n"
+ },
+ {
+  "name": "clean-30",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p6.md lines 1695..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-30.json",
+  "prompt": "You are agent \"clean-30\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-30. Your task file is rounds/cleanup/tasks/clean-30.json (18 lines of guide/p6.md). Write rounds/cleanup/out/clean-30.json.\n"
+ },
+ {
+  "name": "clean-31",
+  "role": "checker",
+  "model": "opus",
+  "desc": "p6.md lines 1863..",
+  "timeout_s": 3600,
+  "out": "rounds/cleanup/out/clean-31.json",
+  "prompt": "You are agent \"clean-31\", role checker, in the book-only cleanup of the Florida roofing exam guide project. First read agents/common.md, then agents/checker.md, and follow them exactly. <name> = clean-31. Your task file is rounds/cleanup/tasks/clean-31.json (5 lines of guide/p6.md). Write rounds/cleanup/out/clean-31.json.\n"
+ }
+]

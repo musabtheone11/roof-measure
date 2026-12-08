@@ -1,0 +1,3 @@
+- https://up.codes/viewer/florida/fl-test-protocols-2023/chapter/roof_app_std_no-111-20_/roofing-application-standard-ras-no-111-20-standard-requirements-for-attachment: RAS 111-20 full text, needs login
+- https://up.codes/viewer/florida/fl-test-protocols-2023/chapter/testing_app_std_124-20_/testing-application-standard-tas-124-20-test-procedure-for-field-uplift-resistan: TAS 124-20 full text, needs login
+- blocked host: codes.iccsafe.org (403)

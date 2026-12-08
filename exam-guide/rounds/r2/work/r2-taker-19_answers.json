@@ -1,0 +1,207 @@
+{
+ "1": {
+  "answer": "K-series joists",
+  "basis": "guess",
+  "loc": "guide silent; only SJI joist type among choices"
+ },
+ "2": {
+  "answer": "provide lateral stability to the joist chords during erection and i...",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "3": {
+  "answer": "attach at least one end on both sides of the seat to the supporting...",
+  "basis": "guess",
+  "loc": "guide silent; 1926.757 not in guide"
+ },
+ "4": {
+  "answer": "weld bridging to the joist chords, not to the web members",
+  "basis": "guess",
+  "loc": "guide silent; chord vs web a coin flip"
+ },
+ "5": {
+  "answer": "275 plf",
+  "basis": "reasoned",
+  "loc": "ch1 formulas: 5 ft x 55 psf = 275 plf"
+ },
+ "6": {
+  "answer": "left in place; the joist is fabricated with camber to offset dead-l...",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "7": {
+  "answer": "span between joists and act as a diaphragm once properly fastened",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "8": {
+  "answer": "both ends shall be attached as specified and the erection-bridging ...",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "9": {
+  "answer": "18 inches deep, K-series, chord section 4",
+  "basis": "guess",
+  "loc": "guide silent; 18K4 not defined"
+ },
+ "10": {
+  "answer": "before the hoisting cables are released from the joists that requir...",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "11": {
+  "answer": "a fillet weld on each side of the seat, or the specified bolted con...",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "12": {
+  "answer": "thicker steel (lower gage number), structural designation, and an e...",
+  "basis": "reasoned",
+  "loc": "ch10 Gauges (lower number = thicker); ch16 Framing and trusses: light gage 12 to 18 gauge"
+ },
+ "13": {
+  "answer": "shed water that gets behind the cladding and protect the sheathing",
+  "basis": "guess",
+  "loc": "guide silent; WRB not covered"
+ },
+ "14": {
+  "answer": "100 square feet",
+  "basis": "sheet",
+  "loc": "ch1 Book and code facts: A square = 100 sq ft"
+ },
+ "15": {
+  "answer": "the manufacturer and IBC low-slope provisions are followed, typical...",
+  "basis": "sheet",
+  "loc": "ch2 Slope and deck: 2:12 min, double underlayment 2:12 to under 4:12"
+ },
+ "16": {
+  "answer": "meets a vertical wall, to divert water out of the wall and into the...",
+  "basis": "sheet",
+  "loc": "ch2 Flashing at walls: kickout diverts roof-wall runoff away from wall"
+ },
+ "17": {
+  "answer": "20 squares",
+  "basis": "reasoned",
+  "loc": "ch1 Step by step: 48x32 x 1.118 = 1,717 sf; +12% = 1,923; round up at end = 20 sq"
+ },
+ "18": {
+  "answer": "hydrostatic pressure or a high water table will act against the bas...",
+  "basis": "sheet",
+  "loc": "ch13 The basics: waterproofing resists hydrostatic pressure"
+ },
+ "19": {
+  "answer": "at eaves and rakes to shed water off the edge and protect the deck",
+  "basis": "sheet",
+  "loc": "ch2 Drip edge: eaves and gables"
+ },
+ "20": {
+  "answer": "the building official's Table R301.2/climate data or IBC Chapter 15...",
+  "basis": "reasoned",
+  "loc": "ch2 Underlayment: FBC ice barrier reserved, IRC/IBC and climate data govern elsewhere"
+ },
+ "21": {
+  "answer": "on the warm-in-winter (interior) side of the insulation",
+  "basis": "reasoned",
+  "loc": "ch5 Vapor and air retarders: retarder where cold and humid, warm side of insulation"
+ },
+ "22": {
+  "answer": "6,120 square feet",
+  "basis": "reasoned",
+  "loc": "walls 200 ft x 36 ft = 7,200 sf; less 15% = 6,120"
+ },
+ "23": {
+  "answer": "the drainage plane can discharge and the stucco is kept out of cont...",
+  "basis": "guess",
+  "loc": "guide silent; weep screed not covered, other choices clearly wrong"
+ },
+ "24": {
+  "answer": "6 feet or more",
+  "basis": "sheet",
+  "loc": "ch14 Fall protection: min 6 ft trigger"
+ },
+ "25": {
+  "answer": "4:1 (1 foot out for each 4 feet of working length)",
+  "basis": "sheet",
+  "loc": "ch14 Ladders: base out 1/4 of working height (4:1)"
+ },
+ "26": {
+  "answer": "a protective system (sloping, benching, shoring, or shielding) unle...",
+  "basis": "sheet",
+  "loc": "ch13 Testing and job rules: trench 5 ft+ needs protective system, ladder at 4 ft within 25 ft"
+ },
+ "27": {
+  "answer": "1-1/2 horizontal to 1 vertical (34 degrees)",
+  "basis": "sheet",
+  "loc": "ch13 Testing and job rules: Type C 1.5:1"
+ },
+ "28": {
+  "answer": "27 feet",
+  "basis": "reasoned",
+  "loc": "ch13: Type C 1.5:1; 8 ft x 1.5 = 12 ft each side; 3 + 24 = 27"
+ },
+ "29": {
+  "answer": "10 feet",
+  "basis": "sheet",
+  "loc": "ch14 min/max: spoil 2 ft (ch13), scaffolds 10 ft"
+ },
+ "30": {
+  "answer": "14 feet",
+  "basis": "reasoned",
+  "loc": "scale 1/4 in = 1 ft: 3.5 / 0.25 = 14 ft"
+ },
+ "31": {
+  "answer": "40 occupants",
+  "basis": "reasoned",
+  "loc": "6,000 / 150 = 40"
+ },
+ "32": {
+  "answer": "80 occupants and at least two exits",
+  "basis": "guess",
+  "loc": "guide silent; 12,000/150 = 80 rules out other counts, exits not in guide"
+ },
+ "33": {
+  "answer": "50 psf",
+  "basis": "guess",
+  "loc": "guide silent; office live load not in guide (only roof 30 psf)"
+ },
+ "34": {
+  "answer": "Maximum 7-inch riser, minimum 11-inch tread, and handrails 34 to 38...",
+  "basis": "guess",
+  "loc": "guide silent; stair geometry not in guide, IRC choice excluded by wording"
+ },
+ "35": {
+  "answer": "measuring and counting the material and labor items shown on the dr...",
+  "basis": "guess",
+  "loc": "guide silent; takeoff term not defined"
+ },
+ "36": {
+  "answer": "cutting, breakage, laps, and unusable off-cuts during installation",
+  "basis": "reasoned",
+  "loc": "ch1 waste factors: extra material for cutting and laps"
+ },
+ "37": {
+  "answer": "USD 3,960",
+  "basis": "reasoned",
+  "loc": "36x30x0.5 = 540 cf = 20 cy; +10% = 22 cy x $180 = $3,960"
+ },
+ "38": {
+  "answer": "Type V-B unsprinklered Group B is generally limited to 2 stories, s...",
+  "basis": "guess",
+  "loc": "guide silent; IBC height tables not in guide"
+ },
+ "39": {
+  "answer": "Group B, business",
+  "basis": "guess",
+  "loc": "guide silent; occupancy groups not in guide"
+ },
+ "40": {
+  "answer": "4-inch sphere",
+  "basis": "guess",
+  "loc": "guide silent; sphere size not in guide"
+ },
+ "41": {
+  "answer": "43,200 pounds",
+  "basis": "reasoned",
+  "loc": "24x36 = 864 sf x 50 psf = 43,200 lb"
+ }
+}

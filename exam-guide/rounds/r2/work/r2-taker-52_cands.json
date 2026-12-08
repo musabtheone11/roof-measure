@@ -1,0 +1,731 @@
+[
+ {
+  "n": 1,
+  "q": "What is the minimum recommended slope for flat roofs?",
+  "choices": [
+   "1/8\" per foot (1:100)",
+   "1/4\" per foot (1:50)",
+   "1/2\" per foot (1:24)",
+   "3/8\" per foot (1:32)"
+  ],
+  "seen_ratio": 0.817,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Which type of roofing material is typically used for low-slope roofs?",
+  "choices": [
+   "Thatch",
+   "Roll or continuous membrane roofing",
+   "Tiles",
+   "Shingles"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What is the primary function of a roof system?",
+  "choices": [
+   "To provide aesthetic appeal",
+   "To serve as a sheltering element for interior spaces",
+   "To support solar panels",
+   "To enhance ventilation"
+  ],
+  "seen_ratio": 0.844,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Which of the following roof types is characterized by a curved top chord?",
+  "choices": [
+   "Bowstring trusses",
+   "Scissors trusses",
+   "Flat trusses",
+   "Warren trusses"
+  ],
+  "seen_ratio": 0.343,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "What is the purpose of a roofing membrane?",
+  "choices": [
+   "To provide insulation",
+   "To shed rainwater",
+   "To support structural loads",
+   "To enhance aesthetic value"
+  ],
+  "seen_ratio": 0.718,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Which framing method is used for sloping roofs?",
+  "choices": [
+   "Wood or steel rafters and sheathing",
+   "Concrete slabs",
+   "Precast concrete units",
+   "Metal decking only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "What is a common characteristic of steel rigid frames?",
+  "choices": [
+   "They are primarily made of wood",
+   "They consist of two columns and a beam or girder",
+   "They are only used for flat roofs",
+   "They are flexible and lightweight"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What type of roof system is typically used for large spans?",
+  "choices": [
+   "Cementitious roof planks",
+   "Light-gauge steel framing",
+   "Steel trusses",
+   "Wood rafters"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Which of the following is NOT a type of truss mentioned?",
+  "choices": [
+   "Howe truss",
+   "Arch truss",
+   "Crescent truss",
+   "Pratt truss"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "What is the primary concern when designing a roof to resist lateral forces?",
+  "choices": [
+   "Aesthetic appeal",
+   "Cost of materials",
+   "Weight of the roofing material",
+   "Structural integrity and bracing"
+  ],
+  "seen_ratio": 0.464,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Torn or split valley flashings may indicate that _____.",
+  "choices": [
+   "they have been repaired",
+   "they are too short",
+   "they are made of the wrong material",
+   "they need to be crimped at the center line",
+   "they are too tightly nailed"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Identify the second (upper) layer of flashing that covers a bottom layer of flashing.",
+  "choices": [
+   "a bottom layer of flashing covered by step flashing",
+   "a second (upper) layer of flashing that covers a bottom layer of flash",
+   "a special ridge cover used with tile roofs",
+   "the kind of flashing used at the rake edge of the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "What type of ridge cover is commonly used with asphalt shingles?",
+  "choices": [
+   "Asphalt shingles",
+   "Drip edge flashing",
+   "Metal flashings"
+  ],
+  "seen_ratio": 0.655,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What is an open valley?",
+  "choices": [
+   "one where no flashing is used",
+   "one where the flashing is not visible",
+   "one where the flashing is visible",
+   "one where the roofing covers the valley"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "What is the feature installed uphill of the chimney to allow water and debris to flow around the chimney?",
+  "choices": [
+   "Flashing",
+   "Gutter",
+   "Soffit",
+   "Downspout"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What should the home inspector do upon encountering tarred valleys?",
+  "choices": [
+   "probe through the tar to see what's underneath",
+   "report tarred valleys as closed valleys",
+   "walk on the tar to see if it's tight"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Where should step flashing be used?",
+  "choices": [
+   "around the plumbing stack",
+   "at the edge of eave and rake"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What is a rake as it relates to roofs?",
+  "choices": [
+   "a flashing at the edge of the roof",
+   "a tool used to clean debris from the chimney",
+   "the board at the eaves",
+   "the overhang at the gable end of the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "In the attic area, cracks or missing bricks in the unlined flue should be reported as _____.",
+  "choices": [
+   "a safety hazard",
+   "needs cleaning",
+   "not evaluated",
+   "not visible"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "What is a drywell?",
+  "choices": [
+   "a concrete trough in the ground around the house that receives water r",
+   "an underground cavity that receives water runoff from the roof",
+   "an unused underground oil tank",
+   "a well that is no longer used"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Which gutters, if properly maintained, can be expected to last the longest?",
+  "choices": [
+   "aluminum",
+   "copper",
+   "plastic",
+   "wood"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "What is the standard slope (rise/run) for a residential roof in Dallas?",
+  "choices": [
+   "12/5",
+   "7/12",
+   "12/7",
+   "4/12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "What is the purpose of thermal insulation in roofs?",
+  "choices": [
+   "To increase the roof's durability",
+   "To enhance sound insulation",
+   "To prevent water leakage",
+   "To reduce heat loss and prevent excessive heat gain"
+  ],
+  "seen_ratio": 0.66,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What is the function of common rafters in a roof?",
+  "choices": [
+   "To support the roof by spanning between the wall plate and the ridge",
+   "To provide ventilation",
+   "To connect the common rafters and prevent them from spreading",
+   "To act as beams and support rafters"
+  ],
+  "seen_ratio": 0.515,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "What is the role of a ridge in roofing?",
+  "choices": [
+   "To support the rafters",
+   "To provide a base for the roof tiles",
+   "To connect pairs of common rafters at the apex of the roof",
+   "To distribute loads evenly over the walls"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Which type of rafter is located at the intersection of internal angles?",
+  "choices": [
+   "Valley rafters",
+   "Jack rafters",
+   "Hip rafters",
+   "Common rafters"
+  ],
+  "seen_ratio": 0.577,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "What is the purpose of wall plates in roofing?",
+  "choices": [
+   "To prevent condensation",
+   "To enhance the roof's aesthetic appeal",
+   "To fix the roof members and distribute loads evenly over the walls",
+   "To provide sound insulation"
+  ],
+  "seen_ratio": 0.764,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What is the function of collars in a roof structure?",
+  "choices": [
+   "To act as beams",
+   "To provide ventilation",
+   "To prevent the common rafters from spreading outwards",
+   "To support the rafters"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "What is the purpose of ventilation in roofs?",
+  "choices": [
+   "To support solar panels",
+   "To remove water vapor and prevent condensation",
+   "To enhance fire resistance",
+   "To increase the roof's strength"
+  ],
+  "seen_ratio": 0.756,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What is the function of purlins in a roof?",
+  "choices": [
+   "To provide support to the rafters",
+   "To connect the common rafters",
+   "To act as a vapor barrier",
+   "To provide sound insulation"
+  ],
+  "seen_ratio": 0.651,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "What is the role of vapour barriers in roofing?",
+  "choices": [
+   "To support the rafters",
+   "To reduce the amount of moisture reaching the roof",
+   "To provide thermal insulation",
+   "To enhance the roof's aesthetic appeal"
+  ],
+  "seen_ratio": 0.516,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "At what height does OSHA fall protection apply?",
+  "choices": [
+   "4 feet or higher",
+   "5 feet or higher",
+   "6 feet or higher",
+   "10 feet or higher"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "According to OSHA, what is the rule regarding moving ladders?",
+  "choices": [
+   "The ladder can be moved as long as it is not too high.",
+   "The ladder should never be moved when a person is on it.",
+   "The ladder can be moved if it is securely tied.",
+   "The ladder should be moved quickly to avoid delays."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "What is the most commonly used material for copings in low-slope metal roofing systems?",
+  "choices": [
+   "Plastic caps to improve the aesthetic of the roof.",
+   "Metal caps to weatherproof the top of the parapet wall.",
+   "Ceramic caps for better insulation.",
+   "Wooden caps for a natural look."
+  ],
+  "seen_ratio": 0.703,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Which of the following serves as the weatherproofing component in a low-sloping BUR roof membrane?",
+  "choices": [
+   "Bitumen or Cold-Applied Adhesive",
+   "Thermal insulation",
+   "Vapor barrier",
+   "Roofing felt"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "How should reinforcement be installed in a build-up low-slope roof membrane?",
+  "choices": [
+   "Above the top layer of waterproofing material",
+   "Between the insulation and the deck",
+   "Embedded between layers of waterproofing material",
+   "On top of the vapor barrier"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Which of these is most accurate about open valleys in a wood roofing system?",
+  "choices": [
+   "Metal valley flashing is used to carry runoff water",
+   "Open valleys are sealed with bitumen",
+   "Open valleys are covered with shingles",
+   "Open valleys require no additional materials"
+  ],
+  "seen_ratio": 0.52,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "According to the NRCA, what is the minimum suggested thickness for galvanized steel used in an open valley with an asphalt shingle roof syst",
+  "choices": [
+   "24ga",
+   "26ga",
+   "28ga",
+   "30ga"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "An open valley that is 20 feet long and 6 inches wide at the ridge should be how wide at the eaves?",
+  "choices": [
+   "6-8 inches",
+   "8-10 inches",
+   "8-12 inches",
+   "10-14 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "What size water and ice dam protection should be used on a roof slope less than 4:12?",
+  "choices": [
+   "A minimum of 24 inches from the inside exterior wall of the building",
+   "A minimum of 30 inches from the inside exterior wall of the building",
+   "A minimum of 36 inches from the inside exterior wall of the building",
+   "A minimum of 42 inches from the inside exterior wall of the building"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "What provides a hidden method of anchorage to avoid the exposure of mechanical fasteners?",
+  "choices": [
+   "Flashing",
+   "Underlayment",
+   "Cleat",
+   "Sealant"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "How many pounds of nails per square are required when installing asphalt shingles?",
+  "choices": [
+   "1.5 pounds",
+   "2.0 pounds",
+   "2.5 pounds",
+   "3.0 pounds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "How far should a ladder extend above the roofline?",
+  "choices": [
+   "2 feet",
+   "3 feet",
+   "4 feet",
+   "5 feet"
+  ],
+  "seen_ratio": 0.815,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "At what minimum height are paraffin walls that don't require contractors to use fall protection?",
+  "choices": [
+   "39 inches or higher",
+   "36 inches or higher",
+   "42 inches or higher",
+   "30 inches or higher"
+  ],
+  "seen_ratio": 0.453,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "How far should the Warning system line be from the edge of the roof?",
+  "choices": [
+   "6 feet",
+   "10 feet",
+   "4 feet",
+   "8 feet"
+  ],
+  "seen_ratio": 0.382,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "How far away should a ladder be from the base of a building?",
+  "choices": [
+   "1 foot out for every 4 feet vertically",
+   "1 foot out for every 3 feet vertically",
+   "1 foot out for every 5 feet vertically",
+   "1 foot out for every 6 feet vertically"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "According to the NRCA, what is the recommended additional length for step flashing in a wood shingle roofing system for nonstandard shingles",
+  "choices": [
+   "Exposure plus 2 Inches in length",
+   "Exposure plus 3 Inches in length",
+   "Exposure plus 4 Inches in length",
+   "Exposure plus 5 Inches in length"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "What is the maximum slope for a low slope roof system?",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "5:12"
+  ],
+  "seen_ratio": 0.772,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "What are the two types of single-ply membranes?",
+  "choices": [
+   "Thermoset and Thermoplastic",
+   "Thermoplastic and Polymer-modified bitumen",
+   "Thermoset and Polymer-modified bitumen",
+   "Thermoplastic and Elastomeric"
+  ],
+  "seen_ratio": 0.909,
+  "seen": true
+ },
+ {
+  "n": 50,
+  "q": "What is a common slope for a steep slope roof?",
+  "choices": [
+   "2:12 and higher",
+   "3:12 and higher",
+   "4:12 and higher",
+   "5:12 and higher"
+  ],
+  "seen_ratio": 0.436,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "How many copper pieces are recommended for installing roofing slate in high wind areas?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "What system is recommended to strengthen the bond between the slate shingles or tiles and the roof?",
+  "choices": [
+   "Truss system",
+   "Joist system",
+   "Batten system",
+   "Beam system"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "What type of fastenings does the NRCA recommend when installing slate roofs?",
+  "choices": [
+   "Nail the slate directly",
+   "Just touch the nail head to the slate",
+   "Use adhesive on the nail head",
+   "Screw the slate in place"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "The distance between the exposed shingles of overlapping shingles is called the ____.",
+  "choices": [
+   "width",
+   "exposure",
+   "top lap",
+   "head lap"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "The correct order of application for a roof installation at an eave is ____.",
+  "choices": [
+   "underlayment, starter strip, finish roof material, and drip edging",
+   "drip edge flashing, starter strip, underlayment, and finish roof mater",
+   "starter strip, drip edge flashing, underlayment, and finish roof mater",
+   "drip edge flashing, underlayment, starter strip, and finish roof mater"
+  ],
+  "seen_ratio": 0.35,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "The quantities of flashing and starter strips needed for a roofing project are calculated in ____.",
+  "choices": [
+   "square feet and inches",
+   "metric equivelants",
+   "linear feet and inches",
+   "cubic feet and inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "The minimum slope on which composition shingles may be used if a double-lap underlayment is applied is ____.",
+  "choices": [
+   "4 in 12",
+   "2 in 12",
+   "1 in 12",
+   "3 in 12"
+  ],
+  "seen_ratio": 0.545,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "A portable brake is used ____.",
+  "choices": [
+   "as part of the fall protection system",
+   "to bend flashing materials",
+   "for trimming slate and tile",
+   "for controlling a material-handling hoist"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "To provide color, fire resistance, and ultralight protection, composition shingles are coated with ____.",
+  "choices": [
+   "an epoxy layer",
+   "asbestos fibers",
+   "thermoplastic resin",
+   "mineral granules"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "How many squares of shingles will you need to cover a gable roof that is 30' wide and 50' long on a 5/12 pitch? ",
+  "choices": [
+   "16.25",
+   "16.27",
+   "16.29",
+   "16.15"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "Metal roofing overlaps to ____.",
+  "choices": [
+   "provide stability",
+   "help protect from water entry",
+   "make the roof look better",
+   "give you a place to sit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

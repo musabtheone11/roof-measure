@@ -1,0 +1,352 @@
+[
+ {
+  "ref": "r2-r2-taker-30-29",
+  "kind": "dispute",
+  "question": "Current that can cause cardiac arrest?",
+  "key": "75 mA",
+  "florida_rule": "OSHA and the guide put the lowest fatal current near 50 mA; this key says 75 mA for cardiac arrest. Not a Florida roofing rule; treat key as loose.",
+  "claim": "The key '75 mA' is wrong for Florida: OSHA and the guide put the lowest fatal current near 50 mA; this key says 75 mA for cardiac arrest. Not a Florida roofing rule; treat key as loose.",
+  "src": "OSHA and the guide put the lowest fatal current near 50 mA; this key says 75 mA for cardiac arrest. Not a Florida roofing rule; treat key as loose."
+ },
+ {
+  "ref": "r2-r2-taker-42-46",
+  "kind": "offscope",
+  "question": "Main purpose of the FLSA?",
+  "key": "Minimum wage and overtime standards",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-18-20",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Framing joists are set crown up so the live load tends to straighten them.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-r2-taker-24-03",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A worker who sees a hazard should report it to the employer first so it can be fixed; a complaint to OSHA is also allowed.",
+  "src": "key: 360training"
+ },
+ {
+  "ref": "r2-r2-taker-47-16",
+  "kind": "offscope",
+  "question": "What deflection limit applies to an interior partition with brittle finish other than plaster?",
+  "key": "C) L/240",
+  "offscope_source": "IBC 2018 Table 1604.3",
+  "claim": "Off-scope: comes from IBC 2018 Table 1604.3",
+  "src": "IBC 2018 Table 1604.3"
+ },
+ {
+  "ref": "r2-r2-taker-06-53",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "Replacement wood shingle is cut about 1/2 in narrower than the opening, leaving 1/4 in gaps each side.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-r2-taker-31-07",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Soil weighs about 3,000 lb per cubic yard (roughly 100 to 110 lb per cu ft), so a spoil pile or trench wall load is heavy.",
+  "src": "key: osha.gov Harwood soil pre-test"
+ },
+ {
+  "ref": "r2-r2-taker-42-48",
+  "kind": "offscope",
+  "question": "Social Security withholding rate?",
+  "key": "6.2%",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-taker-52-19",
+  "kind": "offscope",
+  "question": "In the attic area, cracks or missing bricks in the unlined flue should be reported as _____.",
+  "key": "a safety hazard",
+  "offscope_source": "AHIT home-inspector course (chimney flue inspection)",
+  "claim": "Off-scope: comes from AHIT home-inspector course (chimney flue inspection)",
+  "src": "AHIT home-inspector course (chimney flue inspection)"
+ },
+ {
+  "ref": "r2-r2-taker-32-37",
+  "kind": "offscope",
+  "question": "Rear wheel steering on a forklift does what?",
+  "key": "c",
+  "offscope_source": "OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "claim": "Off-scope: comes from OSHA 1910.178 general industry forklift (Harwood SWA test)",
+  "src": "OSHA 1910.178 general industry forklift (Harwood SWA test)"
+ },
+ {
+  "ref": "r2-r2-taker-18-31",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Anyone applying cement, sand and water through a pneumatic hose (shotcrete) must wear head and face protection.",
+  "src": "1926.701(f)"
+ },
+ {
+  "ref": "r2-taker-15-13",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A crew hour is one hour of the whole crew at the combined wage rate; used to turn productivity into labor cost.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-r2-taker-08-12",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Hip roofs are best vented with soffit vents plus outlet ventilators along the ridge.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-taker-49-33",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Emergency tarp: heavy UV-resistant woven tarp, edges wrapped around wood battens, screwed down at close spacing, extending over the ridge; no staples or loose weights.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-r2-taker-03-14",
+  "kind": "offscope",
+  "question": "Under Chapter 440, how many officers owning 10% may file a DWC-250 exemption?",
+  "key": "3 corporate officers",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-37-28",
+  "kind": "dispute",
+  "question": "Which is NOT considered PPE under 1926?",
+  "key": "Work gloves",
+  "florida_rule": "Work gloves are PPE under 1926.95; all four options are PPE, so the key has no valid answer.",
+  "claim": "The key 'Work gloves' is wrong for Florida: Work gloves are PPE under 1926.95; all four options are PPE, so the key has no valid answer.",
+  "src": "Work gloves are PPE under 1926.95; all four options are PPE, so the key has no valid answer."
+ },
+ {
+  "ref": "r2-taker-25-28",
+  "kind": "dispute",
+  "question": "Road 26 ft 6 in wide, 2% slope from center. Drop from center to edge?",
+  "key": "4 in (deck key); true value 3-3/16 in",
+  "florida_rule": "Exact math gives 3-3/16 in (13.25 ft x 0.02 = 0.265 ft); deck key of 4 in is rounded. Not a Florida book item.",
+  "claim": "The key '4 in (deck key); true value 3-3/16 in' is wrong for Florida: Exact math gives 3-3/16 in (13.25 ft x 0.02 = 0.265 ft); deck key of 4 in is rounded. Not a Florida book item.",
+  "src": "Exact math gives 3-3/16 in (13.25 ft x 0.02 = 0.265 ft); deck key of 4 in is rounded. Not a Florida book item."
+ },
+ {
+  "ref": "r2-r2-taker-13-45",
+  "kind": "offscope",
+  "question": "What woodwork is allowed in the aluminum specialty?",
+  "key": "A",
+  "offscope_source": "FAC 61G4-15.100 aluminum specialty scope",
+  "claim": "Off-scope: comes from FAC 61G4-15.100 aluminum specialty scope",
+  "src": "FAC 61G4-15.100 aluminum specialty scope"
+ },
+ {
+  "ref": "r2-r2-taker-47-04",
+  "kind": "offscope",
+  "question": "What is the standard shop-formed longitudinal seam on rectangular galvanized duct?",
+  "key": "A) Pittsburgh lock",
+  "offscope_source": "UMC 2018 duct rules, HVAC sheet metal not roofing",
+  "claim": "Off-scope: comes from UMC 2018 duct rules, HVAC sheet metal not roofing",
+  "src": "UMC 2018 duct rules, HVAC sheet metal not roofing"
+ },
+ {
+  "ref": "r2-r2-taker-47-22",
+  "kind": "offscope",
+  "question": "What happens to the license when the Recovery Fund pays a claim, and what is the cap per claimant?",
+  "key": "B) $30,000, automatic suspension until repaid with interest",
+  "offscope_source": "Arizona ROC Recovery Fund",
+  "claim": "Off-scope: comes from Arizona ROC Recovery Fund",
+  "src": "Arizona ROC Recovery Fund"
+ },
+ {
+  "ref": "r2-r2-taker-17-09",
+  "kind": "offscope",
+  "question": "Asphalt shingle wind resistance classes in the IRC are tested to which standard?",
+  "key": "ASTM D7158 (classifications D, G, or H)",
+  "offscope_source": "IRC Table R905.2.4.1",
+  "claim": "Off-scope: comes from IRC Table R905.2.4.1",
+  "src": "IRC Table R905.2.4.1"
+ },
+ {
+  "ref": "r2-r2-taker-20-06",
+  "kind": "fix",
+  "ch": "16 Business, contracts and estimating (Walker's)",
+  "claim": "Cornice is the eave detail that connects the roof to the sidewalls; eave is the horizontal lower roof edge.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-r2-taker-26-39",
+  "kind": "dispute",
+  "question": "Slate roofing can last how long?",
+  "key": "over 100 years",
+  "florida_rule": "No Florida book gives slate life; keys conflict (80 years vs over 100 years).",
+  "claim": "The key 'over 100 years' is wrong for Florida: No Florida book gives slate life; keys conflict (80 years vs over 100 years).",
+  "src": "No Florida book gives slate life; keys conflict (80 years vs over 100 years)."
+ },
+ {
+  "ref": "r2-taker-52-04",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A bowstring truss has a curved top chord. Howe, Pratt and Warren trusses have straight chords.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-taker-48-39",
+  "kind": "offscope",
+  "question": "Correct prevailing wages paid, but no certified payroll filed. Exposure?",
+  "key": "B. Per-day penalties and withholding from progress payments (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-r2-taker-13-21",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Takeoff converts plan quantities into material quantities and costs, the direct-cost basis of a bid.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-r2-taker-14-01",
+  "kind": "offscope",
+  "question": "Penalty for contracting without a license under Florida Statute 489?",
+  "key": "C. A first-degree misdemeanor (up to $1,000 fine and/or 1 year in jail); repeat offense is a ",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-43-09",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Polycarbonate panels need expansion gaps at fasteners and edges for thermal movement, as other roof panels do.",
+  "src": "key: ProProfs"
+ },
+ {
+  "ref": "r2-r2-taker-42-31",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Bid peddling (key term): pressing the owner to reveal the lowest bid so a bidder can undercut it.",
+  "src": "key: brainscape contractor test"
+ },
+ {
+  "ref": "r2-taker-48-19",
+  "kind": "offscope",
+  "question": "Crew member laid off Friday at end of shift. When is the final paycheck due?",
+  "key": "D. Immediately (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-r2-taker-20-09",
+  "kind": "fix",
+  "ch": "16 Business, contracts and estimating (Walker's)",
+  "claim": "Rafters carry loads on pitched roofs; joists carry loads on flat roofs and ceilings.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-r2-taker-10-01",
+  "kind": "fix",
+  "ch": 4,
+  "claim": "Foam adhesive sets tile without nail or screw holes through the underlayment and gives broad-surface uplift resistance.",
+  "src": "key: open-exam-prep AZ roofing"
+ },
+ {
+  "ref": "r2-taker-49-01",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "Plan scale 1/4 in = 1 ft: multiply inches measured on the drawing by 4 for feet. An 11-1/2 in ridge is 46 ft.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-taker-48-32",
+  "kind": "offscope",
+  "question": "Deadline to file a lien foreclosure suit after recording (Civ. Code 8460)?",
+  "key": "D. 90 days (inferred from page text; key not shown)",
+  "offscope_source": "California B&P / Civil Code",
+  "claim": "Off-scope: comes from California B&P / Civil Code",
+  "src": "California B&P / Civil Code"
+ },
+ {
+  "ref": "r2-r2-taker-43-21",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "A blind (pop) rivet is set from one side; its pin head and long stem snap off. Weatherproof only, not waterproof.",
+  "src": "R160 p. 48"
+ },
+ {
+  "ref": "r2-r2-taker-51-09",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "A complete roofing system installed by the contractor gives long-term protection and a more comfortable home.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-37-18",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Employers protect workers from chemical hazards by training them and by actively monitoring affected worksites; PPE is provided up front, not only after an incident.",
+  "src": "key: wayground OSHA quiz"
+ },
+ {
+  "ref": "r2-r2-taker-47-30",
+  "kind": "offscope",
+  "question": "What sets how often federal payroll tax deposits are due?",
+  "key": "D) Tax liability from a lookback period",
+  "offscope_source": "IRS payroll deposit rules",
+  "claim": "Off-scope: comes from IRS payroll deposit rules",
+  "src": "IRS payroll deposit rules"
+ },
+ {
+  "ref": "r2-r2-taker-04-05",
+  "kind": "offscope",
+  "question": "Effect of a recorded Notice of Contest of Lien on the time to sue?",
+  "key": "2: It shortens the enforcement timeframe from 1 year to 60 d...",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r2-r2-taker-07-26",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "Before repairing a single-ply roof, first identify what type of membrane it is, since repair materials differ by membrane.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-taker-15-23",
+  "kind": "offscope",
+  "question": "In steel sheet gauge, what does a higher number mean?",
+  "key": "Thinner",
+  "offscope_source": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "claim": "Off-scope: comes from SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "src": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing"
+ },
+ {
+  "ref": "r2-r2-taker-17-35",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "Flash a nail-fin window sill first, then jambs, then head, each lapped shingle-fashion so water sheds out.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-r2-taker-42-36",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Just-in-time delivery keeps inventory low by bringing material to the job only when needed.",
+  "src": "key: brainscape contractor test"
+ },
+ {
+  "ref": "r2-r2-taker-14-22",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Quantity takeoff means measuring and counting every material and labor item shown on the plans, before pricing.",
+  "src": "key: open-exam-prep.com us-fl-cilb-building"
+ }
+]

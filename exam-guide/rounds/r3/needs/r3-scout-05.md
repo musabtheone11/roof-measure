@@ -1,0 +1,5 @@
+- blocked host: tn.gov
+- blocked host: www.oregon.gov
+- blocked host: examzify-study-guides.s3.us-east-2.amazonaws.com (403)
+- https://www.nascla.org: not checked, no free NASCLA exam sample found with keys beyond already-used OEP nascla-contractor pages
+- Note: Utah S280 roofing and Washington have no trade exam; Oregon CCB is business/law only. No state roofing bank on OEP for UT, GA, TN, OR, WA.

@@ -1,0 +1,348 @@
+[
+ {
+  "ref": "r2-taker-29-40",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Shock severity depends on current, path and duration, not on the source of current.",
+  "src": "key: osha.gov SH-31209-SH7"
+ },
+ {
+  "ref": "r2-r2-taker-06-15",
+  "kind": "dispute",
+  "question": "Nail spacing for drip edge",
+  "key": "every 18 in",
+  "florida_rule": "FBC 1507.2.9.3 says drip edge nails 12 in o.c. (4 in high wind), not 18 in",
+  "claim": "The key 'every 18 in' is wrong for Florida: FBC 1507.2.9.3 says drip edge nails 12 in o.c. (4 in high wind), not 18 in",
+  "src": "FBC 1507.2.9.3 says drip edge nails 12 in o.c. (4 in high wind), not 18 in"
+ },
+ {
+  "ref": "r2-r2-taker-26-31",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "As-built drawings: plans updated at job end to show every change made during construction.",
+  "src": "key: brainscape bids deck"
+ },
+ {
+  "ref": "r2-r2-taker-20-39",
+  "kind": "fix",
+  "ch": "16 Business, contracts and estimating (Walker's)",
+  "claim": "Prefabricated trusses cut installation cost and need no on-site fabrication.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-r2-taker-20-42",
+  "kind": "fix",
+  "ch": "16 Business, contracts and estimating (Walker's)",
+  "claim": "Ask the truss maker for a raised heel so full-depth insulation fits over the wall plate.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-r2-taker-07-29",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "The two common types of composition asphalt shingles are organic (felt) and fiberglass.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-r2-taker-06-01",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "The roof covering is the top water, wind and sun barrier; every layer below it relies on it staying watertight.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-taker-50-16",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Forklifts steer with the rear wheels, so the back end swings wide in a turn.",
+  "src": "key: osha.gov PIT pre-test"
+ },
+ {
+  "ref": "r2-taker-48-09",
+  "kind": "offscope",
+  "question": "What must canvassers who sign reroof contracts at kitchen tables be in California?",
+  "key": "A. Registered Home Improvement Salespersons (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-r2-taker-46-02",
+  "kind": "offscope",
+  "question": "Statutory Instrument number of Ireland's 2013 Construction Regulations?",
+  "key": "S.I. No. 291 of 2013",
+  "offscope_source": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "claim": "Off-scope: comes from Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "src": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS"
+ },
+ {
+  "ref": "r2-r2-taker-34-09",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: 6 to 12 in",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-r2-taker-51-48",
+  "kind": "offscope",
+  "question": "Why might an inspector need a longer ladder in older urban areas?",
+  "key": "To reach the higher roofs of older two- and three-story buildings.",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-taker-50-51",
+  "kind": "offscope",
+  "question": "What is the most dangerous electrical task for a PV technician?",
+  "key": "testing energized circuits",
+  "offscope_source": "PV technician training, Solar Energy International",
+  "claim": "Off-scope: comes from PV technician training, Solar Energy International",
+  "src": "PV technician training, Solar Energy International"
+ },
+ {
+  "ref": "r2-r2-taker-42-15",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A pre-bid conference is a bidding step, not a management aspect of the project life cycle (planning, execution, closeout).",
+  "src": "key: brainscape contractor test"
+ },
+ {
+  "ref": "r2-r2-taker-47-21",
+  "kind": "offscope",
+  "question": "What roofing experience does a qualifying party need under the Arizona ROC rules?",
+  "key": "A) 4 years, at least 2 in last 10",
+  "offscope_source": "Arizona ROC rule A.R.S. 32-1122",
+  "claim": "Off-scope: comes from Arizona ROC rule A.R.S. 32-1122",
+  "src": "Arizona ROC rule A.R.S. 32-1122"
+ },
+ {
+  "ref": "r2-r2-taker-46-13",
+  "kind": "offscope",
+  "question": "Legal status of the HSA roofwork Code of Practice?",
+  "key": "Authoritative guidance that may support evidence of compliance but does not repl",
+  "offscope_source": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "claim": "Off-scope: comes from Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "src": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS"
+ },
+ {
+  "ref": "r2-r2-taker-18-29",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "No employee may work under a concrete bucket while it is raised or lowered into position.",
+  "src": "1926.701(e)"
+ },
+ {
+  "ref": "r2-r2-taker-13-10",
+  "kind": "offscope",
+  "question": "Before hanging a screen door, what must be verified?",
+  "key": "B",
+  "offscope_source": "FL aluminum screen specialty exam, not roofing trade",
+  "claim": "Off-scope: comes from FL aluminum screen specialty exam, not roofing trade",
+  "src": "FL aluminum screen specialty exam, not roofing trade"
+ },
+ {
+  "ref": "r2-r2-taker-26-62",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Loose-fill settling: rock and slag wool settle about 2 to 4 percent; cellulose settles about 20 percent.",
+  "src": "key: brainscape insulation deck"
+ },
+ {
+  "ref": "r2-taker-35-37",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "Underestimating shingles delays the job, adds material cost, and can leave the roof uncovered.",
+  "src": "key: wayground construction tech"
+ },
+ {
+  "ref": "r2-r2-taker-33-35",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "An equipment operator who cannot see you cannot see you at all; use a spotter before backing.",
+  "src": "key: osha.gov ITCP pre-test"
+ },
+ {
+  "ref": "r2-r2-taker-46-06",
+  "kind": "offscope",
+  "question": "Who coordinates contractor safety during construction stage on notifiable Irish projects?",
+  "key": "The project supervisor construction stage (PSCS)",
+  "offscope_source": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "claim": "Off-scope: comes from Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "src": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS"
+ },
+ {
+  "ref": "r2-r2-taker-18-32",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "No construction loads on new concrete until a person qualified in structural design says it can carry them.",
+  "src": "1926.701(a)"
+ },
+ {
+  "ref": "r2-r2-taker-17-26",
+  "kind": "offscope",
+  "question": "When is glazing near a bathtub a hazardous location needing safety glazing (IRC R308)?",
+  "key": "When the bottom exposed edge is less than 60 inches above the standing or walking surface",
+  "offscope_source": "IRC R308",
+  "claim": "Off-scope: comes from IRC R308",
+  "src": "IRC R308"
+ },
+ {
+  "ref": "r2-r2-taker-08-15",
+  "kind": "fix",
+  "ch": 7,
+  "claim": "APP means atactic polypropylene (plastic modifier); SBS means styrene-butadiene-styrene (rubber).",
+  "src": "key: Brainscape Flat Roofing"
+ },
+ {
+  "ref": "r2-r2-taker-02-28",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Equipment charge after acquisition is an hourly rate that recovers interest and replacement cost.",
+  "src": "R38 p. 824 (key: brainscape Walker's deck)"
+ },
+ {
+  "ref": "r2-r2-taker-02-33",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Jack arch: minor arch, maximum 6 ft span, load up to 1,000 lb per ft.",
+  "src": "R38 p. 874 (key: brainscape Walker's deck)"
+ },
+ {
+  "ref": "r2-taker-50-13",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Stay about 3 truck lengths behind a forklift ahead; do not pass at intersections or blind spots.",
+  "src": "key: osha.gov PIT pre-test"
+ },
+ {
+  "ref": "r2-taker-52-22",
+  "kind": "offscope",
+  "question": "What is the standard slope (rise/run) for a residential roof in Dallas?",
+  "key": "7/12",
+  "offscope_source": "Texas/Dallas local practice",
+  "claim": "Off-scope: comes from Texas/Dallas local practice",
+  "src": "Texas/Dallas local practice"
+ },
+ {
+  "ref": "r2-taker-48-35",
+  "kind": "offscope",
+  "question": "Uninsured employer, worker seriously injured: change in civil exposure?",
+  "key": "C. Employee may sue, negligence presumed (LC 3706) (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-taker-48-37",
+  "kind": "offscope",
+  "question": "$240,000 school reroof in California: what registration is required?",
+  "key": "D. DIR registration by fiscal year, $400/yr (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-taker-21-03",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "A soffit is the underside of a roof overhang; it carries the intake vents that feed attic ventilation.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r2-r2-taker-10-29",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "Continuous cleat metal is at least one gauge heavier than the coping cap metal it holds, per ANSI/SPRI ES-1 practice.",
+  "src": "key: open-exam-prep AZ roofing"
+ },
+ {
+  "ref": "r2-r2-taker-22-20",
+  "kind": "offscope",
+  "question": "1,600 sq ft courtyard of 4 x 8 in pavers with 5% waste: pavers?",
+  "key": "7,560",
+  "offscope_source": "NC Contractor Exam (site/concrete/payroll math, not roofing)",
+  "claim": "Off-scope: comes from NC Contractor Exam (site/concrete/payroll math, not roofing)",
+  "src": "NC Contractor Exam (site/concrete/payroll math, not roofing)"
+ },
+ {
+  "ref": "r2-r2-taker-51-23",
+  "kind": "offscope",
+  "question": "How should an inspector treat tar-covered flashings?",
+  "key": "Note that they are not visible or potentially not present beneath the tar for in",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-r2-taker-47-03",
+  "kind": "offscope",
+  "question": "Which formula gives airflow (CFM) from duct size and velocity?",
+  "key": "C) Area in sq ft times velocity in fpm",
+  "offscope_source": "UMC 2018 duct rules, HVAC sheet metal not roofing",
+  "claim": "Off-scope: comes from UMC 2018 duct rules, HVAC sheet metal not roofing",
+  "src": "UMC 2018 duct rules, HVAC sheet metal not roofing"
+ },
+ {
+  "ref": "r2-taker-48-16",
+  "kind": "offscope",
+  "question": "A roofer works 13 hours in one day in California. How is pay split?",
+  "key": "C. 8 straight, 4 at 1.5x, 1 at 2x (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-taker-40-38",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "The ABC multipurpose dry-chemical extinguisher is the common site choice because it fights ordinary combustibles, flammable liquids and electrical fires.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-taker-15-26",
+  "kind": "offscope",
+  "question": "What is verified in the field before fabrication?",
+  "key": "Actual clearances, offsets and interferences",
+  "offscope_source": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "claim": "Off-scope: comes from SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "src": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing"
+ },
+ {
+  "ref": "r2-r2-taker-07-16",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "On roll roofing, pipes and penetrations are flashed with single coverage or double coverage methods.",
+  "src": "key: StudyStack 3E351B3"
+ },
+ {
+  "ref": "r2-r2-taker-42-20",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Before renovating pre-1978 housing, give the owner and occupants the EPA lead pamphlet (Renovate Right); firms must be lead-safe certified.",
+  "src": "40 CFR 745.84"
+ },
+ {
+  "ref": "r2-r2-taker-09-14",
+  "kind": "offscope",
+  "question": "Purpose and timing of a Preliminary 20-Day Notice on a commercial roof?",
+  "key": "A) Preserves lien right, served within 20 days of first furnishing",
+  "offscope_source": "Arizona lien law A.R.S. 33-992.01",
+  "claim": "Off-scope: comes from Arizona lien law A.R.S. 33-992.01",
+  "src": "Arizona lien law A.R.S. 33-992.01"
+ },
+ {
+  "ref": "r2-r2-taker-43-28",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Overcloak is the edge of a metal sheet that laps over the neighbouring sheet at a seam; undercloak is the edge beneath.",
+  "src": "key: ProProfs"
+ },
+ {
+  "ref": "r2-r2-taker-44-20",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "Slate roofing is often quoted at about 150 years of life.",
+  "src": "key: brainscape ch11 Roofs"
+ }
+]

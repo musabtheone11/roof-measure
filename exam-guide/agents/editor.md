@@ -9,7 +9,8 @@ Markdown conventions (do not break them):
 - `# N. Title` then `@weight:` and `@books:` lines. `## Section`, `### Sub-section`, normal markdown tables.
 - Header `Item | Rule | Source` (or other 3-column with Source) = rule table. `Item | Minimum | Maximum | Source` = min/max.
 - Callouts `:::hvhz`, `:::trap`, `:::safety` on their own line, closed with `:::`.
-- `{R159 p. 64}` = gray source tag, 60 chars max, no braces inside. `{key}` = from an answer key.
+- `{R159 p. 64}` = gray source tag, 60 chars max, no braces inside. `{FL key}` = confirmed by a Florida roofing exam
+  deck. Only book sources and `{FL key}` are allowed (agents/common.md, "Allowed sources"); never add any other source.
 - Plain English, no em dashes, no text copied from books.
 
 Do:

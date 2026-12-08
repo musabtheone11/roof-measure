@@ -1,0 +1,242 @@
+{
+ "1": {
+  "answer": "Box cornice",
+  "basis": "guess",
+  "loc": ""
+ },
+ "2": {
+  "answer": "Distance between inside faces of opposite walls",
+  "basis": "guess",
+  "loc": ""
+ },
+ "3": {
+  "answer": "Close cornice",
+  "basis": "guess",
+  "loc": ""
+ },
+ "4": {
+  "answer": "Roof overhang at the eave",
+  "basis": "guess",
+  "loc": ""
+ },
+ "5": {
+  "answer": "Pipe carrying water down from the gutter",
+  "basis": "reasoned",
+  "loc": "Ch 12: gutter length per downspout, so downspouts take gutter water"
+ },
+ "6": {
+  "answer": "Keeps water out of joints",
+  "basis": "guess",
+  "loc": ""
+ },
+ "7": {
+  "answer": "Edge of a gable roof at the end wall",
+  "basis": "reasoned",
+  "loc": "Ch 2/4: overcut for gable rakes, underlayment past the rake"
+ },
+ "8": {
+  "answer": "Plates that join truss chord and web members",
+  "basis": "sheet",
+  "loc": "Ch 16 Framing and trusses: metal connector plates (gussets)"
+ },
+ "9": {
+  "answer": "Narrow, about 6 to 12 in",
+  "basis": "guess",
+  "loc": ""
+ },
+ "10": {
+  "answer": "Open cornice",
+  "basis": "guess",
+  "loc": ""
+ },
+ "11": {
+  "answer": "Rafter",
+  "basis": "guess",
+  "loc": ""
+ },
+ "12": {
+  "answer": "Deck over rafters that carries the roof covering",
+  "basis": "reasoned",
+  "loc": "Ch 2: deck, solid sheathing, FBC 1507.2.1"
+ },
+ "13": {
+  "answer": "Frame of chords and webs joined by plates",
+  "basis": "reasoned",
+  "loc": "Ch 16: connector plates join truss chord and web members"
+ },
+ "14": {
+  "answer": "Support members at the eave",
+  "basis": "reasoned",
+  "loc": "Ch 2: eave sag caused by missing lookout rafters"
+ },
+ "15": {
+  "answer": "Close cornice",
+  "basis": "guess",
+  "loc": ""
+ },
+ "16": {
+  "answer": "Vertical height gained",
+  "basis": "reasoned",
+  "loc": "Ch 1: slope = rise per 12 in of run"
+ },
+ "17": {
+  "answer": "Horizontal distance",
+  "basis": "reasoned",
+  "loc": "Ch 1: slope = rise per 12 in of run"
+ },
+ "18": {
+  "answer": "Collects roof water and carries it to downspouts",
+  "basis": "reasoned",
+  "loc": "Ch 12: gutters, downspouts; valley gutter collects and channels water"
+ },
+ "19": {
+  "answer": "True length",
+  "basis": "guess",
+  "loc": ""
+ },
+ "20": {
+  "answer": "Plumb cut",
+  "basis": "guess",
+  "loc": ""
+ },
+ "21": {
+  "answer": "Seat cut",
+  "basis": "guess",
+  "loc": ""
+ },
+ "22": {
+  "answer": "Edge cut",
+  "basis": "guess",
+  "loc": ""
+ },
+ "23": {
+  "answer": "True length cripple rafter",
+  "basis": "guess",
+  "loc": ""
+ },
+ "24": {
+  "answer": "True length hip rafter",
+  "basis": "guess",
+  "loc": ""
+ },
+ "25": {
+  "answer": "True length valley rafter",
+  "basis": "guess",
+  "loc": ""
+ },
+ "26": {
+  "answer": "True length jack rafter",
+  "basis": "guess",
+  "loc": ""
+ },
+ "27": {
+  "answer": "Seat cut valley rafter",
+  "basis": "guess",
+  "loc": ""
+ },
+ "28": {
+  "answer": "Seat cut jack rafter",
+  "basis": "guess",
+  "loc": ""
+ },
+ "29": {
+  "answer": "Seat cut cripple rafter",
+  "basis": "guess",
+  "loc": ""
+ },
+ "30": {
+  "answer": "Seat cut purlin",
+  "basis": "guess",
+  "loc": ""
+ },
+ "31": {
+  "answer": "Edge cut valley rafter",
+  "basis": "guess",
+  "loc": ""
+ },
+ "32": {
+  "answer": "Edge cut crown rafter",
+  "basis": "guess",
+  "loc": ""
+ },
+ "33": {
+  "answer": "Rise per 12 in of run",
+  "basis": "sheet",
+  "loc": "Ch 1 Slope: slope = rise per 12 in of run"
+ },
+ "34": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": ""
+ },
+ "35": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": ""
+ },
+ "36": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": ""
+ },
+ "37": {
+  "answer": "Same: edge of gable roof past end wall",
+  "basis": "reasoned",
+  "loc": "Ch 2/4: rake and gable end used for the same gable edge"
+ },
+ "38": {
+  "answer": "End rafter at gable end",
+  "basis": "guess",
+  "loc": ""
+ },
+ "39": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": ""
+ },
+ "40": {
+  "answer": "Trim under eaves",
+  "basis": "guess",
+  "loc": ""
+ },
+ "41": {
+  "answer": "Roof part past the exterior wall",
+  "basis": "reasoned",
+  "loc": "Ch 4: eave overhang lines"
+ },
+ "42": {
+  "answer": "Board at rafter tails",
+  "basis": "guess",
+  "loc": ""
+ },
+ "43": {
+  "answer": "Trim at rafter ends",
+  "basis": "guess",
+  "loc": ""
+ },
+ "44": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": ""
+ },
+ "45": {
+  "answer": "Support at the eave for the overhang",
+  "basis": "reasoned",
+  "loc": "Ch 2: eave sag from missing lookout rafters"
+ },
+ "46": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": ""
+ },
+ "47": {
+  "answer": "Underside of the eave",
+  "basis": "guess",
+  "loc": ""
+ },
+ "48": {
+  "answer": "Rafter end past the wall",
+  "basis": "guess",
+  "loc": ""
+ }
+}

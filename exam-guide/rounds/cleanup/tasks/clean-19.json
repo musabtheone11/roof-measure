@@ -1,0 +1,145 @@
+[
+ {
+  "file": "p5.md",
+  "line": 481,
+  "text": "| 3 in | 87 | 79 at 1/4 | FBC-P Table 1106.2 |",
+  "claims": [
+   {
+    "id": "p5.md:481:0",
+    "claim": "",
+    "src": "FBC-P Table 1106.2",
+    "why": "cites FBC-P"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 482,
+  "text": "| 4 in | 180 | 81, 115, 163, 231 | FBC-P Table 1106.2 |",
+  "claims": [
+   {
+    "id": "p5.md:482:0",
+    "claim": "",
+    "src": "FBC-P Table 1106.2",
+    "why": "cites FBC-P"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 483,
+  "text": "| 5 in | 311 | not sampled | FPC Table 1106.2 |",
+  "claims": [
+   {
+    "id": "p5.md:483:0",
+    "claim": "",
+    "src": "FPC Table 1106.2",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 484,
+  "text": "| 6 in | 538 | 344 at 1/8, 487 at 1/4 | FBC-P Table 1106.2 |",
+  "claims": [
+   {
+    "id": "p5.md:484:0",
+    "claim": "",
+    "src": "FBC-P Table 1106.2",
+    "why": "cites FBC-P"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 485,
+  "text": "| 8 in | 1,117 | 714 at 1/8, 1,010 at 1/4 | FBC-P Table 1106.2 |",
+  "claims": [
+   {
+    "id": "p5.md:485:0",
+    "claim": "",
+    "src": "FBC-P Table 1106.2",
+    "why": "cites FBC-P"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 486,
+  "text": "| 10 in | not sampled | 1,311 at 1/8, 1,855 at 1/4 | FPC Table 1106.2 |",
+  "claims": [
+   {
+    "id": "p5.md:486:0",
+    "claim": "",
+    "src": "FPC Table 1106.2",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 487,
+  "text": "| 15 in | 5,543 | not sampled | FPC Table 1106.2 |",
+  "claims": [
+   {
+    "id": "p5.md:487:0",
+    "claim": "",
+    "src": "FPC Table 1106.2",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 493,
+  "text": "- FPC 1106.2: the computed flow must be checked against the roof drain maker's published flow rate for that model and size. {FPC 1106.2}",
+  "claims": [
+   {
+    "id": "p5.md:493:0",
+    "claim": "- FPC 1106.2: the computed flow must be checked against the roof drain maker's published flow rate for that model and size.",
+    "src": "FPC 1106.2",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 494,
+  "text": "- Table 1106.2 covers pipe sizes 2, 3, 4, 5, 6, 8, 10, 12 and 15 in; steeper slope carries more flow for the same pipe. {FPC Table 1106.2}",
+  "claims": [
+   {
+    "id": "p5.md:494:0",
+    "claim": "- Table 1106.2 covers pipe sizes 2, 3, 4, 5, 6, 8, 10, 12 and 15 in; steeper slope carries more flow for the same pipe.",
+    "src": "FPC Table 1106.2",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 495,
+  "text": "- Worked check: 12,000 sq ft at 5 in/hr = 624 gpm; at 1/4 in/ft, 6 in carries 487, so 8 in (1,010 gpm) is needed. {FPC 1106.2.1, Table 1106.2}",
+  "claims": [
+   {
+    "id": "p5.md:495:0",
+    "claim": "- Worked check: 12,000 sq ft at 5 in/hr = 624 gpm; at 1/4 in/ft, 6 in carries 487, so 8 in (1,010 gpm) is needed.",
+    "src": "FPC 1106.2.1, Table 1106.2",
+    "why": "cites FPC"
+   }
+  ]
+ },
+ {
+  "file": "p5.md",
+  "line": 496,
+  "text": "- Worked check: 1,500 sq ft at 5.4 in/hr = 84 gpm; 5 in half-round at 1/8 holds 74, so a 6 in (110 gpm) is needed. {FPC 1106.2.1, Table 1106.6}",
+  "claims": [
+   {
+    "id": "p5.md:496:0",
+    "claim": "- Worked check: 1,500 sq ft at 5.4 in/hr = 84 gpm; 5 in half-round at 1/8 holds 74, so a 6 in (110 gpm) is needed.",
+    "src": "FPC 1106.2.1, Table 1106.6",
+    "why": "cites FPC"
+   }
+  ]
+ }
+]

@@ -1,0 +1,5 @@
+- blocked host: practicetestgeeks.com
+- blocked host: 1examprep.com
+- blocked host: goldcoastschools.com
+- examzify-study-guides.s3.us-east-2.amazonaws.com FL roofing sample PDF: AccessDenied (403)
+- 1examprep.com and goldcoastschools.com: paid FL roofing simulators, need purchase

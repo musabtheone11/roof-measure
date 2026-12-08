@@ -1,0 +1,350 @@
+[
+ {
+  "n": 1,
+  "q": "Main purpose of the Occupational Safety and Health Act?",
+  "choices": [
+   "Reduce company profits",
+   "Ensure safe and healthful working conditions",
+   "Replace state labor laws",
+   "Pay for worker injuries"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Which workers does OSHA cover?",
+  "choices": [
+   "Only union employees",
+   "Only full-time employees",
+   "Most private-sector employees",
+   "Only government workers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What should an employee do first on believing a workplace hazard exists?",
+  "choices": [
+   "Ignore it if no one is hurt",
+   "Report it to the employer",
+   "Call the news media",
+   "Stop all work"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Which are worker rights under OSHA?",
+  "choices": [
+   "Training in a language you understand",
+   "Reviewing injury records",
+   "Complaining about unsafe conditions without retaliation",
+   "All of the above"
+  ],
+  "seen_ratio": 0.912,
+  "seen": true
+ },
+ {
+  "n": 5,
+  "q": "During an OSHA inspection, the compliance officer usually does what?",
+  "choices": [
+   "Fines workers at once",
+   "Holds an opening conference with the employer",
+   "Shuts down the business without warning",
+   "Inspects only after hours"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Leading cause of death in construction?",
+  "choices": [
+   "Fires",
+   "Falls",
+   "Electrocution",
+   "Chemical exposure"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 7,
+  "q": "At what height is fall protection generally required in construction?",
+  "choices": [
+   "4 feet",
+   "5 feet",
+   "6 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.569,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What helps prevent struck-by injuries on a construction site?",
+  "choices": [
+   "Wearing a hard hat",
+   "Staying clear of suspended loads",
+   "Using barricades in unsafe areas",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Before using a ladder, a worker should do what?",
+  "choices": [
+   "Check it for damage",
+   "Paint it bright colors",
+   "Remove the labels",
+   "Lean it on loose material"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Which tasks can expose construction workers to respirable crystalline silica?",
+  "choices": [
+   "Cutting concrete",
+   "Drilling masonry",
+   "Grinding brick",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Best way to prevent slips, trips and falls at work?",
+  "choices": [
+   "Walk faster",
+   "Keep aisles clean and dry",
+   "Wear loose clothing",
+   "Clean up at day's end"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "An exit route must be what?",
+  "choices": [
+   "Locked during work hours",
+   "Used for storage",
+   "Clearly marked and unobstructed",
+   "Painted the wall color"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "What should be done before using an electrical cord?",
+  "choices": [
+   "Check it for damage",
+   "Tape it to the floor permanently",
+   "Remove the grounding prong",
+   "Cover it with paper"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Which may be personal protective equipment?",
+  "choices": [
+   "Safety glasses",
+   "Gloves",
+   "Hard hats",
+   "All of the above"
+  ],
+  "seen_ratio": 0.871,
+  "seen": true
+ },
+ {
+  "n": 15,
+  "q": "Under Hazard Communication, employees have the right to know what?",
+  "choices": [
+   "Chemical hazards",
+   "Location of SDSs",
+   "Protective measures for chemicals",
+   "All of the above"
+  ],
+  "seen_ratio": 0.79,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Which is a worker right under OSHA?",
+  "choices": [
+   "Ask OSHA to inspect for unsafe conditions",
+   "Change safety policies without approval",
+   "Remove required warning signs",
+   "Refuse all assigned work"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 17,
+  "q": "Main purpose of a safety and health program?",
+  "choices": [
+   "Speed up production",
+   "Identify and control workplace hazards",
+   "Cut training time",
+   "Replace supervisors' duties"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 18,
+  "q": "How does management show safety leadership?",
+  "choices": [
+   "Wait until an accident",
+   "Give safety duties only to workers",
+   "Provide resources for hazard prevention",
+   "Review safety once a year"
+  ],
+  "seen_ratio": 0.786,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "How can employee involvement help a safety program?",
+  "choices": [
+   "Improves hazard reporting",
+   "Reduces shift communication",
+   "Limits management responsibility",
+   "Replaces written procedures"
+  ],
+  "seen_ratio": 0.731,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "When should a workplace hazard assessment be done?",
+  "choices": [
+   "Only after an OSHA inspection",
+   "Before work begins and as conditions change",
+   "Only when a worker asks",
+   "Once every five years"
+  ],
+  "seen_ratio": 0.893,
+  "seen": true
+ },
+ {
+  "n": 21,
+  "q": "Best way to prevent falls from an unprotected roof edge?",
+  "choices": [
+   "Wear heavy boots",
+   "Use a guardrail system",
+   "Work only in daylight",
+   "Carry fewer tools"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 22,
+  "q": "Safest action with a metal ladder near overhead power lines?",
+  "choices": [
+   "Use a wooden or fiberglass ladder",
+   "Move faster",
+   "Wear thicker gloves",
+   "Have another worker hold it"
+  ],
+  "seen_ratio": 0.704,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Who must ensure required PPE is used on a construction site?",
+  "choices": [
+   "Only the employee",
+   "Only OSHA",
+   "The employer",
+   "The equipment supplier"
+  ],
+  "seen_ratio": 0.947,
+  "seen": true
+ },
+ {
+  "n": 24,
+  "q": "Breathing respirable crystalline silica raises the risk of what?",
+  "choices": [
+   "Hearing loss",
+   "Skin burns",
+   "Lung disease",
+   "Heat stroke"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 25,
+  "q": "With high noise levels, what should employers do first?",
+  "choices": [
+   "Rotate workers less",
+   "Remove warning signs",
+   "Reduce the noise at the source",
+   "Have workers speak louder"
+  ],
+  "seen_ratio": 0.953,
+  "seen": true
+ },
+ {
+  "n": 26,
+  "q": "A floor hole workers could walk near should be protected by what?",
+  "choices": [
+   "A warning label only",
+   "A secure cover or guardrail",
+   "A nearby toolbox",
+   "Yellow paint only"
+  ],
+  "seen_ratio": 0.698,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Before using portable electrical equipment, an employee should do what?",
+  "choices": [
+   "Inspect cord and plug for damage",
+   "Confirm it was used recently",
+   "Check outlet convenience",
+   "Verify another worker used it"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 28,
+  "q": "When hazards cannot be fully removed, employers must do what?",
+  "choices": [
+   "Require employees to buy PPE",
+   "Provide appropriate PPE",
+   "Reduce hours near the hazard",
+   "Post a notice only"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 29,
+  "q": "Safest practice when manually lifting a heavy object?",
+  "choices": [
+   "Lift quickly",
+   "Keep the load close to the body",
+   "Bend at the waist",
+   "Turn while carrying"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ }
+]

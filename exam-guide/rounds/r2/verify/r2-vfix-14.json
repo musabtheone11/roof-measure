@@ -1,0 +1,315 @@
+[
+ {
+  "ref": "r2-taker-48-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "CA Civil Code mechanics lien; FL 713 not in books",
+  "note": "California lien timing; not in Florida trade books, FBC or OSHA."
+ },
+ {
+  "ref": "r2-taker-19-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 p. 380 light gage joist bridging",
+  "note": "Walker's covers light gage joist bridging spacing only; no open-web chord stability statement found."
+ },
+ {
+  "ref": "r2-taker-05-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 p. 379; R159/R116 grep mansard",
+  "note": "Mansard only named in passing in Walker's; slope definition not found in Florida books."
+ },
+ {
+  "ref": "r2-taker-05-48",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R116, R200 grep imbrex/tegula",
+  "note": "No imbrex or tegula definition found in the Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-32-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1910.178(n); 1926.602 not in R46 notes",
+  "note": "General industry forklift operation; not in R46 construction regs or roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-46-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Irish CSCS scheme; no FL source",
+  "note": "Irish card scheme; not answerable from Florida books, FBC or OSHA."
+ },
+ {
+  "ref": "r2-r2-taker-07-14",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 221 loose-laid ballasted",
+  "note": "NRCA lists no splitting/blistering/ridging benefit for loose-laid ballast; key text misaligned."
+ },
+ {
+  "ref": "r2-taker-15-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 architectural sheet metal; no duct sizing",
+  "note": "HVAC duct drawing labels; R95 is architectural sheet metal, not duct work."
+ },
+ {
+  "ref": "r2-r2-taker-13-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Ch 20/aluminum; no roofing book source",
+  "note": "Screen enclosure bracing belongs to aluminum specialty exam, not roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-13-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "no roofing book source",
+  "note": "Screen wall post anchors belong to aluminum specialty exam."
+ },
+ {
+  "ref": "r2-taker-15-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FS 489 specialty scope; not in 11 books",
+  "note": "Aluminum specialty scope; not in roofing trade books."
+ },
+ {
+  "ref": "r2-r2-taker-22-30",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.9.2 item 1 (up.codes)",
+  "note": "FBC metal open valley lining minimum 16 in wide; 24 in is IRC/NRCA practice."
+ },
+ {
+  "ref": "r2-taker-40-41",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.404(b)(1)(i)-(iii); 1926.416(e)",
+  "note": "GFCI or assured grounding program; cords inspected daily, damaged ones removed; frayed cords not used."
+ },
+ {
+  "ref": "r2-r2-taker-34-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 p. 404 gable lookout estimate",
+  "note": "Claim is a fragment with no defined term; cannot be supported."
+ },
+ {
+  "ref": "r2-r2-taker-46-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Irish Construction Regs 2013",
+  "note": "Irish legal requirement; not a Florida book or OSHA rule."
+ },
+ {
+  "ref": "r2-r2-taker-17-12",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R116 p. 160; FBC 1507.8.1",
+  "note": "Wood shingle 3:12 minimum is in RC&E and FBC, so in scope."
+ },
+ {
+  "ref": "r2-r2-taker-28-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 grep triangulation: none",
+  "note": "Pattern development by triangulation not found in Florida books."
+ },
+ {
+  "ref": "r2-taker-52-51",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R159 p. 195 battens and counter-battens",
+  "note": "Book covers tile only: lugs hook battens; counter-battens let water drain. Slate not on battens.",
+  "corrected_fact": "Tile hangs on battens by head lugs; counter-battens raise battens so water drains under them."
+ },
+ {
+  "ref": "r2-r2-taker-30-18",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA ID-194; NIOSH 2011-208",
+  "note": "OSHA and NIOSH say one cubic yard of soil can weigh about 3,000 lb or more."
+ },
+ {
+  "ref": "r2-taker-35-17",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R160, R95 fascia; no rafter tail text",
+  "note": "Books discuss fascia metal, not fascia board over rafter tails."
+ },
+ {
+  "ref": "r2-taker-29-37",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "NIOSH trenching page citing BLS CFOI",
+  "note": "271 cave-in deaths 2000 to 2006 is a BLS figure cited by NIOSH, not OSHA.",
+  "corrected_fact": "BLS data cited by NIOSH: 271 workers died in trench or excavation cave-ins, 2000 to 2006."
+ },
+ {
+  "ref": "r2-r2-taker-33-37",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA FOM Ch 4, 5(a)(1) hazard definition",
+  "note": "OSHA defines hazard as a workplace condition or practice that could harm employees."
+ },
+ {
+  "ref": "r2-r2-taker-47-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "CA Civil Code 8200",
+  "note": "California notice rule; Florida books do not cover it."
+ },
+ {
+  "ref": "r2-taker-39-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "no UK firring/fall terms in FL books",
+  "note": "UK carpentry wording; not drawn from Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-38-44",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.1.1.1 (up.codes)",
+  "note": "FBC requires cap nails, corrosion resistant, for underlayment; plain galvanized nails not enough."
+ },
+ {
+  "ref": "r2-r2-taker-51-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "no FL book source",
+  "note": "Home inspector ladder purchase advice; not in Florida books or OSHA."
+ },
+ {
+  "ref": "r2-r2-taker-03-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FS 489.128; not in the 11 trade books",
+  "note": "Business and law exam topic, not the trade exam books."
+ },
+ {
+  "ref": "r2-r2-taker-38-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "grep slippery in all books: none",
+  "note": "No Florida book or OSHA source found for this caution."
+ },
+ {
+  "ref": "r2-taker-50-25",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1910.178(k)(1)",
+  "note": "Brakes set and rear wheels chocked before a powered truck boards a highway truck.",
+  "corrected_fact": "Before a forklift enters a trailer, set the truck brakes and chock the rear wheels."
+ },
+ {
+  "ref": "r2-taker-49-40",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC/IBC 1504.4; IBC 1507.12.3",
+  "note": "RP-4 is in 1504.4, not 1504.5; stone to ASTM D448 or D7655 is 1507.12.3.",
+  "corrected_fact": "Ballasted low-slope single-ply designed to ANSI/SPRI RP-4 (1504.4); ballast stone per ASTM D448 or D7655."
+ },
+ {
+  "ref": "r2-taker-48-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in the 11 trade books",
+  "note": "Delay classification is a business and law exam topic."
+ },
+ {
+  "ref": "r2-r2-taker-47-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "UMC/UL 555; no FL roofing book",
+  "note": "HVAC fire damper topic; not roofing trade books."
+ },
+ {
+  "ref": "r2-r2-taker-42-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in the 11 trade books",
+  "note": "Financial statements are business and law exam content."
+ },
+ {
+  "ref": "r2-taker-15-27",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R38 glossary: Shop Drawings",
+  "note": "Walker's glossary defines shop drawings, so answerable from a Florida book."
+ },
+ {
+  "ref": "r2-taker-49-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "La. R.S. 23:1061",
+  "note": "Louisiana statutory employer law; Florida books do not cover it."
+ },
+ {
+  "ref": "r2-r2-taker-32-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1910.178(n)(7); not in R46 notes",
+  "note": "General industry forklift ramp rule; not in construction books."
+ },
+ {
+  "ref": "r2-r2-taker-51-50",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "no FL book source",
+  "note": "Home inspector ladder buying advice; out of scope."
+ },
+ {
+  "ref": "r2-taker-15-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "no roofing book source",
+  "note": "Pool enclosure screen is aluminum specialty content."
+ },
+ {
+  "ref": "r2-taker-11-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "PSI Louisiana bulletin",
+  "note": "Louisiana exam logistics; not Florida content."
+ },
+ {
+  "ref": "r2-r2-taker-02-23",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 63 to 65 CPM",
+  "note": "Walker's covers CPM, critical path and resource constraints; 'standard tool' wording not in book.",
+  "corrected_fact": "CPM (1950s) schedules activities; zero total float activities form the critical path [R38 pp. 63 to 65]."
+ },
+ {
+  "ref": "r2-taker-11-32",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC/RAS/R159 grep FORTIFIED: none",
+  "note": "FORTIFIED is an IBHS program; not in Florida books or FBC."
+ },
+ {
+  "ref": "r2-r2-taker-26-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1805.2, 1805.2.1 (up.codes)",
+  "note": "No hydrostatic pressure: floors dampproofed; under slab at least 6-mil polyethylene, laps 6 in."
+ },
+ {
+  "ref": "r2-taker-25-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159, R158 grep shed roof",
+  "note": "No shed roof definition found in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-18-27",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.701(b)",
+  "note": "Protruding rebar employees could fall onto or into must be guarded against impalement."
+ }
+]

@@ -1,0 +1,171 @@
+[
+ {
+  "file": "p3.md",
+  "line": 272,
+  "text": "| Reroof renailing | older wood decks: renail per FBCEB 706.7.1; 8d nails at least 2 1/4 in long count; add ring shanks to reach 6 in o.c. | FBCEB 706.7.1, Table 706.7.1.2 |",
+  "claims": [
+   {
+    "id": "p3.md:272:0",
+    "claim": "",
+    "src": "FBCEB 706.7.1, Table 706.7.1.2",
+    "why": "cites FBCEB"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 304,
+  "text": "| Polyiso | 5.0 in-service design value (some keys use LTTR about 5.6 to 6.0); highest of common roof insulations | ASTM C1289 Type I or II (Table 1508.2); R157 p. 159 |",
+  "claims": [
+   {
+    "id": "p3.md:304:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 305,
+  "text": "| Cellular glass | 3.44 at 75 F mean | noncombustible, moisture-stable, takes hot bitumen, torch or hot-air welder; tapered min 1½ in; ASTM C552 or C1902; NRCA lists 9 properties; R157 pp. 130, 139, 140, 163 |",
+  "claims": [
+   {
+    "id": "p3.md:305:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 306,
+  "text": "| Perlite | 2.78 | volcanic, asphalt-emulsion top limits bitumen absorption; common over steel; ASTM C728; R157 p. 155 |",
+  "claims": [
+   {
+    "id": "p3.md:306:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 307,
+  "text": "| Wood fiber | about 2.78 | over 1½ in total goes in layers; wood-fiber sheathing board is not roof insulation; ASTM C208; R157 pp. 140, 163 to 164 |",
+  "claims": [
+   {
+    "id": "p3.md:307:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 308,
+  "text": "| EPS / XPS | XPS about 5.0 | need a cover board on nailable decks; XPS for cold rooms (refrigeration), protected-membrane roofs and below grade; EPS hurt by sun, solvents, some adhesives, specify compressive strength; ASTM C578; NRCA lists 7 properties each; R157 pp. 141, 143, 145 |",
+  "claims": [
+   {
+    "id": "p3.md:308:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 309,
+  "text": "| Stone wool | | rock + slag, molten and spun into fibers, bound; R157 p. 153 |",
+  "claims": [
+   {
+    "id": "p3.md:309:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 311,
+  "text": "| Glass-faced gypsum | not insulation | thermal barrier, retarder substrate, cover board; noncombustible (calcination); ASTM C1177; R157 pp. 149 to 150 |",
+  "claims": [
+   {
+    "id": "p3.md:311:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 312,
+  "text": "| Cement board | no significant R | R157 p. 166 |",
+  "claims": [
+   {
+    "id": "p3.md:312:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 313,
+  "text": "| Cover board | | firm, puncture-resistant, adherable base under fully adhered membrane; protects foam; R157 pp. 143, 147, 149 to 150 |",
+  "claims": [
+   {
+    "id": "p3.md:313:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 322,
+  "text": "- **Fastening:** fasteners at least 6 in from board edges (NRCA/FM). Spacing is usually a multiple of 6 in because steel deck ribs are typically 6 in o.c. {R157 p. 241}. Don't adhere straight to steel deck with low-rise foam; fasten the first layer. Over cementitious wood fiber, fasten a base sheet or separator before adhering insulation {R157 p. 87}. ANSI/SPRI **FX-1**: 10 pull tests up to 50,000 sq ft, plus 1 per extra 10,000.",
+  "claims": [
+   {
+    "id": "p3.md:322:2",
+    "claim": ". ANSI/SPRI **FX-1**: 10 pull tests up to 50,000 sq ft, plus 1 per extra 10,000.",
+    "src": "",
+    "why": "cites ANSI"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 351,
+  "text": "- **Perm classes:** I = 0.1 or less, II = 0.1 to 1, III = 1 to 10. RC&E vapor barrier: 0.1 perm or less {p. 353}. Plastic sheet or film: about **0.04 to 0.50** perm by material and thickness {R157 p. 122}. RC&E: polyethylene film lowest, 0.02 to 0.08 perm {R116 p. 353}.",
+  "claims": [
+   {
+    "id": "p3.md:351:0",
+    "claim": "- **Perm classes:** I = 0.1 or less, II = 0.1 to 1, III = 1 to 10. RC&E vapor barrier: 0.1 perm or less",
+    "src": "p. 353",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p3.md",
+  "line": 381,
+  "text": "**Low-slope traps.** Drains at max deflection, not columns. Ballast is **dead** load. No fasteners into prestressed or post-tensioned concrete. No torch on wood decks. Vapor retarder most common: bituminous (NRCA) vs polyethylene (RC&E). Wood panels: code 7/16 in spans 24 in; 5/8 in is NRCA's recommendation.",
+  "claims": [
+   {
+    "id": "p3.md:381:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ }
+]

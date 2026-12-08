@@ -1,0 +1,344 @@
+[
+ {
+  "ref": "r2-r2-taker-34-19",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: True length",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-taker-48-28",
+  "kind": "offscope",
+  "question": "Occurrence CGL with products-completed operations: $60,000 tenant inventory loss and $40,000 to replace defective roof?",
+  "key": "A. Pays $60,000, excludes replacing own work (inferred from page text; key not shown)",
+  "offscope_source": "California CSLB, Labor Code or DIR rule",
+  "claim": "Off-scope: comes from California CSLB, Labor Code or DIR rule",
+  "src": "California CSLB, Labor Code or DIR rule"
+ },
+ {
+  "ref": "r2-r2-taker-31-09",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Shearvane: hand tool with blades pressed into soil to test its strength; penetrometer gives unconfined compressive strength in tsf.",
+  "src": "key: osha.gov Harwood soil pre-test"
+ },
+ {
+  "ref": "r2-taker-19-09",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "SJI joist name 18K4: 18 in deep, K-series, chord section number 4.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r2-taker-45-03",
+  "kind": "offscope",
+  "question": "What are joist hangers used for?",
+  "key": "supporting joists against beams",
+  "offscope_source": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "claim": "Off-scope: comes from ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "src": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book"
+ },
+ {
+  "ref": "r2-r2-taker-30-11",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Hydraulic shoring (aluminum hydraulic cylinders) is an accepted protective system in Subpart P.",
+  "src": "1926 Subpart P App. D"
+ },
+ {
+  "ref": "r2-r2-taker-47-02",
+  "kind": "offscope",
+  "question": "Why is lock-forming galvanized steel typical for low-pressure supply and return ducts?",
+  "key": "B) Forms Pittsburgh and snap-lock seams, resists corrosion, meets SMACNA",
+  "offscope_source": "UMC 2018 duct rules, HVAC sheet metal not roofing",
+  "claim": "Off-scope: comes from UMC 2018 duct rules, HVAC sheet metal not roofing",
+  "src": "UMC 2018 duct rules, HVAC sheet metal not roofing"
+ },
+ {
+  "ref": "r2-r2-taker-51-27",
+  "kind": "offscope",
+  "question": "What to look for on a chimney chase?",
+  "key": "Signs of rust, deteriorating mortar, and structural leaning",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-taker-45-42",
+  "kind": "offscope",
+  "question": "Wire gauge for an electric oven?",
+  "key": "8 gauge",
+  "offscope_source": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "claim": "Off-scope: comes from ProProfs general carpentry and electrical trivia, not in any Florida roofing book",
+  "src": "ProProfs general carpentry and electrical trivia, not in any Florida roofing book"
+ },
+ {
+  "ref": "r2-r2-taker-43-42",
+  "kind": "dispute",
+  "question": "Roof with four sloping sides?",
+  "key": "Mansard roof",
+  "florida_rule": "Hip roof has four sloping sides; a mansard has two slopes per side. Key is wrong or ambiguous.",
+  "claim": "The key 'Mansard roof' is wrong for Florida: Hip roof has four sloping sides; a mansard has two slopes per side. Key is wrong or ambiguous.",
+  "src": "Hip roof has four sloping sides; a mansard has two slopes per side. Key is wrong or ambiguous."
+ },
+ {
+  "ref": "r2-taker-05-08",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Butterfly roof: two slopes descend inward to a central valley or low point.",
+  "src": "key: Brainscape Roof (Day 2 Exam)"
+ },
+ {
+  "ref": "r2-r2-taker-43-14",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Strong acids and alkalis can attack some waterproofing membranes; check the maker's chemical resistance list before use.",
+  "src": "key: ProProfs"
+ },
+ {
+  "ref": "r2-taker-21-07",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Three-tab (three-in-one) strip shingles are the common type on roofs steeper than 3:12; normal application is 4:12 and up.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r2-r2-taker-02-13",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Traditional scheduling methods are bar (Gantt) charts, CPM and PERT; 'project schedule' is the product, not a method.",
+  "src": "R38 p. 60 (key: brainscape Walker's deck)"
+ },
+ {
+  "ref": "r2-r2-taker-47-01",
+  "kind": "offscope",
+  "question": "Which work is excluded from a sheet metal (C-21C) license: HVAC ducts or equipment with integral refrigeration?",
+  "key": "A) HVAC ducts, flashings, metal roofs but not integral-refrigeration equipment",
+  "offscope_source": "Nevada NAC 624.380",
+  "claim": "Off-scope: comes from Nevada NAC 624.380",
+  "src": "Nevada NAC 624.380"
+ },
+ {
+  "ref": "r2-taker-50-04",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "120 V / 10 A = 12 ohms. Resistance = volts divided by amps.",
+  "src": "key: osha.gov Electrical Theory outline"
+ },
+ {
+  "ref": "r2-taker-50-24",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Carry forks and load low, about 2 to 4 inches off the floor, tilted back.",
+  "src": "key: osha.gov PIT post-test"
+ },
+ {
+  "ref": "r2-r2-taker-34-47",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Framing term: Exposed underside of an overhang",
+  "src": "key: studystack"
+ },
+ {
+  "ref": "r2-r2-taker-26-50",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "EPDM is the most common single-ply membrane, a thermoset; TPO is the lower-cost thermoplastic alternative.",
+  "src": "key: brainscape single-ply deck"
+ },
+ {
+  "ref": "r2-r2-taker-42-34",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "The superintendent coordinates tasks on site and reviews the punch list.",
+  "src": "key: brainscape contractor test"
+ },
+ {
+  "ref": "r2-r2-taker-06-46",
+  "kind": "fix",
+  "ch": 4,
+  "claim": "Tile weighs roughly three times asphalt shingles, so evaluate the structure before reroofing with tile.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r2-taker-11-11",
+  "kind": "offscope",
+  "question": "With no notice of contract filed, what is the general lien filing deadline after substantial completion?",
+  "key": "C",
+  "offscope_source": "Louisiana Private Works Act R.S. 9:4822",
+  "claim": "Off-scope: comes from Louisiana Private Works Act R.S. 9:4822",
+  "src": "Louisiana Private Works Act R.S. 9:4822"
+ },
+ {
+  "ref": "r2-r2-taker-30-06",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "The two main types of shoring are timber and hydraulic.",
+  "src": "1926 Subpart P App. C and D"
+ },
+ {
+  "ref": "r2-r2-taker-26-25",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Dual overhead rate method: one overhead rate is applied to material cost and a separate rate to labor cost, instead of one blended rate.",
+  "src": "key: brainscape estimating deck"
+ },
+ {
+  "ref": "r2-r2-taker-46-01",
+  "kind": "offscope",
+  "question": "Principal Irish act on workplace safety on construction sites?",
+  "key": "Safety, Health and Welfare at Work Act 2005",
+  "offscope_source": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "claim": "Off-scope: comes from Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "src": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS"
+ },
+ {
+  "ref": "r2-r2-taker-43-26",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "In a wood-framed roof, rafters carry the purlins; purlins carry the roof panels or deck.",
+  "src": "key: ProProfs"
+ },
+ {
+  "ref": "r2-taker-50-48",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Tagout alone is allowed if the device cannot take a lock, or the employer shows a tag gives equal protection.",
+  "src": "1910.147(c)(2)"
+ },
+ {
+  "ref": "r2-r2-taker-51-51",
+  "kind": "offscope",
+  "question": "Why is it good for the customer to attend the inspection?",
+  "key": "It provides the customer with an opportunity to follow the inspector and observe",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-taker-45-24",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Plywood clips (H-clips) sit between roof framing members to support unsupported panel edges, so 48/24 sheathing spans 48 in with edge support.",
+  "src": "key: ProProfs General Carpentry Test"
+ },
+ {
+  "ref": "r2-taker-40-43",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A site must review and prepare a lift plan for every crane and every lift (per the quiz key); crane power-line clearance is 20 ft when voltage unknown.",
+  "src": "key: wayground; 1926.1408"
+ },
+ {
+  "ref": "r2-r2-taker-08-19",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "Typical EPDM life about 20 years.",
+  "src": "key: Brainscape Flat Roofing"
+ },
+ {
+  "ref": "r2-taker-11-04",
+  "kind": "offscope",
+  "question": "Which code chapters govern Louisiana reroof permits and inspections for a one-family dwelling under Act 239?",
+  "key": "A",
+  "offscope_source": "Louisiana Act 239 of 2025",
+  "claim": "Off-scope: comes from Louisiana Act 239 of 2025",
+  "src": "Louisiana Act 239 of 2025"
+ },
+ {
+  "ref": "r2-taker-36-25",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Dormer valley lining runs past the eave edge of the deck; chalk lines guide placement.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r2-r2-taker-30-38",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Per the key, shoring is installed from the top down (and removed from the bottom up).",
+  "src": "key: osha.gov post-test"
+ },
+ {
+  "ref": "r2-r2-taker-18-41",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Air-entraining admixture creates tiny air voids that relieve freeze-thaw pressure in exterior concrete.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r2-r2-taker-51-60",
+  "kind": "offscope",
+  "question": "Advantage of immediate discussion over later communication?",
+  "key": "It helps address any concerns or questions on the spot, leading to clearer commu",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-r2-taker-51-40",
+  "kind": "offscope",
+  "question": "What should inspectors consider when flying a drone over a roof?",
+  "key": "FAA regulations and legal compliance",
+  "offscope_source": "InterNACHI/ASHI home inspector standard (AHIT course)",
+  "claim": "Off-scope: comes from InterNACHI/ASHI home inspector standard (AHIT course)",
+  "src": "InterNACHI/ASHI home inspector standard (AHIT course)"
+ },
+ {
+  "ref": "r2-taker-05-43",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "Boston hip or ridge: shingles woven (alternately lapped) over the hip or ridge, instead of a separate cap.",
+  "src": "key: Brainscape Roof (Day 2 Exam)"
+ },
+ {
+  "ref": "r2-r2-taker-46-10",
+  "kind": "offscope",
+  "question": "Can Schedule 5 cladding tasks be done on an expired CSCS card?",
+  "key": "No — the card must be valid at the time of the task",
+  "offscope_source": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "claim": "Off-scope: comes from Irish SHWW Act 2005 / Construction Regs 2013 / CSCS",
+  "src": "Irish SHWW Act 2005 / Construction Regs 2013 / CSCS"
+ },
+ {
+  "ref": "r2-r2-taker-43-15",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A bird's mouth is the notch cut in the underside of a rafter that seats it on the top plate.",
+  "src": "key: ProProfs"
+ },
+ {
+  "ref": "r2-r2-taker-23-34",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Caught-in/between injuries come from missing or removed guards and poorly maintained machines. Guard moving parts and lock out equipment before servicing.",
+  "src": "1926.300(b); 1926.417"
+ },
+ {
+  "ref": "r2-taker-15-24",
+  "kind": "offscope",
+  "question": "When hand-cutting to a layout line, what allowance is needed?",
+  "key": "Add kerf outside the layout line",
+  "offscope_source": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "claim": "Off-scope: comes from SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing",
+  "src": "SMACNA HVAC duct sheet metal (CILB sheet metal specialty), not roofing"
+ },
+ {
+  "ref": "r2-r2-taker-41-34",
+  "kind": "offscope",
+  "question": "Foam plastic insulation over steel deck: what extra code check besides roofing chapter?",
+  "key": "IBC Chapter 26 foam-plastic thermal-barrier and ignition-barrier rules",
+  "offscope_source": "IBC 2018 Ch. 15 and 26",
+  "claim": "Off-scope: comes from IBC 2018 Ch. 15 and 26",
+  "src": "IBC 2018 Ch. 15 and 26"
+ },
+ {
+  "ref": "r2-taker-49-12",
+  "kind": "offscope",
+  "question": "Which financial statement shows assets, liabilities and owner's equity on a specific date?",
+  "key": "A",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ }
+]

@@ -1,0 +1,2 @@
+- blocked host: www.astm.org
+- blocked host: www.ecfr.gov (redirects to unblock.federalregister.gov; used osha.gov)

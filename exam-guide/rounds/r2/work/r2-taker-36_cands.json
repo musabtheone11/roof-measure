@@ -1,0 +1,662 @@
+[
+ {
+  "n": 1,
+  "q": "What is the average lifespan of a roof according to the conversation?",
+  "choices": [
+   "15 years",
+   "25 years",
+   "10 years",
+   "20 years"
+  ],
+  "seen_ratio": 0.579,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "What is a sign that indicates the need for a roof replacement?",
+  "choices": [
+   "Both A and B",
+   "Curling of the shingles",
+   "Missing granules on the shingles",
+   "None of the above"
+  ],
+  "seen_ratio": 0.462,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What is the purpose of underlayment in roofing?",
+  "choices": [
+   "To increase the weight of the roof",
+   "To enhance the aesthetic appeal",
+   "To separate the shingles from the sheathing",
+   "To provide insulation"
+  ],
+  "seen_ratio": 0.674,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "What is the purpose of a drip edge in roofing?",
+  "choices": [
+   "To prevent water from seeping under the shingles",
+   "To increase the durability of the shingles",
+   "To provide structural support to the roof",
+   "To enhance the ventilation of the attic"
+  ],
+  "seen_ratio": 0.921,
+  "seen": true
+ },
+ {
+  "n": 5,
+  "q": "What is the purpose of the glue section on the shingles?",
+  "choices": [
+   "To increase the flexibility of the shingles",
+   "To enhance the adhesion between the shingles",
+   "To prevent the shingles from blowing off in the wind",
+   "To provide a decorative pattern on the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "What is the recommended overhang of the shingles over the drip edge?",
+  "choices": [
+   "1 inch",
+   "1/2 inch",
+   "1/4 inch",
+   "3/4 inch"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "What is the purpose of using chalk lines in roofing?",
+  "choices": [
+   "To mark the position of the rafters",
+   "To ensure proper alignment of the shingles",
+   "To measure the pitch of the roof",
+   "To indicate the location of the gutters"
+  ],
+  "seen_ratio": 0.5,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What is the purpose of the ridge cap in roofing?",
+  "choices": [
+   "To provide additional insulation to the roof",
+   "To make the ridge water-tight",
+   "To enhance the aesthetic appeal of the roof",
+   "To increase the structural strength of the roof"
+  ],
+  "seen_ratio": 0.791,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "What is the recommended distance for nailing the shingles to the roof?",
+  "choices": [
+   "1 inch from the top edge",
+   "2 inches from the top edge",
+   "3 inches from the top edge",
+   "4 inches from the top edge"
+  ],
+  "seen_ratio": 0.657,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "What is the purpose of the starter strip in roofing?",
+  "choices": [
+   "To increase the durability of the shingles",
+   "To enhance the ventilation of the attic",
+   "To prevent water from seeping under the shingles",
+   "To provide a decorative border to the roof"
+  ],
+  "seen_ratio": 0.381,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Which of the following is NOT a topic covered under the objectives of Session Eight?",
+  "choices": [
+   "Roof projections",
+   "Flashing",
+   "Ventilation",
+   "Gutter installation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "What is the performance task for Session Eight in the roofing applications module?",
+  "choices": [
+   "Demonstrate the use of metal roofing tools",
+   "Properly cut and install the ridge cap using composition shi",
+   "Design a new type of roofing material",
+   "Inspect and repair damaged roof tiles"
+  ],
+  "seen_ratio": 0.512,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "What additional component is mentioned to be installed in the performance task besides the ridge",
+  "choices": [
+   "A solar panel",
+   "A chimney",
+   "A cricket or saddle",
+   "A skylight"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What is the first step in installing vent-stack flashing according to the diagram?",
+  "choices": [
+   "Apply sealant around the base of the stack",
+   "Apply roofing up to where stack projects and cut and fit shi",
+   "Install the underlayment over the stack",
+   "Secure the stack with nails"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "What is the next step in installing vent-stack flashing after placing the flange over the",
+  "choices": [
+   "Secure with nails",
+   "Apply a sealant around the edges",
+   "Press down into roofing cement",
+   "Cover with additional underlayment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What is the purpose of molding the flange to the vent-stack in roofing applications?",
+  "choices": [
+   "To increase the aesthetic appeal of the roof",
+   "To ensure a snug fit",
+   "To make the installation process faster",
+   "To reduce the cost of materials"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "What should be applied to the top of the flange during the installation of a",
+  "choices": [
+   "Paint",
+   "Oil",
+   "Cement",
+   "Water"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What is the final step in installing vent-stack flashing as described in the image?",
+  "choices": [
+   "Apply a sealant around the base",
+   "Install the remainder of shingles",
+   "Attach the vent-stack cap",
+   "Conduct a waterproofing test"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What is the purpose of using metal step-flashing shingles in vertical wall flashing?",
+  "choices": [
+   "To enhance the aesthetic appeal of the roof",
+   "To provide structural support to the roof",
+   "To ensure waterproofing at the junction of the roof and vert",
+   "To increase the thermal insulation of the building"
+  ],
+  "seen_ratio": 0.57,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Where should metal step-flashing shingles be applied in vertical wall flashing?",
+  "choices": [
+   "Over the top of each course of shingles and under the next c",
+   "Directly on the roof deck without covering",
+   "Only on the sidewalls",
+   "At the edges of the roof only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "According to the guidelines for vertical wall flashing, where should nails be placed when installing",
+  "choices": [
+   "In the sidewall",
+   "Randomly across the flashing",
+   "Only in the roof, not the sidewall",
+   "At the lowest point of the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "What is the minimum width required for continuous flashing in vertical wall applications?",
+  "choices": [
+   "6 inches",
+   "9 inches",
+   "12 inches",
+   "15 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "What tool is used to form continuous flashing for vertical wall flashing?",
+  "choices": [
+   "Hammer",
+   "Portable brake",
+   "Screwdriver",
+   "Welder"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "For effective vertical wall flashing, the flashing must be bent to match the:",
+  "choices": [
+   "Length of the wall",
+   "Height of the siding",
+   "Angle of the joint to be flashed",
+   "Color of the roofing shingles"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "What is the purpose of the waterproof membrane or 18\" surfaced roofing in the installation",
+  "choices": [
+   "To add aesthetic value to the roof",
+   "To provide structural support to the dormer",
+   "To prevent water leakage at the valley",
+   "To increase the overall weight of the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Where should the valley material extend in the installation of a dormer roof valley?",
+  "choices": [
+   "Just up to the eave edge of the deck",
+   "Beyond the eave edge of the deck",
+   "Up to the midpoint of the roof",
+   "To the top of the dormer only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "What is the significance of reference chalklines in the installation of dormer roof valleys?",
+  "choices": [
+   "They indicate where to stop the roofing material",
+   "They are used to align the valley material correctly",
+   "They mark the areas where no installation is needed",
+   "They are decorative elements"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What is the purpose of a cricket in chimney construction?",
+  "choices": [
+   "To support the chimney structure",
+   "To steer water around the chimney",
+   "To enhance the aesthetic appeal of the chimney",
+   "To increase the height of the chimney"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Where is flashing required in chimney construction?",
+  "choices": [
+   "Only on the north side",
+   "Only on the top of the chimney",
+   "On all sides of the chimney",
+   "Only on the base of the chimney"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What is the primary function of ridge vents as described in the learning material?",
+  "choices": [
+   "To support the roof structure",
+   "To allow air to flow from soffit vents, through attic, and o",
+   "To prevent water from entering the attic",
+   "To insulate the attic"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "What is the purpose of base flashing in roofing applications?",
+  "choices": [
+   "To enhance the aesthetic appeal of the roof",
+   "To provide structural support to the roof",
+   "To protect areas vulnerable to leaks, such as chimneys",
+   "To increase the thermal insulation of the roof"
+  ],
+  "seen_ratio": 0.65,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Where is cap flashing typically embedded in roofing applications?",
+  "choices": [
+   "Along the edges of the roof",
+   "In the mortar joints of vulnerable areas such as a chimney",
+   "Underneath the roofing tiles",
+   "At the peak of the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "What is the purpose of vent-stack flashing in roofing applications?",
+  "choices": [
+   "To provide insulation to the roof",
+   "To tightly seal pipe projections through the roof",
+   "To enhance the aesthetic appeal of the roof",
+   "To support the structural integrity of the chimney"
+  ],
+  "seen_ratio": 0.525,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "What is another term for wall flashing when it is used where the roof line",
+  "choices": [
+   "Gutter flashing",
+   "Step flashing",
+   "Ridge flashing",
+   "Eave flashing"
+  ],
+  "seen_ratio": 0.575,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "What is the first step in installing composition shingles according to the session wrap-up?",
+  "choices": [
+   "Apply the top layer of shingles",
+   "Install the underlayment",
+   "Finish with the flashing",
+   "Clean the roof surface"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "What should be done after installing the underlayment and before the completion of composition shingle",
+  "choices": [
+   "Inspect the roof for leaks",
+   "Install the composition shingles",
+   "Paint the shingles",
+   "Remove any existing shingles"
+  ],
+  "seen_ratio": 0.596,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "What are the OSHA Focus 4 hazards in construction?",
+  "choices": [
+   "Electrical, Chemical, Biological, Ergonomic",
+   "Falls, Struck-by, Caught-in/between, Electrocution",
+   "Noise, Vibration, Radiation, Temperature",
+   "Fire, Explosion, Toxic Substances, Confined Spaces"
+  ],
+  "seen_ratio": 0.776,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Which of the following is the leading cause of fatalities in the construction industry according",
+  "choices": [
+   "Electrocution",
+   "Struck-by incidents",
+   "Falls",
+   "Caught-in/between incidents"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "What is the primary focus of OSHA's Fall Protection standards?",
+  "choices": [
+   "Ensuring proper use of personal protective equipment (PPE)",
+   "Preventing falls from heights",
+   "Reducing noise levels on construction sites",
+   "Controlling hazardous substances"
+  ],
+  "seen_ratio": 0.667,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Which of the following is an example of a \"Struck-by\" hazard?",
+  "choices": [
+   "A worker being hit by a falling object",
+   "A worker being caught in machinery",
+   "A worker being electrocuted by a live wire",
+   "A worker falling from a scaffold"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "What type of hazard does being caught in or between equipment or objects represent?",
+  "choices": [
+   "Fall hazard",
+   "Struck-by hazard",
+   "Caught-in/between hazard",
+   "Electrocution hazard"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Which of the following is a common cause of electrocution on construction sites?",
+  "choices": [
+   "Improper use of ladders",
+   "Contact with overhead power lines",
+   "Slips and trips",
+   "Falling from heights"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "What is the minimum height at which fall protection is required in the construction industry",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Which of the following is NOT a method of fall protection?",
+  "choices": [
+   "Guardrails",
+   "Safety nets",
+   "Personal fall arrest systems",
+   "Respirators"
+  ],
+  "seen_ratio": 0.267,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "What should be done to prevent struck-by hazards from falling objects?",
+  "choices": [
+   "Use of hard hats",
+   "Properly securing tools and materials",
+   "Installing toe boards and screens",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Which of the following is a key component of a personal fall arrest system?",
+  "choices": [
+   "Safety glasses",
+   "Harness",
+   "Ear plugs",
+   "Gloves"
+  ],
+  "seen_ratio": 0.809,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Which of the following is a key element in a fall prevention plan?",
+  "choices": [
+   "Regular safety training",
+   "Using ear protection",
+   "Wearing high-visibility vests",
+   "Implementing noise control measures"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "What is the purpose of a guardrail system in construction?",
+  "choices": [
+   "To prevent falls from heights",
+   "To reduce noise levels",
+   "To protect against chemical exposure",
+   "To provide respiratory protection"
+  ],
+  "seen_ratio": 0.36,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Which of the following is a common cause of caught-in/between incidents?",
+  "choices": [
+   "Slips and trips",
+   "Improper lifting techniques",
+   "Working near moving machinery",
+   "Exposure to loud noises"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Which of the following is NOT considered a struck-by hazard?",
+  "choices": [
+   "Being hit by a moving vehicle",
+   "Being struck by a falling object",
+   "Being caught in a machine",
+   "Being hit by flying debris"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "What is the primary purpose of safety nets in construction?",
+  "choices": [
+   "To catch falling workers",
+   "To reduce noise levels",
+   "To protect against chemical spills",
+   "To provide shade"
+  ],
+  "seen_ratio": 0.429,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Which of the following is a common cause of falls in the construction industry?",
+  "choices": [
+   "Improper use of ladders",
+   "Exposure to loud noises",
+   "Contact with hazardous chemicals",
+   "Inadequate lighting"
+  ],
+  "seen_ratio": 0.256,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "What is the primary purpose of using personal protective equipment (PPE) in construction?",
+  "choices": [
+   "To enhance worker comfort",
+   "To comply with fashion trends",
+   "To protect workers from hazards",
+   "To increase productivity"
+  ],
+  "seen_ratio": 0.69,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Which of the following is a key component of a safety training program?",
+  "choices": [
+   "Providing snacks",
+   "Regular drills and exercises",
+   "Offering entertainment",
+   "Distributing promotional materials"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "What is the main function of a toe board in construction?",
+  "choices": [
+   "To provide a resting place for workers",
+   "To prevent tools and materials from falling",
+   "To enhance the aesthetic of the site",
+   "To support scaffolding structures"
+  ],
+  "seen_ratio": 0.673,
+  "seen": false
+ }
+]

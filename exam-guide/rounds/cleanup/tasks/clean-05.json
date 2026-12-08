@@ -1,0 +1,80 @@
+[
+ {
+  "file": "p1.md",
+  "line": 49,
+  "text": "- **Rafter span trap:** in carpentry questions, \"span\" of one rafter means its run. Total rise = run × unit rise (12 ft run at 6:12 = 72 in). {key}",
+  "claims": [
+   {
+    "id": "p1.md:49:0",
+    "claim": "- **Rafter span trap:** in carpentry questions, \"span\" of one rafter means its run. Total rise = run × unit rise (12 ft run at 6:12 = 72 in).",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p1.md",
+  "line": 72,
+  "text": "| Circle area | 3.1416 × radius²; a 20 in round duct = 314.16 sq in | explained_study_guide math: circle = pi r^2 |",
+  "claims": [
+   {
+    "id": "p1.md:72:0",
+    "claim": "",
+    "src": "explained_study_guide math: circle = pi r^2",
+    "why": "no book source"
+   }
+  ]
+ },
+ {
+  "file": "p1.md",
+  "line": 84,
+  "text": "| Plywood sheets | roof area × 1.10 ÷ 32 sq ft, round up | key |",
+  "claims": [
+   {
+    "id": "p1.md:84:0",
+    "claim": "",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p1.md",
+  "line": 86,
+  "text": "| Nails | about 2½ lb per square of shingles | key |",
+  "claims": [
+   {
+    "id": "p1.md:86:0",
+    "claim": "",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p1.md",
+  "line": 119,
+  "text": "| Markups | they compound: $60,000 × 1.10 × 1.08 = **$71,280** {key} |",
+  "claims": [
+   {
+    "id": "p1.md:119:0",
+    "claim": "",
+    "src": "key",
+    "why": "cites key"
+   }
+  ]
+ },
+ {
+  "file": "p1.md",
+  "line": 124,
+  "text": "**Traps.** Round up only at the end. Walker's 20% hip waste vs RC&E 15%. Walker's painting percentages are for painting, never roof area. A No. 15 roll is 432 sq ft gross but covers 400. Margin is not markup: divide by (1 − margin).",
+  "claims": [
+   {
+    "id": "p1.md:124:0",
+    "claim": "",
+    "src": "",
+    "why": "no book source"
+   }
+  ]
+ }
+]

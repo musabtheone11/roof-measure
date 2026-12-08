@@ -1,0 +1,316 @@
+[
+ {
+  "ref": "r2-r2-taker-03-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Ch. 489 renewal, not in 11 trade books",
+  "note": "License renewal is FL business and finance exam law, not trade books."
+ },
+ {
+  "ref": "r2-r2-taker-20-32",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp. 412-419 trusses",
+  "note": "Walker's covers truss types, spans, bracing; no support for attic or buckling claims."
+ },
+ {
+  "ref": "r2-taker-52-25",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 pp. 13-14 rafter definitions",
+  "note": "RC&E defines the ridge member where common rafters meet.",
+  "corrected_fact": "The ridge (ridge board or ridge rafter) is the horizontal member at the peak where common rafters meet [R116 p. 13]."
+ },
+ {
+  "ref": "r2-r2-taker-44-25",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157/R159 notes; FBC 1505",
+  "note": "No book or code source found for smoke or drip behavior claims."
+ },
+ {
+  "ref": "r2-taker-05-16",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95 pp. 4.26-4.34; R159 notes",
+  "note": "SMACNA shows dormer sill flashing only; definition not found in sources."
+ },
+ {
+  "ref": "r2-r2-taker-13-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC roofing tabs; R116; R159",
+  "note": "Screen enclosure framing is aluminum specialty content, not roofing books."
+ },
+ {
+  "ref": "r2-r2-taker-51-46",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 1926.1053; book notes",
+  "note": "Inspector ladder choice is home inspector course content."
+ },
+ {
+  "ref": "r2-r2-taker-51-49",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46; book notes",
+  "note": "Client or realtor expectations is home inspector content, not in Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-02-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp. 6-9 highlights",
+  "note": "Walker's 'points' are loan closing fees of 1 to 3%; prime rate not found."
+ },
+ {
+  "ref": "r2-taker-19-04",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926.757; R38 p. 380",
+  "note": "OSHA and Walker's do not say horizontal bridging is welded to chords."
+ },
+ {
+  "ref": "r2-taker-40-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 1926.50 notes",
+  "note": "No first-aid shock steps in OSHA construction or book notes."
+ },
+ {
+  "ref": "r2-r2-taker-08-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95 ch. 1 gutters, Table 1-8",
+  "note": "SMACNA notes give hanger sizes only; no install sequence found."
+ },
+ {
+  "ref": "r2-r2-taker-38-34",
+  "kind": "dispute",
+  "verdict": "conflict",
+  "src_checked": "RAS 115 §6.1; R116 pp. 44-45",
+  "note": "HVHZ RAS 115 caps overhang at 1/4 in; 1/4 to 3/8 in and 1518.7.3.3 not found."
+ },
+ {
+  "ref": "r2-taker-19-10",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.757(d)(1)(ii)",
+  "note": "Cables not released until bolted diagonal erection bridging is installed and anchored.",
+  "corrected_fact": "Where required, bolted diagonal erection bridging is installed and anchored before hoisting cables are released [1926.757(d)]."
+ },
+ {
+  "ref": "r2-taker-35-38",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 pp. 112, 117 Ex. 4-12",
+  "note": "RC&E figures bundles from measured roof area plus waste and starter."
+ },
+ {
+  "ref": "r2-r2-taker-51-55",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes; R46",
+  "note": "Customer presence at inspection is home inspector content."
+ },
+ {
+  "ref": "r2-r2-taker-44-21",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R159 p. 548 slate weight",
+  "note": "Steep-slope gives 700 to 8,000 lb per square; key range is narrower.",
+  "corrected_fact": "Slate weighs 700 to 8,000 lb per square (about 7 to 80 psf) at 3 in head lap [R159 p. 548]."
+ },
+ {
+  "ref": "r2-taker-05-49",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 tile notes",
+  "note": "Not found; tegula is usually the flat pan tile, not half-round."
+ },
+ {
+  "ref": "r2-r2-taker-14-30",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp. 42-47 contracts",
+  "note": "No GMP contract text found in Walker's notes or other Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-06-52",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "Book notes; FBC tabs",
+  "note": "No Florida book gives R-30 insulation depth; cannot support dispute."
+ },
+ {
+  "ref": "r2-r2-taker-20-03",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1504.6; R159 p. 13",
+  "note": "FBC low-slope is under 2:12; NRCA low-slope is 3:12 or less."
+ },
+ {
+  "ref": "r2-taker-25-51",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157, R159 re-cover notes",
+  "note": "'Rain roof' not found; books use re-cover for roof over existing."
+ },
+ {
+  "ref": "r2-taker-11-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books, FBC, OSHA",
+  "note": "Louisiana statute question, not answerable from Florida books."
+ },
+ {
+  "ref": "r2-r2-taker-42-10",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 3, 43, 47",
+  "note": "Owner prefers one contract, one firm; CM and fast track described as alternatives."
+ },
+ {
+  "ref": "r2-r2-taker-09-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books, FBC",
+  "note": "Arizona ROC qualifying party rule, out of scope."
+ },
+ {
+  "ref": "r2-r2-taker-03-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida trade books",
+  "note": "CGL insurance coverage is business and finance content."
+ },
+ {
+  "ref": "r2-r2-taker-09-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books, FBC",
+  "note": "Arizona A.R.S. experience rule, out of scope."
+ },
+ {
+  "ref": "r2-r2-taker-46-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books",
+  "note": "Micrometer least count is India ITI shop content."
+ },
+ {
+  "ref": "r2-r2-taker-46-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books, OSHA",
+  "note": "Irish HSA enforcement, out of scope."
+ },
+ {
+  "ref": "r2-r2-taker-26-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p. 413 production rates tab",
+  "note": "Tab exists but no highlight supports source of production standards."
+ },
+ {
+  "ref": "r2-r2-taker-17-14",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.11.1",
+  "note": "FBC also sets mod bit design slope at 1/4:12; answerable from FBC."
+ },
+ {
+  "ref": "r2-taker-48-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books",
+  "note": "California Labor Code 2750.5, out of scope."
+ },
+ {
+  "ref": "r2-r2-taker-09-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books",
+  "note": "Arizona lien waiver statute, out of scope."
+ },
+ {
+  "ref": "r2-r2-taker-47-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books",
+  "note": "Nevada license class, out of scope."
+ },
+ {
+  "ref": "r2-taker-50-33",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.416(e)(1)",
+  "note": "Worn or frayed cords or cables shall not be used.",
+  "corrected_fact": "Worn or frayed electric cords or cables must not be used [1926.416(e)(1)]."
+ },
+ {
+  "ref": "r2-r2-taker-10-30",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.9.3",
+  "note": "FBC lap is 3 in min, no sealant; 12 in o.c., 4 in o.c. in high wind.",
+  "corrected_fact": "Drip edge laps at least 3 in, extends 2 in onto roof, nailed max 12 in o.c. (4 in in high wind) [FBC 1507.2.9.3]."
+ },
+ {
+  "ref": "r2-taker-49-09",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.9.3; IBC 1507.2.8.3",
+  "note": "FBC requires 3 in drip edge lap; IBC allows 2 in."
+ },
+ {
+  "ref": "r2-r2-taker-31-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 Subpart K",
+  "note": "Generic electrical awareness training item, not a construction regulation."
+ },
+ {
+  "ref": "r2-taker-19-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp. 92-100 steel deck",
+  "note": "NRCA notes cover gauge, yield, fastening; diaphragm action not found."
+ },
+ {
+  "ref": "r2-r2-taker-47-14",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 2211.1",
+  "note": "FBC 2211.1 also points to AISI S240; answerable from FBC."
+ },
+ {
+  "ref": "r2-taker-52-49",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "R159 p. 13; FBC 202",
+  "note": "4:12 and up is steep under FBC (over 2:12) and NRCA (over 3:12)."
+ },
+ {
+  "ref": "r2-r2-taker-51-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books",
+  "note": "Chimney viewing location is home inspector reporting content."
+ },
+ {
+  "ref": "r2-taker-21-14",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 pp. 13-14 rafter definitions",
+  "note": "RC&E defines the valley rafter at the valley."
+ },
+ {
+  "ref": "r2-taker-35-18",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 404 gable end lookout",
+  "note": "Walker's estimates gable end outriggers or lookouts carrying the rake overhang.",
+  "corrected_fact": "A lookout (outrigger) is a horizontal member cantilevered past the wall to carry the roof overhang [R38 p. 404]."
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "n": 1,
+  "q": "Penalty for contracting without a license under Florida Statute 489?",
+  "choices": [
+   "A written warning for the first offense",
+   "A civil fine of up to $500",
+   "A first-degree misdemeanor (up to $1,000 fine and/or 1 year in jail); repeat offense is a ",
+   "Automatic permanent ban from licensure"
+  ],
+  "seen_ratio": 0.759,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Steep roof, guardrails or nets not feasible: primary OSHA fall protection method?",
+  "choices": [
+   "No protection needed on steep slopes",
+   "Personal fall arrest system (PFAS)",
+   "Warning line system alone",
+   "Safety monitor system alone"
+  ],
+  "seen_ratio": 0.549,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Which OSHA standard section covers scaffolds in roofing work?",
+  "choices": [
+   "29 CFR 1926.451",
+   "29 CFR 1926.501",
+   "29 CFR 1910.134",
+   "29 CFR 1926.652"
+  ],
+  "seen_ratio": 0.807,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Typical maximum kettle temperature for roofing asphalt in BUR work?",
+  "choices": [
+   "325°F",
+   "400°F",
+   "500°F (never exceeding the flash point)",
+   "600°F"
+  ],
+  "seen_ratio": 0.661,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Minimum roof slope for standard asphalt shingles without low-slope provisions?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "What is the standard unit for ordering roofing materials?",
+  "choices": [
+   "Bundle",
+   "Square (100 sq ft)",
+   "Pallet",
+   "Roll"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "How many squares cover a 35 ft by 55 ft roof, before waste?",
+  "choices": [
+   "17.5 squares",
+   "19.25 squares",
+   "21 squares",
+   "22 squares"
+  ],
+  "seen_ratio": 0.824,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What angle ratio does OSHA require for a ladder to a roof?",
+  "choices": [
+   "1:2 ratio (1 foot out for every 2 feet of height)",
+   "1:3 ratio (1 foot out for every 3 feet of height)",
+   "1:4 ratio (1 foot out for every 4 feet of height)",
+   "Any angle is acceptable as long as the ladder is stable"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Which asphalt shingle type is most common on new residential roofs?",
+  "choices": [
+   "Three-tab shingles",
+   "Architectural (laminated/dimensional) shingles",
+   "Luxury/designer shingles",
+   "Strip shingles"
+  ],
+  "seen_ratio": 0.328,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Which flashing is used where a sloped roof meets a vertical sidewall?",
+  "choices": [
+   "Valley flashing",
+   "Step flashing",
+   "Base flashing",
+   "Cap flashing"
+  ],
+  "seen_ratio": 0.8,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Which underlayment is required in ice-dam-prone areas of Illinois?",
+  "choices": [
+   "Standard 15 lb. asphalt felt",
+   "Ice and water shield (self-adhering membrane)",
+   "Synthetic non-woven underlayment",
+   "House wrap material"
+  ],
+  "seen_ratio": 0.641,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Which extinguisher class is required beside a hot tar kettle?",
+  "choices": [
+   "Class A (ordinary combustibles)",
+   "Class B (flammable liquids)",
+   "Class C (electrical)",
+   "Class D (combustible metals)"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Minimum ladder extension above the landing surface per OSHA?",
+  "choices": [
+   "2 feet",
+   "3 feet",
+   "4 feet",
+   "5 feet"
+  ],
+  "seen_ratio": 0.73,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Louisiana minimum wind rating for asphalt shingles in high-wind zones?",
+  "choices": [
+   "ASTM D3161 Class A",
+   "ASTM D3161 Class D",
+   "ASTM D3161 Class F or ASTM D7158 Class H",
+   "No specific wind rating is required"
+  ],
+  "seen_ratio": 0.785,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Louisiana underlayment required in high-wind zones?",
+  "choices": [
+   "Standard 15 lb. felt only",
+   "No underlayment is required in Louisiana",
+   "Self-adhering polymer-modified bitumen underlayment or approved alternative",
+   "Only synthetic underlayment"
+  ],
+  "seen_ratio": 0.842,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Maximum wood deck moisture content before installing roofing?",
+  "choices": [
+   "12%",
+   "15%",
+   "19%",
+   "25%"
+  ],
+  "seen_ratio": 0.803,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Which roofing system is a steep-slope application?",
+  "choices": [
+   "Built-up roofing (BUR)",
+   "Single-ply membrane (TPO)",
+   "Asphalt shingles",
+   "Modified bitumen"
+  ],
+  "seen_ratio": 0.495,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Underlayment required in valleys and eaves in ice-dam areas, California code?",
+  "choices": [
+   "15-pound asphalt felt",
+   "30-pound asphalt felt",
+   "Self-adhering polymer-modified bitumen membrane",
+   "Synthetic underlayment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Main advantage of TPO roofing membrane?",
+  "choices": [
+   "Highest fire rating of any membrane",
+   "Heat-welded seams create a monolithic waterproof surface",
+   "Lowest material cost of any roofing system",
+   "Can be installed on any slope"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "What are the alternating layers of a BUR system made of?",
+  "choices": [
+   "Gravel and tar only",
+   "Bitumen (asphalt or coal tar) and reinforcing felts",
+   "Foam insulation and waterproof membrane",
+   "Metal sheets and adhesive"
+  ],
+  "seen_ratio": 0.539,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Which single-ply membrane resists chemicals, grease and oils best?",
+  "choices": [
+   "EPDM",
+   "TPO",
+   "PVC (polyvinyl chloride)",
+   "APP modified bitumen"
+  ],
+  "seen_ratio": 0.705,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "A quantity takeoff in a bid estimate is best described as what?",
+  "choices": [
+   "measuring and counting every material and labor item shown on the plans",
+   "applying unit prices to the contractor's allocated overhead",
+   "calculating the final markup on the lump sum bid",
+   "determining the project schedule and identifying the critical path"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "What does the waste factor in a material takeoff cover?",
+  "choices": [
+   "cutting, breakage, and off-cuts during installation",
+   "errors in the architect's drawings",
+   "weather delays during construction",
+   "overhead and profit margin"
+  ],
+  "seen_ratio": 0.889,
+  "seen": true
+ },
+ {
+  "n": 24,
+  "q": "Overhead $240,000, revenue $1,200,000: overhead share of a $85,000 direct-cost job?",
+  "choices": [
+   "$17,000",
+   "$20,000",
+   "$24,000",
+   "$85,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Liquidated damages are $750 per day. Delivered 15 days late. Total?",
+  "choices": [
+   "$11,250",
+   "$7,500",
+   "$15,000",
+   "$22,500"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Fixed costs $50,000, price $25, variable cost $15 per unit. Break-even units?",
+  "choices": [
+   "5,000 units",
+   "2,000 units",
+   "3,334 units",
+   "1,667 units"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "A bid at $4.50 per sq ft for 12,000 sq ft. Extended amount?",
+  "choices": [
+   "$54,000",
+   "$48,000",
+   "$60,000",
+   "$5,400"
+  ],
+  "seen_ratio": 0.466,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Which agency permitting must a Florida bid consider for wetlands impact?",
+  "choices": [
+   "Department of Environmental Protection (DEP) permitting and impact fees",
+   "Internal Revenue Service (IRS) tax filing deadlines",
+   "Department of Revenue (DOR) sales tax collection",
+   "Department of Highway Safety and Motor Vehicles (DHSMV) registration"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "What does a cost-plus contract pay the contractor?",
+  "choices": [
+   "actual allowable costs plus an agreed fee or percentage",
+   "a fixed total price regardless of actual costs",
+   "a price per unit multiplied by the installed quantity",
+   "the guaranteed maximum price minus actual costs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Why does a guaranteed maximum price contract benefit the owner?",
+  "choices": [
+   "the contractor must absorb any costs above the GMP, while savings below it are typically s",
+   "the owner pays whatever the project actually costs with no ceiling",
+   "the contractor is guaranteed payment even if the project is never built",
+   "the GMP automatically increases with inflation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Direct costs $325,000, plus 12% overhead and 8% profit on direct. Bid price?",
+  "choices": [
+   "$390,000",
+   "$383,500",
+   "$402,000",
+   "$351,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Liquidated damages $750 per day, 18 days late, actual delay cost $11,000. Owner recovers?",
+  "choices": [
+   "$13,500",
+   "$11,000",
+   "$7,500",
+   "$21,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "A performance bond costs 1.5% of a $420,000 contract. Premium?",
+  "choices": [
+   "$6,300",
+   "$4,200",
+   "$8,400",
+   "$5,250"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Unit price $28 per LF. A change adds 150 LF. Added cost?",
+  "choices": [
+   "$4,200",
+   "$3,360",
+   "$5,040",
+   "$2,800"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "General overhead $4,200 per week over a 9-week job. Overhead in estimate?",
+  "choices": [
+   "$37,800",
+   "$42,000",
+   "$33,600",
+   "$46,200"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Fixed costs $48,000, contribution margin $6,000 per house. Houses to break even?",
+  "choices": [
+   "8",
+   "6",
+   "10",
+   "12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Cost-plus-fixed-fee: $27,000 fee, estimate $300,000, actual cost $315,000. Total received?",
+  "choices": [
+   "$342,000",
+   "$327,000",
+   "$354,000",
+   "$300,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "GMP $560,000, actual cost $510,000, 50/50 savings split. Contractor's share?",
+  "choices": [
+   "$25,000",
+   "$50,000",
+   "$0",
+   "$5,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "10% retainage on installed work only: $150,000 installed, $30,000 stored. Net due?",
+  "choices": [
+   "$165,000",
+   "$162,000",
+   "$180,000",
+   "$135,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "How does a higher sheet steel gauge number affect metal thickness?",
+  "choices": [
+   "Higher gauge number means thinner metal",
+   "Higher gauge number means thicker metal",
+   "Gauge number has no relation to thickness",
+   "Gauge number doubles thickness each step"
+  ],
+  "seen_ratio": 0.803,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "When drawings and specifications conflict, which document governs by default?",
+  "choices": [
+   "Specifications govern over drawings",
+   "Drawings govern over specifications",
+   "The contractor picks whichever is cheaper",
+   "The contractor's shop drawing governs"
+  ],
+  "seen_ratio": 0.864,
+  "seen": true
+ },
+ {
+  "n": 42,
+  "q": "What tolerance is generally accepted on galvanized duct transverse joint lengths?",
+  "choices": [
+   "Plus or minus 1/16 inch",
+   "Plus or minus 1/2 inch",
+   "Plus or minus 1 inch",
+   "Plus or minus 1/4 inch"
+  ],
+  "seen_ratio": 0.552,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "What does the G90 galvanized coating designation indicate?",
+  "choices": [
+   "0.90 oz of zinc per square foot of sheet (total both sides)",
+   "90 percent zinc purity",
+   "0.090 in minimum thickness",
+   "A 90-day corrosion warranty"
+  ],
+  "seen_ratio": 0.964,
+  "seen": true
+ },
+ {
+  "n": 44,
+  "q": "Which SMACNA seal class seals joints, seams and wall penetrations?",
+  "choices": [
+   "Seal Class A",
+   "Seal Class B",
+   "Seal Class C",
+   "Seal Class D"
+  ],
+  "seen_ratio": 0.929,
+  "seen": true
+ },
+ {
+  "n": 45,
+  "q": "Minimum SMACNA seal class for duct at 3 in. w.g.?",
+  "choices": [
+   "Seal Class B",
+   "Seal Class A",
+   "Seal Class C",
+   "No sealing required"
+  ],
+  "seen_ratio": 0.78,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Where is a drive cleat (S-cleat) transverse joint most appropriate?",
+  "choices": [
+   "Low-pressure rectangular duct joints 2 in. w.g. and below",
+   "High-pressure round duct joints over 6 in. w.g.",
+   "Longitudinal seams on 10 in. w.g. ducts",
+   "Industrial exhaust carrying corrosive fumes"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Which seam folds an edge into a female pocket, hooked by a male flange?",
+  "choices": [
+   "Pittsburgh lock seam",
+   "Button punch snap lock",
+   "Groove seam",
+   "Standing seam"
+  ],
+  "seen_ratio": 0.825,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "When is the square-foot estimating method most useful?",
+  "choices": [
+   "preparing a preliminary budget before detailed plans are available",
+   "submitting a firm lump-sum bid for construction",
+   "calculing the final payment draw to the owner",
+   "determining the critical path schedule"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "In a lump-sum contract, what primary risk does the contractor bear?",
+  "choices": [
+   "actual construction costs may exceed the fixed contract price",
+   "the owner will delay payments beyond the contract schedule",
+   "material suppliers will offer discounts after the contract is signed",
+   "the architect will reduce the scope without a change order"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Which best describes a residential lump-sum contract?",
+  "choices": [
+   "The contractor agrees to perform the defined scope for a single fixed price",
+   "The contractor is reimbursed for actual costs plus a stated fee",
+   "The contractor is paid a set amount per unit of work installed",
+   "The contractor is paid for time and materials with no guaranteed maximum"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]
