@@ -478,3 +478,4 @@
 | 2026-12-08 23:42 | r5-scout-04 | scout | sonnet | ok | 102s | $0.53 |
 | 2026-12-08 23:42 | r5-scout-07 | scout | sonnet | ok | 99s | $0.50 |
 | 2026-12-08 23:42 | r4-taker-11 | taker | sonnet | ok | 88s | $0.53 |
+| 2026-12-08 23:42 | r5-scout-03 | scout | sonnet | ok | 123s | $0.46 |

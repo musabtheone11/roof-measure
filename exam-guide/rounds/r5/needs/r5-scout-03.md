@@ -1,0 +1,3 @@
+- https://www.stuvia.com (NV CMS, AZ SRE sets): paid, unverified
+- https://rocketcert.com, https://1examprep.com, Amazon ExamREVIEW CR-42: paid prep, needs purchase
+- open-exam-prep.com/study-guides/az-roc-sre: 404

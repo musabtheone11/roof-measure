@@ -1,0 +1,3 @@
+- blocked host: proprofsflashcards.com
+- blocked host: discountpdh.com
+- https://wayground.com/admin/quiz/68e68b20343e9881f052bed4/roof-repairs-maintenance-uk-quiz-handout: 20 questions, only 10 visible, needs login
