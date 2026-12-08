@@ -1,0 +1,345 @@
+[
+ {
+  "ref": "r1-miner-11-027",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Table 1106.2 horizontal storm drain at 1/4 in per ft: 3 in 79 gpm, 4 in 163, 6 in 487, 8 in 1,010, 10 in 1,855.",
+  "src": "FPC Table 1106.2"
+ },
+ {
+  "ref": "r1-miner-12-103",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "HVHZ asphalt shingles limited to 33 ft mean roof height unless the product approval says otherwise.",
+  "src": "RAS 115 sec. 3.1; FBC 1518.7.2"
+ },
+ {
+  "ref": "r1-miner-07-147",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Static (non-mechanical) ventilation is the most common attic venting method for steep-slope roofs.",
+  "src": "R160 p. 246"
+ },
+ {
+  "ref": "r1-miner-02-131",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Silica: no dry sweeping or brushing, and no compressed air cleaning, where it adds exposure unless no feasible alternative.",
+  "src": "1926.1153(f)"
+ },
+ {
+  "ref": "r1-miner-02-010",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Definitions: \"shall\" means mandatory; \"should\" means recommended.",
+  "src": "1926.32(q),(r)"
+ },
+ {
+  "ref": "r1-miner-10-122",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Reroof flashings rebuilt per manufacturer or RAS 111; metal to receive bitumen must be primed first.",
+  "src": "FBC 1511.6"
+ },
+ {
+  "ref": "r1-miner-05-084",
+  "kind": "fact",
+  "ch": 6,
+  "claim": "Membrane flashing = base or backer plies plus a cap sheet; SBS base sheets now common as BUR flashing plies.",
+  "src": "R157 p. 196"
+ },
+ {
+  "ref": "r1-miner-12-102",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RC&E shortcut waste: 3-tab 10% gable, 15% hip; laminated with prefab hip/ridge 2% gable, 3% hip.",
+  "src": "R116 p. 112"
+ },
+ {
+  "ref": "r1-miner-11-081",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "FBC 1604.3 deflection note: deflection limits do not prevent ponding; roofs lacking slope or camber must be checked for ponding per 1611.",
+  "src": "FBC Table 1604.3 note"
+ },
+ {
+  "ref": "r1-miner-12-023",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Shingle bundles stored cool and dry, stacked no more than 4 ft high.",
+  "src": "R116 p. 73"
+ },
+ {
+  "ref": "r1-miner-02-137",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "PACM: thermal system insulation and surfacing material in buildings built no later than 1980.",
+  "src": "1926.1101(b)"
+ },
+ {
+  "ref": "r1-miner-09-077",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Pipelines carrying gas or flammable liquids, or electrical conduit, may never be used as a welding ground return.",
+  "src": "1926.351(c)(2)"
+ },
+ {
+  "ref": "r1-miner-04-022",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Roofing maintenance (HVHZ): refilling pitch pans, coatings, regraveling, resurfacing, recaulking. Repair: corrective work to stop water intrusion.",
+  "src": "FBC 1513.1"
+ },
+ {
+  "ref": "r1-miner-03-148",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Retrofit priority: gable ends first unless the hip end is over 1.5 times wider than the gable end.",
+  "src": "FBCEB 706.8.1.7"
+ },
+ {
+  "ref": "r1-miner-07-009",
+  "kind": "fact",
+  "ch": 9,
+  "claim": "Recommended minimum coating dry film thickness over SPF is in R158 Figure 6-4; tab it.",
+  "src": "R158 p. 443"
+ },
+ {
+  "ref": "r1-miner-03-135",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Tear-off also required when blisters exist unless cut and secured, or when the old roof cannot meet 1504.1 securement for attachment.",
+  "src": "FBC 1511.3 items 4 and 5"
+ },
+ {
+  "ref": "r1-miner-04-066",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "HVHZ underlayment exception: roofs over exterior walkways and agricultural buildings follow manufacturer instructions.",
+  "src": "FBC 1518.2 Exc."
+ },
+ {
+  "ref": "r1-miner-08-095",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Short-term establishments (job sites under a year) must still be recorded, but one 300 Log may cover all of them.",
+  "src": "1904.30(b)(1)"
+ },
+ {
+  "ref": "r1-miner-04-129",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ: tile, slate or similar may not be applied over an existing roofing system.",
+  "src": "FBC 1521.19"
+ },
+ {
+  "ref": "r1-miner-08-015",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Fluid-applied elastomeric membranes come one- or two-component; some are pure polyurethane, others modified with coal tar or asphalt; must meet one of 3 listed standards.",
+  "src": "R161 pp. 51-52"
+ },
+ {
+  "ref": "r1-miner-03-082",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Aluminum roofing ASTM B209: 0.024 in roll-formed panels, 0.019 in press-formed shingles. Zinc 0.027 in minimum.",
+  "src": "FBC Table 1507.4.3(1)"
+ },
+ {
+  "ref": "r1-miner-11-095",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "SMACNA Table 1-3 lists corrugated round and other standard downspout dimensions.",
+  "src": "R95 p. 1.4"
+ },
+ {
+  "ref": "r1-miner-03-068",
+  "kind": "fact",
+  "ch": 8,
+  "claim": "FBC Table 1507.12.2 lists ASTM D4434 under KEE as well as D6754.",
+  "src": "FBC Table 1507.12.2"
+ },
+ {
+  "ref": "r1-miner-08-133",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Power concrete trowels shut off when the operator's hands leave the handles; mixers with 1 cu yd or larger skips need guards.",
+  "src": "1926.702(b), (c)"
+ },
+ {
+  "ref": "r1-miner-11-101",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "SMACNA Table 1-7 'E' values give gutter expansion; interpolate between table values.",
+  "src": "R95 p. 1.20"
+ },
+ {
+  "ref": "r1-miner-10-035",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ roofing system: membrane or primary covering plus insulation, not including the roof deck.",
+  "src": "FBC 1513"
+ },
+ {
+  "ref": "r1-miner-12-056",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RC&E lap allowance: add 1 sq ft of underlayment per lin ft of ridge, hip and valley (Eq. 3-1).",
+  "src": "R116 p. 50"
+ },
+ {
+  "ref": "r1-miner-08-018",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Crystalline is typically negative side and typically not the primary system, though it can be; it can be secondary or a maintenance fix to control leakage.",
+  "src": "R161 p. 54"
+ },
+ {
+  "ref": "r1-miner-04-043",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ: all roofing systems and prepared coverings go over solid decks unless another section allows otherwise.",
+  "src": "FBC 1515.2.1"
+ },
+ {
+  "ref": "r1-miner-01-102",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Scaffold ramps and walkways 6 ft or more above lower levels need Subpart M guardrails.",
+  "src": "1926.451(e)(5)(i)"
+ },
+ {
+  "ref": "r1-miner-10-097",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Class A without testing: brick, masonry, exposed concrete deck; metal sheets or shingles, tile, slate on noncombustible decks; 16 oz copper over combustible decks.",
+  "src": "FBC 1505.2 Exc."
+ },
+ {
+  "ref": "r1-miner-01-056",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Roofing: no materials or equipment stored within 6 ft of a roof edge unless guardrails are up; stacks must be stable.",
+  "src": "1926.502(j)(7)"
+ },
+ {
+  "ref": "r1-miner-07-142",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Modern bituminous vapor retarders are generally self-adhering polymer-modified bitumen sheets, installed adhered.",
+  "src": "R160 p. 233"
+ },
+ {
+  "ref": "r1-miner-09-101",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Trade secret chemical identity or concentration may be withheld only from SDS section 3, with properties and effects still disclosed.",
+  "src": "1910.1200(i)(1)"
+ },
+ {
+  "ref": "r1-miner-03-132",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Clips: corrosion resistance 0.90 oz/sq ft (ASTM A90) or equal; stainless clips ASTM A240 Type 304.",
+  "src": "FBC 1506.7"
+ },
+ {
+  "ref": "r1-miner-09-134",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "With no recordable cases, the 300A is still completed with zeros and posted Feb 1 to Apr 30.",
+  "src": "1904.32(b)(2)(i), (b)(6)"
+ },
+ {
+  "ref": "r1-miner-09-025",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Hooks with no maker rating are tested to twice the intended safe working load before first use, and test dates and results are recorded.",
+  "src": "1926.251(f)(2)"
+ },
+ {
+  "ref": "r1-miner-02-043",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Belt and lanyard hardware: drop forged or pressed steel, resisting 4,000 lb tensile load without cracking or deforming.",
+  "src": "1926.104(e),(f)"
+ },
+ {
+  "ref": "r1-miner-11-024",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "FPC Equation 11-1: flow in gpm = rainfall rate (in/hr) x roof area (sq ft) x 0.0104.",
+  "src": "FPC 1106.2.1"
+ },
+ {
+  "ref": "r1-miner-05-081",
+  "kind": "fact",
+  "ch": 6,
+  "claim": "Strapping (plies parallel to slope) is considered above 2:12 and may also be used below 2:12.",
+  "src": "R157 p. 199"
+ },
+ {
+  "ref": "r1-miner-11-096",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "SMACNA 50 ft gutter length limit exists to limit the effects of thermal expansion in gutters.",
+  "src": "R95 p. 1.4"
+ },
+ {
+  "ref": "r1-miner-03-087",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Metal shingles: solid or closely fitted deck; valley flashing same metal as roof or per Table 1507.4.3(1).",
+  "src": "FBC 1507.5.1, 1507.5.7"
+ },
+ {
+  "ref": "r1-miner-03-020",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Table 1507.2.7.1: Vult 110 to 116 mph allows D7158 D, G or H; 129 to 155 G or H; 168 and up H only.",
+  "src": "FBC Table 1507.2.7.1"
+ },
+ {
+  "ref": "r1-miner-10-007",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Roof replacement: removing the existing roof covering, repairing any damaged substrate and installing a new roof covering.",
+  "src": "FBC 202, 1513"
+ },
+ {
+  "ref": "r1-miner-03-140",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Existing 8d nails count only if at least 0.113 in diameter and 2 1/4 in long, any head shape.",
+  "src": "FBCEB 706.7.1"
+ },
+ {
+  "ref": "r1-miner-12-079",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RC&E: metal valley pieces no longer than 10 ft (heavy gauge).",
+  "src": "R116 p. 67"
+ },
+ {
+  "ref": "r1-miner-11-068",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "FBC 1514.4.2.2 HVHZ: reroofing or repair may not reduce the number or size of scuppers or drains unless a design professional redesigns drainage.",
+  "src": "FBC 1514.4.2.2"
+ },
+ {
+  "ref": "r1-miner-07-036",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Copper-coated stainless steel = Type 430 stainless with thin copper both sides (TCS II uses Type 304).",
+  "src": "R160 p. 34"
+ },
+ {
+  "ref": "r1-miner-01-115",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Scaffold top rail strength: 100 lb on single or two-point suspension scaffolds, 200 lb on all others; midrails 75 or 150 lb.",
+  "src": "1926.451(g)(4)(vii),(ix)"
+ }
+]

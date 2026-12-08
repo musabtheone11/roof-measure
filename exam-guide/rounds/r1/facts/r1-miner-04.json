@@ -1,0 +1,1628 @@
+[
+ {
+  "id": "r1-miner-04-001",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ rules (1512 to 1525, RAS, TAS) apply in the HVHZ and also where a local jurisdiction adopts them under F.S. 553.73.",
+  "src": "FBC 1512.2",
+  "conflict": "Guide says HVHZ = Miami-Dade and Broward only."
+ },
+ {
+  "id": "r1-miner-04-002",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: every roofing component and assembly needs a current product approval; approval beats manufacturer literature, and Chapter 15 beats the approval.",
+  "src": "FBC 1512.2.1",
+  "conflict": "",
+  "item": "Who wins in HVHZ"
+ },
+ {
+  "id": "r1-miner-04-003",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: no product approval fits the building? The AHJ may approve a roof system one time, project basis, by testing or rational analysis.",
+  "src": "FBC 1512.2.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-004",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: approval lacks a detail for a job condition? Permit applicant may propose an alternate detail to the building official.",
+  "src": "FBC 1512.2.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-005",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: preserving the underside appearance needs alternate attachment signed and sealed by a Florida-registered architect or engineer proficient in structural design.",
+  "src": "FBC 1512.2.5.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-006",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: aesthetic issues not affecting roof performance are not part of Chapter 15.",
+  "src": "FBC 1512.2.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-007",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "HVHZ: all new roofing, recover, reroof, repair or maintenance needs an HVHZ Uniform Roofing Permit Application executed by a licensed contractor.",
+  "src": "FBC 1512.3.1",
+  "conflict": "",
+  "item": "HVHZ permit form"
+ },
+ {
+  "id": "r1-miner-04-008",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "HVHZ permit application includes Chapter 16 wind calculations unless the roof is under the height/pressure threshold of the protocols.",
+  "src": "FBC 1512.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-009",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "HVHZ permit attachments are submitted in two copies: owner's notification, fire directory page, product approval and details, municipal application.",
+  "src": "FBC 1512.3.4",
+  "conflict": "",
+  "item": "Permit attachment copies"
+ },
+ {
+  "id": "r1-miner-04-010",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "HVHZ: roofing contractor's personnel absent from the site is not, by itself, cause to fail an inspection.",
+  "src": "FBC 1512.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-011",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "HVHZ discontinuous roofs inspected during base, anchor sheet or underlayment; during cap sheet; during prepared covering (shingles, tile).",
+  "src": "FBC 1512.4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-012",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "HVHZ: adhesive and mortar set tile needs a TAS 106 static uplift field test after completion and before final inspection.",
+  "src": "FBC 1512.4.2.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-013",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "HVHZ continuous roofs inspected before the attachment to the deck is fully concealed, and a final inspection after completion.",
+  "src": "FBC 1512.4.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-014",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "HVHZ: roof area under 1,500 sq ft and no timely inspection, the official may let work continue with proof of compliance.",
+  "src": "FBC 1512.4.3.2",
+  "conflict": "",
+  "item": "Small roof inspection waiver",
+  "mm": {
+   "item": "HVHZ roof area for inspection waiver",
+   "min": "",
+   "max": "under 1,500 sq ft"
+  }
+ },
+ {
+  "id": "r1-miner-04-015",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ roofing terms follow ASTM D1079 unless 1513.1 defines them; 1513.1 definitions take preference.",
+  "src": "FBC 1513.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-016",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Discontinuous roofing system: unsealed overlapping parts at 2:12 or steeper, e.g. shingles, tile, wood shakes, fiber cement.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "Discontinuous system"
+ },
+ {
+  "id": "r1-miner-04-017",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Continuous roofing system: single or multiple layers forming one homogeneous membrane over the whole roof, flat or pitched.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "Continuous system"
+ },
+ {
+  "id": "r1-miner-04-018",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Metal roof panel: installed exposure 3 sq ft or more per sheet. Metal roof shingle: less than 3 sq ft per sheet.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "Panel vs metal shingle"
+ },
+ {
+  "id": "r1-miner-04-019",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "HVHZ tile profiles: flat = rise under 1/2 in; low = rise-to-width 0.20 or less; high = rise-to-width over 0.20.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "Tile profile definitions"
+ },
+ {
+  "id": "r1-miner-04-020",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Air permeable roofing system: small discontinuous pieces with unsealed side and head laps; any sealed lap disqualifies it; AHJ may require TAS 116.",
+  "src": "FBC 1513.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-021",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "HVHZ definitions: wood shakes 18 to 32 in long; wood shingles 16, 18 or 24 in long, sawn both faces; both 3 to 14 in wide.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "Shake vs shingle sizes"
+ },
+ {
+  "id": "r1-miner-04-022",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Roofing maintenance (HVHZ): refilling pitch pans, coatings, regraveling, resurfacing, recaulking. Repair: corrective work to stop water intrusion.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "Maintenance vs repair"
+ },
+ {
+  "id": "r1-miner-04-023",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Roof section: area split by expansion joints, parapets, flashing (not valleys), elevation change (not hips or ridges), roof type or legal description.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "Roof section"
+ },
+ {
+  "id": "r1-miner-04-024",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Corrosion resistant (HVHZ): passes the FM 4470 appendix as modified in TAS 114.",
+  "src": "FBC 1513.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-025",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Anchor sheet: felt nailed to a nailable deck, insulation then set in solid asphalt mopping. Base sheet: the bottom or first ply.",
+  "src": "FBC 1513.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-026",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ definitions cite the NRCA Roofing and Waterproofing Manual 5th edition; 'lap' refers to the NRCA Manual 4th edition.",
+  "src": "FBC 1513.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-027",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Dry-in (HVHZ definition) is applying the first layer of felt in a roofing system.",
+  "src": "FBC 1513.1",
+  "conflict": "Guide cites only an FL key for this."
+ },
+ {
+  "id": "r1-miner-04-028",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "HVHZ: metal surfaces primed with ASTM D41 or D43 and dried before hot bitumen or cold adhesive.",
+  "src": "FBC 1514.2.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-029",
+  "ch": 11,
+  "section": "Counterflashing and reglets",
+  "fact": "HVHZ: reglet or surface-mounted counterflashing must be waterproofed.",
+  "src": "FBC 1514.2.4.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-030",
+  "ch": 11,
+  "section": "Counterflashing and reglets",
+  "fact": "HVHZ vented counterflashing used as the seal: set in sealant, top flange sealed, joints sealed and lapped 4 in min.",
+  "src": "FBC 1514.2.4.4",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ sealing counterflashing joint lap",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-031",
+  "ch": 11,
+  "section": "Penetrations, expansion joints, dividers",
+  "fact": "HVHZ: no roof penetration may be located in a roof valley.",
+  "src": "FBC 1514.2.5.3",
+  "conflict": "",
+  "item": "Penetrations in valleys"
+ },
+ {
+  "id": "r1-miner-04-032",
+  "ch": 11,
+  "section": "Penetrations, expansion joints, dividers",
+  "fact": "HVHZ: membrane flashings embedded in hot bitumen or approved adhesive.",
+  "src": "FBC 1514.2.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-033",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "HVHZ: overflow scuppers and roof drains lined with approved metal or other approved materials.",
+  "src": "FBC 1514.4.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-034",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "HVHZ reroof, recover or repair: number or size of required drains and scuppers may not be reduced without a design professional's new design.",
+  "src": "FBC 1514.4.2.2",
+  "conflict": "",
+  "item": "Reroof drain count"
+ },
+ {
+  "id": "r1-miner-04-035",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "HVHZ primary scuppers placed level with the roof surface; sized per ASCE 7 Chapter 8.",
+  "src": "FBC 1514.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-036",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ continuous roof assemblies tested to FM 4470 and/or 4471 (metal) as modified in TAS 114.",
+  "src": "FBC 1515.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-037",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ roof assemblies tested by a lab certified per TAS 301 for fire classification; membranes and components tested to TAS 110.",
+  "src": "FBC 1515.1.3, 1515.1.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-038",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Table 1515.2 HVHZ minimum slopes: fiber cement 4:12, architectural metal panels 2:12, metal shingles 4:12, asphalt shingles 2:12.",
+  "src": "FBC Table 1515.2",
+  "conflict": "",
+  "item": "HVHZ min slopes 1"
+ },
+ {
+  "id": "r1-miner-04-039",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "HVHZ minimum slope: mortar or adhesive tile 2:12; mechanically fastened tile 4:12.",
+  "src": "FBC Table 1515.2",
+  "conflict": "",
+  "item": "HVHZ tile slope",
+  "mm": {
+   "item": "HVHZ mechanically fastened tile slope",
+   "min": "4:12",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-040",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "HVHZ minimum slope: quarry slate 3 1/2:12; wood shingles 3 1/2:12; wood shakes 4:12.",
+  "src": "FBC Table 1515.2",
+  "conflict": "",
+  "item": "HVHZ slate/wood slope"
+ },
+ {
+  "id": "r1-miner-04-041",
+  "ch": 10,
+  "section": "Slopes",
+  "fact": "HVHZ: standing seam panels passing ASTM E2140 static water leakage test may go down to 1:12.",
+  "src": "FBC Table 1515.2, 1523.6.5.2.4.1.1",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ standing seam slope (E2140)",
+   "min": "1:12",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-042",
+  "ch": 10,
+  "section": "Slopes",
+  "fact": "HVHZ architectural metal panels: minimum slope 2:12.",
+  "src": "FBC Table 1515.2",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ architectural metal panel slope",
+   "min": "2:12",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-043",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: all roofing systems and prepared coverings go over solid decks unless another section allows otherwise.",
+  "src": "FBC 1515.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-044",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "HVHZ: every eave must give a firm nailable substrate for perimeter edge metal per RAS 111.",
+  "src": "FBC 1515.2.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-045",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ low-slope coverings must resist impact per ASTM D3746, D4272, FM 4470 or TAS 114.",
+  "src": "FBC 1515.2.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-046",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "HVHZ ridge vents need product approval and wind-driven rain testing per TAS 110 and 1523 (TAS 100(A)).",
+  "src": "FBC 1515.2.5, 1523.6.5.2.13",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-047",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "HVHZ Class A required within 0 to 20 ft of an adjoining structure, or for buildings with over 300 occupants.",
+  "src": "FBC 1516.2.1",
+  "conflict": "",
+  "item": "HVHZ Class A trigger"
+ },
+ {
+  "id": "r1-miner-04-048",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "HVHZ: Class B for all other structures; Class C for structures not occupied by humans.",
+  "src": "FBC 1516.2.2, 1516.2.3",
+  "conflict": "",
+  "item": "HVHZ Class B / C"
+ },
+ {
+  "id": "r1-miner-04-049",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "HVHZ: brick, masonry, slate, clay or concrete tile and exposed concrete deck count as Class A without testing.",
+  "src": "FBC 1516.2.1 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-050",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "HVHZ fire-retardant-treated wood roof coverings tested to ASTM D2898 as well as E108/UL 790.",
+  "src": "FBC 1516.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-051",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "HVHZ waterproofing assemblies must carry a Class A, B or C fire rating as required.",
+  "src": "FBC 1516.2.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-052",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "HVHZ roofing nails: 3/8 in min head; galvanized to pass TAS 114 App. E (ASTM G85); cartons labeled for corrosion compliance.",
+  "src": "FBC 1517.5.1",
+  "conflict": "",
+  "item": "HVHZ nail head",
+  "mm": {
+   "item": "HVHZ nail head diameter",
+   "min": "3/8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-053",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: no roofing material fully or partly adhered directly to a nailable deck unless the product approval says so.",
+  "src": "FBC 1517.5.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-054",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "HVHZ drip edge vertical face 1 1/2 in min, extending 1/2 in below sheathing; deck flange 2 in min.",
+  "src": "FBC 1517.6.2.1",
+  "conflict": "",
+  "item": "HVHZ drip edge size"
+ },
+ {
+  "id": "r1-miner-04-055",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "HVHZ drip edge kick needs at least 1/2 in clearance from the structure.",
+  "src": "FBC 1517.6.2.2",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ drip edge kick clearance",
+   "min": "1/2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-056",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "HVHZ gravel stops installed after all felts are applied; bonding areas primed with D41 or D43 first.",
+  "src": "FBC 1517.6.2.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-057",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "HVHZ gravel stop and drip edge joints lapped 4 in min, whole joint interior coated with flashing cement.",
+  "src": "FBC 1517.6.2.5",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ gravel stop/drip edge lap",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-058",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "HVHZ deck flange nailed with 12 ga ring shank nails at 4 in o.c.; composite edge metal uses nonferrous nails.",
+  "src": "FBC 1517.6.2.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-059",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "HVHZ composite and nonmetallic flashing materials need a product approval.",
+  "src": "FBC 1517.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-060",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "HVHZ steep-slope underlayment labels must show ASTM D226, D1970, D4869, D6757 or D8257 compliance and type.",
+  "src": "FBC 1518.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-061",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "HVHZ 1518.2.1 option: entire deck covered with ASTM D1970 self-adhered underlayment.",
+  "src": "FBC 1518.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-062",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "HVHZ option: 3 3/4 in min self-adhered strip (D1970 or AAMA 711) over all deck joints, then approved underlayment over the whole roof.",
+  "src": "FBC 1518.2.1",
+  "conflict": "Guide has a Walker's key saying 4 in tape.",
+  "mm": {
+   "item": "HVHZ deck joint tape width",
+   "min": "3 3/4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-063",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "HVHZ two-layer method: half-sheet starter, laps half sheet plus 2 in then plus 1 in, end laps 6 in offset 6 ft.",
+  "src": "FBC 1518.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-064",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "HVHZ Table 1518.2.1 single layer at 4:12+: 4 in laps, 6 in end laps offset 6 ft, nails 12 in grid, 6 in at laps.",
+  "src": "FBC Table 1518.2.1",
+  "conflict": "",
+  "item": "HVHZ underlayment nailing"
+ },
+ {
+  "id": "r1-miner-04-065",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "HVHZ underlayment cap nails: caps 1 in min; metal caps 32 ga at Vult 170 mph+; plastic cap edge 0.035 in; shank 0.083 in.",
+  "src": "FBC 1518.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-066",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "HVHZ underlayment exception: roofs over exterior walkways and agricultural buildings follow manufacturer instructions.",
+  "src": "FBC 1518.2 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-067",
+  "ch": 3,
+  "section": "Fiber-cement shingles",
+  "fact": "HVHZ fiber-cement shingles: at least two corrosion-resistant fasteners per piece.",
+  "src": "FBC 1518.5.2",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ fiber-cement fasteners per piece",
+   "min": "2",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-068",
+  "ch": 3,
+  "section": "Fiber-cement shingles",
+  "fact": "HVHZ fiber-cement with adhesive at head or side laps = 'sealed system', needs Chapter 16 load calcs.",
+  "src": "FBC 1518.5.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-069",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "HVHZ quarry slate: at least two approved fasteners per slate; max mean roof height 33 ft unless approval says otherwise.",
+  "src": "FBC 1518.6.1, 1518.6.4",
+  "conflict": "",
+  "item": "HVHZ slate",
+  "mm": {
+   "item": "HVHZ slate mean roof height",
+   "min": "",
+   "max": "33 ft"
+  }
+ },
+ {
+  "id": "r1-miner-04-070",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "HVHZ shingles over insulated deck: nailable substrate per 1520.5.7 installed over the insulation first.",
+  "src": "FBC 1518.7.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-071",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "HVHZ shingles: 3/4 in ring shank nail allowed where underside architectural appearance is preserved.",
+  "src": "FBC 1518.7.3.2, RAS 115 sec. 3.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-072",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "HVHZ shingles: shingles may not extend more than 1/4 in past the eave and rake drip.",
+  "src": "FBC 1518.7.3.3, RAS 115 sec. 6.1",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ shingle overhang past drip",
+   "min": "",
+   "max": "1/4 in"
+  }
+ },
+ {
+  "id": "r1-miner-04-073",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "HVHZ shingle roofs: all perimeter terminations and valleys must be metal.",
+  "src": "FBC 1518.7.3.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-074",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "HVHZ: all tile systems installed over solid sheathed decks.",
+  "src": "FBC 1518.8.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-075",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "HVHZ tile mortar: premixed with product approval tested to TAS 123, or job-site mix approved per RAS 113.",
+  "src": "FBC 1518.8.1.1, RAS 120 sec. 2.05",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-076",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "HVHZ air permeable tile: 12 to 21 in long, exposed width 8.5 to 15 in, nose 1.3 in max, 2/3 free of mortar.",
+  "src": "FBC 1518.8.4.2",
+  "conflict": "",
+  "item": "Air permeable tile limits"
+ },
+ {
+  "id": "r1-miner-04-077",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "HVHZ aerodynamic multiplier k = 0.156 b l^2 direct deck, 0.144 b l^2 batten (b, l in feet).",
+  "src": "FBC 1518.8.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-078",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "HVHZ mortar tile 6:12 to 7:12: alternate first course in mortar over 20 ga wire mesh, 1/2 to 1 1/2 in openings.",
+  "src": "FBC 1518.8.10",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-079",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "HVHZ mortar tile 6:12 to 7:12: also every third tile of every fifth course mechanically fastened.",
+  "src": "FBC 1518.8.10",
+  "conflict": "Guide only mentions fastening the first course.",
+  "item": "6:12 to 7:12 mortar tile"
+ },
+ {
+  "id": "r1-miner-04-080",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "HVHZ mortar or adhesive tile above 7:12: every tile also mechanically fastened, one fastener min; seal all fastener holes.",
+  "src": "FBC 1518.8.10",
+  "conflict": "",
+  "item": "Above 7:12 mortar tile"
+ },
+ {
+  "id": "r1-miner-04-081",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "HVHZ tile headlap: 2 in min mortar or adhesive set; 3 in min mechanically set, unless product design restricts.",
+  "src": "FBC 1518.8.11",
+  "conflict": "",
+  "item": "HVHZ tile headlap"
+ },
+ {
+  "id": "r1-miner-04-082",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "HVHZ tile over insulated deck: nailable substrate per 1520.5.6 and 1520.5.7 over the insulation first.",
+  "src": "FBC 1518.8.12",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-083",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "HVHZ mortar or adhesive tile: max two loose tiles per square, never two adjacent.",
+  "src": "FBC 1518.8.13",
+  "conflict": "",
+  "item": "Loose tile limit",
+  "mm": {
+   "item": "HVHZ loose tiles per square",
+   "min": "",
+   "max": "2"
+  }
+ },
+ {
+  "id": "r1-miner-04-084",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ metal panels or shingles: steel G-90 and 26 ga min; aluminum 0.025 in min; must take foot traffic.",
+  "src": "FBC 1518.9",
+  "conflict": "",
+  "item": "HVHZ panel gauge"
+ },
+ {
+  "id": "r1-miner-04-085",
+  "ch": 10,
+  "section": "Metal shingles",
+  "fact": "HVHZ: metal shingles may recover a single layer of asphalt shingles or smooth roofing over a solid sheathed deck.",
+  "src": "FBC 1518.9.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-086",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ metal panel or shingle systems may not extend more than 1 in past the eave.",
+  "src": "FBC 1518.9.4",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ metal panel eave overhang",
+   "min": "",
+   "max": "1 in"
+  }
+ },
+ {
+  "id": "r1-miner-04-087",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ metal roofing tested per 1523 and TAS 125; wind-driven rain per TAS 100.",
+  "src": "FBC 1518.9.1, 1523.6.5.2.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-088",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "HVHZ building-integrated PV shingles: listed to UL 1703 and wind tested per TAS 107.",
+  "src": "FBC 1518.11.1, 1518.11.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-089",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "HVHZ packaged asphalt cartons show ASTM type, flash point (ASTM D92) and EVT (125 cP; 25 cP for coal tar).",
+  "src": "FBC 1519.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-090",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "HVHZ Table 1519.3A max slopes: Type I 1/4, Type II 1/2, Type III 3 in/ft; Type IV for tile systems.",
+  "src": "FBC Table 1519.3A",
+  "conflict": "",
+  "item": "HVHZ asphalt type slopes"
+ },
+ {
+  "id": "r1-miner-04-091",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "HVHZ mop temps: Type I 350, II 400, III 425, IV 450 F (plus or minus 25); mechanical spreader 25 F hotter.",
+  "src": "FBC Table 1519.3A",
+  "conflict": "",
+  "item": "HVHZ asphalt temps"
+ },
+ {
+  "id": "r1-miner-04-092",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "HVHZ coal tar (ASTM D450): Type I 360 F, Type II 375 F (plus or minus 25), both max slope 1/4 in/ft.",
+  "src": "FBC Table 1519.3B",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-093",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "HVHZ: back nailing of interply sheets not required with Type IV asphalt on slopes under 3:12.",
+  "src": "FBC 1519.4",
+  "conflict": "Guide (R157) says back nail above 2:12."
+ },
+ {
+  "id": "r1-miner-04-094",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "HVHZ appearance option, mean roof height 15 ft or less: base sheet 1 1/4 in fasteners on members, 1/2 in between, tin caps 6 in o.c.",
+  "src": "FBC 1519.5.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-095",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "HVHZ: lightweight concrete over an existing deck needs signed and sealed structural calcs with the permit application.",
+  "src": "FBC 1519.5.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-096",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "HVHZ concrete decks are nonnailable; primed with D41 or D43 at 1 gal per square min, dry before bitumen.",
+  "src": "FBC 1519.6",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ concrete deck primer",
+   "min": "1 gal per square",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-097",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "HVHZ existing steel deck thinner than 22 ga: TAS 105 field withdrawal test before the permit.",
+  "src": "FBC 1519.7.1, 1521.8",
+  "conflict": "",
+  "item": "Thin steel deck test"
+ },
+ {
+  "id": "r1-miner-04-098",
+  "ch": 6,
+  "section": "Surfacing",
+  "fact": "HVHZ: aggregate surfacing not used over 3:12; over 3:12 use a smooth surface coating.",
+  "src": "FBC 1519.12, 1519.12.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-099",
+  "ch": 6,
+  "section": "Surfacing",
+  "fact": "HVHZ at 3:12 or less: 400 lb gravel or 300 lb slag per square, at least 50% embedded in the flood coat; ASTM D1863.",
+  "src": "FBC 1519.12.1",
+  "conflict": "",
+  "item": "HVHZ aggregate embed"
+ },
+ {
+  "id": "r1-miner-04-100",
+  "ch": 6,
+  "section": "Surfacing",
+  "fact": "HVHZ smooth surfaced roofs coated with product-approved aluminized or emulsion coating.",
+  "src": "FBC 1519.12.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-101",
+  "ch": 5,
+  "section": "Inspection and moisture surveys",
+  "fact": "HVHZ: venting units must not let vapor into the assembly when the high vapor pressure side is above the membrane.",
+  "src": "FBC 1519.15",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-102",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "HVHZ waterproofing in lieu of roofing on traffic decks: product approval; new deck slope 1/4:12 min; UV resistant if exposed.",
+  "src": "FBC 1519.16",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ waterproofed deck slope (new)",
+   "min": "1/4:12",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-103",
+  "ch": 13,
+  "section": "Testing and job rules",
+  "fact": "HVHZ waterproofing flood tested per ASTM D5957 after membrane, before overburden; lab writes to the official before final.",
+  "src": "FBC 1519.16.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-104",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "HVHZ foam insulation overlaid with perlite, fiberglass, wood fiber or mineral wool unless the approval says otherwise.",
+  "src": "FBC 1520.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-105",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "HVHZ: joints between layers of multi-layer insulation staggered.",
+  "src": "FBC 1520.5.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-106",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "HVHZ nail boards on sloped decks: 15/32 in exterior plywood min; composite panels gapped 1/8 in.",
+  "src": "FBC 1520.5.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-107",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "HVHZ nailable deck over insulation, roof 35 ft or less: 15/32 in plywood, #12 fasteners 12 in o.c., 1 1/2 in embed, 24 in rows.",
+  "src": "FBC 1520.5.7",
+  "conflict": "",
+  "item": "Nail deck over insulation"
+ },
+ {
+  "id": "r1-miner-04-108",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "HVHZ: rigid insulation under such a nailable plywood deck is 2 in thick max.",
+  "src": "FBC 1520.5.7",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ insulation under nail deck",
+   "min": "",
+   "max": "2 in"
+  }
+ },
+ {
+  "id": "r1-miner-04-109",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "HVHZ: hollowing, cutting or scoring insulation to make contact is not allowed; mechanical attachment at uneven areas is.",
+  "src": "FBC 1520.5.8",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-110",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ 25% rule exception: roof built or repaired under the 2007 FBC or later needs only the repaired part brought to code.",
+  "src": "FBC 1521.4 Exc.",
+  "conflict": "",
+  "item": "25% rule exception"
+ },
+ {
+  "id": "r1-miner-04-111",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ repairs use product-approved components and must not create added ponding.",
+  "src": "FBC 1521.2, 1521.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-112",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ reroof: deteriorated sheathing removed and replaced; the official need not inspect sheathing renailing.",
+  "src": "FBC 1521.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-113",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ reroof on lightweight concrete, gypsum or cementitious wood fiber decks: TAS 105 field withdrawal test.",
+  "src": "FBC 1521.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-114",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ: test fasteners under 80% of approval value, a structural engineer examines the deck and proposes attachment.",
+  "src": "FBC 1521.7.1",
+  "conflict": "",
+  "item": "80% withdrawal rule",
+  "mm": {
+   "item": "HVHZ fastener test vs approval",
+   "min": "80%",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-115",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ: steel decks examined for corrosion before recover; exposed rust treated with rust inhibitor.",
+  "src": "FBC 1521.8",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-116",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ: only one additional roofing system may go over the original roofing assembly.",
+  "src": "FBC 1521.9",
+  "conflict": "",
+  "item": "HVHZ recover layers",
+  "mm": {
+   "item": "HVHZ recover systems over original",
+   "min": "",
+   "max": "1"
+  }
+ },
+ {
+  "id": "r1-miner-04-117",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ recover bonded to an existing membrane: existing membrane uplift tested per TAS 124.",
+  "src": "FBC 1521.10",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-118",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ recover mechanically attached: TAS 105 field withdrawal plus lab pull-over test; never fasten to existing gravel roof until gravel removed.",
+  "src": "FBC 1521.11",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-119",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ recover: existing moisture max 5% by weight in membrane, 8% in rigid board insulation, by TAS 126 survey.",
+  "src": "FBC 1521.12",
+  "conflict": "",
+  "item": "Recover moisture limits",
+  "mm": {
+   "item": "HVHZ existing membrane moisture",
+   "min": "",
+   "max": "5% (insulation 8%)"
+  }
+ },
+ {
+  "id": "r1-miner-04-120",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ: before work, contractor tells the owner of any ponding possibility and recommends a structural review.",
+  "src": "FBC 1521.13",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-121",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ bonded recover: surface clean and dry, all blisters cut and repaired first.",
+  "src": "FBC 1521.14",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-122",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ over embedded gravel: remove loose gravel, prime D41, flood coat Type III or IV; substrate then takes only insulation.",
+  "src": "FBC 1521.14.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-123",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ over coal tar: prime D43 or use a separation board; asphalt system over coal tar needs the separation board.",
+  "src": "FBC 1521.14.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-124",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "HVHZ reroof: spaced sheathing allowed only for wood shakes and shingles; others remove covering and resheath or fill gaps.",
+  "src": "FBC 1521.15",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-125",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "HVHZ shingle recover only over one existing shingle layer with no more than 1/8 in difference in level.",
+  "src": "FBC 1521.17",
+  "conflict": "",
+  "item": "HVHZ shingle recover",
+  "mm": {
+   "item": "HVHZ existing shingle level difference",
+   "min": "",
+   "max": "1/8 in"
+  }
+ },
+ {
+  "id": "r1-miner-04-126",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "HVHZ: no PUF system may be applied over existing composition shingles.",
+  "src": "FBC 1521.18.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-127",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "HVHZ PUF: coating manufacturer's representative inspects; certification to the official within 30 days of completion.",
+  "src": "FBC 1521.18.2",
+  "conflict": "Guide says foam manufacturer inspects; code says coating manufacturer's representative.",
+  "mm": {
+   "item": "HVHZ PUF certification after completion",
+   "min": "",
+   "max": "30 days"
+  }
+ },
+ {
+  "id": "r1-miner-04-128",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "HVHZ PUF installed only by licensed roofing contractors holding the manufacturer's applicator certificate.",
+  "src": "FBC 1521.18.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-129",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "HVHZ: tile, slate or similar may not be applied over an existing roofing system.",
+  "src": "FBC 1521.19",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-130",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "HVHZ: wood sleepers not permitted for rooftop equipment.",
+  "src": "FBC 1522.2",
+  "conflict": "",
+  "item": "Wood sleepers"
+ },
+ {
+  "id": "r1-miner-04-131",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "HVHZ Table 1522.3 leg heights: up to 24 in wide 14 in; 25 to 36 in 18 in; 37 to 48 in 24 in.",
+  "src": "FBC Table 1522.3",
+  "conflict": "",
+  "item": "HVHZ equipment legs 1"
+ },
+ {
+  "id": "r1-miner-04-132",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "HVHZ Table 1522.3: equipment 49 to 60 in wide 30 in legs; 61 in and wider 48 in.",
+  "src": "FBC Table 1522.3",
+  "conflict": "",
+  "item": "HVHZ equipment legs 2"
+ },
+ {
+  "id": "r1-miner-04-133",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "HVHZ: conduit, piping and service lines raised at least 8 in above the finished roof.",
+  "src": "FBC 1522.3.4",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ conduit above roof",
+   "min": "8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-134",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "HVHZ: condensate lines may not drain onto the roof; they are exempt from the clearance table.",
+  "src": "FBC 1522.3.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-135",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "HVHZ margin of safety: 2:1 on all wind uplift test results; 1.45:1 on in-situ (on-site) tests.",
+  "src": "FBC 1523.4",
+  "conflict": "",
+  "item": "Margin of safety"
+ },
+ {
+  "id": "r1-miner-04-136",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "HVHZ shingles, tile and metal panels labeled on the underside with FBC insignia or approval number plus maker ID.",
+  "src": "FBC 1523.5.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-137",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "HVHZ continuous roofing systems must resist at least 90 psf tested uplift (TAS 110 and TAS 114).",
+  "src": "FBC 1523.6.2",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ continuous system tested uplift",
+   "min": "90 psf",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-138",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 124: field uplift quality control test (bell chamber or bonded pull); mechanically attached single-ply exempt from its deflection limit.",
+  "src": "FBC 1523.6.4, TAS 124 sec. 11",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-139",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 100: wind-driven water infiltration test for all discontinuous systems; TAS 100(A) for ridge vents.",
+  "src": "FBC 1523.6.5, 1523.6.5.2.13",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-140",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 101: static uplift test for mortar or adhesive set tile; TAS 102 or 102(A) for mechanically fastened tile.",
+  "src": "FBC 1523.6.5.2.2, 1523.6.5.2.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-141",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 103 tests self-adhered and TAS 104 nail-on underlayments for discontinuous tile roofs.",
+  "src": "FBC 1523.6.5.2.1, TAS 103 sec. 1, TAS 104 sec. 1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-142",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 103: bituminous self-adhered tile underlayment under 60 mils average thickness fails.",
+  "src": "TAS 103 sec. 6.4",
+  "conflict": "",
+  "mm": {
+   "item": "TAS 103 underlayment thickness",
+   "min": "60 mils",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-143",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 108: wind characteristics test for air permeable tile (after TAS 116); gives the aerodynamic multiplier.",
+  "src": "FBC 1523.6.5.2.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-144",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 106 is a field quality control test of tile adhesion or uplift, not the design approval test.",
+  "src": "FBC 1523.6.5.2.2.4, 1523.6.5.2.3.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-145",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 110: physical property tests for all roofing products; TAS 112: concrete tile physical properties, quarterly reports.",
+  "src": "FBC 1523.1.1, 1523.6.5.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-146",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "Clay roof tile physical properties: ASTM C1167. Asphalt shingles: TAS 100, TAS 107, ASTM D3462, D3018.",
+  "src": "FBC 1523.6.5.2, 1523.6.5.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-147",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 125: metal roofing test; metal and fiber cement uplift checked at 9.5 degree slope, 15 ft mean height.",
+  "src": "FBC 1523.6.5.2.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-148",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "Roofing nails and tin caps: corrosion per TAS 114 App. E Sec. 2 (ASTM G85). Insulation fasteners and plates: App. E Sec. 3 (DIN 50018).",
+  "src": "FBC 1523.6.5.2.9, 1523.6.5.2.10",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-149",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "HVHZ tile fasteners (not copper, monel, aluminum, stainless) pass 1,000 hours salt spray per TAS 114.",
+  "src": "FBC 1523.6.5.2.11",
+  "conflict": "",
+  "item": "Tile fastener salt spray"
+ },
+ {
+  "id": "r1-miner-04-150",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "HVHZ tile fasteners in coastal building zones must be copper, monel, aluminum or stainless steel.",
+  "src": "FBC 1523.6.5.2.11.1",
+  "conflict": "",
+  "item": "Coastal tile fasteners"
+ },
+ {
+  "id": "r1-miner-04-151",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "Edge metal, flashing and copings not described in RAS 111 are tested per TAS 110 and TAS 111(A), (B) or (C).",
+  "src": "FBC 1523.6.5.2.14",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-152",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "Adhesives, mastics and coatings: TAS 110 and TAS 121. Premixed tile mortar: TAS 123. Repair tile adhesive: TAS 123(A).",
+  "src": "FBC 1523.6.5.2.12, .15, .16",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-153",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "HVHZ adhesive-set tile foam: compressive 18 psi parallel to rise, density 1.6 pcf, tensile 28 psi, absorption 10% max.",
+  "src": "FBC 1523.6.5.2.17",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-154",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 114: membrane roof approval (weathering, corrosion, FIT, fire, traffic, hail, leakage, wind); leak samples weathered 1,000 hours.",
+  "src": "TAS 114 sec. 1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-155",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 126: moisture survey of an existing roof before recover. TAS 105: field fastener withdrawal (hydraulic or mechanical dynamometer).",
+  "src": "FBC 1521.12, TAS 105 sec. 6.1.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-156",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 127 tile check: moment Mr = Pasd x lambda - Mg, or uplift Fr = (Pasd l w - W) cos theta; approval Mf or F' must meet it.",
+  "src": "RAS 127 sec. 2, 3",
+  "conflict": "Guide RAS list omits RAS 127."
+ },
+ {
+  "id": "r1-miner-04-157",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 127 tables: 175 mph, Risk Category II, Exposure C or D, gable or hip with overhang; other cases need sealed calcs.",
+  "src": "RAS 127 sec. 1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-158",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 128: low slope 1 1/2:12 or less, Risk Category II, Exposure C or D, eave height 60 ft or less.",
+  "src": "RAS 128 sec. 3.1",
+  "conflict": "Guide gives RAS 128 only as 'low-slope wind design'."
+ },
+ {
+  "id": "r1-miner-04-159",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "HVHZ uniform permit: simplified tile Method 2 may be used only in Broward County, Exposure C.",
+  "src": "FBC 1525",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-160",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "HVHZ uniform permit: Owner's Notification for Roofing Considerations is attached for reroofing only.",
+  "src": "FBC 1525",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-161",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "HVHZ owner notice: owner initials each item; covers renailing wood decks, exposed ceilings, overflow scuppers.",
+  "src": "FBC 1524.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-162",
+  "ch": 11,
+  "section": "Counterflashing and reglets",
+  "fact": "RAS 111: counterflashing and stucco counterflashing joints overlap 4 in min.",
+  "src": "RAS 111 sec. 7.2.1, 7.5.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-163",
+  "ch": 11,
+  "section": "Counterflashing and reglets",
+  "fact": "RAS 111 surface-mounted flashing flat face 1 1/2 to 2 1/2 in; stucco anchors 12 in max, #8 at each stud.",
+  "src": "RAS 111 sec. 7.2.6, 7.5.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-164",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "RAS 111 sill flashing: ring shank nails 12 in o.c. max.",
+  "src": "RAS 111 sec. 8.1.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-165",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "RAS 111: cant strip at all vertical junctions; termination bars at least 1/8 in thick.",
+  "src": "RAS 111 sec. 9.5, 10.1",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ termination bar thickness",
+   "min": "1/8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-04-166",
+  "ch": 12,
+  "section": "Code",
+  "fact": "RAS 111: HVHZ gutter length max 50 ft.",
+  "src": "RAS 111 sec. 12.3.2",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ gutter length",
+   "min": "",
+   "max": "50 ft"
+  }
+ },
+ {
+  "id": "r1-miner-04-167",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "RAS 111: drip edge and gravel stop joined by butt-joint or overlap method; asphalt shingle drip edge exempt (RAS 115).",
+  "src": "RAS 111 sec. 5.2.2, 5.2.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-168",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "RAS 109: SPF job log kept on site in a ring binder; foam applied to eliminate ponding.",
+  "src": "RAS 109 sec. 6.1, 4.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-169",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RAS 115: starter joints staggered from shingle joints, starter joints kept to a minimum.",
+  "src": "RAS 115 sec. 6.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-170",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "RAS 115: valley courses end with shingles 12 in min; rake courses 6 in min. Valleys: open, closed cut or woven.",
+  "src": "RAS 115 sec. 6.7, 8",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-171",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "RAS 118: no tile over wet underlayment where moisture prevents mastic, mortar or adhesive bond.",
+  "src": "RAS 118 sec. 1.01 A",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-172",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "RAS 119 apron flashing at least 4 in onto the tile; vertical flange fastened within 1 in of edge, 6 in o.c.",
+  "src": "RAS 119 sec. 3.07 A",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-173",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "RAS 120: drip edge over two-ply set in 3/16 in bead of D4586 cement, 1 1/4 in nails 4 in o.c.",
+  "src": "RAS 120 sec. 3.02 B",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-174",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "RAS 120: eave mortar gets 3/8 in weep holes flush with underlayment, at least one per tile; seal all fastener holes.",
+  "src": "RAS 120 sec. 3.07",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-175",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "RAS 120 Table 1 limits each tile underlayment system to designated pitches.",
+  "src": "RAS 120 sec. 2 Note 1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-176",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RAS 130: wood shingles and shakes max mean roof height 33 ft; exposure per RAS 130 Table 1.",
+  "src": "RAS 130 sec. 3.1, 3.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-177",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "RAS 133: metal valley flashing end laps 6 in min, fastened and sealed; penetration laps 12 in with double sealant row.",
+  "src": "RAS 133 sec. 9.1.6, 8.1",
+  "conflict": "",
+  "item": "RAS 133 valley end lap"
+ },
+ {
+  "id": "r1-miner-04-178",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "RAS 150 anchor sheet: one No. 30 felt min, lapped 2 in, turned up walls 4 in.",
+  "src": "RAS 150 sec. 4.2",
+  "conflict": "",
+  "item": "RAS 150 anchor sheet"
+ },
+ {
+  "id": "r1-miner-04-179",
+  "ch": 6,
+  "section": "Slope",
+  "fact": "RAS 150: insulation at 3 in/ft or steeper (1 in/ft on steel) nailed or screwed through tin caps 12 in o.c. both ways.",
+  "src": "RAS 150 sec. 6.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-04-180",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "RAS 150 Table 2 prescriptive insulation attachment over metal decks only for buildings 40 ft or less.",
+  "src": "RAS 150 sec. 5.1.4.3",
+  "conflict": "",
+  "mm": {
+   "item": "RAS 150 prescriptive building height",
+   "min": "",
+   "max": "40 ft"
+  }
+ }
+]

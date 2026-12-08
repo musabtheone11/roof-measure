@@ -1,0 +1,6 @@
+- blocked host: nrcawebstorage.blob.core.windows.net (NRCA foreman example questions PDF with answers, SMT overview)
+- blocked host: nrca.net
+- https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRO-Exam-Study-Guide.pdf: 2025 RRO guide, needs login (auth-check redirect)
+- https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RWC-Exam-Study-Guide.pdf: 2025 RWC guide, redirect loop / login
+- blocked host: examzify-study-guides.s3.us-east-2.amazonaws.com (new CDT sample PDFs, 403)
+- blocked host: practicetestgeeks.com

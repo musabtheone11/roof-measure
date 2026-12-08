@@ -1,0 +1,6 @@
+- blocked host: www.roofingcontractor.com
+- blocked host: www.professionalroofing.net
+- blocked host: eagleroofing.com
+- blocked host: cdn.standards.iteh.ai
+- blocked host: codes.iccsafe.org (403)
+- blocked host: www.ecfr.gov (bot check; used osha.gov)

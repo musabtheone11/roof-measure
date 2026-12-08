@@ -1,0 +1,12 @@
+- https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRC-Exam-Study-Guide.pdf: sample questions for roof/waterproofing consultants, needs login (also 2024 RWC guide)
+- blocked host: red-seal.ca (sheet metal self-assessment PDF with sample questions)
+- blocked host: tradesecrets.alberta.ca
+- blocked host: www.gov.nl.ca
+- blocked host: www.roofingcontractor.com
+- blocked host: proprofs.com
+- blocked host: www.buildingenclosureonline.com
+- blocked host: knowt.com
+- blocked host: usa.sika.com
+- blocked host: www.manitoba.ca
+- blocked host: rooferscoffeeshop.com
+- blocked host: www.nccer.org

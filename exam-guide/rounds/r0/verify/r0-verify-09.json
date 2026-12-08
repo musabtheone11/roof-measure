@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "r0-miner-03-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1611.3",
+  "note": "Matches: secondary drainage at higher elevation, ponding instability check."
+ },
+ {
+  "ref": "r0-miner-04-101",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1101(k)(9)(iv)-(vi)",
+  "note": "Class II 8 h hands-on, Class III 16 h, Class IV 2 h."
+ },
+ {
+  "ref": "r0-miner-05-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. pp. 12-13 Batten Installation",
+  "note": "Matches nailed 24 in o.c. 3/4 in, staples 12 in o.c. 16 ga 7/16 crown."
+ },
+ {
+  "ref": "r0-miner-03-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 Table 1106.3",
+  "note": "All six capacities match the table."
+ },
+ {
+  "ref": "r0-miner-04-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(f)(7)",
+  "note": "Competent person supervises; experienced trained workers do the work."
+ },
+ {
+  "ref": "r0-miner-01-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 107.1",
+  "note": "Two or more sets with each permit application."
+ },
+ {
+  "ref": "r0-miner-04-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(f)(14),(f)(15)",
+  "note": "Makeshift devices banned; ladders only on large area scaffolds with conditions."
+ },
+ {
+  "ref": "r0-miner-02-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 item 3",
+  "note": "Half-width starter, half plus 2 in, then half plus 1 in: 18, 20, 19."
+ },
+ {
+  "ref": "r0-miner-06-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R201 RAS 118/119 2.01 A.2 (tabs sheet)",
+  "note": "Wording fix: 1/2 in through deck or batten, whichever less.",
+  "corrected_fact": "RAS 118 and 119 tile fasteners penetrate at least 1/2 in through the deck or batten, whichever is less."
+ },
+ {
+  "ref": "r0-miner-02-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1",
+  "note": "Label with standard designation and type classification if applicable."
+ },
+ {
+  "ref": "r0-miner-01-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 110.3",
+  "note": "Official determines timing, sequencing and elements inspected."
+ },
+ {
+  "ref": "r0-miner-05-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1202.1, 1203.2",
+  "note": "1202 Definitions, 1203 Ventilation (attics 1203.2). R806 not rechecked."
+ },
+ {
+  "ref": "r0-miner-04-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(7),(a)(10)",
+  "note": "Not tied unless designed for it; separate ladders offset with platform or landing."
+ },
+ {
+  "ref": "r0-miner-06-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R201 RAS 118 3.08 item 5 (tabs sheet)",
+  "note": "Storm clips required at first course of tile."
+ },
+ {
+  "ref": "r0-miner-02-076",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1504.2.1.4",
+  "note": "FM 4474 or UL 1897."
+ },
+ {
+  "ref": "r0-miner-06-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2322.2.5",
+  "note": "Matches; ring shank, hand or power driven; 16-20 rings per inch also listed."
+ },
+ {
+  "ref": "r0-miner-04-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(f)(1)-(2)",
+  "note": "Two tiers or 10 ft, whichever less; horse directly over one below."
+ },
+ {
+  "ref": "r0-miner-04-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(a)(5), (d)(6)",
+  "note": "Stall load max 3x rated; at least four wraps at lowest point."
+ },
+ {
+  "ref": "r0-miner-05-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "steep-slope-2025.txt p. 47 (R159)",
+  "note": "Standard three-tab 12 in by 36 in."
+ },
+ {
+  "ref": "r0-miner-05-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. p. 14 Hip and Ridge",
+  "note": "Three methods and 2 in minimum headlap match."
+ },
+ {
+  "ref": "r0-miner-03-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 tabs sheet pp. 55-56, 2.6.11.1",
+  "note": "Not suitable for negative-side systems including crystalline."
+ },
+ {
+  "ref": "r0-miner-04-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(w); OSHA 3842 search snippets",
+  "note": "Alert cites 1926.451(g) guardrails; eTool calls scissor lifts mobile scaffolds. osha.gov fetch blocked."
+ },
+ {
+  "ref": "r0-miner-02-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.8.1.3",
+  "note": "Gable-end rafters within 6 ft of corners; 500 lb to top plate."
+ },
+ {
+  "ref": "r0-miner-01-073",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Ch. 1 index",
+  "note": "103, 113, 114, 116 all Reserved. Local-ordinance part is interpretation."
+ },
+ {
+  "ref": "r0-miner-06-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.150(c)(1)(vi)",
+  "note": "10B within 50 ft where over 5 gal liquids or 5 lb gas used."
+ },
+ {
+  "ref": "r0-miner-05-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.3.6",
+  "note": "Attaching wire not smaller than 0.083 in. FRC not rechecked."
+ },
+ {
+  "ref": "r0-miner-04-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(f)(12)",
+  "note": "Matches; wind screens only if scaffold secured against wind."
+ },
+ {
+  "ref": "r0-miner-05-095",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1203.3",
+  "note": "R-5 zones are 1, 2A, 2B, 3A, 3B, 3C.",
+  "corrected_fact": "Table 1203.3: tile roofs in zones 2B and 3B need no air-impermeable insulation; zones 1, 2A, 2B, 3A, 3B, 3C need R-5."
+ },
+ {
+  "ref": "r0-miner-05-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.3.1; FRSA/TRI 6th ed. p. 11 Sheathing",
+  "note": "Solid sheathing rule and 1 in lumber or 15/32 plywood both match."
+ },
+ {
+  "ref": "r0-miner-03-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 1106.5",
+  "note": "Quantity, size, location, inlet elevation keep ponding within 1611.1 depth."
+ },
+ {
+  "ref": "r0-miner-02-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.8.1.5",
+  "note": "King jack, hip girder, adjacent rafters; 500 lb strap or bracket."
+ },
+ {
+  "ref": "r0-miner-04-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(d)(10)",
+  "note": "Before each workshift and after any event affecting integrity."
+ },
+ {
+  "ref": "r0-miner-02-079",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.7.1, Table 706.7.1.2",
+  "note": "8d at 0.113 in by 2 1/4 in count; supplement to 6 in o.c."
+ },
+ {
+  "ref": "r0-miner-02-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.8, 706.8.1 Exc. 2",
+  "note": "15 percent of reroof cost cap, both places."
+ },
+ {
+  "ref": "r0-miner-05-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. pp. 14-15 Weather Blocking",
+  "note": "Mortar, foam, or flexible membrane sealed 2 in min to field tile."
+ },
+ {
+  "ref": "r0-miner-05-111",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2113.19",
+  "note": "2 in interior or within walls; 1 in entirely outside."
+ },
+ {
+  "ref": "r0-miner-05-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. p. 6 table, p. 12",
+  "note": "Battens optional at 4:12 and up; table shows no battens below 4:12."
+ },
+ {
+  "ref": "r0-miner-01-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 106.1, 106.2",
+  "note": "Over 50 psf posted; no CO until signs installed."
+ },
+ {
+  "ref": "r0-miner-02-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1511.3 item 5; FBCEB 706.3",
+  "note": "Must meet 1504.1 securement or tear off."
+ },
+ {
+  "ref": "r0-miner-05-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. p. 13 Valleys",
+  "note": "Open valley lines 2 in each side; trim tile in valleys not recommended."
+ },
+ {
+  "ref": "r0-miner-03-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 1108.2",
+  "note": "Separate discharge, above grade, observable location."
+ },
+ {
+  "ref": "r0-miner-06-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.3.1",
+  "note": "Matches; HDPE/polyolefin must be fully adhered/bonded."
+ },
+ {
+  "ref": "r0-miner-05-082",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "steep-slope-2025.txt pp. 59-61 (R159)",
+  "note": "5/8 in above cutouts; laminated 4 nails, 6 where code requires."
+ },
+ {
+  "ref": "r0-miner-04-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(g)(2)",
+  "note": "Competent person determines feasibility; required where feasible, no greater hazard."
+ }
+]

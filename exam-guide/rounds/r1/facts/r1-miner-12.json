@@ -1,0 +1,1233 @@
+[
+ {
+  "id": "r1-miner-12-001",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "Asphalt shingle minimum slope 2:12 is printed in the code as 17-percent slope.",
+  "src": "FBC 1507.2.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-002",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "Above 21:12 slope, asphalt shingles must follow the manufacturer's steep-slope attachment instructions (code rule, not just NRCA).",
+  "src": "FBC 1507.2.7",
+  "conflict": "Guide cites 21:12 to R159 and a key only",
+  "item": "Steep-slope trigger",
+  "mm": {
+   "item": "Steep-slope fastening trigger",
+   "min": "over 21:12",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-003",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "1507.2.4 is Reserved in FBC 2023; 1507.2.3 sends shingle underlayment to 1507.1.1.",
+  "src": "FBC 1507.2.3, 1507.2.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-004",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "FBC 1507.2 lets asphalt shingles be installed per that section or per RAS 115 statewide.",
+  "src": "FBC 1507.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-005",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "Shingle nails must comply with ASTM F1667.",
+  "src": "FBC 1507.2.6",
+  "conflict": "",
+  "item": "Nail standard"
+ },
+ {
+  "id": "r1-miner-12-006",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "Where sheathing is thinner than 3/4 in, shingle nails must penetrate through the sheathing.",
+  "src": "FBC 1507.2.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-007",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "Code shingle nails: galvanized, stainless, aluminum or copper; plastic cap nail parts must meet the 1506.5 corrosion rule.",
+  "src": "FBC 1507.2.6, 1507.2.6.1",
+  "conflict": "Guide says no plastic"
+ },
+ {
+  "id": "r1-miner-12-008",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "Minimum shingle fasteners also follow the manufacturer and section 1504.1 wind design, never fewer than 4 per strip.",
+  "src": "FBC 1507.2.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-009",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Shingles must be tested and classified per ASTM D3161, ASTM D7158 or TAS 107 for wind.",
+  "src": "FBC 1507.2.7.1",
+  "conflict": "Guide lists only D7158",
+  "item": "Wind test standards"
+ },
+ {
+  "id": "r1-miner-12-010",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Shingle wrappers (packaging) must be labeled with the wind classification meeting Table 1507.2.7.1.",
+  "src": "FBC 1507.2.7.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-011",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Table 1507.2.7.1 keys shingle class to ultimate basic wind speed (Figures 1609.3) and the matching Vasd.",
+  "src": "FBC Table 1507.2.7.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-012",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Basic wind 110 or 116 mph (Vasd 85 or 90): D7158 Class D, G or H; D3161 Class D or F.",
+  "src": "FBC Table 1507.2.7.1",
+  "conflict": "",
+  "item": "Wind 110 to 116 mph"
+ },
+ {
+  "id": "r1-miner-12-013",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Basic wind 129 mph (Vasd 100): D7158 Class G or H; D3161 Class D or F.",
+  "src": "FBC Table 1507.2.7.1",
+  "conflict": "",
+  "item": "Wind 129 mph"
+ },
+ {
+  "id": "r1-miner-12-014",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Basic wind 142 or 155 mph (Vasd 110 or 120): D7158 Class G or H; D3161 Class F only.",
+  "src": "FBC Table 1507.2.7.1",
+  "conflict": "",
+  "item": "Wind 142 to 155 mph"
+ },
+ {
+  "id": "r1-miner-12-015",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Basic wind 168 to 194 mph (Vasd 130 to 150): D7158 Class H; D3161 Class F.",
+  "src": "FBC Table 1507.2.7.1",
+  "conflict": "",
+  "item": "Wind 168 to 194 mph"
+ },
+ {
+  "id": "r1-miner-12-016",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Class D (D7158) is allowed only up to 116 mph basic wind speed in Florida's table.",
+  "src": "FBC Table 1507.2.7.1",
+  "conflict": "Guide says D = 90 mph (NRCA Vasd basis)",
+  "mm": {
+   "item": "D7158 Class D wind",
+   "min": "",
+   "max": "116 mph ult (90 Vasd)"
+  }
+ },
+ {
+  "id": "r1-miner-12-017",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "D3161 Class D (lower class) is allowed only up to 129 mph basic wind; above that Class F is required.",
+  "src": "FBC Table 1507.2.7.1",
+  "conflict": "",
+  "mm": {
+   "item": "D3161 Class D wind",
+   "min": "",
+   "max": "129 mph ult"
+  }
+ },
+ {
+  "id": "r1-miner-12-018",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "NRCA D7158 classes are stated as basic wind speeds: D to 90 mph, G to 120, H to 150 (matching FBC's Vasd column).",
+  "src": "R159 p. 50",
+  "conflict": "Guide gives the numbers but not that they are Vasd values"
+ },
+ {
+  "id": "r1-miner-12-019",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Common three-tab shingle size is 12 by 36 in.",
+  "src": "R159 p. 47",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-020",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "NRCA: asphalt shingles are multilayered, water-shedding components that depend on roof slope to shed water.",
+  "src": "R159 p. 47",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-021",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Two common asphalt roof cements: flashing cement and lap cement.",
+  "src": "R159 p. 56",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-022",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Shingle UL fire ratings: A withstands severe, B moderate, C light fire exposure.",
+  "src": "R116 p. 72",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-023",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Shingle bundles stored cool and dry, stacked no more than 4 ft high.",
+  "src": "R116 p. 73",
+  "conflict": "",
+  "mm": {
+   "item": "Shingle stack height",
+   "min": "",
+   "max": "4 ft"
+  }
+ },
+ {
+  "id": "r1-miner-12-024",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "NRCA three-tab nails sit about 5/8 in above the top of the cutouts, 4 per strip minimum.",
+  "src": "R159 p. 59",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-025",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "NRCA: six nails per strip may be required by the code in high-wind regions, for three-tab and laminated alike.",
+  "src": "R159 pp. 60 to 61",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-026",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "RC&E nails: 11 or 12 ga hot-dipped galvanized or aluminum, 3/8 in head, barbed or deformed shank, 1 to 2 in long.",
+  "src": "R116 p. 102",
+  "conflict": "Guide gives 1¼ new, 1½ reroof only"
+ },
+ {
+  "id": "r1-miner-12-027",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "RC&E staples must reach at least 3/4 in into the sheathing (16 ga, 15/16 in crown).",
+  "src": "R116 pp. 103 to 104",
+  "conflict": "",
+  "item": "Staple penetration",
+  "mm": {
+   "item": "Staple penetration (RC&E)",
+   "min": "3/4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-028",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "HVHZ shingle install: never fewer than six nails per shingle, product approval governs beyond that.",
+  "src": "RAS 115 sec. 7.1; FBC 1518.7.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-029",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "HVHZ shingle nails: 1/8 in through sheathing or plank, or 1 in into lumber 1 in or thicker.",
+  "src": "FBC 1518.7.3.2",
+  "conflict": "Guide lacks the 1 in lumber option"
+ },
+ {
+  "id": "r1-miner-12-030",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "RAS 115: a 3/4 in nail may be used where architectural appearance must be preserved (exposed overhangs).",
+  "src": "RAS 115 sec. 3.3, 4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-031",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment on 2:12 and steeper must meet ASTM D226, D1970, D4869, D6757 or D8257, labeled with standard and type.",
+  "src": "FBC 1507.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-032",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "FBC gives three underlayment methods for shingles: full D1970 self-adhered deck cover, strips over deck joints plus underlayment, or two layers.",
+  "src": "FBC 1507.1.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-033",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Method 1: entire deck covered with ASTM D1970 self-adhering mod bit underlayment; not allowed under wood shingles or shakes.",
+  "src": "FBC 1507.1.1.1 item 1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-034",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Method 2: self-adhering strips at least 3 3/4 in wide over all deck joints, then Table 1507.1.1.1 underlayment over the whole roof.",
+  "src": "FBC 1507.1.1.1 item 2",
+  "conflict": "Guide says 4 in strips (IBC)",
+  "item": "Deck joint strip width",
+  "mm": {
+   "item": "Deck joint tape width (FBC)",
+   "min": "3 3/4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-035",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Deck joint strips may be D1970 membrane or AAMA 711 Level 3 flashing tape rated to 176 F.",
+  "src": "FBC 1507.1.1.1 item 2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-036",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Method 3: two layers of D226 Type II, D4869 Type III or IV, or D8257; half-width starter at eave, then full sheets.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "Guide says 19 in strip, 36 in sheets lapped 19 in"
+ },
+ {
+  "id": "r1-miner-12-037",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Two-layer method laps: third course overlaps the second by half a sheet plus 2 in; later courses half a sheet plus 1 in.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-038",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "FBC underlayment end laps 6 in, offset 6 ft between courses.",
+  "src": "FBC 1507.1.1.1, Table 1507.1.1.1",
+  "conflict": "",
+  "item": "End lap / offset",
+  "mm": {
+   "item": "Underlayment end lap (FBC)",
+   "min": "6 in, offset 6 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-039",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Single-layer underlayment over taped joints: shingle fashion from the eave, side laps 4 in.",
+  "src": "FBC Table 1507.1.1.1",
+  "conflict": "NRCA 2 in side lap differs",
+  "mm": {
+   "item": "Underlayment side lap (FBC)",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-040",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment fasteners 12 in o.c. both ways between side laps, 6 in o.c. at side and end laps.",
+  "src": "FBC 1507.1.1.1 item 3, Table 1507.1.1.1",
+  "conflict": "",
+  "item": "Underlayment nail grid",
+  "mm": {
+   "item": "Underlayment cap nails",
+   "min": "",
+   "max": "12 in field, 6 in at laps"
+  }
+ },
+ {
+  "id": "r1-miner-12-041",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment nails: ring or deformed shank with caps at least 1 in diameter; shank at least 0.083 in.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "mm": {
+   "item": "Underlayment cap diameter",
+   "min": "1 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-042",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Plastic caps need at least 0.035 in edge thickness; metal caps 32 ga (power-driven 0.010 in).",
+  "src": "FBC Table 1507.1.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-043",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment cap nails reach through the sheathing or at least 3/4 in into it.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-044",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Shingle underlayment types in Table 1507.1.1.1: D226 Type II, D4869 Type III or IV, D6757, D8257.",
+  "src": "FBC Table 1507.1.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-045",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "D6757 is listed for asphalt shingles and metal panels but not for slate, roll roofing, metal shingles or wood.",
+  "src": "FBC Table 1507.1.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-046",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Existing self-adhered mod bit underlayment confirmed in place may stay at reroof (renail per FBCEB 706.7.1), new underlayment over it.",
+  "src": "FBC 1507.1.1.1 item 1 Exc.; 1511.1 Exc. 2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-047",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "1507.2.8.1 High Wind Attachment and 1507.2.8.2 Ice Barrier are Reserved in Florida; no statewide ice barrier rule.",
+  "src": "FBC 1507.2.8",
+  "conflict": "Guide quotes IRC ice barrier rules"
+ },
+ {
+  "id": "r1-miner-12-048",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "NRCA: underlayment at 4:12 and steeper is a single layer laid horizontally in shingle fashion.",
+  "src": "R159 p. 41",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-049",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "NRCA lists five considerations when shingles go on slopes under 4:12.",
+  "src": "R159 p. 41",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-050",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "NRCA addresses three underlayment configurations for asphalt shingle roofs.",
+  "src": "R159 p. 38",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-051",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "RC&E: underlayment must be water-resistant but not vapor-resistant.",
+  "src": "R116 p. 36",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-052",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "RC&E: never install felt over a wet deck.",
+  "src": "R116 p. 43",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-053",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "RC&E tin caps: 32 ga, at least 1 5/8 in diameter, nails 3/4 in long.",
+  "src": "R116 p. 44",
+  "conflict": "",
+  "mm": {
+   "item": "RC&E tin cap diameter",
+   "min": "1 5/8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-054",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "RC&E: on roofs with a valley, extend felt 6 in beyond the ridge; felt runs parallel to eaves.",
+  "src": "R116 p. 44",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-055",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "RC&E: felt extends 3 to 4 in up any vertical surface; single-coverage felt uses a 2 in top lap.",
+  "src": "R116 p. 45",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-056",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "RC&E lap allowance: add 1 sq ft of underlayment per lin ft of ridge, hip and valley (Eq. 3-1).",
+  "src": "R116 p. 50",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-057",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "RC&E definitions on p. 35: capping in, drying in and pre-felting.",
+  "src": "R116 p. 35",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-058",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "FBC drip edge is installed over the underlayment.",
+  "src": "FBC 1507.2.9.3",
+  "conflict": "Guide says over or under at eaves"
+ },
+ {
+  "id": "r1-miner-12-059",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "A D1970 self-adhered underlayment may be applied over a primed drip edge flange.",
+  "src": "FBC 1507.2.9.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-060",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "Drip edge fastened max 4 in o.c. where Vasd is 110 mph or more, or mean roof height exceeds 33 ft.",
+  "src": "FBC 1507.2.9.3",
+  "conflict": "Guide gives only 12 in o.c.",
+  "item": "High-wind drip edge nails",
+  "mm": {
+   "item": "Drip edge nails (high wind/over 33 ft)",
+   "min": "",
+   "max": "4 in o.c."
+  }
+ },
+ {
+  "id": "r1-miner-12-061",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "Roof cement strip over drip edge flange: code prints 4 in (51 mm); the metric equals 2 in, check the book.",
+  "src": "FBC 1507.2.9.3",
+  "conflict": "Guide says 2 in strip"
+ },
+ {
+  "id": "r1-miner-12-062",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "NRCA drip edge comes in two shapes: L-type and T-type.",
+  "src": "R159 p. 63",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-063",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "NRCA lists 8 metal types and minimum thicknesses for drip edge.",
+  "src": "R159 p. 63",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-064",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "HVHZ: shingles may not extend more than 1/4 in past the eave and rake drip.",
+  "src": "RAS 115 sec. 6.1",
+  "conflict": "Guide RC&E 1/4 to 3/8 in",
+  "item": "HVHZ shingle overhang",
+  "mm": {
+   "item": "HVHZ shingle overhang past drip",
+   "min": "",
+   "max": "1/4 in"
+  }
+ },
+ {
+  "id": "r1-miner-12-065",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "HVHZ drip edge nails: 12 ga annular ring shank.",
+  "src": "RAS 115 sec. 5.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-066",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "RC&E drip edge is installed under the felt, 28 ga minimum, at least 3 in onto the deck.",
+  "src": "R116 p. 41",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-067",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "FBC open metal valley lining: at least 16 in wide, corrosion-resistant metal from Table 1503.2.",
+  "src": "FBC 1507.2.9.2 item 1",
+  "conflict": "Guide gives 24 in (NRCA), 16 in only HVHZ",
+  "item": "Code valley metal width",
+  "mm": {
+   "item": "Valley metal width (FBC statewide)",
+   "min": "16 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-068",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "Roll roofing open valley: ASTM D3909 or D6380 Class M; bottom ply 18 in, top ply at least 36 in.",
+  "src": "FBC 1507.2.9.2 item 2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-069",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "Closed valley lining: one ply of smooth roll roofing, ASTM D6380 Class S, at least 36 in wide.",
+  "src": "FBC 1507.2.9.2 item 3",
+  "conflict": "",
+  "item": "Closed valley lining",
+  "mm": {
+   "item": "Closed valley lining",
+   "min": "36 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-070",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "Closed valleys may instead use metal lining, the roll roofing open-valley lining, or 36 in D1970 self-adhered underlayment.",
+  "src": "FBC 1507.2.9.2 item 3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-071",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "Code valley linings go in per manufacturer's instructions before shingles; Table 1507.2.9.2 is Reserved.",
+  "src": "FBC 1507.2.9.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-072",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "NRCA valley underlayment: at least 36 in heavy felt, mod bit or self-adhered sheet, centered, under the field underlayment.",
+  "src": "R159 p. 64",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-073",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "NRCA valley metal: 8 metal types with minimum thicknesses listed.",
+  "src": "R159 p. 65",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-074",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "HVHZ valley metal thickness must meet FBC 1517.6 (26 ga G-90, 16 oz copper, 0.025 in aluminum).",
+  "src": "RAS 115 sec. 5.4; FBC 1517.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-075",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "HVHZ: shingles and starters set in 8 in flashing cement strips at intersections, eaves, rakes, valleys, gable ends.",
+  "src": "RAS 115 sec. 6.1",
+  "conflict": "Guide omits intersections and gable ends"
+ },
+ {
+  "id": "r1-miner-12-076",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "RC&E valley metal: galvanized or aluminum 26 or 29 ga (cheapest), 16 oz copper, 12 oz tin, 3 lb hard lead, 11 ga zinc.",
+  "src": "R116 p. 64",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-077",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "RC&E nonmetal valley: 36 in wide; upper strip laps lower at least 12 in, bonded with cement.",
+  "src": "R116 pp. 65 to 66",
+  "conflict": "",
+  "mm": {
+   "item": "Nonmetal valley strip end lap",
+   "min": "12 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-078",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "RC&E open valley lining: two layers of 90 lb mineral-surfaced roll roofing.",
+  "src": "R116 p. 66",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-079",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "RC&E: metal valley pieces no longer than 10 ft (heavy gauge).",
+  "src": "R116 p. 67",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-080",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "RC&E calls the woven valley full-lace.",
+  "src": "R116 p. 85",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-081",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "Code L flashing is set in flashing cement flush to the wall base, over the underlayment, started at the lower roof.",
+  "src": "FBC 1507.2.9.1 item 3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-082",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "Base and counter flashing may follow the manufacturer's instructions, RAS 111, or the 4 x 4 in L method.",
+  "src": "FBC 1507.2.9.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-083",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "After L flashing, seal flange nails with cement and membrane; shingles overlap the flange, set in cement.",
+  "src": "FBC 1507.2.9.1 item 3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-084",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "Code base flashing: corrosion-resistant metal per Table 1503.2 or mineral roll roofing at least 77 lb per 100 sq ft.",
+  "src": "FBC 1507.2.9.1",
+  "conflict": "",
+  "item": "Roll roofing base flashing",
+  "mm": {
+   "item": "Roll roofing base flashing weight",
+   "min": "77 lb per 100 sq ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-085",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "Counterflashing on shingle roofs: corrosion-resistant metal at Table 1503.2 minimum thickness.",
+  "src": "FBC 1507.2.9.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-086",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "Cricket required on ridge side of chimney or penetration over 30 in wide, measured perpendicular to slope.",
+  "src": "FBC 1503.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-087",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "Cricket covered with sheet metal or the same material as the roof; skylights per 2405.5 exempt.",
+  "src": "FBC 1503.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-088",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "NRCA backer flashing: generally for penetrations 24 in wide or less; cricket at 24 in or wider.",
+  "src": "R159 pp. 69, 92",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-089",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "NRCA: apron, step, cricket and backer flashings all need counterflashing over their top edges.",
+  "src": "R159 p. 70",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-090",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "RC&E chimney apron: at least 4 in over shingles and at least 12 in up the chimney face.",
+  "src": "R116 p. 94",
+  "conflict": "Guide gives 4 in onto roof only",
+  "mm": {
+   "item": "Chimney apron up face (RC&E)",
+   "min": "12 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-091",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "RC&E rear chimney base flashing over cricket: 6 in onto sheathing, 6 in up chimney.",
+  "src": "R116 p. 94",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-092",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "RC&E: rake mortar joints 1 1/2 in deep before installing cap flashing.",
+  "src": "R116 p. 95",
+  "conflict": "",
+  "mm": {
+   "item": "Mortar joint rake depth",
+   "min": "1 1/2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-093",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "RC&E: saddle flashing for chimneys over 2 ft wide.",
+  "src": "R116 p. 93",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-094",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "RC&E low slope: embed mineral roll roofing strip in cement under vent pipe flange.",
+  "src": "R116 p. 101",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-095",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E: 4 in pattern only from 2 through 3 in 12; 5 in sometimes on hips; 6 in on gables.",
+  "src": "R116 p. 81",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-096",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E hip roofs: start shingling at the center and work both directions.",
+  "src": "R116 p. 81",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-097",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "HVHZ: valley courses end with shingles at least 12 in long; rake courses at least 6 in.",
+  "src": "RAS 115 sec. 6.7",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ end shingle length",
+   "min": "12 in valley, 6 in rake",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-098",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "HVHZ: starter joints staggered from shingle joints and kept as few as possible.",
+  "src": "RAS 115 sec. 6.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-099",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "NRCA construction details: ridge with continuous ridge vent and hip figures (pp. 115, 116).",
+  "src": "R159 pp. 115 to 116",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-100",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E roll roofing hip and ridge units: cut across the roll into 12 by 36 in strips.",
+  "src": "R116 p. 129",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-101",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E double-coverage roll roofing: cement 1 1/2 gal per 100 sq ft over the 19 in selvage.",
+  "src": "R116 p. 130",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-102",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E shortcut waste: 3-tab 10% gable, 15% hip; laminated with prefab hip/ridge 2% gable, 3% hip.",
+  "src": "R116 p. 112",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-103",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "HVHZ asphalt shingles limited to 33 ft mean roof height unless the product approval says otherwise.",
+  "src": "RAS 115 sec. 3.1; FBC 1518.7.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-104",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "FBC statewide 25% rule: no more than 25% of a roof or roof section repaired, replaced or recovered in 12 months unless all brought to code.",
+  "src": "FBC 1511.1.1",
+  "conflict": "Guide has 25% only as HVHZ 1521.4",
+  "item": "Statewide 25% rule",
+  "mm": {
+   "item": "Repair in 12 months (statewide)",
+   "min": "",
+   "max": "25%"
+  }
+ },
+ {
+  "id": "r1-miner-12-105",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "25% exception: roofs built or reroofed under 2007 FBC or later need only the repaired portion to meet current code.",
+  "src": "FBC 1511.1.1 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-106",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Tear-off condition 4: blisters, unless cut or scraped open and the remaining material secured first.",
+  "src": "FBC 1511.3 item 4",
+  "conflict": "Guide lists 3 of 5"
+ },
+ {
+  "id": "r1-miner-12-107",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Tear-off condition 5: old covering used to attach new system cannot meet 1504.1 securement.",
+  "src": "FBC 1511.3 item 5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-108",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Tear-off condition 2 includes asbestos-cement tile along with wood shake, slate, clay and cement tile.",
+  "src": "FBC 1511.3 item 2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-109",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "No tear-off needed for separate systems like standing seam metal carrying loads to structure, or new coating over SPF.",
+  "src": "FBC 1511.3 Exc. 1, 3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-110",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "An adhered ice barrier may remain if covered by an additional ice barrier membrane.",
+  "src": "FBC 1511.3 Exc. 4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-111",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Recovering wood shingle or shake creating combustible concealed space: cover whole surface with gypsum, mineral fiber, glass fiber or approved material.",
+  "src": "FBC 1511.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-112",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Rusted or damaged vent flashing, edgings, drain outlets, collars and counterflashing may not be reinstalled; aggregate surfacing never reused.",
+  "src": "FBC 1511.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-113",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Reroof flashings reconstructed per manufacturer or RAS 111; prime metal before adhering bituminous materials.",
+  "src": "FBC 1511.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-114",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Reroof structure must carry the roof system plus material and equipment loads during installation.",
+  "src": "FBC 1511.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-115",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "NRCA: no roof system over wood panel decks under 1/2 in nominal at roof replacement.",
+  "src": "R159 pp. 87 to 88",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-116",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "NRCA reroof definitions: reroofing, re-covering, replacement, roof assembly, roof system.",
+  "src": "R159 pp. 79 to 80",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-117",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "FBC attic ventilation: net free area at least 1/150 of the ventilated space, cross ventilated, protected from rain.",
+  "src": "FBC 1203.2 (IBC 1202.2)",
+  "conflict": "Guide cites RC&E only",
+  "item": "Attic vent ratio",
+  "mm": {
+   "item": "Attic net free vent area",
+   "min": "1/150",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-118",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "FBC 1/300 allowed when 40 to 50% of vent area is upper vents no more than 3 ft below ridge; rest at eaves.",
+  "src": "FBC 1203.2",
+  "conflict": "Guide adds vapor retarder option (RC&E)"
+ },
+ {
+  "id": "r1-miner-12-119",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "FBC requires at least 1 in airspace between insulation and roof sheathing in vented attics.",
+  "src": "FBC 1203.2",
+  "conflict": "Guide cites NC key only",
+  "mm": {
+   "item": "Insulation to sheathing airspace",
+   "min": "1 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-120",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Attic vent openings: least dimension 1/16 to 1/4 in; larger openings need corrosion-resistant mesh.",
+  "src": "FBC 1203.2.1",
+  "conflict": "",
+  "mm": {
+   "item": "Attic vent opening",
+   "min": "1/16 in",
+   "max": "1/4 in"
+  }
+ },
+ {
+  "id": "r1-miner-12-121",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Unvented attic: entirely inside thermal envelope, no interior Class I vapor retarder at ceiling.",
+  "src": "FBC 1203.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-122",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Unvented attic, Climate Zones 1 to 3 (Florida): air-impermeable insulation under sheathing at least R-5.",
+  "src": "FBC Table 1203.3",
+  "conflict": "",
+  "mm": {
+   "item": "Unvented attic air-impermeable insul. (CZ 1-3)",
+   "min": "R-5",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-12-123",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Unvented attic with air-permeable insulation in zones 1 to 3: vapor diffusion port within 12 in of top, at least 1/600 of ceiling area.",
+  "src": "FBC 1203.3 item 5.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-124",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Vapor diffusion port option requires roof slope at least 3:12 and membrane at least 20 perms.",
+  "src": "FBC 1203.3 item 5.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-125",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Unvented attics not permitted for pool enclosures, data centers, hospitals or art galleries.",
+  "src": "FBC 1203.3 Exc. 1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-126",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Wood shingles over unvented attic need a 1/4 in vented airspace above the underlayment.",
+  "src": "FBC 1203.3 item 3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-127",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "NRCA: three items to verify before nesting new shingles over existing shingles.",
+  "src": "R159 p. 93",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-128",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Statewide 25%-in-12-months repair limit is FBC 1511.1.1; HVHZ repeats it at 1521.4.",
+  "src": "FBC 1511.1.1",
+  "conflict": "Guide cites only 1521.4"
+ },
+ {
+  "id": "r1-miner-12-129",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "1511.3 tear-off has 5 conditions: wet or deteriorated, shake/slate/tile/asbestos tile, 2+ layers, blisters, cannot secure per 1504.1.",
+  "src": "FBC 1511.3",
+  "conflict": "Guide lists 3"
+ },
+ {
+  "id": "r1-miner-12-130",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "1511.3.1 Roof recover and 1511.3.1.1 are Reserved in FBC 2023.",
+  "src": "FBC 1511.3.1",
+  "conflict": "Guide cites 1511.3.1 for SPF recoat"
+ },
+ {
+  "id": "r1-miner-12-131",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Salvaged slate, clay or concrete tile may repair matching roofs; broken or cracked pieces may not be reinstalled.",
+  "src": "FBC 1511.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-132",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Building official may allow tested salvaged slate or tile on additions and new construction.",
+  "src": "FBC 1511.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-133",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "NRCA step flashing: one piece at the end of each shingle course where roof meets a sidewall.",
+  "src": "R159 p. 68",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-134",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "NRCA: plank decks 2 to 5 in thick; boards under 2 in with square edges.",
+  "src": "R159 p. 32",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-135",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "RC&E solid sheathing boards: 1x4 or 1x6, nothing wider than 1x6 recommended.",
+  "src": "R116 p. 24",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-12-136",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "RC&E plywood minimum grade C-D Interior with exterior glue; span index is a maximum span.",
+  "src": "R116 p. 27",
+  "conflict": ""
+ }
+]

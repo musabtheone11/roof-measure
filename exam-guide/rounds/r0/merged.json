@@ -1,0 +1,38 @@
+{
+ "summary": {
+  "round": "r0",
+  "agents": 0,
+  "raw_rows": 0,
+  "dropped_seen_before": 0,
+  "dropped_dup_in_round": 0,
+  "new_questions": 0,
+  "in_scope": 0,
+  "disputed_C": 0,
+  "offscope_D_rows": 0,
+  "offscope_share": 0.0,
+  "offscope_audit": {
+   "audited": 0,
+   "rejected": 0
+  },
+  "in_scope_scores": {
+   "n": 0,
+   "coverage": 0.0,
+   "acc_when_covered": 0.0,
+   "guide_backed": 0.0,
+   "as_graded": 0.0,
+   "strict": 0.0,
+   "guide_backed_80": 0
+  },
+  "in_scope_weighted": {
+   "as_graded": 0.0,
+   "strict": 0.0,
+   "guide_backed": 0.0
+  },
+  "all_questions_as_graded": 0.0,
+  "miss_classes": {},
+  "pages": 0,
+  "by_area": {},
+  "by_agent": {}
+ },
+ "rows": []
+}

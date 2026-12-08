@@ -1,0 +1,5 @@
+- blocked host: codes.iccsafe.org (403)
+- blocked host: orf.od.nih.gov, usa.sika.com, gsacriteria.tpub.com, www.wbdg.org, wbdg.org
+- blocked host: www.roofingcontractor.com, extension.psu.edu, www.nps.gov, www.pecora.com, www.towersealants.com
+- blocked host: professionalroofing.net, www.spri.org, www.astm.org, www.greenroofs.org, www.tremcosealants.com
+- https://up.codes/viewer/florida/fl-plumbing-code-2023/chapter/B/rates-of-rainfall-for-various-cities: 404, Florida city rainfall rates not found

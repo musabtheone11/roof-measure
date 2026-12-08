@@ -1,0 +1,509 @@
+[
+ {
+  "id": "r0-miner-06-001",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "ASTM D312-15 raised the minimum flash point to 575 F and caps heating at 550 F for all four types; no type-specific 475 F limit appears in NRCA.",
+  "src": "R157 p. 191",
+  "conflict": "Guide (lines 1286, 1363 area) adds 'Keys also give Type I 475 F' and RC&E Type II 450 F / Type III 475 F; Type I 475 F is unverified in any Florida book.",
+  "item": "D312 max heating",
+  "mm": {
+   "item": "D312 asphalt heating",
+   "min": "",
+   "max": "550 F"
+  }
+ },
+ {
+  "id": "r0-miner-06-002",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "NRCA: keep kettle and tanker temperature more than 25 F below the asphalt's actual flash point, never at or above it.",
+  "src": "R157 p. 192",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-003",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "NRCA: D312 Type III suits interply mopping where the finished membrane slope is 1:12 or less; use the steeper type (Type IV) above 1:12.",
+  "src": "R157 p. 192",
+  "conflict": "Guide line 1380 keys Type III up to 3 in per ft; NRCA limits Type III to 1:12 or less.",
+  "item": "Type III slope limit",
+  "mm": {
+   "item": "Type III asphalt slope",
+   "min": "",
+   "max": "1:12"
+  }
+ },
+ {
+  "id": "r0-miner-06-004",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "EVT for mechanical spreader = temperature where asphalt reaches 75 cP; apply within plus or minus 25 F of EVT.",
+  "src": "R157 pp. 191 to 192",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-005",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "SEBS hot polymer-modified asphalt (ASTM D6152) has a 500 F minimum flash point.",
+  "src": "R157 p. 192",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-006",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "FBC wind-uplift moment method for tile applies only to single-lapped interlocking tile with head lap at least 2 in, on solid sheathing.",
+  "src": "FBC 1609.6.3",
+  "conflict": "Guide line 753 cites FBC 1609.5.3; in FBC 2023 1609.5 is Tornado Loads, the tile method is 1609.6.3.",
+  "item": "Tile head lap, uplift method",
+  "mm": {
+   "item": "Tile head lap (FBC 1609.6.3 method)",
+   "min": "2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-06-007",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "FBC 1609.6.3 tile limits: tile length 1.0 to 1.75 ft, exposed width 0.67 to 1.25 ft, loose laid, nailed, mortar or adhesive set.",
+  "src": "FBC 1609.6.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-008",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "HVHZ tile head lap per product approval but never under 2 in for mortar or adhesive set tile, or 3 in for mechanically set tile.",
+  "src": "FBC 1518.8.11",
+  "conflict": "Guide gives 2 in (key) vs 3 in (R159) without saying the HVHZ split is by attachment method.",
+  "item": "HVHZ tile head lap",
+  "mm": {
+   "item": "HVHZ tile head lap",
+   "min": "2 in mortar/adhesive; 3 in mechanical",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-06-009",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "NRCA recommends about a 3 in course-to-course tile overlap generally; 2 in minimum only for tile on very steep slopes.",
+  "src": "R159 p. 226",
+  "conflict": "Guide lines 735 and 827 give 3 in with no steep-slope 2 in exception.",
+  "item": "NRCA tile head lap",
+  "mm": {
+   "item": "NRCA tile overlap",
+   "min": "3 in (2 in very steep)",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-06-010",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Outside HVHZ, FBC 1507.3 sets no tile head lap number; laps, slope and underlayment follow the FRSA/TRI manual, 7th edition, or the manufacturer.",
+  "src": "FBC 1507.3.3, 1507.3.8",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-011",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile attaching wire: not smaller than 0.083 in.",
+  "src": "FBC 1507.3.6",
+  "conflict": "Guide lacks the wire size.",
+  "item": "Tile wire",
+  "mm": {
+   "item": "Tile attaching wire",
+   "min": "0.083 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-06-012",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile perimeter fastening area = three tile courses but not less than 36 in from hips, ridges, eaves and rakes.",
+  "src": "FBC 1507.3.6",
+  "conflict": "Guide lacks this.",
+  "item": "Tile perimeter zone",
+  "mm": {
+   "item": "Tile perimeter fastening area",
+   "min": "36 in / 3 courses",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-06-013",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Tile goes only over solid sheathing unless the system is designed and tested per FBC 1609.6.2 for spaced structural sheathing boards.",
+  "src": "FBC 1507.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-014",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "RAS 118 and 119 tile fasteners must penetrate at least 1/2 in through the sheathing.",
+  "src": "RAS 118, RAS 119 (tile fasteners)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-015",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "RAS 118 mechanically fastened tile: storm clips required at the first course.",
+  "src": "RAS 118 sec. 3.08",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-016",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "RAS 119 (direct deck with horizontal battens): all tiles interlocking with waterlocks.",
+  "src": "RAS 119",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-017",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "FBC Table 2304.8(3): 24/16 panels (7/16 or 1/2 in) span 24 in roof supports with or without edge support.",
+  "src": "FBC Table 2304.8(3)",
+  "conflict": "Guide line 3028 keys 7/16 in; guide lines 209, 267, 995 give 5/8 in. Code minimum is 7/16 in; 5/8 in is NRCA's recommendation.",
+  "item": "Code panel at 24 in span",
+  "mm": {
+   "item": "Roof panel at 24 in span (code)",
+   "min": "7/16 in (24/16)",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-06-018",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "FBC Table 2304.8(3): 24/0 panels (3/8, 7/16, 1/2 in) span 24 in only with edge support; 20 in without.",
+  "src": "FBC Table 2304.8(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-019",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Roof panel edge support = tongue-and-groove edges, panel edge clips (one midway between supports), or lumber blocking.",
+  "src": "FBC Table 2304.8(3) note",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-020",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Lumber roof sheathing at 24 in span, laid perpendicular: 5/8 in surfaced dry; diagonal: 3/4 in surfaced dry.",
+  "src": "FBC Table 2304.8(1)",
+  "conflict": "",
+  "mm": {
+   "item": "Lumber roof sheathing 24 in span",
+   "min": "5/8 in perp; 3/4 in diagonal",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-06-021",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "NRCA steep-slope: OSB at least 15/32 in for 16 in rafters and 5/8 in for 24 in rafters; gap panels about 1/8 in.",
+  "src": "R159 p. 31",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-022",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ board roof sheathing: 3/4 in net for spans up to 28 in, or 5/8 in for spans up to 24 in; staggered joints.",
+  "src": "FBC 2322.2.2",
+  "conflict": "Guide lacks HVHZ board sheathing rule.",
+  "item": "HVHZ board sheathing",
+  "mm": {
+   "item": "HVHZ board sheathing",
+   "min": "5/8 in at 24; 3/4 in at 28",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-06-023",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ sheathing nails: 8d ring shank, 0.113 in shank, 0.280 in head, 2 in long, max 6 in o.c. at edges and intermediate supports.",
+  "src": "FBC 2322.2.5",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-024",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Wall waterproofing runs from the wall bottom to at least 12 in above the maximum groundwater table; dampproof the rest.",
+  "src": "FBC 1805.3.2",
+  "conflict": "Guide line 2342 cites Walker's key; the code section is 1805.3.2 (walls), not 1805.3.1 (floors).",
+  "item": "Waterproof above groundwater",
+  "mm": {
+   "item": "Wall waterproofing above groundwater",
+   "min": "12 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-06-025",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Floor waterproofing under slab: rubberized asphalt, butyl, HDPE/polyolefin, or 6-mil PVC with joints lapped at least 6 in.",
+  "src": "FBC 1805.3.1",
+  "conflict": "Guide lacks 1805.3.1.",
+  "item": "Floor membrane lap",
+  "mm": {
+   "item": "Under-slab PVC membrane lap",
+   "min": "6 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-06-026",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Wall waterproofing options: two-ply hot-mopped felts, 6-mil PVC, 40-mil polymer-modified asphalt, 6-mil polyethylene, or approved.",
+  "src": "FBC 1805.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-027",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Unit masonry walls get at least 3/8 in portland cement parging below grade before dampproofing, coved at the footing.",
+  "src": "FBC 1805.2.2.1",
+  "conflict": "",
+  "mm": {
+   "item": "Masonry parging",
+   "min": "3/8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-06-028",
+  "ch": 10,
+  "section": "Galvanic action and expansion",
+  "fact": "Unsettled: steel at about 0.0000065 in/in/F moves about 0.78 in per 100 ft per 100 F (length x change x coefficient), not 0.67 in.",
+  "src": "R158 p. 118 (formula); R160 p. 194 App. 1 table",
+  "conflict": "Guide line 1867 says steel about 0.67 in per 100 ft per 100 F [key]; check R95/R160 tables."
+ },
+ {
+  "id": "r0-miner-06-029",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FL Plumbing: secondary roof drains are sized per 1106 on the same rainfall rate as the primary system, the 100-year 1-hour rate.",
+  "src": "FBC-P 1108.3, 1106.1",
+  "conflict": "Guide line 2279 says secondary uses 100-yr 15-min; that is FBC 1611.1 rain load, not FL Plumbing sizing.",
+  "item": "Drain sizing rainfall"
+ },
+ {
+  "id": "r0-miner-06-030",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Rain load hydraulic head uses the 15-minute storm; return period 100 yr (Risk I, II), 200 yr (III), 500 yr (IV).",
+  "src": "FBC 1611.1, Table 1611.1",
+  "conflict": "Guide lacks FBC 1611."
+ },
+ {
+  "id": "r0-miner-06-031",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Secondary scuppers: opening at least 4 in high, width equal to the circumference of the required roof drain.",
+  "src": "FBC-P 1108.3",
+  "conflict": "",
+  "mm": {
+   "item": "Secondary scupper height",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-06-032",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FBC 1503.4.1 sends secondary drain installation and sizing to FL Plumbing 1106 and 1107.",
+  "src": "FBC 1503.4.1",
+  "conflict": "Guide line 2280 cites FBC 1502.3; 1502 is definitions only."
+ },
+ {
+  "id": "r0-miner-06-033",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Outside gutters and leaders (not R-3, garages or Type V) must be noncombustible or at least Schedule 40 plastic.",
+  "src": "FBC 1503.4.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-034",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "IFC 303.5: a 40-B:C portable extinguisher within 25 ft of each operating asphalt kettle, plus one 3-A:40-B:C on the roof being covered.",
+  "src": "IFC 303.5",
+  "conflict": "Guide line 1338 and 2820 key 20-B:C; IFC says 40-B:C. OSHA 1926 sets no kettle-specific rating.",
+  "item": "Kettle extinguisher",
+  "mm": {
+   "item": "Kettle extinguisher",
+   "min": "40-B:C within 25 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-06-035",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "IFC 303.2: kettles at least 20 ft from combustibles, combustible surfaces and building openings; never inside or on a roof.",
+  "src": "IFC 303.2",
+  "conflict": "Guide line 2820 says 25 ft from openings.",
+  "item": "Kettle setback",
+  "mm": {
+   "item": "Kettle setback",
+   "min": "20 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-06-036",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "IFC 303.4: operating kettle attended by a knowledgeable employee within 100 ft with the kettle in sight; no ladders in the route.",
+  "src": "IFC 303.4",
+  "conflict": "Guide line 2820 says attended within 25 ft.",
+  "item": "Kettle attendant",
+  "mm": {
+   "item": "Kettle attendant distance",
+   "min": "",
+   "max": "100 ft"
+  }
+ },
+ {
+  "id": "r0-miner-06-037",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "IFC 303.3: kettle fuel containers at least 10 ft from the burner, or 2 ft if insulated from heat.",
+  "src": "IFC 303.3",
+  "conflict": "Guide lacks this.",
+  "item": "Kettle fuel container",
+  "mm": {
+   "item": "Fuel container to burner",
+   "min": "10 ft (2 ft insulated)",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-06-038",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "IFC 303.7: hi-boys noncombustible, max 55 gal, no heating element; 303.9: air-pressure fuel containers max 20 gal.",
+  "src": "IFC 303.7, 303.9",
+  "conflict": "Guide lacks this.",
+  "item": "Hi-boy capacity",
+  "mm": {
+   "item": "Hi-boy capacity",
+   "min": "",
+   "max": "55 gal"
+  }
+ },
+ {
+  "id": "r0-miner-06-039",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "OSHA: extinguisher rated at least 10B within 50 ft where more than 5 gal of flammable liquid is used; OSHA gives no 20-B:C kettle rule.",
+  "src": "1926.150(c)(1)(vi)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-040",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "NRCA does not recommend OSB panels as a substrate for clay and concrete tile; gap wood panels about 1/8 in.",
+  "src": "R159 p. 582",
+  "conflict": "Guide line 768 says 'check R159 on OSB' and a key accepts OSB; NRCA says no OSB under tile.",
+  "item": "OSB under tile"
+ },
+ {
+  "id": "r0-miner-06-041",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "NRCA does not consider clay or concrete tile an acceptable substrate for a new re-cover roof.",
+  "src": "R159 p. 576",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-042",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "NRCA: design polyiso roofs with an in-service R-value of 5.0 per inch.",
+  "src": "R157 p. 159",
+  "conflict": "Guide line 1077 also cites LTTR 5.6 to 6.0 (key); R157 uses 5.0, LTTR is not in the book notes.",
+  "item": "Polyiso R per inch"
+ },
+ {
+  "id": "r0-miner-06-043",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "NRCA design R per inch: perlite 2.78, wood fiberboard about 2.78, cellular glass 3.44 at 75 F mean.",
+  "src": "R157 pp. 140, 155, 163",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-044",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA: conductor head at least 2 in wider than the scupper; with no built-in overflow, set its top 1 in below the scupper.",
+  "src": "R95 pp. 1.60, 1.66",
+  "conflict": "40 ft conductor head spacing (guide lines 2175, 2219, 2286) is a key; not found in R95 notes. Unsettled."
+ },
+ {
+  "id": "r0-miner-06-045",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "Scupper sizing (opening versus flow) is in SMACNA Appendix G.",
+  "src": "R95 pp. G.1 to G.4",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-046",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "FBC 2023 1507.2.8.2 Ice Barrier is Reserved: Florida code has no ice barrier requirement; the 24 in inside the wall line rule is IRC/IBC.",
+  "src": "FBC 1507.2.8.2",
+  "conflict": "Guide line 516 gives 24 in [NC key] and line 525 NRCA 36 in; neither is a Florida code rule.",
+  "item": "Ice barrier"
+ },
+ {
+  "id": "r0-miner-06-047",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "FBC 1507.2.8.1 High Wind Attachment is also Reserved; shingle underlayment follows FBC 1507.1.1.",
+  "src": "FBC 1507.2.8, 1507.2.8.1",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-048",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Reroof: an adhered existing ice barrier membrane may stay and be covered with a new ice barrier layer.",
+  "src": "FBC 1511.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-06-049",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Tile reroof exception: existing self-adhered mod bit may stay if deck renailing (FBCEB 706.7.1) is verified; then a two-ply FRSA/TRI underlayment goes over it.",
+  "src": "FBC 1507.3.3 Exc.",
+  "conflict": ""
+ }
+]

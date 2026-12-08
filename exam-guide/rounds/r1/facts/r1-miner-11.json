@@ -1,0 +1,982 @@
+[
+ {
+  "id": "r1-miner-11-001",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FBC 1503.4 sends roof drainage design to the Florida Building Code, Plumbing, Chapter 11, unless the roof is sloped to drain over its edges.",
+  "src": "FBC 1503.4",
+  "conflict": "",
+  "item": "Roof drain design rules"
+ },
+ {
+  "id": "r1-miner-11-002",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1101.2: roof rainwater and paved-area storm water must drain to an approved place of disposal.",
+  "src": "FPC 1101.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-003",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1101.2: one- and two-family dwellings may discharge storm water onto lawns or streets where approved, if it flows away from the building.",
+  "src": "FPC 1101.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-004",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1101.3: storm water shall not drain into sewers meant for sewage only.",
+  "src": "FPC 1101.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-005",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1101.5: storm drainage pipe size shall never be reduced in the direction of flow.",
+  "src": "FPC 1101.5",
+  "conflict": "",
+  "item": "Storm pipe size change"
+ },
+ {
+  "id": "r1-miner-11-006",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1101.6: storm drainage connections and direction changes use approved drainage-type fittings that do not obstruct or retard flow.",
+  "src": "FPC 1101.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-007",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 1101.7: roofs are designed for the maximum possible ponding depth, assuming all primary drains are blocked, plus the head needed above the secondary inlet.",
+  "src": "FPC 1101.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-008",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1101.8: storm drainage systems need cleanouts, same rules as sanitary drainage cleanouts; subsurface drainage systems are exempt.",
+  "src": "FPC 1101.8",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-009",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1101.9: storm drainage systems get backwater valves where sanitary systems would need them (FPC Section 714).",
+  "src": "FPC 1101.9",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-010",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1101.4: conductors and the building storm drain are tested per FPC Section 312.",
+  "src": "FPC 1101.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-011",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 1102.6: roof drains conform to ASME A112.6.4 or ASME A112.3.1; non-siphonic drains are tested and rated to ASME A112.6.4 or ASPE/IAPMO Z1034.",
+  "src": "FPC 1102.6",
+  "conflict": "",
+  "item": "Roof drain standard"
+ },
+ {
+  "id": "r1-miner-11-012",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1102.7: storm fittings may not have ledges, shoulders or reductions that retard flow; threaded drainage fittings must be recessed drainage type.",
+  "src": "FPC 1102.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-013",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1102.5: subsoil drain pipe is open-jointed, horizontally split or perforated pipe, e.g. PVC, PE, cast iron, vitrified clay, 316L stainless.",
+  "src": "FPC 1102.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-014",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1103.1: leaders and storm drains connected to a building storm sewer (not combined) do not need traps.",
+  "src": "FPC 1103.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-015",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1103.1: on a combined sewer, trap each conductor's branch, or use one trap in the main storm drain before the combined sewer connection.",
+  "src": "FPC 1103.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-016",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1103.2 and 1103.3: storm traps match the pipe material and are the same size as the horizontal drain they connect to.",
+  "src": "FPC 1103.2, 1103.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-017",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1103.4: a cleanout with access goes on the building side of a storm water trap.",
+  "src": "FPC 1103.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-018",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1104.1: conductors may not serve as soil, waste or vent pipes, and those pipes may not serve as conductors.",
+  "src": "FPC 1104.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-019",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1104.2: floor drains shall not connect to a storm drain.",
+  "src": "FPC 1104.2",
+  "conflict": "",
+  "item": "Floor drain to storm drain"
+ },
+ {
+  "id": "r1-miner-11-020",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 1105.1: roof drains are installed per the manufacturer's instructions, and the roofing membrane may not obstruct the drain's inside opening.",
+  "src": "FPC 1105.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-021",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 2023 Section 1105 contains only 1105.1 (installation) and 1105.2 (flow rate); it has no strainer height or strainer inlet-area rules.",
+  "src": "FPC 1105",
+  "conflict": "Guide lists strainer rules (domed, 4 in high, 1.5 times or 2 times leader area) as FBC; FPC 2023 Section 1105 has no strainer provisions."
+ },
+ {
+  "id": "r1-miner-11-022",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 1105.2: size storm piping from the drain maker's published flow rate at the head of water, based on maximum anticipated ponding at the drain.",
+  "src": "FPC 1105.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-023",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "FPC 1106.1: conductors, leaders, building storm drains and sewers are sized on the 100-year, 1-hour rainfall rate (Figure 1106.1) or approved local data.",
+  "src": "FPC 1106.1",
+  "conflict": "",
+  "item": "Primary sizing storm"
+ },
+ {
+  "id": "r1-miner-11-024",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "FPC Equation 11-1: flow in gpm = rainfall rate (in/hr) x roof area (sq ft) x 0.0104.",
+  "src": "FPC 1106.2.1",
+  "conflict": "",
+  "item": "Rainfall to gpm"
+ },
+ {
+  "id": "r1-miner-11-025",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "FPC 1106.2: the computed flow must be checked against the roof drain maker's published flow rate for that model and size.",
+  "src": "FPC 1106.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-026",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "Table 1106.2 vertical storm drain capacity: 3 in 87 gpm, 4 in 180, 5 in 311, 6 in 538, 8 in 1,117 gpm.",
+  "src": "FPC Table 1106.2",
+  "conflict": "",
+  "item": "Vertical storm drain gpm"
+ },
+ {
+  "id": "r1-miner-11-027",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "Table 1106.2 horizontal storm drain at 1/4 in per ft: 3 in 79 gpm, 4 in 163, 6 in 487, 8 in 1,010, 10 in 1,855.",
+  "src": "FPC Table 1106.2",
+  "conflict": "",
+  "item": "Horizontal drain 1/4 in/ft"
+ },
+ {
+  "id": "r1-miner-11-028",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "Table 1106.2 horizontal storm drain at 1/8 in per ft: 4 in 115 gpm, 6 in 344, 8 in 714, 10 in 1,311 gpm.",
+  "src": "FPC Table 1106.2",
+  "conflict": "",
+  "item": "Horizontal drain 1/8 in/ft"
+ },
+ {
+  "id": "r1-miner-11-029",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "Table 1106.2 slope columns are 1/16, 1/8, 1/4 and 1/2 in per ft; steeper slope carries more flow for the same pipe.",
+  "src": "FPC Table 1106.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-030",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "Table 1106.2 covers pipe sizes 2, 3, 4, 5, 6, 8, 10, 12 and 15 in; a 15 in vertical drain carries 5,543 gpm.",
+  "src": "FPC Table 1106.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-031",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "Worked check: 12,000 sq ft at 5 in/hr = 624 gpm; at 1/4 in/ft, 6 in carries 487, so 8 in (1,010 gpm) is needed.",
+  "src": "FPC 1106.2.1, Table 1106.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-032",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "Table 1106.3 vertical leader capacity: 2 in 30 gpm, 3 in 92, 4 in 192, 5 in 360, 6 in 563, 8 in 1,208 gpm.",
+  "src": "FPC Table 1106.3",
+  "conflict": "",
+  "item": "Round leader gpm"
+ },
+ {
+  "id": "r1-miner-11-033",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "Table 1106.3 rectangular leaders: 2x2 30 gpm, 2x4 92, 3x4-1/4 192, 4x5 360, 5x6 563, 6x8 1,208 gpm.",
+  "src": "FPC Table 1106.3",
+  "conflict": "",
+  "item": "Rectangular leader gpm"
+ },
+ {
+  "id": "r1-miner-11-034",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "FPC 1106.3: vertical leaders are sized from the flow of the horizontal gutters or the maximum flow through the roof drains.",
+  "src": "FPC 1106.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-035",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "FPC 1106.4: add one-half of any vertical wall area that sheds rain onto the roof to the projected roof area when sizing drains and piping.",
+  "src": "FPC 1106.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-036",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 1106.5: scupper openings at least 4 in high; width at least the circumference of a roof drain sized for the same area.",
+  "src": "FPC 1106.5",
+  "conflict": "",
+  "item": "Scupper opening size",
+  "mm": {
+   "item": "Scupper opening height",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-11-037",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 1106.5: scupper number, size, location and inlet height must keep ponding below the depth the roof was designed for under FBC 1611.1.",
+  "src": "FPC 1106.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-038",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "FPC 1106.6: horizontal gutters are sized from roof surface flow; flow may not exceed Table 1106.6.",
+  "src": "FPC 1106.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-039",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "Table 1106.6 semicircular gutters at 1/8 in/ft: 4 in 39 gpm, 5 in 74, 6 in 110, 8 in 247, 10 in 472 gpm.",
+  "src": "FPC Table 1106.6",
+  "conflict": "",
+  "item": "Half-round gutter gpm"
+ },
+ {
+  "id": "r1-miner-11-040",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "Table 1106.6 at 1/16 in/ft: 8 in semicircular gutter 172 gpm, 10 in 331 gpm.",
+  "src": "FPC Table 1106.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-041",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "Table 1106.6 rectangular gutters: 3x5 at 1/4 in/ft 157 gpm, 4-1/2x6 at 1/4 348 gpm, 5x8 at 1/4 651, 4x10 at 1/2 1,055 gpm.",
+  "src": "FPC Table 1106.6",
+  "conflict": "",
+  "item": "Rectangular gutter gpm"
+ },
+ {
+  "id": "r1-miner-11-042",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "Table 1106.6 note: rectangular gutter dimensions are width by depth; a single dimension is the diameter of a semicircle.",
+  "src": "FPC Table 1106.6 note",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-043",
+  "ch": 12,
+  "section": "FPC Chapter 11 sizing tables",
+  "fact": "Worked check: 1,500 sq ft at 5.4 in/hr = 84 gpm; 5 in half-round at 1/8 holds 74, so a 6 in (110 gpm) is needed.",
+  "src": "FPC 1106.2.1, Table 1106.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-044",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 1107.1: siphonic roof drainage systems are designed to ASME A112.6.9 and ASPE 45.",
+  "src": "FPC 1107.1",
+  "conflict": "",
+  "item": "Siphonic drain standard"
+ },
+ {
+  "id": "r1-miner-11-045",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 1108.1: secondary drains or scuppers are required where perimeter construction would trap water if primary drains back up.",
+  "src": "FPC 1108.1, FBC 1503.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-046",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 1108.1: where primary and secondary drains come as one assembly, each drain must have its own independent inlet and outlet.",
+  "src": "FPC 1108.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-047",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 1108.2: secondary discharge point separate from primary, above grade, where occupants or maintenance staff would normally see it.",
+  "src": "FPC 1108.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-048",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 1108.3: secondary systems are sized per 1106 at the same rainfall rate as the primary system; primary flow gets no credit.",
+  "src": "FPC 1108.3",
+  "conflict": "Guide says secondary is sized on the 100-yr 15-min storm and primary on 100-yr 1-hr; FPC 1108.3 uses the primary's rate. The 15-min storm is FBC 1611.1 structural rain load."
+ },
+ {
+  "id": "r1-miner-11-049",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 1108.3: secondary scuppers at least 4 in high, opening width equal to the circumference of the roof drain required for the area.",
+  "src": "FPC 1108.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-050",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FBC 1503.4.1: secondary drains, leaders and conductors are installed and sized per FPC Sections 1106 and 1107.",
+  "src": "FBC 1503.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-051",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1109.1: where the public sewer is combined sanitary and storm, the storm sewer connects to it independently.",
+  "src": "FPC 1109.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-052",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 1110.1: a controlled-flow roof drain system is an engineered system, and the roof must be designed to store the water.",
+  "src": "FPC 1110.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-053",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 1110.3: controlled-flow runoff is governed by control devices, and the control devices must be protected by strainers.",
+  "src": "FPC 1110.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-054",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC 1110.4 controlled flow: at least 2 roof drains for roofs 10,000 sq ft or less, at least 4 drains over 10,000 sq ft.",
+  "src": "FPC 1110.4",
+  "conflict": "Guide's 2 drains plus 1 per extra 10,000 sq ft is a key rule of thumb; the code (controlled flow only) jumps from 2 to 4.",
+  "item": "Controlled-flow drain count",
+  "mm": {
+   "item": "Controlled-flow drains, roof over 10,000 sq ft",
+   "min": "4",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-11-055",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1111.1: subsoil drains at least 4 in diameter; discharge to a trapped area drain, sump, dry well or approved place above ground.",
+  "src": "FPC 1111.1",
+  "conflict": "",
+  "item": "Subsoil drain size",
+  "mm": {
+   "item": "Subsoil drain diameter",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-11-056",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1111.1: a subsoil drain subject to backwater needs an accessible backwater valve; its sump needs no gas-tight cover or vent.",
+  "src": "FPC 1111.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-057",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FPC 1113.1.2: sump pit at least 18 in diameter and 24 in deep unless approved, with a removable cover and solid floor.",
+  "src": "FPC 1113.1.2",
+  "conflict": "",
+  "item": "Sump pit size"
+ },
+ {
+  "id": "r1-miner-11-058",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FBC 1502.1 defines a scupper as an opening in a wall or parapet that lets water drain from a roof.",
+  "src": "FBC 1502.1",
+  "conflict": "",
+  "item": "Scupper definition"
+ },
+ {
+  "id": "r1-miner-11-059",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "FBC 1502.1 positive roof drainage: all deck loading deflections considered and extra slope added so the roof drains within 48 hours of rain.",
+  "src": "FBC 1502.1",
+  "conflict": "",
+  "item": "Positive roof drainage"
+ },
+ {
+  "id": "r1-miner-11-060",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FBC 1503.4.2: a scupper is placed level with the roof surface in a wall or parapet, located by roof slope and contributing area.",
+  "src": "FBC 1503.4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-061",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FBC 1503.4.2: metal scupper lining must match the flashing metal required for that roof covering; other materials follow the maker's specs.",
+  "src": "FBC 1503.4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-062",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FBC 1503.4.2.1 (non-HVHZ): overflow scuppers sit 2 to 4 in above the finished roof covering, near leaders, downspouts or scuppers, sized per the FPC.",
+  "src": "FBC 1503.4.2.1",
+  "conflict": "Guide gives 2 to 4 in only as HVHZ (1514.4.2); FBC 1503.4.2.1 applies it statewide.",
+  "mm": {
+   "item": "Overflow scupper above roof (statewide)",
+   "min": "2 in",
+   "max": "4 in"
+  }
+ },
+ {
+  "id": "r1-miner-11-063",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FBC 1503.4.3: Group R-3, private garages and Type V buildings are exempt from the noncombustible or Schedule 40 plastic gutter rule.",
+  "src": "FBC 1503.4.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-064",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FBC 1503.7: condensate lines and downspouts discharge at least 1 ft from the sidewall, by underground pipe, tail extension or splash block.",
+  "src": "FBC 1503.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-065",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "FBC 1514.4 HVHZ: unless sloped to drain over edges, roof drains go at each low point of the roof.",
+  "src": "FBC 1514.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-066",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "FBC 1514.4 HVHZ: primary scuppers sized per ASCE 7 Chapter 8 and FBC 1611; HVHZ gutters follow RAS 111.",
+  "src": "FBC 1514.4, 1514.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-067",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "FBC 1514.4.2.1 HVHZ: overflow scuppers and roof drains are lined with approved metal or other approved materials.",
+  "src": "FBC 1514.4.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-068",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "FBC 1514.4.2.2 HVHZ: reroofing or repair may not reduce the number or size of scuppers or drains unless a design professional redesigns drainage.",
+  "src": "FBC 1514.4.2.2",
+  "conflict": "",
+  "item": "HVHZ reroof drains"
+ },
+ {
+  "id": "r1-miner-11-069",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "RAS 111 sec. 12.3.2: HVHZ gutter length is 50 ft maximum.",
+  "src": "RAS 111 sec. 12.3.2",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ gutter length",
+   "min": "",
+   "max": "50 ft"
+  }
+ },
+ {
+  "id": "r1-miner-11-070",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "RAS 111 sec. 12.3.1: HVHZ gutter rivets are closed-end, in two rows offset 1 in o.c.",
+  "src": "RAS 111 sec. 12.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-071",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "FBC 1611.1: rain load is the sum of static head, hydraulic head and ponding head (Equation 16-19), per ASCE 7 Chapter 8.",
+  "src": "FBC 1611.1",
+  "conflict": "",
+  "item": "Rain load heads"
+ },
+ {
+  "id": "r1-miner-11-072",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "FBC Equation 16-19: rain load R (psf) = 5.2 x (ds + dh + dp), depths in inches.",
+  "src": "FBC 1611.1 Eq. 16-19",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-073",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "FBC 1611.1: static head is water depth on the undeflected roof up to the inlet of the secondary drainage system for structural loading (SDSL).",
+  "src": "FBC 1611.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-074",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "FBC 1611.1: hydraulic head is water depth above the SDSL inlet needed to pass the design flow; based on test data or calculations.",
+  "src": "FBC 1611.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-075",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "FBC 1611.1: ponding head is depth from roof deflection under unfactored rain load plus unfactored dead load.",
+  "src": "FBC 1611.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-076",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "FBC 1611.1: hydraulic head uses at least the 15-minute duration storm, with return period from Table 1611.1.",
+  "src": "FBC 1611.1",
+  "conflict": "",
+  "item": "Rain load storm duration"
+ },
+ {
+  "id": "r1-miner-11-077",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "FBC Table 1611.1 design storm return period: Risk Category I and II 100 years, III 200 years, IV 500 years.",
+  "src": "FBC Table 1611.1",
+  "conflict": "",
+  "item": "Rain storm by risk category"
+ },
+ {
+  "id": "r1-miner-11-078",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "FBC 1611.1: SDSL is the system that drains the roof when the primary drainage systems are blocked or not working.",
+  "src": "FBC 1611.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-079",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "FBC 1611.2: susceptible bays of roofs are evaluated for ponding instability per ASCE 7 Section 8.4.",
+  "src": "FBC 1611.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-080",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "FBC 1611.3: controlled-drainage roofs need a higher secondary drainage system and must carry water to that level plus the head above its inlet.",
+  "src": "FBC 1611.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-081",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "FBC 1604.3 deflection note: deflection limits do not prevent ponding; roofs lacking slope or camber must be checked for ponding per 1611.",
+  "src": "FBC Table 1604.3 note",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-082",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "NRCA cricket rule: cricket material is twice the slope of the adjacent field, so the finished cricket slope equals the field slope.",
+  "src": "R157 p. 177",
+  "conflict": "",
+  "item": "Cricket slope rule"
+ },
+ {
+  "id": "r1-miner-11-083",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "NRCA: maximum slope of saddle or cricket material is 1/2:12.",
+  "src": "R157 p. 177",
+  "conflict": "",
+  "mm": {
+   "item": "Cricket material slope",
+   "min": "",
+   "max": "1/2:12"
+  }
+ },
+ {
+  "id": "r1-miner-11-084",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "NRCA recommends crickets and saddles between drains, behind curbs and along roof edges between scuppers; Figs. 10-13 and 10-14 give slope and length-to-width.",
+  "src": "R157 pp. 325 to 328",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-085",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "NRCA: drain sumps should be square or rectangular, typically 4 ft or 8 ft per side with premanufactured sump insulation.",
+  "src": "R157 p. 324",
+  "conflict": "",
+  "item": "Drain sump shape and size"
+ },
+ {
+  "id": "r1-miner-11-086",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "NRCA: drain sump dimension not less than drain bowl diameter plus 24 in, to allow correct drain flashing installation.",
+  "src": "R157 p. 324",
+  "conflict": "",
+  "mm": {
+   "item": "Drain sump size",
+   "min": "bowl diameter + 24 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-11-087",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "NRCA: drains at points of minimum deflection (columns, bearing walls) are wrong; use points of maximum deck deflection.",
+  "src": "R157 p. 84",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-088",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "NRCA slope methods: slope the structure or deck, tapered insulation, proper drain, scupper and gutter placement, or a combination.",
+  "src": "R157 p. 84",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-089",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "NRCA cites IBC 2021: membrane roofs 1/4:12 design minimum; coal tar BUR 1/8:12.",
+  "src": "R157 pp. 83, 186",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-090",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "NRCA peel-stop: batten bar or plates about 6 to 12 in from edges, drain sumps, curbs and penetrations on mechanically attached single-ply.",
+  "src": "R157 p. 317",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-091",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "NRCA: area dividers flashed at least 8 in above the roof, at high points, with drainage away from or parallel to the divider.",
+  "src": "R160 p. 86",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-092",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "NRCA: metal panel roofs need localized positive drainage; NRCA does not recommend internal drains, including built-in gutters with drains.",
+  "src": "R158 pp. 137, 157",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-093",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA Table 1-1 gives a multiplier that enlarges the design roof area for pitched roofs before sizing gutters.",
+  "src": "R95 p. 1.1",
+  "conflict": "",
+  "item": "Pitched roof multiplier"
+ },
+ {
+  "id": "r1-miner-11-094",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA Chart 1-1 gives the width of rectangular gutters for given roof areas; sample sizing problem on p. 1.5.",
+  "src": "R95 pp. 1.5, 1.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-095",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA Table 1-3 lists corrugated round and other standard downspout dimensions.",
+  "src": "R95 p. 1.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-096",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA 50 ft gutter length limit exists to limit the effects of thermal expansion in gutters.",
+  "src": "R95 p. 1.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-097",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA: gutter section ends (expansion provisions) occur no more than 50 ft apart.",
+  "src": "R95 p. 1.10",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-098",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA Table 1-5: recommended minimum gauges for aluminum gutters.",
+  "src": "R95 p. 1.11",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-099",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA ogee gutters: install per Figures 1-13, 1-14, 1-17 to 1-19; expansion joints per Figures 1-5 to 1-7.",
+  "src": "R95 p. 1.14",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-100",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA Fig. 1-5C: two gutter outlets at the same anchor point meet the 50 ft per downspout rule with no expansion joint there.",
+  "src": "R95 p. 1.20",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-101",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA Table 1-7 'E' values give gutter expansion; interpolate between table values.",
+  "src": "R95 p. 1.20",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-102",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA Table 1-8: recommended sizes of gutter brackets or straps.",
+  "src": "R95 p. 1.34",
+  "conflict": "",
+  "item": "Bracket and strap sizes"
+ },
+ {
+  "id": "r1-miner-11-103",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA: hanger fasteners inside the gutter must not let the hanger be pulled at an angle away from the structure and loosen the gutter.",
+  "src": "R95 p. 1.34",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-104",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA: without a built-in overflow, set the conductor head top 1 in below the scupper so it can overflow.",
+  "src": "R95 p. 1.60",
+  "conflict": "",
+  "item": "Conductor head top",
+  "mm": {
+   "item": "Conductor head top below scupper",
+   "min": "1 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-11-105",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA: a closure flange locks to the scupper; coated steel is among acceptable scupper materials.",
+  "src": "R95 p. 1.62",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-106",
+  "ch": 12,
+  "section": "Gauges (lower number = thicker)",
+  "fact": "SMACNA scupper minimum also lists 26 ga stainless steel, besides 24 ga galvanized, 0.040 aluminum and 16 oz copper.",
+  "src": "R95 p. 1.66",
+  "conflict": "Guide's scupper list omits 26 ga stainless."
+ },
+ {
+  "id": "r1-miner-11-107",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA Table 1-9 gives dimensions and minimum gauges of standard downspouts; manufactured downspouts p. 1.73, shop-fabricated Fig. 1-32 p. 1.75.",
+  "src": "R95 pp. 1.72 to 1.75",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-108",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA: minimum flange width for downspout outlets is 3/8 in.",
+  "src": "R95 p. 1.76",
+  "conflict": "",
+  "mm": {
+   "item": "Outlet flange",
+   "min": "3/8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-11-109",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA: downspout elbow ends about 1 in above the back of the splash pan.",
+  "src": "R95 p. 1.82",
+  "conflict": "",
+  "item": "Elbow above splash pan"
+ },
+ {
+  "id": "r1-miner-11-110",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA Appendix G (pp. G.1 to G.4) covers scupper sizing.",
+  "src": "R95 App. G",
+  "conflict": "",
+  "item": "Scupper sizing tables"
+ },
+ {
+  "id": "r1-miner-11-111",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "NRCA: sheet-metal downspouts are shop-fabricated or pre-manufactured.",
+  "src": "R160 p. 94",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-112",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "NRCA: built-in gutters can be used on low-slope roofs but are mainly a steep-slope detail.",
+  "src": "R160 p. 93",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-11-113",
+  "ch": 12,
+  "section": "Gauges (lower number = thicker)",
+  "fact": "NRCA Figure 3-5 gives minimum metal thickness guidelines for gutters for weatherability.",
+  "src": "R160 p. 102",
+  "conflict": ""
+ }
+]

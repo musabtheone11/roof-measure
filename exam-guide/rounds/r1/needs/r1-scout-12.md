@@ -1,0 +1,3 @@
+- blocked host: api.brainscape.com (use www.brainscape.com)
+- blocked via fetch: proprofs.com (no www) story pages
+- wayground.com: preview pages mark no answer keys, Show all answers needs page data or signup

@@ -1,0 +1,355 @@
+[
+ {
+  "ref": "r1-miner-08-097",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.20(a)(1)",
+  "note": "Regulation text matches; applies via Section 107 contract condition."
+ },
+ {
+  "ref": "r1-miner-10-104",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1515.1.3",
+  "note": "Text matches: TAS 301 certified lab, fire classification."
+ },
+ {
+  "ref": "r1-miner-06-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 193",
+  "note": "Sheet: pack spaces under eave fronts with color-matched Type M mortar."
+ },
+ {
+  "ref": "r1-miner-07-102",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p. 4.1; R95.md",
+  "note": "Sheet shows furnished and cut to size, laps 4 in; soldered/sealed from notes."
+ },
+ {
+  "ref": "r1-miner-06-095",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 216",
+  "note": "Sheet: 1 part Type M or 1 1/2 parts Type S and 4 parts sand."
+ },
+ {
+  "ref": "r1-miner-09-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1425(b),(c)",
+  "note": "Matches; also concrete hopper/bucket operators allowed; (c) adds rigging against displacement."
+ },
+ {
+  "ref": "r1-miner-10-107",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1504.3.2",
+  "note": "Text matches; exception for cold-formed steel deck roofs."
+ },
+ {
+  "ref": "r1-miner-05-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 155",
+  "note": "Sheet: perlite top generally treated with asphalt emulsion."
+ },
+ {
+  "ref": "r1-miner-08-076",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 412",
+  "note": "Sheet matches: usually 2 ft; 4 ft to 4 ft 10 in."
+ },
+ {
+  "ref": "r1-miner-08-123",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.552(b)(2)",
+  "note": "Applies to hoistway entrance gates and bars.",
+  "corrected_fact": "Material hoist entrance gates and bars: painted diagonal contrasting colors, such as black and yellow stripes."
+ },
+ {
+  "ref": "r1-miner-03-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.12, 1510.11",
+  "note": "1510.12 matches; 1510.11 covers wiring under metal-corrugated decks."
+ },
+ {
+  "ref": "r1-miner-10-112",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1504.5.1",
+  "note": "Matches; applies to low-slope (under 2:12) BUR, mod bit, single-ply."
+ },
+ {
+  "ref": "r1-miner-12-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1",
+  "note": "Text matches the five ASTM standards and labeling rule."
+ },
+ {
+  "ref": "r1-miner-02-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.150(c)(1)(vi)",
+  "note": "10B within 50 ft; over 5 gal liquids or 5 lb gas."
+ },
+ {
+  "ref": "r1-miner-03-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 item 3",
+  "note": "Two-layer method text matches all numbers."
+ },
+ {
+  "ref": "r1-miner-08-077",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 413",
+  "note": "Sheet matches: about 50% more; connections govern member sizes."
+ },
+ {
+  "ref": "r1-miner-04-137",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1523.6.2",
+  "note": "Text matches: 90 psf, TAS 110 and TAS 114."
+ },
+ {
+  "ref": "r1-miner-03-089",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1503.2",
+  "note": "Table values match."
+ },
+ {
+  "ref": "r1-miner-07-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA metal panel tabs sheet p. 107",
+  "note": "Quote matches: hand seamers, tongs or electrical seaming devices."
+ },
+ {
+  "ref": "r1-miner-04-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1516.2.2, 1516.2.3",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r1-miner-10-121",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.5",
+  "note": "Matches; tile like kind in material and profile; rusted flashings, aggregate not reused."
+ },
+ {
+  "ref": "r1-miner-09-104",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.1200(e)(1),(e)(2)",
+  "note": "Matches; 1926.59 adopts 1910.1200 for construction."
+ },
+ {
+  "ref": "r1-miner-05-098",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet pp. 213-214",
+  "note": "Sheet matches: hot asphalt, between cap and base or ply sheets."
+ },
+ {
+  "ref": "r1-miner-04-169",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Test Protocols tabs sheet RAS 115 6.5",
+  "note": "Sheet line 6.5 matches."
+ },
+ {
+  "ref": "r1-miner-10-131",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1515.2",
+  "note": "Table values match."
+ },
+ {
+  "ref": "r1-miner-07-139",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet App. G",
+  "note": "Sheet: Appendix G, G.1 to G.4, Scupper Sizing."
+ },
+ {
+  "ref": "r1-miner-04-102",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1519.16 to 1519.16.4",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r1-miner-04-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1519.6",
+  "note": "Text matches; also clean and dry."
+ },
+ {
+  "ref": "r1-miner-09-121",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1903.19(e)(1),(2)",
+  "note": "Matches; plans not required for other-than-serious violations.",
+  "corrected_fact": "OSHA may require an abatement plan (not for other-than-serious) when abatement exceeds 90 days; due within 25 calendar days of final order."
+ },
+ {
+  "ref": "r1-miner-08-086",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 440",
+  "note": "Sheet matches all sizes."
+ },
+ {
+  "ref": "r1-miner-10-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1609.1, 1609.1.1",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r1-miner-04-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1514.4.2.2",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r1-miner-03-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.2",
+  "note": "1511.2 matches; FBCEB 706.2 not checked."
+ },
+ {
+  "ref": "r1-miner-05-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 159",
+  "note": "Sheet matches: in-service R-value 5.0 per inch."
+ },
+ {
+  "ref": "r1-miner-03-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1504.2.1.4",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r1-miner-07-123",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA metal panel tabs sheet p. 175",
+  "note": "Quote matches."
+ },
+ {
+  "ref": "r1-miner-02-089",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.300(b)(5)",
+  "note": "Blade periphery under 7 ft above floor or working level; openings max 1/2 in."
+ },
+ {
+  "ref": "r1-miner-07-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA metal panel tabs sheet pp. 389, 392",
+  "note": "Sheet: min 2 in thick; designed for 4 listed substrates."
+ },
+ {
+  "ref": "r1-miner-10-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 HVHZ definitions",
+  "note": "ROOFING ASSEMBLY definition matches."
+ },
+ {
+  "ref": "r1-miner-03-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.12.2",
+  "note": "Table row matches."
+ },
+ {
+  "ref": "r1-miner-09-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.251(e)(4),(e)(5)",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r1-miner-06-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Steep-slope tabs sheet p. 68",
+  "note": "Sheet matches apron at head wall, step at side wall."
+ },
+ {
+  "ref": "r1-miner-12-118",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1203.2 exception",
+  "note": "Matches; framing conflicts allow upper vents lower."
+ },
+ {
+  "ref": "r1-miner-07-092",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Arch metal flashing tabs pp. 58, 67, 99, 102, 108,",
+  "note": "All six figure numbers and pages match."
+ },
+ {
+  "ref": "r1-miner-01-113",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(g)(2)",
+  "note": "Competent person decides feasibility and safety."
+ },
+ {
+  "ref": "r1-miner-10-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1502.1 definitions",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r1-miner-09-113",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1903.15(c),(d); FS-3783 not read",
+  "note": "Penalty types and de minimis rule confirmed in 1903.15; fact sheet not read."
+ },
+ {
+  "ref": "r1-miner-04-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1517.5.1",
+  "note": "Matches; also 12 ga, 20 rings per inch."
+ },
+ {
+  "ref": "r1-miner-06-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Steep-slope tabs sheet pp. 79-80",
+  "note": "Five definitions confirmed; low-slope/steep-slope split not visible on sheet.",
+  "corrected_fact": "NRCA 6.1 definitions repeated each chapter: reroofing, re-covering, replacement, roof assembly, roof system."
+ },
+ {
+  "ref": "r1-miner-06-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 182",
+  "note": "Sheet matches."
+ }
+]

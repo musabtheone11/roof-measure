@@ -1,0 +1,729 @@
+[
+ {
+  "id": "r0-miner-01-001",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "General vs specific requirement in conflict: the specific requirement applies.",
+  "src": "FBC 102.1",
+  "conflict": "",
+  "item": "Specific beats general"
+ },
+ {
+  "id": "r0-miner-01-002",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Different code sections specify different materials or methods: the most restrictive governs.",
+  "src": "FBC 102.1",
+  "conflict": "",
+  "item": "Most restrictive governs"
+ },
+ {
+  "id": "r0-miner-01-003",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Code conflicts with a referenced standard: the code wins. Where a standard overlaps code scope, the Florida code takes precedence.",
+  "src": "FBC 102.4.1, 102.4.2",
+  "conflict": "",
+  "item": "Code over referenced standard"
+ },
+ {
+  "id": "r0-miner-01-004",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Detached one- and two-family homes and townhouses up to 3 stories with separate egress follow FBC Residential, not FBC Building.",
+  "src": "FBC 101.2 Exc. 1",
+  "conflict": "",
+  "item": "FBC Residential scope",
+  "mm": {
+   "item": "FBC Residential: max stories",
+   "min": "",
+   "max": "3 stories"
+  }
+ },
+ {
+  "id": "r0-miner-01-005",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Florida does not use or enforce code requirements for snow loads or earthquake protection.",
+  "src": "FBC 101.2 Exc. 2",
+  "conflict": "",
+  "item": "No snow or seismic"
+ },
+ {
+  "id": "r0-miner-01-006",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Appendix provisions do not apply unless specifically adopted.",
+  "src": "FBC 101.2.1",
+  "conflict": "",
+  "item": "Appendices"
+ },
+ {
+  "id": "r0-miner-01-007",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Code intent: minimum requirements for a reasonable level of safety, health and welfare, including safety of fire fighters.",
+  "src": "FBC 101.3",
+  "conflict": "",
+  "item": "Intent = minimum"
+ },
+ {
+  "id": "r0-miner-01-008",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Repairs, alterations and additions to existing buildings (reroofing included) follow the FBC Existing Building.",
+  "src": "FBC 101.4.7, 102.2",
+  "conflict": "",
+  "item": "Existing building work"
+ },
+ {
+  "id": "r0-miner-01-009",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Exempt from FBC by law: temporary construction sheds, nonresidential farm buildings, railroads, electric utility facilities, federal preempted buildings, Seminole or Miccosukee chickees.",
+  "src": "FBC 102.2",
+  "conflict": "",
+  "item": "Exempt structures"
+ },
+ {
+  "id": "r0-miner-01-010",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Exempt family mausoleums: max 250 sq ft. Exempt hunting buildings: under 1,000 sq ft, not rented, outside 100-year flood plain, no off-site power or water.",
+  "src": "FBC 102.2",
+  "conflict": "",
+  "item": "Exempt mausoleum size",
+  "mm": {
+   "item": "Exempt family mausoleum",
+   "min": "",
+   "max": "250 sq ft"
+  }
+ },
+ {
+  "id": "r0-miner-01-011",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Local option owner exemptions: owner work max 1,000 sq ft or primary structure size; nonowner work max $5,000 per 12 months; certified 10 days before use.",
+  "src": "FBC 102.2.5",
+  "conflict": "",
+  "item": "Local owner exemptions",
+  "mm": {
+   "item": "Nonowner exempt repairs",
+   "min": "",
+   "max": "$5,000 per 12 months"
+  }
+ },
+ {
+  "id": "r0-miner-01-012",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Existing rooftop mechanical equipment need not meet current code, except during reroofing when it is replaced or moved and does not comply.",
+  "src": "FBC 102.8",
+  "conflict": "",
+  "item": "Rooftop equipment at reroof"
+ },
+ {
+  "id": "r0-miner-01-013",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "FBC 2023 Section 104.1 (general duties) is Reserved in Florida; the building official interpreting the code is IBC 104.1 wording, left to local administration.",
+  "src": "FBC 104.1",
+  "conflict": "Guide key cites FBC 104.1 for 'building official interprets the code'; Florida's 104.1 reads Reserved.",
+  "item": "Interpretation authority"
+ },
+ {
+  "id": "r0-miner-01-014",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "FBC 2023 Section 104.10 Modifications is Reserved in Florida; the 'strict letter impractical' modification rule is IBC text.",
+  "src": "FBC 104.10",
+  "conflict": "Guide key cites FBC 104.10 modifications rule; Florida's 104.10 reads Reserved.",
+  "item": "Modifications section"
+ },
+ {
+  "id": "r0-miner-01-015",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Materials and equipment approved by the building official must be built and installed per that approval.",
+  "src": "FBC 104.9",
+  "conflict": "",
+  "item": "Approved materials"
+ },
+ {
+  "id": "r0-miner-01-016",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Used materials meeting new-material requirements are allowed; used equipment and devices need building official approval.",
+  "src": "FBC 104.9.1",
+  "conflict": "",
+  "item": "Used materials"
+ },
+ {
+  "id": "r0-miner-01-017",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Alternative material, design or method is approved when satisfactory, meets code intent, and equals code in quality, strength, effectiveness, fire resistance, durability and safety.",
+  "src": "FBC 104.11",
+  "conflict": "",
+  "item": "Alternative approval test"
+ },
+ {
+  "id": "r0-miner-01-018",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Alternative not approved: the building official must respond in writing stating the reasons.",
+  "src": "FBC 104.11",
+  "conflict": "",
+  "item": "Alternative denial"
+ },
+ {
+  "id": "r0-miner-01-019",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Support for an alternative: valid research reports from approved sources; required tests at no cost to the jurisdiction, by an approved agency.",
+  "src": "FBC 104.11.1, 104.11.2",
+  "conflict": "",
+  "item": "Research reports and tests"
+ },
+ {
+  "id": "r0-miner-01-020",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "A permit is required to install, repair or replace impact-resistant coverings, as well as for building, electrical, gas, mechanical and plumbing work.",
+  "src": "FBC 105.1",
+  "conflict": "",
+  "item": "Permit required"
+ },
+ {
+  "id": "r0-miner-01-021",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "FBC 2023 105.2 lists permit exemptions only for gas, mechanical and plumbing; no building items, so no 120 sq ft shed exemption. Exemptions never authorize code violations.",
+  "src": "FBC 105.2",
+  "conflict": "Guide key says temporary structure needs a permit over 120 sq ft (Walker's/IBC); FBC 105.2 has no building exemptions.",
+  "item": "Exempt work list"
+ },
+ {
+  "id": "r0-miner-01-022",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Ordinary minor repairs may skip a permit with building official approval, if no structural cutting, egress change, or piping, wiring or mechanical work.",
+  "src": "FBC 105.2.2",
+  "conflict": "",
+  "item": "Minor repairs"
+ },
+ {
+  "id": "r0-miner-01-023",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permit application is in writing on the department's form, dated; the code in effect on the application date governs the permit's life.",
+  "src": "FBC 105.3",
+  "conflict": "",
+  "item": "Application date fixes code"
+ },
+ {
+  "id": "r0-miner-01-024",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Application rejected: the building official rejects it in writing, stating the reasons.",
+  "src": "FBC 105.3.1",
+  "conflict": "",
+  "item": "Rejection in writing"
+ },
+ {
+  "id": "r0-miner-01-025",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Local government may request additional application information no more than three times unless the applicant waives in writing.",
+  "src": "FBC 105.3.1.3",
+  "conflict": "",
+  "item": "Info requests",
+  "mm": {
+   "item": "Requests for more info",
+   "min": "",
+   "max": "3"
+  }
+ },
+ {
+  "id": "r0-miner-01-026",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permit application extensions (90 days each) must be requested in writing with justifiable cause shown.",
+  "src": "FBC 105.3.2",
+  "conflict": "",
+  "item": "Extension request"
+ },
+ {
+  "id": "r0-miner-01-027",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Online FBC 2023 text: roofing or residential permits decided in 30 business days if under 7,500 sq ft, 60 business days if 7,500 sq ft or more.",
+  "src": "FBC 105.3.4.1",
+  "conflict": "Guide (from book highlight) says single-family permits issued in 30 working days; updated text adds the 7,500 sq ft split.",
+  "item": "Permit review time",
+  "mm": {
+   "item": "Roofing permit decision (<7,500 sq ft)",
+   "min": "",
+   "max": "30 business days"
+  }
+ },
+ {
+  "id": "r0-miner-01-028",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Local government must say within 5 business days what an application lacks, or it is deemed complete; missed deadlines cut the fee 10% per business day.",
+  "src": "FBC 105.3.4.3, 105.3.4.5",
+  "conflict": "",
+  "item": "Completeness notice",
+  "mm": {
+   "item": "Completeness notice",
+   "min": "",
+   "max": "5 business days"
+  }
+ },
+ {
+  "id": "r0-miner-01-029",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "A permit is a license to proceed, not authority to violate the code; the building official may still require corrections of errors.",
+  "src": "FBC 105.4.1",
+  "conflict": "",
+  "item": "Permit intent"
+ },
+ {
+  "id": "r0-miner-01-030",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permit becomes invalid if work does not start within 6 months of issuance, or is suspended or abandoned 6 months after starting.",
+  "src": "FBC 105.4.1",
+  "conflict": "",
+  "item": "Permit expiration",
+  "mm": {
+   "item": "Start work after permit",
+   "min": "",
+   "max": "6 months"
+  }
+ },
+ {
+  "id": "r0-miner-01-031",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Work started and permit revoked or expired: a new permit is needed before continuing; none within 180 days and the official may order the work removed.",
+  "src": "FBC 105.4.1.1, 105.4.1.2",
+  "conflict": "",
+  "item": "Expired permit",
+  "mm": {
+   "item": "New permit after permit voided",
+   "min": "",
+   "max": "180 days"
+  }
+ },
+ {
+  "id": "r0-miner-01-032",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "The 180-day active progress rule does not apply during civil commotion, strike, or a judicial injunction halting work.",
+  "src": "FBC 105.4.1.3",
+  "conflict": "",
+  "item": "Active progress exceptions"
+ },
+ {
+  "id": "r0-miner-01-033",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Owner may close a permit by hiring a different licensed contractor, who is liable only for their own work, or acting as owner-builder.",
+  "src": "FBC 105.5",
+  "conflict": "",
+  "item": "Closing a permit"
+ },
+ {
+  "id": "r0-miner-01-034",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Agency may close a permit 6 years after issuance without a final inspection if no apparent safety hazard exists.",
+  "src": "FBC 105.5",
+  "conflict": "",
+  "item": "Permit closed at 6 years",
+  "mm": {
+   "item": "Close permit without final",
+   "min": "6 years",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-01-035",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Agency cannot deny a contractor a permit solely because the contractor has other unclosed permits, nor penalize a buyer for a prior owner's open permit.",
+  "src": "FBC 105.6",
+  "conflict": "",
+  "item": "Open permits"
+ },
+ {
+  "id": "r0-miner-01-036",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Notice of Commencement must be recorded and posted on the job site before the first inspection; failure may mean the owner pays twice.",
+  "src": "FBC 105.8",
+  "conflict": "",
+  "item": "NOC before first inspection"
+ },
+ {
+  "id": "r0-miner-01-037",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Demolition or renovation permits carry an asbestos notification statement; owner or operator notifies the Department of Environmental Protection.",
+  "src": "FBC 105.9",
+  "conflict": "Guide key cites 105.9 for preliminary inspection; 105.9 is Asbestos.",
+  "item": "Asbestos notice"
+ },
+ {
+  "id": "r0-miner-01-038",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Work started before permit issuance with official approval is entirely at the applicant's risk.",
+  "src": "FBC 105.12",
+  "conflict": "",
+  "item": "Early start risk"
+ },
+ {
+  "id": "r0-miner-01-039",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Phased permit (foundation or part of a building) proceeds at the holder's own risk with no assurance of a full permit.",
+  "src": "FBC 105.13, 107.3.3",
+  "conflict": "",
+  "item": "Phased permit"
+ },
+ {
+  "id": "r0-miner-01-040",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permit on an affidavit or for hazardous or complex work: the architect or engineer who signed must supervise and file a completion affidavit.",
+  "src": "FBC 105.14",
+  "conflict": "",
+  "item": "Affidavit permits"
+ },
+ {
+  "id": "r0-miner-01-041",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Opening protection required when $50,000+ work on a WBDR single-family home insured or valued $750,000+; roof covering replacement work is excluded.",
+  "src": "FBC 105.15",
+  "conflict": "",
+  "item": "Opening protection trigger",
+  "mm": {
+   "item": "Opening protection work cost",
+   "min": "$50,000",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-01-042",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "For one- and two-family permits, agencies may not require inspection of parts of the property not affected by the work.",
+  "src": "FBC 105.16",
+  "conflict": "",
+  "item": "Unaffected areas"
+ },
+ {
+  "id": "r0-miner-01-043",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Commercial or industrial floors designed over 50 psf live load must post durable load signs; no CO until signs are installed.",
+  "src": "FBC 106.1, 106.2",
+  "conflict": "",
+  "item": "Live load signs",
+  "mm": {
+   "item": "Post live load signs above",
+   "min": "50 psf",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-01-044",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "It is unlawful to place a load on any floor or roof greater than the code permits.",
+  "src": "FBC 106.3",
+  "conflict": "",
+  "item": "Roof loading"
+ },
+ {
+  "id": "r0-miner-01-045",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Submittal documents are filed in two or more sets with each permit application.",
+  "src": "FBC 107.1",
+  "conflict": "",
+  "item": "Plan sets",
+  "mm": {
+   "item": "Sets of construction documents",
+   "min": "2",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-01-046",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Approved plans: one set kept by the building official, the other kept at the job site open to inspection.",
+  "src": "FBC 107.3.1",
+  "conflict": "",
+  "item": "Approved plan set"
+ },
+ {
+  "id": "r0-miner-01-047",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Changes not matching approved plans are resubmitted for approval as an amended set of construction documents.",
+  "src": "FBC 107.4",
+  "conflict": "",
+  "item": "Amended documents"
+ },
+ {
+  "id": "r0-miner-01-048",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Building official keeps one set of approved documents at least 180 days after the permitted work is completed.",
+  "src": "FBC 107.5",
+  "conflict": "",
+  "item": "Plan retention",
+  "mm": {
+   "item": "Retain approved plans",
+   "min": "180 days",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-01-049",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Prior lawful permits are not affected by a new code if work was pursued in good faith within 180 days of its effective date.",
+  "src": "FBC 107.3.2",
+  "conflict": "",
+  "item": "Previous approvals"
+ },
+ {
+  "id": "r0-miner-01-050",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Temporary structure and use permits: limited in time, max 180 days; building official may extend for demonstrated cause, and may terminate the permit.",
+  "src": "FBC 108.1, 108.4",
+  "conflict": "",
+  "item": "Temporary structures",
+  "mm": {
+   "item": "Temporary structure permit",
+   "min": "",
+   "max": "180 days"
+  }
+ },
+ {
+  "id": "r0-miner-01-051",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Temporary structures must comply with FBC Section 3103.",
+  "src": "FBC 108.2",
+  "conflict": "",
+  "item": "Temporary structure rules"
+ },
+ {
+  "id": "r0-miner-01-052",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "A permit is not valid until the fees are paid.",
+  "src": "FBC 109.1",
+  "conflict": "",
+  "item": "Fees paid"
+ },
+ {
+  "id": "r0-miner-01-053",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permit valuation includes total value of work, materials and labor; the building official sets final valuation and may deny an underestimated one.",
+  "src": "FBC 109.3",
+  "conflict": "",
+  "item": "Permit valuation"
+ },
+ {
+  "id": "r0-miner-01-054",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permitted work must remain exposed and accessible until approved; this is the owner's or authorized agent's duty, and the jurisdiction does not pay removal costs.",
+  "src": "FBC 110.1",
+  "conflict": "Guide key says the permit holder keeps work exposed; 110.1 names owner or authorized agent (110.5 puts access on the permit holder).",
+  "item": "Work exposed until inspected"
+ },
+ {
+  "id": "r0-miner-01-055",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Passing an inspection is not approval of a code violation.",
+  "src": "FBC 110.1",
+  "conflict": "",
+  "item": "Inspection not approval"
+ },
+ {
+  "id": "r0-miner-01-056",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Preliminary inspection: before issuing a permit, the building official may examine the building and site.",
+  "src": "FBC 110.2",
+  "conflict": "Guide key cites FBC 105.9 for preliminary inspection; the section is 110.2.",
+  "item": "Preliminary inspection"
+ },
+ {
+  "id": "r0-miner-01-057",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Building official sets the timing and sequence of inspections and what each covers.",
+  "src": "FBC 110.3",
+  "conflict": "",
+  "item": "Inspection sequencing"
+ },
+ {
+  "id": "r0-miner-01-058",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Sheathing inspection covers roof sheathing, wall sheathing, fasteners and dry-in; done with the dry-in inspection or separately at the contractor's request.",
+  "src": "FBC 110.3",
+  "conflict": "",
+  "item": "Sheathing inspection"
+ },
+ {
+  "id": "r0-miner-01-059",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Roofing inspection must at least include dry-in, insulation, roof coverings and flashing.",
+  "src": "FBC 110.3",
+  "conflict": "",
+  "item": "Roofing inspection"
+ },
+ {
+  "id": "r0-miner-01-060",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Framing inspection is made after the roof, framing, fireblocking and bracing are in place.",
+  "src": "FBC 110.3",
+  "conflict": "",
+  "item": "Framing inspection"
+ },
+ {
+  "id": "r0-miner-01-061",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Building final inspection: after the building is completed and ready for occupancy.",
+  "src": "FBC 110.3",
+  "conflict": "",
+  "item": "Final inspection"
+ },
+ {
+  "id": "r0-miner-01-062",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Termite-protected components and treated soil may not be covered until the building official releases them.",
+  "src": "FBC 110.3.12",
+  "conflict": "",
+  "item": "Termite release"
+ },
+ {
+  "id": "r0-miner-01-063",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Impact-resistant coverings are inspected for the system on the plans, installed per manufacturer instructions and product approval.",
+  "src": "FBC 110.3.13",
+  "conflict": "",
+  "item": "Impact coverings inspection"
+ },
+ {
+  "id": "r0-miner-01-064",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permit holder or agent notifies the building official when work is ready and provides access for inspection.",
+  "src": "FBC 110.5",
+  "conflict": "",
+  "item": "Inspection requests"
+ },
+ {
+  "id": "r0-miner-01-065",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "No work beyond each inspection point without approval; noncomplying portions are corrected and not covered until authorized.",
+  "src": "FBC 110.6",
+  "conflict": "",
+  "item": "Approval required"
+ },
+ {
+  "id": "r0-miner-01-066",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Threshold building: owner pays the special inspector (engineer or architect), who answers to the enforcement agency; permit only to a general or building contractor.",
+  "src": "FBC 110.8.3, 110.8.5",
+  "conflict": "",
+  "item": "Threshold building"
+ },
+ {
+  "id": "r0-miner-01-067",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "No occupancy or change of occupancy until a certificate of occupancy is issued; work exempt from permits needs no CO.",
+  "src": "FBC 111.1",
+  "conflict": "",
+  "item": "Certificate of occupancy"
+ },
+ {
+  "id": "r0-miner-01-068",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Temporary CO may be issued before all work is done if safe; the building official sets its time limit.",
+  "src": "FBC 111.3",
+  "conflict": "",
+  "item": "Temporary CO"
+ },
+ {
+  "id": "r0-miner-01-069",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Certificate of completion proves a structure or system is complete and may connect to utilities; it does not authorize occupancy.",
+  "src": "FBC 111.5",
+  "conflict": "",
+  "item": "Certificate of completion"
+ },
+ {
+  "id": "r0-miner-01-070",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "No utility connection to permitted work until the building official releases it; temporary connections need official approval.",
+  "src": "FBC 112.1, 112.2",
+  "conflict": "",
+  "item": "Utility connection"
+ },
+ {
+  "id": "r0-miner-01-071",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Stop work order: in writing to the owner, agent or worker, stating reason and conditions to resume; cited work stops immediately.",
+  "src": "FBC 115.1, 115.2",
+  "conflict": "",
+  "item": "Stop work order"
+ },
+ {
+  "id": "r0-miner-01-072",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "After a stop work order, only work directed to remove a violation or unsafe condition may continue; otherwise penalties apply.",
+  "src": "FBC 115.3",
+  "conflict": "Guide key says no further work; 115.3 allows work directed to remove the violation.",
+  "item": "Work after stop order"
+ },
+ {
+  "id": "r0-miner-01-073",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "FBC 2023 Sections 103, 113 (Board of Appeals), 114 (Violations) and 116 (Unsafe structures) are Reserved; local ordinances cover them.",
+  "src": "FBC 103, 113, 114, 116",
+  "conflict": "",
+  "item": "Reserved sections"
+ }
+]

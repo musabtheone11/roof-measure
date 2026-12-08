@@ -1,0 +1,345 @@
+[
+ {
+  "ref": "r1-miner-11-099",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "SMACNA ogee gutters: install per Figures 1-13, 1-14, 1-17 to 1-19; expansion joints per Figures 1-5 to 1-7.",
+  "src": "R95 p. 1.14"
+ },
+ {
+  "ref": "r1-miner-09-027",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Crane swing radius: train workers on struck-by and pinch zones and barricade the rotating superstructure area with control lines, warning lines or railings.",
+  "src": "1926.1424(a)(2)"
+ },
+ {
+  "ref": "r1-miner-03-029",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "Wood shingle and shake nails: Type 304 stainless ring shank (Type 316 coastal), 3/4 in into sheathing, two per piece.",
+  "src": "FBC 1507.8.6.1, 1507.9.7.1"
+ },
+ {
+  "ref": "r1-miner-09-036",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Directional signs: white with a black panel and white directional symbol.",
+  "src": "1926.200(f)"
+ },
+ {
+  "ref": "r1-miner-03-032",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "Each bundle of wood shingles or shakes needs a label from an approved grading or inspection agency.",
+  "src": "FBC 1507.8.9, 1507.9.10"
+ },
+ {
+  "ref": "r1-miner-02-009",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Containers for garbage, oily, flammable or hazardous wastes (caustics, acids, harmful dusts) must have covers; waste removed at frequent regular intervals.",
+  "src": "1926.25(c)"
+ },
+ {
+  "ref": "r1-miner-03-021",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Table 1507.2.7.1: D3161 Class D or F allowed up to Vult 129 mph; Class F only at 142 mph and above.",
+  "src": "FBC Table 1507.2.7.1"
+ },
+ {
+  "ref": "r1-miner-08-149",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Employer must provide a tight-fitting PAPR if the worker chooses one and it gives adequate protection.",
+  "src": "1926.1101(h)(3)(ii)"
+ },
+ {
+  "ref": "r1-miner-01-136",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Bracket or form scaffold (App. A): brackets 8 ft on center; max 2 workers per 8 ft plus 75 lb tools.",
+  "src": "1926 Subpart L App. A 2(g)"
+ },
+ {
+  "ref": "r1-miner-04-168",
+  "kind": "fact",
+  "ch": 9,
+  "claim": "RAS 109: SPF job log kept on site in a ring binder; foam applied to eliminate ponding.",
+  "src": "RAS 109 sec. 6.1, 4.3"
+ },
+ {
+  "ref": "r1-miner-03-072",
+  "kind": "fact",
+  "ch": 9,
+  "claim": "Roofing SPF must be ASTM C1029 Type III or IV; foam plastics also comply with Chapter 26.",
+  "src": "FBC 1507.14.2, 1507.14.4"
+ },
+ {
+  "ref": "r1-miner-09-130",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Construction Focus Four hazards: falls, caught-in or -between, struck-by, and electrocution.",
+  "src": "osha.gov/training/outreach/construction/focus-four"
+ },
+ {
+  "ref": "r1-miner-10-070",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ: roof live loads are not taken to act at the same time as wind load.",
+  "src": "FBC 1620.4"
+ },
+ {
+  "ref": "r1-miner-12-044",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Shingle underlayment types in Table 1507.1.1.1: D226 Type II, D4869 Type III or IV, D6757, D8257.",
+  "src": "FBC Table 1507.1.1.1"
+ },
+ {
+  "ref": "r1-miner-01-075",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Ladder safety device: survives 500 lb dropped 18 in; activates within 2 ft; limits descent to 7 ft/sec; connection max 9 in.",
+  "src": "1926.1053(a)(22)"
+ },
+ {
+  "ref": "r1-miner-07-038",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Corrosion = steel reacting with oxygen; undesirable for 2 reasons: performance and appearance.",
+  "src": "R158 pp. 69 to 70"
+ },
+ {
+  "ref": "r1-miner-03-024",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Open metal valley lining at least 16 in wide, any corrosion-resistant metal in Table 1503.2.",
+  "src": "FBC 1507.2.9.2 item 1"
+ },
+ {
+  "ref": "r1-miner-09-046",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Motor vehicle rules (1926.601) cover vehicles on an off-highway jobsite not open to public traffic.",
+  "src": "1926.601(a)"
+ },
+ {
+  "ref": "r1-miner-09-008",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Wire rope may not be secured by knots (except scraper haul-back lines). Hoisting rope is one continuous piece without knot or splice.",
+  "src": "1926.251(c)(3), (c)(4)(ii)"
+ },
+ {
+  "ref": "r1-miner-02-032",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Employer must pay for replacement PPE unless the employee lost or intentionally damaged it.",
+  "src": "1926.95(d)(5)"
+ },
+ {
+  "ref": "r1-miner-10-021",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Risk category: classes buildings for flood, wind, tornado and ice loads by the risk of unacceptable performance.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r1-miner-08-013",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Component standards: Table 4 for coal tar built-up (p. 45); Table 5 for APP and SBS mod bit sheet (p. 47).",
+  "src": "R161 pp. 45, 47"
+ },
+ {
+  "ref": "r1-miner-02-096",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Powder-actuated tools: test daily before loading, load just before firing, never leave loaded, never point at anyone.",
+  "src": "1926.302(e)(2),(5),(6)"
+ },
+ {
+  "ref": "r1-miner-08-144",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Fixed ladder wells: inside face 27 to 30 in from rung centerline, 30 in clear width, bottom 7 to 8 ft above the access.",
+  "src": "1926.1053(a)(21)"
+ },
+ {
+  "ref": "r1-miner-06-037",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RC&E roll roofing types: selvage (split-sheet), single and double coverage, pattern-edge, and modified bitumen asphalt (MBA).",
+  "src": "R116 p. 122"
+ },
+ {
+  "ref": "r1-miner-06-101",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Tile hips and ridges use special hip and ridge trim tiles; rake details depend on tile profile, climate and regional practice.",
+  "src": "R159 p. 227"
+ },
+ {
+  "ref": "r1-miner-05-097",
+  "kind": "fact",
+  "ch": 7,
+  "claim": "Mod bit accessories: roof cements, adhesives and asphalt core board.",
+  "src": "R157 p. 209"
+ },
+ {
+  "ref": "r1-miner-11-030",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Table 1106.2 covers pipe sizes 2, 3, 4, 5, 6, 8, 10, 12 and 15 in; a 15 in vertical drain carries 5,543 gpm.",
+  "src": "FPC Table 1106.2"
+ },
+ {
+  "ref": "r1-miner-04-071",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "HVHZ shingles: 3/4 in ring shank nail allowed where underside architectural appearance is preserved.",
+  "src": "FBC 1518.7.3.2, RAS 115 sec. 3.3"
+ },
+ {
+  "ref": "r1-miner-03-115",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Roofing inspection covers at minimum: dry-in, insulation, roof coverings and flashing.",
+  "src": "FBC 110.3"
+ },
+ {
+  "ref": "r1-miner-08-088",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Standard bolt: ASTM A325, 3/4 x 2 in. A490 heat-treated adds up to 50% per unit; A307 carbon steel about 15% less.",
+  "src": "R38 p. 359"
+ },
+ {
+  "ref": "r1-miner-04-152",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Adhesives, mastics and coatings: TAS 110 and TAS 121. Premixed tile mortar: TAS 123. Repair tile adhesive: TAS 123(A).",
+  "src": "FBC 1523.6.5.2.12, .15, .16"
+ },
+ {
+  "ref": "r1-miner-04-115",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ: steel decks examined for corrosion before recover; exposed rust treated with rust inhibitor.",
+  "src": "FBC 1521.8"
+ },
+ {
+  "ref": "r1-miner-07-001",
+  "kind": "fact",
+  "ch": 9,
+  "claim": "NRCA SPF chapter cites IBC 2012: SPF roof systems need a minimum slope of 1/4:12.",
+  "src": "R158 p. 385"
+ },
+ {
+  "ref": "r1-miner-10-089",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ: 2x4 edgewise blocking at horizontal panel joints for at least 4 ft from each gable end.",
+  "src": "FBC 2322.2.3"
+ },
+ {
+  "ref": "r1-miner-07-132",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Ogee gutter installation: SMACNA Figures 1-13, 1-14, 1-17 to 1-19; expansion joints Figures 1-5 to 1-7.",
+  "src": "R95 p. 1.14"
+ },
+ {
+  "ref": "r1-miner-09-086",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Preservative coatings of unknown flammability are tested by a competent person before hot work; scrapings that burn very fast mean highly flammable.",
+  "src": "1926.354(a)"
+ },
+ {
+  "ref": "r1-miner-03-108",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "FPC Table 1106.6 semicircular gutters at 1/8 in/ft: 4 in 39 gpm; 5 in 74; 6 in 110; 8 in 247; 10 in 472.",
+  "src": "FPC Table 1106.6"
+ },
+ {
+  "ref": "r1-miner-02-119",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "No protective system needed if entirely in stable rock, or under 5 ft deep with no cave-in signs per competent person.",
+  "src": "1926.652(a)(1)"
+ },
+ {
+  "ref": "r1-miner-01-022",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Debris in a safety net removed as soon as possible and at least before the next work shift.",
+  "src": "1926.502(c)(6)"
+ },
+ {
+  "ref": "r1-miner-05-020",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Expanded shale is the most common lightweight aggregate in lightweight structural concrete.",
+  "src": "R157 p. 100"
+ },
+ {
+  "ref": "r1-miner-05-004",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Roof expansion joint design weighs four factors: building thermal movement, structural supports and deck, roof system chosen, and climate.",
+  "src": "R157 p. 82"
+ },
+ {
+  "ref": "r1-miner-08-069",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Walker's prints PERT as Project Evaluation and Review Technique, developed by the U.S. Navy for Polaris.",
+  "src": "R38 p. 63"
+ },
+ {
+  "ref": "r1-miner-01-020",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Net drop test: 400 lb sand bag 30 ± 2 in diameter, from highest work surface but not under 42 in above it.",
+  "src": "1926.502(c)(4)(i)"
+ },
+ {
+  "ref": "r1-miner-02-127",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Knuckle-boom delivery trucks placing shingle bundles or felt rolls on a roof by fork or cradle, with overload prevention, are exempt from Subpart CC.",
+  "src": "1926.1400(c)(17)(ii)"
+ },
+ {
+  "ref": "r1-miner-07-050",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Thermal movement: change in length is proportional to temperature change times the material's coefficient of thermal expansion.",
+  "src": "R158 p. 118"
+ },
+ {
+  "ref": "r1-miner-02-019",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Drinking water containers must close tightly and have a tap; no dipping water out; common drinking cup prohibited.",
+  "src": "1926.51(a)(2),(4)"
+ },
+ {
+  "ref": "r1-miner-09-084",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Welding zinc, lead, cadmium or chromium metals in enclosed spaces needs mechanical or local exhaust ventilation. Outdoors, filter respirators.",
+  "src": "1926.353(c)(1), (c)(3)"
+ },
+ {
+  "ref": "r1-miner-06-066",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "RC&E: No. 2 grade red cedar shingles are cut from knot-free wood near the butt.",
+  "src": "R116 p. 152"
+ }
+]

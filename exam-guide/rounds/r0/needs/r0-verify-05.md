@@ -1,0 +1,2 @@
+- blocked host: www.osha.gov (publication PDFs return 403; OSHA 3660 ladder duty ratings)
+- https://codes.iccsafe.org/content/FLBC2023P1/ : FBC 2023 text, returns 403 (used up.codes instead)

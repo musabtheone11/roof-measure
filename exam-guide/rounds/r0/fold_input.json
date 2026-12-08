@@ -1,0 +1,5514 @@
+[
+ {
+  "id": "r0-miner-01-001",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "General vs specific requirement in conflict: the specific requirement applies.",
+  "src": "FBC 102.1",
+  "conflict": "",
+  "item": "Specific beats general",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-002",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Different code sections specify different materials or methods: the most restrictive governs.",
+  "src": "FBC 102.1",
+  "conflict": "",
+  "item": "Most restrictive governs",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-003",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Code conflicts with a referenced standard: the code wins. Where a standard overlaps code scope, the Florida code takes precedence.",
+  "src": "FBC 102.4.1, 102.4.2",
+  "conflict": "",
+  "item": "Code over referenced standard",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-004",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Detached one- and two-family homes and townhouses up to 3 stories with separate egress follow FBC Residential, not FBC Building.",
+  "src": "FBC 101.2 Exc. 1",
+  "conflict": "",
+  "item": "FBC Residential scope",
+  "mm": {
+   "item": "FBC Residential: max stories",
+   "min": "",
+   "max": "3 stories"
+  },
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-005",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Florida does not use or enforce code requirements for snow loads or earthquake protection.",
+  "src": "FBC 101.2 Exc. 2",
+  "conflict": "",
+  "item": "No snow or seismic",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-006",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Appendix provisions do not apply unless specifically adopted.",
+  "src": "FBC 101.2.1",
+  "conflict": "",
+  "item": "Appendices",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-007",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Code intent: minimum requirements for a reasonable level of safety, health and welfare, including safety of fire fighters.",
+  "src": "FBC 101.3",
+  "conflict": "",
+  "item": "Intent = minimum",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-008",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Repairs, alterations and additions to existing buildings (reroofing included) follow the FBC Existing Building.",
+  "src": "FBC 101.4.7, 102.2",
+  "conflict": "",
+  "item": "Existing building work",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-009",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Temporary buildings or sheds used only for construction are exempt.",
+  "src": "FBC 102.2",
+  "conflict": "",
+  "item": "Exempt structures",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-010",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Exempt hunting buildings: under 1,000 sq ft, rebuilt to Jan 1, 2011 condition, not rented, outside 100-yr flood plain, no off-site power or water.",
+  "src": "FBC 102.2",
+  "conflict": "",
+  "item": "Exempt mausoleum size",
+  "mm": {
+   "item": "Exempt family mausoleum",
+   "min": "",
+   "max": "250 sq ft"
+  },
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-011",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Local owner exemptions: owner work up to 1,000 sq ft or primary structure size, whichever is less; nonowner up to $5,000 per 12 months; certified 10 days before.",
+  "src": "FBC 102.2.5",
+  "conflict": "",
+  "item": "Local owner exemptions",
+  "mm": {
+   "item": "Nonowner exempt repairs",
+   "min": "",
+   "max": "$5,000 per 12 months"
+  },
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-012",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Existing rooftop mechanical equipment need not meet current code, except during reroofing when it is replaced or moved and does not comply.",
+  "src": "FBC 102.8",
+  "conflict": "",
+  "item": "Rooftop equipment at reroof",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-013",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "FBC 2023 Section 104.1 (general duties) is Reserved in Florida; the building official interpreting the code is IBC 104.1 wording, left to local administration.",
+  "src": "FBC 104.1",
+  "conflict": "Guide key cites FBC 104.1 for 'building official interprets the code'; Florida's 104.1 reads Reserved.",
+  "item": "Interpretation authority",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-014",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "FBC 2023 Section 104.10 Modifications is Reserved in Florida; the 'strict letter impractical' modification rule is IBC text.",
+  "src": "FBC 104.10",
+  "conflict": "Guide key cites FBC 104.10 modifications rule; Florida's 104.10 reads Reserved.",
+  "item": "Modifications section",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-015",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Materials and equipment approved by the building official must be built and installed per that approval.",
+  "src": "FBC 104.9",
+  "conflict": "",
+  "item": "Approved materials",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-016",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Used materials meeting new-material requirements are allowed; used equipment and devices need building official approval.",
+  "src": "FBC 104.9.1",
+  "conflict": "",
+  "item": "Used materials",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-017",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Alternative material, design or method is approved when satisfactory, meets code intent, and equals code in quality, strength, effectiveness, fire resistance, durability and safety.",
+  "src": "FBC 104.11",
+  "conflict": "",
+  "item": "Alternative approval test",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-018",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Alternative not approved: the building official must respond in writing stating the reasons.",
+  "src": "FBC 104.11",
+  "conflict": "",
+  "item": "Alternative denial",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-019",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Support for an alternative: valid research reports from approved sources; required tests at no cost to the jurisdiction, by an approved agency.",
+  "src": "FBC 104.11.1, 104.11.2",
+  "conflict": "",
+  "item": "Research reports and tests",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-020",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "A permit is required to install, repair or replace impact-resistant coverings, as well as for building, electrical, gas, mechanical and plumbing work.",
+  "src": "FBC 105.1",
+  "conflict": "",
+  "item": "Permit required",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-021",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "FBC 2023 105.2 lists permit exemptions only for gas, mechanical and plumbing; no building items, so no 120 sq ft shed exemption. Exemptions never authorize code violations.",
+  "src": "FBC 105.2",
+  "conflict": "Guide key says temporary structure needs a permit over 120 sq ft (Walker's/IBC); FBC 105.2 has no building exemptions.",
+  "item": "Exempt work list",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-022",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Ordinary minor repairs may skip a permit with building official approval, if no structural cutting, egress change, or piping, wiring or mechanical work.",
+  "src": "FBC 105.2.2",
+  "conflict": "",
+  "item": "Minor repairs",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-023",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permit application: in writing on the department form, inscribed with the application date and the code in effect that date.",
+  "src": "FBC 105.3",
+  "conflict": "",
+  "item": "Application date fixes code",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-024",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Application rejected: the building official rejects it in writing, stating the reasons.",
+  "src": "FBC 105.3.1",
+  "conflict": "",
+  "item": "Rejection in writing",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-025",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Local government may request additional application information no more than three times unless the applicant waives in writing.",
+  "src": "FBC 105.3.1.3",
+  "conflict": "",
+  "item": "Info requests",
+  "mm": {
+   "item": "Requests for more info",
+   "min": "",
+   "max": "3"
+  },
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-026",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permit application extensions (90 days each) must be requested in writing with justifiable cause shown.",
+  "src": "FBC 105.3.2",
+  "conflict": "",
+  "item": "Extension request",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-027",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Online FBC 2023 text: roofing or residential permits decided in 30 business days if under 7,500 sq ft, 60 business days if 7,500 sq ft or more.",
+  "src": "FBC 105.3.4.1",
+  "conflict": "Guide (from book highlight) says single-family permits issued in 30 working days; updated text adds the 7,500 sq ft split.",
+  "item": "Permit review time",
+  "mm": {
+   "item": "Roofing permit decision (<7,500 sq ft)",
+   "min": "",
+   "max": "30 business days"
+  },
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-028",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Local government must say within 5 business days what an application lacks, or it is deemed complete; missed deadlines cut the fee 10% per business day.",
+  "src": "FBC 105.3.4.3, 105.3.4.5",
+  "conflict": "",
+  "item": "Completeness notice",
+  "mm": {
+   "item": "Completeness notice",
+   "min": "",
+   "max": "5 business days"
+  },
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-029",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "A permit is a license to proceed, not authority to violate the code; the building official may still require corrections of errors.",
+  "src": "FBC 105.4.1",
+  "conflict": "",
+  "item": "Permit intent",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-030",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permit becomes invalid if work does not start within 6 months of issuance, or is suspended or abandoned 6 months after starting.",
+  "src": "FBC 105.4.1",
+  "conflict": "",
+  "item": "Permit expiration",
+  "mm": {
+   "item": "Start work after permit",
+   "min": "",
+   "max": "6 months"
+  },
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-031",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Work started and permit revoked or expired: a new permit is needed before continuing; none within 180 days and the official may order the work removed.",
+  "src": "FBC 105.4.1.1, 105.4.1.2",
+  "conflict": "",
+  "item": "Expired permit",
+  "mm": {
+   "item": "New permit after permit voided",
+   "min": "",
+   "max": "180 days"
+  },
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-032",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "The 180-day active progress rule does not apply during civil commotion, strike, or a judicial injunction halting work.",
+  "src": "FBC 105.4.1.3",
+  "conflict": "",
+  "item": "Active progress exceptions",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-033",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Owner may close a permit by hiring a different licensed contractor, who is liable only for their own work, or acting as owner-builder.",
+  "src": "FBC 105.5",
+  "conflict": "",
+  "item": "Closing a permit",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-034",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Agency may close a permit 6 years after issuance without a final inspection if no apparent safety hazard exists.",
+  "src": "FBC 105.5",
+  "conflict": "",
+  "item": "Permit closed at 6 years",
+  "mm": {
+   "item": "Close permit without final",
+   "min": "6 years",
+   "max": ""
+  },
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-035",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Agency cannot deny a contractor a permit solely because the contractor has other unclosed permits, nor penalize a buyer for a prior owner's open permit.",
+  "src": "FBC 105.6",
+  "conflict": "",
+  "item": "Open permits",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-036",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Notice of Commencement must be recorded and posted on the job site before the first inspection; failure may mean the owner pays twice.",
+  "src": "FBC 105.8",
+  "conflict": "",
+  "item": "NOC before first inspection",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-037",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Demolition or renovation permits carry an asbestos notification statement; owner or operator notifies the Department of Environmental Protection.",
+  "src": "FBC 105.9",
+  "conflict": "Guide key cites 105.9 for preliminary inspection; 105.9 is Asbestos.",
+  "item": "Asbestos notice",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-038",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Work started before permit issuance with official approval is entirely at the applicant's risk.",
+  "src": "FBC 105.12",
+  "conflict": "",
+  "item": "Early start risk",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-039",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Phased permit (foundation or part of a building) proceeds at the holder's own risk with no assurance of a full permit.",
+  "src": "FBC 105.13, 107.3.3",
+  "conflict": "",
+  "item": "Phased permit",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-040",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permit on an affidavit or for hazardous or complex work: the architect or engineer who signed must supervise and file a completion affidavit.",
+  "src": "FBC 105.14",
+  "conflict": "",
+  "item": "Affidavit permits",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-041",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Opening protection required when $50,000+ work on a WBDR single-family home insured or valued $750,000+; roof covering replacement work is excluded.",
+  "src": "FBC 105.15",
+  "conflict": "",
+  "item": "Opening protection trigger",
+  "mm": {
+   "item": "Opening protection work cost",
+   "min": "$50,000",
+   "max": ""
+  },
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-042",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "For one- and two-family permits, agencies may not require inspection of parts of the property not affected by the work.",
+  "src": "FBC 105.16",
+  "conflict": "",
+  "item": "Unaffected areas",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-043",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Commercial or industrial floors designed over 50 psf live load must post durable load signs; no CO until signs are installed.",
+  "src": "FBC 106.1, 106.2",
+  "conflict": "",
+  "item": "Live load signs",
+  "mm": {
+   "item": "Post live load signs above",
+   "min": "50 psf",
+   "max": ""
+  },
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-044",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "It is unlawful to place a load on any floor or roof greater than the code permits.",
+  "src": "FBC 106.3",
+  "conflict": "",
+  "item": "Roof loading",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-045",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Submittal documents are filed in two or more sets with each permit application.",
+  "src": "FBC 107.1",
+  "conflict": "",
+  "item": "Plan sets",
+  "mm": {
+   "item": "Sets of construction documents",
+   "min": "2",
+   "max": ""
+  },
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-046",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Approved plans: one set kept by the building official, the other kept at the job site open to inspection.",
+  "src": "FBC 107.3.1",
+  "conflict": "",
+  "item": "Approved plan set",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-047",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Changes not matching approved plans are resubmitted for approval as an amended set of construction documents.",
+  "src": "FBC 107.4",
+  "conflict": "",
+  "item": "Amended documents",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-048",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Building official keeps one set of approved documents at least 180 days after the permitted work is completed.",
+  "src": "FBC 107.5",
+  "conflict": "",
+  "item": "Plan retention",
+  "mm": {
+   "item": "Retain approved plans",
+   "min": "180 days",
+   "max": ""
+  },
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-049",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Prior lawful permits are not affected by a new code if work was pursued in good faith within 180 days of its effective date.",
+  "src": "FBC 107.3.2",
+  "conflict": "",
+  "item": "Previous approvals",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-050",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Temporary structure and use permits: limited in time, max 180 days; building official may extend for demonstrated cause, and may terminate the permit.",
+  "src": "FBC 108.1, 108.4",
+  "conflict": "",
+  "item": "Temporary structures",
+  "mm": {
+   "item": "Temporary structure permit",
+   "min": "",
+   "max": "180 days"
+  },
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-051",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Temporary structures must comply with FBC Section 3103.",
+  "src": "FBC 108.2",
+  "conflict": "",
+  "item": "Temporary structure rules",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-052",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "A permit is not valid until the fees are paid.",
+  "src": "FBC 109.1",
+  "conflict": "",
+  "item": "Fees paid",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-053",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permit valuation includes total value of work, materials and labor; the building official sets final valuation and may deny an underestimated one.",
+  "src": "FBC 109.3",
+  "conflict": "",
+  "item": "Permit valuation",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-054",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permitted work must remain exposed and accessible until approved; this is the owner's or authorized agent's duty, and the jurisdiction does not pay removal costs.",
+  "src": "FBC 110.1",
+  "conflict": "Guide key says the permit holder keeps work exposed; 110.1 names owner or authorized agent (110.5 puts access on the permit holder).",
+  "item": "Work exposed until inspected",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-055",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Passing an inspection is not approval of a code violation.",
+  "src": "FBC 110.1",
+  "conflict": "",
+  "item": "Inspection not approval",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-056",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Preliminary inspection: before issuing a permit, the building official may examine the building and site.",
+  "src": "FBC 110.2",
+  "conflict": "Guide key cites FBC 105.9 for preliminary inspection; the section is 110.2.",
+  "item": "Preliminary inspection",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-057",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Building official sets the timing and sequence of inspections and what each covers.",
+  "src": "FBC 110.3",
+  "conflict": "",
+  "item": "Inspection sequencing",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-058",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Sheathing inspection covers roof sheathing, wall sheathing, fasteners and dry-in; done with the dry-in inspection or separately at the contractor's request.",
+  "src": "FBC 110.3",
+  "conflict": "",
+  "item": "Sheathing inspection",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-059",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Roofing inspection must at least include dry-in, insulation, roof coverings and flashing.",
+  "src": "FBC 110.3",
+  "conflict": "",
+  "item": "Roofing inspection",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-060",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Framing inspection is made after the roof, framing, fireblocking and bracing are in place.",
+  "src": "FBC 110.3",
+  "conflict": "",
+  "item": "Framing inspection",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-061",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Building final inspection: after the building is completed and ready for occupancy.",
+  "src": "FBC 110.3",
+  "conflict": "",
+  "item": "Final inspection",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-062",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Termite-protected components and treated soil may not be covered until the building official releases them.",
+  "src": "FBC 110.3.12",
+  "conflict": "",
+  "item": "Termite release",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-063",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Impact-resistant coverings are inspected for the system on the plans, installed per manufacturer instructions and product approval.",
+  "src": "FBC 110.3.13",
+  "conflict": "",
+  "item": "Impact coverings inspection",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-064",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permit holder or agent notifies the building official when work is ready and provides access for inspection.",
+  "src": "FBC 110.5",
+  "conflict": "",
+  "item": "Inspection requests",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-065",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "No work beyond each inspection point without approval; noncomplying portions are corrected and not covered until authorized.",
+  "src": "FBC 110.6",
+  "conflict": "",
+  "item": "Approval required",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-066",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Threshold building: owner pays the special inspector (engineer or architect), who answers to the enforcement agency; permit only to a general or building contractor.",
+  "src": "FBC 110.8.3, 110.8.5",
+  "conflict": "",
+  "item": "Threshold building",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-067",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "No occupancy or change of occupancy until a certificate of occupancy is issued; work exempt from permits needs no CO.",
+  "src": "FBC 111.1",
+  "conflict": "",
+  "item": "Certificate of occupancy",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-068",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Temporary CO may be issued before all work is done if safe; the building official sets its time limit.",
+  "src": "FBC 111.3",
+  "conflict": "",
+  "item": "Temporary CO",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-069",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Certificate of completion proves a structure or system is complete and may connect to utilities; it does not authorize occupancy.",
+  "src": "FBC 111.5",
+  "conflict": "",
+  "item": "Certificate of completion",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-070",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "No utility connection to permitted work until the building official releases it; temporary connections need official approval.",
+  "src": "FBC 112.1, 112.2",
+  "conflict": "",
+  "item": "Utility connection",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-071",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Stop work order: in writing to the owner, agent or worker, stating reason and conditions to resume; cited work stops immediately.",
+  "src": "FBC 115.1, 115.2",
+  "conflict": "",
+  "item": "Stop work order",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-072",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "After a stop work order, only work directed to remove a violation or unsafe condition may continue; otherwise penalties apply.",
+  "src": "FBC 115.3",
+  "conflict": "Guide key says no further work; 115.3 allows work directed to remove the violation.",
+  "item": "Work after stop order",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-01-073",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "FBC 2023 Sections 103, 113 (Board of Appeals), 114 (Violations) and 116 (Unsafe structures) are Reserved; local ordinances cover them.",
+  "src": "FBC 103, 113, 114, 116",
+  "conflict": "",
+  "item": "Reserved sections",
+  "agent": "r0-miner-01",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-001",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "FBC 1507.1.1 underlayment rules apply to roof slopes of 2:12 and greater.",
+  "src": "FBC 1507.1.1",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-002",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment to ASTM D226, D1970, D4869, D6757 or D8257 must carry a label showing the standard and type.",
+  "src": "FBC 1507.1.1",
+  "conflict": "",
+  "item": "Underlayment label",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-003",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment over exterior walkways and agricultural building roofs follows the manufacturer's instructions instead of 1507.1.1.",
+  "src": "FBC 1507.1.1 Exc. 1",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-004",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Structural metal panels that need no substrate or underlayment are exempt from 1507.1.1.1.",
+  "src": "FBC 1507.1.1 Exc. 2",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-005",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "1507.1.1.1 covers asphalt shingles, metal panels and shingles, mineral-surfaced roll roofing, slate, wood shakes and wood shingles. Tile follows 1507.3.3.",
+  "src": "FBC 1507.1.1.1, 1507.1.1.2",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-006",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Three code underlayment methods: 1) whole deck self-adhered D1970, 2) self-adhered strips on deck joints plus underlayment, 3) two layers of felt or synthetic.",
+  "src": "FBC 1507.1.1.1",
+  "conflict": "",
+  "item": "Three underlayment methods",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-007",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Method 1, full-deck self-adhered D1970 membrane, is not permitted under wood shingles or shakes.",
+  "src": "FBC 1507.1.1.1 item 1 Exc. 1",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-008",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Taped-joint method: a self-adhered strip at least 3 3/4 in wide (ASTM D1970 or AAMA 711 Level 3 tape) goes over every deck joint.",
+  "src": "FBC 1507.1.1.1 item 2",
+  "conflict": "FL key and guide say 4 in tape; FBC 2023 text says 3 3/4 in minimum strip",
+  "item": "Deck joint strip width",
+  "mm": {
+   "item": "Deck joint tape strip",
+   "min": "3 3/4 in",
+   "max": ""
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-009",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "AAMA 711 Level 3 flashing tape is rated for exposure up to 176 F.",
+  "src": "FBC 1507.1.1.1 item 2",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-010",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Two layers (item 3) are used when neither full self-adhered deck nor self-adhered joint strips are used.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-011",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Two-layer method materials: ASTM D226 Type II, D4869 Type III or IV, or D8257.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-012",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Two-layer start: first course is a half-width strip at the eave, then a full sheet starting at the eave.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "Guide says 19 in strip at the eave, then 36 in sheets lapped 19 in",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-013",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Two-layer laps: third course overlaps the second by half a sheet plus 2 in; every later course by half a sheet plus 1 in.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "Guide says 36 in sheets lapped 19 in (that is half plus 1 only)",
+  "item": "Two-layer side laps",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-014",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "With 36 in rolls, the two-layer method gives an 18 in starter, a 20 in lap on course three and 19 in laps after.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "Guide says 19 in starter strip",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-015",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment end laps: 6 in, offset 6 ft from course to course.",
+  "src": "FBC 1507.1.1.1 item 3, Table 1507.1.1.1",
+  "conflict": "",
+  "item": "End lap / offset",
+  "mm": {
+   "item": "Underlayment end lap",
+   "min": "6 in",
+   "max": ""
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-016",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment fastening: 12 in o.c. grid between side laps, one row at side and end laps at 6 in o.c.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "item": "Underlayment nail spacing",
+  "mm": {
+   "item": "Underlayment field fastener spacing",
+   "min": "",
+   "max": "12 in o.c."
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-017",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment nails: annular ring or deformed shank, with metal or plastic caps at least 1 in in diameter.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "item": "Cap diameter",
+  "mm": {
+   "item": "Underlayment cap diameter",
+   "min": "1 in",
+   "max": ""
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-018",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment caps may be metal or plastic; metal caps (32 ga min) are required where Vult is 170 mph or more.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "item": "Metal caps required",
+  "mm": {
+   "item": "Vult requiring metal caps",
+   "min": "170 mph",
+   "max": ""
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-019",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Metal underlayment caps: at least 32 ga sheet metal; power-driven metal caps at least 0.010 in thick.",
+  "src": "FBC 1507.1.1.1, Table 1507.1.1.1",
+  "conflict": "",
+  "item": "Metal cap thickness",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-020",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Plastic underlayment caps: outside edge at least 0.035 in thick.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "item": "Plastic cap edge",
+  "mm": {
+   "item": "Plastic cap edge thickness",
+   "min": "0.035 in",
+   "max": ""
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-021",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Ring shank cap nail shank: at least 0.083 in diameter.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "item": "Cap nail shank",
+  "mm": {
+   "item": "Ring shank cap nail shank",
+   "min": "0.083 in",
+   "max": ""
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-022",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Cap nails must go through the sheathing or at least 3/4 in into it.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "item": "Cap nail penetration",
+  "mm": {
+   "item": "Cap nail penetration",
+   "min": "3/4 in or through",
+   "max": ""
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-023",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "ASTM D8257 (synthetic) underlayment is not permitted under wood shingles or shakes.",
+  "src": "FBC 1507.1.1.1 item 3 Exc., Table 1507.1.1.1",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-024",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Table 1507.1.1.1, taped joints, 4:12 and up: one layer shingle fashion from the eave, side laps 4 in, end laps 6 in offset 6 ft.",
+  "src": "FBC Table 1507.1.1.1",
+  "conflict": "",
+  "item": "Single layer laps (4:12+)",
+  "mm": {
+   "item": "Single-layer side lap, 4:12+",
+   "min": "4 in",
+   "max": ""
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-025",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Table 1507.1.1.1, taped joints, 2:12 to under 4:12: still apply underlayment by the two-layer method (item 3).",
+  "src": "FBC Table 1507.1.1.1",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-026",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment allowed by table: shingles and metal panels D226 II, D4869 III/IV, D6757, D8257; slate and roll roofing no D6757; wood no D6757 or D8257.",
+  "src": "FBC Table 1507.1.1.1",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-027",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "An existing self-adhered underlayment may stay on a reroof if verified, with deck renailing per FBCEB 706.7.1; new approved underlayment goes over it.",
+  "src": "FBC 1511.1 Exc. 2, 1507.1.1.1 item 1 Exc. 2",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-028",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "FBC tear-off conditions (5): soaked or deteriorated; wood shake, slate, clay, cement or asbestos-cement tile; 2+ layers; uncut blisters; old covering can't meet 1504.1 securement.",
+  "src": "FBC 1511.3",
+  "conflict": "Guide lists 3 of the 5 and omits asbestos-cement tile",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-029",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Recovering over wood shingles or shakes that creates a combustible concealed space: cover the old roof with gypsum board, mineral fiber, glass fiber or approved material.",
+  "src": "FBC 1511.4, FBCEB 706.4",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-030",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Tear-off exceptions: separate systems like standing seam that carry loads to the structure; new coating over existing SPF; adhered ice barrier left and covered.",
+  "src": "FBC 1511.3 Exc.",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-031",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Blistered roofing may be recovered only after blisters are cut or scraped open and the remaining material secured down.",
+  "src": "FBC 1511.3 item 4, FBCEB 706.3",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-032",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Existing roof used to attach a new system must allow the new system to meet 1504.1 wind securement, or it must be torn off.",
+  "src": "FBC 1511.3 item 5, FBCEB 706.3",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-033",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Statewide 25% rule: no more than 25% of a roof or section repaired, replaced or recovered in 12 months unless the whole roof meets code.",
+  "src": "FBC 1511.1.1, FBCEB 706.1.1",
+  "conflict": "Guide lists the 25% rule only as HVHZ 1521.4",
+  "item": "25% in 12 months (statewide)",
+  "mm": {
+   "item": "Roof repaired in 12 months without full compliance",
+   "min": "",
+   "max": "25%"
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-034",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "25% rule exception: a roof built, repaired or replaced under the 2007 FBC or later needs only the repaired portion to meet current code.",
+  "src": "FBC 1511.1.1 Exc., FBCEB 706.1.1 Exc.",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-035",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Local governments may not amend the 2007-or-later 25% exception by ordinance (s. 553.844(5), F.S.).",
+  "src": "FBC 1511.1.1 Exc.",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-036",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Salvaged slate or tile may repair an existing roof only if like kind in material and profile; damaged, cracked or broken pieces are never reinstalled.",
+  "src": "FBC 1511.5, FBCEB 706.5",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-037",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Rusted, damaged or deteriorated vent flashing, edge metal, drain outlets, collars and counterflashing are not reinstalled; aggregate surfacing is never reinstalled.",
+  "src": "FBC 1511.5, FBCEB 706.5",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-038",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Reroof flashing: metal flashing to receive adhered bitumen must be primed first.",
+  "src": "FBCEB 706.6",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-039",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Roof recover = new covering over the prepared old one; roof replacement = remove old covering, repair substrate, install new.",
+  "src": "FBC 202",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-040",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Positive roof drainage = slope and deflection allowance so the roof drains within 48 hours of rain.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Positive drainage",
+  "mm": {
+   "item": "Positive drainage, roof dry within",
+   "min": "",
+   "max": "48 hours"
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-041",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Existing-roof rules are in FBC Existing Building 706; materials for recover or replacement follow FBC Building Ch. 15 or FBC Residential Ch. 9.",
+  "src": "FBCEB 706.1",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-042",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "706.7 mitigation applies when a roof covering is removed and replaced on an existing building with a sawn lumber, plank or wood structural panel deck.",
+  "src": "FBCEB 706.7",
+  "conflict": "",
+  "item": "Mitigation trigger",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-043",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Mitigation has two parts the roofing contractor may perform: roof deck attachment (706.7.1) and a secondary water barrier (706.7.2).",
+  "src": "FBCEB 706.7",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-044",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Buildings originally permitted under the Florida Building Code are exempt from 706.7 and 706.8 mitigation.",
+  "src": "FBCEB 706.7 Exc., 706.8 Exc.",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-045",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "An existing 8d nail counts for deck attachment only if at least 0.113 in diameter and 2 1/4 in long, any head shape.",
+  "src": "FBCEB 706.7.1",
+  "conflict": "",
+  "item": "Existing 8d nail",
+  "mm": {
+   "item": "Existing 8d nail length",
+   "min": "2 1/4 in",
+   "max": ""
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-046",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Board or plank decking up to 12 in wide is adequately attached with two 8d nails at each framing member it crosses.",
+  "src": "FBCEB 706.7.1.1",
+  "conflict": "",
+  "item": "Plank deck nails",
+  "mm": {
+   "item": "8d nails per rafter, plank deck",
+   "min": "2",
+   "max": ""
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-047",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Panel deck with staples or 6d nails: add supplemental fasteners at 6 in o.c. at edges and intermediate framing.",
+  "src": "FBCEB Table 706.7.1.2",
+  "conflict": "",
+  "item": "Staples or 6d existing",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-048",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Panel deck with 8d nails at 6 in o.c. or closer: no supplemental fasteners needed; over 6 in o.c.: add to reach 6 in o.c.",
+  "src": "FBCEB Table 706.7.1.2",
+  "conflict": "",
+  "item": "8d existing spacing",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-049",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Supplemental deck nails: ASTM F1667 RSRS-01 ring shank, 0.113 in shank, 0.280 in round head, 16 to 20 rings per in, 2 3/8 in long min.",
+  "src": "FBCEB 706.7.1.2",
+  "conflict": "",
+  "item": "Supplemental ring shank nail",
+  "mm": {
+   "item": "Supplemental deck nail length",
+   "min": "2 3/8 in",
+   "max": ""
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-050",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Supplemental deck nail rings extend at least 1 1/2 in from the tip; ring diameter 0.010 in over the shank.",
+  "src": "FBCEB 706.7.1.2",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-051",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Spray two-part closed-cell urethane adhesive at sheathing-to-framing joints may replace renailing if tested to 200 psf uplift.",
+  "src": "FBCEB 706.7.1.2",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-052",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Secondary water barrier on reroof: install per FBC 1507.1.1 or 1518.2 (or FBCR R905.1.1), the same underlayment methods as new work.",
+  "src": "FBCEB 706.7.2",
+  "conflict": "Guide key says 4 in tape over sheathing joints; 2023 code points to 1507.1.1 (3 3/4 in strips)",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-053",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Secondary water barrier exemptions: continuous roof systems under 2:12, and clay or concrete tile installed to the FBC.",
+  "src": "FBCEB 706.7.2 Exc.",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-054",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "706.8 roof-to-wall retrofit: wood deck reroof in the wind-borne debris region on a building insured or valued at $300,000 or more.",
+  "src": "FBCEB 706.8",
+  "conflict": "",
+  "item": "Roof-to-wall trigger",
+  "mm": {
+   "item": "Building value triggering roof-to-wall retrofit",
+   "min": "$300,000",
+   "max": ""
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-055",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Roof-to-wall retrofit is not required beyond a 15% increase in the reroofing cost.",
+  "src": "FBCEB 706.8, 706.8.1 Exc. 2",
+  "conflict": "",
+  "item": "Retrofit cost cap",
+  "mm": {
+   "item": "Roof-to-wall retrofit cost",
+   "min": "",
+   "max": "15% of reroof cost"
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-056",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Gable ends: inspect anchorage of every rafter or truss within 6 ft of each corner along the wall on each side of each gable end.",
+  "src": "FBCEB 706.8.1.3, 706.8.1.4",
+  "conflict": "",
+  "item": "Gable-end inspection zone",
+  "mm": {
+   "item": "Gable-end corner zone",
+   "min": "",
+   "max": "6 ft"
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-057",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Missing strap or one with under 4 fasteners per end: add a strap, tie or bracket of at least 500 lb uplift to the top plate.",
+  "src": "FBCEB 706.8.1.3",
+  "conflict": "",
+  "item": "Retrofit connector",
+  "mm": {
+   "item": "Retrofit connector uplift",
+   "min": "500 lb",
+   "max": ""
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-058",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Masonry wall retrofit: masonry screws embed at least 2 1/2 in; 1/4 in sill-plate screws within 4 in of each truss.",
+  "src": "FBCEB 706.8.1.4",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-059",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Hip roofs: retrofit the hip rafter (king jack), the hip girder and adjacent rafters or trusses at each corner.",
+  "src": "FBCEB 706.8.1.5",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-060",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Roof-to-wall retrofit priority: gable ends first, unless the hip end is over 1.5 times as wide as the gable end.",
+  "src": "FBCEB 706.8.1.7",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-061",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Holes cut for retrofit access: patch with new panel, gap no more than 1/2 in; removed panels are not reused.",
+  "src": "FBCEB 706.8.1.1",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-062",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Roof-to-wall uplift tables are per linear ft at 12 in framing; multiply by 1.33 for 16 in o.c., by 2 for 24 in o.c.",
+  "src": "FBCEB Table 706.8.1 note a",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-063",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Also evaluate roof-to-wall connections; replace or strengthen if under 75% of FBC wind loads.",
+  "src": "FBCEB 707.3.2",
+  "conflict": "",
+  "item": "Diaphragm removal trigger",
+  "mm": {
+   "item": "Roof diaphragm removed",
+   "min": "",
+   "max": "30%"
+  },
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-064",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "A second roof layer of 3 psf or less over a single existing layer needs no gravity-load check of the structure.",
+  "src": "FBCEB 707.2 Exc. 3",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-065",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Reroof dead load raising member force 5% or less needs no gravity upgrade; a second layer of 3 psf or less over one layer is also exempt.",
+  "src": "FBCEB 707.2 Exc. 1, 2",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-066",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Wind-borne debris region: within 1 mile of the coastal mean high water line where Vult is 130 mph or more, or anywhere Vult is 140 mph or more.",
+  "src": "FBC 202",
+  "conflict": "Guide key gives only the 1 mile / 130 mph half",
+  "item": "Wind-borne debris region",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-067",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Wind-borne debris region uses Fig. 1609.3(1) for Risk Category II and most III, 1609.3(2) for III health care, 1609.3(3) for IV.",
+  "src": "FBC 202",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-068",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Hurricane-prone regions: Atlantic and Gulf coasts where Risk Category II Vult exceeds 115 mph.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Hurricane-prone region",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-069",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Risk Category I wind speeds come from Fig. 1609.3(4).",
+  "src": "FBC 1609.3",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-070",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "In the wind-borne debris region, glazing within 30 ft of grade needs the ASTM E1996 large missile test; above 30 ft the small missile test.",
+  "src": "FBC 1609.1.2",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-071",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Exposure B: roughness B upwind 1,500 ft (mean roof height 30 ft or less). D: roughness D upwind 5,000 ft or 20x height. C otherwise.",
+  "src": "FBC 1609.4.3",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-072",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Roof decks and coverings are designed for wind per Ch. 16 and 1504.2 to 1504.4; shingles per 1507.2.7; tile per 1609.6.",
+  "src": "FBC 1504.1, 1504.1.1, 1504.2",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-073",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "BUR, mod bit, single-ply, metal panels on a solid deck and other membranes are uplift tested by FM 4474, UL 580 or UL 1897.",
+  "src": "FBC 1504.3.1",
+  "conflict": "",
+  "item": "Membrane uplift tests",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-074",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Metal panel systems, through-fastened or standing seam, are tested by UL 580, ASTM E1592 or TAS 125.",
+  "src": "FBC 1504.3.2",
+  "conflict": "",
+  "item": "Metal panel uplift tests",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-075",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Metal roof shingles: FM 4474, UL 580, UL 1897, ASTM D3161 or TAS 107; D3161 class F required above 100 mph Vasd.",
+  "src": "FBC 1504.3.3, Table 1504.3.3",
+  "conflict": "",
+  "item": "Metal shingle uplift tests",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-076",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Adhered or mechanically attached tile underlayment is tested by FM 4474 or UL 1897.",
+  "src": "FBC 1504.2.1.4",
+  "conflict": "",
+  "item": "Tile underlayment test",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-077",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Tile wind tests: overturning per SBCCI SSTD 11; wind tunnel per SSTD 11 or ASTM C1569; lift coefficient 0.2 or per ASTM C1570.",
+  "src": "FBC 1504.2.1.1 to 1504.2.1.3",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-078",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Mechanically attached or adhered (nonballasted) coverings must resist components-and-cladding wind pressures from 1609.",
+  "src": "FBC 1504.3",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-079",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Reroof on an older wood-deck building: renail deck per FBCEB 706.7.1, 8d nails at least 2 1/4 in long count; add ring shanks to reach 6 in o.c.",
+  "src": "FBCEB 706.7.1, Table 706.7.1.2",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-02-080",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "Positive drainage (reroof exception to 1/4:12) means the roof drains within 48 hours of rain, deflection included.",
+  "src": "FBC 202, FBCEB 706.1 Exc.",
+  "conflict": "",
+  "agent": "r0-miner-02",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-001",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FBC Building 1503.4 sends roof drain design and installation to Section 1503 and FBC Plumbing Chapter 11 unless the roof drains over its edges.",
+  "src": "FBC 1503.4",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-002",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Secondary (emergency overflow) drains or scuppers are required where the roof perimeter rises above the roof and would trap water if primary drains back up.",
+  "src": "FBC 1503.4.1; FBC-P 1108.1",
+  "conflict": "",
+  "item": "Secondary drains required",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-003",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Statewide (not only HVHZ): overflow scuppers, when no other overflow is provided, sit 2 to 4 in above the finished roof covering, close to the leaders.",
+  "src": "FBC 1503.4.2.1",
+  "conflict": "Guide gives 2 to 4 in only as an HVHZ rule [1514.4.2].",
+  "item": "Overflow scupper height",
+  "mm": {
+   "item": "Overflow scupper above roof",
+   "min": "2 in",
+   "max": "4 in"
+  },
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-004",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "A primary scupper is set level with the roof surface in a wall or parapet; metal facing matches the roof covering's flashing material.",
+  "src": "FBC 1503.4.2",
+  "conflict": "",
+  "item": "Scupper at roof level",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-005",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Primary and secondary drains combined in one assembly must have independent inlets and outlets.",
+  "src": "FBC-P 1108.1",
+  "conflict": "",
+  "item": "Combined drain assembly",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-006",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Secondary drains and scuppers discharge separately from the primary system, above grade, where occupants or maintenance staff would normally see the flow.",
+  "src": "FBC-P 1108.2",
+  "conflict": "Guide cites FBC 1502.3 for this; the Florida section is FBC-P 1108.2.",
+  "item": "Secondary discharge",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-007",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FBC-P 2023 sizes secondary drains per Section 1106 using the same rainfall rate as the primary system; primary drain flow gets no credit.",
+  "src": "FBC-P 1108.3",
+  "conflict": "Guide says secondary uses 100-yr 15-min and primary 100-yr 1-hr; FBC-P 1108.3 uses the primary rate. The 15-min storm is FBC 1611.1 rain load.",
+  "item": "Secondary sizing rate",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-008",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Scuppers (primary or secondary): opening at least 4 in high; width at least the circumference of a roof drain sized for the same area.",
+  "src": "FBC-P 1106.5, 1108.3",
+  "conflict": "",
+  "item": "Scupper opening size",
+  "mm": {
+   "item": "Scupper opening height",
+   "min": "4 in",
+   "max": ""
+  },
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-009",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Worked scupper width: a 4 in drain has circumference 3.1416 x 4 = 12.57 in, so its replacement scupper is 4 in high by about 12.6 in wide.",
+  "src": "FBC-P 1108.3",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-010",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Scupper number, size, location and inlet height must keep ponding within the roof's structural design depth from FBC 1611.1.",
+  "src": "FBC-P 1106.5",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-011",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Roof structure must be designed for the maximum ponding depth with all primary drains blocked, including the head over the secondary inlet at design flow.",
+  "src": "FBC-P 1101.7",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-012",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Conductors, leaders and storm drains are sized on the 100-year hourly rainfall rate from Figure 1106.1, or approved local weather data.",
+  "src": "FBC-P 1106.1",
+  "conflict": "",
+  "item": "Pipe sizing storm",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-013",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Flow conversion: 1 in/hr of rain on 1 sq ft = 0.0104 gpm, so Q (gpm) = 0.0104 x roof area (sq ft) x rainfall (in/hr).",
+  "src": "FBC-P 1106.2.1 (Eq. 11-1 terms R, A)",
+  "conflict": "",
+  "item": "Rain to gpm",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-014",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Worked flow: 10,000 sq ft at 4 in/hr: 0.0104 x 10,000 x 4 = 416 gpm.",
+  "src": "FBC-P 1106.2.1",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-015",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Add one-half of any vertical wall area that drains onto the roof to the projected roof area when sizing drains and piping.",
+  "src": "FBC-P 1106.4",
+  "conflict": "",
+  "item": "Wall area credit",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-016",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Table 1106.2 lists storm pipe capacity in gpm: vertical, and horizontal at 1/16, 1/8, 1/4 and 1/2 in per ft slope.",
+  "src": "FBC-P 1106.2",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-017",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Table 1106.2 sample: 4 in pipe carries 180 gpm vertical; horizontal 81, 115, 163, 231 gpm at 1/16, 1/8, 1/4, 1/2 in per ft.",
+  "src": "FBC-P Table 1106.2",
+  "conflict": "",
+  "item": "4 in storm pipe",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-018",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Table 1106.2 sample: 6 in pipe 538 gpm vertical; 8 in pipe 1,117 gpm vertical, 1,010 gpm horizontal at 1/4 in per ft.",
+  "src": "FBC-P Table 1106.2",
+  "conflict": "",
+  "item": "6 and 8 in pipe",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-019",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Table 1106.2 sample: 3 in pipe 87 gpm vertical, 79 gpm horizontal at 1/4 in per ft.",
+  "src": "FBC-P Table 1106.2",
+  "conflict": "",
+  "item": "3 in storm pipe",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-020",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "Vertical leaders are sized on gutter flow or maximum roof drain flow using Table 1106.3.",
+  "src": "FBC-P 1106.3",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-021",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "Table 1106.3 round leader capacities: 2 in 30 gpm, 3 in 92, 4 in 192, 5 in 360, 6 in 563, 8 in 1,208 gpm.",
+  "src": "FBC-P Table 1106.3",
+  "conflict": "",
+  "item": "Round leader capacity",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-022",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "Table 1106.3 rectangular leaders: 2 x 2 in 30 gpm, 2 x 4 in 92 gpm, 3 x 4-1/4 in 192 gpm.",
+  "src": "FBC-P Table 1106.3",
+  "conflict": "",
+  "item": "Rectangular leader capacity",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-023",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "Gutters are sized by gpm from Table 1106.6 by dimensions and slope, e.g. rectangular 3 x 5 in at 1/2 in per ft = 225 gpm.",
+  "src": "FBC-P 1106.6",
+  "conflict": "",
+  "item": "Gutter sizing table",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-024",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Controlled-flow roof drains: at least 2 drains on roofs of 10,000 sq ft or less; at least 4 on roofs over 10,000 sq ft.",
+  "src": "FBC-P 1110.4",
+  "conflict": "Guide has only the 14,000 sq ft = 4 example.",
+  "item": "Controlled-flow drain count",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-025",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Controlled-flow drain control devices must be protected by strainers; the roof is designed to store the water.",
+  "src": "FBC-P 1110.1, 1110.3",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-026",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Roofs with controlled-flow drainage need a secondary drainage system at a higher elevation and a ponding check.",
+  "src": "FBC 1611.3",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-027",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FBC-P 2023 Section 1105 says roof drains follow the manufacturer, membrane must not block the inlet, and size from flow rate at maximum ponding head.",
+  "src": "FBC-P 1105, 1105.2",
+  "conflict": "Guide gives 4 in strainer height, 1.5x dome and 2x flat strainer as FBC; that text is not in FBC-P 2023 Ch. 11 (older IPC).",
+  "item": "Roof drain installation",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-028",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Storm water may not drain into a sewer meant for sewage only.",
+  "src": "FBC-P 1101.3",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-029",
+  "ch": 12,
+  "section": "Code",
+  "fact": "One- and two-family dwellings may, where approved, discharge storm water onto flat areas like lawns if it flows away from the building.",
+  "src": "FBC-P 1101.2",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-030",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Leaders and storm drains connected to a building storm sewer need not be trapped; traps are needed only on combined sewers.",
+  "src": "FBC-P 1103.1",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-031",
+  "ch": 12,
+  "section": "Code",
+  "fact": "A storm trap is the same size as the horizontal drain it connects to; a cleanout goes on the building side of the trap.",
+  "src": "FBC-P 1103.3, 1103.4",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-032",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Storm drain pipe size may not be reduced in the direction of flow.",
+  "src": "FBC-P 1101.5",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-033",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Subsoil drains: open-jointed, split or perforated pipe at least 4 in diameter; backwater valve where backflow can occur.",
+  "src": "FBC-P 1111.1",
+  "conflict": "",
+  "item": "Subsoil drain pipe",
+  "mm": {
+   "item": "Subsoil drain diameter",
+   "min": "4 in",
+   "max": ""
+  },
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-034",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Floor drains may not connect to a storm drain.",
+  "src": "FBC-P 1104.2",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-035",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Rain load per ASCE 7 Ch. 8: R = sum of static head ds, hydraulic head dh and ponding head dp (Eq. 16-19).",
+  "src": "FBC 1611.1",
+  "conflict": "",
+  "item": "Rain load heads",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-036",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Static head ds is measured to the secondary drainage inlet; dh is water above that inlet at design flow.",
+  "src": "FBC 1611.1",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-037",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Hydraulic head uses rainfall at least equal to the 15-minute storm at the Table 1611.1 return period.",
+  "src": "FBC 1611.1",
+  "conflict": "Guide pairs 15-min with secondary drain sizing; in FBC it is the structural rain load basis.",
+  "item": "Rain load storm",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-038",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Table 1611.1 rain return periods: Risk Category I and II 100 years, III 200 years, IV 500 years.",
+  "src": "FBC Table 1611.1",
+  "conflict": "",
+  "item": "Rain return period",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-039",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Construction documents must show the design rainfall intensity i in inches per hour.",
+  "src": "FBC 1603.1.9",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-040",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Bays susceptible to ponding must be checked for ponding instability per ASCE 7 Section 8.4.",
+  "src": "FBC 1611.2",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-041",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "FBC defines a vegetative roof as an assembly that waterproofs and usually insulates the roof and includes vegetation and landscape elements by design.",
+  "src": "FBC 1502",
+  "conflict": "",
+  "item": "Vegetative roof defined",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-042",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "Vegetative roofs, roof gardens and landscaped roofs must meet FBC Ch. 15, Sections 1606.5 and 1607.13.2.2, and the Florida Fire Prevention Code.",
+  "src": "FBC 1507.16",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-043",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "Structure supporting a vegetative roof load must meet Table 601 fire resistance.",
+  "src": "FBC 1507.16.1",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-044",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "FBC 1505.10 (roof gardens and landscaped roofs fire classification) is Reserved in the Florida code.",
+  "src": "FBC 1505.10",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-045",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "NRCA growth medium depths: extensive 2 to 6 in, semi-intensive 6 to 10 in, intensive 10 in or more.",
+  "src": "NRCA Vegetative Roof Systems Manual (via roofingcontractor.com)",
+  "conflict": "Guide (key) says extensive 3 to 5 in.",
+  "item": "Green roof depths",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-047",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "NRCA Vegetative Roof Systems Manual 3rd ed. covers protection course, root barrier, drainage layer, thermal insulation and the growth medium and plant overburden.",
+  "src": "nrca.net news 2019-09-25",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-049",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "Penn State rule of thumb: minimum growth medium 4 in if not irrigated, 3 in if irrigated.",
+  "src": "Penn State Extension green roofs",
+  "conflict": "",
+  "item": "Min media depth",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-051",
+  "ch": 13,
+  "section": "Joints, waterstops and grout",
+  "fact": "Sealant joints: width-to-depth about 2:1, depth half the width, 1/4 in min to 1/2 in max.",
+  "src": "Pecora/ Towers sealant joint guides",
+  "conflict": "Guide gives depth = width up to 1/2 in (key).",
+  "item": "Width to depth",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-052",
+  "ch": 13,
+  "section": "Joints, waterstops and grout",
+  "fact": "Manufacturer limits: sealant depth 1/4 to 1/2 in; joint width 1/4 to 1 in for a pourable traffic sealant.",
+  "src": "Pecora 300 SL data sheet",
+  "conflict": "",
+  "item": "Sealant depth limits",
+  "mm": {
+   "item": "Sealant depth",
+   "min": "1/4 in",
+   "max": "1/2 in"
+  },
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-054",
+  "ch": 13,
+  "section": "Joints, waterstops and grout",
+  "fact": "SMACNA Appendix M (pp. M.1 to M.10) is the General Guide to Joint Sealants for Architects.",
+  "src": "R95 App. M",
+  "conflict": "",
+  "item": "Sealant tab: SMACNA App. M",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-055",
+  "ch": 13,
+  "section": "Joints, waterstops and grout",
+  "fact": "RC&E lists eight caulk/sealant types (butyl, acrylic latex, polysulfide, polyurethane, solvent acrylic, silicone, vinyl acrylic, epoxy) pp. 355-356; backer rods p. 357.",
+  "src": "R116 pp. 355-357",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-056",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "NRCA: water flood tests and electronic leak detection don't work on any negative-side system, including crystalline.",
+  "src": "R161 pp. 55-56",
+  "conflict": "Guide states it only for bentonite and generally.",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-057",
+  "ch": 13,
+  "section": "Testing and job rules",
+  "fact": "Traffic coatings may not be practical to integrity test, depending on the application.",
+  "src": "R161 p. 62",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-058",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Bi-level (multi-level) drains take water at the overburden surface and at the membrane; NRCA recommends them where drainage occurs at two levels.",
+  "src": "R161 p. 32",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-03-059",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Hydrostatic pressure on below-grade walls is relieved by coarse aggregate backfill or a prefabricated drainage geocomposite.",
+  "src": "R161 p. 32",
+  "conflict": "",
+  "agent": "r0-miner-03",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-001",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Mobile scaffolds (1926.452(w)) cover many scissor lifts; OSHA's scissor lift alert says they must have guardrails per 1926.451(g).",
+  "src": "OSHA 3842; 1926.452(w)",
+  "conflict": "Guide has this only as a key answer",
+  "item": "Scissor lift rule",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-002",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scissor lift training follows the scaffold training rule 1926.454: hazards, safe use, load capacity, by a qualified person.",
+  "src": "OSHA 3842; 1926.454(a)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-003",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Manual force to move a mobile scaffold is applied near the base, no more than 5 ft above the supporting surface.",
+  "src": "1926.452(w)(3)",
+  "conflict": "Guide has 5 ft only as a key answer",
+  "item": "Mobile scaffold push height",
+  "mm": {
+   "item": "Mobile scaffold push height",
+   "min": "",
+   "max": "5 ft"
+  },
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-004",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Riding a mobile scaffold: floor within 3 degrees of level, free of pits and holes; height to base width 2:1 or less while moving.",
+  "src": "1926.452(w)(6)(i)-(ii)",
+  "conflict": "Guide has 3 degrees only as a key answer; 2:1 missing",
+  "item": "Ride-on mobile scaffold",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-005",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Powered mobile scaffold with riders: force applied at the wheels, speed no more than 1 ft per second.",
+  "src": "1926.452(w)(6)(iv)",
+  "conflict": "",
+  "item": "Mobile scaffold speed",
+  "mm": {
+   "item": "Mobile scaffold speed",
+   "min": "",
+   "max": "1 ft/s"
+  },
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-006",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Riders on a moving mobile scaffold may not stand on any part extending beyond the wheels; outrigger frames on both sides if used.",
+  "src": "1926.452(w)(6)(iii),(v)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-007",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Mobile scaffold casters and wheels are locked when the scaffold is used in one place; warn everyone aboard before moving it.",
+  "src": "1926.452(w)(2),(10)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-008",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffolds may not be moved horizontally with workers on them unless PE-designed for it, or mobile per 1926.452(w).",
+  "src": "1926.451(f)(5)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-009",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Outrigger scaffold platform: front edge no more than 3 in from the work face (general rule 14 in; plastering and lathing 18 in).",
+  "src": "1926.451(b)(3)(i)-(ii)",
+  "conflict": "Guide has 3 in and 18 in only as key answers",
+  "item": "Outrigger scaffold to face",
+  "mm": {
+   "item": "Outrigger scaffold to face",
+   "min": "",
+   "max": "3 in"
+  },
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-010",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Outrigger scaffold beams: inboard end at least 1.5 times the outboard length, measured from the fulcrum.",
+  "src": "1926.452(i)(1)",
+  "conflict": "",
+  "item": "Outrigger inboard length",
+  "mm": {
+   "item": "Outrigger inboard length",
+   "min": "1.5 x outboard",
+   "max": ""
+  },
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-011",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Outrigger scaffold fulcrum rests on bearings at least 6 in in each horizontal direction; the whole scaffold is engineer-designed.",
+  "src": "1926.452(i)(3),(8)",
+  "conflict": "",
+  "item": "Outrigger fulcrum bearing",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-012",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Two-point adjustable suspension (swing stage) platforms: max 36 in wide unless a qualified person designs against instability. No minimum beyond the general 18 in.",
+  "src": "1926.452(p)(1); 1926.451(b)(2)",
+  "conflict": "HANDOFF says 20 to 36 in; current eCFR has only the 36 in max (20 in is not in the text)",
+  "item": "Swing stage width",
+  "mm": {
+   "item": "Swing stage width",
+   "min": "18 in",
+   "max": "36 in"
+  },
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-013",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Light-metal swing stage platforms rated 750 lb or less and 40 ft or shorter must be tested and listed by a nationally recognized lab.",
+  "src": "1926.452(p)(4)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-014",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Swing stages: pass from one platform to another only at the same height, abutting, using walk-through stirrups.",
+  "src": "1926.452(p)(6)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-015",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Two single-point suspension scaffolds joined together must meet the two-point scaffold rules.",
+  "src": "1926.452(o)(1)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-016",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Boatswains' chair: tackle and seat slings of 5/8 in first-grade manila or equal; 3/8 in wire rope slings near welding.",
+  "src": "1926.452(o)(3),(5),(6)",
+  "conflict": "",
+  "item": "Boatswains chair rope",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-017",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Single- and two-point adjustable suspension scaffolds: each worker needs both a personal fall arrest system and a guardrail.",
+  "src": "1926.451(g)(1)(ii)",
+  "conflict": "Guide has this only as a key answer",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-018",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Guardrail toprail on single- or two-point suspension scaffolds must hold 100 lb; on all other scaffolds 200 lb.",
+  "src": "1926.451(g)(4)(vii)",
+  "conflict": "Guide gives only 200 lb (Subpart M)",
+  "item": "Scaffold toprail strength",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-019",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Top rail height 36 to 45 in on scaffolds placed in service before Jan 1, 2000, and on suspended scaffolds needing both guardrail and PFAS.",
+  "src": "1926.451(g)(4)(ii)",
+  "conflict": "Guide gives only 38 to 45 in",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-020",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "PFAS only (no guardrail option): boatswains' chair, catenary, float, needle beam and ladder jack scaffolds.",
+  "src": "1926.451(g)(1)(i)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-021",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Crawling board (chicken ladder): PFAS, a guardrail, or a 3/4 in grabline beside the board.",
+  "src": "1926.451(g)(1)(iii)",
+  "conflict": "",
+  "item": "Crawling board grabline",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-022",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Crawling boards run from the roof peak to the eaves and are secured by ridge hooks or equal.",
+  "src": "1926.452(m)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-023",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Roof bracket scaffolds: brackets fit the roof pitch, nailed in place, or tied with 3/4 in first-grade manila rope when nails are impractical.",
+  "src": "1926.452(h)",
+  "conflict": "",
+  "item": "Roof bracket rope",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-024",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Roof bracket, ladder jack, top plate bracket and pump jack scaffold platforms: 12 in wide minimum (roof bracket width stayed).",
+  "src": "1926.451(b)(2)(i)",
+  "conflict": "Guide has 12 in only as a key answer",
+  "item": "Bracket scaffold width",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-025",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Ladder jack platforms max 20 ft; no job-made ladders; a jack bearing on rungs only needs at least 10 in on each rung.",
+  "src": "1926.452(k)(1)-(3)",
+  "conflict": "Guide has 20 ft only as a key answer",
+  "item": "Ladder jack height",
+  "mm": {
+   "item": "Ladder jack height",
+   "min": "",
+   "max": "20 ft"
+  },
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-026",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Step, platform and trestle ladder scaffolds: platform no higher than the second highest rung or step; no bridging.",
+  "src": "1926.452(n)(1),(4)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-027",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Pump jack: two positive gripping mechanisms per bracket; extra brace about 4 ft above a brace being passed; workbench not a platform.",
+  "src": "1926.452(j)(1),(2),(4)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-028",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Horse scaffolds: max two tiers or 10 ft, whichever is less; each horse directly over the one below.",
+  "src": "1926.452(f)(1)-(2)",
+  "conflict": "Guide has this only as a key answer",
+  "item": "Horse scaffold height",
+  "mm": {
+   "item": "Horse scaffold height",
+   "min": "",
+   "max": "10 ft or 2 tiers"
+  },
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-029",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Bricklayers' square scaffolds: max three tiers, each square directly above the other.",
+  "src": "1926.452(e)(4)",
+  "conflict": "",
+  "item": "Square scaffold tiers",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-030",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Engineer design: pole scaffolds over 60 ft; tube and coupler and fabricated frame scaffolds over 125 ft.",
+  "src": "1926.452(a)(10),(b)(10),(c)(6)",
+  "conflict": "Guide says engineer over 125 ft for all scaffolds",
+  "item": "Engineer-designed scaffold",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-031",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Pole scaffold bearers extend at least 3 in past the outside edges of runners.",
+  "src": "1926.452(a)(6)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-032",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Repair bracket scaffolds: brackets secured by wire rope at least 1/2 in diameter; turnbuckle at least 1 in.",
+  "src": "1926.452(x)(1),(7)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-033",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Platform more than 10 ft long: max 18 in overhang past its support (10 ft or less: 12 in).",
+  "src": "1926.451(b)(5)(ii)",
+  "conflict": "Guide gives only 12 in",
+  "item": "Long plank overhang",
+  "mm": {
+   "item": "Long plank overhang",
+   "min": "",
+   "max": "18 in"
+  },
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-034",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold access is needed when the platform is more than 2 ft above or below the access point; allowed: ladders, stair towers, ladder stands, ramps.",
+  "src": "1926.451(e)(1)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-035",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Cross braces may never be used as a means of scaffold access.",
+  "src": "1926.451(e)(1)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-036",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Hook-on ladders on supported scaffolds over 35 ft high need rest platforms at 35 ft max vertical intervals.",
+  "src": "1926.451(e)(2)(iii)",
+  "conflict": "Guide has 35 ft only as a key answer",
+  "item": "Scaffold ladder rest platform",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-037",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Stairway-type ladders (ladder stands): bottom step 24 in max above the base; steps 16 in wide min (11.5 in on mobile scaffolds).",
+  "src": "1926.451(e)(3)",
+  "conflict": "Guide has 16 in only as a key answer",
+  "item": "Ladder stand step width",
+  "mm": {
+   "item": "Ladder stand step width",
+   "min": "16 in",
+   "max": ""
+  },
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-038",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold stair towers: bottom step 24 in max; 18 in wide between stairrails; landing 18 by 18 in at each level.",
+  "src": "1926.451(e)(4)(viii)-(ix)",
+  "conflict": "",
+  "item": "Stair tower width",
+  "mm": {
+   "item": "Stair tower width",
+   "min": "18 in",
+   "max": ""
+  },
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-039",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold stair towers are set between 40 and 60 degrees from horizontal; stairrail 28 to 37 in above the tread.",
+  "src": "1926.451(e)(4)(vii),(xi)",
+  "conflict": "Guide gives only building stairs at 30 to 50 degrees",
+  "item": "Stair tower angle",
+  "mm": {
+   "item": "Stair tower angle",
+   "min": "40 deg",
+   "max": "60 deg"
+  },
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-040",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold ramps and walkways: guardrails at 6 ft or more; slope max 1 in 3 (20 degrees); cleats 14 in max apart when steeper than 1 in 8.",
+  "src": "1926.451(e)(5)",
+  "conflict": "",
+  "item": "Scaffold ramp slope",
+  "mm": {
+   "item": "Scaffold ramp slope",
+   "min": "",
+   "max": "1 in 3 (20 deg)"
+  },
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-041",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Direct access from another surface only when the scaffold is within 14 in horizontally and 24 in vertically of it.",
+  "src": "1926.451(e)(8)",
+  "conflict": "",
+  "item": "Direct scaffold access",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-042",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold end frames may be climbed during erection only if rungs are parallel, level and no more than 22 in apart.",
+  "src": "1926.451(e)(9)(iii)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-043",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "A competent person inspects scaffolds for visible defects before each work shift and after anything that could affect strength.",
+  "src": "1926.451(f)(3)",
+  "conflict": "Guide has this only for trenches",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-044",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Suspension scaffold ropes are inspected by a competent person before each work shift and after any damaging event.",
+  "src": "1926.451(d)(10)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-045",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffolds are erected, moved, dismantled or altered only under a competent person's supervision, by trained workers.",
+  "src": "1926.451(f)(7)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-046",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "No scaffold work in storms or high winds unless a competent person says it is safe and workers use PFAS or wind screens.",
+  "src": "1926.451(f)(12)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-047",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "No boxes, barrels or ladders on scaffold platforms to gain height (ladders only on large area scaffolds meeting conditions).",
+  "src": "1926.451(f)(14)-(15)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-048",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold ties: at the 4:1 height, then every 20 ft vertically for scaffolds 3 ft wide or less, 26 ft for wider ones.",
+  "src": "1926.451(c)(1)(ii)",
+  "conflict": "Guide gives the 4:1 trigger only",
+  "item": "Scaffold tie spacing",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-049",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Roof and floor connections and counterweights resist 4x tipping moment at hoist rated load, or 1.5x at stall load, whichever greater.",
+  "src": "1926.451(a)(2)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-050",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Hoist stall load may not exceed 3 times its rated load; winding drum keeps at least 4 wraps at the lowest point.",
+  "src": "1926.451(a)(5),(d)(6)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-051",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold workers are trained by a qualified person; erectors, dismantlers and inspectors by a competent person; retrain when site or gear changes.",
+  "src": "1926.454(a)-(c)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-052",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Fall protection for erectors and dismantlers of supported scaffolds: required where a competent person finds it feasible and not a greater hazard.",
+  "src": "1926.451(g)(2)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-053",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Vertical lifelines on scaffolds are anchored independently; never to standpipes, vents, conduit, outrigger beams or counterweights.",
+  "src": "1926.451(g)(3)(i)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-055",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Duty types IA, I, II, III come from ANSI A14 (1982) in Subpart X Appendix A; Type IAA comes from ANSI A14 (2009), non-mandatory.",
+  "src": "OSHA 3660; 1926 Subpart X App. A",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-056",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladders may not be loaded beyond their maximum intended load or the manufacturer's rated capacity.",
+  "src": "1926.1053(b)(3)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-057",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed ladders must hold at least two 250 lb loads between any two consecutive attachments, plus ice, wind and impact loads.",
+  "src": "1926.1053(a)(1)(iii)",
+  "conflict": "",
+  "item": "Fixed ladder load",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-058",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Extension trestle ladders: base section rungs 8 to 18 in apart; extension section 6 to 12 in.",
+  "src": "1926.1053(a)(3)(iii)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-059",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladders may not be tied together for length unless designed for it; separate ladders to a work area are offset with a landing.",
+  "src": "1926.1053(a)(7),(10)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-060",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Wood ladders may not be painted with an opaque coating, except labels on one face of a side rail.",
+  "src": "1926.1053(a)(12)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-061",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed ladder clearances: 7 in behind rungs (4.5 in in elevator pits); 30 in on the climbing side (24 in with a deflector).",
+  "src": "1926.1053(a)(13)-(15)",
+  "conflict": "",
+  "item": "Fixed ladder clearance",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-062",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed ladders without cages: 15 in clear on each side of the centerline.",
+  "src": "1926.1053(a)(17)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-063",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed ladder climb of 24 ft or more: ladder safety device; or self-retracting lifeline with rest platforms every 150 ft; or cage with 50 ft sections.",
+  "src": "1926.1053(a)(19)",
+  "conflict": "Guide gives cage at 24 ft and 50 ft sections only",
+  "item": "Fixed ladder 24 ft",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-064",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladder cages: 27 to 30 in from rung centerline; bottom 7 to 8 ft above the base; top 42 in above the platform; bands 4 ft max apart.",
+  "src": "1926.1053(a)(20)",
+  "conflict": "",
+  "item": "Ladder cage",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-065",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed ladder safety device: survives an 18 in drop of 500 lb, activates within 2 ft, limits descent to 7 ft per second.",
+  "src": "1926.1053(a)(22)",
+  "conflict": "",
+  "item": "Ladder safety device",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-066",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Through fixed ladder step-across distance: 7 to 12 in from rung centerline to the landing.",
+  "src": "1926.1053(a)(16)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-067",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladders where workers could contact energized equipment must have nonconductive side rails.",
+  "src": "1926.1053(b)(12)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-068",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Do not use the top or top step of a stepladder as a step, or climb its rear cross-bracing unless built for it.",
+  "src": "1926.1053(b)(13)-(14)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-069",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "A competent person inspects ladders periodically and after any incident; defective ones are tagged Do Not Use and taken out of service.",
+  "src": "1926.1053(b)(15)-(16)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-070",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladder use: face the ladder, keep at least one hand on it, carry nothing that could cause a fall; single-rail ladders banned.",
+  "src": "1926.1053(b)(19)-(22)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-071",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladders in doorways, driveways or passageways are secured or barricaded; area at top and bottom kept clear.",
+  "src": "1926.1053(b)(8)-(9)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-072",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "If a portable ladder cannot extend 3 ft above the landing, secure its top to a rigid support and give a grab rail.",
+  "src": "1926.1053(b)(1)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-073",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladder and stair users are trained by a competent person, including the maximum intended load of ladders used.",
+  "src": "1926.1060(a)(1)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-074",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Ground-fault protection on construction sites: either GFCIs or an assured equipment grounding conductor program (AEGCP).",
+  "src": "1926.404(b)(1)(i)",
+  "conflict": "Guide says only GFCI on temporary power",
+  "item": "GFCI or AEGCP",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-075",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "GFCIs are required on all 120 V, single-phase, 15 and 20 A receptacles that are not permanent building wiring.",
+  "src": "1926.404(b)(1)(ii)",
+  "conflict": "",
+  "item": "GFCI receptacles",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-076",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Exception: two-wire single-phase portable or vehicle generators rated 5 kW or less with insulated conductors need no GFCI.",
+  "src": "1926.404(b)(1)(ii)",
+  "conflict": "",
+  "item": "Small generator GFCI",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-077",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "AEGCP: written program kept at the jobsite; one or more competent persons run it.",
+  "src": "1926.404(b)(1)(iii)(A)-(B)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-078",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "AEGCP: visually inspect each cord set, plug, receptacle and cord-connected tool before each day's use.",
+  "src": "1926.404(b)(1)(iii)(C)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-079",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "AEGCP tests: grounding conductor continuity, and correct attachment of the grounding conductor at each receptacle and plug.",
+  "src": "1926.404(b)(1)(iii)(D)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-080",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "AEGCP tests are done before first use, after repairs, after suspected damage, and every 3 months (6 months for fixed, protected cords).",
+  "src": "1926.404(b)(1)(iii)(E)",
+  "conflict": "Guide gives only every 3 months",
+  "item": "AEGCP test interval",
+  "mm": {
+   "item": "AEGCP test interval",
+   "min": "",
+   "max": "3 months"
+  },
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-081",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "AEGCP test results are recorded by log, color coding or other means and kept at the jobsite.",
+  "src": "1926.404(b)(1)(iii)(G)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-082",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Respirator fit test: before first use, whenever a different facepiece is used, and at least annually.",
+  "src": "1910.134(f)(2); 1926.103",
+  "conflict": "Guide has annual only as a key answer",
+  "item": "Respirator fit test",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-083",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Construction respirator rule 1926.103 is identical to general industry 1910.134.",
+  "src": "1926.103",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-084",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Refit test when weight, dental work, facial scarring or surgery could change the fit.",
+  "src": "1910.134(f)(3)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-085",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Qualitative (taste or smell) fit test only for negative-pressure air-purifying respirators needing fit factor 100 or less.",
+  "src": "1910.134(f)(6)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-086",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Quantitative fit test passes at fit factor 100 or more for half facepieces, 500 or more for full facepieces.",
+  "src": "1910.134(f)(7)",
+  "conflict": "",
+  "item": "QNFT pass",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-087",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Fit testing applies to tight-fitting facepieces; test with the same make, model, style and size the worker will use.",
+  "src": "1910.134(f)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-088",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Respirator training is repeated at least annually.",
+  "src": "1910.134(k)(5)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-089",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "SDS has 16 sections in fixed order; section 8 is exposure controls and personal protection.",
+  "src": "1910.1200(g)(2)(viii)",
+  "conflict": "Guide has section 8 only as a key answer",
+  "item": "SDS section 8",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-090",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Other SDS sections: 1 identification, 2 hazards, 4 first aid, 5 fire-fighting, 7 handling and storage, 9 physical properties, 11 toxicology.",
+  "src": "1910.1200(g)(2)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-091",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "OSHA does not enforce SDS sections 12 to 15 (ecological, disposal, transport, regulatory).",
+  "src": "1910.1200(g)(2) Note 2",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-092",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "SDS copies must be readily accessible to workers during each shift; electronic access is fine if nothing blocks it.",
+  "src": "1910.1200(g)(8)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-093",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos Class I: removing thermal system insulation (TSI) and surfacing ACM or PACM.",
+  "src": "1926.1101(b)",
+  "conflict": "Guide has this only as a key answer",
+  "item": "Asbestos Class I",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-094",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos Class II: removing other ACM, such as roofing and siding shingles, floor tile, wallboard and mastics.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-095",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos Class III: repair and maintenance where ACM is likely disturbed. Class IV: custodial contact without disturbing, and cleanup.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-096",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "ACM means material with more than 1 percent asbestos; PACM is TSI and surfacing material in buildings built 1980 or earlier.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "ACM threshold",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-097",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "All Class I, II and III asbestos work is done inside a demarcated regulated area.",
+  "src": "1926.1101(e)(1)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-098",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "ACM roofing: remove intact where feasible, wet methods if not intact, mist cutters, HEPA-collect power cutter dust (smooth BUR may wet-wipe).",
+  "src": "1926.1101(g)(8)(ii)(A)-(D)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-099",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos roofing is never dropped or thrown; lower by hand, dust-tight chute, crane or hoist by the end of the shift.",
+  "src": "1926.1101(g)(8)(ii)(E)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-100",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Intact asbestos roofing repairs under 25 sq ft per roof per day need no wet methods if done by hand with no visible dust.",
+  "src": "1926.1101(g)(8)(ii)(H)",
+  "conflict": "",
+  "item": "Small roof ACM repair",
+  "mm": {
+   "item": "Small roof ACM repair",
+   "min": "",
+   "max": "under 25 sq ft"
+  },
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-101",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos training: Class II at least 8 hours hands-on; Class III at least 16 hours; Class IV awareness at least 2 hours.",
+  "src": "1926.1101(k)(9)",
+  "conflict": "",
+  "item": "Asbestos training hours",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-102",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos competent person for Class I and II work is trained to EPA Model Accreditation Plan supervisor level.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-103",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Silica rule does not apply where exposure stays below 25 µg/m3 (8-hr TWA, the action level) under any foreseeable condition.",
+  "src": "1926.1153(a)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-104",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Silica Table 1 lists tools and tasks with set water or dust controls and respirators; follow it fully or assess exposure under the 50 µg/m³ PEL.",
+  "src": "1926.1153(c)-(d)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-105",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Table 1 handheld power saw (tile, concrete): integrated water feed; outdoors no respirator up to 4 hr per shift, APF 10 over 4 hr.",
+  "src": "1926.1153 Table 1(ii)",
+  "conflict": "",
+  "item": "Silica saw outdoors",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-106",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Table 1 handheld saw indoors or enclosed: APF 10 respirator at any duration. Several Table 1 tasks over 4 hr total use the over-4-hr column.",
+  "src": "1926.1153 Table 1(ii); (c)(3)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-107",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Fiber-cement saws 8 in blade or smaller, outdoors only, with dust collector (99 percent filter): no respirator needed.",
+  "src": "1926.1153 Table 1(iii)",
+  "conflict": "",
+  "item": "Fiber-cement saw",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-108",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Silica: no dry sweeping or compressed air cleaning when wet sweeping or HEPA vacuum is feasible.",
+  "src": "1926.1153(f)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-109",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Silica written exposure control plan required, with a competent person making frequent and regular jobsite inspections.",
+  "src": "1926.1153(g)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-110",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Silica medical exam within 30 days of assignment, repeated every 3 years, for workers wearing respirators 30 or more days a year.",
+  "src": "1926.1153(h)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-111",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Lead action level 30 µg/m³ and PEL 50 µg/m³, both 8-hour TWAs.",
+  "src": "1926.62(b),(c)(1)",
+  "conflict": "Guide gives 50 µg/m³ only; action level missing",
+  "item": "Lead action level",
+  "mm": {
+   "item": "Lead action level",
+   "min": "30 µg/m³ action level",
+   "max": "50 µg/m³ PEL"
+  },
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-112",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Lead shifts over 8 hours: allowable exposure equals 400 divided by hours worked.",
+  "src": "1926.62(c)(2)",
+  "conflict": "",
+  "item": "Lead long shift",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-113",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Monitor every 6 months at or above action level, quarterly above PEL; stop after two readings 7+ days apart below action level.",
+  "src": "1926.62(d)(6)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-114",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Until assessed, manual scraping, sanding, heat gun or demolition on lead paint is treated as exposure above the PEL (up to 10 times).",
+  "src": "1926.62(d)(2)(i)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-04-115",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Lead medical program for exposure at or above the action level more than 30 days in any 12 months; remove at blood lead 50 µg/dl.",
+  "src": "1926.62(j)(1)(ii),(k)(1)(i)",
+  "conflict": "",
+  "agent": "r0-miner-04",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-001",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "FBC 2023 1507.3 points tile installation, slope and underlayment to the FRSA/TRI Florida High Wind Concrete and Clay Roof Tile Installation Manual, 7th edition.",
+  "src": "FBC 1507.3.2, 1507.3.3",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-002",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Tile deck: solid sheathing unless the tile is designed and tested for spaced boards; sheathing at least nominal 1 in lumber or 15/32 in plywood.",
+  "src": "FBC 1507.3.1; FRSA/TRI manual 6th ed. p. 4",
+  "conflict": "",
+  "item": "Tile deck minimum",
+  "mm": {
+   "item": "Tile deck plywood thickness",
+   "min": "15/32 in",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-003",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "NRCA: no OSB under clay or concrete tile, and no tile over wood panel decks under 5/8 in nominal on a reroof.",
+  "src": "R159 pp. 582, 584",
+  "conflict": "Guide says check R159 on OSB; a key accepts 15/32 in OSB",
+  "item": "NRCA tile deck",
+  "mm": {
+   "item": "NRCA tile reroof panel thickness",
+   "min": "5/8 in",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-004",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Tile reroof deck must be continuous; NRCA says cover or fill any deck gap wider than 1/4 in.",
+  "src": "R159 p. 584",
+  "conflict": "",
+  "mm": {
+   "item": "Tile deck gap before filling",
+   "min": "",
+   "max": "1/4 in"
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-005",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Do not install tile underlayment over wet surfaces; repair damaged underlayment, flashing or battens at once with like materials.",
+  "src": "FRSA/TRI manual 6th ed. p. 3",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-006",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Load tile in uniform stacks spread over the roof, never concentrated; temporary battens may be added to help load the roof.",
+  "src": "FRSA/TRI manual 6th ed. p. 3",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-007",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Tile roofs need code attic ventilation (FBC 1203, FRC R806) or a sealed attic; vents meet ICC-ES AC132.",
+  "src": "FRSA/TRI manual 6th ed. p. 3",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-008",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Tile profiles: flat or low profile rise 1/2 in or less; medium over 1/2 in with rise-to-width 1:5 or less; high profile over 1:5.",
+  "src": "FRSA/TRI manual 6th ed. glossary pp. 51 to 52",
+  "conflict": "",
+  "item": "Tile profile classes",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-009",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Foam paddy: a prepared polyurethane foam adhesive mix used to stick a roof tile to the underlayment. A mortar paddy does the same with mortar.",
+  "src": "FRSA/TRI manual 6th ed. glossary pp. 51 to 52",
+  "conflict": "",
+  "item": "Foam paddy",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-010",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Bedding: setting roof tile in mortar or a polyurethane foam paddy; bedding is structural attachment. Point-up mortar only fills voids and is not structural.",
+  "src": "FRSA/TRI manual 6th ed. glossary pp. 50, 52",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-011",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Cross bond (staggered): side laps offset from the course below. Straight bond: side laps in line; not recommended for flat or low profile tile.",
+  "src": "FRSA/TRI manual 6th ed. p. 12, glossary",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-012",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Storm clip (hurricane clip): a device at or near the tile nose that resists wind uplift.",
+  "src": "FRSA/TRI manual 6th ed. glossary p. 53",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-013",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Roof tile adhesive must have FBC Product Approval tested to SSTD 11-99; foam adhesives must meet listed ASTM property tests.",
+  "src": "FRSA/TRI manual 6th ed. pp. 4, 52",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-014",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Single-ply tile system: a self-adhered underlayment, minimum 40 mil (SBS, APP or equal, ASTM D1970), applied directly to the deck.",
+  "src": "FRSA/TRI manual 6th ed. pp. 4, 7",
+  "conflict": "",
+  "mm": {
+   "item": "Self-adhered tile underlayment thickness",
+   "min": "40 mil",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-015",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Self-adhered tile underlayment must survive at least 90 days of UV exposure in testing.",
+  "src": "FRSA/TRI manual 6th ed. p. 4",
+  "conflict": "",
+  "mm": {
+   "item": "Self-adhered underlayment UV exposure rating",
+   "min": "90 days",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-016",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Single-ply: run horizontally, backnail 12 in o.c. near top edge, 4 in headlap, 6 in side laps, 4 in up walls, 6 in over hips and ridges.",
+  "src": "FRSA/TRI manual 6th ed. p. 7",
+  "conflict": "",
+  "item": "Single-ply tile underlayment laps",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-017",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Two-ply base sheet: self-adhered or nailed with tin tags or cap nails; 6 in side laps, 4 in headlaps, 4 in up vertical surfaces.",
+  "src": "FRSA/TRI manual 6th ed. p. 8",
+  "conflict": "",
+  "item": "Two-ply base sheet laps",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-018",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Two-ply cap sheet: 6 in side laps, 3 in headlaps, backnailed 12 in o.c.; hot-mopped at 25 lb per square plus or minus 15%.",
+  "src": "FRSA/TRI manual 6th ed. p. 8",
+  "conflict": "",
+  "item": "Two-ply cap sheet laps",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-019",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Cold-process tile cap sheets in windy conditions may need spot nailing at the laps, 3 ft o.c. maximum.",
+  "src": "FRSA/TRI manual 6th ed. p. 8",
+  "conflict": "",
+  "mm": {
+   "item": "Cold-process cap sheet spot nails",
+   "min": "",
+   "max": "3 ft o.c."
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-020",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Tile underlayment asphalt: ASTM D312 Type III or IV; felt No. 30 = ASTM D226 Type II; 90 lb roll roofing at least 74 lb, ASTM D6380.",
+  "src": "FRSA/TRI manual 6th ed. pp. 3 to 4",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-021",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Tile underlayment nails or cap nails: 12 ga minimum, 1 in into the deck or through it; tin tags 1-5/8 to 2 in diameter, 32 ga.",
+  "src": "FRSA/TRI manual 6th ed. p. 5",
+  "conflict": "",
+  "mm": {
+   "item": "Tin tag diameter",
+   "min": "1-5/8 in",
+   "max": "2 in"
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-022",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Valley underlayment option: a 36 in wide sheet centered in the valley (center cut valley), or weave every course past the centerline (full weave).",
+  "src": "FRSA/TRI manual 6th ed. pp. 7 to 8",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-023",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "RC&E names three basic tile underlayment systems: one-ply non-sealed, one-ply sealed, two-ply sealed.",
+  "src": "R116 p. 189",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-024",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "FBC tile reroof exception: existing self-adhered mod bit underlayment may stay if a two-ply system goes over the whole roof.",
+  "src": "FBC 1507.3.3 exception",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-025",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Raised fascia and wood starter strips dam water at the eave, so both need an anti-ponding system.",
+  "src": "FRSA/TRI manual 6th ed. pp. 7 to 8",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-026",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "Battens are used only at 4:12 and steeper (optional there); below 4:12 tile goes direct to deck with no battens.",
+  "src": "FRSA/TRI manual 6th ed. pp. 6, 12",
+  "conflict": "Guide keys say battens required at 7:12 and steeper",
+  "mm": {
+   "item": "Slope allowing tile battens",
+   "min": "4:12",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-027",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "Horizontal battens: nominal 1 x 2 in minimum, 4 ft max length unless 1/2 in weep holes every 4 ft; 1/2 in gaps at ends.",
+  "src": "FRSA/TRI manual 6th ed. pp. 3, 12",
+  "conflict": "",
+  "item": "Horizontal batten size",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-028",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "Battens nailed max 24 in o.c., penetrating 3/4 in or through the sheathing; stapled battens 12 in o.c., 16 ga, 7/16 in crown.",
+  "src": "FRSA/TRI manual 6th ed. p. 12",
+  "conflict": "",
+  "mm": {
+   "item": "Batten fastener spacing (nails)",
+   "min": "",
+   "max": "24 in o.c."
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-029",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "Staples may not attach battens in adhesive-set tile systems.",
+  "src": "FRSA/TRI manual 6th ed. p. 12",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-030",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "Elevated or counter-batten tile systems need FBC Product Approval.",
+  "src": "FRSA/TRI manual 6th ed. pp. 3, 12",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-031",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "With battens, hold the top tile course about 1-1/2 in down from the ridge frame.",
+  "src": "FRSA/TRI manual 6th ed. p. 12",
+  "conflict": "Guide: top batten max 2 in from apex [RC&E p. 191]",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-032",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "When battens are used, preformed metals and transitional flashings are required; transitional flashing turns up at least 1 in as a water diverter.",
+  "src": "FRSA/TRI manual 6th ed. pp. 7, 9",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-033",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile overhang at the eave: at least 3/4 in, no more than 2 in, statewide per the FRSA/TRI manual, not only in HVHZ.",
+  "src": "FRSA/TRI manual 6th ed. p. 12",
+  "conflict": "",
+  "mm": {
+   "item": "Tile eave overhang (statewide)",
+   "min": "3/4 in",
+   "max": "2 in"
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-034",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile nails: 10d corrosion-resistant, 3 in long, about 0.121 in shank; ring shank 18 to 22 rings per inch; 3/4 in into deck or through.",
+  "src": "FRSA/TRI manual 6th ed. p. 5",
+  "conflict": "",
+  "item": "Tile nail",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-035",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile screws: corrosion resistant, minimum #8 coarse thread, 2-1/2 in long or 3/4 in into the deck.",
+  "src": "FRSA/TRI manual 6th ed. p. 5",
+  "conflict": "",
+  "item": "Tile screw",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-036",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Rake and trim tile: at least 10d 11 ga nails or #8 screws, 3/4 in into substrate or rafter; two 10d nails per rake tile.",
+  "src": "FRSA/TRI manual 6th ed. pp. 4, 15",
+  "conflict": "Guide lists two 10d per rake tile as HVHZ only (RAS 120)",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-037",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile attaching wire must be at least 0.083 in diameter.",
+  "src": "FBC 1507.3.6; FRC R905.3.6",
+  "conflict": "",
+  "mm": {
+   "item": "Tile attaching wire",
+   "min": "0.083 in",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-038",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Foam adhesive-set tile, 2:12 to 6:12: no fasteners needed besides the adhesive.",
+  "src": "FRSA/TRI manual 6th ed. p. 12",
+  "conflict": "",
+  "item": "Foam tile 2:12 to 6:12",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-039",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Foam-set tile over 6:12 to 7:12: fasten every tile in the first course and every third tile every fifth course, plus adhesive.",
+  "src": "FRSA/TRI manual 6th ed. p. 13",
+  "conflict": "",
+  "item": "Foam tile 6:12 to 7:12",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-040",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Foam-set tile over 7:12: fasten every tile in addition to the adhesive, through the nail hole nearest the overlock.",
+  "src": "FRSA/TRI manual 6th ed. p. 13",
+  "conflict": "",
+  "item": "Foam tile over 7:12",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-041",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Adhesive-set tile on battens with protruding anchor lugs needs no added fasteners.",
+  "src": "FRSA/TRI manual 6th ed. p. 13",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-042",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile attachment must resist the aerodynamic uplift moment from the building design pressures; allowable moment must equal or exceed required.",
+  "src": "FRSA/TRI manual 6th ed. pp. 13, 16",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-043",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "At walls in mechanically attached systems, cut tiles to within 1 in of the wall and attach them with adhesive.",
+  "src": "FRSA/TRI manual 6th ed. p. 16",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-044",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Replace a broken tile by breaking it out, keeping underlayment intact, removing lugs if needed, and setting the new tile in adhesive.",
+  "src": "FRSA/TRI manual 6th ed. p. 16",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-045",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "Field tile mortar must be factory premixed and bagged with FBC Product Approval; job-site mortar (ASTM C270) only for cosmetic work and weather block.",
+  "src": "FRSA/TRI manual 6th ed. p. 4",
+  "conflict": "Guide gives RAS 113 job mortar (HVHZ, 24 ft max) and RC&E 1:4 mix",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-046",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "Tile mortar: ASTM C91 Type M cement and ASTM C144 sand; hip and ridge mortar also tested to SSTD 11-99.",
+  "src": "FRSA/TRI manual 6th ed. p. 4",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-047",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "RC&E fill mortar: 1 part Type M or 1-1/2 parts Type S to 4 parts sand.",
+  "src": "R116 p. 216",
+  "conflict": "Guide gives only 1 Type M : 4 sand",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-048",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "Mortar eave closure only on granular-surfaced underlayment; elevate eave tile to plane and form at least one 3/8 in weep hole per tile.",
+  "src": "FRSA/TRI manual 6th ed. p. 12",
+  "conflict": "Guide lists the 3/8 in weep hole as RAS 120 only",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-049",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "RC&E: pack the spaces under the front of eave tiles with color-matched Type M mortar.",
+  "src": "R116 p. 193",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-050",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "NRCA tile valley metal: at least 24 in wide.",
+  "src": "R159 p. 231",
+  "conflict": "Guide gives only FBC 11 in each side",
+  "mm": {
+   "item": "NRCA tile valley metal width",
+   "min": "24 in",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-051",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "NRCA tile head lap: at least 3 in, but 2 in is allowed for tile on very steep slopes.",
+  "src": "R159 p. 226",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-052",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "FRSA/TRI open valley metal with edge returns: 16 in wide (24 in stretch-out), 1 in center diverter, 1 in edge returns.",
+  "src": "FRSA/TRI manual 6th ed. p. 9",
+  "conflict": "Guide: FBC 11 in each side of center",
+  "item": "Open tile valley metal",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-053",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "FRSA/TRI closed valley metal: 16 in wide (24 in stretch-out), 2-1/2 in center diverter, 1 in edge returns, statewide not only HVHZ.",
+  "src": "FRSA/TRI manual 6th ed. p. 9",
+  "conflict": "Guide lists 16 in and 2-1/2 in as HVHZ RAS 119 only",
+  "item": "Closed tile valley metal",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-054",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Valley metal edge returns are clipped to the deck max 16 in o.c. or at each tile course.",
+  "src": "FRSA/TRI manual 6th ed. p. 9",
+  "conflict": "",
+  "mm": {
+   "item": "Valley metal clip spacing",
+   "min": "",
+   "max": "16 in o.c."
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-055",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Metal flashing without returns: 12 ga nails 6 in o.c. near the edge; all joints lapped 6 in and set in cement or sealant.",
+  "src": "FRSA/TRI manual 6th ed. p. 9",
+  "conflict": "",
+  "mm": {
+   "item": "Tile flashing metal joint lap",
+   "min": "6 in",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-056",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Standard rolled tile valley metal: at least 16 in wide.",
+  "src": "FRSA/TRI manual 6th ed. p. 10",
+  "conflict": "",
+  "mm": {
+   "item": "Rolled tile valley metal",
+   "min": "16 in",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-057",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Open tile valley: chalk lines at least 2 in each side of center; trim tile is not recommended in valleys.",
+  "src": "FRSA/TRI manual 6th ed. p. 13",
+  "conflict": "",
+  "mm": {
+   "item": "Open tile valley gap each side",
+   "min": "2 in",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-058",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Tile wall flashing: preformed with returns 5 x 6 in L, 1 in return (12 in stretch-out); standard wall metal 4 x 4 in L minimum.",
+  "src": "FRSA/TRI manual 6th ed. p. 10",
+  "conflict": "",
+  "item": "Tile wall flashing",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-059",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Wall flashing ending at the eave extends at least 1 in past it; kicker cut into pan, set in flashing cement, sealant or coating.",
+  "src": "FRSA/TRI manual 6th ed. p. 10",
+  "conflict": "",
+  "mm": {
+   "item": "Wall metal past eave",
+   "min": "1 in",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-060",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Optional tile counterflashing laps the wall flashing top flange 2-1/2 in, joints 6 in, fastened 6 in o.c. or set in a reglet.",
+  "src": "FRSA/TRI manual 6th ed. p. 11",
+  "conflict": "",
+  "mm": {
+   "item": "Tile counterflashing lap",
+   "min": "2-1/2 in",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-061",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Tile eave and drip edge metal fastened 6 in o.c., joints lapped 3 in and sealed, primed before the next underlayment ply.",
+  "src": "FRSA/TRI manual 6th ed. pp. 7 to 8",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-062",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Tile soil stacks: lead at least 2.5 psf; preformed soil flashing base at least 18 x 18 in, woven into the tile courses.",
+  "src": "FRSA/TRI manual 6th ed. pp. 4, 16",
+  "conflict": "",
+  "item": "Tile soil stack flashing",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-063",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Eave closures: metal strip fastened 18 in o.c. (6 in if it includes the drip edge); rubber closure three fasteners per 36 in strip.",
+  "src": "FRSA/TRI manual 6th ed. p. 12",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-064",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "HVHZ tile apron flashing: at least 4 in onto the tile, vertical flange fastened within 1 in of its edge, 6 in o.c.",
+  "src": "RAS 119 sec. 3.07 A",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ tile apron onto tile",
+   "min": "4 in",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-065",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Hip and ridge tile: three attachment methods: mechanical, adhesive-set, mortar-set; minimum hip and ridge headlap 2 in.",
+  "src": "FRSA/TRI manual 6th ed. p. 14",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-066",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Weather blocking: hip and ridge tiles must be weather blocked with mortar, polyurethane foam, or flexible self-adhered membrane lapped 2 in onto field tile.",
+  "src": "FRSA/TRI manual 6th ed. p. 15",
+  "conflict": "",
+  "item": "Weather blocking options",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-067",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Foam weather block fills the cavity between field tile and the ridge support; coat the foam with a compatible coating for UV protection.",
+  "src": "FRSA/TRI manual 6th ed. p. 15",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-068",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Metal hip and ridge member: set in plastic cement, nailed 6 in o.c. each side with 1-1/4 in ring shank nails.",
+  "src": "FRSA/TRI manual 6th ed. p. 14",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-069",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Wood hip and ridge member: 26 ga min straps or H-brackets 18 in o.c., four #8 screws each; stacked nailers max 2 in each.",
+  "src": "FRSA/TRI manual 6th ed. pp. 4, 14",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-070",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Hip and ridge starter tiles secured at both ends; first and last hip or ridge tile always securely fastened; exposed fasteners sealed.",
+  "src": "FRSA/TRI manual 6th ed. pp. 14 to 15",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-072",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "FBC: self-adhering strips over deck joints must be at least 3-3/4 in wide, then a full underlayment layer.",
+  "src": "FBC 1507.1.1.1 (up.codes summary)",
+  "conflict": "Guide key cites 4 in strips (IBC)",
+  "mm": {
+   "item": "Deck joint tape width (FBC)",
+   "min": "3-3/4 in",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-073",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "FBC two-layer underlayment: end laps 6 in, offset 6 ft between courses.",
+  "src": "FBC 1507.1.1.1 (up.codes summary)",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-074",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Two-layer underlayment (FBC 1507.1.1.1 item 3): fasteners 12 in o.c. between side laps, one row 6 in o.c. at side and end laps.",
+  "src": "FBC 1507.1.1.1 (up.codes summary)",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-075",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment caps: metal at least 32 ga where Vult is 170 mph or more; plastic caps at least 0.035 in thick at the edge.",
+  "src": "FBC 1507.1.1.1 (up.codes summary)",
+  "conflict": "",
+  "mm": {
+   "item": "Plastic underlayment cap thickness",
+   "min": "0.035 in",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-076",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "NRCA lists 3 underlayment configurations for shingles; single self-adhering layer covers the whole deck.",
+  "src": "R159 pp. 38, 43",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-077",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "ASTM D3462 fiberglass shingles: minimum tear strength 1,700 g (16.7 N), tested by Elmendorf tear per ASTM D1922.",
+  "src": "ASTM D3462 Table 1",
+  "conflict": "",
+  "mm": {
+   "item": "D3462 tear strength",
+   "min": "1,700 g",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-078",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "FBC Table 1507.2.7.1: D7158 Class D only up to 116 mph Vult; Class G or H to 155 mph; Class H at 168 mph and up.",
+  "src": "FBC Table 1507.2.7.1 (up.codes summary)",
+  "conflict": "",
+  "item": "Shingle wind class by speed",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-079",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "FBC Table 1507.2.7.1: ASTM D3161 Class D or F to 129 mph Vult; Class F required at 142 mph and above.",
+  "src": "FBC Table 1507.2.7.1 (up.codes summary)",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-080",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Common three-tab shingle size: 12 x 36 in.",
+  "src": "R159 p. 47",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-081",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "Shingle nails per FBC must meet ASTM F1667.",
+  "src": "FBC 1507.2.6 (up.codes summary)",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-082",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "NRCA three-tab nails go about 5/8 in above the top of the cutouts; laminated shingles also need 4 nails, 6 where code requires.",
+  "src": "R159 pp. 59 to 61",
+  "conflict": "Guide gives RC&E 5-3/8 in above the butt",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-083",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "FBC drip edge nails 4 in o.c. (not 12 in) where Vasd is 110 mph or more or mean roof height exceeds 33 ft.",
+  "src": "FBC 1507.2.9.3; R201 RAS 111 notes",
+  "conflict": "Guide gives 12 in o.c. statewide, 4 in only HVHZ",
+  "mm": {
+   "item": "Drip edge nails, high wind statewide",
+   "min": "",
+   "max": "4 in o.c."
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-084",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "NRCA: drip edge metal comes in two configurations, L-type and T-type.",
+  "src": "R159 p. 63",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-085",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "FBC open metal valley lining for shingles: at least 16 in wide.",
+  "src": "FBC 1507.2.9.2 (up.codes summary)",
+  "conflict": "Guide gives NRCA 24 in and HVHZ 16 in only",
+  "mm": {
+   "item": "FBC open shingle valley metal",
+   "min": "16 in",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-086",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "FBC closed valley lining: one ply ASTM D6380 Class S roll roofing or D1970 self-adhering membrane, at least 36 in wide.",
+  "src": "FBC 1507.2.9.2 (up.codes summary)",
+  "conflict": "",
+  "mm": {
+   "item": "FBC closed valley lining",
+   "min": "36 in",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-087",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "FBC base flashing may be mineral-surfaced roll roofing weighing at least 77 lb per 100 sq ft instead of metal.",
+  "src": "FBC 1507.2.9.1 (up.codes summary)",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-088",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "FBC cricket rule: penetration over 30 in wide measured perpendicular to the slope; covered in sheet metal or the roof covering; unit skylights excepted.",
+  "src": "FBC 1503.6",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-089",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "Cricket height (FRC Table R1003.20): 12:12 = 1/2 W, 8:12 = 1/3 W, 6:12 = 1/4 W, 4:12 = 1/6 W, 3:12 = 1/8 W.",
+  "src": "FRC Table R1003.20 (up.codes summary)",
+  "conflict": "",
+  "item": "Chimney cricket height",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-090",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Code venting: 1/150 net free area; 1/300 only when 40 to 50% of vent area is upper vents within 3 ft of the ridge.",
+  "src": "FBC 1203.2",
+  "conflict": "Guide (RC&E) also allows 1/300 with a warm-side vapor retarder; FBC 1203.2 does not",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-091",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "FBC 2023 numbers attic ventilation 1203 (1202 is definitions); residential code uses R806.",
+  "src": "FBC 1202.1, 1203; FRC R806",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-092",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Attic vent openings: 1/16 to 1/4 in; larger openings need corrosion-resistant wire cloth or similar with 1/16 to 1/4 in openings.",
+  "src": "FBC 1203.2.1",
+  "conflict": "",
+  "mm": {
+   "item": "Attic vent opening size",
+   "min": "1/16 in",
+   "max": "1/4 in"
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-093",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Unvented attic conditions include: fully inside thermal envelope, and no interior Class I vapor retarder on ceiling side (other conditions also apply).",
+  "src": "FBC 1203.3 items 1, 2",
+  "conflict": "",
+  "item": "Unvented attic conditions",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-094",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Unvented attic, zones 1 and 2: air-impermeable insulation under deck, or R-5 rigid above with air-permeable below, or vapor diffusion port.",
+  "src": "FBC 1203.3 item 5, Table 1203.3",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-095",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Table 1203.3: tile roofs in zones 2B and 3B need no air-impermeable insulation; zones 1, 2A, 2B, 3A, 3B, 3C need R-5.",
+  "src": "FBC Table 1203.3",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-096",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Vapor diffusion port: within 12 in of roof high point, area at least 1/600 of ceiling, membrane 20 perms or more, roof slope 3:12 minimum.",
+  "src": "FBC 1203.3 item 5.2",
+  "conflict": "",
+  "item": "Vapor diffusion port",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-097",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Unvented attic with only air-permeable insulation under the deck: supply air at least 50 cfm per 1,000 sq ft of ceiling.",
+  "src": "FBC 1203.3 item 5.2.9",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-098",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Unvented attic under wood shingles or shakes: at least 1/4 in vented airspace between roofing and underlayment.",
+  "src": "FBC 1203.3 item 3",
+  "conflict": "",
+  "mm": {
+   "item": "Wood roof vented airspace (unvented attic)",
+   "min": "1/4 in",
+   "max": ""
+  },
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-099",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "FBC 1511.1 Exc. 2: existing self-adhered mod bit underlayment may stay if deck renailing is verified and new Table 1507.1.1.1 underlayment covers the whole roof.",
+  "src": "FBC 1511.1 exception 2",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-100",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "NRCA: slate weighs 700 to 8,000 lb per square at the standard 3 in head lap; weight depends on slate thickness.",
+  "src": "R159 p. 548",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-101",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "NRCA: no OSB under slate; slate deck slope 4:12 or more.",
+  "src": "R159 pp. 528, 539, 582",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-102",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "RC&E slate underlayment: 15 lb felt in Florida; thicker slate gets 45, 55 or 65 lb roll roofing.",
+  "src": "R116 p. 224",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-103",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "RC&E zinc flashing on slate roofs: at least 11 gauge rolled zinc, no nails through the zinc, joints soldered with acid flux.",
+  "src": "R116 p. 239",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-104",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "FRC: slate is R905.6, ASTM C406, solid deck, 4:12 minimum, two fasteners per slate.",
+  "src": "FRC R905.6 (up.codes summary)",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-105",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "NRCA wood roofs: underlayment ASTM D4869 Type III or IV; spaced sheathing 1 x 4 boards for shingles, 1 x 6 for shakes.",
+  "src": "R159 pp. 652, 661",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-106",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RC&E roof junctures on wood roofs: at least 26 ga galvanized steel painted both sides; repaint after bends over 15 degrees.",
+  "src": "R116 p. 182",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-107",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "FRC wood shingle nails: Type 304 stainless ring shank (Type 316 in coastal areas), 3/4 in into sheathing, two per shingle.",
+  "src": "FRC R905.7 (up.codes summary)",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-108",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Masonry chimney termination: at least 3 ft above where it passes through the roof and 2 ft higher than any building part within 10 ft.",
+  "src": "FBC 2113.9; FRC R1003.9",
+  "conflict": "",
+  "item": "Chimney 3-2-10 rule",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-109",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Spark arrestor: 19 ga galvanized or 24 ga stainless equivalent; net free area 4x flue outlet; openings stop spheres over 1/2 in.",
+  "src": "FBC 2113.9.2 (up.codes summary)",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-110",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Chimney cap: concrete, metal or stone, sloped to shed water, with a drip edge and caulked bond break around flue liners.",
+  "src": "FBC 2113.9.1 (up.codes summary)",
+  "conflict": "",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-05-111",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Chimney clearance to combustibles: 2 in inside the building or within exterior walls, 1 in for chimneys fully outside.",
+  "src": "FBC 2113.19 (up.codes summary)",
+  "conflict": "",
+  "item": "Chimney clearance",
+  "agent": "r0-miner-05",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-001",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "ASTM D312-15 raised the minimum flash point to 575 F and caps heating at 550 F for all four types; no type-specific 475 F limit appears in NRCA.",
+  "src": "R157 p. 191",
+  "conflict": "Guide (lines 1286, 1363 area) adds 'Keys also give Type I 475 F' and RC&E Type II 450 F / Type III 475 F; Type I 475 F is unverified in any Florida book.",
+  "item": "D312 max heating",
+  "mm": {
+   "item": "D312 asphalt heating",
+   "min": "",
+   "max": "550 F"
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-002",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "NRCA: keep kettle and tanker temperature more than 25 F below the asphalt's actual flash point, never at or above it.",
+  "src": "R157 p. 192",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-003",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "NRCA: D312 Type III suits interply mopping where finished membrane slope is 1:12 or less; Type V is suggested above 1:12.",
+  "src": "R157 p. 192",
+  "conflict": "Guide line 1380 keys Type III up to 3 in per ft; NRCA limits Type III to 1:12 or less.",
+  "item": "Type III slope limit",
+  "mm": {
+   "item": "Type III asphalt slope",
+   "min": "",
+   "max": "1:12"
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-004",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "EVT for mechanical spreader = temperature where asphalt reaches 75 cP; apply within plus or minus 25 F of EVT.",
+  "src": "R157 pp. 191 to 192",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-005",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "SEBS hot polymer-modified asphalt (ASTM D6152) has a 500 F minimum flash point.",
+  "src": "R157 p. 192",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-006",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Tile moment method limits include single-lap interlocking tile, head lap at least 2 in, solid sheathing, set size limits.",
+  "src": "FBC 1609.6.3",
+  "conflict": "Guide line 753 cites FBC 1609.5.3; in FBC 2023 1609.5 is Tornado Loads, the tile method is 1609.6.3.",
+  "item": "Tile head lap, uplift method",
+  "mm": {
+   "item": "Tile head lap (FBC 1609.6.3 method)",
+   "min": "2 in",
+   "max": ""
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-007",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "FBC 1609.6.3 tile limits: tile length 1.0 to 1.75 ft, exposed width 0.67 to 1.25 ft, loose laid, nailed, mortar or adhesive set.",
+  "src": "FBC 1609.6.3",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-008",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "HVHZ tile head lap per product approval but never under 2 in for mortar or adhesive set tile, or 3 in for mechanically set tile.",
+  "src": "FBC 1518.8.11",
+  "conflict": "Guide gives 2 in (key) vs 3 in (R159) without saying the HVHZ split is by attachment method.",
+  "item": "HVHZ tile head lap",
+  "mm": {
+   "item": "HVHZ tile head lap",
+   "min": "2 in mortar/adhesive; 3 in mechanical",
+   "max": ""
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-009",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "NRCA recommends about a 3 in course-to-course tile overlap generally; 2 in minimum only for tile on very steep slopes.",
+  "src": "R159 p. 226",
+  "conflict": "Guide lines 735 and 827 give 3 in with no steep-slope 2 in exception.",
+  "item": "NRCA tile head lap",
+  "mm": {
+   "item": "NRCA tile overlap",
+   "min": "3 in (2 in very steep)",
+   "max": ""
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-010",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Outside HVHZ, FBC 1507.3 sets no tile head lap number; laps, slope and underlayment follow the FRSA/TRI manual, 7th edition, or the manufacturer.",
+  "src": "FBC 1507.3.3, 1507.3.8",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-011",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile attaching wire: not smaller than 0.083 in.",
+  "src": "FBC 1507.3.6",
+  "conflict": "Guide lacks the wire size.",
+  "item": "Tile wire",
+  "mm": {
+   "item": "Tile attaching wire",
+   "min": "0.083 in",
+   "max": ""
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-012",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile perimeter fastening area = three tile courses but not less than 36 in from hips, ridges, eaves and rakes.",
+  "src": "FBC 1507.3.6",
+  "conflict": "Guide lacks this.",
+  "item": "Tile perimeter zone",
+  "mm": {
+   "item": "Tile perimeter fastening area",
+   "min": "36 in / 3 courses",
+   "max": ""
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-013",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Tile goes only over solid sheathing unless the system is designed and tested per FBC 1609.6.2 for spaced structural sheathing boards.",
+  "src": "FBC 1507.3.1",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-014",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "RAS 118 and 119 tile fasteners penetrate at least 1/2 in through the deck or batten, whichever is less.",
+  "src": "RAS 118, RAS 119 (tile fasteners)",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-015",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "RAS 118 mechanically fastened tile: storm clips required at the first course.",
+  "src": "RAS 118 sec. 3.08",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-016",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "RAS 119 (direct deck with horizontal battens): all tiles interlocking with waterlocks.",
+  "src": "RAS 119",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-017",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "FBC Table 2304.8(3): 24/16 panels (7/16 or 1/2 in) span 24 in roof supports with or without edge support.",
+  "src": "FBC Table 2304.8(3)",
+  "conflict": "Guide line 3028 keys 7/16 in; guide lines 209, 267, 995 give 5/8 in. Code minimum is 7/16 in; 5/8 in is NRCA's recommendation.",
+  "item": "Code panel at 24 in span",
+  "mm": {
+   "item": "Roof panel at 24 in span (code)",
+   "min": "7/16 in (24/16)",
+   "max": ""
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-018",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Table 2304.8(3) 24/0 roof panels: 24 in span with edge support, 20 in without; 1/2 in panels may span 24 in either way.",
+  "src": "FBC Table 2304.8(3)",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-019",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Roof panel edge support = tongue-and-groove edges, panel edge clips (one midway between supports), or lumber blocking.",
+  "src": "FBC Table 2304.8(3) note",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-020",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Lumber roof sheathing at 24 in span, laid perpendicular: 5/8 in surfaced dry; diagonal: 3/4 in surfaced dry.",
+  "src": "FBC Table 2304.8(1)",
+  "conflict": "",
+  "mm": {
+   "item": "Lumber roof sheathing 24 in span",
+   "min": "5/8 in perp; 3/4 in diagonal",
+   "max": ""
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-021",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "NRCA steep-slope: OSB at least 15/32 in for 16 in rafters and 5/8 in for 24 in rafters; gap panels about 1/8 in.",
+  "src": "R159 p. 31",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-022",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ board roof sheathing: 3/4 in net for spans up to 28 in, or 5/8 in for spans up to 24 in; staggered joints.",
+  "src": "FBC 2322.2.2",
+  "conflict": "Guide lacks HVHZ board sheathing rule.",
+  "item": "HVHZ board sheathing",
+  "mm": {
+   "item": "HVHZ board sheathing",
+   "min": "5/8 in at 24; 3/4 in at 28",
+   "max": ""
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-023",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ sheathing nails: 8d ring shank, 0.113 in shank, 0.280 in head, 2 in long, max 6 in o.c. at edges and intermediate supports.",
+  "src": "FBC 2322.2.5",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-024",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Wall waterproofing runs from the wall bottom to at least 12 in above the maximum groundwater table; dampproof the rest.",
+  "src": "FBC 1805.3.2",
+  "conflict": "Guide line 2342 cites Walker's key; the code section is 1805.3.2 (walls), not 1805.3.1 (floors).",
+  "item": "Waterproof above groundwater",
+  "mm": {
+   "item": "Wall waterproofing above groundwater",
+   "min": "12 in",
+   "max": ""
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-025",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Floor waterproofing under slab: rubberized asphalt, butyl, HDPE/polyolefin, or 6-mil PVC with joints lapped at least 6 in.",
+  "src": "FBC 1805.3.1",
+  "conflict": "Guide lacks 1805.3.1.",
+  "item": "Floor membrane lap",
+  "mm": {
+   "item": "Under-slab PVC membrane lap",
+   "min": "6 in",
+   "max": ""
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-026",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Wall waterproofing options: two-ply hot-mopped felts, 6-mil PVC, 40-mil polymer-modified asphalt, 6-mil polyethylene, or approved.",
+  "src": "FBC 1805.3.2",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-027",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Unit masonry walls get at least 3/8 in portland cement parging below grade before dampproofing, coved at the footing.",
+  "src": "FBC 1805.2.2.1",
+  "conflict": "",
+  "mm": {
+   "item": "Masonry parging",
+   "min": "3/8 in",
+   "max": ""
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-029",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FL Plumbing: secondary roof drains are sized per 1106 on the same rainfall rate as the primary system, the 100-year 1-hour rate.",
+  "src": "FBC-P 1108.3, 1106.1",
+  "conflict": "Guide line 2279 says secondary uses 100-yr 15-min; that is FBC 1611.1 rain load, not FL Plumbing sizing.",
+  "item": "Drain sizing rainfall",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-030",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Rain load hydraulic head uses the 15-minute storm; return period 100 yr (Risk I, II), 200 yr (III), 500 yr (IV).",
+  "src": "FBC 1611.1, Table 1611.1",
+  "conflict": "Guide lacks FBC 1611.",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-031",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Secondary scuppers: opening at least 4 in high, width equal to the circumference of the required roof drain.",
+  "src": "FBC-P 1108.3",
+  "conflict": "",
+  "mm": {
+   "item": "Secondary scupper height",
+   "min": "4 in",
+   "max": ""
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-032",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FBC 1503.4.1 sends secondary drain installation and sizing to FL Plumbing 1106 and 1107.",
+  "src": "FBC 1503.4.1",
+  "conflict": "Guide line 2280 cites FBC 1502.3; 1502 is definitions only.",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-033",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Outside gutters and leaders (not R-3, garages or Type V) must be noncombustible or at least Schedule 40 plastic.",
+  "src": "FBC 1503.4.3",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-034",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "IFC 303.5: a 40-B:C portable extinguisher within 25 ft of each operating asphalt kettle, plus one 3-A:40-B:C on the roof being covered.",
+  "src": "IFC 303.5",
+  "conflict": "Guide line 1338 and 2820 key 20-B:C; IFC says 40-B:C. OSHA 1926 sets no kettle-specific rating.",
+  "item": "Kettle extinguisher",
+  "mm": {
+   "item": "Kettle extinguisher",
+   "min": "40-B:C within 25 ft",
+   "max": ""
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-035",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "IFC 303.2: kettles at least 20 ft from combustibles, combustible surfaces and building openings; never inside or on a roof.",
+  "src": "IFC 303.2",
+  "conflict": "Guide line 2820 says 25 ft from openings.",
+  "item": "Kettle setback",
+  "mm": {
+   "item": "Kettle setback",
+   "min": "20 ft",
+   "max": ""
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-036",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "IFC 303.4: operating kettle attended by a knowledgeable employee within 100 ft with the kettle in sight; no ladders in the route.",
+  "src": "IFC 303.4",
+  "conflict": "Guide line 2820 says attended within 25 ft.",
+  "item": "Kettle attendant",
+  "mm": {
+   "item": "Kettle attendant distance",
+   "min": "",
+   "max": "100 ft"
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-037",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "IFC 303.3: kettle fuel containers at least 10 ft from the burner, or 2 ft if insulated from heat.",
+  "src": "IFC 303.3",
+  "conflict": "Guide lacks this.",
+  "item": "Kettle fuel container",
+  "mm": {
+   "item": "Fuel container to burner",
+   "min": "10 ft (2 ft insulated)",
+   "max": ""
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-038",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "IFC 303.7: hi-boys noncombustible, max 55 gal, no heating element; 303.9: air-pressure fuel containers max 20 gal.",
+  "src": "IFC 303.7, 303.9",
+  "conflict": "Guide lacks this.",
+  "item": "Hi-boy capacity",
+  "mm": {
+   "item": "Hi-boy capacity",
+   "min": "",
+   "max": "55 gal"
+  },
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-039",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "OSHA: extinguisher rated at least 10B within 50 ft where more than 5 gal of flammable liquid is used; OSHA gives no 20-B:C kettle rule.",
+  "src": "1926.150(c)(1)(vi)",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-040",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "NRCA does not recommend OSB panels as a substrate for clay and concrete tile; gap wood panels about 1/8 in.",
+  "src": "R159 p. 582",
+  "conflict": "Guide line 768 says 'check R159 on OSB' and a key accepts OSB; NRCA says no OSB under tile.",
+  "item": "OSB under tile",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-041",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "NRCA does not consider clay or concrete tile an acceptable substrate for a new re-cover roof.",
+  "src": "R159 p. 576",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-042",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "NRCA: design polyiso roofs with an in-service R-value of 5.0 per inch.",
+  "src": "R157 p. 159",
+  "conflict": "Guide line 1077 also cites LTTR 5.6 to 6.0 (key); R157 uses 5.0, LTTR is not in the book notes.",
+  "item": "Polyiso R per inch",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-043",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "NRCA design R per inch: perlite 2.78, wood fiberboard about 2.78, cellular glass 3.44 at 75 F mean.",
+  "src": "R157 pp. 140, 155, 163",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-044",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA: conductor head at least 2 in wider than the scupper; with no built-in overflow, set its top 1 in below the scupper.",
+  "src": "R95 pp. 1.60, 1.66",
+  "conflict": "40 ft conductor head spacing (guide lines 2175, 2219, 2286) is a key; not found in R95 notes. Unsettled.",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-045",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "Scupper sizing (opening versus flow) is in SMACNA Appendix G.",
+  "src": "R95 pp. G.1 to G.4",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-046",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "FBC 2023 1507.2.8.2 Ice Barrier is Reserved: Florida code has no ice barrier requirement; the 24 in inside the wall line rule is IRC/IBC.",
+  "src": "FBC 1507.2.8.2",
+  "conflict": "Guide line 516 gives 24 in [NC key] and line 525 NRCA 36 in; neither is a Florida code rule.",
+  "item": "Ice barrier",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-047",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "FBC 1507.2.8.1 High Wind Attachment is also Reserved; shingle underlayment follows FBC 1507.1.1.",
+  "src": "FBC 1507.2.8, 1507.2.8.1",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-048",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Reroof: an adhered existing ice barrier membrane may stay and be covered with a new ice barrier layer.",
+  "src": "FBC 1511.3",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ },
+ {
+  "id": "r0-miner-06-049",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Tile reroof exception: existing self-adhered mod bit may stay if deck renailing (FBCEB 706.7.1) is verified; then a two-ply FRSA/TRI underlayment goes over it.",
+  "src": "FBC 1507.3.3 Exc.",
+  "conflict": "",
+  "agent": "r0-miner-06",
+  "origin": "miner"
+ }
+]

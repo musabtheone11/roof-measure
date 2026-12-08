@@ -1,0 +1,314 @@
+[
+ {
+  "ref": "r0-miner-06-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.3.2, 1507.3.3, 1507.3.8",
+  "note": "Tile slope, underlayment, application per FRSA/TRI 7th ed. or manufacturer; no lap number."
+ },
+ {
+  "ref": "r0-miner-05-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. PDF, glossary",
+  "note": "Low/flat 1/2 in or less; medium over 1/2 in, ratio 1:5 or less. High profile entry garbled."
+ },
+ {
+  "ref": "r0-miner-03-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1502 Vegetative roof",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r0-miner-04-092",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1910.1200(g)(8)",
+  "note": "Matches: each shift, electronic access if no barriers."
+ },
+ {
+  "ref": "r0-miner-05-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. PDF, batten installation",
+  "note": "Nominal 1x2 min, 4 ft max unless 1/2 in weeps every 4 ft, 1/2 in end spaces."
+ },
+ {
+  "ref": "r0-miner-02-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1 Exception 2",
+  "note": "Matches exception text."
+ },
+ {
+  "ref": "r0-miner-06-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "practice4 smacna sheet pp. 1.60, 1.66",
+  "note": "Both numbers match the SMACNA tabs sheet."
+ },
+ {
+  "ref": "r0-miner-01-072",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 115.3",
+  "note": "Matches unlawful continuance text."
+ },
+ {
+  "ref": "r0-miner-02-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Ch. 2 Wind-Borne Debris Region",
+  "note": "Matches, within hurricane-prone regions."
+ },
+ {
+  "ref": "r0-miner-06-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.3 Exception 4",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-02-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-02-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.1 Exc. 2, 1507.1.1.1",
+  "note": "Matches; new underlayment per Table 1507.1.1.1 over entire roof."
+ },
+ {
+  "ref": "r0-miner-05-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. PDF, base sheet installation",
+  "note": "Matches: 6 in side, 4 in head, 4 in up vertical."
+ },
+ {
+  "ref": "r0-miner-01-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.2.2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-06-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 1108.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-02-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.1.1.1",
+  "note": "4:12 and up: shingle fashion lapped 4 in, end laps 6 in offset 6 ft."
+ },
+ {
+  "ref": "r0-miner-01-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.16",
+  "note": "Matches; exceptions exist (substantial improvement etc.)."
+ },
+ {
+  "ref": "r0-miner-02-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1511.1.1 Exc.; FBCEB 706.1.1 Exc.",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-05-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. PDF, glossary Storm Clips",
+  "note": "Device near or on tile nose to inhibit wind uplift."
+ },
+ {
+  "ref": "r0-miner-03-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 1101.5",
+  "note": "Text says drainage pipe; applies to storm drainage chapter."
+ },
+ {
+  "ref": "r0-miner-02-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 707.2 Exceptions",
+  "note": "Exception: element force increase 5% or less; also 3 psf second layer.",
+  "corrected_fact": "Reroof dead load raising member force 5% or less needs no gravity upgrade; a second layer of 3 psf or less over one layer is also exempt."
+ },
+ {
+  "ref": "r0-miner-05-094",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1203.3 item 5, Table 1203.3",
+  "note": "Zones 1-2: R-5 is minimum air-impermeable insulation; port path for air-permeable insulation.",
+  "corrected_fact": "Unvented attic, zones 1 and 2: air-impermeable insulation under deck, or R-5 rigid above with air-permeable below, or vapor diffusion port."
+ },
+ {
+  "ref": "r0-miner-01-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 107.3.2",
+  "note": "Matches; also must not be abandoned."
+ },
+ {
+  "ref": "r0-miner-05-083",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.9.3",
+  "note": "12 in o.c. normally; 4 in where Vasd 110+ or height over 33 ft."
+ },
+ {
+  "ref": "r0-miner-01-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 106.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-01-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.2",
+  "note": "Only Gas, Mechanical, Plumbing lists; no Building list."
+ },
+ {
+  "ref": "r0-miner-03-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 1106.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-03-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 Table 1106.6",
+  "note": "3 x 5 is rectangular (width x depth); single numbers are semicircle diameters.",
+  "corrected_fact": "Gutters are sized by gpm from Table 1106.6 by dimensions and slope, e.g. rectangular 3 x 5 in at 1/2 in per ft = 225 gpm."
+ },
+ {
+  "ref": "r0-miner-06-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.3.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-05-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. PDF, Specifications, fasteners",
+  "note": "Matches: 12 ga, 1 in into or through deck; tags 1-5/8 to 2 in, 32 ga."
+ },
+ {
+  "ref": "r0-miner-03-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 1105.1, 1105.2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-04-074",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.404(b)(1)(i)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-02-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.7.2 Exceptions",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-04-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.1053(a)(22)",
+  "note": "Matches: 18 in drop, 500 lb, 2 ft, 7 ft/s."
+ },
+ {
+  "ref": "r0-miner-04-079",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.404(b)(1)(iii)(D)",
+  "note": "Matches both tests."
+ },
+ {
+  "ref": "r0-miner-04-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1910.1200(g)(2) note",
+  "note": "OSHA will not enforce sections 12 to 15."
+ },
+ {
+  "ref": "r0-miner-05-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1203.3 item 5.2",
+  "note": "Matches all four numbers."
+ },
+ {
+  "ref": "r0-miner-04-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.404(b)(1)(iii)(E)",
+  "note": "Matches; 6 months for fixed cords and receptacles not exposed to damage."
+ },
+ {
+  "ref": "r0-miner-02-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1609.1.2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-04-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.452(x)(1),(7)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-01-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 102.2.5",
+  "note": "Owner limit is 1,000 sq ft or primary structure, whichever is less.",
+  "corrected_fact": "Local owner exemptions: owner work up to 1,000 sq ft or primary structure size, whichever is less; nonowner up to $5,000 per 12 months; certified 10 days before."
+ },
+ {
+  "ref": "r0-miner-04-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.452(m)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-01-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 102.8",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-02-073",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1504.3.1",
+  "note": "Matches."
+ }
+]

@@ -1,0 +1,523 @@
+[
+ {
+  "id": "r0-miner-03-001",
+  "ch": 12,
+  "section": "Code",
+  "fact": "FBC Building 1503.4 sends roof drain design and installation to Section 1503 and FBC Plumbing Chapter 11 unless the roof drains over its edges.",
+  "src": "FBC 1503.4",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-002",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Secondary (emergency overflow) drains or scuppers are required where the roof perimeter rises above the roof and would trap water if primary drains back up.",
+  "src": "FBC 1503.4.1; FBC-P 1108.1",
+  "conflict": "",
+  "item": "Secondary drains required"
+ },
+ {
+  "id": "r0-miner-03-003",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Statewide (not only HVHZ): overflow scuppers, when no other overflow is provided, sit 2 to 4 in above the finished roof covering, close to the leaders.",
+  "src": "FBC 1503.4.2.1",
+  "conflict": "Guide gives 2 to 4 in only as an HVHZ rule [1514.4.2].",
+  "item": "Overflow scupper height",
+  "mm": {
+   "item": "Overflow scupper above roof",
+   "min": "2 in",
+   "max": "4 in"
+  }
+ },
+ {
+  "id": "r0-miner-03-004",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "A primary scupper is set level with the roof surface in a wall or parapet; metal facing matches the roof covering's flashing material.",
+  "src": "FBC 1503.4.2",
+  "conflict": "",
+  "item": "Scupper at roof level"
+ },
+ {
+  "id": "r0-miner-03-005",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Primary and secondary drains combined in one assembly must have independent inlets and outlets.",
+  "src": "FBC-P 1108.1",
+  "conflict": "",
+  "item": "Combined drain assembly"
+ },
+ {
+  "id": "r0-miner-03-006",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Secondary drains and scuppers discharge separately from the primary system, above grade, where occupants or maintenance staff would normally see the flow.",
+  "src": "FBC-P 1108.2",
+  "conflict": "Guide cites FBC 1502.3 for this; the Florida section is FBC-P 1108.2.",
+  "item": "Secondary discharge"
+ },
+ {
+  "id": "r0-miner-03-007",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FBC-P 2023 sizes secondary drains per Section 1106 using the same rainfall rate as the primary system; primary drain flow gets no credit.",
+  "src": "FBC-P 1108.3",
+  "conflict": "Guide says secondary uses 100-yr 15-min and primary 100-yr 1-hr; FBC-P 1108.3 uses the primary rate. The 15-min storm is FBC 1611.1 rain load.",
+  "item": "Secondary sizing rate"
+ },
+ {
+  "id": "r0-miner-03-008",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Scuppers (primary or secondary): opening at least 4 in high; width at least the circumference of a roof drain sized for the same area.",
+  "src": "FBC-P 1106.5, 1108.3",
+  "conflict": "",
+  "item": "Scupper opening size",
+  "mm": {
+   "item": "Scupper opening height",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-03-009",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Worked scupper width: a 4 in drain has circumference 3.1416 x 4 = 12.57 in, so its replacement scupper is 4 in high by about 12.6 in wide.",
+  "src": "FBC-P 1108.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-010",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Scupper number, size, location and inlet height must keep ponding within the roof's structural design depth from FBC 1611.1.",
+  "src": "FBC-P 1106.5",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-011",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Roof structure must be designed for the maximum ponding depth with all primary drains blocked, including the head over the secondary inlet at design flow.",
+  "src": "FBC-P 1101.7",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-012",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Conductors, leaders and storm drains are sized on the 100-year hourly rainfall rate from Figure 1106.1, or approved local weather data.",
+  "src": "FBC-P 1106.1",
+  "conflict": "",
+  "item": "Pipe sizing storm"
+ },
+ {
+  "id": "r0-miner-03-013",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Flow conversion: 1 in/hr of rain on 1 sq ft = 0.0104 gpm, so Q (gpm) = 0.0104 x roof area (sq ft) x rainfall (in/hr).",
+  "src": "FBC-P 1106.2.1 (Eq. 11-1 terms R, A)",
+  "conflict": "",
+  "item": "Rain to gpm"
+ },
+ {
+  "id": "r0-miner-03-014",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Worked flow: 10,000 sq ft at 4 in/hr: 0.0104 x 10,000 x 4 = 416 gpm.",
+  "src": "FBC-P 1106.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-015",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Add one-half of any vertical wall area that drains onto the roof to the projected roof area when sizing drains and piping.",
+  "src": "FBC-P 1106.4",
+  "conflict": "",
+  "item": "Wall area credit"
+ },
+ {
+  "id": "r0-miner-03-016",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Table 1106.2 lists storm pipe capacity in gpm: vertical, and horizontal at 1/16, 1/8, 1/4 and 1/2 in per ft slope.",
+  "src": "FBC-P 1106.2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-017",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Table 1106.2 sample: 4 in pipe carries 180 gpm vertical; horizontal 81, 115, 163, 231 gpm at 1/16, 1/8, 1/4, 1/2 in per ft.",
+  "src": "FBC-P Table 1106.2",
+  "conflict": "",
+  "item": "4 in storm pipe"
+ },
+ {
+  "id": "r0-miner-03-018",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Table 1106.2 sample: 6 in pipe 538 gpm vertical; 8 in pipe 1,117 gpm vertical, 1,010 gpm horizontal at 1/4 in per ft.",
+  "src": "FBC-P Table 1106.2",
+  "conflict": "",
+  "item": "6 and 8 in pipe"
+ },
+ {
+  "id": "r0-miner-03-019",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Table 1106.2 sample: 3 in pipe 87 gpm vertical, 79 gpm horizontal at 1/4 in per ft.",
+  "src": "FBC-P Table 1106.2",
+  "conflict": "",
+  "item": "3 in storm pipe"
+ },
+ {
+  "id": "r0-miner-03-020",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "Vertical leaders are sized on gutter flow or maximum roof drain flow using Table 1106.3.",
+  "src": "FBC-P 1106.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-021",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "Table 1106.3 round leader capacities: 2 in 30 gpm, 3 in 92, 4 in 192, 5 in 360, 6 in 563, 8 in 1,208 gpm.",
+  "src": "FBC-P Table 1106.3",
+  "conflict": "",
+  "item": "Round leader capacity"
+ },
+ {
+  "id": "r0-miner-03-022",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "Table 1106.3 rectangular leaders: 2 x 2 in 30 gpm, 2 x 4 in 92 gpm, 3 x 4-1/4 in 192 gpm.",
+  "src": "FBC-P Table 1106.3",
+  "conflict": "",
+  "item": "Rectangular leader capacity"
+ },
+ {
+  "id": "r0-miner-03-023",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "Semicircular gutters are sized by gpm from Table 1106.6 by gutter size and slope, e.g. 3 x 5 in at 1/2 in per ft = 225 gpm.",
+  "src": "FBC-P 1106.6",
+  "conflict": "",
+  "item": "Gutter sizing table"
+ },
+ {
+  "id": "r0-miner-03-024",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Controlled-flow roof drains: at least 2 drains on roofs of 10,000 sq ft or less; at least 4 on roofs over 10,000 sq ft.",
+  "src": "FBC-P 1110.4",
+  "conflict": "Guide has only the 14,000 sq ft = 4 example.",
+  "item": "Controlled-flow drain count"
+ },
+ {
+  "id": "r0-miner-03-025",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Controlled-flow drain control devices must be protected by strainers; the roof is designed to store the water.",
+  "src": "FBC-P 1110.1, 1110.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-026",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Roofs with controlled-flow drainage need a secondary drainage system at a higher elevation and a ponding check.",
+  "src": "FBC 1611.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-027",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FBC-P 2023 Section 1105 says roof drains follow the manufacturer, membrane must not block the inlet, and size from flow rate at maximum ponding head.",
+  "src": "FBC-P 1105, 1105.2",
+  "conflict": "Guide gives 4 in strainer height, 1.5x dome and 2x flat strainer as FBC; that text is not in FBC-P 2023 Ch. 11 (older IPC).",
+  "item": "Roof drain installation"
+ },
+ {
+  "id": "r0-miner-03-028",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Storm water may not drain into a sewer meant for sewage only.",
+  "src": "FBC-P 1101.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-029",
+  "ch": 12,
+  "section": "Code",
+  "fact": "One- and two-family dwellings may let storm water flow onto flat areas if it flows away from the building.",
+  "src": "FBC-P 1101.2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-030",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Leaders and storm drains connected to a building storm sewer need not be trapped; traps are needed only on combined sewers.",
+  "src": "FBC-P 1103.1",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-031",
+  "ch": 12,
+  "section": "Code",
+  "fact": "A storm trap is the same size as the horizontal drain it connects to; a cleanout goes on the building side of the trap.",
+  "src": "FBC-P 1103.3, 1103.4",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-032",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Storm drain pipe size may not be reduced in the direction of flow.",
+  "src": "FBC-P 1101.5",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-033",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Subsoil drains: open-jointed, split or perforated pipe at least 4 in diameter; backwater valve where backflow can occur.",
+  "src": "FBC-P 1111.1",
+  "conflict": "",
+  "item": "Subsoil drain pipe",
+  "mm": {
+   "item": "Subsoil drain diameter",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-03-034",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Floor drains may not connect to a storm drain.",
+  "src": "FBC-P 1104.2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-035",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Rain load per ASCE 7 Ch. 8: R = sum of static head ds, hydraulic head dh and ponding head dp (Eq. 16-19).",
+  "src": "FBC 1611.1",
+  "conflict": "",
+  "item": "Rain load heads"
+ },
+ {
+  "id": "r0-miner-03-036",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Static head ds is measured to the secondary drainage inlet; dh is water above that inlet at design flow.",
+  "src": "FBC 1611.1",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-037",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Hydraulic head uses rainfall at least equal to the 15-minute storm at the Table 1611.1 return period.",
+  "src": "FBC 1611.1",
+  "conflict": "Guide pairs 15-min with secondary drain sizing; in FBC it is the structural rain load basis.",
+  "item": "Rain load storm"
+ },
+ {
+  "id": "r0-miner-03-038",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Table 1611.1 rain return periods: Risk Category I and II 100 years, III 200 years, IV 500 years.",
+  "src": "FBC Table 1611.1",
+  "conflict": "",
+  "item": "Rain return period"
+ },
+ {
+  "id": "r0-miner-03-039",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Construction documents must show the design rainfall intensity i in inches per hour.",
+  "src": "FBC 1603.1.9",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-040",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Bays susceptible to ponding must be checked for ponding instability per ASCE 7 Section 8.4.",
+  "src": "FBC 1611.2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-041",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "FBC defines a vegetative roof as an assembly that waterproofs and usually insulates the roof and includes vegetation and landscape elements by design.",
+  "src": "FBC 1502",
+  "conflict": "",
+  "item": "Vegetative roof defined"
+ },
+ {
+  "id": "r0-miner-03-042",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "Vegetative roofs, roof gardens and landscaped roofs must meet FBC Ch. 15, Sections 1606.5 and 1607.13.2.2, and the Florida Fire Prevention Code.",
+  "src": "FBC 1507.16",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-043",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "Structure supporting a vegetative roof load must meet Table 601 fire resistance.",
+  "src": "FBC 1507.16.1",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-044",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "FBC 1505.10 (roof gardens and landscaped roofs fire classification) is Reserved in the Florida code.",
+  "src": "FBC 1505.10",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-045",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "NRCA growth medium depths: extensive 2 to 6 in, semi-intensive 6 to 10 in, intensive 10 in or more.",
+  "src": "NRCA Vegetative Roof Systems Manual (via roofingcontractor.com)",
+  "conflict": "Guide (key) says extensive 3 to 5 in.",
+  "item": "Green roof depths"
+ },
+ {
+  "id": "r0-miner-03-046",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "NRCA vegetated roof layers, bottom up: membrane on stable substrate, protection course, root barrier, drainage layer, insulation, aeration, moisture retention, reservoir, filter fabric, growth medium.",
+  "src": "NRCA Vegetative Roof Systems Manual (via roofingcontractor.com)",
+  "conflict": "",
+  "item": "Vegetated layer order"
+ },
+ {
+  "id": "r0-miner-03-047",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "NRCA Vegetative Roof Systems Manual 3rd ed. covers protection course, root barrier, drainage layer, thermal insulation and the growth medium and plant overburden.",
+  "src": "nrca.net news 2019-09-25",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-048",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "Filter fabric keeps growth medium fines out of the drainage layer.",
+  "src": "Penn State Extension green roofs",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-049",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "Penn State rule of thumb: minimum growth medium 4 in if not irrigated, 3 in if irrigated.",
+  "src": "Penn State Extension green roofs",
+  "conflict": "",
+  "item": "Min media depth"
+ },
+ {
+  "id": "r0-miner-03-050",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "Intensive green roofs: deeper media, shrubs and trees, irrigation and regular maintenance; extensive: shallow, sedums, little maintenance.",
+  "src": "Penn State Extension green roofs; MN PCA glossary",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-051",
+  "ch": 13,
+  "section": "Joints, waterstops and grout",
+  "fact": "Sealant joint rule of thumb: width-to-depth 2:1, sealant depth about half the joint width.",
+  "src": "Pecora/ Towers sealant joint guides",
+  "conflict": "Guide gives depth = width up to 1/2 in (key).",
+  "item": "Width to depth"
+ },
+ {
+  "id": "r0-miner-03-052",
+  "ch": 13,
+  "section": "Joints, waterstops and grout",
+  "fact": "Manufacturer limits: sealant depth 1/4 to 1/2 in; joint width 1/4 to 1 in for a pourable traffic sealant.",
+  "src": "Pecora 300 SL data sheet",
+  "conflict": "",
+  "item": "Sealant depth limits",
+  "mm": {
+   "item": "Sealant depth",
+   "min": "1/4 in",
+   "max": "1/2 in"
+  }
+ },
+ {
+  "id": "r0-miner-03-053",
+  "ch": 13,
+  "section": "Joints, waterstops and grout",
+  "fact": "Backer rod sized to compress about 25 percent on insertion, i.e. about 125 percent of the joint width.",
+  "src": "Pecora data sheet; Towers guide",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-054",
+  "ch": 13,
+  "section": "Joints, waterstops and grout",
+  "fact": "SMACNA Appendix M (pp. M.1 to M.10) is the General Guide to Joint Sealants for Architects.",
+  "src": "R95 App. M",
+  "conflict": "",
+  "item": "Sealant tab: SMACNA App. M"
+ },
+ {
+  "id": "r0-miner-03-055",
+  "ch": 13,
+  "section": "Joints, waterstops and grout",
+  "fact": "RC&E lists eight caulk/sealant types (butyl, acrylic latex, polysulfide, polyurethane, solvent acrylic, silicone, vinyl acrylic, epoxy) pp. 355-356; backer rods p. 357.",
+  "src": "R116 pp. 355-357",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-056",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "NRCA: water flood tests and electronic leak detection don't work on any negative-side system, including crystalline.",
+  "src": "R161 pp. 55-56",
+  "conflict": "Guide states it only for bentonite and generally."
+ },
+ {
+  "id": "r0-miner-03-057",
+  "ch": 13,
+  "section": "Testing and job rules",
+  "fact": "Traffic coatings may not be practical to integrity test, depending on the application.",
+  "src": "R161 p. 62",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-058",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Bi-level (multi-level) drains take water at the overburden surface and at the membrane; NRCA recommends them where drainage occurs at two levels.",
+  "src": "R161 p. 32",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-03-059",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Hydrostatic pressure on below-grade walls is relieved by coarse aggregate backfill or a prefabricated drainage geocomposite.",
+  "src": "R161 p. 32",
+  "conflict": ""
+ }
+]

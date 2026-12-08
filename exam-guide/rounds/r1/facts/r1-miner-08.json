@@ -1,0 +1,1335 @@
+[
+ {
+  "id": "r1-miner-08-001",
+  "ch": 13,
+  "section": "Testing and job rules",
+  "fact": "If a temporary waterproofing system is used, specs should say it is required, give its type and specification, and say whether it stays as part of the permanent assembly.",
+  "src": "R161 pp. 14-15",
+  "conflict": "",
+  "item": "Temporary waterproofing specs"
+ },
+ {
+  "id": "r1-miner-08-002",
+  "ch": 13,
+  "section": "Testing and job rules",
+  "fact": "Do not install waterproofing when water, frost, snow or ice is on the surface to be waterproofed.",
+  "src": "R161 p. 16",
+  "conflict": "Guide lists water, frost or ice; omits snow."
+ },
+ {
+  "id": "r1-miner-08-003",
+  "ch": 13,
+  "section": "Testing and job rules",
+  "fact": "Pre-job conference (after award) attendees: owner, architect or engineer, GC, site contractor, waterproofing contractor, consultant, inspector or QA supervisor, wall/slab/deck contractor, mechanical contractor.",
+  "src": "R161 pp. 12-13",
+  "conflict": "",
+  "item": "Pre-job conference attendees"
+ },
+ {
+  "id": "r1-miner-08-004",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "Expansion and control joints minimize building movement stresses so they do not split, buckle, ridge or damage the waterproofing system.",
+  "src": "R161 p. 18",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-005",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Drainage system: perimeter and/or underslab drains that relieve hydrostatic pressure in the earth around a below-grade structure.",
+  "src": "R161 p. 31",
+  "conflict": "",
+  "item": "Drainage system defined"
+ },
+ {
+  "id": "r1-miner-08-006",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Relieve hydrostatic pressure on below-grade walls with coarse aggregate backfill or a prefabricated drainage product called a geocomposite (drainage mat).",
+  "src": "R161 p. 32",
+  "conflict": "",
+  "item": "Geocomposite"
+ },
+ {
+  "id": "r1-miner-08-007",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "Bi-level drains are also called multi-level drains: they take water at the overburden surface (slab, pavers) and at the membrane level.",
+  "src": "R161 p. 32",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-008",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "NRCA recommends below-grade foundation walls around habitable space get both waterproofing and drainage; cast-in-place walls may be waterproofed on positive or negative side.",
+  "src": "R161 p. 34",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-009",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Below-slab waterproofing needs a substrate in place first, for example a 4 in thick reinforced concrete slab; 10 suitable materials listed.",
+  "src": "R161 p. 37",
+  "conflict": "",
+  "item": "Below-slab substrate",
+  "mm": {
+   "item": "Below-slab substrate slab thickness (example)",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-08-010",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Material list counts: accessible positive-side walls 10, blind-side walls 5, negative-side walls 2, between-slab 8, traffic-bearing surface-applied 2.",
+  "src": "R161 p. 38",
+  "conflict": "",
+  "item": "Suitable material counts"
+ },
+ {
+  "id": "r1-miner-08-011",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Asphalt built-up waterproofing alternates asphalt and reinforcing ply sheets; the most common ply is asphalt-impregnated glass fiber mat.",
+  "src": "R161 p. 43",
+  "conflict": "",
+  "item": "Most common WP ply sheet"
+ },
+ {
+  "id": "r1-miner-08-012",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Coal tar built-up waterproofing uses the same Table 2 (plies by hydrostatic head) as asphalt built-up.",
+  "src": "R161 p. 44",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-013",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Component standards: Table 4 for coal tar built-up (p. 45); Table 5 for APP and SBS mod bit sheet (p. 47).",
+  "src": "R161 pp. 45, 47",
+  "conflict": "",
+  "item": "Standards tables"
+ },
+ {
+  "id": "r1-miner-08-014",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "EPDM waterproofing is called vulcanized-rubber sheet: factory-fabricated ethylene propylene diene terpolymer, ASTM D6134 Type I.",
+  "src": "R161 pp. 49-50",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-015",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Fluid-applied elastomeric membranes come one- or two-component; some are pure polyurethane, others modified with coal tar or asphalt; must meet one of 3 listed standards.",
+  "src": "R161 pp. 51-52",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-016",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Bentonite is used almost entirely below grade; needs a solid, void-free surface and confinement by 85% modified Proctor backfill, concrete or shotcrete.",
+  "src": "R161 p. 53",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-017",
+  "ch": 13,
+  "section": "Testing and job rules",
+  "fact": "Neither water testing nor electronic leak detection can be used to test bentonite waterproofing.",
+  "src": "R161 p. 54",
+  "conflict": "Guide names only flood and flowing-water tests; omits electronic leak detection."
+ },
+ {
+  "id": "r1-miner-08-018",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Crystalline is typically negative side and typically not the primary system, though it can be; it can be secondary or a maintenance fix to control leakage.",
+  "src": "R161 p. 54",
+  "conflict": "Guide presents positive side and admixture as equal uses; R161 says typically negative side."
+ },
+ {
+  "id": "r1-miner-08-019",
+  "ch": 13,
+  "section": "Testing and job rules",
+  "fact": "Water testing and electronic leak detection are not suitable for integrity testing any negative (interior) side system, including crystalline.",
+  "src": "R161 pp. 55-56",
+  "conflict": "Guide says no water test only; omits electronic leak detection."
+ },
+ {
+  "id": "r1-miner-08-020",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Elastomeric traffic coatings: multiple coats, usually a primer; base (primary waterproofing) coat is a one- or two-part self-leveling elastomer.",
+  "src": "R161 p. 60",
+  "conflict": "",
+  "item": "Traffic coating build"
+ },
+ {
+  "id": "r1-miner-08-021",
+  "ch": 13,
+  "section": "Testing and job rules",
+  "fact": "For surface-applied elastomeric traffic coatings, membrane integrity testing may or may not be practical, depending on the application.",
+  "src": "R161 p. 62",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-022",
+  "ch": 13,
+  "section": "Joints, waterstops and grout",
+  "fact": "Waterstops go at cold joints: wall to slab, wall to footing, and vertical joints. Designer shows location and installer; do not place too close to the wall edge.",
+  "src": "R161 p. 66",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-023",
+  "ch": 13,
+  "section": "Joints, waterstops and grout",
+  "fact": "Chemical grout crack injection seals leaking cracks and voids with a flexible material that can take some additional movement.",
+  "src": "R161 p. 67",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-024",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Solvent-based dampproofing mastic: below-grade walls with no hydrostatic pressure, or the interior side of above-grade masonry walls.",
+  "src": "R161 p. 69",
+  "conflict": "Guide omits the interior above-grade masonry use."
+ },
+ {
+  "id": "r1-miner-08-025",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Bituminous-emulsion dampproofing: below-grade walls where drainage systems exist, and the interior side of above-grade masonry walls.",
+  "src": "R161 p. 69",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-026",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Dampproofing must not be used on slabs on grade or foundation walls that will see hydrostatic pressure.",
+  "src": "R161 p. 68",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-027",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Worked: wall base 8 ft below the water table sees 8 x 62.4 = 499 psf of hydrostatic pressure.",
+  "src": "R161 p. 30",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-028",
+  "ch": 13,
+  "section": "Walker's waterproofing",
+  "fact": "Tar or asphalt saturated fabric for waterproofing is sold by the roll of 50 sq yd or by the square yard.",
+  "src": "R38 p. 485",
+  "conflict": "",
+  "item": "Saturated fabric roll"
+ },
+ {
+  "id": "r1-miner-08-029",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "No. 15 felt is specified as not less than 15 lb per 108 sq ft; a 4-square roll (432 sq ft) weighs 60 lb.",
+  "src": "R38 p. 485",
+  "conflict": "",
+  "item": "No. 15 felt weight"
+ },
+ {
+  "id": "r1-miner-08-030",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "No. 30 (double thickness) felt: 216 sq ft per 60 lb roll.",
+  "src": "R38 p. 485",
+  "conflict": "",
+  "item": "No. 30 felt roll"
+ },
+ {
+  "id": "r1-miner-08-031",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Walker's lap allowance: 32 sq ft per 432 sq ft roll, which is 8 sq ft per 100 sq ft.",
+  "src": "R38 p. 485",
+  "conflict": "Guide key says Walker's lap allowance for a single felt layer is 20%."
+ },
+ {
+  "id": "r1-miner-08-032",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Gable roof area: ridge length x rafter length gives one side; multiply by 2 for the total.",
+  "src": "R38 p. 497",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-033",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Hip roof area: add the two end triangles and the two side trapezoids; divide by 100 for squares.",
+  "src": "R38 p. 498",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-034",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Conical tower roof area: 1/2 x base circumference x slant height (pi x radius x slant).",
+  "src": "R38 p. 498",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-035",
+  "ch": 1,
+  "section": "Quick worked ones",
+  "fact": "Gable: 40 ft ridge, 16 ft rafters: 40 x 16 x 2 = 1,280 sq ft = 12.8 squares.",
+  "src": "R38 p. 497",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-036",
+  "ch": 1,
+  "section": "Quick worked ones",
+  "fact": "Cone: radius 8 ft, slant 12 ft: 3.1416 x 8 x 12 = 301.6 sq ft.",
+  "src": "R38 p. 498",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-037",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "One board foot is always 144 cubic inches.",
+  "src": "R38 p. 397",
+  "conflict": "",
+  "item": "Board foot volume"
+ },
+ {
+  "id": "r1-miner-08-038",
+  "ch": 1,
+  "section": "Quick worked ones",
+  "fact": "Studs: 13 pcs 2x4x8 (104 lf) + 2 pcs 2x4x16 (32 lf) = 136 lf; 2 x 4 x 136 / 12 = 90.67 bd ft.",
+  "src": "R38 p. 400",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-039",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Always allow one extra course for starters at the eaves; the starter course is always doubled.",
+  "src": "R38 p. 502",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-040",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Walker's: 6 nails per asphalt strip, nailed low at the cutout; square-butt strips use 11 ga aluminum nails, 1 in long, 7/16 in head.",
+  "src": "R38 p. 502",
+  "conflict": "FBC minimum is 4 nails; know which book is named.",
+  "item": "Walker's shingle nails"
+ },
+ {
+  "id": "r1-miner-08-041",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Walker's roofing nails: long enough to penetrate 3/4 in into wood deck lumber, or completely through plywood.",
+  "src": "R38 p. 389",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-042",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Porcelain enamel shingles: 10 x 10 in exposed, 144 per square, 225 lb per 100 sq ft, finish fused at 1,500 F.",
+  "src": "R38 p. 503",
+  "conflict": "",
+  "item": "Porcelain enamel shingles"
+ },
+ {
+  "id": "r1-miner-08-043",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Wood shingles sell by the square: enough to cover 100 sq ft at 5 in to the weather, 4 bundles per square.",
+  "src": "R38 p. 508",
+  "conflict": "",
+  "item": "Wood shingle bundles"
+ },
+ {
+  "id": "r1-miner-08-044",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Corrugated aluminum roof slope never under 2 1/2 in per ft, preferably 3 in; side lap 1 1/2 corrugations on roofs, 1 on siding.",
+  "src": "R38 p. 513",
+  "conflict": "",
+  "mm": {
+   "item": "Corrugated aluminum roof slope",
+   "min": "2 1/2 in per ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-08-045",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Corrugated steel: 2 1/2 in corrugation most common. Side lap: siding 1, roofing 2, slight pitch 3 corrugations.",
+  "src": "R38 p. 516",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-046",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Corrugated steel end laps: siding 1 to 2 in; roofs 3 to 6 in: 1/3 pitch 3 in, 1/4 pitch 4 in, 1/8 pitch 5 in.",
+  "src": "R38 p. 516",
+  "conflict": "",
+  "item": "Steel end laps by pitch"
+ },
+ {
+  "id": "r1-miner-08-047",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "V-crimp roofing: allow for end laps only; no width waste, since the maker charges only for covering width.",
+  "src": "R38 p. 530",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-048",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Walker's: EPDM comes reinforced or non-reinforced, in colors including black, 30 to 90 mils thick.",
+  "src": "R38 p. 524",
+  "conflict": "",
+  "mm": {
+   "item": "EPDM thickness (Walker's)",
+   "min": "30 mil",
+   "max": "90 mil"
+  }
+ },
+ {
+  "id": "r1-miner-08-049",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Concrete roof fill up to 2 to 3 in thick: 2 cement masons and a helper place 1,500 to 1,700 sq ft per 8-hour day.",
+  "src": "R38 pp. 190-191",
+  "conflict": "",
+  "item": "Roof fill output"
+ },
+ {
+  "id": "r1-miner-08-050",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Metal skylight up to 8 x 12 ft (100 sq ft): sheet metal worker and glazier erect and glaze it in 8 to 10 hours.",
+  "src": "R38 p. 577",
+  "conflict": "",
+  "item": "Skylight labor"
+ },
+ {
+  "id": "r1-miner-08-051",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Skylights with side sash: about 1 to 1 1/2 hours of labor per sash.",
+  "src": "R38 p. 578",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-052",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Retainage is not completely released until the project is substantially complete.",
+  "src": "R38 p. 3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-053",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Mortgage points (origination fees) usually 1% to 3%; quoted as high as 7% where usury laws limit interest.",
+  "src": "R38 p. 6",
+  "conflict": "",
+  "mm": {
+   "item": "Mortgage points",
+   "min": "1%",
+   "max": "3% (7% usury states)"
+  }
+ },
+ {
+  "id": "r1-miner-08-054",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Construction loan: short-term loan covering building costs during erection. Gap financing covers the difference between the mortgage floor and ceiling.",
+  "src": "R38 p. 8",
+  "conflict": "",
+  "item": "Gap financing"
+ },
+ {
+  "id": "r1-miner-08-055",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Gap loan commitment: pay a flat fee of about 5% in advance; not refundable if the gap loan is not needed.",
+  "src": "R38 p. 8",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-056",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Interim financing: bank commitment for short-term loans, usually 30 to 90 days.",
+  "src": "R38 p. 9",
+  "conflict": "",
+  "item": "Interim loan term"
+ },
+ {
+  "id": "r1-miner-08-057",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "FUTA: 6.0% on the first $7,000 per employee, less up to 5.4% state credit, net 0.6%; paid by employer, never deducted from wages.",
+  "src": "R38 p. 31",
+  "conflict": "",
+  "item": "FUTA"
+ },
+ {
+  "id": "r1-miner-08-058",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Workers' comp rates vary by state and trade; higher-risk trades pay more. Where state medical benefits are limited, consider full or extra-legal medical coverage.",
+  "src": "R38 p. 32",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-059",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Estimate milestones in order: Budget/Feasibility, then Schematic Design, then Construction Documents.",
+  "src": "R38 p. 21",
+  "conflict": "",
+  "item": "Estimate milestones"
+ },
+ {
+  "id": "r1-miner-08-060",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Instructions to Bidders define job restrictions: completion and milestone dates, job site visits, special conditions.",
+  "src": "R38 p. 43",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-061",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Bonds are common on public work but may be skipped on private work if the contractor's reputation suffices. Bid bond cost is minimal and borne by the contractor.",
+  "src": "R38 p. 43",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-062",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Construction manager reports project cost status, payment status, each contract and cash flow; CM gained acceptance especially in federally sponsored work.",
+  "src": "R38 p. 43",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-063",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Contract documents: owner-contractor agreement, general conditions, supplementary conditions, working drawings, specifications, and addenda or bulletins issued before contract.",
+  "src": "R38 p. 44",
+  "conflict": "",
+  "item": "Contract documents"
+ },
+ {
+  "id": "r1-miner-08-064",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Performance and payment bonds are required on the vast majority of large and mid-size contracts.",
+  "src": "R38 p. 46",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-065",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Walker's definitions list (pp. 48-49) includes Upset Price, Liquidated Damages, Punch List, Substantial Completion, Approved Equal, Letter of Intent, Schedule of Values, Supply Affidavit.",
+  "src": "R38 pp. 48-49",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-066",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Unit prices (e.g., concrete per cu yd, piling per lin ft, block per sq ft) must include all costs, overhead and profit.",
+  "src": "R38 p. 50",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-067",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "On a lump sum proposal form, Alternates follow the statement of the lump sum price.",
+  "src": "R38 p. 50",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-068",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "License or permit bonds guarantee compliance with local codes; routine ones are carried in office overhead.",
+  "src": "R38 pp. 46-47",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-069",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Walker's prints PERT as Project Evaluation and Review Technique, developed by the U.S. Navy for Polaris.",
+  "src": "R38 p. 63",
+  "conflict": "Guide says Program Evaluation and Review Technique."
+ },
+ {
+  "id": "r1-miner-08-070",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Bar (Gantt) charts date from the late 1800s industrial revolution; CPM began in the 1950s in two parallel applications.",
+  "src": "R38 pp. 62-63",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-071",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Arrow diagramming: activities on arrows, nodes (circles) at each end. Precedence: activities on nodes. Precedence became the dominant CPM method.",
+  "src": "R38 p. 63",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-072",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Sheet prefixes: G general, C civil, A architectural, S structural, M heating and ventilating, P plumbing, FP fire protection, E electrical, I instrumentation, T technology.",
+  "src": "R38 p. 12",
+  "conflict": "",
+  "item": "Sheet prefixes"
+ },
+ {
+  "id": "r1-miner-08-073",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Title block shows sheet number, count (A-1 of 7), date and every revision date, and initials of who drew and approved it.",
+  "src": "R38 p. 12",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-074",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Orthographic projection: horizontal plane gives a plan; vertical gives an elevation, or a sectional elevation if cut through the building.",
+  "src": "R38 p. 12",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-075",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Wood roof trusses span from 25 ft up to 200 ft.",
+  "src": "R38 p. 412",
+  "conflict": "",
+  "mm": {
+   "item": "Wood roof truss span",
+   "min": "25 ft",
+   "max": "200 ft"
+  }
+ },
+ {
+  "id": "r1-miner-08-076",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Truss spacing: usually 2 ft; 4 ft to 4 ft 10 in where loads are light and no ceiling is needed.",
+  "src": "R38 p. 412",
+  "conflict": "",
+  "item": "Truss spacing"
+ },
+ {
+  "id": "r1-miner-08-077",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Belgian truss costs about 50% more than bowstring and is less efficient because connections govern member sizes.",
+  "src": "R38 p. 413",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-078",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Walker's also calls the Double Fink a Belgian truss, used for spans 36 to 60 ft (vs Belgian 20 to 85 ft).",
+  "src": "R38 p. 413",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-079",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Howe truss: spans 16 to 18 ft.",
+  "src": "R38 p. 413",
+  "conflict": "",
+  "mm": {
+   "item": "Howe truss span",
+   "min": "16 ft",
+   "max": "18 ft"
+  }
+ },
+ {
+  "id": "r1-miner-08-080",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Parallel chord 4x2 trusses can have duct chase openings; parallel chord 2x4 roof slope at least 1/4 in per ft of span.",
+  "src": "R38 pp. 413-414",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-081",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Fink truss costs 50% to 60% of a comparable steel truss.",
+  "src": "R38 p. 414",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-082",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Clerestory truss: industrial and agricultural buildings, spans up to 60 ft.",
+  "src": "R38 p. 414",
+  "conflict": "",
+  "mm": {
+   "item": "Clerestory truss span",
+   "min": "",
+   "max": "60 ft"
+  }
+ },
+ {
+  "id": "r1-miner-08-083",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Pitched Warren truss: spans 30 to 70 ft at 2 to 8 ft on center.",
+  "src": "R38 p. 415",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-084",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "W-type is the most popular truss; spans 18 to 40 ft, slopes 2:12 to 6:12 and higher.",
+  "src": "R38 p. 415",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-085",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Triple-W: spans to 80 ft, slopes 3:12 and up, spacing 2 to 20 ft.",
+  "src": "R38 p. 415",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-086",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Insulating sheathing: 4 ft wide, 6, 7, 8, 9, 10 and 12 ft long, 1/2 or 25/32 in thick.",
+  "src": "R38 p. 440",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-087",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Insulating roof decking: stagger cross joints over supports only, keep nails 3/4 to 1 in from plank edges, drive flush not countersunk.",
+  "src": "R38 p. 440",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-088",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Standard bolt: ASTM A325, 3/4 x 2 in. A490 heat-treated adds up to 50% per unit; A307 carbon steel about 15% less.",
+  "src": "R38 p. 359",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-089",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Light gage framing: complete systems up to four stories; joists 6 to 12 in deep, 12 to 18 gauge.",
+  "src": "R38 pp. 379-380",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-090",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Light gage joist bridging: mid-span up to 14 ft, third points 14 to 20 ft, quarter points 26 to 32 ft, 8 ft centers over 32 ft.",
+  "src": "R38 p. 380",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-091",
+  "ch": 16,
+  "section": "Heat and insulation (Walker's)",
+  "fact": "Heat moves by convection (air movement), conduction (through material) and radiation (emission from a surface).",
+  "src": "R38 p. 488",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-092",
+  "ch": 16,
+  "section": "Heat and insulation (Walker's)",
+  "fact": "Heat flowing down from a hot roof to the ceiling: 93% by radiation, 7% by conduction.",
+  "src": "R38 pp. 494-495",
+  "conflict": "",
+  "item": "Downward roof heat"
+ },
+ {
+  "id": "r1-miner-08-093",
+  "ch": 14,
+  "section": "Records and reporting (1904)",
+  "fact": "Any work-related case with loss of consciousness is recordable, regardless of how long the worker stays unconscious.",
+  "src": "1904.7(b)(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-094",
+  "ch": 14,
+  "section": "Records and reporting (1904)",
+  "fact": "Keep a separate OSHA log for each establishment expected to operate one year or longer.",
+  "src": "1904.30(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-095",
+  "ch": 14,
+  "section": "Records and reporting (1904)",
+  "fact": "Short-term establishments (job sites under a year) must still be recorded, but one 300 Log may cover all of them.",
+  "src": "1904.30(b)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-096",
+  "ch": 14,
+  "section": "Records and reporting (1904)",
+  "fact": "Save the 300 Log, 300A summary and 301 forms five years following the end of the calendar year they cover.",
+  "src": "1904.33(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-097",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "No contractor may require workers to work in unsanitary, hazardous or dangerous surroundings.",
+  "src": "1926.20(a)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-098",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Employer must instruct each employee to recognize and avoid unsafe conditions on the job.",
+  "src": "1926.21(b)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-099",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Mixed noise: sum each time at level divided by allowed time; if the total Fe exceeds 1, exposure exceeds the limit.",
+  "src": "1926.52(d)(2)(ii)",
+  "conflict": "",
+  "item": "Noise Fe rule"
+ },
+ {
+  "id": "r1-miner-08-100",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Lead standard covers construction, alteration and repair, including painting and decorating.",
+  "src": "1926.62(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-101",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "PPE is provided, used and maintained wherever hazards can injure through absorption, inhalation or physical contact.",
+  "src": "1926.95(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-102",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "If employees bring their own PPE, the employer is responsible for its adequacy, maintenance and sanitation.",
+  "src": "1926.95(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-103",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Qualitative fit testing (QLFT) is allowed only for negative-pressure air-purifying respirators needing a fit factor of 100 or less.",
+  "src": "1910.134(f)(6)",
+  "conflict": "",
+  "mm": {
+   "item": "QLFT fit factor",
+   "min": "",
+   "max": "100"
+  }
+ },
+ {
+  "id": "r1-miner-08-104",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Subpart E safety nets: extend 8 ft beyond the work edge and hang no more than 25 ft below; Subpart M allows up to 30 ft.",
+  "src": "1926.105(c)(1)",
+  "conflict": "Guide gives only the 30 ft Subpart M limit."
+ },
+ {
+  "id": "r1-miner-08-105",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Lanyards and vertical lifelines need a minimum breaking strength of 5,000 lb.",
+  "src": "1926.502(d)(9)",
+  "conflict": "",
+  "mm": {
+   "item": "Lanyard and vertical lifeline strength",
+   "min": "5,000 lb",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-08-106",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "PFAS anchorages must be independent of any anchorage used to support or suspend platforms, and hold at least 5,000 lb.",
+  "src": "1926.502(d)(15)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-107",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Max arresting force: 1,800 lb with a body harness; 900 lb with a body belt.",
+  "src": "1926.502(d)(16)(i)-(ii)",
+  "conflict": "",
+  "item": "Max arresting force",
+  "mm": {
+   "item": "Arresting force with harness",
+   "min": "",
+   "max": "1,800 lb"
+  }
+ },
+ {
+  "id": "r1-miner-08-108",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "PFAS must withstand twice the potential impact energy of a 6 ft free fall, and keep the worker from contacting any lower level.",
+  "src": "1926.502(d)(16)(iii),(v)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-109",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Positioning device connecting assemblies need at least 5,000 lb tensile strength.",
+  "src": "1926.502(e)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-110",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Warning line rope, wire or chain: minimum tensile strength 500 lb.",
+  "src": "1926.502(f)(2)(iv)",
+  "conflict": "",
+  "mm": {
+   "item": "Warning line tensile strength",
+   "min": "500 lb",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-08-111",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Warning line stanchion 16 lb tip test is applied horizontally 30 in above the surface, toward the roof edge.",
+  "src": "1926.502(f)(2)(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-112",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "A written fall protection plan has 10 requirements, (k)(1) to (k)(10); controlled access zone rules are (g)(1) to (g)(5).",
+  "src": "1926.502(k), (g)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-113",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "10B extinguisher within 50 ft where more than 5 gal of flammable liquid or 5 lb of flammable gas is used; not for vehicle fuel tanks.",
+  "src": "1926.150(c)(1)(vi)",
+  "conflict": "Guide omits the 5 lb flammable gas trigger."
+ },
+ {
+  "id": "r1-miner-08-114",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Where standpipes are required or exist, mark them and provide at least one standard hose outlet on each floor.",
+  "src": "1926.150(d)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-115",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Room storing over 60 gal of flammable liquid: at least one 20-B extinguisher outside, within 10 ft of the door.",
+  "src": "1926.152(d)(1)",
+  "conflict": "",
+  "item": "Flammable room extinguisher",
+  "mm": {
+   "item": "Extinguisher distance from flammable storage room door",
+   "min": "",
+   "max": "10 ft"
+  }
+ },
+ {
+  "id": "r1-miner-08-116",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Outdoor flammable liquid storage: containers 60 gal max each, 1,100 gal max per pile, 5 ft between piles, 20 ft from buildings.",
+  "src": "1926.152(c)(1)",
+  "conflict": "",
+  "item": "Outdoor flammable storage"
+ },
+ {
+  "id": "r1-miner-08-117",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Inside buildings, gas cylinders are stored at least 20 ft from highly combustible materials such as oil or excelsior.",
+  "src": "1926.350(a)(11)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-118",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Fuel gas and oxygen manifolds go in safe, well-ventilated, accessible places, never inside enclosed spaces.",
+  "src": "1926.350(e)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-119",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Before welding, cutting or heating a coated surface, a competent person tests the coating's flammability.",
+  "src": "1926.354(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-120",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Exit signs: red letters at least 6 in high on white, principal stroke at least 3/4 in wide.",
+  "src": "1926.200(d)",
+  "conflict": "",
+  "item": "Exit sign letters"
+ },
+ {
+  "id": "r1-miner-08-121",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Accident prevention tags are a temporary warning (e.g., defective tool) and never substitute for accident prevention signs.",
+  "src": "1926.200(h)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-122",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Hand-held circular saws and chain saws need a constant pressure switch that cuts power on release.",
+  "src": "1926.300(d)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-123",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Material hoist entrances: diagonal contrasting stripes such as black and yellow.",
+  "src": "1926.552(b)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-124",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Hoistway bars: at least 2 x 4 in wood, 2 ft from the hoistway line, 36 to 42 in above the floor.",
+  "src": "1926.552(b)(2)(i)",
+  "conflict": "",
+  "mm": {
+   "item": "Hoistway bar height",
+   "min": "36 in",
+   "max": "42 in"
+  }
+ },
+ {
+  "id": "r1-miner-08-125",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Personnel hoist towers anchored to the structure at intervals not over 25 ft.",
+  "src": "1926.552(c)(3)",
+  "conflict": "",
+  "mm": {
+   "item": "Personnel hoist tower anchor spacing",
+   "min": "",
+   "max": "25 ft"
+  }
+ },
+ {
+  "id": "r1-miner-08-126",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold ties start at the 4:1 height and repeat vertically every 20 ft for scaffolds 3 ft wide or less, 26 ft if wider.",
+  "src": "1926.451(c)(1)(ii)",
+  "conflict": "Guide gives only the 26 ft value."
+ },
+ {
+  "id": "r1-miner-08-127",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Suspension scaffold outrigger beams sit perpendicular to the bearing support unless opposing angle tiebacks are used.",
+  "src": "1926.451(d)(3)(viii)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-128",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Hook-on and attachable scaffold ladders: minimum rung length 11 1/2 in.",
+  "src": "1926.451(e)(2)(v)",
+  "conflict": "",
+  "mm": {
+   "item": "Hook-on ladder rung length",
+   "min": "11 1/2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-08-129",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold types by letter: roof bracket (h), outrigger (i), pump jack (j), ladder jack (k), crawling boards or chicken ladders (m), mobile (w).",
+  "src": "1926.452",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-130",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Four sloping and benching design options: allowable configurations, Appendices A and B, other tabulated data, registered professional engineer.",
+  "src": "1926.652(b)(1)-(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-131",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Submerged soil: soil under water or free seeping. Type A examples: clay, silty clay, sandy clay, clay loam.",
+  "src": "Subpart P App. A",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-132",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Distress (cave-in likely): fissures, edge subsidence, slumping from the face, bulging. If seen, cut slope back at least 1/2H:1V flatter than the maximum.",
+  "src": "Subpart P App. B",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-133",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Power concrete trowels shut off when the operator's hands leave the handles; mixers with 1 cu yd or larger skips need guards.",
+  "src": "1926.702(b), (c)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-134",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Masonry walls over 8 ft high must be braced until permanent supports are in place; a limited access zone is set beside them.",
+  "src": "1926.706(a), (b)",
+  "conflict": "",
+  "mm": {
+   "item": "Masonry wall bracing trigger",
+   "min": "over 8 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-08-135",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Steel erection: no more than four floors or 48 ft, whichever is less, of unfinished bolting or welding above the last secured floor.",
+  "src": "1926.754(b)(2)",
+  "conflict": "",
+  "mm": {
+   "item": "Unfinished steel above secured floor",
+   "min": "",
+   "max": "4 floors or 48 ft"
+  }
+ },
+ {
+  "id": "r1-miner-08-136",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Demolition chute openings max 48 in high, measured along the chute wall.",
+  "src": "1926.852(b)",
+  "conflict": "",
+  "mm": {
+   "item": "Demolition chute opening",
+   "min": "",
+   "max": "48 in"
+  }
+ },
+ {
+  "id": "r1-miner-08-137",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Wrecking ball weight: max 50% of crane rated load or 25% of the line's nominal breaking strength, whichever is less.",
+  "src": "1926.859(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-138",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Double-cleated ladder or two ladders also required when one ladder serves simultaneous two-way traffic.",
+  "src": "1926.1051(a)(2)",
+  "conflict": "Guide gives only the 25-worker trigger."
+ },
+ {
+  "id": "r1-miner-08-139",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Extension trestle ladder rungs: base section 8 to 18 in apart; extension section 6 to 12 in.",
+  "src": "1926.1053(a)(3)(iii)",
+  "conflict": "",
+  "item": "Trestle ladder rungs"
+ },
+ {
+  "id": "r1-miner-08-140",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed metal ladder rungs must be corrugated, knurled, dimpled, coated or treated to reduce slipping.",
+  "src": "1926.1053(a)(6)(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-141",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladders must not be tied or fastened together unless designed for it.",
+  "src": "1926.1053(a)(7)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-142",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Clearance behind fixed ladder rungs: 7 in minimum; elevator pit ladders 4 1/2 in.",
+  "src": "1926.1053(a)(13)",
+  "conflict": "",
+  "mm": {
+   "item": "Clearance behind fixed ladder rungs",
+   "min": "7 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-08-143",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed ladders must hold at least two 250 lb loads concentrated between any two consecutive attachments, plus ice, wind and rigging loads.",
+  "src": "1926.1053(a)(1)(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-144",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed ladder wells: inside face 27 to 30 in from rung centerline, 30 in clear width, bottom 7 to 8 ft above the access.",
+  "src": "1926.1053(a)(21)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-145",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladder safety devices: survive a 500 lb weight dropped 18 in, engage within 2 ft, limit descent to 7 ft per sec, connector 9 in max.",
+  "src": "1926.1053(a)(22)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-146",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Through fixed ladder step-across distance: 7 to 12 in; over 12 in needs a landing platform.",
+  "src": "1926.1053(a)(16)",
+  "conflict": "",
+  "mm": {
+   "item": "Fixed ladder step-across",
+   "min": "7 in",
+   "max": "12 in"
+  }
+ },
+ {
+  "id": "r1-miner-08-147",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Defective portable ladders are marked or tagged Do Not Use and withdrawn from service until repaired.",
+  "src": "1926.1053(b)(16)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-148",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Removing cementitious asbestos siding, shingles or transite panels has its own work practices, (A) to (D), separate from asbestos roofing (A) to (H).",
+  "src": "1926.1101(g)(8)(ii)-(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-149",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Employer must provide a tight-fitting PAPR if the worker chooses one and it gives adequate protection.",
+  "src": "1926.1101(h)(3)(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-08-150",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Class I asbestos jobs over 25 linear ft or 10 sq ft of TSI or surfacing ACM need decontamination: equipment room, shower, clean change room.",
+  "src": "1926.1101(j)",
+  "conflict": ""
+ }
+]

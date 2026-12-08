@@ -1,0 +1,1043 @@
+[
+ {
+  "id": "r0-miner-04-001",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Mobile scaffolds (1926.452(w)) cover many scissor lifts; OSHA's scissor lift alert says they must have guardrails per 1926.451(g).",
+  "src": "OSHA 3842; 1926.452(w)",
+  "conflict": "Guide has this only as a key answer",
+  "item": "Scissor lift rule"
+ },
+ {
+  "id": "r0-miner-04-002",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scissor lift training follows the scaffold training rule 1926.454: hazards, safe use, load capacity, by a qualified person.",
+  "src": "OSHA 3842; 1926.454(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-003",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Mobile scaffold: push it by hand no higher than 5 ft above the supporting surface.",
+  "src": "1926.452(w)(3)",
+  "conflict": "Guide has 5 ft only as a key answer",
+  "item": "Mobile scaffold push height",
+  "mm": {
+   "item": "Mobile scaffold push height",
+   "min": "",
+   "max": "5 ft"
+  }
+ },
+ {
+  "id": "r0-miner-04-004",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Riding a mobile scaffold: floor within 3 degrees of level, free of pits and holes; height to base width 2:1 or less while moving.",
+  "src": "1926.452(w)(6)(i)-(ii)",
+  "conflict": "Guide has 3 degrees only as a key answer; 2:1 missing",
+  "item": "Ride-on mobile scaffold"
+ },
+ {
+  "id": "r0-miner-04-005",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Powered mobile scaffold with riders: force applied at the wheels, speed no more than 1 ft per second.",
+  "src": "1926.452(w)(6)(iv)",
+  "conflict": "",
+  "item": "Mobile scaffold speed",
+  "mm": {
+   "item": "Mobile scaffold speed",
+   "min": "",
+   "max": "1 ft/s"
+  }
+ },
+ {
+  "id": "r0-miner-04-006",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Riders on a moving mobile scaffold may not stand on any part extending beyond the wheels; outrigger frames on both sides if used.",
+  "src": "1926.452(w)(6)(iii),(v)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-007",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Mobile scaffold casters and wheels are locked when the scaffold is used in one place; warn everyone aboard before moving it.",
+  "src": "1926.452(w)(2),(10)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-008",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffolds may not be moved with workers aboard unless engineer-designed for it, or a mobile scaffold meeting 1926.452(w).",
+  "src": "1926.451(f)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-009",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Outrigger scaffold platform: front edge no more than 3 in from the work face (general rule 14 in; plastering and lathing 18 in).",
+  "src": "1926.451(b)(3)(i)-(ii)",
+  "conflict": "Guide has 3 in and 18 in only as key answers",
+  "item": "Outrigger scaffold to face",
+  "mm": {
+   "item": "Outrigger scaffold to face",
+   "min": "",
+   "max": "3 in"
+  }
+ },
+ {
+  "id": "r0-miner-04-010",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Outrigger scaffold beams: inboard end at least 1.5 times the outboard length, measured from the fulcrum.",
+  "src": "1926.452(i)(1)",
+  "conflict": "",
+  "item": "Outrigger inboard length",
+  "mm": {
+   "item": "Outrigger inboard length",
+   "min": "1.5 x outboard",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-04-011",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Outrigger scaffold fulcrum rests on bearings at least 6 in in each horizontal direction; the whole scaffold is engineer-designed.",
+  "src": "1926.452(i)(3),(8)",
+  "conflict": "",
+  "item": "Outrigger fulcrum bearing"
+ },
+ {
+  "id": "r0-miner-04-012",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Two-point adjustable suspension (swing stage) platforms: max 36 in wide unless a qualified person designs against instability. No minimum beyond the general 18 in.",
+  "src": "1926.452(p)(1); 1926.451(b)(2)",
+  "conflict": "HANDOFF says 20 to 36 in; current eCFR has only the 36 in max (20 in is not in the text)",
+  "item": "Swing stage width",
+  "mm": {
+   "item": "Swing stage width",
+   "min": "18 in",
+   "max": "36 in"
+  }
+ },
+ {
+  "id": "r0-miner-04-013",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Light-metal swing stage platforms rated 750 lb or less and 40 ft or shorter must be tested and listed by a nationally recognized lab.",
+  "src": "1926.452(p)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-014",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Swing stages: pass from one platform to another only at the same height, abutting, using walk-through stirrups.",
+  "src": "1926.452(p)(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-015",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Two single-point suspension scaffolds joined together must meet the two-point scaffold rules.",
+  "src": "1926.452(o)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-016",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Boatswains' chair: tackle and seat slings of 5/8 in first-grade manila or equal; 3/8 in wire rope slings near welding.",
+  "src": "1926.452(o)(3),(5),(6)",
+  "conflict": "",
+  "item": "Boatswains chair rope"
+ },
+ {
+  "id": "r0-miner-04-017",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Single- and two-point adjustable suspension scaffolds: each worker needs both a personal fall arrest system and a guardrail.",
+  "src": "1926.451(g)(1)(ii)",
+  "conflict": "Guide has this only as a key answer"
+ },
+ {
+  "id": "r0-miner-04-018",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Guardrail toprail on single- or two-point suspension scaffolds must hold 100 lb; on all other scaffolds 200 lb.",
+  "src": "1926.451(g)(4)(vii)",
+  "conflict": "Guide gives only 200 lb (Subpart M)",
+  "item": "Scaffold toprail strength"
+ },
+ {
+  "id": "r0-miner-04-019",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Top rail height 36 to 45 in on scaffolds placed in service before Jan 1, 2000, and on suspended scaffolds needing both guardrail and PFAS.",
+  "src": "1926.451(g)(4)(ii)",
+  "conflict": "Guide gives only 38 to 45 in"
+ },
+ {
+  "id": "r0-miner-04-020",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "PFAS only (no guardrail option): boatswains' chair, catenary, float, needle beam and ladder jack scaffolds.",
+  "src": "1926.451(g)(1)(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-021",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Crawling board (chicken ladder): PFAS, a guardrail, or a 3/4 in grabline beside the board.",
+  "src": "1926.451(g)(1)(iii)",
+  "conflict": "",
+  "item": "Crawling board grabline"
+ },
+ {
+  "id": "r0-miner-04-022",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Crawling boards run from the roof peak to the eaves and are secured by ridge hooks or equal.",
+  "src": "1926.452(m)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-023",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Roof bracket scaffolds: brackets fit the roof pitch, nailed in place, or tied with 3/4 in first-grade manila rope when nails are impractical.",
+  "src": "1926.452(h)",
+  "conflict": "",
+  "item": "Roof bracket rope"
+ },
+ {
+  "id": "r0-miner-04-024",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Roof bracket, ladder jack, top plate bracket and pump jack scaffold platforms: 12 in wide minimum (roof bracket width stayed).",
+  "src": "1926.451(b)(2)(i)",
+  "conflict": "Guide has 12 in only as a key answer",
+  "item": "Bracket scaffold width"
+ },
+ {
+  "id": "r0-miner-04-025",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Ladder jack scaffold platforms max 20 ft high; job-made ladders may not support them; jack bears at least 10 in on each rung.",
+  "src": "1926.452(k)(1)-(3)",
+  "conflict": "Guide has 20 ft only as a key answer",
+  "item": "Ladder jack height",
+  "mm": {
+   "item": "Ladder jack height",
+   "min": "",
+   "max": "20 ft"
+  }
+ },
+ {
+  "id": "r0-miner-04-026",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Step, platform and trestle ladder scaffolds: platform no higher than the second highest rung or step; no bridging.",
+  "src": "1926.452(n)(1),(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-027",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Pump jack: two positive gripping mechanisms per bracket; extra brace about 4 ft above a brace being passed; workbench not a platform.",
+  "src": "1926.452(j)(1),(2),(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-028",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Horse scaffolds: max two tiers or 10 ft, whichever is less; each horse directly over the one below.",
+  "src": "1926.452(f)(1)-(2)",
+  "conflict": "Guide has this only as a key answer",
+  "item": "Horse scaffold height",
+  "mm": {
+   "item": "Horse scaffold height",
+   "min": "",
+   "max": "10 ft or 2 tiers"
+  }
+ },
+ {
+  "id": "r0-miner-04-029",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Bricklayers' square scaffolds: max three tiers, each square directly above the other.",
+  "src": "1926.452(e)(4)",
+  "conflict": "",
+  "item": "Square scaffold tiers"
+ },
+ {
+  "id": "r0-miner-04-030",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Engineer design: pole scaffolds over 60 ft; tube and coupler and fabricated frame scaffolds over 125 ft.",
+  "src": "1926.452(a)(10),(b)(10),(c)(6)",
+  "conflict": "Guide says engineer over 125 ft for all scaffolds",
+  "item": "Engineer-designed scaffold"
+ },
+ {
+  "id": "r0-miner-04-031",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Pole scaffold bearers extend at least 3 in past the outside edges of runners.",
+  "src": "1926.452(a)(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-032",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Repair bracket scaffolds: brackets secured by wire rope at least 1/2 in diameter; turnbuckle at least 1 in.",
+  "src": "1926.452(x)(1),(7)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-033",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Platform more than 10 ft long: max 18 in overhang past its support (10 ft or less: 12 in).",
+  "src": "1926.451(b)(5)(ii)",
+  "conflict": "Guide gives only 12 in",
+  "item": "Long plank overhang",
+  "mm": {
+   "item": "Long plank overhang",
+   "min": "",
+   "max": "18 in"
+  }
+ },
+ {
+  "id": "r0-miner-04-034",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold access is needed when the platform is more than 2 ft above or below the access point; allowed: ladders, stair towers, ladder stands, ramps.",
+  "src": "1926.451(e)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-035",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Cross braces may never be used as a means of scaffold access.",
+  "src": "1926.451(e)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-036",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Hook-on ladders on supported scaffolds over 35 ft high need rest platforms at 35 ft max vertical intervals.",
+  "src": "1926.451(e)(2)(iii)",
+  "conflict": "Guide has 35 ft only as a key answer",
+  "item": "Scaffold ladder rest platform"
+ },
+ {
+  "id": "r0-miner-04-037",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Stairway-type ladders (ladder stands): bottom step 24 in max above the base; steps 16 in wide min (11.5 in on mobile scaffolds).",
+  "src": "1926.451(e)(3)",
+  "conflict": "Guide has 16 in only as a key answer",
+  "item": "Ladder stand step width",
+  "mm": {
+   "item": "Ladder stand step width",
+   "min": "16 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-04-038",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold stair towers: bottom step 24 in max; 18 in wide between stairrails; landing 18 by 18 in at each level.",
+  "src": "1926.451(e)(4)(viii)-(ix)",
+  "conflict": "",
+  "item": "Stair tower width",
+  "mm": {
+   "item": "Stair tower width",
+   "min": "18 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-04-039",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold stair towers are set between 40 and 60 degrees from horizontal; stairrail 28 to 37 in above the tread.",
+  "src": "1926.451(e)(4)(vii),(xi)",
+  "conflict": "Guide gives only building stairs at 30 to 50 degrees",
+  "item": "Stair tower angle",
+  "mm": {
+   "item": "Stair tower angle",
+   "min": "40 deg",
+   "max": "60 deg"
+  }
+ },
+ {
+  "id": "r0-miner-04-040",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold ramps and walkways: guardrails at 6 ft or more; slope max 1 in 3 (20 degrees); cleats 14 in max apart when steeper than 1 in 8.",
+  "src": "1926.451(e)(5)",
+  "conflict": "",
+  "item": "Scaffold ramp slope",
+  "mm": {
+   "item": "Scaffold ramp slope",
+   "min": "",
+   "max": "1 in 3 (20 deg)"
+  }
+ },
+ {
+  "id": "r0-miner-04-041",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Direct access from another surface only when the scaffold is within 14 in horizontally and 24 in vertically of it.",
+  "src": "1926.451(e)(8)",
+  "conflict": "",
+  "item": "Direct scaffold access"
+ },
+ {
+  "id": "r0-miner-04-042",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold end frames may be climbed during erection only if rungs are parallel, level and no more than 22 in apart.",
+  "src": "1926.451(e)(9)(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-043",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "A competent person inspects scaffolds for visible defects before each work shift and after anything that could affect strength.",
+  "src": "1926.451(f)(3)",
+  "conflict": "Guide has this only for trenches"
+ },
+ {
+  "id": "r0-miner-04-044",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Suspension scaffold ropes are inspected by a competent person before each work shift and after any damaging event.",
+  "src": "1926.451(d)(10)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-045",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffolds are erected, moved, dismantled or altered only under a competent person's supervision, by trained workers.",
+  "src": "1926.451(f)(7)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-046",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "No scaffold work in storms or high winds unless a competent person says it is safe and workers use PFAS or wind screens.",
+  "src": "1926.451(f)(12)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-047",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "No boxes, barrels or ladders on scaffold platforms to gain height (ladders only on large area scaffolds meeting conditions).",
+  "src": "1926.451(f)(14)-(15)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-048",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold ties: at the 4:1 height, then every 20 ft vertically for scaffolds 3 ft wide or less, 26 ft for wider ones.",
+  "src": "1926.451(c)(1)(ii)",
+  "conflict": "Guide gives the 4:1 trigger only",
+  "item": "Scaffold tie spacing"
+ },
+ {
+  "id": "r0-miner-04-049",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Suspension rope supports and counterweight connections resist 4 times the tipping moment at the hoist's rated load.",
+  "src": "1926.451(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-050",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Hoist stall load may not exceed 3 times its rated load; winding drum keeps at least 4 wraps at the lowest point.",
+  "src": "1926.451(a)(5),(d)(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-051",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold workers are trained by a qualified person; erectors, dismantlers and inspectors by a competent person; retrain when site or gear changes.",
+  "src": "1926.454(a)-(c)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-052",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Fall protection for erectors and dismantlers of supported scaffolds: required where a competent person finds it feasible and not a greater hazard.",
+  "src": "1926.451(g)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-053",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Vertical lifelines on scaffolds are anchored independently; never to standpipes, vents, conduit, outrigger beams or counterweights.",
+  "src": "1926.451(g)(3)(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-054",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladder duty ratings: IAA special duty 375 lb; IA extra duty 300 lb; I heavy duty 250 lb; II medium 225 lb; III light 200 lb.",
+  "src": "OSHA 3660; 1926 Subpart X App. A",
+  "conflict": "Guide has only IA and I as key answers",
+  "item": "Ladder duty ratings"
+ },
+ {
+  "id": "r0-miner-04-055",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Duty types IA, I, II, III come from ANSI A14 (1982) in Subpart X Appendix A; Type IAA comes from ANSI A14 (2009), non-mandatory.",
+  "src": "OSHA 3660; 1926 Subpart X App. A",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-056",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladders may not be loaded beyond their maximum intended load or the manufacturer's rated capacity.",
+  "src": "1926.1053(b)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-057",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed ladders must hold at least two 250 lb loads between any two consecutive attachments, plus ice, wind and impact loads.",
+  "src": "1926.1053(a)(1)(iii)",
+  "conflict": "",
+  "item": "Fixed ladder load"
+ },
+ {
+  "id": "r0-miner-04-058",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Extension trestle ladders: base section rungs 8 to 18 in apart; extension section 6 to 12 in.",
+  "src": "1926.1053(a)(3)(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-059",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladders may not be tied together for length unless designed for it; separate ladders to a work area are offset with a landing.",
+  "src": "1926.1053(a)(7),(10)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-060",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Wood ladders may not be painted with an opaque coating, except labels on one face of a side rail.",
+  "src": "1926.1053(a)(12)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-061",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed ladder clearances: 7 in behind rungs (4.5 in in elevator pits); 30 in on the climbing side (24 in with a deflector).",
+  "src": "1926.1053(a)(13)-(15)",
+  "conflict": "",
+  "item": "Fixed ladder clearance"
+ },
+ {
+  "id": "r0-miner-04-062",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed ladders without cages: 15 in clear on each side of the centerline.",
+  "src": "1926.1053(a)(17)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-063",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed ladder climb of 24 ft or more: ladder safety device; or self-retracting lifeline with rest platforms every 150 ft; or cage with 50 ft sections.",
+  "src": "1926.1053(a)(19)",
+  "conflict": "Guide gives cage at 24 ft and 50 ft sections only",
+  "item": "Fixed ladder 24 ft"
+ },
+ {
+  "id": "r0-miner-04-064",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladder cages: 27 to 30 in from rung centerline; bottom 7 to 8 ft above the base; top 42 in above the platform; bands 4 ft max apart.",
+  "src": "1926.1053(a)(20)",
+  "conflict": "",
+  "item": "Ladder cage"
+ },
+ {
+  "id": "r0-miner-04-065",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed ladder safety device: survives an 18 in drop of 500 lb, activates within 2 ft, limits descent to 7 ft per second.",
+  "src": "1926.1053(a)(22)",
+  "conflict": "",
+  "item": "Ladder safety device"
+ },
+ {
+  "id": "r0-miner-04-066",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Through fixed ladder step-across distance: 7 to 12 in from rung centerline to the landing.",
+  "src": "1926.1053(a)(16)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-067",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladders where workers could contact energized equipment must have nonconductive side rails.",
+  "src": "1926.1053(b)(12)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-068",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Do not use the top or top step of a stepladder as a step, or climb its rear cross-bracing unless built for it.",
+  "src": "1926.1053(b)(13)-(14)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-069",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "A competent person inspects ladders periodically and after any incident; defective ones are tagged Do Not Use and taken out of service.",
+  "src": "1926.1053(b)(15)-(16)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-070",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladder use: face the ladder, keep at least one hand on it, carry nothing that could cause a fall; single-rail ladders banned.",
+  "src": "1926.1053(b)(19)-(22)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-071",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladders in doorways, driveways or passageways are secured or barricaded; area at top and bottom kept clear.",
+  "src": "1926.1053(b)(8)-(9)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-072",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "If a portable ladder cannot extend 3 ft above the landing, secure its top to a rigid support and give a grab rail.",
+  "src": "1926.1053(b)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-073",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladder and stair users are trained by a competent person, including the maximum intended load of ladders used.",
+  "src": "1926.1060(a)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-074",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Ground-fault protection on construction sites: either GFCIs or an assured equipment grounding conductor program (AEGCP).",
+  "src": "1926.404(b)(1)(i)",
+  "conflict": "Guide says only GFCI on temporary power",
+  "item": "GFCI or AEGCP"
+ },
+ {
+  "id": "r0-miner-04-075",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "GFCIs are required on all 120 V, single-phase, 15 and 20 A receptacles that are not permanent building wiring.",
+  "src": "1926.404(b)(1)(ii)",
+  "conflict": "",
+  "item": "GFCI receptacles"
+ },
+ {
+  "id": "r0-miner-04-076",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Exception: two-wire single-phase portable or vehicle generators rated 5 kW or less with insulated conductors need no GFCI.",
+  "src": "1926.404(b)(1)(ii)",
+  "conflict": "",
+  "item": "Small generator GFCI"
+ },
+ {
+  "id": "r0-miner-04-077",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "AEGCP: written program kept at the jobsite; one or more competent persons run it.",
+  "src": "1926.404(b)(1)(iii)(A)-(B)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-078",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "AEGCP: visually inspect each cord set, plug, receptacle and cord-connected tool before each day's use.",
+  "src": "1926.404(b)(1)(iii)(C)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-079",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "AEGCP tests: grounding conductor continuity, and correct attachment of the grounding conductor at each receptacle and plug.",
+  "src": "1926.404(b)(1)(iii)(D)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-080",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "AEGCP tests are done before first use, after repairs, after suspected damage, and every 3 months (6 months for fixed, protected cords).",
+  "src": "1926.404(b)(1)(iii)(E)",
+  "conflict": "Guide gives only every 3 months",
+  "item": "AEGCP test interval",
+  "mm": {
+   "item": "AEGCP test interval",
+   "min": "",
+   "max": "3 months"
+  }
+ },
+ {
+  "id": "r0-miner-04-081",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "AEGCP test results are recorded by log, color coding or other means and kept at the jobsite.",
+  "src": "1926.404(b)(1)(iii)(G)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-082",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Respirator fit test: before first use, whenever a different facepiece is used, and at least annually.",
+  "src": "1910.134(f)(2); 1926.103",
+  "conflict": "Guide has annual only as a key answer",
+  "item": "Respirator fit test"
+ },
+ {
+  "id": "r0-miner-04-083",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Construction respirator rule 1926.103 is identical to general industry 1910.134.",
+  "src": "1926.103",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-084",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Refit test when weight, dental work, facial scarring or surgery could change the fit.",
+  "src": "1910.134(f)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-085",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Qualitative (taste or smell) fit test only for negative-pressure air-purifying respirators needing fit factor 100 or less.",
+  "src": "1910.134(f)(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-086",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Quantitative fit test passes at fit factor 100 or more for half facepieces, 500 or more for full facepieces.",
+  "src": "1910.134(f)(7)",
+  "conflict": "",
+  "item": "QNFT pass"
+ },
+ {
+  "id": "r0-miner-04-087",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Fit testing applies to tight-fitting facepieces; test with the same make, model, style and size the worker will use.",
+  "src": "1910.134(f)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-088",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Respirator training is repeated at least annually.",
+  "src": "1910.134(k)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-089",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "SDS has 16 sections in fixed order; section 8 is exposure controls and personal protection.",
+  "src": "1910.1200(g)(2)(viii)",
+  "conflict": "Guide has section 8 only as a key answer",
+  "item": "SDS section 8"
+ },
+ {
+  "id": "r0-miner-04-090",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Other SDS sections: 1 identification, 2 hazards, 4 first aid, 5 fire-fighting, 7 handling and storage, 9 physical properties, 11 toxicology.",
+  "src": "1910.1200(g)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-091",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "OSHA does not enforce SDS sections 12 to 15 (ecological, disposal, transport, regulatory).",
+  "src": "1910.1200(g)(2) Note 2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-092",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "SDS copies must be readily accessible to workers during each shift; electronic access is fine if nothing blocks it.",
+  "src": "1910.1200(g)(8)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-093",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos Class I: removing thermal system insulation (TSI) and surfacing ACM or PACM.",
+  "src": "1926.1101(b)",
+  "conflict": "Guide has this only as a key answer",
+  "item": "Asbestos Class I"
+ },
+ {
+  "id": "r0-miner-04-094",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos Class II: removing other ACM, such as roofing and siding shingles, floor tile, wallboard and mastics.",
+  "src": "1926.1101(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-095",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos Class III: repair and maintenance where ACM is likely disturbed. Class IV: custodial contact without disturbing, and cleanup.",
+  "src": "1926.1101(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-096",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "ACM means material with more than 1 percent asbestos; PACM is TSI and surfacing material in buildings built 1980 or earlier.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "ACM threshold"
+ },
+ {
+  "id": "r0-miner-04-097",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "All Class I, II and III asbestos work is done inside a demarcated regulated area.",
+  "src": "1926.1101(e)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-098",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos roofing removal: keep it intact, use wet methods if not intact, mist cutting machines, HEPA-collect power cutter dust.",
+  "src": "1926.1101(g)(8)(ii)(A)-(D)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-099",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos roofing is never dropped or thrown; lower by hand, dust-tight chute, crane or hoist by the end of the shift.",
+  "src": "1926.1101(g)(8)(ii)(E)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-100",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Intact asbestos roofing repairs under 25 sq ft per roof per day need no wet methods if done by hand with no visible dust.",
+  "src": "1926.1101(g)(8)(ii)(H)",
+  "conflict": "",
+  "item": "Small roof ACM repair",
+  "mm": {
+   "item": "Small roof ACM repair",
+   "min": "",
+   "max": "under 25 sq ft"
+  }
+ },
+ {
+  "id": "r0-miner-04-101",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos training: Class II at least 8 hours hands-on; Class III at least 16 hours; Class IV awareness at least 2 hours.",
+  "src": "1926.1101(k)(9)",
+  "conflict": "",
+  "item": "Asbestos training hours"
+ },
+ {
+  "id": "r0-miner-04-102",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos competent person for Class I and II work is trained to EPA Model Accreditation Plan supervisor level.",
+  "src": "1926.1101(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-103",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Silica rule does not apply where exposure stays below 25 µg/m³ (the action level) under any foreseeable condition.",
+  "src": "1926.1153(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-104",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Silica Table 1 lists tools and tasks with set water or dust controls and respirators; follow it fully or assess exposure under the 50 µg/m³ PEL.",
+  "src": "1926.1153(c)-(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-105",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Table 1 handheld power saw (tile, concrete): integrated water feed; outdoors no respirator up to 4 hr per shift, APF 10 over 4 hr.",
+  "src": "1926.1153 Table 1(ii)",
+  "conflict": "",
+  "item": "Silica saw outdoors"
+ },
+ {
+  "id": "r0-miner-04-106",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Table 1 handheld saw indoors or enclosed: APF 10 respirator at any duration. Several Table 1 tasks over 4 hr total use the over-4-hr column.",
+  "src": "1926.1153 Table 1(ii); (c)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-107",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Fiber-cement saws 8 in blade or smaller, outdoors only, with dust collector (99 percent filter): no respirator needed.",
+  "src": "1926.1153 Table 1(iii)",
+  "conflict": "",
+  "item": "Fiber-cement saw"
+ },
+ {
+  "id": "r0-miner-04-108",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Silica: no dry sweeping or compressed air cleaning when wet sweeping or HEPA vacuum is feasible.",
+  "src": "1926.1153(f)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-109",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Silica written exposure control plan required, with a competent person making frequent and regular jobsite inspections.",
+  "src": "1926.1153(g)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-110",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Silica medical exam within 30 days of assignment, repeated every 3 years, for workers wearing respirators 30 or more days a year.",
+  "src": "1926.1153(h)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-111",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Lead action level 30 µg/m³ and PEL 50 µg/m³, both 8-hour TWAs.",
+  "src": "1926.62(b),(c)(1)",
+  "conflict": "Guide gives 50 µg/m³ only; action level missing",
+  "item": "Lead action level",
+  "mm": {
+   "item": "Lead action level",
+   "min": "30 µg/m³ action level",
+   "max": "50 µg/m³ PEL"
+  }
+ },
+ {
+  "id": "r0-miner-04-112",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Lead shifts over 8 hours: allowable exposure equals 400 divided by hours worked.",
+  "src": "1926.62(c)(2)",
+  "conflict": "",
+  "item": "Lead long shift"
+ },
+ {
+  "id": "r0-miner-04-113",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Lead monitoring: every 6 months at or above action level; quarterly above the PEL; stop after two readings 7 days apart below the level.",
+  "src": "1926.62(d)(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-114",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Until assessed, manual scraping, sanding, heat gun or demolition on lead paint is treated as exposure above the PEL (up to 10 times).",
+  "src": "1926.62(d)(2)(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-04-115",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Lead medical program for exposure at or above the action level more than 30 days in any 12 months; remove at blood lead 50 µg/dl.",
+  "src": "1926.62(j)(1)(ii),(k)(1)(i)",
+  "conflict": ""
+ }
+]

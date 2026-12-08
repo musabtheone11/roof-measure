@@ -1,0 +1,8 @@
+# r1-miner-10: Code/HVHZ part 2 (definitions, wind, sheathing, fire, product approval, 1504 tests)
+
+- 147 facts, all chapter 15. By section: Definitions (Ch. 2 and 1513) 55, Wind design (Ch. 16 and 1620) 23, Wood roof sheathing (Ch. 23) 14, Fire classification 12, Roof performance tests (1504) 11, Reroofing (1511) 8, HVHZ code rules 11, Product approval and NOA 13.
+- Sources read: up.codes FBC Building 2023 Ch. 2, 15, 16, 23 (full chapter pages); Cornell LII copy of Fla. Admin. Code 61G20-3.001 to .009.
+- Biggest gaps: Ch. 2 and 1513 definitions (roof assembly vs roof system, recover/replacement/repair/maintenance, continuous vs discontinuous); 1620.2 HVHZ wind speeds by county and risk category; exposure B/C/D fetch rules; Table 1505.1 and HVHZ 1516 fire class by distance and occupancy; Table 2304.10.1 roof sheathing nailing; 2322.2.8 HVHZ reroof renailing; Table 1515.2 HVHZ slopes; Rule 61G20-3 methods and fees.
+- Guide errors: Broward Risk Cat IV key says 190 mph, 1620.2 says 185. Tile head lap cited as 1609.5.3, now 1609.6.3. 8d key says 2.25 in, FBC 8d common is 2 1/2 x 0.131 in. Walker's 12 in field nailing vs FBC roof 6 in at intermediate supports. Key "aluminum not Class A" conflicts with 1505.2 (metal sheets on noncombustible decks are Class A). The 25 percent rule is statewide (1511.1.1), not only HVHZ 1521.4.
+- Not found: "mean roof height" has no Ch. 2 definition on up.codes (only building height). Roof zone 1/2/3 geometry is in ASCE 7, not read; only the HVHZ permit form zones are cited.
+- Blocked: flrules.org (403), miamidade.gov product control pages (403), codes.iccsafe.org (403).

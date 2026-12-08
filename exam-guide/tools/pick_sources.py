@@ -53,6 +53,9 @@ def main():
             small.append(s)
             continue
         parts = max(1, min(4, n // 45))
+        txt = (s['url'] + ' ' + str(s.get('title', ''))).lower()
+        if not any(w in txt for w in ('roof', 'osha', 'florida', 'fl-', 'waterproof', 'sheet-metal', 'sheet metal', 'nrca', 'iibec')):
+            parts = 1
         for i in range(parts):
             q = dict(s)
             if parts > 1:

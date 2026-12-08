@@ -1,0 +1,1473 @@
+[
+ {
+  "id": "r1-miner-03-001",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Statewide underlayment option 1: cover the entire deck with ASTM D1970 self-adhered membrane; not permitted under wood shingles or shakes.",
+  "src": "FBC 1507.1.1.1 item 1",
+  "conflict": "",
+  "item": "Full-deck D1970 option"
+ },
+ {
+  "id": "r1-miner-03-002",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment option 2: 3 3/4 in min self-adhered strip (D1970 or AAMA 711 Level 3 tape) over every deck joint, then approved underlayment over the whole roof.",
+  "src": "FBC 1507.1.1.1 item 2",
+  "conflict": "Guide (IBC key) says 4 in D1970 strips; FBC 2023 says 3 3/4 in minimum",
+  "item": "Deck-joint tape width",
+  "mm": {
+   "item": "Self-adhered strip over deck joints",
+   "min": "3 3/4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-003",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Two-layer method: half-width starter strip at eave, full sheet, third course laps half width plus 2 in, later courses half width plus 1 in.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "Guide says 19 in strip then sheets lapped 19 in, slope 2:12 to under 4:12 only; code gives third course plus 2 in lap",
+  "item": "Two-layer underlayment laps"
+ },
+ {
+  "id": "r1-miner-03-004",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Two-layer underlayment end laps 6 in, offset 6 ft; fasteners 12 in o.c. grid between side laps and 6 in o.c. at end and side laps.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "item": "Underlayment end laps",
+  "mm": {
+   "item": "Underlayment end lap / offset",
+   "min": "6 in / 6 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-005",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment cap nails: annular ring or deformed shank, caps at least 1 in diameter; metal caps 32 ga; plastic cap edge 0.035 in min.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "item": "Underlayment cap size",
+  "mm": {
+   "item": "Underlayment cap diameter",
+   "min": "1 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-006",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Ring shank cap nail shank at least 0.083 in; must penetrate through sheathing or at least 3/4 in into it.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "item": "Cap nail shank",
+  "mm": {
+   "item": "Cap nail shank diameter",
+   "min": "0.083 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-007",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Metal (not plastic) caps are required where Vult is 170 mph or more; power-driven metal caps at least 0.010 in thick.",
+  "src": "FBC Table 1507.1.1.1",
+  "conflict": "",
+  "item": "Metal caps required",
+  "mm": {
+   "item": "Vult requiring metal caps",
+   "min": "170 mph",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-008",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Table 1507.1.1.1: at 4:12 and steeper, single layer applied shingle fashion from the eave, lapped 4 in; 2:12 to under 4:12 uses the two-layer method.",
+  "src": "FBC Table 1507.1.1.1",
+  "conflict": "",
+  "item": "Single-layer lap at 4:12+"
+ },
+ {
+  "id": "r1-miner-03-009",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment types allowed: ASTM D226 Type II, D4869 Type III or IV, D6757, D8257; D8257 not permitted under wood shingles or shakes.",
+  "src": "FBC Table 1507.1.1.1, 1507.1.1.1",
+  "conflict": "Guide lists D226 Type I (No. 15) without noting code requires Type II",
+  "item": "Approved underlayment types"
+ },
+ {
+  "id": "r1-miner-03-010",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment complying with D226, D1970, D4869, D6757 or D8257 must bear a label showing the standard and type.",
+  "src": "FBC 1507.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-011",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Existing self-adhered underlayment may stay if deck renailing per FBCEB 706.7.1 is verified; new approved underlayment then goes over the whole roof.",
+  "src": "FBC 1511.1 Exc. 2, 1507.1.1.1 item 1 Exc. 2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-012",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment rules of 1507.1.1.1 do not apply to structural metal panels that need no substrate or underlayment.",
+  "src": "FBC 1507.1.1 Exc. 2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-013",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "FBC 2023: drip edge installed over the underlayment; ASTM D1970 may go over a primed drip edge flange.",
+  "src": "FBC 1507.2.9.3",
+  "conflict": "Guide says at eaves drip edge may go over or under the underlayment"
+ },
+ {
+  "id": "r1-miner-03-014",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "A minimum 4 in wide strip of roof cement goes over the drip edge flange or the self-adhered underlayment.",
+  "src": "FBC 1507.2.9.3",
+  "conflict": "Guide says a 2 in strip of roof cement",
+  "item": "Roof cement over flange",
+  "mm": {
+   "item": "Roof cement over drip edge flange",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-015",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "Drip edge fastened 4 in o.c. max statewide where Vasd is 110 mph or more or mean roof height exceeds 33 ft.",
+  "src": "FBC 1507.2.9.3",
+  "conflict": "Guide gives 4 in o.c. as HVHZ only; statewide 12 in o.c. otherwise",
+  "item": "Drip edge high-wind spacing",
+  "mm": {
+   "item": "Drip edge nails, Vasd 110+ or MRH over 33 ft",
+   "min": "",
+   "max": "4 in o.c."
+  }
+ },
+ {
+  "id": "r1-miner-03-016",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "Shingle nails must comply with ASTM F1667; where sheathing is under 3/4 in, nails must penetrate through it.",
+  "src": "FBC 1507.2.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-017",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "Plastic cap nails: the nail part must meet the corrosion rules of 1506.5 (ASTM F1667 or equal coating).",
+  "src": "FBC 1507.2.6.1, 1506.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-018",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "Above 21:12, asphalt shingles follow the manufacturer's steep-slope installation instructions.",
+  "src": "FBC 1507.2.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-019",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Shingle wind class: ASTM D3161 Class D or F, or D7158 Class D, G or H, per Table 1507.2.7.1; wrappers labeled with class.",
+  "src": "FBC 1507.2.7.1",
+  "conflict": "Guide lists only D7158 classes"
+ },
+ {
+  "id": "r1-miner-03-020",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Table 1507.2.7.1: Vult 110 to 116 mph allows D7158 D, G or H; 129 to 155 G or H; 168 and up H only.",
+  "src": "FBC Table 1507.2.7.1",
+  "conflict": "",
+  "item": "Shingle class by wind"
+ },
+ {
+  "id": "r1-miner-03-021",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Table 1507.2.7.1: D3161 Class D or F allowed up to Vult 129 mph; Class F only at 142 mph and above.",
+  "src": "FBC Table 1507.2.7.1",
+  "conflict": "",
+  "item": "D3161 class by wind"
+ },
+ {
+  "id": "r1-miner-03-022",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "Base flashing may be metal per Table 1503.2 or mineral-surfaced roll roofing weighing at least 77 lb per 100 sq ft; counterflashing must be metal.",
+  "src": "FBC 1507.2.9.1",
+  "conflict": "",
+  "item": "Roll roofing base flashing",
+  "mm": {
+   "item": "Mineral roll base flashing weight",
+   "min": "77 lb/100 sq ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-023",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "Code L-flashing: set in flashing cement flush to the wall over underlayment; start at the low end; shingles overlap the horizontal flange set in cement.",
+  "src": "FBC 1507.2.9.1 item 3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-024",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "Open metal valley lining at least 16 in wide, any corrosion-resistant metal in Table 1503.2.",
+  "src": "FBC 1507.2.9.2 item 1",
+  "conflict": "Guide min table says valley metal 24 in (R159) without FBC 16 in",
+  "item": "FBC metal valley width",
+  "mm": {
+   "item": "FBC open metal valley lining",
+   "min": "16 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-025",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "Closed valley lining: one ply smooth roll roofing ASTM D6380 Class S at least 36 in wide, or 36 in D1970 membrane.",
+  "src": "FBC 1507.2.9.2 item 3",
+  "conflict": "",
+  "item": "Closed valley lining",
+  "mm": {
+   "item": "Closed valley lining width",
+   "min": "36 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-026",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Existing roof-mounted mechanical equipment need not meet current code except during reroofing when the equipment is replaced or moved.",
+  "src": "FBC 102.8",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-027",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "Slate shingles: solidly sheathed deck, 4:12 minimum slope, ASTM C406, two fasteners per slate.",
+  "src": "FBC 1507.7.1, 1507.7.2, 1507.7.5, 1507.7.6",
+  "conflict": "",
+  "item": "Slate fasteners",
+  "mm": {
+   "item": "Slate fasteners per slate",
+   "min": "2",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-028",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "Slate valley and flashing metal: Table 1503.2 thickness, nonferrous metal or stainless steel.",
+  "src": "FBC 1507.7.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-029",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "Wood shingle and shake nails: Type 304 stainless ring shank (Type 316 coastal), 3/4 in into sheathing, two per piece.",
+  "src": "FBC 1507.8.6.1, 1507.9.7.1",
+  "conflict": "",
+  "item": "Wood nail type",
+  "mm": {
+   "item": "Wood shingle/shake nail penetration",
+   "min": "3/4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-030",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "Wood shingles and shakes install per CSSB New Roof Construction Manual or RAS 130; product approval states allowable uplift resistance.",
+  "src": "FBC 1507.8, 1507.9",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-031",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "Wood shingle grades 1, 2 or 3 (CSSB); wood shakes grade 1; taper-sawn shakes 1 or 2.",
+  "src": "FBC Tables 1507.8.5, 1507.9.6",
+  "conflict": "",
+  "item": "Wood grades"
+ },
+ {
+  "id": "r1-miner-03-032",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "Each bundle of wood shingles or shakes needs a label from an approved grading or inspection agency.",
+  "src": "FBC 1507.8.9, 1507.9.10",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-033",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "Code interlayment definition: felt at least 18 in wide shingled between each course of a wood-shake roof.",
+  "src": "FBC 1502.1 Interlayment",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-034",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "Re-cover over wood shingles or shakes creating a combustible concealed space: cover old surface with gypsum board, mineral fiber, glass fiber or approved material.",
+  "src": "FBC 1511.4, FBCEB 706.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-035",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "FBC 2023 tile slope and underlayment: follow the FRSA/TRI Florida High Wind Tile Installation Manual, Seventh Edition; code gives no number itself.",
+  "src": "FBC 1507.3.2, 1507.3.3.1",
+  "conflict": "Guide cites FBC 1507.3.2 for 2 1/2:12 min and double underlayment 2 1/2:12 to 4:12 (IBC wording, not FBC 2023)"
+ },
+ {
+  "id": "r1-miner-03-036",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Tile goes over solid sheathing only, unless the system is designed and tested for spaced structural sheathing per 1609.6.2.",
+  "src": "FBC 1507.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-037",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile attaching wire at least 0.083 in; perimeter fastening areas are three tile courses, min 36 in from hips, ridges, eaves and rakes.",
+  "src": "FBC 1507.3.6",
+  "conflict": "",
+  "item": "Tile perimeter zone",
+  "mm": {
+   "item": "Tile perimeter fastening area",
+   "min": "3 courses / 36 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-038",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile wind: lift coefficient 0.2 or per SBCCI SSTD 11 / ASTM C1570; overturning per SSTD 11; wind tunnel per SSTD 11 or C1569.",
+  "src": "FBC 1504.2.1.1 to 1504.2.1.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-039",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Adhered or mechanically attached tile underlayment must be tested to FM 4474 or UL 1897.",
+  "src": "FBC 1504.2.1.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-040",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Existing self-adhered underlayment under tile may remain if renailing verified; then add an FRSA/TRI two-ply system over the whole roof.",
+  "src": "FBC 1507.3.3 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-041",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "FBC 2023 1507.3.9 tile flashing: per manufacturer or FRSA/TRI manual; it sets no 11 in width or 1 in rib.",
+  "src": "FBC 1507.3.9",
+  "conflict": "Guide says code valley metal 11 in each side with 1 in rib [FBC 1507.3.9] (IBC numbers)"
+ },
+ {
+  "id": "r1-miner-03-042",
+  "ch": 4,
+  "section": "Estimating",
+  "fact": "Salvaged tile or slate may repair a like roof only if same material and profile; damaged, cracked or broken pieces never reinstalled.",
+  "src": "FBC 1511.5, FBCEB 706.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-043",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "Positive roof drainage (code definition): slope allows for deck deflection and drains the roof within 48 hours of rain.",
+  "src": "FBC 1502.1",
+  "conflict": "",
+  "item": "Positive drainage window",
+  "mm": {
+   "item": "Positive drainage, roof dry within",
+   "min": "",
+   "max": "48 hours"
+  }
+ },
+ {
+  "id": "r1-miner-03-044",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "Roof drainage design must follow FBC 1503 and Florida Plumbing Code Chapter 11 unless the roof drains over its edges.",
+  "src": "FBC 1503.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-045",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "Overflow scuppers (statewide) sit 2 to 4 in above the finished roof covering, near leaders or downspouts, sized per Plumbing Code.",
+  "src": "FBC 1503.4.2.1",
+  "conflict": "Guide lists the 2 to 4 in overflow height as HVHZ only [1514.4.2]",
+  "item": "Overflow scupper height",
+  "mm": {
+   "item": "Overflow scupper above roof (statewide)",
+   "min": "2 in",
+   "max": "4 in"
+  }
+ },
+ {
+  "id": "r1-miner-03-046",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "Primary scuppers placed level with the roof surface; metal lining same as the covering's flashing metal.",
+  "src": "FBC 1503.4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-047",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Above-deck insulation allowed if covered by an approved roof covering and it passes NFPA 276 or UL 1256 as an assembly.",
+  "src": "FBC 1508.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-048",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Roof insulation standards: polyiso C1289 Type I or II; EPS and XPS C578; perlite C728; wood fiberboard C208; cellular glass C552 or C1902.",
+  "src": "FBC Table 1508.2",
+  "conflict": "",
+  "item": "Insulation ASTM numbers"
+ },
+ {
+  "id": "r1-miner-03-049",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Table 1508.2: glass-faced gypsum C1177; fiber-reinforced gypsum C1278; mineral fiber C726; lightweight insulating concrete C495, C513, C796, C869.",
+  "src": "FBC Table 1508.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-050",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Composite insulation boards: ASTM C1289 Type III, IV, V or VI.",
+  "src": "FBC Table 1508.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-051",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Metal panel roofs (low-slope test exemption): structural metal 22 ga or thicker and nonstructural 26 ga or thicker are exempt from impact tests.",
+  "src": "FBC 1504.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-052",
+  "ch": 5,
+  "section": "Inspection and moisture surveys",
+  "fact": "Low-slope (under 2:12) coverings must pass impact tests: ASTM D3746, D4272, or FM 4470 foot traffic test.",
+  "src": "FBC 1504.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-053",
+  "ch": 5,
+  "section": "The assembly, bottom up",
+  "fact": "Built-up, mod bit, single-ply, metal panels on solid decks and other membranes are wind tested to FM 4474, UL 580 or UL 1897.",
+  "src": "FBC 1504.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-054",
+  "ch": 5,
+  "section": "The assembly, bottom up",
+  "fact": "A 2:1 margin of safety applies to all wind uplift test results unless the test standard sets one; shingles' mph rating excepted.",
+  "src": "FBC 1504.9",
+  "conflict": "",
+  "item": "Uplift margin of safety",
+  "mm": {
+   "item": "Uplift test margin of safety",
+   "min": "2:1",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-055",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Lines, pipes and conduit under a roof deck need 1 1/2 in clearance from the deck's lowest surface (not under concrete decks).",
+  "src": "FBC 1510.12, 1510.11",
+  "conflict": "",
+  "item": "Conduit below deck",
+  "mm": {
+   "item": "Conduit/pipes below roof deck",
+   "min": "1 1/2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-056",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Structural roof components must carry the roof system plus material and equipment loads during installation.",
+  "src": "FBC 1511.2, FBCEB 706.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-057",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "Red rosin paper is required when the membrane goes directly on a wood deck or cementitious fiber deck.",
+  "src": "FBC 1507.10.3",
+  "conflict": "Guide gives rosin paper from R157 only, no code rule"
+ },
+ {
+  "id": "r1-miner-03-058",
+  "ch": 6,
+  "section": "What BUR is",
+  "fact": "Code definition: built-up roof covering is two or more layers of felt cemented together and surfaced.",
+  "src": "FBC 1502.1",
+  "conflict": "",
+  "item": "BUR plies (code)",
+  "mm": {
+   "item": "BUR felt layers (code definition)",
+   "min": "2",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-059",
+  "ch": 6,
+  "section": "What BUR is",
+  "fact": "BUR materials comply with Table 1507.10.2 or UL 55A.",
+  "src": "FBC 1507.10.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-060",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "Table 1507.10.2: glass felt D2178; glass base sheet D4601; organic base sheet D2626; venting glass mat D4897; coal tar glass mat D4990.",
+  "src": "FBC Table 1507.10.2",
+  "conflict": "",
+  "item": "BUR felt standards"
+ },
+ {
+  "id": "r1-miner-03-061",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "Coal-tar pitch ASTM D450 Type I or II; coal-tar felt D227; coal-tar primer D43; asphalt primer D41.",
+  "src": "FBC Table 1507.10.2",
+  "conflict": "",
+  "item": "Coal tar standards"
+ },
+ {
+  "id": "r1-miner-03-062",
+  "ch": 6,
+  "section": "Surfacing",
+  "fact": "Aggregate surfacing only on slopes 3:12 or less: 400 lb gravel or 300 lb slag per square, at least 50% embedded in flood coat.",
+  "src": "FBC 1504.8",
+  "conflict": "Guide cites only Walker's for 400/300 lb",
+  "item": "Aggregate embedment",
+  "mm": {
+   "item": "Aggregate embedded in flood coat",
+   "min": "50%",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-063",
+  "ch": 6,
+  "section": "Surfacing",
+  "fact": "Mineral-surfaced inorganic cap sheet: ASTM D3909. Aggregate sizing: ASTM D1863, dry and free of dirt.",
+  "src": "FBC Table 1507.10.2, 1504.8",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-064",
+  "ch": 6,
+  "section": "Flashing, test cuts and repairs",
+  "fact": "Low-slope coverings need 2,000 hours accelerated weathering (ASTM G152 to G155) with no significant loss of tensile or breaking strength.",
+  "src": "FBC 1504.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-065",
+  "ch": 7,
+  "section": "Standards and slope",
+  "fact": "Mod bit standards (code): D6162, D6163, D6164, D6222, D6223, D6298 or D6509.",
+  "src": "FBC 1507.11.2",
+  "conflict": "Guide omits D6298 and D6509"
+ },
+ {
+  "id": "r1-miner-03-066",
+  "ch": 7,
+  "section": "What it is",
+  "fact": "Code definition: mod bit is one or more layers of polymer-modified asphalt sheets, fully adhered, mechanically attached or ballasted.",
+  "src": "FBC 1502.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-067",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "CSPE (Hypalon) or PIB single-ply membranes: ASTM D5019.",
+  "src": "FBC Table 1507.12.2",
+  "conflict": "",
+  "item": "CSPE/PIB standard"
+ },
+ {
+  "id": "r1-miner-03-068",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "FBC Table 1507.12.2 lists ASTM D4434 under KEE as well as D6754.",
+  "src": "FBC Table 1507.12.2",
+  "conflict": "Guide assigns D4434 to PVC only"
+ },
+ {
+  "id": "r1-miner-03-069",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "Ballasted low-slope single-ply designed to ANSI/SPRI RP-4; ballast stone ASTM D448 or D7655 (statewide; banned in HVHZ).",
+  "src": "FBC 1504.4, 1507.12.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-070",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "Low-slope edge metal (not gutters or counterflashing) tested to ANSI/SPRI ES-1 RE-1, RE-2, RE-3 or RAS 111.",
+  "src": "FBC 1504.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-071",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "Gutters that secure the membrane edge on low-slope roofs are tested to SPRI GT-1 methods G-1 and G-2.",
+  "src": "FBC 1504.5.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-072",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "Roofing SPF must be ASTM C1029 Type III or IV; foam plastics also comply with Chapter 26.",
+  "src": "FBC 1507.14.2, 1507.14.4",
+  "conflict": "",
+  "item": "SPF foam type"
+ },
+ {
+  "id": "r1-miner-03-073",
+  "ch": 9,
+  "section": "Coating timing: the big trap",
+  "fact": "SPF protective coating standards: acrylic D6083, silicone D6694, moisture-cured polyurethane D6947.",
+  "src": "FBC Table 1507.14.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-074",
+  "ch": 9,
+  "section": "Roof coatings",
+  "fact": "Roof coatings (1509) must meet fire classification 1505; acrylic D6083, asphalt emulsion D1227, asphalt D2823 or D4479, aluminum-pigmented D2824.",
+  "src": "FBC 1509.1, Table 1509.2",
+  "conflict": "",
+  "item": "Coating standards"
+ },
+ {
+  "id": "r1-miner-03-075",
+  "ch": 9,
+  "section": "Roof coatings",
+  "fact": "Liquid-applied roofing: 1/4:12 min slope; ASTM C836, C957 or D3468; install per manufacturer.",
+  "src": "FBC 1507.15.1, 1507.15.2",
+  "conflict": "",
+  "item": "Liquid-applied slope",
+  "mm": {
+   "item": "Liquid-applied roofing slope",
+   "min": "1/4:12",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-076",
+  "ch": 9,
+  "section": "Roof coatings",
+  "fact": "New protective coating over existing SPF needs no tear-off.",
+  "src": "FBC 1511.3 Exc. 3, FBCEB 706.3 Exc. 4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-077",
+  "ch": 9,
+  "section": "Roof coatings",
+  "fact": "Elastomeric or maintenance coatings over existing asphalt shingles must follow the shingle manufacturer's instructions.",
+  "src": "FBCEB 706.3 Exc. 5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-078",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Metal panel: interlocking sheet with at least 3 sq ft installed exposure; under 3 sq ft is a metal roof shingle.",
+  "src": "FBC 1502.1",
+  "conflict": "",
+  "item": "Panel vs shingle exposure",
+  "mm": {
+   "item": "Metal roof panel exposure per sheet",
+   "min": "3 sq ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-079",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Metal panels go on solid or closely fitted deck unless designed for spaced supports; made under third-party audited QA program.",
+  "src": "FBC 1507.4, 1507.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-080",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Through-fastened or standing seam panels tested to UL 580, ASTM E1592 or TAS 125.",
+  "src": "FBC 1504.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-081",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Table 1507.4.3(1): galvanized steel ASTM A653 G-90 (G-60 allowed for Group U); aluminum-zinc A792 AZ50.",
+  "src": "FBC Table 1507.4.3(1)",
+  "conflict": "Guide gives galvanized min 0.013 in; 2023 table lists only G-90 coating",
+  "item": "Galvanized coating",
+  "mm": {
+   "item": "Galvanized steel roofing coating",
+   "min": "G-90 (G-60 Group U)",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-082",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Aluminum roofing ASTM B209: 0.024 in roll-formed panels, 0.019 in press-formed shingles. Zinc 0.027 in minimum.",
+  "src": "FBC Table 1507.4.3(1)",
+  "conflict": "",
+  "item": "Aluminum thickness",
+  "mm": {
+   "item": "Aluminum roll-formed panel",
+   "min": "0.024 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-083",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Copper roofing: 16 oz sheet systems, 12 oz preformed shingles; hard lead 2 lb/sq ft, soft lead 3 lb/sq ft.",
+  "src": "FBC Table 1507.4.3(1)",
+  "conflict": "",
+  "item": "Copper/lead weights"
+ },
+ {
+  "id": "r1-miner-03-084",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Minimum corrosion resistance: 55% Al-zinc A792 AZ50; 5% Al alloy A875 GF60; aluminum-coated A463 T2 65; galvanized A653 G-90.",
+  "src": "FBC Table 1507.4.3(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-085",
+  "ch": 10,
+  "section": "Galvanic action and expansion",
+  "fact": "Default panel fasteners: galvanized on steel; copper, brass, bronze or 300 stainless on copper; stainless on any; aluminum on aluminum over aluminum supports.",
+  "src": "FBC 1507.4.4",
+  "conflict": "",
+  "item": "Panel fastener metals"
+ },
+ {
+  "id": "r1-miner-03-086",
+  "ch": 10,
+  "section": "Metal shingles",
+  "fact": "Metal shingles tested to FM 4474, UL 580, UL 1897, D3161 or TAS 107; D3161 Class F needed at Vult 142 mph and above.",
+  "src": "FBC 1504.3.3, Table 1504.3.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-087",
+  "ch": 10,
+  "section": "Metal shingles",
+  "fact": "Metal shingles: solid or closely fitted deck; valley flashing same metal as roof or per Table 1507.4.3(1).",
+  "src": "FBC 1507.5.1, 1507.5.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-088",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "A standing-seam system that carries loads to the structure without the old roof may go over existing coverings without tear-off.",
+  "src": "FBC 1511.3 Exc. 1, FBCEB 706.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-089",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "Table 1503.2 flashing minimums: copper 16 oz, aluminum 0.024 in, stainless 28 ga, galvanized 26 ga (0.0179 in) G90.",
+  "src": "FBC Table 1503.2",
+  "conflict": "",
+  "item": "Flashing metal minimums",
+  "mm": {
+   "item": "Galvanized flashing (Table 1503.2)",
+   "min": "26 ga, 0.0179 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-090",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "Table 1503.2 also: Galvalume 26 ga AZ50, zinc alloy 0.027 in, lead 2.5 lb (40 oz), painted terne 1.25 lb (20 oz).",
+  "src": "FBC Table 1503.2",
+  "conflict": "Guide says 3 lb lead allowed [Table 1503.2]; table row shows 2.5 lb lead",
+  "item": "Lead flashing (Table 1503.2)",
+  "mm": {
+   "item": "Lead flashing weight",
+   "min": "2.5 lb/sq ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-091",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "Flashing required at wall-roof intersections, gutters, slope or direction changes and roof openings; not at hips and ridges.",
+  "src": "FBC 1503.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-092",
+  "ch": 11,
+  "section": "Copings",
+  "fact": "Coping on parapets must be noncombustible and at least as wide as the wall is thick.",
+  "src": "FBC 1503.3",
+  "conflict": "Guide omits the noncombustible requirement"
+ },
+ {
+  "id": "r1-miner-03-093",
+  "ch": 11,
+  "section": "Counterflashing and reglets",
+  "fact": "Reroofing: flashings rebuilt per manufacturer or RAS 111; metal flashing receiving bitumen must be primed first.",
+  "src": "FBC 1511.6, FBCEB 706.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-094",
+  "ch": 11,
+  "section": "Counterflashing and reglets",
+  "fact": "Rusted, damaged or deteriorated vent flashing, edge metal, drain outlets, collars and counterflashing may not be reinstalled; aggregate never reused.",
+  "src": "FBC 1511.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-095",
+  "ch": 11,
+  "section": "Penetrations, expansion joints, dividers",
+  "fact": "Rooftop mechanical units sit on curbs at least 8 in above the roof, or on raised supports per Table 1510.10.",
+  "src": "FBC 1510.10",
+  "conflict": "",
+  "item": "Equipment curb height",
+  "mm": {
+   "item": "Mechanical unit curb height",
+   "min": "8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-096",
+  "ch": 11,
+  "section": "Penetrations, expansion joints, dividers",
+  "fact": "Table 1510.10 clearance by unit width: under 24 in: 14 in; 24 to 36: 18; 36 to 48: 24; 48 to 60: 30; over 60: 48 in.",
+  "src": "FBC Table 1510.10",
+  "conflict": "Guide gives only the 25 to 36 in = 18 in row",
+  "item": "Equipment clearance table"
+ },
+ {
+  "id": "r1-miner-03-097",
+  "ch": 12,
+  "section": "Code",
+  "fact": "Gutters with downspouts required where eaves project under 6 in, except gable rakes or roof above roof; discharge at least 1 ft from wall.",
+  "src": "FBC 1503.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-098",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Roof drains installed per manufacturer; the drain's inside opening must not be obstructed by roofing membrane.",
+  "src": "FPC 1105.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-099",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Roof drains conform to ASME A112.6.4 or A112.3.1; non-siphonic drains rated per A112.6.4 or ASPE/IAPMO Z1034.",
+  "src": "FPC 1102.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-100",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Pipe sizing uses the published drain flow rate at the maximum anticipated ponding head.",
+  "src": "FPC 1105.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-101",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Secondary drains sized by Section 1106 on the same rainfall rate as the primary system; primary flow not counted.",
+  "src": "FPC 1108.3",
+  "conflict": "Guide key says secondary uses 100-yr 15-min vs primary 1-hr; FPC 2023 uses the primary's rate"
+ },
+ {
+  "id": "r1-miner-03-102",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Secondary scuppers at least 4 in high; width at least the circumference of the roof drain required for the same area.",
+  "src": "FPC 1108.3, 1106.5",
+  "conflict": "",
+  "item": "Scupper opening",
+  "mm": {
+   "item": "Secondary scupper opening height",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-103",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Secondary drain discharge: separate end point from primary, above grade, where occupants or maintenance staff would see it.",
+  "src": "FPC 1108.2",
+  "conflict": "Guide key cites FBC 1502.3; actual source is FPC 1108.2"
+ },
+ {
+  "id": "r1-miner-03-104",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Controlled-flow roofs: at least 2 drains up to 10,000 sq ft, at least 4 drains over 10,000 sq ft; control devices need strainers.",
+  "src": "FPC 1110.3, 1110.4",
+  "conflict": "",
+  "item": "Controlled-flow drains",
+  "mm": {
+   "item": "Controlled-flow drains, roof over 10,000 sq ft",
+   "min": "4",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-105",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Roof design ponding depth assumes all primary drains blocked and includes head over the secondary inlet.",
+  "src": "FPC 1101.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-106",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Storm drain piping size never reduced in direction of flow; storm water never into sanitary-only sewers.",
+  "src": "FPC 1101.5, 1101.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-107",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "FPC Table 1106.3 leader capacity: 2 in 30 gpm; 3 in 92; 4 in 192; 5 in 360; 6 in 563; 8 in 1,208 gpm.",
+  "src": "FPC Table 1106.3",
+  "conflict": "",
+  "item": "Leader capacity"
+ },
+ {
+  "id": "r1-miner-03-108",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "FPC Table 1106.6 semicircular gutters at 1/8 in/ft: 4 in 39 gpm; 5 in 74; 6 in 110; 8 in 247; 10 in 472.",
+  "src": "FPC Table 1106.6",
+  "conflict": "",
+  "item": "Gutter capacity"
+ },
+ {
+  "id": "r1-miner-03-109",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "FPC Table 1106.2: 4 in vertical drain 180 gpm; 6 in 538; 8 in 1,117; horizontal 8 in at 1/4 in/ft 1,010 gpm.",
+  "src": "FPC Table 1106.2",
+  "conflict": "",
+  "item": "Storm pipe capacity"
+ },
+ {
+  "id": "r1-miner-03-110",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permit decision deadline: 30 business days for listed permits (incl. roofing) under 7,500 sq ft; 60 business days at 7,500 sq ft or more.",
+  "src": "FBC 105.3.4.1",
+  "conflict": "Guide says single-family permits issued within 30 working days"
+ },
+ {
+  "id": "r1-miner-03-111",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permit becomes invalid if work not started within 6 months of issue, or suspended or abandoned for 6 months.",
+  "src": "FBC 105.4.1",
+  "conflict": "",
+  "item": "Permit start window",
+  "mm": {
+   "item": "Start work after permit issue",
+   "min": "",
+   "max": "6 months"
+  }
+ },
+ {
+  "id": "r1-miner-03-112",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Work is in active progress when the permit has an approved inspection within 180 days.",
+  "src": "FBC 105.4.1.3",
+  "conflict": "",
+  "item": "Active progress",
+  "mm": {
+   "item": "Approved inspection to stay active",
+   "min": "",
+   "max": "180 days"
+  }
+ },
+ {
+  "id": "r1-miner-03-113",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "If a void permit is not replaced within 180 days, the official may order work removed from the site.",
+  "src": "FBC 105.4.1.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-114",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Reroofs are exempt from plan examination by the building official.",
+  "src": "FBC 107.3.5 Exemptions",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-115",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Roofing inspection covers at minimum: dry-in, insulation, roof coverings and flashing.",
+  "src": "FBC 110.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-116",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Sheathing inspection: after roof and wall sheathing and fasteners are complete, alone or with the dry-in inspection.",
+  "src": "FBC 110.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-117",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Approved construction documents kept by the building official at least 180 days after completion.",
+  "src": "FBC 107.5",
+  "conflict": "",
+  "item": "Plans retention",
+  "mm": {
+   "item": "Approved plans retained",
+   "min": "180 days",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-118",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Local owner exemption: owner's own additions or alterations up to 1,000 sq ft; nonowner repairs up to $5,000 in 12 months.",
+  "src": "FBC 102.2(f)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-119",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Stop work order must be written, given to owner, agent or worker, state the reason and conditions to resume; work stops at once.",
+  "src": "FBC 115.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-120",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Fire class tests: ASTM E108 or UL 790; fire-retardant-treated wood coverings also ASTM D2898.",
+  "src": "FBC 1505.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-121",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Table 1505.1: Class B minimum for types IA, IB, IIA, IIIA, IV, VA; Class C for IIB, IIIB, VB.",
+  "src": "FBC Table 1505.1",
+  "conflict": "",
+  "item": "Min fire class by type"
+ },
+ {
+  "id": "r1-miner-03-122",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Class A without listing: brick, masonry, exposed concrete deck; metal, tile or slate on noncombustible decks; 16 oz copper over combustible decks.",
+  "src": "FBC 1505.2 Exceptions",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-123",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Nonclassified roofs allowed on Group U buildings with 6 ft minimum fire separation from the roof's leading edge.",
+  "src": "FBC Table 1505.1 note",
+  "conflict": "",
+  "item": "Group U nonclassified",
+  "mm": {
+   "item": "Group U fire separation",
+   "min": "6 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-124",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Rooftop PV panels: fire classified per UL 1703 or UL 2703, same class as required for the roof.",
+  "src": "FBC 1505.9, 1510.7.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-125",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Penthouse 18 ft height limit applies to buildings other than Type I; Type I penthouses unlimited. Use limited to equipment, tanks, shafts.",
+  "src": "FBC 1510.2.1, 1510.2.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-126",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Roof tanks over 500 gallons need masonry, concrete, steel or heavy timber supports.",
+  "src": "FBC 1510.3",
+  "conflict": "",
+  "item": "Roof tank support",
+  "mm": {
+   "item": "Roof tank needing rated supports",
+   "min": "500 gal",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-127",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Cooling towers over 250 sq ft or 15 ft high on roofs above 50 ft: noncombustible; base max one-third of the roof.",
+  "src": "FBC 1510.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-128",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Aerial supports noncombustible unless 12 ft or less high; flagpoles not limited in height or material.",
+  "src": "FBC 1510.8.1, 1510.8.5",
+  "conflict": "",
+  "item": "Aerial supports",
+  "mm": {
+   "item": "Combustible aerial support height",
+   "min": "",
+   "max": "12 ft"
+  }
+ },
+ {
+  "id": "r1-miner-03-129",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Mechanical equipment screens max 18 ft above deck (unlimited on Type IA).",
+  "src": "FBC 1510.6.1",
+  "conflict": "",
+  "item": "Equipment screen height",
+  "mm": {
+   "item": "Mechanical equipment screen height",
+   "min": "",
+   "max": "18 ft"
+  }
+ },
+ {
+  "id": "r1-miner-03-130",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Roof-covering materials delivered with maker's marks and testing agency labels; bulk shipments by certificate or bill of lading.",
+  "src": "FBC 1506.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-131",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Screws corrosion resistant: ASTM A641 Class 1, TAS 114 App. E, or max 5% red rust after 1,000 hr ASTM B117.",
+  "src": "FBC 1506.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-132",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Clips: corrosion resistance 0.90 oz/sq ft (ASTM A90) or equal; stainless clips ASTM A240 Type 304.",
+  "src": "FBC 1506.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-133",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Statewide 25% rule: max 25% of a roof or section repaired, replaced or recovered in 12 months unless whole roof brought to code.",
+  "src": "FBC 1511.1.1, FBCEB 706.1.1",
+  "conflict": "Guide states 25% rule as HVHZ only [1521.4]",
+  "item": "25% rule statewide",
+  "mm": {
+   "item": "Roof repaired in 12 months without full code",
+   "min": "",
+   "max": "25%"
+  }
+ },
+ {
+  "id": "r1-miner-03-134",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "25% exception: roof built or replaced under 2007 FBC or later, only the repaired portion must meet current code; locals cannot amend it.",
+  "src": "FBC 1511.1.1 Exc., FBCEB 706.1.1 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-135",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Tear-off also required when blisters exist unless cut and secured, or when the old roof cannot meet 1504.1 securement for attachment.",
+  "src": "FBC 1511.3 items 4 and 5",
+  "conflict": "Guide lists only 3 of 5 conditions",
+  "item": "Tear-off conditions 4-5"
+ },
+ {
+  "id": "r1-miner-03-136",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Existing asbestos-cement tile also requires full tear-off before a new covering.",
+  "src": "FBC 1511.3 item 2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-137",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Roof section: area divided by joints, parapets, flashing (not valleys), elevation change (not hips and ridges), roof type or legal description.",
+  "src": "FBC 1502.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-138",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Definitions: roof recover adds a covering over existing; roof replacement removes it, repairs substrate and installs new; repair is maintenance renewal.",
+  "src": "FBC 1502.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-139",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Mitigation on reroof of site-built homes not permitted under FBC: renail deck and add secondary water barrier; roofer may do it.",
+  "src": "FBCEB 706.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-140",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Existing 8d nails count only if at least 0.113 in diameter and 2 1/4 in long, any head shape.",
+  "src": "FBCEB 706.7.1",
+  "conflict": "",
+  "item": "Existing 8d nail",
+  "mm": {
+   "item": "Existing 8d nail diameter / length",
+   "min": "0.113 in / 2 1/4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-141",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Plank decking up to 12 in wide is adequate with two 8d nails per framing member crossed; else add clipped, round or ring shank 8d.",
+  "src": "FBCEB 706.7.1.1",
+  "conflict": "",
+  "item": "Plank deck nails",
+  "mm": {
+   "item": "8d nails per rafter, board decking",
+   "min": "2",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-142",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Panel decks with staples, 6d nails, or 8d over 6 in o.c. get supplemental fasteners at 6 in o.c. max.",
+  "src": "FBCEB Table 706.7.1.2",
+  "conflict": "",
+  "item": "Supplemental deck nails",
+  "mm": {
+   "item": "Supplemental deck fastener spacing",
+   "min": "",
+   "max": "6 in o.c."
+  }
+ },
+ {
+  "id": "r1-miner-03-143",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Supplemental ring shank nails (F1667 RSRS-01): 0.113 in shank, 0.280 in head, 2 3/8 in long, 16 to 20 rings per inch.",
+  "src": "FBCEB 706.7.1.2",
+  "conflict": "",
+  "item": "Supplemental ring shank nail",
+  "mm": {
+   "item": "Supplemental nail length",
+   "min": "2 3/8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-144",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Spray urethane adhesive retrofit for deck panels counts if tested to at least 200 psf uplift on 6d nails at 6/12 in.",
+  "src": "FBCEB 706.7.1.2",
+  "conflict": "",
+  "item": "Adhesive retrofit uplift",
+  "mm": {
+   "item": "Adhesive deck retrofit uplift",
+   "min": "200 psf",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-145",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Secondary water barrier not needed on slopes under 2:12 with continuous roof system, or on code-installed clay and concrete tile.",
+  "src": "FBCEB 706.7.2 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-146",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Roof-to-wall retrofit on reroof: wind-borne debris region, home insured or valued $300,000 or more; capped at 15% of reroof cost.",
+  "src": "FBCEB 706.8",
+  "conflict": "",
+  "item": "Roof-to-wall trigger",
+  "mm": {
+   "item": "Roof-to-wall retrofit cost cap",
+   "min": "",
+   "max": "15% of reroof"
+  }
+ },
+ {
+  "id": "r1-miner-03-147",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Gable retrofit: check rafters within 6 ft of corners; add straps of 500 lb uplift where missing or fewer than 4 fasteners each end.",
+  "src": "FBCEB 706.8.1.3",
+  "conflict": "",
+  "item": "Retrofit strap capacity",
+  "mm": {
+   "item": "Retrofit strap uplift capacity",
+   "min": "500 lb",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-03-148",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Retrofit priority: gable ends first unless the hip end is over 1.5 times wider than the gable end.",
+  "src": "FBCEB 706.8.1.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-03-149",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "FBCEB reroof slope exception: positive drainage waives 1/4:12, but HVHZ follows 1515.2.2.1 and 1516.2.4.",
+  "src": "FBCEB 706.1 Exc.",
+  "conflict": ""
+ }
+]

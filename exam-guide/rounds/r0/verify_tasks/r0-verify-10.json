@@ -1,0 +1,310 @@
+[
+ {
+  "ref": "r0-miner-02-029",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Recovering over wood shingles or shakes that creates a combustible concealed space: cover the old roof with gypsum board, mineral fiber, glass fiber or approved material.",
+  "src": "FBC 1511.4, FBCEB 706.4"
+ },
+ {
+  "ref": "r0-miner-04-102",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Asbestos competent person for Class I and II work is trained to EPA Model Accreditation Plan supervisor level.",
+  "src": "1926.1101(b)"
+ },
+ {
+  "ref": "r0-miner-01-066",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Threshold building: owner pays the special inspector (engineer or architect), who answers to the enforcement agency; permit only to a general or building contractor.",
+  "src": "FBC 110.8.3, 110.8.5"
+ },
+ {
+  "ref": "r0-miner-04-112",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Lead shifts over 8 hours: allowable exposure equals 400 divided by hours worked.",
+  "src": "1926.62(c)(2)"
+ },
+ {
+  "ref": "r0-miner-01-005",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Florida does not use or enforce code requirements for snow loads or earthquake protection.",
+  "src": "FBC 101.2 Exc. 2"
+ },
+ {
+  "ref": "r0-miner-03-016",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Table 1106.2 lists storm pipe capacity in gpm: vertical, and horizontal at 1/16, 1/8, 1/4 and 1/2 in per ft slope.",
+  "src": "FBC-P 1106.2"
+ },
+ {
+  "ref": "r0-miner-05-075",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Underlayment caps: metal at least 32 ga where Vult is 170 mph or more; plastic caps at least 0.035 in thick at the edge.",
+  "src": "FBC 1507.1.1.1 (up.codes summary)"
+ },
+ {
+  "ref": "r0-miner-02-071",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Exposure B: rough terrain upwind 1,500 ft (roofs 30 ft or lower). Exposure D: open water or flats upwind 5,000 ft. C is everything else.",
+  "src": "FBC 1609.4.3"
+ },
+ {
+  "ref": "r0-miner-02-033",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Statewide 25% rule: no more than 25% of a roof or section repaired, replaced or recovered in 12 months unless the whole roof meets code.",
+  "src": "FBC 1511.1.1, FBCEB 706.1.1"
+ },
+ {
+  "ref": "r0-miner-03-040",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Bays susceptible to ponding must be checked for ponding instability per ASCE 7 Section 8.4.",
+  "src": "FBC 1611.2"
+ },
+ {
+  "ref": "r0-miner-04-064",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Ladder cages: 27 to 30 in from rung centerline; bottom 7 to 8 ft above the base; top 42 in above the platform; bands 4 ft max apart.",
+  "src": "1926.1053(a)(20)"
+ },
+ {
+  "ref": "r0-miner-02-030",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Tear-off exceptions: separate systems like standing seam that carry loads to the structure; new coating over existing SPF; adhered ice barrier left and covered.",
+  "src": "FBC 1511.3 Exc."
+ },
+ {
+  "ref": "r0-miner-02-039",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Roof recover = new covering over the prepared old one; roof replacement = remove old covering, repair substrate, install new.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r0-miner-03-025",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Controlled-flow drain control devices must be protected by strainers; the roof is designed to store the water.",
+  "src": "FBC-P 1110.1, 1110.3"
+ },
+ {
+  "ref": "r0-miner-04-099",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Asbestos roofing is never dropped or thrown; lower by hand, dust-tight chute, crane or hoist by the end of the shift.",
+  "src": "1926.1101(g)(8)(ii)(E)"
+ },
+ {
+  "ref": "r0-miner-06-035",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "IFC 303.2: kettles at least 20 ft from combustibles, combustible surfaces and building openings; never inside or on a roof.",
+  "src": "IFC 303.2"
+ },
+ {
+  "ref": "r0-miner-06-037",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "IFC 303.3: kettle fuel containers at least 10 ft from the burner, or 2 ft if insulated from heat.",
+  "src": "IFC 303.3"
+ },
+ {
+  "ref": "r0-miner-02-080",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Positive drainage (reroof exception to 1/4:12) means the roof drains within 48 hours of rain, deflection included.",
+  "src": "FBC 202, FBCEB 706.1 Exc."
+ },
+ {
+  "ref": "r0-miner-01-061",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Building final inspection: after the building is completed and ready for occupancy.",
+  "src": "FBC 110.3"
+ },
+ {
+  "ref": "r0-miner-05-044",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Replace a broken tile by breaking it out, keeping underlayment intact, removing lugs if needed, and setting the new tile in adhesive.",
+  "src": "FRSA/TRI manual 6th ed. p. 16"
+ },
+ {
+  "ref": "r0-miner-05-043",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "At walls in mechanically attached systems, cut tiles to within 1 in of the wall and attach them with adhesive.",
+  "src": "FRSA/TRI manual 6th ed. p. 16"
+ },
+ {
+  "ref": "r0-miner-01-065",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "No work beyond each inspection point without approval; noncomplying portions are corrected and not covered until authorized.",
+  "src": "FBC 110.6"
+ },
+ {
+  "ref": "r0-miner-05-031",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "With battens, hold the top tile course about 1-1/2 in down from the ridge frame.",
+  "src": "FRSA/TRI manual 6th ed. p. 12"
+ },
+ {
+  "ref": "r0-miner-05-090",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Code venting: 1/150 net free area; 1/300 only when 40 to 50% of vent area is upper vents within 3 ft of the ridge.",
+  "src": "FBC 1203.2"
+ },
+ {
+  "ref": "r0-miner-05-045",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Field tile mortar must be factory premixed and bagged with FBC Product Approval; job-site mortar (ASTM C270) only for cosmetic work and weather block.",
+  "src": "FRSA/TRI manual 6th ed. p. 4"
+ },
+ {
+  "ref": "r0-miner-05-100",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "NRCA: slate weighs 700 to 8,000 lb per square at the standard 3 in head lap; weight depends on slate thickness.",
+  "src": "R159 p. 548"
+ },
+ {
+  "ref": "r0-miner-04-083",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Construction respirator rule 1926.103 is identical to general industry 1910.134.",
+  "src": "1926.103"
+ },
+ {
+  "ref": "r0-miner-01-058",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Sheathing inspection covers roof sheathing, wall sheathing, fasteners and dry-in; done with the dry-in inspection or separately at the contractor's request.",
+  "src": "FBC 110.3"
+ },
+ {
+  "ref": "r0-miner-02-041",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Existing-roof rules are in FBC Existing Building 706; materials for recover or replacement follow FBC Building Ch. 15 or FBC Residential Ch. 9.",
+  "src": "FBCEB 706.1"
+ },
+ {
+  "ref": "r0-miner-04-109",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Silica written exposure control plan required, with a competent person making frequent and regular jobsite inspections.",
+  "src": "1926.1153(g)"
+ },
+ {
+  "ref": "r0-miner-01-013",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "FBC 2023 Section 104.1 (general duties) is Reserved in Florida; the building official interpreting the code is IBC 104.1 wording, left to local administration.",
+  "src": "FBC 104.1"
+ },
+ {
+  "ref": "r0-miner-04-114",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Until assessed, manual scraping, sanding, heat gun or demolition on lead paint is treated as exposure above the PEL (up to 10 times).",
+  "src": "1926.62(d)(2)(i)"
+ },
+ {
+  "ref": "r0-miner-05-097",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Unvented attic with only air-permeable insulation under the deck: supply air at least 50 cfm per 1,000 sq ft of ceiling.",
+  "src": "FBC 1203.3 item 5.2.9"
+ },
+ {
+  "ref": "r0-miner-05-011",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Cross bond (staggered): side laps offset from the course below. Straight bond: side laps in line; not recommended for flat or low profile tile.",
+  "src": "FRSA/TRI manual 6th ed. p. 12, glossary"
+ },
+ {
+  "ref": "r0-miner-01-059",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Roofing inspection must at least include dry-in, insulation, roof coverings and flashing.",
+  "src": "FBC 110.3"
+ },
+ {
+  "ref": "r0-miner-04-057",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Fixed ladders must hold at least two 250 lb loads between any two consecutive attachments, plus ice, wind and impact loads.",
+  "src": "1926.1053(a)(1)(iii)"
+ },
+ {
+  "ref": "r0-miner-03-055",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "RC&E lists eight caulk/sealant types (butyl, acrylic latex, polysulfide, polyurethane, solvent acrylic, silicone, vinyl acrylic, epoxy) pp. 355-356; backer rods p. 357.",
+  "src": "R116 pp. 355-357"
+ },
+ {
+  "ref": "r0-miner-03-048",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Filter fabric keeps growth medium fines out of the drainage layer.",
+  "src": "Penn State Extension green roofs"
+ },
+ {
+  "ref": "r0-miner-06-007",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "FBC 1609.6.3 tile limits: tile length 1.0 to 1.75 ft, exposed width 0.67 to 1.25 ft, loose laid, nailed, mortar or adhesive set.",
+  "src": "FBC 1609.6.3"
+ },
+ {
+  "ref": "r0-miner-05-022",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Valley underlayment option: a 36 in wide sheet centered in the valley (center cut valley), or weave every course past the centerline (full weave).",
+  "src": "FRSA/TRI manual 6th ed. pp. 7 to 8"
+ },
+ {
+  "ref": "r0-miner-04-003",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Mobile scaffold: push it by hand no higher than 5 ft above the supporting surface.",
+  "src": "1926.452(w)(3)"
+ },
+ {
+  "ref": "r0-miner-02-068",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Hurricane-prone regions: Atlantic and Gulf coasts where Risk Category II Vult exceeds 115 mph.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r0-miner-06-011",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Tile attaching wire: not smaller than 0.083 in.",
+  "src": "FBC 1507.3.6"
+ },
+ {
+  "ref": "r0-miner-05-101",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "NRCA: no OSB under slate; slate deck slope 4:12 or more.",
+  "src": "R159 pp. 528, 539, 582"
+ }
+]

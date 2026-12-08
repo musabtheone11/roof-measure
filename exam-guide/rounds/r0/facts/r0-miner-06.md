@@ -1,0 +1,6 @@
+# r0-miner-06: HANDOFF section 7 check list
+49 facts (ch 4: 14, ch 5: 6, ch 12: 6, ch 14: 6, ch 6: 5, ch 13: 4, ch 15: 4, ch 2: 3, ch 10: 1); 24 carry a conflict.
+Settled: (2) tile lap: FBC 1609.6.3 method needs 2 in; HVHZ 1518.8.11 is 2 in mortar/adhesive, 3 in mechanical; NRCA 3 in. (3) code minimum at 24 in span is 7/16 in (Table 2304.8(3), 24/16); 5/8 in is NRCA. (4) 12 in rule is FBC 1805.3.2 (walls), not 1805.3.1. (6) FL Plumbing 1108.3 sizes secondary drains on the primary (100-yr 1-hour) rate; 15-min is FBC 1611.1 rain load. (7) IFC 303.5 = 40-B:C within 25 ft plus 3-A:40-B:C on the roof; also 20 ft setback, attendant within 100 ft. (8) NRCA: no OSB under tile (R159 p. 582). (9) NRCA polyiso 5.0 in-service. (11) FBC 1507.2.8.2 ice barrier is Reserved in Florida.
+Unsettled: (1) Type I 475 F: only D312 550 F cap and 25 F below flash point found. (5) steel 0.67 in looks low (about 0.78 in at 0.0000065); read R95/R160 table. (10) 40 ft conductor head spacing not in R95 notes.
+Guide errors: line 753 cites FBC 1609.5.3 (should be 1609.6.3); line 2280 cites FBC 1502.3 (should be 1503.4.1 / FBC-P 1108); line 2279 secondary 15-min; line 2820 kettle 25 ft / 25 ft / 20-B:C; line 1380 Type III to 3:12 vs NRCA 1:12 or less; line 2342 should cite FBC 1805.3.2.
+Florida Fire Prevention Code (NFPA 1) kettle text not found free; IFC used.

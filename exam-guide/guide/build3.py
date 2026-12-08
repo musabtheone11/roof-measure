@@ -109,6 +109,12 @@ def render_body(md):
     md = re.sub(r'\{([^{}\n]{1,60})\}', lambda m: f'<span class="src">{html.escape(m.group(1))}</span>', md)
     h = markdown.markdown(md, extensions=['tables', 'sane_lists', 'md_in_html'])
     soup = BeautifulSoup(h, 'html.parser')
+    for h3 in soup.find_all('h3'):
+        if h3.get_text(strip=True) == 'Book and code facts':
+            h3['class'] = h3.get('class', []) + ['bcfh']
+            nxt = h3.find_next_sibling()
+            if nxt is not None and nxt.name == 'ul':
+                nxt['class'] = nxt.get('class', []) + ['bcf']
     for tb in soup.find_all('table'):
         ths = [th.get_text(strip=True) for th in tb.find_all('th')]
         for i, t in enumerate(ths):
@@ -151,6 +157,9 @@ h3::before { content: ''; display:inline-block; width: 7pt; height: 7pt; border-
 ul, ol { margin: 2pt 0 5pt; padding-left: 15pt; }
 li { margin: 1.6pt 0; }
 li::marker { color: var(--acc); }
+ul.bcf { columns: 2; column-gap: 16pt; font-size: 9.6pt; line-height: 1.26; margin-top: 1pt; }
+ul.bcf li { break-inside: avoid; margin: 0 0 1.6pt; }
+h3.bcfh { font-size: 9.8pt; color:#555; margin-top: 5pt; }
 strong { font-weight: 600; color:#000; }
 table { width:100%; border-collapse: collapse; margin: 3pt 0 6pt; font-size: 10pt; line-height: 1.28; }
 thead th { background: color-mix(in srgb, var(--acc) 15%, white); font-weight:600; text-align:left; border-bottom:1.5px solid var(--acc); }

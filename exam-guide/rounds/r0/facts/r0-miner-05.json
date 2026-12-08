@@ -1,0 +1,1049 @@
+[
+ {
+  "id": "r0-miner-05-001",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "FBC 2023 1507.3 points tile installation, slope and underlayment to the FRSA/TRI Florida High Wind Concrete and Clay Roof Tile Installation Manual, 7th edition.",
+  "src": "FBC 1507.3.2, 1507.3.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-002",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Tile deck: solid sheathing unless the tile is designed and tested for spaced boards; sheathing at least nominal 1 in lumber or 15/32 in plywood.",
+  "src": "FBC 1507.3.1; FRSA/TRI manual 6th ed. p. 4",
+  "conflict": "",
+  "item": "Tile deck minimum",
+  "mm": {
+   "item": "Tile deck plywood thickness",
+   "min": "15/32 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-003",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "NRCA: no OSB under clay or concrete tile, and no tile over wood panel decks under 5/8 in nominal on a reroof.",
+  "src": "R159 pp. 582, 584",
+  "conflict": "Guide says check R159 on OSB; a key accepts 15/32 in OSB",
+  "item": "NRCA tile deck",
+  "mm": {
+   "item": "NRCA tile reroof panel thickness",
+   "min": "5/8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-004",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Tile reroof deck must be continuous; NRCA says cover or fill any deck gap wider than 1/4 in.",
+  "src": "R159 p. 584",
+  "conflict": "",
+  "mm": {
+   "item": "Tile deck gap before filling",
+   "min": "",
+   "max": "1/4 in"
+  }
+ },
+ {
+  "id": "r0-miner-05-005",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Do not install tile underlayment over wet surfaces; repair damaged underlayment, flashing or battens at once with like materials.",
+  "src": "FRSA/TRI manual 6th ed. p. 3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-006",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Load tile in uniform stacks spread over the roof, never concentrated; temporary battens may be added to help load the roof.",
+  "src": "FRSA/TRI manual 6th ed. p. 3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-007",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Tile roofs need code attic ventilation (FBC 1203, FRC R806) or a sealed attic; vents meet ICC-ES AC132.",
+  "src": "FRSA/TRI manual 6th ed. p. 3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-008",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Tile profiles: flat or low profile rise 1/2 in or less; medium over 1/2 in with rise-to-width 1:5 or less; high profile over 1:5.",
+  "src": "FRSA/TRI manual 6th ed. glossary pp. 51 to 52",
+  "conflict": "",
+  "item": "Tile profile classes"
+ },
+ {
+  "id": "r0-miner-05-009",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Foam paddy: a prepared polyurethane foam adhesive mix used to stick a roof tile to the underlayment. A mortar paddy does the same with mortar.",
+  "src": "FRSA/TRI manual 6th ed. glossary pp. 51 to 52",
+  "conflict": "",
+  "item": "Foam paddy"
+ },
+ {
+  "id": "r0-miner-05-010",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Bedding: setting roof tile in mortar or a polyurethane foam paddy; bedding is structural attachment. Point-up mortar only fills voids and is not structural.",
+  "src": "FRSA/TRI manual 6th ed. glossary pp. 50, 52",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-011",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Cross bond (staggered): side laps offset from the course below. Straight bond: side laps in line; not recommended for flat or low profile tile.",
+  "src": "FRSA/TRI manual 6th ed. p. 12, glossary",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-012",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Storm clip (hurricane clip): a device at or near the tile nose that resists wind uplift.",
+  "src": "FRSA/TRI manual 6th ed. glossary p. 53",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-013",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Polyurethane foam tile adhesive and roof tile adhesive need FBC Product Approval, tested to SSTD 11-99.",
+  "src": "FRSA/TRI manual 6th ed. pp. 4, 52",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-014",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Single-ply tile system: a self-adhered underlayment, minimum 40 mil (SBS, APP or equal, ASTM D1970), applied directly to the deck.",
+  "src": "FRSA/TRI manual 6th ed. pp. 4, 7",
+  "conflict": "",
+  "mm": {
+   "item": "Self-adhered tile underlayment thickness",
+   "min": "40 mil",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-015",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Self-adhered tile underlayment must survive at least 90 days of UV exposure in testing.",
+  "src": "FRSA/TRI manual 6th ed. p. 4",
+  "conflict": "",
+  "mm": {
+   "item": "Self-adhered underlayment UV exposure rating",
+   "min": "90 days",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-016",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Single-ply: run horizontally, backnail 12 in o.c. near top edge, 4 in headlap, 6 in side laps, 4 in up walls, 6 in over hips and ridges.",
+  "src": "FRSA/TRI manual 6th ed. p. 7",
+  "conflict": "",
+  "item": "Single-ply tile underlayment laps"
+ },
+ {
+  "id": "r0-miner-05-017",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Two-ply base sheet: self-adhered or nailed with tin tags or cap nails; 6 in side laps, 4 in headlaps, 4 in up vertical surfaces.",
+  "src": "FRSA/TRI manual 6th ed. p. 8",
+  "conflict": "",
+  "item": "Two-ply base sheet laps"
+ },
+ {
+  "id": "r0-miner-05-018",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Two-ply cap sheet: 6 in side laps, 3 in headlaps, backnailed 12 in o.c.; hot-mopped at 25 lb per square plus or minus 15%.",
+  "src": "FRSA/TRI manual 6th ed. p. 8",
+  "conflict": "",
+  "item": "Two-ply cap sheet laps"
+ },
+ {
+  "id": "r0-miner-05-019",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Cold-process tile cap sheets in windy conditions may need spot nailing at the laps, 3 ft o.c. maximum.",
+  "src": "FRSA/TRI manual 6th ed. p. 8",
+  "conflict": "",
+  "mm": {
+   "item": "Cold-process cap sheet spot nails",
+   "min": "",
+   "max": "3 ft o.c."
+  }
+ },
+ {
+  "id": "r0-miner-05-020",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Tile underlayment asphalt: ASTM D312 Type III or IV; felt No. 30 = ASTM D226 Type II; 90 lb roll roofing at least 74 lb, ASTM D6380.",
+  "src": "FRSA/TRI manual 6th ed. pp. 3 to 4",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-021",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Tile underlayment nails or cap nails: 12 ga minimum, 1 in into the deck or through it; tin tags 1-5/8 to 2 in diameter, 32 ga.",
+  "src": "FRSA/TRI manual 6th ed. p. 5",
+  "conflict": "",
+  "mm": {
+   "item": "Tin tag diameter",
+   "min": "1-5/8 in",
+   "max": "2 in"
+  }
+ },
+ {
+  "id": "r0-miner-05-022",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Valley underlayment option: a 36 in wide sheet centered in the valley (center cut valley), or weave every course past the centerline (full weave).",
+  "src": "FRSA/TRI manual 6th ed. pp. 7 to 8",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-023",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "RC&E names three basic tile underlayment systems: one-ply non-sealed, one-ply sealed, two-ply sealed.",
+  "src": "R116 p. 189",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-024",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "FBC tile reroof exception: existing self-adhered mod bit underlayment may stay if a two-ply system goes over the whole roof.",
+  "src": "FBC 1507.3.3 exception",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-025",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Raised fascia and wood starter strips dam water at the eave, so both need an anti-ponding system.",
+  "src": "FRSA/TRI manual 6th ed. pp. 7 to 8",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-026",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "Battens are used only at 4:12 and steeper (optional there); below 4:12 tile goes direct to deck with no battens.",
+  "src": "FRSA/TRI manual 6th ed. pp. 6, 12",
+  "conflict": "Guide keys say battens required at 7:12 and steeper",
+  "mm": {
+   "item": "Slope allowing tile battens",
+   "min": "4:12",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-027",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "Horizontal battens: nominal 1 x 2 in minimum, 4 ft max length unless 1/2 in weep holes every 4 ft; 1/2 in gaps at ends.",
+  "src": "FRSA/TRI manual 6th ed. pp. 3, 12",
+  "conflict": "",
+  "item": "Horizontal batten size"
+ },
+ {
+  "id": "r0-miner-05-028",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "Battens nailed max 24 in o.c., penetrating 3/4 in or through the sheathing; stapled battens 12 in o.c., 16 ga, 7/16 in crown.",
+  "src": "FRSA/TRI manual 6th ed. p. 12",
+  "conflict": "",
+  "mm": {
+   "item": "Batten fastener spacing (nails)",
+   "min": "",
+   "max": "24 in o.c."
+  }
+ },
+ {
+  "id": "r0-miner-05-029",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "Staples may not attach battens in adhesive-set tile systems.",
+  "src": "FRSA/TRI manual 6th ed. p. 12",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-030",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "Elevated or counter-batten tile systems need FBC Product Approval.",
+  "src": "FRSA/TRI manual 6th ed. pp. 3, 12",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-031",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "With battens, hold the top tile course about 1-1/2 in down from the ridge frame.",
+  "src": "FRSA/TRI manual 6th ed. p. 12",
+  "conflict": "Guide: top batten max 2 in from apex [RC&E p. 191]"
+ },
+ {
+  "id": "r0-miner-05-032",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "When battens are used, preformed metals and transitional flashings are required; transitional flashing turns up at least 1 in as a water diverter.",
+  "src": "FRSA/TRI manual 6th ed. pp. 7, 9",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-033",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile overhang at the eave: at least 3/4 in, no more than 2 in, statewide per the FRSA/TRI manual, not only in HVHZ.",
+  "src": "FRSA/TRI manual 6th ed. p. 12",
+  "conflict": "",
+  "mm": {
+   "item": "Tile eave overhang (statewide)",
+   "min": "3/4 in",
+   "max": "2 in"
+  }
+ },
+ {
+  "id": "r0-miner-05-034",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile nails: 10d corrosion-resistant, 3 in long, about 0.121 in shank; ring shank 18 to 22 rings per inch; 3/4 in into deck or through.",
+  "src": "FRSA/TRI manual 6th ed. p. 5",
+  "conflict": "",
+  "item": "Tile nail"
+ },
+ {
+  "id": "r0-miner-05-035",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile screws: corrosion resistant, minimum #8 coarse thread, 2-1/2 in long or 3/4 in into the deck.",
+  "src": "FRSA/TRI manual 6th ed. p. 5",
+  "conflict": "",
+  "item": "Tile screw"
+ },
+ {
+  "id": "r0-miner-05-036",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Rake and trim tile: at least 10d 11 ga nails or #8 screws, 3/4 in into substrate or rafter; two 10d nails per rake tile.",
+  "src": "FRSA/TRI manual 6th ed. pp. 4, 15",
+  "conflict": "Guide lists two 10d per rake tile as HVHZ only (RAS 120)"
+ },
+ {
+  "id": "r0-miner-05-037",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile attaching wire must be at least 0.083 in diameter.",
+  "src": "FBC 1507.3.6; FRC R905.3.6",
+  "conflict": "",
+  "mm": {
+   "item": "Tile attaching wire",
+   "min": "0.083 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-038",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Foam adhesive-set tile, 2:12 to 6:12: no fasteners needed besides the adhesive.",
+  "src": "FRSA/TRI manual 6th ed. p. 12",
+  "conflict": "",
+  "item": "Foam tile 2:12 to 6:12"
+ },
+ {
+  "id": "r0-miner-05-039",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Foam-set tile over 6:12 to 7:12: fasten every tile in the first course and every third tile every fifth course, plus adhesive.",
+  "src": "FRSA/TRI manual 6th ed. p. 13",
+  "conflict": "",
+  "item": "Foam tile 6:12 to 7:12"
+ },
+ {
+  "id": "r0-miner-05-040",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Foam-set tile over 7:12: fasten every tile in addition to the adhesive, through the nail hole nearest the overlock.",
+  "src": "FRSA/TRI manual 6th ed. p. 13",
+  "conflict": "",
+  "item": "Foam tile over 7:12"
+ },
+ {
+  "id": "r0-miner-05-041",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Adhesive-set tile on battens with protruding anchor lugs needs no added fasteners.",
+  "src": "FRSA/TRI manual 6th ed. p. 13",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-042",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile attachment must resist the aerodynamic uplift moment from the building design pressures; allowable moment must equal or exceed required.",
+  "src": "FRSA/TRI manual 6th ed. pp. 13, 16",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-043",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "At walls in mechanically attached systems, cut tiles to within 1 in of the wall and attach them with adhesive.",
+  "src": "FRSA/TRI manual 6th ed. p. 16",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-044",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Replace a broken tile by breaking it out, keeping underlayment intact, removing lugs if needed, and setting the new tile in adhesive.",
+  "src": "FRSA/TRI manual 6th ed. p. 16",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-045",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "Field tile mortar must be factory premixed and bagged with FBC Product Approval; job-site mortar (ASTM C270) only for cosmetic work and weather block.",
+  "src": "FRSA/TRI manual 6th ed. p. 4",
+  "conflict": "Guide gives RAS 113 job mortar (HVHZ, 24 ft max) and RC&E 1:4 mix"
+ },
+ {
+  "id": "r0-miner-05-046",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "Tile mortar: ASTM C91 Type M cement and ASTM C144 sand; hip and ridge mortar also tested to SSTD 11-99.",
+  "src": "FRSA/TRI manual 6th ed. p. 4",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-047",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "RC&E fill mortar: 1 part Type M or 1-1/2 parts Type S to 4 parts sand.",
+  "src": "R116 p. 216",
+  "conflict": "Guide gives only 1 Type M : 4 sand"
+ },
+ {
+  "id": "r0-miner-05-048",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "Mortar eave closure only on granular-surfaced underlayment; elevate eave tile to plane and form at least one 3/8 in weep hole per tile.",
+  "src": "FRSA/TRI manual 6th ed. p. 12",
+  "conflict": "Guide lists the 3/8 in weep hole as RAS 120 only"
+ },
+ {
+  "id": "r0-miner-05-049",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "RC&E: pack the spaces under the front of eave tiles with color-matched Type M mortar.",
+  "src": "R116 p. 193",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-050",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "NRCA tile valley metal: at least 24 in wide.",
+  "src": "R159 p. 231",
+  "conflict": "Guide gives only FBC 11 in each side",
+  "mm": {
+   "item": "NRCA tile valley metal width",
+   "min": "24 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-051",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "NRCA tile head lap: at least 3 in, but 2 in is allowed for tile on very steep slopes.",
+  "src": "R159 p. 226",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-052",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "FRSA/TRI open valley metal with edge returns: 16 in wide (24 in stretch-out), 1 in center diverter, 1 in edge returns.",
+  "src": "FRSA/TRI manual 6th ed. p. 9",
+  "conflict": "Guide: FBC 11 in each side of center",
+  "item": "Open tile valley metal"
+ },
+ {
+  "id": "r0-miner-05-053",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "FRSA/TRI closed valley metal: 16 in wide (24 in stretch-out), 2-1/2 in center diverter, 1 in edge returns, statewide not only HVHZ.",
+  "src": "FRSA/TRI manual 6th ed. p. 9",
+  "conflict": "Guide lists 16 in and 2-1/2 in as HVHZ RAS 119 only",
+  "item": "Closed tile valley metal"
+ },
+ {
+  "id": "r0-miner-05-054",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Valley metal edge returns are clipped to the deck max 16 in o.c. or at each tile course.",
+  "src": "FRSA/TRI manual 6th ed. p. 9",
+  "conflict": "",
+  "mm": {
+   "item": "Valley metal clip spacing",
+   "min": "",
+   "max": "16 in o.c."
+  }
+ },
+ {
+  "id": "r0-miner-05-055",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Metal flashing without returns: 12 ga nails 6 in o.c. near the edge; all joints lapped 6 in and set in cement or sealant.",
+  "src": "FRSA/TRI manual 6th ed. p. 9",
+  "conflict": "",
+  "mm": {
+   "item": "Tile flashing metal joint lap",
+   "min": "6 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-056",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Standard rolled tile valley metal: at least 16 in wide.",
+  "src": "FRSA/TRI manual 6th ed. p. 10",
+  "conflict": "",
+  "mm": {
+   "item": "Rolled tile valley metal",
+   "min": "16 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-057",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Open tile valley: chalk lines at least 2 in each side of center; trim tile is not recommended in valleys.",
+  "src": "FRSA/TRI manual 6th ed. p. 13",
+  "conflict": "",
+  "mm": {
+   "item": "Open tile valley gap each side",
+   "min": "2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-058",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Tile wall flashing: preformed with returns 5 x 6 in L, 1 in return (12 in stretch-out); standard wall metal 4 x 4 in L minimum.",
+  "src": "FRSA/TRI manual 6th ed. p. 10",
+  "conflict": "",
+  "item": "Tile wall flashing"
+ },
+ {
+  "id": "r0-miner-05-059",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Wall flashing ending at the eave extends 1 in past the eave and is cut into a water diverter (kicker) set in cement.",
+  "src": "FRSA/TRI manual 6th ed. p. 10",
+  "conflict": "",
+  "mm": {
+   "item": "Wall metal past eave",
+   "min": "1 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-060",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Optional tile counterflashing laps the wall flashing top flange 2-1/2 in, joints 6 in, fastened 6 in o.c. or set in a reglet.",
+  "src": "FRSA/TRI manual 6th ed. p. 11",
+  "conflict": "",
+  "mm": {
+   "item": "Tile counterflashing lap",
+   "min": "2-1/2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-061",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Tile eave and drip edge metal fastened 6 in o.c., joints lapped 3 in and sealed, primed before the next underlayment ply.",
+  "src": "FRSA/TRI manual 6th ed. pp. 7 to 8",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-062",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Tile soil stacks: lead at least 2.5 psf; preformed soil flashing base at least 18 x 18 in, woven into the tile courses.",
+  "src": "FRSA/TRI manual 6th ed. pp. 4, 16",
+  "conflict": "",
+  "item": "Tile soil stack flashing"
+ },
+ {
+  "id": "r0-miner-05-063",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Eave closures: metal strip fastened 18 in o.c. (6 in if it includes the drip edge); rubber closure three fasteners per 36 in strip.",
+  "src": "FRSA/TRI manual 6th ed. p. 12",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-064",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "HVHZ tile apron flashing: at least 4 in onto the tile, vertical flange fastened within 1 in of its edge, 6 in o.c.",
+  "src": "RAS 119 sec. 3.07 A",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ tile apron onto tile",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-065",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Hip and ridge tile: three attachment methods: mechanical, adhesive-set, mortar-set; minimum hip and ridge headlap 2 in.",
+  "src": "FRSA/TRI manual 6th ed. p. 14",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-066",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Weather blocking: hip and ridge tiles must be weather blocked with mortar, polyurethane foam, or flexible self-adhered membrane lapped 2 in onto field tile.",
+  "src": "FRSA/TRI manual 6th ed. p. 15",
+  "conflict": "",
+  "item": "Weather blocking options"
+ },
+ {
+  "id": "r0-miner-05-067",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Foam weather block fills the cavity between field tile and the ridge support; coat the foam with a compatible coating for UV protection.",
+  "src": "FRSA/TRI manual 6th ed. p. 15",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-068",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Metal hip and ridge member: set in plastic cement, nailed 6 in o.c. each side with 1-1/4 in ring shank nails.",
+  "src": "FRSA/TRI manual 6th ed. p. 14",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-069",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Wood hip and ridge member: 26 ga min straps or H-brackets 18 in o.c., four #8 screws each; stacked nailers max 2 in each.",
+  "src": "FRSA/TRI manual 6th ed. pp. 4, 14",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-070",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Hip and ridge starter tiles secured at both ends; first and last hip or ridge tile always securely fastened; exposed fasteners sealed.",
+  "src": "FRSA/TRI manual 6th ed. pp. 14 to 15",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-071",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "FBC Table 1507.1.1.1: synthetic ASTM D8257 is allowed under asphalt shingles at 4:12 and up; from 2:12 to under 4:12 the table lists D226 Type II.",
+  "src": "FBC Table 1507.1.1.1 (up.codes summary)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-072",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "FBC: self-adhering strips over deck joints must be at least 3-3/4 in wide, then a full underlayment layer.",
+  "src": "FBC 1507.1.1.1 (up.codes summary)",
+  "conflict": "Guide key cites 4 in strips (IBC)",
+  "mm": {
+   "item": "Deck joint tape width (FBC)",
+   "min": "3-3/4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-073",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "FBC two-layer underlayment: end laps 6 in, offset 6 ft between courses.",
+  "src": "FBC 1507.1.1.1 (up.codes summary)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-074",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "FBC underlayment fasteners: 12 in o.c. in the field between laps, 6 in o.c. at side and end laps.",
+  "src": "FBC 1507.1.1.1 (up.codes summary)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-075",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment caps: metal at least 32 ga where Vult is 170 mph or more; plastic caps at least 0.035 in thick at the edge.",
+  "src": "FBC 1507.1.1.1 (up.codes summary)",
+  "conflict": "",
+  "mm": {
+   "item": "Plastic underlayment cap thickness",
+   "min": "0.035 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-076",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "NRCA lists 3 underlayment configurations for shingles; single self-adhering layer covers the whole deck.",
+  "src": "R159 pp. 38, 43",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-077",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "ASTM D3462 fiberglass shingles: minimum tear strength 1,700 g (16.7 N), tested by Elmendorf tear per ASTM D1922.",
+  "src": "ASTM D3462 Table 1",
+  "conflict": "",
+  "mm": {
+   "item": "D3462 tear strength",
+   "min": "1,700 g",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-078",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "FBC Table 1507.2.7.1: D7158 Class D only up to 116 mph Vult; Class G or H to 155 mph; Class H at 168 mph and up.",
+  "src": "FBC Table 1507.2.7.1 (up.codes summary)",
+  "conflict": "",
+  "item": "Shingle wind class by speed"
+ },
+ {
+  "id": "r0-miner-05-079",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "FBC Table 1507.2.7.1: ASTM D3161 Class D or F to 129 mph Vult; Class F required at 142 mph and above.",
+  "src": "FBC Table 1507.2.7.1 (up.codes summary)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-080",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Common three-tab shingle size: 12 x 36 in.",
+  "src": "R159 p. 47",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-081",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "Shingle nails per FBC must meet ASTM F1667.",
+  "src": "FBC 1507.2.6 (up.codes summary)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-082",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "NRCA three-tab nails go about 5/8 in above the top of the cutouts; laminated shingles also need 4 nails, 6 where code requires.",
+  "src": "R159 pp. 59 to 61",
+  "conflict": "Guide gives RC&E 5-3/8 in above the butt"
+ },
+ {
+  "id": "r0-miner-05-083",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "FBC drip edge nails 4 in o.c. (not 12 in) where Vasd is 110 mph or more or mean roof height exceeds 33 ft.",
+  "src": "FBC 1507.2.9.3; R201 RAS 111 notes",
+  "conflict": "Guide gives 12 in o.c. statewide, 4 in only HVHZ",
+  "mm": {
+   "item": "Drip edge nails, high wind statewide",
+   "min": "",
+   "max": "4 in o.c."
+  }
+ },
+ {
+  "id": "r0-miner-05-084",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "NRCA: drip edge metal comes in two configurations, L-type and T-type.",
+  "src": "R159 p. 63",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-085",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "FBC open metal valley lining for shingles: at least 16 in wide.",
+  "src": "FBC 1507.2.9.2 (up.codes summary)",
+  "conflict": "Guide gives NRCA 24 in and HVHZ 16 in only",
+  "mm": {
+   "item": "FBC open shingle valley metal",
+   "min": "16 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-086",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "FBC closed valley lining: one ply ASTM D6380 Class S roll roofing or D1970 self-adhering membrane, at least 36 in wide.",
+  "src": "FBC 1507.2.9.2 (up.codes summary)",
+  "conflict": "",
+  "mm": {
+   "item": "FBC closed valley lining",
+   "min": "36 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-087",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "FBC base flashing may be mineral-surfaced roll roofing weighing at least 77 lb per 100 sq ft instead of metal.",
+  "src": "FBC 1507.2.9.1 (up.codes summary)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-088",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "FBC cricket rule: penetration over 30 in wide measured perpendicular to the slope; covered in sheet metal or the roof covering; unit skylights excepted.",
+  "src": "FBC 1503.6",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-089",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "Cricket height (FRC Table R1003.20): 12:12 = 1/2 W, 8:12 = 1/3 W, 6:12 = 1/4 W, 4:12 = 1/6 W, 3:12 = 1/8 W.",
+  "src": "FRC Table R1003.20 (up.codes summary)",
+  "conflict": "",
+  "item": "Chimney cricket height"
+ },
+ {
+  "id": "r0-miner-05-090",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Code venting: 1/150 net free area; 1/300 only when 40 to 50% of vent area is upper vents within 3 ft of the ridge.",
+  "src": "FBC 1203.2",
+  "conflict": "Guide (RC&E) also allows 1/300 with a warm-side vapor retarder; FBC 1203.2 does not"
+ },
+ {
+  "id": "r0-miner-05-091",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "FBC 2023 numbers attic ventilation 1203 (1202 is definitions); residential code uses R806.",
+  "src": "FBC 1202.1, 1203; FRC R806",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-092",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Attic vent openings: 1/16 to 1/4 in; larger openings need corrosion-resistant wire cloth or similar with 1/16 to 1/4 in openings.",
+  "src": "FBC 1203.2.1",
+  "conflict": "",
+  "mm": {
+   "item": "Attic vent opening size",
+   "min": "1/16 in",
+   "max": "1/4 in"
+  }
+ },
+ {
+  "id": "r0-miner-05-093",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Unvented attic allowed only if: entirely inside the thermal envelope and no interior Class I vapor retarder on the ceiling side.",
+  "src": "FBC 1203.3 items 1, 2",
+  "conflict": "",
+  "item": "Unvented attic conditions"
+ },
+ {
+  "id": "r0-miner-05-094",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Unvented attic in Florida zones 1 and 2: air-impermeable insulation against the deck, R-5 rigid above deck, or a vapor diffusion port.",
+  "src": "FBC 1203.3 item 5, Table 1203.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-095",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Table 1203.3: tile roofs in zones 2B and 3B need no rigid R-value; zones 1, 2A, 2B, 3 need R-5.",
+  "src": "FBC Table 1203.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-096",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Vapor diffusion port: within 12 in of roof high point, area at least 1/600 of ceiling, membrane 20 perms or more, roof slope 3:12 minimum.",
+  "src": "FBC 1203.3 item 5.2",
+  "conflict": "",
+  "item": "Vapor diffusion port"
+ },
+ {
+  "id": "r0-miner-05-097",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Unvented attic with only air-permeable insulation under the deck: supply air at least 50 cfm per 1,000 sq ft of ceiling.",
+  "src": "FBC 1203.3 item 5.2.9",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-098",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Unvented attic under wood shingles or shakes: at least 1/4 in vented airspace between roofing and underlayment.",
+  "src": "FBC 1203.3 item 3",
+  "conflict": "",
+  "mm": {
+   "item": "Wood roof vented airspace (unvented attic)",
+   "min": "1/4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-05-099",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "FBC reroof: existing self-adhered mod bit underlayment may remain if new Table 1507.1.1.1 underlayment covers the entire roof.",
+  "src": "FBC 1511.1 exception 2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-100",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "NRCA: slate weighs 700 to 8,000 lb per square at the standard 3 in head lap; weight depends on slate thickness.",
+  "src": "R159 p. 548",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-101",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "NRCA: no OSB under slate; slate deck slope 4:12 or more.",
+  "src": "R159 pp. 528, 539, 582",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-102",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "RC&E slate underlayment: 15 lb felt in Florida; thicker slate gets 45, 55 or 65 lb roll roofing.",
+  "src": "R116 p. 224",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-103",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "RC&E zinc flashing on slate roofs: at least 11 gauge rolled zinc, no nails through the zinc, joints soldered with acid flux.",
+  "src": "R116 p. 239",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-104",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "FRC: slate is R905.6, ASTM C406, solid deck, 4:12 minimum, two fasteners per slate.",
+  "src": "FRC R905.6 (up.codes summary)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-105",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "NRCA wood roofs: underlayment ASTM D4869 Type III or IV; spaced sheathing 1 x 4 boards for shingles, 1 x 6 for shakes.",
+  "src": "R159 pp. 652, 661",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-106",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RC&E roof junctures on wood roofs: at least 26 ga galvanized steel painted both sides; repaint after bends over 15 degrees.",
+  "src": "R116 p. 182",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-107",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "FRC wood shingle nails: Type 304 stainless ring shank (Type 316 in coastal areas), 3/4 in into sheathing, two per shingle.",
+  "src": "FRC R905.7 (up.codes summary)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-108",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Masonry chimney termination: at least 3 ft above where it passes through the roof and 2 ft higher than any building part within 10 ft.",
+  "src": "FBC 2113.9; FRC R1003.9",
+  "conflict": "",
+  "item": "Chimney 3-2-10 rule"
+ },
+ {
+  "id": "r0-miner-05-109",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Chimney spark arrestor screen: 19 ga galvanized or 24 ga stainless; net free area at least 4 times the flue outlet; blocks 1/2 in spheres.",
+  "src": "FBC 2113.9.2 (up.codes summary)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-110",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Chimney cap: concrete, metal or stone, sloped to shed water, with a drip edge and caulked bond break around flue liners.",
+  "src": "FBC 2113.9.1 (up.codes summary)",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-05-111",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Chimney clearance to combustibles: 2 in inside the building or within exterior walls, 1 in for chimneys fully outside.",
+  "src": "FBC 2113.19 (up.codes summary)",
+  "conflict": "",
+  "item": "Chimney clearance"
+ }
+]

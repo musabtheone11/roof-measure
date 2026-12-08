@@ -1,0 +1,350 @@
+[
+ {
+  "ref": "r1-miner-04-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1518.5.2",
+  "note": "Not less than two corrosion-resistant fasteners per component; read via viewer summary."
+ },
+ {
+  "ref": "r1-miner-07-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs p.194; SMACNA tabs p.A.6",
+  "note": "Appendix 1 and Table A-8 both listed on tabs sheets."
+ },
+ {
+  "ref": "r1-miner-01-090",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.451(b)(6),(b)(7)",
+  "note": "Text matches: separate supports; overlap over supports, 12 in unless nailed or restrained."
+ },
+ {
+  "ref": "r1-miner-12-081",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.9.1 item 3",
+  "note": "Set in flashing cement, flush to wall base, over underlayment, start at lower roof."
+ },
+ {
+  "ref": "r1-miner-07-101",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs p.4.34 Detail 2",
+  "note": "Shingles on the wall serve as counterflashing."
+ },
+ {
+  "ref": "r1-miner-03-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 item 2",
+  "note": "3-3/4 in D1970 strip or AAMA 711 Level 3 tape over joints, underlayment over entire roof."
+ },
+ {
+  "ref": "r1-miner-04-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1515.2 footnote 1",
+  "note": "Footnote 1 says it; 1523.6.5.2.4.1.1 not read.",
+  "corrected_fact": "HVHZ: standing seam panels passing ASTM E2140 static water leakage test may go down to 1:12 (Table 1515.2 note 1)."
+ },
+ {
+  "ref": "r1-miner-12-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.7",
+  "note": "Manufacturer and 1504.1 minimum; not less than 4 per strip, 2 per individual shingle."
+ },
+ {
+  "ref": "r1-miner-07-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs p.31",
+  "note": "Self-healing, soft blue-gray patina."
+ },
+ {
+  "ref": "r1-miner-09-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.350(b)(1),(b)(2)",
+  "note": "Matches: shields if impractical, no electrical circuit, no arc struck on cylinder."
+ },
+ {
+  "ref": "r1-miner-10-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 202 Approved",
+  "note": "Acceptable to the building official."
+ },
+ {
+  "ref": "r1-miner-10-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1502.1 Scupper",
+  "note": "Verbatim in 1502.1; Ch. 2 wording from summary only."
+ },
+ {
+  "ref": "r1-miner-12-093",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs p.93",
+  "note": "Chimney width over 2 feet, install saddle flashing."
+ },
+ {
+  "ref": "r1-miner-01-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.451(f)(14),(f)(15)",
+  "note": "Boxes and barrels banned; ladders only on large area scaffolds with criteria."
+ },
+ {
+  "ref": "r1-miner-05-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p.122",
+  "note": "Plastic sheet or film: about 0.04 to 0.50 perms by type and thickness."
+ },
+ {
+  "ref": "r1-miner-11-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FPC 2023 1103.2, 1103.3",
+  "note": "Same material as piping; same size as horizontal drain connected."
+ },
+ {
+  "ref": "r1-miner-04-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1516.2.5",
+  "note": "Class A, B or C as required; section is HVHZ fire classification. Viewer summary."
+ },
+ {
+  "ref": "r1-miner-05-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs p.353",
+  "note": "Polyethylene lowest perm, 0.02 to 0.08."
+ },
+ {
+  "ref": "r1-miner-10-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 and 1502.1",
+  "note": "Panel 3 sq ft or more per sheet; shingle under 3 sq ft."
+ },
+ {
+  "ref": "r1-miner-12-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 tabs p.41",
+  "note": "Slopes less than 4:12: consider the following, 5 bullets."
+ },
+ {
+  "ref": "r1-miner-11-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FPC 2023 1108.1",
+  "note": "Secondary drains or scuppers where perimeter construction entraps water."
+ },
+ {
+  "ref": "r1-miner-11-074",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1611.1",
+  "note": "Viewer summary: dh above secondary drain inlet, from test data or calculations.",
+  "corrected_fact": "FBC 1611.1: hydraulic head is water depth above the secondary drainage inlet at design flow, based on hydraulic test data or calculations."
+ },
+ {
+  "ref": "r1-miner-07-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs p.435",
+  "note": "Four functions listed exactly."
+ },
+ {
+  "ref": "r1-miner-05-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p.290",
+  "note": "Same type and grade or narrower flutes, without removing existing deck."
+ },
+ {
+  "ref": "r1-miner-10-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 Underlayment",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r1-miner-07-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs p.104",
+  "note": "D4869 Type III or IV (No. 30) felt plus separate slip sheet."
+ },
+ {
+  "ref": "r1-miner-09-132",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov/heat-exposure/illness-first-aid",
+  "note": "Page lists confusion, slurred speech, unconsciousness; not disorientation.",
+  "corrected_fact": "Heat stroke signs: confusion, slurred speech or unconsciousness. Call 911 and cool the worker immediately."
+ },
+ {
+  "ref": "r1-miner-02-133",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.1153(h)(2),(h)(3)",
+  "note": "Baseline within 30 days of assignment, then at least every 3 years."
+ },
+ {
+  "ref": "r1-miner-03-129",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.6.1",
+  "note": "18 ft above roof deck; Type IA not limited."
+ },
+ {
+  "ref": "r1-miner-12-099",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 tabs pp.115-116",
+  "note": "Figures: Ridge with Continuous Ridge Vent (115), Hip (116)."
+ },
+ {
+  "ref": "r1-miner-05-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs pp.325-328",
+  "note": "Between drains, behind curbs, between scuppers; Figs 10-13, 10-14."
+ },
+ {
+  "ref": "r1-miner-02-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.152(e)(3)",
+  "note": "Text matches but paragraph is (e)(3), not (a)(3).",
+  "corrected_fact": "Transferring flammable liquid by air pressure on the container is prohibited; use closed piping, safety cans, top-draw device, or gravity/pump with self-closing valve [1926.152(e)(3)]."
+ },
+ {
+  "ref": "r1-miner-01-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.502(g)(3)(i),(ii)",
+  "note": "39 to 45 in, 50 in bricklaying, flagged at 6 ft max."
+ },
+ {
+  "ref": "r1-miner-07-117",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs p.8.22",
+  "note": "Table 8-1 Rooftop Equipment Elevation."
+ },
+ {
+  "ref": "r1-miner-09-098",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1910.1200(g)(2)",
+  "note": "Sections 1 to 8 headings match."
+ },
+ {
+  "ref": "r1-miner-04-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 Roof section",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r1-miner-11-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FPC 2023 1103.1",
+  "note": "Traps required only when connected to combined sewer; claim is the inference."
+ },
+ {
+  "ref": "r1-miner-12-112",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.5",
+  "note": "Matches; aggregate surfacing shall not be reinstalled."
+ },
+ {
+  "ref": "r1-miner-07-081",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs p.12.1",
+  "note": "Mid 19th century steel quickly replaced iron."
+ },
+ {
+  "ref": "r1-miner-10-135",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "F.S. 553.842(5)",
+  "note": "Rule page blocked; statute lists same categories.",
+  "corrected_fact": "Florida product approval categories: panel walls, exterior doors, roofing, skylights, windows, shutters, impact protective systems, structural components [F.S. 553.842(5), 61G20-3.001]."
+ },
+ {
+  "ref": "r1-miner-04-113",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1521.7",
+  "note": "TAS 105 field withdrawal test on those deck types."
+ },
+ {
+  "ref": "r1-miner-06-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs p.150",
+  "note": "Site-applied surface treatments only temporary; pressure treatment p.149."
+ },
+ {
+  "ref": "r1-miner-02-148",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1904.39(b)(6)",
+  "note": "30 days fatality; 24 hours hospitalization, amputation, eye loss."
+ },
+ {
+  "ref": "r1-miner-01-097",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.451(d)(12)",
+  "note": "3 clips, 6 diameters, U-bolt over dead end, retighten each workshift."
+ },
+ {
+  "ref": "r1-miner-11-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1503.4.2",
+  "note": "Level with roof surface in wall or parapet; located by slope and area."
+ },
+ {
+  "ref": "r1-miner-09-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.251(c)(16)",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r1-miner-02-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.51(g)",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r1-miner-04-167",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R201 notes RAS 111 5.2.2, 5.2.3",
+  "note": "Butt-joint or overlap; asphalt shingle drip edge exempt, uses RAS 115."
+ },
+ {
+  "ref": "r1-miner-05-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p.103",
+  "note": "Factors listed exactly."
+ }
+]

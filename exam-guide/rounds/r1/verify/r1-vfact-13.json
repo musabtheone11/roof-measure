@@ -1,0 +1,353 @@
+[
+ {
+  "ref": "r1-miner-07-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs sheet p.34-37 coating list",
+  "note": "Six coating types listed match."
+ },
+ {
+  "ref": "r1-miner-10-123",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.1 Exception 2",
+  "note": "Matches; verification includes renailing per FBC-EB 706.7.1 where required."
+ },
+ {
+  "ref": "r1-miner-12-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.1.1.1 notes",
+  "note": "Plastic cap edge 0.035 in, metal 32 ga, power-driven metal 0.010 in."
+ },
+ {
+  "ref": "r1-miner-04-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1512.2",
+  "note": "HVHZ or where jurisdiction adopts under F.S. 553.73."
+ },
+ {
+  "ref": "r1-miner-02-079",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.251(c)(4)(iv)",
+  "note": "Eight diameters, over 10% broken wires, or excessive wear, corrosion, defect."
+ },
+ {
+  "ref": "r1-miner-10-075",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1609.6.3",
+  "note": "CL 0.2 or by test; 0.76 L from head; two-thirds free of mortar."
+ },
+ {
+  "ref": "r1-miner-08-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet p.63 CPM methods",
+  "note": "Matches arrow vs precedence text."
+ },
+ {
+  "ref": "r1-miner-01-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(b)(2)",
+  "note": "No wall or parapet at least 21 in high."
+ },
+ {
+  "ref": "r1-miner-08-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(9)",
+  "note": "5,000 lb minimum breaking strength."
+ },
+ {
+  "ref": "r1-miner-01-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR Subpart M App. C II(h)(3),(4)",
+  "note": "Knot 50% or more; H or I beam up to 70%."
+ },
+ {
+  "ref": "r1-miner-08-075",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet p.412 wood trusses",
+  "note": "Spans from 25'-0\" up to 200'-0\"."
+ },
+ {
+  "ref": "r1-miner-01-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(16)(v)",
+  "note": "Twice impact energy of 6 ft free fall or permitted distance, whichever less."
+ },
+ {
+  "ref": "r1-miner-12-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.7.1",
+  "note": "D3161, D7158 or TAS 107."
+ },
+ {
+  "ref": "r1-miner-01-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(b)(15)",
+  "note": "Competent person, visible defects, periodic and after occurrences."
+ },
+ {
+  "ref": "r1-miner-01-124",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(k); Subpart L App. A 2(k)",
+  "note": "All parts match."
+ },
+ {
+  "ref": "r1-miner-03-127",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.4",
+  "note": "Matches; wood drip boards exception exists."
+ },
+ {
+  "ref": "r1-miner-07-128",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p.1.60",
+  "note": "Top of conductor head 1 in below scupper."
+ },
+ {
+  "ref": "r1-miner-12-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p.44",
+  "note": "Sheet elides context around valley and 6 in beyond ridge; felt parallel to eaves."
+ },
+ {
+  "ref": "r1-miner-05-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs p.85, p.282",
+  "note": "At least 1-1/2 in from deck underside; not embedded or directly under."
+ },
+ {
+  "ref": "r1-miner-07-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs sheet p.66, 2.3 Counterflashing",
+  "note": "Covers upper edge of base flashing and fasteners."
+ },
+ {
+  "ref": "r1-miner-02-132",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153(g)(2),(g)(4)",
+  "note": "Reviewed at least annually; competent person inspects."
+ },
+ {
+  "ref": "r1-miner-01-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR Subpart M App. A",
+  "note": "Width is lesser of two primary plan dimensions."
+ },
+ {
+  "ref": "r1-miner-08-101",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.95(a)",
+  "note": "Absorption, inhalation or physical contact."
+ },
+ {
+  "ref": "r1-miner-10-072",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1620.6",
+  "note": "ASCE 7 Ch. 29; rated stands deemed to comply with 2007 FBC."
+ },
+ {
+  "ref": "r1-miner-01-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(a)(2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-01-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(b)(4)",
+  "note": "Not below 39 in under 200 lb load."
+ },
+ {
+  "ref": "r1-miner-12-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.6",
+  "note": "Under 3/4 in sheathing, nails penetrate through."
+ },
+ {
+  "ref": "r1-miner-05-099",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs p.109; R157.md",
+  "note": "Not adhered directly to wood panels; base sheet nailed per notes."
+ },
+ {
+  "ref": "r1-miner-06-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p.35",
+  "note": "Three terms defined there; exact wording not in notes."
+ },
+ {
+  "ref": "r1-miner-03-119",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 115.2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-12-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 sheet p.50; FBC Table 1507.2.7.1",
+  "note": "D 90, G 120, H 150; FBC Vasd column agrees."
+ },
+ {
+  "ref": "r1-miner-10-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 ch.2 Underlayment",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r1-miner-04-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 definition",
+  "note": "Matches; also over sheathed decks on a sloped roof."
+ },
+ {
+  "ref": "r1-miner-10-141",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "LII Fla. Admin. Code 61G20-3.005(3)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-06-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p.165, p.168",
+  "note": "Shortcut p.168; Figs 6-23 to 6-25 p.165."
+ },
+ {
+  "ref": "r1-miner-08-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet p.3 retainage",
+  "note": "Matches; retainage often 5 to 10%."
+ },
+ {
+  "ref": "r1-miner-04-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1514.2.4.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-10-085",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 2304.10.1 note",
+  "note": "Code: gable end framing and supports within 48 in of edges and ridges.",
+  "corrected_fact": "Sheathing nails 4 in o.c. at gable end framing and supports within 48 in of edges and ridges where Vult over 130 mph (Exp. B) or 110 mph (Exp. C)."
+ },
+ {
+  "ref": "r1-miner-05-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs p.179",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-07-141",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs sheet p.213",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-08-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet p.524 EPDM",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-01-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1052(c)(3)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-05-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs p.193",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-02-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.51(c)(1) Table D-1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-02-085",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.251(f)(2)",
+  "note": "No manufacturer recommendation: test to twice safe working load; keep records."
+ },
+ {
+  "ref": "r1-miner-05-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs p.105",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-10-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 ch.2 Nailable Substrate",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-08-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA waterproofing tabs pp.12-13",
+  "note": "Matches; plus others whose work interfaces."
+ },
+ {
+  "ref": "r1-miner-07-100",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p.4.30",
+  "note": "Matches, see Fig. 4-4A."
+ },
+ {
+  "ref": "r1-miner-12-111",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.4",
+  "note": "Matches; materials securely fastened."
+ }
+]

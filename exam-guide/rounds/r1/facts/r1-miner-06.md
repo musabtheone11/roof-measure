@@ -1,0 +1,7 @@
+# r1-miner-06: steep-slope books (R159, R116 steep chapters)
+
+- 109 facts: ch 2 = 57, ch 3 = 23, ch 4 = 24, ch 10 (metal shingles) = 5. 11 flag a conflict with the guide.
+- Sources read: R159.md, steep-slope-2025.txt, R116.md, the RC&E tabs sheet (pp. 24 to 239, 388 to 396), and the steep-slope parts of explained_study_guide.txt and source_index.txt.
+- Biggest gaps: the NRCA tile deck rules (no OSB, 5/8 in nominal minimum, fill gaps over 1/4 in), NRCA tile valley metal 24 in, tile head lap 2 in on very steep slopes, NRCA 4:12 slopes for wood and metal shingles, RC&E chimney flashing sizes (12 in up the face, 6 in and 6 in at the rear, 1 1/2 in joint rake), RC&E valley metals and the non-metal valley 12 in lap, and the RC&E tile underlayment systems and Type S mortar.
+- Guide errors or conflicts: (1) ch 2 says NRCA offsets joints 5 to 6 in, but R159 p. 58 says the pattern is a matter of preference. (2) NRCA cricket rule is "24 in wide or wider" and backer is "24 in or less"; the guide says "over 24" and "under 24". (3) ch 3 cites R159 for "wood shingles need no underlayment". That is RC&E p. 152; R159 p. 661 recommends a D4869 Type III or IV layer. (4) ch 4 leaves OSB under tile open; R159 p. 582 does not recommend it. (5) The no-OSB slate rule is R159 p. 582, not RC&E p. 224. (6) Tile step flashing's 4 in vertical leg is measured over the overlying tile face (R159 p. 235).
+- Left out: the "4 valley types" list (the sheet does not print the fourth type) and figure-only items.

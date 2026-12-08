@@ -1,0 +1,7 @@
+# r1-miner-09: Safety part 2 (OSHA 10/30 topics), chapter 14
+- 134 facts, all ch 14: rigging and cranes 31, welding and cutting 27, OSHA Act/rights/enforcement 25, motor vehicles 19, hazard communication 19, signs 9, heat 2, 300A records 2.
+- Sources read: eCFR 1926.251, .200 to .201, .600 to .602, .350 to .354, .59, .20, .21, .1419, .1424, .1425; 1910.1200; 1903.2, .7, .11, .13 to .17, .19; 1904.32; 1977.12, .15; osha.gov penalties, heat, Focus Four, OSH Act sec. 5, Inspections fact sheet FS-3783.
+- Biggest gaps: the guide had nothing on 1903 enforcement (inspection priorities, penalty amounts, citation posting 3 working days, abatement certification 10 days), no Subpart G sign colors, no 1926.601/602 vehicle rules (backup alarm, seat belts, shift checks), few sling-specific rules (web sling heat and chemical limits, splice tucks), and HazCom label elements, 16 SDS sections, label update 6 months.
+- Guide error: Tools, rigging and materials says wire rope is out of service at 10 broken wires in one lay or 5 in one strand. Current 1926.251(c)(4)(iv) says broken wires over 10% of total wires in any 8 diameters (the practice key line repeats the old rule).
+- Note: 1926.202 (barricades) and 1926.203 (definitions) no longer exist in Subpart G; quizzes citing them are out of date.
+- Penalty amounts are the eCFR 1903.15(d) figures ($16,550 / $165,514, willful minimum $11,823); osha.gov says they apply after Jan 15, 2026.

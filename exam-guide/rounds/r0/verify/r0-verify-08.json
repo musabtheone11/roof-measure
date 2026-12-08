@@ -1,0 +1,315 @@
+[
+ {
+  "ref": "r0-miner-03-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 1101.2",
+  "note": "Text adds 'where approved'.",
+  "corrected_fact": "One- and two-family dwellings may, where approved, discharge storm water onto flat areas like lawns if it flows away from the building."
+ },
+ {
+  "ref": "r0-miner-04-082",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.134(f)(2)",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r0-miner-04-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(k)(1)-(3)",
+  "note": "10 in bearing applies only when the jack bears on rungs alone.",
+  "corrected_fact": "Ladder jack platforms max 20 ft; no job-made ladders; a jack bearing on rungs only needs at least 10 in on each rung."
+ },
+ {
+  "ref": "r0-miner-03-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1611.1",
+  "note": "Matches: ds + dh + dp, Equation 16-19."
+ },
+ {
+  "ref": "r0-miner-02-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.3",
+  "note": "All five conditions match."
+ },
+ {
+  "ref": "r0-miner-01-062",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 110.3.12",
+  "note": "Matches, release from building official required."
+ },
+ {
+  "ref": "r0-miner-01-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.3.4.3, 105.3.4.5",
+  "note": "Written notice within 5 business days; 10 percent per business day."
+ },
+ {
+  "ref": "r0-miner-03-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 1110.4 (Sec 1110)",
+  "note": "Section 1110 is controlled flow roof drain systems; numbers match."
+ },
+ {
+  "ref": "r0-miner-05-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. p. 3 (floridabuilding.org PDF)",
+  "note": "Ventilation or sealed attic; FBC 1203, FRC R806; AC132."
+ },
+ {
+  "ref": "r0-miner-05-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. p. 10",
+  "note": "Standard rolled valley metal minimum 16 in wide."
+ },
+ {
+  "ref": "r0-miner-03-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt line 661 (App. M)",
+  "note": "Appendix M, M.1 to M.10, joint sealants guide."
+ },
+ {
+  "ref": "r0-miner-03-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1505.10",
+  "note": "Shown as Reserved."
+ },
+ {
+  "ref": "r0-miner-05-081",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.6",
+  "note": "Fasteners shall comply with ASTM F1667."
+ },
+ {
+  "ref": "r0-miner-02-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.8",
+  "note": "Insured value or just valuation of $300,000 or more."
+ },
+ {
+  "ref": "r0-miner-01-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 107.4",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r0-miner-02-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.6",
+  "note": "Metal flashing receiving bituminous materials primed before installation."
+ },
+ {
+  "ref": "r0-miner-02-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 item 3",
+  "note": "Nominal cap diameter not less than 1 in."
+ },
+ {
+  "ref": "r0-miner-05-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. p. 10",
+  "note": "Diverter set in flashing cement, sealant beads or solid coating.",
+  "corrected_fact": "Wall flashing ending at the eave extends at least 1 in past it; kicker cut into pan, set in flashing cement, sealant or coating."
+ },
+ {
+  "ref": "r0-miner-05-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. tile installation (p. 11-12)",
+  "note": "Overhang at least 3/4 in, not more than 2 in."
+ },
+ {
+  "ref": "r0-miner-05-110",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2113.9.1",
+  "note": "Matches; per ASTM C1283."
+ },
+ {
+  "ref": "r0-miner-02-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 Table 706.7.1.2",
+  "note": "Staples or 6d: 6 in o.c. at any wind speed."
+ },
+ {
+  "ref": "r0-miner-04-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(f)(3)",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r0-miner-06-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 119 tabs sheet, Sec. 2 Note 2",
+  "note": "Title: direct deck and horizontal battens; Note 2 waterlocks."
+ },
+ {
+  "ref": "r0-miner-04-111",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.62(b), (c)(1)",
+  "note": "30 and 50 micrograms per cubic meter, 8-hour TWA."
+ },
+ {
+  "ref": "r0-miner-04-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(e)(2)(iii)",
+  "note": "Applies to hook-on and attachable ladders."
+ },
+ {
+  "ref": "r0-miner-05-071",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "up.codes FBC 2023 Table 1507.1.1.1",
+  "note": "Type column not split by slope; slope columns set attachment method.",
+  "corrected_fact": "Asphalt shingles: D226 II, D4869 III/IV, D6757 or D8257 at any slope 2:12 up; under 4:12 use item 3 two-layer method."
+ },
+ {
+  "ref": "r0-miner-06-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.8.2",
+  "note": "Reserved in FBC; 24 in rule is IBC/IRC."
+ },
+ {
+  "ref": "r0-miner-05-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "steep-slope-2025.txt p. 584",
+  "note": "Continuous deck; gaps over 1/4 in covered or filled."
+ },
+ {
+  "ref": "r0-miner-03-053",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "practice4 RC&E p. 357, SMACNA, R161 notes",
+  "note": "No book or code support for 25 percent found."
+ },
+ {
+  "ref": "r0-miner-04-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(12)",
+  "note": "Labels on one face only of a side rail."
+ },
+ {
+  "ref": "r0-miner-06-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 191",
+  "note": "D312-15: 500 F to 575 F; max heating 550 F."
+ },
+ {
+  "ref": "r0-miner-05-093",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1203.3 items 1, 2",
+  "note": "Correct items, but 1203.3 lists further conditions too.",
+  "corrected_fact": "Unvented attic conditions include: fully inside thermal envelope, and no interior Class I vapor retarder on ceiling side (other conditions also apply)."
+ },
+ {
+  "ref": "r0-miner-04-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(e)(3)",
+  "note": "Matches; also rest platforms every 12 ft."
+ },
+ {
+  "ref": "r0-miner-05-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "steep-slope-2025.txt pp. 652, 661",
+  "note": "1x4 boards for shingles, 1x6 for shakes; D4869 III or IV."
+ },
+ {
+  "ref": "r0-miner-05-103",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 239",
+  "note": "Matches, slate chapter."
+ },
+ {
+  "ref": "r0-miner-06-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.8, 1507.2.8.1",
+  "note": "Reserved; underlayment per 1507.1.1."
+ },
+ {
+  "ref": "r0-miner-06-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 1108.3, 1106.1",
+  "note": "Same rate as primary; 100-year hourly rate."
+ },
+ {
+  "ref": "r0-miner-04-069",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(b)(15)-(16)",
+  "note": "Marked defective or tagged Do Not Use, withdrawn until repaired."
+ },
+ {
+  "ref": "r0-miner-01-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.5",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-06-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 192",
+  "note": "Lower than 25 F below actual flash point, never at or above."
+ },
+ {
+  "ref": "r0-miner-05-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.3.2, 1507.3.3",
+  "note": "Both cite FRSA/TRI manual, Seventh Edition."
+ },
+ {
+  "ref": "r0-miner-04-093",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1101(b) Class I definition",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r0-miner-06-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "steep-slope-2025.txt p. 582",
+  "note": "No OSB under tile; about 1/8 in panel gaps."
+ },
+ {
+  "ref": "r0-miner-03-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1503.4.2.1",
+  "note": "2 to 4 in above finished roof, near leaders."
+ }
+]

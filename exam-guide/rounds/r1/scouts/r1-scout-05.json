@@ -1,0 +1,364 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/sc-roofing-contractor",
+  "title": "SC Roofing Contractor practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "SC licensing",
+   "OSHA",
+   "code",
+   "estimating",
+   "roofing systems"
+  ],
+  "notes": "NEW: not in known_sources4. 100 total. First 20 questions with correctAnswer index and explanation are in the page HTML (initialQuestions JSON, curl works); the rest of the bank loads in app only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-sc-contractors-roofing",
+  "title": "SC Contractors Roofing trade exam practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA 1926.501",
+   "roofing",
+   "code",
+   "estimating"
+  ],
+  "notes": "NEW: not in known_sources4. Different bank from sc-roofing-contractor. First 20 questions with correctAnswer index and explanation are in the page HTML (initialQuestions JSON, curl works); the rest of the bank loads in app only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-ms-contractors-residential-roofer",
+  "title": "MS Residential Roofer practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "estimating squares",
+   "safety",
+   "roofing systems"
+  ],
+  "notes": "NEW. Safety has 10 questions. First 20 questions with correctAnswer index and explanation are in the page HTML (initialQuestions JSON, curl works); the rest of the bank loads in app only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nascla-contractor",
+  "title": "NASCLA Contractor practice (OEP)",
+  "type": "practice test",
+  "est_count": 245,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "estimating",
+   "business",
+   "construction, general"
+  ],
+  "notes": "NEW as /practice page (only study-guide chapters used before). 245 total, mostly general; pick roofing/moisture/OSHA items. First 20 questions with correctAnswer index and explanation are in the page HTML (initialQuestions JSON, curl works); the rest of the bank loads in app only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/study-guides/nascla-contractor/nascla-thermal-moisture/nascla-10-2-insulation-r-values-vapor-barriers",
+  "title": "NASCLA study guide 10.2 insulation, R-values, vapor barriers",
+  "type": "practice test",
+  "est_count": 5,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "insulation",
+   "vapor retarders"
+  ],
+  "notes": "NEW: 10.1, 10.3, 10.4 already used, 10.2 not. Quiz keys in page FAQ/quiz JSON like earlier chapters."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-georgia-residential-basic",
+  "title": "GA Residential Basic Contractor practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing (10 q)",
+   "OSHA (8)",
+   "code (23)",
+   "carpentry",
+   "estimating"
+  ],
+  "notes": "NEW. Georgia has no roofing license; this 80-q open-book exam has a roofing section. Use Ga-Rb-Roofing and OSHA items. First 20 questions with correctAnswer index and explanation are in the page HTML (initialQuestions JSON, curl works); the rest of the bank loads in app only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-georgia-residential-light-commercial",
+  "title": "GA Residential Light Commercial practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing (11 q)",
+   "OSHA (8)",
+   "code (21)"
+  ],
+  "notes": "NEW. Roofing section 11 items. First 20 questions with correctAnswer index and explanation are in the page HTML (initialQuestions JSON, curl works); the rest of the bank loads in app only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-tn-contractors-bc-a-residential",
+  "title": "TN BC-A Residential Building Contractor practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing-siding-insulation (10)",
+   "estimating (13)",
+   "OSHA (8)",
+   "code"
+  ],
+  "notes": "NEW. First 20 questions with correctAnswer index and explanation are in the page HTML (initialQuestions JSON, curl works); the rest of the bank loads in app only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-al-general-contractors-insulation",
+  "title": "AL General Contractors Insulation practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "insulation",
+   "vapor"
+  ],
+  "notes": "NEW. Related AL decks: metal-building-erection, remodeling-alteration-maintenance, building-under-four-stories, carpentry-framing. First 20 questions with correctAnswer index and explanation are in the page HTML (initialQuestions JSON, curl works); the rest of the bank loads in app only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-al-general-contractors-metal-building-erection",
+  "title": "AL Metal Building Erection practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "metal panels",
+   "fasteners",
+   "wind"
+  ],
+  "notes": "NEW. First 20 questions with correctAnswer index and explanation are in the page HTML (initialQuestions JSON, curl works); the rest of the bank loads in app only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-al-general-contractors-remodeling-alteration-maintenance",
+  "title": "AL Remodeling, Alteration, Maintenance practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "reroof",
+   "general"
+  ],
+  "notes": "NEW. First 20 questions with correctAnswer index and explanation are in the page HTML (initialQuestions JSON, curl works); the rest of the bank loads in app only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-ms-contractors-insulation",
+  "title": "MS Insulation practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "insulation",
+   "R-values"
+  ],
+  "notes": "NEW. First 20 questions with correctAnswer index and explanation are in the page HTML (initialQuestions JSON, curl works); the rest of the bank loads in app only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-sc-contractors-pre-engineered-metal-buildings",
+  "title": "SC Pre-engineered Metal Buildings practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "metal panels",
+   "flashing",
+   "wind"
+  ],
+  "notes": "NEW. First 20 questions with correctAnswer index and explanation are in the page HTML (initialQuestions JSON, curl works); the rest of the bank loads in app only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-sc-contractors-non-structural-renovation",
+  "title": "SC Non-structural Renovation practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "general renovation",
+   "code"
+  ],
+  "notes": "NEW; low priority. First 20 questions with correctAnswer index and explanation are in the page HTML (initialQuestions JSON, curl works); the rest of the bank loads in app only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-sc-law-business-management",
+  "title": "SC Law and Business Management practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "business",
+   "contracts",
+   "lien"
+  ],
+  "notes": "NEW; business chapter only (guide ch 16). First 20 questions with correctAnswer index and explanation are in the page HTML (initialQuestions JSON, curl works); the rest of the bank loads in app only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-ms-law-business-management",
+  "title": "MS Law and Business Management practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "business",
+   "contracts"
+  ],
+  "notes": "NEW; business chapter only. First 20 questions with correctAnswer index and explanation are in the page HTML (initialQuestions JSON, curl works); the rest of the bank loads in app only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/al-roofing-contractor",
+  "title": "AL Roofing Contractor practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "wind uplift",
+   "code"
+  ],
+  "notes": "ALREADY LISTED in known_sources4 (1 mention). Key in page HTML; first 20 only; check which were taken."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/ms-roofing-contractor",
+  "title": "MS Roofing Contractor practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA",
+   "estimating"
+  ],
+  "notes": "ALREADY LISTED in known_sources4 (1 mention); first 20 only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-al-general-contractors-special-coatings-waterproofing",
+  "title": "AL Special Coatings Waterproofing practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "waterproofing",
+   "coatings"
+  ],
+  "notes": "ALREADY LISTED (2 mentions); first 20 in HTML."
+ },
+ {
+  "url": "https://www.cslb.ca.gov/Resources/StudyGuides/C39StudyGuide.pdf",
+  "title": "California CSLB C-39 Roofing study guide",
+  "type": "PDF key",
+  "est_count": 3,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "squares math",
+   "SPF over BUR",
+   "insulation"
+  ],
+  "notes": "NEW but only 3 sample questions with asterisk keys. Out of slice (CA); lists NRCA 2019 to 2021 books as references."
+ },
+ {
+  "url": "https://utahboi.provexam.com/UtahContracting",
+  "title": "Utah Prov contracting candidate handbook",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "Utah business and law"
+  ],
+  "notes": "Host blocked by proxy. Utah S280 roofing may have no trade exam (only Business and Law); sources conflict."
+ },
+ {
+  "url": "https://prometric.com/media/370/download",
+  "title": "Prometric exam outlines (media 370 to 377, 786, 789, 998)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "exam content outlines"
+  ],
+  "notes": "Host blocked. Search snippet says one is a 50-question, 75% open book outline; probably outlines only, no keys."
+ },
+ {
+  "url": "https://www.oregon.gov/ccb/Documents/729-1.pdf",
+  "title": "Oregon CCB exam info",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "Oregon law and business"
+  ],
+  "notes": "Host blocked. Oregon roofing uses NASCLA plus law exam; Washington has no roofing exam."
+ },
+ {
+  "url": "https://examzify-study-guides.s3.us-east-2.amazonaws.com/utah-contractor-practice-exam-1772750063-c41f6-sample.pdf",
+  "title": "Examzify Utah contractor practice sample",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "Utah general contractor"
+  ],
+  "notes": "S3 returned 403 (object not public). General contractor topics anyway."
+ },
+ {
+  "url": "https://www.servicetitan.com/licensing/roofing/utah",
+  "title": "ServiceTitan state roofing licensing guides (UT, GA, AL, WA, OR)",
+  "type": "forum",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "licensing rules"
+  ],
+  "notes": "Licensing info only, no questions."
+ }
+]

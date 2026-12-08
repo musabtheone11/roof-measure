@@ -1,0 +1,355 @@
+[
+ {
+  "ref": "r1-miner-12-074",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1517.6 (up.codes); R201.md RAS 115 5.4",
+  "note": "1517.6: 26 ga G-90, 16 oz copper, 0.025 in Al; RAS 115 defers to it."
+ },
+ {
+  "ref": "r1-miner-08-145",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(22)(i)-(iv)",
+  "note": "Matches: 500 lb, 18 in drop, 2 ft, 7 ft/sec, 9 in. Applies to fixed ladders."
+ },
+ {
+  "ref": "r1-miner-03-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.9.1 (up.codes)",
+  "note": "Text matches: metal per Table 1503.2 or 77 lb roll roofing; counterflashing metal."
+ },
+ {
+  "ref": "r1-miner-03-073",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1507.14.3 (up.codes)",
+  "note": "Acrylic D6083, silicone D6694, MCPU D6947 confirmed."
+ },
+ {
+  "ref": "r1-miner-02-083",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.251(e)(6),(e)(7)",
+  "note": "Temperatures and acid/caustic limits match."
+ },
+ {
+  "ref": "r1-miner-12-094",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 101",
+  "note": "Mineral-surfaced roll roofing strip in cement under vent flange, low slopes."
+ },
+ {
+  "ref": "r1-miner-07-082",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet App. B, B.1.2, B.7.1",
+  "note": "B.7 TCS with 4 advantage bullets; B.1.2 precaution: cannot be soldered."
+ },
+ {
+  "ref": "r1-miner-07-122",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 sheet pp. 160, 169, 181",
+  "note": "EJ-2 p.160, G-2 p.169, SW-1 p.181 confirmed."
+ },
+ {
+  "ref": "r1-miner-11-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 Table 1106.6 (up.codes)",
+  "note": "All five semicircular 1/8 in/ft capacities match."
+ },
+ {
+  "ref": "r1-miner-04-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1518.2.1 (up.codes)",
+  "note": "Laps 4 in, end laps 6 in offset 6 ft, 12 in grid, 6 in at laps."
+ },
+ {
+  "ref": "r1-miner-06-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 steep-slope sheet p. 32",
+  "note": "Planks 2 to 5 in thick; boards under 2 in with square edges."
+ },
+ {
+  "ref": "r1-miner-01-127",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(n)(1)",
+  "note": "Platform not above second highest rung or step."
+ },
+ {
+  "ref": "r1-miner-09-089",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.1200(f)(2),(f)(3)",
+  "note": "(f)(3) together on label; (f)(2) English, other languages may be added."
+ },
+ {
+  "ref": "r1-miner-01-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(b)(2)(i),(iii)",
+  "note": "Midrail midway; intermediate members max 19 in apart."
+ },
+ {
+  "ref": "r1-miner-03-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.1.1.1 item 1 (up.codes)",
+  "note": "Full D1970 deck cover; exception: not for wood shingles or shakes."
+ },
+ {
+  "ref": "r1-miner-08-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 sheet p. 37, 2.4.1",
+  "note": "4 in reinforced slab substrate; 10 bullets listed."
+ },
+ {
+  "ref": "r1-miner-11-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1103.1 (up.codes)",
+  "note": "Trap each conductor branch or single trap in main storm drain."
+ },
+ {
+  "ref": "r1-miner-04-146",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.1, 1523.6.5.2 (up.codes)",
+  "note": "Facts right; shingle standards are in 1523.6.5.1, not 1523.6.5.2.1 (underlayment).",
+  "corrected_fact": "Clay tile physical properties ASTM C1167 (1523.6.5.2); asphalt shingle systems TAS 100, TAS 107, ASTM D3462, D3018 (1523.6.5.1)."
+ },
+ {
+  "ref": "r1-miner-11-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1108.3 (up.codes)",
+  "note": "Sized per 1106 at primary rainfall rate; primary flow not considered."
+ },
+ {
+  "ref": "r1-miner-06-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 steep-slope sheet p. 59",
+  "note": "At least 4 nails, about 5/8 in above cutouts."
+ },
+ {
+  "ref": "r1-miner-12-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1518.7.3.2 (up.codes)",
+  "note": "1/8 in through sheathing or plank, or 1 in into 1 in+ lumber."
+ },
+ {
+  "ref": "r1-miner-04-075",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1518.8.1.1 (up.codes)",
+  "note": "Premixed TAS 123 with approval, or job-site mix per RAS 113."
+ },
+ {
+  "ref": "r1-miner-09-126",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "OSHA 3021 Workers' Rights (search summary)",
+  "note": "Supported by OSHA 3021; FS-3783 itself unreadable, osha.gov returned 403.",
+  "corrected_fact": "Workers may get training in a language they understand, review injury records, file confidential complaints, and are protected from retaliation (OSHA 3021)."
+ },
+ {
+  "ref": "r1-miner-05-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 279",
+  "note": "22 ga minimum, 1-1/2 in deep ribs."
+ },
+ {
+  "ref": "r1-miner-10-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1513 definitions (up.codes)",
+  "note": "Shakes 3-14 in wide, 18-32 in long; shingles sawn both faces, 16/18/24 in."
+ },
+ {
+  "ref": "r1-miner-09-127",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.20(f)(1),(f)(2)",
+  "note": "Each failure per employee may be a separate violation."
+ },
+ {
+  "ref": "r1-miner-09-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.200(g)(2), 1926.201(a)",
+  "note": "Both conform to MUTCD Part 6, incl. flagger garments."
+ },
+ {
+  "ref": "r1-miner-05-123",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 sheet p. 232, 5.5",
+  "note": "One- or two-component, two coats, primer usually, catalyst may cure."
+ },
+ {
+  "ref": "r1-miner-12-132",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1511.5 (up.codes)",
+  "note": "Allowed when tested and installed per Section 1507; clay and concrete tile."
+ },
+ {
+  "ref": "r1-miner-03-145",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBCEB 2023 706.7.2 Exceptions (up.codes)",
+  "note": "Both exceptions match."
+ },
+ {
+  "ref": "r1-miner-03-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.6 (up.codes)",
+  "note": "ASTM F1667; through sheathing when under 3/4 in."
+ },
+ {
+  "ref": "r1-miner-09-090",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.1200(f)(6)(i),(ii)",
+  "note": "Shipped label info or product identifier plus general hazard info."
+ },
+ {
+  "ref": "r1-miner-07-103",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 sheet p. 113, 3.7",
+  "note": "4 in onto each underlying tile, about 4 in over overlying tile face."
+ },
+ {
+  "ref": "r1-miner-08-082",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 414",
+  "note": "Industrial and agricultural buildings, spans up to 60 ft."
+ },
+ {
+  "ref": "r1-miner-05-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 sheet p. 177",
+  "note": "Twice field slope, final equals field; max material slope 1/2:12."
+ },
+ {
+  "ref": "r1-miner-09-088",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.1200(f)(1)(i)-(vi)",
+  "note": "Six elements match."
+ },
+ {
+  "ref": "r1-miner-07-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 sheet p. 433",
+  "note": "No equipment adjustment fixes it; 11 bullets of effects."
+ },
+ {
+  "ref": "r1-miner-08-139",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(3)(iii)",
+  "note": "Base 8 to 18 in; extension 6 to 12 in."
+ },
+ {
+  "ref": "r1-miner-03-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Tables 1507.8.5, 1507.9.6 (up.codes)",
+  "note": "Shingles 1, 2 or 3; shakes 1; taper sawn 1 or 2; CSSB."
+ },
+ {
+  "ref": "r1-miner-06-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet pp. 63, 85",
+  "note": "Open/closed valley definition p. 63; woven = full-lace p. 85."
+ },
+ {
+  "ref": "r1-miner-03-090",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1503.2 (up.codes)",
+  "note": "AZ50 26 ga, zinc 0.027, lead 2.5 (40 oz), terne 1.25 (20 oz)."
+ },
+ {
+  "ref": "r1-miner-06-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet pp. 33-34",
+  "note": "Mid-span of rafters p. 33; about 1 ft between stacks p. 34."
+ },
+ {
+  "ref": "r1-miner-02-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.153(h)(12)-(14)",
+  "note": "Matches; 6 ft rule is for heaters other than integral heater-container units."
+ },
+ {
+  "ref": "r1-miner-02-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.20(b)(4)",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r1-miner-07-072",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p. 6.1",
+  "note": "Ridge, mid-point rise, eave, or transverse seams, pans 8 or 10 ft."
+ },
+ {
+  "ref": "r1-miner-05-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 sheet p. 15",
+  "note": "Three project types confirmed."
+ },
+ {
+  "ref": "r1-miner-09-110",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1903.4, 1903.6, 1903.7",
+  "note": "Advance notice generally barred; refusal leads to warrant; credentials, conference, closing.",
+  "corrected_fact": "Inspections normally have no advance notice (1903.6); refusal of entry can lead to a warrant (1903.4); credentials, opening conference, walkaround, closing conference (1903.7)."
+ },
+ {
+  "ref": "r1-miner-12-069",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.9.2 item 3 (up.codes)",
+  "note": "One ply smooth roll roofing, D6380 Class S, 36 in wide."
+ },
+ {
+  "ref": "r1-miner-04-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1515.1.3, 1515.1.4 (up.codes)",
+  "note": "TAS 301 certified lab; TAS 110 physical properties."
+ },
+ {
+  "ref": "r1-miner-04-166",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 111 12.3.2, TAS tabs sheet",
+  "note": "Max gutter length 50 ft."
+ }
+]

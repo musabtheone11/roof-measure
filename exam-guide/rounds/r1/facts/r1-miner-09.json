@@ -1,0 +1,1277 @@
+[
+ {
+  "id": "r1-miner-09-001",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Rigging equipment is inspected before use on each shift; slings and fastenings each day before use by a competent person. Damaged slings come out of service immediately.",
+  "src": "1926.251(a)(1), (a)(6)",
+  "conflict": "",
+  "item": "Sling inspection"
+ },
+ {
+  "id": "r1-miner-09-002",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Rigging must carry permanent legible markings showing safe working load; rigging without legible markings may not be used.",
+  "src": "1926.251(a)(2)",
+  "conflict": "",
+  "item": "Rigging ID markings"
+ },
+ {
+  "id": "r1-miner-09-003",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Custom lifting accessories (grabs, hooks, clamps for modular panels) are marked with safe working load and proof-tested to 125% of rated load before use.",
+  "src": "1926.251(a)(4)",
+  "conflict": "",
+  "item": "Custom lifting gear proof test",
+  "mm": {
+   "item": "Custom grab or hook proof test",
+   "min": "125% of rated load",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-09-004",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Alloy steel chain slings get a thorough periodic inspection at least every 12 months; the employer records the month of the latest inspection.",
+  "src": "1926.251(b)(6)",
+  "conflict": "",
+  "item": "Chain sling periodic inspection",
+  "mm": {
+   "item": "Alloy chain sling thorough inspection",
+   "min": "",
+   "max": "every 12 months"
+  }
+ },
+ {
+  "id": "r1-miner-09-005",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Chain sling attachments (hooks, rings, links) must be rated at least equal to the chain. Makeshift hooks or links made from bolts or rods are banned.",
+  "src": "1926.251(b)(2), (b)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-006",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Wire rope is removed from use when visible broken wires in any 8 rope diameters exceed 10% of total wires, or it shows excess wear, corrosion or defect.",
+  "src": "1926.251(c)(4)(iv)",
+  "conflict": "Guide says out of service at 10 broken wires in one lay or 5 in one strand (older rule, not in current 1926.251).",
+  "item": "Wire rope broken-wire limit",
+  "mm": {
+   "item": "Broken wires in 8 diameters",
+   "min": "",
+   "max": "10% of total wires"
+  }
+ },
+ {
+  "id": "r1-miner-09-007",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Wire rope eye splices need at least 3 full tucks. Eyes in wire rope slings may not be formed with wire rope clips or knots.",
+  "src": "1926.251(c)(4)(i), (iii)",
+  "conflict": "",
+  "item": "Wire rope eye splice",
+  "mm": {
+   "item": "Wire rope eye splice tucks",
+   "min": "3 full tucks",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-09-008",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Wire rope may not be secured by knots (except scraper haul-back lines). Hoisting rope is one continuous piece without knot or splice.",
+  "src": "1926.251(c)(3), (c)(4)(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-009",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "U-bolt wire rope clips: the U section bears on the dead end of the rope (never saddle a dead horse). Clip count and spacing from Table H-2.",
+  "src": "1926.251(c)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-010",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Sling use rules: no shortening with knots or bolts, no kinked legs, balance basket hitch loads, pad sharp edges, no shock loading.",
+  "src": "1926.251(c)(6) to (11)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-011",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Never pull a sling from under a load resting on it, and keep hands out from between sling and load while it tightens.",
+  "src": "1926.251(c)(10), (c)(12)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-012",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Wire rope sling clear length between fittings: 10 rope diameters (cable laid, 6x19, 6x37); braided slings 40 diameters; endless slings 96 body diameters around.",
+  "src": "1926.251(c)(13)",
+  "conflict": "",
+  "item": "Wire rope sling min length",
+  "mm": {
+   "item": "Wire rope sling clear length",
+   "min": "10 rope diameters",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-09-013",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Fiber core wire rope slings are permanently removed after exposure above 200 F. Nonfiber core above 400 F or below -60 F: follow the maker.",
+  "src": "1926.251(c)(14)",
+  "conflict": "",
+  "item": "Wire rope sling heat limit",
+  "mm": {
+   "item": "Fiber core wire rope sling",
+   "min": "",
+   "max": "200 F"
+  }
+ },
+ {
+  "id": "r1-miner-09-014",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Welded end attachments on wire rope slings are proof tested at twice rated capacity before first use, with a certificate kept.",
+  "src": "1926.251(c)(15)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-015",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Wire rope sling tags show size, rated capacity for each hitch and the angle it is based on, and number of legs if more than one.",
+  "src": "1926.251(c)(16)",
+  "conflict": "",
+  "item": "Wire rope sling markings"
+ },
+ {
+  "id": "r1-miner-09-016",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Fiber rope slings: manila eye splice 3 full tucks (short splice 6); synthetic eye splice 4 tucks (short splice 8). Knots never replace splices.",
+  "src": "1926.251(d)(4)",
+  "conflict": "",
+  "item": "Fiber rope splice tucks",
+  "mm": {
+   "item": "Synthetic rope eye splice",
+   "min": "4 full tucks",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-09-017",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Fiber rope slings work from -20 F to 180 F without derating; outside that range, or wet and frozen, follow the maker.",
+  "src": "1926.251(d)(3)",
+  "conflict": "",
+  "item": "Fiber rope sling temperature",
+  "mm": {
+   "item": "Fiber rope sling temperature",
+   "min": "-20 F",
+   "max": "180 F"
+  }
+ },
+ {
+  "id": "r1-miner-09-018",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Fiber rope sling eye splices must give an included angle of 60 degrees max at the splice; clear length between eyes at least 10 rope diameters.",
+  "src": "1926.251(d)(4)(iv), (vii)",
+  "conflict": "",
+  "mm": {
+   "item": "Fiber rope eye included angle",
+   "min": "",
+   "max": "60 degrees"
+  }
+ },
+ {
+  "id": "r1-miner-09-019",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Remove fiber rope slings for abnormal wear, powdered fiber between strands, broken or cut fibers, uneven strands, discoloration or rot, distorted hardware.",
+  "src": "1926.251(d)(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-020",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Synthetic web slings are marked with maker name or trademark, rated capacity per hitch type, and material type.",
+  "src": "1926.251(e)(1)",
+  "conflict": "",
+  "item": "Web sling markings"
+ },
+ {
+  "id": "r1-miner-09-021",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Web sling fittings and eyes are attached only by stitching. Fittings must be at least as strong as the sling and free of sharp edges.",
+  "src": "1926.251(e)(4), (e)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-022",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Nylon web slings not near acids or phenolics; polyester and polypropylene slings, and slings with aluminum fittings, not near caustics.",
+  "src": "1926.251(e)(6)",
+  "conflict": "",
+  "item": "Web sling chemical limits"
+ },
+ {
+  "id": "r1-miner-09-023",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Nylon and polyester web slings max 180 F; polypropylene web slings max 200 F.",
+  "src": "1926.251(e)(7)",
+  "conflict": "",
+  "item": "Web sling heat limit",
+  "mm": {
+   "item": "Nylon or polyester web sling",
+   "min": "",
+   "max": "180 F"
+  }
+ },
+ {
+  "id": "r1-miner-09-024",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Remove web slings for acid or caustic burns, melting or charring, snags, punctures, tears, cuts, broken or worn stitches, or distorted fittings.",
+  "src": "1926.251(e)(8)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-025",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Hooks with no maker rating are tested to twice the intended safe working load before first use, and test dates and results are recorded.",
+  "src": "1926.251(f)(2)",
+  "conflict": "",
+  "item": "Unrated hook test",
+  "mm": {
+   "item": "Unrated hook proof test",
+   "min": "2x safe working load",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-09-026",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Rigging not in use is removed from the immediate work area so it is not a hazard.",
+  "src": "1926.251(a)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-027",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Crane swing radius: train workers on struck-by and pinch zones and barricade the rotating superstructure area with control lines, warning lines or railings.",
+  "src": "1926.1424(a)(2)",
+  "conflict": "",
+  "item": "Crane swing radius"
+ },
+ {
+  "id": "r1-miner-09-028",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "No worker stays in a suspended load's fall zone except those hooking, unhooking, guiding or making the first attachment; then use latched hooks and a qualified rigger.",
+  "src": "1926.1425(b), (c)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-029",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "J hooks are allowed (instead of self-closing latch hooks) only for setting wooden trusses.",
+  "src": "1926.1425(c)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-030",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "A crane signal person is needed when the load path is out of the operator's full view, travel view is blocked, or site safety calls for it.",
+  "src": "1926.1419(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-031",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Only one person signals a crane at a time, but anyone who sees a hazard may give the stop or emergency stop signal.",
+  "src": "1926.1419(h), (j)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-032",
+  "ch": 14,
+  "section": "Signs, signals and barricades (Subpart G)",
+  "fact": "Danger signs: only for an immediate hazard; red upper panel, black outline, white lower panel for added wording.",
+  "src": "1926.200(b)",
+  "conflict": "",
+  "item": "Danger sign colors"
+ },
+ {
+  "id": "r1-miner-09-033",
+  "ch": 14,
+  "section": "Signs, signals and barricades (Subpart G)",
+  "fact": "Caution signs warn of potential hazards or unsafe practices: yellow background, black upper panel with yellow CAUTION letters, black lettering for added wording.",
+  "src": "1926.200(c)",
+  "conflict": "",
+  "item": "Caution sign colors"
+ },
+ {
+  "id": "r1-miner-09-034",
+  "ch": 14,
+  "section": "Signs, signals and barricades (Subpart G)",
+  "fact": "Exit signs: legible red letters at least 6 in high on a white field, letter stroke at least 3/4 in wide.",
+  "src": "1926.200(d)",
+  "conflict": "",
+  "item": "Exit sign letters",
+  "mm": {
+   "item": "Exit sign letter height",
+   "min": "6 in (3/4 in stroke)",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-09-035",
+  "ch": 14,
+  "section": "Signs, signals and barricades (Subpart G)",
+  "fact": "Safety instruction signs: white with a green upper panel and white letters; extra wording black on white.",
+  "src": "1926.200(e)",
+  "conflict": "",
+  "item": "Safety instruction sign colors"
+ },
+ {
+  "id": "r1-miner-09-036",
+  "ch": 14,
+  "section": "Signs, signals and barricades (Subpart G)",
+  "fact": "Directional signs: white with a black panel and white directional symbol.",
+  "src": "1926.200(f)",
+  "conflict": "",
+  "item": "Directional sign colors"
+ },
+ {
+  "id": "r1-miner-09-037",
+  "ch": 14,
+  "section": "Signs, signals and barricades (Subpart G)",
+  "fact": "Accident prevention tags warn temporarily of an existing hazard such as defective tools; tags never substitute for signs.",
+  "src": "1926.200(h)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-038",
+  "ch": 14,
+  "section": "Signs, signals and barricades (Subpart G)",
+  "fact": "Signs must be visible whenever work is going on and removed or covered promptly when the hazard ends.",
+  "src": "1926.200(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-039",
+  "ch": 14,
+  "section": "Signs, signals and barricades (Subpart G)",
+  "fact": "Traffic control signs, barricades and flaggers (including flagger garments) follow Part 6 of the MUTCD.",
+  "src": "1926.200(g), 1926.201(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-040",
+  "ch": 14,
+  "section": "Signs, signals and barricades (Subpart G)",
+  "fact": "Subpart G now holds only 1926.200 (signs and tags) and 1926.201 (signaling); old 1926.202 barricades and .203 definitions were removed in 2019.",
+  "src": "eCFR 29 CFR 1926 Subpart G (84 FR 21577)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-041",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Equipment left unattended at night near a highway or active work must have lights, reflectors, or lighted barricades.",
+  "src": "1926.600(a)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-042",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Use a safety tire rack or cage when inflating or mounting tires on split rims or rims with locking rings.",
+  "src": "1926.600(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-043",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Block or crib loads held up by slings, hoists or jacks before anyone works under them. Blades, buckets and dump bodies are lowered or blocked when idle.",
+  "src": "1926.600(a)(3)(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-044",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Parked equipment has the parking brake set; on an incline, also chock the wheels.",
+  "src": "1926.600(a)(3)(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-045",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Equipment near lines 50 kV or less keeps 10 ft clear; over 50 kV add 0.4 in per kV. In transit with boom down: 4 ft under 50 kV.",
+  "src": "1926.600(a)(6)",
+  "conflict": "",
+  "item": "Equipment in transit near lines",
+  "mm": {
+   "item": "Equipment in transit, boom down, under 50 kV",
+   "min": "4 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-09-046",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Motor vehicle rules (1926.601) cover vehicles on an off-highway jobsite not open to public traffic.",
+  "src": "1926.601(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-047",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Jobsite vehicles need service, emergency and parking brakes, working brake lights, two headlights and two taillights when visibility needs them, and a horn.",
+  "src": "1926.601(b)(1) to (3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-048",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "A vehicle with an obstructed rear view may back up only with a reverse alarm audible above surrounding noise, or when an observer signals it is safe.",
+  "src": "1926.601(b)(4)",
+  "conflict": "",
+  "item": "Backing with blocked rear view"
+ },
+ {
+  "id": "r1-miner-09-049",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Vehicles carrying workers need firmly secured seats for each rider; tools and material in the same compartment are secured.",
+  "src": "1926.601(b)(7), (8)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-050",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Seat belts meeting DOT 49 CFR 571 are installed in all jobsite motor vehicles.",
+  "src": "1926.601(b)(9)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-051",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Dump trucks need a permanently attached, lockable body support for maintenance, latched hoist levers, and tailgate trip handles that keep the operator clear.",
+  "src": "1926.601(b)(10) to (12)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-052",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Vehicles are checked at the start of each shift: brakes, tires, horn, steering, couplings, seat belts, controls and safety devices; defects fixed before use.",
+  "src": "1926.601(b)(14)",
+  "conflict": "",
+  "item": "Vehicle check"
+ },
+ {
+  "id": "r1-miner-09-053",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Haulage vehicles loaded by crane, shovel or loader need a cab shield or canopy to protect the operator.",
+  "src": "1926.601(b)(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-054",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Earthmoving equipment seat belts are required except stand-up-only machines and machines without ROPS or canopy.",
+  "src": "1926.602(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-055",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Bidirectional machines (rollers, loaders, dozers) need a horn; earthmoving equipment with blocked rear view reverses only with a backup alarm or a signaler.",
+  "src": "1926.602(a)(9)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-056",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Lift trucks show rated capacity where the operator can see it; no capacity-affecting modifications without the maker's written approval.",
+  "src": "1926.602(c)(1)(i), (ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-057",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "No unauthorized riders on forklifts. Personnel lifted on forks need a secured platform, a power shutoff they can reach, and overhead protection as needed.",
+  "src": "1926.602(c)(1)(vii), (viii)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-058",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Forklift operator training in construction follows the general industry rule 1910.178(l).",
+  "src": "1926.602(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-059",
+  "ch": 14,
+  "section": "Motor vehicles and equipment (Subpart O)",
+  "fact": "Loader scissor points that endanger the operator in normal use must be guarded.",
+  "src": "1926.602(a)(10)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-060",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Gas cylinders: valve protection caps in place and secured when moving or storing; caps are never used to lift a cylinder.",
+  "src": "1926.350(a)(1), (a)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-061",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Hoist cylinders only on a cradle, slingboard or pallet; never with magnets or choker slings.",
+  "src": "1926.350(a)(2)",
+  "conflict": "",
+  "item": "Hoisting cylinders"
+ },
+ {
+  "id": "r1-miner-09-062",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Cylinders carried on powered vehicles are secured upright; all cylinders stay secured upright except briefly while hoisted or carried.",
+  "src": "1926.350(a)(4), (a)(9)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-063",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Remove regulators and put caps on before moving cylinders unless they ride on a special secured carrier. Close the valve when work ends, cylinder is empty, or moved.",
+  "src": "1926.350(a)(6), (a)(8)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-064",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Inside buildings, store cylinders in a dry, ventilated, protected spot at least 20 ft from highly combustible material like oil or excelsior; never in lockers or cupboards.",
+  "src": "1926.350(a)(11)",
+  "conflict": "",
+  "item": "Indoor cylinder storage",
+  "mm": {
+   "item": "Indoor cylinder storage from combustibles",
+   "min": "20 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-09-065",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Oxygen barrier option: noncombustible wall at least 5 ft high with at least 1/2-hour fire rating; separation applies to fuel gas, oil and grease.",
+  "src": "1926.350(a)(10)",
+  "conflict": "",
+  "item": "Oxygen storage barrier",
+  "mm": {
+   "item": "Oxygen and fuel gas barrier wall",
+   "min": "5 ft high, 1/2 hr",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-09-066",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Keep cylinders away from sparks and slag (or use fire-resistant shields), out of electrical circuits, and never strike an arc on a cylinder.",
+  "src": "1926.350(b)(1), (b)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-067",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Fuel gas cylinders in use stand valve end up. Oxygen or fuel gas cylinders are never taken into confined spaces.",
+  "src": "1926.350(b)(3), (b)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-068",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Crack a cylinder valve before attaching the regulator, standing to the side of the outlet, never near sparks or flame.",
+  "src": "1926.350(d)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-069",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Open fuel gas cylinder valves no more than 1 1/2 turns so they close quickly.",
+  "src": "1926.350(d)(2)",
+  "conflict": "",
+  "item": "Fuel gas valve opening",
+  "mm": {
+   "item": "Fuel gas cylinder valve opening",
+   "min": "",
+   "max": "1 1/2 turns"
+  }
+ },
+ {
+  "id": "r1-miner-09-070",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Fuel gas cylinder leaking at the valve that won't stop: tag it and remove it from the work area.",
+  "src": "1926.350(d)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-071",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Gas manifolds are labeled with the gas name in letters at least 1 in high and never placed in enclosed spaces.",
+  "src": "1926.350(e)(1), (e)(2)",
+  "conflict": "",
+  "mm": {
+   "item": "Manifold label letters",
+   "min": "1 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-09-072",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Oxygen and fuel gas hoses must be easy to tell apart and not interchangeable. Taped parallel hoses: no more than 4 in of every 12 in covered.",
+  "src": "1926.350(f)(1), (f)(2)",
+  "conflict": "",
+  "item": "Hose taping",
+  "mm": {
+   "item": "Tape on parallel hoses",
+   "min": "",
+   "max": "4 in per 12 in"
+  }
+ },
+ {
+  "id": "r1-miner-09-073",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Hose that suffered flashback or severe wear is tested to twice its normal pressure, never less than 300 psi.",
+  "src": "1926.350(f)(4)",
+  "conflict": "",
+  "item": "Hose test pressure",
+  "mm": {
+   "item": "Flashback hose test",
+   "min": "2x working, at least 300 psi",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-09-074",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Torches are inspected at the start of each shift and lit with friction lighters, never matches or hot work.",
+  "src": "1926.350(g)(2), (g)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-075",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Oxygen cylinders, fittings and hoses stay free of oil and grease; never handle them with oily gloves.",
+  "src": "1926.350(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-076",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Arc welding cable must be free of repairs or splices for at least 10 ft from the electrode holder end.",
+  "src": "1926.351(b)(2)",
+  "conflict": "",
+  "item": "Arc cable splice-free length",
+  "mm": {
+   "item": "Arc cable splice-free from holder",
+   "min": "10 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-09-077",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Pipelines carrying gas or flammable liquids, or electrical conduit, may never be used as a welding ground return.",
+  "src": "1926.351(c)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-078",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Arc welding: remove electrodes from unattended holders, never dip hot holders in water, and open the power switch when leaving or moving the machine.",
+  "src": "1926.351(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-079",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Hot work fire prevention: move the object or the fire hazards; if neither moves, confine heat, sparks and slag. Extinguisher immediately available.",
+  "src": "1926.352(a), (b), (d)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-080",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "When welding through walls, floors or ceilings, take the same fire precautions on the opposite side.",
+  "src": "1926.352(f)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-081",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Containers that held flammables or toxics are filled with water or cleaned, ventilated and tested before hot work, and vented before heating.",
+  "src": "1926.352(i), (j)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-082",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "In enclosed spaces, shut torch gas off outside the space when the torch is unattended (like lunch); remove torch and hose overnight.",
+  "src": "1926.352(g)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-083",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Welding in a confined space entered through a manhole: rescue lifeline rigged so the body can't jam, plus an outside attendant at all times.",
+  "src": "1926.353(b)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-084",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Welding zinc, lead, cadmium or chromium metals in enclosed spaces needs mechanical or local exhaust ventilation. Outdoors, filter respirators.",
+  "src": "1926.353(c)(1), (c)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-085",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Chlorinated solvents stay at least 200 ft from an exposed inert-gas metal-arc (MIG) welding arc unless shielded.",
+  "src": "1926.353(d)(1)(i)",
+  "conflict": "",
+  "item": "Chlorinated solvents from MIG arc",
+  "mm": {
+   "item": "Chlorinated solvents from MIG arc",
+   "min": "200 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-09-086",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Preservative coatings of unknown flammability are tested by a competent person before hot work; scrapings that burn very fast mean highly flammable.",
+  "src": "1926.354(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-087",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "Construction hazard communication 1926.59 is identical to general industry 1910.1200.",
+  "src": "1926.59",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-088",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "Shipped container labels have 6 elements: product identifier, signal word, hazard statements, pictograms, precautionary statements, and supplier name, U.S. address and phone.",
+  "src": "1910.1200(f)(1)",
+  "conflict": "",
+  "item": "Shipped label elements"
+ },
+ {
+  "id": "r1-miner-09-089",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "Signal word, hazard statements and pictograms must appear together on the label. Labels are in English; other languages may be added.",
+  "src": "1910.1200(f)(2), (f)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-090",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "Workplace containers may use the full shipped label or a product identifier plus words or symbols giving general hazard information.",
+  "src": "1910.1200(f)(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-091",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "Employers must not remove or deface labels on incoming containers unless they relabel at once.",
+  "src": "1910.1200(f)(9)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-092",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "Labels are revised within 6 months of learning significant new hazard information (SDS within 3 months).",
+  "src": "1910.1200(f)(11)",
+  "conflict": "",
+  "item": "Label update deadline",
+  "mm": {
+   "item": "Label update after new hazard info",
+   "min": "",
+   "max": "6 months"
+  }
+ },
+ {
+  "id": "r1-miner-09-093",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "Small containers 100 ml or less may carry a short label: identifier, pictogram, signal word, maker name and phone; 3 ml or less may show identifier only.",
+  "src": "1910.1200(f)(12)",
+  "conflict": "",
+  "item": "Small container label"
+ },
+ {
+  "id": "r1-miner-09-094",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "Pictogram: black symbol on white in a red-bordered square set on a point. 8 symbols are used; each pictogram appears only once per label.",
+  "src": "1910.1200 App. C, C.2.3",
+  "conflict": "",
+  "item": "Pictogram format"
+ },
+ {
+  "id": "r1-miner-09-095",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "Danger is the signal word for more severe hazards, Warning for less severe; if Danger applies, Warning is not shown.",
+  "src": "1910.1200(c); App. C, C.2.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-096",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "Skull and crossbones replaces the exclamation mark for acute toxicity; the corrosion pictogram replaces it for skin or eye irritation.",
+  "src": "1910.1200 App. C, C.2.1.2 to C.2.1.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-097",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "Precautionary statements come in four types: prevention, response, storage and disposal.",
+  "src": "1910.1200 App. C, C.2.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-098",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "SDS has 16 sections in fixed order: 1 Identification, 2 Hazard identification, 3 Composition, 4 First aid, 5 Fire-fighting, 6 Accidental release, 7 Handling and storage, 8 Exposure controls/PPE.",
+  "src": "1910.1200(g)(2)",
+  "conflict": "",
+  "item": "SDS sections 1 to 8"
+ },
+ {
+  "id": "r1-miner-09-099",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "SDS sections 9 to 16: 9 Physical and chemical properties, 10 Stability and reactivity, 11 Toxicology, 12 Ecological, 13 Disposal, 14 Transport, 15 Regulatory, 16 Other (revision date).",
+  "src": "1910.1200(g)(2)",
+  "conflict": "",
+  "item": "SDS sections 9 to 16"
+ },
+ {
+  "id": "r1-miner-09-100",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "OSHA does not enforce SDS sections 12 to 15 (ecological, disposal, transport, regulatory) because they are outside its jurisdiction.",
+  "src": "1910.1200(g)(2) Note 2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-101",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "Trade secret chemical identity or concentration may be withheld only from SDS section 3, with properties and effects still disclosed.",
+  "src": "1910.1200(i)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-102",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "Employers keep an SDS for each hazardous chemical, readily accessible every shift; electronic access is fine if no barrier to immediate access.",
+  "src": "1910.1200(g)(8)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-103",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "Crews moving between sites may keep SDSs at the primary workplace if workers can get the information immediately in an emergency.",
+  "src": "1910.1200(g)(9)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-104",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "Written HazCom program: chemical list by product identifier, how labels, SDS and training are handled, plus non-routine task hazards. Multi-employer sites share information.",
+  "src": "1910.1200(e)(1), (e)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-105",
+  "ch": 14,
+  "section": "Hazard communication (1926.59 / 1910.1200)",
+  "fact": "HazCom training is given at initial assignment and whenever a new chemical hazard enters the work area.",
+  "src": "1910.1200(h)(1)",
+  "conflict": "",
+  "item": "HazCom training timing"
+ },
+ {
+  "id": "r1-miner-09-106",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Section 5(a)(1) General Duty Clause: keep the workplace free of recognized hazards causing or likely to cause death or serious harm. 5(a)(2): obey OSHA standards.",
+  "src": "OSH Act sec. 5 (osha.gov/laws-regs/oshact/section5-duties)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-107",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "With no federal heat standard, federal OSHA cites heat hazards under the General Duty Clause, Section 5(a)(1).",
+  "src": "osha.gov/heat-exposure",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-108",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Inspection priority order: 1 imminent danger, 2 fatalities and severe injuries, 3 worker complaints, 4 referrals, 5 targeted high-hazard, 6 follow-ups.",
+  "src": "OSHA Inspections fact sheet FS-3783",
+  "conflict": "",
+  "item": "Inspection priorities"
+ },
+ {
+  "id": "r1-miner-09-109",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Imminent danger: a condition reasonably expected to cause death or serious physical harm before normal enforcement can remove it.",
+  "src": "1903.13; 1903.14(f)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-110",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Inspections are normally unannounced; employers may require a warrant. Sequence: credentials, opening conference, walkaround, closing conference.",
+  "src": "OSHA Inspections fact sheet FS-3783; 1903.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-111",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Low-priority complaints may be handled by phone or fax; the employer must answer in writing within 5 working days.",
+  "src": "OSHA Inspections fact sheet FS-3783",
+  "conflict": "",
+  "item": "Phone/fax complaint reply",
+  "mm": {
+   "item": "Employer reply to phone/fax inquiry",
+   "min": "",
+   "max": "5 working days"
+  }
+ },
+ {
+  "id": "r1-miner-09-112",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "OSHA must issue a citation and proposed penalty within 6 months of the violation.",
+  "src": "OSHA Inspections fact sheet FS-3783",
+  "conflict": "",
+  "item": "Citation time limit",
+  "mm": {
+   "item": "Citation issued after violation",
+   "min": "",
+   "max": "6 months"
+  }
+ },
+ {
+  "id": "r1-miner-09-113",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Violation types: willful, serious, other-than-serious, de minimis, failure to abate, repeated. De minimis violations carry no penalty.",
+  "src": "OSHA Inspections fact sheet FS-3783; 1903.15(c)",
+  "conflict": "",
+  "item": "Violation types"
+ },
+ {
+  "id": "r1-miner-09-114",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Current max penalties: serious, other-than-serious and posting $16,550 each; failure to abate $16,550 per day; willful or repeated $165,514.",
+  "src": "1903.15(d); osha.gov/penalties",
+  "conflict": "",
+  "item": "Max OSHA penalties",
+  "mm": {
+   "item": "Serious violation penalty",
+   "min": "",
+   "max": "$16,550"
+  }
+ },
+ {
+  "id": "r1-miner-09-115",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "A willful violation carries a minimum penalty of $11,823 per violation.",
+  "src": "1903.15(d)(1)",
+  "conflict": "",
+  "mm": {
+   "item": "Willful violation penalty",
+   "min": "$11,823",
+   "max": "$165,514"
+  }
+ },
+ {
+  "id": "r1-miner-09-116",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Penalties weigh business size, gravity, good faith and history. No good-faith reduction for willful violations.",
+  "src": "1903.15(b); OSHA fact sheet FS-3783",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-117",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "A received citation is posted unedited at or near the violation until abated or for 3 working days, whichever is longer, even if contested.",
+  "src": "1903.16(a), (b)",
+  "conflict": "",
+  "item": "Citation posting",
+  "mm": {
+   "item": "Citation posting time",
+   "min": "3 working days or until abated",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-09-118",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Employees may contest the abatement period as unreasonable within 15 working days, by written notice to the Area Director.",
+  "src": "1903.17(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-119",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Uncontested citations become a final order on the 15th working day after receipt.",
+  "src": "1903.19(b)(4)(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-120",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Employer certifies abatement within 10 calendar days after the abatement date; willful and repeat items also need proof documents.",
+  "src": "1903.19(c)(1), (d)(1)",
+  "conflict": "",
+  "item": "Abatement certification",
+  "mm": {
+   "item": "Abatement certification",
+   "min": "",
+   "max": "10 calendar days"
+  }
+ },
+ {
+  "id": "r1-miner-09-121",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "OSHA may require an abatement plan when abatement takes over 90 days; it is due within 25 calendar days of the final order.",
+  "src": "1903.19(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-122",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "The OSHA poster (or state plan poster) is posted where employee notices are usually posted; copies at least 8 1/2 x 14 in with 10 pt type.",
+  "src": "1903.2(a)",
+  "conflict": "",
+  "item": "OSHA poster",
+  "mm": {
+   "item": "OSHA poster copy size",
+   "min": "8 1/2 x 14 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-09-123",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "An employee complaint asking for inspection must be written and signed; a copy goes to the employer, and the complainant's name can be withheld.",
+  "src": "1903.11(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-124",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Section 11(c) complaint: filed by the employee or a representative, no set form, with the OSHA Area Director, within 30 days of the retaliation.",
+  "src": "1977.15",
+  "conflict": "",
+  "item": "11(c) filing",
+  "mm": {
+   "item": "11(c) retaliation complaint",
+   "min": "",
+   "max": "30 days"
+  }
+ },
+ {
+  "id": "r1-miner-09-125",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Workers generally have no right to walk off for potential hazards; refusal is protected only in good faith, with no alternative, facing real danger of death or serious injury.",
+  "src": "1977.12(b)",
+  "conflict": "",
+  "item": "Right to refuse work"
+ },
+ {
+  "id": "r1-miner-09-126",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Workers' rights: safe workplace, training in a language they understand, review injury records, file confidential complaints, and no retaliation.",
+  "src": "OSHA Inspections fact sheet FS-3783",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-127",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Each failure to provide required PPE or training to an employee may be cited as a separate violation.",
+  "src": "1926.20(f)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-128",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Unsafe machinery or tools must be tagged, locked out at the controls, or removed from the work site.",
+  "src": "1926.20(b)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-129",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Employers must have competent persons make frequent and regular inspections of job sites, materials and equipment.",
+  "src": "1926.20(b)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-09-130",
+  "ch": 14,
+  "section": "OSHA Act, rights and enforcement",
+  "fact": "Construction Focus Four hazards: falls, caught-in or -between, struck-by, and electrocution.",
+  "src": "osha.gov/training/outreach/construction/focus-four",
+  "conflict": "",
+  "item": "Focus Four"
+ },
+ {
+  "id": "r1-miner-09-131",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "OSHA Rule of 20%: a new worker works 20% of normal duration on day 1, adding 20% each day. 8-hour shift: 1 hr 40 min on day 1.",
+  "src": "osha.gov/heat-exposure/protecting-new-workers",
+  "conflict": "",
+  "item": "Heat acclimatization"
+ },
+ {
+  "id": "r1-miner-09-132",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Heat stroke signs: confusion, disorientation, slurred speech or unconsciousness. Cool the worker immediately and call 911.",
+  "src": "osha.gov/heat-exposure",
+  "conflict": "",
+  "item": "Heat stroke"
+ },
+ {
+  "id": "r1-miner-09-133",
+  "ch": 14,
+  "section": "Records and reporting (1904)",
+  "fact": "The 300A summary is certified by a company executive: owner, corporate officer, highest-ranking official on site, or that person's immediate supervisor.",
+  "src": "1904.32(b)(3), (b)(4)",
+  "conflict": "",
+  "item": "300A certification"
+ },
+ {
+  "id": "r1-miner-09-134",
+  "ch": 14,
+  "section": "Records and reporting (1904)",
+  "fact": "With no recordable cases, the 300A is still completed with zeros and posted Feb 1 to Apr 30.",
+  "src": "1904.32(b)(2)(i), (b)(6)",
+  "conflict": ""
+ }
+]

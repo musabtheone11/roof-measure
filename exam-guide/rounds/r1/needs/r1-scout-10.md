@@ -1,0 +1,9 @@
+- blocked host: quizlet.com (403 captcha)
+- blocked host: glencoe.mheducation.com
+- blocked host: oneexamprep.com
+- blocked host: wilswood.weebly.com
+- blocked host: collegesidekick.com
+- blocked host: g-w.com
+- blocked host: nols.gov.za
+- https://wayground.com/admin/quiz/69270269ba3a2d96fadfe275/k25-26-roof-installation-techniques-quiz: 10 questions, needs login
+- https://www.scribd.com/document/1024822774/: Delmar carpentry test bank, needs login

@@ -1,0 +1,348 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/fl-roofing-contractor",
+  "title": "OEP Florida Roofing Contractor practice (293 claimed)",
+  "type": "practice test",
+  "est_count": 10,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "licensing",
+   "FBC",
+   "HVHZ",
+   "BUR",
+   "OSHA"
+  ],
+  "notes": "Practice URL is in known_sources4 but only 10 static samples are visible, each with an explanation naming the answer. The full 293 loads by script."
+ },
+ {
+  "url": "https://open-exam-prep.com/feed/fl-roofing-contractor",
+  "title": "OEP Florida Roofing feed (question list)",
+  "type": "quiz",
+  "est_count": 34,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "licensing",
+   "FBC",
+   "HVHZ",
+   "roofing systems",
+   "OSHA"
+  ],
+  "notes": "Not in known_sources4. About 34 numbered questions on first load, more via Loading more. Options shown, answers not in text. Check page data or JSON for keys; explanations may be on per-question pages."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch1/dbpr-cilb-statute-489",
+  "title": "FL 1.1 DBPR, CILB, F.S. 489",
+  "type": "study guide quiz",
+  "est_count": 3,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "licensing",
+   "F.S. 489",
+   "CCC scope"
+  ],
+  "notes": "Unused page. 3 Test Your Knowledge items, answers behind Check Answer; look in page data."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch1/entity-financial-stability-credit",
+  "title": "FL 1.2 Entity, financial stability, credit",
+  "type": "study guide quiz",
+  "est_count": 3,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "financial stability",
+   "licensing"
+  ],
+  "notes": "Unused page (not in known_sources4). Same format, keys in page data if present."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch1/continuing-education-renewal-discipline",
+  "title": "FL 1.3 CE, renewal, discipline",
+  "type": "study guide quiz",
+  "est_count": 3,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "renewal",
+   "discipline"
+  ],
+  "notes": "Unused page."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/chapter-2/construction-lien-law-fs713",
+  "title": "FL 2.1 Construction lien law F.S. 713",
+  "type": "study guide quiz",
+  "est_count": 3,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "lien law"
+  ],
+  "notes": "Unused page. Business exam topic; verify deadlines against ch 713."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/chapter-2/roofing-contract-requirements",
+  "title": "FL 2.2 Roofing contract requirements",
+  "type": "study guide quiz",
+  "est_count": 3,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "contracts"
+  ],
+  "notes": "Unused page."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/chapter-2/dispute-resolution-defects-warranties",
+  "title": "FL 2.3 Disputes, defects, warranties",
+  "type": "study guide quiz",
+  "est_count": 3,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "warranty",
+   "defects"
+  ],
+  "notes": "Unused page."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch3/insurance-workers-comp-risk",
+  "title": "FL 3.3 Insurance, workers comp, risk",
+  "type": "study guide quiz",
+  "est_count": 3,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "insurance",
+   "F.S. 440"
+  ],
+  "notes": "Unused page. Also unused: ch3/financial-statements-ratios, tax-compliance-payroll, human-resources-employment-law, environmental-compliance-npdes."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch5/osha-fall-protection",
+  "title": "FL 5.1 OSHA fall protection",
+  "type": "study guide quiz",
+  "est_count": 3,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "OSHA 1926 Subpart M"
+  ],
+  "notes": "Unused page. Federal OSHA content; keys behind Check Answer."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/introduction-exam-overview/current-exam-facts",
+  "title": "FL 0.1 Current exam facts",
+  "type": "study guide",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "exam format"
+  ],
+  "notes": "Facts only, not questions. Pages disagree on format (80 trade/120 business open book vs 200 total)."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-fl-cilb-business-finance",
+  "title": "OEP Florida CILB Business & Finance practice",
+  "type": "practice test",
+  "est_count": 10,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "business",
+   "finance",
+   "insurance",
+   "workers comp"
+  ],
+  "notes": "Not in known_sources4. 10 static samples with explanations naming the answer; generic business content; 100 claimed."
+ },
+ {
+  "url": "https://open-exam-prep.com/cheat-sheet/us-fl-cilb-business-finance",
+  "title": "OEP Florida Business & Finance cheat sheet",
+  "type": "reference",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "lien deadlines",
+   "licensing",
+   "insurance"
+  ],
+  "notes": "Facts sheet dated 2026-11-26, for fact mining, not questions."
+ },
+ {
+  "url": "https://www.brainscape.com/flashcards/florida-contractors-manual-4-18272217/packs/22724045",
+  "title": "Florida Contractors Manual-4 (Tim Pulice pack)",
+  "type": "flashcards",
+  "est_count": 50,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "Ch 489",
+   "Ch 713",
+   "workers comp",
+   "payroll tax",
+   "OSHA",
+   "insurance"
+  ],
+  "notes": "Not in known_sources4. All 50 cards visible, letter answers with manual or statute citation. User-made, some 2017/2021 citations, verify."
+ },
+ {
+  "url": "https://open-exam-prep.com/blog/free-roofing-contractor-practice-test-by-state-2026",
+  "title": "OEP free roofing practice by state blog",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "steep slope",
+   "low slope",
+   "OSHA",
+   "IRC/IBC"
+  ],
+  "notes": "10 questions with full answers but national (IRC/IBC), lien ranges not Florida. Low value."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nrca-tile",
+  "title": "OEP NRCA Tile practice",
+  "type": "practice test",
+  "est_count": 10,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "tile",
+   "HVHZ NOA",
+   "underlayment"
+  ],
+  "notes": "Practice URL already in known_sources4; 10 static samples only, check whether used."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-nv-contractors-c15a-roofing",
+  "title": "OEP Nevada C-15A roofing practice",
+  "type": "practice test",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "steep",
+   "BUR",
+   "safety"
+  ],
+  "notes": "Nevada, not Florida; 10 samples with explanations. Likely listed as other-state; low value."
+ },
+ {
+  "url": "https://examzify-study-guides.s3.us-east-2.amazonaws.com/florida-roofing-trade-knowledge-practice-test-1773413694-669eb-sample.pdf",
+  "title": "Examzify Florida roofing trade sample PDF",
+  "type": "PDF key",
+  "est_count": "?",
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "trade"
+  ],
+  "notes": "HTTP 403 via proxy. Do not retry."
+ },
+ {
+  "url": "https://practicetestgeeks.com/fcc-florida-certified-contractors",
+  "title": "Practice Test Geeks FCC",
+  "type": "practice test",
+  "est_count": "?",
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "contractor"
+  ],
+  "notes": "Proxy refused."
+ },
+ {
+  "url": "https://cdn.shopify.com/s/files/1/1789/0861/files/business-and-finance-contractors-manual-sample-questions_de526c82-e48a-4d58-a7e3-0092e01cd68e.pdf",
+  "title": "Business & Finance Contractors Manual sample questions (1Exam Prep CDN)",
+  "type": "PDF key",
+  "est_count": "?",
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "business",
+   "scheduling"
+  ],
+  "notes": "Proxy refused; search snippet says answer key with manual page numbers."
+ },
+ {
+  "url": "https://1examprep.com/products/florida-state-roofing-contractors-cram-course",
+  "title": "1 Exam Prep Florida roofing cram course",
+  "type": "practice test",
+  "est_count": "?",
+  "fl_relevance": "high",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "FBC",
+   "materials",
+   "safety"
+  ],
+  "notes": "Paid, proxy refused."
+ },
+ {
+  "url": "https://rocketcert.com/books/florida-roofing-exam-prep-detail",
+  "title": "Rocketcert Florida roofing prep",
+  "type": "practice test",
+  "est_count": "?",
+  "fl_relevance": "high",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "trade"
+  ],
+  "notes": "Paid, proxy refused."
+ },
+ {
+  "url": "https://license-desk-usa.pages.dev/florida/practice-test/",
+  "title": "License Desk Florida practice test",
+  "type": "practice test",
+  "est_count": "?",
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "contractor"
+  ],
+  "notes": "Proxy refused."
+ },
+ {
+  "url": "https://www.estatepass.ai/contractor/florida/business-and-finance-practice-test/",
+  "title": "EstatePass Florida B&F practice",
+  "type": "practice test",
+  "est_count": "?",
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "business"
+  ],
+  "notes": "Proxy refused."
+ }
+]

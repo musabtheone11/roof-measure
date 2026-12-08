@@ -1,0 +1,353 @@
+[
+ {
+  "ref": "r1-miner-08-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 p. 69 sec 3.2.1 (tabs sheet)",
+  "note": "Matches: below-grade foundation walls without hydrostatic pressure, or interior side of above-grade masonry."
+ },
+ {
+  "ref": "r1-miner-04-093",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1519.4 (up.codes)",
+  "note": "Applies to ASTM D312 Type IV asphalt, slopes under 3:12."
+ },
+ {
+  "ref": "r1-miner-02-135",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1101(a)(8) eCFR",
+  "note": "Exact exclusion in the scope paragraph."
+ },
+ {
+  "ref": "r1-miner-11-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1101.6 (up.codes)",
+  "note": "Fittings per Table 706.3; must not obstruct or retard flow."
+ },
+ {
+  "ref": "r1-miner-03-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1511.1 Exception 2 (up.codes)",
+  "note": "Renailing per FBCEB 706.7.1 where required; new approved underlayment over entire roof."
+ },
+ {
+  "ref": "r1-miner-11-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1502.1 def. positive roof drainage",
+  "note": "Definition matches, drains within 48 hours of precipitation."
+ },
+ {
+  "ref": "r1-miner-10-130",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1515.2 (up.codes)",
+  "note": "All five slopes match the table."
+ },
+ {
+  "ref": "r1-miner-01-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(d)(16)(i),(ii) eCFR",
+  "note": "1,800 lb harness, 900 lb body belt."
+ },
+ {
+  "ref": "r1-miner-01-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.451(f)(5) eCFR",
+  "note": "Engineer is a registered professional engineer; mobile per 1926.452(w)."
+ },
+ {
+  "ref": "r1-miner-05-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 pp. 238, 307 (tabs sheet)",
+  "note": "NRCA: nontreated wood suitable if kept reasonably dry; nailers min 2x6."
+ },
+ {
+  "ref": "r1-miner-06-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 pp. 35-36 (RC&E tabs sheet)",
+  "note": "Tabs: purposes 1 to 6; water-resistant, not vapor-resistant."
+ },
+ {
+  "ref": "r1-miner-12-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.1.1.1 item 3 (up.codes)",
+  "note": "Laps match; end laps 6 in offset 6 ft."
+ },
+ {
+  "ref": "r1-miner-03-081",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1507.4.3(1) (up.codes)",
+  "note": "G-90, footnote G-60 for Group U, A792 AZ50 all match."
+ },
+ {
+  "ref": "r1-miner-03-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1504.5 (up.codes)",
+  "note": "Applies to BUR, mod bit, single-ply under 2:12."
+ },
+ {
+  "ref": "r1-miner-10-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1604.5 (up.codes)",
+  "note": "Category descriptions match."
+ },
+ {
+  "ref": "r1-miner-05-089",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 p. 313 (RC&E tabs sheet)",
+  "note": "Cut at least 10 by 42 in at right angles to felt length."
+ },
+ {
+  "ref": "r1-miner-11-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1611.3 (up.codes)",
+  "note": "Load to secondary drain elevation plus water above its inlet at design flow."
+ },
+ {
+  "ref": "r1-miner-10-144",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FAC 61G20-3.007(2)(a),(e),(f) Cornell LII",
+  "note": "$500, $150, $100 all match rule text."
+ },
+ {
+  "ref": "r1-miner-09-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.251(c)(5) eCFR",
+  "note": "U section contacts dead end; Table H-2 sets number and spacing."
+ },
+ {
+  "ref": "r1-miner-07-131",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 p. 1.76 (SMACNA tabs sheet)",
+  "note": "Minimum outlet flange width 3/8 in."
+ },
+ {
+  "ref": "r1-miner-09-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.350(a)(10) eCFR",
+  "note": "Or 20 ft separation; from fuel-gas cylinders or combustibles, especially oil, grease."
+ },
+ {
+  "ref": "r1-miner-09-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1910.1200(h)(1) eCFR",
+  "note": "Initial assignment and new hazard introduced into work area."
+ },
+ {
+  "ref": "r1-miner-08-106",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(d)(15) eCFR",
+  "note": "5,000 lb per employee attached, or engineered with safety factor 2.",
+  "corrected_fact": "PFAS anchorages: independent of platform anchorages, 5,000 lb per employee attached, or qualified-person design with safety factor of 2."
+ },
+ {
+  "ref": "r1-miner-02-149",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1904.39(a)(3),(b)(3) eCFR",
+  "note": "Methods and work-zone vehicle rule match."
+ },
+ {
+  "ref": "r1-miner-02-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.102(a)(2) eCFR",
+  "note": "Detachable clip-on or slide-on side shields acceptable."
+ },
+ {
+  "ref": "r1-miner-10-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1505.1 (up.codes)",
+  "note": "FRT wood roof coverings also tested to ASTM D2898."
+ },
+ {
+  "ref": "r1-miner-09-112",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "OSH Act sec. 9(c), 29 USC 658(c)",
+  "note": "Act: no citation after six months; fact sheet not reachable."
+ },
+ {
+  "ref": "r1-miner-09-099",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1910.1200(g)(2)(ix)-(xvi) eCFR",
+  "note": "Section names match; 16 includes preparation or revision date."
+ },
+ {
+  "ref": "r1-miner-11-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1101.8 (up.codes)",
+  "note": "Exception: subsurface drainage system."
+ },
+ {
+  "ref": "r1-miner-04-156",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 127-20 text, floridabuilding.org attachment",
+  "note": "Mr and Fr formulas and Mf/F' comparison match."
+ },
+ {
+  "ref": "r1-miner-04-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1515.2.5, 1523.6.5.2.13 (up.codes)",
+  "note": "Product approval, TAS 110 and 1523; TAS 100(A) wind-driven water."
+ },
+ {
+  "ref": "r1-miner-01-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(j)(3) eCFR",
+  "note": "Also min 3 1/2 in high."
+ },
+ {
+  "ref": "r1-miner-08-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 p. 18 item 11 (tabs sheet)",
+  "note": "Wording matches."
+ },
+ {
+  "ref": "r1-miner-05-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 289 (tabs sheet)",
+  "note": "Minimum four tests per continuous pour area."
+ },
+ {
+  "ref": "r1-miner-10-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1620.5 (up.codes)",
+  "note": "Utility sheds not less than 15 psf."
+ },
+ {
+  "ref": "r1-miner-06-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 p. 652 (steep-slope sheet)",
+  "note": "1 in nominal x 4 in shingles; 1 in x 6 in shakes."
+ },
+ {
+  "ref": "r1-miner-07-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 p. 33 (arch metal flashing sheet)",
+  "note": "50/50 tin-zinc, both sides, approx 0.05 mils, B370 copper."
+ },
+ {
+  "ref": "r1-miner-09-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.251(a)(1),(a)(6) eCFR",
+  "note": "Defective rigging removed; slings inspected daily by competent person."
+ },
+ {
+  "ref": "r1-miner-04-145",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1523.1.1, 1523.6.5.2 (up.codes)",
+  "note": "TAS 110 physical properties; quarterly TAS 112 Appendix A reports."
+ },
+ {
+  "ref": "r1-miner-02-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.154(b)(3),(d) eCFR",
+  "note": "Insulation extends 2 ft or more beyond heater."
+ },
+ {
+  "ref": "r1-miner-12-085",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.9.1 (up.codes)",
+  "note": "Counter flashing corrosion-resistant metal, Table 1503.2 minimum thickness."
+ },
+ {
+  "ref": "r1-miner-12-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.1.1.1 item 2 (up.codes)",
+  "note": "Strip min 3 3/4 in wide; AAMA 711 Level 3, 176 F."
+ },
+ {
+  "ref": "r1-miner-04-162",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 111 sec. 7.2.1, 7.5.3 (TP tabs sheet)",
+  "note": "Both 4 in minimum or per approval."
+ },
+ {
+  "ref": "r1-miner-01-131",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.452(w)(6) eCFR",
+  "note": "Also surface within 3 degrees of level."
+ },
+ {
+  "ref": "r1-miner-07-104",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 p. 114 (arch metal flashing sheet)",
+  "note": "Min 8 in: 4 in onto underlying slate, about 4 in over overlying."
+ },
+ {
+  "ref": "r1-miner-07-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 p. 434 (metal panel SPF sheet)",
+  "note": "At least an additional 1 in of new SPF."
+ },
+ {
+  "ref": "r1-miner-04-089",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1519.2 (up.codes)",
+  "note": "EVT per ASTM D4402; 125 cP asphalt, 25 cP coal tar."
+ },
+ {
+  "ref": "r1-miner-07-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 p. 6.4 (SMACNA tabs sheet)",
+  "note": "Roll forming and press brake forming."
+ },
+ {
+  "ref": "r1-miner-03-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.3.6 (up.codes)",
+  "note": "0.083 in wire; three courses, not less than 36 in."
+ },
+ {
+  "ref": "r1-miner-05-090",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 pp. 302, 307 (RC&E tabs sheet)",
+  "note": "6 bullets flashing; 9 bullets expansion joints."
+ }
+]

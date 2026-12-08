@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "r0-miner-02-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 2023 1511.4; FBCEB 706.4",
+  "note": "Both sections match the claim."
+ },
+ {
+  "ref": "r0-miner-04-102",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1101(b) Competent person",
+  "note": "Class I and II: EPA MAP supervisor course or equivalent."
+ },
+ {
+  "ref": "r0-miner-01-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 110.8.3, 110.8.5",
+  "note": "Fee owner pays; PE or architect; permit only to licensed GC or building contractor."
+ },
+ {
+  "ref": "r0-miner-04-112",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.62(c)(2)",
+  "note": "Formula is 400 divided by hours worked, in ug/m3."
+ },
+ {
+  "ref": "r0-miner-01-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 101.2 Exception 2",
+  "note": "Snow load and earthquake requirements not used or enforced."
+ },
+ {
+  "ref": "r0-miner-03-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 Table 1106.2",
+  "note": "Columns: vertical, 1/16, 1/8, 1/4, 1/2 in per ft."
+ },
+ {
+  "ref": "r0-miner-05-075",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 1507.1.1.1 caps",
+  "note": "Metal caps 32 ga where Vult 170+ mph; plastic edge 0.035 in."
+ },
+ {
+  "ref": "r0-miner-02-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 1609.4.3",
+  "note": "D distance is 5,000 ft or 20x building height, whichever greater.",
+  "corrected_fact": "Exposure B: roughness B upwind 1,500 ft (mean roof height 30 ft or less). D: roughness D upwind 5,000 ft or 20x height. C otherwise."
+ },
+ {
+  "ref": "r0-miner-02-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 1511.1.1; FBCEB 706",
+  "note": "Exception exists for roofs built to 2007 FBC or later."
+ },
+ {
+  "ref": "r0-miner-03-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 1611.2",
+  "note": "Susceptible bays evaluated per ASCE 7 Section 8.4."
+ },
+ {
+  "ref": "r0-miner-04-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(20)(iii),(v),(vii),(viii)",
+  "note": "All four cage numbers match."
+ },
+ {
+  "ref": "r0-miner-02-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 1511.3 Exceptions",
+  "note": "Three exceptions match; exception 2 is Reserved."
+ },
+ {
+  "ref": "r0-miner-02-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 202 definitions",
+  "note": "Definitions match."
+ },
+ {
+  "ref": "r0-miner-03-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 1110.1, 1110.3",
+  "note": "Roof designed for water storage; control devices protected by strainers."
+ },
+ {
+  "ref": "r0-miner-04-099",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1101(g)(8)(ii)(E)",
+  "note": "Non-intact ACM lowered by end of work shift."
+ },
+ {
+  "ref": "r0-miner-06-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "IFC 303.2 via Seattle IFC 2021 copy (search)",
+  "note": "IFC, not Florida; Florida uses Florida Fire Prevention Code (NFPA 1)."
+ },
+ {
+  "ref": "r0-miner-06-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "IFC 303.3 via jurisdiction copies (search)",
+  "note": "Matches IFC 303.3 and exception; IFC is not adopted in Florida."
+ },
+ {
+  "ref": "r0-miner-02-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 202; FBCEB 706.1 Exc.",
+  "note": "Positive roof drainage: drains within 48 h, deflections considered."
+ },
+ {
+  "ref": "r0-miner-01-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 110.3 Final inspection",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-05-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. p. 16 (floridabuilding.org)",
+  "note": "Break out, do not disturb underlayment, lugs may be removed, adhesive."
+ },
+ {
+  "ref": "r0-miner-05-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. p. 16",
+  "note": "Cut within 1 in of base of finished wall; adhesive attach."
+ },
+ {
+  "ref": "r0-miner-01-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 110.6",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-05-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. p. 12",
+  "note": "Top course held about 1-1/2 in down from ridge frame."
+ },
+ {
+  "ref": "r0-miner-05-090",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 1203.2 and Exception",
+  "note": "Upper vents within 3 ft below ridge, measured vertically."
+ },
+ {
+  "ref": "r0-miner-05-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. p. 4 Mortar",
+  "note": "Job-site mortar for cosmetic and weather block only, ASTM C270."
+ },
+ {
+  "ref": "r0-miner-05-100",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "steep-slope-2025.txt p. 548",
+  "note": "700 to 8,000 lb per square at 3 in head lap."
+ },
+ {
+  "ref": "r0-miner-04-083",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.103 note",
+  "note": "Identical to 29 CFR 1910.134."
+ },
+ {
+  "ref": "r0-miner-01-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 110.3 Sheathing inspection",
+  "note": "Also lists exterior items after dry-in; core list matches."
+ },
+ {
+  "ref": "r0-miner-02-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.1",
+  "note": "FBC-B Ch. 15 or FBC-R Ch. 9."
+ },
+ {
+  "ref": "r0-miner-04-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153(g)(1),(g)(4)",
+  "note": "Plan is (g)(1); competent person inspections are (g)(4)."
+ },
+ {
+  "ref": "r0-miner-01-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 2023 104.1",
+  "note": "104.1 is Reserved; IBC-wording remark is interpretation, not code text."
+ },
+ {
+  "ref": "r0-miner-04-114",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.62(d)(2)(i)",
+  "note": "Treated as above PEL, not over 10x PEL, until assessed."
+ },
+ {
+  "ref": "r0-miner-05-097",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 1203.3 item 5 (unvented)",
+  "note": "50 cfm per 1,000 sq ft of ceiling; item number not verified."
+ },
+ {
+  "ref": "r0-miner-05-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. p. 12 Layout Vertical",
+  "note": "Straight bond not recommended for flat/low profile tile."
+ },
+ {
+  "ref": "r0-miner-01-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 110.3 Roofing inspection",
+  "note": "Dry-in, insulation, roof coverings, flashing."
+ },
+ {
+  "ref": "r0-miner-04-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(1)(iii)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r0-miner-03-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet pp. 355-357",
+  "note": "Eight types listed; backer rods p. 357."
+ },
+ {
+  "ref": "r0-miner-03-048",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "practice4/src all files; FBC-B Ch. 15",
+  "note": "No Florida book or code support found; web source only."
+ },
+ {
+  "ref": "r0-miner-06-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 1609.6.3 limitations",
+  "note": "Also needs 2 in head lap, tail max 1.3 in, solid sheathing."
+ },
+ {
+  "ref": "r0-miner-05-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. p. 7",
+  "note": "36 in self-adhered sheet in center cut valley; full weave matches."
+ },
+ {
+  "ref": "r0-miner-04-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(w)(3)",
+  "note": "Force applied near base, not over 5 ft above supporting surface.",
+  "corrected_fact": "Manual force to move a mobile scaffold is applied near the base, no more than 5 ft above the supporting surface."
+ },
+ {
+  "ref": "r0-miner-02-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 202 Hurricane-prone regions",
+  "note": "Also Hawaii, Puerto Rico, Guam, VI, American Samoa."
+ },
+ {
+  "ref": "r0-miner-06-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 1507.3.6",
+  "note": "Attaching wire not smaller than 0.083 in (2.1 mm)."
+ },
+ {
+  "ref": "r0-miner-05-101",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "steep-slope-2025.txt pp. 528, 539, 582",
+  "note": "No OSB under slate; slope 4:12 or more."
+ }
+]

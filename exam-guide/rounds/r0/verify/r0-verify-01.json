@@ -1,0 +1,324 @@
+[
+ {
+  "ref": "r0-miner-04-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(e)(4)(vii),(xi)",
+  "note": "Stairways 40 to 60 deg; stairrail 28 to 37 in above tread."
+ },
+ {
+  "ref": "r0-miner-04-095",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1101(b) definitions",
+  "note": "Class III and IV definitions match."
+ },
+ {
+  "ref": "r0-miner-06-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p.192 tabs sheet; source_index p.192",
+  "note": "ASTM D6152 SEBS, 500 F minimum flash point."
+ },
+ {
+  "ref": "r0-miner-02-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 item 3",
+  "note": "Half sheet plus 2 in, then half sheet plus 1 in."
+ },
+ {
+  "ref": "r0-miner-01-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 107.5",
+  "note": "Not less than 180 days from completion, or per state/local law."
+ },
+ {
+  "ref": "r0-miner-05-076",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "steep-slope-2025 p.38; R159.md p.43",
+  "note": "Three configurations; self-adhering one covers entire deck."
+ },
+ {
+  "ref": "r0-miner-04-104",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153(c)(1),(d)(1)",
+  "note": "Table 1 fully implemented or assess under 50 ug/m3 PEL."
+ },
+ {
+  "ref": "r0-miner-02-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 707.3.2",
+  "note": "30%, Vult over 115 mph, 75% of wind loads match.",
+  "corrected_fact": "Also evaluate roof-to-wall connections; replace or strengthen if under 75% of FBC wind loads."
+ },
+ {
+  "ref": "r0-miner-04-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(n)(1),(4)",
+  "note": "Second highest rung or step; no bridging."
+ },
+ {
+  "ref": "r0-miner-01-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 102.2",
+  "note": "All listed exemptions appear in 102.2.",
+  "corrected_fact": "Temporary buildings or sheds used only for construction are exempt."
+ },
+ {
+  "ref": "r0-miner-05-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. (FBC site PDF) p.3",
+  "note": "Elevated or counter batten systems require FBC Product Approval."
+ },
+ {
+  "ref": "r0-miner-03-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 1106.5, 1108.3",
+  "note": "4 in high; width at least drain circumference."
+ },
+ {
+  "ref": "r0-miner-01-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 104.9.1",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r0-miner-05-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. (FBC site PDF) p.9",
+  "note": "6 in o.c., min 12 ga nails, 6 in laps set in cement/sealant."
+ },
+ {
+  "ref": "r0-miner-05-087",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.9.1",
+  "note": "Mineral surface roll roofing at least 77 lb per 100 sq ft."
+ },
+ {
+  "ref": "r0-miner-04-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(f)(5)",
+  "note": "Rule says moved horizontally; otherwise matches.",
+  "corrected_fact": "Scaffolds may not be moved horizontally with workers on them unless PE-designed for it, or mobile per 1926.452(w)."
+ },
+ {
+  "ref": "r0-miner-04-087",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.134(f)",
+  "note": "Same make, model, style, size; tight-fitting facepieces."
+ },
+ {
+  "ref": "r0-miner-04-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(a)(2)",
+  "note": "Wording off: roof/floor connections and counterweights; plus 1.5x stall.",
+  "corrected_fact": "Roof and floor connections and counterweights resist 4x tipping moment at hoist rated load, or 1.5x at stall load, whichever greater."
+ },
+ {
+  "ref": "r0-miner-06-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1609.6.3",
+  "note": "True limits, but list also has tile size, tail, underlayment limits.",
+  "corrected_fact": "Tile moment method limits include single-lap interlocking tile, head lap at least 2 in, solid sheathing, set size limits."
+ },
+ {
+  "ref": "r0-miner-01-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 102.1",
+  "note": "Most restrictive governs."
+ },
+ {
+  "ref": "r0-miner-02-069",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1609.3",
+  "note": "Risk Category I uses Figure 1609.3(4)."
+ },
+ {
+  "ref": "r0-miner-01-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.4.1",
+  "note": "6 months to start or after suspension."
+ },
+ {
+  "ref": "r0-miner-01-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 107.3.1",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r0-miner-01-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.3.2",
+  "note": "Written request, justifiable cause, 90 days max each."
+ },
+ {
+  "ref": "r0-miner-01-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 102.1",
+  "note": "Specific requirement applies."
+ },
+ {
+  "ref": "r0-miner-05-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 p.193 tabs sheet",
+  "note": "Color-matched Type M mortar under eave tiles."
+ },
+ {
+  "ref": "r0-miner-03-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Penn State Ext. green roofs (search excerpt)",
+  "note": "4 in not irrigated, 3 in irrigated; not a Florida book; page fetch blocked."
+ },
+ {
+  "ref": "r0-miner-03-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 p.32 (2.2.1) tabs sheet",
+  "note": "Coarse gravel backfill or geocomposite drainage mat."
+ },
+ {
+  "ref": "r0-miner-06-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1503.4.1",
+  "note": "Sizing per FBC-P Sections 1106 and 1107."
+ },
+ {
+  "ref": "r0-miner-03-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.16",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r0-miner-04-113",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.62(d)(6)",
+  "note": "Above PEL: two readings below PEL return to 6 months, not stop.",
+  "corrected_fact": "Monitor every 6 months at or above action level, quarterly above PEL; stop after two readings 7+ days apart below action level."
+ },
+ {
+  "ref": "r0-miner-02-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 item 3",
+  "note": "Plastic cap outside edge at least 0.035 in."
+ },
+ {
+  "ref": "r0-miner-02-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1",
+  "note": "Three methods match; felt D226 II, D4869 III/IV, or D8257."
+ },
+ {
+  "ref": "r0-miner-01-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 110.2",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r0-miner-01-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.14",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r0-miner-01-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.4.1.3",
+  "note": "Civil commotion, strike, judicial injunction or order."
+ },
+ {
+  "ref": "r0-miner-02-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1",
+  "note": "Item 3 is the option when neither items 1 nor 2 used.",
+  "corrected_fact": "Two layers (item 3) are used when neither full self-adhered deck nor self-adhered joint strips are used."
+ },
+ {
+  "ref": "r0-miner-05-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. (FBC site PDF) p.9",
+  "note": "Open valley 16 in (24 in stretch-out), 1 in diverter, 1 in returns."
+ },
+ {
+  "ref": "r0-miner-01-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 111.1",
+  "note": "Exception: no CO for work exempt under 105.2."
+ },
+ {
+  "ref": "r0-miner-02-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 item 2",
+  "note": "AAMA 711 Level 3, exposure up to 176 F."
+ },
+ {
+  "ref": "r0-miner-02-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1511.5; FBCEB 706.5",
+  "note": "Matches both sections."
+ },
+ {
+  "ref": "r0-miner-06-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "steep-slope-2025 p.226",
+  "note": "3 in generally; 2 in min for very steep slopes."
+ },
+ {
+  "ref": "r0-miner-03-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.16.1",
+  "note": "Structural frame and roof construction per Table 601."
+ },
+ {
+  "ref": "r0-miner-02-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 item 3",
+  "note": "Through sheathing or at least 3/4 in into it."
+ },
+ {
+  "ref": "r0-miner-04-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(j)(1),(2),(4)",
+  "note": "All three points match."
+ }
+]

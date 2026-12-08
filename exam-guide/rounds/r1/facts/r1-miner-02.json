@@ -1,0 +1,1299 @@
+[
+ {
+  "id": "r1-miner-02-001",
+  "ch": 14,
+  "section": "General safety (Subpart C)",
+  "fact": "Employer safety programs must include frequent and regular jobsite, material and equipment inspections by competent persons the employer designates.",
+  "src": "1926.20(b)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-002",
+  "ch": 14,
+  "section": "General safety (Subpart C)",
+  "fact": "Noncompliant tools or equipment must be tagged or have controls locked inoperable, or be physically removed from the work.",
+  "src": "1926.20(b)(3)",
+  "conflict": "",
+  "item": "Unsafe equipment"
+ },
+ {
+  "id": "r1-miner-02-003",
+  "ch": 14,
+  "section": "General safety (Subpart C)",
+  "fact": "Only employees qualified by training or experience may operate equipment and machinery.",
+  "src": "1926.20(b)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-004",
+  "ch": 14,
+  "section": "General safety (Subpart C)",
+  "fact": "A specific standard that fits a condition prevails over a different general standard covering the same condition.",
+  "src": "1926.20(d)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-005",
+  "ch": 14,
+  "section": "General safety (Subpart C)",
+  "fact": "Each employee not given required PPE or required training may count as a separate violation.",
+  "src": "1926.20(f)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-006",
+  "ch": 14,
+  "section": "General safety (Subpart C)",
+  "fact": "Workers handling poisons, caustics, flammable liquids, gases or toxic materials must be trained on safe handling, hazards, hygiene and protective measures.",
+  "src": "1926.21(b)(3),(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-007",
+  "ch": 14,
+  "section": "General safety (Subpart C)",
+  "fact": "Where harmful plants or animals are present, exposed workers must be told the hazards, how to avoid injury, and first aid steps.",
+  "src": "1926.21(b)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-008",
+  "ch": 14,
+  "section": "General safety (Subpart C)",
+  "fact": "Scrap lumber with protruding nails and other debris must be kept cleared from work areas, passageways and stairs.",
+  "src": "1926.25(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-009",
+  "ch": 14,
+  "section": "General safety (Subpart C)",
+  "fact": "Containers for garbage, oily, flammable or hazardous wastes (caustics, acids, harmful dusts) must have covers; waste removed at frequent regular intervals.",
+  "src": "1926.25(c)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-010",
+  "ch": 14,
+  "section": "General safety (Subpart C)",
+  "fact": "Definitions: \"shall\" means mandatory; \"should\" means recommended.",
+  "src": "1926.32(q),(r)",
+  "conflict": "",
+  "item": "Shall vs should"
+ },
+ {
+  "id": "r1-miner-02-011",
+  "ch": 14,
+  "section": "General safety (Subpart C)",
+  "fact": "Authorized (designated) person: one the employer approves or assigns to do a specific duty or be at a specific jobsite location.",
+  "src": "1926.32(d),(i)",
+  "conflict": "",
+  "item": "Authorized person"
+ },
+ {
+  "id": "r1-miner-02-012",
+  "ch": 14,
+  "section": "General safety (Subpart C)",
+  "fact": "Safety factor: ratio of a member's ultimate breaking strength to its actual working stress or safe load in use.",
+  "src": "1926.32(n)",
+  "conflict": "",
+  "item": "Safety factor"
+ },
+ {
+  "id": "r1-miner-02-013",
+  "ch": 14,
+  "section": "General safety (Subpart C)",
+  "fact": "Emergency action plan minimum elements: escape routes, critical-operations shutdown, headcount after evacuation, rescue and medical duties, reporting method, contact names.",
+  "src": "1926.35(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-014",
+  "ch": 14,
+  "section": "General safety (Subpart C)",
+  "fact": "Emergency action plan must be reviewed with each covered employee when first developed, when their duties change, and whenever the plan changes.",
+  "src": "1926.35(e)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-015",
+  "ch": 14,
+  "section": "Sanitation, first aid, light (Subpart D)",
+  "fact": "With no reasonably accessible clinic or hospital, a person holding a valid first-aid certificate (Red Cross or equivalent) must be at the worksite.",
+  "src": "1926.50(c)",
+  "conflict": "",
+  "item": "First-aid person"
+ },
+ {
+  "id": "r1-miner-02-016",
+  "ch": 14,
+  "section": "Sanitation, first aid, light (Subpart D)",
+  "fact": "First aid kit: weatherproof container, individually sealed items, checked before going to each job and at least weekly.",
+  "src": "1926.50(d)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-017",
+  "ch": 14,
+  "section": "Sanitation, first aid, light (Subpart D)",
+  "fact": "Where 911 is unavailable, post phone numbers of physicians, hospitals or ambulances; if 911 cannot get caller location, post site latitude/longitude or location info.",
+  "src": "1926.50(f)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-018",
+  "ch": 14,
+  "section": "Sanitation, first aid, light (Subpart D)",
+  "fact": "Where corrosive materials can reach eyes or body, quick drenching or flushing facilities must be in the work area.",
+  "src": "1926.50(g)",
+  "conflict": "",
+  "item": "Eyewash/drench"
+ },
+ {
+  "id": "r1-miner-02-019",
+  "ch": 14,
+  "section": "Sanitation, first aid, light (Subpart D)",
+  "fact": "Drinking water containers must close tightly and have a tap; no dipping water out; common drinking cup prohibited.",
+  "src": "1926.51(a)(2),(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-020",
+  "ch": 14,
+  "section": "Sanitation, first aid, light (Subpart D)",
+  "fact": "Toilets: 20 or fewer workers, 1; 20 or more, 1 seat and 1 urinal per 40 workers; 200 or more, 1 seat and 1 urinal per 50.",
+  "src": "1926.51(c) Table D-1",
+  "conflict": "",
+  "item": "Toilets required"
+ },
+ {
+  "id": "r1-miner-02-021",
+  "ch": 14,
+  "section": "Sanitation, first aid, light (Subpart D)",
+  "fact": "Toilet rule does not apply to mobile crews with transportation readily available to nearby toilets.",
+  "src": "1926.51(c)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-022",
+  "ch": 14,
+  "section": "Sanitation, first aid, light (Subpart D)",
+  "fact": "Where showers are required, provide one shower per 10 employees of each sex required to shower on the same shift.",
+  "src": "1926.51(f)(4)(ii)",
+  "conflict": "",
+  "item": "Showers",
+  "mm": {
+   "item": "Showers",
+   "min": "1 per 10 workers",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-02-023",
+  "ch": 14,
+  "section": "Sanitation, first aid, light (Subpart D)",
+  "fact": "No eating or drinking in toilet rooms or any area exposed to a toxic material.",
+  "src": "1926.51(g)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-024",
+  "ch": 14,
+  "section": "Sanitation, first aid, light (Subpart D)",
+  "fact": "Noise Table D-2 extra rows: 92 dBA 6 hr; 97 dBA 3 hr; 102 dBA 1.5 hr; 105 dBA 1 hr; 110 dBA 0.5 hr; 115 dBA 0.25 hr.",
+  "src": "1926.52 Table D-2",
+  "conflict": "",
+  "item": "Noise table extra rows"
+ },
+ {
+  "id": "r1-miner-02-025",
+  "ch": 14,
+  "section": "Sanitation, first aid, light (Subpart D)",
+  "fact": "Mixed noise: Fe = T1/L1 + T2/L2 + ...; exposure exceeds the limit when Fe is over 1.",
+  "src": "1926.52(d)(2)",
+  "conflict": "",
+  "item": "Noise dose formula"
+ },
+ {
+  "id": "r1-miner-02-026",
+  "ch": 14,
+  "section": "Sanitation, first aid, light (Subpart D)",
+  "fact": "Noise measured on the A-scale at slow response; peaks repeating at 1 second or less count as continuous noise.",
+  "src": "1926.52(a),(c)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-027",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Construction hearing conservation program is required whenever levels exceed Table D-2 (90 dBA 8 hr); 85 dBA comes from general industry 1910.95.",
+  "src": "1926.52(d)(1)",
+  "conflict": "Guide practice key says 85 dBA triggers a hearing conservation program, unqualified."
+ },
+ {
+  "id": "r1-miner-02-028",
+  "ch": 14,
+  "section": "Sanitation, first aid, light (Subpart D)",
+  "fact": "Noise over the table: use feasible engineering or administrative controls first; PPE only if they fail.",
+  "src": "1926.52(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-029",
+  "ch": 14,
+  "section": "Sanitation, first aid, light (Subpart D)",
+  "fact": "Illumination: 10 foot-candles in shops, plant, equipment rooms, indoor toilets; 30 foot-candles in first aid stations, infirmaries and offices.",
+  "src": "1926.56 Table D-3",
+  "conflict": "",
+  "item": "Lighting 10 / 30 fc"
+ },
+ {
+  "id": "r1-miner-02-030",
+  "ch": 14,
+  "section": "Sanitation, first aid, light (Subpart D)",
+  "fact": "5 foot-candles also covers indoor warehouses, corridors, hallways, exitways and general underground work areas.",
+  "src": "1926.56 Table D-3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-031",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "PPE is employer paid; exceptions: non-specialty safety-toe shoes and prescription safety glasses worn off site, everyday clothing, weather gear like sunscreen.",
+  "src": "1926.95(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-032",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Employer must pay for replacement PPE unless the employee lost or intentionally damaged it.",
+  "src": "1926.95(d)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-033",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "PPE must be of safe design and selected to properly fit each affected employee.",
+  "src": "1926.95(c)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-034",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Safety-toe footwear must meet ANSI Z41.1; hard hats ANSI Z89.1, with high-voltage protection per its electrical insulation section.",
+  "src": "1926.96, 1926.100(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-035",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Flying-object hazards require eye protection with side protection; clip-on side shields are acceptable.",
+  "src": "1926.102(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-036",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Workers wearing prescription lenses need protectors with the prescription built in or that fit over the glasses.",
+  "src": "1926.102(a)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-037",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Welding filter shades: soldering 2; torch brazing 3 or 4; light gas welding 4 or 5; shielded metal-arc with small electrodes 10.",
+  "src": "1926.102 Table E-1",
+  "conflict": "",
+  "item": "Welding lens shades"
+ },
+ {
+  "id": "r1-miner-02-038",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Ear inserts must be fitted or determined individually by competent persons; plain cotton is not acceptable.",
+  "src": "1926.101(b),(c)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-039",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Construction respiratory protection rules are identical to general industry 1910.134.",
+  "src": "1926.103",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-040",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Lifeline, belt or lanyard that has arrested a fall (in-service load) must be removed from service permanently.",
+  "src": "1926.104(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-041",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Subpart E lifelines anchor above the work to a member holding 5,400 lb dead weight; lanyard rope nominal breaking strength 5,400 lb.",
+  "src": "1926.104(b),(d)",
+  "conflict": "",
+  "item": "Lifeline anchor (E)",
+  "mm": {
+   "item": "Lifeline anchor, 1926.104",
+   "min": "5,400 lb",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-02-042",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Lifelines: 3/4 in manila or equal, 5,000 lb breaking strength; 7/8 in wire-core manila where cutting or abrasion is possible.",
+  "src": "1926.104(c)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-043",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Belt and lanyard hardware: drop forged or pressed steel, resisting 4,000 lb tensile load without cracking or deforming.",
+  "src": "1926.104(e),(f)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-044",
+  "ch": 14,
+  "section": "FALL PROTECTION (SUBPART M)",
+  "fact": "Subpart E nets (1926.105): required over 25 ft; extend 8 ft past the edge; hang no more than 25 ft below; edge ropes 5,000 lb.",
+  "src": "1926.105(a),(c),(d)",
+  "conflict": "Guide gives only Subpart M net rules (30 ft max below, 8/10/13 ft extension).",
+  "item": "Nets, 1926.105"
+ },
+ {
+  "id": "r1-miner-02-045",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Over or near water: Coast Guard-approved life jackets, inspected before and after each use; ring buoys with 90 ft of line, 200 ft apart max; a skiff.",
+  "src": "1926.106",
+  "conflict": "",
+  "item": "Work over water"
+ },
+ {
+  "id": "r1-miner-02-046",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "One or more 2A extinguishers on each floor; in multistory buildings at least one next to a stairway.",
+  "src": "1926.150(c)(1)(iv)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-047",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "10B extinguisher within 50 ft also applies where more than 5 lb of flammable gas is used; not vehicle fuel tanks.",
+  "src": "1926.150(c)(1)(vi)",
+  "conflict": "Guide mentions only 5 gal of liquid."
+ },
+ {
+  "id": "r1-miner-02-048",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Carbon tetrachloride and other toxic vaporizing-liquid extinguishers are prohibited.",
+  "src": "1926.150(c)(1)(vii)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-049",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "100 ft or less of 1-1/2 in hose with a nozzle delivering 25 gpm or more may replace an extinguisher rated 2A or less.",
+  "src": "1926.150(c)(2)(i)",
+  "conflict": "",
+  "item": "1-1/2 in hose substitute"
+ },
+ {
+  "id": "r1-miner-02-050",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Jobsite alarm system must alert workers and the local fire department; alarm code posted at phones and employee entrances.",
+  "src": "1926.150(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-051",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Engine exhaust piped outside the building must keep at least 6 in from combustible material.",
+  "src": "1926.151(a)(2)",
+  "conflict": "",
+  "item": "Exhaust clearance",
+  "mm": {
+   "item": "Exhaust pipe to combustibles",
+   "min": "6 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-02-052",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Post \"No Smoking or Open Flame\" signs at or near operations that are fire hazards.",
+  "src": "1926.151(a)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-053",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Temporary buildings inside a structure: noncombustible or 1-hour fire resistant; outside ones at least 10 ft from other buildings.",
+  "src": "1926.151(b)",
+  "conflict": "",
+  "item": "Temporary buildings"
+ },
+ {
+  "id": "r1-miner-02-054",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Open-yard combustible piles 20 ft high max; no combustible material stored outdoors within 10 ft of a building.",
+  "src": "1926.151(c)(1),(5)",
+  "conflict": "",
+  "item": "Yard combustible piles",
+  "mm": {
+   "item": "Outdoor combustible pile height",
+   "min": "",
+   "max": "20 ft"
+  }
+ },
+ {
+  "id": "r1-miner-02-055",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Indoor storage: 36 in clear below sprinkler deflectors; nothing within 36 in of a fire door opening; 1-hour barrier between noncompatible materials.",
+  "src": "1926.151(d)",
+  "conflict": "",
+  "item": "Indoor storage clearances",
+  "mm": {
+   "item": "Storage below sprinkler deflectors",
+   "min": "36 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-02-056",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Safety can: approved closed container of 5 gal or less with flash-arresting screen, spring-closing lid and spout cover.",
+  "src": "1926.155(l)",
+  "conflict": "",
+  "item": "Safety can"
+ },
+ {
+  "id": "r1-miner-02-057",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Flammable liquids of 5 gal or less must be handled in approved safety cans or DOT containers; 1 gal or less may stay in the original container.",
+  "src": "1926.152(a)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-058",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Flammable liquids may not be stored in exits, stairways or areas used for safe passage.",
+  "src": "1926.152(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-059",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Transferring flammable liquid by air pressure on the container is prohibited; use closed piping, safety cans, top-draw devices, gravity or pump with self-closing valve.",
+  "src": "1926.152(a)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-060",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Storage cabinet limit is 60 gal of Category 1 to 3 liquids or 120 gal of Category 4; over 3 cabinets requires an inside storage room.",
+  "src": "1926.152(b)(3)",
+  "conflict": "Guide gives only 60 gal per cabinet.",
+  "mm": {
+   "item": "Category 4 liquid per cabinet",
+   "min": "",
+   "max": "120 gal"
+  }
+ },
+ {
+  "id": "r1-miner-02-061",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Outdoor flammable container storage: 1,100 gal max per pile, 5 ft between piles, piles at least 20 ft from buildings.",
+  "src": "1926.152(c)(1)",
+  "conflict": "",
+  "item": "Outdoor flammable piles"
+ },
+ {
+  "id": "r1-miner-02-062",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "20-B extinguisher outside and within 10 ft of the door of a room storing over 60 gal of flammable liquid.",
+  "src": "1926.152(d)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-063",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Outside flammable liquid storage area: 20-B extinguisher between 25 ft and 75 ft away.",
+  "src": "1926.152(d)(2)",
+  "conflict": "",
+  "item": "20-B at outdoor storage",
+  "mm": {
+   "item": "20-B from outdoor flammable storage",
+   "min": "25 ft",
+   "max": "75 ft"
+  }
+ },
+ {
+  "id": "r1-miner-02-064",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Category 1, 2 or 3 flammable liquids must be bonded during container-to-container transfer and used only with no ignition source within 50 ft.",
+  "src": "1926.152(e)(2), (f)(3)",
+  "conflict": "",
+  "item": "Bonding and 50 ft"
+ },
+ {
+  "id": "r1-miner-02-065",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Flammable liquid categories: Cat 1 and 2 flash below 73.4 F; Cat 3 73.4 to 140 F; Cat 4 over 140 to 199.4 F.",
+  "src": "1926.155(h)",
+  "conflict": "",
+  "item": "Flammable categories"
+ },
+ {
+  "id": "r1-miner-02-066",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Welding on LP-Gas containers is prohibited; LP-Gas storage inside buildings is prohibited.",
+  "src": "1926.153(b),(j)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-067",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Outdoor LP-Gas storage from buildings: 500 lb or less 0 ft; 501 to 6,000 lb 10 ft; 6,001 to 10,000 lb 20 ft; over 10,000 lb 25 ft.",
+  "src": "1926.153(k) Table F-3",
+  "conflict": "",
+  "item": "LP-Gas storage distances"
+ },
+ {
+  "id": "r1-miner-02-068",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "LP-Gas storage locations need at least one 20-B:C portable extinguisher.",
+  "src": "1926.153(l)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-069",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Filling portable LP-Gas containers from storage must be at least 50 ft from the nearest building.",
+  "src": "1926.153(e)(2)",
+  "conflict": "",
+  "mm": {
+   "item": "Portable LP-Gas filling from building",
+   "min": "50 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-02-070",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "LP-Gas heaters indoors: heater 6 ft from any LP container; separate heater-container units 20 ft apart; one cylinder 245 lb water capacity (100 lb LP) max.",
+  "src": "1926.153(h)(12)-(14)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-071",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Heaters not rated for wood floors rest on insulation or 1 in concrete extending 2 ft beyond the heater; solid fuel salamanders banned in buildings and on scaffolds.",
+  "src": "1926.154(b)(3),(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-072",
+  "ch": 14,
+  "section": "FIRE AND HOT WORK (SUBPART F)",
+  "fact": "Radiant room heaters need 36 in side and rear clearance and 18 in at the chimney connector (circulating type 12/12/18).",
+  "src": "1926.154 Table F-4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-073",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Floor load limits in psf must be posted in storage areas, except slab on grade and single-family or wood-framed multifamily homes.",
+  "src": "1926.250(a)(2)(ii)",
+  "conflict": "",
+  "item": "Posted floor loads"
+ },
+ {
+  "id": "r1-miner-02-074",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Loose brick stacks over 4 ft taper back 2 in per foot of height; block stacks over 6 ft taper back 1/2 block per tier.",
+  "src": "1926.250(b)(6),(7)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-075",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Lumber piles 20 ft high max (16 ft if handled by hand), on level, solidly supported sills; used lumber de-nailed first.",
+  "src": "1926.250(b)(8)",
+  "conflict": "Guide lists only the 16 ft manual limit.",
+  "mm": {
+   "item": "Lumber pile (machine handled)",
+   "min": "",
+   "max": "20 ft"
+  }
+ },
+ {
+  "id": "r1-miner-02-076",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Workers on stored material in silos, hoppers or tanks must wear personal fall arrest equipment.",
+  "src": "1926.250(b)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-077",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Rigging must carry the maker's permanent safe-working-load marking; unmarked rigging may not be used.",
+  "src": "1926.251(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-078",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Custom lifting accessories (grabs, hooks, clamps) must be marked and proof-tested to 125% of rated load before use.",
+  "src": "1926.251(a)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-079",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Wire rope removed when visible broken wires in any 8 diameters exceed 10% of total wires, or other wear, corrosion or defect shows.",
+  "src": "1926.251(c)(4)(iv)",
+  "conflict": "Guide says 10 broken wires in one lay or 5 in one strand (a different standard).",
+  "item": "Wire rope removal"
+ },
+ {
+  "id": "r1-miner-02-080",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Wire rope eye splices need at least 3 full tucks; eyes may not be formed with wire rope clips or knots.",
+  "src": "1926.251(c)(4)(i),(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-081",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "No shock loading; do not pull a sling from under a resting load; pad slings at sharp edges; keep hands out while tightening.",
+  "src": "1926.251(c)(9)-(12)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-082",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Fiber core wire rope slings exposed over 200 F are permanently removed; fiber rope slings usable from -20 F to 180 F.",
+  "src": "1926.251(c)(14),(d)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-083",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Synthetic web slings: nylon and polyester 180 F max, polypropylene 200 F; nylon barred near acids, polyester and polypropylene near caustics.",
+  "src": "1926.251(e)(6),(7)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-084",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Web sling removal: acid or caustic burns, melting or charring, snags, punctures, tears, cuts, broken stitches, distorted fittings.",
+  "src": "1926.251(e)(8)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-085",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Hooks with no maker's rating must be tested to twice the intended safe working load before use.",
+  "src": "1926.251(f)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-086",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Solvent waste, oily rags and flammable liquids kept in fire-resistant covered containers until removed from the site.",
+  "src": "1926.252(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-087",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "No one may enter the barricaded drop zone under floor-hole debris dropping until debris handling above stops; post warning signs at each level.",
+  "src": "1926.252(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-088",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Tools furnished by employer or employee must be kept in safe condition; tools designed for guards must use them.",
+  "src": "1926.300(a),(b)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-089",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Fan blades less than 7 ft above the floor must be guarded, with guard openings no larger than 1/2 in.",
+  "src": "1926.300(b)(5)",
+  "conflict": "",
+  "item": "Fan blade guard"
+ },
+ {
+  "id": "r1-miner-02-090",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Drills, fastener drivers, grinders over 2 in, sanders and reciprocating saws need a momentary on-off switch; lock-on allowed if one motion turns it off.",
+  "src": "1926.300(d)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-091",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Wrenches with sprung jaws, impact tools with mushroomed heads, and split or loose wood handles are not allowed.",
+  "src": "1926.301(b)-(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-092",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Air hoses over 1/2 in inside diameter need a safety device at the supply or branch to reduce pressure if the hose fails.",
+  "src": "1926.302(b)(7)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-093",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Pneumatic tools secured to the hose by positive means; impact tools need safety clips or retainers.",
+  "src": "1926.302(b)(1),(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-094",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Airless spray guns at 1,000 psi or more need a trigger safety device, or a diffuser nut plus nozzle tip guard.",
+  "src": "1926.302(b)(8),(9)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-095",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Fuel-powered tools must be stopped while refueled, serviced or maintained.",
+  "src": "1926.302(c)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-096",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Powder-actuated tools: test daily before loading, load just before firing, never leave loaded, never point at anyone.",
+  "src": "1926.302(e)(2),(5),(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-097",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Powder-actuated fasteners may not go into cast iron, glazed tile, hardened steel, glass block, live rock, face brick or hollow tile, or explosive atmospheres.",
+  "src": "1926.302(e)(7),(10)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-098",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Abrasive wheels ring-tested before mounting; bench grinder work rest within 1/8 in of the wheel; exposure 90 deg (125 deg below spindle).",
+  "src": "1926.303(c)",
+  "conflict": "",
+  "mm": {
+   "item": "Grinder work rest gap",
+   "min": "",
+   "max": "1/8 in"
+  }
+ },
+ {
+  "id": "r1-miner-02-099",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Circular saws over 20 in or over 10,000 peripheral ft/min must have operating speed marked on the blade.",
+  "src": "1926.304(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-100",
+  "ch": 14,
+  "section": "TOOLS, RIGGING AND MATERIALS",
+  "fact": "Jacks: rated capacity marked, positive stop; load cribbed once raised; inspected every 6 months in steady use.",
+  "src": "1926.305",
+  "conflict": "",
+  "item": "Jacks"
+ },
+ {
+  "id": "r1-miner-02-101",
+  "ch": 14,
+  "section": "Electrical (Subpart K)",
+  "fact": "GFCIs required on all 120 V single-phase 15 and 20 A receptacles not part of permanent wiring that workers use.",
+  "src": "1926.404(b)(1)(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-102",
+  "ch": 14,
+  "section": "Electrical (Subpart K)",
+  "fact": "Assured grounding program: written, run by a competent person, cords visually checked before each day's use, tests recorded.",
+  "src": "1926.404(b)(1)(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-103",
+  "ch": 14,
+  "section": "Electrical (Subpart K)",
+  "fact": "AEGCP tests also before first use, after repairs and after suspected damage; fixed cords not exposed to damage every 6 months.",
+  "src": "1926.404(b)(1)(iii)(E)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-104",
+  "ch": 14,
+  "section": "Electrical (Subpart K)",
+  "fact": "Open overhead conductors 600 V or less: 10 ft above grade or platforms, 12 ft over car traffic, 15 ft over truck traffic, 18 ft over streets.",
+  "src": "1926.404(c)(1)(ii)",
+  "conflict": "",
+  "item": "Overhead conductor heights"
+ },
+ {
+  "id": "r1-miner-02-105",
+  "ch": 14,
+  "section": "Electrical (Subpart K)",
+  "fact": "Conductors over walkable roofs: 8 ft insulated, 10 ft covered, 15 ft bare; 3 ft if 300 V or less on slope 4:12 or more.",
+  "src": "1926.404(c)(1)(iv)",
+  "conflict": "",
+  "item": "Conductors over roofs"
+ },
+ {
+  "id": "r1-miner-02-106",
+  "ch": 14,
+  "section": "Electrical (Subpart K)",
+  "fact": "Temporary lamps guarded against contact or breakage; temporary lights not hung by their cords unless designed for it.",
+  "src": "1926.405(a)(2)(ii)(E),(F)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-107",
+  "ch": 14,
+  "section": "Electrical (Subpart K)",
+  "fact": "Flexible cords used only in continuous lengths without splice; hard service cord No. 12 or larger may be spliced if properties are kept.",
+  "src": "1926.405(g)(2)(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-108",
+  "ch": 14,
+  "section": "Electrical (Subpart K)",
+  "fact": "Live parts at 50 V or more must be guarded by enclosure, location or elevation of 8 ft or more.",
+  "src": "1926.403(i)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-109",
+  "ch": 14,
+  "section": "Electrical (Subpart K)",
+  "fact": "Where buried power line location is unknown, workers using jackhammers, bars or hand tools need insulated gloves.",
+  "src": "1926.416(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-110",
+  "ch": 14,
+  "section": "Electrical (Subpart K)",
+  "fact": "Worn or frayed cords are prohibited; extension cords may not be stapled, hung from nails or suspended by wire.",
+  "src": "1926.416(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-111",
+  "ch": 14,
+  "section": "Electrical (Subpart K)",
+  "fact": "Deenergized circuits must be made inoperative and tagged at all points where they can be energized.",
+  "src": "1926.417(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-112",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Locate utilities before opening an excavation; if the utility cannot locate within 24 hours, work may proceed with caution and detection equipment.",
+  "src": "1926.651(b)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-113",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "No one may work under loads handled by lifting or digging equipment; stand clear of vehicles being loaded.",
+  "src": "1926.651(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-114",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Excavations: prevent exposure to flammable gas over 20% of the lower flammable limit.",
+  "src": "1926.651(g)(1)(iii)",
+  "conflict": "Guide cites 10% LFL (confined space rule 1926.1202) only."
+ },
+ {
+  "id": "r1-miner-02-115",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Walkways over excavations need guardrails where 6 ft or more above lower levels.",
+  "src": "1926.651(l)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-116",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "No work in excavations with accumulating water without precautions; water removal equipment monitored by a competent person.",
+  "src": "1926.651(h)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-117",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Competent person inspection also needed after every rainstorm; on finding danger, workers are removed until made safe.",
+  "src": "1926.651(k)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-118",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Without soil classification, slope no steeper than 1-1/2 H to 1 V (34 degrees), the Type C slope.",
+  "src": "1926.652(b)(1)(i)",
+  "conflict": "",
+  "item": "Default slope"
+ },
+ {
+  "id": "r1-miner-02-119",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "No protective system needed if entirely in stable rock, or under 5 ft deep with no cave-in signs per competent person.",
+  "src": "1926.652(a)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-120",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Excavation: any man-made cut, cavity, trench or depression in the earth formed by earth removal.",
+  "src": "1926.650(b)",
+  "conflict": "",
+  "item": "Excavation defined"
+ },
+ {
+  "id": "r1-miner-02-121",
+  "ch": 14,
+  "section": "Cranes near power lines (Subpart CC)",
+  "fact": "Crane Table A clearance (ft by kV): 10 to 50kV; 15 to 200kV; 20 to 350kV; 25 to 500kV; 35 to 750kV; 45 to 1,000kV.",
+  "src": "1926.1408 Table A",
+  "conflict": "",
+  "item": "Crane Table A"
+ },
+ {
+  "id": "r1-miner-02-122",
+  "ch": 14,
+  "section": "Cranes near power lines (Subpart CC)",
+  "fact": "If equipment could come within 20 ft of a line: deenergize and ground, keep 20 ft, or use Table A clearance with encroachment measures.",
+  "src": "1926.1408(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-123",
+  "ch": 14,
+  "section": "Cranes near power lines (Subpart CC)",
+  "fact": "Encroachment measures: planning meeting, nonconductive tag lines, flagged warning line, plus a spotter, proximity alarm, range limit or insulating link.",
+  "src": "1926.1408(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-124",
+  "ch": 14,
+  "section": "Cranes near power lines (Subpart CC)",
+  "fact": "Utility must give requested line voltage within 2 working days.",
+  "src": "1926.1408(c)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-125",
+  "ch": 14,
+  "section": "Cranes near power lines (Subpart CC)",
+  "fact": "Lines are presumed energized until the utility confirms deenergized and visibly grounded, and presumed uninsulated unless confirmed.",
+  "src": "1926.1408(e),(g)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-126",
+  "ch": 14,
+  "section": "Cranes near power lines (Subpart CC)",
+  "fact": "Subpart CC covers powered equipment that hoists and moves suspended loads; excludes excavators, backhoes and forklifts unless rigged to hoist suspended loads.",
+  "src": "1926.1400(a),(c)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-127",
+  "ch": 14,
+  "section": "Cranes near power lines (Subpart CC)",
+  "fact": "Knuckle-boom delivery trucks placing shingle bundles or felt rolls on a roof by fork or cradle, with overload prevention, are exempt from Subpart CC.",
+  "src": "1926.1400(c)(17)(ii)",
+  "conflict": "",
+  "item": "Shingle delivery cranes"
+ },
+ {
+  "id": "r1-miner-02-128",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Silica Table 1, handheld saw: integrated water feed; outdoors no respirator for 4 hr or less, APF 10 over 4 hr; indoors APF 10.",
+  "src": "1926.1153(c) Table 1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-129",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Silica Table 1, fiber-cement saw (8 in blade or less): outdoors only, with dust collection; no respirator needed.",
+  "src": "1926.1153(c) Table 1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-130",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Table 1 tasks totaling over 4 hours per shift use the over-4-hour respirator column for each task.",
+  "src": "1926.1153(c)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-131",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Silica: no dry sweeping or brushing, and no compressed air cleaning, where it adds exposure unless no feasible alternative.",
+  "src": "1926.1153(f)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-132",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Silica written exposure control plan, reviewed at least yearly; a competent person makes frequent and regular inspections.",
+  "src": "1926.1153(g)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-133",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Silica medical exams: baseline within 30 days of assignment, then at least every 3 years.",
+  "src": "1926.1153(h)(2),(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-134",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Lead action level is 30 µg/m3 (8-hr TWA); PEL is 50 µg/m3.",
+  "src": "1926.62(b),(c)",
+  "conflict": "Guide lists only the lead PEL."
+ },
+ {
+  "id": "r1-miner-02-135",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Asbestos rule does not apply to asbestos-containing asphalt roof coatings, cements and mastics.",
+  "src": "1926.1101(a)(8)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-136",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Asbestos Class III is repair and maintenance likely to disturb ACM; Class IV is custodial contact without disturbance.",
+  "src": "1926.1101(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-137",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "PACM: thermal system insulation and surfacing material in buildings built no later than 1980.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "PACM"
+ },
+ {
+  "id": "r1-miner-02-138",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Asbestos roofing removal: remove intact where feasible; wet non-intact material; continuously mist cutting machines; HEPA collect power-cutter dust on BUR.",
+  "src": "1926.1101(g)(8)(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-139",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Removed asbestos roofing may not be dropped or thrown; carry it down or lower by covered chute, crane or hoist by end of shift.",
+  "src": "1926.1101(g)(8)(ii)(E)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-140",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Intact asbestos roofing under 25 sq ft per roof per day removed manually without dust needs no wet methods or HEPA vacuuming.",
+  "src": "1926.1101(g)(8)(ii)(H)",
+  "conflict": "",
+  "mm": {
+   "item": "Asbestos roofing, no wet/HEPA",
+   "min": "",
+   "max": "under 25 sq ft per day"
+  }
+ },
+ {
+  "id": "r1-miner-02-141",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "During asbestos roof removal, isolate roof-level air intakes or shut down the ventilation system.",
+  "src": "1926.1101(g)(8)(ii)(G)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-142",
+  "ch": 14,
+  "section": "PPE AND HEALTH",
+  "fact": "Asbestos is never dry swept or shoveled; HEPA vacuums and wet methods are the required basic controls.",
+  "src": "1926.1101(g)(1),(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-143",
+  "ch": 14,
+  "section": "RECORDS AND REPORTING (1904)",
+  "fact": "Size exemption uses peak employment: 10 or fewer at all times last calendar year; part-time and temporary workers count.",
+  "src": "1904.1(a), 1904.41(b)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-144",
+  "ch": 14,
+  "section": "RECORDS AND REPORTING (1904)",
+  "fact": "Days away counting starts the day after injury, counts calendar days, and may be capped at 180.",
+  "src": "1904.7(b)(3)",
+  "conflict": "",
+  "mm": {
+   "item": "Days away count cap",
+   "min": "",
+   "max": "180 days"
+  }
+ },
+ {
+  "id": "r1-miner-02-145",
+  "ch": 14,
+  "section": "RECORDS AND REPORTING (1904)",
+  "fact": "Recordable also: restricted work or job transfer, and significant injury diagnosed by a physician or licensed health care professional.",
+  "src": "1904.7(b)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-146",
+  "ch": 14,
+  "section": "RECORDS AND REPORTING (1904)",
+  "fact": "Annual 300A summary must be certified by a company executive.",
+  "src": "1904.32(b)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-147",
+  "ch": 14,
+  "section": "RECORDS AND REPORTING (1904)",
+  "fact": "Employee asks for the 300 Log or own 301 report: provide copy by end of the next business day.",
+  "src": "1904.35(b)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-148",
+  "ch": 14,
+  "section": "RECORDS AND REPORTING (1904)",
+  "fact": "Report fatalities only if within 30 days of the incident; hospitalization, amputation or eye loss only if within 24 hours of it.",
+  "src": "1904.39(b)(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-149",
+  "ch": 14,
+  "section": "RECORDS AND REPORTING (1904)",
+  "fact": "Report by phone to 1-800-321-OSHA, to the nearest area office, or online; vehicle crashes in construction work zones are reportable.",
+  "src": "1904.39(a),(b)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-02-150",
+  "ch": 14,
+  "section": "RECORDS AND REPORTING (1904)",
+  "fact": "Electronic 300A submission: 20 to 249 employees in listed industries, or 250 or more; due by March 2 the next year.",
+  "src": "1904.41(a),(c)",
+  "conflict": ""
+ }
+]

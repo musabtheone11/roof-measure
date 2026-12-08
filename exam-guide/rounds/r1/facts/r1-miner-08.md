@@ -1,0 +1,9 @@
+# r1-miner-08: Waterproofing (R161), Walker's (R38), OSHA (R46)
+
+- 150 facts: ch 14 OSHA 58, ch 16 Walker's business 41, ch 13 waterproofing 28, ch 1 math 23.
+- Sources: R161.md, R38.md, R46.md, the three tab and highlight sheets, explained_study_guide.txt, and eCFR 29 CFR 1926 (public domain) for values the tab sheets leave "in book" (arrest force 1,800/900 lb, 20-B within 10 ft, ladder wells, trestle rungs, hoistway bars, wrecking ball 25%).
+- Biggest gaps: Walker's roofing quantities appear nowhere in the guide (6 nails, 11 ga nail, starter course doubled, porcelain shingles, wood shingle bundles, corrugated side and end laps, V-crimp, EPDM 30 to 90 mil, skylight labor). Walker's finance and contract detail is also missing (gap loans, points, FUTA, contract documents, Instructions to Bidders), along with the truss details (Howe, clerestory, Belgian cost, 4 ft spacing).
+- OSHA gaps: the PFAS arrest force limits, the 500 lb warning line, the 5,000 lb lanyard, the fixed ladder 7 in clearance and wells, the short-term establishment log, QLFT, employee-owned PPE, Subpart P distress, the 1/2H:1V cutback, and steel erection at four floors or 48 ft.
+- R161 gaps: temporary waterproofing specs, snow in the precipitation rule, the electronic leak detection limit, material list counts, the glass mat ply, and the mastic and emulsion interior masonry use.
+- Conflicts: the guide says PERT = "Program..." but Walker's prints "Project..." (p. 63). A guide key gives the Walker's felt lap allowance as 20%, but Walker's p. 485 gives 32 sq ft per 432 roll (8 sq ft per 100). Nets: 1926.105(c)(1) says 25 ft and Subpart M says 30 ft. The guide gives the scaffold tie repeat as 26 ft only; narrow scaffolds (3 ft wide or less) repeat every 20 ft.
+- No guide errors found beyond these. The guide's crystalline line presents the positive side as an equal use, but R161 says it is typically negative side.

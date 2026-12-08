@@ -1,0 +1,310 @@
+[
+ {
+  "ref": "r0-miner-06-010",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Outside HVHZ, FBC 1507.3 sets no tile head lap number; laps, slope and underlayment follow the FRSA/TRI manual, 7th edition, or the manufacturer.",
+  "src": "FBC 1507.3.3, 1507.3.8"
+ },
+ {
+  "ref": "r0-miner-05-008",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Tile profiles: flat or low profile rise 1/2 in or less; medium over 1/2 in with rise-to-width 1:5 or less; high profile over 1:5.",
+  "src": "FRSA/TRI manual 6th ed. glossary pp. 51 to 52"
+ },
+ {
+  "ref": "r0-miner-03-041",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "FBC defines a vegetative roof as an assembly that waterproofs and usually insulates the roof and includes vegetation and landscape elements by design.",
+  "src": "FBC 1502"
+ },
+ {
+  "ref": "r0-miner-04-092",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "SDS copies must be readily accessible to workers during each shift; electronic access is fine if nothing blocks it.",
+  "src": "1910.1200(g)(8)"
+ },
+ {
+  "ref": "r0-miner-05-027",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Horizontal battens: nominal 1 x 2 in minimum, 4 ft max length unless 1/2 in weep holes every 4 ft; 1/2 in gaps at ends.",
+  "src": "FRSA/TRI manual 6th ed. pp. 3, 12"
+ },
+ {
+  "ref": "r0-miner-02-004",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Structural metal panels that need no substrate or underlayment are exempt from 1507.1.1.1.",
+  "src": "FBC 1507.1.1 Exc. 2"
+ },
+ {
+  "ref": "r0-miner-06-044",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "SMACNA: conductor head at least 2 in wider than the scupper; with no built-in overflow, set its top 1 in below the scupper.",
+  "src": "R95 pp. 1.60, 1.66"
+ },
+ {
+  "ref": "r0-miner-01-072",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "After a stop work order, only work directed to remove a violation or unsafe condition may continue; otherwise penalties apply.",
+  "src": "FBC 115.3"
+ },
+ {
+  "ref": "r0-miner-02-066",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Wind-borne debris region: within 1 mile of the coastal mean high water line where Vult is 130 mph or more, or anywhere Vult is 140 mph or more.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r0-miner-06-048",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Reroof: an adhered existing ice barrier membrane may stay and be covered with a new ice barrier layer.",
+  "src": "FBC 1511.3"
+ },
+ {
+  "ref": "r0-miner-02-001",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "FBC 1507.1.1 underlayment rules apply to roof slopes of 2:12 and greater.",
+  "src": "FBC 1507.1.1"
+ },
+ {
+  "ref": "r0-miner-02-027",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "An existing self-adhered underlayment may stay on a reroof if verified, with deck renailing per FBCEB 706.7.1; new approved underlayment goes over it.",
+  "src": "FBC 1511.1 Exc. 2, 1507.1.1.1 item 1 Exc. 2"
+ },
+ {
+  "ref": "r0-miner-05-017",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Two-ply base sheet: self-adhered or nailed with tin tags or cap nails; 6 in side laps, 4 in headlaps, 4 in up vertical surfaces.",
+  "src": "FRSA/TRI manual 6th ed. p. 8"
+ },
+ {
+  "ref": "r0-miner-01-022",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Ordinary minor repairs may skip a permit with building official approval, if no structural cutting, egress change, or piping, wiring or mechanical work.",
+  "src": "FBC 105.2.2"
+ },
+ {
+  "ref": "r0-miner-06-031",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Secondary scuppers: opening at least 4 in high, width equal to the circumference of the required roof drain.",
+  "src": "FBC-P 1108.3"
+ },
+ {
+  "ref": "r0-miner-02-024",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Table 1507.1.1.1, taped joints, 4:12 and up: one layer shingle fashion from the eave, side laps 4 in, end laps 6 in offset 6 ft.",
+  "src": "FBC Table 1507.1.1.1"
+ },
+ {
+  "ref": "r0-miner-01-042",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "For one- and two-family permits, agencies may not require inspection of parts of the property not affected by the work.",
+  "src": "FBC 105.16"
+ },
+ {
+  "ref": "r0-miner-02-034",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "25% rule exception: a roof built, repaired or replaced under the 2007 FBC or later needs only the repaired portion to meet current code.",
+  "src": "FBC 1511.1.1 Exc., FBCEB 706.1.1 Exc."
+ },
+ {
+  "ref": "r0-miner-05-012",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Storm clip (hurricane clip): a device at or near the tile nose that resists wind uplift.",
+  "src": "FRSA/TRI manual 6th ed. glossary p. 53"
+ },
+ {
+  "ref": "r0-miner-03-032",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Storm drain pipe size may not be reduced in the direction of flow.",
+  "src": "FBC-P 1101.5"
+ },
+ {
+  "ref": "r0-miner-02-065",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Reroof dead load increase of 5% or less on supporting members needs no structural upgrade.",
+  "src": "FBCEB 707.2 Exc. 1, 2"
+ },
+ {
+  "ref": "r0-miner-05-094",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Unvented attic in Florida zones 1 and 2: air-impermeable insulation against the deck, R-5 rigid above deck, or a vapor diffusion port.",
+  "src": "FBC 1203.3 item 5, Table 1203.3"
+ },
+ {
+  "ref": "r0-miner-01-049",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Prior lawful permits are not affected by a new code if work was pursued in good faith within 180 days of its effective date.",
+  "src": "FBC 107.3.2"
+ },
+ {
+  "ref": "r0-miner-05-083",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "FBC drip edge nails 4 in o.c. (not 12 in) where Vasd is 110 mph or more or mean roof height exceeds 33 ft.",
+  "src": "FBC 1507.2.9.3; R201 RAS 111 notes"
+ },
+ {
+  "ref": "r0-miner-01-044",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "It is unlawful to place a load on any floor or roof greater than the code permits.",
+  "src": "FBC 106.3"
+ },
+ {
+  "ref": "r0-miner-01-021",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "FBC 2023 105.2 lists permit exemptions only for gas, mechanical and plumbing; no building items, so no 120 sq ft shed exemption. Exemptions never authorize code violations.",
+  "src": "FBC 105.2"
+ },
+ {
+  "ref": "r0-miner-03-012",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Conductors, leaders and storm drains are sized on the 100-year hourly rainfall rate from Figure 1106.1, or approved local weather data.",
+  "src": "FBC-P 1106.1"
+ },
+ {
+  "ref": "r0-miner-03-023",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Semicircular gutters are sized by gpm from Table 1106.6 by gutter size and slope, e.g. 3 x 5 in at 1/2 in per ft = 225 gpm.",
+  "src": "FBC-P 1106.6"
+ },
+ {
+  "ref": "r0-miner-06-013",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Tile goes only over solid sheathing unless the system is designed and tested per FBC 1609.6.2 for spaced structural sheathing boards.",
+  "src": "FBC 1507.3.1"
+ },
+ {
+  "ref": "r0-miner-05-021",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Tile underlayment nails or cap nails: 12 ga minimum, 1 in into the deck or through it; tin tags 1-5/8 to 2 in diameter, 32 ga.",
+  "src": "FRSA/TRI manual 6th ed. p. 5"
+ },
+ {
+  "ref": "r0-miner-03-027",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "FBC-P 2023 Section 1105 says roof drains follow the manufacturer, membrane must not block the inlet, and size from flow rate at maximum ponding head.",
+  "src": "FBC-P 1105, 1105.2"
+ },
+ {
+  "ref": "r0-miner-04-074",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Ground-fault protection on construction sites: either GFCIs or an assured equipment grounding conductor program (AEGCP).",
+  "src": "1926.404(b)(1)(i)"
+ },
+ {
+  "ref": "r0-miner-02-053",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Secondary water barrier exemptions: continuous roof systems under 2:12, and clay or concrete tile installed to the FBC.",
+  "src": "FBCEB 706.7.2 Exc."
+ },
+ {
+  "ref": "r0-miner-04-065",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Fixed ladder safety device: survives an 18 in drop of 500 lb, activates within 2 ft, limits descent to 7 ft per second.",
+  "src": "1926.1053(a)(22)"
+ },
+ {
+  "ref": "r0-miner-04-079",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "AEGCP tests: grounding conductor continuity, and correct attachment of the grounding conductor at each receptacle and plug.",
+  "src": "1926.404(b)(1)(iii)(D)"
+ },
+ {
+  "ref": "r0-miner-04-091",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "OSHA does not enforce SDS sections 12 to 15 (ecological, disposal, transport, regulatory).",
+  "src": "1910.1200(g)(2) Note 2"
+ },
+ {
+  "ref": "r0-miner-05-096",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Vapor diffusion port: within 12 in of roof high point, area at least 1/600 of ceiling, membrane 20 perms or more, roof slope 3:12 minimum.",
+  "src": "FBC 1203.3 item 5.2"
+ },
+ {
+  "ref": "r0-miner-04-080",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "AEGCP tests are done before first use, after repairs, after suspected damage, and every 3 months (6 months for fixed, protected cords).",
+  "src": "1926.404(b)(1)(iii)(E)"
+ },
+ {
+  "ref": "r0-miner-02-070",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "In the wind-borne debris region, glazing within 30 ft of grade needs the ASTM E1996 large missile test; above 30 ft the small missile test.",
+  "src": "FBC 1609.1.2"
+ },
+ {
+  "ref": "r0-miner-04-032",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Repair bracket scaffolds: brackets secured by wire rope at least 1/2 in diameter; turnbuckle at least 1 in.",
+  "src": "1926.452(x)(1),(7)"
+ },
+ {
+  "ref": "r0-miner-01-011",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Local option owner exemptions: owner work max 1,000 sq ft or primary structure size; nonowner work max $5,000 per 12 months; certified 10 days before use.",
+  "src": "FBC 102.2.5"
+ },
+ {
+  "ref": "r0-miner-04-022",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Crawling boards run from the roof peak to the eaves and are secured by ridge hooks or equal.",
+  "src": "1926.452(m)"
+ },
+ {
+  "ref": "r0-miner-01-012",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Existing rooftop mechanical equipment need not meet current code, except during reroofing when it is replaced or moved and does not comply.",
+  "src": "FBC 102.8"
+ },
+ {
+  "ref": "r0-miner-02-073",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "BUR, mod bit, single-ply, metal panels on a solid deck and other membranes are uplift tested by FM 4474, UL 580 or UL 1897.",
+  "src": "FBC 1504.3.1"
+ }
+]

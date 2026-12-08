@@ -1,0 +1,2 @@
+- blocked host: www.whistleblowers.gov (proxy refused); used eCFR 29 CFR 1977.15 instead
+- https://www.osha.gov/whistleblower: returns 404, no login involved

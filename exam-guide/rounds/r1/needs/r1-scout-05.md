@@ -1,0 +1,5 @@
+- blocked host: prometric.com
+- blocked host: utahboi.provexam.com
+- blocked host: www.oregon.gov
+- blocked: examzify utah sample PDF (S3 403)
+- OEP /practice pages show only first 20 of 100 questions with keys; rest needs the app (login/quiz mode not tried)

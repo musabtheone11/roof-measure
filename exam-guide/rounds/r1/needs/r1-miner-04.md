@@ -1,0 +1,2 @@
+- blocked host: codes.iccsafe.org (403 on FBC 2023 Ch. 15 and Test Protocols)
+- https://codes.iccsafe.org/content/FLTP2023P1: full 2023 Test Protocols (RAS 137, TAS 100, 102, 106, 117, 124 to 126 text), not reachable here

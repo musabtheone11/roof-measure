@@ -1,0 +1,1004 @@
+[
+ {
+  "id": "r1-miner-06-001",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "NRCA lists 2 deck substrates for direct asphalt shingle application: wood panels (plywood or OSB) and wood planks or boards.",
+  "src": "R159 pp. 30, 32",
+  "conflict": "",
+  "item": "Shingle deck substrates"
+ },
+ {
+  "id": "r1-miner-06-002",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "Wood planks are long, thick lumber, specified 2 in up to 5 in thick; wood boards are under 2 in thick with square edges.",
+  "src": "R159 p. 32",
+  "conflict": "",
+  "item": "Plank vs board thickness"
+ },
+ {
+  "id": "r1-miner-06-003",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "NRCA OSB thickness: nominal 1/2 in (15/32 in actual) at 16 in rafter spacing; 5/8 in at 24 in spacing.",
+  "src": "R159 p. 31",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-004",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "NRCA does not recommend installing a roof system over structural wood panel decks under 1/2 in nominal (15/32 in actual), in every steep-slope chapter.",
+  "src": "R159 pp. 87, 464, 708",
+  "conflict": "",
+  "mm": {
+   "item": "Wood panel deck for reroof (NRCA)",
+   "min": "1/2 in nominal (15/32 in actual)",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-005",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "RC&E solid sheathing may be 1 x 4 or 1 x 6 boards; nothing wider than 1 x 6 is recommended.",
+  "src": "R116 p. 24",
+  "conflict": "",
+  "item": "Board sheathing width",
+  "mm": {
+   "item": "Solid board sheathing width (RC&E)",
+   "min": "",
+   "max": "1 x 6"
+  }
+ },
+ {
+  "id": "r1-miner-06-006",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "RC&E minimum plywood grade is C-D Interior with exterior glue; the span index number is the maximum support spacing (for example 32 in).",
+  "src": "R116 p. 27",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-007",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "RC&E: avoid overloading rafters at mid-span when loading a roof; leave about 1 ft of horizontal space between material stacks.",
+  "src": "R116 pp. 33 to 34",
+  "conflict": "",
+  "item": "Space between roof stacks"
+ },
+ {
+  "id": "r1-miner-06-008",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "Asphalt shingle bundles: store in a cool dry place in stacks no more than 4 ft high.",
+  "src": "R116 p. 73",
+  "conflict": "",
+  "mm": {
+   "item": "Shingle bundle stack height",
+   "min": "",
+   "max": "4 ft"
+  }
+ },
+ {
+  "id": "r1-miner-06-009",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "A sagging deck stretches asphalt shingles, so check the framing before roofing.",
+  "src": "R116 p. 24",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-010",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "NRCA says underlayment performs 3 functions and lists 3 underlayment configurations for asphalt shingle systems.",
+  "src": "R159 pp. 37 to 38",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-011",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "NRCA self-adhering configuration: one layer of self-adhering polymer-modified bitumen sheet over the entire deck, not only at eaves and valleys.",
+  "src": "R159 p. 43",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-012",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Under 4:12, NRCA lists 5 items to consider when specifying asphalt shingles; at 4:12 or more a single layer laid horizontally in shingle fashion.",
+  "src": "R159 p. 41",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-013",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "RC&E lists 6 underlayment purposes; underlayment must be water-resistant but not vapor-resistant.",
+  "src": "R116 pp. 35 to 36",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-014",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "RC&E terms: capping in, drying in and pre-felting all name getting underlayment on the deck before the roof covering.",
+  "src": "R116 p. 35",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-015",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "When a long-life roof fails, RC&E says it is usually because the flashing or the underlayment failed, not the covering.",
+  "src": "R116 p. 38",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-016",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Never install felt underlayment over a wet deck.",
+  "src": "R116 p. 43",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-017",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "RC&E tin caps for felt: 32 ga, at least 1 5/8 in diameter (statewide, not only HVHZ).",
+  "src": "R116 p. 44",
+  "conflict": "",
+  "mm": {
+   "item": "Tin cap diameter (RC&E)",
+   "min": "1 5/8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-018",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "RC&E: install all felt parallel to the eaves.",
+  "src": "R116 p. 44",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-019",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "RC&E felt: lap 6 in; lap valley felt 6 in; turn felt 3 to 4 in up vertical surfaces; single coverage uses a 2 in top lap.",
+  "src": "R116 p. 45",
+  "conflict": "",
+  "item": "RC&E single-coverage top lap"
+ },
+ {
+  "id": "r1-miner-06-020",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Felt is the classic steep-slope underlayment: asphalt-saturated and asphalt-impregnated felts are the most commonly used.",
+  "src": "R159 p. 202",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-021",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Asphalt shingles are multilayered, water-shedding components that rely on roof slope to shed water.",
+  "src": "R159 p. 47",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-022",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Common three-tab shingle size is 12 in by 36 in.",
+  "src": "R159 p. 47",
+  "conflict": "",
+  "item": "Three-tab size"
+ },
+ {
+  "id": "r1-miner-06-023",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Self-sealing adhesive strips are common on both asphalt strip shingles and laminated shingles.",
+  "src": "R159 p. 49",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-024",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "NRCA names 2 common asphalt roof cements: flashing cement and lap cement (same 2 listed for tile).",
+  "src": "R159 pp. 56, 224",
+  "conflict": "",
+  "item": "2 asphalt roof cements"
+ },
+ {
+  "id": "r1-miner-06-025",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "RC&E Fig. 4-4 gives minimum pitch and slope for each asphalt roofing product; Fig. 4-8 gives approximate shingle weights.",
+  "src": "R116 pp. 74, 76",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-026",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "Three-tab nails sit about 5/8 in above the top of the shingle cutouts, at least 4 per strip.",
+  "src": "R159 p. 59",
+  "conflict": "",
+  "item": "3-tab nail height above cutouts"
+ },
+ {
+  "id": "r1-miner-06-027",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "NRCA: fastener location depends on the particular shingle type; laminated shingles use their own nailing pattern (Figs. 4-14, 4-15).",
+  "src": "R159 pp. 58 to 61",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-028",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "NRCA: six-nail attachment may be required by the applicable building code in high-wind regions; four nails is the minimum.",
+  "src": "R159 p. 60",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-029",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "RC&E nails: 11 or 12 ga hot-dipped galvanized or aluminum, 3/8 in head, barbed or deformed shank, 1 to 2 in long.",
+  "src": "R116 p. 102",
+  "conflict": "",
+  "mm": {
+   "item": "Shingle nail length (RC&E)",
+   "min": "1 in",
+   "max": "2 in"
+  }
+ },
+ {
+  "id": "r1-miner-06-030",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "RC&E staples must penetrate at least 3/4 in into the sheathing (16 ga, 15/16 in crown).",
+  "src": "R116 pp. 103 to 104",
+  "conflict": "",
+  "mm": {
+   "item": "Staple penetration (RC&E)",
+   "min": "3/4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-031",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "NRCA: three-tab offset (side-lap) pattern is chosen by manufacturer or installer preference, regional or climate experience, or common practice; no single required offset.",
+  "src": "R159 p. 58",
+  "conflict": "Guide says NRCA offsets joints 5 to 6 in course to course."
+ },
+ {
+  "id": "r1-miner-06-032",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E patterns: diagonal method, 5 in method (random pattern), 6 in method (Fig. 4-15).",
+  "src": "R116 pp. 79 to 80",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-033",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E shortcut waste for laminated shingles with prefabricated hip and ridge units: 2% on gable roofs, 3% on hip roofs.",
+  "src": "R116 p. 112",
+  "conflict": "",
+  "item": "Laminated waste (RC&E)"
+ },
+ {
+  "id": "r1-miner-06-034",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E Example 4-12: bundle count includes the starter course and waste.",
+  "src": "R116 p. 117",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-035",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "Roll roofing hip and ridge units: cut the roll across into 12 x 36 in strips.",
+  "src": "R116 p. 129",
+  "conflict": "",
+  "item": "Roll roofing hip/ridge strip"
+ },
+ {
+  "id": "r1-miner-06-036",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "Double-coverage roll roofing: apply roofing cement at 1 1/2 gal per 100 sq ft over the 19 in selvage strip.",
+  "src": "R116 p. 130",
+  "conflict": "",
+  "item": "Double-coverage cement rate"
+ },
+ {
+  "id": "r1-miner-06-037",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E roll roofing types: selvage (split-sheet), single and double coverage, pattern-edge, and modified bitumen asphalt (MBA).",
+  "src": "R116 p. 122",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-038",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "NRCA drip edge comes in two configurations: L-type or T-type.",
+  "src": "R159 p. 63",
+  "conflict": "",
+  "item": "Drip edge shapes"
+ },
+ {
+  "id": "r1-miner-06-039",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "NRCA lists 8 metal types and minimum thicknesses for drip edge; the same 8-item list applies to shingle valley metal.",
+  "src": "R159 pp. 63, 65",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-040",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "NRCA defines a valley as the downslope intersection of two sloping roof planes.",
+  "src": "R159 pp. 63, 228",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-041",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "NRCA valley lining: at least 36 in wide heavyweight felt, polymer-modified bitumen or self-adhering underlayment, centered in the valley under the field underlayment.",
+  "src": "R159 p. 64",
+  "conflict": "",
+  "mm": {
+   "item": "Valley underlayment width (NRCA)",
+   "min": "36 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-042",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "RC&E: open valley leaves space between the coverings of the two planes; closed valley carries the covering through. Woven is also called full-lace.",
+  "src": "R116 pp. 63, 85",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-043",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "RC&E valley metals: 26 or 29 ga galvanized steel or aluminum (cheapest), 16 oz copper, 12 oz tin, 3 lb hard lead, 11 ga zinc.",
+  "src": "R116 p. 64",
+  "conflict": "",
+  "item": "RC&E valley metals"
+ },
+ {
+  "id": "r1-miner-06-044",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "RC&E non-metal valley: 36 in wide; upper strip laps the lower at least 12 in, bonded with roofing cement.",
+  "src": "R116 pp. 65 to 66",
+  "conflict": "",
+  "mm": {
+   "item": "Non-metal valley strip lap (RC&E)",
+   "min": "12 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-045",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "RC&E open valley lining: two layers of 90 lb mineral-surfaced roll roofing.",
+  "src": "R116 p. 66",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-046",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "Apron flashing is the transition where a roof area meets a head wall; step flashing is used at side walls.",
+  "src": "R159 p. 68",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-047",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "Cricket or backer flashing goes on the upslope side of a chimney or curbed penetration.",
+  "src": "R159 p. 68",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-048",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "NRCA: backer flashing is limited to penetrations 24 in wide or less; install a cricket for penetrations 24 in wide or wider.",
+  "src": "R159 pp. 69, 92",
+  "conflict": "Guide says NRCA cricket for chimneys over 24 in and backer under 24 in.",
+  "mm": {
+   "item": "Backer flashing width (NRCA)",
+   "min": "",
+   "max": "24 in"
+  }
+ },
+ {
+  "id": "r1-miner-06-049",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "Apron, step, cricket and backer flashings all need counterflashing to cover and protect their top edges.",
+  "src": "R159 p. 70",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-050",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "RC&E chimney front apron: at least 4 in over the shingles and at least 12 in up the chimney face.",
+  "src": "R116 p. 94",
+  "conflict": "",
+  "item": "Chimney apron up face (RC&E)"
+ },
+ {
+  "id": "r1-miner-06-051",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "RC&E rear chimney base flashing over the cricket: at least 6 in onto the sheathing and 6 in up the chimney.",
+  "src": "R116 p. 94",
+  "conflict": "",
+  "item": "Rear chimney flashing (RC&E)"
+ },
+ {
+  "id": "r1-miner-06-052",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "RC&E: rake out chimney mortar joints 1 1/2 in deep before installing cap flashing.",
+  "src": "R116 p. 95",
+  "conflict": "",
+  "mm": {
+   "item": "Mortar joint rake depth for cap flashing (RC&E)",
+   "min": "1 1/2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-053",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "Low-slope vent pipe: for extra protection, embed a strip of mineral-surfaced roll roofing in roofing cement under the flange.",
+  "src": "R116 p. 101",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-054",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "NRCA counterflashing options (Fig. 7-2/6-2): A, through-wall reglet and counterflashing; B, insert reglet and counterflashing.",
+  "src": "R159 pp. 476, 594, 718",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-055",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "RC&E chimney leak prevention: tuck point the mortar joints and brush on clear silicone sealer.",
+  "src": "R116 p. 388",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-056",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "NRCA reroofing definitions in every chapter: reroofing, re-covering, replacement, roof assembly, roof system. Roof systems split into low-slope and steep-slope.",
+  "src": "R159 pp. 79 to 80",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-057",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "NRCA lists items to verify before nesting new shingles over existing shingles.",
+  "src": "R159 p. 93",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-058",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RC&E: a wood roof is beyond economical repair when repair cost exceeds 80% of replacement cost.",
+  "src": "R116 p. 396",
+  "conflict": "",
+  "mm": {
+   "item": "Repair vs replace threshold (RC&E)",
+   "min": "",
+   "max": "80% of replacement"
+  }
+ },
+ {
+  "id": "r1-miner-06-059",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "NRCA recommends 4:12 or more for both wood shakes and wood shingles.",
+  "src": "R159 p. 661",
+  "conflict": "Guide gives only RC&E 3:12 for wood shingles.",
+  "mm": {
+   "item": "Wood shingle and shake slope (NRCA)",
+   "min": "4:12",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-060",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "NRCA recommends at least one layer of ASTM D4869 Type III or Type IV felt underlayment under wood shakes and shingles, laid horizontally.",
+  "src": "R159 p. 661",
+  "conflict": "Guide says wood shingles need no underlayment and cites R159; that is RC&E p. 152."
+ },
+ {
+  "id": "r1-miner-06-061",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "NRCA spaced sheathing: 1 in nominal by 4 in wide boards for wood shingles; 1 x 6 boards for wood shakes.",
+  "src": "R159 p. 652",
+  "conflict": "",
+  "item": "Spaced boards (NRCA)"
+ },
+ {
+  "id": "r1-miner-06-062",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "NRCA: first exposed course joints offset at least 1 1/2 in from starter course joints.",
+  "src": "R159 p. 678",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-063",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RC&E wood shingle valley metal: at least 10 in each side of center below 6:12, 7 in at 6:12 and steeper; shakes at least 10 in.",
+  "src": "R116 p. 68",
+  "conflict": "Guide gives FBC 10 in shingles, 11 in shakes; RC&E numbers missing.",
+  "item": "Wood valley metal (RC&E)"
+ },
+ {
+  "id": "r1-miner-06-064",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RC&E roof junctures on wood roofs: at least 26 ga galvanized steel painted both sides; paint again after bends over 15 degrees.",
+  "src": "R116 p. 182",
+  "conflict": "",
+  "mm": {
+   "item": "Wood roof juncture flashing (RC&E)",
+   "min": "26 ga",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-065",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "Brushed or sprayed site-applied fire treatments on wood are only temporary; pressure treatment lasts.",
+  "src": "R116 p. 150",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-066",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RC&E: No. 2 grade red cedar shingles are cut from knot-free wood near the butt.",
+  "src": "R116 p. 152",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-067",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "Wood roofing over rigid insulation on a metal deck: if a vapor barrier is used, put it under the rigid insulation.",
+  "src": "R116 p. 163",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-068",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RC&E interlayment: first 18 in course placed so its bottom edge is twice the exposure above the starter course butts.",
+  "src": "R116 p. 56",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-069",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RC&E p. 31: over spaced-on-solid sheathing, 4:12 is the recommended minimum for wood shingles unless 2 x 4 spacers are added.",
+  "src": "R116 p. 31",
+  "conflict": "Guide lists wood shingle minimum as 3:12 only (p. 160)."
+ },
+ {
+  "id": "r1-miner-06-070",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "NRCA figures for wood: nails Fig. 4-5, shake coverage and exposure Fig. 4-6, shingle coverage and exposure Fig. 4-7.",
+  "src": "R159 pp. 675 to 678",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-071",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RC&E shortcut rules for wood shingle and shake waste are on p. 168; bundles per square and exposure tables are Figs. 6-23 to 6-25.",
+  "src": "R116 pp. 165, 168",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-072",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "NRCA recommends slate roof slopes of 4:12 or more.",
+  "src": "R159 pp. 528, 539",
+  "conflict": "",
+  "mm": {
+   "item": "Slate slope (NRCA)",
+   "min": "4:12",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-073",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "Slate color is set by its chemical and mineral composition.",
+  "src": "R159 p. 548",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-074",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "NRCA standard slate head lap is 3 in; a square at that lap weighs 700 to 8,000 lb, depending on slate thickness.",
+  "src": "R159 p. 548",
+  "conflict": "",
+  "item": "NRCA standard slate head lap"
+ },
+ {
+  "id": "r1-miner-06-075",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "NRCA Fig. 4-7 lists slate exposures by length at a 3 in head lap; Fig. 4-2 lists sizes and slates per square.",
+  "src": "R159 pp. 549, 554",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-076",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "NRCA does not recommend OSB panels as a substrate for slate.",
+  "src": "R159 p. 582",
+  "conflict": "Guide cites the no-OSB slate rule to RC&E p. 224; the source is R159 p. 582."
+ },
+ {
+  "id": "r1-miner-06-077",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "RC&E slate underlayment: 15 lb felt in Florida; for thicker slates use 45, 55 or 65 lb roll roofing.",
+  "src": "R116 p. 224",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-078",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "RC&E zinc slate flashing: at least 11 ga rolled zinc, no nails through the zinc, joints soldered with acid flux.",
+  "src": "R116 p. 239",
+  "conflict": "",
+  "mm": {
+   "item": "Zinc slate flashing (RC&E)",
+   "min": "11 ga",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-079",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "RC&E slate valleys are open or closed; slate has 6 listed advantages.",
+  "src": "R116 pp. 221, 232",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-080",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "RC&E Fig. 8-11 gives spacing of nailing strips for slate.",
+  "src": "R116 p. 229",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-081",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "NRCA does not recommend OSB panels as a substrate for clay or concrete tile.",
+  "src": "R159 p. 582",
+  "conflict": "Guide says check R159 on OSB and a key accepts 15/32 in plywood or OSB."
+ },
+ {
+  "id": "r1-miner-06-082",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "NRCA does not recommend clay or concrete tile over wood panel decks under 5/8 in nominal thickness.",
+  "src": "R159 p. 584",
+  "conflict": "",
+  "mm": {
+   "item": "Tile wood panel deck (NRCA)",
+   "min": "5/8 in nominal",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-083",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Tile reroof decks should be continuous; gaps greater than 1/4 in should be covered or filled.",
+  "src": "R159 p. 584",
+  "conflict": "",
+  "mm": {
+   "item": "Tile deck gap before fill (NRCA)",
+   "min": "",
+   "max": "1/4 in"
+  }
+ },
+ {
+  "id": "r1-miner-06-084",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Wood panel tile decks: plywood or OSB; plank and board decks are solid-sawn dimensional lumber.",
+  "src": "R159 pp. 192, 194",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-085",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "NRCA lists 11 situations in which tile reroofing should be considered.",
+  "src": "R159 p. 249",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-086",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "NRCA Fig. 4-1 classifies roof tile by profile; tile shapes fall into 4 categories (Figs. 4-2, 4-3, 4-6 S-tile).",
+  "src": "R159 pp. 214 to 218",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-087",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Concrete tile weighs about 900 lb per square at a 3 in top lap.",
+  "src": "R116 p. 187",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-088",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "RC&E tile terms: weather check (ridge that stops wind-driven water) and nose lug.",
+  "src": "R116 p. 188",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-089",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Clay and concrete tile are water-shedding; NRCA addresses 4 tile underlayment configurations.",
+  "src": "R159 p. 205",
+  "conflict": "",
+  "item": "NRCA tile underlayment configurations"
+ },
+ {
+  "id": "r1-miner-06-090",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "RC&E names 3 basic tile underlayment systems: one-ply non-sealed, one-ply sealed, and two-ply sealed.",
+  "src": "R116 p. 189",
+  "conflict": "",
+  "item": "RC&E tile underlayment systems"
+ },
+ {
+  "id": "r1-miner-06-091",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "RC&E terms defined with tile underlayment: 30/90 hot-mop, 2-ply sealed system, and walking in.",
+  "src": "R116 p. 48",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-092",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "Unraised, unkerfed battens may be installed with aligned or staggered joints, about 1/2 in apart, to drain moisture.",
+  "src": "R159 p. 196",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-093",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "NRCA lists 6 common tile securement methods.",
+  "src": "R159 p. 222",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-094",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "RC&E: rake tile nails go at least 3/4 in into the framing.",
+  "src": "R116 p. 198",
+  "conflict": "",
+  "mm": {
+   "item": "Rake tile nail into framing (RC&E)",
+   "min": "3/4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-095",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "RC&E mortar may be 1 part Type M or 1 1/2 parts Type S cement to 4 parts sand.",
+  "src": "R116 p. 216",
+  "conflict": "Guide gives only 1 Type M to 4 sand."
+ },
+ {
+  "id": "r1-miner-06-096",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "RC&E eave closure: pack spaces under the eave tiles with color-matched Type M mortar.",
+  "src": "R116 p. 193",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-097",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "NRCA tile course-to-course overlap: 3 in minimum generally; 2 in minimum on very steep slopes.",
+  "src": "R159 p. 226",
+  "conflict": "",
+  "mm": {
+   "item": "Tile head lap, very steep slopes (NRCA)",
+   "min": "2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-098",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "NRCA valley metal for tile: at least 24 in wide.",
+  "src": "R159 p. 231",
+  "conflict": "",
+  "mm": {
+   "item": "Tile valley metal width (NRCA)",
+   "min": "24 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-099",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "NRCA lists 7 metal types and minimum thicknesses for tile valley metal and 7 for tile flashings; flashings fall into 4 categories.",
+  "src": "R159 pp. 230, 233",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-100",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Tile step flashing pieces match tile length for head lap; 4 in onto each underlying tile, about 4 in vertical over the overlying tile face.",
+  "src": "R159 p. 235",
+  "conflict": "Guide says about 4 in up the wall, measured from the wall, not over the tile face."
+ },
+ {
+  "id": "r1-miner-06-101",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Tile hips and ridges use special hip and ridge trim tiles; rake details depend on tile profile, climate and regional practice.",
+  "src": "R159 p. 227",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-102",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Channel flashing is used at chimneys and vertical walls with pan and cover tile (Figs. 4-24, 4-25).",
+  "src": "R159 p. 236",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-103",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Tile chimney flashing uses apron, step, backer or cricket pieces; a wood cricket is built on the chimney upslope side (Figs. 4-20 to 4-29).",
+  "src": "R159 pp. 234 to 237",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-104",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "NRCA: install a cricket on the upslope side of tile roof penetrations 24 in wide or wider.",
+  "src": "R159 p. 588",
+  "conflict": "",
+  "mm": {
+   "item": "Penetration width needing cricket (NRCA)",
+   "min": "24 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-105",
+  "ch": 10,
+  "section": "Metal shingles",
+  "fact": "NRCA recommends 4:12 or more for metal shingle and synthetic component roofs.",
+  "src": "R159 p. 413",
+  "conflict": "Guide gives FBC 3:12 only.",
+  "mm": {
+   "item": "Metal shingle slope (NRCA)",
+   "min": "4:12",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-06-106",
+  "ch": 10,
+  "section": "Metal shingles",
+  "fact": "Metal shingle underlayments: asphalt felts, synthetic felts, polymer-modified bitumen sheets, and water and ice-dam membrane.",
+  "src": "R159 p. 398",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-107",
+  "ch": 10,
+  "section": "Metal shingles",
+  "fact": "Naturally weathering metal: the base metal oxidizes enough to form its own protective layer; NRCA lists 4 common types.",
+  "src": "R159 p. 420",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-108",
+  "ch": 10,
+  "section": "Metal shingles",
+  "fact": "Metal shingle nails penetrate all roofing layers and through wood panel decks under 3/4 in thick.",
+  "src": "R159 p. 434",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-06-109",
+  "ch": 10,
+  "section": "Metal shingles",
+  "fact": "NRCA lists 10 situations for metal shingle reroofing and 16 conditions that hurt a steep-slope covering's water shedding.",
+  "src": "R159 pp. 455, 461",
+  "conflict": ""
+ }
+]

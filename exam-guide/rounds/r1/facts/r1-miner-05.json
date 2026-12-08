@@ -1,0 +1,1138 @@
+[
+ {
+  "id": "r1-miner-05-001",
+  "ch": 5,
+  "section": "THE ASSEMBLY, BOTTOM UP",
+  "fact": "NRCA: low-slope systems are weatherproof membranes at 3:12 or less; steep-slope are water-shedding coverings above 3:12.",
+  "src": "R157 p. 13, p. 279",
+  "conflict": "Guide key answer says a roof is flat under 10 degrees.",
+  "item": "Low-slope cutoff (NRCA)"
+ },
+ {
+  "id": "r1-miner-05-002",
+  "ch": 5,
+  "section": "THE ASSEMBLY, BOTTOM UP",
+  "fact": "NRCA names an assembly in fixed order: project type, covering type, plies, attachment method, substrate type.",
+  "src": "R157 p. 15",
+  "conflict": "",
+  "item": "Configuration name order"
+ },
+ {
+  "id": "r1-miner-05-003",
+  "ch": 5,
+  "section": "THE ASSEMBLY, BOTTOM UP",
+  "fact": "Three NRCA project types: new construction or replacement, re-cover, and temporary roof.",
+  "src": "R157 p. 15",
+  "conflict": "",
+  "item": "Project types"
+ },
+ {
+  "id": "r1-miner-05-004",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Roof expansion joint design weighs four factors: building thermal movement, structural supports and deck, roof system chosen, and climate.",
+  "src": "R157 p. 82",
+  "conflict": "",
+  "item": "Expansion joint factors"
+ },
+ {
+  "id": "r1-miner-05-005",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Cementitious wood fiber panels: a step over 1/8 in between panels is unacceptable; joints 1/8 in or more get grout feathered at 1/8 in per ft.",
+  "src": "R157 p. 87, p. 288",
+  "conflict": "",
+  "item": "Wood fiber panel joints",
+  "mm": {
+   "item": "Wood fiber panel step",
+   "min": "",
+   "max": "1/8 in"
+  }
+ },
+ {
+  "id": "r1-miner-05-006",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Cementitious wood fiber panels can serve as the finished acoustic interior ceiling.",
+  "src": "R157 p. 86",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-007",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Never adhere base sheet, insulation or membrane directly to cementitious wood fiber; fasten a base sheet or separator first.",
+  "src": "R157 p. 87",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-008",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "LWIC is a fill, usually to add slope or a topping over form deck, concrete or wood; the 2 in minimum excludes the form deck.",
+  "src": "R157 pp. 88 to 89",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-009",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "NRCA does not recommend seam-fastened mechanically attached single-ply over LWIC; aligned fastener holes weaken the deck.",
+  "src": "R157 p. 91",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-010",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "LWIC cures 10 days before roofing.",
+  "src": "R116 p. 281",
+  "conflict": "",
+  "item": "LWIC cure time",
+  "mm": {
+   "item": "LWIC cure",
+   "min": "10 days",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-05-011",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "RC&E: never install lightweight concrete decks on slopes greater than 1:12.",
+  "src": "R116 p. 281",
+  "conflict": "",
+  "item": "LWIC max slope",
+  "mm": {
+   "item": "LWIC deck slope",
+   "min": "",
+   "max": "1:12"
+  }
+ },
+ {
+  "id": "r1-miner-05-012",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Reroof over aged LWIC: NRCA suggests at least 4 fastener pullout tests per continuous pour area.",
+  "src": "R157 p. 289",
+  "conflict": "",
+  "item": "LWIC pull tests",
+  "mm": {
+   "item": "LWIC pullout tests per pour",
+   "min": "4",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-05-013",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Deep-rib steel deck (Type 3DR): rib opening 1-1/2 to 2-3/4 in and rib depth 3 in minimum.",
+  "src": "R157 p. 92",
+  "conflict": "",
+  "item": "Deep-rib deck 3DR",
+  "mm": {
+   "item": "3DR rib depth",
+   "min": "3 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-05-014",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Steel deck galvanizing is G-90 per ASTM A653; Grade 33 means 33 ksi minimum yield strength.",
+  "src": "R157 pp. 93 to 94",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-015",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Steel deck end laps are centered over supports; all side laps are mechanically fastened, side-lap fasteners no more than 3 ft apart.",
+  "src": "R157 p. 94",
+  "conflict": "Guide key: 36 in side-lap fastening for spans over 5 ft.",
+  "item": "Steel side-lap fasteners",
+  "mm": {
+   "item": "Steel deck side-lap fastener spacing",
+   "min": "",
+   "max": "3 ft"
+  }
+ },
+ {
+  "id": "r1-miner-05-016",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Steel deck dimensional tolerances come from ANSI/SDI RD-2010 (five items).",
+  "src": "R157 p. 98",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-017",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "On steel deck, rigid insulation goes in at least two layers to cut gaps and thermal breaks at joints.",
+  "src": "R157 p. 99",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-018",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "No low-rise foam or liquid adhesive as primary insulation attachment to steel deck: adhesive touches only rib tops.",
+  "src": "R157 p. 100",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-019",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Normal-weight reinforced structural concrete weighs about 150 pcf; lightweight structural concrete 95 to 120 pcf, about 80 percent.",
+  "src": "R157 p. 100",
+  "conflict": "",
+  "item": "Concrete densities"
+ },
+ {
+  "id": "r1-miner-05-020",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Expanded shale is the most common lightweight aggregate in lightweight structural concrete.",
+  "src": "R157 p. 100",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-021",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Structural concrete deck design factors: drainage, curing and drying, high humidity, roof openings, weather and temperature.",
+  "src": "R157 p. 103",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-022",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Concrete RH limit is 75% max; lower may be needed under organic boards like wood fiber, perlite or some facers.",
+  "src": "R157 p. 105",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-023",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Structural concrete is nonnailable: no screws, plates or nails for insulation, base sheets or membrane; attach by adhesive or hot asphalt.",
+  "src": "R157 p. 105",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-024",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "NRCA wants a separator layer or rigid insulation over structural concrete before a single-ply membrane.",
+  "src": "R157 p. 106",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-025",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "NRCA plywood minimums are four-ply: 15/32 in (or 1/2 in) at 16 in, 5/8 in at 24 in. OSB: 15/32 in and 5/8 in.",
+  "src": "R157 p. 107",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-026",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Wood panel deck edge gaps: about 1/8 in unless the panel maker says otherwise.",
+  "src": "R157 p. 107",
+  "conflict": "Guide gives RC&E 1/16 in ends, 1/8 in sides.",
+  "item": "Panel edge gap (NRCA)",
+  "mm": {
+   "item": "Wood panel edge gap",
+   "min": "",
+   "max": "about 1/8 in"
+  }
+ },
+ {
+  "id": "r1-miner-05-027",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Reroofing: NRCA does not recommend roofing over plywood or OSB decks thinner than 15/32 in.",
+  "src": "R157 p. 293",
+  "conflict": "",
+  "item": "Reroof panel minimum",
+  "mm": {
+   "item": "Reroof wood panel deck",
+   "min": "15/32 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-05-028",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Wood board decks: nominal 6 in wide boards to limit movement; boards under nominal 1 in are too weak.",
+  "src": "R157 p. 294",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-029",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Removing old toggle bolts or auger fasteners from cementitious wood fiber leaves voids; NRCA recommends a new structural deck.",
+  "src": "R157 p. 287",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-030",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Steel nesting: new deck of same type and grade, or narrower flutes, laid into the old deck without removing it.",
+  "src": "R157 p. 290",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-031",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Wet concrete reroof option: adhere a high-bond vapor retarder to the deck, then adhere the roof; 12 to 15 mil two-part epoxy has worked.",
+  "src": "R157 p. 292",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-032",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Poured gypsum tear-off: sprinkle- or strip-mopped roof causes minor deck damage; solid-mopped causes major damage.",
+  "src": "R157 p. 296",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-033",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Thermal-setting insulating fill is not reused on replacement: can't be fastened and adhesion is too weak for uplift.",
+  "src": "R157 p. 297",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-034",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "RC&E: metal decks 22 ga minimum with 1-1/2 in deep ribs.",
+  "src": "R116 p. 279",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-035",
+  "ch": 5,
+  "section": "DECKS",
+  "fact": "Gypsum precast panel joints are sealed with an 8 in felt strip set in roofing cement.",
+  "src": "R116 p. 281",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-036",
+  "ch": 5,
+  "section": "DRAINAGE AND SLOPE",
+  "fact": "Tapered drain sump: drain bowl diameter plus about 24 in; premade sumps are square or rectangular, typically 4 or 8 ft per side.",
+  "src": "R157 p. 176, p. 324",
+  "conflict": "",
+  "item": "Drain sump size"
+ },
+ {
+  "id": "r1-miner-05-037",
+  "ch": 5,
+  "section": "DRAINAGE AND SLOPE",
+  "fact": "Cricket rule of thumb: cricket material is twice the field slope, so the finished cricket slope equals the field; cricket material max 1/2:12.",
+  "src": "R157 p. 177",
+  "conflict": "",
+  "item": "Cricket material slope",
+  "mm": {
+   "item": "Cricket/saddle material slope",
+   "min": "",
+   "max": "1/2:12"
+  }
+ },
+ {
+  "id": "r1-miner-05-038",
+  "ch": 5,
+  "section": "DRAINAGE AND SLOPE",
+  "fact": "Preformed tapered boards of one slope: valley centerlines run 45 degrees to the slope, 90 degrees apart.",
+  "src": "R157 p. 179",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-039",
+  "ch": 5,
+  "section": "DRAINAGE AND SLOPE",
+  "fact": "Crickets and saddles go between drains, behind curbs and between scuppers along edges; slopes and length-to-width in Figs. 10-13, 10-14.",
+  "src": "R157 pp. 325 to 328",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-040",
+  "ch": 5,
+  "section": "DRAINAGE AND SLOPE",
+  "fact": "Metallic conduit or wiring near the roof sits at least 1-1/2 in below the deck underside; NRCA says none embedded or directly under.",
+  "src": "R157 p. 85, p. 282",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-041",
+  "ch": 5,
+  "section": "VAPOR AND AIR RETARDERS",
+  "fact": "Effective air retarder material: air permeance no more than 0.004 cfm per sq ft at 0.3 in of water.",
+  "src": "R157 p. 115",
+  "conflict": "",
+  "item": "Air retarder permeance",
+  "mm": {
+   "item": "Air retarder material permeance",
+   "min": "",
+   "max": "0.004 cfm/sq ft at 0.3 in w.c."
+  }
+ },
+ {
+  "id": "r1-miner-05-042",
+  "ch": 5,
+  "section": "VAPOR AND AIR RETARDERS",
+  "fact": "Deemed-to-comply closed-cell spray foam air retarder: at least 1.5 pcf density and 1-1/2 in thick; can include SPF roofs.",
+  "src": "R157 p. 116",
+  "conflict": "",
+  "item": "Closed-cell foam air retarder",
+  "mm": {
+   "item": "Foam air retarder thickness",
+   "min": "1-1/2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-05-043",
+  "ch": 5,
+  "section": "VAPOR AND AIR RETARDERS",
+  "fact": "NRCA calls 'air barrier' a misnomer and uses 'air retarder', since an absolute air barrier is nearly impossible.",
+  "src": "R157 p. 114",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-044",
+  "ch": 5,
+  "section": "VAPOR AND AIR RETARDERS",
+  "fact": "Two vapor retarder categories: bituminous membrane (most common, near 0 perms) and plastic sheet or film.",
+  "src": "R157 p. 122",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-045",
+  "ch": 5,
+  "section": "VAPOR AND AIR RETARDERS",
+  "fact": "Plastic sheet or film vapor retarders: about 0.04 to 0.50 perms, by material and thickness.",
+  "src": "R157 p. 122",
+  "conflict": "Guide gives 0.05 to 0.70 perm (FL key).",
+  "item": "Plastic film perms (NRCA)"
+ },
+ {
+  "id": "r1-miner-05-046",
+  "ch": 5,
+  "section": "VAPOR AND AIR RETARDERS",
+  "fact": "RC&E: polyethylene film has the lowest perm ratings, 0.02 to 0.08 perm.",
+  "src": "R116 p. 353",
+  "conflict": "",
+  "item": "Polyethylene perms (RC&E)"
+ },
+ {
+  "id": "r1-miner-05-047",
+  "ch": 5,
+  "section": "VAPOR AND AIR RETARDERS",
+  "fact": "Vapor retarder selection factors: deck type and puncture risk, sandwich construction, insulation type, securement, fire and wind classifications.",
+  "src": "R157 p. 127",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-048",
+  "ch": 5,
+  "section": "VAPOR AND AIR RETARDERS",
+  "fact": "Designer runs a dew-point calculation when adding insulation to decide on a vapor retarder.",
+  "src": "R157 p. 86",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-049",
+  "ch": 5,
+  "section": "VAPOR AND AIR RETARDERS",
+  "fact": "RC&E: wood roofing over rigid insulation on metal deck puts any vapor barrier below the insulation.",
+  "src": "R116 p. 163",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-050",
+  "ch": 5,
+  "section": "INSULATION",
+  "fact": "Insulation between deck and membrane cuts interior condensation but can raise condensation risk inside the roof system.",
+  "src": "R157 p. 130",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-051",
+  "ch": 5,
+  "section": "INSULATION",
+  "fact": "Ten desirable insulation properties include bitumen compatibility, impact, fire, moisture resistance, stable R, attachment, dimensional stability, compressive strength.",
+  "src": "R157 p. 130",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-052",
+  "ch": 5,
+  "section": "INSULATION",
+  "fact": "A Btu is the energy to raise 1 lb of water 1 F.",
+  "src": "R157 p. 132",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-053",
+  "ch": 5,
+  "section": "INSULATION",
+  "fact": "Four thermal terms: conductivity k, conductance C, resistance R, transmittance U.",
+  "src": "R157 pp. 132 to 133",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-054",
+  "ch": 5,
+  "section": "INSULATION",
+  "fact": "Cellular glass R 3.44 per in is tested at 75 F mean; noncombustible, can take hot bitumen, torch or hot-air welder.",
+  "src": "R157 p. 140",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-055",
+  "ch": 5,
+  "section": "INSULATION",
+  "fact": "EPS is affected by sun, organic solvents and some adhesives; specify compressive strength for the project.",
+  "src": "R157 pp. 141, 143",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-056",
+  "ch": 5,
+  "section": "INSULATION",
+  "fact": "Glass-faced gypsum is not insulation: used as thermal barrier, retarder substrate and cover board; noncombustible due to calcination.",
+  "src": "R157 pp. 149 to 150",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-057",
+  "ch": 5,
+  "section": "INSULATION",
+  "fact": "Stone wool roof board is made from molten rock and slag spun into fibers and bound.",
+  "src": "R157 p. 153",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-058",
+  "ch": 5,
+  "section": "INSULATION",
+  "fact": "Perlite board top is treated with asphalt emulsion to limit bitumen absorption.",
+  "src": "R157 p. 155",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-059",
+  "ch": 5,
+  "section": "INSULATION",
+  "fact": "NRCA: polyiso designed with an in-service R-value of 5.0 per inch.",
+  "src": "R157 p. 159",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-060",
+  "ch": 5,
+  "section": "INSULATION",
+  "fact": "Wood-fiber sheathing board is not suitable as roof insulation; wood or cane fiberboard roof insulation R about 2.78 per in.",
+  "src": "R157 pp. 163 to 164",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-061",
+  "ch": 5,
+  "section": "INSULATION",
+  "fact": "Cement board adds no significant R-value in roof assemblies.",
+  "src": "R157 p. 166",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-062",
+  "ch": 5,
+  "section": "INSULATION",
+  "fact": "Tapered average R-value: arithmetic average thickness is the midpoint between low-point and high-point thickness.",
+  "src": "R157 p. 174",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-063",
+  "ch": 5,
+  "section": "INSPECTION AND MOISTURE SURVEYS",
+  "fact": "Interior inspection under the roof area is part of the re-cover vs replace evaluation.",
+  "src": "R157 pp. 279 to 280",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-064",
+  "ch": 5,
+  "section": "INSPECTION AND MOISTURE SURVEYS",
+  "fact": "Reuse existing metal flashing only if its remaining service life matches the new roof; don't reuse perimeter edge metal.",
+  "src": "R157 p. 286, p. 301",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-065",
+  "ch": 5,
+  "section": "INSPECTION AND MOISTURE SURVEYS",
+  "fact": "Construction types for fire resistance: IA, IB, IIA, IIB, IIIA, IIIB, IV, VA, VB.",
+  "src": "R157 p. 299",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-066",
+  "ch": 6,
+  "section": "WHAT BUR IS",
+  "fact": "RC&E: three BUR types: aggregate-surfaced, smooth-surface, mineral-surfaced.",
+  "src": "R116 p. 277",
+  "conflict": "",
+  "item": "BUR types (RC&E)"
+ },
+ {
+  "id": "r1-miner-05-067",
+  "ch": 6,
+  "section": "WHAT BUR IS",
+  "fact": "BUR: felts, fabrics or mats laid shingle fashion with alternate bitumen layers, surfaced with aggregate, bitumen, coating or granule cap sheet.",
+  "src": "R157 p. 187",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-068",
+  "ch": 6,
+  "section": "WHAT BUR IS",
+  "fact": "Low-slope membranes have two main parts: weatherproofing layer (most important) and reinforcement (strength, puncture resistance, stability).",
+  "src": "R157 p. 185",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-069",
+  "ch": 6,
+  "section": "WHAT BUR IS",
+  "fact": "Coal tar BUR is no longer widely used, though many remain in service.",
+  "src": "R157 p. 188",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-070",
+  "ch": 6,
+  "section": "WHAT BUR IS",
+  "fact": "Reinforcement categories: base sheets, ply sheets, mineral-surfaced cap sheet.",
+  "src": "R157 p. 193",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-071",
+  "ch": 6,
+  "section": "WHAT BUR IS",
+  "fact": "BUR fasteners: large-head annular-threaded, barbed or ring-shank nails for base sheets, back-nailing and base flashings.",
+  "src": "R157 p. 198",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-072",
+  "ch": 6,
+  "section": "ASPHALT (ASTM D312) AND COAL TAR",
+  "fact": "Hot BUR asphalt is oxidized asphalt; penetration measures hardness, ductility measures tensile properties.",
+  "src": "R157 p. 190",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-073",
+  "ch": 6,
+  "section": "ASPHALT (ASTM D312) AND COAL TAR",
+  "fact": "NRCA: Type III asphalt for interply mopping at 1:12 or less; sheet says Type V suggested above 1:12 (check book; may be Type IV).",
+  "src": "R157 p. 192",
+  "conflict": "Guide: D312 has no Type V; Type III used to 3:12.",
+  "item": "Interply asphalt by slope"
+ },
+ {
+  "id": "r1-miner-05-074",
+  "ch": 6,
+  "section": "ASPHALT (ASTM D312) AND COAL TAR",
+  "fact": "Hot polymer-modified asphalt is roofing asphalt modified with SEBS; ASTM D6152 sets its flash point minimum at 500 F.",
+  "src": "R157 p. 192",
+  "conflict": "",
+  "item": "SEBS asphalt flash point",
+  "mm": {
+   "item": "D6152 flash point",
+   "min": "500 F",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-05-075",
+  "ch": 6,
+  "section": "ASPHALT (ASTM D312) AND COAL TAR",
+  "fact": "Keep kettle and tanker below 25 F under the asphalt's actual flash point; never heat to or above it.",
+  "src": "R157 p. 192",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-076",
+  "ch": 6,
+  "section": "ASPHALT (ASTM D312) AND COAL TAR",
+  "fact": "Cutbacks are solvent-thinned asphalt applied without a kettle or tanker.",
+  "src": "R157 p. 188",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-077",
+  "ch": 6,
+  "section": "ASPHALT (ASTM D312) AND COAL TAR",
+  "fact": "RC&E names the four asphalt types dead level, flat, steep, special steep.",
+  "src": "R116 p. 290",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-078",
+  "ch": 6,
+  "section": "FELTS AND PLIES",
+  "fact": "RC&E: lay roll material with its long dimension perpendicular to the slope.",
+  "src": "R116 p. 286",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-079",
+  "ch": 6,
+  "section": "FELTS AND PLIES",
+  "fact": "Ply sheets: 36 in standard width; metric about 1 m (39-3/8 in).",
+  "src": "R157 p. 194",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-080",
+  "ch": 6,
+  "section": "FELTS AND PLIES",
+  "fact": "Asphalt-coated polyester and fiberglass-mat sheets may be ply sheets, including flashing plies.",
+  "src": "R157 p. 194",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-081",
+  "ch": 6,
+  "section": "FELTS AND PLIES",
+  "fact": "Strapping (plies parallel to slope) is considered above 2:12 and may also be used below 2:12.",
+  "src": "R157 p. 199",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-082",
+  "ch": 6,
+  "section": "FELTS AND PLIES",
+  "fact": "Complete BUR may include slip sheet, air or vapor retarder, insulation, cover board, interply bitumen, base, ply and cap sheets.",
+  "src": "R157 p. 198",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-083",
+  "ch": 6,
+  "section": "FELTS AND PLIES",
+  "fact": "RC&E titles base sheets as vapor retarders.",
+  "src": "R116 p. 284",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-084",
+  "ch": 6,
+  "section": "FLASHING, TEST CUTS AND REPAIRS",
+  "fact": "Membrane flashing = base or backer plies plus a cap sheet; SBS base sheets now common as BUR flashing plies.",
+  "src": "R157 p. 196",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-085",
+  "ch": 6,
+  "section": "FLASHING, TEST CUTS AND REPAIRS",
+  "fact": "Liquid-applied flashings suit irregular penetrations hard to flash with sheet.",
+  "src": "R157 p. 197",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-086",
+  "ch": 6,
+  "section": "FLASHING, TEST CUTS AND REPAIRS",
+  "fact": "RC&E parapet flashing runs 8 to 12 in up the wall and at least 5 in out on the roof.",
+  "src": "R116 p. 302",
+  "conflict": "",
+  "item": "Parapet flashing onto roof",
+  "mm": {
+   "item": "Parapet flashing onto roof",
+   "min": "5 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-05-087",
+  "ch": 6,
+  "section": "FLASHING, TEST CUTS AND REPAIRS",
+  "fact": "RC&E: penetration flanges on nailable decks nailed at 3 in centers.",
+  "src": "R116 p. 305",
+  "conflict": "",
+  "item": "Flange nail spacing",
+  "mm": {
+   "item": "Penetration flange nails",
+   "min": "",
+   "max": "3 in o.c."
+  }
+ },
+ {
+  "id": "r1-miner-05-088",
+  "ch": 6,
+  "section": "FLASHING, TEST CUTS AND REPAIRS",
+  "fact": "RC&E: fishmouth repair patch is 6 in wider than the area repaired.",
+  "src": "R116 pp. 316 to 317",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-089",
+  "ch": 6,
+  "section": "FLASHING, TEST CUTS AND REPAIRS",
+  "fact": "Test cut is taken at right angles to the felt length.",
+  "src": "R116 p. 313",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-090",
+  "ch": 6,
+  "section": "FLASHING, TEST CUTS AND REPAIRS",
+  "fact": "Flashing is needed on flat roofs at six locations; expansion joint locations are nine bullets.",
+  "src": "R116 pp. 302, 307",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-091",
+  "ch": 6,
+  "section": "FLASHING, TEST CUTS AND REPAIRS",
+  "fact": "Wood nailers protect insulation edges and anchor flashings; NRCA prefers dry untreated wood over preservative-treated wood.",
+  "src": "R157 p. 238, p. 307",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-092",
+  "ch": 6,
+  "section": "FLASHING, TEST CUTS AND REPAIRS",
+  "fact": "Lumber and wood fiberboard cants are not noncombustible; use perlite or stone wool.",
+  "src": "R157 p. 313",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-093",
+  "ch": 7,
+  "section": "WHAT IT IS",
+  "fact": "Mod bit reinforcement holds bitumen in place, gives tensile strength and allows elongation, the job felts do in BUR.",
+  "src": "R157 p. 200",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-094",
+  "ch": 7,
+  "section": "WHAT IT IS",
+  "fact": "Interply sheets in multiple layers can replace a single base sheet under APP or SBS caps.",
+  "src": "R157 p. 205",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-095",
+  "ch": 7,
+  "section": "WHAT IT IS",
+  "fact": "Plastic parting films are either removed by hand or burned off during install.",
+  "src": "R157 p. 207",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-096",
+  "ch": 7,
+  "section": "APPLICATION RULES",
+  "fact": "Asphalt core board: 4x4, 4x5, 4x8 ft panels, 1/8, 3/16, 1/4 or 1/2 in thick; fuses with membrane after cooling or cure.",
+  "src": "R157 pp. 210 to 211",
+  "conflict": "",
+  "item": "Asphalt core board"
+ },
+ {
+  "id": "r1-miner-05-097",
+  "ch": 7,
+  "section": "APPLICATION RULES",
+  "fact": "Mod bit accessories: roof cements, adhesives and asphalt core board.",
+  "src": "R157 p. 209",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-098",
+  "ch": 7,
+  "section": "APPLICATION RULES",
+  "fact": "SBS blisters mostly occur in hot-asphalt installs between cap sheet and base or ply sheets.",
+  "src": "R157 pp. 213 to 214",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-099",
+  "ch": 7,
+  "section": "APPLICATION RULES",
+  "fact": "NRCA: BUR and mod bit membranes should not be adhered directly to wood panel decks; nail a base sheet.",
+  "src": "R157 p. 109",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-100",
+  "ch": 8,
+  "section": "THERMOSET VS THERMOPLASTIC",
+  "fact": "Four thermoplastic subcategories: PVC, PVC alloys, KEE, TPO.",
+  "src": "R157 p. 216",
+  "conflict": "Guide says check p. 216."
+ },
+ {
+  "id": "r1-miner-05-101",
+  "ch": 8,
+  "section": "THERMOSET VS THERMOPLASTIC",
+  "fact": "EPDM resists ozone, UV, some acids, alkalis, ketones, esters, alcohols; avoid aromatic, halogenated, aliphatic solvents, oils, petroleum.",
+  "src": "R157 p. 216",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-102",
+  "ch": 8,
+  "section": "THERMOSET VS THERMOPLASTIC",
+  "fact": "Most common EPDM thicknesses: 45 and 60 mil.",
+  "src": "R157 p. 216",
+  "conflict": "Guide lists 45 to 90 mil range."
+ },
+ {
+  "id": "r1-miner-05-103",
+  "ch": 8,
+  "section": "THERMOSET VS THERMOPLASTIC",
+  "fact": "RC&E: ballasted EPDM membrane is normally 0.045 in thick.",
+  "src": "R116 p. 325",
+  "conflict": "",
+  "item": "Ballasted EPDM thickness"
+ },
+ {
+  "id": "r1-miner-05-104",
+  "ch": 8,
+  "section": "THERMOSET VS THERMOPLASTIC",
+  "fact": "NRCA: PVC sheets minimum 45 mil for conventional single-ply; PVC must be separated from asphalt.",
+  "src": "R157 pp. 217 to 218",
+  "conflict": "",
+  "item": "PVC thickness",
+  "mm": {
+   "item": "PVC sheet thickness",
+   "min": "45 mil",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-05-105",
+  "ch": 8,
+  "section": "THERMOSET VS THERMOPLASTIC",
+  "fact": "PVC alloys are usually reinforced sheets.",
+  "src": "R157 p. 218",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-106",
+  "ch": 8,
+  "section": "THERMOSET VS THERMOPLASTIC",
+  "fact": "KEE also resists UV, airborne bacteria, acid rain and pollutants; usually white or light gray.",
+  "src": "R157 p. 219",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-107",
+  "ch": 8,
+  "section": "THERMOSET VS THERMOPLASTIC",
+  "fact": "TPO formulations may include flame retardants, pigments, UV absorbers.",
+  "src": "R157 p. 220",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-108",
+  "ch": 8,
+  "section": "THERMOSET VS THERMOPLASTIC",
+  "fact": "RC&E: EPDM never with plastic cement or dead-level asphalt.",
+  "src": "R116 p. 324",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-109",
+  "ch": 8,
+  "section": "THREE WAYS TO ATTACH",
+  "fact": "Loose-laid ballasted systems need little securement besides perimeter and base flashing attachment.",
+  "src": "R157 p. 221",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-110",
+  "ch": 8,
+  "section": "THREE WAYS TO ATTACH",
+  "fact": "Ballast: 1,000 to 1,200 lb per 100 sq ft of 1-1/2 to 3/4 in round river gravel, Size No. 4 per ASTM D7655.",
+  "src": "R157 p. 221",
+  "conflict": "Guide puts No. 4 at about 1,000 lb/sq."
+ },
+ {
+  "id": "r1-miner-05-111",
+  "ch": 8,
+  "section": "THREE WAYS TO ATTACH",
+  "fact": "Fleece-backed sheets can be adhered with hot asphalt or low-rise polyurethane foam.",
+  "src": "R157 p. 228",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-112",
+  "ch": 8,
+  "section": "THREE WAYS TO ATTACH",
+  "fact": "RC&E: butted insulation protection course under EPDM over cracks or joints 1/4 in or wider.",
+  "src": "R116 p. 324",
+  "conflict": "",
+  "item": "EPDM protection course",
+  "mm": {
+   "item": "Crack width needing protection course",
+   "min": "1/4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-05-113",
+  "ch": 8,
+  "section": "THREE WAYS TO ATTACH",
+  "fact": "Elastomeric reroof over BUR: remove loose aggregate and add rigid insulation; no full tear-off.",
+  "src": "R116 p. 320",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-114",
+  "ch": 8,
+  "section": "THREE WAYS TO ATTACH",
+  "fact": "Fastener steel grades: 1022 carbon, 304 stainless; coatings zinc, epoxy, fluorocarbon; metal fasteners are thermal bridges.",
+  "src": "R157 p. 239",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-115",
+  "ch": 8,
+  "section": "THREE WAYS TO ATTACH",
+  "fact": "Fastener service life should equal the roof system's.",
+  "src": "R157 p. 237",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-116",
+  "ch": 8,
+  "section": "THREE WAYS TO ATTACH",
+  "fact": "Raised curb expansion joints preferred; low-profile in-plane joints OK only for ballasted single-ply.",
+  "src": "R157 p. 272",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-117",
+  "ch": 8,
+  "section": "THREE WAYS TO ATTACH",
+  "fact": "Curbs, expansion joints, skylights, hatches and pipe flashings all detailed 8 in above finished membrane.",
+  "src": "R157 pp. 272 to 274",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-118",
+  "ch": 8,
+  "section": "THREE WAYS TO ATTACH",
+  "fact": "Pipe clearances: 12 in between pipes and 12 in from pipes to curbs or walls; 24 in between walls and curbs.",
+  "src": "R157 p. 274, p. 309",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-119",
+  "ch": 9,
+  "section": "ROOF COATINGS",
+  "fact": "Coatings: wind preferably under 6 mph; temperatures 40 to 100 F.",
+  "src": "R157 p. 268",
+  "conflict": "",
+  "item": "Coating wind limit",
+  "mm": {
+   "item": "Wind for coating",
+   "min": "",
+   "max": "6 mph"
+  }
+ },
+ {
+  "id": "r1-miner-05-120",
+  "ch": 9,
+  "section": "ROOF COATINGS",
+  "fact": "Three coating application methods: airless spray, roller, brush or broom.",
+  "src": "R157 p. 266",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-121",
+  "ch": 9,
+  "section": "ROOF COATINGS",
+  "fact": "SRI combines reflectance and emittance per ASTM E1980; usually 0 to 100.",
+  "src": "R157 p. 254",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-122",
+  "ch": 9,
+  "section": "ROOF COATINGS",
+  "fact": "Thermal emittance: radiant heat emitted vs a blackbody at the same temperature. Solar reflectance: reflected vs incident solar flux.",
+  "src": "R157 p. 254",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-123",
+  "ch": 9,
+  "section": "ROOF COATINGS",
+  "fact": "Liquid-applied membrane: one- or two-component resin plus reinforcement, usually two coats; primer usually needed; catalyst may cure it.",
+  "src": "R157 p. 232",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-124",
+  "ch": 9,
+  "section": "ROOF COATINGS",
+  "fact": "Liquid-applied: nailers, curbs, drains, penetrations in place first so the membrane goes on continuously.",
+  "src": "R157 p. 234",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-125",
+  "ch": 9,
+  "section": "ROOF COATINGS",
+  "fact": "RC&E: liquid elastomers come in four consistencies: caulk, trowel, brush, spray.",
+  "src": "R116 p. 321",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-05-126",
+  "ch": 9,
+  "section": "SPF BASICS",
+  "fact": "RC&E: two sprayed silicone coats over polyurethane foam, at least 15 dry mils total, give UL Class A.",
+  "src": "R116 p. 321",
+  "conflict": "",
+  "item": "Silicone over SPF",
+  "mm": {
+   "item": "Silicone coating on SPF",
+   "min": "15 dry mils",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-05-127",
+  "ch": 9,
+  "section": "ROOF COATINGS",
+  "fact": "Surfacing protects weatherproofing from sun and UV; can add fire, traffic and hail resistance.",
+  "src": "R157 p. 253",
+  "conflict": ""
+ }
+]

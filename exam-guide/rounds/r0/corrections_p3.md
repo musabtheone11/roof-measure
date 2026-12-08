@@ -1,0 +1,22 @@
+# Verified corrections for guide/p3.md (round r0)
+
+Each item: what the guide says now, then the verified rule. The book or code wins. Change the guide text (keep or update its source tag). If the guide already states the verified rule, leave it.
+
+- Ch 4, Slope and deck: guide says "Guide says check R159 on OSB; a key accepts 15/32 in OSB". Verified: NRCA: no OSB under clay or concrete tile, and no tile over wood panel decks under 5/8 in nominal on a reroof. {R159 pp. 582, 584}
+- Ch 4, Battens: guide says "Guide keys say battens required at 7:12 and steeper". Verified: Battens are used only at 4:12 and steeper (optional there); below 4:12 tile goes direct to deck with no battens. {FRSA/TRI manual 6th ed. pp. 6, 12}
+- Ch 4, Battens: guide says "Guide: top batten max 2 in from apex [RC&E p. 191]". Verified: With battens, hold the top tile course about 1-1/2 in down from the ridge frame. {FRSA/TRI manual 6th ed. p. 12}
+- Ch 4, Fastening: guide says "Guide lists two 10d per rake tile as HVHZ only (RAS 120)". Verified: Rake and trim tile: at least 10d 11 ga nails or #8 screws, 3/4 in into substrate or rafter; two 10d nails per rake tile. {FRSA/TRI manual 6th ed. pp. 4, 15}
+- Ch 4, Mortar set: guide says "Guide gives RAS 113 job mortar (HVHZ, 24 ft max) and RC&E 1:4 mix". Verified: Field tile mortar must be factory premixed and bagged with FBC Product Approval; job-site mortar (ASTM C270) only for cosmetic work and weather block. {FRSA/TRI manual 6th ed. p. 4}
+- Ch 4, Mortar set: guide says "Guide gives only 1 Type M : 4 sand". Verified: RC&E fill mortar: 1 part Type M or 1-1/2 parts Type S to 4 parts sand. {R116 p. 216}
+- Ch 4, Mortar set: guide says "Guide lists the 3/8 in weep hole as RAS 120 only". Verified: Mortar eave closure only on granular-surfaced underlayment; elevate eave tile to plane and form at least one 3/8 in weep hole per tile. {FRSA/TRI manual 6th ed. p. 12}
+- Ch 4, Laps, valleys and flashing: guide says "Guide gives only FBC 11 in each side". Verified: NRCA tile valley metal: at least 24 in wide. {R159 p. 231}
+- Ch 4, Laps, valleys and flashing: guide says "Guide: FBC 11 in each side of center". Verified: FRSA/TRI open valley metal with edge returns: 16 in wide (24 in stretch-out), 1 in center diverter, 1 in edge returns. {FRSA/TRI manual 6th ed. p. 9}
+- Ch 4, Laps, valleys and flashing: guide says "Guide lists 16 in and 2-1/2 in as HVHZ RAS 119 only". Verified: FRSA/TRI closed valley metal: 16 in wide (24 in stretch-out), 2-1/2 in center diverter, 1 in edge returns, statewide not only HVHZ. {FRSA/TRI manual 6th ed. p. 9}
+- Ch 4, Laps, valleys and flashing: guide says "Guide line 753 cites FBC 1609.5.3; in FBC 2023 1609.5 is Tornado Loads, the tile method is 1609.6.3.". Verified: Tile moment method limits include single-lap interlocking tile, head lap at least 2 in, solid sheathing, set size limits. {FBC 1609.6.3}
+- Ch 4, Laps, valleys and flashing: guide says "Guide gives 2 in (key) vs 3 in (R159) without saying the HVHZ split is by attachment method.". Verified: HVHZ tile head lap per product approval but never under 2 in for mortar or adhesive set tile, or 3 in for mechanically set tile. {FBC 1518.8.11}
+- Ch 4, Laps, valleys and flashing: guide says "Guide lines 735 and 827 give 3 in with no steep-slope 2 in exception.". Verified: NRCA recommends about a 3 in course-to-course tile overlap generally; 2 in minimum only for tile on very steep slopes. {R159 p. 226}
+- Ch 4, Fastening: guide says "Guide lacks the wire size.". Verified: Tile attaching wire: not smaller than 0.083 in. {FBC 1507.3.6}
+- Ch 4, Fastening: guide says "Guide lacks this.". Verified: Tile perimeter fastening area = three tile courses but not less than 36 in from hips, ridges, eaves and rakes. {FBC 1507.3.6}
+- Ch 5, Decks: guide says "Guide line 3028 keys 7/16 in; guide lines 209, 267, 995 give 5/8 in. Code minimum is 7/16 in; 5/8 in is NRCA's recommendation.". Verified: FBC Table 2304.8(3): 24/16 panels (7/16 or 1/2 in) span 24 in roof supports with or without edge support. {FBC Table 2304.8(3)}
+- Ch 4, Slope and deck: guide says "Guide line 768 says 'check R159 on OSB' and a key accepts OSB; NRCA says no OSB under tile.". Verified: NRCA does not recommend OSB panels as a substrate for clay and concrete tile; gap wood panels about 1/8 in. {R159 p. 582}
+- Ch 5, Insulation: guide says "Guide line 1077 also cites LTTR 5.6 to 6.0 (key); R157 uses 5.0, LTTR is not in the book notes.". Verified: NRCA: design polyiso roofs with an in-service R-value of 5.0 per inch. {R157 p. 159}

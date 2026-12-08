@@ -1,0 +1,7 @@
+- blocked host: www.nps.gov (Preservation Briefs 29 slate and 30 clay tile; slate thickness, slate hooks, pantile, tile life spans)
+- blocked host: eagleroofing.com (FRSA/TRI 7th ed. tile manual PDF; used the 6th ed. copy on floridabuilding.org instead)
+- https://codes.iccsafe.org/content/FLBC2023P1/ : FBC 2023 chapters 12, 15, 21 verbatim, returns 403 (used up.codes instead)
+- https://www.tileroofing.org/installation-guides.html : FRSA/TRI 7th ed. manual download, needs login
+- blocked host: www.asphaltroofing.org (ARMA hand-sealing, ridge cap direction, single shingle replacement)
+- blocked host: fortifiedhome.org (IBHS FORTIFIED sealed roof deck)
+- blocked host: www.gaf.com (shingle installation instructions, 403)

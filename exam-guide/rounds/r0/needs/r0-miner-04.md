@@ -1,0 +1,4 @@
+- blocked host: dir.ca.gov
+- blocked host: www.lni.wa.gov
+- blocked host: www.suu.edu
+- blocked host: www.osha.gov (HTML pages via curl; PDFs work via WebFetch)

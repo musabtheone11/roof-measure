@@ -1,0 +1,4 @@
+- blocked host: shop.iccsafe.org
+- blocked host: kerrvilletx.gov
+- blocked host: gocodebook.com
+- blocked host: codes.iccsafe.org (403)

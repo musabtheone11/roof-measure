@@ -1,0 +1,5 @@
+- blocked host: www.floridaroof.com
+- blocked host: tileroofing.org
+- blocked host: www.roofingcontractor.com
+- blocked host: www.pecora.com
+- blocked host: codes.iccsafe.org (403)

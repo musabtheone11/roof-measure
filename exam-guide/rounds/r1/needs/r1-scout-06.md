@@ -1,0 +1,17 @@
+- https://www.osha.gov/harwoodgrants/grantmaterials/fy2007/sh-16593-07: AGC pre/post-test answer key PDFs, grant page returns 403 to every fetch route, needs a real browser
+- https://www.osha.gov/harwoodgrants/grantmaterials/fy2006/46j6-ht13: Focus Four quiz DOC (no key), 403
+- https://quizlet.com/418990707/osha-10-hour-construction-test-answer-key-fall-hazards-clicksafety-flash-cards/: fall hazards cards, 403 for curl
+- blocked host: obis.osha.gov
+- blocked host: ysu.edu
+- blocked host: oshaedne.com
+- blocked host: buildrightacademy.us
+- blocked host: static1.squarespace.com
+- blocked host: www.everyexamprep.com
+- blocked host: classmeme.com
+- blocked host: www.osha.com
+- blocked host: quizzma.com
+- blocked host: quizzes.studymoose.com
+- blocked host: files.apsafetytraining.com
+- blocked host: player.360training.com
+- blocked host: www.michigan.gov
+- blocked host: jeopardylabs.com

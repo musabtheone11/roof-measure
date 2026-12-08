@@ -1,0 +1,3 @@
+- blocked host: flrules.org
+- blocked host: law.cornell.edu (curl; reachable via web fetch)
+- blocked host: regulations.justia.com

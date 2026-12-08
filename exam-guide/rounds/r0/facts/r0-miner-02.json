@@ -1,0 +1,769 @@
+[
+ {
+  "id": "r0-miner-02-001",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "FBC 1507.1.1 underlayment rules apply to roof slopes of 2:12 and greater.",
+  "src": "FBC 1507.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-002",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment to ASTM D226, D1970, D4869, D6757 or D8257 must carry a label showing the standard and type.",
+  "src": "FBC 1507.1.1",
+  "conflict": "",
+  "item": "Underlayment label"
+ },
+ {
+  "id": "r0-miner-02-003",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment over exterior walkways and agricultural building roofs follows the manufacturer's instructions instead of 1507.1.1.",
+  "src": "FBC 1507.1.1 Exc. 1",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-004",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Structural metal panels that need no substrate or underlayment are exempt from 1507.1.1.1.",
+  "src": "FBC 1507.1.1 Exc. 2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-005",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "1507.1.1.1 covers asphalt shingles, metal panels and shingles, mineral-surfaced roll roofing, slate, wood shakes and wood shingles. Tile follows 1507.3.3.",
+  "src": "FBC 1507.1.1.1, 1507.1.1.2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-006",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Three code underlayment methods: 1) whole deck self-adhered D1970, 2) self-adhered strips on deck joints plus underlayment, 3) two layers of felt or synthetic.",
+  "src": "FBC 1507.1.1.1",
+  "conflict": "",
+  "item": "Three underlayment methods"
+ },
+ {
+  "id": "r0-miner-02-007",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Method 1, full-deck self-adhered D1970 membrane, is not permitted under wood shingles or shakes.",
+  "src": "FBC 1507.1.1.1 item 1 Exc. 1",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-008",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Taped-joint method: a self-adhered strip at least 3 3/4 in wide (ASTM D1970 or AAMA 711 Level 3 tape) goes over every deck joint.",
+  "src": "FBC 1507.1.1.1 item 2",
+  "conflict": "FL key and guide say 4 in tape; FBC 2023 text says 3 3/4 in minimum strip",
+  "item": "Deck joint strip width",
+  "mm": {
+   "item": "Deck joint tape strip",
+   "min": "3 3/4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-02-009",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "AAMA 711 Level 3 flashing tape is rated for exposure up to 176 F.",
+  "src": "FBC 1507.1.1.1 item 2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-010",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Two layers of underlayment are the method used when deck joints are not covered with self-adhered strips.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-011",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Two-layer method materials: ASTM D226 Type II, D4869 Type III or IV, or D8257.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-012",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Two-layer start: first course is a half-width strip at the eave, then a full sheet starting at the eave.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "Guide says 19 in strip at the eave, then 36 in sheets lapped 19 in"
+ },
+ {
+  "id": "r0-miner-02-013",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Two-layer laps: third course overlaps the second by half a sheet plus 2 in; every later course by half a sheet plus 1 in.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "Guide says 36 in sheets lapped 19 in (that is half plus 1 only)",
+  "item": "Two-layer side laps"
+ },
+ {
+  "id": "r0-miner-02-014",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "With 36 in rolls, the two-layer method gives an 18 in starter, a 20 in lap on course three and 19 in laps after.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "Guide says 19 in starter strip"
+ },
+ {
+  "id": "r0-miner-02-015",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment end laps: 6 in, offset 6 ft from course to course.",
+  "src": "FBC 1507.1.1.1 item 3, Table 1507.1.1.1",
+  "conflict": "",
+  "item": "End lap / offset",
+  "mm": {
+   "item": "Underlayment end lap",
+   "min": "6 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-02-016",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment fastening: 12 in o.c. grid between side laps, one row at side and end laps at 6 in o.c.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "item": "Underlayment nail spacing",
+  "mm": {
+   "item": "Underlayment field fastener spacing",
+   "min": "",
+   "max": "12 in o.c."
+  }
+ },
+ {
+  "id": "r0-miner-02-017",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment nails: annular ring or deformed shank, with metal or plastic caps at least 1 in in diameter.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "item": "Cap diameter",
+  "mm": {
+   "item": "Underlayment cap diameter",
+   "min": "1 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-02-018",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Metal caps (not plastic) are required for underlayment where Vult is 170 mph or more.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "item": "Metal caps required",
+  "mm": {
+   "item": "Vult requiring metal caps",
+   "min": "170 mph",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-02-019",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Metal underlayment caps: at least 32 ga sheet metal; power-driven metal caps at least 0.010 in thick.",
+  "src": "FBC 1507.1.1.1, Table 1507.1.1.1",
+  "conflict": "",
+  "item": "Metal cap thickness"
+ },
+ {
+  "id": "r0-miner-02-020",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Plastic underlayment caps: outside edge at least 0.035 in thick.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "item": "Plastic cap edge",
+  "mm": {
+   "item": "Plastic cap edge thickness",
+   "min": "0.035 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-02-021",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Ring shank cap nail shank: at least 0.083 in diameter.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "item": "Cap nail shank",
+  "mm": {
+   "item": "Ring shank cap nail shank",
+   "min": "0.083 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-02-022",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Cap nails must go through the sheathing or at least 3/4 in into it.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": "",
+  "item": "Cap nail penetration",
+  "mm": {
+   "item": "Cap nail penetration",
+   "min": "3/4 in or through",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-02-023",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "ASTM D8257 (synthetic) underlayment is not permitted under wood shingles or shakes.",
+  "src": "FBC 1507.1.1.1 item 3 Exc., Table 1507.1.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-024",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Table 1507.1.1.1, taped joints, 4:12 and up: one layer shingle fashion from the eave, side laps 4 in, end laps 6 in offset 6 ft.",
+  "src": "FBC Table 1507.1.1.1",
+  "conflict": "",
+  "item": "Single layer laps (4:12+)",
+  "mm": {
+   "item": "Single-layer side lap, 4:12+",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-02-025",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Table 1507.1.1.1, taped joints, 2:12 to under 4:12: still apply underlayment by the two-layer method (item 3).",
+  "src": "FBC Table 1507.1.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-026",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Underlayment allowed by table: shingles and metal panels D226 II, D4869 III/IV, D6757, D8257; slate and roll roofing no D6757; wood no D6757 or D8257.",
+  "src": "FBC Table 1507.1.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-027",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "An existing self-adhered underlayment may stay on a reroof if verified, with deck renailing per FBCEB 706.7.1; new approved underlayment goes over it.",
+  "src": "FBC 1511.1 Exc. 2, 1507.1.1.1 item 1 Exc. 2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-028",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "FBC tear-off conditions (5): soaked or deteriorated; wood shake, slate, clay, cement or asbestos-cement tile; 2+ layers; uncut blisters; old covering can't meet 1504.1 securement.",
+  "src": "FBC 1511.3",
+  "conflict": "Guide lists 3 of the 5 and omits asbestos-cement tile"
+ },
+ {
+  "id": "r0-miner-02-029",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Recovering over wood shingles or shakes that creates a combustible concealed space: cover the old roof with gypsum board, mineral fiber, glass fiber or approved material.",
+  "src": "FBC 1511.4, FBCEB 706.4",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-030",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Tear-off exceptions: separate systems like standing seam that carry loads to the structure; new coating over existing SPF; adhered ice barrier left and covered.",
+  "src": "FBC 1511.3 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-031",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Blistered roofing may be recovered only after blisters are cut or scraped open and the remaining material secured down.",
+  "src": "FBC 1511.3 item 4, FBCEB 706.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-032",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Existing roof used to attach a new system must allow the new system to meet 1504.1 wind securement, or it must be torn off.",
+  "src": "FBC 1511.3 item 5, FBCEB 706.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-033",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Statewide 25% rule: no more than 25% of a roof or section repaired, replaced or recovered in 12 months unless the whole roof meets code.",
+  "src": "FBC 1511.1.1, FBCEB 706.1.1",
+  "conflict": "Guide lists the 25% rule only as HVHZ 1521.4",
+  "item": "25% in 12 months (statewide)",
+  "mm": {
+   "item": "Roof repaired in 12 months without full compliance",
+   "min": "",
+   "max": "25%"
+  }
+ },
+ {
+  "id": "r0-miner-02-034",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "25% rule exception: a roof built, repaired or replaced under the 2007 FBC or later needs only the repaired portion to meet current code.",
+  "src": "FBC 1511.1.1 Exc., FBCEB 706.1.1 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-035",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Local governments may not amend the 2007-or-later 25% exception by ordinance (s. 553.844(5), F.S.).",
+  "src": "FBC 1511.1.1 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-036",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Salvaged slate or tile may repair an existing roof only if like kind in material and profile; damaged, cracked or broken pieces are never reinstalled.",
+  "src": "FBC 1511.5, FBCEB 706.5",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-037",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Rusted, damaged or deteriorated vent flashing, edge metal, drain outlets, collars and counterflashing are not reinstalled; aggregate surfacing is never reinstalled.",
+  "src": "FBC 1511.5, FBCEB 706.5",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-038",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Reroof flashing: metal flashing to receive adhered bitumen must be primed first.",
+  "src": "FBCEB 706.6",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-039",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Roof recover = new covering over the prepared old one; roof replacement = remove old covering, repair substrate, install new.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-040",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Positive roof drainage = slope and deflection allowance so the roof drains within 48 hours of rain.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Positive drainage",
+  "mm": {
+   "item": "Positive drainage, roof dry within",
+   "min": "",
+   "max": "48 hours"
+  }
+ },
+ {
+  "id": "r0-miner-02-041",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Existing-roof rules are in FBC Existing Building 706; materials for recover or replacement follow FBC Building Ch. 15 or FBC Residential Ch. 9.",
+  "src": "FBCEB 706.1",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-042",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "706.7 mitigation applies when a roof covering is removed and replaced on an existing building with a sawn lumber, plank or wood structural panel deck.",
+  "src": "FBCEB 706.7",
+  "conflict": "",
+  "item": "Mitigation trigger"
+ },
+ {
+  "id": "r0-miner-02-043",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Mitigation has two parts the roofing contractor may perform: roof deck attachment (706.7.1) and a secondary water barrier (706.7.2).",
+  "src": "FBCEB 706.7",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-044",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Buildings originally permitted under the Florida Building Code are exempt from 706.7 and 706.8 mitigation.",
+  "src": "FBCEB 706.7 Exc., 706.8 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-045",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "An existing 8d nail counts for deck attachment only if at least 0.113 in diameter and 2 1/4 in long, any head shape.",
+  "src": "FBCEB 706.7.1",
+  "conflict": "",
+  "item": "Existing 8d nail",
+  "mm": {
+   "item": "Existing 8d nail length",
+   "min": "2 1/4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-02-046",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Board or plank decking up to 12 in wide is adequately attached with two 8d nails at each framing member it crosses.",
+  "src": "FBCEB 706.7.1.1",
+  "conflict": "",
+  "item": "Plank deck nails",
+  "mm": {
+   "item": "8d nails per rafter, plank deck",
+   "min": "2",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-02-047",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Panel deck with staples or 6d nails: add supplemental fasteners at 6 in o.c. at edges and intermediate framing.",
+  "src": "FBCEB Table 706.7.1.2",
+  "conflict": "",
+  "item": "Staples or 6d existing"
+ },
+ {
+  "id": "r0-miner-02-048",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Panel deck with 8d nails at 6 in o.c. or closer: no supplemental fasteners needed; over 6 in o.c.: add to reach 6 in o.c.",
+  "src": "FBCEB Table 706.7.1.2",
+  "conflict": "",
+  "item": "8d existing spacing"
+ },
+ {
+  "id": "r0-miner-02-049",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Supplemental deck nails: ASTM F1667 RSRS-01 ring shank, 0.113 in shank, 0.280 in round head, 16 to 20 rings per in, 2 3/8 in long min.",
+  "src": "FBCEB 706.7.1.2",
+  "conflict": "",
+  "item": "Supplemental ring shank nail",
+  "mm": {
+   "item": "Supplemental deck nail length",
+   "min": "2 3/8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-02-050",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Supplemental deck nail rings extend at least 1 1/2 in from the tip; ring diameter 0.010 in over the shank.",
+  "src": "FBCEB 706.7.1.2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-051",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Spray two-part closed-cell urethane adhesive at sheathing-to-framing joints may replace renailing if tested to 200 psf uplift.",
+  "src": "FBCEB 706.7.1.2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-052",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Secondary water barrier on reroof: install per FBC 1507.1.1 or 1518.2 (or FBCR R905.1.1), the same underlayment methods as new work.",
+  "src": "FBCEB 706.7.2",
+  "conflict": "Guide key says 4 in tape over sheathing joints; 2023 code points to 1507.1.1 (3 3/4 in strips)"
+ },
+ {
+  "id": "r0-miner-02-053",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Secondary water barrier exemptions: continuous roof systems under 2:12, and clay or concrete tile installed to the FBC.",
+  "src": "FBCEB 706.7.2 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-054",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "706.8 roof-to-wall retrofit: wood deck reroof in the wind-borne debris region on a building insured or valued at $300,000 or more.",
+  "src": "FBCEB 706.8",
+  "conflict": "",
+  "item": "Roof-to-wall trigger",
+  "mm": {
+   "item": "Building value triggering roof-to-wall retrofit",
+   "min": "$300,000",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-02-055",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Roof-to-wall retrofit is not required beyond a 15% increase in the reroofing cost.",
+  "src": "FBCEB 706.8, 706.8.1 Exc. 2",
+  "conflict": "",
+  "item": "Retrofit cost cap",
+  "mm": {
+   "item": "Roof-to-wall retrofit cost",
+   "min": "",
+   "max": "15% of reroof cost"
+  }
+ },
+ {
+  "id": "r0-miner-02-056",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Gable ends: inspect anchorage of every rafter or truss within 6 ft of each corner along the wall on each side of each gable end.",
+  "src": "FBCEB 706.8.1.3, 706.8.1.4",
+  "conflict": "",
+  "item": "Gable-end inspection zone",
+  "mm": {
+   "item": "Gable-end corner zone",
+   "min": "",
+   "max": "6 ft"
+  }
+ },
+ {
+  "id": "r0-miner-02-057",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Missing strap or one with under 4 fasteners per end: add a strap, tie or bracket of at least 500 lb uplift to the top plate.",
+  "src": "FBCEB 706.8.1.3",
+  "conflict": "",
+  "item": "Retrofit connector",
+  "mm": {
+   "item": "Retrofit connector uplift",
+   "min": "500 lb",
+   "max": ""
+  }
+ },
+ {
+  "id": "r0-miner-02-058",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Masonry wall retrofit: masonry screws embed at least 2 1/2 in; 1/4 in sill-plate screws within 4 in of each truss.",
+  "src": "FBCEB 706.8.1.4",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-059",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Hip roofs: retrofit the hip rafter (king jack), the hip girder and adjacent rafters or trusses at each corner.",
+  "src": "FBCEB 706.8.1.5",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-060",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Roof-to-wall retrofit priority: gable ends first, unless the hip end is over 1.5 times as wide as the gable end.",
+  "src": "FBCEB 706.8.1.7",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-061",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Holes cut for retrofit access: patch with new panel, gap no more than 1/2 in; removed panels are not reused.",
+  "src": "FBCEB 706.8.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-062",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Roof-to-wall uplift tables are per linear ft at 12 in framing; multiply by 1.33 for 16 in o.c., by 2 for 24 in o.c.",
+  "src": "FBCEB Table 706.8.1 note a",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-063",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Deck removed from over 30% of the roof diaphragm where Vult exceeds 115 mph: evaluate diaphragm and connections; strengthen if under 75% of code load.",
+  "src": "FBCEB 707.3.2",
+  "conflict": "",
+  "item": "Diaphragm removal trigger",
+  "mm": {
+   "item": "Roof diaphragm removed",
+   "min": "",
+   "max": "30%"
+  }
+ },
+ {
+  "id": "r0-miner-02-064",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "A second roof layer of 3 psf or less over a single existing layer needs no gravity-load check of the structure.",
+  "src": "FBCEB 707.2 Exc. 3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-065",
+  "ch": 15,
+  "section": "FBC Existing Building 706 mitigation",
+  "fact": "Reroof dead load increase of 5% or less on supporting members needs no structural upgrade.",
+  "src": "FBCEB 707.2 Exc. 1, 2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-066",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Wind-borne debris region: within 1 mile of the coastal mean high water line where Vult is 130 mph or more, or anywhere Vult is 140 mph or more.",
+  "src": "FBC 202",
+  "conflict": "Guide key gives only the 1 mile / 130 mph half",
+  "item": "Wind-borne debris region"
+ },
+ {
+  "id": "r0-miner-02-067",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Wind-borne debris region uses Fig. 1609.3(1) for Risk Category II and most III, 1609.3(2) for III health care, 1609.3(3) for IV.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-068",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Hurricane-prone regions: Atlantic and Gulf coasts where Risk Category II Vult exceeds 115 mph.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Hurricane-prone region"
+ },
+ {
+  "id": "r0-miner-02-069",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Risk Category I wind speeds come from Fig. 1609.3(4).",
+  "src": "FBC 1609.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-070",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "In the wind-borne debris region, glazing within 30 ft of grade needs the ASTM E1996 large missile test; above 30 ft the small missile test.",
+  "src": "FBC 1609.1.2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-071",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Exposure B: rough terrain upwind 1,500 ft (roofs 30 ft or lower). Exposure D: open water or flats upwind 5,000 ft. C is everything else.",
+  "src": "FBC 1609.4.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-072",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Roof decks and coverings are designed for wind per Ch. 16 and 1504.2 to 1504.4; shingles per 1507.2.7; tile per 1609.6.",
+  "src": "FBC 1504.1, 1504.1.1, 1504.2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-073",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "BUR, mod bit, single-ply, metal panels on a solid deck and other membranes are uplift tested by FM 4474, UL 580 or UL 1897.",
+  "src": "FBC 1504.3.1",
+  "conflict": "",
+  "item": "Membrane uplift tests"
+ },
+ {
+  "id": "r0-miner-02-074",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Metal panel systems, through-fastened or standing seam, are tested by UL 580, ASTM E1592 or TAS 125.",
+  "src": "FBC 1504.3.2",
+  "conflict": "",
+  "item": "Metal panel uplift tests"
+ },
+ {
+  "id": "r0-miner-02-075",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Metal roof shingles: FM 4474, UL 580, UL 1897, ASTM D3161 or TAS 107; D3161 class F required above 100 mph Vasd.",
+  "src": "FBC 1504.3.3, Table 1504.3.3",
+  "conflict": "",
+  "item": "Metal shingle uplift tests"
+ },
+ {
+  "id": "r0-miner-02-076",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Adhered or mechanically attached tile underlayment is tested by FM 4474 or UL 1897.",
+  "src": "FBC 1504.2.1.4",
+  "conflict": "",
+  "item": "Tile underlayment test"
+ },
+ {
+  "id": "r0-miner-02-077",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Tile wind tests: overturning per SBCCI SSTD 11; wind tunnel per SSTD 11 or ASTM C1569; lift coefficient 0.2 or per ASTM C1570.",
+  "src": "FBC 1504.2.1.1 to 1504.2.1.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-078",
+  "ch": 15,
+  "section": "Wind design and uplift tests",
+  "fact": "Mechanically attached or adhered (nonballasted) coverings must resist components-and-cladding wind pressures from 1609.",
+  "src": "FBC 1504.3",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-079",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Reroof on an older wood-deck building: renail deck per FBCEB 706.7.1, 8d nails at least 2 1/4 in long count; add ring shanks to reach 6 in o.c.",
+  "src": "FBCEB 706.7.1, Table 706.7.1.2",
+  "conflict": ""
+ },
+ {
+  "id": "r0-miner-02-080",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "Positive drainage (reroof exception to 1/4:12) means the roof drains within 48 hours of rain, deflection included.",
+  "src": "FBC 202, FBCEB 706.1 Exc.",
+  "conflict": ""
+ }
+]

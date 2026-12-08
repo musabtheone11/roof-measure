@@ -1,0 +1,11 @@
+- blocked host: www.eagleview.com
+- blocked host: cdn.shopify.com
+- blocked host: www.iko.com
+- blocked host: highered.mheducation.com
+- blocked host: pressbooks.pub
+- blocked host: books.byui.edu
+- blocked host: cdn.goconqr.com
+- blocked host: www.roofingcontractor.com
+- blocked host: www.discountpdh.com
+- blocked host: www.docsity.com
+- https://www.wayground.com/admin/quiz/6578bef4c3bc573b0f95595f/construction-tech-1-roof-estimating: roof estimating quiz, page is script-rendered, needs login

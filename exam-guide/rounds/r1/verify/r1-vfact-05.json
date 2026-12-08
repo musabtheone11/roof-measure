@@ -1,0 +1,356 @@
+[
+ {
+  "ref": "r1-miner-05-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p.116 tabs sheet; R157.md",
+  "note": "Deemed-to-comply foam: 1.5 pcf, 1-1/2 in; may include SPF."
+ },
+ {
+  "ref": "r1-miner-09-115",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1903.15(d)(1)",
+  "note": "Willful min $11,823, max $165,514; 2025 adjustment."
+ },
+ {
+  "ref": "r1-miner-11-108",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p.1.76",
+  "note": "Minimum flange width for outlets 3/8 in."
+ },
+ {
+  "ref": "r1-miner-05-104",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 pp.217-218 tabs sheet",
+  "note": "45 mil min PVC; PVC incompatible with bitumen, separate from asphalt."
+ },
+ {
+  "ref": "r1-miner-03-084",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.4.3(2)",
+  "note": "Table lists AZ 50, GF60, T2 65, G-90 as claimed."
+ },
+ {
+  "ref": "r1-miner-09-087",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.59 note",
+  "note": "Construction requirements identical to 1910.1200."
+ },
+ {
+  "ref": "r1-miner-03-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FPC 2023 Table 1106.2",
+  "note": "Values match: 180, 538, 1,117 gpm; 8 in horizontal 1,010 gpm."
+ },
+ {
+  "ref": "r1-miner-04-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 Dry-in",
+  "note": "Verbatim: first layer of felt in a roofing system."
+ },
+ {
+  "ref": "r1-miner-11-085",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p.324 tabs sheet",
+  "note": "Square or rectangular, 4 or 8 ft per side with premanufactured sump insulation."
+ },
+ {
+  "ref": "r1-miner-05-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p.86 (R157.md); R158 p.388",
+  "note": "Panels can give finished interior surface with acoustical properties."
+ },
+ {
+  "ref": "r1-miner-11-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1502.1 Scupper",
+  "note": "Verbatim definition matches."
+ },
+ {
+  "ref": "r1-miner-07-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 pp.383, 392 tabs sheet",
+  "note": "Six deck types bulleted; steel deck panels in four configurations."
+ },
+ {
+  "ref": "r1-miner-11-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FPC 2023 1101.2",
+  "note": "Drain to approved place of disposal; exception for one- and two-family dwellings."
+ },
+ {
+  "ref": "r1-miner-10-147",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "up.codes FBC ch15 (cut at 1523.6.2); local sheets",
+  "note": "Could not read 1523.6.5.2; no TAS 102/NOA text found in any readable source."
+ },
+ {
+  "ref": "r1-miner-03-069",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1504.4, 1507.12.3; 1515.1.5",
+  "note": "RP-4 and D448/D7655 verbatim; HVHZ bans loose-laid systems (1515.1.5)."
+ },
+ {
+  "ref": "r1-miner-06-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 p.130 tabs sheet",
+  "note": "1-1/2 gal per 100 sq ft over 19 in selvage."
+ },
+ {
+  "ref": "r1-miner-03-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.8, 1507.9",
+  "note": "CSSB manual or RAS 130; product approval states allowable uplift."
+ },
+ {
+  "ref": "r1-miner-01-085",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.450(b) open sides and ends",
+  "note": "More than 14 in; 18 in for plastering and lathing."
+ },
+ {
+  "ref": "r1-miner-10-084",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 2304.10.1",
+  "note": "Row reads 8d common or deformed, 2-1/2 x 0.131 x 0.281 head.",
+  "corrected_fact": "8d common or deformed nail for roof sheathing: 2 1/2 in long, 0.131 in shank, 0.281 in head."
+ },
+ {
+  "ref": "r1-miner-08-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's p.578 tabs sheet",
+  "note": "1 to 1-1/2 hrs labor per sash."
+ },
+ {
+  "ref": "r1-miner-06-100",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 p.235 steep-slope sheet",
+  "note": "Match tile length for head lap; 4 in onto tile, about 4 in vertical."
+ },
+ {
+  "ref": "r1-miner-04-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1517.6.2.2",
+  "note": "Kick of drip edge: minimum 1/2 in clearance from structure."
+ },
+ {
+  "ref": "r1-miner-02-081",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.251(c)(9)-(12)",
+  "note": "Pad edges (9), hands out (10), no shock load (11), no pulling sling (12)."
+ },
+ {
+  "ref": "r1-miner-12-113",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.6",
+  "note": "Manufacturer or RAS 111; metal primed before bituminous adhered."
+ },
+ {
+  "ref": "r1-miner-11-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FPC 2023 1108.1",
+  "note": "Single assembly: inlet and outlet for each drain independent."
+ },
+ {
+  "ref": "r1-miner-08-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 p.62 (R161.md)",
+  "note": "Integrity testing of traffic coatings may not be practical, depends on application."
+ },
+ {
+  "ref": "r1-miner-10-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1504.2.1.4",
+  "note": "Underlayment testing per FM 4474 or UL 1897."
+ },
+ {
+  "ref": "r1-miner-08-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's p.46 tabs sheet",
+  "note": "Required on vast majority of large and mid-size contracts."
+ },
+ {
+  "ref": "r1-miner-03-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1503.4.2.1",
+  "note": "2 to 4 in above finished roof, near leaders, FPC sizing; only where no other overflow.",
+  "corrected_fact": "Overflow scuppers (1503.4.2.1), where no other overflow drainage: 2 to 4 in above finished roof covering, near leaders or downspouts, sized per Plumbing Code."
+ },
+ {
+  "ref": "r1-miner-03-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.7",
+  "note": "Verbatim: over 21:12, manufacturer's steep-slope instructions."
+ },
+ {
+  "ref": "r1-miner-10-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1502.1 Roof system",
+  "note": "Supported; definition found in 1502.1 (also Ch. 2)."
+ },
+ {
+  "ref": "r1-miner-06-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 pp.63, 65 steep-slope sheet",
+  "note": "Both lists have 8 bullets; item-by-item identity not visible on sheet.",
+  "corrected_fact": "NRCA lists 8 metal types and minimum thicknesses for drip edge (p. 63) and 8 for shingle valley metal (p. 65)."
+ },
+ {
+  "ref": "r1-miner-12-089",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 p.70 steep-slope sheet",
+  "note": "Apron, step, cricket, backer need counterflashing over top edges."
+ },
+ {
+  "ref": "r1-miner-01-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.502(d)(19)",
+  "note": "Removed until competent person finds undamaged and suitable."
+ },
+ {
+  "ref": "r1-miner-06-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 pp.675-678 steep-slope sheet",
+  "note": "Fig 4-5 nails p.675, 4-6 shakes p.677, 4-7 shingles p.678."
+ },
+ {
+  "ref": "r1-miner-10-087",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC Table 2304.10.1 footnote 4",
+  "note": "RSRS-01 roof sheathing ring shank nail per ASTM F1667."
+ },
+ {
+  "ref": "r1-miner-03-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1507.3.2, 1507.3.3.1",
+  "note": "FRSA/TRI 7th ed.; no slope number; manual covers slope."
+ },
+ {
+  "ref": "r1-miner-08-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.502(e)(5)",
+  "note": "Connecting assemblies minimum 5,000 lb tensile."
+ },
+ {
+  "ref": "r1-miner-03-098",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FPC 2023 1105.1",
+  "note": "Per manufacturer; inside opening not obstructed by membrane."
+ },
+ {
+  "ref": "r1-miner-08-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 p.32 waterproofing sheet",
+  "note": "Bi-level or multi-level drains: overburden surface and membrane level."
+ },
+ {
+  "ref": "r1-miner-06-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 p.49 steep-slope sheet",
+  "note": "Strip and laminated shingles commonly have self-sealing adhesive."
+ },
+ {
+  "ref": "r1-miner-01-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.502(d)(23)",
+  "note": "Supported; hoists allowed where other subparts specify.",
+  "corrected_fact": "PFAS may not attach to guardrail systems, or to hoists except as other subparts allow."
+ },
+ {
+  "ref": "r1-miner-08-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's p.6 tabs sheet",
+  "note": "Points 1% to 3%; up to 7% to get around usury laws."
+ },
+ {
+  "ref": "r1-miner-12-110",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.3 item 5 Exc. 4",
+  "note": "Supported; exception 4 under condition 5 of 1511.3."
+ },
+ {
+  "ref": "r1-miner-08-078",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's p.413 tabs sheet",
+  "note": "Double Fink also called Belgian, 36 to 60 ft; Belgian 20 to 85 ft."
+ },
+ {
+  "ref": "r1-miner-02-117",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.651(k)(1)-(2)",
+  "note": "After every rainstorm; exposed employees removed until precautions taken."
+ },
+ {
+  "ref": "r1-miner-10-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1502.1 Penthouse",
+  "note": "Verbatim definition matches."
+ },
+ {
+  "ref": "r1-miner-12-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.2.7.1",
+  "note": "Vult 142/155 rows: D7158 G or H, D3161 F."
+ },
+ {
+  "ref": "r1-miner-12-077",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 pp.65-66 tabs sheet",
+  "note": "36 in wide; upper laps lower 12 in min, bonded with cement."
+ },
+ {
+  "ref": "r1-miner-03-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.1.1.1",
+  "note": "Metal caps at Vult 170+; power-driven caps 0.010 in min."
+ }
+]

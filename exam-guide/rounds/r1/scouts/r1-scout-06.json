@@ -1,0 +1,205 @@
+[
+ {
+  "url": "https://open-exam-prep.com/study-guides/osha-10-construction",
+  "title": "OpenExamPrep OSHA 10 Construction study guide (about 37 topic pages)",
+  "type": "quiz",
+  "est_count": 110,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "falls",
+   "ladders",
+   "scaffolds",
+   "electrical",
+   "struck-by",
+   "caught-in",
+   "excavation",
+   "PPE"
+  ],
+  "notes": "Each topic page carries about 3 FAQ Q&As with CFR cite in the page JSON-LD (acceptedAnswer). Only fall-hazards-and-the-six-foot-rule is in known_sources4. Unused: fall-protection/{ladders-and-stairways,guardrails-and-safety-nets,personal-fall-arrest-systems}, scaffolding-safety/{scaffold-fall-protection-and-inspection,scaffold-planking-and-access,scaffold-types-capacity-and-stability}, electrical-safety/{electrical-hazards-and-shock-mechanisms,gfci-and-grounding-programs,lockout-tagout-and-tool-safety,power-line-clearances-and-high-voltage}, struck-by-and-caught-in-hazards/{caught-in-between-machinery-hazards,cave-ins-and-structural-collapse,heavy-equipment-and-traffic-safety,struck-by-falling-and-flying-hazards}. Fetches fine with curl and a browser User-Agent."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/osha-10-construction",
+  "title": "OpenExamPrep 132+ OSHA 10 Construction practice questions",
+  "type": "practice test",
+  "est_count": 132,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "falls",
+   "scaffolds",
+   "electrical",
+   "struck-by",
+   "caught-in"
+  ],
+  "notes": "Page loads (200) and says 132 questions; keys not confirmed in static HTML, may need the page's embedded JSON or a browser. Unconfirmed, check first."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/653becf12907b18279a0629c/osha-30-05-focus-4-struck-by",
+  "title": "OSHA 30 - 05) Focus 4 - Struck By Quiz",
+  "type": "quiz",
+  "est_count": 18,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "struck-by",
+   "PPE",
+   "equipment",
+   "material storage"
+  ],
+  "notes": "Curl works. Keys are in page data (devalue format, 'answer' index into 'options'), 18 MCQ. Not in known_sources4. Likely sibling decks in the same series (Focus 4 falls, electrical, caught-in); search not confirmed."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/66a06e903d942ce26f799242/osha-scaffolding",
+  "title": "OSHA Scaffolding Quiz",
+  "type": "quiz",
+  "est_count": 8,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "scaffolds",
+   "fall protection"
+  ],
+  "notes": "8 MCQ, keys in page data. One answer uses 10 ft for scaffolds, which matches 1926.451(g)(1); do not mix with the 6 ft general rule."
+ },
+ {
+  "url": "https://wayground.com/admin/flashcard/67608c4c2643b6d189765b1a/osha-10-focus-four",
+  "title": "OSHA 10 Focus Four Flashcards",
+  "type": "flashcards",
+  "est_count": 9,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "falls",
+   "electrical",
+   "focus four"
+  ],
+  "notes": "9 cards with answers in page data. Small."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/struckby_ig.pdf",
+  "title": "OSHA Training Institute Focus Four: Struck-By Instructor Guide (Apr 2011)",
+  "type": "PDF key",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "struck-by"
+  ],
+  "notes": "Public domain. Appendix A has a 6-question student lesson test with no key; the key is a separate file (Struck-By_TestwAns_April2011.pdf) not linked on the Focus Four page. Guide text itself (discussion answers) gives facts. curl gets 403 from osha.gov; the web-fetch agent works and saves the PDF, then use pdftotext."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/electr_ig.pdf",
+  "title": "OSHA Training Institute Focus Four: Electrocution Instructor Guide (Apr 2011)",
+  "type": "PDF key",
+  "est_count": 8,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "electrical"
+  ],
+  "notes": "Appendix A lesson test, student copy only; key file Electr_TestwAns_April2011.pdf not found. Same fetch route as struck-by."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/caught_iorb_ig.pdf",
+  "title": "OSHA Training Institute Focus Four: Caught-In or -Between Instructor Guide (Apr 2011)",
+  "type": "PDF key",
+  "est_count": 8,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "caught-in",
+   "trenching",
+   "machinery"
+  ],
+  "notes": "Lesson test in Appendix A, student copy only. Same fetch route."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/falls_ig.pdf",
+  "title": "OSHA Training Institute Focus Four: Fall Hazards Instructor Guide",
+  "type": "PDF key",
+  "est_count": 8,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "falls",
+   "ladders",
+   "PFAS"
+  ],
+  "notes": "Listed on the Focus Four page, not opened. Also FallHaz_LadderSafety.pdf and FallHaz_PFAS_Checklist.pdf linked there."
+ },
+ {
+  "url": "https://www.proprofs.com/quiz-school/story.php?title=focus-four-plus-one-quiz",
+  "title": "ProProfs: What Do You Know About Focus Four Hazards?",
+  "type": "quiz",
+  "est_count": 8,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "focus four"
+  ],
+  "notes": "Page loads, 8 questions, answers not visible in static HTML."
+ },
+ {
+  "url": "https://www.360training.com/blog/osha-practice-test",
+  "title": "360training OSHA practice test blog (10 & 30)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "general OSHA"
+  ],
+  "notes": "Loads, answers not detected by pattern; unchecked beyond that."
+ },
+ {
+  "url": "https://quizlet.com/418990707/osha-10-hour-construction-test-answer-key-fall-hazards-clicksafety-flash-cards/",
+  "title": "Quizlet OSHA 10 fall hazards ClickSafety",
+  "type": "flashcards",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "falls"
+  ],
+  "notes": "403 Cloudflare page for curl."
+ },
+ {
+  "url": "https://ysu.edu/sites/default/files/eohs/OSHA-10-Practice.pdf",
+  "title": "YSU OSHA 10 practice PDF",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "general"
+  ],
+  "notes": "Proxy refused ysu.edu; also OSHA-30-ANSWER-shpfrq.pdf on same host."
+ },
+ {
+  "url": "https://www.osha.gov/harwoodgrants/grantmaterials/fy2007/sh-16593-07",
+  "title": "AGC Harwood grant SH-16593-07 (pre/post test answer keys, Focus Four ppt)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "focus four"
+  ],
+  "notes": "Search says it lists Pre-Test and Post-Test Answer Key PDFs. Grant pages (www.osha.gov/harwoodgrants/ and obis.osha.gov) return 403 to curl and web-fetch. Worth a human or browser visit."
+ }
+]

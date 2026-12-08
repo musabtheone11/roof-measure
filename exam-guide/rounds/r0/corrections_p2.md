@@ -1,0 +1,15 @@
+# Verified corrections for guide/p2.md (round r0)
+
+Each item: what the guide says now, then the verified rule. The book or code wins. Change the guide text (keep or update its source tag). If the guide already states the verified rule, leave it.
+
+- Ch 2, Underlayment: guide says "FL key and guide say 4 in tape; FBC 2023 text says 3 3/4 in minimum strip". Verified: Taped-joint method: a self-adhered strip at least 3 3/4 in wide (ASTM D1970 or AAMA 711 Level 3 tape) goes over every deck joint. {FBC 1507.1.1.1 item 2}
+- Ch 2, Underlayment: guide says "Guide says 19 in strip at the eave, then 36 in sheets lapped 19 in". Verified: Two-layer start: first course is a half-width strip at the eave, then a full sheet starting at the eave. {FBC 1507.1.1.1 item 3}
+- Ch 2, Underlayment: guide says "Guide says 36 in sheets lapped 19 in (that is half plus 1 only)". Verified: Two-layer laps: third course overlaps the second by half a sheet plus 2 in; every later course by half a sheet plus 1 in. {FBC 1507.1.1.1 item 3}
+- Ch 2, Underlayment: guide says "Guide says 19 in starter strip". Verified: With 36 in rolls, the two-layer method gives an 18 in starter, a 20 in lap on course three and 19 in laps after. {FBC 1507.1.1.1 item 3}
+- Ch 2, Reroofing and venting: guide says "Guide lists 3 of the 5 and omits asbestos-cement tile". Verified: FBC tear-off conditions (5): soaked or deteriorated; wood shake, slate, clay, cement or asbestos-cement tile; 2+ layers; uncut blisters; old covering can't meet 1504.1 securement. {FBC 1511.3}
+- Ch 2, Underlayment: guide says "Guide key cites 4 in strips (IBC)". Verified: FBC: self-adhering strips over deck joints must be at least 3-3/4 in wide, then a full underlayment layer. {FBC 1507.1.1.1 (up.codes summary)}
+- Ch 2, Nails and fastening: guide says "Guide gives RC&E 5-3/8 in above the butt". Verified: NRCA three-tab nails go about 5/8 in above the top of the cutouts; laminated shingles also need 4 nails, 6 where code requires. {R159 pp. 59 to 61}
+- Ch 2, Drip edge: four books, four answers: guide says "Guide gives 12 in o.c. statewide, 4 in only HVHZ". Verified: FBC drip edge nails 4 in o.c. (not 12 in) where Vasd is 110 mph or more or mean roof height exceeds 33 ft. {FBC 1507.2.9.3; R201 RAS 111 notes}
+- Ch 2, Valleys: guide says "Guide gives NRCA 24 in and HVHZ 16 in only". Verified: FBC open metal valley lining for shingles: at least 16 in wide. {FBC 1507.2.9.2 (up.codes summary)}
+- Ch 2, Reroofing and venting: guide says "Guide (RC&E) also allows 1/300 with a warm-side vapor retarder; FBC 1203.2 does not". Verified: Code venting: 1/150 net free area; 1/300 only when 40 to 50% of vent area is upper vents within 3 ft of the ridge. {FBC 1203.2}
+- Ch 2, Underlayment: guide says "Guide line 516 gives 24 in [NC key] and line 525 NRCA 36 in; neither is a Florida code rule.". Verified: FBC 2023 1507.2.8.2 Ice Barrier is Reserved: Florida code has no ice barrier requirement; the 24 in inside the wall line rule is IRC/IBC. {FBC 1507.2.8.2}

@@ -1,0 +1,346 @@
+[
+ {
+  "ref": "r1-miner-12-072",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 p.64 sheet, open valleys",
+  "note": "36 in heavy felt, mod bit or self-adhering, centered under field underlayment."
+ },
+ {
+  "ref": "r1-miner-09-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.251(d)(3)",
+  "note": "Matches: -20 F to 180 F, wet frozen slings follow maker."
+ },
+ {
+  "ref": "r1-miner-12-101",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 p.130 sheet",
+  "note": "1 1/2 gal per 100 sq ft over 19 in selvage."
+ },
+ {
+  "ref": "r1-miner-03-107",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 Table 1106.3 (up.codes)",
+  "note": "All round-leader capacities match."
+ },
+ {
+  "ref": "r1-miner-08-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 p.16 sec. 7.4",
+  "note": "Matches section 7.4 Precipitation."
+ },
+ {
+  "ref": "r1-miner-04-077",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1518.8.5 (up.codes)",
+  "note": "Formulas match; b and l in feet."
+ },
+ {
+  "ref": "r1-miner-11-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1106.1 (up.codes)",
+  "note": "Matches 100-year hourly rate, Figure 1106.1 or approved local data."
+ },
+ {
+  "ref": "r1-miner-08-143",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(1)(iii)",
+  "note": "Matches two 250 lb loads plus ice, wind, rigging, impact."
+ },
+ {
+  "ref": "r1-miner-12-097",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 115 sec. 6.7 (R201 tabs sheet)",
+  "note": "Valley 12 in, rake 6 in minimum shingle length."
+ },
+ {
+  "ref": "r1-miner-12-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 p.102 sheet, Fasteners",
+  "note": "Matches 11 or 12 ga, 3/8 in head, 1 to 2 in."
+ },
+ {
+  "ref": "r1-miner-05-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 pp.149-150 sheet, 4.5",
+  "note": "Matches; noncombustible via calcination per R157 notes."
+ },
+ {
+  "ref": "r1-miner-08-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 p.53 sec. 2.6.10",
+  "note": "Matches 85% modified Proctor backfill, concrete or shotcrete."
+ },
+ {
+  "ref": "r1-miner-02-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.105(a),(c)(1),(d)",
+  "note": "Over 25 ft, 8 ft beyond edge, max 25 ft below, edge ropes 5,000 lb."
+ },
+ {
+  "ref": "r1-miner-07-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 pp.45-46 sheet",
+  "note": "Matches 48 hours in drying conditions."
+ },
+ {
+  "ref": "r1-miner-02-090",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.300(d)(2)",
+  "note": "Matches; list also includes tappers, saber saws."
+ },
+ {
+  "ref": "r1-miner-03-133",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1511.1.1, FBCEB 706.1.1 (up.codes)",
+  "note": "Matches; exception exists for roofs built to 2007 FBC or later."
+ },
+ {
+  "ref": "r1-miner-02-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.102 Table E-1",
+  "note": "All shade numbers match."
+ },
+ {
+  "ref": "r1-miner-08-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 pp.55-56 sec. 2.6.11.1",
+  "note": "Matches wording on negative side systems."
+ },
+ {
+  "ref": "r1-miner-02-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.152(a)(2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-11-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 p.86 sec. 2.5",
+  "note": "Matches 8 in, high points, drainage away or parallel."
+ },
+ {
+  "ref": "r1-miner-01-123",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpart L App. A (j)",
+  "note": "30 ft poles, 500 lb between poles, two employees max."
+ },
+ {
+  "ref": "r1-miner-08-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 p.497 sheet",
+  "note": "Ridge x rafter = half roof, x 2 total."
+ },
+ {
+  "ref": "r1-miner-11-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1503.4.2 (up.codes)",
+  "note": "Matches; metal per flashing in 1503 to 1510 for that covering."
+ },
+ {
+  "ref": "r1-miner-07-085",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 p.2.1 sheet, Fascia",
+  "note": "4 in flat vertical face max uncleated or unlocked."
+ },
+ {
+  "ref": "r1-miner-08-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 p.8 notes",
+  "note": "Both definitions match."
+ },
+ {
+  "ref": "r1-miner-08-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 pp.14-15 sec. 6",
+  "note": "Matches three items."
+ },
+ {
+  "ref": "r1-miner-04-086",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1518.9.4 (up.codes)",
+  "note": "Matches 1 inch beyond eave."
+ },
+ {
+  "ref": "r1-miner-06-075",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 pp.549, 554 sheet",
+  "note": "Fig. 4-2 sizes, slates per square, exposures; Fig. 4-7 at 3 in lap."
+ },
+ {
+  "ref": "r1-miner-05-069",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p.188 sheet",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-06-084",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 pp.192, 194 sheet",
+  "note": "Panels plywood or OSB; planks/boards solid-sawn."
+ },
+ {
+  "ref": "r1-miner-01-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpart M App. B (1)-(3)",
+  "note": "2x4 wood, 1 1/2 in pipe, 2x2x3/8 angle, 8 ft o.c."
+ },
+ {
+  "ref": "r1-miner-10-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1513.1 definitions (up.codes)",
+  "note": "Flat under 1/2 in rise; low 0.20 or less; high over 0.20."
+ },
+ {
+  "ref": "r1-miner-01-104",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(f)(2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-01-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(b)(2),(12),(13) notes",
+  "note": "Matches presumption and employer burden."
+ },
+ {
+  "ref": "r1-miner-03-099",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1102.6 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-10-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1609.3, Figs 1609.3(1)-(4)",
+  "note": "Matches: (4) is Risk Category I."
+ },
+ {
+  "ref": "r1-miner-11-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1106.2 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-02-077",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.251(a)(2)(i),(iii)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-08-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 pp.46-47 sheet",
+  "note": "Matches; overhead when contractor regularly works there."
+ },
+ {
+  "ref": "r1-miner-02-101",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.404(b)(1)(ii)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-01-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(b)(9)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-03-120",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1505.1 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-04-147",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1523.6.5.2.4, .2.6 (up.codes)",
+  "note": "Metal in .2.4; fiber cement is .2.6. Metal tested per TAS 110, 125, 100.",
+  "corrected_fact": "HVHZ metal roofing tested per TAS 110, TAS 125 and TAS 100; uplift at 9.5 degree slope, 15 ft height (fiber cement same, 1523.6.5.2.6)."
+ },
+ {
+  "ref": "r1-miner-04-176",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 130 sec. 3.1, 3.3 (R201 tabs sheet)",
+  "note": "Matches; FBC 1518.10 also says 33 ft unless product approval."
+ },
+ {
+  "ref": "r1-miner-04-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1513.1, 202 definitions",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-02-073",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.250(a)(2)(ii)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-04-130",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1522.2 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-01-098",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(e)(2)(v),(vi)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-04-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1520.5.4 (up.codes)",
+  "note": "Matches."
+ }
+]

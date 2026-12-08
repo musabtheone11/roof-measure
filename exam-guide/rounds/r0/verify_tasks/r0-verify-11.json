@@ -1,0 +1,310 @@
+[
+ {
+  "ref": "r0-miner-05-070",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Hip and ridge starter tiles secured at both ends; first and last hip or ridge tile always securely fastened; exposed fasteners sealed.",
+  "src": "FRSA/TRI manual 6th ed. pp. 14 to 15"
+ },
+ {
+  "ref": "r0-miner-06-008",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "HVHZ tile head lap per product approval but never under 2 in for mortar or adhesive set tile, or 3 in for mechanically set tile.",
+  "src": "FBC 1518.8.11"
+ },
+ {
+  "ref": "r0-miner-05-042",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Tile attachment must resist the aerodynamic uplift moment from the building design pressures; allowable moment must equal or exceed required.",
+  "src": "FRSA/TRI manual 6th ed. pp. 13, 16"
+ },
+ {
+  "ref": "r0-miner-05-099",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "FBC reroof: existing self-adhered mod bit underlayment may remain if new Table 1507.1.1.1 underlayment covers the entire roof.",
+  "src": "FBC 1511.1 exception 2"
+ },
+ {
+  "ref": "r0-miner-06-018",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "FBC Table 2304.8(3): 24/0 panels (3/8, 7/16, 1/2 in) span 24 in only with edge support; 20 in without.",
+  "src": "FBC Table 2304.8(3)"
+ },
+ {
+  "ref": "r0-miner-01-053",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Permit valuation includes total value of work, materials and labor; the building official sets final valuation and may deny an underestimated one.",
+  "src": "FBC 109.3"
+ },
+ {
+  "ref": "r0-miner-06-019",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Roof panel edge support = tongue-and-groove edges, panel edge clips (one midway between supports), or lumber blocking.",
+  "src": "FBC Table 2304.8(3) note"
+ },
+ {
+  "ref": "r0-miner-05-092",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Attic vent openings: 1/16 to 1/4 in; larger openings need corrosion-resistant wire cloth or similar with 1/16 to 1/4 in openings.",
+  "src": "FBC 1203.2.1"
+ },
+ {
+  "ref": "r0-miner-04-013",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Light-metal swing stage platforms rated 750 lb or less and 40 ft or shorter must be tested and listed by a nationally recognized lab.",
+  "src": "1926.452(p)(4)"
+ },
+ {
+  "ref": "r0-miner-04-030",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Engineer design: pole scaffolds over 60 ft; tube and coupler and fabricated frame scaffolds over 125 ft.",
+  "src": "1926.452(a)(10),(b)(10),(c)(6)"
+ },
+ {
+  "ref": "r0-miner-01-069",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Certificate of completion proves a structure or system is complete and may connect to utilities; it does not authorize occupancy.",
+  "src": "FBC 111.5"
+ },
+ {
+  "ref": "r0-miner-04-068",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Do not use the top or top step of a stepladder as a step, or climb its rear cross-bracing unless built for it.",
+  "src": "1926.1053(b)(13)-(14)"
+ },
+ {
+  "ref": "r0-miner-01-070",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "No utility connection to permitted work until the building official releases it; temporary connections need official approval.",
+  "src": "FBC 112.1, 112.2"
+ },
+ {
+  "ref": "r0-miner-05-079",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "FBC Table 1507.2.7.1: ASTM D3161 Class D or F to 129 mph Vult; Class F required at 142 mph and above.",
+  "src": "FBC Table 1507.2.7.1 (up.codes summary)"
+ },
+ {
+  "ref": "r0-miner-03-057",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Traffic coatings may not be practical to integrity test, depending on the application.",
+  "src": "R161 p. 62"
+ },
+ {
+  "ref": "r0-miner-01-019",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Support for an alternative: valid research reports from approved sources; required tests at no cost to the jurisdiction, by an approved agency.",
+  "src": "FBC 104.11.1, 104.11.2"
+ },
+ {
+  "ref": "r0-miner-04-063",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Fixed ladder climb of 24 ft or more: ladder safety device; or self-retracting lifeline with rest platforms every 150 ft; or cage with 50 ft sections.",
+  "src": "1926.1053(a)(19)"
+ },
+ {
+  "ref": "r0-miner-02-040",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Positive roof drainage = slope and deflection allowance so the roof drains within 48 hours of rain.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r0-miner-05-054",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Valley metal edge returns are clipped to the deck max 16 in o.c. or at each tile course.",
+  "src": "FRSA/TRI manual 6th ed. p. 9"
+ },
+ {
+  "ref": "r0-miner-01-060",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Framing inspection is made after the roof, framing, fireblocking and bracing are in place.",
+  "src": "FBC 110.3"
+ },
+ {
+  "ref": "r0-miner-02-075",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Metal roof shingles: FM 4474, UL 580, UL 1897, ASTM D3161 or TAS 107; D3161 class F required above 100 mph Vasd.",
+  "src": "FBC 1504.3.3, Table 1504.3.3"
+ },
+ {
+  "ref": "r0-miner-02-072",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Roof decks and coverings are designed for wind per Ch. 16 and 1504.2 to 1504.4; shingles per 1507.2.7; tile per 1609.6.",
+  "src": "FBC 1504.1, 1504.1.1, 1504.2"
+ },
+ {
+  "ref": "r0-miner-03-047",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "NRCA Vegetative Roof Systems Manual 3rd ed. covers protection course, root barrier, drainage layer, thermal insulation and the growth medium and plant overburden.",
+  "src": "nrca.net news 2019-09-25"
+ },
+ {
+  "ref": "r0-miner-02-062",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Roof-to-wall uplift tables are per linear ft at 12 in framing; multiply by 1.33 for 16 in o.c., by 2 for 24 in o.c.",
+  "src": "FBCEB Table 706.8.1 note a"
+ },
+ {
+  "ref": "r0-miner-05-019",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Cold-process tile cap sheets in windy conditions may need spot nailing at the laps, 3 ft o.c. maximum.",
+  "src": "FRSA/TRI manual 6th ed. p. 8"
+ },
+ {
+  "ref": "r0-miner-05-003",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "NRCA: no OSB under clay or concrete tile, and no tile over wood panel decks under 5/8 in nominal on a reroof.",
+  "src": "R159 pp. 582, 584"
+ },
+ {
+  "ref": "r0-miner-04-073",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Ladder and stair users are trained by a competent person, including the maximum intended load of ladders used.",
+  "src": "1926.1060(a)(1)"
+ },
+ {
+  "ref": "r0-miner-02-051",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Spray two-part closed-cell urethane adhesive at sheathing-to-framing joints may replace renailing if tested to 200 psf uplift.",
+  "src": "FBCEB 706.7.1.2"
+ },
+ {
+  "ref": "r0-miner-04-115",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Lead medical program for exposure at or above the action level more than 30 days in any 12 months; remove at blood lead 50 µg/dl.",
+  "src": "1926.62(j)(1)(ii),(k)(1)(i)"
+ },
+ {
+  "ref": "r0-miner-01-037",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Demolition or renovation permits carry an asbestos notification statement; owner or operator notifies the Department of Environmental Protection.",
+  "src": "FBC 105.9"
+ },
+ {
+  "ref": "r0-miner-06-004",
+  "kind": "fact",
+  "ch": 6,
+  "claim": "EVT for mechanical spreader = temperature where asphalt reaches 75 cP; apply within plus or minus 25 F of EVT.",
+  "src": "R157 pp. 191 to 192"
+ },
+ {
+  "ref": "r0-miner-04-019",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Top rail height 36 to 45 in on scaffolds placed in service before Jan 1, 2000, and on suspended scaffolds needing both guardrail and PFAS.",
+  "src": "1926.451(g)(4)(ii)"
+ },
+ {
+  "ref": "r0-miner-02-016",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Underlayment fastening: 12 in o.c. grid between side laps, one row at side and end laps at 6 in o.c.",
+  "src": "FBC 1507.1.1.1 item 3"
+ },
+ {
+  "ref": "r0-miner-04-098",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Asbestos roofing removal: keep it intact, use wet methods if not intact, mist cutting machines, HEPA-collect power cutter dust.",
+  "src": "1926.1101(g)(8)(ii)(A)-(D)"
+ },
+ {
+  "ref": "r0-miner-01-051",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Temporary structures must comply with FBC Section 3103.",
+  "src": "FBC 108.2"
+ },
+ {
+  "ref": "r0-miner-04-006",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Riders on a moving mobile scaffold may not stand on any part extending beyond the wheels; outrigger frames on both sides if used.",
+  "src": "1926.452(w)(6)(iii),(v)"
+ },
+ {
+  "ref": "r0-miner-02-003",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Underlayment over exterior walkways and agricultural building roofs follows the manufacturer's instructions instead of 1507.1.1.",
+  "src": "FBC 1507.1.1 Exc. 1"
+ },
+ {
+  "ref": "r0-miner-05-098",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Unvented attic under wood shingles or shakes: at least 1/4 in vented airspace between roofing and underlayment.",
+  "src": "FBC 1203.3 item 3"
+ },
+ {
+  "ref": "r0-miner-06-003",
+  "kind": "fact",
+  "ch": 6,
+  "claim": "NRCA: D312 Type III suits interply mopping where the finished membrane slope is 1:12 or less; use the steeper type (Type IV) above 1:12.",
+  "src": "R157 p. 192"
+ },
+ {
+  "ref": "r0-miner-01-004",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Detached one- and two-family homes and townhouses up to 3 stories with separate egress follow FBC Residential, not FBC Building.",
+  "src": "FBC 101.2 Exc. 1"
+ },
+ {
+  "ref": "r0-miner-06-042",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "NRCA: design polyiso roofs with an in-service R-value of 5.0 per inch.",
+  "src": "R157 p. 159"
+ },
+ {
+  "ref": "r0-miner-03-058",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Bi-level (multi-level) drains take water at the overburden surface and at the membrane; NRCA recommends them where drainage occurs at two levels.",
+  "src": "R161 p. 32"
+ },
+ {
+  "ref": "r0-miner-01-027",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Online FBC 2023 text: roofing or residential permits decided in 30 business days if under 7,500 sq ft, 60 business days if 7,500 sq ft or more.",
+  "src": "FBC 105.3.4.1"
+ },
+ {
+  "ref": "r0-miner-02-025",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Table 1507.1.1.1, taped joints, 2:12 to under 4:12: still apply underlayment by the two-layer method (item 3).",
+  "src": "FBC Table 1507.1.1.1"
+ }
+]

@@ -86,9 +86,9 @@ def takers(r):
     dump(r, 'taker', jobs)
 
 
-def verify(r, per):
+def verify(r, per, only='', tag='verify'):
     tasks = []
-    for f in sorted(glob.glob(os.path.join(rd(r), 'facts', '*.json'))):
+    for f in (sorted(glob.glob(os.path.join(rd(r), 'facts', '*.json'))) if only != 'results' else []):
         try:
             for x in json.load(open(f, encoding='utf-8')):
                 if x.get('fact') and x.get('src'):
@@ -96,7 +96,7 @@ def verify(r, per):
         except Exception as e:
             print('bad', f, e)
     off = []
-    for f in sorted(glob.glob(os.path.join(rd(r), 'results', '*.json'))):
+    for f in (sorted(glob.glob(os.path.join(rd(r), 'results', '*.json'))) if only != 'facts' else []):
         try:
             rows = json.load(open(f, encoding='utf-8'))
         except Exception as e:
@@ -122,14 +122,14 @@ def verify(r, per):
     k = max(1, -(-len(tasks) // per))
     jobs = []
     for i in range(k):
-        n = f'{r}-verify-{i + 1:02d}'
+        n = f'{r}-{tag}-{i + 1:02d}'
         part = tasks[i::k]
         json.dump(part, open(os.path.join(rd(r), 'verify_tasks', f'{n}.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
         jobs.append({'name': n, 'role': 'verifier', 'model': MODEL['verifier'], 'desc': f'{len(part)} claims', 'timeout_s': 3600,
                      'out': f'rounds/{r}/verify/{n}.json',
                      'prompt': prompt(n, 'verifier', r, f'Your task list: rounds/{r}/verify_tasks/{n}.json ({len(part)} tasks).')})
     print('tasks', len(tasks), 'offscope audited', min(len(off), (len(off) + 4) // 5), 'of', len(off))
-    dump(r, 'verifier', jobs)
+    dump(r, tag, jobs)
 
 
 def editors(r):
@@ -157,6 +157,8 @@ if __name__ == '__main__':
         takers(r)
     elif cmd == 'verify':
         per = int(sys.argv[sys.argv.index('--per') + 1]) if '--per' in sys.argv else 45
-        verify(r, per)
+        only = sys.argv[sys.argv.index('--only') + 1] if '--only' in sys.argv else ''
+        tag = sys.argv[sys.argv.index('--tag') + 1] if '--tag' in sys.argv else 'verify'
+        verify(r, per, only, tag)
     elif cmd == 'editors':
         editors(r)

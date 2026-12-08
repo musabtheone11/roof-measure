@@ -1,0 +1,356 @@
+[
+ {
+  "ref": "r1-miner-02-120",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.650(b) Excavation definition",
+  "note": "Matches definition: earth surface cut formed by earth removal."
+ },
+ {
+  "ref": "r1-miner-01-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(13)-(15)",
+  "note": "7 in behind, 4.5 in elevator pit, 30 in climbing side, 24 in with deflection device."
+ },
+ {
+  "ref": "r1-miner-12-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 43, Installing Underlayment",
+  "note": "Book says never install felt over a wet deck."
+ },
+ {
+  "ref": "r1-miner-09-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.600(a)(6)(i)-(iii)",
+  "note": "Matches; 0.4 in per kV is for each kV over 50.",
+  "corrected_fact": "Lines 50 kV or less: 10 ft clearance; over 50 kV add 0.4 in per kV over 50. In transit, boom lowered: 4 ft under 50 kV."
+ },
+ {
+  "ref": "r1-miner-09-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.251(d)(2)(i),(ii),(v)",
+  "note": "Numbers right; rule is in (d)(2), not (d)(4). Synthetic means laid synthetic rope.",
+  "corrected_fact": "Fiber rope slings: manila eye splice 3 full tucks (short splice 6); laid synthetic eye splice 4 (short 8). Knots never replace splices [1926.251(d)(2)]."
+ },
+ {
+  "ref": "r1-miner-06-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet pp. 65-66 non-metal valley",
+  "note": "36 in wide, upper laps lower 12 in min, bonded with roofing cement."
+ },
+ {
+  "ref": "r1-miner-10-117",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.1.1 Exception",
+  "note": "Exception covers roofs built, repaired or replaced to 2007 FBC or later."
+ },
+ {
+  "ref": "r1-miner-04-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1515.2",
+  "note": "Values match table (fibrous cement, architectural metal panels, metal shingles, asphalt)."
+ },
+ {
+  "ref": "r1-miner-07-095",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Arch metal flashing tabs sheet p. 115",
+  "note": "About 2 in over base flashing, 1/2 in minimum drip edge."
+ },
+ {
+  "ref": "r1-miner-06-106",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Steep-slope tabs p. 398; R159.md",
+  "note": "Four underlayment families listed for metal shingles."
+ },
+ {
+  "ref": "r1-miner-08-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Waterproofing tabs p. 32, 2.2.1 Geocomposites",
+  "note": "Coarse aggregate backfill or prefabricated geocomposite relieves pressure."
+ },
+ {
+  "ref": "r1-miner-06-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Steep-slope tabs pp. 58-61, Figs 4-14, 4-15",
+  "note": "Laminated shingle nail locations shown in Figs 4-14 (4 nail) and 4-15 (6 nail)."
+ },
+ {
+  "ref": "r1-miner-07-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA metal panel/SPF tabs pp. 411-413",
+  "note": "3.1 base sheets 4 bullets; 3.2 rigid board insulation 7 bullets."
+ },
+ {
+  "ref": "r1-miner-11-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1503.4.3 Gutters",
+  "note": "Exempt: Group R-3, private garages, Type V buildings."
+ },
+ {
+  "ref": "r1-miner-05-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs pp. 132-133 Terminology",
+  "note": "k, C, R, U listed."
+ },
+ {
+  "ref": "r1-miner-04-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1512.4.1",
+  "note": "Lack of contractor personnel on site alone is not cause to fail."
+ },
+ {
+  "ref": "r1-miner-12-133",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Steep-slope tabs p. 68 Step Flashings",
+  "note": "Individual pieces at end of each shingle course at side wall."
+ },
+ {
+  "ref": "r1-miner-05-083",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 284",
+  "note": "Heading reads Base Sheets (Vapor Retarders)."
+ },
+ {
+  "ref": "r1-miner-06-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs p. 163; R116.md",
+  "note": "Vapor barrier goes under the rigid insulation over metal deck."
+ },
+ {
+  "ref": "r1-miner-12-082",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.9.1",
+  "note": "Three options: manufacturer, RAS 111, or 4 x 4 in L flashing."
+ },
+ {
+  "ref": "r1-miner-08-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs p. 487-488 Thermal Insulation",
+  "note": "Convection, conduction, radiation defined as claimed."
+ },
+ {
+  "ref": "r1-miner-04-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1514.2.2.1",
+  "note": "Membrane flashings embedded in hot bitumen or approved adhesive."
+ },
+ {
+  "ref": "r1-miner-08-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs p. 497 gable roof rule",
+  "note": "Rule: ridge x rafter x 2; example math 1,280 sq ft = 12.8 sq correct."
+ },
+ {
+  "ref": "r1-miner-03-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1510.10",
+  "note": "Widths and clearances match table."
+ },
+ {
+  "ref": "r1-miner-02-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.95(d)(2),(d)(4)",
+  "note": "Off-site wear must be permitted by employer; otherwise matches.",
+  "corrected_fact": "PPE is employer paid; not required: non-specialty safety-toe shoes and prescription safety eyewear if allowed off site, everyday clothing, weather items like sunscreen."
+ },
+ {
+  "ref": "r1-miner-01-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1051(a)(3),(4)",
+  "note": "Single access kept clear; if restricted, second access provided and used."
+ },
+ {
+  "ref": "r1-miner-11-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FPC 2023 1101.4 Tests",
+  "note": "Conductors and building storm drain tested per Section 312."
+ },
+ {
+  "ref": "r1-miner-04-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1518.7.3.1",
+  "note": "Nailable substrate per 1520.5.7 over insulation before underlayment."
+ },
+ {
+  "ref": "r1-miner-04-118",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1521.11",
+  "note": "TAS 105 field withdrawal plus lab pull-over; no fastening to gravel roof."
+ },
+ {
+  "ref": "r1-miner-01-134",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpart L App. A 1(c)",
+  "note": "25/50/75 psf and 250/500/750 lb match."
+ },
+ {
+  "ref": "r1-miner-09-122",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1903.2(a)(1),(a)(3)",
+  "note": "Copies 8 1/2 x 14 in min, 10 pt print; posted where notices customarily posted."
+ },
+ {
+  "ref": "r1-miner-02-069",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.153(e)(2)",
+  "note": "Portable container filling at least 50 ft from nearest building."
+ },
+ {
+  "ref": "r1-miner-03-106",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FPC 2023 1101.3, 1101.5",
+  "note": "No size reduction in flow direction; no storm water into sewage-only sewers."
+ },
+ {
+  "ref": "r1-miner-04-148",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1523.6.5.2.9, .10",
+  "note": "Content right; nails/tin caps are .10, insulation fasteners .9.",
+  "corrected_fact": "Roofing nails and tin caps: TAS 114 App. E Sec. 2 (ASTM G85) [1523.6.5.2.10]. Insulation fasteners, stress plates: App. E Sec. 3 (DIN 50018) [1523.6.5.2.9]."
+ },
+ {
+  "ref": "r1-miner-09-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1419(a)(1)-(3)",
+  "note": "Three situations match."
+ },
+ {
+  "ref": "r1-miner-07-079",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs p. 7.10; R95.md",
+  "note": "Girt within about 1 in of nailer, projects 1/2 to 1 in."
+ },
+ {
+  "ref": "r1-miner-07-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Arch metal flashing tabs p. 26",
+  "note": "Galvanized steel one of oldest, most common metallic-coated metals."
+ },
+ {
+  "ref": "r1-miner-05-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs p. 127",
+  "note": "Selection factors match the listed bullets."
+ },
+ {
+  "ref": "r1-miner-11-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FPC 2023 Table 1106.3",
+  "note": "Vertical leader capacities match."
+ },
+ {
+  "ref": "r1-miner-06-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs p. 229, Figure 8-11",
+  "note": "Figure 8-11 Spacing of nailing strips (slate chapter)."
+ },
+ {
+  "ref": "r1-miner-12-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs p. 94 chimney rear base flashing",
+  "note": "At least 6 in onto sheathing and 6 in up chimney."
+ },
+ {
+  "ref": "r1-miner-09-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1425(c)(2)",
+  "note": "Self-closing latch hooks required; J hooks allowed for wooden trusses."
+ },
+ {
+  "ref": "r1-miner-07-087",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs p. 2.2 item 6",
+  "note": "Vertical laps of metal drip edges at least 1 in."
+ },
+ {
+  "ref": "r1-miner-12-104",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.1.1",
+  "note": "Not more than 25% of total roof area or section in 12 months."
+ },
+ {
+  "ref": "r1-miner-05-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs p. 98",
+  "note": "ANSI/SDI RD-2010 lists five tolerance bullets."
+ },
+ {
+  "ref": "r1-miner-09-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.600(a)(3)(ii)",
+  "note": "Parking brake set; on inclines chock wheels too."
+ },
+ {
+  "ref": "r1-miner-08-126",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(c)(1)(ii)",
+  "note": "20 ft for 3 ft wide or less, 26 ft if wider."
+ },
+ {
+  "ref": "r1-miner-08-127",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(d)(3)(viii)",
+  "note": "Perpendicular unless obstructions; then opposing angle tiebacks."
+ },
+ {
+  "ref": "r1-miner-10-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Ch. 2/1502.1 definition",
+  "note": "Definition matches: deflections considered, drains within 48 hours."
+ },
+ {
+  "ref": "r1-miner-09-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.200(c)(1),(2)",
+  "note": "Yellow, black upper panel, yellow CAUTION, black added wording."
+ }
+]

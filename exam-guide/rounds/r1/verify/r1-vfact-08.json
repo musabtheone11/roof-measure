@@ -1,0 +1,355 @@
+[
+ {
+  "ref": "r1-miner-02-078",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.251(a)(4)",
+  "note": "Matches: special custom lifting accessories marked with safe load, proof-tested to 125% of rated load."
+ },
+ {
+  "ref": "r1-miner-02-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.35(e)(2)(i)-(iii)",
+  "note": "Text lists the same three review times."
+ },
+ {
+  "ref": "r1-miner-10-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1502.1 definitions",
+  "note": "Definition matches; surfacing includes mineral aggregate."
+ },
+ {
+  "ref": "r1-miner-10-142",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Cornell LII FAC 61G20-3.007(1)(d)",
+  "note": "Applies to products approved by certification mark, listing or evaluation report, not entity applications.",
+  "corrected_fact": "Product approvals by certification mark, listing or evaluation report: administrator verifies within 10 business days; Program Oversight Committee ratifies."
+ },
+ {
+  "ref": "r1-miner-03-131",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1506.6 Screws",
+  "note": "Three methods match: A641 Class 1 equivalent, TAS 114 App. E, 5% red rust at 1,000 hr B117."
+ },
+ {
+  "ref": "r1-miner-03-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 two-layer method",
+  "note": "Sequence matches: half-width strip, full sheet, half plus 2 in, then half plus 1 in."
+ },
+ {
+  "ref": "r1-miner-08-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 tabs sheet p. 30; explained guide",
+  "note": "62.4 psf per ft of depth; 8 x 62.4 = 499.2 psf."
+ },
+ {
+  "ref": "r1-miner-07-093",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p. 3.5; R95.md",
+  "note": "Sheet: space ends of long sections; best heavy gage examples joints 20 and 21."
+ },
+ {
+  "ref": "r1-miner-04-174",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "TAS tabs sheet RAS 120 3.07.5(cc)",
+  "note": "Weep hole part confirmed; fastener-hole sealing not seen on sheet.",
+  "corrected_fact": "RAS 120: eave mortar gets 3/8 in weep holes flush with the underlayment, at least one per tile."
+ },
+ {
+  "ref": "r1-miner-10-143",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Cornell LII FAC 61G20-3.007(1)(e)",
+  "note": "Product change must be one decreasing performance; also ends if superseded by approved revision.",
+  "corrected_fact": "Approval valid until a product change decreasing performance, a code standard change, or suspension, revocation or supersession; code changes don't void installed products."
+ },
+ {
+  "ref": "r1-miner-04-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1518.5.2",
+  "note": "Adhesive at head or side laps makes a sealed system needing Chapter 16 load calcs."
+ },
+ {
+  "ref": "r1-miner-05-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet pp. 176, 324",
+  "note": "Sump = bowl diameter plus about 24 in; premade sumps 4 or 8 ft per side."
+ },
+ {
+  "ref": "r1-miner-12-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 81",
+  "note": "Hip roofs: start at center and proceed in both directions."
+ },
+ {
+  "ref": "r1-miner-02-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.152(e)(2) and (f)(3)",
+  "note": "Bonding for Category 1-3 transfers; no flames or ignition within 50 ft."
+ },
+ {
+  "ref": "r1-miner-04-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1515.2.3.2",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r1-miner-09-128",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.20(b)(3)",
+  "note": "Noncompliant equipment tagged or controls locked, or physically removed."
+ },
+ {
+  "ref": "r1-miner-11-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FPC 2023 1106.6",
+  "note": "Matches section text."
+ },
+ {
+  "ref": "r1-miner-06-089",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Steep-slope tabs sheet p. 205",
+  "note": "Water-shedding components; manual addresses 4 underlayment configurations."
+ },
+ {
+  "ref": "r1-miner-06-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 94",
+  "note": "At least 6 in onto sheathing and 6 in up the chimney."
+ },
+ {
+  "ref": "r1-miner-07-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 p. 20 sheet; R158 p. 71 sheet",
+  "note": "Both books: lightweight, easily formed, no protective coating for most exposures."
+ },
+ {
+  "ref": "r1-miner-03-128",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1510.8.1, 1510.8.5",
+  "note": "Flagpoles need not be noncombustible, not limited in height or number."
+ },
+ {
+  "ref": "r1-miner-02-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.51(f)(4)(ii)",
+  "note": "One shower per 10 employees of each sex, or fraction, same shift."
+ },
+ {
+  "ref": "r1-miner-01-099",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.451(e)(3)",
+  "note": "Rest platforms 12 ft max; step width 16 in, 11 1/2 in mobile."
+ },
+ {
+  "ref": "r1-miner-03-142",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 Table 706.7.1.2",
+  "note": "Staples/6d any spacing, 8d over 6 in: supplemental at 6 in o.c."
+ },
+ {
+  "ref": "r1-miner-05-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 130",
+  "note": "Claim lists eight of ten; also component compatibility and thermal resistance."
+ },
+ {
+  "ref": "r1-miner-02-130",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.1153(c)(3)",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r1-miner-07-089",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p. 2.16",
+  "note": "Joints in fascia sealed and fastened between sections."
+ },
+ {
+  "ref": "r1-miner-08-079",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 413",
+  "note": "Howe truss spans 16 to 18 ft, as printed."
+ },
+ {
+  "ref": "r1-miner-08-103",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1910.134(f)(6)",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r1-miner-04-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 definitions",
+  "note": "Corrosion resistant: passes FM 4470 Appendix as modified in TAS 114."
+ },
+ {
+  "ref": "r1-miner-07-078",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet pp. 6.3, 6.14",
+  "note": "Table 6-1 minimums to handle panels; p. 6.14 gage and pan widths."
+ },
+ {
+  "ref": "r1-miner-08-092",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet pp. 494-495",
+  "note": "93% radiation, 7% conduction."
+ },
+ {
+  "ref": "r1-miner-04-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1516.2.1",
+  "note": "Class A: 0 to 20 ft separation or occupancy over 300 persons."
+ },
+ {
+  "ref": "r1-miner-04-144",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1523.6.5.2.2.4, .3.4",
+  "note": "TAS 106 is a product application quality control test."
+ },
+ {
+  "ref": "r1-miner-08-089",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet pp. 379-380",
+  "note": "Up to four stories; joists 6-12 in deep, 12-18 gauge."
+ },
+ {
+  "ref": "r1-miner-01-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(16)(v) Note",
+  "note": "Under 310 lb complies with App. C; 310 lb or more needs modified criteria."
+ },
+ {
+  "ref": "r1-miner-12-130",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.3.1, 1511.3.1.1",
+  "note": "Both shown as Reserved."
+ },
+ {
+  "ref": "r1-miner-02-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.52(b)",
+  "note": "Feasible administrative or engineering controls first; PPE if they fail."
+ },
+ {
+  "ref": "r1-miner-12-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.3 Exceptions 1, 3",
+  "note": "Exception 2 is Reserved; 1 and 3 match."
+ },
+ {
+  "ref": "r1-miner-11-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FPC 2023 1101.7",
+  "note": "Matches section text."
+ },
+ {
+  "ref": "r1-miner-03-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 102.8",
+  "note": "Also requires equipment not compliant with roof-mounted unit provisions."
+ },
+ {
+  "ref": "r1-miner-08-116",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.152(c)(1)",
+  "note": "Exact numbers match."
+ },
+ {
+  "ref": "r1-miner-06-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Steep-slope tabs sheet p. 68",
+  "note": "Upslope side of chimney or curbed penetration."
+ },
+ {
+  "ref": "r1-miner-11-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1514.4.2.1",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r1-miner-12-129",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.3",
+  "note": "Five conditions match; tile includes clay, cement or asbestos-cement."
+ },
+ {
+  "ref": "r1-miner-07-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 sheet p. 127",
+  "note": "Rosin-sized or unsaturated paper; panels can adhere to and tear underlayment."
+ },
+ {
+  "ref": "r1-miner-04-160",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1525 permit form",
+  "note": "Form item: Owners Notification for Roofing Considerations (Reroofing Only)."
+ },
+ {
+  "ref": "r1-miner-09-102",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1910.1200(g)(8)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-08-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 503",
+  "note": "10x10 in exposed, 144/square, 225 lb/100 sq ft, fused at 1500 F."
+ },
+ {
+  "ref": "r1-miner-11-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FPC 2023 1105",
+  "note": "Only 1105.1 and 1105.2 present before Section 1106."
+ }
+]

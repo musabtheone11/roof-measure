@@ -1,0 +1,2 @@
+- blocked host: codes.iccsafe.org (403)
+- blocked host: shop.iccsafe.org, nj.gov, seattle.gov (fetch failed)

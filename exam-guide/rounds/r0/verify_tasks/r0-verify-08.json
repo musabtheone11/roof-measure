@@ -1,0 +1,310 @@
+[
+ {
+  "ref": "r0-miner-03-029",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "One- and two-family dwellings may let storm water flow onto flat areas if it flows away from the building.",
+  "src": "FBC-P 1101.2"
+ },
+ {
+  "ref": "r0-miner-04-082",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Respirator fit test: before first use, whenever a different facepiece is used, and at least annually.",
+  "src": "1910.134(f)(2); 1926.103"
+ },
+ {
+  "ref": "r0-miner-04-025",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Ladder jack scaffold platforms max 20 ft high; job-made ladders may not support them; jack bears at least 10 in on each rung.",
+  "src": "1926.452(k)(1)-(3)"
+ },
+ {
+  "ref": "r0-miner-03-035",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Rain load per ASCE 7 Ch. 8: R = sum of static head ds, hydraulic head dh and ponding head dp (Eq. 16-19).",
+  "src": "FBC 1611.1"
+ },
+ {
+  "ref": "r0-miner-02-028",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "FBC tear-off conditions (5): soaked or deteriorated; wood shake, slate, clay, cement or asbestos-cement tile; 2+ layers; uncut blisters; old covering can't meet 1504.1 securement.",
+  "src": "FBC 1511.3"
+ },
+ {
+  "ref": "r0-miner-01-062",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Termite-protected components and treated soil may not be covered until the building official releases them.",
+  "src": "FBC 110.3.12"
+ },
+ {
+  "ref": "r0-miner-01-028",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Local government must say within 5 business days what an application lacks, or it is deemed complete; missed deadlines cut the fee 10% per business day.",
+  "src": "FBC 105.3.4.3, 105.3.4.5"
+ },
+ {
+  "ref": "r0-miner-03-024",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Controlled-flow roof drains: at least 2 drains on roofs of 10,000 sq ft or less; at least 4 on roofs over 10,000 sq ft.",
+  "src": "FBC-P 1110.4"
+ },
+ {
+  "ref": "r0-miner-05-007",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Tile roofs need code attic ventilation (FBC 1203, FRC R806) or a sealed attic; vents meet ICC-ES AC132.",
+  "src": "FRSA/TRI manual 6th ed. p. 3"
+ },
+ {
+  "ref": "r0-miner-05-056",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Standard rolled tile valley metal: at least 16 in wide.",
+  "src": "FRSA/TRI manual 6th ed. p. 10"
+ },
+ {
+  "ref": "r0-miner-03-054",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "SMACNA Appendix M (pp. M.1 to M.10) is the General Guide to Joint Sealants for Architects.",
+  "src": "R95 App. M"
+ },
+ {
+  "ref": "r0-miner-03-044",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "FBC 1505.10 (roof gardens and landscaped roofs fire classification) is Reserved in the Florida code.",
+  "src": "FBC 1505.10"
+ },
+ {
+  "ref": "r0-miner-05-081",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Shingle nails per FBC must meet ASTM F1667.",
+  "src": "FBC 1507.2.6 (up.codes summary)"
+ },
+ {
+  "ref": "r0-miner-02-054",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "706.8 roof-to-wall retrofit: wood deck reroof in the wind-borne debris region on a building insured or valued at $300,000 or more.",
+  "src": "FBCEB 706.8"
+ },
+ {
+  "ref": "r0-miner-01-047",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Changes not matching approved plans are resubmitted for approval as an amended set of construction documents.",
+  "src": "FBC 107.4"
+ },
+ {
+  "ref": "r0-miner-02-038",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Reroof flashing: metal flashing to receive adhered bitumen must be primed first.",
+  "src": "FBCEB 706.6"
+ },
+ {
+  "ref": "r0-miner-02-017",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Underlayment nails: annular ring or deformed shank, with metal or plastic caps at least 1 in in diameter.",
+  "src": "FBC 1507.1.1.1 item 3"
+ },
+ {
+  "ref": "r0-miner-05-059",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Wall flashing ending at the eave extends 1 in past the eave and is cut into a water diverter (kicker) set in cement.",
+  "src": "FRSA/TRI manual 6th ed. p. 10"
+ },
+ {
+  "ref": "r0-miner-05-033",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Tile overhang at the eave: at least 3/4 in, no more than 2 in, statewide per the FRSA/TRI manual, not only in HVHZ.",
+  "src": "FRSA/TRI manual 6th ed. p. 12"
+ },
+ {
+  "ref": "r0-miner-05-110",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Chimney cap: concrete, metal or stone, sloped to shed water, with a drip edge and caulked bond break around flue liners.",
+  "src": "FBC 2113.9.1 (up.codes summary)"
+ },
+ {
+  "ref": "r0-miner-02-047",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Panel deck with staples or 6d nails: add supplemental fasteners at 6 in o.c. at edges and intermediate framing.",
+  "src": "FBCEB Table 706.7.1.2"
+ },
+ {
+  "ref": "r0-miner-04-043",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "A competent person inspects scaffolds for visible defects before each work shift and after anything that could affect strength.",
+  "src": "1926.451(f)(3)"
+ },
+ {
+  "ref": "r0-miner-06-016",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "RAS 119 (direct deck with horizontal battens): all tiles interlocking with waterlocks.",
+  "src": "RAS 119"
+ },
+ {
+  "ref": "r0-miner-04-111",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Lead action level 30 µg/m³ and PEL 50 µg/m³, both 8-hour TWAs.",
+  "src": "1926.62(b),(c)(1)"
+ },
+ {
+  "ref": "r0-miner-04-036",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Hook-on ladders on supported scaffolds over 35 ft high need rest platforms at 35 ft max vertical intervals.",
+  "src": "1926.451(e)(2)(iii)"
+ },
+ {
+  "ref": "r0-miner-05-071",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "FBC Table 1507.1.1.1: synthetic ASTM D8257 is allowed under asphalt shingles at 4:12 and up; from 2:12 to under 4:12 the table lists D226 Type II.",
+  "src": "FBC Table 1507.1.1.1 (up.codes summary)"
+ },
+ {
+  "ref": "r0-miner-06-046",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "FBC 2023 1507.2.8.2 Ice Barrier is Reserved: Florida code has no ice barrier requirement; the 24 in inside the wall line rule is IRC/IBC.",
+  "src": "FBC 1507.2.8.2"
+ },
+ {
+  "ref": "r0-miner-05-004",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Tile reroof deck must be continuous; NRCA says cover or fill any deck gap wider than 1/4 in.",
+  "src": "R159 p. 584"
+ },
+ {
+  "ref": "r0-miner-03-053",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Backer rod sized to compress about 25 percent on insertion, i.e. about 125 percent of the joint width.",
+  "src": "Pecora data sheet; Towers guide"
+ },
+ {
+  "ref": "r0-miner-04-060",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Wood ladders may not be painted with an opaque coating, except labels on one face of a side rail.",
+  "src": "1926.1053(a)(12)"
+ },
+ {
+  "ref": "r0-miner-06-001",
+  "kind": "fact",
+  "ch": 6,
+  "claim": "ASTM D312-15 raised the minimum flash point to 575 F and caps heating at 550 F for all four types; no type-specific 475 F limit appears in NRCA.",
+  "src": "R157 p. 191"
+ },
+ {
+  "ref": "r0-miner-05-093",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Unvented attic allowed only if: entirely inside the thermal envelope and no interior Class I vapor retarder on the ceiling side.",
+  "src": "FBC 1203.3 items 1, 2"
+ },
+ {
+  "ref": "r0-miner-04-037",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Stairway-type ladders (ladder stands): bottom step 24 in max above the base; steps 16 in wide min (11.5 in on mobile scaffolds).",
+  "src": "1926.451(e)(3)"
+ },
+ {
+  "ref": "r0-miner-05-105",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "NRCA wood roofs: underlayment ASTM D4869 Type III or IV; spaced sheathing 1 x 4 boards for shingles, 1 x 6 for shakes.",
+  "src": "R159 pp. 652, 661"
+ },
+ {
+  "ref": "r0-miner-05-103",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "RC&E zinc flashing on slate roofs: at least 11 gauge rolled zinc, no nails through the zinc, joints soldered with acid flux.",
+  "src": "R116 p. 239"
+ },
+ {
+  "ref": "r0-miner-06-047",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "FBC 1507.2.8.1 High Wind Attachment is also Reserved; shingle underlayment follows FBC 1507.1.1.",
+  "src": "FBC 1507.2.8, 1507.2.8.1"
+ },
+ {
+  "ref": "r0-miner-06-029",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "FL Plumbing: secondary roof drains are sized per 1106 on the same rainfall rate as the primary system, the 100-year 1-hour rate.",
+  "src": "FBC-P 1108.3, 1106.1"
+ },
+ {
+  "ref": "r0-miner-04-069",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "A competent person inspects ladders periodically and after any incident; defective ones are tagged Do Not Use and taken out of service.",
+  "src": "1926.1053(b)(15)-(16)"
+ },
+ {
+  "ref": "r0-miner-01-033",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Owner may close a permit by hiring a different licensed contractor, who is liable only for their own work, or acting as owner-builder.",
+  "src": "FBC 105.5"
+ },
+ {
+  "ref": "r0-miner-06-002",
+  "kind": "fact",
+  "ch": 6,
+  "claim": "NRCA: keep kettle and tanker temperature more than 25 F below the asphalt's actual flash point, never at or above it.",
+  "src": "R157 p. 192"
+ },
+ {
+  "ref": "r0-miner-05-001",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "FBC 2023 1507.3 points tile installation, slope and underlayment to the FRSA/TRI Florida High Wind Concrete and Clay Roof Tile Installation Manual, 7th edition.",
+  "src": "FBC 1507.3.2, 1507.3.3"
+ },
+ {
+  "ref": "r0-miner-04-093",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Asbestos Class I: removing thermal system insulation (TSI) and surfacing ACM or PACM.",
+  "src": "1926.1101(b)"
+ },
+ {
+  "ref": "r0-miner-06-040",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "NRCA does not recommend OSB panels as a substrate for clay and concrete tile; gap wood panels about 1/8 in.",
+  "src": "R159 p. 582"
+ },
+ {
+  "ref": "r0-miner-03-003",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Statewide (not only HVHZ): overflow scuppers, when no other overflow is provided, sit 2 to 4 in above the finished roof covering, close to the leaders.",
+  "src": "FBC 1503.4.2.1"
+ }
+]

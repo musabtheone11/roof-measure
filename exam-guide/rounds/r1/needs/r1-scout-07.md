@@ -1,0 +1,7 @@
+- blocked host: obis.osha.gov
+- blocked host: hseblog.com
+- blocked host: practicetestgeeks.com
+- blocked host: careeremployer.com
+- blocked host: ysu.edu
+- blocked host: osha.prod.pace.dol.gov
+- https://www.osha.gov/harwoodgrants/grantmaterials/fy2014/sh-26317-sh4: NRCA roofing fall protection pre/post test with key, returned 403 (index page only; PDFs on osha.gov/sites/default/files do open)

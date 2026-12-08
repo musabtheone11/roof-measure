@@ -1,0 +1,110 @@
+[
+ {
+  "name": "r1-miner-01",
+  "role": "miner",
+  "model": "opus",
+  "desc": "OSHA 1926 Subpart M (1926.500 to 503 and Appendices), Subpart X (1926.1050 to 1060, ladders and stairways) and Subpart L (1926.450 to 454, scaffolds) ",
+  "timeout_s": 3600,
+  "out": "rounds/r1/facts/r1-miner-01.json",
+  "prompt": "You are agent \"r1-miner-01\", role miner, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/miner.md, and follow them exactly. Use <round> = r1 and <name> = r1-miner-01 in every path.\n\nYOUR ASSIGNMENT:\nOSHA 1926 Subpart M (1926.500 to 503 and Appendices), Subpart X (1926.1050 to 1060, ladders and stairways) and Subpart L (1926.450 to 454, scaffolds) from the eCFR text (www.ecfr.gov, title 29 part 1926). Every number, distance, load, inspection interval and training rule. Guide chapter 14.\n"
+ },
+ {
+  "name": "r1-miner-02",
+  "role": "miner",
+  "model": "opus",
+  "desc": "OSHA 1926 Subparts C (general safety, 1926.20 to 35), D (health: noise 1926.52, illumination 1926.56, sanitation 1926.51, first aid 1926.50), E (PPE 1",
+  "timeout_s": 3600,
+  "out": "rounds/r1/facts/r1-miner-02.json",
+  "prompt": "You are agent \"r1-miner-02\", role miner, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/miner.md, and follow them exactly. Use <round> = r1 and <name> = r1-miner-02 in every path.\n\nYOUR ASSIGNMENT:\nOSHA 1926 Subparts C (general safety, 1926.20 to 35), D (health: noise 1926.52, illumination 1926.56, sanitation 1926.51, first aid 1926.50), E (PPE 1926.95 to 107), F (fire protection, 1926.150 to 155), H (materials handling and storage, 1926.250 to 252), I (tools, 1926.300 to 307), K (electrical, 1926.400 to 449 key rules), P (excavations 1926.650 to 652), CC 1926.1408 (power line clearances) and 1926.1400 scope, Z (silica 1926.1153 Table 1 basics, lead 1926.62, asbestos 1926.1101), and 29 CFR 1904 recordkeeping. Source: eCFR. Guide chapter 14.\n"
+ },
+ {
+  "name": "r1-miner-03",
+  "role": "miner",
+  "model": "opus",
+  "desc": "FBC Building 2023 Chapter 15 sections 1501 to 1511 (all roof coverings 1507.1 to 1507.18, 1508 insulation, 1509 rooftop structures, 1510 radiant barri",
+  "timeout_s": 3600,
+  "out": "rounds/r1/facts/r1-miner-03.json",
+  "prompt": "You are agent \"r1-miner-03\", role miner, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/miner.md, and follow them exactly. Use <round> = r1 and <name> = r1-miner-03 in every path.\n\nYOUR ASSIGNMENT:\nFBC Building 2023 Chapter 15 sections 1501 to 1511 (all roof coverings 1507.1 to 1507.18, 1508 insulation, 1509 rooftop structures, 1510 radiant barriers, 1511 reroofing), FBC Chapter 1 administration, FBC Existing Building 2023 section 706 (reroofing), Florida Plumbing Code 2023 Chapter 11 (storm drainage). Public text on up.codes, codes.iccsafe.org or floridabuilding.org; FBC tabs sheet in practice4/src. Guide chapters 2 to 12 and 15 at the matching sections.\n"
+ },
+ {
+  "name": "r1-miner-04",
+  "role": "miner",
+  "model": "opus",
+  "desc": "HVHZ: FBC Building 2023 sections 1512 to 1525 (every section) plus the RAS (111, 115, 117, 118, 119, 120, 127, 128, 133, 137, 150) and TAS (100, 102, ",
+  "timeout_s": 3600,
+  "out": "rounds/r1/facts/r1-miner-04.json",
+  "prompt": "You are agent \"r1-miner-04\", role miner, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/miner.md, and follow them exactly. Use <round> = r1 and <name> = r1-miner-04 in every path.\n\nYOUR ASSIGNMENT:\nHVHZ: FBC Building 2023 sections 1512 to 1525 (every section) plus the RAS (111, 115, 117, 118, 119, 120, 127, 128, 133, 137, 150) and TAS (100, 102, 103, 104, 105, 106, 110, 114, 117, 124, 125, 126) protocols. Sources: practice4/src florida-building-code-test-protocols tabs sheet, R201.md, R200.md, and public text on floridabuilding.org / codes.iccsafe.org / up.codes. Guide chapter 15 and the HVHZ boxes of chapters 2 to 13 (name the roof chapter where the rule belongs).\n"
+ },
+ {
+  "name": "r1-miner-05",
+  "role": "miner",
+  "model": "opus",
+  "desc": "Low-slope books from practice4/src: R157.md and nrca-membrane-roof-systems-2023-tabs-and-highlights.txt (NRCA Membrane Roof Systems), plus the low-slo",
+  "timeout_s": 3600,
+  "out": "rounds/r1/facts/r1-miner-05.json",
+  "prompt": "You are agent \"r1-miner-05\", role miner, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/miner.md, and follow them exactly. Use <round> = r1 and <name> = r1-miner-05 in every path.\n\nYOUR ASSIGNMENT:\nLow-slope books from practice4/src: R157.md and nrca-membrane-roof-systems-2023-tabs-and-highlights.txt (NRCA Membrane Roof Systems), plus the low-slope parts of R116.md and roofing-construction-and-estimating-revised-2022-tabs-and-highlights.txt, explained_study_guide.txt and source_index.txt for those books. Guide chapters 5, 6, 7, 8, 9.\n"
+ },
+ {
+  "name": "r1-miner-06",
+  "role": "miner",
+  "model": "opus",
+  "desc": "Steep-slope books from practice4/src: R159.md and steep-slope-2025.txt (NRCA Steep-slope Roof Systems 2025), plus the steep-slope parts of R116.md and",
+  "timeout_s": 3600,
+  "out": "rounds/r1/facts/r1-miner-06.json",
+  "prompt": "You are agent \"r1-miner-06\", role miner, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/miner.md, and follow them exactly. Use <round> = r1 and <name> = r1-miner-06 in every path.\n\nYOUR ASSIGNMENT:\nSteep-slope books from practice4/src: R159.md and steep-slope-2025.txt (NRCA Steep-slope Roof Systems 2025), plus the steep-slope parts of R116.md and the RC&E tabs sheet, explained_study_guide.txt and source_index.txt for those books. Guide chapters 2, 3, 4.\n"
+ },
+ {
+  "name": "r1-miner-07",
+  "role": "miner",
+  "model": "opus",
+  "desc": "Metal and gutters from practice4/src: R160.md and arch-metal-flashing-2022.txt (NRCA Architectural Metal Flashing), R95.md and smacna-USE-THIS.txt (SM",
+  "timeout_s": 3600,
+  "out": "rounds/r1/facts/r1-miner-07.json",
+  "prompt": "You are agent \"r1-miner-07\", role miner, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/miner.md, and follow them exactly. Use <round> = r1 and <name> = r1-miner-07 in every path.\n\nYOUR ASSIGNMENT:\nMetal and gutters from practice4/src: R160.md and arch-metal-flashing-2022.txt (NRCA Architectural Metal Flashing), R95.md and smacna-USE-THIS.txt (SMACNA), R158.md and nrca-metal-panel-spf-2024.txt (NRCA Metal Panel and SPF), plus explained_study_guide.txt and source_index.txt for those books. Guide chapters 9, 10, 11, 12.\n"
+ },
+ {
+  "name": "r1-miner-08",
+  "role": "miner",
+  "model": "opus",
+  "desc": "Waterproofing and Walker's from practice4/src: R161.md and nrca-waterproofing-manual-2020-tabs-and-highlights.txt (NRCA Waterproofing), R38.md and wal",
+  "timeout_s": 3600,
+  "out": "rounds/r1/facts/r1-miner-08.json",
+  "prompt": "You are agent \"r1-miner-08\", role miner, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/miner.md, and follow them exactly. Use <round> = r1 and <name> = r1-miner-08 in every path.\n\nYOUR ASSIGNMENT:\nWaterproofing and Walker's from practice4/src: R161.md and nrca-waterproofing-manual-2020-tabs-and-highlights.txt (NRCA Waterproofing), R38.md and walkers-33rd-edition-roofing-only-tabs-and-highlights.txt (Walker's), plus R46.md and osha-nsc-tabs-and-highlights.txt (OSHA book as tabbed for the exam), explained_study_guide.txt and source_index.txt for those books. Guide chapters 13, 16, 1, 14.\n"
+ },
+ {
+  "name": "r1-miner-09",
+  "role": "miner",
+  "model": "opus",
+  "desc": "Weakest area Safety, part 2: OSHA 10 and OSHA 30 construction topics as quizzes ask them: Focus Four hazards, worker rights and OSHA Act (Section 5(a)",
+  "timeout_s": 3600,
+  "out": "rounds/r1/facts/r1-miner-09.json",
+  "prompt": "You are agent \"r1-miner-09\", role miner, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/miner.md, and follow them exactly. Use <round> = r1 and <name> = r1-miner-09 in every path.\n\nYOUR ASSIGNMENT:\nWeakest area Safety, part 2: OSHA 10 and OSHA 30 construction topics as quizzes ask them: Focus Four hazards, worker rights and OSHA Act (Section 5(a)(1) general duty, whistleblower 11(c), inspection priorities, citation types and penalties, posting, 300A posting dates), hazard communication 1910.1200 labels and SDS sections as used by 1926.59, cranes and rigging 1926.251 sling rules, signs and barricades 1926.200 to 203, heat illness, struck-by and caught-in rules, motor vehicles 1926.600 to 602, welding and cutting 1926.350 to 354 (cylinder storage 20 ft or 5 ft wall). Source: eCFR and osha.gov. Guide chapter 14.\n"
+ },
+ {
+  "name": "r1-miner-10",
+  "role": "miner",
+  "model": "opus",
+  "desc": "Weakest area Code/HVHZ, part 2: FBC Building 2023 Chapter 2 definitions used by roofing (roof assembly, roof covering, roof deck, reroofing, recover, ",
+  "timeout_s": 3600,
+  "out": "rounds/r1/facts/r1-miner-10.json",
+  "prompt": "You are agent \"r1-miner-10\", role miner, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/miner.md, and follow them exactly. Use <round> = r1 and <name> = r1-miner-10 in every path.\n\nYOUR ASSIGNMENT:\nWeakest area Code/HVHZ, part 2: FBC Building 2023 Chapter 2 definitions used by roofing (roof assembly, roof covering, roof deck, reroofing, recover, roof replacement, roof repair, underlayment, mean roof height, wind-borne debris region, HVHZ, approved, labeled, listed), Chapter 16 wind basics for roofs (1609 wind speed maps, exposure categories B C D, risk categories, roof zones 1 2 3, 1620 HVHZ wind), Chapter 23 wood sheathing and fastening tables used for roof decks (2304.8, 2304.10), Chapter 7 roof fire classification (1505 Class A B C), Florida product approval (Rule 61G20-3) and Miami-Dade NOA basics, Section 1504 performance (FM 4474, UL 580, UL 1897, TAS 125 edge). Source: up.codes / codes.iccsafe.org / floridabuilding.org, flrules.org. Guide chapter 15 and roof chapters.\n"
+ },
+ {
+  "name": "r1-miner-11",
+  "role": "miner",
+  "model": "opus",
+  "desc": "Weakest area Drains and gutters: SMACNA chapter 1 (gutters, downspouts, conductor heads, expansion joints, hangers, sizing tables and design rainfall)",
+  "timeout_s": 3600,
+  "out": "rounds/r1/facts/r1-miner-11.json",
+  "prompt": "You are agent \"r1-miner-11\", role miner, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/miner.md, and follow them exactly. Use <round> = r1 and <name> = r1-miner-11 in every path.\n\nYOUR ASSIGNMENT:\nWeakest area Drains and gutters: SMACNA chapter 1 (gutters, downspouts, conductor heads, expansion joints, hangers, sizing tables and design rainfall), NRCA roof drainage rules (R157 drains, scuppers, crickets, slope), Florida Plumbing Code 2023 sections 1101 to 1111 (roof drains, secondary drainage, sizing tables 1106.2, 1106.3, 1106.6), FBC 1502 and 1611 (rain loads, ponding). Sources: practice4/src smacna-USE-THIS.txt, R95.md, R157.md, up.codes / codes.iccsafe.org. Guide chapter 12.\n"
+ },
+ {
+  "name": "r1-miner-12",
+  "role": "miner",
+  "model": "opus",
+  "desc": "Weakest area Shingles: every testable rule for asphalt shingles from NRCA Steep-slope (steep-slope-2025.txt, R159.md), FBC 1507.2 (all subsections inc",
+  "timeout_s": 3600,
+  "out": "rounds/r1/facts/r1-miner-12.json",
+  "prompt": "You are agent \"r1-miner-12\", role miner, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/miner.md, and follow them exactly. Use <round> = r1 and <name> = r1-miner-12 in every path.\n\nYOUR ASSIGNMENT:\nWeakest area Shingles: every testable rule for asphalt shingles from NRCA Steep-slope (steep-slope-2025.txt, R159.md), FBC 1507.2 (all subsections including wind classification tables 1507.2.7.1, D7158 and D3161 classes, fastening, flashing, valleys, drip edge 1507.2.9.3), RAS 115, and RC&E shingle chapters (R116.md, RC&E tabs sheet). Include high-wind, ice barrier, ventilation (FBC 1202), reroof (1511) and hip/ridge rules. Guide chapter 2.\n"
+ }
+]

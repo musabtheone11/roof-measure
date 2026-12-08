@@ -1,0 +1,352 @@
+[
+ {
+  "ref": "r1-miner-12-074",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "HVHZ valley metal thickness must meet FBC 1517.6 (26 ga G-90, 16 oz copper, 0.025 in aluminum).",
+  "src": "RAS 115 sec. 5.4; FBC 1517.6"
+ },
+ {
+  "ref": "r1-miner-08-145",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Ladder safety devices: survive a 500 lb weight dropped 18 in, engage within 2 ft, limit descent to 7 ft per sec, connector 9 in max.",
+  "src": "1926.1053(a)(22)"
+ },
+ {
+  "ref": "r1-miner-03-022",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Base flashing may be metal per Table 1503.2 or mineral-surfaced roll roofing weighing at least 77 lb per 100 sq ft; counterflashing must be metal.",
+  "src": "FBC 1507.2.9.1"
+ },
+ {
+  "ref": "r1-miner-03-073",
+  "kind": "fact",
+  "ch": 9,
+  "claim": "SPF protective coating standards: acrylic D6083, silicone D6694, moisture-cured polyurethane D6947.",
+  "src": "FBC Table 1507.14.3"
+ },
+ {
+  "ref": "r1-miner-02-083",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Synthetic web slings: nylon and polyester 180 F max, polypropylene 200 F; nylon barred near acids, polyester and polypropylene near caustics.",
+  "src": "1926.251(e)(6),(7)"
+ },
+ {
+  "ref": "r1-miner-12-094",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RC&E low slope: embed mineral roll roofing strip in cement under vent pipe flange.",
+  "src": "R116 p. 101"
+ },
+ {
+  "ref": "r1-miner-07-082",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "SMACNA Appendix B.7 covers terne-coated stainless and its 4 advantages; B.1.2 notes a metal that cannot be soldered.",
+  "src": "R95 pp. B.1.2, B.7.1"
+ },
+ {
+  "ref": "r1-miner-07-122",
+  "kind": "fact",
+  "ch": 11,
+  "claim": "Expansion joint with cleats on both sides is NRCA detail EJ-2; sidewall step flashing SW-1; gutter with edge metal G-2.",
+  "src": "R160 pp. 160, 169, 181"
+ },
+ {
+  "ref": "r1-miner-11-039",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Table 1106.6 semicircular gutters at 1/8 in/ft: 4 in 39 gpm, 5 in 74, 6 in 110, 8 in 247, 10 in 472 gpm.",
+  "src": "FPC Table 1106.6"
+ },
+ {
+  "ref": "r1-miner-04-064",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "HVHZ Table 1518.2.1 single layer at 4:12+: 4 in laps, 6 in end laps offset 6 ft, nails 12 in grid, 6 in at laps.",
+  "src": "FBC Table 1518.2.1"
+ },
+ {
+  "ref": "r1-miner-06-002",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Wood planks are long, thick lumber, specified 2 in up to 5 in thick; wood boards are under 2 in thick with square edges.",
+  "src": "R159 p. 32"
+ },
+ {
+  "ref": "r1-miner-01-127",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Step or trestle ladder scaffold platform no higher than the second highest rung.",
+  "src": "1926.452(n)(1)"
+ },
+ {
+  "ref": "r1-miner-09-089",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Signal word, hazard statements and pictograms must appear together on the label. Labels are in English; other languages may be added.",
+  "src": "1910.1200(f)(2), (f)(3)"
+ },
+ {
+  "ref": "r1-miner-01-015",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Midrail sits midway between top rail and walking level; balusters max 19 in apart.",
+  "src": "1926.502(b)(2)(i),(iii)"
+ },
+ {
+  "ref": "r1-miner-03-001",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Statewide underlayment option 1: cover the entire deck with ASTM D1970 self-adhered membrane; not permitted under wood shingles or shakes.",
+  "src": "FBC 1507.1.1.1 item 1"
+ },
+ {
+  "ref": "r1-miner-08-009",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Below-slab waterproofing needs a substrate in place first, for example a 4 in thick reinforced concrete slab; 10 suitable materials listed.",
+  "src": "R161 p. 37"
+ },
+ {
+  "ref": "r1-miner-11-015",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "FPC 1103.1: on a combined sewer, trap each conductor's branch, or use one trap in the main storm drain before the combined sewer connection.",
+  "src": "FPC 1103.1"
+ },
+ {
+  "ref": "r1-miner-04-146",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Clay roof tile physical properties: ASTM C1167. Asphalt shingles: TAS 100, TAS 107, ASTM D3462, D3018.",
+  "src": "FBC 1523.6.5.2, 1523.6.5.2.1"
+ },
+ {
+  "ref": "r1-miner-11-048",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "FPC 1108.3: secondary systems are sized per 1106 at the same rainfall rate as the primary system; primary flow gets no credit.",
+  "src": "FPC 1108.3"
+ },
+ {
+  "ref": "r1-miner-06-026",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Three-tab nails sit about 5/8 in above the top of the shingle cutouts, at least 4 per strip.",
+  "src": "R159 p. 59"
+ },
+ {
+  "ref": "r1-miner-12-029",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "HVHZ shingle nails: 1/8 in through sheathing or plank, or 1 in into lumber 1 in or thicker.",
+  "src": "FBC 1518.7.3.2"
+ },
+ {
+  "ref": "r1-miner-04-075",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "HVHZ tile mortar: premixed with product approval tested to TAS 123, or job-site mix approved per RAS 113.",
+  "src": "FBC 1518.8.1.1, RAS 120 sec. 2.05"
+ },
+ {
+  "ref": "r1-miner-09-126",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Workers' rights: safe workplace, training in a language they understand, review injury records, file confidential complaints, and no retaliation.",
+  "src": "OSHA Inspections fact sheet FS-3783"
+ },
+ {
+  "ref": "r1-miner-05-034",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "RC&E: metal decks 22 ga minimum with 1-1/2 in deep ribs.",
+  "src": "R116 p. 279"
+ },
+ {
+  "ref": "r1-miner-10-053",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Wood shakes: 3 to 14 in wide, 18 to 32 in long; wood shingles: sawn both faces, 16, 18 or 24 in long.",
+  "src": "FBC 1513"
+ },
+ {
+  "ref": "r1-miner-09-127",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Each failure to provide required PPE or training to an employee may be cited as a separate violation.",
+  "src": "1926.20(f)"
+ },
+ {
+  "ref": "r1-miner-09-039",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Traffic control signs, barricades and flaggers (including flagger garments) follow Part 6 of the MUTCD.",
+  "src": "1926.200(g), 1926.201(a)"
+ },
+ {
+  "ref": "r1-miner-05-123",
+  "kind": "fact",
+  "ch": 9,
+  "claim": "Liquid-applied membrane: one- or two-component resin plus reinforcement, usually two coats; primer usually needed; catalyst may cure it.",
+  "src": "R157 p. 232"
+ },
+ {
+  "ref": "r1-miner-12-132",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Building official may allow tested salvaged slate or tile on additions and new construction.",
+  "src": "FBC 1511.5"
+ },
+ {
+  "ref": "r1-miner-03-145",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Secondary water barrier not needed on slopes under 2:12 with continuous roof system, or on code-installed clay and concrete tile.",
+  "src": "FBCEB 706.7.2 Exc."
+ },
+ {
+  "ref": "r1-miner-03-016",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Shingle nails must comply with ASTM F1667; where sheathing is under 3/4 in, nails must penetrate through it.",
+  "src": "FBC 1507.2.6"
+ },
+ {
+  "ref": "r1-miner-09-090",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Workplace containers may use the full shipped label or a product identifier plus words or symbols giving general hazard information.",
+  "src": "1910.1200(f)(6)"
+ },
+ {
+  "ref": "r1-miner-07-103",
+  "kind": "fact",
+  "ch": 11,
+  "claim": "NRCA tile step flashing: 4 in onto each underlying tile and about 4 in up over the overlying tile face.",
+  "src": "R160 p. 113"
+ },
+ {
+  "ref": "r1-miner-08-082",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Clerestory truss: industrial and agricultural buildings, spans up to 60 ft.",
+  "src": "R38 p. 414"
+ },
+ {
+  "ref": "r1-miner-05-037",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Cricket rule of thumb: cricket material is twice the field slope, so the finished cricket slope equals the field; cricket material max 1/2:12.",
+  "src": "R157 p. 177"
+ },
+ {
+  "ref": "r1-miner-09-088",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Shipped container labels have 6 elements: product identifier, signal word, hazard statements, pictograms, precautionary statements, and supplier name, U.S. address and phone.",
+  "src": "1910.1200(f)(1)"
+ },
+ {
+  "ref": "r1-miner-07-003",
+  "kind": "fact",
+  "ch": 9,
+  "claim": "Aged or improper A or B components: the applicator cannot fix the foam by adjusting the equipment; NRCA lists 11 effects.",
+  "src": "R158 p. 433"
+ },
+ {
+  "ref": "r1-miner-08-139",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Extension trestle ladder rungs: base section 8 to 18 in apart; extension section 6 to 12 in.",
+  "src": "1926.1053(a)(3)(iii)"
+ },
+ {
+  "ref": "r1-miner-03-031",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "Wood shingle grades 1, 2 or 3 (CSSB); wood shakes grade 1; taper-sawn shakes 1 or 2.",
+  "src": "FBC Tables 1507.8.5, 1507.9.6"
+ },
+ {
+  "ref": "r1-miner-06-042",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RC&E: open valley leaves space between the coverings of the two planes; closed valley carries the covering through. Woven is also called full-lace.",
+  "src": "R116 pp. 63, 85"
+ },
+ {
+  "ref": "r1-miner-03-090",
+  "kind": "fact",
+  "ch": 11,
+  "claim": "Table 1503.2 also: Galvalume 26 ga AZ50, zinc alloy 0.027 in, lead 2.5 lb (40 oz), painted terne 1.25 lb (20 oz).",
+  "src": "FBC Table 1503.2"
+ },
+ {
+  "ref": "r1-miner-06-007",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RC&E: avoid overloading rafters at mid-span when loading a roof; leave about 1 ft of horizontal space between material stacks.",
+  "src": "R116 pp. 33 to 34"
+ },
+ {
+  "ref": "r1-miner-02-070",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "LP-Gas heaters indoors: heater 6 ft from any LP container; separate heater-container units 20 ft apart; one cylinder 245 lb water capacity (100 lb LP) max.",
+  "src": "1926.153(h)(12)-(14)"
+ },
+ {
+  "ref": "r1-miner-02-003",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Only employees qualified by training or experience may operate equipment and machinery.",
+  "src": "1926.20(b)(4)"
+ },
+ {
+  "ref": "r1-miner-07-072",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "SMACNA expansion control: anchor at the ridge, mid-rise, eave, or in transverse seams of pans limited to 8 or 10 ft.",
+  "src": "R95 p. 6.1"
+ },
+ {
+  "ref": "r1-miner-05-003",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Three NRCA project types: new construction or replacement, re-cover, and temporary roof.",
+  "src": "R157 p. 15"
+ },
+ {
+  "ref": "r1-miner-09-110",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Inspections are normally unannounced; employers may require a warrant. Sequence: credentials, opening conference, walkaround, closing conference.",
+  "src": "OSHA Inspections fact sheet FS-3783; 1903.7"
+ },
+ {
+  "ref": "r1-miner-12-069",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Closed valley lining: one ply of smooth roll roofing, ASTM D6380 Class S, at least 36 in wide.",
+  "src": "FBC 1507.2.9.2 item 3"
+ },
+ {
+  "ref": "r1-miner-04-037",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ roof assemblies tested by a lab certified per TAS 301 for fire classification; membranes and components tested to TAS 110.",
+  "src": "FBC 1515.1.3, 1515.1.4"
+ },
+ {
+  "ref": "r1-miner-04-166",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "RAS 111: HVHZ gutter length max 50 ft.",
+  "src": "RAS 111 sec. 12.3.2"
+ }
+]

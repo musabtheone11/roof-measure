@@ -1,0 +1,317 @@
+[
+ {
+  "ref": "r0-miner-05-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. PDF (floridabuilding.org) eave",
+  "note": "Manual: raised fascia and starter strips create same dam, both need anti-ponding system (FHW-14)."
+ },
+ {
+  "ref": "r0-miner-02-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 item 1 Exc. 1",
+  "note": "Exception 1: method not permitted for wood shingles or shakes."
+ },
+ {
+  "ref": "r0-miner-06-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 2304.8(1)",
+  "note": "24 in span: 5/8 in perpendicular, 3/4 in diagonal, surfaced dry."
+ },
+ {
+  "ref": "r0-miner-01-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 108.1, 108.4",
+  "note": "180 days max, extensions for demonstrated cause, official may terminate."
+ },
+ {
+  "ref": "r0-miner-02-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 item 3",
+  "note": "Ring shank cap nail shank not less than 0.083 in."
+ },
+ {
+  "ref": "r0-miner-05-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. PDF, Nails section",
+  "note": "10d ring shank, 3 in, 0.121 in shank, 18 to 22 rings/in, 3/4 in into or through deck."
+ },
+ {
+  "ref": "r0-miner-05-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. PDF, Cap Sheet Installation",
+  "note": "6 in side laps, 3 in headlaps, backnailed 12 in o.c.; hot asphalt 25 lb/sq plus or minus 15%."
+ },
+ {
+  "ref": "r0-miner-03-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Pecora 300 SL data sheet (2022 copy)",
+  "note": "Depth 1/4 to 1/2 in, width 1/4 to 1 in. Manufacturer source, not a Florida book."
+ },
+ {
+  "ref": "r0-miner-02-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Structural TAC doc on WBDR definition",
+  "note": "Matches 8th ed. definition; 2024 supplement amended WBDR definition, check current text."
+ },
+ {
+  "ref": "r0-miner-02-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.7.1.2",
+  "note": "F1667 RSRS-01, 0.113 shank, 0.280 head, 16 to 20 rings/in, 2 3/8 in min length."
+ },
+ {
+  "ref": "r0-miner-01-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 104.11",
+  "note": "Official shall respond in writing stating reasons alternative not approved."
+ },
+ {
+  "ref": "r0-miner-06-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC tabs sheet 2322.2.2 (practice4/src)",
+  "note": "3/4 in to 28 in span, staggered joints confirmed; 5/8 in clause elided in sheet."
+ },
+ {
+  "ref": "r0-miner-01-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.4.1",
+  "note": "Permit is license to proceed, not authority to violate; corrections may be required."
+ },
+ {
+  "ref": "r0-miner-02-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 item 3",
+  "note": "End laps 6 in, offset by 6 ft."
+ },
+ {
+  "ref": "r0-miner-03-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 Table 1106.2",
+  "note": "4 in: 180 gpm vertical; 81, 115, 163, 231 gpm horizontal."
+ },
+ {
+  "ref": "r0-miner-05-108",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2113.9; FRC R1003.9",
+  "note": "3 ft above roof penetration, 2 ft above building within 10 ft."
+ },
+ {
+  "ref": "r0-miner-04-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.451(c)(1)(ii)",
+  "note": "Ties at 4:1 height, then every 20 ft (3 ft wide or less) or 26 ft (wider)."
+ },
+ {
+  "ref": "r0-miner-04-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "OSHA 3660 fact sheet duty rating table",
+  "note": "Fact sheet cites App. A 1982 for IA to III, ANSI 2009 non-mandatory for IAA."
+ },
+ {
+  "ref": "r0-miner-05-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt RAS 119 sec. 3.07 A",
+  "note": "At least 4 in onto tile; vertical flange fastened within 1 in of edge, 6 in o.c."
+ },
+ {
+  "ref": "r0-miner-02-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 item 3",
+  "note": "Two layers D226 Type II, D4869 Type III or IV, or D8257."
+ },
+ {
+  "ref": "r0-miner-05-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. PDF, Delivery Storage Handling",
+  "note": "Distribute stacks uniformly, not concentrated; temporary battens to facilitate loading."
+ },
+ {
+  "ref": "r0-miner-03-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 1106.3",
+  "note": "Sized on horizontal gutter flow or max roof drain flow, Table 1106.3."
+ },
+ {
+  "ref": "r0-miner-02-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1511.3 item 4; FBCEB 706.3",
+  "note": "Blisters must be cut or scraped open, remaining material secured down."
+ },
+ {
+  "ref": "r0-miner-05-104",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FRC 2023 R905.6",
+  "note": "ASTM C406, 4:12 minimum, two fasteners per slate; solid sheathing per R905.6.1."
+ },
+ {
+  "ref": "r0-miner-06-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.3.2",
+  "note": "Bottom of wall to 12 in above max groundwater; rest dampproofed per 1805.2.2."
+ },
+ {
+  "ref": "r0-miner-04-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.1053(b)(12)",
+  "note": "Nonconductive siderails where ladder could contact exposed energized equipment."
+ },
+ {
+  "ref": "r0-miner-02-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.1.1.1",
+  "note": "Matches table reading; D6757 at 4:12 and over for shingles and panels."
+ },
+ {
+  "ref": "r0-miner-05-106",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 182",
+  "note": "26 ga galvanized painted both sides; paint after bends over 15 degrees."
+ },
+ {
+  "ref": "r0-miner-03-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1503.4.2",
+  "note": "Level with roof surface in wall or parapet; metal facing same as flashing material."
+ },
+ {
+  "ref": "r0-miner-02-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.8.1.1",
+  "note": "Patch gap no more than 1/2 in; removed portions not reused."
+ },
+ {
+  "ref": "r0-miner-04-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.451(e)(1)",
+  "note": "Over 2 ft; claim lists part of allowed means (also hook-on, walkways)."
+ },
+ {
+  "ref": "r0-miner-05-084",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "steep-slope-2025.txt p. 63",
+  "note": "Drip edge typically fabricated in two configurations, L-type or T-type."
+ },
+ {
+  "ref": "r0-miner-01-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 101.3",
+  "note": "Reasonable safety, health, welfare; safety to fire fighters and emergency responders."
+ },
+ {
+  "ref": "r0-miner-05-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 189; source_index",
+  "note": "One-ply non-sealed, one-ply sealed, two-ply sealed."
+ },
+ {
+  "ref": "r0-miner-05-107",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FRC 2023 R905.7.6.1.1",
+  "note": "Type 304 (316 coastal) stainless ring shank, 0.75 in penetration, two per shingle."
+ },
+ {
+  "ref": "r0-miner-01-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 110.1",
+  "note": "Inspection approval not construed as approval of a violation."
+ },
+ {
+  "ref": "r0-miner-04-084",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1910.134(f)(3)",
+  "note": "Additional fit test for facial scarring, dental changes, cosmetic surgery, weight change."
+ },
+ {
+  "ref": "r0-miner-03-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA glossary; roofingcontractor.com article",
+  "note": "Extensive 2 to 6, semi-intensive 6 to 10, intensive over 10 in. Not a Florida book."
+ },
+ {
+  "ref": "r0-miner-04-094",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.1101(b) Class II definition",
+  "note": "Non-TSI, non-surfacing ACM: wallboard, floor tile, roofing and siding shingles, mastics."
+ },
+ {
+  "ref": "r0-miner-04-076",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.404(b)(1)(ii)",
+  "note": "Conductors must be insulated from frame and grounded surfaces."
+ },
+ {
+  "ref": "r0-miner-03-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 1106.4",
+  "note": "One-half of vertical wall area diverting water added to projected roof area."
+ },
+ {
+  "ref": "r0-miner-02-078",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1504.3",
+  "note": "Mechanically attached or adhered coverings resist C&C pressures per 1609."
+ },
+ {
+  "ref": "r0-miner-04-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.1053(b)(3)",
+  "note": "Not beyond maximum intended load nor manufacturer's rated capacity."
+ },
+ {
+  "ref": "r0-miner-02-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.8.1.7",
+  "note": "Gable end first unless hip end over 1.5 times gable end width."
+ },
+ {
+  "ref": "r0-miner-01-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.12",
+  "note": "Entirely at applicant's risk; also may not pass first required inspection."
+ }
+]

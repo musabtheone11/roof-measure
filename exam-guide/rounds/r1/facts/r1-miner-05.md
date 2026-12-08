@@ -1,0 +1,9 @@
+# r1-miner-05: low-slope facts (R157 NRCA Membrane, R116 RC&E low-slope)
+
+- 127 facts: ch 5 = 65, ch 6 = 27, ch 7 = 7, ch 8 = 19, ch 9 = 9. Sources: R157.md, NRCA Membrane highlight sheet, R116.md, RC&E highlight sheet pp. 277 to 369, explained_study_guide sec. 3, 9, 14.
+- Biggest gaps (ch 5): air retarder permeance limit 0.004 cfm/sq ft and the 1.5 pcf, 1-1/2 in foam air retarder; deep-rib 3DR deck; steel side-lap fasteners at 3 ft max; concrete densities; LWIC rules (10-day cure, 1:12 max slope per RC&E, 4 pull tests per pour, no seam-fastened single-ply); cricket material twice the field slope, 1/2:12 max; drain sumps 4 or 8 ft; reroof deck minimums (15/32 in panels, toggle-bolt voids, poured gypsum mopping damage, thermal-setting fill).
+- Other gaps: SEBS hot asphalt (D6152, 500 F flash point), kettle kept more than 25 F below the actual flash point, asphalt core board sizes, PVC 45 mil minimum, coating wind under 6 mph, silicone over SPF at 15 dry mils for Class A (RC&E).
+- Conflicts to check: plastic film vapor retarder perms, 0.04 to 0.50 (NRCA) vs the guide's 0.05 to 0.70 (key); polyethylene 0.02 to 0.08 (RC&E).
+- Conflict to check: the NRCA sheet (p. 192) says Type III asphalt at 1:12 or less and "Type V" above 1:12, but the guide's trap says D312 has no Type V. The sheet may be a misprint for Type IV. Read p. 192 in the book.
+- Smaller differences: NRCA puts the low-slope cutoff at 3:12 or less, and the guide's key says 10 degrees. NRCA sets wood panel edge gaps at about 1/8 in, and the guide uses RC&E's 1/16 in ends and 1/8 in sides. The guide's "No. 4 stone about 1,000 lb/sq" should be 1,000 to 1,200 lb (D7655 No. 4).
+- Cementitious wood fiber: grout joints of 1/8 in or more and reject steps over 1/8 in (R157 pp. 87, 288). The ch 5 text of guide.txt doesn't have this rule.

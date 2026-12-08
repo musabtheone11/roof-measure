@@ -1,0 +1,1327 @@
+[
+ {
+  "id": "r1-miner-10-001",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Roof assembly: system for weather protection and design loads; includes roof covering and roof deck, may include vapor retarder, thermal barrier, insulation.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Roof assembly"
+ },
+ {
+  "id": "r1-miner-10-002",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Roof covering: the covering applied to the roof deck for weather resistance, fire classification or appearance.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Roof covering"
+ },
+ {
+  "id": "r1-miner-10-003",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Roof deck: flat or sloped surface on top of exterior walls or supports enclosing the story below, not including its supporting members.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Roof deck"
+ },
+ {
+  "id": "r1-miner-10-004",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Roof system: roof covering plus interacting components (vapor retarder, insulation); excludes the deck unless one component is both covering and deck.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Roof system"
+ },
+ {
+  "id": "r1-miner-10-005",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Reroofing: recovering or replacing an existing roof covering. See roof recover and roof replacement.",
+  "src": "FBC 202, 1502.1",
+  "conflict": "",
+  "item": "Reroofing"
+ },
+ {
+  "id": "r1-miner-10-006",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Roof recover: installing an additional roof covering over a prepared existing roof covering without removing the existing covering.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Roof recover"
+ },
+ {
+  "id": "r1-miner-10-007",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Roof replacement: removing the existing roof covering, repairing any damaged substrate and installing a new roof covering.",
+  "src": "FBC 202, 1513",
+  "conflict": "",
+  "item": "Roof replacement"
+ },
+ {
+  "id": "r1-miner-10-008",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Roof repair: reconstruction or renewal of any part of an existing roof for maintenance.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Roof repair"
+ },
+ {
+  "id": "r1-miner-10-009",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Repair (general): reconstruction or renewal of any part of an existing building for maintenance or to correct damage.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Repair"
+ },
+ {
+  "id": "r1-miner-10-010",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Underlayment (statewide): one or more layers of felt, sheathing paper, nonbituminous saturated felt or other approved material under a steep-slope roof covering.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Underlayment"
+ },
+ {
+  "id": "r1-miner-10-011",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Steep slope: roof slope of 2:12 (17 percent) or greater.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Steep slope",
+  "mm": {
+   "item": "Steep slope",
+   "min": "2:12 (17%)",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-10-012",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Approved: acceptable to the building official.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Approved"
+ },
+ {
+  "id": "r1-miner-10-013",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Approved agency: established agency regularly conducting tests or inspections, approved by the building official.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Approved agency"
+ },
+ {
+  "id": "r1-miner-10-014",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Labeled: product bearing a label or mark of a testing lab or approved agency that keeps periodic inspection of production.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Labeled"
+ },
+ {
+  "id": "r1-miner-10-015",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Listed: product included in a list published by an organization acceptable to the building official that keeps periodic inspection of production.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Listed"
+ },
+ {
+  "id": "r1-miner-10-016",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Height, building: vertical distance from grade plane to the average height of the highest roof surface.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Building height"
+ },
+ {
+  "id": "r1-miner-10-017",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "High Velocity Hurricane Zone: consists of Broward and Miami-Dade counties.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "HVHZ"
+ },
+ {
+  "id": "r1-miner-10-018",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Hurricane-prone regions: Atlantic and Gulf coasts where Vult for Risk Category II exceeds 115 mph, plus Hawaii, Puerto Rico and other territories.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Hurricane-prone region",
+  "mm": {
+   "item": "Hurricane-prone Vult (Risk Cat II)",
+   "min": "over 115 mph",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-10-019",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Wind-borne debris region: in hurricane-prone regions within 1 mile of the coast where Vult is 130 mph or more, or anywhere Vult is 140 mph or more.",
+  "src": "FBC 202",
+  "conflict": "Guide (3162) gives only the 1 mile / 130 mph half; misses the 140 mph anywhere rule.",
+  "item": "Wind-borne debris region"
+ },
+ {
+  "id": "r1-miner-10-020",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Wind-borne debris region map: Risk Category II and III (non-health care) use Fig. 1609.3(1); III health care uses 1609.3(2); IV uses 1609.3(3).",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-021",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Risk category: classes buildings for flood, wind, tornado and ice loads by the risk of unacceptable performance.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Risk category"
+ },
+ {
+  "id": "r1-miner-10-022",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Positive roof drainage: deck deflections considered and enough slope added so the roof drains within 48 hours of precipitation.",
+  "src": "FBC 202, 1502.1",
+  "conflict": "",
+  "item": "Positive roof drainage",
+  "mm": {
+   "item": "Positive drainage time",
+   "min": "",
+   "max": "48 hr"
+  }
+ },
+ {
+  "id": "r1-miner-10-023",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Roof section: division of a roof by joints, parapets, flashing (not valleys), elevation change (not hips and ridges), roof type or legal description.",
+  "src": "FBC 202, 1513",
+  "conflict": "",
+  "item": "Roof section"
+ },
+ {
+  "id": "r1-miner-10-024",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Ballast: large stones, pavers or lightweight interlocking pavers giving uplift resistance to roof systems not adhered or mechanically attached.",
+  "src": "FBC 1502.1",
+  "conflict": "",
+  "item": "Ballast"
+ },
+ {
+  "id": "r1-miner-10-025",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Built-up roof covering: two or more layers of felt cemented together and surfaced with cap sheet, aggregate, smooth coating or similar.",
+  "src": "FBC 1502.1",
+  "conflict": "",
+  "item": "Built-up roof covering"
+ },
+ {
+  "id": "r1-miner-10-026",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Modified bitumen roof covering: one or more layers of polymer-modified asphalt sheets, fully adhered, mechanically attached or ballasted.",
+  "src": "FBC 1502.1",
+  "conflict": "",
+  "item": "Mod bit covering"
+ },
+ {
+  "id": "r1-miner-10-027",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Penthouse (Ch. 15): enclosed, unoccupied structure above the roof, other than a tank, tower, spire, dome cupola or bulkhead.",
+  "src": "FBC 1502.1",
+  "conflict": "",
+  "item": "Penthouse"
+ },
+ {
+  "id": "r1-miner-10-028",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Mechanical equipment screen: partially enclosed rooftop structure that hides HVAC, electrical or mechanical equipment from view.",
+  "src": "FBC 1502.1",
+  "conflict": "",
+  "item": "Equipment screen"
+ },
+ {
+  "id": "r1-miner-10-029",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Radiant barrier: material with a low-emittance surface of 0.1 or less.",
+  "src": "FBC 1502.1",
+  "conflict": "",
+  "item": "Radiant barrier",
+  "mm": {
+   "item": "Radiant barrier emittance",
+   "min": "",
+   "max": "0.1"
+  }
+ },
+ {
+  "id": "r1-miner-10-030",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Scupper: an opening in a wall or parapet that lets water drain from a roof.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Scupper"
+ },
+ {
+  "id": "r1-miner-10-031",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Parapet wall: the part of any wall entirely above the roof line.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Parapet wall"
+ },
+ {
+  "id": "r1-miner-10-032",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Nailable substrate: framing, sheathing or furring of wood, wood-based or other material with equivalent fastener withdrawal resistance.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Nailable substrate"
+ },
+ {
+  "id": "r1-miner-10-033",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "HVHZ terms follow ASTM D1079 unless 1513 defines them; 1513 definitions take preference.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "HVHZ definition standard"
+ },
+ {
+  "id": "r1-miner-10-034",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "HVHZ roofing assembly: interacting components including roof deck, vapor retarder if present, insulation and roof covering.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "HVHZ roofing assembly"
+ },
+ {
+  "id": "r1-miner-10-035",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "HVHZ roofing system: membrane or primary covering plus insulation, not including the roof deck.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "HVHZ roofing system"
+ },
+ {
+  "id": "r1-miner-10-036",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "HVHZ roof deck: solid or spaced sheathing to which the roofing or waterproofing system is applied.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "HVHZ roof deck"
+ },
+ {
+  "id": "r1-miner-10-037",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "HVHZ recovering: covering an existing roofing assembly with a new roofing system or prepared roofing system.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "HVHZ recovering"
+ },
+ {
+  "id": "r1-miner-10-038",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "HVHZ repair: corrective work replacing or altering an existing roofing component or system to eliminate water intrusion.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "HVHZ repair"
+ },
+ {
+  "id": "r1-miner-10-039",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "HVHZ reroofing: recovering or replacing an existing roofing system, in its entirety or in existing sections.",
+  "src": "FBC 1513",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-040",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "HVHZ roofing maintenance: extending roof life by preventive care, such as refilling pitch pans, coatings, regraveling, resurfacing and recaulking.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "Roofing maintenance"
+ },
+ {
+  "id": "r1-miner-10-041",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "HVHZ underlayment: one or more water-shedding layers on a sloped roof before a prepared roof covering.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "HVHZ underlayment"
+ },
+ {
+  "id": "r1-miner-10-042",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Continuous roofing system: single or multiple layers forming a homogeneous membrane over the whole roof, flat or pitched.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "Continuous system"
+ },
+ {
+  "id": "r1-miner-10-043",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Discontinuous roofing system: unsealed overlapping units on slopes 2:12 or more, such as shingles, tile, wood, fiber cement.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "Discontinuous system",
+  "mm": {
+   "item": "Discontinuous system slope",
+   "min": "2:12",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-10-044",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Anchor sheet: felt mechanically fastened to a nailable deck; insulation is then set in solid asphalt mopping over it.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "Anchor sheet"
+ },
+ {
+  "id": "r1-miner-10-045",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Base sheet: the bottom or first ply of a roofing assembly; mechanically attached, or fully or partly adhered.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "Base sheet"
+ },
+ {
+  "id": "r1-miner-10-046",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Air permeable roofing system: prepared covering over underlayment with unsealed side and head laps; AHJ may require TAS 116 testing.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "Air permeable system"
+ },
+ {
+  "id": "r1-miner-10-047",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Corrosion resistant (HVHZ): component passing the FM 4470 Appendix test as modified in TAS 114.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "Corrosion resistant"
+ },
+ {
+  "id": "r1-miner-10-048",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Fastener withdrawal resistance test: static pullout test of roofing fasteners per TAS 105.",
+  "src": "FBC 1513",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-049",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Tile profiles (HVHZ): flat under 1/2 in rise; low rise-to-width 0.20 or less; high over 0.20.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "Tile profile"
+ },
+ {
+  "id": "r1-miner-10-050",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "HVHZ metal roof panel: weather exposure 3 sq ft or more per sheet; metal roof shingle: under 3 sq ft.",
+  "src": "FBC 1513, 1502.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-051",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Structural metal panel: roof covering self-supporting between structural members (see 2003.8.2 and 2222.4).",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "Structural metal panel"
+ },
+ {
+  "id": "r1-miner-10-052",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Counter battens: vertical wood strips on sloped roofs; horizontal battens are fastened over them.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "Counter battens"
+ },
+ {
+  "id": "r1-miner-10-053",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Wood shakes: 3 to 14 in wide, 18 to 32 in long; wood shingles: sawn both faces, 16, 18 or 24 in long.",
+  "src": "FBC 1513",
+  "conflict": "",
+  "item": "Shake and shingle sizes"
+ },
+ {
+  "id": "r1-miner-10-054",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "NRCA in HVHZ definitions means the NRCA Roofing and Waterproofing Manual, 5th edition.",
+  "src": "FBC 1513",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-055",
+  "ch": 15,
+  "section": "Definitions (Ch. 2 and 1513)",
+  "fact": "Minimum characteristic resistance force: test data statistically analyzed to a 95 percent level of precision.",
+  "src": "FBC 1513",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-056",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Fig. 1609.3(4) gives Vult for Risk Category I; (1) Category II; (2) Category III; (3) Category IV.",
+  "src": "FBC 1609.3",
+  "conflict": "",
+  "item": "Wind map by risk category"
+ },
+ {
+  "id": "r1-miner-10-057",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Figure wind speeds are ultimate (Vult); convert to nominal Vasd with Table 1609.3.1 or Equation 16-17 when required.",
+  "src": "FBC 1609.3.1",
+  "conflict": "",
+  "item": "Vult vs Vasd"
+ },
+ {
+  "id": "r1-miner-10-058",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Wind loads come from ASCE 7 Chapters 26 to 30; no reduction allowed for shielding by other structures.",
+  "src": "FBC 1609.1, 1609.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-059",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Surface Roughness B: urban, suburban, wooded; C: open terrain, obstructions under 30 ft; D: flat unobstructed areas and water.",
+  "src": "FBC 1609.4.2",
+  "conflict": "",
+  "item": "Surface roughness"
+ },
+ {
+  "id": "r1-miner-10-060",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Exposure B (mean roof height 30 ft or less): roughness B extends at least 1,500 ft upwind.",
+  "src": "FBC 1609.4.3",
+  "conflict": "",
+  "item": "Exposure B, low building",
+  "mm": {
+   "item": "Exposure B upwind fetch (h 30 ft or less)",
+   "min": "1,500 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-10-061",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Exposure B (mean roof height over 30 ft): roughness B for 2,600 ft or 20 times building height, whichever is greater.",
+  "src": "FBC 1609.4.3",
+  "conflict": "",
+  "item": "Exposure B, taller building",
+  "mm": {
+   "item": "Exposure B fetch (h over 30 ft)",
+   "min": "2,600 ft or 20h",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-10-062",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Exposure C applies wherever Exposure B or D does not apply (the default).",
+  "src": "FBC 1609.4.3",
+  "conflict": "",
+  "item": "Exposure C"
+ },
+ {
+  "id": "r1-miner-10-063",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Exposure D: roughness D for 5,000 ft or 20 times building height upwind; also sites within 600 ft or 20h of that.",
+  "src": "FBC 1609.4.3",
+  "conflict": "",
+  "item": "Exposure D",
+  "mm": {
+   "item": "Exposure D upwind fetch",
+   "min": "5,000 ft or 20h",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-10-064",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Exposure is checked in two upwind 45 degree sectors per wind direction; the sector giving the highest load governs.",
+  "src": "FBC 1609.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-065",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Risk Category I: low hazard (agricultural, minor storage, screen enclosures); II: all others; III: substantial hazard; IV: essential facilities.",
+  "src": "FBC Table 1604.5",
+  "conflict": "",
+  "item": "Risk categories"
+ },
+ {
+  "id": "r1-miner-10-066",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Risk Category III includes assembly over 300 people, Group E over 250, any occupancy over 5,000.",
+  "src": "FBC Table 1604.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-067",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "HVHZ Miami-Dade Vult: Risk Cat I 165, II 175, III 186, IV 195 mph.",
+  "src": "FBC 1620.2",
+  "conflict": "",
+  "item": "Miami-Dade wind speed"
+ },
+ {
+  "id": "r1-miner-10-068",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "HVHZ Broward Vult: Risk Cat I 156, II 170, III 180, IV 185 mph.",
+  "src": "FBC 1620.2",
+  "conflict": "Guide practice key (3111) says Broward Risk Category IV is 190 mph; 1620.2 says 185 mph.",
+  "item": "Broward wind speed"
+ },
+ {
+  "id": "r1-miner-10-069",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "HVHZ: all buildings are Exposure C unless Exposure D applies; never Exposure B.",
+  "src": "FBC 1620.3",
+  "conflict": "",
+  "item": "HVHZ exposure"
+ },
+ {
+  "id": "r1-miner-10-070",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "HVHZ: roof live loads are not taken to act at the same time as wind load.",
+  "src": "FBC 1620.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-071",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "HVHZ utility sheds designed for at least 15 psf wind load.",
+  "src": "FBC 1620.5",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ utility shed wind load",
+   "min": "15 psf",
+   "max": ""
+  }
+ },
+ {
+  "id": "r1-miner-10-072",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "HVHZ rooftop equipment wind loads per ASCE 7 Chapter 29; equipment on rated stands per 2007 FBC is deemed to comply.",
+  "src": "FBC 1620.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-073",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Roof deck must resist ASCE 7 wind pressures; roof coverings comply too, except air-permeable rigid tile may use 1609.6.3.",
+  "src": "FBC 1609.6.1, 1609.6.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-074",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Rigid tile uplift moment method limits: head lap 2 in min, length 1.0 to 1.75 ft, exposed width 0.67 to 1.25 ft, tail 1.3 in max.",
+  "src": "FBC 1609.6.3",
+  "conflict": "Guide (753) cites the tile head lap rule as FBC 1609.5.3; in FBC 2023 it is 1609.6.3.",
+  "item": "Tile uplift method limits"
+ },
+ {
+  "id": "r1-miner-10-075",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Tile uplift: lift coefficient 0.2 unless tested; uplift point at 0.76 L from the head; mortar or adhesive tile two-thirds free of contact.",
+  "src": "FBC 1609.6.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-076",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "HVHZ permit form: low-slope design pressures for Zones 1', 1, 2, 3 from RAS 128; steep-slope Zones 1, 2, 3 from RAS 127.",
+  "src": "FBC 1525 (HVHZ uniform permit application)",
+  "conflict": "",
+  "item": "Roof wind zones"
+ },
+ {
+  "id": "r1-miner-10-077",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Wind-borne debris glazing: within 30 ft of grade, large missile test (ASTM E1996); above 30 ft, small missile.",
+  "src": "FBC 1609.1.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-078",
+  "ch": 15,
+  "section": "Wind design (Ch. 16 and 1620)",
+  "fact": "Wood panel opening protection allowed for R-3/R-4: 7/16 in min, mean roof height 33 ft or less, Vult 180 mph or less.",
+  "src": "FBC 1609.1.2 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-079",
+  "ch": 15,
+  "section": "Wood roof sheathing (Ch. 23)",
+  "fact": "Wood structural panel roof sheathing must have exterior glue (Exposure 1 or Exterior).",
+  "src": "FBC 2304.8.2",
+  "conflict": "",
+  "item": "Panel glue"
+ },
+ {
+  "id": "r1-miner-10-080",
+  "ch": 15,
+  "section": "Wood roof sheathing (Ch. 23)",
+  "fact": "Lumber roof sheathing, 24 in span: 5/8 in net dry perpendicular to supports, 3/4 in diagonal (max 19 percent moisture).",
+  "src": "FBC Table 2304.8(1)",
+  "conflict": "",
+  "item": "Board sheathing 24 in span"
+ },
+ {
+  "id": "r1-miner-10-081",
+  "ch": 15,
+  "section": "Wood roof sheathing (Ch. 23)",
+  "fact": "Panel span rating roof spans (edge supported / not): 24/0 24/20 in; 24/16 24/24; 32/16 32/28; 40/20 40/32; 48/24 48/36.",
+  "src": "FBC Table 2304.8(3)",
+  "conflict": "",
+  "item": "Span rating roof spans"
+ },
+ {
+  "id": "r1-miner-10-082",
+  "ch": 15,
+  "section": "Wood roof sheathing (Ch. 23)",
+  "fact": "24/0 panels may be 3/8, 7/16 or 1/2 in; 32/16 are 15/32, 1/2 or 5/8 in; 40/20 are 19/32 to 7/8 in.",
+  "src": "FBC Table 2304.8(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-083",
+  "ch": 15,
+  "section": "Wood roof sheathing (Ch. 23)",
+  "fact": "Roof panel nails 3/8 to 3/4 in: 8d common or deformed (2 1/2 x 0.131 x 0.281 in head) or RSRS-01, 6 in edges and 6 in intermediate.",
+  "src": "FBC Table 2304.10.1 items 31, 32",
+  "conflict": "Guide (3232, Walker's p. 439) says 6 in edges, 12 in field; FBC table gives 6 in at intermediate supports for roofs.",
+  "item": "Roof panel nailing"
+ },
+ {
+  "id": "r1-miner-10-084",
+  "ch": 15,
+  "section": "Wood roof sheathing (Ch. 23)",
+  "fact": "8d common nail for roof sheathing is 2 1/2 in long, 0.131 in shank, 0.281 in head.",
+  "src": "FBC Table 2304.10.1",
+  "conflict": "Guide key (3027) says 8d minimum length 2.25 in (Walker's key).",
+  "item": "8d common size"
+ },
+ {
+  "id": "r1-miner-10-085",
+  "ch": 15,
+  "section": "Wood roof sheathing (Ch. 23)",
+  "fact": "Roof sheathing within 48 in of edges, ridges and gable ends: 4 in o.c. where Vult over 130 mph (Exp. B) or over 110 mph (Exp. C).",
+  "src": "FBC Table 2304.10.1 note",
+  "conflict": "",
+  "item": "Edge zone nailing",
+  "mm": {
+   "item": "Roof sheathing nails near edges",
+   "min": "",
+   "max": "4 in o.c."
+  }
+ },
+ {
+  "id": "r1-miner-10-086",
+  "ch": 15,
+  "section": "Wood roof sheathing (Ch. 23)",
+  "fact": "Table 2304.10.1 fastener values apply only where Vult is less than 140 mph.",
+  "src": "FBC Table 2304.10.1 note",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-087",
+  "ch": 15,
+  "section": "Wood roof sheathing (Ch. 23)",
+  "fact": "RSRS-01 is a Roof Sheathing Ring Shank nail meeting ASTM F1667.",
+  "src": "FBC Table 2304.10.1 note",
+  "conflict": "",
+  "item": "RSRS-01"
+ },
+ {
+  "id": "r1-miner-10-088",
+  "ch": 15,
+  "section": "Wood roof sheathing (Ch. 23)",
+  "fact": "Rafter or truss to top plate: 3-10d common or 4-10d box, two toenails one side, one on the other.",
+  "src": "FBC Table 2304.10.1 item 6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-089",
+  "ch": 15,
+  "section": "Wood roof sheathing (Ch. 23)",
+  "fact": "HVHZ: 2x4 edgewise blocking at horizontal panel joints for at least 4 ft from each gable end.",
+  "src": "FBC 2322.2.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-090",
+  "ch": 15,
+  "section": "Wood roof sheathing (Ch. 23)",
+  "fact": "HVHZ board sheathing: 3/4 in for spans up to 28 in, or 5/8 in for spans up to 24 in.",
+  "src": "FBC 2322.2.2",
+  "conflict": "Guide R200 notes leave the 5/8 in case to the book; it is 5/8 in for spans up to 24 in."
+ },
+ {
+  "id": "r1-miner-10-091",
+  "ch": 15,
+  "section": "Wood roof sheathing (Ch. 23)",
+  "fact": "HVHZ reroof to the deck: renail sheathing with 8d common, 6 in o.c. edges and intermediate, 4 in at gable ends and subfascia.",
+  "src": "FBC 2322.2.8",
+  "conflict": "",
+  "item": "HVHZ reroof renailing"
+ },
+ {
+  "id": "r1-miner-10-092",
+  "ch": 15,
+  "section": "Wood roof sheathing (Ch. 23)",
+  "fact": "HVHZ diaphragm boundaries: sheathing fastened to a 2 in nominal member via fascia or blocking at 4 in o.c.",
+  "src": "FBC 2322.2.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-093",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Table 1505.1 minimum class: Types IA, IB, IIA, IIIA, IV, VA need Class B; IIB, IIIB, VB need Class C.",
+  "src": "FBC Table 1505.1",
+  "conflict": "",
+  "item": "Min class by construction type"
+ },
+ {
+  "id": "r1-miner-10-094",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Nonclassified roofs allowed on Group U buildings with at least 6 ft fire separation from the roof edge.",
+  "src": "FBC Table 1505.1 note",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-095",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "No. 1 cedar shakes or shingles allowed: 2 stories or less, 6,000 sq ft roof or less, 10 ft separation to lot lines.",
+  "src": "FBC Table 1505.1 note",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-096",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Fire-retardant-treated wood roof coverings are also tested to ASTM D2898 (weathering).",
+  "src": "FBC 1505.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-097",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Class A without testing: brick, masonry, exposed concrete deck; metal sheets or shingles, tile, slate on noncombustible decks; 16 oz copper over combustible decks.",
+  "src": "FBC 1505.2 Exc.",
+  "conflict": "Guide key (3139) says aluminum is not Class A; 1505.2 lists metal sheets and shingles on noncombustible decks as Class A.",
+  "item": "Class A without test"
+ },
+ {
+  "id": "r1-miner-10-098",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Rooftop PV panel systems: fire classification per UL 1703 or UL 2703; BIPV roofing tested per 1505.1.",
+  "src": "FBC 1505.8, 1505.9",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-099",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Fire-retardant shakes and shingles: each bundle labeled with fire class, treating company and quality control agency.",
+  "src": "FBC 1505.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-100",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "HVHZ Class A: buildings 0 to 20 ft from an adjoining structure, or occupancy over 300 persons.",
+  "src": "FBC 1516.2.1",
+  "conflict": "",
+  "item": "HVHZ Class A"
+ },
+ {
+  "id": "r1-miner-10-101",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "HVHZ Class B: all other structures; Class C: structures not occupied by humans.",
+  "src": "FBC 1516.2.2, 1516.2.3",
+  "conflict": "",
+  "item": "HVHZ Class B and C"
+ },
+ {
+  "id": "r1-miner-10-102",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "HVHZ: brick, masonry, slate, clay or concrete tile and exposed concrete deck meet Class A without testing.",
+  "src": "FBC 1516.2.1 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-103",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "HVHZ: roof assembly slope may not exceed the maximum allowed for its fire classification; waterproofing assemblies need A, B or C.",
+  "src": "FBC 1516.2.4, 1516.2.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-104",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "HVHZ roofing assemblies tested by a lab certified per TAS 301 for fire classification.",
+  "src": "FBC 1515.1.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-105",
+  "ch": 15,
+  "section": "Roof performance tests (1504)",
+  "fact": "Tile underlayment, adhered or mechanically attached: tested to FM 4474 or UL 1897.",
+  "src": "FBC 1504.2.1.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-106",
+  "ch": 15,
+  "section": "Roof performance tests (1504)",
+  "fact": "BUR, mod bit, single-ply, membranes and metal panels on solid decks: uplift tested to FM 4474, UL 580 or UL 1897.",
+  "src": "FBC 1504.3.1",
+  "conflict": "",
+  "item": "Membrane uplift tests"
+ },
+ {
+  "id": "r1-miner-10-107",
+  "ch": 15,
+  "section": "Roof performance tests (1504)",
+  "fact": "Metal panel systems (through-fastened or standing seam): UL 580, ASTM E1592 or TAS 125.",
+  "src": "FBC 1504.3.2",
+  "conflict": "",
+  "item": "Metal panel uplift tests"
+ },
+ {
+  "id": "r1-miner-10-108",
+  "ch": 15,
+  "section": "Roof performance tests (1504)",
+  "fact": "Metal roof shingles on solid decks: FM 4474, UL 580, UL 1897, ASTM D3161 or TAS 107.",
+  "src": "FBC 1504.3.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-109",
+  "ch": 15,
+  "section": "Roof performance tests (1504)",
+  "fact": "Metal shingles tested to D3161: Class D or F up to 129 mph Vult; Class F at 142 mph and above.",
+  "src": "FBC Table 1504.3.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-110",
+  "ch": 15,
+  "section": "Roof performance tests (1504)",
+  "fact": "Tile overturning per SBCCI SSTD 11; wind tunnel per SSTD 11 or ASTM C1569; air permeability per SSTD 11 or ASTM C1570.",
+  "src": "FBC 1504.2.1.1 to 1504.2.1.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-111",
+  "ch": 15,
+  "section": "Roof performance tests (1504)",
+  "fact": "Low-slope edge metal (not gutters or counterflashing): ANSI/SPRI ES-1 tests RE-1, RE-2, RE-3, or RAS 111.",
+  "src": "FBC 1504.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-112",
+  "ch": 15,
+  "section": "Roof performance tests (1504)",
+  "fact": "Gutters securing low-slope membrane edges: tested per SPRI GT-1 methods G-1 and G-2.",
+  "src": "FBC 1504.5.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-113",
+  "ch": 15,
+  "section": "Roof performance tests (1504)",
+  "fact": "Low-slope impact resistance: ASTM D3746, D4272 or FM 4470 foot traffic; metal 22 ga structural or 26 ga nonstructural exempt.",
+  "src": "FBC 1504.7",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-114",
+  "ch": 15,
+  "section": "Roof performance tests (1504)",
+  "fact": "Aggregate surfacing: slopes 3:12 or less, 400 lb gravel or 300 lb slag per square, at least 50 percent embedded.",
+  "src": "FBC 1504.8",
+  "conflict": "Guide cites only Walker's p. 522 for 400/300 lb; FBC adds 3:12 max and 50 percent embedment.",
+  "item": "Aggregate on roof",
+  "mm": {
+   "item": "Aggregate surfacing slope",
+   "min": "",
+   "max": "3:12"
+  }
+ },
+ {
+  "id": "r1-miner-10-115",
+  "ch": 15,
+  "section": "Roof performance tests (1504)",
+  "fact": "Wind uplift test results get a 2:1 margin of safety unless the standard sets one; shingle mph ratings excepted.",
+  "src": "FBC 1504.9",
+  "conflict": "",
+  "item": "Margin of safety"
+ },
+ {
+  "id": "r1-miner-10-116",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Statewide: max 25 percent of roof or section repaired, replaced or recovered in 12 months unless whole roof brought to code.",
+  "src": "FBC 1511.1.1",
+  "conflict": "Guide lists the 25 percent rule only as HVHZ 1521.4; 1511.1.1 applies statewide.",
+  "item": "Statewide 25% rule",
+  "mm": {
+   "item": "Repair without full reroof",
+   "min": "",
+   "max": "25% in 12 months"
+  }
+ },
+ {
+  "id": "r1-miner-10-117",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "25 percent rule exception: roofs built to the 2007 FBC or later only need the repaired portion to meet current code.",
+  "src": "FBC 1511.1.1 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-118",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Tear-off also required when blisters are not cut and secured, or when the old roof cannot meet 1504.1 securement.",
+  "src": "FBC 1511.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-119",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "No tear-off needed for separate systems like standing seam that carry loads to the structure, or a new coating over SPF.",
+  "src": "FBC 1511.3 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-120",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Recovering wood shingles or shakes creating a combustible concealed space: cover with gypsum board, mineral fiber, glass fiber or approved material.",
+  "src": "FBC 1511.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-121",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Salvaged slate or tile may repair existing roofs if like kind; damaged units, rusted metal and aggregate may not be reused.",
+  "src": "FBC 1511.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-122",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Reroof flashings rebuilt per manufacturer or RAS 111; metal to receive bitumen must be primed first.",
+  "src": "FBC 1511.6",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-123",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Existing self-adhered mod bit underlayment may stay if verified; cover entire roof with approved underlayment per Table 1507.1.1.1.",
+  "src": "FBC 1511.1 Exc. 2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-124",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: every roofing component and system needs a valid, current product approval; it beats manufacturer literature, but Chapter 15 beats it.",
+  "src": "FBC 1512.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-125",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ one-time project approval allowed by the AHJ when no product approval applies, shown by testing or rational analysis.",
+  "src": "FBC 1512.2.3",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-126",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: all roofing work, including recover, repair or maintenance, needs an HVHZ Uniform Roofing Permit Application signed by a licensed contractor.",
+  "src": "FBC 1512.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-127",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ permit attachments in two copies: owner's notification, fire directory listing, product approval, details, municipal application.",
+  "src": "FBC 1512.3.4",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-128",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ discontinuous roof inspections: at underlayment or base sheet, at cap sheet, during prepared covering; TAS 106 for mortar or adhesive tile.",
+  "src": "FBC 1512.4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-129",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ continuous roofs under 1,500 sq ft: if inspector can't come in time, work may continue with proof of compliance.",
+  "src": "FBC 1512.4.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-130",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ Table 1515.2 min slopes: fiber cement shingles 4:12, quarry slate 3 1/2:12, wood shakes 4:12, wood shingles 3 1/2:12, mortar tile 2:12.",
+  "src": "FBC Table 1515.2",
+  "conflict": "",
+  "item": "HVHZ min slopes"
+ },
+ {
+  "id": "r1-miner-10-131",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: mechanically fastened tile 4:12; asphalt shingles 2:12; architectural metal panels 2:12; standing seam passing ASTM E2140 to 1:12.",
+  "src": "FBC Table 1515.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-132",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: membranes and components tested for physical properties per TAS 110; ridge vents tested for wind-driven rain per TAS 110.",
+  "src": "FBC 1515.1.4, 1515.2.5",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-133",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ eaves need a firm nailable substrate for edge metal per RAS 111.",
+  "src": "FBC 1515.2.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-134",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ appearance: alternate attachment to keep the roof underside visible must be signed and sealed by a Florida architect or engineer.",
+  "src": "FBC 1512.2.5.1",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-135",
+  "ch": 15,
+  "section": "Product approval and NOA (61G20-3)",
+  "fact": "Florida product approval categories: panel walls, exterior doors, roofing products, skylights, windows, shutters, structural components, impact protective systems.",
+  "src": "61G20-3.001(1)",
+  "conflict": "",
+  "item": "Product approval categories"
+ },
+ {
+  "id": "r1-miner-10-136",
+  "ch": 15,
+  "section": "Product approval and NOA (61G20-3)",
+  "fact": "Product approval covers the building envelope and structural frame for the structural requirements of the FBC.",
+  "src": "61G20-3.001(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-137",
+  "ch": 15,
+  "section": "Product approval and NOA (61G20-3)",
+  "fact": "Prescriptive products made to code specification standards under quality assurance are deemed approved (e.g., DOC product standard components).",
+  "src": "61G20-3.003(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-138",
+  "ch": 15,
+  "section": "Product approval and NOA (61G20-3)",
+  "fact": "Method 1 compliance: certification mark or listing, test report from approved lab, evaluation report from entity, or sealed FL PE/architect report.",
+  "src": "61G20-3.005(1)",
+  "conflict": "",
+  "item": "Method 1"
+ },
+ {
+  "id": "r1-miner-10-139",
+  "ch": 15,
+  "section": "Product approval and NOA (61G20-3)",
+  "fact": "Method 2: products with no standard test show compliance with the code's intent by an evaluation report.",
+  "src": "61G20-3.005(2)",
+  "conflict": "",
+  "item": "Method 2"
+ },
+ {
+  "id": "r1-miner-10-140",
+  "ch": 15,
+  "section": "Product approval and NOA (61G20-3)",
+  "fact": "Rational engineering analysis cannot replace a standard test the code requires, except local project-specific approval.",
+  "src": "61G20-3.005(1)(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-141",
+  "ch": 15,
+  "section": "Product approval and NOA (61G20-3)",
+  "fact": "Approved products must be made under a quality assurance program audited by an approved quality assurance entity.",
+  "src": "61G20-3.005(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-142",
+  "ch": 15,
+  "section": "Product approval and NOA (61G20-3)",
+  "fact": "Certification-mark or evaluation-entity applications: administrator verifies within 10 business days; Program Oversight Committee ratifies.",
+  "src": "61G20-3.007(1)(d)",
+  "conflict": "",
+  "mm": {
+   "item": "Admin verification of application",
+   "min": "",
+   "max": "10 business days"
+  }
+ },
+ {
+  "id": "r1-miner-10-143",
+  "ch": 15,
+  "section": "Product approval and NOA (61G20-3)",
+  "fact": "Approval stays valid until the product or code standard changes, or it is suspended or revoked; code changes don't void installed products.",
+  "src": "61G20-3.007(1)(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-144",
+  "ch": 15,
+  "section": "Product approval and NOA (61G20-3)",
+  "fact": "State product approval fee: $500 per subcategory; editorial revision $150; new-code affirmation $100.",
+  "src": "61G20-3.007(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-145",
+  "ch": 15,
+  "section": "Product approval and NOA (61G20-3)",
+  "fact": "Applications are filed through the Building Codes Information System (BCIS) at floridabuilding.org.",
+  "src": "61G20-3.007(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r1-miner-10-146",
+  "ch": 15,
+  "section": "Product approval and NOA (61G20-3)",
+  "fact": "Miami-Dade product approval is the Notice of Acceptance (NOA); the HVHZ permit form asks for the NOA number.",
+  "src": "FBC 1525 (HVHZ uniform permit application)",
+  "conflict": "",
+  "item": "NOA"
+ },
+ {
+  "id": "r1-miner-10-147",
+  "ch": 15,
+  "section": "Product approval and NOA (61G20-3)",
+  "fact": "Mechanically attached tile static uplift results (TAS 102 or 102(A)) are listed in the manufacturer's NOA.",
+  "src": "FBC 1523.6.5.2",
+  "conflict": ""
+ }
+]

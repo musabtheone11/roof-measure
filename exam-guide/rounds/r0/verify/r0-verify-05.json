@@ -1,0 +1,313 @@
+[
+ {
+  "ref": "r0-miner-03-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Sika, AECOM, NIST joint notes (web)",
+  "note": "Industry guides agree 2:1, depth 1/4 to 1/2 in; not found in local book notes.",
+  "corrected_fact": "Sealant joints: width-to-depth about 2:1, depth half the width, 1/4 in min to 1/2 in max."
+ },
+ {
+  "ref": "r0-miner-03-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 1108.3",
+  "note": "Scupper at least 4 in high, width = drain circumference; math checks."
+ },
+ {
+  "ref": "r0-miner-06-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.3.3 Exception",
+  "note": "Matches; manual cited is FRSA/TRI Seventh Edition."
+ },
+ {
+  "ref": "r0-miner-05-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. (FL24172) p. 12",
+  "note": "Batten section: staples cannot be used with adhesive set systems."
+ },
+ {
+  "ref": "r0-miner-05-086",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.9.2",
+  "note": "Closed valley: D6380 Class S or D1970, 36 in wide."
+ },
+ {
+  "ref": "r0-miner-05-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. (FL24172) glossary pp. 50, 52",
+  "note": "Bedding structural; point-up fills voids, non-structural."
+ },
+ {
+  "ref": "r0-miner-04-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(e)(1)",
+  "note": "Crossbraces shall not be used as a means of access."
+ },
+ {
+  "ref": "r0-miner-04-100",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1101(g)(8)(ii)(H)",
+  "note": "Under 25 sq ft same roof same day, manual, intact, no dust."
+ },
+ {
+  "ref": "r0-miner-05-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. (FL24172) p. 14 hip/ridge",
+  "note": "Metal member in plastic cement, 6 in o.c. each side, 1-1/4 in ring shank."
+ },
+ {
+  "ref": "r0-miner-03-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1503.4.1, FBC-P 1108.1",
+  "note": "Same wording in both sections, where roof drains are required."
+ },
+ {
+  "ref": "r0-miner-02-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 item 3",
+  "note": "Half-width first course at eave, then full sheet from eave."
+ },
+ {
+  "ref": "r0-miner-02-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.7.1.1",
+  "note": "Planks up to 12 in, two 8d nails per framing member."
+ },
+ {
+  "ref": "r0-miner-01-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 115.1, 115.2",
+  "note": "Written, to owner, agent or worker; states reason and resume conditions."
+ },
+ {
+  "ref": "r0-miner-02-074",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1504.3.2",
+  "note": "UL 580, ASTM E1592 or TAS 125."
+ },
+ {
+  "ref": "r0-miner-01-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.5",
+  "note": "6 years after issuance, no apparent safety hazard."
+ },
+ {
+  "ref": "r0-miner-01-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.3",
+  "note": "Life-of-permit wording applies to the state code in effect on application date.",
+  "corrected_fact": "Permit application: in writing on the department form, inscribed with the application date and the code in effect that date."
+ },
+ {
+  "ref": "r0-miner-06-028",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "R160 App. 1 p. 194 notes; R158 p. 118",
+  "note": "Math right (1200 x 100 x 0.0000065 = 0.78); steel coefficient not readable locally."
+ },
+ {
+  "ref": "r0-miner-04-085",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.134(f)(6)",
+  "note": "QLFT only for negative pressure APRs needing fit factor 100 or less."
+ },
+ {
+  "ref": "r0-miner-01-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 102.4.1, 102.4.2",
+  "note": "Code provisions apply; Florida codes take precedence."
+ },
+ {
+  "ref": "r0-miner-05-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. (FL24172) p. 7 single-ply",
+  "note": "Perpendicular to slope, 12 in o.c., 4 in headlap, 6 in sides."
+ },
+ {
+  "ref": "r0-miner-01-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 104.11",
+  "note": "Six criteria listed match."
+ },
+ {
+  "ref": "r0-miner-06-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1503.4.3",
+  "note": "Noncombustible or Schedule 40 plastic pipe minimum."
+ },
+ {
+  "ref": "r0-miner-04-086",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.134(f)(7)",
+  "note": "100 half facepiece, 500 full facepiece."
+ },
+ {
+  "ref": "r0-miner-04-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(13)-(15)",
+  "note": "7 in, 4.5 in elevator pit, 30 in, 24 in with deflector."
+ },
+ {
+  "ref": "r0-miner-04-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(w)(6)(iv)",
+  "note": "Force at wheels, max 1 ft per second."
+ },
+ {
+  "ref": "r0-miner-05-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 p. 231 (steep-slope notes)",
+  "note": "NRCA recommends tile valley metal at least 24 in wide."
+ },
+ {
+  "ref": "r0-miner-06-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.3.6",
+  "note": "Three courses, not less than 36 in."
+ },
+ {
+  "ref": "r0-miner-05-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. (FL24172) pp. 3 to 4",
+  "note": "D312 III or IV; No. 30 = D226 Type II; 90# min 74 lb, D6380."
+ },
+ {
+  "ref": "r0-miner-04-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(g)(3)(i)",
+  "note": "Independent of scaffold; excluded anchorages listed match."
+ },
+ {
+  "ref": "r0-miner-05-089",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FRC 2023 Table R1003.20",
+  "note": "All five cricket ratios match."
+ },
+ {
+  "ref": "r0-miner-05-069",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. (FL24172) pp. 4, 14",
+  "note": "26 ga straps/H-brackets 18 in o.c., four #8 screws; nailers 2 in max each."
+ },
+ {
+  "ref": "r0-miner-05-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. (FL24172) pp. 4, 52",
+  "note": "Glossary: roof tile adhesive has FBC approval tested to SSTD 11-99; foam spec lists ASTM tests.",
+  "corrected_fact": "Roof tile adhesive must have FBC Product Approval tested to SSTD 11-99; foam adhesives must meet listed ASTM property tests."
+ },
+ {
+  "ref": "r0-miner-01-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.15",
+  "note": "$50,000, WBDR, $750,000; roof covering replacement excluded."
+ },
+ {
+  "ref": "r0-miner-03-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 1103.1",
+  "note": "Traps only for combined sewer connections."
+ },
+ {
+  "ref": "r0-miner-05-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. (FL24172) p. 13",
+  "note": "Over 6:12 up to 7:12: first course every tile, every third tile every fifth course."
+ },
+ {
+  "ref": "r0-miner-04-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(3)(iii)",
+  "note": "Base 8 to 18 in, extension 6 to 12 in."
+ },
+ {
+  "ref": "r0-miner-04-106",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153 Table 1(ii), (c)(3)",
+  "note": "Indoors APF 10 both columns; combined tasks over 4 hr rule matches."
+ },
+ {
+  "ref": "r0-miner-04-054",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926 Subpt X App. A; osha.gov 403",
+  "note": "Ratings are ANSI A14 values, not in OSHA text; OSHA 3660 unreadable."
+ },
+ {
+  "ref": "r0-miner-04-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(o)(3),(5),(6)",
+  "note": "5/8 in manila tackle and slings; 3/8 in wire rope near welding."
+ },
+ {
+  "ref": "r0-miner-02-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 item 2",
+  "note": "3 3/4 in D1970 or AAMA 711 Level 3 strip over all joints."
+ },
+ {
+  "ref": "r0-miner-02-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1511.5; FBCEB 706.5",
+  "note": "Like kind material and profile; damaged pieces never reinstalled."
+ },
+ {
+  "ref": "r0-miner-04-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153 Table 1(ii)",
+  "note": "Water feed; outdoors none up to 4 hr, APF 10 over 4 hr."
+ },
+ {
+  "ref": "r0-miner-04-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1101(b) definitions",
+  "note": "ACM over 1 percent; PACM TSI and surfacing, built no later than 1980."
+ },
+ {
+  "ref": "r0-miner-03-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-P 2023 1108.1",
+  "note": "Single assembly: inlet and outlet of each drain independent."
+ }
+]

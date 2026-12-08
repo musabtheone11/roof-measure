@@ -1,0 +1,5 @@
+- blocked host: www.smacna.org
+- blocked host: apps.smacna.org
+- blocked host: copper.org
+- blocked host: www.guttersupply.com
+- blocked host: codes.iccsafe.org (HTTP 403 to curl)

@@ -1,0 +1,310 @@
+[
+ {
+  "ref": "r0-miner-03-051",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Sealant joint rule of thumb: width-to-depth 2:1, sealant depth about half the joint width.",
+  "src": "Pecora/ Towers sealant joint guides"
+ },
+ {
+  "ref": "r0-miner-03-009",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Worked scupper width: a 4 in drain has circumference 3.1416 x 4 = 12.57 in, so its replacement scupper is 4 in high by about 12.6 in wide.",
+  "src": "FBC-P 1108.3"
+ },
+ {
+  "ref": "r0-miner-06-049",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Tile reroof exception: existing self-adhered mod bit may stay if deck renailing (FBCEB 706.7.1) is verified; then a two-ply FRSA/TRI underlayment goes over it.",
+  "src": "FBC 1507.3.3 Exc."
+ },
+ {
+  "ref": "r0-miner-05-029",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Staples may not attach battens in adhesive-set tile systems.",
+  "src": "FRSA/TRI manual 6th ed. p. 12"
+ },
+ {
+  "ref": "r0-miner-05-086",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "FBC closed valley lining: one ply ASTM D6380 Class S roll roofing or D1970 self-adhering membrane, at least 36 in wide.",
+  "src": "FBC 1507.2.9.2 (up.codes summary)"
+ },
+ {
+  "ref": "r0-miner-05-010",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Bedding: setting roof tile in mortar or a polyurethane foam paddy; bedding is structural attachment. Point-up mortar only fills voids and is not structural.",
+  "src": "FRSA/TRI manual 6th ed. glossary pp. 50, 52"
+ },
+ {
+  "ref": "r0-miner-04-035",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Cross braces may never be used as a means of scaffold access.",
+  "src": "1926.451(e)(1)"
+ },
+ {
+  "ref": "r0-miner-04-100",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Intact asbestos roofing repairs under 25 sq ft per roof per day need no wet methods if done by hand with no visible dust.",
+  "src": "1926.1101(g)(8)(ii)(H)"
+ },
+ {
+  "ref": "r0-miner-05-068",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Metal hip and ridge member: set in plastic cement, nailed 6 in o.c. each side with 1-1/4 in ring shank nails.",
+  "src": "FRSA/TRI manual 6th ed. p. 14"
+ },
+ {
+  "ref": "r0-miner-03-002",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Secondary (emergency overflow) drains or scuppers are required where the roof perimeter rises above the roof and would trap water if primary drains back up.",
+  "src": "FBC 1503.4.1; FBC-P 1108.1"
+ },
+ {
+  "ref": "r0-miner-02-012",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Two-layer start: first course is a half-width strip at the eave, then a full sheet starting at the eave.",
+  "src": "FBC 1507.1.1.1 item 3"
+ },
+ {
+  "ref": "r0-miner-02-046",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Board or plank decking up to 12 in wide is adequately attached with two 8d nails at each framing member it crosses.",
+  "src": "FBCEB 706.7.1.1"
+ },
+ {
+  "ref": "r0-miner-01-071",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Stop work order: in writing to the owner, agent or worker, stating reason and conditions to resume; cited work stops immediately.",
+  "src": "FBC 115.1, 115.2"
+ },
+ {
+  "ref": "r0-miner-02-074",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Metal panel systems, through-fastened or standing seam, are tested by UL 580, ASTM E1592 or TAS 125.",
+  "src": "FBC 1504.3.2"
+ },
+ {
+  "ref": "r0-miner-01-034",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Agency may close a permit 6 years after issuance without a final inspection if no apparent safety hazard exists.",
+  "src": "FBC 105.5"
+ },
+ {
+  "ref": "r0-miner-01-023",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Permit application is in writing on the department's form, dated; the code in effect on the application date governs the permit's life.",
+  "src": "FBC 105.3"
+ },
+ {
+  "ref": "r0-miner-06-028",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Unsettled: steel at about 0.0000065 in/in/F moves about 0.78 in per 100 ft per 100 F (length x change x coefficient), not 0.67 in.",
+  "src": "R158 p. 118 (formula); R160 p. 194 App. 1 table"
+ },
+ {
+  "ref": "r0-miner-04-085",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Qualitative (taste or smell) fit test only for negative-pressure air-purifying respirators needing fit factor 100 or less.",
+  "src": "1910.134(f)(6)"
+ },
+ {
+  "ref": "r0-miner-01-003",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Code conflicts with a referenced standard: the code wins. Where a standard overlaps code scope, the Florida code takes precedence.",
+  "src": "FBC 102.4.1, 102.4.2"
+ },
+ {
+  "ref": "r0-miner-05-016",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Single-ply: run horizontally, backnail 12 in o.c. near top edge, 4 in headlap, 6 in side laps, 4 in up walls, 6 in over hips and ridges.",
+  "src": "FRSA/TRI manual 6th ed. p. 7"
+ },
+ {
+  "ref": "r0-miner-01-017",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Alternative material, design or method is approved when satisfactory, meets code intent, and equals code in quality, strength, effectiveness, fire resistance, durability and safety.",
+  "src": "FBC 104.11"
+ },
+ {
+  "ref": "r0-miner-06-033",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Outside gutters and leaders (not R-3, garages or Type V) must be noncombustible or at least Schedule 40 plastic.",
+  "src": "FBC 1503.4.3"
+ },
+ {
+  "ref": "r0-miner-04-086",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Quantitative fit test passes at fit factor 100 or more for half facepieces, 500 or more for full facepieces.",
+  "src": "1910.134(f)(7)"
+ },
+ {
+  "ref": "r0-miner-04-061",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Fixed ladder clearances: 7 in behind rungs (4.5 in in elevator pits); 30 in on the climbing side (24 in with a deflector).",
+  "src": "1926.1053(a)(13)-(15)"
+ },
+ {
+  "ref": "r0-miner-04-005",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Powered mobile scaffold with riders: force applied at the wheels, speed no more than 1 ft per second.",
+  "src": "1926.452(w)(6)(iv)"
+ },
+ {
+  "ref": "r0-miner-05-050",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "NRCA tile valley metal: at least 24 in wide.",
+  "src": "R159 p. 231"
+ },
+ {
+  "ref": "r0-miner-06-012",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Tile perimeter fastening area = three tile courses but not less than 36 in from hips, ridges, eaves and rakes.",
+  "src": "FBC 1507.3.6"
+ },
+ {
+  "ref": "r0-miner-05-020",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Tile underlayment asphalt: ASTM D312 Type III or IV; felt No. 30 = ASTM D226 Type II; 90 lb roll roofing at least 74 lb, ASTM D6380.",
+  "src": "FRSA/TRI manual 6th ed. pp. 3 to 4"
+ },
+ {
+  "ref": "r0-miner-04-053",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Vertical lifelines on scaffolds are anchored independently; never to standpipes, vents, conduit, outrigger beams or counterweights.",
+  "src": "1926.451(g)(3)(i)"
+ },
+ {
+  "ref": "r0-miner-05-089",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Cricket height (FRC Table R1003.20): 12:12 = 1/2 W, 8:12 = 1/3 W, 6:12 = 1/4 W, 4:12 = 1/6 W, 3:12 = 1/8 W.",
+  "src": "FRC Table R1003.20 (up.codes summary)"
+ },
+ {
+  "ref": "r0-miner-05-069",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Wood hip and ridge member: 26 ga min straps or H-brackets 18 in o.c., four #8 screws each; stacked nailers max 2 in each.",
+  "src": "FRSA/TRI manual 6th ed. pp. 4, 14"
+ },
+ {
+  "ref": "r0-miner-05-013",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Polyurethane foam tile adhesive and roof tile adhesive need FBC Product Approval, tested to SSTD 11-99.",
+  "src": "FRSA/TRI manual 6th ed. pp. 4, 52"
+ },
+ {
+  "ref": "r0-miner-01-041",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Opening protection required when $50,000+ work on a WBDR single-family home insured or valued $750,000+; roof covering replacement work is excluded.",
+  "src": "FBC 105.15"
+ },
+ {
+  "ref": "r0-miner-03-030",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Leaders and storm drains connected to a building storm sewer need not be trapped; traps are needed only on combined sewers.",
+  "src": "FBC-P 1103.1"
+ },
+ {
+  "ref": "r0-miner-05-039",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Foam-set tile over 6:12 to 7:12: fasten every tile in the first course and every third tile every fifth course, plus adhesive.",
+  "src": "FRSA/TRI manual 6th ed. p. 13"
+ },
+ {
+  "ref": "r0-miner-04-058",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Extension trestle ladders: base section rungs 8 to 18 in apart; extension section 6 to 12 in.",
+  "src": "1926.1053(a)(3)(iii)"
+ },
+ {
+  "ref": "r0-miner-04-106",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Table 1 handheld saw indoors or enclosed: APF 10 respirator at any duration. Several Table 1 tasks over 4 hr total use the over-4-hr column.",
+  "src": "1926.1153 Table 1(ii); (c)(3)"
+ },
+ {
+  "ref": "r0-miner-04-054",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Ladder duty ratings: IAA special duty 375 lb; IA extra duty 300 lb; I heavy duty 250 lb; II medium 225 lb; III light 200 lb.",
+  "src": "OSHA 3660; 1926 Subpart X App. A"
+ },
+ {
+  "ref": "r0-miner-04-016",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Boatswains' chair: tackle and seat slings of 5/8 in first-grade manila or equal; 3/8 in wire rope slings near welding.",
+  "src": "1926.452(o)(3),(5),(6)"
+ },
+ {
+  "ref": "r0-miner-02-008",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Taped-joint method: a self-adhered strip at least 3 3/4 in wide (ASTM D1970 or AAMA 711 Level 3 tape) goes over every deck joint.",
+  "src": "FBC 1507.1.1.1 item 2"
+ },
+ {
+  "ref": "r0-miner-02-036",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Salvaged slate or tile may repair an existing roof only if like kind in material and profile; damaged, cracked or broken pieces are never reinstalled.",
+  "src": "FBC 1511.5, FBCEB 706.5"
+ },
+ {
+  "ref": "r0-miner-04-105",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Table 1 handheld power saw (tile, concrete): integrated water feed; outdoors no respirator up to 4 hr per shift, APF 10 over 4 hr.",
+  "src": "1926.1153 Table 1(ii)"
+ },
+ {
+  "ref": "r0-miner-04-096",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "ACM means material with more than 1 percent asbestos; PACM is TSI and surfacing material in buildings built 1980 or earlier.",
+  "src": "1926.1101(b)"
+ },
+ {
+  "ref": "r0-miner-03-005",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Primary and secondary drains combined in one assembly must have independent inlets and outlets.",
+  "src": "FBC-P 1108.1"
+ }
+]

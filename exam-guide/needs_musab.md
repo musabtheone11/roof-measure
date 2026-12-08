@@ -10,9 +10,170 @@ Sources that need your login or are blocked, and decisions only you can make. Ag
 
 ## Login or paywall sources
 
+- https://1examprep.com/products/florida-state-roofing-contractors-cram-course: 1 Exam Prep Florida roofing cram course (paywall, ~? q, FL high)
+- https://rocketcert.com/books/florida-roofing-exam-prep-detail: Rocketcert Florida roofing prep (paywall, ~? q, FL high)
+- https://www.rocketcert.com/books/arizona-cr-42-roofing-bundle-detail: RocketCert AZ CR-42 bundle (590+ questions) (paywall, ~590 q, FL med)
+- https://1examprep.com/products/arizona-cr-42-roofing-residential-commercial: 1 Exam Prep AZ CR-42 online course (paywall, ~0 q, FL med)
+- https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRO-Exam-Study-Guide.pdf: 2025 IIBEC RRO Exam Study Guide (login, ~0 q, FL med)
+- https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RWC-Exam-Study-Guide.pdf: 2025 IIBEC RWC Exam Study Guide (login, ~0 q, FL med)
+- https://www.docsity.com/en/docs/ct-roofing-contractor-exam-questions-and-correct-answers-verified-answers-plus-rationa-1/20054954/: CT Roofing Contractor Exam Q&A (Docsity) (paywall, ~0 q, FL med)
 
 ## Notes from agents
 
+- blocked host: codes.iccsafe.org (403)
+- blocked host: codes.iccsafe.org (HTTP 403)
+- blocked host: orf.od.nih.gov, usa.sika.com, gsacriteria.tpub.com, www.wbdg.org, wbdg.org
+- blocked host: www.roofingcontractor.com, extension.psu.edu, www.nps.gov, www.pecora.com, www.towersealants.com
+- blocked host: professionalroofing.net, www.spri.org, www.astm.org, www.greenroofs.org, www.tremcosealants.com
+- https://up.codes/viewer/florida/fl-plumbing-code-2023/chapter/B/rates-of-rainfall-for-various-cities: 404, Florida city rainfall rates not found
+- blocked host: dir.ca.gov
+- blocked host: www.lni.wa.gov
+- blocked host: www.suu.edu
+- blocked host: www.osha.gov (HTML pages via curl; PDFs work via WebFetch)
+- blocked host: www.nps.gov (Preservation Briefs 29 slate and 30 clay tile; slate thickness, slate hooks, pantile, tile life spans)
+- blocked host: eagleroofing.com (FRSA/TRI 7th ed. tile manual PDF; used the 6th ed. copy on floridabuilding.org instead)
+- https://codes.iccsafe.org/content/FLBC2023P1/ : FBC 2023 chapters 12, 15, 21 verbatim, returns 403 (used up.codes instead)
+- https://www.tileroofing.org/installation-guides.html : FRSA/TRI 7th ed. manual download, needs login
+- blocked host: www.asphaltroofing.org (ARMA hand-sealing, ridge cap direction, single shingle replacement)
+- blocked host: fortifiedhome.org (IBHS FORTIFIED sealed roof deck)
+- blocked host: www.gaf.com (shingle installation instructions, 403)
+- blocked host: www.osha.gov (403)
+- blocked host: unblock.federalregister.gov (eCFR redirect, 403)
+- blocked host: extension.psu.edu
+- blocked host: www.floridaroof.com
+- blocked host: tileroofing.org
+- blocked host: www.roofingcontractor.com
+- blocked host: www.pecora.com
+- blocked host: www.osha.gov (publication PDFs return 403; OSHA 3660 ladder duty ratings)
+- https://codes.iccsafe.org/content/FLBC2023P1/ : FBC 2023 text, returns 403 (used up.codes instead)
+- blocked host: www.professionalroofing.net
+- blocked host: eagleroofing.com
+- blocked host: cdn.standards.iteh.ai
+- blocked host: www.ecfr.gov (bot check; used osha.gov)
+- blocked host: shop.iccsafe.org
+- blocked host: kerrvilletx.gov
+- blocked host: gocodebook.com
+- blocked host: www.osha.gov (403 on direct PDF fetch of OSHA3842)
+- blocked host: shop.iccsafe.org, nj.gov, seattle.gov (fetch failed)
+- blocked host: codes.iccsafe.org (HTTP 403 to automated fetch); used up.codes instead
+- blocked host: codes.iccsafe.org (403 on FBC 2023 Ch. 15 and Test Protocols)
+- https://codes.iccsafe.org/content/FLTP2023P1: full 2023 Test Protocols (RAS 137, TAS 100, 102, 106, 117, 124 to 126 text), not reachable here
+- blocked host: www.whistleblowers.gov (proxy refused); used eCFR 29 CFR 1977.15 instead
+- https://www.osha.gov/whistleblower: returns 404, no login involved
+- blocked host: flrules.org
+- blocked host: www.miamidade.gov (product control / NOA pages 403)
+- blocked host: www.smacna.org
+- blocked host: apps.smacna.org
+- blocked host: copper.org
+- blocked host: www.guttersupply.com
+- blocked host: codes.iccsafe.org (HTTP 403 to curl)
+- blocked host: codes.iccsafe.org (HTTP 403 on FLBC2023P1 chapters 12 and 15)
+- https://floridabuilding.org/: RAS 115 full text (Test Protocols 2023) not reachable, page returns a redirect stub with no target; used R201 tabs sheet instead
+- blocked host: examzify-study-guides.s3.us-east-2.amazonaws.com
+- blocked host: practicetestgeeks.com
+- blocked host: prometric.com
+- blocked host: cdn.shopify.com
+- blocked host: 1examprep.com
+- blocked host: rocketcert.com
+- blocked host: license-desk-usa.pages.dev
+- blocked host: www.estatepass.ai
 - blocked host: the9thfloor.com
 - blocked host: getjobber.com
 - Search found no Quizlet, Brainscape or Wayground C-39 sets beyond decks already in known_sources4 (Brainscape roofing-12959601, ca-hard-copy-practice-exam-1)
+- https://rocketcert.com/construction/arizona/cr-42-roofing-license: AZ CR-42 prep bank (590+ questions), needs paid purchase
+- https://1examprep.com/products/arizona-cr-42-roofing-residential-commercial: AZ CR-42 prep course, paid
+- blocked host: www.nvcontractorsboard.com
+- blocked host: test-takers.psiexams.com
+- blocked host: roc.az.gov (403)
+- blocked host: lslbc.louisiana.gov
+- blocked host: www.examprep.org
+- blocked host: www.rocketcert.com
+- blocked host: www.stuvia.com
+- https://1examprep.com/products/north-carolina-roofing-contractor-exam-online-practice-questions: paid NC roofing question bank, paywall
+- https://1examprep.com/products/louisiana-roofing-sheet-metal-and-siding-contractor-exam-online-practice-questions: paid LA roofing question bank, paywall
+- RCAT Texas roofing exam: practice test sold by RCAT, needs login/purchase; no free Texas keys found
+- blocked host: utahboi.provexam.com
+- blocked host: www.oregon.gov
+- blocked: examzify utah sample PDF (S3 403)
+- OEP /practice pages show only first 20 of 100 questions with keys; rest needs the app (login/quiz mode not tried)
+- https://www.osha.gov/harwoodgrants/grantmaterials/fy2007/sh-16593-07: AGC pre/post-test answer key PDFs, grant page returns 403 to every fetch route, needs a real browser
+- https://www.osha.gov/harwoodgrants/grantmaterials/fy2006/46j6-ht13: Focus Four quiz DOC (no key), 403
+- https://quizlet.com/418990707/osha-10-hour-construction-test-answer-key-fall-hazards-clicksafety-flash-cards/: fall hazards cards, 403 for curl
+- blocked host: obis.osha.gov
+- blocked host: ysu.edu
+- blocked host: oshaedne.com
+- blocked host: buildrightacademy.us
+- blocked host: static1.squarespace.com
+- blocked host: www.everyexamprep.com
+- blocked host: classmeme.com
+- blocked host: www.osha.com
+- blocked host: quizzma.com
+- blocked host: quizzes.studymoose.com
+- blocked host: files.apsafetytraining.com
+- blocked host: player.360training.com
+- blocked host: www.michigan.gov
+- blocked host: jeopardylabs.com
+- blocked host: hseblog.com
+- blocked host: careeremployer.com
+- blocked host: osha.prod.pace.dol.gov
+- https://www.osha.gov/harwoodgrants/grantmaterials/fy2014/sh-26317-sh4: NRCA roofing fall protection pre/post test with key, returned 403 (index page only; PDFs on osha.gov/sites/default/files do open)
+- blocked host: nrcawebstorage.blob.core.windows.net (NRCA foreman example questions PDF with answers, SMT overview)
+- blocked host: nrca.net
+- https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRO-Exam-Study-Guide.pdf: 2025 RRO guide, needs login (auth-check redirect)
+- https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RWC-Exam-Study-Guide.pdf: 2025 RWC guide, redirect loop / login
+- blocked host: examzify-study-guides.s3.us-east-2.amazonaws.com (new CDT sample PDFs, 403)
+- blocked host: goconqr.com
+- blocked host: rooferscoffeeshop.com
+- blocked host: usa.sika.com
+- blocked host: gaf.com (403)
+- blocked host: holcimelevate.com (403)
+- https://www.certainteed.com/samtest: CertainTeed Master Shingle Applicator online test, needs login or program enrollment
+- Owens Corning University (owenscorning.com/roofing/occn-member-resources): contractor courses, needs login
+- Carlisle Applicator Portal, Firestone, Sika, Tremco, JM training: no public quizzes found, course attendance only
+- blocked host: quizlet.com (403 captcha)
+- blocked host: glencoe.mheducation.com
+- blocked host: oneexamprep.com
+- blocked host: wilswood.weebly.com
+- blocked host: collegesidekick.com
+- blocked host: g-w.com
+- blocked host: nols.gov.za
+- https://wayground.com/admin/quiz/69270269ba3a2d96fadfe275/k25-26-roof-installation-techniques-quiz: 10 questions, needs login
+- https://www.scribd.com/document/1024822774/: Delmar carpentry test bank, needs login
+- blocked host: quizlet.com (captcha challenge, HTTP 403, so its sets are unreadable; I did not try to bypass it)
+- blocked host: cram.com (every deck URL 301-redirects to a retirement notice)
+- blocked host: cram-support.zendesk.com (proxy 403)
+- https://quizlet.com/37151488/metal-roofing-flash-cards/: metal roofing deck, needs login or captcha
+- https://quizlet.com/491791513/roofing-flash-cards/: roofing deck, needs login or captcha
+- https://quizlet.com/897305205/c39-roofing-exam-pt-1-4-flash-cards/: C-39 roofing exam deck, needs login or captcha
+- blocked host: api.brainscape.com (use www.brainscape.com)
+- blocked via fetch: proprofs.com (no www) story pages
+- wayground.com: preview pages mark no answer keys, Show all answers needs page data or signup
+- https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRC-Exam-Study-Guide.pdf: sample questions for roof/waterproofing consultants, needs login (also 2024 RWC guide)
+- blocked host: red-seal.ca (sheet metal self-assessment PDF with sample questions)
+- blocked host: tradesecrets.alberta.ca
+- blocked host: www.gov.nl.ca
+- blocked host: proprofs.com
+- blocked host: www.buildingenclosureonline.com
+- blocked host: knowt.com
+- blocked host: www.manitoba.ca
+- blocked host: www.nccer.org
+- blocked host: www.eagleview.com
+- blocked host: www.iko.com
+- blocked host: highered.mheducation.com
+- blocked host: pressbooks.pub
+- blocked host: books.byui.edu
+- blocked host: cdn.goconqr.com
+- blocked host: www.discountpdh.com
+- blocked host: www.docsity.com
+- https://www.wayground.com/admin/quiz/6578bef4c3bc573b0f95595f/construction-tech-1-roof-estimating: roof estimating quiz, page is script-rendered, needs login
+- blocked host: www.docsity.com (403)
+- blocked host: d-drainagesystems-bcplumbingapprl2.pressbooks.tru.ca (proxy refused)
+- blocked host: cdn11.bigcommerce.com (proxy refused)
+- https://brainscape.com/flashcards/wind-mitigation-13163068/packs/21336823: 404 without www, retry in a browser
+- blocked host: www.flrules.org
+- blocked host: casetext.com
+- blocked host: www.osha.gov (403 on publications PDF and /workers pages)
+- blocked host: law.cornell.edu (curl; reachable via web fetch)
+- blocked host: regulations.justia.com
+- blocked host: www.osha.gov (403); used eCFR instead
+- blocked host: www.osha.gov

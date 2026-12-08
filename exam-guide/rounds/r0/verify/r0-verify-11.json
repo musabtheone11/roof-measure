@@ -1,0 +1,314 @@
+[
+ {
+  "ref": "r0-miner-05-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. (FBC FL24172) p.15",
+  "note": "Starters secured both ends; first and last hip/ridge tile fastened; exposed fasteners sealed with UV sealant."
+ },
+ {
+  "ref": "r0-miner-06-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1518.8.11",
+  "note": "Text matches: 2 in mortar/adhesive, 3 in mechanical, unless product design restricts."
+ },
+ {
+  "ref": "r0-miner-05-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th p.15; FBC 1518, RAS 127",
+  "note": "Tile attached to resist aerodynamic moment from design pressures; Mf must meet or exceed Mr."
+ },
+ {
+  "ref": "r0-miner-05-099",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.1 Exceptions item 2",
+  "note": "Second exception; renailing per FBCEB 706.7.1 must be confirmed too.",
+  "corrected_fact": "FBC 1511.1 Exc. 2: existing self-adhered mod bit underlayment may stay if deck renailing is verified and new Table 1507.1.1.1 underlayment covers the whole roof."
+ },
+ {
+  "ref": "r0-miner-06-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 2304.8(3) note f",
+  "note": "Footnote f: 1/2 in 24/0 panel spans 24 in even without edge support.",
+  "corrected_fact": "Table 2304.8(3) 24/0 roof panels: 24 in span with edge support, 20 in without; 1/2 in panels may span 24 in either way."
+ },
+ {
+  "ref": "r0-miner-01-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 109.3",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r0-miner-06-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 2304.8(3) note e",
+  "note": "Note e also allows 'other'; two clips between 48 in supports."
+ },
+ {
+  "ref": "r0-miner-05-092",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1203.2.1",
+  "note": "Matches; screening may be wire cloth, hardware cloth or perforated vinyl."
+ },
+ {
+  "ref": "r0-miner-04-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.452(p)(4)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r0-miner-04-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(a)(10),(b)(10),(c)(6)",
+  "note": "Matches; frame scaffolds over 125 ft above base plates."
+ },
+ {
+  "ref": "r0-miner-01-069",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 111.5",
+  "note": "Matches; for certain permit types only."
+ },
+ {
+  "ref": "r0-miner-04-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(b)(13),(14)",
+  "note": "Matches; rear bracing ok only if steps on both sections."
+ },
+ {
+  "ref": "r0-miner-01-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 112.1, 112.2",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r0-miner-05-079",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.2.7.1",
+  "note": "D or F through 129 Vult (100 Vasd); F only from 142 Vult."
+ },
+ {
+  "ref": "r0-miner-03-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 tabs sheet p.62, 2.6.16.3",
+  "note": "Matches highlight."
+ },
+ {
+  "ref": "r0-miner-01-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 104.11.1, 104.11.2",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r0-miner-04-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(19)",
+  "note": "Matches; cage option also needs landings every 50 ft."
+ },
+ {
+  "ref": "r0-miner-02-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 ch. 2 definitions",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r0-miner-05-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. (FBC FL24172) p.9",
+  "note": "Clip 1 in edge returns max 16 in o.c. or each course."
+ },
+ {
+  "ref": "r0-miner-01-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 110.3 framing inspection",
+  "note": "Also after wiring, pipes, chimneys, ducts, vents complete."
+ },
+ {
+  "ref": "r0-miner-02-075",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1504.3.3, Table 1504.3.3",
+  "note": "D or F up to 100 Vasd; F at 110 Vasd and above."
+ },
+ {
+  "ref": "r0-miner-02-072",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1504.1, 1504.1.1, 1504.2",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r0-miner-03-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "nrca.net news, vegetative manual 3rd ed.",
+  "note": "NRCA page lists those components; manual is not one of the 11 Florida books."
+ },
+ {
+  "ref": "r0-miner-02-062",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 Table 706.8.1 note",
+  "note": "Loads per lineal ft of building length; multipliers 1.33 and 2 confirmed."
+ },
+ {
+  "ref": "r0-miner-05-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FRSA/TRI 6th ed. (FBC FL24172) p.8",
+  "note": "Matches; 'may be necessary', cold process cap sheet laps."
+ },
+ {
+  "ref": "r0-miner-05-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "steep-slope-2025.txt pp.582, 584",
+  "note": "Both NRCA recommendations found in reroof deck section."
+ },
+ {
+  "ref": "r0-miner-04-073",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1060(a)(1)(iv)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r0-miner-02-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.7.1.2",
+  "note": "Test on 6d nailed panels, 6/12 in spacing, min 200 psf uplift."
+ },
+ {
+  "ref": "r0-miner-04-115",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.62(j)(1)(ii),(k)(1)(i)",
+  "note": "Matches; removal on periodic plus follow-up test at 50 ug/dl."
+ },
+ {
+  "ref": "r0-miner-01-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.9",
+  "note": "Matches; also per s. 469.003 F.S."
+ },
+ {
+  "ref": "r0-miner-06-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet pp.191-192",
+  "note": "75 cP for mechanical spreader; +/-25 F of EVT at application."
+ },
+ {
+  "ref": "r0-miner-04-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(g)(4)(ii)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r0-miner-02-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1.1 item 3",
+  "note": "Matches; ring or deformed shank cap nails."
+ },
+ {
+  "ref": "r0-miner-04-098",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1101(g)(8)(ii)(A)-(D)",
+  "note": "HEPA required for aggregate BUR; smooth BUR may also sweep and wipe wet.",
+  "corrected_fact": "ACM roofing: remove intact where feasible, wet methods if not intact, mist cutters, HEPA-collect power cutter dust (smooth BUR may wet-wipe)."
+ },
+ {
+  "ref": "r0-miner-01-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 108.2",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r0-miner-04-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(w)(6)(iii),(v)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r0-miner-02-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1 Exception 1",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r0-miner-05-098",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1203.3 item 3",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r0-miner-06-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p.192",
+  "note": "Book says Type V, not Type IV, for slopes over 1:12.",
+  "corrected_fact": "NRCA: D312 Type III suits interply mopping where finished membrane slope is 1:12 or less; Type V is suggested above 1:12."
+ },
+ {
+  "ref": "r0-miner-01-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 101.2 Exception 1",
+  "note": "Matches; not more than three stories above grade plane."
+ },
+ {
+  "ref": "r0-miner-06-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p.159",
+  "note": "Matches highlight."
+ },
+ {
+  "ref": "r0-miner-03-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 tabs sheet p.32, 2.2.2",
+  "note": "Matches highlight."
+ },
+ {
+  "ref": "r0-miner-01-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 105.3.4.1",
+  "note": "Matches; local government plans reviewer, unless applicant waives."
+ },
+ {
+  "ref": "r0-miner-02-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.1.1.1",
+  "note": "Asphalt shingle row 2:12 to <4:12 says apply per item 3."
+ }
+]

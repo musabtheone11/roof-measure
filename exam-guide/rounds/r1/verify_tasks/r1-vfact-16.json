@@ -1,0 +1,345 @@
+[
+ {
+  "ref": "r1-miner-12-072",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "NRCA valley underlayment: at least 36 in heavy felt, mod bit or self-adhered sheet, centered, under the field underlayment.",
+  "src": "R159 p. 64"
+ },
+ {
+  "ref": "r1-miner-09-017",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Fiber rope slings work from -20 F to 180 F without derating; outside that range, or wet and frozen, follow the maker.",
+  "src": "1926.251(d)(3)"
+ },
+ {
+  "ref": "r1-miner-12-101",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RC&E double-coverage roll roofing: cement 1 1/2 gal per 100 sq ft over the 19 in selvage.",
+  "src": "R116 p. 130"
+ },
+ {
+  "ref": "r1-miner-03-107",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "FPC Table 1106.3 leader capacity: 2 in 30 gpm; 3 in 92; 4 in 192; 5 in 360; 6 in 563; 8 in 1,208 gpm.",
+  "src": "FPC Table 1106.3"
+ },
+ {
+  "ref": "r1-miner-08-002",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Do not install waterproofing when water, frost, snow or ice is on the surface to be waterproofed.",
+  "src": "R161 p. 16"
+ },
+ {
+  "ref": "r1-miner-04-077",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "HVHZ aerodynamic multiplier k = 0.156 b l^2 direct deck, 0.144 b l^2 batten (b, l in feet).",
+  "src": "FBC 1518.8.5"
+ },
+ {
+  "ref": "r1-miner-11-023",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "FPC 1106.1: conductors, leaders, building storm drains and sewers are sized on the 100-year, 1-hour rainfall rate (Figure 1106.1) or approved local data.",
+  "src": "FPC 1106.1"
+ },
+ {
+  "ref": "r1-miner-08-143",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Fixed ladders must hold at least two 250 lb loads concentrated between any two consecutive attachments, plus ice, wind and rigging loads.",
+  "src": "1926.1053(a)(1)(iii)"
+ },
+ {
+  "ref": "r1-miner-12-097",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "HVHZ: valley courses end with shingles at least 12 in long; rake courses at least 6 in.",
+  "src": "RAS 115 sec. 6.7"
+ },
+ {
+  "ref": "r1-miner-12-026",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RC&E nails: 11 or 12 ga hot-dipped galvanized or aluminum, 3/8 in head, barbed or deformed shank, 1 to 2 in long.",
+  "src": "R116 p. 102"
+ },
+ {
+  "ref": "r1-miner-05-056",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Glass-faced gypsum is not insulation: used as thermal barrier, retarder substrate and cover board; noncombustible due to calcination.",
+  "src": "R157 pp. 149 to 150"
+ },
+ {
+  "ref": "r1-miner-08-016",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Bentonite is used almost entirely below grade; needs a solid, void-free surface and confinement by 85% modified Proctor backfill, concrete or shotcrete.",
+  "src": "R161 p. 53"
+ },
+ {
+  "ref": "r1-miner-02-044",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Subpart E nets (1926.105): required over 25 ft; extend 8 ft past the edge; hang no more than 25 ft below; edge ropes 5,000 lb.",
+  "src": "1926.105(a),(c),(d)"
+ },
+ {
+  "ref": "r1-miner-07-066",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "Proper drainage criterion (metal panel book): no ponding water 48 hours after rain in drying conditions.",
+  "src": "R158 pp. 45 to 46"
+ },
+ {
+  "ref": "r1-miner-02-090",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Drills, fastener drivers, grinders over 2 in, sanders and reciprocating saws need a momentary on-off switch; lock-on allowed if one motion turns it off.",
+  "src": "1926.300(d)(2)"
+ },
+ {
+  "ref": "r1-miner-03-133",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Statewide 25% rule: max 25% of a roof or section repaired, replaced or recovered in 12 months unless whole roof brought to code.",
+  "src": "FBC 1511.1.1, FBCEB 706.1.1"
+ },
+ {
+  "ref": "r1-miner-02-037",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Welding filter shades: soldering 2; torch brazing 3 or 4; light gas welding 4 or 5; shielded metal-arc with small electrodes 10.",
+  "src": "1926.102 Table E-1"
+ },
+ {
+  "ref": "r1-miner-08-019",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Water testing and electronic leak detection are not suitable for integrity testing any negative (interior) side system, including crystalline.",
+  "src": "R161 pp. 55-56"
+ },
+ {
+  "ref": "r1-miner-02-058",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Flammable liquids may not be stored in exits, stairways or areas used for safe passage.",
+  "src": "1926.152(a)(2)"
+ },
+ {
+  "ref": "r1-miner-11-091",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "NRCA: area dividers flashed at least 8 in above the roof, at high points, with drainage away from or parallel to the divider.",
+  "src": "R160 p. 86"
+ },
+ {
+  "ref": "r1-miner-01-123",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Pump jack wood poles max 30 ft; max 500 lb between poles, 2 workers.",
+  "src": "1926 Subpart L App. A 2(j)"
+ },
+ {
+  "ref": "r1-miner-08-032",
+  "kind": "fact",
+  "ch": 1,
+  "claim": "Gable roof area: ridge length x rafter length gives one side; multiply by 2 for the total.",
+  "src": "R38 p. 497"
+ },
+ {
+  "ref": "r1-miner-11-061",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "FBC 1503.4.2: metal scupper lining must match the flashing metal required for that roof covering; other materials follow the maker's specs.",
+  "src": "FBC 1503.4.2"
+ },
+ {
+  "ref": "r1-miner-07-085",
+  "kind": "fact",
+  "ch": 11,
+  "claim": "SMACNA: 4 in flat vertical fascia face is the maximum for an uncleated or unlocked edge.",
+  "src": "R95 p. 2.1"
+ },
+ {
+  "ref": "r1-miner-08-054",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Construction loan: short-term loan covering building costs during erection. Gap financing covers the difference between the mortgage floor and ceiling.",
+  "src": "R38 p. 8"
+ },
+ {
+  "ref": "r1-miner-08-001",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "If a temporary waterproofing system is used, specs should say it is required, give its type and specification, and say whether it stays as part of the permanent assembly.",
+  "src": "R161 pp. 14-15"
+ },
+ {
+  "ref": "r1-miner-04-086",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "HVHZ metal panel or shingle systems may not extend more than 1 in past the eave.",
+  "src": "FBC 1518.9.4"
+ },
+ {
+  "ref": "r1-miner-06-075",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "NRCA Fig. 4-7 lists slate exposures by length at a 3 in head lap; Fig. 4-2 lists sizes and slates per square.",
+  "src": "R159 pp. 549, 554"
+ },
+ {
+  "ref": "r1-miner-05-069",
+  "kind": "fact",
+  "ch": 6,
+  "claim": "Coal tar BUR is no longer widely used, though many remain in service.",
+  "src": "R157 p. 188"
+ },
+ {
+  "ref": "r1-miner-06-084",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Wood panel tile decks: plywood or OSB; plank and board decks are solid-sawn dimensional lumber.",
+  "src": "R159 pp. 192, 194"
+ },
+ {
+  "ref": "r1-miner-01-018",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Guardrail posts (Appendix B guide): 2x4 wood, 1½ in pipe or 2x2x3/8 angle, spaced no more than 8 ft on center.",
+  "src": "1926 Subpart M App. B"
+ },
+ {
+  "ref": "r1-miner-10-049",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Tile profiles (HVHZ): flat under 1/2 in rise; low rise-to-width 0.20 or less; high over 0.20.",
+  "src": "FBC 1513"
+ },
+ {
+  "ref": "r1-miner-01-104",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Shore and lean-to scaffolds are prohibited.",
+  "src": "1926.451(f)(2)"
+ },
+ {
+  "ref": "r1-miner-01-012",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Leading edge, precast and residential work: presumption that conventional protection is feasible; employer has burden to justify a fall protection plan.",
+  "src": "1926.501(b)(2), (12), (13)"
+ },
+ {
+  "ref": "r1-miner-03-099",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Roof drains conform to ASME A112.6.4 or A112.3.1; non-siphonic drains rated per A112.6.4 or ASPE/IAPMO Z1034.",
+  "src": "FPC 1102.6"
+ },
+ {
+  "ref": "r1-miner-10-056",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Fig. 1609.3(4) gives Vult for Risk Category I; (1) Category II; (2) Category III; (3) Category IV.",
+  "src": "FBC 1609.3"
+ },
+ {
+  "ref": "r1-miner-11-025",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "FPC 1106.2: the computed flow must be checked against the roof drain maker's published flow rate for that model and size.",
+  "src": "FPC 1106.2"
+ },
+ {
+  "ref": "r1-miner-02-077",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Rigging must carry the maker's permanent safe-working-load marking; unmarked rigging may not be used.",
+  "src": "1926.251(a)(2)"
+ },
+ {
+  "ref": "r1-miner-08-068",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "License or permit bonds guarantee compliance with local codes; routine ones are carried in office overhead.",
+  "src": "R38 pp. 46-47"
+ },
+ {
+  "ref": "r1-miner-02-101",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "GFCIs required on all 120 V single-phase 15 and 20 A receptacles not part of permanent wiring that workers use.",
+  "src": "1926.404(b)(1)(ii)"
+ },
+ {
+  "ref": "r1-miner-01-017",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Top rails and midrails at least 1/4 in nominal diameter or thickness; wire rope top rail flagged at 6 ft max with high-visibility material.",
+  "src": "1926.502(b)(9)"
+ },
+ {
+  "ref": "r1-miner-03-120",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Fire class tests: ASTM E108 or UL 790; fire-retardant-treated wood coverings also ASTM D2898.",
+  "src": "FBC 1505.1"
+ },
+ {
+  "ref": "r1-miner-04-147",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "TAS 125: metal roofing test; metal and fiber cement uplift checked at 9.5 degree slope, 15 ft mean height.",
+  "src": "FBC 1523.6.5.2.4"
+ },
+ {
+  "ref": "r1-miner-04-176",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "RAS 130: wood shingles and shakes max mean roof height 33 ft; exposure per RAS 130 Table 1.",
+  "src": "RAS 130 sec. 3.1, 3.3"
+ },
+ {
+  "ref": "r1-miner-04-018",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Metal roof panel: installed exposure 3 sq ft or more per sheet. Metal roof shingle: less than 3 sq ft per sheet.",
+  "src": "FBC 1513.1"
+ },
+ {
+  "ref": "r1-miner-02-073",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Floor load limits in psf must be posted in storage areas, except slab on grade and single-family or wood-framed multifamily homes.",
+  "src": "1926.250(a)(2)(ii)"
+ },
+ {
+  "ref": "r1-miner-04-130",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ: wood sleepers not permitted for rooftop equipment.",
+  "src": "FBC 1522.2"
+ },
+ {
+  "ref": "r1-miner-01-098",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Hook-on and attachable ladder rungs: 11½ in min length, 16¾ in max spacing.",
+  "src": "1926.451(e)(2)(v),(vi)"
+ },
+ {
+  "ref": "r1-miner-04-105",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "HVHZ: joints between layers of multi-layer insulation staggered.",
+  "src": "FBC 1520.5.4"
+ }
+]

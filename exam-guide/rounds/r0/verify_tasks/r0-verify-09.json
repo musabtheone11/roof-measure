@@ -1,0 +1,310 @@
+[
+ {
+  "ref": "r0-miner-03-026",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Roofs with controlled-flow drainage need a secondary drainage system at a higher elevation and a ponding check.",
+  "src": "FBC 1611.3"
+ },
+ {
+  "ref": "r0-miner-04-101",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Asbestos training: Class II at least 8 hours hands-on; Class III at least 16 hours; Class IV awareness at least 2 hours.",
+  "src": "1926.1101(k)(9)"
+ },
+ {
+  "ref": "r0-miner-05-028",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Battens nailed max 24 in o.c., penetrating 3/4 in or through the sheathing; stapled battens 12 in o.c., 16 ga, 7/16 in crown.",
+  "src": "FRSA/TRI manual 6th ed. p. 12"
+ },
+ {
+  "ref": "r0-miner-03-021",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Table 1106.3 round leader capacities: 2 in 30 gpm, 3 in 92, 4 in 192, 5 in 360, 6 in 563, 8 in 1,208 gpm.",
+  "src": "FBC-P Table 1106.3"
+ },
+ {
+  "ref": "r0-miner-04-045",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Scaffolds are erected, moved, dismantled or altered only under a competent person's supervision, by trained workers.",
+  "src": "1926.451(f)(7)"
+ },
+ {
+  "ref": "r0-miner-01-045",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Submittal documents are filed in two or more sets with each permit application.",
+  "src": "FBC 107.1"
+ },
+ {
+  "ref": "r0-miner-04-047",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "No boxes, barrels or ladders on scaffold platforms to gain height (ladders only on large area scaffolds meeting conditions).",
+  "src": "1926.451(f)(14)-(15)"
+ },
+ {
+  "ref": "r0-miner-02-014",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "With 36 in rolls, the two-layer method gives an 18 in starter, a 20 in lap on course three and 19 in laps after.",
+  "src": "FBC 1507.1.1.1 item 3"
+ },
+ {
+  "ref": "r0-miner-06-014",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "RAS 118 and 119 tile fasteners must penetrate at least 1/2 in through the sheathing.",
+  "src": "RAS 118, RAS 119 (tile fasteners)"
+ },
+ {
+  "ref": "r0-miner-02-002",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Underlayment to ASTM D226, D1970, D4869, D6757 or D8257 must carry a label showing the standard and type.",
+  "src": "FBC 1507.1.1"
+ },
+ {
+  "ref": "r0-miner-01-057",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Building official sets the timing and sequence of inspections and what each covers.",
+  "src": "FBC 110.3"
+ },
+ {
+  "ref": "r0-miner-05-091",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "FBC 2023 numbers attic ventilation 1203 (1202 is definitions); residential code uses R806.",
+  "src": "FBC 1202.1, 1203; FRC R806"
+ },
+ {
+  "ref": "r0-miner-04-059",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Ladders may not be tied together for length unless designed for it; separate ladders to a work area are offset with a landing.",
+  "src": "1926.1053(a)(7),(10)"
+ },
+ {
+  "ref": "r0-miner-06-015",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "RAS 118 mechanically fastened tile: storm clips required at the first course.",
+  "src": "RAS 118 sec. 3.08"
+ },
+ {
+  "ref": "r0-miner-02-076",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Adhered or mechanically attached tile underlayment is tested by FM 4474 or UL 1897.",
+  "src": "FBC 1504.2.1.4"
+ },
+ {
+  "ref": "r0-miner-06-023",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ sheathing nails: 8d ring shank, 0.113 in shank, 0.280 in head, 2 in long, max 6 in o.c. at edges and intermediate supports.",
+  "src": "FBC 2322.2.5"
+ },
+ {
+  "ref": "r0-miner-04-028",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Horse scaffolds: max two tiers or 10 ft, whichever is less; each horse directly over the one below.",
+  "src": "1926.452(f)(1)-(2)"
+ },
+ {
+  "ref": "r0-miner-04-050",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Hoist stall load may not exceed 3 times its rated load; winding drum keeps at least 4 wraps at the lowest point.",
+  "src": "1926.451(a)(5),(d)(6)"
+ },
+ {
+  "ref": "r0-miner-05-080",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Common three-tab shingle size: 12 x 36 in.",
+  "src": "R159 p. 47"
+ },
+ {
+  "ref": "r0-miner-05-065",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Hip and ridge tile: three attachment methods: mechanical, adhesive-set, mortar-set; minimum hip and ridge headlap 2 in.",
+  "src": "FRSA/TRI manual 6th ed. p. 14"
+ },
+ {
+  "ref": "r0-miner-03-056",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "NRCA: water flood tests and electronic leak detection don't work on any negative-side system, including crystalline.",
+  "src": "R161 pp. 55-56"
+ },
+ {
+  "ref": "r0-miner-04-001",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Mobile scaffolds (1926.452(w)) cover many scissor lifts; OSHA's scissor lift alert says they must have guardrails per 1926.451(g).",
+  "src": "OSHA 3842; 1926.452(w)"
+ },
+ {
+  "ref": "r0-miner-02-057",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Missing strap or one with under 4 fasteners per end: add a strap, tie or bracket of at least 500 lb uplift to the top plate.",
+  "src": "FBCEB 706.8.1.3"
+ },
+ {
+  "ref": "r0-miner-01-073",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "FBC 2023 Sections 103, 113 (Board of Appeals), 114 (Violations) and 116 (Unsafe structures) are Reserved; local ordinances cover them.",
+  "src": "FBC 103, 113, 114, 116"
+ },
+ {
+  "ref": "r0-miner-06-039",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "OSHA: extinguisher rated at least 10B within 50 ft where more than 5 gal of flammable liquid is used; OSHA gives no 20-B:C kettle rule.",
+  "src": "1926.150(c)(1)(vi)"
+ },
+ {
+  "ref": "r0-miner-05-037",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Tile attaching wire must be at least 0.083 in diameter.",
+  "src": "FBC 1507.3.6; FRC R905.3.6"
+ },
+ {
+  "ref": "r0-miner-04-046",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "No scaffold work in storms or high winds unless a competent person says it is safe and workers use PFAS or wind screens.",
+  "src": "1926.451(f)(12)"
+ },
+ {
+  "ref": "r0-miner-05-095",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Table 1203.3: tile roofs in zones 2B and 3B need no rigid R-value; zones 1, 2A, 2B, 3 need R-5.",
+  "src": "FBC Table 1203.3"
+ },
+ {
+  "ref": "r0-miner-05-002",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Tile deck: solid sheathing unless the tile is designed and tested for spaced boards; sheathing at least nominal 1 in lumber or 15/32 in plywood.",
+  "src": "FBC 1507.3.1; FRSA/TRI manual 6th ed. p. 4"
+ },
+ {
+  "ref": "r0-miner-03-010",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Scupper number, size, location and inlet height must keep ponding within the roof's structural design depth from FBC 1611.1.",
+  "src": "FBC-P 1106.5"
+ },
+ {
+  "ref": "r0-miner-02-059",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Hip roofs: retrofit the hip rafter (king jack), the hip girder and adjacent rafters or trusses at each corner.",
+  "src": "FBCEB 706.8.1.5"
+ },
+ {
+  "ref": "r0-miner-04-044",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Suspension scaffold ropes are inspected by a competent person before each work shift and after any damaging event.",
+  "src": "1926.451(d)(10)"
+ },
+ {
+  "ref": "r0-miner-02-079",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Reroof on an older wood-deck building: renail deck per FBCEB 706.7.1, 8d nails at least 2 1/4 in long count; add ring shanks to reach 6 in o.c.",
+  "src": "FBCEB 706.7.1, Table 706.7.1.2"
+ },
+ {
+  "ref": "r0-miner-02-055",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Roof-to-wall retrofit is not required beyond a 15% increase in the reroofing cost.",
+  "src": "FBCEB 706.8, 706.8.1 Exc. 2"
+ },
+ {
+  "ref": "r0-miner-05-066",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Weather blocking: hip and ridge tiles must be weather blocked with mortar, polyurethane foam, or flexible self-adhered membrane lapped 2 in onto field tile.",
+  "src": "FRSA/TRI manual 6th ed. p. 15"
+ },
+ {
+  "ref": "r0-miner-05-111",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Chimney clearance to combustibles: 2 in inside the building or within exterior walls, 1 in for chimneys fully outside.",
+  "src": "FBC 2113.19 (up.codes summary)"
+ },
+ {
+  "ref": "r0-miner-05-026",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Battens are used only at 4:12 and steeper (optional there); below 4:12 tile goes direct to deck with no battens.",
+  "src": "FRSA/TRI manual 6th ed. pp. 6, 12"
+ },
+ {
+  "ref": "r0-miner-01-043",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Commercial or industrial floors designed over 50 psf live load must post durable load signs; no CO until signs are installed.",
+  "src": "FBC 106.1, 106.2"
+ },
+ {
+  "ref": "r0-miner-02-032",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Existing roof used to attach a new system must allow the new system to meet 1504.1 wind securement, or it must be torn off.",
+  "src": "FBC 1511.3 item 5, FBCEB 706.3"
+ },
+ {
+  "ref": "r0-miner-05-057",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Open tile valley: chalk lines at least 2 in each side of center; trim tile is not recommended in valleys.",
+  "src": "FRSA/TRI manual 6th ed. p. 13"
+ },
+ {
+  "ref": "r0-miner-03-006",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Secondary drains and scuppers discharge separately from the primary system, above grade, where occupants or maintenance staff would normally see the flow.",
+  "src": "FBC-P 1108.2"
+ },
+ {
+  "ref": "r0-miner-06-025",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Floor waterproofing under slab: rubberized asphalt, butyl, HDPE/polyolefin, or 6-mil PVC with joints lapped at least 6 in.",
+  "src": "FBC 1805.3.1"
+ },
+ {
+  "ref": "r0-miner-05-082",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "NRCA three-tab nails go about 5/8 in above the top of the cutouts; laminated shingles also need 4 nails, 6 where code requires.",
+  "src": "R159 pp. 59 to 61"
+ },
+ {
+  "ref": "r0-miner-04-052",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Fall protection for erectors and dismantlers of supported scaffolds: required where a competent person finds it feasible and not a greater hazard.",
+  "src": "1926.451(g)(2)"
+ }
+]

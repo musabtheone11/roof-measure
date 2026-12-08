@@ -1,0 +1,2 @@
+- blocked host: codes.iccsafe.org (HTTP 403 on FLBC2023P1 chapters 12 and 15)
+- https://floridabuilding.org/: RAS 115 full text (Test Protocols 2023) not reachable, page returns a redirect stub with no target; used R201 tabs sheet instead

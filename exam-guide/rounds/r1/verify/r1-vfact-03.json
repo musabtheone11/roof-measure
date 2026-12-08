@@ -1,0 +1,353 @@
+[
+ {
+  "ref": "r1-miner-07-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs p. 400, 2.5 Structural Concrete",
+  "note": "Book states two general types exactly."
+ },
+ {
+  "ref": "r1-miner-01-135",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpart L App. A, 2x10 plank span table",
+  "note": "Table matches: 25 psf 10/8, 50 psf 8/6, 75 psf 6."
+ },
+ {
+  "ref": "r1-miner-02-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.25(a)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r1-miner-03-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1508.1",
+  "note": "Matches; exceptions for foam plastic and concrete decks."
+ },
+ {
+  "ref": "r1-miner-09-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.1200 App. C, C.2.1.2 to C.2.1.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-12-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.6, 1507.2.6.1",
+  "note": "Matches; nails also ASTM F1667, 12 gage, 3/8 in head."
+ },
+ {
+  "ref": "r1-miner-02-112",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.651(b)(2)",
+  "note": "Matches; longer period applies if state or local law requires."
+ },
+ {
+  "ref": "r1-miner-08-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161.md and source_index, R161 p. 68 (3.1)",
+  "note": "Supported by book notes."
+ },
+ {
+  "ref": "r1-miner-06-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 24, Check the Framing",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-12-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1507.2.7.1",
+  "note": "Table keys D7158/D3161 class to basic wind speed and Vasd."
+ },
+ {
+  "ref": "r1-miner-12-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 steep-slope tabs p. 47",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-12-098",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "TAS/RAS tabs sheet, RAS 115 sec. 6.5",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-04-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1515.2",
+  "note": "Matches: mortar/adhesive 2:12, mechanically fastened 4:12."
+ },
+ {
+  "ref": "r1-miner-12-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.7",
+  "note": "Matches: over 21:12 use manufacturer steep-slope instructions."
+ },
+ {
+  "ref": "r1-miner-05-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p. 87, Attachment of components",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-09-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.1200(f)(9)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-11-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FL Plumbing Code 2023 1104.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-01-095",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(d)(10)",
+  "note": "Matches: competent person, before each workshift and after damaging occurrence."
+ },
+ {
+  "ref": "r1-miner-06-093",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 steep-slope tabs p. 222",
+  "note": "Six securement methods listed."
+ },
+ {
+  "ref": "r1-miner-05-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p. 140, 4.2 Cellular Glass",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-10-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1609.4.2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-11-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FL Plumbing Code 2023 1107.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-02-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.95(c)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-05-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p. 15, Chapter 1",
+  "note": "Matches; plies and attachment only if applicable."
+ },
+ {
+  "ref": "r1-miner-03-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1.1 exceptions",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-07-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs pp. 22 to 34, 51",
+  "note": "Fig 1-1 p.22 to Fig 1-12 p.34; Fig 1-22 p.51."
+ },
+ {
+  "ref": "r1-miner-10-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1502.1 Ballast definition",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-08-141",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(7)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-02-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.155(h)",
+  "note": "Matches; Cat 1 vs 2 split by 95 F boiling point."
+ },
+ {
+  "ref": "r1-miner-11-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1611.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-05-121",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p. 254, SRI definition",
+  "note": "Matches; dark or very reflective products can fall outside 0 to 100."
+ },
+ {
+  "ref": "r1-miner-06-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 steep-slope tabs pp. 87-88, 464, 708",
+  "note": "Found on those pages; 'every chapter' not supported.",
+  "corrected_fact": "NRCA does not recommend roofing over structural wood panel decks under 1/2 in nominal (15/32 in actual), repeated in several steep-slope chapters."
+ },
+ {
+  "ref": "r1-miner-02-097",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.302(e)(7), (e)(10)",
+  "note": "Matches; text says surface-hardened steel."
+ },
+ {
+  "ref": "r1-miner-02-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.152(c)(1)",
+  "note": "Matches; containers 60 gal max each."
+ },
+ {
+  "ref": "r1-miner-08-100",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.62(a)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-02-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.404(c)(1)(iv)",
+  "note": "Matches, including 300 V and 4:12 exception."
+ },
+ {
+  "ref": "r1-miner-03-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1511.5; FBCEB 2023 706.5",
+  "note": "Both sections match."
+ },
+ {
+  "ref": "r1-miner-01-106",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(f)(6) table",
+  "note": "Matches uninsulated line clearances."
+ },
+ {
+  "ref": "r1-miner-10-088",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 2304.10.1 item 6",
+  "note": "Matches; also 3-16d box or 4-3x0.131 nails."
+ },
+ {
+  "ref": "r1-miner-09-100",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.1200(g)(2) Note 2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-03-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1503.4.2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-11-104",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs p. 1.60; source_index",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-07-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 notes p. 128 Single Layer of Underlayment",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-04-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 tile profile definitions",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-07-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95.md and study guide, SMACNA p. 4.36",
+  "note": "Supported; joints lapped 3/4 in."
+ },
+ {
+  "ref": "r1-miner-06-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 27, Plywood Sheathing",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-09-074",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.350(g)(2), (g)(3)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-03-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1504.3.2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-10-137",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "LII copy of FAC 61G20-3.003(1)",
+  "note": "Matches; DOC Product Standards listed as example."
+ },
+ {
+  "ref": "r1-miner-07-136",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160.md and source_index, R160 pp. 90, 100",
+  "note": "Matches."
+ }
+]
