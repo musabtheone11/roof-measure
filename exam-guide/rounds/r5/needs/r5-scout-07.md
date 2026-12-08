@@ -1,0 +1,10 @@
+- blocked host: www.oshapractice.com
+- blocked host: completeera.com
+- blocked host: www.scribd.com
+- blocked host: www.slideshare.net
+- blocked host: www.everyexamprep.com
+- blocked host: quizlet.com (403)
+- blocked host: player.360training.com
+- blocked host: www.michigan.gov
+- blocked host: safetytraining.fiu.edu
+- blocked host: www.osha.gov harwoodgrants/grantmaterials pages for fy2009, fy2012, fy2014 (403; NRCA SH-26317-SH4 page has a roofing pre/post test with answer key, needs a browser)

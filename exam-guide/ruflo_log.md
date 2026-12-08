@@ -474,3 +474,7 @@
 | 2026-12-08 23:42 | r5-scout-01 | scout | sonnet | ok | 91s | $0.54 |
 | 2026-12-08 23:42 | r5-scout-10 | scout | sonnet | ok | 70s | $0.47 |
 | 2026-12-08 23:42 | r5-scout-14 | scout | sonnet | ok | 61s | $0.35 |
+| 2026-12-08 23:42 | r5-scout-05 | scout | sonnet | ok | 96s | $0.62 |
+| 2026-12-08 23:42 | r5-scout-04 | scout | sonnet | ok | 102s | $0.53 |
+| 2026-12-08 23:42 | r5-scout-07 | scout | sonnet | ok | 99s | $0.50 |
+| 2026-12-08 23:42 | r4-taker-11 | taker | sonnet | ok | 88s | $0.53 |

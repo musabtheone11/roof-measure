@@ -413,5 +413,325 @@
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
+ },
+ {
+  "n": 43,
+  "q": "What is the maximum free fall distance allowed for a personal fall arrest system?",
+  "choices": [
+   "6 feet",
+   "10 feet",
+   "4 feet",
+   "8 feet"
+  ],
+  "seen_ratio": 0.836,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "What anchorage strength must a personal fall arrest anchor support per person, in pounds?",
+  "choices": [
+   "5,000",
+   "10,000",
+   "1,000",
+   "50,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "What are the key components of a personal fall arrest system?",
+  "choices": [
+   "Full-body harness, lanyard or lifeline, anchor point",
+   "Hard hat, goggles, boots",
+   "Gloves, vest, ear plugs",
+   "Harness, glasses, steel-toe shoes"
+  ],
+  "seen_ratio": 0.913,
+  "seen": true
+ },
+ {
+  "n": 46,
+  "q": "Which three fall protection systems does OSHA allow in construction?",
+  "choices": [
+   "Guardrail, safety net, personal fall arrest",
+   "Safety net and PFAS only",
+   "Guardrails only",
+   "None required"
+  ],
+  "seen_ratio": 0.602,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "What must be erected along the edge of an overhead walking or working surface to stop falling objects?",
+  "choices": [
+   "Toe boards",
+   "Safety nets",
+   "Warning signs",
+   "Guard dogs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Are safety glasses and face shields required for compressed air, cutting, grinding or chipping work?",
+  "choices": [
+   "Safe practice",
+   "Unsafe practice",
+   "Optional",
+   "Unnecessary"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "What must employers provide to protect employees from head injuries?",
+  "choices": [
+   "Hard hats",
+   "Gloves",
+   "Safety shoes",
+   "Earplugs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Which class of hard hat gives high-voltage electrical protection?",
+  "choices": [
+   "Class E",
+   "Class A",
+   "Class B",
+   "Class C"
+  ],
+  "seen_ratio": 0.774,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "What footwear protects against heavy objects or puncture?",
+  "choices": [
+   "Safety-toe footwear",
+   "Slip-resistant footwear",
+   "Sandals",
+   "Heels"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "True or false: a particulate mask is adequate protection when spraying paint.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "What does OSHA require employers to provide based on workplace hazards?",
+  "choices": [
+   "PPE",
+   "Health insurance",
+   "Paid leave",
+   "Free meals"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Where does PPE sit in the hierarchy of controls?",
+  "choices": [
+   "Last line of defense",
+   "First line of defense",
+   "Eliminates hazards",
+   "Creates barriers"
+  ],
+  "seen_ratio": 0.579,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "Which control is highest in the hierarchy of controls?",
+  "choices": [
+   "Elimination/substitution",
+   "PPE",
+   "Administrative controls",
+   "Engineering controls"
+  ],
+  "seen_ratio": 0.85,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "When is respiratory protection required?",
+  "choices": [
+   "Exposure to harmful airborne contaminants",
+   "Handling sharp objects",
+   "Loud machinery",
+   "Working outdoors"
+  ],
+  "seen_ratio": 0.607,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "What are steel-toed boots with slip-resistant soles used for?",
+  "choices": [
+   "Protect feet from falling objects",
+   "Prevent chemical burns to hands",
+   "Protect eyes from light",
+   "Protect ears"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "Which gloves protect hands from corrosive chemicals?",
+  "choices": [
+   "Chemical-resistant",
+   "Leather palm",
+   "Heat-resistant",
+   "Anti-vibration"
+  ],
+  "seen_ratio": 0.535,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "When should a worker use a fall protection harness?",
+  "choices": [
+   "Working at heights without guardrails",
+   "Operating heavy machinery",
+   "Handling hazardous materials",
+   "Walking on slippery surfaces"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "Why fit test a respirator?",
+  "choices": [
+   "Verify a proper seal on the face",
+   "Match color code",
+   "Check material defects",
+   "Weigh it"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "What is needed for proper care of PPE?",
+  "choices": [
+   "Training/records; cleaning/storage; inspection/replacement (all)",
+   "Training, records, supervision only",
+   "Cleaning, drying, storage only",
+   "Inspection and replacement only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 62,
+  "q": "What is a pinch point?",
+  "choices": [],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 63,
+  "q": "Fall protection is required in construction at what height above the ground?",
+  "choices": [],
+  "seen_ratio": 0.808,
+  "seen": false
+ },
+ {
+  "n": 64,
+  "q": "What height must a guardrail top rail be?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 65,
+  "q": "What does GFCI stand for?",
+  "choices": [],
+  "seen_ratio": 0.851,
+  "seen": true
+ },
+ {
+  "n": 66,
+  "q": "What system protects workers around hazardous electrical energy?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 67,
+  "q": "Which is not a caught-in-between hazard: crushing, trench cave-in, building collapse, or equipment hitting overhead powerline?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 68,
+  "q": "What minimum distance should a crane keep from power lines?",
+  "choices": [],
+  "seen_ratio": 0.556,
+  "seen": false
+ },
+ {
+  "n": 69,
+  "q": "What must be done to a power line before crane work near it?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 70,
+  "q": "What is a crane load chart for?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 71,
+  "q": "What should be done if a crane is found unlevel during operation?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 72,
+  "q": "What is an example of a rolling object hazard?",
+  "choices": [
+   "Worker hit by a rolling vehicle",
+   "Struck by swinging beam",
+   "Caught in machinery",
+   "Electrocuted"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 73,
+  "q": "What should be ensured about rigging devices?",
+  "choices": [
+   "Safely attached",
+   "Colorful",
+   "Lightweight",
+   "Expensive"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
  }
 ]

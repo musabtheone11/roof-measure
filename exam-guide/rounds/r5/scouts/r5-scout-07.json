@@ -1,0 +1,215 @@
+[
+ {
+  "url": "https://www.osha.gov/sites/default/files/2019-12/POST-TEST-and-answer-key.pdf",
+  "title": "Fall Safety Prevention Training post-test with answer key (rural communities, roofer-focused)",
+  "type": "PDF key",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "fall protection",
+   "roofing",
+   "skylights",
+   "holes",
+   "anchorage",
+   "excavation walkways"
+  ],
+  "notes": "Verified by text extraction: test then ANSWER KEY page in same PDF. Companion PRE-TEST-and-answer-key.pdf was used in r1; this post-test is not in known lists, so likely unused. Mostly true/false."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2018-12/fy15_sh-27664-sh5_YW_Fall_and_Electrical_post_test_and_answer_key.pdf",
+  "title": "Harwood SH-27664-SH5 Fall and Electrical Hazards post-questionnaire with answer key",
+  "type": "PDF key",
+  "est_count": 12,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "fall protection trigger height",
+   "LOTO",
+   "electrical hazards",
+   "ladders"
+  ],
+  "notes": "Verified: 12 multiple choice with ANSWER KEY page. The participant quiz from the same grant was used in r2; this post-test version is not listed."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2021-03/Instructor%20guide%20with%20tests.pdf",
+  "title": "Job-Site Safety Institute SH-31198-SH7 instructor guide with tests",
+  "type": "PDF key",
+  "est_count": 40,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "ladders",
+   "scaffolds",
+   "roofs",
+   "fall protection",
+   "rescue"
+  ],
+  "notes": "Already used in r1 (NAHB residential fall prevention). Listed only for completeness; Spanish guide on same page has no tests."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2021-04/Handouts%20and%20tests.pdf",
+  "title": "Harwood SH-31201-SH7 fall protection handouts and tests",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "fall prevention in construction",
+   "anti-retaliation"
+  ],
+  "notes": "Opened, 1800 lines of handouts and a pre/post test, but no answer key text found by keyword search. Listed once in known urls; low value."
+ },
+ {
+  "url": "https://www.osha.gov/harwoodgrants/grantmaterials/fy2014/sh-26317-sh4",
+  "title": "NRCA Fall Protection from A to Z (SH-26317-SH4), pre/post test with answer key",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "roofing fall protection"
+  ],
+  "notes": "Page returns 403 to fetch. Search snippet says it lists 'Pre- and Post-test with Answer Key'. Already in known urls (r1 or later), so check whether the PDF was used. Roofing-specific, worth a human check in a browser."
+ },
+ {
+  "url": "https://www.osha.gov/harwoodgrants/grantmaterials/fy2012/sh-23536-12",
+  "title": "NRCA SH-23536-12 falls from roofs, ladders, scaffolds",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roof falls",
+   "ladders",
+   "scaffolds"
+  ],
+  "notes": "403. Snippet says slides and workbooks only, no test."
+ },
+ {
+  "url": "https://www.osha.gov/harwoodgrants/grantmaterials/fy2009/sh-18796-09",
+  "title": "NRCA SH-18796-09 safety and health management, pre/post test",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roofing safety management"
+  ],
+  "notes": "403. Snippet lists fall protection PDF and checklists and tests; key unknown."
+ },
+ {
+  "url": "https://www.oshapractice.com/blog/osha-30-construction-practice-test/",
+  "title": "OSHA Practice 20-question OSHA 30 test",
+  "type": "quiz",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "OSHA 30 general"
+  ],
+  "notes": "Proxy refused. Snippet says explanations included."
+ },
+ {
+  "url": "https://www.everyexamprep.com/exams/osha-30/practice-test",
+  "title": "Every Exam Prep OSHA 30 practice, 150 questions",
+  "type": "practice test",
+  "est_count": 150,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "OSHA 30"
+  ],
+  "notes": "Proxy refused; already in known urls."
+ },
+ {
+  "url": "https://completeera.com/osha-30-practice-test-free-questions-and-answers-to-ace-your-exam/",
+  "title": "Completeera OSHA 30 practice",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "unknown",
+  "areas": [
+   "OSHA 30"
+  ],
+  "notes": "Proxy refused."
+ },
+ {
+  "url": "https://quizlet.com/test-questions/osha-30-final-exam-practice-test-b264d5d2-5222-4146-a260-e23045818443",
+  "title": "Quizlet OSHA 30 final exam practice",
+  "type": "flashcards",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "unknown",
+  "areas": [
+   "OSHA 30"
+  ],
+  "notes": "HTTP 403."
+ },
+ {
+  "url": "https://www.scribd.com/document/428928583/OSHA-30-Construction-Final-Test-Answer-Key",
+  "title": "Scribd OSHA 30 final test answer key",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "unknown",
+  "areas": [
+   "OSHA 30"
+  ],
+  "notes": "Proxy refused; also likely a leaked exam key, avoid."
+ },
+ {
+  "url": "https://player.360training.com/ICPFileSystem/PersistentAssets/508492/787094/OSHA%2010-Hr%20Construction_StudyGuide_v2.pdf",
+  "title": "360training OSHA 10-hr construction study guide with review questions",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "unknown",
+  "areas": [
+   "cranes",
+   "excavation",
+   "scaffolds",
+   "falls"
+  ],
+  "notes": "Proxy refused."
+ },
+ {
+  "url": "https://www.michigan.gov/leo/-/media/Project/Websites/leo/Documents/MIOSHA/MTI_Course-Material/Level-1-Const/OSHA-Construction-10-Hour-Course.pdf",
+  "title": "MIOSHA OSHA 10 construction course material",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "unknown",
+  "areas": [
+   "OSHA 10 construction"
+  ],
+  "notes": "Proxy refused."
+ },
+ {
+  "url": "https://safetytraining.fiu.edu/wp-content/uploads/English-Fall-Protection-Handout-SH-37148-SH1.pdf",
+  "title": "FIU Harwood SH-37148-SH1 fall protection handout",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "unknown",
+  "areas": [
+   "fall protection"
+  ],
+  "notes": "Proxy refused."
+ }
+]

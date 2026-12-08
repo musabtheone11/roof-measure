@@ -1,0 +1,8 @@
+- blocked host: lslbc.louisiana.gov
+- blocked host: test-takers.psiexams.com
+- blocked host: www.roofingcontractor.com
+- blocked host: www.examprep.org
+- blocked host: examzify-study-guides.s3.us-east-2.amazonaws.com (403)
+- https://1examprep.com/products/north-carolina-roofing-contractor-exam-online-practice-questions: NC roofing practice questions, needs payment ($97.99)
+- https://1examprep.com/products/louisiana-roofing-sheet-metal-and-siding-contractor-exam-online-practice-questions: LA roofing practice questions, needs payment ($79.99)
+- Texas: no state roofing exam bank found; open-exam-prep.com has no tx-roofing-contractor page (404). RCAT study material is behind its licensing portal login.
