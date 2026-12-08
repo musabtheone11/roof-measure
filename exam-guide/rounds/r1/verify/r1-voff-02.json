@@ -1,0 +1,297 @@
+[
+ {
+  "ref": "r1-r1-taker-01-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Ch. 489/CILB rules; not in 11 books",
+  "note": "Qualifying agent duties are FL business and law, not in trade books."
+ },
+ {
+  "ref": "r1-r1-taker-01-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs pp. 30-50; no Title VII",
+  "note": "Title VII damages caps are business and law content, absent from trade books."
+ },
+ {
+  "ref": "r1-r1-taker-01-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FS 713 lien law; Walker's lists Liens only",
+  "note": "Notice to Owner 45 days is FL lien law, business exam topic."
+ },
+ {
+  "ref": "r1-r1-taker-01-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Walker's p. 32 workers comp; no self-insure",
+  "note": "Walker's only notes rates vary by trade; self-insurance is business law."
+ },
+ {
+  "ref": "r1-r1-taker-01-47",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Walker's pp. 31-32 unemployment; no penalties",
+  "note": "Late unemployment report penalty is FL business law, not in trade books."
+ },
+ {
+  "ref": "r1-r1-taker-03-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Arizona ROC CR-42; R116/R38 change orders",
+  "note": "Key hinges on Arizona CR-42 license scope; not Florida."
+ },
+ {
+  "ref": "r1-r1-taker-04-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.7 four nails; 1518 HVHZ six",
+  "note": "Louisiana 110 mph trigger; FBC uses four minimum, six only in HVHZ."
+ },
+ {
+  "ref": "r1-r1-taker-04-50",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95/SMACNA tabs; no pattern development",
+  "note": "Duct pattern development not in the 11 books; circumference math is generic."
+ },
+ {
+  "ref": "r1-r1-taker-04-61",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "Walker's p. 31 FUTA ($7,000, net 0.6%)",
+  "note": "In scope: Walker's FUTA gives 10 x 7,000 x 0.6% = $420."
+ },
+ {
+  "ref": "r1-taker-07-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FS 489; not in 11 books",
+  "note": "License categories are FL business and law content."
+ },
+ {
+  "ref": "r1-r1-taker-15-10",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1203.2 (up.codes) 1/150",
+  "note": "In scope: FBC 1203.2 gives same 1/150 ratio; reword to FBC."
+ },
+ {
+  "ref": "r1-r1-taker-18-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FS 489; not in 11 books",
+  "note": "DBPR/CILB licensing is business and law content."
+ },
+ {
+  "ref": "r1-r1-taker-20-19",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.11.1; FBC tabs sheet",
+  "note": "In scope: FBC 1507.11.1 mod bit minimum slope 1/4:12; cite FBC not IRC."
+ },
+ {
+  "ref": "r1-r1-taker-21-37",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2322.2.5 HVHZ (R200.md)",
+  "note": "In scope: FBC HVHZ 8d ring shank, 6 in edges and intermediate; reword to FBC.",
+  "corrected_fact": "FBC 2322.2.5 (HVHZ): sheathing nailed with 8d ring shank nails, max 6 in o.c. at edges and intermediate supports."
+ },
+ {
+  "ref": "r1-taker-23-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC ch. 19 adopts ACI 318 by reference",
+  "note": "Concrete cover tables are not in FBC text or the 11 books."
+ },
+ {
+  "ref": "r1-taker-23-43",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 406.3 private garages (unread)",
+  "note": "Likely in scope via FBC 406.3 garage separation; not fully verified."
+ },
+ {
+  "ref": "r1-r1-taker-24-40",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926.502(b)(1); FBC 1015",
+  "note": "In scope: OSHA top rail 42 in plus or minus 3 in."
+ },
+ {
+  "ref": "r1-r1-taker-27-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157/R161 notes; no pipe insulation",
+  "note": "Mechanical pipe insulation is not in the 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-27-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157/R161 notes; no pipe insulation",
+  "note": "Mechanical pipe insulation is not in the 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-28-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FS 489.1425; not in 11 books",
+  "note": "Recovery Fund contract notice is FL business and law."
+ },
+ {
+  "ref": "r1-r1-taker-29-25",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1504.1.1, 1507.2.7.1 (up.codes)",
+  "note": "In scope: FBC requires D3161/D7158 (or TAS 107) class by wind speed."
+ },
+ {
+  "ref": "r1-taker-30-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.7; 1518 HVHZ",
+  "note": "110 mph six-nail trigger is Louisiana/old IBC; FBC uses four, HVHZ six."
+ },
+ {
+  "ref": "r1-r1-taker-32-18",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "RC&E p. 108 Head Lap, Top Lap, Exposure",
+  "note": "In scope: shingle headlap covered in RC&E and NRCA steep-slope."
+ },
+ {
+  "ref": "r1-taker-34-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157/R161 notes; no cathodic disbondment",
+  "note": "Pipeline coating test, not in the 11 books."
+ },
+ {
+  "ref": "r1-taker-34-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R161 waterproofing notes; no laitance",
+  "note": "Laitance not found in book notes; industrial coating standard topic."
+ },
+ {
+  "ref": "r1-r1-taker-45-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FS 489; not in 11 books",
+  "note": "License categories are FL business and law content."
+ },
+ {
+  "ref": "r1-r1-taker-47-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA Arch notes; no HVAC duct",
+  "note": "HVAC duct insulation jacket perms are not in R95 or 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-47-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA Arch notes; no turning vanes",
+  "note": "Turning vanes are HVAC duct content, not in R95."
+ },
+ {
+  "ref": "r1-r1-taker-48-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs; no depreciation",
+  "note": "Depreciation is FL business and law content."
+ },
+ {
+  "ref": "r1-r1-taker-48-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Walker's p. 49 insurance; no addl insured",
+  "note": "Walker's lists floaters only; additional insured is business law."
+ },
+ {
+  "ref": "r1-r1-taker-48-70",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R160 p. 51-53 seam list",
+  "note": "R160 lists drive and S cleat seams, but duct S-and-drive joint is HVAC."
+ },
+ {
+  "ref": "r1-taker-49-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "UMC; not in 11 books",
+  "note": "UMC duct pipe stiffness is HVAC code, not Florida roofing books."
+ },
+ {
+  "ref": "r1-taker-49-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA Arch notes; no duct velocity",
+  "note": "HVAC duct design velocity not in the 11 books."
+ },
+ {
+  "ref": "r1-taker-49-49",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "NRS 624; not in 11 books",
+  "note": "Nevada licensing law, not Florida."
+ },
+ {
+  "ref": "r1-r1-taker-50-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs; no trade discounts",
+  "note": "Cash discount math is business and law content, not in Walker's notes."
+ },
+ {
+  "ref": "r1-r1-taker-50-34",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926.452(h) roof bracket scaffolds",
+  "note": "In scope: OSHA 1926.452(h) covers roof bracket anchoring."
+ },
+ {
+  "ref": "r1-r1-taker-51-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "OSHA 1926.1101; FBC tabs",
+  "note": "AQMD notice is California air district rule; OSHA has no such notice."
+ },
+ {
+  "ref": "r1-r1-taker-52-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.8.2 [Reserved] (up.codes)",
+  "note": "FBC deletes ice barrier requirement; CBC rule is off-scope."
+ },
+ {
+  "ref": "r1-taker-59-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Not in 11 books",
+  "note": "Home-inspector report wording, not Florida roofing books."
+ },
+ {
+  "ref": "r1-taker-62-39",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1503.6 (up.codes)",
+  "note": "In scope: FBC 1503.6 cricket required over 30 in wide; NRCA says 24 in."
+ },
+ {
+  "ref": "r1-r1-taker-63-40",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.2.9.1 (up.codes summary)",
+  "note": "In scope: FBC 1507.2.9.1 roll roofing flashing 77 lb per 100 sq ft."
+ },
+ {
+  "ref": "r1-r1-taker-64-33",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 2113.9 (up.codes summary)",
+  "note": "In scope: FBC 2113.9 chimney 3 ft above, 2 ft above within 10 ft."
+ }
+]

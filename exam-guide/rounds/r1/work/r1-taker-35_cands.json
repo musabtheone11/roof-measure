@@ -1,0 +1,374 @@
+[
+ {
+  "n": 1,
+  "q": "What is a scupper in a roof drainage system?",
+  "choices": [],
+  "seen_ratio": 0.552,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "What is a single-ply roofing membrane?",
+  "choices": [],
+  "seen_ratio": 0.667,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "EPDM stands for what, and what color is it available in?",
+  "choices": [],
+  "seen_ratio": 0.463,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "CSPE is also known by what trade name?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "How are PVC roof membrane seams joined?",
+  "choices": [],
+  "seen_ratio": 0.901,
+  "seen": true
+ },
+ {
+  "n": 6,
+  "q": "What does TPO stand for?",
+  "choices": [],
+  "seen_ratio": 0.894,
+  "seen": true
+ },
+ {
+  "n": 7,
+  "q": "Which can be recycled into roofing: thermoplastics or thermosets?",
+  "choices": [
+   "thermoplastics",
+   "thermosets"
+  ],
+  "seen_ratio": 0.45,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What materials are liquid-applied roofing made of, and what shapes suit it?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Where are roof expansion joints placed in long or irregular buildings?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Minimum pitch for normal-slope asphalt shingles?",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.733,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "What is required for asphalt shingles on a 2:12 slope?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What keeps water out of an expansion joint where roof meets wall?",
+  "choices": [
+   "counterflashing",
+   "base flashing",
+   "cant strip",
+   "sealant"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 15,
+  "q": "Minimum diameter of a masonry wall weep hole?",
+  "choices": [
+   "1/8 in",
+   "1/4 in",
+   "1/2 in",
+   "1 in"
+  ],
+  "seen_ratio": 0.322,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Advantages of an unventilated roof assembly?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "What does LTTR mean for closed-cell foam insulation?",
+  "choices": [],
+  "seen_ratio": 0.475,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "What do loose-fill insulations need for moisture control?",
+  "choices": [],
+  "seen_ratio": 0.446,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What hazard may vermiculite insulation carry?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What is reflective insulation?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Where is a radiant barrier placed to block heat gain?",
+  "choices": [],
+  "seen_ratio": 0.37,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Minimum reflectivity and maximum emissivity for an effective radiant barrier?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Which roof membranes are thermoset and which thermoplastic?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Describe polyisocyanurate roof insulation and its R-value per inch.",
+  "choices": [],
+  "seen_ratio": 0.351,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Which has the highest R-value per inch?",
+  "choices": [
+   "expanded perlite",
+   "expanded polystyrene",
+   "fiberglass",
+   "polyisocyanurate"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Average R-value per inch of fiberglass insulation?",
+  "choices": [],
+  "seen_ratio": 0.427,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Which will NOT prevent ice dams?",
+  "choices": [
+   "ridge and soffit vents",
+   "batt insulation between rafters",
+   "sealing attic air leaks",
+   "insulating the attic floor"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Which insulations are fire-resistant, which flammable, which moisture-resistant?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "How are sealants classed by joint movement?",
+  "choices": [],
+  "seen_ratio": 0.333,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Best sealant between exterior precast concrete wall panels?",
+  "choices": [
+   "acrylic",
+   "butyl",
+   "latex",
+   "polyurethane"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 47,
+  "q": "What are the disadvantages of butyl sealants?",
+  "choices": [],
+  "seen_ratio": 0.383,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "What does a perm rating measure?",
+  "choices": [],
+  "seen_ratio": 0.697,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "How are vapor retarders chosen, and is a high or low perm best?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Order these by perm rating, lowest to highest: foil, polyethylene, oil paint, gypsum board.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "On which side of an assembly does the vapor barrier go?",
+  "choices": [
+   "warm side",
+   "cold side"
+  ],
+  "seen_ratio": 0.388,
+  "seen": false
+ },
+ {
+  "n": 62,
+  "q": "Why are vapor barriers needed?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 64,
+  "q": "Where does the vapor retarder go in a roof, and how is trapped moisture handled?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 65,
+  "q": "Perm rating required for a vapor retarder?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 66,
+  "q": "Does an air barrier need to be vapor retardant?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 68,
+  "q": "Attic and roof ventilation net free area ratio?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 69,
+  "q": "Ventilation openings required for unheated crawl spaces?",
+  "choices": [],
+  "seen_ratio": 0.374,
+  "seen": false
+ },
+ {
+  "n": 70,
+  "q": "Which way does moisture in air move between high and low pressure?",
+  "choices": [],
+  "seen_ratio": 0.213,
+  "seen": false
+ },
+ {
+  "n": 71,
+  "q": "Define air-vapor barrier, vapor retarder and moisture barrier.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What is sodium bentonite used for?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "When is blind-side waterproofing used?",
+  "choices": [],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 43,
+  "q": "What are the three classes of EIFS?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "What is a waterstop?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "How are R-value and U-value related?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "What is an EIFS?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "What is cellulose insulation made from?",
+  "choices": [],
+  "seen_ratio": 0.317,
+  "seen": false
+ }
+]

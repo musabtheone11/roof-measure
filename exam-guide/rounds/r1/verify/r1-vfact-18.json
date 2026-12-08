@@ -1,0 +1,346 @@
+[
+ {
+  "ref": "r1-miner-10-078",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 2023 1609.1.2 Exceptions",
+  "note": "Matches; exception also caps span between fastener lines at 44 in."
+ },
+ {
+  "ref": "r1-miner-09-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.251(e)(8)(i)-(v)",
+  "note": "Text matches the five removal conditions for synthetic web slings."
+ },
+ {
+  "ref": "r1-miner-08-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1904.33(a)",
+  "note": "Matches; privacy case list also kept five years."
+ },
+ {
+  "ref": "r1-miner-04-084",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 2023 1518.9",
+  "note": "Matches: G-90, 26 ga steel, 0.025 in aluminum, foot traffic."
+ },
+ {
+  "ref": "r1-miner-03-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 2023 Table 1507.1.1 notes",
+  "note": "Matches cap nail text tied to 1507.1.1.1 item 3."
+ },
+ {
+  "ref": "r1-miner-11-073",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 2023 1611.1 Eq 16-19 terms",
+  "note": "Matches definition of ds static head."
+ },
+ {
+  "ref": "r1-miner-10-116",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 2023 1511.1.1",
+  "note": "Matches; exception for roofs built to 2007 FBC or later."
+ },
+ {
+  "ref": "r1-miner-05-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet pp. 279-280 (9.2)",
+  "note": "Sheet says evaluation should include interior visual inspection under roof area."
+ },
+ {
+  "ref": "r1-miner-03-097",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 2023 1503.7",
+  "note": "Matches; condensate lines also discharge 1 ft from sidewall."
+ },
+ {
+  "ref": "r1-miner-02-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.52(d)(2)(i)-(ii)",
+  "note": "Formula and exceeds-unity rule match."
+ },
+ {
+  "ref": "r1-miner-04-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 2023 1518.2.1 option 1",
+  "note": "Matches; must follow underlayment and covering maker instructions."
+ },
+ {
+  "ref": "r1-miner-09-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.601(b)(9)",
+  "note": "Matches; seat belts and anchorages per 49 CFR 571."
+ },
+ {
+  "ref": "r1-miner-03-143",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.7.1.2 RSRS-01 list",
+  "note": "Dimensions match; rings extend 1 1/2 in from tip."
+ },
+ {
+  "ref": "r1-miner-01-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(15)",
+  "note": "Matches; designed option also needs qualified person supervision."
+ },
+ {
+  "ref": "r1-miner-05-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 115",
+  "note": "Matches 0.004 cfm/sq ft at 0.3 in water."
+ },
+ {
+  "ref": "r1-miner-06-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 68",
+  "note": "Matches book valley flashing widths."
+ },
+ {
+  "ref": "r1-miner-01-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(1)(iii)-(iv)",
+  "note": "Rung 250 lb is (a)(1)(iv), not (iii); facts match."
+ },
+ {
+  "ref": "r1-miner-03-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 2023 Table 1508.2",
+  "note": "All listed standards match."
+ },
+ {
+  "ref": "r1-miner-08-102",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.95(b)",
+  "note": "Matches employee-owned equipment rule."
+ },
+ {
+  "ref": "r1-miner-11-110",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet App. G pp. G.1-G.4",
+  "note": "Appendix G is Scupper Sizing."
+ },
+ {
+  "ref": "r1-miner-09-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.200(b)(1)-(2)",
+  "note": "Matches colors and immediate-hazard rule."
+ },
+ {
+  "ref": "r1-miner-10-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 2023 ch.2 Roof Deck",
+  "note": "Matches; also covers sheltering an area."
+ },
+ {
+  "ref": "r1-miner-09-114",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1903.15(d) (amended Jan 2025)",
+  "note": "Matches current eCFR amounts as of Dec 2026."
+ },
+ {
+  "ref": "r1-miner-11-106",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p. 1.66 scuppers",
+  "note": "Sheet lists 24 ga galv, .040 Al, 16 oz Cu, 26 ga stainless."
+ },
+ {
+  "ref": "r1-miner-01-110",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(g)(1)(i)",
+  "note": "Matches the five scaffold types needing PFAS."
+ },
+ {
+  "ref": "r1-miner-03-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 2023 Table 1507.10.2",
+  "note": "All four standards match."
+ },
+ {
+  "ref": "r1-miner-09-107",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov/heat-exposure/standards",
+  "note": "Page cites General Duty Clause 5(a)(1) for heat."
+ },
+ {
+  "ref": "r1-miner-02-143",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1904.1(a),(b)(2); 1904.41(b)(2)",
+  "note": "Peak employment rule matches; part-time counting stated in 1904.41(b)(2)."
+ },
+ {
+  "ref": "r1-miner-02-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.251(c)(4)(i),(iii)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-08-136",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.852(b)",
+  "note": "Matches; applies to chutes over 45 degrees, enclosed."
+ },
+ {
+  "ref": "r1-miner-04-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 2023 1517.5.1 last sentence",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-08-125",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.552(c)(3)",
+  "note": "Matches; guys also required."
+ },
+ {
+  "ref": "r1-miner-03-103",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC Plumbing 2023 1108.2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-02-104",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.404(c)(1)(ii)(A)-(D)",
+  "note": "Matches all four clearances."
+ },
+ {
+  "ref": "r1-miner-08-148",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1101(g)(8)(ii)-(iii)",
+  "note": "Roofing (A)-(H), siding/transite (A)-(D) confirmed."
+ },
+ {
+  "ref": "r1-miner-04-107",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 2023 1520.5.7",
+  "note": "Matches; insulation under it max 2 in thick."
+ },
+ {
+  "ref": "r1-miner-05-086",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 302",
+  "note": "Matches 8 to 12 in up, 5 in out."
+ },
+ {
+  "ref": "r1-miner-10-136",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Cornell LII FAC 61G20-3.001(2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-02-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.50(g)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-04-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC-B 2023 1512.3.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-10-145",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Cornell LII FAC 61G20-3.007(3)",
+  "note": "Matches; payment by credit card or e-check."
+ },
+ {
+  "ref": "r1-miner-11-107",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet pp. 1.72-1.75",
+  "note": "Matches; book prints Table 1-31 for manufactured downspouts."
+ },
+ {
+  "ref": "r1-miner-08-087",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 440",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-06-087",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 187",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-12-090",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet pp. 93-94",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-11-090",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 317",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-03-146",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.8",
+  "note": "Matches; applies to any building with wood deck, not just homes.",
+  "corrected_fact": "Reroof in wind-borne debris region, wood deck, building insured or valued $300,000 or more: improve roof-to-wall; capped at 15% of reroof cost."
+ },
+ {
+  "ref": "r1-miner-08-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA waterproofing tabs sheet p. 31 (2.2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-09-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.251(b)(2),(b)(3)",
+  "note": "Matches; (b)(2) is for alloy steel chains."
+ }
+]

@@ -1,0 +1,299 @@
+[
+ {
+  "ref": "r1-r1-taker-01-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R200 105.8; FBC tabs",
+  "note": "FBC 105.8 covers only the NOC warning; NOC duration is F.S. 713.13, business and law."
+ },
+ {
+  "ref": "r1-r1-taker-01-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes",
+  "note": "FL Statutes/business-law topic, not in 11 books"
+ },
+ {
+  "ref": "r1-r1-taker-01-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src R38, R116 notes",
+  "note": "Billing practice not found in Walker's or RC&E notes; business and law topic."
+ },
+ {
+  "ref": "r1-r1-taker-01-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R200 105.8; practice4/src",
+  "note": "Notice to Owner is F.S. 713 lien law, not in the 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-01-50",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes",
+  "note": "Right to Work is labor law, business and law exam only."
+ },
+ {
+  "ref": "r1-r1-taker-04-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes",
+  "note": "Arizona ROC license class, no Florida book covers it."
+ },
+ {
+  "ref": "r1-r1-taker-04-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R116 notes; practice4/src",
+  "note": "Louisiana tarp practice not in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-04-52",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95, R116, R38 notes",
+  "note": "No frustum or pattern development found in book notes."
+ },
+ {
+  "ref": "r1-r1-taker-05-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes",
+  "note": "Contract time and notice to proceed are business and law content."
+ },
+ {
+  "ref": "r1-taker-07-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src; R200 ch. 1",
+  "note": "F.S. 489.127 penalty, business and law exam, not trade books."
+ },
+ {
+  "ref": "r1-r1-taker-15-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R160, R95 notes",
+  "note": "California regional practice question; not answerable from Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-18-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes",
+  "note": "Licensing categories are F.S. 489, business and law exam."
+ },
+ {
+  "ref": "r1-r1-taker-20-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes",
+  "note": "License prefix is F.S. 489/DBPR rule. Note: CCC is correct for roofing."
+ },
+ {
+  "ref": "r1-r1-taker-21-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.1.1 (up.codes)",
+  "note": "FBC has no ice barrier requirement; Minnesota cold-climate rule."
+ },
+ {
+  "ref": "r1-taker-23-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 roofing-only notes; R46",
+  "note": "Slump not in notes; Walker's concrete chapter not readable here."
+ },
+ {
+  "ref": "r1-taker-23-45",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1015.3 Exception 2",
+  "note": "In scope: FBC Building 1015.3 gives 34 in guard on open sides of R-3 stairs."
+ },
+ {
+  "ref": "r1-r1-taker-24-48",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Table 1004.5",
+  "note": "In scope: FBC Table 1004.5, 15 net unconcentrated plus 200 gross kitchen = 183."
+ },
+ {
+  "ref": "r1-r1-taker-27-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes",
+  "note": "Mechanical pipe insulation is not roofing; not in 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-27-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes",
+  "note": "Mechanical pipe insulation is not roofing; not in 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-28-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes",
+  "note": "Sheet metal contractor scope is F.S. 489.105 definition, business and law."
+ },
+ {
+  "ref": "r1-r1-taker-29-28",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.1.1.1 (up.codes)",
+  "note": "In scope: FBC 1507.1.1.1 option 1 is full-deck self-adhering ASTM D1970 underlayment."
+ },
+ {
+  "ref": "r1-taker-30-33",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 2322.2.5 (HVHZ)",
+  "note": "In scope: FBC 2322.2.5 HVHZ, 8d ring shank, 6 in o.c. edges and intermediate.",
+  "corrected_fact": "HVHZ roof sheathing: 8d ring shank nails at max 6 in o.c. at panel edges and intermediate supports (FBC 2322.2.5)."
+ },
+ {
+  "ref": "r1-r1-taker-32-34",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.2.9.3",
+  "note": "In scope: FBC 1507.2.9.3 requires drip edge at eaves and gables of shingle roofs."
+ },
+ {
+  "ref": "r1-taker-34-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R158, R161, R157 notes",
+  "note": "No SSPC surface prep standards found in book notes."
+ },
+ {
+  "ref": "r1-taker-34-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R158, R161, R157 notes",
+  "note": "No SSPC surface prep standards found in book notes."
+ },
+ {
+  "ref": "r1-r1-taker-46-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes",
+  "note": "Nevada statute, not Florida."
+ },
+ {
+  "ref": "r1-r1-taker-47-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95, R160 notes",
+  "note": "Spiral duct seams are HVAC duct standards, not R95 architectural."
+ },
+ {
+  "ref": "r1-r1-taker-47-59",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.2.2",
+  "note": "In scope: FBC 1507.2.2 sets shingle minimum slope at 2:12; key 4:12 is wrong.",
+  "corrected_fact": "Asphalt shingles only on slopes 2:12 or greater (FBC 1507.2.2); double underlayment 2:12 to under 4:12."
+ },
+ {
+  "ref": "r1-r1-taker-48-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes",
+  "note": "Entity taxation is business and law exam content."
+ },
+ {
+  "ref": "r1-r1-taker-48-46",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95, R38 notes",
+  "note": "HVAC duct labeling, not in the 11 books."
+ },
+ {
+  "ref": "r1-taker-49-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95, R38 notes",
+  "note": "HVAC airflow design, not roofing trade books."
+ },
+ {
+  "ref": "r1-taker-49-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95, R160 notes",
+  "note": "Pittsburgh seam appears in R160 but not for HVAC duct; duct question off-scope."
+ },
+ {
+  "ref": "r1-taker-49-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes",
+  "note": "Nevada exam fees, not Florida."
+ },
+ {
+  "ref": "r1-taker-49-51",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes",
+  "note": "Nevada statute, not Florida."
+ },
+ {
+  "ref": "r1-r1-taker-50-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38, R116 notes",
+  "note": "Current ratio/working capital not in trade book notes; business finance."
+ },
+ {
+  "ref": "r1-r1-taker-51-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes",
+  "note": "California public contract law, not Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-51-31",
+  "kind": "offscope",
+  "verdict": "conflict",
+  "src_checked": "R116 p. 187; R159 tile; RAS 120",
+  "note": "3 in tile headlap is in R116/R159; bird stop weep rule not found in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-53-47",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38, R116 notes",
+  "note": "Financial ratios are business and law exam content."
+ },
+ {
+  "ref": "r1-r1-taker-60-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R159 chimney flashing notes",
+  "note": "Chimney flue thimble not in Florida book notes; home-inspector content."
+ },
+ {
+  "ref": "r1-taker-62-41",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1202.2.1",
+  "note": "In scope: FBC 1202.2.1 vent openings 1/16 in min, 1/4 in max, else screen."
+ },
+ {
+  "ref": "r1-r1-taker-63-43",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 2319.12.1 (HVHZ)",
+  "note": "In scope: FBC 2319.12.1 ridge boards not smaller than largest rafter framing in.",
+  "corrected_fact": "HVHZ: ridge boards no smaller than the largest rafter framing to them (FBC 2319.12.1)."
+ },
+ {
+  "ref": "r1-r1-taker-64-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes",
+  "note": "Truss uplift term from home-inspector card; key likely wrong too (truss uplift)."
+ }
+]

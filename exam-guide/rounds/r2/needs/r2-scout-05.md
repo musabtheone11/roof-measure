@@ -1,0 +1,6 @@
+- blocked host: cdn.shopify.com
+- blocked host: www.oregon.gov
+- blocked host: test-takers.psiexams.com
+- blocked: examzify S3 Oregon and Utah sample PDFs returned 403 (other Examzify files worked before)
+- https://www.stuvia.com/doc/11727020/: NASCLA commercial 115 questions with keys, needs payment
+- https://www.udemy.com/course/nascla-commercial-building-contractor-practice-tests/: NASCLA practice tests, needs login/payment

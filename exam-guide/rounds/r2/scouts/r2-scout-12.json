@@ -1,0 +1,434 @@
+[
+ {
+  "url": "https://wayground.com/admin/quiz/66df7ae54c8fc607fdf9ebb3/roofing-ahit-part-2",
+  "title": "Roofing AHIT part 2",
+  "type": "quiz",
+  "est_count": 28,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roof types",
+   "flashing",
+   "shingles"
+  ],
+  "notes": "Home-inspector (AHIT) viewpoint, Florida relevance low; use for roof basics only. Keys in page data."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/66df7fed66e67a0615fda468/roofing-ahit-part-4",
+  "title": "Roofing AHIT part 4",
+  "type": "quiz",
+  "est_count": 26,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roof inspection",
+   "flashing"
+  ],
+  "notes": "Home-inspector viewpoint. Keys in page data."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/6717fe94b6c79407e3bf2739/roof-quiz-ahit",
+  "title": "Roof quiz AHIT",
+  "type": "quiz",
+  "est_count": 17,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "step flashing",
+   "valleys",
+   "ridge cover"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/673f8e80d8b16bba4730cd81/shingle-installation",
+  "title": "Shingle Installation Quiz",
+  "type": "quiz",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "asphalt shingles",
+   "drip edge",
+   "installation"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/67bdbce99695cca4abfb074f/flat-roofs",
+  "title": "Flat Roofs Quiz",
+  "type": "quiz",
+  "est_count": 18,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "low-slope",
+   "membranes",
+   "drainage"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/618d79b634a629001e6ef7e7/roofs",
+  "title": "Roofs Quiz",
+  "type": "quiz",
+  "est_count": 23,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roof types",
+   "components"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/5e80bfb7dd370f001b03fdb2/roofing-components",
+  "title": "Roofing Components Quiz",
+  "type": "quiz",
+  "est_count": 11,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "underlayment",
+   "valley flashing",
+   "vent flashing"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/66421f809a7dca7630fd3ae0/27202-8-apply-roof-framing",
+  "title": "27202 #8 Apply roof framing (NCCER)",
+  "type": "quiz",
+  "est_count": 26,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roof framing",
+   "NCCER"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/6578bef4c3bc573b0f95595f/construction-tech-1-roof-estimating",
+  "title": "Construction tech 1 roof estimating",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "estimating",
+   "squares",
+   "areas"
+  ],
+  "notes": "Good for math chapter. Keys in page data."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/65cd003c7df3022c1e581d38/roofing-and-shingling-quiz",
+  "title": "Roofing and Shingling Quiz",
+  "type": "quiz",
+  "est_count": 11,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "underlayment",
+   "drip edge"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/679daeba4cb93ca95fa228c9/roof",
+  "title": "Roof Quiz",
+  "type": "quiz",
+  "est_count": 12,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roof terms"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/6712620a083b60a2a7be16d5/roof-systems-quiz",
+  "title": "Roof Systems Quiz",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roof systems"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/66e08b633eb4fa48b169fe07/osha-10-exam",
+  "title": "OSHA 10 Exam 50-question practice",
+  "type": "quiz",
+  "est_count": 50,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA 10",
+   "fall protection",
+   "ladders",
+   "scaffolds"
+  ],
+  "notes": "Largest new OSHA set. Keys in page data. Check against 1926 text."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/66cf79ecc2c89f5ecf59df8b/osha-safety-standards-quiz",
+  "title": "OSHA Safety Standards Quiz",
+  "type": "quiz",
+  "est_count": 24,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA",
+   "fall protection"
+  ],
+  "notes": "Has 4 ft distractors; verify against 1926.501 (6 ft)."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/66b52068f43008b290a09c54/osha-standards-quiz",
+  "title": "OSHA Standards Quiz",
+  "type": "quiz",
+  "est_count": 25,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA general"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/66d779c1cba0d746ebcd955e/safety-basics-quiz",
+  "title": "Safety Basics Quiz",
+  "type": "quiz",
+  "est_count": 30,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "construction safety basics",
+   "PPE"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/6648a1ceb60dd556a9d0bae0/osha-focus-4-quiz",
+  "title": "OSHA Focus 4 Quiz",
+  "type": "quiz",
+  "est_count": 19,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "falls",
+   "struck-by",
+   "electrocution",
+   "caught-in"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/6797dc04857ed07815c38c33/fall-hazards-osha-quiz",
+  "title": "Fall Hazards OSHA Quiz",
+  "type": "quiz",
+  "est_count": 12,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "fall hazards",
+   "site housekeeping"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/68b59ecea5aaea8368df7d16/unit-1-pre-test-construction-safety",
+  "title": "Unit 1 Pre Test Construction Safety",
+  "type": "quiz",
+  "est_count": 15,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "construction safety"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/5fa04902d386df001b7e836b/fall-hazards",
+  "title": "Fall Hazards Quiz",
+  "type": "quiz",
+  "est_count": 9,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "fall hazards"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/65d509cb2ca4c7919c9d7f53/osha-workplace-safety-pre-quiz",
+  "title": "OSHA Workplace Safety Pre-Quiz",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA basics"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/583f03bb34f88d3a7515cee8/roofing-materials",
+  "title": "Roofing materials Quiz",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "materials",
+   "shingles"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/656e75c0ecc622c73912ae44/roofing-parts-quiz",
+  "title": "Roofing Parts Quiz",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roof parts terms"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/661fd3e056689c562aea1225/roofing-system",
+  "title": "roofing system Quiz",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing system basics"
+  ],
+  "notes": "Wayground copy; the ProProfs 'roofing-system' page is already listed in known sources, check overlap."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/67cdb917b79174b559f90341/roofing-knowledge-quiz",
+  "title": "Roofing Knowledge Quiz",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roof basics"
+  ],
+  "notes": "Keys in page data (JSON 'correct'/'answer' fields in downloaded HTML); not in known lists."
+ },
+ {
+  "url": "https://www.proprofs.com/quiz-school/story.php?title=odi3odkxwbbp",
+  "title": "NRCA Roofing Manual: Steep Slope Roof Systems (ProProfs, Tremco_Roof_Edu)",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "steep slope",
+   "shingles"
+  ],
+  "notes": "Maps to R157/R158/R159/R160 chapters; each question cites book chapter/page in the explanation. Answers are not shown in static HTML (revealed only on taking the quiz), so keys need a quiz run or other source. Bare proprofs.com host is blocked; use www.proprofs.com."
+ },
+ {
+  "url": "https://www.proprofs.com/quiz-school/story.php?title=odiznju04es5",
+  "title": "NRCA Roofing Manual: Architectural Metal Flashing, Condensation and Air Leakage Control, Reroofing (ProProfs, Tremco_Roof_Edu)",
+  "type": "quiz",
+  "est_count": 20,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "flashing",
+   "reroofing"
+  ],
+  "notes": "Maps to R157/R158/R159/R160 chapters; each question cites book chapter/page in the explanation. Answers are not shown in static HTML (revealed only on taking the quiz), so keys need a quiz run or other source. Bare proprofs.com host is blocked; use www.proprofs.com."
+ },
+ {
+  "url": "https://www.proprofs.com/quiz-school/story.php?title=oda3ndaxhucl",
+  "title": "NRCA Roofing Manual: Membrane Roof Systems (ProProfs, Tremco_Roof_Edu)",
+  "type": "quiz",
+  "est_count": 20,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "membrane",
+   "low-slope"
+  ],
+  "notes": "Maps to R157/R158/R159/R160 chapters; each question cites book chapter/page in the explanation. Answers are not shown in static HTML (revealed only on taking the quiz), so keys need a quiz run or other source. Bare proprofs.com host is blocked; use www.proprofs.com."
+ },
+ {
+  "url": "https://www.proprofs.com/quiz-school/story.php?title=odi2mzm32l8w",
+  "title": "NRCA Roofing Manual: Metal Panel Roof Systems (ProProfs, Tremco_Roof_Edu)",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "metal panel"
+  ],
+  "notes": "Maps to R157/R158/R159/R160 chapters; each question cites book chapter/page in the explanation. Answers are not shown in static HTML (revealed only on taking the quiz), so keys need a quiz run or other source. Bare proprofs.com host is blocked; use www.proprofs.com."
+ },
+ {
+  "url": "https://www.proprofs.com/quiz-school/story.php?title=mra-metal-roofing-alliance-website",
+  "title": "MRA Metal Roofing Alliance Website quiz (ProProfs, Tremco_Roof_Edu)",
+  "type": "quiz",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "metal roofing"
+  ],
+  "notes": "Maps to R157/R158/R159/R160 chapters; each question cites book chapter/page in the explanation. Answers are not shown in static HTML (revealed only on taking the quiz), so keys need a quiz run or other source. Bare proprofs.com host is blocked; use www.proprofs.com."
+ },
+ {
+  "url": "https://www.brainscape.com/subjects/roofing",
+  "title": "Brainscape roofing subject page",
+  "type": "flashcards",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "roofing"
+  ],
+  "notes": "Index only. Top deck 'Roofing Essentials' (~203 cards, 3 decks) is user-made; deck cards are mostly behind sign-in (first cards only). Roofing Flashcards deck 15835260 (34 cards) is already in known sources."
+ }
+]

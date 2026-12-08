@@ -1,0 +1,626 @@
+[
+ {
+  "n": 46,
+  "q": "IRC minimum fire classification for roof coverings?",
+  "choices": [
+   "Class A, B, or C as required by the local jurisdiction",
+   "Class A only",
+   "No fire classification is required",
+   "Class D"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Main hazard of handling fiberglass insulation?",
+  "choices": [
+   "Skin, eye, and respiratory irritation from glass fibers",
+   "Electrical shock",
+   "Chemical burns",
+   "Radiation exposure"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Function of a roof drain sump on low-slope roofs?",
+  "choices": [
+   "To create a low point that collects water and directs it into the drai",
+   "To provide structural support for rooftop equipment",
+   "To ventilate the space below the roof",
+   "To anchor the roofing membrane"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "How to apply elastomeric roof coating for consistent thickness?",
+  "choices": [
+   "Apply in two or more coats at right angles to each other with a wet fi",
+   "Apply one very thick coat in a single direction",
+   "Spray a single thin coat and let it self-level",
+   "Apply with a push broom for fastest coverage"
+  ],
+  "seen_ratio": 0.381,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "What to do with a fall arrest system after it arrests a fall?",
+  "choices": [
+   "Remove it from service and do not use it again until inspected by a co",
+   "Continue using it if no visible damage is present",
+   "Replace only the lanyard",
+   "Return it to service after washing"
+  ],
+  "seen_ratio": 0.479,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Slope factor multiplier for a 4:12 pitch?",
+  "choices": [
+   "1.054",
+   "1.000",
+   "1.118",
+   "1.250"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Minimum overlap of reinforcing fabric at elastomeric coating seams?",
+  "choices": [
+   "2-4 inches",
+   "1/2 inch",
+   "6-8 inches",
+   "No overlap is required"
+  ],
+  "seen_ratio": 0.484,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "IRC ventilation ratio for enclosed attic spaces?",
+  "choices": [
+   "1/150 of the attic floor area, reducible to 1/300 with specific condit",
+   "No ventilation is required",
+   "1/50 of the attic floor area",
+   "1/500 of the attic floor area"
+  ],
+  "seen_ratio": 0.367,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "What is a punch list?",
+  "choices": [
+   "A list of incomplete or deficient items that must be corrected before ",
+   "A list of workers on the project",
+   "A schedule of material deliveries",
+   "A record of daily time worked"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "Main concern with ponding water on low-slope roofs?",
+  "choices": [
+   "It can deteriorate the membrane, increase structural loads, and promot",
+   "It improves the cooling efficiency of the building",
+   "It provides natural fire protection",
+   "It has no significant impact on the roof"
+  ],
+  "seen_ratio": 0.291,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "OSHA minimum load capacity of a scaffold, times intended load?",
+  "choices": [
+   "The scaffold must support at least 4 times the maximum intended load",
+   "2 times the intended load",
+   "The exact intended load only",
+   "No specific load requirement exists"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "How does a change order relate to the original contract?",
+  "choices": [
+   "A change order modifies the scope, cost, or schedule of the original c",
+   "A change order replaces the entire original contract",
+   "A change order is only verbal and does not need documentation",
+   "Change orders can only reduce the contract amount"
+  ],
+  "seen_ratio": 0.427,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "Proper way to seal a pipe penetration through a BUR?",
+  "choices": [
+   "Install a prefabricated pipe boot or field-fabricate a metal flashing ",
+   "Apply caulk around the pipe only",
+   "Wrap the pipe with duct tape",
+   "Leave a gap for expansion"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 62,
+  "q": "Purpose of a roof cricket behind a chimney?",
+  "choices": [
+   "To divert water around the chimney and prevent debris accumulation",
+   "To provide additional structural support for the chimney",
+   "To improve the aesthetic appearance of the roofline",
+   "To support a TV antenna or satellite dish"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 63,
+  "q": "OSHA training before operating a propane roofing kettle?",
+  "choices": [
+   "Training on safe operation, fire prevention, emergency procedures, and",
+   "No specific training is required",
+   "Only how to light the burner",
+   "Written instructions are sufficient without hands-on training"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 64,
+  "q": "What does overhead include in a roofing estimate?",
+  "choices": [
+   "Fixed business costs such as office rent, insurance, vehicle expenses,",
+   "Only the cost of materials",
+   "Only direct labor costs",
+   "The contractor's profit margin"
+  ],
+  "seen_ratio": 0.531,
+  "seen": false
+ },
+ {
+  "n": 65,
+  "q": "Most common insulation above deck in low-slope assemblies?",
+  "choices": [
+   "Polyisocyanurate (polyiso) rigid board insulation",
+   "Fiberglass batt insulation",
+   "Loose-fill cellulose",
+   "Spray foam applied to the underside of the deck"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 66,
+  "q": "IRC minimum headlap for shingles at 4:12 or greater?",
+  "choices": [
+   "2 inches",
+   "4 inches",
+   "1 inch",
+   "3 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 68,
+  "q": "How is aggregate surfacing applied to a BUR?",
+  "choices": [
+   "Embed aggregate into the hot flood coat while it is still liquid, at a",
+   "Scatter aggregate over the dried membrane surface",
+   "Glue individual stones to the surface",
+   "Spread aggregate before applying the final ply"
+  ],
+  "seen_ratio": 0.449,
+  "seen": false
+ },
+ {
+  "n": 69,
+  "q": "OSHA maximum free-fall distance with a personal fall arrest system?",
+  "choices": [
+   "6 feet",
+   "4 feet",
+   "10 feet",
+   "8 feet"
+  ],
+  "seen_ratio": 0.836,
+  "seen": false
+ },
+ {
+  "n": 70,
+  "q": "Typical profit markup range in a residential roofing bid?",
+  "choices": [
+   "10-20% of total project cost",
+   "1-3% of total project cost",
+   "50-75% of total project cost",
+   "Profit is not included in roofing bids"
+  ],
+  "seen_ratio": 0.455,
+  "seen": false
+ },
+ {
+  "n": 71,
+  "q": "Purpose of a vapor retarder in low-slope roofing?",
+  "choices": [
+   "To prevent moisture from the interior of the building from migrating i",
+   "To provide additional structural support",
+   "To serve as the primary waterproofing membrane",
+   "To reflect solar radiation"
+  ],
+  "seen_ratio": 0.489,
+  "seen": false
+ },
+ {
+  "n": 72,
+  "q": "IRC minimum shingle fastener penetration into sheathing?",
+  "choices": [
+   "3/4 inch or through the sheathing, whichever is less",
+   "1/2 inch",
+   "1 inch",
+   "Full penetration through the sheathing is always required"
+  ],
+  "seen_ratio": 0.916,
+  "seen": true
+ },
+ {
+  "n": 74,
+  "q": "Difference between a scupper and an interior drain?",
+  "choices": [
+   "A scupper is an opening in the parapet wall for edge drainage; an inte",
+   "They are the same thing with different names",
+   "A scupper is for rainwater; an interior drain is for condensation only",
+   "A scupper is larger than an interior drain"
+  ],
+  "seen_ratio": 0.318,
+  "seen": false
+ },
+ {
+  "n": 75,
+  "q": "OSHA requirements before entering a confined space on a roof job?",
+  "choices": [
+   "A confined space entry permit, atmospheric testing, and a trained atte",
+   "Only verbal permission from the supervisor",
+   "No special requirements for roofing job sites",
+   "Workers must enter in pairs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 76,
+  "q": "Slope factor to convert horizontal area for a 6:12 pitch?",
+  "choices": [
+   "1.118",
+   "1.000",
+   "1.054",
+   "1.414"
+  ],
+  "seen_ratio": 0.28,
+  "seen": false
+ },
+ {
+  "n": 77,
+  "q": "Purpose of a base sheet in a BUR?",
+  "choices": [
+   "To provide the first layer of the membrane system and mechanically att",
+   "To serve as a decorative surface",
+   "To provide thermal insulation",
+   "To act as a vapor barrier only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 80,
+  "q": "IRC: when is a cricket required behind a chimney?",
+  "choices": [
+   "When the chimney dimension perpendicular to the slope is greater than ",
+   "For all chimneys regardless of size",
+   "Only for brick chimneys",
+   "Crickets are never required by code"
+  ],
+  "seen_ratio": 0.637,
+  "seen": false
+ },
+ {
+  "n": 81,
+  "q": "What is retainage in a construction contract?",
+  "choices": [
+   "A percentage of each progress payment withheld until project completio",
+   "The contractor's profit margin",
+   "The amount of materials left over after completion",
+   "A penalty for late completion"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 82,
+  "q": "Proper repair of a blister in a BUR membrane?",
+  "choices": [
+   "Cut open the blister, dry the interior, press flat, apply new bitumen ",
+   "Pop the blister with a nail and apply caulk",
+   "Cover the blister with a new layer of aggregate",
+   "Ignore it if the blister is smaller than 12 inches"
+  ],
+  "seen_ratio": 0.484,
+  "seen": false
+ },
+ {
+  "n": 83,
+  "q": "OSHA toe board height requirement on scaffold platforms?",
+  "choices": [
+   "Toe boards at least 3.5 inches high are required when workers or mater",
+   "Toe boards are never required on scaffolds",
+   "Toe boards are only required above 20 feet",
+   "Toe boards are optional safety features"
+  ],
+  "seen_ratio": 0.464,
+  "seen": false
+ },
+ {
+  "n": 84,
+  "q": "How to calculate squares for a simple rectangular roof section?",
+  "choices": [
+   "Multiply length by width (in feet) and divide by 100",
+   "Multiply length by width and divide by 10",
+   "Add length and width and multiply by 2",
+   "Multiply length by width only"
+  ],
+  "seen_ratio": 0.42,
+  "seen": false
+ },
+ {
+  "n": 85,
+  "q": "Purpose of tapered insulation on low-slope roofs?",
+  "choices": [
+   "To create positive drainage slope toward roof drains or scuppers",
+   "To increase the R-value at the building perimeter",
+   "To reduce the weight of the roof assembly",
+   "To improve the aesthetic appearance of the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 87,
+  "q": "Wait time before applying second coat of elastomeric coating?",
+  "choices": [
+   "The first coat must be dry to the touch (typically 4-8 hours depending",
+   "10 minutes",
+   "7 days",
+   "No wait time is needed between coats"
+  ],
+  "seen_ratio": 0.479,
+  "seen": false
+ },
+ {
+  "n": 88,
+  "q": "IRC drip edge requirement at eaves and rakes of shingle roofs?",
+  "choices": [
+   "Drip edge is required at eaves and rakes for all asphalt shingle insta",
+   "Drip edge is optional",
+   "Drip edge is only required at the eave",
+   "Drip edge is only required in high-wind zones"
+  ],
+  "seen_ratio": 0.512,
+  "seen": false
+ },
+ {
+  "n": 89,
+  "q": "OSHA portable fire extinguisher travel distance on construction sites?",
+  "choices": [
+   "Fire extinguishers must be accessible within 100 feet of travel distan",
+   "One extinguisher per 500 feet is sufficient",
+   "Fire extinguishers are only required in permanent buildings",
+   "No requirements exist for construction sites"
+  ],
+  "seen_ratio": 0.591,
+  "seen": false
+ },
+ {
+  "n": 90,
+  "q": "Difference between direct and indirect costs in roofing?",
+  "choices": [
+   "Direct costs are tied to a specific project (materials, labor); indire",
+   "Direct costs are labor only; indirect costs are materials only",
+   "They are the same thing",
+   "Direct costs are paid immediately; indirect costs are paid later"
+  ],
+  "seen_ratio": 0.217,
+  "seen": false
+ },
+ {
+  "n": 1151,
+  "q": "Mod bit rolls to order: 4,500 sq ft coverage, 90 per roll, 10% waste?",
+  "choices": [
+   "45 rolls",
+   "50 rolls",
+   "55 rolls",
+   "60 rolls"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 1156,
+  "q": "Tile dead load over 20 squares at 1,000 lb per square?",
+  "choices": [
+   "2,000 pounds",
+   "10,000 pounds",
+   "20,000 pounds",
+   "200,000 pounds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 1175,
+  "q": "Which cost is company overhead rather than direct job cost?",
+  "choices": [
+   "Membrane installed on Job 24",
+   "Annual accounting software used for all projects",
+   "Crew hours charged to Job 24",
+   "A crane rented solely for Job 24"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 1179,
+  "q": "Overhead rate per hour: $240,000 overhead, 12,000 field-labor hours?",
+  "choices": [
+   "$12",
+   "$20",
+   "$24",
+   "$120"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 1183,
+  "q": "Burdened hourly cost: $25 wage with 32% payroll burden?",
+  "choices": [
+   "$8",
+   "$25",
+   "$33",
+   "$57"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 1191,
+  "q": "Lower landed cost: $48 delivered or $45 plus $4 freight?",
+  "choices": [
+   "Supplier B at $45",
+   "Both at $45",
+   "Supplier A at $48",
+   "Both at $49"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 1196,
+  "q": "What distinguishes an OSHA competent person?",
+  "choices": [
+   "The person has the most years of service but no authority",
+   "The person is any worker who attended orientation",
+   "The person can identify existing and predictable hazards and has autho",
+   "The person can correct hazards only after obtaining customer approval"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 1211,
+  "q": "246 boards, 24 per pallet, no partial pallets: pallets needed?",
+  "choices": [
+   "10",
+   "10.25",
+   "11",
+   "12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 1213,
+  "q": "Annual straight-line depreciation: $50,000 cost, $5,000 salvage, five years?",
+  "choices": [
+   "$5,000",
+   "$9,000",
+   "$10,000",
+   "$11,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 1238,
+  "q": "Markup on cost and margin on sales: $75,000 cost, $100,000 price?",
+  "choices": [
+   "25% markup and 33.3% margin",
+   "33.3% markup and 25% margin",
+   "Both are 25%",
+   "Both are 33.3%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 1244,
+  "q": "Estimate at completion: $180,000 actual plus $70,000 forecast?",
+  "choices": [
+   "$110,000",
+   "$180,000",
+   "$250,000",
+   "$310,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 1245,
+  "q": "Cost-to-cost percent complete: $300,000 spent, $750,000 estimated total?",
+  "choices": [
+   "30%",
+   "40%",
+   "45%",
+   "60%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 1246,
+  "q": "Labor-hours per square: 72 squares in 288 labor-hours?",
+  "choices": [
+   "0.25",
+   "4",
+   "72",
+   "216"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 1283,
+  "q": "Deadline to report a work-related fatality to OSHA?",
+  "choices": [
+   "8 hours",
+   "24 hours",
+   "3 calendar days",
+   "30 days"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 1284,
+  "q": "Deadline to report an inpatient hospitalization to OSHA?",
+  "choices": [
+   "8 hours",
+   "24 hours",
+   "7 days",
+   "At the end of the calendar year"
+  ],
+  "seen_ratio": 0.922,
+  "seen": true
+ }
+]

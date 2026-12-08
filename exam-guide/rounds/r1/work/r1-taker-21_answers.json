@@ -1,0 +1,277 @@
+{
+"3": {
+"answer": "Built-up roofing (BUR)",
+"basis": "sheet",
+"loc": "6 BUR, What BUR is"
+},
+"5": {
+"answer": "Use an underlayment system permitted by FBC Section 1518.2 and the applicable product approval",
+"basis": "sheet",
+"loc": "Practice-test notes, HVHZ reroof underlayment (FBC 1518.2)"
+},
+"7": {
+"answer": "Use the applicable FBC wind-speed map for the site's location and risk category",
+"basis": "reasoned",
+"loc": "15 Code and HVHZ, wind speed map FBC 1609.3"
+},
+"9": {
+"answer": "The shingle's product approval and manufacturer installation instructions",
+"basis": "guess",
+"loc": "2 Asphalt shingles, manufacturer instructions govern"
+},
+"10": {
+"answer": "No need for gravel surfacing and improved flexibility at low temperatures",
+"basis": "reasoned",
+"loc": "7 Mod bit, modifiers improve low-temp flexibility"
+},
+"11": {
+"answer": "3 feet",
+"basis": "sheet",
+"loc": "14 OSHA, ladders 3 ft above landing"
+},
+"12": {
+"answer": "The approved tile-system product approval and the attachment needed for the calculated design pressures",
+"basis": "sheet",
+"loc": "4 Tile, product approval and tested uplift attachment"
+},
+"15": {
+"answer": "To serve as the structural base for roofing materials",
+"basis": "sheet",
+"loc": "5 Low-slope basics, deck is structural base"
+},
+"16": {
+"answer": "4:12",
+"basis": "reasoned",
+"loc": "2 Asphalt shingles, NRCA normal application min 4:12"
+},
+"19": {
+"answer": "6 feet",
+"basis": "sheet",
+"loc": "14 OSHA, fall protection trigger 6 ft"
+},
+"20": {
+"answer": "To direct water away from fascia and into gutters",
+"basis": "guess",
+"loc": "2 Asphalt shingles, drip edge"
+},
+"21": {
+"answer": "24 squares",
+"basis": "sheet",
+"loc": "1 Math, a square = 100 sq ft"
+},
+"22": {
+"answer": "Self-adhering modified bitumen membrane",
+"basis": "guess",
+"loc": "4 Tile, underlayment"
+},
+"23": {
+"answer": "4 layers of felt alternating with 4 layers of bitumen",
+"basis": "guess",
+"loc": "6 BUR, felt never touches felt"
+},
+"24": {
+"answer": "To divert water around a chimney or obstruction",
+"basis": "sheet",
+"loc": "2 Asphalt shingles, cricket"
+},
+"26": {
+"answer": "Just below the adhesive strip in the manufacturer's nailing line",
+"basis": "reasoned",
+"loc": "2 Asphalt shingles, nail line (manufacturer line above cutouts)"
+},
+"27": {
+"answer": "15%",
+"basis": "sheet",
+"loc": "5 Low-slope basics, deck moisture 15%"
+},
+"28": {
+"answer": "Enhanced flexibility and elasticity, especially in cold temperatures",
+"basis": "sheet",
+"loc": "7 Mod bit, SBS modifier"
+},
+"29": {
+"answer": "Ice and water shield (self-adhering membrane)",
+"basis": "sheet",
+"loc": "2 Asphalt shingles, ice and water membrane"
+},
+"30": {
+"answer": "6 feet",
+"basis": "sheet",
+"loc": "14 OSHA, free fall 6 ft max"
+},
+"31": {
+"answer": "18 inches",
+"basis": "guess",
+"loc": "14 OSHA, no walkway width stated"
+},
+"32": {
+"answer": "Class B (flammable liquids)",
+"basis": "reasoned",
+"loc": "14 OSHA, 10B extinguisher is a flammable liquids rating"
+},
+"33": {
+"answer": "5 inches",
+"basis": "reasoned",
+"loc": "1 Math / 2 Shingles, 12 in shingle at 5 in exposure"
+},
+"34": {
+"answer": "ASTM D3161 Class F or ASTM D7158 Class H",
+"basis": "reasoned",
+"loc": "2 Asphalt shingles, wind classes D3161 F / D7158 H"
+},
+"35": {
+"answer": "6 nails per shingle",
+"basis": "guess",
+"loc": "2 Asphalt shingles, nails per shingle 4 statewide, 6 HVHZ"
+},
+"36": {
+"answer": "Self-adhering polymer-modified bitumen underlayment or approved alternative",
+"basis": "guess",
+"loc": "2 Asphalt shingles, underlayment"
+},
+"37": {
+"answer": "8d ring-shank nails at 6 inches on center at edges and 6 inches in the field",
+"basis": "reasoned",
+"loc": "2 Asphalt shingles, HVHZ deck nails 8d ring shank 6 in o.c."
+},
+"38": {
+"answer": "At least 24 inches past the interior face of the exterior wall",
+"basis": "sheet",
+"loc": "2 Asphalt shingles, 24 in inside the wall line rule"
+},
+"39": {
+"answer": "2 inches",
+"basis": "reasoned",
+"loc": "2 Asphalt shingles, 12 in shingle 5 in exposure = 2 in head lap"
+},
+"40": {
+"answer": "Ice barrier (self-adhering polymer-modified bitumen)",
+"basis": "guess",
+"loc": "2 Asphalt shingles, valleys"
+},
+"41": {
+"answer": "1 layer",
+"basis": "reasoned",
+"loc": "2 Asphalt shingles, existing layers MAX 1, tear off at 2"
+},
+"43": {
+"answer": "18 inches",
+"basis": "sheet",
+"loc": "14 OSHA, scaffold platform min 18 in"
+},
+"44": {
+"answer": "7/16 inch",
+"basis": "sheet",
+"loc": "Practice-test notes, sheathing 7/16 in on 24 in span"
+},
+"45": {
+"answer": "Before each use",
+"basis": "sheet",
+"loc": "14 OSHA, inspect before each use"
+},
+"46": {
+"answer": "4 inches",
+"basis": "guess",
+"loc": "2 Asphalt shingles, self-adhered laps 3.5 in side"
+},
+"47": {
+"answer": "6 feet from the edge",
+"basis": "sheet",
+"loc": "14 OSHA, warning line min 6 ft"
+},
+"48": {
+"answer": "14 inches",
+"basis": "sheet",
+"loc": "14 OSHA, rung spacing 10 to 14 in"
+},
+"49": {
+"answer": "Above 300\u00b0F",
+"basis": "guess",
+"loc": "14 OSHA, no hot asphalt temperature stated"
+},
+"50": {
+"answer": "39-45 inches",
+"basis": "sheet",
+"loc": "14 OSHA, guardrail top rail 39 to 45 in"
+},
+"51": {
+"answer": "Asphalt and coal tar pitch",
+"basis": "sheet",
+"loc": "6 BUR, coal tar pitch and asphalt"
+},
+"52": {
+"answer": "4 plies",
+"basis": "guess",
+"loc": "6 BUR, plies"
+},
+"53": {
+"answer": "To provide a thick final layer of bitumen for embedding aggregate surfacing",
+"basis": "reasoned",
+"loc": "6 BUR, flood coat and embedded gravel"
+},
+"54": {
+"answer": "1/4:12",
+"basis": "sheet",
+"loc": "6 BUR, slope MIN 1/4:12"
+},
+"55": {
+"answer": "PVC (polyvinyl chloride)",
+"basis": "sheet",
+"loc": "8 Single-ply, PVC and KEE resist grease"
+},
+"59": {
+"answer": "1 inch",
+"basis": "sheet",
+"loc": "14 OSHA, plank gaps MAX 1 in"
+},
+"60": {
+"answer": "To prevent moisture from migrating into the insulation from inside the building",
+"basis": "reasoned",
+"loc": "5 Low-slope basics, vapor retarder"
+},
+"61": {
+"answer": "106 squares",
+"basis": "sheet",
+"loc": "1 Math, 9600 x 1.10 / 100"
+},
+"62": {
+"answer": "Polyisocyanurate (polyiso)",
+"basis": "sheet",
+"loc": "5 Low-slope basics, polyiso R per inch"
+},
+"63": {
+"answer": "1 primary drain plus 1 overflow drain or scupper",
+"basis": "reasoned",
+"loc": "12 Gutters and drains, overflow above low point"
+},
+"64": {
+"answer": "A 10 ft \u00d7 10 ft area (100 square feet)",
+"basis": "sheet",
+"loc": "1 Math, a square = 100 sq ft"
+},
+"65": {
+"answer": "53 squares",
+"basis": "sheet",
+"loc": "1 Math, 4800 x 1.10 / 100"
+},
+"66": {
+"answer": "19.25 squares",
+"basis": "sheet",
+"loc": "1 Math, area / 100"
+},
+"67": {
+"answer": "1:4 ratio (1 foot out for every 4 feet of height)",
+"basis": "sheet",
+"loc": "14 OSHA, ladder base 1/4 working height"
+},
+"68": {
+"answer": "1/150 of the attic floor area",
+"basis": "sheet",
+"loc": "2 Asphalt shingles, venting 1/150"
+},
+"69": {
+"answer": "Step flashing",
+"basis": "sheet",
+"loc": "2 Asphalt shingles, step flashing"
+}
+}

@@ -1,0 +1,626 @@
+[
+ {
+  "n": 1,
+  "q": "Foundation wall retains earth with high water table. What system is required?",
+  "choices": [
+   "Asphalt dampproofing",
+   "Waterproofing resisting hydrostatic pressure",
+   "Perimeter drain only",
+   "Interior parging"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Housewrap lapped so upper wrap runs behind the window head flashing. Result?",
+  "choices": [
+   "Nothing, sealant handles it",
+   "Attachment compromised",
+   "Water directed into the wall behind the flashing",
+   "Vapor retarder doubled"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Why is backer rod put in a sealant joint?",
+  "choices": [
+   "Increase adhesion at joint bottom",
+   "Control depth and prevent three-sided adhesion",
+   "Reduce primer",
+   "Primary water barrier"
+  ],
+  "seen_ratio": 0.889,
+  "seen": true
+ },
+ {
+  "n": 4,
+  "q": "Masonry through-wall flashing lacks end dams and weeps are blocked. What happens?",
+  "choices": [
+   "Nothing if membrane continuous",
+   "Replace with sealant",
+   "Fire rating lost",
+   "Water runs off the ends into the wall and cannot exit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Minimum slope for asphalt shingles and underlayment for 2:12 to under 4:12 slopes?",
+  "choices": [
+   "1:12, one Type II felt",
+   "2:12, two underlayment layers or self-adhering polymer-modified bitumen",
+   "3:12, one synthetic",
+   "4:12, hot-mopped Type IV"
+  ],
+  "seen_ratio": 0.439,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Which ASTM E108 / UL 790 class gives highest protection against severe fire exposure?",
+  "choices": [
+   "Class C",
+   "Class B",
+   "Non-classified",
+   "Class A"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Highest UL 2218 impact class and its test?",
+  "choices": [
+   "Class 4, 2-in steel ball dropped 20 ft twice",
+   "Class 1, 1.25-in ball from 10 ft",
+   "Class 3, air cannon ice",
+   "Class 4, 150 mph projectile"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Difference between ASTM D3161 Class F and ASTM D7158 Class H?",
+  "choices": [
+   "Debris impact vs water",
+   "Low-slope vs clay tile",
+   "D3161 F fan wind to 110 mph; D7158 H uplift to 150 mph",
+   "60 mph tab vs peel"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "A written dimension conflicts with a scaled one on a plan. Which governs?",
+  "choices": [
+   "Written dimension",
+   "Scaled",
+   "Depends on framing",
+   "Neither"
+  ],
+  "seen_ratio": 0.243,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "What does T.O.P. mean on a section, and how is it used?",
+  "choices": [
+   "Truss on-center pitch",
+   "Total operating pressure",
+   "Top of Parapet, used for parapet flashing and coping",
+   "Thermal overlap protection"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Primary function of a roof cricket or saddle?",
+  "choices": [
+   "Decorative ridge trim",
+   "Divert runoff around high side of a curb or chimney",
+   "Seismic bracing",
+   "Drainage sleeve"
+  ],
+  "seen_ratio": 0.427,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Minimum RTU curb height above finished membrane per NRCA?",
+  "choices": [
+   "2 in above deck",
+   "4 in with cant",
+   "6 in from joist flange",
+   "8 in above finished membrane"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "A 28-ft extension ladder near a service drop. Which ladder rule applies?",
+  "choices": [
+   "1926.1053(b)(12) nonconductive side rails",
+   "Aluminum fine if grounded",
+   "No rule under 600 V",
+   "Fixed ladders only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Debris dropped 26 ft to a dumpster outside the walls. What does 1926.252 require?",
+  "choices": [
+   "Ground spotter only",
+   "Enclosed chute for drops over 20 ft",
+   "Nothing",
+   "Mid-drop net"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Six hours a day dry-cutting concrete tile outdoors. Which control meets 1926.1153?",
+  "choices": [
+   "None, outdoors",
+   "N95 any duration",
+   "Water-fed saw, respirator over 4 hr/day, written plan",
+   "Air monitoring only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Hospital in-patient admission after a struck-by injury. What reporting applies under federal OSHA timing?",
+  "choices": [
+   "None unless death",
+   "Within 8 hours",
+   "300 log only",
+   "Within 24 hours"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Fixed overhead $210,000 and 30% gross margin. Break-even revenue?",
+  "choices": [
+   "$700,000",
+   "$630,000",
+   "$147,000",
+   "$273,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Same firm wants $120,000 net profit. Revenue needed?",
+  "choices": [
+   "$830,000",
+   "$1,100,000",
+   "$400,000",
+   "$1,000,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "From $180,000 overhead, what lowers break-even more: $20,000 overhead cut or margin 28% to 32%?",
+  "choices": [
+   "Overhead cut",
+   "Identical",
+   "Margin increase",
+   "Neither"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Supplier terms 2/10 net 30. Annualized cost of skipping the discount?",
+  "choices": [
+   "About 2%",
+   "About 37%",
+   "About 24%",
+   "About 12%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Depreciation on a salesperson's car is charged where?",
+  "choices": [
+   "Direct job costs",
+   "Largest job's project management",
+   "General and administrative overhead",
+   "Distribution"
+  ],
+  "seen_ratio": 0.349,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Current assets $210,000, current liabilities $240,000. What does it show?",
+  "choices": [
+   "Working capital +$30,000, ratio 1.14",
+   "Nothing",
+   "Ratio 1.14 is strong",
+   "Working capital -$30,000, ratio about 0.88"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "PFAS: 6-ft lanyard, 3.5-ft decel, 1-ft harness stretch, 6-ft height, 2-ft buffer. Clearance needed?",
+  "choices": [
+   "14.5 ft",
+   "12 ft",
+   "18.5 ft",
+   "22 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Under California rules, residential roofing 0:12 to 7:12 requires fall protection at what height?",
+  "choices": [
+   "20 ft",
+   "Federal only",
+   "Roof jacks above 20 ft",
+   "6 ft or more"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Residential roof steeper than 7:12 with eave 5 ft above grade. Is fall protection required in that California rule?",
+  "choices": [
+   "No, under 6 ft",
+   "Yes, regardless of height",
+   "Warning line only",
+   "Only at 20 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Tear-off of 1972 commercial BUR with untested felts. Asbestos position?",
+  "choices": [
+   "Presume asbestos-containing if pre-1981 until rebutted",
+   "Treat as non-asbestos",
+   "Only pre-1950",
+   "No testing on commercial"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Table 1 control for cutting concrete roof tile with a handheld saw?",
+  "choices": [
+   "Dry blade",
+   "Integrated water delivery to blade",
+   "N95 alone",
+   "Drop cloth"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Unknown grey fibrous board found under a 1968 membrane. Correct response?",
+  "choices": [
+   "Bag as debris",
+   "Keep tearing off wet",
+   "Stop, isolate, treat as hazardous until sampled, notify owner in writing",
+   "Rely on owner"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "At 97F on a reroof, which heat rule is correct under California 3395?",
+  "choices": [
+   "Fixed 10-min rest every 2 hr",
+   "Shut down above 95F",
+   "High-heat procedures and on-demand 5-min cool-down rest",
+   "Nothing until 100F"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "California rules for hot bitumen kettle placement and extinguishers?",
+  "choices": [
+   "On roof, 10-A:B:C within 50 ft",
+   "Garage with exhaust",
+   "Within 5 ft of exits",
+   "Outdoors 25 ft from exits and combustibles, chocked, attendant within 25 ft, two 20-B:C"
+  ],
+  "seen_ratio": 0.403,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "PPE rule to prevent molten bitumen burns on legs?",
+  "choices": [
+   "Pants outside high-top leather boots",
+   "Pants tucked and taped",
+   "Nylon pants, running shoes",
+   "Short sleeves"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Minimum clearance from 12 kV overhead line for roofers and aluminum ladders?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "10 ft",
+   "8 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Extension ladder to a roof landing 16 ft up. Base placement and rail extension?",
+  "choices": [
+   "6 ft out, 48 in above ridge",
+   "2 ft out, flush",
+   "5.3 ft, 12 in",
+   "About one-quarter length, rails at least 36 in above landing"
+  ],
+  "seen_ratio": 0.327,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Roof brackets on steep-slope tear-off. Required fastening?",
+  "choices": [
+   "1-1/4 in nails into OSB",
+   "16d nails into rafters or truss chords",
+   "Adhesive and staples",
+   "C-clamps to drip edge"
+  ],
+  "seen_ratio": 0.383,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Construction fall protection trigger height and top-rail force?",
+  "choices": [
+   "6 ft and 200 lb",
+   "4 ft and 150 lb",
+   "10 ft and 300 lb",
+   "8 ft and 250 lb"
+  ],
+  "seen_ratio": 0.512,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "PFAS anchorage strength and maximum arrest force?",
+  "choices": [
+   "2,500 and 900 lb",
+   "3,600 and 1,200",
+   "5,000 lb (or 2:1 engineered) and 1,800 lb",
+   "10,000 and 2,400"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Warning line setback and monitor rule on a low-slope roof?",
+  "choices": [
+   "3 ft, flags every 10 ft",
+   "15 ft, flags every 12 ft",
+   "45 in rigging",
+   "6 ft (10 ft if equipment perpendicular), monitor alone on roofs 50 ft or less wide"
+  ],
+  "seen_ratio": 0.452,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Ladder to eave 20 ft up: base setback and rail extension?",
+  "choices": [
+   "4 ft, 24 in",
+   "5 ft, 36 in",
+   "6 ft, 42 in",
+   "3 ft, flush"
+  ],
+  "seen_ratio": 0.746,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Kettle placement, attendant and extinguisher requirement?",
+  "choices": [
+   "10 ft from doors, 5:B:C",
+   "15 ft from walls, water",
+   "Against building, two water",
+   "25 ft from openings, attendant within 25 ft, 20:B:C or two 10:B:C"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Required watch after torch-applied membrane work?",
+  "choices": [
+   "Continuous 2-hr fire watch with thermal camera",
+   "15-min flashlight sweep",
+   "Hose seams",
+   "Powder and unattended alarm"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Field squares to order for 4,250 sq ft with 15% waste?",
+  "choices": [
+   "42.50",
+   "44.63",
+   "48.88",
+   "51.00"
+  ],
+  "seen_ratio": 0.376,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Bundles per square for heavy designer shingles at 450 lb per square?",
+  "choices": [
+   "4 or 5",
+   "2",
+   "3",
+   "6 or 8"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Shingle nails per shingle for design wind over 110 mph?",
+  "choices": [
+   "2",
+   "4 above top edge",
+   "4 through tabs",
+   "6"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Rolls needed for 30 squares: synthetic vs #30 felt?",
+  "choices": [
+   "6 vs 10",
+   "4 synthetic vs 15 felt",
+   "10 vs 30",
+   "3 each"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Step flashing dimensions and fastening?",
+  "choices": [
+   "2x2 nailed to deck and wall",
+   "4x4, length = exposure plus 2 in, nailed only to deck",
+   "8x8 loose",
+   "10-ft runner into studs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Width of penetration at which a roof cricket is required?",
+  "choices": [
+   "Chimney over 48 in above 8:12",
+   "Over 12 in",
+   "Over 30 in",
+   "Never with mod bit"
+  ],
+  "seen_ratio": 0.41,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Minimum base flashing height at low-slope parapets and curbs per NRCA?",
+  "choices": [
+   "2 in above deck",
+   "4 in above underlayment",
+   "6 in above scupper",
+   "8 in above finished membrane"
+  ],
+  "seen_ratio": 0.341,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Sheet-metal open valley specification?",
+  "choices": [
+   "24 in wide, 1-in center rib, 4-6 in channel",
+   "10 in flat",
+   "36 in lead",
+   "12 in runner"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Asphalt types for BUR field plies and vertical parapet flashing in a hot climate?",
+  "choices": [
+   "I field, II flashing",
+   "III field, IV flashing",
+   "II field, I flashing",
+   "Coal tar I"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "EVT target for hand mopping asphalt and tolerance?",
+  "choices": [
+   "25 cP, 50F",
+   "75 cP, 10F",
+   "250 cP, 35F",
+   "125 cP, 25F"
+  ],
+  "seen_ratio": 0.305,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "What happens when asphalt is overheated?",
+  "choices": [
+   "Volatile oils boil off and lower softening point",
+   "Brittle thermoset",
+   "Flash point drops",
+   "Viscosity above 500 cP"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Starter widths and exposure for 4-ply fiberglass BUR with 36-in rolls?",
+  "choices": [
+   "12/24/36, 11-1/3",
+   "6/12/18/24, 6",
+   "9/18/27/36, 8-1/2",
+   "18/36, 17"
+  ],
+  "seen_ratio": 0.439,
+  "seen": false
+ }
+]

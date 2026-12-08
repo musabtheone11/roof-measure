@@ -1,0 +1,272 @@
+{
+ "1": {
+  "answer": "100 square feet",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "1 Roofing math: Step by step"
+ },
+ "2": {
+  "answer": "3 bundles",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "1 Roofing math: Step by step"
+ },
+ "3": {
+  "answer": "ASTM D3462",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles: The shingle itself"
+ },
+ "4": {
+  "answer": "2 units vertical in 12 units horizontal (2:12)",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "2 Asphalt shingles: Slope and deck (FBC 2:12 code minimum; IRC not in guide)"
+ },
+ "5": {
+  "answer": "24 inches",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles: Underlayment (24 in rule is IRC/IBC)"
+ },
+ "6": {
+  "answer": "ASTM D1970",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles: Underlayment"
+ },
+ "7": {
+  "answer": "ASTM E108 or UL 790",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "15 Code and HVHZ: practice list (UL 790 / ASTM E108)"
+ },
+ "8": {
+  "answer": "4 squares",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "1 Roofing math: Formulas that get asked"
+ },
+ "9": {
+  "answer": "Compatible with each other and the building",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "none; guide silent, other options obviously wrong"
+ },
+ "10": {
+  "answer": "Two layers: 19 in starter, 36 in sheets lapped 19 in",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles: Underlayment (two-layer method, 19 in laps)"
+ },
+ "11": {
+  "answer": "ASTM D7158 (classifications D, G, or H)",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles: The shingle itself"
+ },
+ "12": {
+  "answer": "Through roofing and 3/4 in into sheathing or through it",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles: Nails and fastening"
+ },
+ "17": {
+  "answer": "1/4 unit vertical in 12 units horizontal (1/4:12)",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "10 Metal roofing: Minimums and maximums"
+ },
+ "18": {
+  "answer": "4:12",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "3 Wood/slate: Minimums and maximums"
+ },
+ "19": {
+  "answer": "1/4:12 (2-percent slope)",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "7 Modified bitumen: Minimums and maximums"
+ },
+ "20": {
+  "answer": "13.4 squares",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "1 Roofing math: Step by step"
+ },
+ "21": {
+  "answer": "Department of Business and Professional Regulation (DBPR) through the Construction Industry Licensing Board (CILB)",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "none; guide silent"
+ },
+ "22": {
+  "answer": "CCC",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "none; guide silent"
+ },
+ "23": {
+  "answer": "70%",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "0 Start here: The exam"
+ },
+ "24": {
+  "answer": "Certified contractors hold a statewide license; Registered contractors hold a local license",
+  "idx": 2,
+  "basis": "guess",
+  "loc": "none; guide silent"
+ },
+ "26": {
+  "answer": "Miami-Dade and Broward Counties only",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "0 Start here (HVHZ = Miami-Dade and Broward only); 15 Code and HVHZ"
+ },
+ "29": {
+  "answer": "Use an underlayment system permitted by FBC Section 1518.2 and the applicable product approval",
+  "idx": 2,
+  "basis": "reasoned",
+  "loc": "15 Code and HVHZ: Reroofing (FBC 1507.1.1 or 1518.2 per product approval)"
+ },
+ "30": {
+  "answer": "6 feet",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Safety: Minimums and maximums (6 ft trigger)"
+ },
+ "31": {
+  "answer": "Use the applicable FBC wind-speed map for the site's location and risk category",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "15 Code and HVHZ: wind speed figures 1609.3"
+ },
+ "32": {
+  "answer": "EPDM (Ethylene Propylene Diene Monomer)",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "8 Single-ply: Thermoset vs thermoplastic"
+ },
+ "33": {
+  "answer": "The shingle's product approval and manufacturer installation instructions",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "none; guide has no universal exposure rule, distractors say universal"
+ },
+ "34": {
+  "answer": "No need for gravel surfacing and improved flexibility at low temperatures",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "7 Modified bitumen: What it is (modifiers improve low-temperature flexibility)"
+ },
+ "35": {
+  "answer": "3 feet",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Safety: Ladders (3 ft above landing)"
+ },
+ "36": {
+  "answer": "The approved tile-system product approval and the attachment needed for the calculated design pressures",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "4 Tile: Fastening (product approval, tested attachment)"
+ },
+ "37": {
+  "answer": "The statutory Florida Homeowners' Construction Recovery Fund notice",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "none; guide silent"
+ },
+ "39": {
+  "answer": "A first-degree misdemeanor (up to $1,000 fine and/or 1 year in jail); repeat offense",
+  "idx": 2,
+  "basis": "guess",
+  "loc": "none; guide silent"
+ },
+ "40": {
+  "answer": "To determine the resistance of the roof assembly to negative (uplift) wind pressure",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "8 Single-ply: Thermoset vs thermoplastic (FM 4474 and UL 580 uplift tests)"
+ },
+ "41": {
+  "answer": "6 feet",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Safety: Minimums and maximums"
+ },
+ "42": {
+  "answer": "6 feet",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Safety: Fall protection (warning line 6 ft)"
+ },
+ "43": {
+  "answer": "On low-slope roofs, often combined with a warning line system",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Safety: Fall protection (monitor, low-slope)"
+ },
+ "44": {
+  "answer": "To limit the arresting forces on the body during a fall",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "14 Safety: only gives 3.5 ft max deceleration; purpose not stated"
+ },
+ "45": {
+  "answer": "5,000 pounds",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "14 Safety: Minimums and maximums (5,000 lb)"
+ },
+ "46": {
+  "answer": "Dark roof surfaces and reflected sun greatly raise rooftop temperatures",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "none; guide silent on heat stress"
+ },
+ "48": {
+  "answer": "Stop, inspect for concealed fire, and keep a fire watch and extinguisher ready",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "7 Mod bit: torch safety (extinguisher at torch, 2-hour fire watch)"
+ },
+ "49": {
+  "answer": "200 pounds",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "14 Safety: Minimums and maximums (200 lb)"
+ },
+ "50": {
+  "answer": "3 feet",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Safety: Ladders (3 ft)"
+ },
+ "51": {
+  "answer": "The slope prevents a worker from self-arresting before reaching the edge",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "14 Safety: steep roofs need guardrail, net or arrest; reason not stated"
+ },
+ "52": {
+  "answer": "Respirable crystalline silica dust",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Safety: PPE and health (silica, cut tile wet)"
+ },
+ "53": {
+  "answer": "Stop work and move the crew off the roof to a safe location",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "none; guide silent on lightning"
+ },
+ "54": {
+  "answer": "A cover, guardrail, or personal fall arrest system",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "14 Safety: Fall protection (holes 2 in+ need covers, guardrail or arrest)"
+ }
+}

@@ -1,0 +1,317 @@
+[
+ {
+  "ref": "r1-taker-13-17",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart P App B, B-1.2(3), B-1.3(2)",
+  "note": "App B: support or shield extends 18 in above top of vertical side."
+ },
+ {
+  "ref": "r1-r1-taker-36-18",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.113-130 notes; RC&E p.353",
+  "note": "Books name bituminous, polyethylene, base sheets; full material list not found."
+ },
+ {
+  "ref": "r1-taker-10-03",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926.21; R46 notes",
+  "note": "No toolbox talk definition found in 1926 or book notes."
+ },
+ {
+  "ref": "r1-r1-taker-04-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC ch 15/16; book index",
+  "note": "Louisiana IBC wind map is outside Florida books and FBC."
+ },
+ {
+  "ref": "r1-r1-taker-12-34",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.706(a)(2), (b)",
+  "note": "Zone = wall height plus 4 ft, full length; walls over 8 ft braced."
+ },
+ {
+  "ref": "r1-r1-taker-60-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.8.1 (reserved); RC&E p.30-32",
+  "note": "No source found on roll roofing as sheathing under wood shingles."
+ },
+ {
+  "ref": "r1-r1-taker-35-19",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's p.494-495; FBC ch 15",
+  "note": "Books give 93% radiant heat flow only; 0.9/0.1 values not found."
+ },
+ {
+  "ref": "r1-taker-40-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.502(k)(1),(4); 1926.32(f)",
+  "note": "Qualified person prepares plan; competent person supervises implementation.",
+  "corrected_fact": "Fall protection plan: prepared and changed by a qualified person; its implementation is supervised by a competent person."
+ },
+ {
+  "ref": "r1-r1-taker-17-39",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(d)(17)",
+  "note": "Harness attachment at center of back near shoulder level, or above head.",
+  "corrected_fact": "Harness fall arrest attachment point: center of the back near shoulder level, or above the head."
+ },
+ {
+  "ref": "r1-r1-taker-21-23",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "RC&E p.287-289; Eq. 10-1",
+  "note": "Four-ply system and 8.5 in exposure in RC&E; mopping count standard practice."
+ },
+ {
+  "ref": "r1-taker-14-55",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 p.137; FBC 1503.4",
+  "note": "Siphonic drains not found in books; drains sized by FBC Plumbing ch 11."
+ },
+ {
+  "ref": "r1-r1-taker-53-07",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Walker's p.32-34 overhead",
+  "note": "Home office overhead = G&A; job overhead is part of job cost.",
+  "corrected_fact": "Company (G&A) overhead covers office costs; job overhead (site supervision, job facilities) is carried in the job's cost."
+ },
+ {
+  "ref": "r1-taker-23-14",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "Walker's p.48-49 definitions",
+  "note": "Liquidated Damages is defined in Walker's contract terms; in scope."
+ },
+ {
+  "ref": "r1-r1-taker-12-08",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.302(a)(1); 1926.404(f)(7)(iv)",
+  "note": "Double-insulated tools need not be grounded; must be distinctively marked.",
+  "corrected_fact": "Double-insulated tools need not be grounded but must be marked as double insulated."
+ },
+ {
+  "ref": "r1-r1-taker-56-41",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.651(l)",
+  "note": "Rule is 651(l): guardrails where walkways 6 ft or more above lower level.",
+  "corrected_fact": "Walkways required where workers cross excavations; guardrails where walkway is 6 ft or more above the lower level."
+ },
+ {
+  "ref": "r1-r1-taker-35-17",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's p.494-495 notes",
+  "note": "Reflective insulation definition not found beyond 93% radiation note."
+ },
+ {
+  "ref": "r1-r1-taker-56-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.500(a)(1) exception",
+  "note": "Exception is in (a)(1), not (a)(2)(ii); otherwise correct."
+ },
+ {
+  "ref": "r1-r1-taker-09-19",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSH Act sec. 5(a)(1)",
+  "note": "Matches statute: workplace free of recognized hazards causing death or serious harm."
+ },
+ {
+  "ref": "r1-r1-taker-64-17",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p.101; R46/FBC notes",
+  "note": "No source found linking flange pull-away to material incompatibility."
+ },
+ {
+  "ref": "r1-r1-taker-26-01",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.755(a)(1)",
+  "note": "All columns anchored by minimum 4 anchor rods."
+ },
+ {
+  "ref": "r1-r1-taker-09-43",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSH Act sec. 17(k)",
+  "note": "Matches statute; employer knew or with reasonable diligence could know."
+ },
+ {
+  "ref": "r1-taker-25-10",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.86-130 notes",
+  "note": "Mixed-humid climate guidance not found in books."
+ },
+ {
+  "ref": "r1-r1-taker-55-46",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(d)(14)",
+  "note": "Ropes and webbing in lanyards, lifelines, harnesses must be synthetic."
+ },
+ {
+  "ref": "r1-r1-taker-50-51",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.190-191; RC&E p.289-290",
+  "note": "Books cover EVT and D312 types; overheating effect on softening point not found."
+ },
+ {
+  "ref": "r1-r1-taker-31-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.451(b)(2)",
+  "note": "Platforms and walkways at least 18 in wide; narrow areas as wide as feasible."
+ },
+ {
+  "ref": "r1-r1-taker-08-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RAS 118-120 sec 3.03; FBC 1507.3",
+  "note": "Book notes do not give 18 in, 8 in, 1/8 in per 12 values."
+ },
+ {
+  "ref": "r1-r1-taker-08-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.4; R158 notes",
+  "note": "Ice and water at eaves not a Florida book or FBC rule found."
+ },
+ {
+  "ref": "r1-taker-25-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.86; R158 p.388",
+  "note": "Books mention acoustic decks only; absorb vs reflect claim not found."
+ },
+ {
+  "ref": "r1-r1-taker-54-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.1153(c)(2)(ii) and Table 1",
+  "note": "Run per maker's instructions; water flow enough to minimize visible dust.",
+  "corrected_fact": "Table 1 tools: operate and maintain per maker's instructions to minimize dust; wet methods need enough water flow to minimize visible dust."
+ },
+ {
+  "ref": "r1-taker-59-24",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E roll roofing p.122-127",
+  "note": "No service-life ranking for roll roofing found in books."
+ },
+ {
+  "ref": "r1-r1-taker-24-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC ch 15; 11-book index",
+  "note": "IRC R310 egress openings not in the 11 books or roofing code."
+ },
+ {
+  "ref": "r1-r1-taker-48-47",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA arch manual index",
+  "note": "HVAC duct fabrication is not in the architectural sheet metal manual."
+ },
+ {
+  "ref": "r1-r1-taker-48-52",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95 SMACNA notes",
+  "note": "Trammel not found in SMACNA or other book notes."
+ },
+ {
+  "ref": "r1-taker-30-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R159 notes; 1926.500(b)",
+  "note": "NRCA low-slope 3:12 or less; OSHA low-slope 4:12 or less."
+ },
+ {
+  "ref": "r1-r1-taker-33-18",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.7; 1518.7.3.2",
+  "note": "Code sets no exposure number; defers to maker and product approval."
+ },
+ {
+  "ref": "r1-r1-taker-42-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E p.315-318 repair notes",
+  "note": "Midfield repair term not found in books."
+ },
+ {
+  "ref": "r1-r1-taker-48-53",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's p.44-49 contract documents",
+  "note": "Drawings vs specifications precedence rule not found in notes."
+ },
+ {
+  "ref": "r1-taker-30-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC ch 15 text; book notes",
+  "note": "Hurricane clips not found in FBC ch 15 or the book notes."
+ },
+ {
+  "ref": "r1-taker-30-03",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1518.2",
+  "note": "1518.2 lists D226, D1970, D4869, D6757, D8257 options; HVHZ needs approval."
+ },
+ {
+  "ref": "r1-r1-taker-08-16",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926.251",
+  "note": "No rule found on looping rope back on itself or trial lifts."
+ },
+ {
+  "ref": "r1-r1-taker-54-22",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1153(d)(3)(iv)",
+  "note": "Triggers: production, process, control equipment, personnel, work practices.",
+  "corrected_fact": "Reassess silica exposure when production, process, controls, personnel or work practices may cause exposure at or above the action level."
+ },
+ {
+  "ref": "r1-taker-39-41",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.602(d); 1910.178(l)(4)(iii)",
+  "note": "602(d) adopts 1910.178(l); evaluation at least every 3 years."
+ },
+ {
+  "ref": "r1-r1-taker-04-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R159 p.63; FBC 1507.2.8.3",
+  "note": "Drip edge covered in NRCA and FBC; function statement standard."
+ },
+ {
+  "ref": "r1-r1-taker-11-13",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926.1053(a)(1)(ii)",
+  "note": "Construction rule also uses 250 lb loads; answerable in scope."
+ }
+]

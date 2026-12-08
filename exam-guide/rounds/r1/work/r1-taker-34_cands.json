@@ -1,0 +1,542 @@
+[
+ {
+  "n": 46,
+  "q": "What protection does galvanizing give steel?",
+  "choices": [
+   "A temporary wax that must be removed before any service",
+   "A metallurgically bonded zinc coating that offers barrier and sacrificial protection",
+   "No corrosion benefit beyond aesthetics",
+   "A pure aluminum anodize identical to architectural aluminum finishes"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Common cause of paint peeling on galvanized steel?",
+  "choices": [
+   "Measuring DFT as specified",
+   "Applying within the product's temperature range",
+   "Inadequate surface preparation, such as failing to remove oils, white rust, or passivation films",
+   "Using a coating system specifically designed for galvanizing"
+  ],
+  "seen_ratio": 0.277,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "What can elastomeric wall coatings do on above-grade masonry?",
+  "choices": [
+   "Convert concrete into structural steel",
+   "Replace structural repair of major moving structural cracks without any other work",
+   "Bridge minor hairline cracks while shedding liquid water when properly applied at specified thickness",
+   "Act as the only below-grade hydrostatic waterproofing on deep basements"
+  ],
+  "seen_ratio": 0.581,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Tank lining selection is based mainly on what?",
+  "choices": [
+   "Whether the coating smells pleasant during application",
+   "The stored chemical, concentration, temperature, and immersion conditions listed in manufacturer chemical resistance guides",
+   "The color preferred by the owner only",
+   "The cheapest coating available regardless of chemistry"
+  ],
+  "seen_ratio": 0.379,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "What is a stripe coat applied to?",
+  "choices": [
+   "Replace abrasive blasting entirely",
+   "Hide holidays after the tank is in chemical service without repair",
+   "Edges, welds, corners, and other irregular surfaces before or between full spray coats to",
+   "Only the center of large flat plates and nowhere else"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Problem caused by amine blush on epoxy if not removed?",
+  "choices": [
+   "Automatic increase in specified DFT",
+   "Poor intercoat adhesion and surface defects",
+   "Elimination of all VOC content",
+   "Conversion of epoxy to galvanizing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Plural-component spray equipment is used for what?",
+  "choices": [
+   "Mixing concrete on site",
+   "Fast-set or high-ratio coatings that must be metered and mixed at the gun rather",
+   "Applying masking tape only",
+   "All single-component waterborne house paints"
+  ],
+  "seen_ratio": 0.42,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Why are polysiloxane coatings specified as exterior finishes?",
+  "choices": [
+   "Zero film thickness requirements",
+   "Cure only underwater at freezing temperatures",
+   "No need for surface preparation on rusty steel",
+   "Excellent weatherability and gloss retention with strong chemical resistance in high-performance systems"
+  ],
+  "seen_ratio": 0.3,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "What is chalking of a coating film?",
+  "choices": [
+   "Complete conversion of the coating into galvanizing",
+   "A measure of wet film thickness only",
+   "Intentional addition of blackboard chalk to the formula",
+   "Formation of a powdery residue on the surface due to binder degradation, often from"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "Surface condition best for inorganic zinc silicate primer?",
+  "choices": [
+   "Abrasive-blasted clean steel with adequate profile as specified (often near-white or white metal)",
+   "Application over thick latex house paint",
+   "Oily mill scale left intact",
+   "Heavy, loose rust scale only wire-brushed lightly with oil remaining"
+  ],
+  "seen_ratio": 0.444,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "What does a thixotropic coating do?",
+  "choices": [
+   "Never change viscosity under any conditions",
+   "Convert automatically to powder coating",
+   "Thin under shear during application and then rebuild viscosity at rest to resist sagging",
+   "Remain water-thin after curing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "Why specify contrasting colors between coats?",
+  "choices": [
+   "To reduce total DFT below specification automatically",
+   "To help applicators and inspectors visually confirm coverage of each coat",
+   "To avoid all surface preparation",
+   "To make holiday detection impossible"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "How do powder coatings differ from liquid coatings?",
+  "choices": [
+   "Applied as dry powder and fused/cured with heat to form a continuous film",
+   "Identical to field-applied moisture-cured urethanes in application method",
+   "Never able to provide corrosion protection",
+   "Always applied underwater without heat"
+  ],
+  "seen_ratio": 0.412,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "What does cathodic disbondment testing evaluate?",
+  "choices": [
+   "Only the paint's odor in storage",
+   "Steel tensile strength after coating",
+   "Loss of adhesion caused by cathodic protection currents and alkaline conditions at defects",
+   "Concrete CSP numbers exclusively"
+  ],
+  "seen_ratio": 0.312,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "Purpose of a mist or tie coat over inorganic zinc?",
+  "choices": [
+   "Remove the zinc primer entirely",
+   "Replace abrasive blasting after the zinc is applied",
+   "Increase steel hardness",
+   "Seal the porous zinc surface and reduce bubbling or pinholing in the subsequent full"
+  ],
+  "seen_ratio": 0.367,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "What is SSPC-SP 1?",
+  "choices": [
+   "Solvent cleaning to remove oil, grease, dirt, and similar soluble contaminants",
+   "Power-tool cleaning to bare metal",
+   "White metal blast cleaning",
+   "Flame cleaning only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 62,
+  "q": "What must white metal blast (SP 5) leave visible?",
+  "choices": [
+   "Nothing; white metal allows 33% staining",
+   "Only loose dirt, while heavy rust may remain",
+   "Only paint, while mill scale may remain intact",
+   "Oil, grease, dust, dirt, mill scale, rust, coating, oxides, corrosion products, and other foreign"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 63,
+  "q": "Staining allowed per unit area under near-white blast (SP 10)?",
+  "choices": [
+   "50%",
+   "0% only, identical to white metal with no distinction",
+   "5%",
+   "33%"
+  ],
+  "seen_ratio": 0.317,
+  "seen": false
+ },
+ {
+  "n": 64,
+  "q": "Staining allowed per unit area under commercial blast (SP 6)?",
+  "choices": [
+   "90% of each unit area",
+   "33% of each unit area",
+   "5% of each unit area",
+   "0% of each unit area"
+  ],
+  "seen_ratio": 0.387,
+  "seen": false
+ },
+ {
+  "n": 65,
+  "q": "What does SSPC-SP 3 power-tool cleaning remove?",
+  "choices": [
+   "Loose mill scale, loose rust, and loose paint by power tools, without necessarily producing",
+   "Only soluble salts by water washing",
+   "All intact mill scale to white metal automatically",
+   "Concrete laitance to CSP 9 exclusively"
+  ],
+  "seen_ratio": 0.391,
+  "seen": false
+ },
+ {
+  "n": 66,
+  "q": "Why does anchor profile on blasted steel matter?",
+  "choices": [
+   "Is identical to dry film thickness",
+   "Always decreases adhesion as profile increases without limit",
+   "Increases surface area and provides mechanical tooth for coating adhesion within the specified range",
+   "Replaces the need for removing oil and grease"
+  ],
+  "seen_ratio": 0.427,
+  "seen": false
+ },
+ {
+  "n": 67,
+  "q": "What is replica tape (Testex) used to measure?",
+  "choices": [
+   "Concrete compressive strength",
+   "Zinc content of galvanizing by percentage",
+   "Surface profile height of abrasive-blasted steel",
+   "Ambient relative humidity only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 68,
+  "q": "What are ICRI concrete surface profiles (CSP) used for?",
+  "choices": [
+   "Visually compare and specify the roughness of prepared concrete surfaces for coatings and overlays",
+   "Measure steel blast cleanliness percentages",
+   "Determine pot life of epoxy coatings",
+   "Rate the fire resistance of steel only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 69,
+  "q": "Thicker polymer coatings on concrete need what profile?",
+  "choices": [
+   "No profile at all if the concrete is new",
+   "Only solvent cleaning with no mechanical prep ever",
+   "A smoother CSP 1 for all thick mortars without exception",
+   "A rougher CSP (higher number) than thin-film sealers"
+  ],
+  "seen_ratio": 0.471,
+  "seen": false
+ },
+ {
+  "n": 70,
+  "q": "Why remove concrete laitance before coating?",
+  "choices": [
+   "Identical to cured epoxy primer",
+   "A weak, powdery layer of fine particles that prevents proper adhesion if left in",
+   "The strongest part of the concrete surface",
+   "A required bonding agent for all epoxies"
+  ],
+  "seen_ratio": 0.302,
+  "seen": false
+ },
+ {
+  "n": 71,
+  "q": "What does ASTM D4263 plastic sheet test check on concrete?",
+  "choices": [
+   "Moisture vapor emission / dampness under a sealed plastic sheet",
+   "Coating pot life",
+   "Steel hardness",
+   "Zinc primer cathodic protection current"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 72,
+  "q": "What does ASTM F2170 measure in concrete slabs?",
+  "choices": [
+   "Only surface temperature of steel",
+   "Solvent content of liquid coatings",
+   "Relative humidity within the concrete slab using in-situ probes",
+   "Blast profile of steel in mils"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 73,
+  "q": "Why must steel temperature be above dew point when coating?",
+  "choices": [
+   "To increase ambient VOC limits automatically",
+   "To eliminate the need for any cleaning",
+   "To ensure the steel melts slightly for better bonding",
+   "To prevent moisture condensation on the surface that would interfere with adhesion and film"
+  ],
+  "seen_ratio": 0.25,
+  "seen": false
+ },
+ {
+  "n": 74,
+  "q": "How should flash rust on blasted steel be handled?",
+  "choices": [
+   "Encouraged as a primer layer",
+   "Painted over only with water without cleaning",
+   "Removed or otherwise addressed per specification before coating, because it can impair adhesion",
+   "Ignored in immersion service"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 75,
+  "q": "What do SSPC-SP WJ standards cover?",
+  "choices": [
+   "Waterjetting at various pressures to clean steel, often with defined levels of cleanliness",
+   "Only solvent wiping with no water",
+   "Only hand scraping with putty knives",
+   "Only flame cleaning"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 76,
+  "q": "What can soluble salts left on steel cause?",
+  "choices": [
+   "Osmotic blistering and premature coating failure, especially in immersion or humid service",
+   "Automatic improvement in gloss retention",
+   "Permanent elimination of underfilm corrosion",
+   "Conversion of the coating into inorganic zinc"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 77,
+  "q": "Why must blast abrasive be clean and dry?",
+  "choices": [
+   "Reduce coating DFT requirements to zero",
+   "Increase the steel's carbon content",
+   "Eliminate the need for PPE",
+   "Avoid contaminating the prepared surface with oil, moisture, or spent debris that would impair"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 78,
+  "q": "How is dust removed after abrasive blasting before coating?",
+  "choices": [
+   "Spraying water contaminated with salts intentionally",
+   "Wiping with oily rags",
+   "Leaving dust in place as a filler",
+   "Vacuuming, clean dry air blow-down, or other methods that leave a dust-free surface without"
+  ],
+  "seen_ratio": 0.43,
+  "seen": false
+ },
+ {
+  "n": 79,
+  "q": "How does SSPC-SP 11 differ from SP 3?",
+  "choices": [
+   "Applies only to concrete CSP chips",
+   "Only removes loose material and never requires a profile",
+   "Is identical to solvent cleaning SP 1",
+   "Produces bare metal and a minimum surface profile using power tools capable of cutting"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 80,
+  "q": "Why feather edges of intact old coating in spot repair?",
+  "choices": [
+   "Remove the need for primer on bare steel",
+   "Increase the height of coating edges intentionally",
+   "Avoid any cleaning of rust in the spot area",
+   "Create a smooth transition from bare substrate to remaining coating so the new system"
+  ],
+  "seen_ratio": 0.452,
+  "seen": false
+ },
+ {
+  "n": 81,
+  "q": "OSHA construction: fall protection height at unprotected edges?",
+  "choices": [
+   "20 feet only",
+   "6 feet",
+   "50 feet only",
+   "2 feet"
+  ],
+  "seen_ratio": 0.508,
+  "seen": false
+ },
+ {
+  "n": 82,
+  "q": "What serious hazard does abrasive blasting create under OSHA?",
+  "choices": [
+   "Pure oxygen enrichment that eliminates fire risk",
+   "Only harmless water vapor with no controls needed",
+   "Respirable crystalline silica and toxic dusts, requiring engineering controls and respiratory protection as applicable",
+   "Complete removal of all confined-space hazards automatically"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 83,
+  "q": "Main atmospheric hazard spraying solvent coatings in confined space?",
+  "choices": [
+   "Complete absence of any chemical risk",
+   "Only noise without air monitoring needs",
+   "Flammable vapor accumulation (LEL) and oxygen deficiency or enrichment, requiring monitoring and ventilation",
+   "Automatic safe atmospheres because coatings smell mild"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 84,
+  "q": "What is the lower explosive limit (LEL)?",
+  "choices": [
+   "The temperature at which steel melts",
+   "The lowest concentration of vapor in air that can ignite when an ignition source",
+   "The safest concentration for unrestricted hot work without controls",
+   "The maximum DFT of a coating system"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 85,
+  "q": "What is the flash point of a liquid coating?",
+  "choices": [
+   "The lowest temperature at which the liquid gives off vapor sufficient to form an",
+   "The boiling point of water only",
+   "The ambient temperature at which DFT gauges fail",
+   "The temperature at which the coating reaches full chemical cure"
+  ],
+  "seen_ratio": 0.46,
+  "seen": false
+ },
+ {
+  "n": 86,
+  "q": "Minimum acceptable oxygen percentage for confined space entry?",
+  "choices": [
+   "12.0% oxygen by volume",
+   "16.0% oxygen by volume",
+   "19.5% oxygen by volume",
+   "5.0% oxygen by volume"
+  ],
+  "seen_ratio": 0.262,
+  "seen": false
+ },
+ {
+  "n": 87,
+  "q": "What are Safety Data Sheets for coatings used for?",
+  "choices": [
+   "Identify hazards, required PPE, first aid, storage, and spill response for the specific product",
+   "Determine the building's structural design loads",
+   "Replace the project specifications entirely",
+   "Set the contractor's bid bond amount"
+  ],
+  "seen_ratio": 0.542,
+  "seen": false
+ },
+ {
+  "n": 88,
+  "q": "Key PPE point when spraying isocyanate polyurethane coatings?",
+  "choices": [
+   "No PPE is ever required for isocyanates",
+   "Only hearing protection without any respirator evaluation",
+   "Appropriate respiratory protection and skin/eye protection because isocyanates are potent respiratory sensitizers",
+   "Cotton gloves alone are always sufficient for spray mist"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 89,
+  "q": "What does hot work near coating operations require?",
+  "choices": [
+   "Guaranteed exemption from all fire prevention rules",
+   "Only turning on a radio for background noise",
+   "No special precautions if the coating cans are closed nearby",
+   "A hot-work permit process, removal or protection of flammables, fire watch, and atmospheric controls"
+  ],
+  "seen_ratio": 0.505,
+  "seen": false
+ },
+ {
+  "n": 90,
+  "q": "What rules apply to removing lead-containing paint in renovation?",
+  "choices": [
+   "Burning without controls to dispose of debris",
+   "No special handling if the paint is old",
+   "Compliance with OSHA lead in construction rules, including exposure assessment, controls, and proper disposal",
+   "Only ordinary household vacuuming with no HEPA filtration ever"
+  ],
+  "seen_ratio": 0.365,
+  "seen": false
+ }
+]

@@ -1,0 +1,522 @@
+[
+ {
+  "n": 1,
+  "q": "Roofing work fall protection trigger height above a lower level, OSHA 1926.501?",
+  "choices": [
+   "4 feet (1.2 m)",
+   "6 feet (1.8 m)",
+   "10 feet (3.0 m)",
+   "15 feet (4.6 m)"
+  ]
+ },
+ {
+  "n": 2,
+  "q": "OSHA Subpart M defines a low-slope roof as slope of what?",
+  "choices": [
+   "Less than 2:12",
+   "Less than 3:12",
+   "Less than or equal to 4:12",
+   "Less than or equal to 6:12"
+  ]
+ },
+ {
+  "n": 3,
+  "q": "Warning line distance from roof edge when no mechanical equipment is in use?",
+  "choices": [
+   "Not less than 6 feet (1.8 m)",
+   "Not less than 4 feet (1.2 m)",
+   "Not less than 10 feet (3.1 m)",
+   "Not less than 15 feet (4.6 m)"
+  ]
+ },
+ {
+  "n": 4,
+  "q": "Warning line placement relative to mechanical equipment travel direction, 1926.502(f)?",
+  "choices": [
+   "6 feet from every edge, regardless of travel direction",
+   "10 feet from every edge",
+   "15 feet from the leading edge and 6 feet from the sides",
+   "Not less than 6 feet from the edge parallel to travel and not less than 10 feet "
+  ]
+ },
+ {
+  "n": 5,
+  "q": "When may a safety monitoring system be used alone on a low-slope roof?",
+  "choices": [
+   "The roof pitch is 6:12 or less and no more than eight workers are on the roof",
+   "The roof is 50 feet (15.25 m) or less in width",
+   "The building is two stories or less",
+   "The work is limited to tear-off of existing membrane"
+  ]
+ },
+ {
+  "n": 6,
+  "q": "Which criteria match OSHA warning line height, strength and flagging?",
+  "choices": [
+   "Line height 39 to 45 inches, tensile strength 200 pounds, flagged at 10-foot int",
+   "Line height 42 inches plus or minus 3 inches, tensile strength 5,000 pounds, no ",
+   "Lowest point including sag not less than 34 inches and highest point not more th",
+   "Line height 36 inches, tensile strength 16 pounds, flagged only at corners"
+  ]
+ },
+ {
+  "n": 7,
+  "q": "Acceptable fall protection on a steep 8:12 shingle roof 28 feet high?",
+  "choices": [
+   "Guardrail systems with toeboards, safety net systems, or personal fall arrest sy",
+   "A warning line 6 feet from the eave plus a safety monitor",
+   "A safety monitor alone, because the roof is less than 50 feet wide",
+   "A controlled-access zone with caution tape at the rake"
+  ]
+ },
+ {
+  "n": 8,
+  "q": "Minimum anchorage load per employee for personal fall arrest without engineered design?",
+  "choices": [
+   "1,800 pounds (8 kN)",
+   "5,000 pounds (22.2 kN)",
+   "3,000 pounds (13.3 kN)",
+   "200 pounds (890 N)"
+  ]
+ },
+ {
+  "n": 9,
+  "q": "How many square feet is one roofing square?",
+  "choices": [
+   "100 square feet of roof surface",
+   "10 square feet of roof surface",
+   "144 square feet of roof surface",
+   "One bundle of three-tab shingles"
+  ]
+ },
+ {
+  "n": 10,
+  "q": "Roof surface area of 40x60 plan at 6:12, factor 1.118, before waste?",
+  "choices": [
+   "2,400 square feet",
+   "2,540 square feet",
+   "2,683 square feet",
+   "3,394 square feet"
+  ]
+ },
+ {
+  "n": 11,
+  "q": "What deck must asphalt shingles be fastened to under IBC 1507.2.1?",
+  "choices": [
+   "Spaced sheathing with 1-inch gaps, same as wood shakes",
+   "Solidly sheathed decks",
+   "Open steel purlins at 5 feet on center",
+   "A gravel-surfaced built-up roof used as a nailing base"
+  ]
+ },
+ {
+  "n": 12,
+  "q": "Where does a vapor retarder go in a cold-climate low-slope roof?",
+  "choices": [
+   "On top of the membrane as a sacrificial traffic sheet",
+   "Between the flood coat and the gravel",
+   "On the warm side of the insulation, typically on or just above the deck, so inte",
+   "Vapor retarders are never used under single-ply membranes"
+  ]
+ },
+ {
+  "n": 13,
+  "q": "Main reason for a cover board over foam before fully adhered single-ply?",
+  "choices": [
+   "To provide a stable, puncture-resistant substrate for adhesion and to protect th",
+   "To replace the need for a vapor retarder in every climate",
+   "To increase the finished roof slope from 1/8:12 to 1/2:12 without tapered insula",
+   "To serve as the finished waterproofing layer if the membrane is delayed"
+  ]
+ },
+ {
+  "n": 14,
+  "q": "Dead-level steel deck: how to get required 1/4:12 slope?",
+  "choices": [
+   "Rely on the membrane's inherent drainage; no slope is required on recover jobs",
+   "Install a flood coat of Type I dead-level asphalt and omit drains",
+   "Increase fastener density in the field of the roof",
+   "Install tapered insulation (or a structural slope) that produces not less than 1"
+  ]
+ },
+ {
+  "n": 15,
+  "q": "Wet polyiso found under failing membrane before recover: correct action?",
+  "choices": [
+   "Leave the wet boards in place and cover them with a new mechanically attached me",
+   "Remove the wet insulation and any deteriorated deck, and replace them with dry m",
+   "Perforate the wet boards and flood-coat them with hot asphalt to drive the moist",
+   "Add a second layer of wet insulation to average the moisture content"
+  ]
+ },
+ {
+  "n": 16,
+  "q": "Where must fasteners engage a steel deck when attaching insulation?",
+  "choices": [
+   "The bottom flange of every flute so the screw is hidden",
+   "Only the side laps of the deck panels",
+   "The top flanges of the deck, in the pattern required by the tested assembly",
+   "A wood nailer laid loosely in the flutes"
+  ]
+ },
+ {
+  "n": 17,
+  "q": "Preparing a new structural concrete deck before adhering insulation or membrane?",
+  "choices": [
+   "Confirm the deck is sufficiently dry, clean, and primed if the manufacturer requ",
+   "Saturate the slab with water so the asphalt will foam and key into the concrete",
+   "Apply the first ply while bleed water is still on the surface",
+   "Skip primer because concrete is always considered a nailable deck"
+  ]
+ },
+ {
+  "n": 18,
+  "q": "50x80 gable at 4:12, factor 1.054, 10 percent waste: squares of underlayment?",
+  "choices": [
+   "40 squares",
+   "42 squares",
+   "44 squares",
+   "47 squares"
+  ]
+ },
+ {
+  "n": 19,
+  "q": "How does a nailable deck differ from a non-nailable deck?",
+  "choices": [
+   "Any deck that can hold a screw is nailable, including bare structural concrete",
+   "Nailable decks (wood sheathing, nailable lightweight concrete, wood plank) accep",
+   "Steel decks are nailable and concrete decks are nailable if they are at least 2 ",
+   "Non-nailable decks cannot receive any roof covering"
+  ]
+ },
+ {
+  "n": 20,
+  "q": "Ponding water on a low-slope roof most often indicates what?",
+  "choices": [
+   "Inadequate slope to drain, blocked drains, or missing crickets on the upslope si",
+   "An ice barrier that was extended more than 24 inches inside the wall line",
+   "Use of Type IV instead of Type III asphalt",
+   "Installation of a cover board under the membrane"
+  ]
+ },
+ {
+  "n": 21,
+  "q": "Which Florida agency licenses certified roofing contractors?",
+  "choices": [
+   "Florida Department of Transportation",
+   "Department of Business and Professional Regulation (DBPR) through the Constructi",
+   "Florida Department of Health",
+   "Florida Department of Revenue"
+  ]
+ },
+ {
+  "n": 22,
+  "q": "License designation for Florida Certified Roofing Contractor?",
+  "choices": [
+   "CGC",
+   "CCC",
+   "CBC",
+   "CRC"
+  ]
+ },
+ {
+  "n": 23,
+  "q": "Minimum passing score on each part of Florida CCC exam?",
+  "choices": [
+   "60%",
+   "65%",
+   "70%",
+   "75%"
+  ]
+ },
+ {
+  "n": 24,
+  "q": "Difference between Certified and Registered roofing contractor in Florida?",
+  "choices": [
+   "Certified contractors can only work in one county",
+   "Registered contractors hold a statewide license",
+   "Certified contractors hold a statewide license; Registered contractors hold a lo",
+   "There is no difference; both are statewide"
+  ]
+ },
+ {
+  "n": 25,
+  "q": "Minimum roof slope for asphalt shingles under the FBC?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ]
+ },
+ {
+  "n": 26,
+  "q": "How is underlayment chosen for an HVHZ reroof under 8th Edition FBC?",
+  "choices": [
+   "Use 15-pound asphalt-saturated felt only",
+   "Use 30-pound asphalt-saturated felt only",
+   "Use an underlayment system permitted by FBC Section 1518.2 and the applicable pr",
+   "Use any synthetic sheet, even if it is not listed or approved"
+  ]
+ },
+ {
+  "n": 27,
+  "q": "How is the basic design wind speed determined for a Florida roof?",
+  "choices": [
+   "Use 90 mph everywhere in the state",
+   "Use the applicable FBC wind-speed map for the site's location and risk category",
+   "Use 130 mph everywhere outside the HVHZ",
+   "Use 180 mph for every Florida building"
+  ]
+ },
+ {
+  "n": 28,
+  "q": "Which single-ply membrane type is a thermoset?",
+  "choices": [
+   "TPO (Thermoplastic Polyolefin)",
+   "PVC (Polyvinyl Chloride)",
+   "EPDM (Ethylene Propylene Diene Monomer)",
+   "KEE (Ketone Ethylene Ester)"
+  ]
+ },
+ {
+  "n": 29,
+  "q": "Main advantage of modified bitumen over traditional BUR?",
+  "choices": [
+   "Lower material cost",
+   "No need for gravel surfacing and improved flexibility at low temperatures",
+   "Higher fire resistance rating",
+   "Unlimited lifespan without maintenance"
+  ]
+ },
+ {
+  "n": 30,
+  "q": "OSHA: portable ladder extension above the upper landing surface?",
+  "choices": [
+   "2 feet",
+   "3 feet",
+   "4 feet",
+   "5 feet"
+  ]
+ },
+ {
+  "n": 31,
+  "q": "What controls the attachment method for concrete tile in HVHZ?",
+  "choices": [
+   "Foam adhesive is always the only permitted method",
+   "The approved tile-system product approval and the attachment needed for the calc",
+   "Self-adhering strips are always sufficient for every tile",
+   "Wire ties to battens are always the only permitted method"
+  ]
+ },
+ {
+  "n": 32,
+  "q": "Minimum slope for a standing seam metal roof per FBC?",
+  "choices": [
+   "1/4:12",
+   "1/2:12",
+   "3:12",
+   "4:12"
+  ]
+ },
+ {
+  "n": 33,
+  "q": "Purpose of a roof assembly wind uplift test (FM 4474 or UL 580)?",
+  "choices": [
+   "To measure thermal insulation value",
+   "To determine the resistance of the roof assembly to negative (uplift) wind press",
+   "To test fire resistance of roofing materials",
+   "To evaluate waterproofing of the membrane"
+  ]
+ },
+ {
+  "n": 34,
+  "q": "Purpose of the deceleration device in a personal fall arrest system?",
+  "choices": [
+   "To increase the worker's free-fall distance",
+   "To limit the arresting forces on the body during a fall",
+   "To anchor the lifeline to the deck",
+   "To connect two lanyards together"
+  ]
+ },
+ {
+  "n": 35,
+  "q": "Correct response when torch flame enters an eave or fascia void?",
+  "choices": [
+   "Continue torching to dry the area",
+   "Stop, inspect for concealed fire, and keep a fire watch and extinguisher ready",
+   "Pour water into all roof drains",
+   "Ignore it because bitumen is non-combustible"
+  ]
+ },
+ {
+  "n": 36,
+  "q": "Why can't warning lines or monitors alone protect on steep-slope roofs?",
+  "choices": [
+   "They are too expensive",
+   "The slope prevents a worker from self-arresting before reaching the edge",
+   "They block drainage",
+   "They are only for metal roofs"
+  ]
+ },
+ {
+  "n": 37,
+  "q": "How must a skylight or hatch opening workers could fall through be protected?",
+  "choices": [
+   "A painted warning circle only",
+   "A cover, guardrail, or personal fall arrest system",
+   "Caution tape strung across it",
+   "Nothing if it is smaller than 6 feet"
+  ]
+ },
+ {
+  "n": 38,
+  "q": "Minimum clearance from energized lines up to 50 kV for unqualified workers?",
+  "choices": [
+   "3 feet",
+   "10 feet",
+   "20 feet",
+   "35 feet"
+  ]
+ },
+ {
+  "n": 39,
+  "q": "Primary purpose of a vapor retarder below insulation on a low-slope roof?",
+  "choices": [
+   "To increase the roof's slope",
+   "To restrict the movement of water vapor from the building interior into the roof",
+   "To provide the wearing surface",
+   "To act as the structural deck"
+  ]
+ },
+ {
+  "n": 40,
+  "q": "Where is the starter course installed on steep-slope asphalt shingle roofs?",
+  "choices": [
+   "Only at the ridge, under the cap shingles",
+   "Along the eaves, with the sealant strip positioned to bond the first course",
+   "Only around plumbing vents",
+   "Only on the gable rake after the field is complete"
+  ]
+ },
+ {
+  "n": 41,
+  "q": "Sequence of drip edge and underlayment at eaves versus rakes?",
+  "choices": [
+   "Drip edge over the underlayment at the eaves and under the underlayment at the r",
+   "Drip edge under the underlayment at the eaves and over the underlayment at the r",
+   "Drip edge is never used if felt is present",
+   "Underlayment is always installed after the shingles so drip-edge order does not "
+  ]
+ },
+ {
+  "n": 42,
+  "q": "Purpose of a self-adhering ice barrier at eaves?",
+  "choices": [
+   "To replace all attic ventilation",
+   "To seal the deck so water that backs up from an ice dam cannot reach the interio",
+   "To increase the shingle color warranty",
+   "To allow the eave drip edge to be omitted"
+  ]
+ },
+ {
+  "n": 43,
+  "q": "Established flashing method at a shingle roof-to-sidewall intersection?",
+  "choices": [
+   "A single continuous L-metal stuck only to the siding, with no pieces in the shin",
+   "Individual step flashings woven into each shingle course and covered by the wall",
+   "Roofing cement smeared up the wall in place of metal",
+   "Leaving a 2-inch gap with no metal so the wall can drain"
+  ]
+ },
+ {
+  "n": 44,
+  "q": "Purpose of kick-out flashing at the bottom of a roof-to-wall joint?",
+  "choices": [
+   "To hold the last shingle course in a high-wind zone",
+   "To divert water out of the wall intersection and into the gutter or away from th",
+   "To replace the need for a cricket behind a chimney",
+   "To vent the attic at the eave"
+  ]
+ },
+ {
+  "n": 45,
+  "q": "Required condition of a concrete deck before adhering a bituminous membrane?",
+  "choices": [
+   "The slab may be damp if a Type I asphalt is used",
+   "The concrete must be cured, dry, clean, and primed when the specification requir",
+   "Laitance and form-release oil may remain if they are mopped over hot",
+   "A flood coat of gravel is applied first to key the felts"
+  ]
+ },
+ {
+  "n": 46,
+  "q": "Guardrail top rail height above the walking surface?",
+  "choices": [
+   "36 inches +/- 3 inches",
+   "39 inches +/- 3 inches",
+   "42 inches +/- 3 inches",
+   "48 inches +/- 3 inches"
+  ]
+ },
+ {
+  "n": 47,
+  "q": "Minimum height of toeboards on guardrail systems?",
+  "choices": [
+   "2.0 inches",
+   "3.5 inches",
+   "4.5 inches",
+   "6.0 inches"
+  ]
+ },
+ {
+  "n": 48,
+  "q": "Distance from roof edge for stockpiled materials when a warning line is used?",
+  "choices": [
+   "At least 3 feet",
+   "At least 6 feet",
+   "At least 10 feet",
+   "At least 12 feet"
+  ]
+ },
+ {
+  "n": 49,
+  "q": "How often must fall arrest equipment be inspected by the user?",
+  "choices": [
+   "Prior to each use",
+   "Weekly",
+   "Monthly",
+   "Annually by a competent person only"
+  ]
+ },
+ {
+  "n": 50,
+  "q": "Height-to-base ratio at which frame scaffolds must be tied or braced?",
+  "choices": [
+   "2:1 ratio",
+   "3:1 ratio",
+   "4:1 ratio",
+   "5:1 ratio"
+  ]
+ },
+ {
+  "n": 51,
+  "q": "Recommended minimum fire watch time after torch-applied mod bit work?",
+  "choices": [
+   "30 minutes",
+   "1 hour",
+   "2 hours",
+   "4 hours"
+  ]
+ },
+ {
+  "n": 52,
+  "q": "Protection across an unused material hoist opening at a roof edge?",
+  "choices": [
+   "A warning line placed 3 feet back",
+   "A chain or removable guardrail section closed across the opening",
+   "A safety monitor standing at the edge",
+   "Yellow caution tape wrapped around perimeter"
+  ]
+ }
+]

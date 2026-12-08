@@ -1,0 +1,4 @@
+- blocked host: ysu.edu (OSHA-30-ANSWER-shpfrq.pdf, OSHA-10-Practice.pdf)
+- blocked host: obis.osha.gov (older Harwood grant files)
+- not used: studylib, docsity, coursesidekick, payhip and practicetestgeeks pages that post leaked OSHA 30 final exam keys. Skipped on purpose; they are graded-exam answer keys.
+- https://www.360training.com/blog/osha-30-practice-test and https://www.osha.com/blog/osha-30-practice-test: first is already listed in r1; osha.com not opened.

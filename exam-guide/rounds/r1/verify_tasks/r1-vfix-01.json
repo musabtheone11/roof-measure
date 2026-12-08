@@ -1,0 +1,331 @@
+[
+ {
+  "ref": "r1-taker-39-42",
+  "kind": "dispute",
+  "question": "Hot work fire watch must continue how long after work stops, per the card?",
+  "key": "30 minutes",
+  "florida_rule": "1926.352(e) states no minutes (sufficient period); the 30 min key is general industry 1910.252. Guide says CERTA 2 hours for torching.",
+  "claim": "The key '30 minutes' is wrong for Florida: 1926.352(e) states no minutes (sufficient period); the 30 min key is general industry 1910.252. Guide says CERTA 2 hours for torching.",
+  "src": "1926.352(e) states no minutes (sufficient period); the 30 min key is general industry 1910.252. Guide says CERTA 2 hours for torching."
+ },
+ {
+  "ref": "r1-r1-taker-64-25",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Drip edge has a 45 degree bend in its bottom half inch to kick water off.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-36-30",
+  "kind": "dispute",
+  "question": "Minimum slope for standing seam sheet metal roofing here?",
+  "key": "3:12",
+  "florida_rule": "FBC 1507.2.2 allows asphalt shingles from 2:12; tile 2.5:12 (FBC 1507.3.2); 4:12 is the NRCA normal application, not the code minimum",
+  "claim": "The key '3:12' is wrong for Florida: FBC 1507.2.2 allows asphalt shingles from 2:12; tile 2.5:12 (FBC 1507.3.2); 4:12 is the NRCA normal application, not the code minimum",
+  "src": "FBC 1507.2.2 allows asphalt shingles from 2:12; tile 2.5:12 (FBC 1507.3.2); 4:12 is the NRCA normal application, not the code minimum"
+ },
+ {
+  "ref": "r1-r1-taker-43-42",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Backer rod diameter should be greater than the joint width so it fits snugly.",
+  "src": "key: brainscape brainscape unit-5-a-o-sealants"
+ },
+ {
+  "ref": "r1-taker-25-19",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Batt quantity comes from net wall area after openings, with batt width matching stud spacing and depth matching cavity.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-46-21",
+  "kind": "fix",
+  "ch": "10",
+  "claim": "Flux cleans metal and prevents oxides so solder flows and bonds; acid flux residue is washed off after soldering.",
+  "src": "key: open-exam-prep nccer-sheet-metal"
+ },
+ {
+  "ref": "r1-taker-62-07",
+  "kind": "fix",
+  "ch": "16",
+  "claim": "2x6 SPF #2 ceiling joists at 24 in o.c., uninhabitable attic without storage: max span 14 ft 9 in.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-16-033",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Shingle exposure is set by the product approval and maker instructions, not one universal figure.",
+  "src": "FBC 1507.2.7"
+ },
+ {
+  "ref": "r1-r1-taker-26-12",
+  "kind": "fix",
+  "ch": "10",
+  "claim": "Choose 24 gauge over 26 for longer panel spans, foot traffic or higher wind uplift; heavier gauge also reduces oil canning.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-taker-10-21",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Emergency action plan: escape routes, critical-operator duties, headcount, rescue and medical, reporting, alarm.",
+  "src": "1926.35"
+ },
+ {
+  "ref": "r1-r1-taker-48-58",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "Area of a circle = 3.1416 x radius squared; a 20 in round duct is 314.16 sq in.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-54-58",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "First step in a rescue emergency is to call 911 (emergency services), then follow the rescue plan.",
+  "src": "key: osha.gov SH-23536"
+ },
+ {
+  "ref": "r1-r1-taker-46-16",
+  "kind": "fix",
+  "ch": "11",
+  "claim": "Pattern development lays out a flat template that is bent or formed into the final shape; methods are parallel line, radial line and triangulation.",
+  "src": "key: open-exam-prep nccer-sheet-metal"
+ },
+ {
+  "ref": "r1-r1-taker-54-02",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Silica dust causes lung cancer and silicosis. Best control is engineering control at the source, such as water or dust collection, before respirators.",
+  "src": "key: osha.gov SH-29650"
+ },
+ {
+  "ref": "r1-r1-taker-55-43",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Fall restraint keeps a worker from reaching the edge; fall arrest stops a fall after it starts. They are different systems.",
+  "src": "1926.500(b)"
+ },
+ {
+  "ref": "r1-r1-taker-08-11",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "LPG leak check: do not open the valve to empty it, use no match, do not submerge; brush on soapy water and watch for bubbles.",
+  "src": "key: Brainscape Residential Roofing"
+ },
+ {
+  "ref": "r1-r1-taker-28-38",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Bend allowance is the length of metal used along the neutral axis in a bend; add it to the flat layout.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-taker-39-25",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "GHS pictograms are diamonds with a red border on a white background.",
+  "src": "1910.1200 App. C"
+ },
+ {
+  "ref": "r1-taker-10-26",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Failure to report a death within 8 hours risks OSHA citation and penalty (key calls it willful).",
+  "src": "1904.39; key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-39-06",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "OSHA inspection order: imminent danger first, then fatalities and catastrophes, complaints, programmed inspections, follow-ups.",
+  "src": "OSHA Field Operations Manual ch. 3"
+ },
+ {
+  "ref": "r1-taker-61-23",
+  "kind": "fix",
+  "ch": 7,
+  "claim": "Modified bitumen is more flexible than roll roofing. They are different products, not two names for one.",
+  "src": "key: Brainscape Roofing"
+ },
+ {
+  "ref": "r1-r1-taker-15-02",
+  "kind": "offscope",
+  "question": "When removing an old roof that may contain asbestos, what California agency must be notified?",
+  "key": "Cal/OSHA and the local Air Quality Management District (AQMD)",
+  "offscope_source": "California agency rule (AQMD/Cal/OSHA)",
+  "claim": "Off-scope: comes from California agency rule (AQMD/Cal/OSHA)",
+  "src": "California agency rule (AQMD/Cal/OSHA)"
+ },
+ {
+  "ref": "r1-r1-taker-04-19",
+  "kind": "offscope",
+  "question": "Passing score for the Louisiana roofing contractor exam?",
+  "key": "C: 70%",
+  "offscope_source": "Louisiana Act 422 licensing rule",
+  "claim": "Off-scope: comes from Louisiana Act 422 licensing rule",
+  "src": "Louisiana Act 422 licensing rule"
+ },
+ {
+  "ref": "r1-r1-taker-55-07",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Attic hazards for roof crews: dust and particles, protruding nails, extreme heat, and falls between joists; wear PPE and limit time.",
+  "src": "key: osha.gov PV Lesson 3"
+ },
+ {
+  "ref": "r1-r1-taker-55-35",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Fall protection (general) is OSHA's most-cited construction standard year after year; falls lead construction deaths.",
+  "src": "key: osha.gov Fall Protection pretest"
+ },
+ {
+  "ref": "r1-r1-taker-47-04",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Wood studs conduct heat faster than cavity insulation, so thermal bridging lowers whole-wall R.",
+  "src": "key: open-exam-prep.com d189a0"
+ },
+ {
+  "ref": "r1-taker-10-28",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Prevention through design removes hazards in the design phase before construction.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-41-09",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Breathing respirable crystalline silica can cause silicosis and other lung disease.",
+  "src": "1926.1153"
+ },
+ {
+  "ref": "r1-r1-taker-35-34",
+  "kind": "fix",
+  "ch": "5",
+  "claim": "Perm order low to high: aluminum foil 0, 10 mil polyethylene 0.03, oil paint 1.6 to 3.0, gypsum board 50.",
+  "src": "key: Brainscape deck 19347724"
+ },
+ {
+  "ref": "r1-taker-25-15",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "R = thickness / k, where k is thermal conductivity in consistent units.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-35-41",
+  "kind": "fix",
+  "ch": "5",
+  "claim": "Unheated crawl space: 1.25 sq ft of vents per 25 linear ft, one opening each side high near a corner.",
+  "src": "key: Brainscape deck 19347724"
+ },
+ {
+  "ref": "r1-r1-taker-37-08",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Keep vacuum hose clear of kinks, clean filters on a schedule, hold airflow at spec. Table 1 dust collectors need 99 percent filters and a cleaning method.",
+  "src": "key: osha.gov Instructor Materials; 1926.1153 Table 1"
+ },
+ {
+  "ref": "r1-r1-taker-58-15",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Lifted loads must be tightly secured and lifted evenly so materials do not slip or fall.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r1-r1-taker-43-34",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "Cedar and redwood are common shingle woods because they resist decay naturally.",
+  "src": "key: brainscape brainscape roofing deck"
+ },
+ {
+  "ref": "r1-taker-34-29",
+  "kind": "offscope",
+  "question": "How should flash rust on blasted steel be handled?",
+  "key": "Removed or otherwise addressed per specification before coating, because it can impair adhesion",
+  "offscope_source": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "claim": "Off-scope: comes from SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "src": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books"
+ },
+ {
+  "ref": "r1-taker-38-01",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "Roof shapes by sloping sides: hip 4, gable 2, gambrel 4, mansard 8 (per key).",
+  "src": "key: Brainscape 110201a"
+ },
+ {
+  "ref": "r1-r1-taker-55-04",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Heat illness prevention: train workers to recognize symptoms, supply water within reach, allow frequent shade breaks; night work and certification are not controls.",
+  "src": "key: osha.gov PV Lesson 3"
+ },
+ {
+  "ref": "r1-taker-39-09",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "General industry fall protection trigger is 4 ft; construction is 6 ft; shipyards 5 ft.",
+  "src": "1910.28(b)(1)"
+ },
+ {
+  "ref": "r1-r1-taker-58-16",
+  "kind": "dispute",
+  "question": "All rigging used to lift materials must be inspected?",
+  "key": "Before each use",
+  "florida_rule": "1926.251(a)(6): rigging inspected before use on each shift; 'daily' (guide, slings) and 'before each use' (key) both loose",
+  "claim": "The key 'Before each use' is wrong for Florida: 1926.251(a)(6): rigging inspected before use on each shift; 'daily' (guide, slings) and 'before each use' (key) both loose",
+  "src": "1926.251(a)(6): rigging inspected before use on each shift; 'daily' (guide, slings) and 'before each use' (key) both loose"
+ },
+ {
+  "ref": "r1-r1-taker-08-17",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "Place a kettle with the lid opening away from windows and doors; stir tar regularly with a stirrer or a non-heat-conducting object such as a wood stick.",
+  "src": "key: Brainscape Residential Roofing"
+ },
+ {
+  "ref": "r1-taker-25-54",
+  "kind": "offscope",
+  "question": "Why not add water to a ready-mix truck on site?",
+  "key": "Increases the water-cement ratio and can reduce strength and",
+  "offscope_source": "Alabama GC exam topic (concrete, framing, site work), not roofing trade",
+  "claim": "Off-scope: comes from Alabama GC exam topic (concrete, framing, site work), not roofing trade",
+  "src": "Alabama GC exam topic (concrete, framing, site work), not roofing trade"
+ },
+ {
+  "ref": "r1-r1-taker-63-27",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "Cedar shingles last longest on steep, well-drained slopes. Low slopes and spots under downspout discharge rot fastest.",
+  "src": "key: brainscape roofing-14171651"
+ },
+ {
+  "ref": "r1-r1-taker-15-07",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "On roof plans a roof drain is usually drawn as a circle with crosshairs (sump square optional); check the plan legend.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-taker-62-28",
+  "kind": "fix",
+  "ch": "16",
+  "claim": "Cold-formed steel framing members must be straight and free of defects that affect performance.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-taker-57-44",
+  "kind": "fix",
+  "ch": 15,
+  "claim": "A sprocket is a wood strip at the eaves that flattens the pitch at the eave.",
+  "src": "key: proprofs"
+ }
+]

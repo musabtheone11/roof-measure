@@ -1,0 +1,6 @@
+- https://iibec.org/wp-content/uploads/2026/05/2026-IIBEC-RRC-Handbook-Exam-Study-Guide.pdf: 2026 RRC handbook and study guide, needs login
+- https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRO-Exam-Study-Guide.pdf: 2025 RRO study guide, needs login
+- blocked host: nrcawebstorage.blob.core.windows.net (NRCA Foreman example questions PDF, official answers)
+- blocked host: examzify-study-guides.s3.us-east-2.amazonaws.com (403 on RRC/GCK samples)
+- blocked host: nrca.net
+- blocked host: www.csiresources.org

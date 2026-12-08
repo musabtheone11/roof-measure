@@ -1,0 +1,237 @@
+{
+ "1": {
+  "answer": "No",
+  "basis": "sheet",
+  "loc": "15 Code and HVHZ, Reroofing (1511): tear-off at 2 or more layers"
+ },
+ "2": {
+  "answer": "Scupper",
+  "basis": "reasoned",
+  "loc": "12 Gutters and drains: scupper opening is a wall opening for drainage"
+ },
+ "3": {
+  "answer": "Severe",
+  "basis": "sheet",
+  "loc": "15 Fire classification and fire walls"
+ },
+ "4": {
+  "answer": "Built-up roof covering",
+  "basis": "reasoned",
+  "loc": "6 BUR, What BUR is: base, ply and cap sheets with bitumen"
+ },
+ "5": {
+  "answer": "4",
+  "basis": "sheet",
+  "loc": "12 Gutters and drains, Minimums and maximums: scupper opening MIN 4 in"
+ },
+ "6": {
+  "answer": "16",
+  "basis": "guess",
+  "loc": "10 Metal: 16 oz copper is the figure the guide uses"
+ },
+ "7": {
+  "answer": "16 in",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, Valleys: FBC open metal valley MIN 16 in (NRCA 24 in)"
+ },
+ "8": {
+  "answer": "4,2",
+  "basis": "guess",
+  "loc": "2 Asphalt shingles, Nails: MIN 4 per strip; per-shingle count not stated"
+ },
+ "9": {
+  "answer": "3 ft",
+  "basis": "guess",
+  "loc": "15: nonclassified roofing only mentioned, no distance"
+ },
+ "10": {
+  "answer": "1/4",
+  "basis": "sheet",
+  "loc": "5 Low-slope basics, Drainage and slope: 1/4:12 for liquid"
+ },
+ "11": {
+  "answer": "0.019 in",
+  "basis": "guess",
+  "loc": "11 Flashing: 26 ga (0.0179 in) is the code-type minimum"
+ },
+ "12": {
+  "answer": "1/3",
+  "basis": "sheet",
+  "loc": "15 Rooftop structures and loads: penthouse area MAX 1/3"
+ },
+ "13": {
+  "answer": "19 in",
+  "basis": "reasoned",
+  "loc": "2 Asphalt shingles, Underlayment: 2:12 to 4:12 is double underlayment, 19 in laps"
+ },
+ "14": {
+  "answer": "35 ft",
+  "basis": "guess",
+  "loc": "5 Low-slope: ballast facts only (80 ft EPDM, 2:12)"
+ },
+ "15": {
+  "answer": "False",
+  "basis": "guess",
+  "loc": "2 Valleys/flashing: roof-to-wall flashing only, term not defined"
+ },
+ "16": {
+  "answer": "15%",
+  "basis": "guess",
+  "loc": "2 Asphalt shingles, Slope and deck: code MIN 2:12 (about 17%)"
+ },
+ "17": {
+  "answer": "Galvanized",
+  "basis": "reasoned",
+  "loc": "10 Metals: galvanized steel G-90, zinc coating"
+ },
+ "18": {
+  "answer": "Web members",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "19": {
+  "answer": "Rivets",
+  "basis": "sheet",
+  "loc": "12 SMACNA gutters: gutter rivets 2 in o.c."
+ },
+ "20": {
+  "answer": "Run",
+  "basis": "guess",
+  "loc": "1 Math: span means run of one rafter"
+ },
+ "21": {
+  "answer": "Gusset plate",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "22": {
+  "answer": "Tar",
+  "basis": "guess",
+  "loc": "6 BUR: bitumen types only"
+ },
+ "23": {
+  "answer": "Notch cut",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "24": {
+  "answer": "Neoprene",
+  "basis": "reasoned",
+  "loc": "10 Metal, Panels: exposed screws with neoprene washers"
+ },
+ "25": {
+  "answer": "Top side",
+  "basis": "guess",
+  "loc": "10 Metals: zinc coating mentioned, sides not stated"
+ },
+ "26": {
+  "answer": "Ridge board",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "27": {
+  "answer": "1 in",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "28": {
+  "answer": "6 in",
+  "basis": "guess",
+  "loc": "2: underlayment end lap MIN 6 in, different material"
+ },
+ "29": {
+  "answer": "Stud wall",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "30": {
+  "answer": "Cant",
+  "basis": "sheet",
+  "loc": "6 BUR/11 Flashing: cant strip at roof-to-wall, 45 degrees"
+ },
+ "31": {
+  "answer": "Hip jack",
+  "basis": "guess",
+  "loc": "2 Nails: jack rafter mention only"
+ },
+ "32": {
+  "answer": "Mission tile",
+  "basis": "reasoned",
+  "loc": "4 Tile: barrel-shaped tile is Mission"
+ },
+ "33": {
+  "answer": "Spanish tile",
+  "basis": "guess",
+  "loc": "4 Tile: Spanish is one-piece"
+ },
+ "34": {
+  "answer": "Drip edge",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "35": {
+  "answer": "Hip tile",
+  "basis": "guess",
+  "loc": "4 Tile: rake and trim tile only"
+ },
+ "36": {
+  "answer": "Rake rafter",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "37": {
+  "answer": "Hip roof",
+  "basis": "guess",
+  "loc": "1 Math: hip roof waste only"
+ },
+ "38": {
+  "answer": "Hip jack",
+  "basis": "guess",
+  "loc": "2: jack rafter mention only"
+ },
+ "39": {
+  "answer": "1/2 in",
+  "basis": "guess",
+  "loc": "13 Waterproofing: thickness not stated"
+ },
+ "40": {
+  "answer": "Acrylic",
+  "basis": "guess",
+  "loc": "9 Coatings: elastomeric coating types"
+ },
+ "41": {
+  "answer": "Moisture",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "42": {
+  "answer": "Primer",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "43": {
+  "answer": "Roofing nails",
+  "basis": "reasoned",
+  "loc": "2 Nails: code nail 12 ga, galvanized steel, stainless, aluminum or copper"
+ },
+ "44": {
+  "answer": "Fascia",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "45": {
+  "answer": "Flashing",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "46": {
+  "answer": "Steel purlin screws",
+  "basis": "guess",
+  "loc": "10 Metal: screws with neoprene washers"
+ },
+ "47": {
+  "answer": "Warranty",
+  "basis": "guess",
+  "loc": "none"
+ }
+}

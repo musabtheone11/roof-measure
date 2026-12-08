@@ -1,0 +1,252 @@
+{
+ "1": {
+  "answer": "1,200 FPM",
+  "basis": "guess",
+  "loc": "guide silent on duct airflow; area 2 sq ft, Q/A"
+ },
+ "2": {
+  "answer": "173.4 pounds",
+  "basis": "reasoned",
+  "loc": "150 x 1.156, arithmetic from the question"
+ },
+ "4": {
+  "answer": "100 square feet",
+  "basis": "reasoned",
+  "loc": "perimeter 60 in = 5 ft x 20 ft"
+ },
+ "6": {
+  "answer": "22.0 feet",
+  "basis": "reasoned",
+  "loc": "5.5 / 0.25; ch16 scale 1/4 in = 1 ft"
+ },
+ "7": {
+  "answer": "15 percent to 20 percent",
+  "basis": "guess",
+  "loc": "ch1 hip waste 15 to 20% is roofing, not duct fittings"
+ },
+ "8": {
+  "answer": "1,400 FPM",
+  "basis": "guess",
+  "loc": "guide silent on velocity formula"
+ },
+ "13": {
+  "answer": "1.00 pound per square foot",
+  "basis": "reasoned",
+  "loc": "ch10: 16 oz copper means 16 oz per sq ft = 1 lb"
+ },
+ "15": {
+  "answer": "24.0 labor hours",
+  "basis": "reasoned",
+  "loc": "1.5 x 16"
+ },
+ "18": {
+  "answer": "22.6 pounds",
+  "basis": "reasoned",
+  "loc": "48 x 96 x 0.05 x 0.098"
+ },
+ "21": {
+  "answer": "Unlimited personal liability",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "22": {
+  "answer": "Limited liability company (LLC)",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "23": {
+  "answer": "A marketing plan and pro forma financial statements",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "24": {
+  "answer": "$7,000",
+  "basis": "guess",
+  "loc": "guide silent; (40000-5000)/5"
+ },
+ "25": {
+  "answer": "Commercial general liability (CGL) insurance",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "26": {
+  "answer": "A certified public accountant (CPA)",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "27": {
+  "answer": "Pass-through entity, taxed on members' personal returns",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "29": {
+  "answer": "Projected financial statements based on forecasted assumptions",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "30": {
+  "answer": "Workers' compensation insurance",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "31": {
+  "answer": "Equally among the partners",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "32": {
+  "answer": "Office rent and administrative salaries",
+  "basis": "guess",
+  "loc": "ch16 puts routine license bonds in office overhead"
+ },
+ "33": {
+  "answer": "$10,000",
+  "basis": "reasoned",
+  "loc": "120k/600k = 20% x 50k; ch16 overhead as a percent"
+ },
+ "34": {
+  "answer": "A single fixed total price",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "35": {
+  "answer": "$105,600",
+  "basis": "reasoned",
+  "loc": "ch1 worked example: cost plus overhead, then profit; 96k x 1.10"
+ },
+ "36": {
+  "answer": "Obtain progress payment for work completed and materials stored",
+  "basis": "guess",
+  "loc": "ch16 mentions retainage only"
+ },
+ "37": {
+  "answer": "The employer (contractor)",
+  "basis": "reasoned",
+  "loc": "ch14 OSHA duties fall on the employer"
+ },
+ "38": {
+  "answer": "Gives the owner coverage under the contractor's policy for certain claims",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "41": {
+  "answer": "U.S. No. 10 gauge or lighter",
+  "basis": "guess",
+  "loc": "guide gives only lower number = thicker"
+ },
+ "42": {
+  "answer": "Triangulation",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "43": {
+  "answer": "75.40 in",
+  "basis": "reasoned",
+  "loc": "ch12 uses circumference = 3.1416 x diameter; 24 x 3.1416"
+ },
+ "44": {
+  "answer": "Higher gauge number means thinner metal",
+  "basis": "sheet",
+  "loc": "ch10 The metals: gauge trap"
+ },
+ "45": {
+  "answer": "Kerf must be added outside the layout line",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "46": {
+  "answer": "24 in wide by 12 in deep, with airflow in the arrow direction",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "47": {
+  "answer": "Actual clearances, offsets, and structural interferences",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "48": {
+  "answer": "To show how the contractor will fabricate and install the ductwork",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "49": {
+  "answer": "Galvanized steel sheet",
+  "basis": "reasoned",
+  "loc": "ch10: metallic-coated carbon steel is the most common; G-90 galvanized"
+ },
+ "50": {
+  "answer": "Length of material along the neutral axis through the bend",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "51": {
+  "answer": "Field-verify routing, dimensions and clearances",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "52": {
+  "answer": "Trammel",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "53": {
+  "answer": "Specifications govern over drawings",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "54": {
+  "answer": "Plus or minus 1/16 inch",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "55": {
+  "answer": "0.90 oz of zinc per square foot (total both sides)",
+  "basis": "guess",
+  "loc": "ch10 gives G-90 only as a spec"
+ },
+ "56": {
+  "answer": "Seal Class A",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "57": {
+  "answer": "Seal Class B",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "58": {
+  "answer": "314.16 sq in",
+  "basis": "guess",
+  "loc": "pi r squared, not in guide"
+ },
+ "59": {
+  "answer": "Low-pressure rectangular joints 2 in. w.g. and below",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "60": {
+  "answer": "Pittsburgh lock seam",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "61": {
+  "answer": "Installing a packaged rooftop unit using refrigeration",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "69": {
+  "answer": "Pittsburgh lock",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "70": {
+  "answer": "S-and-drive (flat S-cleat) joint",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "12": {
+  "answer": "14 inches wide by 11 inches deep",
+  "basis": "reasoned",
+  "loc": "14x11 = 154 sq in matches 153.9 given"
+ }
+}

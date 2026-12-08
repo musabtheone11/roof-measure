@@ -1,0 +1,590 @@
+[
+ {
+  "n": 1,
+  "q": "Cubic yards in a 26 by 40 ft slab, 4 in thick, no waste?",
+  "choices": [
+   "9.6 cubic yards",
+   "10.4 cubic yards",
+   "12.8 cubic yards",
+   "14.4 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Board feet in 24 pieces of 2x6, 16 ft long?",
+  "choices": [
+   "192 board feet",
+   "256 board feet",
+   "320 board feet",
+   "384 board feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Area of a gable end triangle 32 ft wide, 8 ft rise?",
+  "choices": [
+   "128 square feet",
+   "192 square feet",
+   "256 square feet",
+   "512 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Cubic yards in a 44 by 30 ft house footing, 18 by 8 in?",
+  "choices": [
+   "3.7 cubic yards",
+   "4.4 cubic yards",
+   "5.5 cubic yards",
+   "7.3 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Net wall area, 16 by 14 ft room, 8 ft walls, one 3x6.67 ft door?",
+  "choices": [
+   "428 square feet",
+   "459 square feet",
+   "480 square feet",
+   "501 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Cost of 16 cubic yards at 158 per yard plus 390 pump fee?",
+  "choices": [
+   "USD 2,138",
+   "USD 2,528",
+   "USD 2,918",
+   "USD 3,308"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Plan scale 1/4 in = 1 ft; wall measures 5-1/4 in. Actual length?",
+  "choices": [
+   "15 feet 9 inches",
+   "19 feet 0 inches",
+   "21 feet 0 inches",
+   "26 feet 3 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Sloped roof area of a 28 by 46 ft house at 6:12, factor 1.118?",
+  "choices": [
+   "1,288 square feet",
+   "1,440 square feet",
+   "1,576 square feet",
+   "1,728 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Blocks to order for a 50 by 8 ft CMU wall, 5 percent waste?",
+  "choices": [
+   "400 blocks",
+   "450 blocks",
+   "473 blocks",
+   "512 blocks"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Loose cubic yards from a 140 by 3 by 3.5 ft trench, 25 percent swell?",
+  "choices": [
+   "43.6 cubic yards",
+   "54.4 cubic yards",
+   "61.2 cubic yards",
+   "68.1 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Combined cost for 1,840 sq ft at 8.75, 13.40 and 10.60 per sq ft?",
+  "choices": [
+   "USD 32,200",
+   "USD 46,920",
+   "USD 60,260",
+   "USD 73,600"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "On house plans, what does a circle on a rectangle holding a number mean?",
+  "choices": [
+   "A room-finish schedule key",
+   "A numbered section or detail reference",
+   "A window type from the window schedule",
+   "A plumbing fixture unit load"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Plywood sheets for 1,920 sq ft of 4x8 with 15 percent waste?",
+  "choices": [
+   "60 sheets",
+   "66 sheets",
+   "69 sheets",
+   "75 sheets"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Which buildings does the 2018 IRC cover?",
+  "choices": [
+   "One- and two-family dwellings and townhouses not more than three stories above grade plane",
+   "Any residential building of any height if it contains only dwelling units",
+   "Hotels and motels of any size",
+   "Apartment buildings with more than two dwelling units and more than three stories"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Where does IRC R314.3 require smoke alarms in new dwellings?",
+  "choices": [
+   "Only in hallways and the garage",
+   "In each sleeping room, outside each separate sleeping area, and on each story including basements and habitable attics",
+   "Only inside each sleeping room",
+   "Only on the story that contains the kitchen"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "IRC R310 minimum net clear size of an escape and rescue opening?",
+  "choices": [
+   "4.0 square feet of net clear area, 20-inch minimum height, 20-inch minimum width, 48-inch maximum sill",
+   "5.0 square feet of net clear area, 22-inch minimum height, 22-inch minimum width, 36-inch maximum sill",
+   "5.7 square feet of net clear area, 24-inch minimum height, 20-inch minimum width, 44-inch maximum sill height",
+   "9.0 square feet of net clear area, 30-inch minimum height, 30-inch minimum width, 30-inch maximum sill"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "IRC Table R301.5 live loads for sleeping rooms, other rooms, and garages?",
+  "choices": [
+   "20 psf, 30 psf, and 40 psf",
+   "30 psf, 40 psf, and 50 psf",
+   "40 psf, 40 psf, and 40 psf",
+   "50 psf, 60 psf, and 100 psf"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "IRC R311.2 required egress door width, height and operation?",
+  "choices": [
+   "A sliding patio door with a 28-inch clear opening",
+   "A side-hinged door with not less than 32 inches of clear width and 78 inches of clear height, openable from the inside without a key",
+   "Any exterior door at least 2 feet 6 inches wide",
+   "Two hinged doors that together provide 32 inches of clear width"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "IRC R302.6 minimum gypsum separation between house and garage?",
+  "choices": [
+   "No gypsum is required if a steel door is used",
+   "3/8-inch gypsum on the dwelling side",
+   "Not less than 1/2-inch gypsum board or equivalent applied to the garage side",
+   "Two-hour fire-resistance-rated construction"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "IRC R315: when are carbon monoxide alarms required, and where?",
+  "choices": [
+   "Always, and only inside each garage",
+   "Only if the house has a wood fireplace, installed in the attic",
+   "Where the dwelling has a fuel-fired appliance or an attached garage; outside each separate sleeping area in the immediate vicinity of the bedrooms",
+   "Only on the lowest floor, next to the electrical panel"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "CSI MasterFormat division for cast-in-place concrete, reinforcement and formwork?",
+  "choices": [
+   "Division 02 Existing Conditions",
+   "Division 03 Concrete",
+   "Division 04 Masonry",
+   "Division 05 Metals"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Why do estimators add a waste factor to a neat takeoff?",
+  "choices": [
+   "To cover cutting loss, over-excavation, spillage, and placement waste that the neat geometry does not include",
+   "To convert cubic feet directly into cubic yards",
+   "To replace the need to read addenda and alternates",
+   "To increase the bid so the contractor can omit a site visit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Which drawing view shows wall height, footing thickness and slab elevation?",
+  "choices": [
+   "320 units",
+   "360 units",
+   "400 units",
+   "480 units"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Vertical formwork for a 2 ft wide, 1 ft thick, 120 ft footing, both sides?",
+  "choices": [
+   "240 square feet",
+   "360 square feet",
+   "480 square feet",
+   "120 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Which drawing view best shows foundation wall height, footing thickness and slab elevation?",
+  "choices": [
+   "The reflected ceiling plan",
+   "A building or wall section",
+   "The door schedule",
+   "The electrical one-line diagram"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Bricks for a 20 by 10 ft veneer wall at 7 per sq ft?",
+  "choices": [
+   "1,400 bricks",
+   "1,000 bricks",
+   "2,000 bricks",
+   "700 bricks"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Extended amount for 240 cubic yards at 185 per yard?",
+  "choices": [
+   "USD 4,440",
+   "USD 22,200",
+   "USD 44,400",
+   "USD 444,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "During bidding, what is the architect's written change to the drawings called?",
+  "choices": [
+   "A change order",
+   "An addendum",
+   "A request for information (RFI)",
+   "An application for payment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Slope of a run from elevation 102.40 to 100.00 over 80 ft?",
+  "choices": [
+   "3 percent",
+   "2 percent",
+   "1.5 percent",
+   "5 percent"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Cubic yards for a 100 by 80 ft, 5 in slab with 7 percent waste?",
+  "choices": [
+   "99 cubic yards",
+   "123 cubic yards",
+   "132 cubic yards",
+   "148 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Diagonal that squares a 36 by 48 ft foundation?",
+  "choices": [
+   "42 feet",
+   "48 feet",
+   "84 feet",
+   "60 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Roofing squares in the plan area of a 40 by 60 ft gable roof?",
+  "choices": [
+   "24 squares",
+   "12 squares",
+   "36 squares",
+   "48 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Steel weight of a W16x36 beam 28 ft long?",
+  "choices": [
+   "1,008 pounds",
+   "448 pounds",
+   "1,600 pounds",
+   "2,016 pounds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Loose cubic yards from 80 bank cubic yards, 20 percent swell?",
+  "choices": [
+   "64 cubic yards",
+   "80 cubic yards",
+   "100 cubic yards",
+   "96 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Board feet in twenty 2x10 boards, 16 ft long?",
+  "choices": [
+   "267 board feet",
+   "320 board feet",
+   "400 board feet",
+   "533 board feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Rafter length, plate to ridge, for a 6:12 roof on a 24 ft span?",
+  "choices": [
+   "13 feet 5 inches",
+   "12 feet 0 inches",
+   "16 feet 0 inches",
+   "18 feet 0 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Weight of 80 pieces of #4 rebar, 20 ft long, 0.668 lb per foot?",
+  "choices": [
+   "536 pounds",
+   "801 pounds",
+   "1,336 pounds",
+   "1,069 pounds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Cubic yards for 80 ft of 24x12 in footing plus four 3x3x1 ft pads?",
+  "choices": [
+   "7.3 cubic yards",
+   "5.9 cubic yards",
+   "8.9 cubic yards",
+   "11.3 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Cubic yards in a 120 ft wall, 10 ft by 10 in, on a footing?",
+  "choices": [
+   "37 cubic yards",
+   "42 cubic yards",
+   "53 cubic yards",
+   "46 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "IBC 2021 minimum guard height at open-sided surfaces over 30 in high?",
+  "choices": [
+   "34 inches",
+   "36 inches",
+   "48 inches",
+   "42 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "IBC 2021 occupancy group for a restaurant or tavern?",
+  "choices": [
+   "Group A-2",
+   "Group B",
+   "Group M",
+   "Group R-1"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "IBC 2021 guard height at open-sided surfaces over 30 in?",
+  "choices": [
+   "652 pounds",
+   "1,043 pounds",
+   "1,304 pounds",
+   "2,086 pounds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Total weight of eight W18x50 beams, each 32 ft long?",
+  "choices": [
+   "1,600 pounds",
+   "6,400 pounds",
+   "12,800 pounds",
+   "25,600 pounds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Bid total: 240,000 direct, 12 percent overhead, then 8 percent profit on the sum?",
+  "choices": [
+   "USD 259,200",
+   "USD 268,800",
+   "USD 288,000",
+   "USD 290,304"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Crew-hours to finish 1,800 sq ft, four finishers at 250 sq ft per hour each?",
+  "choices": [
+   "1.8 hours",
+   "3.6 hours",
+   "7.2 hours",
+   "14.4 hours"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Earthwork on a 100 by 80 ft pad: floor 412.0, existing grade 409.0?",
+  "choices": [
+   "A 3-foot fill of about 889 cubic yards before compaction adjustment",
+   "A 3-foot cut of about 889 cubic yards",
+   "Balanced cut and fill with no import",
+   "A 1-foot fill of about 296 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "What does a W16x36 beam designation mean?",
+  "choices": [
+   "The beam is 16 inches deep and weighs about 36 pounds per linear foot",
+   "The beam is 16 feet long and has a 36-inch flange",
+   "The beam is ASTM A36 steel with a 16-inch flange",
+   "The beam has a 16-inch flange width and a 36-ksi yield strength"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "IBC occupant load: 2,700 sq ft net assembly plus 600 sq ft gross kitchen?",
+  "choices": [
+   "135 occupants",
+   "154 occupants",
+   "180 occupants",
+   "183 occupants"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Steel tonnage: 18 W21x44 at 32 ft plus 12 W12x58 at 16 ft?",
+  "choices": [
+   "12.7 tons",
+   "18.2 tons",
+   "22.6 tons",
+   "36.5 tons"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

@@ -1,0 +1,346 @@
+[
+ {
+  "ref": "r1-miner-09-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.602(c)(1)(i)-(ii)",
+  "note": "Matches: capacity posted visible to operator; modifications need manufacturer's written approval."
+ },
+ {
+  "ref": "r1-miner-03-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.9.3",
+  "note": "Vasd 110 mph or more or mean roof height over 33 ft: 4 in o.c. max."
+ },
+ {
+  "ref": "r1-miner-11-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1503.4",
+  "note": "Exact match: FBC Plumbing Ch. 11 unless sloped to drain over edges."
+ },
+ {
+  "ref": "r1-miner-04-159",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1525 permit, Method 2",
+  "note": "Method 2 may be used within Broward County Exposure C only."
+ },
+ {
+  "ref": "r1-miner-11-079",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1611.2",
+  "note": "Susceptible bays evaluated per ASCE 7 Section 8.4. Matches."
+ },
+ {
+  "ref": "r1-miner-08-072",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 12 Working Drawings",
+  "note": "All ten prefixes listed as claimed, M is heating and ventilating."
+ },
+ {
+  "ref": "r1-miner-03-076",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1511.3 Exception 3",
+  "note": "FBC exception 3 matches; FBCEB 706.3 not separately checked."
+ },
+ {
+  "ref": "r1-miner-04-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1",
+  "note": "ASTM D1079 unless defined; listed definitions take preference."
+ },
+ {
+  "ref": "r1-miner-04-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1512.2.3",
+  "note": "One-time project basis by AHJ via testing and/or rational analysis."
+ },
+ {
+  "ref": "r1-miner-07-094",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet pp. 3.3, 3.6, 3.7",
+  "note": "Table 3-1 Coping Design; Figures 3-2 and 3-3 locks and seams."
+ },
+ {
+  "ref": "r1-miner-02-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.103 note",
+  "note": "Requirements identical to 29 CFR 1910.134."
+ },
+ {
+  "ref": "r1-miner-07-090",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet pp. 2.4, 2.5",
+  "note": "Table 2-1 gravel-stop and cap fascia; Figure 2-2 formed gravel stop data."
+ },
+ {
+  "ref": "r1-miner-10-132",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1515.1.4, 1515.2.5",
+  "note": "Both TAS 110; ridge vents also need product approval and Section 1523."
+ },
+ {
+  "ref": "r1-miner-03-124",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1505.9, 1510.7.2",
+  "note": "UL 1703 or UL 2703; same class as roof assembly per 1505."
+ },
+ {
+  "ref": "r1-miner-02-145",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1904.7(b)(1)(iii), (vi)",
+  "note": "Restricted work or transfer; significant diagnosed injury or illness. Matches."
+ },
+ {
+  "ref": "r1-miner-02-095",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.302(c)(1)",
+  "note": "Fuel powered tools stopped while refueled, serviced or maintained."
+ },
+ {
+  "ref": "r1-miner-07-135",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs sheet p. 93 Built-in Gutters",
+  "note": "May be used on low-slope, primarily used on steep-slope."
+ },
+ {
+  "ref": "r1-miner-04-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1514.2.5.3",
+  "note": "No roof penetration in roof valleys."
+ },
+ {
+  "ref": "r1-miner-08-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 484 membrane waterproofing",
+  "note": "Text sits under p. 484 heading, not 485; facts match.",
+  "corrected_fact": "Tar or asphalt saturated fabric is usually sold by the roll of 50 sq yd or by the square yard (Walker's p. 484)."
+ },
+ {
+  "ref": "r1-miner-03-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1504.7",
+  "note": "Matches; heavy-gauge metal roofs (22/26 ga) are exempt."
+ },
+ {
+  "ref": "r1-miner-03-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.9.3",
+  "note": "Minimum 4 in width of roof cement over flange or self-adhering underlayment."
+ },
+ {
+  "ref": "r1-miner-10-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 definitions",
+  "note": "Definition matches: homogenous membrane over entire roof, flat or pitched."
+ },
+ {
+  "ref": "r1-miner-05-112",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 324 EPDM",
+  "note": "Butted insulation protection course over cracks or joints 1/4 in or wider."
+ },
+ {
+  "ref": "r1-miner-01-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(9)",
+  "note": "Minimum breaking strength 5,000 lb (22.2 kN)."
+ },
+ {
+  "ref": "r1-miner-08-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 389 roofing nails",
+  "note": "Penetrate 3/4 in into wood deck lumber or completely through plywood."
+ },
+ {
+  "ref": "r1-miner-07-146",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs sheet p. 246 attic ventilation",
+  "note": "1:150 at attic floor; 1.0 cfm per sq ft equivalent."
+ },
+ {
+  "ref": "r1-miner-06-099",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Steep-slope tabs sheet pp. 230, 233",
+  "note": "7 bullets valley metal, 4 flashing categories, 7 flashing metal bullets."
+ },
+ {
+  "ref": "r1-miner-07-129",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p. 1.62",
+  "note": "Sheet garbled ('scraper') but says coated steel acceptable; full list in book."
+ },
+ {
+  "ref": "r1-miner-02-111",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.417(b)",
+  "note": "Deenergized equipment rendered inoperative, tagged at all energizing points."
+ },
+ {
+  "ref": "r1-miner-05-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 187, 5.2",
+  "note": "BUR definition matches."
+ },
+ {
+  "ref": "r1-miner-02-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.153(l)",
+  "note": "At least one portable extinguisher rated not less than 20-B:C."
+ },
+ {
+  "ref": "r1-miner-05-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 299, 9.7",
+  "note": "Types IA, IB, IIA, IIB, IIIA, IIIB, IV, VA, VB."
+ },
+ {
+  "ref": "r1-miner-07-075",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet p. 6.18",
+  "note": "Copper 16 oz minimum or aluminum 0.032 in for batten seam."
+ },
+ {
+  "ref": "r1-miner-04-124",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1521.15",
+  "note": "Spaced sheathing only for wood shakes and shingles; resheath or fill gaps."
+ },
+ {
+  "ref": "r1-miner-05-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 106",
+  "note": "Separator layer or rigid board insulation over structural concrete deck."
+ },
+ {
+  "ref": "r1-miner-07-137",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs sheet pp. 1.66 to 1.72",
+  "note": "24 ga galv, .040 aluminum, 16 oz copper, 26 ga stainless listed."
+ },
+ {
+  "ref": "r1-miner-10-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1609.4.1",
+  "note": "Two upwind sectors 45 degrees either side; highest wind load governs."
+ },
+ {
+  "ref": "r1-miner-01-130",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(s)(1)",
+  "note": "Two bearers minimum, each projecting 6 in beyond platform both sides."
+ },
+ {
+  "ref": "r1-miner-02-103",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.404(b)(1)(iii)(E)",
+  "note": "Also tested every 3 months; fixed, undamaged cords every 6 months."
+ },
+ {
+  "ref": "r1-miner-10-127",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1512.3.4",
+  "note": "Two copies each; also other component approvals and AHJ data."
+ },
+ {
+  "ref": "r1-miner-05-110",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 221",
+  "note": "Exact match including Size No. 4 per ASTM D7655."
+ },
+ {
+  "ref": "r1-miner-04-179",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R201.md RAS 150 sec. 6.1",
+  "note": "3 in/ft or more (1 in/ft steel), tin caps max 12 in o.c. both ways."
+ },
+ {
+  "ref": "r1-miner-04-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1515.2",
+  "note": "Architectural metal panels 2:12 (footnote 1)."
+ },
+ {
+  "ref": "r1-miner-07-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs sheet p. 433 UV degradation",
+  "note": "Base coat of protective coating the same day SPF is applied."
+ },
+ {
+  "ref": "r1-miner-10-125",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1512.2.3",
+  "note": "One-time project basis by AHJ via testing and/or rational analysis."
+ },
+ {
+  "ref": "r1-miner-09-118",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1903.17(b)",
+  "note": "Written notice to Area Director, postmarked within 15 working days."
+ },
+ {
+  "ref": "r1-miner-09-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.251(c)(6) to (11)",
+  "note": "All listed rules in (c)(6)-(11); (10) also hands clear of sling."
+ },
+ {
+  "ref": "r1-miner-05-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 153, 4.7",
+  "note": "Rock and slag heated molten, spun into fibers, bound with binder."
+ },
+ {
+  "ref": "r1-miner-04-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1516.2.1 Exception",
+  "note": "Brick, masonry, slate, clay/concrete tile, exposed concrete deck meet Class A."
+ }
+]

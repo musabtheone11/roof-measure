@@ -1,0 +1,326 @@
+[
+ {
+  "ref": "r1-r1-taker-55-10",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.21(b)(2)",
+  "note": "Reg text matches: recognize and avoid unsafe conditions, know applicable regulations."
+ },
+ {
+  "ref": "r1-r1-taker-63-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157/R116 sheets; no walkway source",
+  "note": "No Florida book or code source found for walkway UV/condensation claim."
+ },
+ {
+  "ref": "r1-r1-taker-64-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p.152; R159 sheet; no source",
+  "note": "No book source says 12:12 cedar resists rot best."
+ },
+ {
+  "ref": "r1-taker-62-19",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp.412-413 trusses",
+  "note": "Walker's lists spans and spacing, not these truss advantages or attic storage."
+ },
+ {
+  "ref": "r1-r1-taker-32-15",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.21(b)(2),(b)(5)",
+  "note": "Training on hazards and flammable materials required; kettle not named specifically.",
+  "corrected_fact": "Train workers before use to recognize equipment hazards and handle flammable liquids and gases safely [1926.21(b)(2), (b)(5)]."
+ },
+ {
+  "ref": "r1-r1-taker-36-19",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p.86; study guide vapor retarders",
+  "note": "Condensation forms where moist air cools to dew point; dew-point calc used."
+ },
+ {
+  "ref": "r1-taker-59-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "all practice4/src sheets",
+  "note": "No book source on brittleness of slate, clay, fiber cement vs roll roofing."
+ },
+ {
+  "ref": "r1-r1-taker-43-41",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161, R116 pp.355-357 sealants",
+  "note": "Books list sealant types and backer rods; no working/non-working joint classification found."
+ },
+ {
+  "ref": "r1-r1-taker-55-49",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.20(b)(2)",
+  "note": "Programs need frequent, regular job site inspections by competent persons to find hazards.",
+  "corrected_fact": "Safety programs include frequent, regular inspections of job sites, materials and equipment by competent persons [1926.20(b)(2)]."
+ },
+ {
+  "ref": "r1-r1-taker-06-42",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R159 p.195; R201 RAS 119",
+  "note": "Battens are horizontal strips tiles hang on by head lugs; 'bond' wording off.",
+  "corrected_fact": "Battens are horizontal strips fastened over the deck; tile head lugs hook over them to hold tile [R159 p.195]."
+ },
+ {
+  "ref": "r1-r1-taker-08-19",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "RC&E pp.17-18, 21",
+  "note": "Net area is actual surface; allowances for hips, ridges, valleys, starter, waste added.",
+  "corrected_fact": "Net roof area is the surface to cover, overhangs included; ridge, hip, valley, starter and waste allowances are added on top [RC&E pp.18, 21]."
+ },
+ {
+  "ref": "r1-taker-38-18",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p.62, p.227; R160 sheet",
+  "note": "Books cover hip and ridge shingles and trim tile, not 'hip and ridge flashing'."
+ },
+ {
+  "ref": "r1-taker-57-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 p.404 gable outrigger estimate",
+  "note": "Sheet names gable outrigger/lookout estimate but gives no definition."
+ },
+ {
+  "ref": "r1-taker-49-17",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 pp.279-294; R159 p.584",
+  "note": "Reroof: inspect deck, check moisture, replace damaged or weak decks."
+ },
+ {
+  "ref": "r1-r1-taker-64-23",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.271-273; R158 p.175",
+  "note": "No source lists causes of skylight mechanical damage."
+ },
+ {
+  "ref": "r1-taker-44-35",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 sheet; nrca-metal-panel sheet",
+  "note": "No source ranks metal panel field as least likely leak spot."
+ },
+ {
+  "ref": "r1-r1-taker-43-32",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159, R38 sheets",
+  "note": "No tile or slate service-life ranges found in book sheets."
+ },
+ {
+  "ref": "r1-taker-10-42",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.1427 full text",
+  "note": "1926.1427 covers training, certification, evaluation; no medical or vision fitness requirement."
+ },
+ {
+  "ref": "r1-r1-taker-09-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926; OSHA sheet",
+  "note": "No construction standard or book source defines ergonomics."
+ },
+ {
+  "ref": "r1-taker-39-08",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FOM CPL 02-00-159 rev. (ch.4 sec.VII)",
+  "note": "Repeat window is 5 years from prior final order; it is FOM ch.4, not ch.6.",
+  "corrected_fact": "Repeated violation: same or similar violation within 5 years of the prior citation's final order [OSHA FOM ch. 4]."
+ },
+ {
+  "ref": "r1-taker-10-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.20, 1926.21",
+  "note": "No construction standard requires a pre-task safety analysis; not found in sheets."
+ },
+ {
+  "ref": "r1-r1-taker-11-03",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1903.7(a), 1903.8(a)",
+  "note": "Credentials go to owner, operator or agent in charge; any employer representative may accompany."
+ },
+ {
+  "ref": "r1-r1-taker-06-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp.101-106 structural concrete",
+  "note": "Sheets cover deck types and moisture, not concrete mix ingredients."
+ },
+ {
+  "ref": "r1-taker-62-42",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R160 p.254-255; R159 p.115",
+  "note": "Ridge vents are a common exhaust vent type at the ridge.",
+  "corrected_fact": "A ridge can carry a continuous ridge vent, one of five common exhaust vent types [R160 p.254]."
+ },
+ {
+  "ref": "r1-r1-taker-41-35",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.650(b) definitions",
+  "note": "Shoring supports sides to prevent cave-ins; shield withstands cave-in forces to protect workers."
+ },
+ {
+  "ref": "r1-r1-taker-02-10",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 p.69 (NRCA Waterproofing 3.2.1)",
+  "note": "p.69 gives uses of solvent mastic; no coat count or 1/16 in thickness."
+ },
+ {
+  "ref": "r1-r1-taker-08-25",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 pp.30-34",
+  "note": "Walker's: indirect costs, overhead 6 to 15%, profit added on cost."
+ },
+ {
+  "ref": "r1-r1-taker-56-34",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(b)(1)-(5)",
+  "note": "200 lb top rail, 150 lb midrail; no post spacing for general guardrails."
+ },
+ {
+  "ref": "r1-r1-taker-24-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC tabs sheet; IRC R314.3",
+  "note": "Smoke alarm locations are IRC residential, not in the 11 Florida roofing books."
+ },
+ {
+  "ref": "r1-r1-taker-17-01",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 p.44 contract documents",
+  "note": "Walker's lists Specifications among the contract documents."
+ },
+ {
+  "ref": "r1-r1-taker-52-27",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.6; Walker's roofing nails",
+  "note": "FBC 1507.2.6: shingle fasteners 3/4 in into sheathing; in scope for Florida."
+ },
+ {
+  "ref": "r1-r1-taker-58-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.600-601; osha.gov blocked",
+  "note": "Focus Four page unreachable; eye-contact rule not in 1926 text."
+ },
+ {
+  "ref": "r1-taker-10-27",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153(d)",
+  "note": "Silica rule requires exposure assessment by sampling; general definition broader than source.",
+  "corrected_fact": "Exposure assessment samples worker exposure (e.g. respirable silica) to judge controls [1926.1153(d)]."
+ },
+ {
+  "ref": "r1-r1-taker-46-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.59; 1910.1200(g)(8)",
+  "note": "1926.59 identical to 1910.1200; SDS readily accessible each work shift."
+ },
+ {
+  "ref": "r1-r1-taker-42-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 sheet; Walker's corrugated",
+  "note": "Books give corrugated slopes and laps, not barn use or ease of install."
+ },
+ {
+  "ref": "r1-r1-taker-45-35",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1517.6; R95 pp.4.8-4.10",
+  "note": "16 oz copper is the common minimum; 0.0216 in thickness not in sheets.",
+  "corrected_fact": "Standard flashing copper is 16 oz per sq ft, the usual minimum [FBC 1517.6, SMACNA]."
+ },
+ {
+  "ref": "r1-r1-taker-19-45",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153 App. B, Table 1",
+  "note": "Appendix B: silicosis, lung cancer, COPD; Table 1 uses wet methods for saws."
+ },
+ {
+  "ref": "r1-taker-25-52",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.755(a)(1)",
+  "note": "All columns anchored by at least 4 anchor rods."
+ },
+ {
+  "ref": "r1-r1-taker-52-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC/R159 sheets; ASTM store index",
+  "note": "40 mil minimum not found in any readable source; nail sealing test exists."
+ },
+ {
+  "ref": "r1-r1-taker-42-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E pp.355-356",
+  "note": "RC&E only lists polysulfide caulk; no submerged or chemical claim found."
+ },
+ {
+  "ref": "r1-taker-62-16",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38, R158, R157 sheets",
+  "note": "No purlin brace spacing found in books."
+ },
+ {
+  "ref": "r1-r1-taker-08-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158, RAS 109 sheets; FBC 1507.14",
+  "note": "No 12 mph SPF wind limit found; NRCA coatings say under 6 mph."
+ },
+ {
+  "ref": "r1-r1-taker-46-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "NC lien law; FBC/books",
+  "note": "NC Notice to Lien Agent is not Florida law or in the books."
+ },
+ {
+  "ref": "r1-taker-44-20",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p.64 (steep-slope sheet)",
+  "note": "NRCA: keep fasteners at least 8 in back from valley center, not 6 in.",
+  "corrected_fact": "NRCA: keep shingle fasteners at least 8 in back from the valley centerline [R159 p.64]."
+ },
+ {
+  "ref": "r1-r1-taker-36-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 pp.50-51; waterproofing sheet",
+  "note": "Sheets say backfill within 24 to 72 hours; protection board not found."
+ }
+]

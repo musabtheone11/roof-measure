@@ -1,0 +1,289 @@
+[
+ {
+  "ref": "r1-r1-taker-01-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 pp.30-50 notes; R116 tabs",
+  "note": "Equipment leasing pros not in Walker's or RC&E notes; business book topic."
+ },
+ {
+  "ref": "r1-r1-taker-01-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 p.31-32 payroll taxes",
+  "note": "Walker's covers FUTA, not Form 941; business and law topic."
+ },
+ {
+  "ref": "r1-r1-taker-01-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 tabs; R38 notes",
+  "note": "Federal drug-free act not in OSHA construction or trade books."
+ },
+ {
+  "ref": "r1-r1-taker-01-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 p.48-49 Liens definition",
+  "note": "NOC is FS 713 lien law, business and law exam, not trade books."
+ },
+ {
+  "ref": "r1-r1-taker-03-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt; all tab sheets",
+  "note": "DBPR exam rule, not in any of the 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-04-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "Louisiana licensing law, no Florida book covers it."
+ },
+ {
+  "ref": "r1-r1-taker-04-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 1910.1200/1926.59 HazCom tabs",
+  "note": "WHMIS is Canadian; OSHA HazCom labels differ in framework."
+ },
+ {
+  "ref": "r1-r1-taker-04-55",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 smacna-USE-THIS.txt tabs",
+  "note": "No pattern-drafting line conventions in R95 notes; Red Seal topic."
+ },
+ {
+  "ref": "r1-r1-taker-06-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 p.49 Insurance, Taxes & Bonds",
+  "note": "Walker's lists equipment and installation floaters only; business book topic."
+ },
+ {
+  "ref": "r1-r1-taker-11-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 1926.502(i) covers; tabs 1910 list",
+  "note": "1910.22 general industry not in R46 tabs; 1926 covers holes differently."
+ },
+ {
+  "ref": "r1-r1-taker-17-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 p.3 retainage",
+  "note": "Walker's gives generic retainage 5-10%; SC law not in books."
+ },
+ {
+  "ref": "r1-r1-taker-20-10",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.1.1 underlayment table; 1507.2.2",
+  "note": "FBC 2023 has same 2:12-4:12 two-layer 19 in/36 in method; in scope."
+ },
+ {
+  "ref": "r1-r1-taker-21-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R200 1507.3.3 FRSA/TRI; R159 tile",
+  "note": "Asks Arizona practice; Florida tile underlayment follows FRSA/TRI manual."
+ },
+ {
+  "ref": "r1-r1-taker-22-37",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.1.1 table; R116 double underlay",
+  "note": "Double layer 19 in lap at 2:12 to 4:12 is in FBC and RC&E."
+ },
+ {
+  "ref": "r1-taker-23-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R200 notes; FBC tabs sheet",
+  "note": "Residential slab thickness IRC only; FBC Building 1907 differs, not roofing."
+ },
+ {
+  "ref": "r1-r1-taker-24-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1607.1 tab",
+  "note": "IRC values; FBC Table 1607.1 garage load differs (40 psf)."
+ },
+ {
+  "ref": "r1-taker-25-47",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R38 Concrete tab p.81",
+  "note": "Walker's concrete chapter covers water-cement ratio; answerable, though not verified in notes."
+ },
+ {
+  "ref": "r1-r1-taker-27-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157 insulation notes; source_index",
+  "note": "Mechanical pipe insulation not in roofing books."
+ },
+ {
+  "ref": "r1-r1-taker-27-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157 insulation notes; source_index",
+  "note": "Pipe insulation joint staggering not in roofing books."
+ },
+ {
+  "ref": "r1-r1-taker-29-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "Alabama exam rule, not in Florida books."
+ },
+ {
+  "ref": "r1-taker-30-21",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R159 p.398; steep-slope tabs",
+  "note": "NRCA steep-slope covers ice-dam protection membrane; answerable from R159."
+ },
+ {
+  "ref": "r1-r1-taker-31-17",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.2 slope",
+  "note": "FBC 1507.2.2 sets 2:12 minimum with double underlayment below 4:12."
+ },
+ {
+  "ref": "r1-taker-34-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R158 SPF/coatings notes",
+  "note": "Tank linings are industrial coatings, not in R158 or other books."
+ },
+ {
+  "ref": "r1-taker-34-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R158 coatings notes",
+  "note": "Blast anchor profile is SSPC/NACE topic, not in the 11 books."
+ },
+ {
+  "ref": "r1-taker-34-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R158 coatings notes",
+  "note": "Steel spot repair feathering is SSPC topic, not in roofing books."
+ },
+ {
+  "ref": "r1-r1-taker-47-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 smacna-USE-THIS.txt tabs",
+  "note": "HVAC duct joints not in Architectural Sheet Metal Manual."
+ },
+ {
+  "ref": "r1-r1-taker-47-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 smacna-USE-THIS.txt tabs",
+  "note": "Flex duct bend radius is HVAC/IMC, not in R95."
+ },
+ {
+  "ref": "r1-r1-taker-48-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 roofing tabs; R95 tabs",
+  "note": "Duct fitting waste factor not in Walker's roofing or R95."
+ },
+ {
+  "ref": "r1-r1-taker-48-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 notes; source_index",
+  "note": "Florida partnership law is business and law exam."
+ },
+ {
+  "ref": "r1-r1-taker-48-59",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 smacna-USE-THIS.txt tabs",
+  "note": "Duct pressure class joints are HVAC standards, not R95."
+ },
+ {
+  "ref": "r1-taker-49-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs; R116 math",
+  "note": "HVAC airflow calc (CFM) not a roofing book topic."
+ },
+ {
+  "ref": "r1-taker-49-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 smacna-USE-THIS.txt tabs",
+  "note": "Turning vanes are HVAC duct standard, not R95."
+ },
+ {
+  "ref": "r1-taker-49-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "Nevada licensing fees, not in Florida books."
+ },
+ {
+  "ref": "r1-taker-49-55",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "Nevada NRS 624 law, not in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-50-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 tabs (no heat illness std)",
+  "note": "Cal/OSHA 3395 is California only; no federal construction heat rule in R46."
+ },
+ {
+  "ref": "r1-r1-taker-51-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 p.3 retainage/payment",
+  "note": "California prompt-pay statute, not in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-52-04",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R116 p.56 interlayment; FBC 1507.9",
+  "note": "18 in #30 interlayment at twice exposure is in RC&E and FBC 1507.9."
+ },
+ {
+  "ref": "r1-taker-57-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R158 metal panel notes; R38 p.527",
+  "note": "Philippine GI side lap rule not in Florida books."
+ },
+ {
+  "ref": "r1-taker-62-18",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2308 conventional framing (purlins)",
+  "note": "FBC Building 2308 purlin braces min 45 degrees, same as IRC; in scope."
+ },
+ {
+  "ref": "r1-r1-taker-63-33",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2303.4 trusses (2303.4.1.x)",
+  "note": "FBC 2303.4.1 requires truss bracing for rotation and lateral stability."
+ },
+ {
+  "ref": "r1-r1-taker-64-28",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2308 ridge board provision",
+  "note": "FBC Building 2308 ridge board depth not less than rafter cut end."
+ }
+]

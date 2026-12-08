@@ -1,0 +1,324 @@
+[
+ {
+  "ref": "r1-taker-25-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep of all 11 book notes for sill pan",
+  "note": "Window sill pan is general building envelope, not in roofing books or FBC roofing chapters."
+ },
+ {
+  "ref": "r1-r1-taker-47-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 notes and smacna sheet: no duct sizing",
+  "note": "Duct equivalent diameter is SMACNA HVAC, not R95 architectural manual."
+ },
+ {
+  "ref": "r1-r1-taker-17-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 notes; no SC lien law in any book",
+  "note": "South Carolina lien law is out of scope for Florida trade exam."
+ },
+ {
+  "ref": "r1-r1-taker-18-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 notes, NRCA membrane tabs sheet",
+  "note": "No book note found on mod bit vs BUR gravel or low-temperature flexibility."
+ },
+ {
+  "ref": "r1-r1-taker-64-16",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p.66 closed-cut valley (steep-slope sheet)",
+  "note": "NRCA says cut 2 in short of centerline; no note on cutting shingle points."
+ },
+ {
+  "ref": "r1-r1-taker-55-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "osha.gov PV lesson (blocked); R46 notes",
+  "note": "Could not read osha.gov; no book source for PV ground pre-assembly."
+ },
+ {
+  "ref": "r1-r1-taker-16-057",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.59",
+  "note": "1926.59 says construction requirements are identical to 1910.1200."
+ },
+ {
+  "ref": "r1-r1-taker-08-32",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 slate notes, steep-slope sheet",
+  "note": "No book note found on starter slate face-down placement."
+ },
+ {
+  "ref": "r1-r1-taker-35-10",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RAS 111 s8.1.4; RAS 120 s3.07.5; FBC 1405.4",
+  "note": "Florida sources give 1/2 in weep tray holes and 3/8 in eave weeps; no 1/4 in."
+ },
+ {
+  "ref": "r1-r1-taker-36-04",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 pp.68-69 dampproofing",
+  "note": "NRCA covers where dampproofing is used, not smooth surfaces or cracks."
+ },
+ {
+  "ref": "r1-taker-14-18",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 notes and membrane tabs sheet",
+  "note": "No book note found giving 19% or 15% wood deck moisture limit."
+ },
+ {
+  "ref": "r1-r1-taker-17-40",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 pp.220-221 single-ply configurations",
+  "note": "NRCA: ballasted needs little securement beyond perimeter; leak-point idea is inference.",
+  "corrected_fact": "Ballasted single-ply needs little securement beyond perimeter and base flashing attachment [R157 p. 221]."
+ },
+ {
+  "ref": "r1-r1-taker-06-17",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 notes, membrane tabs sheet",
+  "note": "No book note found stating these four roof system requirements."
+ },
+ {
+  "ref": "r1-taker-14-42",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R159 p.68 step flashing 7 in by 8 in",
+  "note": "Implied: 7 in piece under 5 in shingle exposure leaves 2 in lap; not stated directly.",
+  "corrected_fact": "NRCA step flashing 7 in long by 8 in wide per course; with 5 in exposure each piece laps about 2 in [R159 p. 68]."
+ },
+ {
+  "ref": "r1-taker-34-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 1926.57(f); R157/R158 coatings notes",
+  "note": "Surface prep dust removal is SSPC coating practice; 1926.57 covers blasting exhaust only."
+ },
+ {
+  "ref": "r1-r1-taker-11-24",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.100",
+  "note": "OSHA sets no color; books are silent, so key is not contradicted. Treat as off-scope convention."
+ },
+ {
+  "ref": "r1-r1-taker-50-27",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.1153 Table 1",
+  "note": "Federal Table 1 has the same handheld saw controls; in scope via OSHA construction."
+ },
+ {
+  "ref": "r1-taker-62-20",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp.412-413 trusses; R200 2303/2319",
+  "note": "No book note on truss uplift or chord pulling from a bearing wall."
+ },
+ {
+  "ref": "r1-r1-taker-36-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 pp.68-69 dampproofing",
+  "note": "NRCA names solvent mastic and bituminous emulsion; not silicone or polyurethane coatings."
+ },
+ {
+  "ref": "r1-r1-taker-36-51",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.338-342 R-value tables (titles only)",
+  "note": "Loose-fill table exists (Fig. 12-6) but range not in notes; cannot confirm."
+ },
+ {
+  "ref": "r1-r1-taker-04-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 notes; no 1926.62 or pre-1978 rule in books",
+  "note": "Pre-1978 is EPA renovation rule practice, not in Florida books or highlighted OSHA."
+ },
+ {
+  "ref": "r1-taker-10-16",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1402(b),(c)",
+  "note": "Reg: ground firm, drained, graded, supporting materials, known hazards like utilities and voids.",
+  "corrected_fact": "Before crane setup, ground must be firm, drained and graded, with mats or blocking as needed; controlling entity reports voids, tanks, utilities [1926.1402]."
+ },
+ {
+  "ref": "r1-r1-taker-16-029",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1518.2, 1518.2.1",
+  "note": "1518.2.1 gives several methods by ASTM type, not one felt weight.",
+  "corrected_fact": "HVHZ underlayment follows the methods in FBC 1518.2 and 1518.2.1 (ASTM D1970, D226 Type II etc.) and the product approval."
+ },
+ {
+  "ref": "r1-r1-taker-12-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1408(g)(1)(i)",
+  "note": "Rule is in (g)(1)(i), not (d). Jump and shuffle detail is not in the reg.",
+  "corrected_fact": "On power line contact, stay in cab unless fire or emergency; never touch equipment and ground together; beware step potential [1926.1408(g)(1)(i)]."
+ },
+ {
+  "ref": "r1-r1-taker-54-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153 App. B s1 and Table 1",
+  "note": "App. B: silica in sand, rock, ores; Table 1 covers concrete, brick, stone, mortar, tile tasks."
+ },
+ {
+  "ref": "r1-r1-taker-02-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 notes p.324 drains; membrane tabs sheet",
+  "note": "No 30 in copper drain flashing found; R157 p.398 not in notes."
+ },
+ {
+  "ref": "r1-r1-taker-64-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep all book notes for wood rot",
+  "note": "Home inspection fact, not in Florida books or FBC."
+ },
+ {
+  "ref": "r1-r1-taker-04-62",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 and all book notes; no sales tax",
+  "note": "Sales tax is business and finance exam, not the trade exam books."
+ },
+ {
+  "ref": "r1-r1-taker-21-48",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(3)(i)",
+  "note": "Portable ladder rungs 10 to 14 in on center; 12 in max is step stools."
+ },
+ {
+  "ref": "r1-r1-taker-50-09",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp.48-49 and Walker's tabs sheet",
+  "note": "No book note found on figured dimensions governing over scale."
+ },
+ {
+  "ref": "r1-r1-taker-36-23",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.122; R160 pp.212-234 vapor notes",
+  "note": "Books note bituminous retarders near 0 perm; no polyethylene perm values."
+ },
+ {
+  "ref": "r1-taker-14-16",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E p.289 four-ply BUR (2 bullets, not shown)",
+  "note": "Sheet lists four-ply section but bullets not in notes; 5 moppings not confirmed."
+ },
+ {
+  "ref": "r1-taker-62-44",
+  "kind": "fix",
+  "verdict": "conflict",
+  "src_checked": "up.codes FBC-B 1209.2; FBC-R R807.1",
+  "note": "FBC-R R807.1 matches claim; FBC Building 1209.2 uses clear height over 30 in only.",
+  "corrected_fact": "FBC-R R807.1: access to attics 30 in or taller over 30 sq ft or more; FBC-B 1209.2: 20x30 in opening where clear height over 30 in."
+ },
+ {
+  "ref": "r1-r1-taker-37-01",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153 App. B s1, s1.6",
+  "note": "App. B lists silicosis, lung cancer, COPD and kidney disease."
+ },
+ {
+  "ref": "r1-r1-taker-56-47",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502 (b),(c),(d)",
+  "note": "1926.502 covers guardrails, nets, PFAS and others; lockout is not fall protection."
+ },
+ {
+  "ref": "r1-r1-taker-37-19",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153(i)(2)(i)(A)-(F)",
+  "note": "Matches; reg also lists the contents of the section."
+ },
+ {
+  "ref": "r1-r1-taker-42-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.355-356 caulk and sealant types",
+  "note": "Polyurethane listed but no 1,000% movement or VOC note found."
+ },
+ {
+  "ref": "r1-r1-taker-19-42",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpart L App. A (1)(a)",
+  "note": "Light 25, medium 50, heavy 75 psf uniform over span."
+ },
+ {
+  "ref": "r1-r1-taker-47-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 notes, membrane tabs sheet",
+  "note": "No ASTM C518 in book notes; not confirmed from a Florida source."
+ },
+ {
+  "ref": "r1-r1-taker-36-53",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "up.codes FBC 2023 910.2, 410 stage vents",
+  "note": "FBC requires vents over stages and large F-1/S-1, not elevator shafts or hazardous use."
+ },
+ {
+  "ref": "r1-r1-taker-46-23",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95 and R160 notes, smacna sheet",
+  "note": "No pattern development method notes in R95 or R160."
+ },
+ {
+  "ref": "r1-taker-59-45",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 and RC&E tile notes",
+  "note": "No book note on drill-through tile count."
+ },
+ {
+  "ref": "r1-r1-taker-64-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.9.2, Table 1503.2; R200 notes",
+  "note": "Valley metals per Table 1503.2 include copper and lead; brass exclusion not found."
+ },
+ {
+  "ref": "r1-r1-taker-27-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC and book notes; no license scope rules",
+  "note": "Virginia ROC specialty scope is not in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-55-45",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(21)",
+  "note": "Inspect PFAS before each use; donning steps are not in the reg.",
+  "corrected_fact": "Inspect personal fall arrest systems before each use for wear, damage, deterioration; remove defective parts [1926.502(d)(21)]."
+ }
+]

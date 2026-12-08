@@ -1,0 +1,542 @@
+[
+ {
+  "n": 46,
+  "q": "Asbestos level that triggers a construction compliance program?",
+  "choices": [
+   "Any detectable amount",
+   "Above 0.1 f/cc 8-hour average",
+   "Only if fibers are visible",
+   "Above 1.0 f/cc"
+  ],
+  "seen_ratio": 0.339,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "When can scaffold cross-bracing serve as a top rail?",
+  "choices": [
+   "Always",
+   "Only if crossing point is 38 to 48 in above platform",
+   "Never",
+   "Only as mid rail"
+  ],
+  "seen_ratio": 0.458,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "What is a toolbox talk?",
+  "choices": [
+   "Tool purchase meeting",
+   "Brief pre-work safety talk on the day's hazards",
+   "Quarterly safety review",
+   "Meeting with OSHA"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Most common ergonomic hazard for overhead work like drywall or fixtures?",
+  "choices": [
+   "Whole-body vibration",
+   "Sustained awkward neck and arm posture",
+   "Chemical exposure",
+   "Noise hearing loss"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Purpose of a pre-task safety analysis?",
+  "choices": [
+   "Document project costs",
+   "Identify task hazards and set controls before work",
+   "Schedule deliveries",
+   "Assign work by seniority"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "OSHA fall protection rule for low-slope roofing at 6 ft or more?",
+  "choices": [
+   "None on low slope",
+   "Guardrails, nets, PFAS or combination for 4:12 or less",
+   "Warning line only",
+   "Only steep roofs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Formula for Total Recordable Incident Rate?",
+  "choices": [
+   "Incidents divided by employees",
+   "Recordables x 200,000 divided by total hours",
+   "Lost days x 100",
+   "Deaths per 1,000 employees"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Required measures for a tandem multi-crane lift?",
+  "choices": [
+   "None special",
+   "Lift plan, load calcs, communication, lift director",
+   "Verbal only",
+   "Independent lifts"
+  ],
+  "seen_ratio": 0.347,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Worker right to refuse unsafe work under the OSH Act?",
+  "choices": [
+   "Cannot refuse",
+   "May refuse imminent danger, protected from retaliation",
+   "Must always obey",
+   "Needs doctor note"
+  ],
+  "seen_ratio": 0.148,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "Confined space tests 18.5% oxygen. Classification and action?",
+  "choices": [
+   "Normal, proceed",
+   "Oxygen-deficient, needs supplied air or ventilation",
+   "Acceptable with dust mask",
+   "Enriched, reduce ventilation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "Role of entry supervisor in permit-required confined space?",
+  "choices": [
+   "Work inside the space",
+   "Verify conditions, authorize and end entry, cancel permits",
+   "Atmospheric testing only",
+   "Train workers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "What belongs in a construction ergonomic assessment?",
+  "choices": [
+   "Material weight only",
+   "Force, posture, repetition, duration, vibration, temperature, worker traits",
+   "Work surface height only",
+   "Daily hours only"
+  ],
+  "seen_ratio": 0.476,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "OSHA multi-employer citation policy: who can be cited?",
+  "choices": [
+   "Direct employer only",
+   "Creating, exposing, correcting and controlling employers",
+   "Only OSHA decides",
+   "General contractor only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "What is an arc flash hazard analysis and when needed?",
+  "choices": [
+   "Utility workers only",
+   "Incident energy study for energized equipment exposure",
+   "Industrial settings only",
+   "Above 600 V only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "Difference between Type I and Type II OSHA violations?",
+  "choices": [
+   "Type I worse",
+   "No such types; willful, serious, other, repeat, failure to abate",
+   "Small vs large firms",
+   "Criminal vs civil"
+  ],
+  "seen_ratio": 0.322,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "Factors to evaluate before setting mobile crane outriggers?",
+  "choices": [
+   "Ground looks firm",
+   "Soil bearing, pads, slope, utilities, excavation, weather",
+   "Crane weight only",
+   "Distance to building"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 62,
+  "q": "Biological hazards construction workers may meet?",
+  "choices": [
+   "None",
+   "Mold, histoplasmosis, Hantavirus, Legionella, ticks, bloodborne pathogens",
+   "Sunburn only",
+   "Insect stings only"
+  ],
+  "seen_ratio": 0.233,
+  "seen": false
+ },
+ {
+  "n": 63,
+  "q": "Load a scaffold guardrail must withstand?",
+  "choices": [
+   "100 lb any direction",
+   "200 lb outward or downward at top edge",
+   "500 lb center of top rail",
+   "50 lb mid rail"
+  ],
+  "seen_ratio": 0.675,
+  "seen": false
+ },
+ {
+  "n": 64,
+  "q": "Five-step accident investigation approach?",
+  "choices": [
+   "Blame, punish, document, forget, repeat",
+   "Secure scene, evidence, interviews, analyze causes, corrective action",
+   "Call OSHA and wait",
+   "Photograph, clean, resume, insure, punish"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 65,
+  "q": "Steel erection connector fall protection at 15 to 30 ft?",
+  "choices": [
+   "None",
+   "Connector must have system and be equipped to tie off, trained",
+   "Always tied off continuously",
+   "Exempt at any height"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 66,
+  "q": "What must a construction emergency action plan include?",
+  "choices": [
+   "Phone numbers only",
+   "Escape routes, critical operators, accounting, rescue, reporting, alarms",
+   "Extinguisher locations only",
+   "Safety director name only"
+  ],
+  "seen_ratio": 0.427,
+  "seen": false
+ },
+ {
+  "n": 67,
+  "q": "How does crane capacity relate to operating radius?",
+  "choices": [
+   "Rises with radius",
+   "Falls as radius increases",
+   "Constant",
+   "No effect"
+  ],
+  "seen_ratio": 0.34,
+  "seen": false
+ },
+ {
+  "n": 68,
+  "q": "Silica health monitoring above action level of 25 micrograms?",
+  "choices": [
+   "None",
+   "Exam with chest X-ray, lung test, TB test within 30 days, every 3 years",
+   "Annual physical only",
+   "Blood pressure only"
+  ],
+  "seen_ratio": 0.23,
+  "seen": false
+ },
+ {
+  "n": 69,
+  "q": "What is behavior-based safety and its limit?",
+  "choices": [
+   "Punishes unsafe acts only",
+   "Reinforces safe behavior but may miss systemic hazards",
+   "Eliminates hazards automatically",
+   "Tracking software"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 70,
+  "q": "OSHA requirements for mobile crane assembly and disassembly?",
+  "choices": [
+   "Follow manufacturer only",
+   "A-to-Z procedures, qualified director, crew fall protection and energy control",
+   "Operator only present",
+   "No precautions"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 71,
+  "q": "Penalty for failing to report a worker death to OSHA in time?",
+  "choices": [
+   "None, voluntary",
+   "Willful citation with large fine, possible criminal prosecution",
+   "$100 fee",
+   "Written warning"
+  ],
+  "seen_ratio": 0.475,
+  "seen": false
+ },
+ {
+  "n": 72,
+  "q": "Purpose of an industrial hygiene exposure assessment?",
+  "choices": [
+   "Count workers",
+   "Quantify exposures by sampling and monitoring to judge controls",
+   "Assess budget",
+   "Check structure"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 73,
+  "q": "What is prevention through design?",
+  "choices": [
+   "Warning signs design",
+   "Eliminating hazards in the project design phase",
+   "Comfortable PPE",
+   "Avoiding overtime"
+  ],
+  "seen_ratio": 0.441,
+  "seen": false
+ },
+ {
+  "n": 74,
+  "q": "What is the zone of danger in struck-by prevention?",
+  "choices": [
+   "Under crane boom",
+   "Area reachable by moving equipment, falling objects or swinging loads, plus margin",
+   "Around extinguisher",
+   "Hard hat zone"
+  ],
+  "seen_ratio": 0.396,
+  "seen": false
+ },
+ {
+  "n": 75,
+  "q": "Fall protection for suspended scaffold (swing stage)?",
+  "choices": [
+   "Guardrails only",
+   "Guardrail plus personal arrest on independent lifeline",
+   "Personal arrest only",
+   "None below 20 ft"
+  ],
+  "seen_ratio": 0.563,
+  "seen": false
+ },
+ {
+  "n": 76,
+  "q": "How should a crane load near-miss be investigated?",
+  "choices": [
+   "Ignore it",
+   "Same rigor as injury, find root causes, correct",
+   "Brief note",
+   "Discipline operator"
+  ],
+  "seen_ratio": 0.433,
+  "seen": false
+ },
+ {
+  "n": 77,
+  "q": "How does PSM (1910.119) apply to construction?",
+  "choices": [
+   "Refineries only",
+   "Work with highly hazardous chemicals above threshold quantities",
+   "Manufacturing only",
+   "Repealed"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 78,
+  "q": "Thermal stress hazards in construction and management?",
+  "choices": [
+   "Summer heat stroke only",
+   "Heat and cold illness managed by acclimatization, water, rest, clothing",
+   "Frostbite only",
+   "Not a concern"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 79,
+  "q": "Crane use near an active excavation?",
+  "choices": [
+   "No limits if shored",
+   "Outrigger loads must not hurt wall stability, competent person evaluates",
+   "May straddle excavation",
+   "Sign only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 80,
+  "q": "Ergonomic controls to reduce masonry musculoskeletal disorders?",
+  "choices": [
+   "None",
+   "Adjustable scaffold, lift aids, tools, rotation, body mechanics",
+   "Back belts only",
+   "Lighter blocks only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 81,
+  "q": "HAZWOPER site safety and health plan in construction (1926.65)?",
+  "choices": [
+   "Does not apply",
+   "Site plan covering hazards, PPE, monitoring, decon, emergency, medical",
+   "Verbal briefing",
+   "Owner only"
+  ],
+  "seen_ratio": 0.376,
+  "seen": false
+ },
+ {
+  "n": 82,
+  "q": "What is management of change in construction safety?",
+  "choices": [
+   "Personnel changes only",
+   "Review safety effects of changes before implementing",
+   "Changing safety managers",
+   "Process industries only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 83,
+  "q": "What is 'employer knowledge' in OSHA citations?",
+  "choices": [
+   "Written record of every hazard",
+   "Knew or should have known with reasonable diligence",
+   "Personally witnessed",
+   "Safety director only"
+  ],
+  "seen_ratio": 0.302,
+  "seen": false
+ },
+ {
+  "n": 84,
+  "q": "What is engulfment in a confined space?",
+  "choices": [
+   "Surrounded by fencing",
+   "Buried or submerged by liquid or loose solids",
+   "Traffic delay",
+   "Paperwork"
+  ],
+  "seen_ratio": 0.423,
+  "seen": false
+ },
+ {
+  "n": 85,
+  "q": "Health assessments before demolishing a 1960s building?",
+  "choices": [
+   "None, use PPE",
+   "Surveys for asbestos, lead paint, PCBs, mercury, mold by qualified people",
+   "Asbestos only",
+   "Visual only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 86,
+  "q": "What is OSHA's National Safety Stand-Down to Prevent Falls?",
+  "choices": [
+   "Mandatory stoppage",
+   "Voluntary annual pause for fall training with free resources",
+   "Certification renewal",
+   "Inspection program"
+  ],
+  "seen_ratio": 0.339,
+  "seen": false
+ },
+ {
+  "n": 87,
+  "q": "Standard on crane operator physical qualifications?",
+  "choices": [
+   "None exist",
+   "1926.1427 medical fitness including vision",
+   "General fitness test",
+   "Drug test only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 88,
+  "q": "Construction vs general industry confined space standards?",
+  "choices": [
+   "Identical",
+   "Construction allows continuous monitoring reclassification and employer coordination",
+   "Construction less strict",
+   "Industry replaced"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 89,
+  "q": "What is cumulative trauma disorder?",
+  "choices": [
+   "Single-event injury",
+   "Gradual musculoskeletal damage from repeated stress, e.g. carpal tunnel",
+   "Stress condition",
+   "One-time hearing loss"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 90,
+  "q": "Post-incident drug testing without breaching anti-retaliation rules?",
+  "choices": [
+   "Test every injured worker",
+   "Test only with reasonable basis, not blanket policy",
+   "Never test",
+   "Only previously disciplined"
+  ],
+  "seen_ratio": 0.246,
+  "seen": false
+ }
+]

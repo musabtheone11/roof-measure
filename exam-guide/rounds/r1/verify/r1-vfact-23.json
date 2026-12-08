@@ -1,0 +1,347 @@
+[
+ {
+  "ref": "r1-miner-07-130",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 p. 1.82 (smacna sheet)",
+  "note": "Sheet: elbow ends about 1 in above back of splash pan."
+ },
+ {
+  "ref": "r1-miner-05-117",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 pp. 272-274 sheet, sec. 8.1 to 8.4",
+  "note": "All four: 8 in; skylights/hatches curbs allow 8 in flashing height."
+ },
+ {
+  "ref": "r1-miner-02-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.151(b)(2),(3)",
+  "note": "Matches; 10 ft rule applies to outside buildings not storing flammables."
+ },
+ {
+  "ref": "r1-miner-07-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 pp. 406-407 sheet, 2.6 Wood Panels",
+  "note": "Matches; 15/32 in is for 16 in spacing."
+ },
+ {
+  "ref": "r1-miner-06-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 p. 413 sheet, Roof Slope",
+  "note": "Matches: substrate slopes of 4:12 or more."
+ },
+ {
+  "ref": "r1-miner-01-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(f)(3)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r1-miner-10-113",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1504.7 (up.codes)",
+  "note": "Matches; exemption is 22 ga or thicker structural, 26 ga or thicker nonstructural."
+ },
+ {
+  "ref": "r1-miner-12-005",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.2.6 (up.codes)",
+  "note": "FBC 1507.2.6 lists no ASTM F1667; that is IBC wording.",
+  "corrected_fact": "FBC 1507.2.6: galvanized, stainless, aluminum or copper nails, 12 ga (0.105 in) shank, 3/8 in head, 3/4 in into sheathing."
+ },
+ {
+  "ref": "r1-miner-06-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 p. 30 sheet, 2.1 Wood Panels",
+  "note": "2 bullets; wood panels are plywood and OSB."
+ },
+ {
+  "ref": "r1-miner-01-118",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(a)(10)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r1-miner-10-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1609.4.3 (up.codes)",
+  "note": "Matches; over 30 ft needs 2,600 ft."
+ },
+ {
+  "ref": "r1-miner-04-154",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "TAS 114-11 sec. 1.1 (up.codes, login only)",
+  "note": "Could not read TAS 114 text; 1,000 hour figure unverified."
+ },
+ {
+  "ref": "r1-miner-06-081",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 p. 582 sheet, 6.4 Roof Decks",
+  "note": "Matches; listed under reroofing roof decks."
+ },
+ {
+  "ref": "r1-miner-12-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.8 (up.codes)",
+  "note": "Both subsections read Reserved."
+ },
+ {
+  "ref": "r1-miner-04-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1513.1 definitions (up.codes)",
+  "note": "NRCA defined as 5th ed. manual; LAP: see NRCA Manual 4th ed."
+ },
+ {
+  "ref": "r1-miner-05-100",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 216 sheet, 5.4",
+  "note": "Matches: PVC, PVC alloys, KEE, TPO."
+ },
+ {
+  "ref": "r1-miner-09-082",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.352(g)",
+  "note": "Matches; shutoff when unattended a substantial period, e.g. lunch."
+ },
+ {
+  "ref": "r1-miner-03-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1502.1 definitions (up.codes)",
+  "note": "Matches; surfaced with cap sheet, aggregate, smooth coating or similar."
+ },
+ {
+  "ref": "r1-miner-01-062",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1050(b) definitions",
+  "note": "Matches regulation definition."
+ },
+ {
+  "ref": "r1-miner-07-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 p. 98 sheet",
+  "note": "Matches; galvanized also stripped of zinc before soldering."
+ },
+ {
+  "ref": "r1-miner-07-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 p. 433 sheet",
+  "note": "Matches; six bullets for extreme polyol shortage."
+ },
+ {
+  "ref": "r1-miner-01-103",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(e)(8)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r1-miner-08-098",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.21(b)(2)",
+  "note": "Matches; also the regulations for the work environment."
+ },
+ {
+  "ref": "r1-miner-07-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 p. 121 sheet",
+  "note": "Matches sheet text."
+ },
+ {
+  "ref": "r1-miner-06-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 p. 48 sheet",
+  "note": "Sheet lists these three definitions on p. 48."
+ },
+ {
+  "ref": "r1-miner-11-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1102.5, Table 1102.5 (up.codes)",
+  "note": "Matches text and table materials."
+ },
+ {
+  "ref": "r1-miner-04-074",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1518.8.1 (up.codes)",
+  "note": "Matches; install per RAS 118, 119, 120."
+ },
+ {
+  "ref": "r1-miner-02-102",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.404(b)(1)(iii)(A)-(G)",
+  "note": "Matches; competent persons implement, daily visual check, tests recorded."
+ },
+ {
+  "ref": "r1-miner-08-090",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 380 sheet",
+  "note": "Matches sheet; 20 to 26 ft span not stated."
+ },
+ {
+  "ref": "r1-miner-05-092",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 313 sheet",
+  "note": "Matches; or other similar noncombustible material."
+ },
+ {
+  "ref": "r1-miner-02-094",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.302(b)(8),(9)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r1-miner-01-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d) note",
+  "note": "Body belts barred in PFAS since 1998; allowed in positioning."
+ },
+ {
+  "ref": "r1-miner-04-092",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1519.3B (up.codes)",
+  "note": "Matches table values."
+ },
+ {
+  "ref": "r1-miner-01-117",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(h)(2)(i),(ii)",
+  "note": "Matches; toeboard or barricade among options."
+ },
+ {
+  "ref": "r1-miner-01-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(b)(9)(ii)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r1-miner-06-076",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 p. 582 sheet, 6.4 Roof Decks",
+  "note": "Matches; slate reroofing roof decks section."
+ },
+ {
+  "ref": "r1-miner-04-087",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1518.9.1, 1523.6.5.2.4.1",
+  "note": "Matches; 1523.6.5.2.4.1 also requires TAS 110.",
+  "corrected_fact": "HVHZ metal roofing tested per 1523, TAS 110 and TAS 125; wind-driven rain per TAS 100."
+ },
+ {
+  "ref": "r1-miner-11-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1503.7 (up.codes)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r1-miner-01-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(b)(4)(i)-(iii)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r1-miner-01-108",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(f)(12)",
+  "note": "Matches; wind screens only if scaffold secured for wind."
+ },
+ {
+  "ref": "r1-miner-09-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.602(c)(1)(vii),(viii)",
+  "note": "Matches; overhead protection as conditions require."
+ },
+ {
+  "ref": "r1-miner-05-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 287 sheet",
+  "note": "Matches sheet text."
+ },
+ {
+  "ref": "r1-miner-03-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1503.4 (up.codes)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r1-miner-05-120",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 266 sheet",
+  "note": "Matches; most coatings should not be broomed (p. 268)."
+ },
+ {
+  "ref": "r1-miner-08-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 516 sheet",
+  "note": "Matches sheet text."
+ },
+ {
+  "ref": "r1-miner-08-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 8 sheet",
+  "note": "Matches; fee about 5% of amount loaned."
+ },
+ {
+  "ref": "r1-miner-03-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.7.7 (up.codes)",
+  "note": "Matches; valley flashing also 16 in wide minimum."
+ },
+ {
+  "ref": "r1-miner-10-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1513.1 definitions (up.codes)",
+  "note": "Definition: static pullout test of mechanical fasteners per TAS 105."
+ },
+ {
+  "ref": "r1-miner-12-119",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1203.2 (up.codes)",
+  "note": "Matches regulation text."
+ }
+]

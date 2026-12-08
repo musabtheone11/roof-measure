@@ -1,0 +1,650 @@
+[
+ {
+  "n": 1,
+  "q": "What does the R-value of an insulation product measure?",
+  "choices": [
+   "Thermal resistance to conductive heat flow",
+   "The product's flame-spread rating",
+   "Moisture absorption as a percentage of weight",
+   "Air leakage rate through the material"
+  ],
+  "seen_ratio": 0.435,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "How is U-factor related to R-value for a simple homogeneous assembly?",
+  "choices": [
+   "U-factor equals R-value squared",
+   "U-factor equals 1 divided by R-value",
+   "U-factor equals R-value times thickness",
+   "U-factor and R-value are identical measurements"
+  ],
+  "seen_ratio": 0.3,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Heat transfer through a solid wall assembly by molecular vibration is called:",
+  "choices": [
+   "Convection",
+   "Radiation",
+   "Conduction",
+   "Infiltration"
+  ],
+  "seen_ratio": 0.255,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Which heat-transfer mode is reduced most effectively by a radiant barrier facing an air space?",
+  "choices": [
+   "Conduction through framing",
+   "Radiation across the air space",
+   "Capillary water movement",
+   "Ground-source conduction"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Compressing a fiberglass batt into a cavity shallower than its labeled thickness primarily causes which performance loss",
+  "choices": [
+   "Increased fire resistance",
+   "Reduced effective R-value because thickness is reduced",
+   "Automatic conversion to an air barrier",
+   "Elimination of the need for vapor control"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Thermal bridging in a wood-framed wall is best described as:",
+  "choices": [
+   "Heat flow through higher-conductivity framing that bypasses cavity ins",
+   "Air leakage only at electrical outlets",
+   "Solar gain through south-facing glass",
+   "Condensation forming only on metal ductwork"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Which statement about labeled insulation R-value is correct under the FTC R-value Rule concept?",
+  "choices": [
+   "Installers may advertise any R-value without documentation",
+   "Manufacturers must label products with tested R-value information for ",
+   "R-value labels are optional if the product is sold to contractors only",
+   "R-value only applies to rigid foam products"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "In building science terms, an air barrier primarily controls:",
+  "choices": [
+   "Bulk liquid water from wind-driven rain only",
+   "Unintended air movement into and out of the enclosure",
+   "Water vapor diffusion only",
+   "Structural racking loads"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Which material property most directly indicates resistance to water-vapor diffusion?",
+  "choices": [
+   "Density in pounds per cubic foot",
+   "Permeance in perms",
+   "Flame-spread index",
+   "Compressive strength in psi"
+  ],
+  "seen_ratio": 0.259,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Alabama is generally in a mixed-humid climate. For wall assemblies, this typically means vapor control design should:",
+  "choices": [
+   "Ignore moisture because humidity is always low",
+   "Account for both winter inward-to-outward and summer outdoor-to-indoor",
+   "Always use two Class I vapor barriers, one on each side of the wall",
+   "Prohibit any vapor-open exterior sheathing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "The primary energy purpose of installing insulation in a building envelope is to:",
+  "choices": [
+   "Increase the building's electrical service capacity",
+   "Reduce heat flow between conditioned space and outdoors",
+   "Eliminate the need for mechanical ventilation",
+   "Provide the only fire separation between units"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Which statement best describes the difference between R-value and installed performance?",
+  "choices": [
+   "Labeled R-value always equals field performance regardless of installa",
+   "Gaps, compression, voids, and air leakage can reduce installed perform",
+   "Installed performance is always higher than labeled R-value",
+   "Only loose-fill products have labeled R-values"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Sound control (acoustical) insulation in walls primarily works by:",
+  "choices": [
+   "Reflecting all sound waves like a mirror",
+   "Absorbing and damping vibration and airborne sound energy within the c",
+   "Increasing wall electrical conductivity",
+   "Eliminating the need for drywall"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Which factor most improves the effective thermal performance of cavity insulation in a framed wall?",
+  "choices": [
+   "Leaving intentional gaps at each stud for air circulation",
+   "Full-depth, continuous fill with no voids, plus air sealing of the ass",
+   "Installing insulation only at the top plate",
+   "Using the thinnest possible batt regardless of cavity depth"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "K-value (thermal conductivity) is related to R-value for a homogeneous layer by which relationship?",
+  "choices": [
+   "R = thickness / k (in consistent units)",
+   "R = k × thickness²",
+   "R = k only, independent of thickness",
+   "R = 1 / (k × thickness)"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "When insulation is installed on the exterior of a foundation wall below grade, a common purpose is to:",
+  "choices": [
+   "Eliminate all groundwater permanently",
+   "Reduce heat loss through the foundation and help control interior surf",
+   "Replace the need for drainage and dampproofing",
+   "Act as the building's only structural reinforcement"
+  ],
+  "seen_ratio": 0.254,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "On a set of construction drawings, the insulation R-value for attic floor insulation is most commonly found in which loc",
+  "choices": [
+   "Only on the electrical panel schedule",
+   "Energy notes, wall/roof sections, or insulation schedule on the drawin",
+   "Only in the plumbing riser diagram",
+   "Only on the site grading plan"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "A floor plan shows a rectangular attic footprint of 40 ft by 50 ft. What is the attic floor area for insulation takeoff ",
+  "choices": [
+   "90 sq ft",
+   "200 sq ft",
+   "2,000 sq ft",
+   "20,000 sq ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "When estimating batt insulation for stud walls, the quantity is typically based on:",
+  "choices": [
+   "Wall net area after openings, using batt size matching stud spacing an",
+   "Only the number of windows in the building",
+   "Roof slope alone",
+   "The ampacity of the service entrance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "A manufacturer's loose-fill coverage chart is used primarily to determine:",
+  "choices": [
+   "The building's structural load path",
+   "Bags required and installed/settled thickness for a target R-value and",
+   "Only the color of the finished drywall",
+   "The fire hydrant flow rate"
+  ],
+  "seen_ratio": 0.264,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Under OSHA construction standards, fall protection is generally required when workers are exposed to falls of how many f",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "What is the recommended base-to-height ratio for setting a non-self-supporting extension ladder against a wall?",
+  "choices": [
+   "1:1 (base out equal to height)",
+   "2:1",
+   "4:1",
+   "6:1"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "When working from a supported scaffold platform more than 10 feet above a lower level, what is the primary fall-protecti",
+  "choices": [
+   "Hard hats only",
+   "Guardrail systems, personal fall arrest, or equivalent protection",
+   "A tag line held by a coworker",
+   "No fall protection is required on scaffolds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "GFCI protection is required for temporary power tools on a construction/remodel site primarily to protect workers from w",
+  "choices": [
+   "Overheating motors only",
+   "Ground-fault shock from damaged cords or wet conditions",
+   "Circuit breaker nuisance trips only",
+   "Static discharge to electronics"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Before disturbing painted surfaces in a pre-1978 home during remodeling, which federal lead rule most directly governs r",
+  "choices": [
+   "OSHA silica standard only",
+   "EPA Renovation, Repair and Painting (RRP) Rule",
+   "NFPA 70 National Electrical Code",
+   "Clean Water Act stormwater permit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "When cutting concrete, brick, or stone dry without controls, which airborne hazard is of primary OSHA concern?",
+  "choices": [
+   "Carbon monoxide only",
+   "Respirable crystalline silica dust",
+   "Ozone from UV curing",
+   "Radon gas from outdoor air"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "A trench is 6 feet deep in Type B soil. What is the minimum action required regarding cave-in protection under OSHA exca",
+  "choices": [
+   "No protection is needed under 8 feet",
+   "A protective system (sloping, shoring, shielding, or equivalent) is re",
+   "Only a warning sign is required",
+   "Workers may enter if hard hats are worn"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Which practice best reduces struck-by hazards when using powder-actuated tools during remodeling?",
+  "choices": [
+   "Fire into soft concrete without checking the opposite face",
+   "Use the correct charge and fastener, ensure the substrate is suitable,",
+   "Remove eye protection for better aim",
+   "Hold the tool at an angle to reduce recoil"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "When is a hard hat generally required on a remodeling site?",
+  "choices": [
+   "Only when the owner is present",
+   "Whenever there is a danger of impact from falling or flying objects, o",
+   "Only outdoors",
+   "Only for workers under age 21"
+  ],
+  "seen_ratio": 0.452,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "A worker must cut a 2x10 joist while standing on a temporary platform 12 feet above the floor. In addition to controllin",
+  "choices": [
+   "Rely on the 2x10 as a handhold only",
+   "Use guardrails, a personal fall arrest system, or another compliant sy",
+   "No fall protection is needed if the worker is experienced",
+   "Stand on a stepladder leaned against the joist without securing it"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "What is the correct general sequence for weather-resistive flashing at a window head, jambs, and sill?",
+  "choices": [
+   "Top first, then sides, then sill last so water drains behind the WRB",
+   "Sill first, then jambs, then head, shingle-fashion so each upper layer",
+   "Head only; jambs and sill need no flashing",
+   "Jambs first with no sill pan, relying on caulk alone"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "An exterior window is being replaced in a wood-frame wall. What is the main purpose of a sill pan or equivalent sill fla",
+  "choices": [
+   "To increase R-value of the glass",
+   "To catch and direct incidental water that enters the opening back to t",
+   "To support the drywall edge only",
+   "To eliminate the need for a weather-resistive barrier"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "When installing plywood or OSB wall sheathing, why must panel edges land on framing or approved blocking?",
+  "choices": [
+   "Only for paint adhesion",
+   "To provide edge support for shear transfer, nailing, and panel perform",
+   "To reduce the need for housewrap",
+   "To eliminate stud spacing requirements"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "How many board feet are in one 2×10 that is 16 feet long?",
+  "choices": [
+   "26.67 board feet",
+   "32 board feet",
+   "20 board feet",
+   "16 board feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "A wall is 32 feet long and studs are spaced 16 inches on center. How many studs are required for that wall line if you c",
+  "choices": [
+   "24 studs",
+   "25 studs",
+   "32 studs",
+   "16 studs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "On a floor plan drawn at a scale of 1/4 inch = 1 foot, a wall measures 3-1/2 inches long on the drawing. What is the act",
+  "choices": [
+   "10 feet",
+   "12 feet",
+   "14 feet",
+   "16 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "How many 4×8 sheets of subfloor are needed to cover a rectangular floor area that is 24 feet by 32 feet, with no waste a",
+  "choices": [
+   "24 sheets",
+   "32 sheets",
+   "20 sheets",
+   "28 sheets"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "A material takeoff lists twenty 2×4 studs that are each 8 feet long. How many board feet is that order?",
+  "choices": [
+   "106.67 board feet",
+   "80 board feet",
+   "160 board feet",
+   "53.33 board feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "If exterior wall sheathing costs $28 per 4×8 sheet and a takeoff shows 48 sheets needed, what is the sheathing material ",
+  "choices": [
+   "$$1,344",
+   "$$1,200",
+   "$$960",
+   "$$1,680"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "An exterior wall is 9 feet high and 40 feet long. Ignoring openings, about how many square feet of wall sheathing are ne",
+  "choices": [
+   "360 square feet",
+   "320 square feet",
+   "400 square feet",
+   "180 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "When squaring a foundation or floor platform using the 3-4-5 method, a triangle with sides of 9 feet, 12 feet, and what ",
+  "choices": [
+   "15 feet",
+   "13 feet",
+   "18 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "A rectangular foundation measures 28 feet by 40 feet. What should the corner-to-corner diagonal measure if the foundatio",
+  "choices": [
+   "Approximately 48.8 feet",
+   "Exactly 34 feet",
+   "Exactly 68 feet",
+   "Approximately 40 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "A continuous strip footing is 40 feet long, 2 feet wide, and 1 foot thick. How many cubic yards of concrete are required",
+  "choices": [
+   "2.0 cubic yards",
+   "3.0 cubic yards",
+   "4.0 cubic yards",
+   "8.0 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "What is the primary purpose of a vapor retarder under an interior concrete slab-on-grade?",
+  "choices": [
+   "To increase the slab's compressive strength",
+   "To reduce moisture vapor transmission from the soil into the building",
+   "To act as the sole reinforcement for the slab",
+   "To eliminate the need for a granular base course"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "On a site with a 2% positive drainage slope away from the foundation, how much vertical drop occurs over a horizontal ru",
+  "choices": [
+   "1.2 inches",
+   "2.4 inches",
+   "3.6 inches",
+   "4.8 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "A rectangular excavation for a mat footing measures 30 ft by 20 ft by 4 ft deep. Approximately how many cubic yards of s",
+  "choices": [
+   "59 cubic yards",
+   "89 cubic yards",
+   "120 cubic yards",
+   "240 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "What does the \"w/c ratio\" refer to in concrete mix design?",
+  "choices": [
+   "Weight of cement divided by weight of coarse aggregate",
+   "Weight of water divided by weight of cementitious materials",
+   "Volume of water divided by volume of air",
+   "Weight of sand divided by weight of water"
+  ],
+  "seen_ratio": 0.336,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "What is the main purpose of curing concrete after placement?",
+  "choices": [
+   "To accelerate form removal by drying the surface as fast as possible",
+   "To maintain adequate moisture and temperature so cement hydration can ",
+   "To bleach the surface for architectural color",
+   "To eliminate the need for reinforcement"
+  ],
+  "seen_ratio": 0.383,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Slump of fresh concrete is a field test primarily used to assess which property?",
+  "choices": [
+   "28-day compressive strength directly",
+   "Consistency/workability of the plastic mix",
+   "Air content only",
+   "Aggregate hardness"
+  ],
+  "seen_ratio": 0.27,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Adding water to a ready-mix truck on site after batching, without authorization and beyond the design water, will most l",
+  "choices": [
+   "Increase 28-day strength and reduce permeability",
+   "Raise the w/c ratio, reduce strength, and increase shrinkage and perme",
+   "Have no effect if the concrete is still plastic",
+   "Automatically improve freeze-thaw durability"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Before steel erection of a metal building begins, the controlling contractor must provide written notification that the ",
+  "choices": [
+   "All secondary purlins have already been installed",
+   "Anchor rods were not repaired, replaced, or field-modified without eng",
+   "Roof panels are staged on the foundation",
+   "Temporary bracing cables have been permanently tensioned"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "For systems-engineered metal buildings, each structural column must be anchored by a minimum of how many anchor rods (an",
+  "choices": [
+   "Two",
+   "Three",
+   "Four",
+   "Six"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Before excavation for metal building foundations, the contractor should:",
+  "choices": [
+   "Notify Alabama 811 (One Call) and have underground utilities located",
+   "Assume no utilities exist if the site looks empty",
+   "Start digging at the deepest footing first without layout",
+   "Only call utilities after striking a line"
+  ],
+  "seen_ratio": 0.246,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Adding water to a ready-mixed concrete truck on site without authorization is discouraged primarily because it:",
+  "choices": [
+   "Always improves freeze-thaw durability",
+   "Increases the water-cement ratio and can reduce strength and durabilit",
+   "Speeds final set without other effects",
+   "Is required by ACI for all pours"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

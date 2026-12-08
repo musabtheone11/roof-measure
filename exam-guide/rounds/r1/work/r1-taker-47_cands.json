@@ -1,0 +1,782 @@
+[
+ {
+  "n": 1,
+  "q": "U-factor of a wall assembly with total R-20?",
+  "choices": [
+   "0.050 Btu/hr·ft²·°F",
+   "0.200 Btu/hr·ft²·°F",
+   "0.020 Btu/hr·ft²·°F",
+   "5.000 Btu/hr·ft²·°F"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Heat mode when sun-heated dark deck re-radiates into attic air space?",
+  "choices": [
+   "Conduction",
+   "Thermal radiation",
+   "Convection",
+   "Advection"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Total R-value of wall with air films, drywall, batt, OSB, polyiso layers?",
+  "choices": [
+   "R-18.45",
+   "R-13.00",
+   "R-19.92",
+   "R-24.92"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Why do wood studs thermally bridge a 2x4 wall?",
+  "choices": [
+   "Wood absorbs ambient moisture which destroys cavity insulation R-value.",
+   "Wood studs reflect radiant heat back into the interior living space.",
+   "Wood studs increase air infiltration rates through the wall cavity.",
+   "Wood has higher thermal conductivity (lower R-value per inch) than cavity insulation, allowing faster heat flow through studs."
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Temperature where air reaches 100% humidity and condensation starts?",
+  "choices": [
+   "Dew point temperature",
+   "Wet-bulb temperature",
+   "Dry-bulb temperature",
+   "Critical flash point"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.29,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Which two indices does ASTM E84 report?",
+  "choices": [
+   "Thermal Conductivity (k) and Permeance (Perms)",
+   "Flame Spread Index (FSI) and Smoke Developed Index (SDI)",
+   "Compressive Strength (psi) and Tensile Modulus (MPa)",
+   "R-value per inch and Density (pcf)"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "How is an ASTM E119 fire-resistance rating expressed?",
+  "choices": [
+   "In percentage of mass remaining after 10 minutes of direct flame contact",
+   "In maximum Btus released per square foot of exposed area",
+   "In hours or minutes of structural endurance and temperature containment under standard fire exposure",
+   "In distance flame travels along the surface in 10 minutes"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "IECC minimum insulation thickness for hot water pipes above 105°F?",
+  "choices": [
+   "0.25 inch",
+   "2.5 inches",
+   "4.0 inches",
+   "1.0 inch"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Why does heavy masonry perform well in hot-dry climates?",
+  "choices": [
+   "High thermal mass delays heat absorption during peak daylight hours and releases it slowly during cooler night hours.",
+   "Concrete masonry block generates internal cooling through endothermic chemical reactions.",
+   "Masonry wall assemblies completely eliminate the need for air retarders and flashing.",
+   "High thermal mass increases the material's conductive R-value per inch by a factor of 4."
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.267,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "ACH50 for 15,000 cu ft building with 750 CFM50?",
+  "choices": [
+   "5.0 ACH50",
+   "3.0 ACH50",
+   "2.0 ACH50",
+   "12.5 ACH50"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Which ASTM test measures R-value with a heat flow meter?",
+  "choices": [
+   "ASTM D638",
+   "ASTM E96",
+   "ASTM C518",
+   "ASTM C1060"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Why is effective R-value of R-19 batt wall below R-19?",
+  "choices": [
+   "Because fiberglass batts expand beyond the stud depth and lose thermal resistance.",
+   "Because interior drywall adds negative thermal resistance to the assembly.",
+   "Because air pressure inside framing studs increases heat generation.",
+   "Because wall studs, plates, and headers create parallel conductive heat paths with lower R-values."
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Name for warm air rising in tall building in cold weather?",
+  "choices": [
+   "Stack effect (chimney effect)",
+   "Bernoulli effect",
+   "Pascal effect",
+   "Capillary suction"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.259,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Which IECC climate zone are Phoenix and Tucson in?",
+  "choices": [
+   "Climate Zone 5B (Dry / Cold)",
+   "Climate Zone 2B (Dry / Hot)",
+   "Climate Zone 1A (Moist / Very Hot)",
+   "Climate Zone 7 (Subarctic)"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "IECC compliant wood-frame wall insulation for Climate Zone 2B?",
+  "choices": [
+   "R-38 cavity insulation only",
+   "R-5 continuous exterior insulation with no cavity insulation",
+   "R-13 cavity insulation or R-20 cavity insulation",
+   "Uninsulated stud cavities with reflective foil only"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Heat loss in Btu/hr through 1,500 sq ft attic at R-38, 40°F difference?",
+  "choices": [
+   "57,000.0 Btu/hr",
+   "39.5 Btu/hr",
+   "2,280.0 Btu/hr",
+   "1,578.9 Btu/hr"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "How is R-value computed from k-value and thickness?",
+  "choices": [
+   "R = t / k",
+   "R = k / t",
+   "R = k × t²",
+   "R = 1 / (k + t)"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Which rigid insulation does ASTM C578 cover?",
+  "choices": [
+   "Polyisocyanurate Thermal Insulation Board",
+   "Rigid Cellular Polystyrene (EPS and XPS)",
+   "Cellular Glass Thermal Insulation",
+   "Flexible Mineral Fiber Blanket Insulation"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Which index measures sound reduction from partition cavity insulation?",
+  "choices": [
+   "Impact Insulation Class (IIC)",
+   "Noise Reduction Coefficient (NRC)",
+   "Sound Transmission Class (STC)",
+   "Outdoor-Indoor Transmission Class (OITC)"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.296,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "In summer in air-conditioned warm-climate buildings, which way does vapor drive?",
+  "choices": [
+   "From the cool interior toward the warm exterior",
+   "Equally in both directions regardless of humidity differential",
+   "Vertically upward through stud cavities via capillary action only",
+   "From the warm exterior toward the cooler, lower-vapor-pressure interior"
+  ],
+  "src": "d189a0",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Minimum gauge for 36-inch duct at 2 in. w.g. unreinforced?",
+  "choices": [
+   "24 gauge (0.028 inches)",
+   "26 gauge (0.022 inches)",
+   "22 gauge (0.034 inches)",
+   "20 gauge (0.040 inches)"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Which transverse duct joint uses flat strip over flanges plus drive cleats?",
+  "choices": [
+   "Companion angle flange joint",
+   "Flat S-cleat joint",
+   "Standing S-cleat joint",
+   "Pocket lock joint"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.373,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Maximum horizontal hanger spacing for 24-gauge rectangular duct?",
+  "choices": [
+   "6 feet",
+   "8 feet",
+   "10 feet",
+   "12 feet"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Equivalent round diameter for a 24 by 12 inch rectangular duct?",
+  "choices": [
+   "14 inches",
+   "16 inches",
+   "18 inches",
+   "19 inches"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Maximum sag per foot between flexible duct hangers?",
+  "choices": [
+   "1/2 inch per foot",
+   "1 inch per foot",
+   "1/4 inch per foot",
+   "2 inches per foot"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.236,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "IMC 603.6 maximum length of flexible air connector?",
+  "choices": [
+   "8 feet",
+   "14 feet",
+   "20 feet",
+   "6 feet"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Maximum permeance of vapor retarder jacket on chilled supply duct insulation?",
+  "choices": [
+   "0.50 perms",
+   "0.10 perms",
+   "0.05 perms",
+   "1.00 perm"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.27,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Which SMACNA seal class seals all joints, seams and penetrations?",
+  "choices": [
+   "Seal Class C",
+   "Seal Class B",
+   "Seal Class D",
+   "Seal Class A"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Which lock seam is machine-formed along spiral round duct?",
+  "choices": [
+   "RL-1 continuous spiral lock seam",
+   "Grooved lock seam (piping seam)",
+   "Snap-lock seam (button lock)",
+   "Standing seam lock"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.356,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Average velocity of 2,400 CFM in a 24 by 12 inch duct?",
+  "choices": [
+   "1,000 FPM",
+   "1,200 FPM",
+   "1,400 FPM",
+   "1,600 FPM"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Minimum hanger rod diameter for duct area 4.1 to 10 sq ft?",
+  "choices": [
+   "1/4 inch",
+   "5/16 inch",
+   "3/8 inch",
+   "1/2 inch"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Minimum centerline bend radius for flexible duct turns?",
+  "choices": [
+   "0.5 duct diameters",
+   "2.0 duct diameters",
+   "1.5 duct diameters",
+   "1.0 duct diameter"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Pressure class covering duct up to positive 2.0 in. w.g.?",
+  "choices": [
+   "Low pressure class",
+   "Medium pressure class",
+   "High pressure class",
+   "Ultra-high pressure class"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Pocket-side allowance for Pittsburgh lock seam on 24-gauge metal?",
+  "choices": [
+   "1/4 inch",
+   "1 inch",
+   "1/2 inch",
+   "1-1/2 inches"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.248,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Why must screws not penetrate flex duct liner airstream?",
+  "choices": [
+   "They cause galvanic corrosion between metal and fiberglass.",
+   "They create air leakage pathways through the metal wall.",
+   "Protruding sharp screws catch airborne debris and tear flexible duct cores during installation.",
+   "Code requires all joints to be welded."
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.364,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Maximum recommended aspect ratio for rectangular duct?",
+  "choices": [
+   "2:1",
+   "3:1",
+   "5:1",
+   "4:1"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "What does C represent in SMACNA leakage formula F = C x P^0.65?",
+  "choices": [
+   "Duct Leakage Class coefficient",
+   "Duct cross-sectional area coefficient",
+   "Fan capacity rating",
+   "Air density correction factor"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Staple spacing on fiberglass duct board closure flap before taping?",
+  "choices": [
+   "1 inch on center",
+   "2 inches on center",
+   "4 inches on center",
+   "6 inches on center"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.252,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Why are turning vanes installed in square elbows?",
+  "choices": [
+   "Filter large airborne dust particles.",
+   "Increase static pressure inside the elbow.",
+   "Reduce turbulent air resistance and pressure drop through the turn.",
+   "Prevent fire propagation through duct bends."
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.157,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Minimum sleeve thickness for 24 by 12 fire damper in 2-hour wall?",
+  "choices": [
+   "22 gauge steel",
+   "20 gauge steel",
+   "18 gauge steel",
+   "16 gauge steel"
+  ],
+  "src": "268e42",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "OSHA trigger height for fall protection on steep roofs?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.593,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Which system alone is allowed on low-slope roofs 50 feet wide or less?",
+  "choices": [
+   "Safety monitoring system alone",
+   "Warning line system alone without any monitor",
+   "Catch platforms without guardrails",
+   "Controlled access zone with no monitor"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Warning line distance from edge when no mechanical equipment is used?",
+  "choices": [
+   "3 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Warning line distance from edge when equipment works perpendicular to edge?",
+  "choices": [
+   "6 feet",
+   "8 feet",
+   "10 feet",
+   "12 feet"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.313,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "PFAS anchorage strength required per attached employee?",
+  "choices": [
+   "2,500 pounds",
+   "3,000 pounds",
+   "4,000 pounds",
+   "5,000 pounds"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Maximum free fall distance with a personal fall arrest system?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.857,
+  "seen": true
+ },
+ {
+  "n": 47,
+  "q": "Required extension of ladder above landing surface?",
+  "choices": [
+   "2 feet (24 inches)",
+   "3 feet (36 inches)",
+   "4 feet (48 inches)",
+   "5 feet (60 inches)"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Setup ratio for portable non-self-supporting ladder?",
+  "choices": [
+   "3:1 ratio (70 degrees)",
+   "4:1 ratio (75.5 degrees)",
+   "5:1 ratio (78.5 degrees)",
+   "6:1 ratio (80.5 degrees)"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.43,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Maximum roof width for monitor as sole fall protection?",
+  "choices": [
+   "25 feet",
+   "40 feet",
+   "50 feet",
+   "75 feet"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.369,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Strict OSHA requirement for a designated safety monitor?",
+  "choices": [
+   "The monitor can perform roofing duties if within 20 feet of the edge",
+   "The monitor must be on the same walking/working surface and have visual contact with workers",
+   "The monitor may oversee workers on multiple roof levels simultaneously",
+   "The monitor must wear a full-body harness tied off to a 5,000-lb anchor"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.889,
+  "seen": true
+ },
+ {
+  "n": 51,
+  "q": "Guardrail top rail height above working surface?",
+  "choices": [
+   "36 inches +/- 3 inches",
+   "39 inches +/- 3 inches",
+   "42 inches +/- 3 inches",
+   "48 inches +/- 3 inches"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Minimum toeboard height on roof guardrail systems?",
+  "choices": [
+   "2.0 inches",
+   "3.5 inches",
+   "4.5 inches",
+   "6.0 inches"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Maximum distance of 20-B:C extinguisher from hot asphalt kettle?",
+  "choices": [
+   "10 feet",
+   "25 feet",
+   "50 feet",
+   "75 feet"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.371,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Minimum distance of stockpiled materials from edge with warning line?",
+  "choices": [
+   "At least 3 feet",
+   "At least 6 feet",
+   "At least 10 feet",
+   "At least 12 feet"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.423,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "How often must users inspect fall arrest equipment?",
+  "choices": [
+   "Prior to each use",
+   "Weekly",
+   "Monthly",
+   "Annually by a competent person only"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "Height-to-base ratio at which frame scaffold must be tied or braced?",
+  "choices": [
+   "2:1 ratio",
+   "3:1 ratio",
+   "4:1 ratio",
+   "5:1 ratio"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "Recommended minimum fire watch after torch-applied mod bit work?",
+  "choices": [
+   "30 minutes",
+   "1 hour",
+   "2 hours",
+   "4 hours"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "Protection across hoist opening when not hoisting?",
+  "choices": [
+   "A warning line placed 3 feet back",
+   "A chain or removable guardrail section closed across the opening",
+   "A safety monitor standing at the edge",
+   "Yellow caution tape wrapped around perimeter"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "IRC minimum slope for standard asphalt shingles?",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "5:12"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.674,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "IRC R905.2.7 underlayment for shingles on 2:12 to 4:12?",
+  "choices": [
+   "Single layer with 2-inch headlap",
+   "Double layer applied with a 19-inch lap of each sheet",
+   "Single layer of self-adhered membrane at eaves only",
+   "Triple layer with lap cement between all plies"
+  ],
+  "src": "ea5448",
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

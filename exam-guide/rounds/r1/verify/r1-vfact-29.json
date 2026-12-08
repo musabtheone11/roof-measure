@@ -1,0 +1,345 @@
+[
+ {
+  "ref": "r1-miner-08-110",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(f)(2)(iv)",
+  "note": "500 lb minimum tensile strength, matches."
+ },
+ {
+  "ref": "r1-miner-11-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 Table 1106.3 (up.codes)",
+  "note": "All listed rectangular sizes and gpm match."
+ },
+ {
+  "ref": "r1-miner-08-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 9 Interim Financing",
+  "note": "Short-term loans usually 30 to 90 days, matches."
+ },
+ {
+  "ref": "r1-miner-02-146",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1904.32(b)(3)",
+  "note": "A company executive must certify the annual summary."
+ },
+ {
+  "ref": "r1-miner-06-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Steep-slope tabs sheet p. 661",
+  "note": "Min single layer D4869 Type III or IV, applied horizontally in shingle fashion."
+ },
+ {
+  "ref": "r1-miner-01-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.500(b) definitions",
+  "note": "Low-slope <= 4 in 12; steep > 4 in 12."
+ },
+ {
+  "ref": "r1-miner-10-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1604.5 (up.codes)",
+  "note": "Assembly >300, Group E >250, any other occupancy >5,000 all listed."
+ },
+ {
+  "ref": "r1-miner-10-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1513.1 (up.codes)",
+  "note": "ASTM D1079 unless defined; listed definitions take preference."
+ },
+ {
+  "ref": "r1-miner-01-128",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.452(p)(1)",
+  "note": "36 in max unless designed by qualified person."
+ },
+ {
+  "ref": "r1-miner-08-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 400",
+  "note": "Stud example 136 lf = 90.67 bd ft matches."
+ },
+ {
+  "ref": "r1-miner-03-062",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1504.8 (up.codes)",
+  "note": "3:12 or less, 400 lb gravel/300 lb slag, 50% embedded, matches."
+ },
+ {
+  "ref": "r1-miner-03-126",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1510.3 (up.codes)",
+  "note": "Tanks over 500 gal on masonry, concrete, steel or heavy timber."
+ },
+ {
+  "ref": "r1-miner-07-106",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs sheet p. 107 Valleys",
+  "note": "Fasteners kept back at least 8 in from valley center."
+ },
+ {
+  "ref": "r1-miner-03-141",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBCEB 2023 706.7.1.1 (up.codes)",
+  "note": "Matches; added nails are clipped head, round head or ring shank 8d."
+ },
+ {
+  "ref": "r1-miner-03-137",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Ch 2/1502 Roof section definition",
+  "note": "Definition matches wording."
+ },
+ {
+  "ref": "r1-miner-03-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.7.1, .2, .5, .6 (up.codes)",
+  "note": "Solid sheathing, 4:12, ASTM C406, two fasteners per slate."
+ },
+ {
+  "ref": "r1-miner-04-112",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1521.5 (up.codes)",
+  "note": "Deteriorated sheathing replaced; official need not inspect renailing."
+ },
+ {
+  "ref": "r1-miner-07-110",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs sheet p. 86, sec 2.5",
+  "note": "Min 8 in high, at high points, drainage away or parallel."
+ },
+ {
+  "ref": "r1-miner-03-116",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 110.3 Sheathing inspection",
+  "note": "Separate or part of dry-in, after sheathing and fasteners complete."
+ },
+ {
+  "ref": "r1-miner-02-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.150(c)(1)(iv)",
+  "note": "2A per floor; one adjacent to stairway in multistory."
+ },
+ {
+  "ref": "r1-miner-05-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet p. 296",
+  "note": "Sprinkle/strip-mopped minor damage; solid-mopped major."
+ },
+ {
+  "ref": "r1-miner-12-108",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1511.3 (up.codes)",
+  "note": "Second listed condition: wood shake, slate, clay, cement, asbestos-cement tile."
+ },
+ {
+  "ref": "r1-miner-10-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1513.1 definitions",
+  "note": "Unsealed side/head laps; AHJ may require TAS 116."
+ },
+ {
+  "ref": "r1-miner-09-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.350(a)(2)",
+  "note": "Cradle, slingboard or pallet; no magnets or choker slings."
+ },
+ {
+  "ref": "r1-miner-11-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 Table 1106.6 note a",
+  "note": "Width by depth; single dimension is semicircle diameter."
+ },
+ {
+  "ref": "r1-miner-01-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(c)(7)-(9)",
+  "note": "36 sq in, 6 in side, 5,000 lb border rope, 6 in connections."
+ },
+ {
+  "ref": "r1-miner-09-092",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.1200(f)(11), (g)(5)",
+  "note": "Labels 6 months; SDS 3 months, matches."
+ },
+ {
+  "ref": "r1-miner-04-163",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 111 tabs sheet 7.2.6, 7.5.4",
+  "note": "1.5 to 2.5 in flat; anchors 12 in max; #8 at each stud."
+ },
+ {
+  "ref": "r1-miner-12-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.9.3 (up.codes)",
+  "note": "Drip edge installed over the underlayment."
+ },
+ {
+  "ref": "r1-miner-04-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1512.4.3.2 (up.codes)",
+  "note": "Under 1,500 sq ft, official may authorize work, may require evidence."
+ },
+ {
+  "ref": "r1-miner-03-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1508.2 (up.codes)",
+  "note": "Composite boards ASTM C1289 Type III, IV, V or VI."
+ },
+ {
+  "ref": "r1-miner-10-074",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1609.6.3 (up.codes)",
+  "note": "2 in head lap, 1.0 to 1.75 ft, 0.67 to 1.25 ft, tail 1.3 in."
+ },
+ {
+  "ref": "r1-miner-12-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1518.7.3.2; RAS 115 tabs 7.1",
+  "note": "Never fewer than six nails; product approval governs."
+ },
+ {
+  "ref": "r1-miner-06-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 95",
+  "note": "Rake mortar joints 1 1/2 in deep before cap flashing."
+ },
+ {
+  "ref": "r1-miner-08-073",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 12; R38.md",
+  "note": "Title block contents match."
+ },
+ {
+  "ref": "r1-miner-01-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(16)(iii)",
+  "note": "No free fall over 6 ft nor contact lower level."
+ },
+ {
+  "ref": "r1-miner-01-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(d)(10)(iii),(iv)",
+  "note": "6 wires in one lay, 3 in one strand, over one-third loss."
+ },
+ {
+  "ref": "r1-miner-05-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet (gypsum deck entry)",
+  "note": "8 in wide felt strip set in roofing cement."
+ },
+ {
+  "ref": "r1-miner-10-146",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1525 HVHZ permit form",
+  "note": "Form asks for Notice of Acceptance Number; NOA is Miami-Dade approval."
+ },
+ {
+  "ref": "r1-miner-02-082",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.251(c)(14), (d)(3)",
+  "note": "Fiber core over 200 F removed; fiber rope -20 to 180 F."
+ },
+ {
+  "ref": "r1-miner-08-118",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.350(e)(2)",
+  "note": "Safe, well ventilated, accessible; not in enclosed spaces."
+ },
+ {
+  "ref": "r1-miner-02-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.96, 1926.100(b)",
+  "note": "Z41.1 footwear; Z89.1 helmets; high voltage per sec 9.7 Electrical Insulation."
+ },
+ {
+  "ref": "r1-miner-12-115",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Steep-slope tabs sheet pp. 87-88",
+  "note": "Not over wood panel decks under 1/2 in nominal (15/32 actual)."
+ },
+ {
+  "ref": "r1-miner-01-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(h)(1)(iii)",
+  "note": "Same walking/working surface and within sight."
+ },
+ {
+  "ref": "r1-miner-09-081",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.352(i), (j)",
+  "note": "Water-filled or cleaned, ventilated, tested; vent before heat."
+ },
+ {
+  "ref": "r1-miner-12-134",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Steep-slope tabs sheet p. 32",
+  "note": "Planks 2 to 5 in; boards under 2 in, square edges."
+ },
+ {
+  "ref": "r1-miner-08-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 21",
+  "note": "Budget/Feasibility, Schematic Design, Construction Documents."
+ },
+ {
+  "ref": "r1-miner-04-108",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1520.5.7 (up.codes)",
+  "note": "Rigid insulation max 2 in thick under nailable deck."
+ },
+ {
+  "ref": "r1-miner-03-102",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1108.3 (up.codes)",
+  "note": "4 in high min; width equal to drain circumference for area."
+ }
+]

@@ -1,0 +1,320 @@
+{
+ "1": {
+  "answer": "$3,840",
+  "idx": 2,
+  "basis": "reasoned",
+  "loc": "16 Numbers; 28% burden stated in the question, wages x 1.28"
+ },
+ "2": {
+  "answer": "$20,000",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "guide silent on gross margin"
+ },
+ "3": {
+  "answer": "125 bundles",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "1 Step by step: waste, bundles per square, round up at end"
+ },
+ "4": {
+  "answer": "3 boxes",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "1 Formulas: round up only at the end (nail count given in question)"
+ },
+ "5": {
+  "answer": "18 pieces",
+  "idx": 2,
+  "basis": "reasoned",
+  "loc": "1 Step by step: waste then round up only at the end"
+ },
+ "6": {
+  "answer": "100,000",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "guide silent on margin on price"
+ },
+ "7": {
+  "answer": "The corporate office rent and accounting staff",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "16 Bids: only routine bonds in office overhead; obvious distractors"
+ },
+ "8": {
+  "answer": "20%",
+  "idx": 0,
+  "basis": "guess",
+  "loc": "guide silent: markup vs margin"
+ },
+ "9": {
+  "answer": "A Personal Fall Arrest System (PFAS) anchored to structural trusses, o",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Fall protection: steep roof options"
+ },
+ "10": {
+  "answer": "5,000 lbs (22.2 kN)",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "14 Fall protection: anchor 5,000 lb"
+ },
+ "11": {
+  "answer": "A safety monitoring system alone, because the roof is 50 feet or less ",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "14 Fall protection: monitor alone on roofs 50 ft wide or less"
+ },
+ "12": {
+  "answer": "$625,000.00",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "guide silent on margin on price"
+ },
+ "13": {
+  "answer": "Jobsite office trailer rental, temporary construction power pole, dedi",
+  "idx": 2,
+  "basis": "guess",
+  "loc": "16 Bids: guide has no job vs company overhead list; obvious distractors"
+ },
+ "14": {
+  "answer": "$3,000,000",
+  "idx": 3,
+  "basis": "guess",
+  "loc": "guide silent on breakeven"
+ },
+ "16": {
+  "answer": "About 1/4 inch to 3/4 inch",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "2 Laying it out: shingles overhang 1/4 to 3/8 in"
+ },
+ "17": {
+  "answer": "The fasteners miss the laminated common bond backing strip, drasticall",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "2 practice: high-nailing lowers wind uplift"
+ },
+ "18": {
+  "answer": "Driven perpendicular to the roof deck surface and seated flush without",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "2 practice: nails perpendicular, flush"
+ },
+ "19": {
+  "answer": "At the end opposite the prevailing wind direction, working toward the ",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "2 practice: start opposite prevailing wind, long nails"
+ },
+ "20": {
+  "answer": "It diverts the runoff from the step flashing away from the wall coveri",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "2 practice: kickout diverts roof-wall runoff"
+ },
+ "21": {
+  "answer": "The temperature at which asphalt achieves a viscosity of 125 centipois",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "6 Asphalt: EVT 125 cP for mopping"
+ },
+ "23": {
+  "answer": "About 60 pounds of hot asphalt flood coat with about 400 pounds of gra",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "6 Surfacing: flood coat about 60 lb, gravel 400 lb"
+ },
+ "25": {
+  "answer": "Never torch directly on combustible decks or insulation, keep an ABC e",
+  "idx": 3,
+  "basis": "sheet",
+  "loc": "7 Application rules: torch safety, no torch on combustible decks, 2 hr watch"
+ },
+ "26": {
+  "answer": "Laps must exhibit a continuous 1/4-inch to 1/2-inch bead of molten bit",
+  "idx": 3,
+  "basis": "reasoned",
+  "loc": "7 practice: bleed-out at laps shows fusion"
+ },
+ "27": {
+  "answer": "PVC, because its chemistry resists animal fats, cooking oils, and grea",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic: PVC resists grease"
+ },
+ "28": {
+  "answer": "Thermoplastics melt and fuse under hot air, while EPDM is cross-linked",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic: EPDM never welded"
+ },
+ "29": {
+  "answer": "Copper ions carried in the runoff deposit on the less noble metal and ",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "10 Galvanic action: no copper runoff onto aluminum or galvanized"
+ },
+ "30": {
+  "answer": "No more than 20 percent of the usual time in the heat on Day 1, increa",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "14 practice: day one 20% of normal, add 20% per day"
+ },
+ "31": {
+  "answer": "Base 6 feet out from the wall; side rails extend at least 3 feet above",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "14 Ladders: base 1/4 of height, 3 ft above landing"
+ },
+ "32": {
+  "answer": "10 feet or more",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "14 Scaffolds: fall protection over 10 ft"
+ },
+ "33": {
+  "answer": "Type IA (300 pounds)",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 min and max from keys: Type IA 300 lb"
+ },
+ "34": {
+  "answer": "Operating a handheld saw equipped with an integrated continuous water ",
+  "idx": 3,
+  "basis": "sheet",
+  "loc": "14 PPE and health: Table 1 integrated water feed"
+ },
+ "35": {
+  "answer": "About 84 gpm; a 6-inch gutter (110 gpm) is needed because a 5-inch gut",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "1 practice: 84 gpm, 6 in gutter"
+ },
+ "36": {
+  "answer": "8-inch, which carries 1,010 gpm at 1/4 inch per foot.",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "1 practice: 8 in pipe"
+ },
+ "37": {
+  "answer": "About 83,200 pounds (20.8 psf), more than the 20 psf minimum roof live",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "1 Formulas: 1 in ponding = 5.2 psf"
+ },
+ "38": {
+  "answer": "46 feet 0 inches",
+  "idx": 2,
+  "basis": "reasoned",
+  "loc": "16 Scaling: 1/4 in = 1 ft given, 11.5 / 0.25"
+ },
+ "40": {
+  "answer": "43.33 squares",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "1 Slope factor 5:12 = 1.083"
+ },
+ "41": {
+  "answer": "23.45 feet",
+  "idx": 3,
+  "basis": "sheet",
+  "loc": "1 Hip factor 8:12 = 1.563"
+ },
+ "42": {
+  "answer": "Because every square foot of flat projected horizontal area on both ro",
+  "idx": 0,
+  "basis": "reasoned",
+  "loc": "1 Step by step: area = footprint x slope factor, same slope"
+ },
+ "44": {
+  "answer": "No earlier than 5:00 p.m., because CERTA requires at least a 2-hour fi",
+  "idx": 3,
+  "basis": "sheet",
+  "loc": "6 Torch: fire watch 2 hours after torching"
+ },
+ "45": {
+  "answer": "EPDM is a thermoset rubber that cannot be heat-welded, so its seams us",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "8 Seams: EPDM adhesive or tape only, never welded"
+ },
+ "46": {
+  "answer": "Let the seams cool and probe them with a blunt probe to find and repai",
+  "idx": 3,
+  "basis": "sheet",
+  "loc": "8: probe every weld after it cools"
+ },
+ "47": {
+  "answer": "Current ratio 1.5 and working capital $50,000",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "guide silent on financial ratios"
+ },
+ "48": {
+  "answer": "$12,000",
+  "idx": 2,
+  "basis": "guess",
+  "loc": "guide silent on margin on price"
+ },
+ "49": {
+  "answer": "$21,600",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "16 Numbers: retainage 5 to 10% of earned amount"
+ },
+ "50": {
+  "answer": "The project completion date is delayed by one day",
+  "idx": 3,
+  "basis": "reasoned",
+  "loc": "16 Scheduling: zero float = critical path"
+ },
+ "51": {
+  "answer": "2,884.8 square feet",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "1 Slope factor 8:12 = 1.202"
+ },
+ "52": {
+  "answer": "24.0 feet",
+  "idx": 3,
+  "basis": "sheet",
+  "loc": "1 Hip factor 6:12 = 1.500"
+ },
+ "53": {
+  "answer": "Guardrails with toeboards, safety nets, or personal fall arrest system",
+  "idx": 3,
+  "basis": "sheet",
+  "loc": "14 Fall protection: steep roof options"
+ },
+ "54": {
+  "answer": "Plywood strong enough to support twice the expected load, secured agai",
+  "idx": 3,
+  "basis": "sheet",
+  "loc": "14 Fall protection: cover holds 2x load, marked"
+ },
+ "55": {
+  "answer": "Use a saw with an integrated water delivery system that continuously f",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "14 PPE and health: silica Table 1"
+ },
+ "56": {
+  "answer": "4 feet",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Ladders: base out 1/4 of working length"
+ },
+ "57": {
+  "answer": "$1,176",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "guide silent on overtime pay"
+ },
+ "58": {
+  "answer": "It sets an agreed, written price for concealed damage, which is then d",
+  "idx": 2,
+  "basis": "reasoned",
+  "loc": "16 Bids: unit prices = known quality, unknown quantity"
+ }
+}

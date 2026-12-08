@@ -1,0 +1,7 @@
+- https://www.rcat.net (RCAT licensing portal): practice test about $99, needs login/payment
+- https://1examprep.com/products/north-carolina-roofing-contractor-exam-online-practice-questions: paid
+- https://www.stuvia.com (LA 7-803 banks): paid uploads
+- blocked host: lslbc.louisiana.gov
+- blocked host: test-takers.psiexams.com
+- blocked host: www.examprep.org
+- blocked host: examzify-study-guides.s3.us-east-2.amazonaws.com

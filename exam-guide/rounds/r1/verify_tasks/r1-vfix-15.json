@@ -1,0 +1,320 @@
+[
+ {
+  "ref": "r1-taker-38-33",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "Pitch pan for two 2 in gas lines: 10 x 6 in (key); one 2 in line is 6 x 6 in.",
+  "src": "key: Brainscape 110201a"
+ },
+ {
+  "ref": "r1-r1-taker-64-35",
+  "kind": "offscope",
+  "question": "Minimum paper lap over exterior wall framing, horizontal and vertical?",
+  "key": "b) 2 in and 6 in",
+  "offscope_source": "IRC R703.2",
+  "claim": "Off-scope: comes from IRC R703.2",
+  "src": "IRC R703.2"
+ },
+ {
+  "ref": "r1-taker-44-21",
+  "kind": "dispute",
+  "question": "Drip edge extending below sheathing and up the deck: how far each?",
+  "key": "1/4 inch below, 2 inches up",
+  "florida_rule": "FBC 1507.2.9.3 says drip edge 1/2 in below sheathing; 1/4 in is IRC/IBC",
+  "claim": "The key '1/4 inch below, 2 inches up' is wrong for Florida: FBC 1507.2.9.3 says drip edge 1/2 in below sheathing; 1/4 in is IRC/IBC",
+  "src": "FBC 1507.2.9.3 says drip edge 1/2 in below sheathing; 1/4 in is IRC/IBC"
+ },
+ {
+  "ref": "r1-r1-taker-11-12",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "OSHA Job Safety and Health poster must hang where employees can easily see it, not in a rarely used room.",
+  "src": "29 CFR 1903.2"
+ },
+ {
+  "ref": "r1-taker-44-15",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "BUR aggregate protects the membrane, acts as ballast and lowers surface temperature; it does not cause sag.",
+  "src": "key: Brainscape NC roofing deck"
+ },
+ {
+  "ref": "r1-taker-49-40",
+  "kind": "offscope",
+  "question": "PSI Nevada CMS exam length, time and passing score?",
+  "key": "B",
+  "offscope_source": "Nevada law and licensing (NRS/NAC 624, PSI Nevada)",
+  "claim": "Off-scope: comes from Nevada law and licensing (NRS/NAC 624, PSI Nevada)",
+  "src": "Nevada law and licensing (NRS/NAC 624, PSI Nevada)"
+ },
+ {
+  "ref": "r1-r1-taker-11-44",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Before choosing PPE the employer must do a written workplace hazard assessment.",
+  "src": "1910.132(d)"
+ },
+ {
+  "ref": "r1-r1-taker-19-05",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "A 4-ply BUR has 4 felt plies with 5 bitumen applications: one under the first ply, one between each pair, and one flood coat on top.",
+  "src": "key: open-exam-prep az-roofing-contractor"
+ },
+ {
+  "ref": "r1-taker-23-04",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Home-office overhead is indirect business cost such as office rent and administrative salaries, not job-specific field labor or materials.",
+  "src": "key: open-exam-prep nascla"
+ },
+ {
+  "ref": "r1-r1-taker-48-42",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Pattern development: a rectangular-to-round transition is laid out by triangulation.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-taker-25-50",
+  "kind": "offscope",
+  "question": "Effect of adding water to ready-mix on site?",
+  "key": "Raise the w/c ratio, reduce strength, and increase shrinkage",
+  "offscope_source": "Alabama GC exam topic (concrete, framing, site work), not roofing trade",
+  "claim": "Off-scope: comes from Alabama GC exam topic (concrete, framing, site work), not roofing trade",
+  "src": "Alabama GC exam topic (concrete, framing, site work), not roofing trade"
+ },
+ {
+  "ref": "r1-r1-taker-54-51",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A crane hook or load line may anchor fall arrest if a qualified person certifies 5,000 lb, operator is informed and no load is on the line.",
+  "src": "key: osha.gov SH-23536"
+ },
+ {
+  "ref": "r1-taker-34-12",
+  "kind": "fix",
+  "ch": "9",
+  "claim": "Contrasting colors between coats let applicators and inspectors see that each coat fully covers.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-taker-34-13",
+  "kind": "fix",
+  "ch": "9",
+  "claim": "Powder coating goes on as dry powder and is fused with heat into a continuous film (shop applied).",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-47-37",
+  "kind": "offscope",
+  "question": "What does C represent in SMACNA leakage formula F = C x P^0.65?",
+  "key": "Duct Leakage Class coefficient",
+  "offscope_source": "SMACNA HVAC duct standards/IMC, not R95 (not in the 11 books)",
+  "claim": "Off-scope: comes from SMACNA HVAC duct standards/IMC, not R95 (not in the 11 books)",
+  "src": "SMACNA HVAC duct standards/IMC, not R95 (not in the 11 books)"
+ },
+ {
+  "ref": "r1-r1-taker-43-04",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "BUR: nailed base sheet (not a ply), then typically 3 to 5 saturated felt plies, each bedded in bitumen so felt never touches felt.",
+  "src": "key: brainscape membrane-roofing deck"
+ },
+ {
+  "ref": "r1-taker-25-14",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Full-depth, void-free fill plus air sealing gives the best cavity insulation performance.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-taker-57-39",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Key says 3/16 in membrane for balconies, decks and basements; check the book for sheet or fluid thickness.",
+  "src": "key: proprofs"
+ },
+ {
+  "ref": "r1-r1-taker-37-29",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Respirable silica dust is too small to see. Invisible dust is the part that reaches deep in the lungs.",
+  "src": "key: National Jewish Health silica test"
+ },
+ {
+  "ref": "r1-r1-taker-28-16",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "On a steel deck, insulation fasteners engage the top flange of the deck, in the pattern the tested assembly requires.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-36-39",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Roof expansion joints about every 100 to 150 ft in masonry buildings (ARE-level rule of thumb)",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-42-35",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "STP (silane terminated polyether, MS hybrid) sealant: isocyanate-free, 100% solids, no VOC, movement to 1,000%, bonds to damp substrates, flexible in cold.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-taker-44-02",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Rigid insulation on a pitched roof: sheeting (nailer deck) goes between insulation layers, then shingles over it.",
+  "src": "key: CSLB C-39 sample"
+ },
+ {
+  "ref": "r1-r1-taker-26-13",
+  "kind": "fix",
+  "ch": "10",
+  "claim": "PVDF (Kynar 500) fluoropolymer finish holds color and resists chalking better than silicone-modified polyester (SMP).",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-09-45",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Multi-employer policy: creating employer caused the hazard; others are exposing, correcting and controlling (GC) employers.",
+  "src": "OSHA CPL 02-00-124"
+ },
+ {
+  "ref": "r1-r1-taker-11-11",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Creating employer is cited for hazards it creates, even when only other employers' workers are exposed; controlling employer must exercise reasonable care.",
+  "src": "OSHA CPL 02-00-124"
+ },
+ {
+  "ref": "r1-r1-taker-26-03",
+  "kind": "fix",
+  "ch": "14",
+  "claim": "Before steel erection, the controlling contractor gives written notice that footing concrete has enough strength and anchor rods were not modified without engineer approval.",
+  "src": "1926.752(a)"
+ },
+ {
+  "ref": "r1-r1-taker-36-24",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Gypsum wallboard is very vapor permeable, about 50 perms, so it is not a retarder",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-36-27",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "A pressure-equalized rainscreen needs a continuous air barrier",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-18-16",
+  "kind": "fix",
+  "ch": "5",
+  "claim": "Fasteners holding insulation or base sheet to steel deck must engage the deck's top flanges, in the pattern the tested assembly requires.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-12-01",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Wet or sweaty skin drops body resistance to about 1,000 ohms, so 120 V drives about 120 mA, a lethal current (I = V/R).",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-60-41",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "The main reason for a vapor retarder is to control condensation inside the assembly.",
+  "src": "key: brainscape study notes deck (R116 p. 362)"
+ },
+ {
+  "ref": "r1-taker-57-31",
+  "kind": "fix",
+  "ch": 15,
+  "claim": "A valley jack rafter runs from a valley rafter up to the ridge board.",
+  "src": "key: proprofs"
+ },
+ {
+  "ref": "r1-r1-taker-21-16",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Steep-slope roofing means slope over 3:12 (NRCA); asphalt shingles normally go on 4:12 and up.",
+  "src": "R159 ch. 1; key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-53-48",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Price for a gross margin = direct cost / (1 - margin). $9,000 at 25% margin = $12,000.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-22-12",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "ASTM D1970 self-adhered ice barrier goes at eaves, valleys and penetrations in cold climates; FBC 2023 does not require it.",
+  "src": "key: open-exam-prep.com nrca-asphalt-shingle; FBC 1507.2.8.2"
+ },
+ {
+  "ref": "r1-r1-taker-09-20",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "OSHA exists to assure safe and healthful working conditions for working men and women.",
+  "src": "OSH Act sec. 2(b)"
+ },
+ {
+  "ref": "r1-r1-taker-36-33",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Generic membrane roofing groups: built-up, single-ply and elastic liquid-applied",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-19-41",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "NRCA: low-slope is 3:12 or less, steep-slope is over 3:12. OSHA steep roof is over 4:12. Shingle normal application starts at 4:12.",
+  "src": "R157 p. 279"
+ },
+ {
+  "ref": "r1-r1-taker-63-07",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Insulation can go below the deck, between deck and membrane, or above the membrane. Above the membrane (protected membrane roof) is the usual best placement.",
+  "src": "key: brainscape roofing-15835260"
+ },
+ {
+  "ref": "r1-r1-taker-17-33",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "Commercial TPO and PVC sheets commonly come 10 ft wide.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-61-22",
+  "kind": "fix",
+  "ch": 7,
+  "claim": "Mod bit shows asphalt bleed-out at seams, rolls about 3 ft wide, and has no exposed nails. PVC feels like a vinyl pool liner.",
+  "src": "key: Brainscape Roofing"
+ },
+ {
+  "ref": "r1-r1-taker-37-14",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Reassess silica exposure when production, process, control equipment, personnel or work practices change in a way that may add exposure at or above the action level.",
+  "src": "1926.1153(d)(2)(iv)"
+ },
+ {
+  "ref": "r1-r1-taker-12-07",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Live-dead-live test: prove the meter on a known live source, test the locked-out circuit for zero, then prove the meter again on the live source.",
+  "src": "key: open-exam-prep"
+ }
+]

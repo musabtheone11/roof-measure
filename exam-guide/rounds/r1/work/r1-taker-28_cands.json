@@ -1,0 +1,638 @@
+[
+ {
+  "n": 1,
+  "q": "OSHA roofing fall protection trigger height at unprotected edges?",
+  "choices": [
+   "4 feet (1.2 m)",
+   "6 feet (1.8 m)",
+   "10 feet (3.0 m)",
+   "15 feet (4.6 m)"
+  ],
+  "seen_ratio": 0.457,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "OSHA Subpart M low-slope roof means slope of what?",
+  "choices": [
+   "Less than 2:12",
+   "Less than 3:12",
+   "Less than or equal to 4:12",
+   "Less than or equal to 6:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Warning line distance from roof edge when no mechanical equipment is used?",
+  "choices": [
+   "Not less than 6 feet (1.8 m)",
+   "Not less than 4 feet (1.2 m)",
+   "Not less than 10 feet (3.1 m)",
+   "Not less than 15 feet (4.6 m)"
+  ],
+  "seen_ratio": 0.31,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Warning line placement when mechanical equipment runs, relative to its travel direction?",
+  "choices": [
+   "6 ft all edges",
+   "10 ft all edges",
+   "15 ft leading, 6 ft sides",
+   "6 ft parallel to travel, 10 ft perpendicular"
+  ],
+  "seen_ratio": 0.333,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "When may a safety monitor alone protect low-slope roof workers, no warning line?",
+  "choices": [
+   "Pitch 6:12 or less, 8 or fewer workers",
+   "Roof 50 ft or less wide",
+   "Building two stories or less",
+   "Only tear-off work"
+  ],
+  "seen_ratio": 0.465,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Which values match OSHA's warning-line height, strength and flagging?",
+  "choices": [
+   "39-45 in, 200 lb, 10 ft flags",
+   "42 in +/-3, 5,000 lb, no flags",
+   "34-39 in, 500 lb, flags every 6 ft",
+   "36 in, 16 lb, corners only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Acceptable fall protection on a steep 8:12 shingle roof 28 feet up?",
+  "choices": [
+   "Guardrails, safety net, or personal fall arrest",
+   "Warning line 6 ft plus monitor",
+   "Safety monitor alone",
+   "Controlled-access zone with tape"
+  ],
+  "seen_ratio": 0.403,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Minimum anchorage load per employee for personal fall arrest, without engineered design?",
+  "choices": [
+   "1,800 pounds (8 kN)",
+   "5,000 pounds (22.2 kN)",
+   "3,000 pounds (13.3 kN)",
+   "200 pounds (890 N)"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "How much roof area is one roofing square?",
+  "choices": [
+   "100 square feet of roof surface",
+   "10 square feet of roof surface",
+   "144 square feet of roof surface",
+   "One bundle of three-tab shingles"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Roof area of 40x60 plan at 6:12, factor 1.118, no waste?",
+  "choices": [
+   "2,400 square feet",
+   "2,540 square feet",
+   "2,683 square feet",
+   "3,394 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Asphalt shingles must be fastened to what kind of deck?",
+  "choices": [
+   "Spaced sheathing",
+   "Solid sheathing",
+   "Open steel purlins",
+   "Gravel BUR base"
+  ],
+  "seen_ratio": 0.563,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Where does a vapor retarder go in a cold-climate low-slope roof?",
+  "choices": [
+   "On top as traffic sheet",
+   "Between flood coat and gravel",
+   "Warm side of insulation, near deck",
+   "Never used under single-ply"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Why put a cover board over foam insulation under adhered single-ply?",
+  "choices": [
+   "Stable puncture-resistant adhesion substrate, protects foam",
+   "Replaces vapor retarder",
+   "Adds slope",
+   "Finished waterproofing layer"
+  ],
+  "seen_ratio": 0.309,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Dead-level steel deck needs what to reach 1/4:12 slope?",
+  "choices": [
+   "Rely on membrane drainage",
+   "Flood coat, omit drains",
+   "More fasteners",
+   "Tapered insulation or structural slope, crickets"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Found saturated polyiso under failing membrane: correct action before recover?",
+  "choices": [
+   "Cover wet boards, let dry down",
+   "Remove wet insulation and bad deck, replace dry",
+   "Perforate and flood-coat",
+   "Add second layer"
+  ],
+  "seen_ratio": 0.295,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Where must fasteners engage on a steel roof deck?",
+  "choices": [
+   "Bottom flange of flutes",
+   "Side laps only",
+   "Top flanges, per tested pattern",
+   "Loose wood nailer"
+  ],
+  "seen_ratio": 0.505,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Before adhering membrane to new structural concrete deck, what must be confirmed?",
+  "choices": [
+   "Confirm dry, clean, primed if required",
+   "Saturate slab with water",
+   "Apply while bleed water present",
+   "Skip primer, concrete is nailable"
+  ],
+  "seen_ratio": 0.403,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "50x80 gable at 4:12, factor 1.054, 10 percent waste: squares of underlayment?",
+  "choices": [
+   "40 squares",
+   "42 squares",
+   "44 squares",
+   "47 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "How do nailable and non-nailable roof decks differ?",
+  "choices": [
+   "Any deck holding a screw is nailable",
+   "Nailable takes nails; non-nailable needs special fasteners, adhesive or overlay",
+   "Steel nailable, concrete if 2 in",
+   "Non-nailable takes no roofing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Ponding water on a low-slope roof usually signals what?",
+  "choices": [
+   "Poor slope, blocked drains, missing crickets",
+   "Ice barrier too far inside wall",
+   "Type IV not Type III asphalt",
+   "Cover board installed"
+  ],
+  "seen_ratio": 0.336,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Which agency oversees Florida certified roofing contractor licensing?",
+  "choices": [
+   "FDOT",
+   "DBPR via CILB",
+   "Dept of Health",
+   "Dept of Revenue"
+  ],
+  "seen_ratio": 0.318,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "License designation for a Florida Certified Roofing Contractor?",
+  "choices": [
+   "CGC",
+   "CCC",
+   "CBC",
+   "CRC"
+  ],
+  "seen_ratio": 0.41,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Minimum passing score on each part of the Florida CCC exam?",
+  "choices": [
+   "60%",
+   "65%",
+   "70%",
+   "75%"
+  ],
+  "seen_ratio": 0.44,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Florida certified versus registered contractor: what is the difference?",
+  "choices": [
+   "Certified works in one county only",
+   "Registered is statewide",
+   "Certified statewide, registered local",
+   "No difference"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "FBC minimum roof slope for asphalt shingles?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 26,
+  "q": "Which counties make up Florida's HVHZ?",
+  "choices": [
+   "Miami-Dade, Broward, Palm Beach",
+   "Miami-Dade, Broward",
+   "All coastal counties",
+   "Monroe, Miami-Dade, Broward, Palm Beach"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 27,
+  "q": "Which roof system uses multiple bitumen layers with reinforcing fabrics?",
+  "choices": [
+   "Single-ply membrane",
+   "Built-up roofing (BUR)",
+   "Metal standing seam",
+   "Concrete tile"
+  ],
+  "seen_ratio": 0.848,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What is a roof cricket (saddle) for?",
+  "choices": [
+   "More attic ventilation",
+   "Divert water around chimneys and penetrations",
+   "Ridge support",
+   "Secure tiles"
+  ],
+  "seen_ratio": 0.714,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "FBC 8th ed. HVHZ reroof underlayment selection rule?",
+  "choices": [
+   "15 lb felt only",
+   "30 lb felt only",
+   "System permitted by 1518.2 and product approval",
+   "Any synthetic"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "OSHA fall protection trigger height for low-slope roofing work?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.897,
+  "seen": true
+ },
+ {
+  "n": 31,
+  "q": "How is basic design wind speed set for a Florida roof under FBC?",
+  "choices": [
+   "90 mph everywhere",
+   "Map for site and risk category",
+   "130 mph outside HVHZ",
+   "180 mph everywhere"
+  ],
+  "seen_ratio": 0.826,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Which single-ply membrane is a thermoset?",
+  "choices": [
+   "TPO (Thermoplastic Polyolefin)",
+   "PVC (Polyvinyl Chloride)",
+   "EPDM (Ethylene Propylene Diene Monomer)",
+   "KEE (Ketone Ethylene Ester)"
+  ],
+  "seen_ratio": 0.86,
+  "seen": true
+ },
+ {
+  "n": 33,
+  "q": "What sets permitted weather exposure of three-tab shingles?",
+  "choices": [
+   "Universal 4 in",
+   "Product approval and manufacturer instructions",
+   "Universal 5-5/8 in",
+   "Universal 6 in"
+  ],
+  "seen_ratio": 0.803,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Main advantage of modified bitumen over traditional BUR?",
+  "choices": [
+   "Lower cost",
+   "No gravel needed, flexible when cold",
+   "Higher fire rating",
+   "No maintenance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Portable ladder extension above upper landing under OSHA?",
+  "choices": [
+   "2 feet",
+   "3 feet",
+   "4 feet",
+   "5 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "In HVHZ, what controls the attachment method for concrete roof tile?",
+  "choices": [
+   "Foam adhesive only",
+   "Product approval and design-pressure attachment",
+   "Self-adhering strips always",
+   "Wire ties only"
+  ],
+  "seen_ratio": 0.615,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Notice required in Florida residential contracts over $2,500?",
+  "choices": [
+   "Performance bond",
+   "Recovery Fund notice",
+   "Bank letter of credit",
+   "Architect certification"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "FBC minimum slope for standing seam metal roof?",
+  "choices": [
+   "1/4:12",
+   "1/2:12",
+   "3:12",
+   "4:12"
+  ],
+  "seen_ratio": 0.884,
+  "seen": true
+ },
+ {
+  "n": 39,
+  "q": "Penalty for unlicensed contracting under F.S. 489?",
+  "choices": [
+   "Written warning",
+   "Fine up to $500",
+   "First-degree misdemeanor; repeat is third-degree felony",
+   "Permanent ban"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Purpose of FM 4474 or UL 580 wind uplift test?",
+  "choices": [
+   "Insulation value",
+   "Resistance to uplift pressure",
+   "Fire resistance",
+   "Membrane waterproofing"
+  ],
+  "seen_ratio": 0.814,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Maximum gauge limit for a Florida certified sheet metal contractor's work?",
+  "choices": [
+   "U.S. No. 10 gauge or its equivalent or lighter",
+   "U.S. No. 8 gauge or its equivalent or lighter",
+   "U.S. No. 12 gauge or its equivalent or lighter",
+   "U.S. No. 14 gauge or its equivalent or lighter"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Effect of a higher sheet steel gauge number on thickness?",
+  "choices": [
+   "Higher gauge number means thinner metal",
+   "Higher gauge number means thicker metal",
+   "Gauge number has no relation to thickness",
+   "Gauge number doubles thickness each step"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "What does bend allowance mean in sheet metal bending?",
+  "choices": [
+   "Material length along neutral axis in bend",
+   "Brake opening angle",
+   "Springback correction",
+   "Die clearance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "What does G90 galvanized coating designation indicate?",
+  "choices": [
+   "0.90 oz zinc per sq ft, both sides",
+   "90 percent zinc",
+   "0.090 in thick",
+   "90-day warranty"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "OSHA 1926.651 minimum distance for spoil from excavation edge?",
+  "choices": [
+   "6 inches",
+   "12 inches",
+   "2 feet",
+   "6 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "At what excavation depth does OSHA require a protective system?",
+  "choices": [
+   "Any depth once a ladder is present",
+   "Less than 4 feet deep",
+   "5 feet deep or greater",
+   "Only 20 feet deep or greater"
+  ],
+  "seen_ratio": 0.553,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Cubic yards of concrete for a 54x30 ft slab, 6 inches thick?",
+  "choices": [
+   "20 cubic yards",
+   "27 cubic yards",
+   "30 cubic yards",
+   "45 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Cubic yards for a 24 in wide, 12 in thick, 162 ft footing?",
+  "choices": [
+   "12 cubic yards",
+   "8 cubic yards",
+   "16 cubic yards",
+   "24 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "What does the waste factor cover in a material takeoff?",
+  "choices": [
+   "cutting, breakage, and off-cuts during installation",
+   "errors in the architect's drawings",
+   "weather delays during construction",
+   "overhead and profit margin"
+  ],
+  "seen_ratio": 0.408,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Overhead allocation: $240k overhead, $1.2M revenue, $85k direct costs?",
+  "choices": [
+   "$17,000",
+   "$20,000",
+   "$24,000",
+   "$85,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Liquidated damages of $750 per day for 15 days late?",
+  "choices": [
+   "$11,250",
+   "$7,500",
+   "$15,000",
+   "$22,500"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Difference between markup and margin in bid profit?",
+  "choices": [
+   "Markup on cost; margin on selling price",
+   "Markup on price; margin on cost",
+   "Identical",
+   "Markup labor only, margin materials"
+  ],
+  "seen_ratio": 0.645,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Extended bid for 12,000 sq ft at $4.50 per sq ft?",
+  "choices": [
+   "$54,000",
+   "$48,000",
+   "$60,000",
+   "$5,400"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

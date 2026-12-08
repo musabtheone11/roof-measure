@@ -1,0 +1,297 @@
+[
+ {
+  "ref": "r1-r1-taker-01-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: no renewal/delinquent",
+  "note": "License renewal status is FS 489 law, not in 11 trade books."
+ },
+ {
+  "ref": "r1-r1-taker-01-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no unemployment topic",
+  "note": "Unemployment misconduct is business and law content."
+ },
+ {
+  "ref": "r1-r1-taker-01-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no statute of limitations",
+  "note": "Statute of limitations is FS 95 law, not trade books."
+ },
+ {
+  "ref": "r1-r1-taker-01-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep 'manpower': none",
+  "note": "No manpower estimate types in R116 or Walker's notes."
+ },
+ {
+  "ref": "r1-r1-taker-03-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no unlicensed penalty",
+  "note": "FS 489.127 penalty is business and law content."
+ },
+ {
+  "ref": "r1-r1-taker-04-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, state market fact",
+  "note": "Louisiana market statistic, not in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-04-48",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep pattern development: none",
+  "note": "Radial line development not in R95 or other book notes."
+ },
+ {
+  "ref": "r1-r1-taker-04-58",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no WIP accounting",
+  "note": "Billings in excess accounting is business and finance content."
+ },
+ {
+  "ref": "r1-taker-07-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep CILB: list headers only",
+  "note": "Licensing agency is business and law, not trade books."
+ },
+ {
+  "ref": "r1-r1-taker-11-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 covers 1904/1926 only",
+  "note": "1910 general industry is outside OSHA construction regs."
+ },
+ {
+  "ref": "r1-r1-taker-17-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.8.2 [Reserved]",
+  "note": "FBC has no ice barrier rule; SC/IRC specific."
+ },
+ {
+  "ref": "r1-r1-taker-20-12",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R200 FBC 1507.2.6 fasteners",
+  "note": "FBC 1507.2.6 gives same shank, head, 3/4 in penetration rule.",
+  "corrected_fact": "Shingle nails: 12 gage shank, 3/8 in head, 3/4 in into deck or through it [FBC 1507.2.6]."
+ },
+ {
+  "ref": "r1-r1-taker-21-35",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "RAS 115 7.1; R159 p.60-61; FBC 1518.7.3.2",
+  "note": "Six nails for high wind is in RAS 115, R159 and HVHZ.",
+  "corrected_fact": "High-wind shingle attachment: 6 nails per shingle [RAS 115; FBC 1518.7.3.2 HVHZ]."
+ },
+ {
+  "ref": "r1-r1-taker-22-41",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.4.2 item 3",
+  "note": "FBC sets standing-seam metal panel minimum slope 1/4:12.",
+  "corrected_fact": "Standing-seam metal roof panels: minimum slope 1/4:12 [FBC 1507.4.2]."
+ },
+ {
+  "ref": "r1-taker-23-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R200 tabs: no R602.3(1)",
+  "note": "Asks IRC table number; FBC Building uses Ch. 23 tables."
+ },
+ {
+  "ref": "r1-r1-taker-24-19",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 406.3.2.1 dwelling separation",
+  "note": "FBC 406.3.2.1 requires 1/2 in gypsum on garage side.",
+  "corrected_fact": "Garage to dwelling: at least 1/2 in gypsum board on garage side [FBC 406.3.2.1]."
+ },
+ {
+  "ref": "r1-taker-25-53",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 notes: no 811 entry",
+  "note": "Key names Alabama 811; Florida uses Sunshine 811."
+ },
+ {
+  "ref": "r1-r1-taker-27-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep flame spread: none",
+  "note": "Pipe insulation limits are IMC/FBC Mechanical, not 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-28-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no CCC license codes",
+  "note": "License designation is FS 489 business and law content."
+ },
+ {
+  "ref": "r1-r1-taker-29-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, Alabama rule",
+  "note": "Alabama licensing board, not Florida books."
+ },
+ {
+  "ref": "r1-taker-30-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, Louisiana wind map",
+  "note": "Louisiana wind classification is out of state."
+ },
+ {
+  "ref": "r1-r1-taker-31-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.8.2 [Reserved]; R159 notes",
+  "note": "FBC reserves ice barrier; 24 in rule not in Florida books."
+ },
+ {
+  "ref": "r1-taker-34-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep polysiloxane: none",
+  "note": "Industrial coating content, not in the 11 books."
+ },
+ {
+  "ref": "r1-taker-34-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R161/R157 notes: no CSP",
+  "note": "ICRI surface profiles not found in waterproofing or membrane notes."
+ },
+ {
+  "ref": "r1-r1-taker-45-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep CILB: list headers only",
+  "note": "Licensing agency is business and law, not trade books."
+ },
+ {
+  "ref": "r1-r1-taker-47-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no flex duct",
+  "note": "HVAC duct hanger sag is not in the 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-47-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R160 p.51-53 seam list",
+  "note": "R160 names Pittsburgh lock but gives no pocket allowance."
+ },
+ {
+  "ref": "r1-r1-taker-48-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no business entity topic",
+  "note": "Sole proprietor liability is business and law content."
+ },
+ {
+  "ref": "r1-r1-taker-48-34",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R38 Walker's p.50 lump sum proposal",
+  "note": "Walker's covers lump sum proposals and bids.",
+  "corrected_fact": "Lump-sum bid: one fixed total price for the work [R38 Walker's p. 50]."
+ },
+ {
+  "ref": "r1-r1-taker-48-61",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, Nevada NAC 624",
+  "note": "Nevada classification rule, out of state."
+ },
+ {
+  "ref": "r1-taker-49-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no UMC",
+  "note": "UMC flex duct is HVAC code, not in 11 books."
+ },
+ {
+  "ref": "r1-taker-49-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no duct pressure class",
+  "note": "HVAC duct design, not roofing books."
+ },
+ {
+  "ref": "r1-taker-49-46",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, Nevada NRS/NAC 624",
+  "note": "Nevada licensing rule, out of state."
+ },
+ {
+  "ref": "r1-r1-taker-50-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 profit notes; no net profit math",
+  "note": "Revenue for target net profit is business finance content."
+ },
+ {
+  "ref": "r1-r1-taker-50-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 notes Table K-3 only",
+  "note": "Cal/OSHA 2946 clearance table differs from federal 1926."
+ },
+ {
+  "ref": "r1-r1-taker-51-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, CA B&P 7108.5",
+  "note": "California payment withholding rule, out of state."
+ },
+ {
+  "ref": "r1-r1-taker-52-07",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1203.2 Exc.; R116 p.407",
+  "note": "FBC 1203.2 allows 1/300 with 40-50% upper vents.",
+  "corrected_fact": "Attic vent 1/150 may drop to 1/300 if 40-50% is upper vents within 3 ft of ridge [FBC 1203.2]."
+ },
+ {
+  "ref": "r1-taker-57-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep polycarbonate: none",
+  "note": "Polycarbonate sheet roofing not in the 11 books."
+ },
+ {
+  "ref": "r1-taker-62-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 ch. 18; R200 notes",
+  "note": "No 5 ft expansive soil discharge rule in FBC Building."
+ },
+ {
+  "ref": "r1-r1-taker-63-36",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1805.1/1805.3; R161",
+  "note": "FBC 1805 requires waterproofing below-grade walls with hydrostatic pressure.",
+  "corrected_fact": "Walls retaining earth and enclosing spaces below grade need waterproofing where hydrostatic pressure exists [FBC 1805.3]."
+ },
+ {
+  "ref": "r1-r1-taker-64-30",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.9.1; R160 p.113",
+  "note": "Sidewall base flashing covered by FBC 1507.2.9.1 and R160.",
+  "corrected_fact": "Sidewall flashing: step or channel flashing [R160 p. 113]; FBC allows continuous 4x4 L flashing [1507.2.9.1]."
+ }
+]

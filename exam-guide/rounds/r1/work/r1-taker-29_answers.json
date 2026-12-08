@@ -1,0 +1,222 @@
+{
+ "1": {
+  "answer": "$25,000",
+  "basis": "guess",
+  "loc": "guide silent on Alabama licensing"
+ },
+ "2": {
+  "answer": "PSI Services",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "3": {
+  "answer": "70%",
+  "basis": "sheet",
+  "loc": "0 The exam (pass = 70%)"
+ },
+ "4": {
+  "answer": "50",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "5": {
+  "answer": "Alabama Home Builders Licensure Board",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "7": {
+  "answer": "2:12",
+  "basis": "sheet",
+  "loc": "2 Slope and deck (2:12 code min)"
+ },
+ "9": {
+  "answer": "6 feet",
+  "basis": "sheet",
+  "loc": "14 Fall protection (6 ft)"
+ },
+ "11": {
+  "answer": "A layer of reinforcing felt or fabric",
+  "basis": "reasoned",
+  "loc": "6 Felts and plies: plies are felt layers"
+ },
+ "12": {
+  "answer": "2 inches",
+  "basis": "sheet",
+  "loc": "2 The shingle itself (2 in head lap)"
+ },
+ "14": {
+  "answer": "$75",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "15": {
+  "answer": "Step flashing",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls (step flashing)"
+ },
+ "16": {
+  "answer": "To direct water away from the fascia and into the gutter",
+  "basis": "reasoned",
+  "loc": "2 Drip edge: metal at edge sheds water off the fascia"
+ },
+ "17": {
+  "answer": "24 squares",
+  "basis": "sheet",
+  "loc": "1 Step by step (a square = 100 sq ft)"
+ },
+ "18": {
+  "answer": "Styrene-Butadiene-Styrene",
+  "basis": "guess",
+  "loc": "7 What it is: guide names SBS as rubber modifier, no spelling"
+ },
+ "19": {
+  "answer": "PVC contains plasticizers for flexibility; TPO does not",
+  "basis": "reasoned",
+  "loc": "8 Thermoset vs thermoplastic: both TPO and PVC are thermoplastic and welded"
+ },
+ "20": {
+  "answer": "Above the adhesive strip and below the exposure line of the course abo",
+  "basis": "reasoned",
+  "loc": "2 Nails and fastening: nail line sits above cutouts"
+ },
+ "21": {
+  "answer": "2:12",
+  "basis": "sheet",
+  "loc": "2 Slope and deck (FBC 1507.2.2)"
+ },
+ "22": {
+  "answer": "Miami-Dade and Broward Counties only",
+  "basis": "sheet",
+  "loc": "0 / 15 HVHZ = Miami-Dade and Broward only"
+ },
+ "23": {
+  "answer": "Use an underlayment system permitted by FBC Section 1518.2 and the app",
+  "basis": "reasoned",
+  "loc": "2 Underlayment; 15 reroofing: same methods as new work (FBCEB 706.7.2)"
+ },
+ "24": {
+  "answer": "Use the applicable FBC wind-speed map for the site's location and risk",
+  "basis": "sheet",
+  "loc": "15 Book and code facts (FBC Fig. 1609.3 wind maps)"
+ },
+ "26": {
+  "answer": "No need for gravel surfacing and improved flexibility at low temperatu",
+  "basis": "reasoned",
+  "loc": "7 What it is: modifiers improve low-temp flexibility"
+ },
+ "28": {
+  "answer": "The approved tile-system product approval and the attachment needed fo",
+  "basis": "sheet",
+  "loc": "4 Laps, valleys and flashing (HVHZ tile per product approval)"
+ },
+ "30": {
+  "answer": "To determine the resistance of the roof assembly to negative (uplift) ",
+  "basis": "sheet",
+  "loc": "15 Book and code facts (FM 4474 and UL 580 test uplift)"
+ },
+ "31": {
+  "answer": "Hurricane-prone region (130-170 mph)",
+  "basis": "reasoned",
+  "loc": "15 Book and code facts: hurricane-prone regions on Gulf coast"
+ },
+ "32": {
+  "answer": "ASTM D3161 Class F or ASTM D7158 Class H",
+  "basis": "reasoned",
+  "loc": "2 The shingle itself: D3161 F and D7158 H at high wind"
+ },
+ "33": {
+  "answer": "To connect the roof structure to the wall framing to resist wind uplif",
+  "basis": "guess",
+  "loc": "4 tile storm clip only; no roof-to-wall connector fact"
+ },
+ "34": {
+  "answer": "6 nails per shingle",
+  "basis": "sheet",
+  "loc": "2 Nails and fastening (6 nails in high wind)"
+ },
+ "35": {
+  "answer": "Self-adhering polymer-modified bitumen underlayment or approved altern",
+  "basis": "reasoned",
+  "loc": "2 Underlayment: self-adhered methods for high wind"
+ },
+ "36": {
+  "answer": "8d ring-shank nails at 6 inches on center at edges and 6 inches in the",
+  "basis": "sheet",
+  "loc": "2 Slope and deck (HVHZ 8d ring shank 6 in o.c.)"
+ },
+ "37": {
+  "answer": "The capacity of a roof system to resist being pulled away from the str",
+  "basis": "reasoned",
+  "loc": "15 Book and code facts: FM 4474 and UL 580 measure uplift resistance"
+ },
+ "38": {
+  "answer": "5,000 pounds per worker",
+  "basis": "sheet",
+  "loc": "14 Fall protection (5,000 lb anchor)"
+ },
+ "39": {
+  "answer": "42 inches (+/- 3 inches)",
+  "basis": "sheet",
+  "loc": "14 Fall protection (42 in plus or minus 3)"
+ },
+ "40": {
+  "answer": "29 CFR 1926.451",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (Subpart L, 1926.451)"
+ },
+ "41": {
+  "answer": "400\u00b0F",
+  "basis": "guess",
+  "loc": "6 Asphalt and coal tar: only 25 F below flash point, no number"
+ },
+ "42": {
+  "answer": "Long sleeves, long pants, gloves, face shield or safety goggles, and h",
+  "basis": "sheet",
+  "loc": "14 PPE and health / 6 hot asphalt PPE"
+ },
+ "44": {
+  "answer": "18 inches",
+  "basis": "guess",
+  "loc": "14: no walkway width fact"
+ },
+ "45": {
+  "answer": "Class B (flammable liquids)",
+  "basis": "sheet",
+  "loc": "14 Fire and hot work (Class B flammable liquids, 10B)"
+ },
+ "46": {
+  "answer": "6 nails per shingle in the nailing strip",
+  "basis": "sheet",
+  "loc": "2 Nails and fastening (6 nails high wind)"
+ },
+ "47": {
+  "answer": "30 psf",
+  "basis": "sheet",
+  "loc": "15 Rooftop structures and loads: RC&E 30 psf"
+ },
+ "48": {
+  "answer": "Personal fall arrest system (PFAS)",
+  "basis": "sheet",
+  "loc": "14 Fall protection (steep roof)"
+ },
+ "49": {
+  "answer": "36 inches (3 feet)",
+  "basis": "sheet",
+  "loc": "14 Ladders (3 ft above landing)"
+ },
+ "50": {
+  "answer": "A 1:4 ratio (1 foot out for every 4 feet of height)",
+  "basis": "sheet",
+  "loc": "14 Ladders (base out 1/4 of height)"
+ },
+ "51": {
+  "answer": "19.25 squares",
+  "basis": "reasoned",
+  "loc": "1: 35x55=1,925 sq ft, 100 sq ft per square"
+ },
+ "52": {
+  "answer": "4 nails per shingle",
+  "basis": "sheet",
+  "loc": "2 Nails and fastening (MIN 4)"
+ }
+}

@@ -1,0 +1,325 @@
+[
+ {
+  "ref": "r1-r1-taker-15-26",
+  "kind": "dispute",
+  "question": "What is the standard overlap for horizontal seams when installing synthetic roof underlayment?",
+  "key": "6 inches",
+  "florida_rule": "FBC Table 1507.1.1.1 gives 4 in side laps and 6 in end laps; a horizontal synthetic seam is a side lap, so the key's 6 in is unclear.",
+  "claim": "The key '6 inches' is wrong for Florida: FBC Table 1507.1.1.1 gives 4 in side laps and 6 in end laps; a horizontal synthetic seam is a side lap, so the key's 6 in is unclear.",
+  "src": "FBC Table 1507.1.1.1 gives 4 in side laps and 6 in end laps; a horizontal synthetic seam is a side lap, so the key's 6 in is unclear."
+ },
+ {
+  "ref": "r1-r1-taker-58-13",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Struck-by means a worker could be hit by a moving, falling, flying or swinging object, including vehicles and equipment.",
+  "src": "OSHA Focus Four struck-by; key: wayground"
+ },
+ {
+  "ref": "r1-taker-57-11",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "Metal roof flashing must be corrosion resistant and at least 0.019 in thick (No. 26 galvanized gauge).",
+  "src": "FBC 1503.2"
+ },
+ {
+  "ref": "r1-taker-10-29",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Struck-by zone of danger: area reached by moving equipment, falling objects or swinging loads plus margin.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-39-07",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Willful violation: intentional or knowing disregard of the law. Repeated: same or similar violation within 5 years. Failure to abate is fined per day.",
+  "src": "OSH Act sec. 17; FOM ch. 6"
+ },
+ {
+  "ref": "r1-r1-taker-46-30",
+  "kind": "fix",
+  "ch": "10",
+  "claim": "Aluminum expands about 1.4 in per 100 ft per 100 F change; copper about 1.1 in.",
+  "src": "key: open-exam-prep nrca-metal-flashings"
+ },
+ {
+  "ref": "r1-taker-14-46",
+  "kind": "fix",
+  "ch": 9,
+  "claim": "Elastomeric coating used as a full waterproofing system needs at least 20 mils dry film.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-36-40",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Roof expansion joints about every 200 ft in concrete buildings (ARE-level rule of thumb)",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-taker-62-15",
+  "kind": "fix",
+  "ch": "16",
+  "claim": "Knee walls and purlins both give midpoint rafter support; knee walls carry load down, purlins are beams under the rafters.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-taker-57-35",
+  "kind": "fix",
+  "ch": 4,
+  "claim": "Arris tile is the L-shaped tile used on ridges, hips and rakes.",
+  "src": "key: proprofs"
+ },
+ {
+  "ref": "r1-taker-57-22",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "Asphalt softens with heat; hot asphalt is the bitumen that bonds BUR plies into one membrane.",
+  "src": "key: proprofs"
+ },
+ {
+  "ref": "r1-taker-38-02",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "A butterfly roof is an inverted gable: two slopes drain inward to a central valley.",
+  "src": "key: Brainscape 110201a"
+ },
+ {
+  "ref": "r1-taker-13-30",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "ASTM F2413 boot marks: PR is a puncture-resistant sole; EH is electrical hazard rated (18,000 V, 60 Hz, 1 minute).",
+  "src": "ASTM F2413; key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-12-21",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Body belts are banned for fall arrest since 1998: arrest force lands on the abdomen and spine, and suspension in a belt can cause asphyxia.",
+  "src": "1926.502(d); key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-40-40",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Type III light-duty ladder rating is 200 lb.",
+  "src": "key: osha.gov ladder quiz"
+ },
+ {
+  "ref": "r1-r1-taker-54-27",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Silica construction standard 1926.1153 compliance began September 23, 2017.",
+  "src": "1926.1153(l)"
+ },
+ {
+  "ref": "r1-r1-taker-35-28",
+  "kind": "fix",
+  "ch": "13",
+  "claim": "EIFS is a wet-applied cementitious finish over rigid insulation board attached to sheathing.",
+  "src": "key: Brainscape deck 19347724"
+ },
+ {
+  "ref": "r1-r1-taker-05-06",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Home-office overhead is indirect: office rent and administrative salaries. Site supervision and temporary facilities are job overhead.",
+  "src": "key: open-exam-prep.com nascla-contractor"
+ },
+ {
+  "ref": "r1-r1-taker-63-26",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Extra roofing layers add weight and deflection, leave weak old flashings, and slow shingle drying. Extra nails can weaken the sheathing.",
+  "src": "key: brainscape roofing-14171651"
+ },
+ {
+  "ref": "r1-taker-23-10",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Appendix B to Subpart P: Type A soil simple slope is 3/4:1, but 1/2:1 (63 degrees) if the cut is 12 ft deep or less and open 24 hours or less.",
+  "src": "1926 Subpart P App. B, Table B-1"
+ },
+ {
+  "ref": "r1-r1-taker-24-33",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Steel W-shape name gives depth in inches x weight in lb per ft: W16x36 is 16 in deep, 36 lb per ft. Weight = lb/ft x length.",
+  "src": "key: open-exam-prep.com TN BC"
+ },
+ {
+  "ref": "r1-r1-taker-46-25",
+  "kind": "fix",
+  "ch": "10",
+  "claim": "Drive cleat (drive slip) is an S-shaped metal piece that joins rectangular duct sections at a transverse joint.",
+  "src": "key: open-exam-prep nccer-sheet-metal"
+ },
+ {
+  "ref": "r1-r1-taker-09-16",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Confined space: big enough to enter and work, limited ways in or out, not built for continuous occupancy.",
+  "src": "1926.1202"
+ },
+ {
+  "ref": "r1-taker-10-31",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Investigate a near miss as seriously as an injury; find root causes and correct them.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-04-04",
+  "kind": "offscope",
+  "question": "Minimum passing score on the Arizona CR-42 roofing trade exam?",
+  "key": "C: 70%",
+  "offscope_source": "Arizona ROC licensing rule",
+  "claim": "Off-scope: comes from Arizona ROC licensing rule",
+  "src": "Arizona ROC licensing rule"
+ },
+ {
+  "ref": "r1-r1-taker-64-32",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Attic condensation is uniform and widespread; roof leaks follow the slope down by gravity.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-24-49",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Steel W-shape name gives depth in inches x weight in lb per ft: W16x36 is 16 in deep, 36 lb per ft. Weight = lb/ft x length.",
+  "src": "key: open-exam-prep.com TN BC"
+ },
+ {
+  "ref": "r1-r1-taker-36-44",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Medium-performance sealant handles about plus or minus 12.5% joint movement",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-35-06",
+  "kind": "fix",
+  "ch": "13",
+  "claim": "Liquid-applied roofing uses butyl, neoprene or hypalon; suits complex shapes like thin-shell domes; also below-grade tanks and pools.",
+  "src": "key: Brainscape deck 19347724"
+ },
+ {
+  "ref": "r1-r1-taker-64-10",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Dormer flashing is complex: base, step and counter flashings plus valleys where planes meet.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-63-15",
+  "kind": "dispute",
+  "question": "Which factor least affects roof longevity?",
+  "key": "Staples versus nails",
+  "florida_rule": "FBC 1507.2.6 (guide ch 2): staples are the wrong fastener for shingle wind performance, so key's 'staples vs nails least influence' conflicts.",
+  "claim": "The key 'Staples versus nails' is wrong for Florida: FBC 1507.2.6 (guide ch 2): staples are the wrong fastener for shingle wind performance, so key's 'staples vs nails least influence' conflicts.",
+  "src": "FBC 1507.2.6 (guide ch 2): staples are the wrong fastener for shingle wind performance, so key's 'staples vs nails least influence' conflicts."
+ },
+ {
+  "ref": "r1-r1-taker-31-11",
+  "kind": "fix",
+  "ch": 9,
+  "claim": "Prep before elastomeric coating: clean or wash, repair defects, let dry, then prime if the maker requires.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-23-12",
+  "kind": "offscope",
+  "question": "Which input selects the 2021 IBC Table 601 fire-resistance column?",
+  "key": "Construction type",
+  "offscope_source": "2021 IBC Table 601",
+  "claim": "Off-scope: comes from 2021 IBC Table 601",
+  "src": "2021 IBC Table 601"
+ },
+ {
+  "ref": "r1-r1-taker-46-26",
+  "kind": "fix",
+  "ch": "11",
+  "claim": "Triangulation divides irregular surfaces into triangles, finds true lengths, and lays out the pattern.",
+  "src": "key: open-exam-prep nccer-sheet-metal"
+ },
+ {
+  "ref": "r1-r1-taker-20-53",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "When lightning approaches, stop work and move the crew off the roof to safe shelter; do not stand near metal kettles or hold up tools.",
+  "src": "key: open-exam-prep nccer-roofing"
+ },
+ {
+  "ref": "r1-taker-25-04",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "A radiant barrier facing an air space cuts radiant heat flow across the gap.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-03-40",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Eichleay formula is the accepted way to figure daily unabsorbed home office overhead during an owner-caused delay.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-12-06",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Reverse polarity swaps hot and neutral, so the switch opens the neutral and the tool housing and motor stay energized when switched off.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-02-07",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Compacted earth or drainage rock under waterproofing is compacted to 85 to 90 percent.",
+  "src": "R161 p. 42"
+ },
+ {
+  "ref": "r1-taker-44-38",
+  "kind": "fix",
+  "ch": 4,
+  "claim": "Battens are required on slopes of 7:12 and steeper (per the key).",
+  "src": "key: Brainscape NC roofing deck"
+ },
+ {
+  "ref": "r1-r1-taker-31-24",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "Stress points such as inside corners get extra plies of reinforcing fabric embedded in bitumen.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-32-09",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Punch list: closeout list of incomplete or defective items to fix before final acceptance and payment.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-59-05",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "Steep slopes shed water fast, so wood shingles on a steep roof stay drier and resist rot best.",
+  "src": "key: brainscape.com Roofing"
+ },
+ {
+  "ref": "r1-r1-taker-51-05",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "4-ply BUR with 36 in felt rolls: starter plies cut to 9, 18, 27 and 36 in (roll width divided by plies).",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-taker-59-21",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Snow guards hold snow on a roof and are not a sign of ice damming; icicles, stains and heating cables are.",
+  "src": "key: brainscape.com Roofing"
+ }
+]

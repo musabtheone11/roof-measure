@@ -1,0 +1,235 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/za-trade-test-sheet-metalworker",
+  "title": "ZA Sheet Metal Worker trade test (OpenExamPrep)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "sheet metal pattern development",
+   "seams",
+   "tools"
+  ],
+  "notes": "Curl works. 20 questions in page data with answer index. Shop layout heavy, few roofing items. Not in sources_master or known_sources4."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/in-iti-sheet-metal-worker",
+  "title": "ITI/NCVT Sheet Metal Worker theory (OpenExamPrep)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "sheet metal shop basics",
+   "PPE",
+   "tools"
+  ],
+  "notes": "20 questions with keys. Mostly shop safety and hand tools. Unused. Low yield."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-nv-contractors-c4f-sheet-metal-studs",
+  "title": "NV C-4F Sheet Metal Studs (OpenExamPrep)",
+  "type": "practice test",
+  "est_count": 19,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "cold-formed steel framing",
+   "IBC 2018 2211"
+  ],
+  "notes": "19 questions with keys. Framing studs, not roof sheet metal. Unused. Low yield."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nccer-roofing",
+  "title": "NCCER Roofing (OpenExamPrep)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA 1926.501 roofing",
+   "low-slope",
+   "flashing"
+  ],
+  "notes": "20 sample questions with keys visible; page has 100+ claimed. Not in master lists. Outside my slice but unused, check flashing items."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/ie-cscs-roof-wall-cladding",
+  "title": "IE CSCS Roof and Wall Cladding (OpenExamPrep)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "Irish construction regs"
+  ],
+  "notes": "Irish law questions, not useful. Skip."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nrca-metal-flashings",
+  "title": "NRCA Metal Flashings installer (OpenExamPrep)",
+  "type": "practice test",
+  "est_count": 10,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "R160 flashing",
+   "SMACNA"
+  ],
+  "notes": "Already in known_sources4. Mention only: check unused questions beyond those taken."
+ },
+ {
+  "url": "https://www.brainscape.com/flashcards/moisture-protection-types-3593080/packs/5371652",
+  "title": "Brainscape Moisture Protection Types",
+  "type": "flashcards",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "dampproofing",
+   "waterproofing"
+  ],
+  "notes": "Already in lists. Only first cards visible."
+ },
+ {
+  "url": "https://red-seal.ca/eng/trades/sheetmetalwork/exam-information.shtml",
+  "title": "Red Seal Sheet Metal Worker exam info and sample questions",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "flashing and roofing"
+  ],
+  "notes": "Host red-seal.ca refused by proxy (curl 000). Search says sample questions exist."
+ },
+ {
+  "url": "https://tradesecrets.alberta.ca/SOURCES/PDFS/exams/011_exams/011_exam_1_t3.pdf",
+  "title": "Alberta Roofer theory exam (METAL FLASHING 23 points)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roofer theory",
+   "metal flashing"
+  ],
+  "notes": "Host tradesecrets.alberta.ca blocked. Could hold full roofer exams with keys. Worth Musab opening in a browser."
+ },
+ {
+  "url": "https://tradesecrets.alberta.ca/SOURCES/PDFS/exams/028_exams/028_exam_3_t1.pdf",
+  "title": "Alberta trade exam 028 (likely Sheet Metal)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "sheet metal"
+  ],
+  "notes": "Same blocked host. Trade code 028 unverified."
+ },
+ {
+  "url": "https://www.gov.mb.ca/aesi/apprenticeship/pdfpubs/pubs/discover/mb_trades/sheet_metal_worker/sheet_metal_lev4.pdf",
+  "title": "Manitoba Sheet Metal Worker Level 4 PDF",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "sheet metal"
+  ],
+  "notes": "Host gov.mb.ca refused by proxy. Contents unknown."
+ },
+ {
+  "url": "https://www.cslb.ca.gov/Resources/StudyGuides/C43StudyGuide.pdf",
+  "title": "CSLB C-43 Sheet Metal study guide",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "sheet metal"
+  ],
+  "notes": "Already used (3 taken)."
+ },
+ {
+  "url": "https://continuingeducation.bnpmedia.com/architect/courses/soprema-inc/below-grade-waterproofing-systems-and-design/2/",
+  "title": "BNP Soprema Below-Grade Waterproofing CEU",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "below-grade waterproofing"
+  ],
+  "notes": "Fetch tool refused host; unverified whether quiz key shows. Search shows it has a quiz."
+ },
+ {
+  "url": "https://www.buildingenclosureonline.com/articles/87049-ceu-below-grade-waterproofing-systems-and-design",
+  "title": "Building Enclosure CEU below-grade waterproofing",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "below-grade waterproofing"
+  ],
+  "notes": "Blocked via fetch tool. Quiz likely behind certificate login."
+ },
+ {
+  "url": "https://jobtestprep.com/sheetmetal-apprentice-exam",
+  "title": "JobTestPrep sheet metal apprentice aptitude",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "math, spatial, mechanical aptitude"
+  ],
+  "notes": "Paywalled premium. Aptitude only, not roofing."
+ },
+ {
+  "url": "https://www.wbdg.org/node/8570",
+  "title": "WBDG Joint Sealants",
+  "type": "reference page",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "sealant joint design",
+   "C920",
+   "C1193"
+  ],
+  "notes": "No quiz. Good fact source: depth 1/2 width (1/4 to 1/2 in), three-sided bond cuts movement, backer rod. Facts only."
+ },
+ {
+  "url": "https://orf.od.nih.gov/TechnicalResources/Documents/News%20to%20Use%20PDF%20Files/2021%20NTU/Sealant%20Joints%20%e2%80%93%20Part%202%20Joint%20Design-March%202021%20News%20to%20Use_508.pdf",
+  "title": "NIH Sealant Joints Part 2 Joint Design",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "sealants"
+  ],
+  "notes": "No quiz. Reference facts only, public government."
+ }
+]

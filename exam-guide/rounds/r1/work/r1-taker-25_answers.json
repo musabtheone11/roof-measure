@@ -1,0 +1,326 @@
+{
+"1": {
+"answer": 0,
+"basis": "reasoned",
+"basis_note": "insulation has 2 jobs: substrate and R-value (thermal resistance)",
+"loc": "5 Insulation"
+},
+"2": {
+"answer": 1,
+"basis": "sheet",
+"basis_note": "R = 1/U",
+"loc": "5 Insulation"
+},
+"3": {
+"answer": 2,
+"basis": "guess",
+"basis_note": "guide silent on heat transfer modes",
+"loc": ""
+},
+"4": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent; radiant barrier name and distractors point to radiation",
+"loc": ""
+},
+"5": {
+"answer": 1,
+"basis": "reasoned",
+"basis_note": "R depends on thickness (3.5 in batt = R-13)",
+"loc": "5 Insulation"
+},
+"6": {
+"answer": 0,
+"basis": "reasoned",
+"basis_note": "offset insulation layers reduce thermal bridging",
+"loc": "5 Insulation"
+},
+"7": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent on FTC rule; other options absurd",
+"loc": ""
+},
+"8": {
+"answer": 1,
+"basis": "sheet",
+"basis_note": "air barrier stops air leakage; retarder slows diffusion",
+"loc": "5 Vapor and air retarders"
+},
+"9": {
+"answer": 1,
+"basis": "sheet",
+"basis_note": "perm classes by permeance",
+"loc": "5 Vapor and air retarders"
+},
+"10": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent on climate zones for walls; others absurd",
+"loc": ""
+},
+"11": {
+"answer": 1,
+"basis": "reasoned",
+"basis_note": "insulation provides R-value",
+"loc": "5 Insulation"
+},
+"12": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent on installed performance; others absurd",
+"loc": ""
+},
+"13": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent on acoustic insulation; others absurd",
+"loc": ""
+},
+"14": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent; others absurd",
+"loc": ""
+},
+"15": {
+"answer": 0,
+"basis": "guess",
+"basis_note": "guide has no k-value formula",
+"loc": ""
+},
+"16": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide says XPS used below grade, no purpose given; others absurd",
+"loc": "5 Insulation"
+},
+"17": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent on drawing locations; others absurd",
+"loc": ""
+},
+"18": {
+"answer": 2,
+"basis": "reasoned",
+"basis_note": "area = 40 x 50 = 2,000 sq ft",
+"loc": "1 Math"
+},
+"19": {
+"answer": 0,
+"basis": "guess",
+"basis_note": "guide silent on batt takeoff; others absurd",
+"loc": ""
+},
+"20": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent on loose-fill charts; others absurd",
+"loc": ""
+},
+"21": {
+"answer": 1,
+"basis": "sheet",
+"basis_note": "fall protection at 6 ft",
+"loc": "14 Fall protection"
+},
+"22": {
+"answer": 2,
+"basis": "sheet",
+"basis_note": "ladder base out 1/4 of working height = 4:1",
+"loc": "14 Ladders"
+},
+"23": {
+"answer": 1,
+"basis": "sheet",
+"basis_note": "scaffolds over 10 ft need fall protection",
+"loc": "14 Scaffolds"
+},
+"24": {
+"answer": 1,
+"basis": "sheet",
+"basis_note": "GFCI or AEGCP for ground-fault protection",
+"loc": "14 Tools"
+},
+"25": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide covers OSHA lead 1926.62 only, not EPA RRP",
+"loc": ""
+},
+"26": {
+"answer": 1,
+"basis": "sheet",
+"basis_note": "silica PEL 50; cut tile and concrete wet",
+"loc": "14 PPE and health"
+},
+"27": {
+"answer": 1,
+"basis": "sheet",
+"basis_note": "trench 5 ft deep needs protective system unless stable rock",
+"loc": "14 / 13 below-grade"
+},
+"28": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide: only trained workers run powder tools; rest by elimination",
+"loc": "14 Tools"
+},
+"29": {
+"answer": 1,
+"basis": "reasoned",
+"basis_note": "hard hat for falling objects",
+"loc": "14 PPE"
+},
+"30": {
+"answer": 1,
+"basis": "sheet",
+"basis_note": "fall protection at 6 ft",
+"loc": "14 Fall protection"
+},
+"31": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent on window flashing sequence",
+"loc": ""
+},
+"32": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent on sill pans",
+"loc": ""
+},
+"33": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent on wall sheathing edges",
+"loc": ""
+},
+"34": {
+"answer": 0,
+"basis": "sheet",
+"basis_note": "board feet = W x T x L / 12; 2x10x16 = 26.67",
+"loc": "1 Math"
+},
+"35": {
+"answer": 1,
+"basis": "reasoned",
+"basis_note": "32 ft x 12 / 16 = 24 spaces + 1 = 25",
+"loc": "1 Math arithmetic"
+},
+"36": {
+"answer": 2,
+"basis": "reasoned",
+"basis_note": "3.5 in / 0.25 = 14 ft",
+"loc": "1 Math arithmetic"
+},
+"37": {
+"answer": 0,
+"basis": "reasoned",
+"basis_note": "768 sq ft / 32 sq ft = 24 sheets (plywood sheets formula)",
+"loc": "1 Math"
+},
+"38": {
+"answer": 0,
+"basis": "sheet",
+"basis_note": "2x4x8 = 5.33 bd ft x 20 = 106.67",
+"loc": "1 Math board feet"
+},
+"39": {
+"answer": 0,
+"basis": "reasoned",
+"basis_note": "48 x 28 = 1,344",
+"loc": "arithmetic"
+},
+"40": {
+"answer": 0,
+"basis": "reasoned",
+"basis_note": "9 x 40 = 360 sq ft",
+"loc": "arithmetic"
+},
+"41": {
+"answer": 0,
+"basis": "reasoned",
+"basis_note": "3-4-5 scaled by 3 = 15 (arithmetic)",
+"loc": "arithmetic"
+},
+"42": {
+"answer": 0,
+"basis": "reasoned",
+"basis_note": "sqrt(28^2+40^2) = 48.8",
+"loc": "arithmetic"
+},
+"43": {
+"answer": 1,
+"basis": "sheet",
+"basis_note": "80 cu ft / 27 = 2.96 cu yd",
+"loc": "1 Math"
+},
+"44": {
+"answer": 1,
+"basis": "reasoned",
+"basis_note": "vapor retarder slows vapor diffusion",
+"loc": "5 Vapor and air retarders"
+},
+"45": {
+"answer": 1,
+"basis": "reasoned",
+"basis_note": "2% of 120 in = 2.4 in",
+"loc": "arithmetic"
+},
+"46": {
+"answer": 1,
+"basis": "sheet",
+"basis_note": "2,400 cu ft / 27 = 88.9 cu yd",
+"loc": "1 Math"
+},
+"47": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent on concrete mix",
+"loc": ""
+},
+"48": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent on curing",
+"loc": ""
+},
+"49": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent on slump",
+"loc": ""
+},
+"50": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent on water added to concrete",
+"loc": ""
+},
+"51": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent on steel erection notices",
+"loc": ""
+},
+"52": {
+"answer": 2,
+"basis": "guess",
+"basis_note": "guide silent on anchor rods per column",
+"loc": ""
+},
+"53": {
+"answer": 0,
+"basis": "guess",
+"basis_note": "guide silent on 811; others absurd",
+"loc": ""
+},
+"54": {
+"answer": 1,
+"basis": "guess",
+"basis_note": "guide silent on concrete",
+"loc": ""
+}
+}

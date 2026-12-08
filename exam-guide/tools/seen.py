@@ -37,10 +37,12 @@ def best(n, bank):
 def main():
     path = sys.argv[1]
     cands = json.load(open(path, encoding='utf-8'))
-    bank = load_bank()
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    from simq import Index
+    bank = Index(load_bank())
     new = 0
     for c in cands:
-        r = best(norm(c.get('q')), bank)
+        r = bank.best(norm(c.get('q')), TH)
         c['seen_ratio'] = round(r, 3)
         c['seen'] = r >= TH
         new += not c['seen']

@@ -1,0 +1,602 @@
+[
+ {
+  "n": 1,
+  "q": "Under the OSH Act, who has primary responsibility for providing a safe workplace?",
+  "choices": [
+   "The employer",
+   "OSHA compliance officers",
+   "The employees through their union representatives",
+   "The state government where the business operates"
+  ],
+  "seen_ratio": 0.378,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "What protection do employees have when they request an OSHA inspection?",
+  "choices": [
+   "Employees may request an inspection but risk disciplinary action if the hazard i",
+   "Employees are protected from retaliation or discrimination for exercising their ",
+   "Only union stewards may request OSHA inspections on behalf of employees",
+   "Employees must notify OSHA in writing at least 30 days before requesting an insp"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Plant manager is absent when OSHA arrives for a programmed inspection; what is correct?",
+  "choices": [
+   "OSHA must reschedule the inspection for a date when management is present",
+   "The compliance officer may proceed with the inspection if another management rep",
+   "The compliance officer must obtain a search warrant before entering the facility",
+   "Only employees may accompany the compliance officer when management is absent"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Maximum OSHA penalty for a willful or repeated violation in 2026?",
+  "choices": [
+   "$$16,550 per violation",
+   "$$70,000 per violation",
+   "$$165,514 per violation",
+   "$$1,000,000 per violation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Which violation type means substantial probability of death or serious harm, employer knew or should have known?",
+  "choices": [
+   "Willful violation",
+   "Repeat violation",
+   "Serious violation",
+   "Other-than-serious violation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Deadline to contest an OSHA citation after receiving it?",
+  "choices": [
+   "7 business days from receipt",
+   "15 working days from receipt",
+   "30 calendar days from receipt",
+   "60 calendar days from receipt"
+  ],
+  "seen_ratio": 0.343,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "When may an employee lawfully refuse a task for imminent danger?",
+  "choices": [
+   "The employee has filed a formal OSHA complaint within the previous 30 days",
+   "A reasonable person would agree the situation poses a real danger and there was ",
+   "The employee belongs to a union and the refusal is authorized by the union stewa",
+   "The employer has received at least one prior OSHA citation for the same conditio"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "During what period must the OSHA 300A log summary be posted?",
+  "choices": [
+   "January 1 through March 31",
+   "February 1 through April 30",
+   "January 1 through December 31",
+   "Only when an OSHA inspection is expected"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Which employer is partially exempt from routine OSHA injury recordkeeping?",
+  "choices": [
+   "Construction companies with 11 or more employees",
+   "Manufacturing companies with more than 50 employees",
+   "Retail company with 10 or fewer employees across the company at all times in the",
+   "Healthcare facilities with any number of employees"
+  ],
+  "seen_ratio": 0.342,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Injury at 8 a.m., hospitalized at noon: when must OSHA be notified?",
+  "choices": [
+   "Within 24 hours of learning of the reportable hospitalization (by noon Tuesday)",
+   "Within 24 hours of the injury itself (by 8 a.m. Tuesday)",
+   "Within 3 business days of the incident",
+   "Only if the employee is hospitalized for more than 72 hours"
+  ],
+  "seen_ratio": 0.371,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Under multi-employer policy, which employer is responsible for hazards it created?",
+  "choices": [
+   "The exposing employer",
+   "The creating employer",
+   "The controlling employer",
+   "The correcting employer"
+  ],
+  "seen_ratio": 0.275,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Is the OSHA poster in a rarely used break room sufficient?",
+  "choices": [
+   "Yes, as long as the poster is displayed in the workplace building",
+   "No, the poster must be displayed in a conspicuous place where employees can see ",
+   "Yes, the poster only needs to be provided to new employees during orientation",
+   "No, a separate poster must be placed at every individual workstation"
+  ],
+  "seen_ratio": 0.383,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Minimum load capacity for a fixed ladder under 1910.23?",
+  "choices": [
+   "150 pounds per rung",
+   "250 pounds per rung",
+   "500 pounds per rung",
+   "1,000 pounds total for the entire ladder"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Floor opening 2.5 by 15 inches under 1910.22: what is required?",
+  "choices": [
+   "No action required — only openings wider than 12 inches require guarding",
+   "The opening must be guarded with a floor hole cover or railing because employees",
+   "The opening requires a warning cone only if pedestrian traffic passes within 3 f",
+   "The opening must be reported to OSHA within 48 hours"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "How far must a portable ladder extend above the top landing?",
+  "choices": [
+   "1 foot above the landing",
+   "2 feet above the landing",
+   "3 feet above the landing",
+   "Ladders need not extend above the landing if grab rails are provided"
+  ],
+  "seen_ratio": 0.965,
+  "seen": true
+ },
+ {
+  "n": 16,
+  "q": "Correct setback at the base of a 16-foot portable extension ladder?",
+  "choices": [
+   "2 feet",
+   "4 feet",
+   "6 feet",
+   "8 feet"
+  ],
+  "seen_ratio": 0.323,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Minimum standard guardrail height under 1910.29 on elevated platforms?",
+  "choices": [
+   "36 inches",
+   "39 inches",
+   "42 inches",
+   "48 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "General industry: height above lower level requiring fall protection with an SRL?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Which three fall protection systems does 1910.29 allow on elevated platforms?",
+  "choices": [
+   "Guardrail systems, safety net systems, and personal fall arrest systems",
+   "Warning lines, safety monitors, and toeboards",
+   "Hard hats, safety harnesses, and lockout devices",
+   "Cones, barriers, and floor markings"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Which statement about step ladder use is most accurate?",
+  "choices": [
+   "The worker may stand on the top cap of a step ladder if only light work is being",
+   "The worker should never stand on the top two steps of a step ladder",
+   "Step ladders must be used only by workers who have completed a fall protection t",
+   "Step ladders may be used on any surface including sloped floors without addition"
+  ],
+  "seen_ratio": 0.589,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "At what height does OSHA require construction fall protection?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.541,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "What is OSHA's primary purpose?",
+  "choices": [
+   "To increase company profits",
+   "To ensure safe and healthful working conditions for workers",
+   "To set wage standards for construction workers",
+   "To provide unemployment insurance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Which item is an example of PPE?",
+  "choices": [
+   "A guardrail system",
+   "A hard hat",
+   "A fire extinguisher",
+   "A first aid kit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What are OSHA's Focus Four construction hazards?",
+  "choices": [
+   "Heat, cold, noise, and vibration",
+   "Falls, struck-by, caught-in/between, and electrocution",
+   "Fire, flood, earthquake, and tornado",
+   "Chemicals, radiation, dust, and fumes"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "What hard hat color do visitors typically wear on construction sites?",
+  "choices": [
+   "Yellow",
+   "White",
+   "Orange",
+   "Green"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Minimum distance from overhead power lines rated 50 kV or less?",
+  "choices": [
+   "5 feet",
+   "10 feet",
+   "15 feet",
+   "20 feet"
+  ],
+  "seen_ratio": 0.786,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "What must be provided for excavations 4 feet or deeper?",
+  "choices": [
+   "A ladder for access and egress",
+   "Hard hats only",
+   "Warning signs only",
+   "Nothing additional is required"
+  ],
+  "seen_ratio": 0.273,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What is a Safety Data Sheet?",
+  "choices": [
+   "A document listing employee emergency contacts",
+   "A document providing information about a chemical's hazards, handling, and emerg",
+   "A building blueprint showing safety exits",
+   "A record of workplace injuries"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "What is the most common cause of death in construction?",
+  "choices": [
+   "Electrocution",
+   "Struck-by incidents",
+   "Falls from heights",
+   "Caught-in/between hazards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What must every employer provide under the General Duty Clause?",
+  "choices": [
+   "Free lunch for all employees",
+   "A workplace free from recognized hazards that are causing or likely to cause dea",
+   "Health insurance for all employees",
+   "Company vehicles for transportation"
+  ],
+  "seen_ratio": 0.452,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Which fire extinguisher class suits an electrical fire?",
+  "choices": [
+   "Class A (water)",
+   "Class B (flammable liquids)",
+   "Class C (electrical)",
+   "Class D (combustible metals)"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "What is a competent person under OSHA?",
+  "choices": [
+   "Any worker with 5 or more years of experience",
+   "A person designated by the employer who can identify hazards and has authority t",
+   "A worker who has completed an OSHA 30-hour course",
+   "The project owner or general contractor"
+  ],
+  "seen_ratio": 0.417,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Workers wear high-visibility vests near what hazard?",
+  "choices": [
+   "Chemical spills",
+   "Moving vehicles and equipment",
+   "Loud machinery",
+   "Overhead power lines"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "What is the correct way to use a portable ladder?",
+  "choices": [
+   "Place it on an unstable surface to reach higher",
+   "Set it at a 4:1 ratio (1 foot out for every 4 feet of height)",
+   "Lean it against a window frame",
+   "Stand on the top rung for maximum reach"
+  ],
+  "seen_ratio": 0.469,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "What does the skull and crossbones GHS pictogram indicate?",
+  "choices": [
+   "The chemical is flammable",
+   "The chemical can cause acute toxicity or death",
+   "The chemical is corrosive",
+   "The chemical is an environmental hazard"
+  ],
+  "seen_ratio": 0.304,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "What is the purpose of a GFCI?",
+  "choices": [
+   "To prevent electrical overloads",
+   "To detect ground faults and shut off power quickly to prevent electrocution",
+   "To increase voltage for power tools",
+   "To protect circuits from lightning strikes"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Required protective system for a 6-foot excavation in Type C soil?",
+  "choices": [
+   "No protection needed at this depth",
+   "Sloping at 1.5:1 (horizontal to vertical), shoring, or a trench box",
+   "Sloping at 0.75:1 only",
+   "A warning sign at the edge is sufficient"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "What is a caught-in/between hazard?",
+  "choices": [
+   "Being struck by a falling object",
+   "Being trapped, compressed, or crushed between objects or parts of objects",
+   "Falling from a height",
+   "Receiving an electrical shock"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "How often must a competent person inspect scaffolding?",
+  "choices": [
+   "Once when first erected",
+   "Before each work shift and after any event that could affect structural integrit",
+   "Weekly",
+   "Monthly"
+  ],
+  "seen_ratio": 0.88,
+  "seen": true
+ },
+ {
+  "n": 40,
+  "q": "What right does an employee have if the workplace seems unsafe?",
+  "choices": [
+   "No rights — they must follow employer instructions",
+   "The right to file a complaint with OSHA without fear of retaliation",
+   "The right to shut down the entire job site",
+   "The right to fire their supervisor"
+  ],
+  "seen_ratio": 0.286,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Which is NOT an acceptable fall protection method under 1926.502?",
+  "choices": [
+   "Guardrail systems",
+   "Safety net systems",
+   "Personal fall arrest systems (PFAS)",
+   "Warning line systems used alone in all situations"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Maximum free-fall distance in a personal fall arrest system?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.906,
+  "seen": true
+ },
+ {
+  "n": 43,
+  "q": "Which protective systems may protect workers in deep excavations?",
+  "choices": [
+   "Only sloping — shoring is not permitted in construction",
+   "Sloping, shoring, or shielding (trench boxes)",
+   "Shielding only — sloping requires engineer approval",
+   "Shoring only for excavations under 20 feet"
+  ],
+  "seen_ratio": 0.403,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "What must a competent person do before workers enter an excavation?",
+  "choices": [
+   "Contact the local building department for a permit",
+   "Inspect the excavation and adjacent areas for evidence of potential cave-in, haz",
+   "Complete a hazard communication form for silica dust",
+   "Verify that an engineer has approved the protective system design"
+  ],
+  "seen_ratio": 0.217,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Minimum clearance equipment must keep from overhead power lines under 1926.600?",
+  "choices": [
+   "5 feet",
+   "10 feet",
+   "15 feet",
+   "20 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "What does a Class E hard hat protect against?",
+  "choices": [
+   "Chemical splashes only",
+   "Electrical shock up to 20,000 volts",
+   "Temperature extremes only",
+   "Falling objects but no electrical protection"
+  ],
+  "seen_ratio": 0.4,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "What must the employer complete before selecting PPE?",
+  "choices": [
+   "A cost-benefit analysis",
+   "A workplace hazard assessment",
+   "A competitive bid process",
+   "A worker satisfaction survey"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Which eye protection suits chemical splash hazards?",
+  "choices": [
+   "Safety glasses with side shields",
+   "Chemical splash goggles",
+   "A face shield alone",
+   "Prescription eyeglasses"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Noise level that triggers a hearing conservation program?",
+  "choices": [
+   "75 dBA",
+   "85 dBA",
+   "90 dBA",
+   "100 dBA"
+  ],
+  "seen_ratio": 0.941,
+  "seen": true
+ },
+ {
+  "n": 50,
+  "q": "Scaffold fall protection becomes required at what height?",
+  "choices": [
+   "6 feet",
+   "10 feet",
+   "12 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.456,
+  "seen": false
+ }
+]

@@ -1,0 +1,830 @@
+[
+ {
+  "n": 1,
+  "q": "FBC minimum roof slope for asphalt shingles?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 2,
+  "q": "Which counties make up Florida's HVHZ?",
+  "choices": [
+   "Miami-Dade, Broward, and Palm Beach Counties",
+   "Miami-Dade and Broward Counties only",
+   "All coastal counties from Key West to Jacksonville",
+   "Monroe, Miami-Dade, Broward, and Palm Beach Counties"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 3,
+  "q": "Roofing system of bitumen layers with reinforcing fabrics?",
+  "choices": [
+   "Single-ply membrane",
+   "Built-up roofing (BUR)",
+   "Metal standing seam",
+   "Concrete tile"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Main purpose of a roof cricket?",
+  "choices": [
+   "To increase attic ventilation",
+   "To divert water away from chimneys and other roof penetrations",
+   "To add structural support to the ridge",
+   "To secure roof tiles during hurricanes"
+  ],
+  "seen_ratio": 0.896,
+  "seen": true
+ },
+ {
+  "n": 5,
+  "q": "How is HVHZ reroof underlayment selected under FBC 8th edition?",
+  "choices": [
+   "Use 15-pound asphalt-saturated felt only",
+   "Use 30-pound asphalt-saturated felt only",
+   "Use an underlayment system permitted by FBC Section 1518.2 and the applicable product approval",
+   "Use any synthetic sheet, even if it is not listed or approved"
+  ],
+  "seen_ratio": 0.841,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "OSHA fall protection trigger height for low-slope roofing?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.937,
+  "seen": true
+ },
+ {
+  "n": 7,
+  "q": "How is basic design wind speed found for a Florida roof?",
+  "choices": [
+   "Use 90 mph everywhere in the state",
+   "Use the applicable FBC wind-speed map for the site's location and risk category",
+   "Use 130 mph everywhere outside the HVHZ",
+   "Use 180 mph for every Florida building"
+  ],
+  "seen_ratio": 0.779,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Which single-ply membrane is a thermoset?",
+  "choices": [
+   "TPO (Thermoplastic Polyolefin)",
+   "PVC (Polyvinyl Chloride)",
+   "EPDM (Ethylene Propylene Diene Monomer)",
+   "KEE (Ketone Ethylene Ester)"
+  ],
+  "seen_ratio": 0.86,
+  "seen": true
+ },
+ {
+  "n": 9,
+  "q": "What sets the exposure of three-tab shingle courses?",
+  "choices": [
+   "A universal 4-inch code rule",
+   "The shingle's product approval and manufacturer installation instructions",
+   "A universal 5-5/8-inch code rule",
+   "A universal 6-inch code rule"
+  ],
+  "seen_ratio": 0.745,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Main advantage of mod bit over traditional BUR?",
+  "choices": [
+   "Lower material cost",
+   "No need for gravel surfacing and improved flexibility at low temperatures",
+   "Higher fire resistance rating",
+   "Unlimited lifespan without maintenance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Portable ladder extension above upper landing under OSHA?",
+  "choices": [
+   "2 feet",
+   "3 feet",
+   "4 feet",
+   "5 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "What controls concrete tile attachment in the HVHZ?",
+  "choices": [
+   "Foam adhesive is always the only permitted method",
+   "The approved tile-system product approval and the attachment needed for the calculated design pressures",
+   "Self-adhering strips are always sufficient for every tile",
+   "Wire ties to battens are always the only permitted method"
+  ],
+  "seen_ratio": 0.509,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "FBC minimum slope for standing seam metal roof?",
+  "choices": [
+   "1/4:12",
+   "1/2:12",
+   "3:12",
+   "4:12"
+  ],
+  "seen_ratio": 0.884,
+  "seen": true
+ },
+ {
+  "n": 14,
+  "q": "Purpose of FM 4474 or UL 580 uplift tests?",
+  "choices": [
+   "To measure thermal insulation value",
+   "To determine the resistance of the roof assembly to negative (uplift) wind pressure",
+   "To test fire resistance of roofing materials",
+   "To evaluate waterproofing of the membrane"
+  ],
+  "seen_ratio": 0.854,
+  "seen": true
+ },
+ {
+  "n": 15,
+  "q": "Primary purpose of roof decking?",
+  "choices": [
+   "To provide insulation",
+   "To serve as the structural base for roofing materials",
+   "To act as a vapor barrier",
+   "To channel water to drains"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Minimum slope usually called steep-slope?",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "What does BUR stand for?",
+  "choices": [
+   "Building Under Repair",
+   "Built-Up Roofing",
+   "Base Underlayment Roof",
+   "Bitumen Utility Reinforcement"
+  ],
+  "seen_ratio": 0.913,
+  "seen": true
+ },
+ {
+  "n": 18,
+  "q": "Primary function of roof flashing?",
+  "choices": [
+   "To add aesthetic appeal",
+   "To prevent water infiltration at joints and transitions",
+   "To provide structural support",
+   "To increase insulation value"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 19,
+  "q": "OSHA fall protection height for roofing work?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.694,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Purpose of a drip edge?",
+  "choices": [
+   "To secure shingles to the deck",
+   "To direct water away from fascia and into gutters",
+   "To provide ventilation at the eave",
+   "To support the weight of ice dams"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Squares needed for 2,400 square feet of roof?",
+  "choices": [
+   "20 squares",
+   "24 squares",
+   "28 squares",
+   "32 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Underlayment commonly required under tile in Arizona?",
+  "choices": [
+   "15-lb organic felt only",
+   "Self-adhering modified bitumen membrane",
+   "Polyethylene sheeting",
+   "No underlayment is required for tile"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "What makes up a standard 4-ply BUR?",
+  "choices": [
+   "2 layers of felt and 2 layers of bitumen",
+   "4 layers of felt alternating with 4 layers of bitumen",
+   "4 layers of felt with 5 applications of bitumen",
+   "3 layers of felt with 4 applications of bitumen"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Purpose of a cricket or saddle?",
+  "choices": [
+   "To provide additional ventilation",
+   "To divert water around a chimney or obstruction",
+   "To reinforce the ridge line",
+   "To support solar panel mounting"
+  ],
+  "seen_ratio": 0.806,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Standard exposure for three-tab shingle?",
+  "choices": [
+   "4 inches",
+   "5 inches",
+   "5-5/8 inches",
+   "6 inches"
+  ],
+  "seen_ratio": 0.853,
+  "seen": true
+ },
+ {
+  "n": 26,
+  "q": "Recommended shingle nailing zone?",
+  "choices": [
+   "At the top edge of the shingle",
+   "In the adhesive strip area",
+   "Just below the adhesive strip in the manufacturer's nailing line",
+   "At the bottom exposure area"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Maximum wood deck moisture before roofing?",
+  "choices": [
+   "12%",
+   "15%",
+   "19%",
+   "25%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What does the SBS modifier give mod bit?",
+  "choices": [
+   "Increased fire resistance",
+   "Enhanced flexibility and elasticity, especially in cold temperatures",
+   "Faster installation time",
+   "Elimination of the need for flashing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Underlayment required in ice-dam-prone areas?",
+  "choices": [
+   "Standard 15 lb. asphalt felt",
+   "Ice and water shield (self-adhering membrane)",
+   "Synthetic non-woven underlayment",
+   "House wrap material"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "OSHA maximum free fall with personal fall arrest?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "12 feet"
+  ],
+  "seen_ratio": 0.774,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "OSHA minimum walkway width on roofing job?",
+  "choices": [
+   "16 inches",
+   "18 inches",
+   "20 inches",
+   "24 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Fire extinguisher class for hot tar kettle?",
+  "choices": [
+   "Class A (ordinary combustibles)",
+   "Class B (flammable liquids)",
+   "Class C (electrical)",
+   "Class D (combustible metals)"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Standard three-tab exposure on adequately sloped roof?",
+  "choices": [
+   "4 inches",
+   "5 inches",
+   "5-5/8 inches",
+   "6 inches"
+  ],
+  "seen_ratio": 0.416,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Minimum wind rating for shingles in high-wind zones, Louisiana?",
+  "choices": [
+   "ASTM D3161 Class A",
+   "ASTM D3161 Class D",
+   "ASTM D3161 Class F or ASTM D7158 Class H",
+   "No specific wind rating is required"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Nails per shingle above 110 mph design wind, Louisiana?",
+  "choices": [
+   "4 nails per shingle",
+   "6 nails per shingle",
+   "8 nails per shingle",
+   "Nailing pattern is at the contractor's discretion"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Underlayment required in Louisiana high-wind zones?",
+  "choices": [
+   "Standard 15 lb. felt only",
+   "No underlayment is required in Louisiana",
+   "Self-adhering polymer-modified bitumen underlayment or approved alternative",
+   "Only synthetic underlayment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Louisiana roof deck attachment in high-wind areas?",
+  "choices": [
+   "Staples are acceptable for all applications",
+   "8d ring-shank nails at 6 inches on center at edges and 6 inches in the field",
+   "Standard smooth-shank nails at 12 inches on center",
+   "Adhesive-only attachment is permitted"
+  ],
+  "seen_ratio": 0.268,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Ice barrier extent past interior wall face, Minnesota?",
+  "choices": [
+   "At least 24 inches past the interior face of the exterior wall",
+   "At least 12 inches past the interior face of the exterior wall",
+   "At least 36 inches past the interior face of the exterior wall",
+   "To the ridge of the roof"
+  ],
+  "seen_ratio": 0.373,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Minimum headlap for shingles on 4:12 or steeper?",
+  "choices": [
+   "2 inches",
+   "3 inches",
+   "4 inches",
+   "1 inch"
+  ],
+  "seen_ratio": 0.652,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Underlayment required in valleys, Minnesota?",
+  "choices": [
+   "Ice barrier (self-adhering polymer-modified bitumen)",
+   "Standard #15 asphalt-saturated felt",
+   "Synthetic underlayment only",
+   "No underlayment is required in valleys"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Maximum shingle layers before tear-off?",
+  "choices": [
+   "2 layers",
+   "3 layers",
+   "1 layer",
+   "4 layers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Minimum shingle fastener penetration into sheathing?",
+  "choices": [
+   "3/4 inch or through the sheathing, whichever is less",
+   "1/2 inch into the sheathing",
+   "1 inch into the sheathing",
+   "Flush with the bottom of the sheathing"
+  ],
+  "seen_ratio": 0.913,
+  "seen": true
+ },
+ {
+  "n": 43,
+  "q": "OSHA minimum scaffold platform width for roofing?",
+  "choices": [
+   "18 inches",
+   "12 inches",
+   "24 inches",
+   "20 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Minimum plywood sheathing thickness on 24 inch trusses?",
+  "choices": [
+   "1/2 inch",
+   "3/8 inch",
+   "5/8 inch",
+   "7/16 inch"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "How often must a personal fall arrest system be inspected?",
+  "choices": [
+   "Before each use",
+   "Weekly",
+   "Monthly",
+   "Annually"
+  ],
+  "seen_ratio": 0.713,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Minimum lap for self-adhering ice barrier sheets?",
+  "choices": [
+   "4 inches",
+   "2 inches",
+   "6 inches",
+   "3 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Warning line distance from roof edge on low-slope roof?",
+  "choices": [
+   "4 feet from the edge",
+   "6 feet from the edge",
+   "10 feet from the edge",
+   "15 feet from the edge"
+  ],
+  "seen_ratio": 0.306,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "OSHA maximum rung spacing on portable ladders?",
+  "choices": [
+   "10 inches",
+   "12 inches",
+   "14 inches",
+   "16 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Hot asphalt temperature requiring protective equipment?",
+  "choices": [
+   "Above 200°F",
+   "Above 300°F",
+   "Above 400°F",
+   "Above 500°F"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "OSHA guardrail top rail height?",
+  "choices": [
+   "30-36 inches",
+   "36-42 inches",
+   "39-45 inches",
+   "42-48 inches"
+  ],
+  "seen_ratio": 0.82,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Two bitumen types used in BUR?",
+  "choices": [
+   "Asphalt and coal tar pitch",
+   "Asphalt and concrete",
+   "Coal tar and epoxy",
+   "Asphalt and silicone"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Standard ply count of commercial BUR?",
+  "choices": [
+   "2 plies",
+   "3 plies",
+   "4 plies",
+   "6 plies"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Purpose of the BUR flood coat?",
+  "choices": [
+   "To seal between each ply",
+   "To provide a thick final layer of bitumen for embedding aggregate surfacing",
+   "To prime the roof deck before the first ply",
+   "To fill low spots and level the roof surface"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Minimum slope for positive drainage on low-slope roof?",
+  "choices": [
+   "Dead flat (0:12)",
+   "1/8:12",
+   "1/4:12",
+   "1/2:12"
+  ],
+  "seen_ratio": 0.789,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "Single-ply membrane with best chemical resistance?",
+  "choices": [
+   "EPDM",
+   "TPO",
+   "PVC (polyvinyl chloride)",
+   "Modified bitumen"
+  ],
+  "seen_ratio": 0.692,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "Main advantage of mechanically attached over fully adhered single-ply?",
+  "choices": [
+   "Better wind uplift resistance",
+   "Superior aesthetic appearance",
+   "Faster installation and lower labor cost",
+   "Longer warranty period"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 57,
+  "q": "Hot-air welding temperature range for TPO?",
+  "choices": [
+   "200-300°F",
+   "400-500°F",
+   "700-900°F",
+   "1,000-1,200°F"
+  ],
+  "seen_ratio": 0.892,
+  "seen": true
+ },
+ {
+  "n": 58,
+  "q": "Minimum headlap for self-adhering mod bit cap on 1:12 to 2:12?",
+  "choices": [
+   "2 inches",
+   "4 inches",
+   "6 inches",
+   "8 inches"
+  ],
+  "seen_ratio": 0.85,
+  "seen": true
+ },
+ {
+  "n": 59,
+  "q": "OSHA maximum gap between scaffold planks?",
+  "choices": [
+   "1/2 inch",
+   "1 inch",
+   "2 inches",
+   "3 inches"
+  ],
+  "seen_ratio": 0.697,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "Function of a vapor retarder in commercial roofing?",
+  "choices": [
+   "To provide thermal insulation",
+   "To prevent moisture from migrating into the insulation from inside the building",
+   "To reflect solar radiation away from the roof",
+   "To provide a walking surface during construction"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "Squares for 120 by 80 foot roof with 10% waste?",
+  "choices": [
+   "96 squares",
+   "100 squares",
+   "106 squares",
+   "110 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 62,
+  "q": "Which insulation has highest R-value per inch?",
+  "choices": [
+   "Expanded polystyrene (EPS)",
+   "Extruded polystyrene (XPS)",
+   "Polyisocyanurate (polyiso)",
+   "Mineral wool (rock wool)"
+  ],
+  "seen_ratio": 0.368,
+  "seen": false
+ },
+ {
+  "n": 63,
+  "q": "Minimum roof drains required by IBC for a single-drain area?",
+  "choices": [
+   "1 primary drain only",
+   "1 primary drain plus 1 overflow drain or scupper",
+   "2 primary drains minimum",
+   "2 primary drains plus 2 overflow drains"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 64,
+  "q": "What is a roofing square?",
+  "choices": [
+   "A 10 ft × 10 ft area (100 square feet)",
+   "A 12 ft × 12 ft area (144 square feet)",
+   "A bundle of shingles",
+   "A unit of 1,000 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 65,
+  "q": "Squares for 80 by 60 foot roof with 10% waste?",
+  "choices": [
+   "48 squares",
+   "50 squares",
+   "53 squares",
+   "58 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 66,
+  "q": "Squares for a 35 by 55 foot roof before waste?",
+  "choices": [
+   "17.5 squares",
+   "19.25 squares",
+   "21 squares",
+   "22 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 67,
+  "q": "OSHA ladder setup angle ratio?",
+  "choices": [
+   "1:2 ratio (1 foot out for every 2 feet of height)",
+   "1:3 ratio (1 foot out for every 3 feet of height)",
+   "1:4 ratio (1 foot out for every 4 feet of height)",
+   "Any angle is acceptable as long as the ladder is stable"
+  ],
+  "seen_ratio": 0.277,
+  "seen": false
+ },
+ {
+  "n": 68,
+  "q": "IRC minimum net free attic ventilation area?",
+  "choices": [
+   "1/100 of the attic floor area",
+   "1/150 of the attic floor area",
+   "1/200 of the attic floor area",
+   "1/300 of the attic floor area"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 69,
+  "q": "Flashing where sloped roof meets vertical sidewall?",
+  "choices": [
+   "Valley flashing",
+   "Step flashing",
+   "Base flashing",
+   "Cap flashing"
+  ],
+  "seen_ratio": 0.739,
+  "seen": false
+ }
+]

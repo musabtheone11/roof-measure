@@ -1,0 +1,573 @@
+[
+ {
+  "n": 1,
+  "q": "PV installers' minimum distance from overhead power lines up to 50 kV?",
+  "choices": [
+   "6 ft",
+   "8 ft",
+   "10 ft",
+   "length of mounting rail"
+  ],
+  "seen_ratio": 0.813,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Which PV prep work can be done safely on the ground (choose three)?",
+  "choices": [
+   "drill/cut aluminum rails",
+   "attach ground lugs to rails",
+   "attach mounting brackets to structure",
+   "pre-assemble mounting hardware"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "True or false: electrocution is the only real hazard when installing PV systems.",
+  "choices": [],
+  "seen_ratio": 0.443,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Pick three realistic heat illness prevention methods for installers.",
+  "choices": [
+   "train employees to recognize symptoms",
+   "require NABCEP certification",
+   "large water containers within reach",
+   "frequent breaks in shade",
+   "work at night"
+  ],
+  "seen_ratio": 0.37,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Two common safety hazards on tile-roof installations?",
+  "choices": [
+   "silica dust",
+   "fast-moving saw or grinder blades",
+   "time-consuming work",
+   "smell"
+  ],
+  "seen_ratio": 0.393,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "PPE when cutting or grinding concrete tiles?",
+  "choices": [
+   "eye and ear protection",
+   "gloves",
+   "respirator",
+   "all of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Pick four attic hazards for installers.",
+  "choices": [
+   "violent dogs",
+   "dust and particles",
+   "protruding nails",
+   "extreme heat",
+   "wet slippery conditions",
+   "fall hazards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Which hard hat class is proper on a PV installation?",
+  "choices": [
+   "Class G general",
+   "Class E electrical",
+   "Class C conductive"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Which methods protect workers from falling objects?",
+  "choices": [
+   "hard hats",
+   "keep area clean",
+   "toe boards, screens or guardrails",
+   "restricted access zones on ground",
+   "all of the above"
+  ],
+  "seen_ratio": 0.292,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "1926.21(b)(2) requires employers to instruct employees on which two items?",
+  "choices": [
+   "recognize and avoid unsafe conditions",
+   "finish work in allotted time",
+   "applicable regulations to control hazards",
+   "logging time per task"
+  ],
+  "seen_ratio": 0.776,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Pick four common roof trip hazards during PV installation.",
+  "choices": [
+   "unsecured DC homerun wiring",
+   "loose tools",
+   "lifelines",
+   "hard hats",
+   "co-workers"
+  ],
+  "seen_ratio": 0.393,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Which are ways to prevent overexertion on a PV job?",
+  "choices": [
+   "only strongest person lifts modules",
+   "stretch before work",
+   "hydrate and take breaks",
+   "two people lift modules"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "True or false: walking on PV modules is fine if the glass does not break.",
+  "choices": [],
+  "seen_ratio": 0.5,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What is the leading cause of death in construction?",
+  "choices": [],
+  "seen_ratio": 0.374,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Who must provide fall protection and training to workers?",
+  "choices": [],
+  "seen_ratio": 0.444,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What load rating is a Type IA extra heavy duty ladder?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "How far must a ladder side rail extend above the landing it serves?",
+  "choices": [],
+  "seen_ratio": 0.76,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What to do with a damaged or defective ladder?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Minimum strength an anchorage must support per worker attached?",
+  "choices": [],
+  "seen_ratio": 0.556,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "A hole in a walking surface is an opening at least how wide?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Height above lower level where construction fall protection is generally required?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Maximum free fall distance allowed in a personal fall arrest system?",
+  "choices": [],
+  "seen_ratio": 0.928,
+  "seen": true
+ },
+ {
+  "n": 23,
+  "q": "When must fall protection equipment be inspected?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Residential construction needs fall protection above how many feet?",
+  "choices": [
+   "4",
+   "6",
+   "8",
+   "10"
+  ],
+  "seen_ratio": 0.478,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Which three policies help PV projects finish safely?",
+  "choices": [
+   "plan ahead",
+   "provide needed equipment",
+   "train all workers",
+   "work fast"
+  ],
+  "seen_ratio": 0.297,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "True or false: electrocution is the leading cause of construction deaths.",
+  "choices": [],
+  "seen_ratio": 0.978,
+  "seen": true
+ },
+ {
+  "n": 27,
+  "q": "Pick three fall protection system types.",
+  "choices": [
+   "personal fall arrest",
+   "flat roofs only",
+   "guardrails",
+   "safety nets",
+   "video monitoring"
+  ],
+  "seen_ratio": 0.373,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Pick three components of a personal fall arrest system.",
+  "choices": [
+   "hardhat",
+   "body harness",
+   "anchor",
+   "work boots",
+   "lifeline",
+   "training"
+  ],
+  "seen_ratio": 0.951,
+  "seen": true
+ },
+ {
+  "n": 29,
+  "q": "Pick three requirements of a personal fall arrest system.",
+  "choices": [
+   "arresting force 1,800 lb max with harness",
+   "no fall over 6 ft",
+   "stop within 3.5 ft deceleration",
+   "two people share an anchor",
+   "same for every job"
+  ],
+  "seen_ratio": 0.838,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Anchor capacity per attached employee in pounds?",
+  "choices": [
+   "500",
+   "1,000",
+   "1,500",
+   "3,000",
+   "5,000"
+  ],
+  "seen_ratio": 0.315,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "True or false: a harness D-ring must be at center of back near shoulder level.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Pick two rules for a positioning device system.",
+  "choices": [
+   "both hands free while leaning",
+   "accurate module layout",
+   "free fall no more than 2 ft",
+   "lower worker from 10 ft"
+  ],
+  "seen_ratio": 0.312,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "True or false: rusty roof anchors, D-rings and snaphooks may stay in service.",
+  "choices": [],
+  "seen_ratio": 0.922,
+  "seen": true
+ },
+ {
+  "n": 34,
+  "q": "Pick two ways to stop a fall of 6 ft or more through a skylight.",
+  "choices": [
+   "safety net",
+   "guardrails",
+   "mechanically close skylight",
+   "mark skylights on plans",
+   "personal fall arrest"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "True or false: lanyard and lifeline ropes must be synthetic fiber.",
+  "choices": [],
+  "seen_ratio": 0.976,
+  "seen": true
+ },
+ {
+  "n": 36,
+  "q": "Requirements for D-rings and snaphooks in a fall arrest system?",
+  "choices": [
+   "5,000 lb tensile strength",
+   "proof-tested to 3,600 lb",
+   "sized compatible with connection",
+   "all of the above"
+  ],
+  "seen_ratio": 0.512,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "What happens to a fall arrest system after it arrests a fall?",
+  "choices": [
+   "keep using if clean",
+   "remove from service immediately",
+   "praise it",
+   "give to new hire"
+  ],
+  "seen_ratio": 0.579,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Rule for vertical lifelines on a crew?",
+  "choices": [
+   "each worker on a separate lifeline",
+   "share one harness",
+   "only when climbing ladder",
+   "anchor holds one weight"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "What to look for when inspecting fall protection gear?",
+  "choices": [
+   "cut or frayed webbing",
+   "bent buckles and snaphooks",
+   "rusted anchors",
+   "all of the above"
+  ],
+  "seen_ratio": 0.455,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Which violation topped OSHA's most-cited list in recent years?",
+  "choices": [
+   "fall protection general",
+   "scaffolding",
+   "hazard communication",
+   "lockout/tagout"
+  ],
+  "seen_ratio": 0.467,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Over recent years construction falls are what?",
+  "choices": [
+   "rarely fatal and decreasing",
+   "a leading cause of death and increasing"
+  ],
+  "seen_ratio": 0.5,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Which control best prevents a fall from happening?",
+  "choices": [
+   "personal fall arrest system",
+   "controlled access zones",
+   "passive restraints such as guardrails"
+  ],
+  "seen_ratio": 0.545,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Which control is a last resort for preventing falls?",
+  "choices": [
+   "active fall restraint with harness",
+   "passive guardrails",
+   "controlled access zones"
+  ],
+  "seen_ratio": 0.408,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Which control reduces injury severity once a fall happens?",
+  "choices": [
+   "personal fall arrest system",
+   "controlled access zone",
+   "guardrail",
+   "both b and c"
+  ],
+  "seen_ratio": 0.311,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "OSHA fall protection height for construction workers?",
+  "choices": [
+   "4 ft above hazard",
+   "6 ft above lower level",
+   "10 ft above lower level",
+   "both a and b"
+  ],
+  "seen_ratio": 0.436,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "A personal fall arrest system must do what?",
+  "choices": [
+   "limit free fall to 6 ft",
+   "limit deceleration distance to 3.5 ft",
+   "limit arresting force to 1,800 lb",
+   "all of the above"
+  ],
+  "seen_ratio": 0.258,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "True or false: multiple methods can be used to control and prevent falls.",
+  "choices": [],
+  "seen_ratio": 0.336,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "True or false: fall arrest and fall restraint systems are the same.",
+  "choices": [],
+  "seen_ratio": 0.444,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Which is NOT a component of a personal fall arrest system?",
+  "choices": [
+   "body belt",
+   "full-body harness",
+   "lanyard with energy absorber",
+   "anchor point",
+   "locking snap hooks"
+  ],
+  "seen_ratio": 0.83,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "First step in putting on a full-body harness?",
+  "choices": [
+   "buckle legs",
+   "position D-ring",
+   "inspect for damage",
+   "adjust to fit"
+  ],
+  "seen_ratio": 0.358,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Minimum breaking strength of a vertical lifeline or lanyard?",
+  "choices": [
+   "250",
+   "500",
+   "1,000",
+   "1,800",
+   "5,000"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 52,
+  "q": "Ropes and straps in lifelines and lanyards must be which fiber?",
+  "choices": [
+   "natural",
+   "synthetic"
+  ],
+  "seen_ratio": 0.4,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Anchorage must support how many pounds per worker, or twice impact load?",
+  "choices": [
+   "500",
+   "1,000",
+   "1,800",
+   "5,000"
+  ],
+  "seen_ratio": 0.322,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Per ANSI Z359, rescue should start within how many minutes of arrest?",
+  "choices": [
+   "6",
+   "10",
+   "60",
+   "120"
+  ],
+  "seen_ratio": 0.441,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "True or false: a worksite checklist's main goal is to find and fix hazards.",
+  "choices": [],
+  "seen_ratio": 0.374,
+  "seen": false
+ }
+]

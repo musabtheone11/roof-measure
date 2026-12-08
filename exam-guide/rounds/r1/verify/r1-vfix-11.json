@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "r1-r1-taker-18-15",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1520.5.1 (HVHZ); 1511.3.1.1",
+  "note": "FBC: wet insulation removed and replaced; no recover over water-soaked roof."
+ },
+ {
+  "ref": "r1-taker-59-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 R116 repair notes; R157 notes",
+  "note": "No support found in Florida books, FBC or OSHA notes."
+ },
+ {
+  "ref": "r1-r1-taker-64-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p. 84 (48 h ponding test)",
+  "note": "Books give the 48 hour test, not dirt/algae as evidence."
+ },
+ {
+  "ref": "r1-r1-taker-54-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1153(b) HEPA definition",
+  "note": "HEPA = at least 99.97% efficient at 0.3 micrometers; vacuums HEPA-filtered."
+ },
+ {
+  "ref": "r1-r1-taker-12-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926.201; 1926 Subpart G",
+  "note": "1926 has no Class 3 night rule; MUTCD allows Class 2 or 3."
+ },
+ {
+  "ref": "r1-r1-taker-58-35",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA p. 6.4 press brake",
+  "note": "Brake bends metal; shears cut; basic tool roles consistent."
+ },
+ {
+  "ref": "r1-taker-23-36",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC Building 1907.1 slab thickness",
+  "note": "FBC 1907.1 sets 3-1/2 in minimum slab; key 4 in is wrong."
+ },
+ {
+  "ref": "r1-r1-taker-22-19",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 pp. 63-65 open valleys",
+  "note": "Not in books; ARMA figure is 6 in total (3 in each side), not 3 in."
+ },
+ {
+  "ref": "r1-r1-taker-36-46",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 / R116 pp. 355-357 sealants",
+  "note": "No support found in Florida books, FBC or OSHA notes."
+ },
+ {
+  "ref": "r1-r1-taker-51-32",
+  "kind": "fix",
+  "verdict": "conflict",
+  "src_checked": "R38 p. 439; FBC Table 2304.10.2",
+  "note": "Walker's: 6d for 1/2 in or thinner; FBC table: 8d common for roof."
+ },
+ {
+  "ref": "r1-r1-taker-41-32",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.651(c)(2)",
+  "note": "Exact: 4 ft or deeper, egress within 25 ft lateral travel."
+ },
+ {
+  "ref": "r1-taker-57-18",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp. 412-415 trusses; FBC 2308",
+  "note": "No support found in Florida books, FBC or OSHA notes."
+ },
+ {
+  "ref": "r1-r1-taker-19-22",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.501(b)(11)",
+  "note": "Steep roofs: only guardrails with toeboards, nets or PFAS. Rationale not in rule.",
+  "corrected_fact": "On steep roofs (over 4:12) OSHA allows only guardrails with toeboards, safety nets or PFAS; no warning lines or monitors."
+ },
+ {
+  "ref": "r1-r1-taker-08-07",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.35(e)(3); 1910.165(b),(d)",
+  "note": "10 or fewer may communicate orally; alarm distinctive, tested every 2 months."
+ },
+ {
+  "ref": "r1-taker-38-24",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp. 92-98 steel deck",
+  "note": "No support found in Florida books, FBC or OSHA notes."
+ },
+ {
+  "ref": "r1-r1-taker-48-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 30-32 (liability insurance only)",
+  "note": "Walker's lists liability insurance as a cost; CGL definition is business-law content."
+ },
+ {
+  "ref": "r1-r1-taker-16-134",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 pp. 49-61 shingles",
+  "note": "No support found in Florida books, FBC or OSHA notes."
+ },
+ {
+  "ref": "r1-taker-59-41",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 pp. 677-678 coverage tables",
+  "note": "No support found in Florida books, FBC or OSHA notes."
+ },
+ {
+  "ref": "r1-r1-taker-31-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 315-318 BUR repairs",
+  "note": "RC&E gives patch 6 in wider, not this step sequence."
+ },
+ {
+  "ref": "r1-taker-34-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 coatings pp. 258-268",
+  "note": "No support found in Florida books, FBC or OSHA notes."
+ },
+ {
+  "ref": "r1-taker-30-19",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.2",
+  "note": "FBC: asphalt shingles on 2:12 or steeper; key 4:12 wrong."
+ },
+ {
+  "ref": "r1-r1-taker-11-45",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.102(a)(1),(a)(3)",
+  "note": "Liquid chemical hazards need eye protection; prescription lenses need protective over or Rx eyewear.",
+  "corrected_fact": "Chemical splash needs eye or face protection; prescription glasses alone are not enough (use Rx protectors or wear over)."
+ },
+ {
+  "ref": "r1-taker-40-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926.501(b)(13); osha.gov 403",
+  "note": "Not in 1926 text; osha.gov guidance not reachable."
+ },
+ {
+  "ref": "r1-taker-30-43",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(b)(1)",
+  "note": "42 in plus or minus 3 in above walking/working level."
+ },
+ {
+  "ref": "r1-r1-taker-43-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 355-356 sealant types",
+  "note": "No support found in Florida books, FBC or OSHA notes."
+ },
+ {
+  "ref": "r1-r1-taker-41-19",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1052(c)(5)",
+  "note": "200 lb within 2 in of top edge, downward or outward."
+ },
+ {
+  "ref": "r1-taker-34-40",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 pp. 191-192 flash point",
+  "note": "NRCA: flash point is where asphalt vapors can ignite."
+ },
+ {
+  "ref": "r1-r1-taker-08-03",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1910.1200(f)(6),(f)(8)",
+  "note": "(f)(6) is container labeling; overnight rule not there."
+ },
+ {
+  "ref": "r1-r1-taker-43-16",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 insulation pp. 129-174",
+  "note": "No support found in Florida books, FBC or OSHA notes."
+ },
+ {
+  "ref": "r1-r1-taker-35-36",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 86, p. 130",
+  "note": "Dew point governs condensation; vapor retarder blocks warm moist air."
+ },
+ {
+  "ref": "r1-r1-taker-29-34",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R157 pp. 191-192",
+  "note": "NRCA: D312 max heating 550 F, kettle 25 F below flash point; no 500 F."
+ },
+ {
+  "ref": "r1-taker-49-47",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Nevada NRS 624; not in FL books",
+  "note": "Nevada licensing law, not Florida books, FBC or OSHA."
+ },
+ {
+  "ref": "r1-r1-taker-12-03",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926 Subpart K; R46 notes",
+  "note": "Arc flash temperatures are NFPA 70E, not in the books."
+ },
+ {
+  "ref": "r1-r1-taker-09-22",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.100(b)",
+  "note": "OSHA cites ANSI Z89.1 (classes); no color rule."
+ },
+ {
+  "ref": "r1-r1-taker-64-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 mod bit; R116 p. 122 roll roofing",
+  "note": "No support found in Florida books, FBC or OSHA notes."
+ },
+ {
+  "ref": "r1-taker-14-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926 Subparts L, M",
+  "note": "No 20 in roof walkway width found."
+ },
+ {
+  "ref": "r1-r1-taker-47-17",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 pp. 132-133 thermal terms",
+  "note": "NRCA defines k, C, R; R = thickness/k, U = 1/R."
+ },
+ {
+  "ref": "r1-r1-taker-35-43",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 202 vapor retarder classes",
+  "note": "FBC Class III vapor retarders range 1 to 10 perms; under 1 perm wrong."
+ },
+ {
+  "ref": "r1-r1-taker-02-31",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 266",
+  "note": "Airless spray, roller, brush or broom listed."
+ },
+ {
+  "ref": "r1-r1-taker-60-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg 2113 chimneys; IRC R1005",
+  "note": "Factory-built clearance is per listing/IRC; FBC 2113.19 is masonry."
+ },
+ {
+  "ref": "r1-r1-taker-56-28",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1053(b)(7)",
+  "note": "Exact: not on slippery surfaces unless secured or slip-resistant feet."
+ },
+ {
+  "ref": "r1-taker-61-35",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95 p. 8.22; R160 notes",
+  "note": "No support found in Florida books, FBC or OSHA notes."
+ },
+ {
+  "ref": "r1-r1-taker-64-37",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R160 pp. 212-234 vapor retarders",
+  "note": "In scope: NRCA R160 covers vapor retarder placement."
+ },
+ {
+  "ref": "r1-taker-25-12",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp. 129-174 insulation",
+  "note": "No support found in Florida books, FBC or OSHA notes."
+ }
+]

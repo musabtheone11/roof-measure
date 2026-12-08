@@ -1,0 +1,316 @@
+[
+ {
+  "ref": "r1-taker-10-41",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov/stop-falls-stand-down",
+  "note": "OSHA: voluntary, free event held each May; toolbox talks on fall hazards."
+ },
+ {
+  "ref": "r1-taker-10-20",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.760(b)(2),(b)(3)",
+  "note": "Over 15 to 30 ft: PFAS/positioning/restraint provided, wear tie-off gear; training per 1926.761."
+ },
+ {
+  "ref": "r1-r1-taker-41-37",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.651(g)(1)(i),(g)(2)",
+  "note": "Test air before entry over 4 ft where hazard expected; rescue gear readily available."
+ },
+ {
+  "ref": "r1-r1-taker-28-15",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1511.3 item 2 (FBC tabs sheet)",
+  "note": "Water-soaked existing roof must be removed down to deck before new covering.",
+  "corrected_fact": "Water-soaked or deteriorated existing roofing found in a recover survey must be removed to the deck (FBC 1511.3)."
+ },
+ {
+  "ref": "r1-r1-taker-17-21",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 279-284 roof inspection items",
+  "note": "NRCA: inspect roof and interior, moisture survey before deciding re-cover or replace."
+ },
+ {
+  "ref": "r1-r1-taker-12-32",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.219(b),(d),(f); 1926.300(b)(2)",
+  "note": "7 ft or less rule is 1910.219; guard, not always full enclosure.",
+  "corrected_fact": "Flywheels, pulleys, belts, sprockets 7 ft or less above floor must be guarded; gears enclosed or standard guard (1910.219)."
+ },
+ {
+  "ref": "r1-taker-59-01",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159 notes; source_index",
+  "note": "No book or code support found for defect claim."
+ },
+ {
+  "ref": "r1-r1-taker-54-39",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.500(a)(1); OSHA interp 2004-03-12",
+  "note": "Pre-construction inspection exempt; not if work underway or edge work done."
+ },
+ {
+  "ref": "r1-r1-taker-50-26",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R46 1926.1101(g)(8)(ii),(k)(9)",
+  "note": "Asbestos roofing removal answerable from federal OSHA 1926.1101 (Class II)."
+ },
+ {
+  "ref": "r1-r1-taker-48-48",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA arch manual notes",
+  "note": "HVAC duct shop drawings not in architectural sheet metal books."
+ },
+ {
+  "ref": "r1-taker-10-45",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1904.35(b)(1)(iv); OSHA memo 2018-10-11",
+  "note": "Reg bars retaliation; 2018 memo allows testing with reasonable possibility drugs contributed.",
+  "corrected_fact": "Post-incident drug testing is allowed if drug use could have contributed; testing only to punish reporting violates 1904.35(b)(1)(iv)."
+ },
+ {
+  "ref": "r1-r1-taker-47-12",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 notes p. 239, p. 597 thermal bridges",
+  "note": "Wall framing path not in Florida books; physics plausible but unsupported."
+ },
+ {
+  "ref": "r1-taker-57-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95, R158, R160 notes; web search",
+  "note": "Only a vendor page uses overcloak; no book definition found."
+ },
+ {
+  "ref": "r1-r1-taker-53-08",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Arithmetic; R38 p. 34 profit on cost",
+  "note": "0.25/1.25 = 0.20; margin below markup for any positive markup."
+ },
+ {
+  "ref": "r1-r1-taker-35-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 ch.3, R159 notes",
+  "note": "No book support for this unventilated assembly claim."
+ },
+ {
+  "ref": "r1-r1-taker-36-49",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p. 113 air and vapor retarders notes",
+  "note": "Not found in book notes; cannot confirm permeability rule."
+ },
+ {
+  "ref": "r1-r1-taker-63-22",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p. 72 granules",
+  "note": "Book lists granule types; no 'add no strength' statement found."
+ },
+ {
+  "ref": "r1-r1-taker-08-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 1926.20(b); OSHA tabs",
+  "note": "No book or code source for safety committee duties."
+ },
+ {
+  "ref": "r1-r1-taker-55-13",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA Safe PV Roof Mounting Methods quiz key",
+  "note": "OSHA: don't lean, stand or walk on modules; wet/dusty, micro-cracks, maker rules."
+ },
+ {
+  "ref": "r1-r1-taker-42-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p. 355; R161 notes",
+  "note": "Definition wrong: stress relaxation is stress decay under constant strain."
+ },
+ {
+  "ref": "r1-taker-13-39",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1910.1200 App A; OSHA HazCom GHS guide",
+  "note": "GHS Category 1 most severe; NFPA 704/HMIS 4 most severe."
+ },
+ {
+  "ref": "r1-taker-61-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157, R160, R201 RAS 111 sec. 9 notes",
+  "note": "Termination bar found only with flashing, not as counterflashing substitute."
+ },
+ {
+  "ref": "r1-r1-taker-11-05",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSH Act sec. 17(k)",
+  "note": "Substantial probability of death/serious harm, unless employer could not know."
+ },
+ {
+  "ref": "r1-r1-taker-09-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov incident investigation page",
+  "note": "OSHA: find and fix root causes, not fault or blame."
+ },
+ {
+  "ref": "r1-r1-taker-43-24",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 p. 51-52 fluid-applied notes",
+  "note": "Notes cover composition and standards, not geometry suitability."
+ },
+ {
+  "ref": "r1-r1-taker-20-17",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.4.2 item 3 (FBC tabs)",
+  "note": "FBC gives standing-seam minimum slope; answerable from Florida code."
+ },
+ {
+  "ref": "r1-r1-taker-08-05",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1101(k)(9)(i),(iv)(A)",
+  "note": "Train each Class I-IV worker free; roofing Class II course 8 hr hands-on.",
+  "corrected_fact": "Employer must train each employee doing asbestos work at no cost; asbestos roofing removal is Class II, 8-hour hands-on course."
+ },
+ {
+  "ref": "r1-taker-44-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159 notes",
+  "note": "No book support found for this repair method."
+ },
+ {
+  "ref": "r1-taker-25-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 338-342; R157 notes",
+  "note": "FTC R-value rule not in Florida books or code notes."
+ },
+ {
+  "ref": "r1-r1-taker-43-19",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 BUR notes p. 188",
+  "note": "Oldest-system claim not found in book notes."
+ },
+ {
+  "ref": "r1-taker-40-36",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA 3660, 3662 fact sheets; Focus Four guide",
+  "note": "Ratings match; IAA from ANSI 2009 non-mandatory."
+ },
+ {
+  "ref": "r1-r1-taker-45-43",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 p. 107-115 notes; R160 p. 42",
+  "note": "Floating clip not found; oil canning noted cosmetic only."
+ },
+ {
+  "ref": "r1-taker-59-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159 notes",
+  "note": "No book support for slot widening claim."
+ },
+ {
+  "ref": "r1-r1-taker-37-23",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153(e)(1)",
+  "note": "Employer must provide appropriate respirator meeting 1910.134."
+ },
+ {
+  "ref": "r1-r1-taker-12-39",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.602(a)(2)(i),(iii)",
+  "note": "Reg requires belts provided; no belt needed without ROPS. Wearing is OSHA interpretation.",
+  "corrected_fact": "Seat belts must be provided on earthmoving equipment (not needed without ROPS or standup-only); OSHA expects operators to use them."
+ },
+ {
+  "ref": "r1-r1-taker-47-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA arch manual notes",
+  "note": "Duct board stapling is HVAC duct standard, not in 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-21-39",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R116 p. 108 head lap, top lap, exposure",
+  "note": "Shingle head lap covered in RC&E; answerable from Florida books."
+ },
+ {
+  "ref": "r1-taker-10-19",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov incident investigation guide",
+  "note": "Steps: secure scene, gather facts, interview, find root causes, correct."
+ },
+ {
+  "ref": "r1-taker-10-43",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1203(e)(2)(vi), 1926.1203(h)",
+  "note": "Continuous monitoring required; controlling contractor coordination unique to construction."
+ },
+ {
+  "ref": "r1-taker-40-18",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA CPL 02-00-124",
+  "note": "Controlling employer citable if it fails reasonable care on others' hazards."
+ },
+ {
+  "ref": "r1-r1-taker-37-22",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153(d)(3)(i)",
+  "note": "Reg pairs engineering and work practice controls; respirators supplement.",
+  "corrected_fact": "Use engineering and work practice controls first; where not enough to reach PEL, supplement with respirators (1926.1153(d)(3)(i))."
+ },
+ {
+  "ref": "r1-r1-taker-35-16",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157, R116 insulation notes",
+  "note": "True per EPA, but no book or code source found."
+ },
+ {
+  "ref": "r1-r1-taker-33-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 sheet membrane notes p. 51",
+  "note": "Lap sealing rule not found in waterproofing notes."
+ },
+ {
+  "ref": "r1-taker-34-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157, R158, R161 notes",
+  "note": "SSPC surface prep standards not in the 11 books."
+ }
+]

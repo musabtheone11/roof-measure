@@ -1,0 +1,433 @@
+[
+ {
+  "n": 1,
+  "q": "Which reason for fall protection matters most?",
+  "choices": [
+   "OSHA requires it",
+   "Falls cause serious injury and death",
+   "OSHA fines",
+   "Workers comp premiums"
+  ]
+ },
+ {
+  "n": 2,
+  "q": "Competent person is NOT responsible for which task?",
+  "choices": [
+   "Safety inspections",
+   "Developing a fall protection plan",
+   "Assessing workers' use of systems",
+   "Choosing which system to use"
+  ]
+ },
+ {
+  "n": 3,
+  "q": "Which window needs a guardrail?",
+  "choices": [
+   "Sill over 39 in.",
+   "Sill under 39 in.",
+   "All upper windows with or without sill",
+   "All upper windows with sill"
+  ]
+ },
+ {
+  "n": 4,
+  "q": "Which stud wall needs a guardrail?",
+  "choices": [
+   "Over 18 in. o.c. with 6 ft drop",
+   "Under 18 in. o.c. with 6 ft drop",
+   "All upper-level stud walls",
+   "All walls over 6 ft drop"
+  ]
+ },
+ {
+  "n": 5,
+  "q": "Floor joists or trusses can safely be installed from where?",
+  "choices": [
+   "Ladders, scaffolds or ground, then lifted",
+   "Top plate or beam",
+   "Standing on unsecured joists",
+   "All of the above"
+  ]
+ },
+ {
+  "n": 6,
+  "q": "When should a PFAS be used against hazards?",
+  "choices": [
+   "Over 6 ft above rebar",
+   "In an elevated lift basket",
+   "Roofing on fully sheathed roof",
+   "All of the above"
+  ]
+ },
+ {
+  "n": 7,
+  "q": "Best way to prevent a swing fall with a PFAS?",
+  "choices": [
+   "Anchor away from structure side",
+   "Anchor not on a single truss",
+   "Work no more than 30 degrees from anchor",
+   "Use more than one anchor"
+  ]
+ },
+ {
+  "n": 8,
+  "q": "Best methods to reduce falls through floor openings?",
+  "choices": [
+   "Hole covers or guardrails",
+   "Hole covers and CAZ",
+   "Hole covers, guardrails or PFAS",
+   "Only hole covers"
+  ]
+ },
+ {
+  "n": 9,
+  "q": "Ladder rules: inspect before use, tag damaged, never use broken. Which applies?",
+  "choices": [
+   "Inspect before each use",
+   "Remove and tag damaged",
+   "Never use broken",
+   "All of the above"
+  ]
+ },
+ {
+  "n": 10,
+  "q": "PFAS anchor point must support at least what?",
+  "choices": [
+   "4,500 lb and twice load",
+   "5,000 lb or twice intended load",
+   "10,000 lb",
+   "All of the above"
+  ]
+ },
+ {
+  "n": 11,
+  "q": "Exterior scaffold 15 ft high: what is required?",
+  "choices": [
+   "Wall holds twice scaffold weight",
+   "Guardrails",
+   "PFAS",
+   "Either guardrails or PFAS"
+  ]
+ },
+ {
+  "n": 12,
+  "q": "When may an aerial lift with an elevated person be moved?",
+  "choices": [
+   "Person says okay",
+   "Competent person directs",
+   "10 ft from power line",
+   "Basket no longer elevated"
+  ]
+ },
+ {
+  "n": 13,
+  "q": "Which ladder practice is correct when climbing?",
+  "choices": [
+   "Face ladder, three points of contact",
+   "Keep body centered",
+   "No metal ladders near power lines",
+   "All of the above"
+  ]
+ },
+ {
+  "n": 14,
+  "q": "Which items belong in a written rescue plan?",
+  "choices": [
+   "Rescue equipment types",
+   "Training needed",
+   "Site-specific details",
+   "All of the above"
+  ]
+ },
+ {
+  "n": 15,
+  "q": "When may you walk or work on an exterior top plate wall?",
+  "choices": [
+   "Always",
+   "Installing trusses",
+   "Bracing trusses",
+   "Never"
+  ]
+ },
+ {
+  "n": 16,
+  "q": "Why did OSHA add the sample fall protection plan in Appendix E?",
+  "choices": []
+ },
+ {
+  "n": 17,
+  "q": "Can slideguards or warning lines replace conventional protection in residential work?",
+  "choices": []
+ },
+ {
+  "n": 18,
+  "q": "Can a general contractor be cited for a subcontractor's fall hazard?",
+  "choices": []
+ },
+ {
+  "n": 19,
+  "q": "When is a written site-specific fall protection plan required?",
+  "choices": []
+ },
+ {
+  "n": 20,
+  "q": "Residential fall protection is required above what height?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "8 ft",
+   "10 ft"
+  ]
+ },
+ {
+  "n": 22,
+  "q": "PFAS components under 1926.502(d): which three?",
+  "choices": [
+   "Hardhat",
+   "Body harness",
+   "Anchor",
+   "Work boots",
+   "Lifeline",
+   "Training"
+  ]
+ },
+ {
+  "n": 23,
+  "q": "A PFAS must limit arrest force to what with a harness?",
+  "choices": []
+ },
+ {
+  "n": 24,
+  "q": "A PFAS must limit deceleration distance to how many feet?",
+  "choices": []
+ },
+ {
+  "n": 25,
+  "q": "Anchor must support how many pounds per attached employee?",
+  "choices": [
+   "500",
+   "1,000",
+   "1,500",
+   "3,000",
+   "5,000"
+  ]
+ },
+ {
+  "n": 26,
+  "q": "Harness attachment point on a PFAS must be where?",
+  "choices": []
+ },
+ {
+  "n": 27,
+  "q": "Positioning device must be rigged so free fall is no more than what?",
+  "choices": []
+ },
+ {
+  "n": 28,
+  "q": "Must rusty roof anchors and snaphooks be removed from service?",
+  "choices": [
+   "True",
+   "False"
+  ]
+ },
+ {
+  "n": 30,
+  "q": "Must lanyard and lifeline ropes be synthetic fiber?",
+  "choices": [
+   "True",
+   "False"
+  ]
+ },
+ {
+  "n": 31,
+  "q": "Dee-rings and snaphooks must have which strength criteria?",
+  "choices": [
+   "5,000 lb tensile",
+   "3,600 lb proof test",
+   "Compatible sizing",
+   "All of the above"
+  ]
+ },
+ {
+  "n": 32,
+  "q": "What happens to a PFAS after it arrests a fall?",
+  "choices": [
+   "Reuse if clean",
+   "Remove from service immediately",
+   "Praise it",
+   "Give to new worker"
+  ]
+ },
+ {
+  "n": 35,
+  "q": "Best ladder near exposed energized power lines?",
+  "choices": [
+   "Aluminum extension",
+   "Telescoping",
+   "Fiberglass extension",
+   "Orchard"
+  ]
+ },
+ {
+  "n": 36,
+  "q": "Match duty rating: Type IAA carries how many pounds?",
+  "choices": []
+ },
+ {
+  "n": 38,
+  "q": "Match duty rating: Type I carries how many pounds?",
+  "choices": []
+ },
+ {
+  "n": 40,
+  "q": "Match duty rating: Type III carries how many pounds?",
+  "choices": []
+ },
+ {
+  "n": 41,
+  "q": "Is an employer required to train each employee who uses ladders?",
+  "choices": [
+   "True",
+   "False"
+  ]
+ },
+ {
+  "n": 42,
+  "q": "Extension ladder reaching a 24 ft parapet: base distance from wall?",
+  "choices": [
+   "3 ft",
+   "4 ft",
+   "6 ft",
+   "8 ft"
+  ]
+ },
+ {
+  "n": 43,
+  "q": "May a worker carry a heavy object up a ladder on a one-story house?",
+  "choices": [
+   "True",
+   "False"
+  ]
+ },
+ {
+  "n": 45,
+  "q": "Does a worker on the roof unloading a hoist need fall protection?",
+  "choices": [
+   "True",
+   "False"
+  ]
+ },
+ {
+  "n": 46,
+  "q": "Crawling boards on steep roofs: what protection is required?",
+  "choices": []
+ },
+ {
+  "n": 47,
+  "q": "Which CFR part covers construction standards?",
+  "choices": [
+   "1926",
+   "1930",
+   "1690",
+   "1906"
+  ]
+ },
+ {
+  "n": 48,
+  "q": "Can any material be used to cover a hole?",
+  "choices": [
+   "True",
+   "False"
+  ]
+ },
+ {
+  "n": 49,
+  "q": "Does Subpart M fall protection apply to roofers?",
+  "choices": [
+   "True",
+   "False"
+  ]
+ },
+ {
+  "n": 50,
+  "q": "Can a 2x12 be used as a walkway over an excavation?",
+  "choices": [
+   "True",
+   "False"
+  ]
+ },
+ {
+  "n": 51,
+  "q": "Does anchorage choice matter if you are tied off?",
+  "choices": [
+   "True",
+   "False"
+  ]
+ },
+ {
+  "n": 52,
+  "q": "Are skylights safe to sit on?",
+  "choices": [
+   "True",
+   "False"
+  ]
+ },
+ {
+  "n": 53,
+  "q": "How many points of contact are needed when climbing a ladder?",
+  "choices": [
+   "2",
+   "3",
+   "4"
+  ]
+ },
+ {
+  "n": 54,
+  "q": "Top three major types of construction fall hazards?",
+  "choices": [
+   "Trenches, roofs, trees",
+   "Piping, ladders, roofs",
+   "Trees, trenches, ladders",
+   "Roofs, scaffolds, ladders"
+  ]
+ },
+ {
+  "n": 55,
+  "q": "Scaffold builders need fall protection at what height?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "10 ft",
+   "Never"
+  ]
+ },
+ {
+  "n": 56,
+  "q": "Ladder must extend how high above the landing?",
+  "choices": [
+   "1 ft",
+   "2 ft",
+   "3 ft",
+   "4 ft"
+  ]
+ },
+ {
+  "n": 57,
+  "q": "A PFAS consists of what?",
+  "choices": [
+   "Harness and lanyard",
+   "Anchorage and belt",
+   "Anchorage, full harness, lanyard",
+   "Anchorage, belt, lanyard"
+  ]
+ },
+ {
+  "n": 58,
+  "q": "Anchorage must support how many pounds per worker?",
+  "choices": [
+   "5,000",
+   "3,000",
+   "2,000"
+  ]
+ }
+]

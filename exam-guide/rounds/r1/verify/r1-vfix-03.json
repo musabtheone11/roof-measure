@@ -1,0 +1,327 @@
+[
+ {
+  "ref": "r1-taker-23-15",
+  "kind": "fix",
+  "verdict": "conflict",
+  "src_checked": "R38 pp. 30-32 indirect cost items",
+  "note": "Walker's indirect costs are escalation, finance, unemployment tax, insurance; office rent is overhead (G&A)."
+ },
+ {
+  "ref": "r1-r1-taker-42-22",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 355-357 caulk/sealant notes",
+  "note": "No 1/4 to 3/4 in joint width or 2:1 ratio found in Florida book notes."
+ },
+ {
+  "ref": "r1-r1-taker-37-18",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov/silica-crystalline",
+  "note": "OSHA says at least 100 times smaller than beach sand.",
+  "corrected_fact": "Respirable silica particles are at least 100 times smaller than ordinary beach sand."
+ },
+ {
+  "ref": "r1-taker-14-44",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 BUR notes, R116 BUR notes",
+  "note": "No 25 lb per square interply rate found in book notes."
+ },
+ {
+  "ref": "r1-taker-57-38",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 13-14 rafter definitions",
+  "note": "R116 defines hip jack and valley jack only; no cripple jack found."
+ },
+ {
+  "ref": "r1-taker-61-09",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R160, SMACNA notes",
+  "note": "No shed dormer valley rule found in book notes."
+ },
+ {
+  "ref": "r1-r1-taker-58-14",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov/highway-workzones",
+  "note": "OSHA page cites risk from work-zone vehicles/equipment and passing traffic."
+ },
+ {
+  "ref": "r1-taker-40-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "osha.gov stop-falls; OSHA3755 unreadable",
+  "note": "Could not find rescue plan contents in any readable source."
+ },
+ {
+  "ref": "r1-r1-taker-01-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R200 105.3.5; Florida book notes",
+  "note": "Employee count for WC is FS 440 business law; books only require proof for permit."
+ },
+ {
+  "ref": "r1-r1-taker-03-41",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "arithmetic check",
+  "note": "0.25/0.75 = 33.33%; 0.20/0.80 = 25%. Formula correct."
+ },
+ {
+  "ref": "r1-r1-taker-37-06",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1153 Table 1, (c)(2)(ii)",
+  "note": "Table 1 says operate/maintain per manufacturer; water flow set by (c)(2)(ii).",
+  "corrected_fact": "Operate and maintain Table 1 tools per manufacturer instructions to minimize dust; wet methods apply water at flow rates sufficient to minimize visible dust [(c)(2)(ii)]."
+ },
+ {
+  "ref": "r1-taker-62-01",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC Building and 11 book notes",
+  "note": "IRC-style snow-load span table, not in Florida books; Florida has no 50 psf snow."
+ },
+ {
+  "ref": "r1-taker-57-46",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R158 notes, FBC 1507.4",
+  "note": "Philippine GI quiz wording; no matching item in Florida book notes."
+ },
+ {
+  "ref": "r1-taker-14-27",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1518.2 (summary)",
+  "note": "1518.2 offers several underlayment methods, not one felt weight."
+ },
+ {
+  "ref": "r1-r1-taker-46-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books, FBC, OSHA",
+  "note": "Lien agent is a North Carolina statute concept; not in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-52-21",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov heat-exposure/illness-first-aid",
+  "note": "OSHA: call 911, cool with ice at neck, armpits, groin. No fluid rule stated.",
+  "corrected_fact": "Heat stroke (confusion, slurred speech, hot dry skin): call 911, move to a cool area, cool fast with ice or cold wet towels on head, neck, armpits and groin."
+ },
+ {
+  "ref": "r1-taker-39-14",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(b)(2)(i)",
+  "note": "Midrails midway between top edge and walking/working level."
+ },
+ {
+  "ref": "r1-r1-taker-04-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Florida books, FBC, OSHA",
+  "note": "Louisiana licensing board; not in Florida books."
+ },
+ {
+  "ref": "r1-taker-57-23",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 13-14 rafter notes",
+  "note": "Bird's mouth not found in Florida book notes."
+ },
+ {
+  "ref": "r1-taker-39-48",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1052(a)(1)",
+  "note": "Landings 30 in deep, 22 in wide every 12 ft rise; no stair width set."
+ },
+ {
+  "ref": "r1-r1-taker-26-16",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(d)(16)(ii)",
+  "note": "1,800 lb with body harness is (d)(16)(ii), not (iii).",
+  "corrected_fact": "PFAS with body harness: maximum arresting force 1,800 lb [1926.502(d)(16)(ii)]."
+ },
+ {
+  "ref": "r1-r1-taker-08-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1101(k)(5)",
+  "note": "Asbestos content is shown only by sampling and lab analysis."
+ },
+ {
+  "ref": "r1-r1-taker-63-28",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R159 p. 49 self-sealing strips",
+  "note": "Seal strip bonds when sun warms it; hand-seal step not in notes."
+ },
+ {
+  "ref": "r1-r1-taker-19-12",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.150(c)(1)(vi)",
+  "note": "OSHA: 10B within 50 ft; key's 25 ft is not the OSHA rule."
+ },
+ {
+  "ref": "r1-r1-taker-08-30",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 79-80, 175 shingle patterns",
+  "note": "R116 lists diagonal, 5-inch random, staggered, Dutch weave; claim not found."
+ },
+ {
+  "ref": "r1-taker-39-10",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1915.73(d); 1910.28(b)(1)",
+  "note": "Shipyard 5 ft is 1915.73(d), not (b); 4 ft GI, 6 ft construction.",
+  "corrected_fact": "Shipyard edge guarding trigger is over 5 ft [1915.73(d)]; construction 6 ft; general industry 4 ft [1910.28(b)(1)]."
+ },
+ {
+  "ref": "r1-taker-38-13",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R160 p. 113; R159; guide step flashing",
+  "note": "NRCA step flashing gives 4 in on roof and 4 in up wall; 3x3 too small."
+ },
+ {
+  "ref": "r1-taker-44-14",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1507.1.1.1 (up.codes summary)",
+  "note": "FBC asphalt shingle underlayment end laps 6 in, not 4 in."
+ },
+ {
+  "ref": "r1-r1-taker-37-38",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.1153 Table 1; 1910.134 Table 1",
+  "note": "Loose PAPR is APF 25; full-face APR is APF 50, so it meets 25.",
+  "corrected_fact": "Respirators meeting APF 25 include loose-fitting PAPR (APF 25) and full-face air-purifying (APF 50). Half masks, incl. N95, are APF 10."
+ },
+ {
+  "ref": "r1-taker-39-33",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1202 definitions",
+  "note": "Deficient below 19.5%, enriched above 23.5% oxygen by volume."
+ },
+ {
+  "ref": "r1-r1-taker-36-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 p. 28, p. 68 dampproofing",
+  "note": "Dampproofing side of application not found in R161 notes."
+ },
+ {
+  "ref": "r1-taker-39-26",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "cdc.gov/niosh hierarchy-of-controls",
+  "note": "NIOSH order matches."
+ },
+ {
+  "ref": "r1-r1-taker-35-26",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 140, p. 130",
+  "note": "Cellular glass noncombustible supported; batt and XPS parts not in notes.",
+  "corrected_fact": "Cellular glass is noncombustible and moisture-stable (R 3.44); foamed plastic insulations are combustible."
+ },
+ {
+  "ref": "r1-r1-taker-56-21",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(h)(1)(iii)-(v)",
+  "note": "Same walking/working surface, sight and voice range, no other duties."
+ },
+ {
+  "ref": "r1-taker-14-57",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1503.4.1; FPC 1108 (up.codes)",
+  "note": "In scope: FBC 1503.4 and FPC 1108 require primary plus secondary drainage."
+ },
+ {
+  "ref": "r1-r1-taker-22-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 pp. 58-59 nail location",
+  "note": "Three-tab nails go about 5/8 in above cutouts, not below them.",
+  "corrected_fact": "Three-tab nails sit about 5/8 in above the cutouts; laminated shingles use the maker's nailing zone [R159 pp. 58-59]."
+ },
+ {
+  "ref": "r1-taker-61-32",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 p. 37 felts",
+  "note": "Organic felts wick and rot; fiberglass felts do not absorb water.",
+  "corrected_fact": "Exposed organic felts can wick water and rot; fiberglass felts do not."
+ },
+ {
+  "ref": "r1-r1-taker-63-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 215",
+  "note": "EPDM is the common thermoset; PVC, KEE, TPO are heat-weldable thermoplastics."
+ },
+ {
+  "ref": "r1-r1-taker-27-16",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "arithmetic check; R157 p. 132 Btu",
+  "note": "120 x 40 / 8 = 600 Btu/h; formula correct."
+ },
+ {
+  "ref": "r1-r1-taker-42-10",
+  "kind": "fix",
+  "verdict": "conflict",
+  "src_checked": "R116 p. 355 caulk vs sealant",
+  "note": "R116 sheet reads sealant as the lower grade; 3 to 4 year life not found."
+ },
+ {
+  "ref": "r1-r1-taker-48-55",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC Table 1507.4.3(2); book notes",
+  "note": "FBC lists A653 G-90 but gives no oz definition; sources unreachable."
+ },
+ {
+  "ref": "r1-r1-taker-11-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "osha.gov highway-workzones; Focus Four",
+  "note": "Caught-between named but no readable OSHA definition found."
+ },
+ {
+  "ref": "r1-r1-taker-19-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R159 pp. 58-59 nail location",
+  "note": "Nail zone per maker supported; seal strip position not in notes.",
+  "corrected_fact": "Nail asphalt shingles in the manufacturer's nailing zone; three-tab about 5/8 in above the cutouts, covered by the next course."
+ },
+ {
+  "ref": "r1-r1-taker-06-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p. 37 underlayment functions",
+  "note": "R159 lists 3 functions but notes do not name them; cannot confirm."
+ },
+ {
+  "ref": "r1-r1-taker-36-41",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p. 82 expansion joints",
+  "note": "R157 notes list design factors, not these locations."
+ }
+]

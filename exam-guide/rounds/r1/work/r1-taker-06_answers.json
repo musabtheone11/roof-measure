@@ -1,0 +1,212 @@
+{
+ "1": {
+  "answer": "Thermoset and thermoplastic",
+  "basis": "sheet",
+  "loc": "8 Single-ply, Thermoset vs thermoplastic"
+ },
+ "2": {
+  "answer": "Layers of reinforcing felts bonded with bitumen (asphalt or coal tar)",
+  "basis": "reasoned",
+  "loc": "6 BUR, What BUR is (4 components: bitumens, reinforcement)"
+ },
+ "3": {
+  "answer": "Absorb thermal movement and stress in the roof system",
+  "basis": "reasoned",
+  "loc": "11 Flashing, Penetrations, expansion joints (4 factors: thermal movement)"
+ },
+ "4": {
+  "answer": "Unknown, guide silent (guess: overhead)",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "5": {
+  "answer": "Temperature where bitumen reaches the right viscosity for application (125 cP mopping)",
+  "basis": "sheet",
+  "loc": "6 BUR, Asphalt and coal tar (EVT)"
+ },
+ "6": {
+  "answer": "Unknown, guide silent",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "7": {
+  "answer": "Unknown, guide silent (guess: lightweight aggregate)",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "9": {
+  "answer": "Waterproofing: the deck carries load, the roof system waterproofs",
+  "basis": "reasoned",
+  "loc": "5 Low-slope basics, The assembly bottom up (membrane sits above deck)"
+ },
+ "10": {
+  "answer": "The waterproofing layers above the deck (membrane, insulation, surfacing); assembly adds the deck",
+  "basis": "reasoned",
+  "loc": "5 Low-slope basics, The assembly bottom up"
+ },
+ "11": {
+  "answer": "8 in step flashing, length exposure plus 3 in",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, Flashing at walls and chimneys"
+ },
+ "12": {
+  "answer": "Unknown, guide silent",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "13": {
+  "answer": "The structural base that supports the roof system",
+  "basis": "reasoned",
+  "loc": "5 Low-slope basics, The assembly bottom up"
+ },
+ "14": {
+  "answer": "Roof deck plus roof system",
+  "basis": "sheet",
+  "loc": "5 Low-slope basics, The assembly bottom up"
+ },
+ "15": {
+  "answer": "Unknown, guide silent (guess: cement with aggregate)",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "16": {
+  "answer": "Unknown, guide silent (guess: cement, sand, gravel)",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "17": {
+  "answer": "Rafter or support spacing: 15/32 in at 16 in o.c., 5/8 in at 24 in",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, Slope and deck"
+ },
+ "19": {
+  "answer": "Unknown, guide silent (guess: waterproof and durable)",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "20": {
+  "answer": "Under 4:12, so 3:12 or less",
+  "basis": "reasoned",
+  "loc": "2 Shingles, Slope and deck (under 4:12 = low-slope application)"
+ },
+ "21": {
+  "answer": "Built-up, modified bitumen, single-ply",
+  "basis": "sheet",
+  "loc": "Contents ch 5 to 8 (BUR, mod bit, single-ply)"
+ },
+ "22": {
+  "answer": "Unknown, guide silent (guess: paddle)",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "23": {
+  "answer": "Unknown, guide silent (guess: in one operation)",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "24": {
+  "answer": "Torch heats and melts the bitumen at seams to bond them",
+  "basis": "reasoned",
+  "loc": "7 Mod bit, Application rules (torched APP, bleed-out at seams)"
+ },
+ "25": {
+  "answer": "Thermoset and thermoplastic",
+  "basis": "sheet",
+  "loc": "8 Single-ply, Thermoset vs thermoplastic"
+ },
+ "26": {
+  "answer": "EPDM",
+  "basis": "sheet",
+  "loc": "8 Single-ply, Thermoset vs thermoplastic"
+ },
+ "27": {
+  "answer": "TPO and PVC",
+  "basis": "sheet",
+  "loc": "8 Single-ply, Thermoset vs thermoplastic"
+ },
+ "28": {
+  "answer": "The top layer of the system, such as gravel or ballast",
+  "basis": "reasoned",
+  "loc": "5 Low-slope basics, The assembly bottom up (surfacing or ballast)"
+ },
+ "30": {
+  "answer": "Unknown, guide gives only secondary weather barrier",
+  "basis": "guess",
+  "loc": "2 Underlayment (partial)"
+ },
+ "31": {
+  "answer": "Eave drip edge under or over underlayment; rake drip edge over it (rake rule not in guide)",
+  "basis": "guess",
+  "loc": "2 Drip edge (partial)"
+ },
+ "32": {
+  "answer": "Three-tab strip shingle, 12 x 36 in",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, The shingle itself"
+ },
+ "33": {
+  "answer": "Corrosion-resistant 12 ga nails, not staples; six nails per strip in high wind",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, Nails and fastening"
+ },
+ "34": {
+  "answer": "Unknown, guide silent",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "35": {
+  "answer": "Open, woven, closed",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, Valleys"
+ },
+ "36": {
+  "answer": "With a metal flashing lining at least 16 in wide (24 in NRCA)",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, Valleys"
+ },
+ "37": {
+  "answer": "Unknown, guide silent (guess: fired clay; cement)",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "38": {
+  "answer": "Corrosion-resistant copper or stainless nails, 1/2 in through deck or 1 in into lumber",
+  "basis": "sheet",
+  "loc": "4 Tile, Fastening"
+ },
+ "39": {
+  "answer": "Stainless steel nails, two per shingle",
+  "basis": "sheet",
+  "loc": "3 Wood and slate, Wood shingles vs shakes"
+ },
+ "40": {
+  "answer": "Over the deck, under the slate (15 lb felt in Florida)",
+  "basis": "sheet",
+  "loc": "3 Wood and slate, Slate"
+ },
+ "41": {
+  "answer": "Copper or stainless slating nails",
+  "basis": "sheet",
+  "loc": "3 Wood and slate, Slate (Q key: ch 3 section)"
+ },
+ "42": {
+  "answer": "2 per slate",
+  "basis": "sheet",
+  "loc": "3 Wood and slate, Slate"
+ },
+ "43": {
+  "answer": "Unknown, guide silent",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "44": {
+  "answer": "Tilts the starter course so butts sit at the roof incline",
+  "basis": "sheet",
+  "loc": "4 Tile / 3 Slate (cant strip keys)"
+ },
+ "45": {
+  "answer": "Unknown, guide gives batten sizes and spacing only",
+  "basis": "guess",
+  "loc": "4 Tile, Battens (partial)"
+ }
+}

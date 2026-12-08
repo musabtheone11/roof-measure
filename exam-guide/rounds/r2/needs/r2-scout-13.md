@@ -1,0 +1,6 @@
+- blocked host: red-seal.ca
+- blocked host: tradesecrets.alberta.ca
+- blocked host: www.gov.mb.ca
+- blocked host: continuingeducation.bnpmedia.com
+- blocked host: www.buildingenclosureonline.com
+- https://tradesecrets.alberta.ca/SOURCES/PDFS/exams/011_exams/011_exam_1_t3.pdf: Alberta roofer theory exam, metal flashing section, may include key, host blocked here

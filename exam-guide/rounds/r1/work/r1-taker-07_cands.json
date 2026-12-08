@@ -1,0 +1,502 @@
+[
+{
+"n": 1,
+"q": "Which Florida state agency oversees licensing for certified roofing contractors (CCC)?",
+"choices": [
+"Florida Department of Transportation",
+"Department of Business and Professional Regulation (DBPR) through the Construction Industry Licensing Board (CILB)",
+"Florida Department of Health",
+"Florida Department of Revenue"
+]
+},
+{
+"n": 2,
+"q": "Under Florida Statute 489, what is the designation for a Certified Roofing Contractor license?",
+"choices": [
+"CGC",
+"CCC",
+"CBC",
+"CRC"
+]
+},
+{
+"n": 3,
+"q": "What is the minimum passing score required on each portion of the Florida CCC roofing contractor exam?",
+"choices": [
+"60%",
+"65%",
+"70%",
+"75%"
+]
+},
+{
+"n": 4,
+"q": "What is the difference between a Certified and a Registered roofing contractor in Florida?",
+"choices": [
+"Certified contractors can only work in one county",
+"Registered contractors hold a statewide license",
+"Certified contractors hold a statewide license; Registered contractors hold a local license",
+"There is no difference; both are statewide"
+]
+},
+{
+"n": 5,
+"q": "According to the Florida Building Code (FBC), what is the minimum roof slope for asphalt shingles?",
+"choices": [
+"1:12",
+"2:12",
+"4:12",
+"6:12"
+]
+},
+{
+"n": 6,
+"q": "In Florida's High-Velocity Hurricane Zone (HVHZ), which counties are included?",
+"choices": [
+"Miami-Dade, Broward, and Palm Beach Counties",
+"Miami-Dade and Broward Counties only",
+"All coastal counties from Key West to Jacksonville",
+"Monroe, Miami-Dade, Broward, and Palm Beach Counties"
+]
+},
+{
+"n": 7,
+"q": "What type of roofing system uses multiple layers of bitumen and reinforcing fabrics?",
+"choices": [
+"Single-ply membrane",
+"Built-up roofing (BUR)",
+"Metal standing seam",
+"Concrete tile"
+]
+},
+{
+"n": 8,
+"q": "What is the primary purpose of a roof cricket (saddle)?",
+"choices": [
+"To increase attic ventilation",
+"To divert water away from chimneys and other roof penetrations",
+"To add structural support to the ridge",
+"To secure roof tiles during hurricanes"
+]
+},
+{
+"n": 9,
+"q": "Under the 8th Edition Florida Building Code, how must underlayment for an HVHZ reroof be selected?",
+"choices": [
+"Use 15-pound asphalt-saturated felt only",
+"Use 30-pound asphalt-saturated felt only",
+"Use an underlayment system permitted by FBC Section 1518.2 and the applicable product approval",
+"Use any synthetic sheet, even if it is not listed or approved"
+]
+},
+{
+"n": 10,
+"q": "What is the OSHA fall protection height trigger for roofing work on low-slope roofs?",
+"choices": [
+"4 feet",
+"6 feet",
+"10 feet",
+"15 feet"
+]
+},
+{
+"n": 11,
+"q": "How is the basic design wind speed for a Florida roofing project determined under the FBC?",
+"choices": [
+"Use 90 mph everywhere in the state",
+"Use the applicable FBC wind-speed map for the site's location and risk category",
+"Use 130 mph everywhere outside the HVHZ",
+"Use 180 mph for every Florida building"
+]
+},
+{
+"n": 12,
+"q": "Which type of single-ply roofing membrane is classified as a thermoset?",
+"choices": [
+"TPO (Thermoplastic Polyolefin)",
+"PVC (Polyvinyl Chloride)",
+"EPDM (Ethylene Propylene Diene Monomer)",
+"KEE (Ketone Ethylene Ester)"
+]
+},
+{
+"n": 13,
+"q": "What controls the permitted weather exposure for a three-tab asphalt shingle course?",
+"choices": [
+"A universal 4-inch code rule",
+"The shingle's product approval and manufacturer installation instructions",
+"A universal 5-5/8-inch code rule",
+"A universal 6-inch code rule"
+]
+},
+{
+"n": 14,
+"q": "What is the primary advantage of a modified bitumen roofing system over traditional BUR?",
+"choices": [
+"Lower material cost",
+"No need for gravel surfacing and improved flexibility at low temperatures",
+"Higher fire resistance rating",
+"Unlimited lifespan without maintenance"
+]
+},
+{
+"n": 15,
+"q": "According to OSHA, how far must a portable ladder used for roof access extend above the upper landing when no equivalent grab device is provided?",
+"choices": [
+"2 feet",
+"3 feet",
+"4 feet",
+"5 feet"
+]
+},
+{
+"n": 16,
+"q": "When installing concrete roof tiles in Florida's HVHZ, what controls the permitted attachment method?",
+"choices": [
+"Foam adhesive is always the only permitted method",
+"The approved tile-system product approval and the attachment needed for the calculated design pressures",
+"Self-adhering strips are always sufficient for every tile",
+"Wire ties to battens are always the only permitted method"
+]
+},
+{
+"n": 17,
+"q": "What written notice must a Florida contractor include in an agreement or contract for residential work whose labor and materials exceed $2,500?",
+"choices": [
+"A performance bond",
+"The statutory Florida Homeowners' Construction Recovery Fund notice",
+"A letter of credit from a bank",
+"An architect's certification"
+]
+},
+{
+"n": 18,
+"q": "What is the minimum slope for a standing seam metal roof according to the FBC?",
+"choices": [
+"1/4:12",
+"1/2:12",
+"3:12",
+"4:12"
+]
+},
+{
+"n": 19,
+"q": "In Florida, what is the penalty for contracting without a license under F.S. 489?",
+"choices": [
+"A written warning for the first offense",
+"A civil fine of up to $500",
+"A first-degree misdemeanor (up to $1,000 fine and/or 1 year in jail); repeat offense is a third-degree felony",
+"Automatic permanent ban from licensure"
+]
+},
+{
+"n": 20,
+"q": "What is the purpose of a roof assembly wind uplift test per FM 4474 or UL 580?",
+"choices": [
+"To measure thermal insulation value",
+"To determine the resistance of the roof assembly to negative (uplift) wind pressure",
+"To test fire resistance of roofing materials",
+"To evaluate waterproofing of the membrane"
+]
+},
+{
+"n": 21,
+"q": "Which type of modified bitumen membrane uses styrene-butadiene-styrene polymer for modification?",
+"choices": [
+"APP (atactic polypropylene)",
+"SBS (styrene-butadiene-styrene)",
+"BUR (built-up roofing)",
+"EPDM (ethylene propylene diene monomer)"
+]
+},
+{
+"n": 22,
+"q": "What application method is typically used for APP modified bitumen membranes?",
+"choices": [
+"Cold-adhesive bonding",
+"Hot asphalt mopping",
+"Torch application",
+"Self-adhering peel-and-stick"
+]
+},
+{
+"n": 23,
+"q": "ASTM D6162 governs which modified bitumen membrane product?",
+"choices": [
+"APP torch-applied cap sheets",
+"SBS-modified bitumen sheets using a combination of reinforcements",
+"APP granule-surfaced cap sheets",
+"SBS self-adhering base sheets"
+]
+},
+{
+"n": 24,
+"q": "What ASTM standard covers APP torch-applied granule-surfaced cap sheets?",
+"choices": [
+"ASTM D6163",
+"ASTM D6164",
+"ASTM D6222",
+"ASTM D4601"
+]
+},
+{
+"n": 25,
+"q": "What ASTM standard governs asphalt-coated glass fiber base sheets used under modified bitumen systems?",
+"choices": [
+"ASTM D6162",
+"ASTM D4601",
+"ASTM D6223",
+"ASTM D6164"
+]
+},
+{
+"n": 26,
+"q": "What NRCA certification is required before applying torch-applied modified bitumen membranes?",
+"choices": [
+"NRCA CertifiedPro",
+"NRCA CERTA (Certified Roofing Torch Applicator)",
+"OSHA 30-Hour Construction",
+"FM Global Approved Installer"
+]
+},
+{
+"n": 27,
+"q": "How long must a fire watch be maintained after torch work is completed on a modified bitumen roof?",
+"choices": [
+"30 minutes",
+"1 hour",
+"2 hours",
+"4 hours"
+]
+},
+{
+"n": 28,
+"q": "What is the minimum ambient temperature requirement for heat-welding seams on APP modified bitumen membranes?",
+"choices": [
+"0\u00b0F (\u221218\u00b0C)",
+"12\u00b0F (\u221211\u00b0C)",
+"32\u00b0F (0\u00b0C)",
+"40\u00b0F (4\u00b0C)"
+]
+},
+{
+"n": 29,
+"q": "In a two-ply modified bitumen assembly, what is the role of the base sheet (ply sheet)?",
+"choices": [
+"Provide the UV-resistant, weather-exposed surface",
+"Act as the vapor retarder above the structural deck",
+"Provide the first layer of waterproofing and a substrate for the cap sheet",
+"Serve as the primary fire-rated barrier under code"
+]
+},
+{
+"n": 30,
+"q": "What granulated surface is typically found on the exposed cap sheet of an SBS or APP modified bitumen system?",
+"choices": [
+"Ceramic-coated mineral granules",
+"Smooth bitumen coating",
+"Sand-surfaced film",
+"Aluminum foil facing"
+]
+},
+{
+"n": 31,
+"q": "Hot asphalt used in SBS modified bitumen mop-applied systems should be maintained at what kettle temperature range?",
+"choices": [
+"300\u2013350\u00b0F (149\u2013177\u00b0C)",
+"350\u2013400\u00b0F (177\u2013204\u00b0C)",
+"450\u2013500\u00b0F (232\u2013260\u00b0C)",
+"550\u2013600\u00b0F (288\u2013316\u00b0C)"
+]
+},
+{
+"n": 32,
+"q": "Which OSHA standard primarily governs fall protection requirements for roofing workers?",
+"choices": [
+"29 CFR 1926 Subpart M",
+"29 CFR 1926 Subpart P",
+"29 CFR 1910 Subpart D",
+"29 CFR 1926 Subpart Q"
+]
+},
+{
+"n": 33,
+"q": "What is the purpose of a base flashing in a modified bitumen roofing system?",
+"choices": [
+"To provide additional drainage capacity at the eave",
+"To seal the vertical transition from the roof membrane to a wall or curb",
+"To protect insulation boards from UV degradation",
+"To mechanically fasten the cap sheet at perimeter edges"
+]
+},
+{
+"n": 34,
+"q": "Counter flashings are typically made of which material and serve what purpose?",
+"choices": [
+"Modified bitumen; they extend the base flashing up the wall",
+"Metal; they cap and protect the top edge of the base flashing",
+"EPDM; they bridge the gap between the roof and wall",
+"Fiberglass; they reinforce the base flashing at parapet walls"
+]
+},
+{
+"n": 35,
+"q": "ANSI/SPRI ES-1 establishes requirements for which roofing component?",
+"choices": [
+"Drainage sumps and overflow scuppers",
+"Edge metal fascia, coping, and gravel stop systems",
+"Rooftop HVAC equipment curbs",
+"Modified bitumen seam strength testing"
+]
+},
+{
+"n": 36,
+"q": "What is the primary hazard that makes asphalt kettle safety critical on a modified bitumen roofing project?",
+"choices": [
+"Excessive weight loading on the roof deck",
+"Volatile fume release and fire risk from overheated asphalt",
+"Slippery surfaces created by asphalt spills",
+"Noise levels that exceed OSHA hearing protection thresholds"
+]
+},
+{
+"n": 37,
+"q": "FM Global wind uplift standards FM 1-29 and FM 1-49 pertain to which aspect of a modified bitumen roofing system?",
+"choices": [
+"Fire resistance ratings of modified bitumen assemblies",
+"Wind uplift performance of insulation and membrane attachment",
+"Hail impact resistance classifications",
+"Thermal resistance (R-value) requirements for roofing insulation"
+]
+},
+{
+"n": 38,
+"q": "What is the function of a cover board in a modified bitumen roofing assembly?",
+"choices": [
+"To serve as the finished interior ceiling surface",
+"To protect foam insulation from torch heat and provide a firm substrate for the membrane",
+"To provide structural spanning capability across joists",
+"To act as the primary drainage layer under the membrane"
+]
+},
+{
+"n": 39,
+"q": "When installing modified bitumen membrane at a roof drain, what detail is critical to prevent water backup?",
+"choices": [
+"Stripping the membrane back 12 inches from the drain bowl",
+"Installing a secondary (overflow) drain at the same elevation as the primary drain",
+"Extending the membrane beneath the drain flange and securing with the clamping ring",
+"Coating the drain bowl with asphaltic primer before the membrane is installed"
+]
+},
+{
+"n": 40,
+"q": "What minimum PPE is required when working with hot asphalt (mopping) on a modified bitumen roof?",
+"choices": [
+"Hard hat and steel-toed boots only",
+"Heat-resistant gloves, long sleeves, safety glasses, and appropriate footwear",
+"Full chemical-resistant suit and SCBA respirator",
+"Only a standard construction vest and hard hat per OSHA general requirements"
+]
+},
+{
+"n": 41,
+"q": "What is the minimum thickness of OSB decking required by NRCA and IRC for steep-slope asphalt shingle applications?",
+"choices": [
+"7/16-inch span-rated OSB",
+"3/8-inch OSB",
+"1/2-inch OSB",
+"5/8-inch OSB"
+]
+},
+{
+"n": 42,
+"q": "Which underlayment standard specifies the requirements for Type II (heavyweight #30) felt used beneath asphalt shingles?",
+"choices": [
+"ASTM D226 Type II",
+"ASTM D1970",
+"ASTM D4869",
+"ASTM D6757"
+]
+},
+{
+"n": 43,
+"q": "According to ASTM D1970, self-adhering polymer-modified bituminous sheet (ice and water shield) must be applied at which locations on a steep-slope roof?",
+"choices": [
+"Eaves, valleys, and all penetrations in cold climates",
+"Only at ridge vents and hip caps",
+"Entire deck surface in all climates",
+"Only on north-facing slopes"
+]
+},
+{
+"n": 44,
+"q": "Drip edge should be installed at the eave in what sequence relative to the underlayment?",
+"choices": [
+"Drip edge first (under the underlayment) at the eave",
+"Underlayment first, then drip edge over it at the eave",
+"Drip edge installed over underlayment at both eave and rake",
+"Drip edge is not required at the eave, only at the rake"
+]
+},
+{
+"n": 45,
+"q": "What is the primary purpose of a starter strip course at the eave of an asphalt shingle roof?",
+"choices": [
+"To seal the eave edge and provide backing for the first course of shingles",
+"To add a decorative border along the fascia",
+"To increase the total thickness at the ridge",
+"To replace the drip edge at the eave"
+]
+},
+{
+"n": 46,
+"q": "When installing a 3-tab asphalt shingle in standard conditions, where should the nails be placed according to NRCA nailing zone guidelines?",
+"choices": [
+"In the nail zone just above the adhesive strip, below the top of the cut-out slots",
+"Along the top edge of the shingle to minimize splitting",
+"1 inch above the butt edge for maximum holding power",
+"Through the adhesive strip to seal the nail heads"
+]
+},
+{
+"n": 47,
+"q": "What is the key difference between 'low-nailing' and 'high-nailing' on laminated asphalt shingles?",
+"choices": [
+"Low-nailing places fasteners in the manufacturer's nail zone for optimal wind resistance; high-nailing places fasteners above the nail zone, reducing wind uplift resistance",
+"Low-nailing is used on low-slope roofs; high-nailing is used on steep-slope roofs",
+"High-nailing penetrates more shingle layers and is preferred by NRCA",
+"Low-nailing is a defective installation that voids manufacturer warranties"
+]
+},
+{
+"n": 48,
+"q": "In a high-wind zone (130+ mph design speed), how many nails per shingle does NRCA recommend for standard laminated asphalt shingles?",
+"choices": [
+"6 nails per shingle",
+"4 nails per shingle",
+"2 nails per shingle",
+"8 nails per shingle"
+]
+},
+{
+"n": 49,
+"q": "What is the standard exposure for a 3-tab asphalt shingle with a 36-inch-long tab section?",
+"choices": [
+"5 inches",
+"6 inches",
+"4 inches",
+"7 inches"
+]
+},
+{
+"n": 50,
+"q": "The minimum offset (horizontal stagger) between vertical joints in adjacent courses of asphalt shingles should be at least:",
+"choices": [
+"5 to 6 inches",
+"1 to 2 inches",
+"12 inches",
+"Equal to one full tab width (12 inches for 3-tab)"
+]
+}
+]

@@ -1,0 +1,502 @@
+[
+{
+"n": 1,
+"q": "NC dollar threshold above which a roofing license is required",
+"choices": [
+"$10,000",
+"$20,000",
+"$30,000",
+"$50,000"
+]
+},
+{
+"n": 7,
+"q": "NC lien law: what must a subcontractor do to preserve lien rights?",
+"choices": [
+"Nothing \u2014 lien rights are automatic",
+"Serve a Notice to Lien Agent within 15 days of first furnishing labor or materials",
+"File a lawsuit within 30 days",
+"Register with the NC Secretary of State"
+]
+},
+{
+"n": 8,
+"q": "Role of the Lien Agent on NC construction projects",
+"choices": [
+"To approve building permits",
+"To serve as a central clearinghouse for lien notices from subcontractors and suppliers",
+"To inspect completed roofing work",
+"To manage payroll for contractors"
+]
+},
+{
+"n": 9,
+"q": "NC deadline to file claim of lien after last furnishing",
+"choices": [
+"30 days",
+"60 days",
+"120 days",
+"1 year"
+]
+},
+{
+"n": 10,
+"q": "OSHA trigger height for fall protection in roofing",
+"choices": [
+"4 feet",
+"6 feet",
+"10 feet",
+"15 feet"
+]
+},
+{
+"n": 11,
+"q": "Steep roof fall protection when guardrails and nets are infeasible",
+"choices": [
+"No protection needed on steep slopes",
+"Personal fall arrest system (PFAS)",
+"Warning line system alone",
+"Safety monitor system alone"
+]
+},
+{
+"n": 12,
+"q": "Minimum strength of personal fall arrest anchorage per worker",
+"choices": [
+"1,000 pounds per worker",
+"2,500 pounds per worker",
+"5,000 pounds per worker",
+"10,000 pounds per worker"
+]
+},
+{
+"n": 13,
+"q": "OSHA guardrail top rail height",
+"choices": [
+"30 inches",
+"36 inches",
+"42 inches (+/- 3 inches)",
+"48 inches"
+]
+},
+{
+"n": 14,
+"q": "OSHA standard number for scaffolds",
+"choices": [
+"29 CFR 1926.451",
+"29 CFR 1926.501",
+"29 CFR 1910.134",
+"29 CFR 1926.652"
+]
+},
+{
+"n": 15,
+"q": "Required ladder extension above roof edge",
+"choices": [
+"12 inches",
+"24 inches",
+"36 inches (3 feet)",
+"48 inches"
+]
+},
+{
+"n": 16,
+"q": "Proper extension ladder setup angle ratio",
+"choices": [
+"A 1:4 ratio (1 foot out for every 4 feet of height)",
+"A 1:2 ratio (1 foot out for every 2 feet of height)",
+"The ladder should be vertical",
+"Any angle the worker prefers"
+]
+},
+{
+"n": 17,
+"q": "Standard requiring Safety Data Sheets on roofing jobs",
+"choices": [
+"29 CFR 1926.59 (HazCom)",
+"29 CFR 1926.451",
+"29 CFR 1926.501",
+"29 CFR 1926.251"
+]
+},
+{
+"n": 18,
+"q": "Fire extinguisher class for hot-applied roofing",
+"choices": [
+"Class A (ordinary combustibles) only",
+"Class B (flammable liquids) rated extinguisher",
+"Class C (electrical) only",
+"No fire extinguisher is required"
+]
+},
+{
+"n": 19,
+"q": "Maximum kettle heating temperature for BUR asphalt",
+"choices": [
+"325\u00b0F",
+"400\u00b0F",
+"500\u00b0F (never exceeding the flash point)",
+"600\u00b0F"
+]
+},
+{
+"n": 20,
+"q": "PPE for handling hot bitumen",
+"choices": [
+"Safety glasses only",
+"Long sleeves, long pants, gloves, face shield or safety goggles, and heat-resistant boots",
+"No PPE is required for experienced roofers",
+"Hard hat only"
+]
+},
+{
+"n": 21,
+"q": "Purpose of pattern development in sheet metal",
+"choices": [
+"To create decorative designs",
+"To create flat templates that can be bent or formed into three-dimensional duct and fitting shapes",
+"To test metal strength",
+"To calculate material costs"
+]
+},
+{
+"n": 24,
+"q": "Purpose of a Pittsburgh lock seam",
+"choices": [
+"To connect duct to a diffuser",
+"To mechanically join two edges of sheet metal to form a longitudinal seam on rectangular duct",
+"To attach insulation",
+"To measure duct dimensions"
+]
+},
+{
+"n": 25,
+"q": "Soldering type used on sheet metal ductwork",
+"choices": [
+"Hard soldering (brazing)",
+"Soft soldering using tin-lead or lead-free solder",
+"Welding",
+"Adhesive bonding"
+]
+},
+{
+"n": 26,
+"q": "Use of parallel line pattern development",
+"choices": [
+"Developing patterns for tapered fittings",
+"Developing patterns for rectangular duct and fittings with parallel elements",
+"Measuring duct air pressure",
+"Calculating duct weight"
+]
+},
+{
+"n": 28,
+"q": "What the SMACNA standard is used for",
+"choices": [
+"Employee training requirements",
+"Design, fabrication, and installation standards for HVAC duct systems",
+"Marketing guidelines",
+"Financial reporting standards"
+]
+},
+{
+"n": 29,
+"q": "Purpose of flux in soldering",
+"choices": [
+"To cool the solder joint",
+"To clean the metal surface and prevent oxidation so solder can flow and bond properly",
+"To harden the solder",
+"To change the solder color"
+]
+},
+{
+"n": 30,
+"q": "Difference between brazing and soldering",
+"choices": [
+"They are the same process",
+"Brazing uses filler metal that melts above 840\u00b0F; soldering uses filler metal that melts below 840\u00b0F",
+"Brazing is done with electricity; soldering is done with gas",
+"Brazing is only for copper; soldering is only for steel"
+]
+},
+{
+"n": 33,
+"q": "Use of radial line pattern development",
+"choices": [
+"Developing patterns for rectangular ducts only",
+"Developing patterns for tapered or conical shapes like round tapers and cones",
+"Measuring duct air velocity",
+"Calculating material weight"
+]
+},
+{
+"n": 35,
+"q": "Meaning of gauge for sheet metal",
+"choices": [
+"A measuring instrument",
+"A standardized number indicating the thickness of the sheet metal \u2014 lower gauge means thicker metal",
+"The width of the sheet",
+"The length of the sheet"
+]
+},
+{
+"n": 36,
+"q": "Purpose of a drive cleat",
+"choices": [
+"To connect the duct to the fan",
+"To mechanically join two sections of rectangular duct together at a transverse joint",
+"To seal round duct joints",
+"To support duct from the ceiling"
+]
+},
+{
+"n": 39,
+"q": "What is the triangulation method of pattern development?",
+"choices": [
+"A method using only right triangles",
+"A method that divides irregular surfaces into triangles to determine true lengths for pattern layout",
+"A method for measuring duct airflow",
+"A method for calculating duct weight"
+]
+},
+{
+"n": 42,
+"q": "Manual used alongside NRCA for architectural flashing",
+"choices": [
+"ASHRAE Fundamentals Handbook",
+"SMACNA Architectural Sheet Metal Manual",
+"ICC International Building Code",
+"AISI Cold-Formed Steel Design Manual"
+]
+},
+{
+"n": 43,
+"q": "Minimum recommended copper flashing weight per square foot",
+"choices": [
+"12 oz",
+"16 oz",
+"20 oz",
+"24 oz"
+]
+},
+{
+"n": 44,
+"q": "Common aluminum flashing thickness for architectural use",
+"choices": [
+"0.019 in (approx. 26 gauge)",
+"0.032 in (approx. 20 gauge)",
+"0.050 in (approx. 16 gauge)",
+"0.125 in (1/8 in plate)"
+]
+},
+{
+"n": 46,
+"q": "Aluminum thermal expansion per 100 ft per 100\u00b0F",
+"choices": [
+"0.9 in",
+"1.1 in",
+"1.4 in",
+"1.8 in"
+]
+},
+{
+"n": 48,
+"q": "Edge treatment that removes sharp edges and adds rigidity",
+"choices": [
+"Wire edge",
+"Hemmed edge",
+"Flanged edge",
+"Notched edge"
+]
+},
+{
+"n": 51,
+"q": "Metal pairing to avoid because copper corrodes aluminum",
+"choices": [
+"Copper and stainless steel",
+"Copper and galvanized steel",
+"Copper and aluminum",
+"Aluminum and galvanized steel"
+]
+},
+{
+"n": 52,
+"q": "Why copper must not be upslope of galvanized gutters",
+"choices": [
+"Copper expands more than galvanized steel and will buckle the gutter",
+"Copper runoff water carries copper ions that accelerate corrosion of the galvanized coating",
+"Copper is heavier and will cause the galvanized steel to deflect",
+"Copper flashing is not compatible with gutter systems and must be installed separately"
+]
+},
+{
+"n": 54,
+"q": "Soldering versus sealant for joining copper flashings",
+"choices": [
+"Solder creates a rigid, permanent, watertight metallic bond; sealant provides a flexible, maintenance-requiring joint",
+"Sealant is stronger than solder under shear loads",
+"Soldering can only be used on aluminum and galvanized steel",
+"Sealants are prohibited by NRCA for all flashing applications"
+]
+},
+{
+"n": 56,
+"q": "ANSI/SPRI standard for edge metal wind resistance",
+"choices": [
+"ANSI/SPRI RP-4",
+"ANSI/SPRI ES-1",
+"ANSI/SPRI VF-1",
+"ASTM E1592"
+]
+},
+{
+"n": 57,
+"q": "Primary function of gravel stop on low-slope BUR",
+"choices": [
+"To anchor the roof membrane to the structural deck",
+"To retain gravel ballast and provide a finished edge termination for the roofing system",
+"To allow rainwater to drain away from the wall face",
+"To connect the roofing membrane to the coping on the parapet wall"
+]
+},
+{
+"n": 58,
+"q": "Minimum open W-valley width on shingle roof",
+"choices": [
+"12 in",
+"18 in",
+"24 in",
+"36 in"
+]
+},
+{
+"n": 59,
+"q": "Function of kickout diverter flashing at wall",
+"choices": [
+"To anchor the step flashing to the wall framing",
+"To divert water away from the wall face and into the gutter at the end of a step-flashing run",
+"To cover the gap between the fascia and the first course of shingles",
+"To provide a drip edge at the bottom of a dormer sidewall"
+]
+},
+{
+"n": 60,
+"q": "Step flashing versus counterflashing relationship at sidewall",
+"choices": [
+"Step flashing laps over counterflashing and is exposed on the face",
+"Counterflashing laps down over the top of the step flashing, concealing the step flashing's upper edge",
+"Step flashing and counterflashing are soldered together to form a single watertight unit",
+"Counterflashing is nailed through the step flashing into the wall framing"
+]
+},
+{
+"n": 66,
+"q": "Nevada maximum residential deposit under NRS 624.630",
+"choices": [
+"5% or $500, whichever is less",
+"10% or $1,000, whichever is less",
+"15% or $1,500, whichever is less",
+"25% of total contract value"
+]
+},
+{
+"n": 69,
+"q": "Fall protection height for low-slope roofing work",
+"choices": [
+"4 feet",
+"6 feet",
+"10 feet",
+"15 feet"
+]
+},
+{
+"n": 70,
+"q": "Warning line distance from roof edge",
+"choices": [
+"4 feet from the edge",
+"6 feet from the edge",
+"10 feet from the edge",
+"15 feet from the edge"
+]
+},
+{
+"n": 71,
+"q": "Maximum free-fall distance for personal fall arrest",
+"choices": [
+"4 feet",
+"6 feet",
+"8 feet",
+"10 feet"
+]
+},
+{
+"n": 72,
+"q": "OSHA maximum rung spacing on portable ladders",
+"choices": [
+"10 inches",
+"12 inches",
+"14 inches",
+"16 inches"
+]
+},
+{
+"n": 73,
+"q": "Ladder extension above roof edge for access",
+"choices": [
+"2 feet",
+"3 feet",
+"4 feet",
+"5 feet"
+]
+},
+{
+"n": 74,
+"q": "Extension ladder angle ratio base to height",
+"choices": [
+"1:2 ratio (base to height)",
+"1:3 ratio (base to height)",
+"1:4 ratio (base to height)",
+"1:5 ratio (base to height)"
+]
+},
+{
+"n": 75,
+"q": "Hot asphalt temperature requiring burn protection",
+"choices": [
+"Above 200\u00b0F",
+"Above 300\u00b0F",
+"Above 400\u00b0F",
+"Above 500\u00b0F"
+]
+},
+{
+"n": 76,
+"q": "Fire extinguisher class for hot asphalt roofing",
+"choices": [
+"Class A only",
+"Class B only",
+"Class ABC multipurpose",
+"Class D only"
+]
+},
+{
+"n": 79,
+"q": "Minimum slope for standard shingles without special underlayment",
+"choices": [
+"1:12",
+"2:12",
+"4:12",
+"6:12"
+]
+},
+{
+"n": 80,
+"q": "Nails per shingle in high-wind areas",
+"choices": [
+"4 nails",
+"5 nails",
+"6 nails",
+"8 nails"
+]
+}
+]

@@ -1,0 +1,315 @@
+[
+ {
+  "ref": "r1-taker-38-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "SMACNA p.8.22 pitch pan; source_index",
+  "note": "Only rule found: pan 2 in larger than support. No 10 x 6 or 6 x 6 size table."
+ },
+ {
+  "ref": "r1-r1-taker-64-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC tabs sheet; R200/R201 notes",
+  "note": "IRC wall WRB lap rule; not in the 11 roofing books or FBC roof chapter."
+ },
+ {
+  "ref": "r1-taker-44-21",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC tabs sheet 1507.2.9.3",
+  "note": "FBC: eave drip edge extends 1/2 in below sheathing, 2 in back. Key's 1/4 in is IRC."
+ },
+ {
+  "ref": "r1-r1-taker-11-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 29 CFR 1903.2(a)(1)",
+  "note": "Conspicuous place where notices to employees are customarily posted."
+ },
+ {
+  "ref": "r1-taker-44-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p.293 note; R157 notes",
+  "note": "Surface aggregate page exists but no functions listed in notes I can read."
+ },
+ {
+  "ref": "r1-taker-49-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL exam scope; source_index",
+  "note": "Nevada PSI exam facts; not in Florida books, FBC or OSHA."
+ },
+ {
+  "ref": "r1-r1-taker-11-44",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1910.132(d)(1)-(2)",
+  "note": "Assessment required; the written part is a certification of it.",
+  "corrected_fact": "Before choosing PPE the employer assesses workplace hazards and certifies the assessment in writing (1910.132(d))."
+ },
+ {
+  "ref": "r1-r1-taker-19-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp.193-198; R116 BUR notes",
+  "note": "No 4-ply, 5-mopping count found in book notes."
+ },
+ {
+  "ref": "r1-taker-23-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Walker's pp.30-34; source_index 1869",
+  "note": "Walker's: home office overhead is G&A, an indirect cost."
+ },
+ {
+  "ref": "r1-r1-taker-48-42",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "SMACNA tabs sheet; R95 notes",
+  "note": "No pattern development or triangulation in R95 notes."
+ },
+ {
+  "ref": "r1-taker-25-50",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL exam scope; Walker's roofing tabs",
+  "note": "Concrete site practice; not in the roofing books, FBC roof chapter or OSHA."
+ },
+ {
+  "ref": "r1-r1-taker-54-51",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.1423(j); 1926.502(d)(15)",
+  "note": "Qualified person, operator informed, no load; 5,000 lb is 502(d)(15)."
+ },
+ {
+  "ref": "r1-taker-34-12",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157, R158, R161 notes",
+  "note": "Contrasting coat colors not found in book notes."
+ },
+ {
+  "ref": "r1-taker-34-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R160 pp.34-37 coating types",
+  "note": "Powder coating not in R160 coating list or other notes."
+ },
+ {
+  "ref": "r1-r1-taker-47-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 is architectural SMACNA; source_index",
+  "note": "Duct leakage formula is SMACNA HVAC, not R95."
+ },
+ {
+  "ref": "r1-r1-taker-43-04",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp.193, 198 notes",
+  "note": "Base/ply/cap structure supported; 3 to 5 plies and felt rule not found."
+ },
+ {
+  "ref": "r1-taker-25-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 insulation notes",
+  "note": "Cavity insulation fill not covered in book notes."
+ },
+ {
+  "ref": "r1-taker-57-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 notes; R157 p.210",
+  "note": "No 3/16 in waterproofing membrane thickness found."
+ },
+ {
+  "ref": "r1-r1-taker-37-29",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov silica-crystalline page",
+  "note": "OSHA: respirable particles at least 100 times smaller than sand.",
+  "corrected_fact": "Respirable silica particles are at least 100 times smaller than sand, too fine to see; they are what reaches the lungs."
+ },
+ {
+  "ref": "r1-r1-taker-28-16",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "RAS 117 sec 4.1 (TAS tabs sheet)",
+  "note": "RAS 117: fasteners penetrate steel deck top flange at least 1/2 in.",
+  "corrected_fact": "On steel deck, insulation fasteners penetrate the top flange at least 1/2 in (RAS 117 4.1)."
+ },
+ {
+  "ref": "r1-r1-taker-36-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.82 expansion joint notes",
+  "note": "Only design factors found; no 100 to 150 ft spacing."
+ },
+ {
+  "ref": "r1-r1-taker-42-35",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p.355; R161 sealant notes",
+  "note": "STP sealant properties not found in book notes."
+ },
+ {
+  "ref": "r1-taker-44-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159 notes",
+  "note": "Nailer deck between insulation layers not found."
+ },
+ {
+  "ref": "r1-r1-taker-26-13",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R159 p.426; R160 pp.34-37",
+  "note": "Fluoropolymer is the premium long-life finish vs siliconized polyester."
+ },
+ {
+  "ref": "r1-r1-taker-09-45",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov CPL 02-00-124",
+  "note": "Four types: creating, exposing, correcting, controlling."
+ },
+ {
+  "ref": "r1-r1-taker-11-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov CPL 02-00-124",
+  "note": "Creating employer citable even if only others' employees exposed."
+ },
+ {
+  "ref": "r1-r1-taker-26-03",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.752(a)",
+  "note": "Notice: concrete/mortar at 75% design strength or enough; anchor bolt changes per 755(b).",
+  "corrected_fact": "Before steel erection the controlling contractor gives written notice: footing concrete at 75% design strength or enough, anchor bolt repairs done per 1926.755(b)."
+ },
+ {
+  "ref": "r1-r1-taker-36-24",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157, R160 vapor notes",
+  "note": "50 perm gypsum value not found in book notes."
+ },
+ {
+  "ref": "r1-r1-taker-36-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161, R160 notes",
+  "note": "Rainscreen not found in book notes."
+ },
+ {
+  "ref": "r1-r1-taker-18-16",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "RAS 117 sec 4.1 (TAS tabs sheet)",
+  "note": "RAS 117: fasteners penetrate steel deck top flange at least 1/2 in.",
+  "corrected_fact": "Fasteners to steel deck penetrate the top flange at least 1/2 in (RAS 117 4.1)."
+ },
+ {
+  "ref": "r1-r1-taker-12-01",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes; OSHA NSC tabs",
+  "note": "Body resistance and mA values not found."
+ },
+ {
+  "ref": "r1-r1-taker-60-41",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 pp.86, 130",
+  "note": "Dew-point calc and condensation drive vapor retarder use."
+ },
+ {
+  "ref": "r1-taker-57-31",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 pp.13-14; explained guide",
+  "note": "Valley jack runs valley to ridge."
+ },
+ {
+  "ref": "r1-r1-taker-21-16",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Arch metal flashing p.45-47; FBC 1507.2.2",
+  "note": "Steep-slope over 3:12 per NRCA."
+ },
+ {
+  "ref": "r1-r1-taker-53-48",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Arithmetic; Walker's pp.30-34",
+  "note": "9,000 / 0.75 = 12,000 checks."
+ },
+ {
+  "ref": "r1-r1-taker-22-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 ch.15 (summary only)",
+  "note": "Fetch summary: 1507.2.8.2 ice barrier Reserved; not read verbatim."
+ },
+ {
+  "ref": "r1-r1-taker-09-20",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov OSH Act complete text sec 2(b)",
+  "note": "Assure safe and healthful working conditions for every working man and woman."
+ },
+ {
+  "ref": "r1-r1-taker-36-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157, R116 notes",
+  "note": "Three generic groups not found; R157 lists BUR, mod bit, single-ply, liquid."
+ },
+ {
+  "ref": "r1-r1-taker-19-41",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Arch metal flashing p.45-47; 1926.500(b)",
+  "note": "Low-slope 3:12 or less; OSHA steep roof over 4:12."
+ },
+ {
+  "ref": "r1-r1-taker-63-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 insulation notes",
+  "note": "Usual placement is between deck and membrane; PMR is not the norm."
+ },
+ {
+  "ref": "r1-r1-taker-17-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 single-ply notes",
+  "note": "Single-ply sheet widths not found in book notes."
+ },
+ {
+  "ref": "r1-taker-61-22",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.194",
+  "note": "Only width supported (36 in or about 1 m); ID tips not found."
+ },
+ {
+  "ref": "r1-r1-taker-37-14",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.1153(d)(2)(iv)",
+  "note": "Reassess on changes that may add exposure at or above action level."
+ },
+ {
+  "ref": "r1-r1-taker-12-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "osha.gov 1910.333(b)(2)(iv)(B)",
+  "note": "OSHA requires before/after meter check only over 600 V; not in books."
+ }
+]

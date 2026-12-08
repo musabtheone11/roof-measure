@@ -1,0 +1,227 @@
+{
+ "46": {
+  "answer": "Heavy duty, 75 psf; 4 times the load safety factor",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Scaffolds (Subpart L) practice list: 75 psf = heavy-duty; 4x"
+ },
+ "47": {
+  "answer": "Prohibited; legs on base plates with mudsills on firm foundation",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, practice list: cinder blocks prohibited"
+ },
+ "48": {
+  "answer": "Ties once height exceeds 4x base width (16 ft); then every 26 ft vertically",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Scaffolds: ties rule 4x base, 26 ft when wider than 3 ft"
+ },
+ "49": {
+  "answer": "Plank ends at least 6 in over support; planks over 10 ft may overhang 18 in max",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Scaffolds: planks overhang 6 to 12 in, 18 in if over 10 ft"
+ },
+ "50": {
+  "answer": "Fully planked, gaps 1 in max, platform 18 in wide min, deflection 1/60 of span",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Scaffolds and min/max keys"
+ },
+ "51": {
+  "answer": "No; never climb cross braces; provide ladders, stair towers or ladder stands",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Scaffolds: Access"
+ },
+ "52": {
+  "answer": "Both a personal fall arrest system and a guardrail, lifeline on independent anchor",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Scaffolds: suspension scaffolds"
+ },
+ "53": {
+  "answer": "Top rail if cross at 38 to 48 in (with midrail); midrail if cross at 20 to 30 in (with top rail)",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Scaffolds top rail and practice list"
+ },
+ "54": {
+  "answer": "Competent person inspects; only remove ice before work; red tag means do not use",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Scaffolds: inspection, ice, red tag"
+ },
+ "55": {
+  "answer": "A narrow excavation 15 ft or less wide at the bottom",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, min/max keys: max width 15 ft trench"
+ },
+ "56": {
+  "answer": "Able to spot hazards and with authority to fix them or stop work",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, PPE and health: competent person"
+ },
+ "57": {
+  "answer": "Hand digging or vacuum excavation to expose lines, no mechanized digging",
+  "basis": "guess",
+  "loc": "guide silent; only says locate utilities before digging"
+ },
+ "58": {
+  "answer": "Type C",
+  "basis": "guess",
+  "loc": "guide gives Type C for granular only; no cohesive 0.5 tsf cutoff"
+ },
+ "59": {
+  "answer": "Type B",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, practice list: fissured clay 2.0 tsf near highway is Type B"
+ },
+ "60": {
+  "answer": "At least one visual and one manual test",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, min/max keys: minimum tests before classifying soil"
+ },
+ "61": {
+  "answer": "1 horizontal to 1 vertical (45 degrees)",
+  "basis": "sheet",
+  "loc": "Ch 13 OSHA for below-grade work: Type B 1:1"
+ },
+ "62": {
+  "answer": "Shield stands at least 18 in above the ground",
+  "basis": "guess",
+  "loc": "guide gives only the 2 ft dig below shield rule"
+ },
+ "63": {
+  "answer": "No, benching is prohibited in Type C soil",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, practice list: benching prohibited in Type C"
+ },
+ "64": {
+  "answer": "Required at 4 ft deep, within 25 ft of travel",
+  "basis": "sheet",
+  "loc": "Ch 13 OSHA for below-grade work"
+ },
+ "65": {
+  "answer": "2 ft",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, min/max keys and Ch 13 below-grade"
+ },
+ "66": {
+  "answer": "Oxygen at least 19.5% (normal air), flammable gas under 10% LEL, no toxic gas",
+  "basis": "reasoned",
+  "loc": "Ch 13 under 19.5% oxygen is hazardous; 14 practice list flammable 10% LEL"
+ },
+ "67": {
+  "answer": "It does not remove or reduce the hazard; fall prevention comes first",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, practice list: PPE least effective; prevent falls before arresting"
+ },
+ "68": {
+  "answer": "Specialty items such as dielectric or electrical hazard footwear, not ordinary safety-toe boots",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, practice list: employer pays specialty items"
+ },
+ "69": {
+  "answer": "Employer must make sure employee-owned PPE is adequate and maintained",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, practice list: employee-owned PPE"
+ },
+ "70": {
+  "answer": "Class E",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, PPE and health: hard hats"
+ },
+ "71": {
+  "answer": "Gap lets the suspension stretch and absorb impact before the shell hits the head",
+  "basis": "guess",
+  "loc": "guide has no suspension clearance"
+ },
+ "72": {
+  "answer": "Worn over primary eye protection such as goggles",
+  "basis": "guess",
+  "loc": "guide only says eye protection ANSI Z87.1; face shield for asphalt"
+ },
+ "73": {
+  "answer": "2 hours",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, PPE and health: noise table"
+ },
+ "74": {
+  "answer": "88 dBA",
+  "basis": "guess",
+  "loc": "guide has only NRR 31 example; no derating formula"
+ },
+ "75": {
+  "answer": "PR is puncture-resistant sole; EH is electrical hazard rated footwear",
+  "basis": "guess",
+  "loc": "guide mentions EH marking only"
+ },
+ "76": {
+  "answer": "Medical evaluation first",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, practice list: medical evaluation comes first"
+ },
+ "77": {
+  "answer": "APF 10, MUC 250 ppm",
+  "basis": "guess",
+  "loc": "guide lacks half-mask APF table"
+ },
+ "78": {
+  "answer": "Beard breaks the seal so air leaks around the facepiece",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, practice list: bearded worker needs loose-fitting PAPR"
+ },
+ "79": {
+  "answer": "Product identifier, signal word, hazard statements, precautionary statements, supplier, pictograms",
+  "basis": "guess",
+  "loc": "guide lacks label element list"
+ },
+ "80": {
+  "answer": "One signal word only, Danger over Warning",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, practice list: one signal word; Danger signals death or serious injury"
+ },
+ "81": {
+  "answer": "Immediate use by the worker who transferred it, same shift",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, practice list: portable secondary container"
+ },
+ "82": {
+  "answer": "Readily accessible each shift; electronic OK if nothing blocks access",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, PPE and health: SDS copies accessible"
+ },
+ "83": {
+  "answer": "Section 4",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, PPE and health: SDS sections"
+ },
+ "84": {
+  "answer": "GHS category 1 is most severe, the reverse of NFPA 704",
+  "basis": "guess",
+  "loc": "guide lacks GHS versus NFPA scale"
+ },
+ "85": {
+  "answer": "PEL 50 ug/m3, action level 25 ug/m3",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, PPE and health: silica"
+ },
+ "86": {
+  "answer": "Integrated water feed plus APF 10 respirator over 4 hours outdoors",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Table 1 handheld power saw"
+ },
+ "87": {
+  "answer": "Respirator required 30 or more days a year",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, PPE and health: silica medical exam"
+ },
+ "88": {
+  "answer": "Class I",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, PPE and health: asbestos classes"
+ },
+ "89": {
+  "answer": "Blood lead 50 ug/dL",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, PPE and health: lead medical removal"
+ },
+ "90": {
+  "answer": "Heat stroke; call 911 and cool the worker at once",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, practice list: confusion with high temperature is heat stroke"
+ }
+}

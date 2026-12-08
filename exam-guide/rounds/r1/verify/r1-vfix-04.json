@@ -1,0 +1,320 @@
+[
+ {
+  "ref": "r1-r1-taker-15-26",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.1.1 (up.codes summary)",
+  "note": "Summary: shingle-fashion laps 4 in, end laps 6 in; verbatim table not read, recheck."
+ },
+ {
+  "ref": "r1-r1-taker-58-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "osha.gov/struck-by (404); R46 notes",
+  "note": "Focus Four definition not in regs or books; osha.gov page unavailable."
+ },
+ {
+  "ref": "r1-taker-57-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1503.2, 1503.2.1",
+  "note": "Table gives galvanized 0.0179 in (26 ga, G90); corrosion resistant is in 1503.2.1.",
+  "corrected_fact": "Metal flashing must be corrosion resistant; galvanized steel at least 0.0179 in (No. 26 gage, G90) per Table 1503.2 [FBC 1503.2.1]."
+ },
+ {
+  "ref": "r1-taker-10-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes; osha-nsc tabs",
+  "note": "No book or code source defines a struck-by danger zone."
+ },
+ {
+  "ref": "r1-taker-39-07",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA FOM ch. 4; OSH Act 17(d)",
+  "note": "Repeated window is 5 years from prior citation's final order date.",
+  "corrected_fact": "Willful: intentional disregard or plain indifference. Repeated: same or similar violation within 5 years of prior final order. Failure to abate: penalty per day."
+ },
+ {
+  "ref": "r1-r1-taker-46-30",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "SMACNA Table 1-7 (values not in notes)",
+  "note": "Values not in notes; coefficients give about 1.5 in aluminum, 1.1 in copper."
+ },
+ {
+  "ref": "r1-taker-14-46",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E p. 321; R158 Fig. 6-4",
+  "note": "RC&E gives 15 dry mils silicone over SPF; no 20 mil rule found."
+ },
+ {
+  "ref": "r1-r1-taker-36-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p. 82; SMACNA ch. 1",
+  "note": "No 200 ft spacing found; R157 gives design factors only."
+ },
+ {
+  "ref": "r1-taker-62-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src all notes",
+  "note": "No knee wall or purlin rafter-support source found."
+ },
+ {
+  "ref": "r1-taker-57-35",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159 tile notes",
+  "note": "Arris tile not found in any book note."
+ },
+ {
+  "ref": "r1-taker-57-22",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 188 BUR components",
+  "note": "Asphalt is the BUR bitumen and adhesive; softening point not in notes."
+ },
+ {
+  "ref": "r1-taker-38-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src all notes",
+  "note": "Butterfly roof not in any book note."
+ },
+ {
+  "ref": "r1-taker-13-30",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes; ASTM F2413 paywalled",
+  "note": "EH test values not in a free Florida source."
+ },
+ {
+  "ref": "r1-r1-taker-12-21",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(d)",
+  "note": "Reg bans body belts in PFAS from Jan 1, 1998; rationale not in reg text."
+ },
+ {
+  "ref": "r1-taker-40-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926.1053; osha QuickCard unreadable",
+  "note": "Type III 200 lb rating not found in readable OSHA text."
+ },
+ {
+  "ref": "r1-r1-taker-54-27",
+  "kind": "fix",
+  "verdict": "conflict",
+  "src_checked": "29 CFR 1926.1153(k) Dates",
+  "note": "Reg text: obligations from June 23, 2017; OSHA delayed enforcement to Sept 23, 2017.",
+  "corrected_fact": "Silica construction rule 1926.1153: effective June 23, 2016; obligations from June 23, 2017 per (k); enforcement began Sept 23, 2017."
+ },
+ {
+  "ref": "r1-r1-taker-35-28",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src all notes",
+  "note": "EIFS not in any book note; usually a polymer-based finish."
+ },
+ {
+  "ref": "r1-r1-taker-05-06",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Walker's pp. 30 to 32",
+  "note": "Walker's lists home office overhead (G&A) under indirect costs."
+ },
+ {
+  "ref": "r1-r1-taker-63-26",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E, R157 reroofing notes",
+  "note": "No source for these recover drawbacks found."
+ },
+ {
+  "ref": "r1-taker-23-10",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart P App. B, Table B-1, Fig B-1.1",
+  "note": "Matches: 3/4:1 (53 deg); 1/2:1 (63 deg) short term, 12 ft or less."
+ },
+ {
+  "ref": "r1-r1-taker-24-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's pp. 356 to 357",
+  "note": "W-shape naming not in Walker's notes."
+ },
+ {
+  "ref": "r1-r1-taker-46-25",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R160 pp. 51 to 53",
+  "note": "NRCA lists drive cleat and S cleat as separate seams; duct use not covered."
+ },
+ {
+  "ref": "r1-r1-taker-09-16",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1202 Confined space",
+  "note": "Matches the three-part definition."
+ },
+ {
+  "ref": "r1-taker-10-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes; osha-nsc tabs",
+  "note": "No near-miss investigation rule found in books or regs."
+ },
+ {
+  "ref": "r1-r1-taker-04-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FL books and FBC tabs sheets",
+  "note": "Arizona exam passing score is not in Florida books, FBC or OSHA."
+ },
+ {
+  "ref": "r1-r1-taker-64-32",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157, R160 condensation notes",
+  "note": "No source on condensation versus leak patterns found."
+ },
+ {
+  "ref": "r1-r1-taker-24-49",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's pp. 356 to 357",
+  "note": "W-shape naming not in Walker's notes."
+ },
+ {
+  "ref": "r1-r1-taker-36-44",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 355 to 356; R161",
+  "note": "Sealant movement classes not found in notes."
+ },
+ {
+  "ref": "r1-r1-taker-35-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E p. 321; R157 p. 232",
+  "note": "Book lists consistencies and silicone/urethane; not butyl, neoprene, hypalon domes."
+ },
+ {
+  "ref": "r1-r1-taker-64-10",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "SMACNA p. 4.32",
+  "note": "Only a dormer sill detail found; no source for the general claim."
+ },
+ {
+  "ref": "r1-r1-taker-63-15",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.6 (summary); RC&E p. 103",
+  "note": "FBC nails-only rule does not rank longevity factors; RC&E allows staples."
+ },
+ {
+  "ref": "r1-r1-taker-31-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 pp. 473 to 474",
+  "note": "No coating prep sequence found in notes."
+ },
+ {
+  "ref": "r1-taker-23-12",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Table 601 (tabs sheet)",
+  "note": "FBC Building has the same Table 601; in scope."
+ },
+ {
+  "ref": "r1-r1-taker-46-26",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "SMACNA, R160 notes",
+  "note": "Triangulation layout not in any book note."
+ },
+ {
+  "ref": "r1-r1-taker-20-53",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes; osha-nsc tabs",
+  "note": "No lightning work rule found in books or regs."
+ },
+ {
+  "ref": "r1-taker-25-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Walker's pp. 494 to 495; FBC 1502.1",
+  "note": "Walker's: hot roof heat is 93% radiant; FBC defines radiant barrier."
+ },
+ {
+  "ref": "r1-r1-taker-03-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's notes",
+  "note": "Eichleay formula not in any book note."
+ },
+ {
+  "ref": "r1-r1-taker-12-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes; osha-nsc tabs",
+  "note": "Reverse polarity not covered in notes."
+ },
+ {
+  "ref": "r1-r1-taker-02-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 p. 53 (2.6.10)",
+  "note": "R161 gives 85% modified Proctor backfill for bentonite, not 85 to 90."
+ },
+ {
+  "ref": "r1-taker-44-38",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159, FBC tile notes",
+  "note": "No 7:12 batten rule found."
+ },
+ {
+  "ref": "r1-r1-taker-31-24",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 BUR notes",
+  "note": "No extra-ply rule for inside corners found."
+ },
+ {
+  "ref": "r1-r1-taker-32-09",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Walker's pp. 48 to 49 definitions",
+  "note": "Punch List is in Walker's contracting definitions."
+ },
+ {
+  "ref": "r1-taker-59-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E p. 31; R159 notes",
+  "note": "Only 4:12 minimum found; no steep-slope rot claim."
+ },
+ {
+  "ref": "r1-r1-taker-51-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E pp. 190 to 192",
+  "note": "Starter widths not in notes; only 36 in roll and exposure math."
+ },
+ {
+  "ref": "r1-taker-59-21",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "SMACNA p. 11.10; ch. 6",
+  "note": "Snow guards and ice dam details only; no sign list."
+ }
+]

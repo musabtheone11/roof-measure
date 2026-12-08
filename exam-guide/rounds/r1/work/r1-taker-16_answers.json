@@ -1,0 +1,296 @@
+{
+ "9": {
+  "answer": "Built-up roofing (BUR)",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "6 Built-up roofing, What BUR is"
+ },
+ "10": {
+  "answer": "To provide a secondary moisture barrier if shingles are compromised",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "5/2 Underlayment, primary purpose secondary weather barrier"
+ },
+ "11": {
+  "answer": "6 feet",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Fall protection, trigger 6 ft"
+ },
+ "12": {
+  "answer": "A 10 ft \u00d7 10 ft area (100 square feet)",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "1 Math, step by step, a square = 100 sq ft"
+ },
+ "13": {
+  "answer": "EPDM",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "8 Single-ply, Thermoset vs thermoplastic"
+ },
+ "15": {
+  "answer": "Step flashing and counter flashing",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "2/11 Flashing at walls; step flashing plus counter"
+ },
+ "16": {
+  "answer": "5 inches",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "2 The shingle itself, 12x36 at 5 in exposure"
+ },
+ "17": {
+  "answer": "2:12",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "2 Slope and deck, FBC 1507.2.2 min 2:12 with double underlayment"
+ },
+ "18": {
+  "answer": "3 feet",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Ladders, 3 ft above landing"
+ },
+ "19": {
+  "answer": "Polyisocyanurate (polyiso)",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "5 Insulation, polyiso R per inch"
+ },
+ "20": {
+  "answer": "53 squares",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "1 Math, 4800 sq ft=48 sq x1.10=52.8, round to 53"
+ },
+ "25": {
+  "answer": "2:12",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "2 Slope and deck, min 2:12"
+ },
+ "26": {
+  "answer": "Miami-Dade and Broward Counties only",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "15 HVHZ = Miami-Dade and Broward only"
+ },
+ "27": {
+  "answer": "Built-up roofing (BUR)",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "6 BUR, what BUR is"
+ },
+ "28": {
+  "answer": "To divert water away from chimneys and other roof penetrations",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "2 Valleys/Flashing, cricket at chimneys over 30 in"
+ },
+ "29": {
+  "answer": "Use an underlayment system permitted by FBC Section 1518.2 and the applicable product approval",
+  "idx": 2,
+  "basis": "guess",
+  "loc": "15 HVHZ, guide silent on 1518.2 selection"
+ },
+ "30": {
+  "answer": "6 feet",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Fall protection, trigger 6 ft"
+ },
+ "31": {
+  "answer": "Use the applicable FBC wind-speed map for the site's location and risk category",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "15 Code, guide silent on wind map procedure"
+ },
+ "33": {
+  "answer": "The shingle's product approval and manufacturer installation instructions",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "2 Shingle, guide has no universal exposure rule"
+ },
+ "34": {
+  "answer": "No need for gravel surfacing and improved flexibility at low temperatures",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "7 Mod bit, modifiers improve low-temp flexibility"
+ },
+ "36": {
+  "answer": "The approved tile-system product approval and the attachment needed for the calculated design pressures",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "4 Tile, product approval/RAS 118-120 HVHZ"
+ },
+ "38": {
+  "answer": "1/4:12",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "10 Metal Slopes, standing seam min 1/4:12"
+ },
+ "40": {
+  "answer": "To determine the resistance of the roof assembly to negative (uplift) wind pressure",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "15 RAS/TAS, uplift tests; no detail on FM 4474"
+ },
+ "51": {
+  "answer": "Personal fall arrest system (PFAS)",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "14 Steep roof over 4:12: guardrail, net or PFAS; PFAS is the only listed choice"
+ },
+ "52": {
+  "answer": "5,000 pounds per worker",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "14 Fall arrest anchor 5,000 lb"
+ },
+ "53": {
+  "answer": "42 inches (+/- 3 inches)",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "14 Guardrail top rail 39 to 45 in (42 nominal)"
+ },
+ "54": {
+  "answer": "29 CFR 1926.451",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "14 Scaffolds, 1926.451"
+ },
+ "55": {
+  "answer": "36 inches (3 feet)",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "14 Ladders, 3 ft above landing"
+ },
+ "56": {
+  "answer": "A 1:4 ratio (1 foot out for every 4 feet of height)",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "14 Ladders, base 1/4 of working height"
+ },
+ "57": {
+  "answer": "29 CFR 1926.59 (HazCom)",
+  "idx": 0,
+  "basis": "guess",
+  "loc": "14 PPE and hazard communication, guide cites 1910.1200"
+ },
+ "58": {
+  "answer": "Class B (flammable liquids) rated extinguisher",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Fire and hot work, 10B extinguisher"
+ },
+ "59": {
+  "answer": "500\u00b0F (never exceeding the flash point)",
+  "idx": 2,
+  "basis": "guess",
+  "loc": "6 BUR, guide gives EVT and 25 F below flash point, no max number"
+ },
+ "60": {
+  "answer": "Long sleeves, long pants, gloves, face shield or safety goggles, and heat-resistant boots",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "6/14 hot asphalt PPE gloves, long sleeves, eye protection"
+ },
+ "66": {
+  "answer": "To serve as the structural base for roofing materials",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "5 Decks, primary function structural base"
+ },
+ "67": {
+  "answer": "4:12",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "2 Slope, normal application 4:12 and up"
+ },
+ "73": {
+  "answer": "To direct water away from fascia and into gutters",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "2 Drip edge"
+ },
+ "74": {
+  "answer": "24 squares",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "1 Math, square = 100 sq ft, 2400 = 24"
+ },
+ "76": {
+  "answer": "4 layers of felt with 5 applications of bitumen",
+  "idx": 2,
+  "basis": "guess",
+  "loc": "6 BUR, felts and plies; guide silent on bitumen count"
+ },
+ "78": {
+  "answer": "Just below the adhesive strip in the manufacturer's nailing line",
+  "idx": 2,
+  "basis": "reasoned",
+  "loc": "2 Nails, nail line above cutouts"
+ },
+ "79": {
+  "answer": "15%",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "5 Decks, 15% (code 18-19%)"
+ },
+ "88": {
+  "answer": "Enhanced flexibility and elasticity, especially in cold temperatures",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "7 Mod bit, SBS is rubber, low-temp flexibility"
+ },
+ "92": {
+  "answer": "6 feet",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Fall arrest free fall max 6 ft"
+ },
+ "93": {
+  "answer": "18 inches",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "14 guide silent on roof walkway width; scaffold platform 18 in"
+ },
+ "98": {
+  "answer": "1:150 (1 sq ft of vent per 150 sq ft of attic space)",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "2 Reroofing and venting, 1/150"
+ },
+ "130": {
+  "answer": "Square (100 sq ft)",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "1 Math, square"
+ },
+ "131": {
+  "answer": "19.25 squares",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "1 Math, 1925 sq ft = 19.25 squares"
+ },
+ "132": {
+  "answer": "1:4 ratio (1 foot out for every 4 feet of height)",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "14 Ladders, base out 1/4 height"
+ },
+ "134": {
+  "answer": "5-5/8 inches",
+  "idx": 2,
+  "basis": "guess",
+  "loc": "2 The shingle itself; guide silent on architectural exposure"
+ },
+ "139": {
+  "answer": "4 nails per shingle",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "2 Nails, 4 per strip statewide"
+ }
+}

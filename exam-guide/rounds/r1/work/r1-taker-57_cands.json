@@ -1,0 +1,407 @@
+[
+ {
+  "n": 1,
+  "q": "Can a new roof covering go over two existing layers of roofing?",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "A wall or parapet opening that drains roof water is called what?",
+  "choices": [
+   "Overflow",
+   "Surface drain",
+   "Scupper",
+   "Horizontal drain"
+  ],
+  "seen_ratio": 0.453,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Class A roof assemblies resist which fire test exposure?",
+  "choices": [
+   "Light",
+   "Moderate",
+   "Severe",
+   "Negligible"
+  ],
+  "seen_ratio": 0.724,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Felt layers cemented together with a cap sheet or aggregate surface: what is it called?",
+  "choices": [
+   "Roof covering",
+   "Built-up roof covering",
+   "Modified bitumen roof covering",
+   "Underlayment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Scuppers may not have an opening dimension smaller than how many inches?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Minimum copper sheet roof covering weight, ounces per square foot?",
+  "choices": [
+   "3",
+   "12",
+   "16",
+   "22"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Minimum width of metal valley lining for open asphalt shingle valleys?",
+  "choices": [
+   "8 in",
+   "12 in",
+   "16 in",
+   "24 in"
+  ],
+  "seen_ratio": 0.454,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Minimum fasteners per strip shingle, and per individual shingle?",
+  "choices": [
+   "3,2",
+   "4,2",
+   "4,3",
+   "5,3"
+  ],
+  "seen_ratio": 0.397,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Unclassified roof coverings on R-3 and U buildings need what fire separation distance?",
+  "choices": [
+   "3 ft",
+   "4 ft",
+   "5 ft",
+   "6 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Minimum design slope for liquid applied roofs, vertical in 12 horizontal?",
+  "choices": [
+   "1/4",
+   "1/3",
+   "1/2",
+   "1"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Minimum thickness of corrosion-resistant metal flashing for asphalt shingles?",
+  "choices": [
+   "0.019 in",
+   "0.025 in",
+   "0.026 in",
+   "0.050 in"
+  ],
+  "seen_ratio": 0.51,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Rooftop penthouses and structures may cover at most what fraction of the roof area?",
+  "choices": [
+   "1/4",
+   "1/3",
+   "1/2",
+   "2/3"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Shingle underlayment minimum overlap on a 3:12 roof?",
+  "choices": [
+   "2 in",
+   "8 in",
+   "13 in",
+   "19 in"
+  ],
+  "seen_ratio": 0.392,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Maximum mean roof height for ballasted aggregate roofs at 100 mph, Exposure C?",
+  "choices": [
+   "15 ft",
+   "20 ft",
+   "35 ft",
+   "55 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "True or false: an abutment is where a roof slope meets a vertical wall.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.631,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Generally accepted minimum pitch for a pitched roof?",
+  "choices": [
+   "2%",
+   "5%",
+   "10%",
+   "15%"
+  ],
+  "seen_ratio": 0.396,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "What do you call zinc-coated steel sheet?",
+  "choices": [],
+  "seen_ratio": 0.096,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What are the vertical and diagonal members of a truss called?",
+  "choices": [],
+  "seen_ratio": 0.393,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What fastener attaches an aluminum gutter to the roof?",
+  "choices": [],
+  "seen_ratio": 0.231,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "What is the distance between two structural supports called?",
+  "choices": [],
+  "seen_ratio": 0.211,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "What plate joins top chord to bottom chord at a truss joint?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Which roofing material melts in the sun and fuses into one sheet?",
+  "choices": [],
+  "seen_ratio": 0.416,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "What is the right-angle notch cut in a rafter underside called?",
+  "choices": [],
+  "seen_ratio": 0.359,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What kind of rubber washer goes on tekscrews for steel purlins?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Galvanized roofing sheet is zinc-coated on which sides?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "What beam supports the upper rafter ends at the ridge?",
+  "choices": [],
+  "seen_ratio": 0.324,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Minimum side lap for corrugated galvanized iron roofing?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Minimum end lap for corrugated galvanized iron roofing?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "What do you call a short wall supporting rafters mid-span?",
+  "choices": [],
+  "seen_ratio": 0.35,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Where horizontal and vertical waterproofing surfaces meet, what is provided?",
+  "choices": [],
+  "seen_ratio": 0.473,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "What is the rafter running from a valley rafter up to the ridge?",
+  "choices": [],
+  "seen_ratio": 0.356,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "What is the semi-cylindrical tile laid convex side up?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "What is the S-shaped roof tile called?",
+  "choices": [],
+  "seen_ratio": 0.507,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "What part of a metal roof laps over the adjoining sheet at a seam?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "What is the L-shaped tile used at ridge, hip or rake?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "What is an end rafter projecting beyond a gable wall called?",
+  "choices": [],
+  "seen_ratio": 0.313,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Which roof type has four sloping sides?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "What is the rafter joining a hip to a valley called?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Best waterproofing membrane thickness for balconies, roof decks and basements?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Most common type of waterproofing for roof decks?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "What do acids and alkali in direct contact do to waterproofing?",
+  "choices": [],
+  "seen_ratio": 0.414,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Where does waterproofing go on a slab with toppings?",
+  "choices": [],
+  "seen_ratio": 0.376,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "What nails or fasteners go into asphalt shingles?",
+  "choices": [],
+  "seen_ratio": 0.617,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "What wood strip at the eaves flattens the roof pitch?",
+  "choices": [],
+  "seen_ratio": 0.469,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Why is there a gap when installing polycarbonate roofing?",
+  "choices": [],
+  "seen_ratio": 0.328,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Which fastener secures G.I. roofing to a steel purlin?",
+  "choices": [],
+  "seen_ratio": 0.447,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Which waterproofing item must carry a 5-year minimum warranty?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

@@ -1,0 +1,8 @@
+- blocked host: shop.iccsafe.org
+- blocked host: cdn11.bigcommerce.com
+- blocked host: www.miami.gov
+- blocked host: www.slideshare.net
+- blocked host: www.nyc.gov
+- blocked host: ibhs.org
+- blocked host: issuu.com
+- https://cdn11.bigcommerce.com/s-die3xeedyr/content/Architect/Course_PDF/Florida_Building_Code_8th_Edition.pdf: FBC 8th ed CE course with review questions and answers, blocked host (owner may open by hand)

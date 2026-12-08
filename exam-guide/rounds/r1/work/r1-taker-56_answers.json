@@ -1,0 +1,302 @@
+{
+ "1": {
+  "answer": "weight it safely supports",
+  "basis": "reasoned",
+  "loc": "14 Ladders; Safety traps",
+  "note": "Type IA 300 lb, Type I 250 lb ratings are loads; stepladder rating covers worker plus tools"
+ },
+ "2": {
+  "answer": "Type IAA",
+  "basis": "guess",
+  "loc": "14 Ladders and stairs (Subpart X)",
+  "note": "Guide names IAA only as the 2009 ANSI type, no strength order"
+ },
+ "3": {
+  "answer": "mark it and remove from service",
+  "basis": "sheet",
+  "loc": "14 Ladders and stairs (Subpart X)",
+  "note": "Defective ladders tagged Do Not Use and removed"
+ },
+ "4": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Ladders and stairs (Subpart X)",
+  "note": "Stepladders have own rules: locking spreader, no top step, no rear bracing"
+ },
+ "5": {
+  "answer": "5 ft",
+  "basis": "reasoned",
+  "loc": "14 Ladders and stairs (Subpart X)",
+  "note": "Base out 1/4 of working length; about 20 ft ladder gives 5 ft"
+ },
+ "6": {
+  "answer": "3 ft above",
+  "basis": "sheet",
+  "loc": "14 Ladders and stairs (Subpart X)",
+  "note": "Portable ladder top 3 ft above the landing"
+ },
+ "7": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Ladders and stairs (Subpart X)",
+  "note": "Do not climb rear cross-bracing unless built for it"
+ },
+ "8": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Ladders",
+  "note": "Fiberglass nonconductive ladder is best near power lines"
+ },
+ "9": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Guide gives 6 ft max free fall but no 1,800 lb force limit"
+ },
+ "10": {
+  "answer": "16.5 ft",
+  "basis": "guess",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Guide has 6 ft free fall and 3.5 ft deceleration only, no clearance total"
+ },
+ "11": {
+  "answer": "False",
+  "basis": "guess",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Guide gives only the 6 ft construction trigger"
+ },
+ "12": {
+  "answer": "True",
+  "basis": "reasoned",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Guide trigger is 6 ft with no inspection exemption listed"
+ },
+ "13": {
+  "answer": "6 ft",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Trigger 6 ft to lower level"
+ },
+ "14": {
+  "answer": "10 ft",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (Subpart L)",
+  "note": "Scaffold fall protection over 10 ft"
+ },
+ "15": {
+  "answer": "center of back near shoulders",
+  "basis": "sheet",
+  "loc": "14 practice keys: Fall protection",
+  "note": "Harness attachment point belongs at center of back"
+ },
+ "16": {
+  "answer": "34 to 39 in",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Warning line 34 to 39 in high"
+ },
+ "17": {
+  "answer": "no stated maximum",
+  "basis": "reasoned",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Guide limits roof width (50 ft) and duties but gives no worker count cap"
+ },
+ "18": {
+  "answer": "5,000",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Fall arrest anchor 5,000 lb"
+ },
+ "19": {
+  "answer": "200",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Guardrail holds 200 lb within 2 in of top"
+ },
+ "20": {
+  "answer": "39",
+  "basis": "reasoned",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Guardrail top rail minimum 39 in"
+ },
+ "21": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Monitor must be within sight and voice; guide does not say same level"
+ },
+ "22": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "No mechanical equipment where monitor is only protection"
+ },
+ "23": {
+  "answer": "3 ft",
+  "basis": "sheet",
+  "loc": "14 Ladders and stairs (Subpart X)",
+  "note": "Ladder top 3 ft above landing"
+ },
+ "24": {
+  "answer": "all of the above",
+  "basis": "guess",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Guide silent on crane hooks as anchors"
+ },
+ "25": {
+  "answer": "not possible or greater hazard",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Written plan only when conventional protection infeasible or more hazardous"
+ },
+ "26": {
+  "answer": "directly above worker",
+  "basis": "reasoned",
+  "loc": "14 practice keys: Fall protection",
+  "note": "Anchor far to one side causes swing fall; so place it overhead"
+ },
+ "27": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "14",
+  "note": "Guide silent on state plans"
+ },
+ "28": {
+  "answer": "secured or slip-resistant feet",
+  "basis": "guess",
+  "loc": "14 Ladders and stairs (Subpart X)",
+  "note": "Guide silent; other choices obviously wrong"
+ },
+ "29": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 practice keys: Fall protection",
+  "note": "Guide requires a rescue plan for prompt rescue, no detailed procedure"
+ },
+ "30": {
+  "answer": "call 911",
+  "basis": "guess",
+  "loc": "14",
+  "note": "Guide mentions 911 only for torch jobs; other choices obviously weak"
+ },
+ "31": {
+  "answer": "4/12",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Low-slope 4:12 or less vs steep over 4:12"
+ },
+ "32": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Ladders and stairs (Subpart X)",
+  "note": "Ladder angle is 1/4 working length (4:1)"
+ },
+ "33": {
+  "answer": "6 ft",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Free fall max 6 ft"
+ },
+ "34": {
+  "answer": "False",
+  "basis": "guess",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Guide lists no post spacing, only strength tests"
+ },
+ "35": {
+  "answer": "300",
+  "basis": "sheet",
+  "loc": "14 practice keys: Ladders",
+  "note": "Type IA is 300 lb"
+ },
+ "36": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Ladders and stairs (Subpart X)",
+  "note": "Stair rails at 4+ risers or over 30 in"
+ },
+ "37": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Residential work only gets a written plan when infeasible; no exemption"
+ },
+ "38": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Ladders and stairs (Subpart X)",
+  "note": "Base out 1/4 of working length"
+ },
+ "39": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Covers hold 2x load and are marked HOLE or COVER"
+ },
+ "40": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Subpart M applies to roofing at 6 ft"
+ },
+ "41": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "14",
+  "note": "Guide silent on walkways over excavations"
+ },
+ "42": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Anchor must hold 5,000 lb"
+ },
+ "43": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 practice keys: Fall protection",
+  "note": "Skylight falls prevented by guardrails and PFAS"
+ },
+ "44": {
+  "answer": "3",
+  "basis": "sheet",
+  "loc": "14 practice keys: Ladders",
+  "note": "Three points of contact: two hands and a foot or two feet and a hand"
+ },
+ "45": {
+  "answer": "roofs, scaffolds, portable ladders",
+  "basis": "guess",
+  "loc": "14",
+  "note": "Guide says falls lead; no ranking of the three types"
+ },
+ "46": {
+  "answer": "anchorage, harness, lanyard or SRL",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "PFAS = anchor, connector, harness; no body belts"
+ },
+ "47": {
+  "answer": "system lockout",
+  "basis": "guess",
+  "loc": "14 Fall protection (Subpart M)",
+  "note": "Guide lists guardrails, nets, PFAS; lockout is other obviously not"
+ },
+ "48": {
+  "answer": "roofs",
+  "basis": "sheet",
+  "loc": "14 traps",
+  "note": "Roofing and most other work 6 ft; scaffold 10, steel 15"
+ },
+ "49": {
+  "answer": "all of the above",
+  "basis": "reasoned",
+  "loc": "14 Scaffolds (Subpart L)",
+  "note": "Competent person inspects each shift; fall protection over 10 ft; guardrails"
+ },
+ "50": {
+  "answer": "8 hours",
+  "basis": "sheet",
+  "loc": "14 Records and reporting (1904)",
+  "note": "Report death within 8 hr"
+ }
+}

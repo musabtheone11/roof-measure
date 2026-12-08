@@ -1,0 +1,348 @@
+[
+ {
+  "ref": "r1-miner-12-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 steep-slope tabs p. 63 drip edge",
+  "note": "Sheet: drip edge metal types and minimum thicknesses, 8 bullets."
+ },
+ {
+  "ref": "r1-miner-10-138",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FAC 61G20-3.005(1)(a)-(d), Cornell LII",
+  "note": "Rule lists the four Method 1 routes as claimed."
+ },
+ {
+  "ref": "r1-miner-04-155",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1521.12; FBC 202 and 1521.7 (up.codes)",
+  "note": "TAS 126 moisture survey and TAS 105 field withdrawal confirmed; dynamometer detail not found, dropped.",
+  "corrected_fact": "TAS 126: moisture survey of existing roof before recover. TAS 105: field fastener withdrawal-resistance test."
+ },
+ {
+  "ref": "r1-miner-04-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1512.4.2.4 (up.codes)",
+  "note": "Adhesive and mortar set tile: TAS 106 static uplift test after completion, before final."
+ },
+ {
+  "ref": "r1-miner-11-088",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p. 84",
+  "note": "Four slope bullets match."
+ },
+ {
+  "ref": "r1-miner-02-126",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926.1400(a),(c)(2),(c)(8)",
+  "note": "Excavators and backhoes stay excluded even when rigged; only forklifts rigged to hoist are covered.",
+  "corrected_fact": "Subpart CC covers powered equipment that hoists and moves suspended loads; excavators and backhoes excluded even with rigging; forklifts excluded unless rigged to hoist."
+ },
+ {
+  "ref": "r1-miner-02-088",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.300(a),(b)(1)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-09-079",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.352(a),(b),(d)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-10-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 202 Roof section (up.codes)",
+  "note": "Definition matches; joints are expansion joints in one version."
+ },
+ {
+  "ref": "r1-miner-08-120",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.200(d)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-04-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1515.2.4 (up.codes)",
+  "note": "Matches; applies to low slope coverings per 1519."
+ },
+ {
+  "ref": "r1-miner-11-077",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1611.1 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-02-108",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.403(i)(2)(i)",
+  "note": "Also partitions or elevated platforms; 8 ft elevation correct."
+ },
+ {
+  "ref": "r1-miner-11-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1106.4 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-01-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(f)(2)(iii)",
+  "note": "16 lb, 30 in above surface, toward edge. Matches."
+ },
+ {
+  "ref": "r1-miner-05-127",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p. 253",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-04-116",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1521.9 (up.codes)",
+  "note": "Matches; existing assembly must comply with 1521."
+ },
+ {
+  "ref": "r1-miner-06-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs p. 94",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-04-069",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1518.6.1, 1518.6.4 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-04-142",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "TAS 103 sec. 6.4 (FBC test protocol supplement)",
+  "note": "Average under 60 mils fails; applies to mod bit and bituminous specimens."
+ },
+ {
+  "ref": "r1-miner-10-134",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1512.2.5.1 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-02-110",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.416(e)(1),(2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-07-107",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs p. 109",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-04-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1517.6 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-03-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1101.7 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-05-107",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p. 220",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-03-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1507.10.2, 1504.8 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-02-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.301(b)-(d)",
+  "note": "Handles must be free of splinters or cracks and kept tight.",
+  "corrected_fact": "Wrenches with sprung jaws, impact tools with mushroomed heads, and cracked, splintered or loose wood handles are not allowed."
+ },
+ {
+  "ref": "r1-miner-04-125",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1521.17 (up.codes)",
+  "note": "Matches; recover product needs product approval."
+ },
+ {
+  "ref": "r1-miner-11-069",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 111 12.3.2, FBC TAS tabs sheet",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-11-112",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs p. 93",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-06-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs p. 56",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-03-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1504.9 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-12-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1507.2.7.1 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-09-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1903.13; 1903.14(f)(4)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-06-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs p. 388",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-08-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 Walker's tabs pp. 413-414",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-08-115",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.152(d)(1)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-10-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 202 Anchor sheet (up.codes)",
+  "note": "Matches; membrane then applied over insulation."
+ },
+ {
+  "ref": "r1-miner-03-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.11.2 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-06-086",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 steep-slope tabs pp. 214-218",
+  "note": "Fig 4-1 by profile; shapes in 4 categories; Figs 4-2, 4-3, 4-6."
+ },
+ {
+  "ref": "r1-miner-02-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.102(a)(3)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-03-095",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1510.10 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-02-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.32(d),(i)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-06-103",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 steep-slope tabs pp. 233-237",
+  "note": "Figures also show channel flashing; wood cricket Fig 4-28."
+ },
+ {
+  "ref": "r1-miner-07-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA tabs p. 4.20",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-11-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 Table 1106.6 (up.codes)",
+  "note": "All four values match."
+ },
+ {
+  "ref": "r1-miner-10-092",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 2322.2.7 (up.codes)",
+  "note": "Continuous structural subfascia, fascia or blocking at 4 in o.c. Matches."
+ },
+ {
+  "ref": "r1-miner-05-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs pp. 163-164",
+  "note": "Matches."
+ }
+]

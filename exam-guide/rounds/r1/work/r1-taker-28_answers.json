@@ -1,0 +1,242 @@
+{
+ "1": {
+  "answer": "4 feet (1.2 m)",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "2": {
+  "answer": "Less than or equal to 4:12",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "3": {
+  "answer": "Not less than 6 feet (1.8 m)",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "4": {
+  "answer": "6 ft parallel to travel, 10 ft perpendicular",
+  "basis": "reasoned",
+  "loc": "14 Fall protection: 6 ft, 10 ft in equipment path"
+ },
+ "5": {
+  "answer": "Roof 50 ft or less wide",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "6": {
+  "answer": "34-39 in, 500 lb, flags every 6 ft",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "7": {
+  "answer": "Guardrails, safety net, or personal fall arrest",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, OSHA box / 14 Fall protection"
+ },
+ "8": {
+  "answer": "5,000 pounds (22.2 kN)",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "9": {
+  "answer": "100 square feet of roof surface",
+  "basis": "sheet",
+  "loc": "1 Step by step"
+ },
+ "10": {
+  "answer": "2,683 square feet",
+  "basis": "sheet",
+  "loc": "1 Step by step: footprint x factor"
+ },
+ "11": {
+  "answer": "Solid sheathing",
+  "basis": "sheet",
+  "loc": "2 Minimums and maximums: solid sheathing only"
+ },
+ "12": {
+  "answer": "Warm side of insulation, near deck",
+  "basis": "reasoned",
+  "loc": "5 Assembly bottom up: vapor retarder under insulation"
+ },
+ "13": {
+  "answer": "Stable puncture-resistant adhesion substrate, protects foam",
+  "basis": "reasoned",
+  "loc": "5 Insulation: cover board, prevents crushing"
+ },
+ "14": {
+  "answer": "Tapered insulation or structural slope, crickets",
+  "basis": "sheet",
+  "loc": "5 Drainage and slope: tapered insulation, crickets high side of curbs"
+ },
+ "15": {
+  "answer": "Remove wet insulation and bad deck, replace dry",
+  "basis": "guess",
+  "loc": "5 Inspection and moisture surveys (silent on remedy)"
+ },
+ "16": {
+  "answer": "Top flanges, per tested pattern",
+  "basis": "guess",
+  "loc": "5 Insulation: fastening (silent on deck flanges)"
+ },
+ "17": {
+  "answer": "Confirm dry, clean, primed if required",
+  "basis": "guess",
+  "loc": "5 Decks (silent on concrete prep)"
+ },
+ "18": {
+  "answer": "47 squares",
+  "basis": "reasoned",
+  "loc": "1 Step by step: 4,000 x 1.054 x 1.10 = 4,638 sq ft"
+ },
+ "19": {
+  "answer": "Nailable takes nails; non-nailable needs special fasteners, adhesive or overlay",
+  "basis": "reasoned",
+  "loc": "5 Decks: nailable list, nonnailable BUR base"
+ },
+ "20": {
+  "answer": "Poor slope, blocked drains, missing crickets",
+  "basis": "reasoned",
+  "loc": "5 Drainage and slope: ponding gone in 48 hr, crickets"
+ },
+ "21": {
+  "answer": "DBPR via CILB",
+  "basis": "guess",
+  "loc": "none: FL licensing not in guide"
+ },
+ "22": {
+  "answer": "CCC",
+  "basis": "guess",
+  "loc": "none: FL licensing not in guide"
+ },
+ "23": {
+  "answer": "70%",
+  "basis": "sheet",
+  "loc": "0 The exam: pass = 70%"
+ },
+ "24": {
+  "answer": "Certified statewide, registered local",
+  "basis": "guess",
+  "loc": "none: FL licensing not in guide"
+ },
+ "27": {
+  "answer": "Built-up roofing (BUR)",
+  "basis": "sheet",
+  "loc": "6 Built-up roofing (plies of felt)"
+ },
+ "28": {
+  "answer": "Divert water around chimneys and penetrations",
+  "basis": "reasoned",
+  "loc": "2 Flashing: cricket for penetrations over 30 in; 5 crickets high side of curbs"
+ },
+ "29": {
+  "answer": "System permitted by 1518.2 and product approval",
+  "basis": "sheet",
+  "loc": "15 Book and code facts: HVHZ reroof underlayment, FBC 1518.2"
+ },
+ "31": {
+  "answer": "Map for site and risk category",
+  "basis": "reasoned",
+  "loc": "15 Book and code facts: wind speeds from FBC 1609.3 figures by risk category"
+ },
+ "33": {
+  "answer": "Product approval and manufacturer instructions",
+  "basis": "guess",
+  "loc": "2 The shingle itself (exposure varies by shingle)"
+ },
+ "34": {
+  "answer": "No gravel needed, flexible when cold",
+  "basis": "reasoned",
+  "loc": "7 Mod bit: SBS/APP improve low-temperature flexibility"
+ },
+ "35": {
+  "answer": "3 feet",
+  "basis": "sheet",
+  "loc": "14 Ladders and stairs: 3 ft above landing"
+ },
+ "36": {
+  "answer": "Product approval and design-pressure attachment",
+  "basis": "reasoned",
+  "loc": "4 Fastening: RAS 120 uplift, per manufacturer/design pressure"
+ },
+ "37": {
+  "answer": "Recovery Fund notice",
+  "basis": "guess",
+  "loc": "none: FL contract law not in guide"
+ },
+ "39": {
+  "answer": "First-degree misdemeanor; repeat is third-degree felony",
+  "basis": "guess",
+  "loc": "none: F.S. 489 penalty not in guide"
+ },
+ "40": {
+  "answer": "Resistance to uplift pressure",
+  "basis": "sheet",
+  "loc": "15 Book and code facts: FM 4474 / UL 580 measure uplift"
+ },
+ "41": {
+  "answer": "U.S. No. 10 gauge or its equivalent or lighter",
+  "basis": "guess",
+  "loc": "none: FL sheet metal license scope not in guide"
+ },
+ "42": {
+  "answer": "Higher gauge number means thinner metal",
+  "basis": "sheet",
+  "loc": "10 Metals: lower gauge number = thicker"
+ },
+ "43": {
+  "answer": "Material length along neutral axis in bend",
+  "basis": "guess",
+  "loc": "none: bend allowance not in guide"
+ },
+ "44": {
+  "answer": "0.90 oz zinc per sq ft, both sides",
+  "basis": "guess",
+  "loc": "10 The metals: G-90 listed, not defined"
+ },
+ "45": {
+  "answer": "2 feet",
+  "basis": "sheet",
+  "loc": "14 Minimums: spoil 2 ft"
+ },
+ "46": {
+  "answer": "5 feet deep or greater",
+  "basis": "sheet",
+  "loc": "14 Minimums: 5 ft protective system"
+ },
+ "47": {
+  "answer": "30 cubic yards",
+  "basis": "reasoned",
+  "loc": "1 Math: 810 cu ft / 27 cu ft per cu yd"
+ },
+ "48": {
+  "answer": "12 cubic yards",
+  "basis": "reasoned",
+  "loc": "1 Math: 324 cu ft / 27"
+ },
+ "49": {
+  "answer": "cutting, breakage, and off-cuts during installation",
+  "basis": "reasoned",
+  "loc": "1 Step by step: waste factors for cutting"
+ },
+ "50": {
+  "answer": "$17,000",
+  "basis": "reasoned",
+  "loc": "arithmetic: 20% x 85,000"
+ },
+ "51": {
+  "answer": "$11,250",
+  "basis": "reasoned",
+  "loc": "arithmetic: 750 x 15"
+ },
+ "52": {
+  "answer": "Markup on cost; margin on selling price",
+  "basis": "guess",
+  "loc": "16 Numbers: markups added to cost, compound"
+ },
+ "53": {
+  "answer": "$54,000",
+  "basis": "reasoned",
+  "loc": "arithmetic: 12,000 x 4.50"
+ }
+}

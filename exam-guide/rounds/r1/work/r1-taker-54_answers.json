@@ -1,0 +1,292 @@
+{
+ "1": {
+  "answer": "Water every 15 min, light clothing, shade",
+  "basis": "guess",
+  "loc": "14 PPE AND HEALTH (water, shade stated; light clothing inferred from dark-surface heat)"
+ },
+ "2": {
+  "answer": "Lung cancer; engineering control",
+  "basis": "guess",
+  "loc": "14 PPE AND HEALTH (silica, hierarchy)"
+ },
+ "3": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "14 PPE AND HEALTH (SDS access)"
+ },
+ "4": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "14 PPE AND HEALTH (silica, concrete and tile)"
+ },
+ "5": {
+  "answer": "C",
+  "basis": "guess",
+  "loc": "14 PPE AND HEALTH"
+ },
+ "6": {
+  "answer": "A",
+  "basis": "reasoned",
+  "loc": "14 PPE AND HEALTH (\u00b5g/m3 TWA limits need air monitoring)"
+ },
+ "7": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "14 PPE AND HEALTH silica PEL 50"
+ },
+ "8": {
+  "answer": "C",
+  "basis": "sheet",
+  "loc": "14 PPE AND HEALTH silica PEL 50, AL 25"
+ },
+ "9": {
+  "answer": "True",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: follow Table 1 fully or assess under PEL"
+ },
+ "10": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "14 PPE AND HEALTH (Table 1 integrated water feed only)"
+ },
+ "11": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "14 PPE AND HEALTH"
+ },
+ "12": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "14 PPE AND HEALTH (HEPA vacuum named, no 99.97)"
+ },
+ "13": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "14 PPE AND HEALTH"
+ },
+ "14": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "14 PPE AND HEALTH"
+ },
+ "15": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Book and code facts: no dry sweeping or compressed air"
+ },
+ "16": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "14 Book and code facts: Table 1 APF 10 respirator"
+ },
+ "17": {
+  "answer": "D",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: fit test same make, model, style, size"
+ },
+ "18": {
+  "answer": "B",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: follow Table 1 or assess exposure under PEL"
+ },
+ "19": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "14 PPE AND HEALTH silica PEL 50, AL 25"
+ },
+ "20": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "14 (not covered)"
+ },
+ "21": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "14 (not covered)"
+ },
+ "22": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "14 (not covered)"
+ },
+ "23": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "14 Practice questions: 5 working days"
+ },
+ "24": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "14 (not covered)"
+ },
+ "25": {
+  "answer": "C",
+  "basis": "reasoned",
+  "loc": "14 PPE least effective in hierarchy; Table 1 pairs controls with respirators"
+ },
+ "26": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "14 (not covered)"
+ },
+ "27": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "14 (not covered)"
+ },
+ "28": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 FALL PROTECTION: hole covers hold 2x load, marked HOLE or COVER"
+ },
+ "29": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION (SUBPART M): roofing triggers at 6 ft"
+ },
+ "30": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "14 (excavation walkways not covered)"
+ },
+ "31": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION: anchor 5,000 lb"
+ },
+ "32": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Practice: skylights need guardrails or PFAS"
+ },
+ "33": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "14 Practice: three points of contact"
+ },
+ "34": {
+  "answer": "D",
+  "basis": "reasoned",
+  "loc": "14 Fall questions: falls from roofs, scaffolds, ladders; others are not falls"
+ },
+ "35": {
+  "answer": "C",
+  "basis": "sheet",
+  "loc": "14 SCAFFOLDS: fall protection over 10 ft"
+ },
+ "36": {
+  "answer": "C",
+  "basis": "sheet",
+  "loc": "14 LADDERS: 3 ft above landing"
+ },
+ "37": {
+  "answer": "C",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION: anchor, harness, connectors; no belts"
+ },
+ "38": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION: anchor 5,000 lb"
+ },
+ "39": {
+  "answer": "A",
+  "basis": "reasoned",
+  "loc": "14 FALL PROTECTION: trigger 6 ft (true). Stated yes; key says False"
+ },
+ "40": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION trigger 6 ft"
+ },
+ "41": {
+  "answer": "C",
+  "basis": "sheet",
+  "loc": "14 SCAFFOLDS: over 10 ft"
+ },
+ "42": {
+  "answer": "D",
+  "basis": "sheet",
+  "loc": "14 Practice: center of back"
+ },
+ "43": {
+  "answer": "C",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION: warning line 34 to 39 in"
+ },
+ "44": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "14 FALL PROTECTION (monitor: only the 50 ft roof width limit, no worker count)"
+ },
+ "45": {
+  "answer": "D",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION: anchor 5,000 lb"
+ },
+ "46": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION: rail holds 200 lb"
+ },
+ "47": {
+  "answer": "C",
+  "basis": "sheet",
+  "loc": "14 MINIMUMS: top rail min 39 in"
+ },
+ "48": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "14 FALL PROTECTION (monitor in sight and voice only)"
+ },
+ "49": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION: no mechanical equipment with monitor"
+ },
+ "50": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "14 LADDERS: 3 ft"
+ },
+ "51": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "14 (not covered)"
+ },
+ "52": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION: plan only when infeasible"
+ },
+ "53": {
+  "answer": "B",
+  "basis": "reasoned",
+  "loc": "14 Practice: anchor far to side gives swing fall"
+ },
+ "54": {
+  "answer": "C",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION: covers 2x load"
+ },
+ "55": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "14 (not covered)"
+ },
+ "56": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "14 LADDERS (not stated for slippery surfaces)"
+ },
+ "57": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Practice: PFAS job needs a rescue plan; no procedures given"
+ },
+ "58": {
+  "answer": "C",
+  "basis": "guess",
+  "loc": "14 (911 only for torch jobs)"
+ }
+}

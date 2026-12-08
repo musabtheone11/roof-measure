@@ -30,7 +30,7 @@ def nums(t):
 
 
 def clean(t):
-    t = (t or '').replace('—', ', ').replace('–', ' to ').replace('|', '/').replace('{', '(').replace('}', ')')
+    t = str(t if t is not None else '').replace('—', ', ').replace('–', ' to ').replace('|', '/').replace('{', '(').replace('}', ')')
     return re.sub(r'\s+', ' ', t).strip()
 
 

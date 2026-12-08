@@ -1,0 +1,322 @@
+[
+ {
+  "ref": "r1-r1-taker-06-34",
+  "kind": "fix",
+  "ch": 4,
+  "claim": "Clay tile is made from clay and shale. Concrete tile is portland cement, water and sand or fine aggregate.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-taker-40-16",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Subpart M Appendix E gives a sample fall protection plan showing what a compliant residential plan looks like.",
+  "src": "1926 Subpart M App. E"
+ },
+ {
+  "ref": "r1-r1-taker-20-03",
+  "kind": "offscope",
+  "question": "IRC 2021 R905.2.4 material standard for asphalt shingles",
+  "key": "ASTM D3462",
+  "offscope_source": "IRC R905.2.4",
+  "claim": "Off-scope: comes from IRC R905.2.4",
+  "src": "IRC R905.2.4"
+ },
+ {
+  "ref": "r1-r1-taker-29-36",
+  "kind": "dispute",
+  "question": "OSHA minimum walkway width on a roofing job site?",
+  "key": "20 inches",
+  "florida_rule": "OSHA 1926 has no 20 in roofing walkway width; 1926.451 platform min is 18 in",
+  "claim": "The key '20 inches' is wrong for Florida: OSHA 1926 has no 20 in roofing walkway width; 1926.451 platform min is 18 in",
+  "src": "OSHA 1926 has no 20 in roofing walkway width; 1926.451 platform min is 18 in"
+ },
+ {
+  "ref": "r1-taker-39-49",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Controlling employer: has general supervisory authority over the site, usually the general contractor, and can be cited for hazards it could correct.",
+  "src": "OSHA CPL 02-00-124"
+ },
+ {
+  "ref": "r1-r1-taker-63-17",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Sags in a roof are easiest to see from a distance, standing back from the building, not from on the roof.",
+  "src": "key: brainscape roofing-14171651"
+ },
+ {
+  "ref": "r1-r1-taker-55-15",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "The employer must provide fall protection, equipment and training for workers exposed to fall hazards.",
+  "src": "1926.501, 1926.503"
+ },
+ {
+  "ref": "r1-r1-taker-36-15",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Rainscreen: cladding with a vented air space behind it and a watertight membrane or air barrier inside",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-42-03",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Flat-seam metal roofing costs more than standing seam; used on low-pitch roofs or very steep slopes.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-20-46",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Roofers face heat stress because dark roof surfaces and reflected sun greatly raise rooftop temperatures; plan water, shade and rest breaks.",
+  "src": "key: open-exam-prep nccer-roofing"
+ },
+ {
+  "ref": "r1-r1-taker-54-21",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Scheduled monitoring: if initial result is below the 25 µg/m3 action level, no more monitoring unless process, controls or work practices change.",
+  "src": "1926.1153(d)(3)"
+ },
+ {
+  "ref": "r1-r1-taker-19-36",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Materials and equipment may not be stored within 6 ft of a roof edge unless guarded by a guardrail.",
+  "src": "1926.502(j)(5)"
+ },
+ {
+  "ref": "r1-r1-taker-36-42",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Caulking is low-performance for little movement; sealants are rated low, medium or high movement",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-taker-38-11",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Batten seam: metal sheets on alternate battens are turned (bent) under or over wood battens; tapered battens allow expansion.",
+  "src": "key: Brainscape 110201a"
+ },
+ {
+  "ref": "r1-r1-taker-56-02",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Ladder duty ratings: Type IAA 375 lb (strongest), IA 300 lb, I 250 lb, II 225 lb, III 200 lb.",
+  "src": "ANSI A14.2; 1926 Subpart X App. A"
+ },
+ {
+  "ref": "r1-r1-taker-06-14",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Lightweight insulating concrete is portland cement with perlite or vermiculite aggregate, or preformed foam as the air-entraining agent.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-43-39",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Sealant tapes are most commonly made of butyl or foam.",
+  "src": "key: brainscape brainscape unit-5-a-o-sealants"
+ },
+ {
+  "ref": "r1-r1-taker-15-28",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Standing seam hides the fasteners under the seams, so there are no exposed screw holes to leak. Exposed-fastener panels leak at screws as washers age.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-48-56",
+  "kind": "offscope",
+  "question": "Which SMACNA seal class seals transverse joints, seams and wall penetrations?",
+  "key": "Seal Class A",
+  "offscope_source": "HVAC duct work (SMACNA HVAC Duct Construction Standards), not one of the 11 books",
+  "claim": "Off-scope: comes from HVAC duct work (SMACNA HVAC Duct Construction Standards), not one of the 11 books",
+  "src": "HVAC duct work (SMACNA HVAC Duct Construction Standards), not one of the 11 books"
+ },
+ {
+  "ref": "r1-taker-14-10",
+  "kind": "fix",
+  "ch": 7,
+  "claim": "SBS = styrene-butadiene-styrene, the rubber modifier; APP = atactic polypropylene, the plastic modifier.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-35-18",
+  "kind": "fix",
+  "ch": "5",
+  "claim": "A radiant barrier goes on the outside of the thermal insulation (on top of attic insulation) to block heat gain.",
+  "src": "key: Brainscape deck 19347724"
+ },
+ {
+  "ref": "r1-taker-14-56",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Polyiso has the highest R per inch of common roof insulations (about R-5 to R-6); EPS, XPS and mineral wool are lower.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-12-31",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Drill press and rotating spindles: remove rings and watches, tie back hair, tuck loose clothing, and wear no gloves near the spindle.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-55-40",
+  "kind": "dispute",
+  "question": "OSHA fall protection height for construction workers?",
+  "key": "d) both a and b",
+  "florida_rule": "1926.501(b)(1) sets 6 ft; 4 ft is general industry 1910.28. Key d disagrees with the 6 ft construction rule.",
+  "claim": "The key 'd) both a and b' is wrong for Florida: 1926.501(b)(1) sets 6 ft; 4 ft is general industry 1910.28. Key d disagrees with the 6 ft construction rule.",
+  "src": "1926.501(b)(1) sets 6 ft; 4 ft is general industry 1910.28. Key d disagrees with the 6 ft construction rule."
+ },
+ {
+  "ref": "r1-r1-taker-42-04",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Stone-coated steel is typically the most expensive metal roofing type.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-12-12",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Crane near power lines: a dedicated spotter has no other duties, watches clearance with continuous contact to the operator and can stop work.",
+  "src": "1926.1408(b)(4)"
+ },
+ {
+  "ref": "r1-taker-23-20",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A quantity takeoff measures and lists quantities from the drawings and specifications before pricing.",
+  "src": "key: open-exam-prep ga-business-law"
+ },
+ {
+  "ref": "r1-taker-57-41",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Waterproofing for a slab-and-topping system goes between the structural slab and the topping.",
+  "src": "key: proprofs"
+ },
+ {
+  "ref": "r1-taker-25-28",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Powder-actuated tools: right charge and fastener, suitable base material, clear people from the area, eye protection.",
+  "src": "1926.302(e)"
+ },
+ {
+  "ref": "r1-taker-14-51",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Hot asphalt above 400 F is the burn hazard needing protective gear, per the key.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-06-04",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Labor cost includes employer-paid taxes and insurance (burden) on top of wages. These are not paid to the worker but must be in the bid.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-12-42",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Before mounting a grinder wheel, ring test it; work rest within 1/8 in of the wheel, tongue guard within 1/4 in.",
+  "src": "1926.303(c); 1910.215"
+ },
+ {
+  "ref": "r1-taker-10-38",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "OSHA employer knowledge: knew, or with reasonable diligence should have known, of the hazard.",
+  "src": "OSH Act sec. 17(k)"
+ },
+ {
+  "ref": "r1-taker-25-49",
+  "kind": "offscope",
+  "question": "What does the concrete slump test assess?",
+  "key": "Consistency/workability of the plastic mix",
+  "offscope_source": "Alabama GC exam topic (concrete, framing, site work), not roofing trade",
+  "claim": "Off-scope: comes from Alabama GC exam topic (concrete, framing, site work), not roofing trade",
+  "src": "Alabama GC exam topic (concrete, framing, site work), not roofing trade"
+ },
+ {
+  "ref": "r1-r1-taker-06-21",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "Lay built-up membrane plies as continuously as possible, ideally in a single day, so moisture cannot get into unfinished plies.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-taker-34-27",
+  "kind": "offscope",
+  "question": "What does ASTM F2170 measure in concrete slabs?",
+  "key": "Relative humidity within the concrete slab using in-situ probes",
+  "offscope_source": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "claim": "Off-scope: comes from SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "src": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books"
+ },
+ {
+  "ref": "r1-taker-38-03",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "A dome roof needs no central supporting structure.",
+  "src": "key: Brainscape 110201a"
+ },
+ {
+  "ref": "r1-r1-taker-04-14",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "A 4-ply BUR has 4 felt plies and 5 bitumen applications (one more mopping than plies, including the top coat).",
+  "src": "key: open-exam-prep AZ"
+ },
+ {
+  "ref": "r1-taker-61-03",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Drip edge protects the fascia and sheathing edge and sends runoff off the roof or into the gutter. It does not protect the gutter itself.",
+  "src": "key: Brainscape Roofing"
+ },
+ {
+  "ref": "r1-r1-taker-03-11",
+  "kind": "fix",
+  "ch": 7,
+  "claim": "Mod bit needs no gravel surfacing and stays flexible at low temperatures, which is its main advantage over BUR.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-24-21",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "CSI MasterFormat Division 03 covers concrete, reinforcement and formwork. Division 07 is thermal and moisture protection.",
+  "src": "key: open-exam-prep.com TN BC-B"
+ },
+ {
+  "ref": "r1-taker-44-10",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Leaks at plumbing vent flashing usually come from improper shingling around the flashing.",
+  "src": "key: Brainscape NC roofing deck"
+ },
+ {
+  "ref": "r1-r1-taker-20-51",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Steep roofs (over 4:12) need guardrail with toeboards, net or arrest; warning line or monitor alone is not allowed because workers cannot self-arrest on the slope.",
+  "src": "1926.501(b)(11)"
+ },
+ {
+  "ref": "r1-taker-59-18",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "Fiber-cement shingles are lighter than clay tile; they are made to ASTM C1225.",
+  "src": "FBC 1518.5.1"
+ }
+]

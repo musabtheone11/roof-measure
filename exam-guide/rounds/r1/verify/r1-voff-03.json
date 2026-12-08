@@ -1,0 +1,296 @@
+[
+ {
+  "ref": "r1-r1-taker-01-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep 'depreciat' all practice4/src notes",
+  "note": "No depreciation content in any of the 11 books; business and law topic."
+ },
+ {
+  "ref": "r1-r1-taker-01-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 p.32 Workers Compensation",
+  "note": "Walker's only says rates vary by state and trade; no premium-reduction methods."
+ },
+ {
+  "ref": "r1-r1-taker-01-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep 'sales tax' all practice4/src notes",
+  "note": "Sales tax on bids not covered in the 11 books or FBC."
+ },
+ {
+  "ref": "r1-r1-taker-01-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep qualifier/executor practice4/src",
+  "note": "F.S. 489 qualifier rule; not in the trade books or FBC."
+ },
+ {
+  "ref": "r1-r1-taker-01-48",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 tabs: 1903.14 citations/penalties only",
+  "note": "Gravity penalty matrix is OSHA Field Operations Manual, not 1926 or the books."
+ },
+ {
+  "ref": "r1-r1-taker-04-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, Arizona licensing",
+  "note": "Arizona licensing agency; not in Florida books or FBC."
+ },
+ {
+  "ref": "r1-r1-taker-04-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, Louisiana Act 422",
+  "note": "Louisiana license exemption; not in Florida books or FBC."
+ },
+ {
+  "ref": "r1-r1-taker-04-51",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep cone/radial line in R95, R116, R38 notes",
+  "note": "No radial line pattern development in R95 SMACNA or other books."
+ },
+ {
+  "ref": "r1-r1-taker-04-63",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 p.32 FUTA and State Unemployment Tax",
+  "note": "Walker's gives FUTA $7,000 base but no Florida 2.7% new-employer rate."
+ },
+ {
+  "ref": "r1-taker-07-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep 'recovery fund' practice4/src",
+  "note": "F.S. 489.1425 notice; business and law, not trade books."
+ },
+ {
+  "ref": "r1-r1-taker-15-16",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Bldg 1503.6 (up.codes)",
+  "note": "FBC 1503.6 requires cricket for chimney over 30 in wide; answerable from R200."
+ },
+ {
+  "ref": "r1-r1-taker-18-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep license designation practice4/src",
+  "note": "License prefixes are F.S. 489/DBPR content, not in the 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-20-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep DBPR/CILB practice4/src",
+  "note": "Licensing agency is business and law content, not trade books."
+ },
+ {
+  "ref": "r1-r1-taker-21-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Bldg 1507.2.8.2 (up.codes)",
+  "note": "FBC ice barrier section is Reserved; Minnesota-only rule."
+ },
+ {
+  "ref": "r1-taker-23-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep cold weather concrete R200/R116 notes",
+  "note": "ACI 306 curing temperature not found in the books or FBC roofing."
+ },
+ {
+  "ref": "r1-taker-23-44",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Bldg 1015.2 guards",
+  "note": "FBC Building 1015.2 has the same over-30-in guard rule; answerable from R200."
+ },
+ {
+  "ref": "r1-r1-taker-24-41",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Bldg 303.1 Group A-2",
+  "note": "FBC Building 303 lists restaurants and taverns as A-2, same as IBC."
+ },
+ {
+  "ref": "r1-r1-taker-27-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep ASJ/all-service practice4/src",
+  "note": "Pipe insulation jacket term; not in the 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-27-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, Mississippi classification",
+  "note": "Mississippi insulation license scope; not in Florida books or FBC."
+ },
+ {
+  "ref": "r1-r1-taker-28-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep unlicensed penalty practice4/src",
+  "note": "F.S. 489.127 penalties are business and law, not trade books."
+ },
+ {
+  "ref": "r1-r1-taker-29-27",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R159 p.60-61; R38 p.502",
+  "note": "NRCA and Walker's give 6 nails per shingle in high-wind areas."
+ },
+ {
+  "ref": "r1-taker-30-31",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Bldg 1507.1.1.1 item 1 (up.codes)",
+  "note": "FBC allows full-deck ASTM D1970 self-adhering underlayment; answerable from R200."
+ },
+ {
+  "ref": "r1-r1-taker-32-27",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Bldg 1503.6 (up.codes)",
+  "note": "Same 30 in cricket rule appears in FBC 1503.6; answerable from R200."
+ },
+ {
+  "ref": "r1-taker-34-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep tie coat/mist coat practice4/src",
+  "note": "Industrial coating practice; zinc hits are galvanizing only."
+ },
+ {
+  "ref": "r1-taker-34-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep D4263/plastic sheet practice4/src",
+  "note": "No ASTM D4263 in the books; plastic sheet hits are vapor retarders."
+ },
+ {
+  "ref": "r1-r1-taker-46-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, NCGS 44A",
+  "note": "North Carolina lien deadline; Walker's only defines liens."
+ },
+ {
+  "ref": "r1-r1-taker-47-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep 'seal class' R95 notes",
+  "note": "Duct seal classes are SMACNA HVAC, not R95 architectural manual."
+ },
+ {
+  "ref": "r1-r1-taker-47-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep 'fire damper' practice4/src",
+  "note": "Fire damper sleeves are HVAC/IMC content, not in the 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-48-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep CPA/financial statement practice4/src",
+  "note": "Financial statements are business and law content."
+ },
+ {
+  "ref": "r1-r1-taker-48-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep sheet metal contractor scope",
+  "note": "Sheet metal license scope is F.S. 489.105, not in the trade books."
+ },
+ {
+  "ref": "r1-taker-49-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, NAC 624.190",
+  "note": "Nevada classification; not in Florida books or FBC."
+ },
+ {
+  "ref": "r1-taker-49-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R160 p.51-53 seam types",
+  "note": "R160 lists S and drive cleat seams for flashing, not duct joints."
+ },
+ {
+  "ref": "r1-taker-49-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep velocity/CFM practice4/src",
+  "note": "Duct airflow velocity not in the books; HVAC topic."
+ },
+ {
+  "ref": "r1-taker-49-50",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, NRS 624",
+  "note": "Nevada penalty; not in Florida books or FBC."
+ },
+ {
+  "ref": "r1-r1-taker-50-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep 'depreciat' practice4/src",
+  "note": "Accounting classification; not in the 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-51-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, California PCC 4104",
+  "note": "California public bid listing law; not Florida trade content."
+ },
+ {
+  "ref": "r1-r1-taker-51-27",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R46 1926.1101(c)(1)",
+  "note": "OSHA construction asbestos PEL is the same 0.1 f/cc, 8-hour TWA."
+ },
+ {
+  "ref": "r1-r1-taker-52-50",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R200 1507.2.9.3 drip edge",
+  "note": "FBC differs: 3 in laps, 1/2 in below sheathing, 4 in o.c. IBC key wrong for Florida."
+ },
+ {
+  "ref": "r1-r1-taker-60-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Bldg 1507.2.8.2 (up.codes)",
+  "note": "FBC ice barrier is Reserved; no cemented two-layer option in the books."
+ },
+ {
+  "ref": "r1-taker-62-40",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Bldg 1203.2 (up.codes)",
+  "note": "FBC 1203.2 requires 1 in airspace between insulation and sheathing."
+ },
+ {
+  "ref": "r1-r1-taker-63-41",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R200 1507.2.9.3 drip edge",
+  "note": "FBC requires drip edge at eaves and gables of shingle roofs."
+ },
+ {
+  "ref": "r1-r1-taker-64-34",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Bldg 1402.2 weather protection",
+  "note": "FBC 1402.2 requires a weather-resistant exterior wall envelope, same as IRC."
+ }
+]

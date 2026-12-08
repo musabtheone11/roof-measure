@@ -1,0 +1,326 @@
+[
+ {
+  "ref": "r1-r1-taker-04-30",
+  "kind": "offscope",
+  "question": "Underlayment Louisiana code requires in high-wind zones?",
+  "key": "C: Self-adhering polymer-modified bitumen underlayment or approved alternative",
+  "offscope_source": "Louisiana State Uniform Construction Code",
+  "claim": "Off-scope: comes from Louisiana State Uniform Construction Code",
+  "src": "Louisiana State Uniform Construction Code"
+ },
+ {
+  "ref": "r1-taker-62-30",
+  "kind": "fix",
+  "ch": "16",
+  "claim": "Steel framing coating: G-60 per A653 and AZ-50 per A792 both qualify.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-43-38",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Silicone sealants come in neutral cure, base cure and acid cure types.",
+  "src": "key: brainscape brainscape unit-5-a-o-sealants"
+ },
+ {
+  "ref": "r1-taker-57-06",
+  "kind": "fix",
+  "ch": 15,
+  "claim": "Key: 16.",
+  "src": "key: proprofs"
+ },
+ {
+  "ref": "r1-r1-taker-20-44",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A deceleration device in a personal fall arrest system limits the arresting force on the body; deceleration distance is 3.5 ft max.",
+  "src": "1926.502(d)(16)"
+ },
+ {
+  "ref": "r1-taker-59-13",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "Metal roofing is not brittle; slate, clay, fiber cement and wood shingles crack or split under impact.",
+  "src": "key: brainscape.com Roofing"
+ },
+ {
+  "ref": "r1-r1-taker-17-02",
+  "kind": "fix",
+  "ch": 15,
+  "claim": "Required wind uplift comes from site-specific calculation using wind speed, building height, exposure and roof zone, not color or age.",
+  "src": "FBC 1609 / ASCE 7"
+ },
+ {
+  "ref": "r1-r1-taker-32-14",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "A chimney cricket (saddle) diverts water around the chimney and keeps debris from collecting behind it.",
+  "src": "FBC 1503.6; key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-62-29",
+  "kind": "fix",
+  "ch": "16",
+  "claim": "Cold-formed framing steel: ASTM A653, A792 and A1003 grades are all accepted.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-04-60",
+  "kind": "offscope",
+  "question": "Burdened hourly cost of $30 wage with FICA, FUTA, SUTA 2.7%, workers comp 15%?",
+  "key": "$37.78 per hour",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-47-58",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "At a hoist area, a chain, gate or removable guardrail section must close the opening when not hoisting.",
+  "src": "1926.502(b)(7)"
+ },
+ {
+  "ref": "r1-taker-25-31",
+  "kind": "offscope",
+  "question": "Correct order of window flashing: head, jambs, sill?",
+  "key": "Sill first, then jambs, then head, shingle-fashion so each u",
+  "offscope_source": "Alabama GC exam topic (concrete, framing, site work), not roofing trade",
+  "claim": "Off-scope: comes from Alabama GC exam topic (concrete, framing, site work), not roofing trade",
+  "src": "Alabama GC exam topic (concrete, framing, site work), not roofing trade"
+ },
+ {
+  "ref": "r1-r1-taker-36-52",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Cellulose loose-fill insulation is about R-3.2 to R-3.8 per inch",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-taker-13-12",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Near marked underground utilities, expose the line by safe means such as hand digging or vacuum excavation; no machine digging inside the tolerance zone.",
+  "src": "1926.651(b)(3); key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-31-38",
+  "kind": "dispute",
+  "question": "Minimum slope for asphalt shingles on a Florida roof?",
+  "key": "4:12",
+  "florida_rule": "FBC 1507.2.2 says 2:12 min; 4:12 is the IRC-type or Michigan figure",
+  "claim": "The key '4:12' is wrong for Florida: FBC 1507.2.2 says 2:12 min; 4:12 is the IRC-type or Michigan figure",
+  "src": "FBC 1507.2.2 says 2:12 min; 4:12 is the IRC-type or Michigan figure"
+ },
+ {
+  "ref": "r1-taker-34-06",
+  "kind": "offscope",
+  "question": "Problem caused by amine blush on epoxy if not removed?",
+  "key": "Poor intercoat adhesion and surface defects",
+  "offscope_source": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "claim": "Off-scope: comes from SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "src": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books"
+ },
+ {
+  "ref": "r1-r1-taker-06-40",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "Slate nails are driven by hand so the head just touches the slate, not tight, because slate is brittle. No power tools.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-08-20",
+  "kind": "fix",
+  "ch": 1,
+  "claim": "Gross roof area is net roof area plus the extra material needed to complete the roof covering.",
+  "src": "key: Brainscape Residential Roofing"
+ },
+ {
+  "ref": "r1-r1-taker-03-13",
+  "kind": "offscope",
+  "question": "What notice must a residential contract over $2,500 carry in Florida?",
+  "key": "The statutory Florida Homeowners' Construction Recovery Fund notice",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-42-29",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Butyl sealant: also an adhesive, good bond, movement under 10%, poor weathering, sticky and stringy to apply.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-taker-59-30",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Common asphalt shingle failures: blistering, granule loss, cracking, curling; spalling is a masonry and tile term.",
+  "src": "key: brainscape.com Roofing"
+ },
+ {
+  "ref": "r1-r1-taker-47-18",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "ASTM C578 covers rigid cellular polystyrene board (EPS and XPS), Types I through X.",
+  "src": "key: open-exam-prep.com d189a0"
+ },
+ {
+  "ref": "r1-r1-taker-18-13",
+  "kind": "fix",
+  "ch": "5",
+  "claim": "Cover board over rigid insulation gives a firm, puncture-resistant, adherable base under a fully adhered membrane and protects the foam.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-35-42",
+  "kind": "fix",
+  "ch": "5",
+  "claim": "Moisture in air always moves toward the lower air pressure side.",
+  "src": "key: Brainscape deck 19347724"
+ },
+ {
+  "ref": "r1-r1-taker-32-13",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "BUR pipe penetration: prefabricated pipe boot or metal collar flashing, with stripping plies sealed into the membrane.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-61-27",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "A ceiling stain may not lie under the leak: water travels between plies and along vapor retarders before showing inside.",
+  "src": "key: Brainscape Roofing"
+ },
+ {
+  "ref": "r1-r1-taker-04-43",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Lockout/tagout: after lock and tag go on, verify zero energy (try to cycle the machine, check gauges) before any maintenance.",
+  "src": "key: open-exam-prep CA Red Seal; 1910.147(d)(6)"
+ },
+ {
+  "ref": "r1-r1-taker-43-28",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Mineral-surfaced roll roofing typically lasts 6 to 15 years.",
+  "src": "key: brainscape brainscape roofing deck"
+ },
+ {
+  "ref": "r1-r1-taker-21-27",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Wood deck moisture limit before roofing: 19% (code max). Many keys use 15% as the target.",
+  "src": "key: open-exam-prep; FBC 2303"
+ },
+ {
+  "ref": "r1-r1-taker-05-26",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Steep roofs (over 4:12) need guardrails, net or arrest because workers cannot stop a slide to the edge; warning lines and monitors do not work there.",
+  "src": "1926.501(b)(11); key: open-exam-prep.com nccer-roofing"
+ },
+ {
+  "ref": "r1-taker-59-34",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "A second layer of asphalt shingles shortens the second layer's life by trapping heat and moisture.",
+  "src": "key: brainscape.com Roofing"
+ },
+ {
+  "ref": "r1-taker-13-27",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A face shield is secondary protection. Wear it over safety glasses or goggles, never in place of them, for grinding, chipping or chemicals.",
+  "src": "1926.102; ANSI Z87.1"
+ },
+ {
+  "ref": "r1-r1-taker-04-45",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Suspected asbestos insulation: stop work, leave it undisturbed and report it so a competent person can assess and abate.",
+  "src": "key: open-exam-prep CA Red Seal; 1926.1101"
+ },
+ {
+  "ref": "r1-r1-taker-36-45",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "High-performance sealant handles 25% or more joint movement",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-04-39",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Sheared sheet metal edges are razor sharp with burrs. Wear cut-resistant gloves and deburr the edges to prevent lacerations.",
+  "src": "key: open-exam-prep CA Red Seal"
+ },
+ {
+  "ref": "r1-r1-taker-41-47",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "1926.502(b) sets rail heights, strength and 19 in openings, not 6 ft posts; the Appendix B sample guardrail posts are 8 ft apart at most.",
+  "src": "1926 Subpart M App. B"
+ },
+ {
+  "ref": "r1-r1-taker-47-09",
+  "kind": "offscope",
+  "question": "Why does heavy masonry perform well in hot-dry climates?",
+  "key": "High thermal mass delays heat absorption during peak daylight hours and releases it slowly during cooler night hours.",
+  "offscope_source": "Arizona IECC zone 2B masonry",
+  "claim": "Off-scope: comes from Arizona IECC zone 2B masonry",
+  "src": "Arizona IECC zone 2B masonry"
+ },
+ {
+  "ref": "r1-r1-taker-46-19",
+  "kind": "fix",
+  "ch": "11",
+  "claim": "Parallel line development makes patterns for shapes with parallel elements, such as straight rectangular or round duct and fittings.",
+  "src": "key: open-exam-prep nccer-sheet-metal"
+ },
+ {
+  "ref": "r1-r1-taker-52-12",
+  "kind": "offscope",
+  "question": "Asphalt shingle underlayment on slopes 2:12 to under 4:12?",
+  "key": "Double layer (19 in starter, 19 in laps) or ASTM D1970 self-adhering",
+  "offscope_source": "CBC 1507.2.2, CRC R905.2.2 (California)",
+  "claim": "Off-scope: comes from CBC 1507.2.2, CRC R905.2.2 (California)",
+  "src": "CBC 1507.2.2, CRC R905.2.2 (California)"
+ },
+ {
+  "ref": "r1-taker-62-08",
+  "kind": "fix",
+  "ch": "16",
+  "claim": "Ceiling joists lapped at least 3 in where not butted and toenailed.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-16-040",
+  "kind": "fix",
+  "ch": 15,
+  "claim": "UL 580 and FM 4474 are roof assembly uplift tests: they measure resistance to negative wind pressure.",
+  "src": "FBC 1504.3; FM 4474"
+ },
+ {
+  "ref": "r1-r1-taker-45-41",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "A loose-lock seam lets metal sections slide for thermal movement; soldered, riveted or caulked butt joints restrain it.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-41-02",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A safety and health program finds hazards, fixes them and prevents injuries; it needs management leadership and worker involvement.",
+  "src": "1926.20(b)"
+ },
+ {
+  "ref": "r1-r1-taker-42-30",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Polysulfide sealants often need a primer and recover poorly after elongation (movement under 12.5%).",
+  "src": "key: brainscape"
+ }
+]

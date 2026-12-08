@@ -1,0 +1,207 @@
+{
+ "1": {
+  "answer": "equipment hitting overhead powerline",
+  "basis": "reasoned",
+  "loc": "14 Practice (Focus Four: falls, electrocution, struck-by, caught-in/between); a powerline strike is electrocution"
+ },
+ "2": {
+  "answer": "A point where a body part can be caught between machine parts (guess)",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "3": {
+  "answer": "6 ft",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "4": {
+  "answer": "42 in +/- 3",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "5": {
+  "answer": "Falls",
+  "basis": "sheet",
+  "loc": "14 Practice-test, fall protection (falls, not electrocution, lead deaths)"
+ },
+ "6": {
+  "answer": "200 pounds",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "7": {
+  "answer": "Death from electric shock (guess)",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "9": {
+  "answer": "lockout/tagout (weak: guide only mentions who removes a lockout lock)",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "10": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Fall protection falling objects (hard hat plus more), PPE and health (eye protection, hearing, gloves)"
+ },
+ "11": {
+  "answer": "All the above",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "12": {
+  "answer": "So they do not fall",
+  "basis": "reasoned",
+  "loc": "14 Tools, rigging and materials (storage rules 1926.250 keep stacks stable)"
+ },
+ "13": {
+  "answer": "Anytime a worker has the potential to impact with or hit by an object",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "14": {
+  "answer": "Heavy equipment and motorist traffic",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "15": {
+  "answer": "Both answers are correct",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "16": {
+  "answer": "Daily",
+  "basis": "sheet",
+  "loc": "14 Tools, rigging and materials"
+ },
+ "17": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Fall protection falling objects: hard hat; Records practice: contractor must require hard hats"
+ },
+ "18": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Records practice: 75% of struck-by deaths involve heavy equipment; struck-by is a Focus Four hazard"
+ },
+ "19": {
+  "answer": "TRUE",
+  "basis": "reasoned",
+  "loc": "14 PPE and health: eye protection, goggles for tear-off"
+ },
+ "20": {
+  "answer": "TRUE",
+  "basis": "reasoned",
+  "loc": "14 Tools, rigging and materials"
+ },
+ "21": {
+  "answer": "TRUE",
+  "basis": "reasoned",
+  "loc": "14 Records practice: 75% of struck-by deaths involve heavy equipment"
+ },
+ "22": {
+  "answer": "20% (guess)",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "23": {
+  "answer": "Struck by",
+  "basis": "reasoned",
+  "loc": "14 Records practice: struck-by deaths involving heavy equipment 75%"
+ },
+ "24": {
+  "answer": "Collide with",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "25": {
+  "answer": "Struck by",
+  "basis": "reasoned",
+  "loc": "14 Tools, rigging and materials (30 psi air limit for cleaning; flying or driven particles are struck-by)"
+ },
+ "26": {
+  "answer": "Hardhats are required",
+  "basis": "reasoned",
+  "loc": "14 Records practice: contractor must require and supply hard hats"
+ },
+ "27": {
+  "answer": "10'",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (Subpart L)"
+ },
+ "28": {
+  "answer": "electrocution",
+  "basis": "reasoned",
+  "loc": "14 Scaffolds power lines 10 ft; Focus Four list"
+ },
+ "29": {
+  "answer": "Supported",
+  "basis": "sheet",
+  "loc": "14 Scaffolds practice: three basic types supported, suspension, aerial lifts"
+ },
+ "30": {
+  "answer": "38\"",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (Subpart L)"
+ },
+ "31": {
+  "answer": "true",
+  "basis": "reasoned",
+  "loc": "14 Fall protection: falling objects measures include screens"
+ },
+ "32": {
+  "answer": "10'",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (Subpart L)"
+ },
+ "33": {
+  "answer": "14\"",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (Subpart L)"
+ },
+ "34": {
+  "answer": "4:1",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (Subpart L)"
+ },
+ "35": {
+  "answer": "To measure and mark the metal accurately",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "36": {
+  "answer": "Sheet Metal Tools",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "37": {
+  "answer": "Wearing appropriate PPE",
+  "basis": "reasoned",
+  "loc": "14 PPE and health"
+ },
+ "38": {
+  "answer": "bend sheet metal into shapes and angles",
+  "basis": "reasoned",
+  "loc": "10/11 sheet-metal practice: order of bends when brake-forming; cornice brake forms seams"
+ },
+ "39": {
+  "answer": "shears",
+  "basis": "reasoned",
+  "loc": "10 Metal practice: aviation snips cut metal shingles"
+ },
+ "40": {
+  "answer": "Align the ruler with the desired measurement",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "41": {
+  "answer": "Personal protective equipment (PPE)",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "42": {
+  "answer": "Wear protective gloves and safety glasses",
+  "basis": "reasoned",
+  "loc": "14 PPE and health"
+ }
+}

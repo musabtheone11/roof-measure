@@ -1,0 +1,1 @@
+- https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRC-Exam-Study-Guide.pdf: IIBEC RRC sample questions, redirects to iibec.org/auth-check/ (login), needs login

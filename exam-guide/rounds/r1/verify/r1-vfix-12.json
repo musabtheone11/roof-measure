@@ -1,0 +1,318 @@
+[
+ {
+  "ref": "r1-r1-taker-48-45",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95/SMACNA, R116 notes searched",
+  "note": "No book covers kerf allowance when shearing."
+ },
+ {
+  "ref": "r1-r1-taker-22-34",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(j)(7)(i)",
+  "note": "Rule is 6 ft from roof edge unless guardrails at edge.",
+  "corrected_fact": "During roofing work, do not store materials within 6 ft of a roof edge unless guardrails are erected there."
+ },
+ {
+  "ref": "r1-r1-taker-22-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p. 63 drip edge; R201 RAS 111",
+  "note": "Books cover drip edge types and nailing, not this function wording."
+ },
+ {
+  "ref": "r1-taker-62-12",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Ch. 23 (2308 reserved), R38",
+  "note": "Collar tie spacing not in FBC Building or books; likely IRC."
+ },
+ {
+  "ref": "r1-taker-34-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46/R95/R160 notes searched; no SSPC",
+  "note": "SP 5 blast cleaning not in the 11 books or OSHA construction."
+ },
+ {
+  "ref": "r1-taker-40-23",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(d)(16)(ii)",
+  "note": "eCFR matches: 1,800 lb with body harness."
+ },
+ {
+  "ref": "r1-r1-taker-36-50",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161, R116 notes searched",
+  "note": "EIFS not covered in the books."
+ },
+ {
+  "ref": "r1-taker-30-41",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116/R159 notes; explained guide p. 5 in",
+  "note": "3-tab 12x36 at 5 in is backed; laminated 5-5/8 in not found.",
+  "corrected_fact": "Three-tab 12 x 36 in shingles are exposed 5 in."
+ },
+ {
+  "ref": "r1-r1-taker-36-03",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 p. 69 dampproofing",
+  "note": "R161 lists solvent mastic and bituminous emulsion; not these four methods."
+ },
+ {
+  "ref": "r1-r1-taker-06-20",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "R157 pp. 191-192 kettle notes",
+  "note": "No Florida book names or forbids a stirring tool; key not contradicted."
+ },
+ {
+  "ref": "r1-r1-taker-03-38",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 Walker's pp. 30-32 labor burden; math",
+  "note": "Arithmetic correct: 30 x 1.25 + 4 = 41.50."
+ },
+ {
+  "ref": "r1-taker-62-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Ch. 23 (2308 reserved)",
+  "note": "Upper-third collar tie rule not found in FBC Building or books."
+ },
+ {
+  "ref": "r1-taker-57-37",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R116 pp. 13-14 hip rafters; terminology",
+  "note": "Four sloping sides is a hip roof; mansard key wrong."
+ },
+ {
+  "ref": "r1-r1-taker-17-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 271 equipment curbs",
+  "note": "Equipment curbs are listed rooftop accessories; definition sound."
+ },
+ {
+  "ref": "r1-r1-taker-20-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books notes searched; F.S. 489",
+  "note": "Penalty law is business and law exam, not trade books."
+ },
+ {
+  "ref": "r1-r1-taker-54-56",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1053(b)(6)",
+  "note": "Reg says secured to prevent accidental displacement, not slip feet.",
+  "corrected_fact": "Use ladders only on stable, level surfaces unless secured to prevent accidental displacement."
+ },
+ {
+  "ref": "r1-taker-10-13",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA CPL 02-00-124 sec. X.A",
+  "note": "Creating, exposing, correcting, controlling employers may be citable."
+ },
+ {
+  "ref": "r1-taker-57-21",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 Walker's p. 411 truss plates",
+  "note": "Connector (truss) plates join truss members at joints.",
+  "corrected_fact": "Metal connector plates (truss plates or gussets) join truss chord and web members."
+ },
+ {
+  "ref": "r1-r1-taker-42-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 355-356 caulk types",
+  "note": "Book lists polysulfide only by name; property details unsupported."
+ },
+ {
+  "ref": "r1-taker-62-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Ch. 23 (2308 reserved)",
+  "note": "Rafter tie spacing not found in FBC Building or books."
+ },
+ {
+  "ref": "r1-r1-taker-50-42",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116/R159 notes; explained guide",
+  "note": "Book says 3 bundles per square; 450 lb designer data not found."
+ },
+ {
+  "ref": "r1-taker-14-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC tabs sheet; R159 notes searched",
+  "note": "Ice-dam eave underlayment rule not in Florida books or FBC sheet."
+ },
+ {
+  "ref": "r1-r1-taker-29-14",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.11 per explained guide line 538",
+  "note": "SBS mod bit sheets follow ASTM D6162 to D6164."
+ },
+ {
+  "ref": "r1-r1-taker-11-32",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.201(a)",
+  "note": "Reg covers flaggers' warning garments per MUTCD Part 6.",
+  "corrected_fact": "Flagger warning garments must meet MUTCD Part 6 (1926.201(a))."
+ },
+ {
+  "ref": "r1-r1-taker-52-29",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R159 tile notes: 3 in min overlap",
+  "note": "3 in tile headlap is in R159; question is in scope."
+ },
+ {
+  "ref": "r1-taker-13-34",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1910.1200(f)(1)(i)-(vi)",
+  "note": "eCFR lists all six; supplier name, US address, phone."
+ },
+ {
+  "ref": "r1-taker-62-04",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Ch. 23 (2308 reserved)",
+  "note": "Single header 4 ft rule not found in FBC Building or books."
+ },
+ {
+  "ref": "r1-r1-taker-12-38",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1424(a)(2)(i)-(ii)",
+  "note": "eCFR matches: train workers and erect lines or barriers."
+ },
+ {
+  "ref": "r1-r1-taker-46-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books notes searched",
+  "note": "North Carolina licensing threshold not in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-58-22",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes, OSHA 1926 searched",
+  "note": "Struck-by percentage not in the books or regulation text."
+ },
+ {
+  "ref": "r1-taker-62-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R116 notes searched",
+  "note": "No book covers solarium glass roof leaks."
+ },
+ {
+  "ref": "r1-taker-10-34",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.651(j)(2)",
+  "note": "Reg: keep equipment 2 ft back from excavation edge or use retaining devices.",
+  "corrected_fact": "Keep equipment at least 2 ft from an excavation edge or use retaining devices; competent person inspects."
+ },
+ {
+  "ref": "r1-r1-taker-04-56",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA notes searched",
+  "note": "Elbow pattern development not in the 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-54-55",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1902.3",
+  "note": "State plans must be at least as effective as federal OSHA."
+ },
+ {
+  "ref": "r1-taker-62-22",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 2303.1.2 (up.codes)",
+  "note": "I-joist capacities established and monitored per ASTM D5055."
+ },
+ {
+  "ref": "r1-taker-10-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926.850(a),(e)",
+  "note": "(a) is engineering survey of structure; (e) chemicals in pipes, tanks.",
+  "corrected_fact": "Before demolition a competent person surveys the structure for collapse risk; check pipes and tanks for hazardous substances."
+ },
+ {
+  "ref": "r1-r1-taker-16-059",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 pp. 191-192 asphalt temps",
+  "note": "Max heating is 550 F, not 500 F; stay over 25 F below FP.",
+  "corrected_fact": "D312 asphalt max heating 550 F; keep kettles more than 25 F below actual flash point, never at it."
+ },
+ {
+  "ref": "r1-r1-taker-31-06",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2 per explained guide; R159",
+  "note": "Steep-slope shingles shed water by overlap; underlayment beneath."
+ },
+ {
+  "ref": "r1-taker-61-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157, R159 notes searched",
+  "note": "Wood decks over roofs not covered in books."
+ },
+ {
+  "ref": "r1-r1-taker-28-47",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 Walker's p. 34 profit on cost",
+  "note": "Walker's adds profit to cost (markup); margin is standard definition."
+ },
+ {
+  "ref": "r1-taker-30-22",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926.451(b)(1)",
+  "note": "20 in walkway not in 1926; scaffold platforms 18 in min."
+ },
+ {
+  "ref": "r1-r1-taker-53-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Arithmetic; R38 Walker's p. 34",
+  "note": "14,000 / 0.70 = 20,000; math correct."
+ },
+ {
+  "ref": "r1-taker-10-44",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes, 1926 searched",
+  "note": "Cumulative trauma disorders not in books or 1926."
+ },
+ {
+  "ref": "r1-taker-25-20",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 p. 339 Fig. 12-6 loose fill",
+  "note": "R116 gives loose-fill R-value table."
+ }
+]

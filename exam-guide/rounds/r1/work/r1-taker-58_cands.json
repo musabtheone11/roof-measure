@@ -1,0 +1,450 @@
+[
+ {
+  "n": 1,
+  "q": "Which is NOT a caught-in-between hazard?",
+  "choices": [
+   "crushed by heavy machinery",
+   "trench cave-in",
+   "collapsing building",
+   "equipment hitting overhead powerline"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "What is a pinch point?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Fall protection in construction is required at what height above ground?",
+  "choices": [],
+  "seen_ratio": 0.4,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "The top rail on a guardrail system must be at what height?",
+  "choices": [],
+  "seen_ratio": 0.389,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Leading cause of on-the-job deaths in construction?",
+  "choices": [
+   "Falls",
+   "Cancer",
+   "Struck by",
+   "Electrocution"
+  ],
+  "seen_ratio": 0.327,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "The top rail of a guardrail system on a scaffold must withstand ___________ of force:",
+  "choices": [],
+  "seen_ratio": 0.232,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Electrocution means ____________.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "A safe practice for protecting workers when working around electrical energy is a _______________ system.",
+  "choices": [],
+  "seen_ratio": 0.24,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Hardhats are the only personal protective equipment required on construction sites?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.346,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "When working near vehicles and equipment, you must do what?",
+  "choices": [
+   "Never place yourself between a vehicle and an immovable object such as",
+   "Make eye contact with the operator before crossing the path of the",
+   "Always watch for operators who may not be watching you",
+   "All the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "On a construction site you should store materials?",
+  "choices": [
+   "Anyway you want to",
+   "So they do not fall",
+   "As high as you can",
+   "Only on the roof"
+  ],
+  "seen_ratio": 0.429,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "A struck by hazard can be described as",
+  "choices": [
+   "Not wearing a seatbelt while driving a forklift",
+   "Anytime a worker has the potential to impact with or hit by",
+   "Anytime a worker can get any part of his body caught in",
+   "Falling off a roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Workers are exposed to what types of vehicle traffic in a work zone?",
+  "choices": [
+   "Heavy equipment and motorist traffic",
+   "Motorist traffic",
+   "Heavy equipment traffic",
+   "Air traffic"
+  ],
+  "seen_ratio": 0.346,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "To prevent materials from slipping when lifted, you should?",
+  "choices": [
+   "Tightly secure them",
+   "Lift the load evenly",
+   "Both answers are correct",
+   "Neither answer is correct"
+  ],
+  "seen_ratio": 0.352,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "All rigging used to lift materials must be inspected?",
+  "choices": [
+   "Daily",
+   "Before each use",
+   "Monthly",
+   "When you think about it"
+  ],
+  "seen_ratio": 0.318,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "When working on interior jobs on construction sites hardhats are not required.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Struck by hazards cause only minor injuries and are not a big concern to construction",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Grinding or striking materials can create flying object hazards.",
+  "choices": [
+   "TRUE",
+   "FALSE"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Store materials properly to prevent them from slipping.",
+  "choices": [
+   "TRUE",
+   "FALSE"
+  ],
+  "seen_ratio": 0.35,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "All traffic on construction sites can create struck by hazards.",
+  "choices": [
+   "TRUE",
+   "FALSE"
+  ],
+  "seen_ratio": 0.244,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "OSHA share of construction deaths from struck-by accidents?",
+  "choices": [
+   "10%",
+   "15%",
+   "20%",
+   "26%"
+  ],
+  "seen_ratio": 0.269,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Heavy equipment can create serious _____ hazards",
+  "choices": [
+   "Stuck by",
+   "Caught in",
+   "Electrocution",
+   "Struck by"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Struck by hazards exist any time a worker could _____ or hit by an object",
+  "choices": [
+   "Electrocuted",
+   "Caught in",
+   "Collide with",
+   "Fall"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Air over 30 psi driving particles through skin is which hazard?",
+  "choices": [
+   "Caught in",
+   "Electrocution",
+   "Struck by",
+   "Fall"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "When working on interior jobs on construction sites _____",
+  "choices": [
+   "Hardhats are not required",
+   "Safety glasses are not required",
+   "Face shields are not required",
+   "Hardhats are required"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Scaffold height requiring fall arrest or guardrails?",
+  "choices": [
+   "6'",
+   "4'",
+   "10'",
+   "20'"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Fourth main scaffold hazard besides falls, collapse and struck-by?",
+  "choices": [
+   "Caught in between",
+   "Hand injuries",
+   "eye injuries",
+   "electrocution"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Three scaffold types: aerial lifts, suspended, and what?",
+  "choices": [
+   "Overhead",
+   "Supported",
+   "Ladder jack",
+   "Skyclimber"
+  ],
+  "seen_ratio": 0.346,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Minimum scaffold guardrail top rail height when guardrails are primary protection?",
+  "choices": [
+   "24\"",
+   "38\"",
+   "36\"",
+   "Top rail height doesn't matter"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Use of screens or panels for materials stacked higher than the toeboards is an effective",
+  "choices": [
+   "true",
+   "false"
+  ],
+  "seen_ratio": 0.201,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Unless otherwise noted, scaffolding should not be used within ( ) feet of energized power",
+  "choices": [
+   "10'",
+   "3'",
+   "20'",
+   "50'"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "In general, scaffolding should be no more than ( ) inches from the face of",
+  "choices": [
+   "10\"",
+   "8\"",
+   "24\"",
+   "14\""
+  ],
+  "seen_ratio": 0.147,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Scaffold height-to-base ratio above which it must be anchored?",
+  "choices": [
+   "2:1",
+   "3:1",
+   "4:1",
+   "5:1"
+  ],
+  "seen_ratio": 0.41,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "What is the purpose of a ruler in sheet metal work?",
+  "choices": [
+   "To measure and mark the metal accurately before cutting or bending it.",
+   "To use as a cutting tool for sheet metal",
+   "To create designs on the sheet metal",
+   "To hold the sheet metal in place while working on it"
+  ],
+  "seen_ratio": 0.551,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Which subtopic is about the different types of sheet metal tools?",
+  "choices": [
+   "Sheet Metal Techniques",
+   "Sheet Metal Safety",
+   "Sheet Metal Materials",
+   "Sheet Metal Tools"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "What is an important safety precaution in sheet metal work?",
+  "choices": [
+   "Wearing appropriate personal protective equipment (PPE)",
+   "Working in a crowded and cluttered workspace",
+   "Not wearing any protective equipment",
+   "Using bare hands while working with sheet metal"
+  ],
+  "seen_ratio": 0.283,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "What is the purpose of a sheet metal brake?",
+  "choices": [
+   "The purpose of a sheet metal brake is to smooth out wrinkles",
+   "The purpose of a sheet metal brake is to bend sheet metal",
+   "The purpose of a sheet metal brake is to cut sheet metal",
+   "The purpose of a sheet metal brake is to heat sheet metal"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Which tool is used for cutting sheet metal?",
+  "choices": [
+   "screwdriver",
+   "wrench",
+   "shears",
+   "hammer"
+  ],
+  "seen_ratio": 0.344,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "What is the correct way to use a ruler for measurement in sheet metal work?",
+  "choices": [
+   "Place the ruler on the sheet metal and align it with a",
+   "Hold the ruler above the sheet metal and estimate the measurement.",
+   "Use a tape measure instead of a ruler for sheet metal work.",
+   "Place the ruler on the sheet metal and align it with the"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Which subtopic is about safety precautions in sheet metal work?",
+  "choices": [
+   "Occupational Safety and Health Administration (OSHA) guidelines",
+   "Proper lifting techniques",
+   "Fire safety measures",
+   "Personal protective equipment (PPE)"
+  ],
+  "seen_ratio": 0.458,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "What is an important safety precaution when using sheet metal shears?",
+  "choices": [
+   "Use sheet metal shears without any protective gear.",
+   "Wear only safety glasses while using sheet metal shears.",
+   "Keep your fingers close to the blades while using sheet metal shears.",
+   "Wear protective gloves and safety glasses."
+  ],
+  "seen_ratio": 0.279,
+  "seen": false
+ }
+]

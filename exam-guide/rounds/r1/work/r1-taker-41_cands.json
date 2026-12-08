@@ -1,0 +1,548 @@
+[
+ {
+  "n": 1,
+  "q": "Which is a worker right under OSHA?",
+  "choices": [
+   "Request an OSHA inspection for unsafe conditions",
+   "Change company safety policies without approval",
+   "Remove required warning signs",
+   "Refuse all assigned work"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Main purpose of a safety and health program?",
+  "choices": [
+   "Increase production speed",
+   "Identify and control workplace hazards",
+   "Reduce employee training time",
+   "Replace supervisor responsibilities"
+  ],
+  "seen_ratio": 0.205,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Management shows safety leadership by what?",
+  "choices": [
+   "Waiting until an accident happens",
+   "Assigning safety only to workers",
+   "Providing resources for hazard prevention",
+   "Reviewing safety once a year"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Employee involvement in a safety program helps by what?",
+  "choices": [
+   "Improving hazard reporting",
+   "Reducing shift communication",
+   "Limiting management responsibility",
+   "Replacing written procedures"
+  ],
+  "seen_ratio": 0.296,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "When should a workplace hazard assessment be performed?",
+  "choices": [
+   "Only after an OSHA inspection",
+   "Before work begins and as conditions change",
+   "Only when a worker requests it",
+   "Once every five years"
+  ],
+  "seen_ratio": 0.523,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Best way to prevent falls from an unprotected roof edge?",
+  "choices": [
+   "Wear heavy work boots",
+   "Use a guardrail system",
+   "Work only in daylight",
+   "Carry fewer tools"
+  ],
+  "seen_ratio": 0.444,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Worker uses a metal ladder near overhead power lines. Safest action?",
+  "choices": [
+   "Use a wooden or fiberglass ladder",
+   "Move faster",
+   "Wear thicker gloves",
+   "Have a coworker hold the ladder"
+  ],
+  "seen_ratio": 0.296,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Who ensures required PPE is used on a construction site?",
+  "choices": [
+   "Only the employee",
+   "Only OSHA",
+   "The employer",
+   "The equipment supplier"
+  ],
+  "seen_ratio": 0.423,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Breathing respirable crystalline silica raises the risk of what?",
+  "choices": [
+   "Hearing loss",
+   "Skin burns",
+   "Lung disease",
+   "Heat stroke"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "With high noise levels, what should employers try first?",
+  "choices": [
+   "Rotate workers less",
+   "Remove warning signs",
+   "Reduce noise at the source",
+   "Have workers speak louder"
+  ],
+  "seen_ratio": 0.291,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "How should a floor hole employees could walk near be protected?",
+  "choices": [
+   "Warning label only",
+   "Secure cover or guardrail",
+   "Nearby toolbox",
+   "Yellow paint only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Before using portable electrical equipment, an employee should do what?",
+  "choices": [
+   "Inspect cord and plug for damage",
+   "Confirm it was used recently",
+   "Check outlet convenience",
+   "Verify another worker used it"
+  ],
+  "seen_ratio": 0.255,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "When hazards cannot be fully removed, employers must do what?",
+  "choices": [
+   "Make employees buy their own PPE",
+   "Provide appropriate PPE",
+   "Reduce work hours",
+   "Post a notice"
+  ],
+  "seen_ratio": 0.258,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Safest practice when manually lifting a heavy object?",
+  "choices": [
+   "Lift quickly",
+   "Keep load close to body",
+   "Bend at the waist to reach",
+   "Turn while carrying"
+  ],
+  "seen_ratio": 0.457,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Under Hazard Communication, employees must be trained on what?",
+  "choices": [
+   "Where SDS are located",
+   "Hazards of chemicals they use",
+   "Protective measures",
+   "All of the above"
+  ],
+  "seen_ratio": 0.317,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Name the 3 components of a personal fall arrest system.",
+  "choices": [],
+  "seen_ratio": 0.913,
+  "seen": true
+ },
+ {
+  "n": 17,
+  "q": "List the areas of training required when employees use ladders.",
+  "choices": [],
+  "seen_ratio": 0.357,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "True or false: a stairway or ladder is required at a break in elevation over 15 inches.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "True or false: handrails must support at least 200 lb in any direction.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.493,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "True or false: a stair platform 24 inches beyond a door swing is required where doors open onto stairs.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "True or false: portable ladder base setback is one quarter of the working length.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.357,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "True or false: portable ladder side rails extend at least 3 feet above the upper landing.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "True or false: falls are the leading cause of construction fatalities.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.735,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "True or false: anchorage points must support at least 5,000 lb.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "True or false: top rails must be between 36 and 47 inches high.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.267,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Downgrading soil must be avoided when which condition exists?",
+  "choices": [
+   "Layers of different soil types",
+   "Cracks and fissures",
+   "Nearby vibrations",
+   "None of the above is true"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "True or false: a competent person must inspect the excavation and protective system daily.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Which is NOT required of an excavation competent person?",
+  "choices": [
+   "Training in soil classification",
+   "Ability to detect cave-in conditions",
+   "Licensed PE",
+   "Authority to stop work"
+  ],
+  "seen_ratio": 0.577,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "True or false: a PE must design an alternate system like sheet piling not covered by Subpart P.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Which is NOT a protective system against cave-ins?",
+  "choices": [
+   "Sloping and benching",
+   "Shielding",
+   "Hard hats",
+   "Shoring"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Which protective system is generally NOT appropriate for Type C soil?",
+  "choices": [
+   "Benching",
+   "Shoring",
+   "Shielding",
+   "All of the above"
+  ],
+  "seen_ratio": 0.372,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Maximum distance from an employee in an excavation to the nearest egress?",
+  "choices": [
+   "15 ft",
+   "25 ft",
+   "35 ft",
+   "None of the above"
+  ],
+  "seen_ratio": 0.273,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Trench access ladder must extend at least how far above the trench top?",
+  "choices": [
+   "2 ft",
+   "3 ft",
+   "4 ft",
+   "1 ft"
+  ],
+  "seen_ratio": 0.652,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Minimum distance a spoil pile may be placed from the excavation edge?",
+  "choices": [
+   "1 ft",
+   "2 ft",
+   "5 ft",
+   "10 ft"
+  ],
+  "seen_ratio": 0.406,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "True or false: shoring stops soil movement inward but shielding does not.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.364,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "True or false: overhead utility lines are not a critical excavation hazard.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "True or false: trenches with hazardous atmospheres must be treated as confined spaces.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.357,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "True or false: barricades at a trench edge can prevent falls into the excavation.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Which is a struck-by hazard during excavation?",
+  "choices": [
+   "Falling objects",
+   "Entering machine swing radius",
+   "Standing below moving loads",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "True or false: workers should enter a trench immediately to rescue trapped workers.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "True or false: an enclosed chute is required for drops over 20 feet outside the building.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "True or false: GFCIs are required on 120V single-phase 15 and 20 amp receptacles.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "At what roof pitch do OSHA fall protection standards change?",
+  "choices": [
+   "4/12",
+   "5/12",
+   "8/12",
+   "None of the above"
+  ],
+  "seen_ratio": 0.534,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "True or false: OSHA requires extension ladders at a 4.5 to 1 ratio.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "True or false: a fall arrest tie-off point must be rated at least 5000 lb.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Maximum free fall allowed by OSHA?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "10 ft",
+   "12 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "True or false: guardrail systems must have uprights every 6 feet.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Type IA ladders are rated for how many pounds?",
+  "choices": [
+   "150",
+   "200",
+   "250",
+   "300"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "True or false: steps over 30 inches high need a stair rail or guardrail.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "True or false: workers placing second-floor decking on a house are exempt from fall protection.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.503,
+  "seen": false
+ }
+]

@@ -1,0 +1,590 @@
+[
+ {
+  "n": 9,
+  "q": "Which roofing system type uses alternating layers of felt and hot bitumen to create a waterproof membrane?",
+  "choices": [
+   "Single-ply membrane",
+   "Modified bitumen",
+   "Built-up roofing (BUR)",
+   "Metal standing seam"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "What is the primary purpose of underlayment beneath asphalt shingles?",
+  "choices": [
+   "To increase the roof's insulation value",
+   "To provide a secondary moisture barrier if shingles are compromised",
+   "To prevent shingles from sticking to the roof deck",
+   "To reduce noise from rain impact"
+  ],
+  "seen_ratio": 0.571,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "At what height does OSHA require fall protection for workers on construction roofing projects?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "What is a 'square' in roofing terminology?",
+  "choices": [
+   "A 10 ft × 10 ft area (100 square feet)",
+   "A 12 ft × 12 ft area (144 square feet)",
+   "A bundle of shingles",
+   "A unit of 1,000 square feet"
+  ],
+  "seen_ratio": 0.458,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Which single-ply membrane is a thermoset (rubber) material that requires adhesive or tape for seam bonding?",
+  "choices": [
+   "TPO",
+   "PVC",
+   "EPDM",
+   "KEE"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "What type of flashing is installed where the roof meets a vertical wall?",
+  "choices": [
+   "Valley flashing",
+   "Step flashing and counter flashing",
+   "Drip edge flashing",
+   "Cricket flashing"
+  ],
+  "seen_ratio": 0.697,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What is the standard exposure for a three-tab asphalt shingle?",
+  "choices": [
+   "4 inches",
+   "5 inches",
+   "5-5/8 inches",
+   "6 inches"
+  ],
+  "seen_ratio": 0.733,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "According to the IBC, what is the minimum slope required for asphalt shingles with double-layer underlayment?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "3:12",
+   "4:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What is the OSHA-required minimum extension height for a portable ladder above a roof landing surface?",
+  "choices": [
+   "2 feet",
+   "3 feet",
+   "4 feet",
+   "5 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Which insulation material provides the highest R-value per inch for commercial roofing applications?",
+  "choices": [
+   "Expanded polystyrene (EPS)",
+   "Extruded polystyrene (XPS)",
+   "Polyisocyanurate (polyiso)",
+   "Perlite board"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "A roof measures 80 feet by 60 feet. With a 10% waste factor, how many squares of roofing material are needed?",
+  "choices": [
+   "48 squares",
+   "50 squares",
+   "53 squares",
+   "58 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "According to the Florida Building Code (FBC), what is the minimum roof slope for asphalt shingles?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "In Florida's High-Velocity Hurricane Zone (HVHZ), which counties are included?",
+  "choices": [
+   "Miami-Dade, Broward, and Palm Beach Counties",
+   "Miami-Dade and Broward Counties only",
+   "All coastal counties from Key West to Jacksonville",
+   "Monroe, Miami-Dade, Broward, and Palm Beach Counties"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "What type of roofing system uses multiple layers of bitumen and reinforcing fabrics?",
+  "choices": [
+   "Single-ply membrane",
+   "Built-up roofing (BUR)",
+   "Metal standing seam",
+   "Concrete tile"
+  ],
+  "seen_ratio": 0.323,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What is the primary purpose of a roof cricket (saddle)?",
+  "choices": [
+   "To increase attic ventilation",
+   "To divert water away from chimneys and other roof penetrations",
+   "To add structural support to the ridge",
+   "To secure roof tiles during hurricanes"
+  ],
+  "seen_ratio": 0.373,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Under the 8th Edition Florida Building Code, how must underlayment for an HVHZ reroof be selected?",
+  "choices": [
+   "Use 15-pound asphalt-saturated felt only",
+   "Use 30-pound asphalt-saturated felt only",
+   "Use an underlayment system permitted by FBC Section 1518.2 and the applicable product approval",
+   "Use any synthetic sheet, even if it is not listed or approved"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What is the OSHA fall protection height trigger for roofing work on low-slope roofs?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "How is the basic design wind speed for a Florida roofing project determined under the FBC?",
+  "choices": [
+   "Use 90 mph everywhere in the state",
+   "Use the applicable FBC wind-speed map for the site's location and risk category",
+   "Use 130 mph everywhere outside the HVHZ",
+   "Use 180 mph for every Florida building"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "What controls the permitted weather exposure for a three-tab asphalt shingle course?",
+  "choices": [
+   "A universal 4-inch code rule",
+   "The shingle's product approval and manufacturer installation instructions",
+   "A universal 5-5/8-inch code rule",
+   "A universal 6-inch code rule"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "What is the primary advantage of a modified bitumen roofing system over traditional BUR?",
+  "choices": [
+   "Lower material cost",
+   "No need for gravel surfacing and improved flexibility at low temperatures",
+   "Higher fire resistance rating",
+   "Unlimited lifespan without maintenance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "When installing concrete roof tiles in Florida's HVHZ, what controls the permitted attachment method?",
+  "choices": [
+   "Foam adhesive is always the only permitted method",
+   "The approved tile-system product approval and the attachment needed for the calculated design pressures",
+   "Self-adhering strips are always sufficient for every tile",
+   "Wire ties to battens are always the only permitted method"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "What is the minimum slope for a standing seam metal roof according to the FBC?",
+  "choices": [
+   "1/4:12",
+   "1/2:12",
+   "3:12",
+   "4:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "What is the purpose of a roof assembly wind uplift test per FM 4474 or UL 580?",
+  "choices": [
+   "To measure thermal insulation value",
+   "To determine the resistance of the roof assembly to negative (uplift) wind pressure",
+   "To test fire resistance of roofing materials",
+   "To evaluate waterproofing of the membrane"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "On a steep-slope roof (greater than 4:12 pitch), what is the primary OSHA fall protection method when guardrails and safety nets are not feasible?",
+  "choices": [
+   "No protection needed on steep slopes",
+   "Personal fall arrest system (PFAS)",
+   "Warning line system alone",
+   "Safety monitor system alone"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "What is the minimum strength requirement for an OSHA-compliant anchorage point used for personal fall arrest?",
+  "choices": [
+   "1,000 pounds per worker",
+   "2,500 pounds per worker",
+   "5,000 pounds per worker",
+   "10,000 pounds per worker"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "What is the OSHA requirement for guardrail top rail height on a roofing project?",
+  "choices": [
+   "30 inches",
+   "36 inches",
+   "42 inches (+/- 3 inches)",
+   "48 inches"
+  ],
+  "seen_ratio": 0.305,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "What OSHA standard governs scaffolding used in roofing work?",
+  "choices": [
+   "29 CFR 1926.451",
+   "29 CFR 1926.501",
+   "29 CFR 1910.134",
+   "29 CFR 1926.652"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "A ladder used to access a roof must extend how far above the roof edge?",
+  "choices": [
+   "12 inches",
+   "24 inches",
+   "36 inches (3 feet)",
+   "48 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "What is the proper angle for setting up an extension ladder against a building?",
+  "choices": [
+   "A 1:4 ratio (1 foot out for every 4 feet of height)",
+   "A 1:2 ratio (1 foot out for every 2 feet of height)",
+   "The ladder should be vertical",
+   "Any angle the worker prefers"
+  ],
+  "seen_ratio": 0.342,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "Which OSHA Hazard Communication Standard requires Safety Data Sheets (SDS) for chemicals used on roofing jobs?",
+  "choices": [
+   "29 CFR 1926.59 (HazCom)",
+   "29 CFR 1926.451",
+   "29 CFR 1926.501",
+   "29 CFR 1926.251"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "What type of fire extinguisher should be available when performing hot-applied roofing operations?",
+  "choices": [
+   "Class A (ordinary combustibles) only",
+   "Class B (flammable liquids) rated extinguisher",
+   "Class C (electrical) only",
+   "No fire extinguisher is required"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "What is the maximum temperature at which roofing asphalt should typically be heated in a kettle for built-up roofing application?",
+  "choices": [
+   "325°F",
+   "400°F",
+   "500°F (never exceeding the flash point)",
+   "600°F"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "What PPE is required when handling hot bitumen for built-up roofing?",
+  "choices": [
+   "Safety glasses only",
+   "Long sleeves, long pants, gloves, face shield or safety goggles, and heat-resistant boots",
+   "No PPE is required for experienced roofers",
+   "Hard hat only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 66,
+  "q": "What is the primary purpose of roof decking?",
+  "choices": [
+   "To provide insulation",
+   "To serve as the structural base for roofing materials",
+   "To act as a vapor barrier",
+   "To channel water to drains"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 67,
+  "q": "What minimum roof slope is typically considered 'steep-slope' roofing?",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.236,
+  "seen": false
+ },
+ {
+  "n": 73,
+  "q": "What is the purpose of a drip edge on a roof?",
+  "choices": [
+   "To secure shingles to the deck",
+   "To direct water away from fascia and into gutters",
+   "To provide ventilation at the eave",
+   "To support the weight of ice dams"
+  ],
+  "seen_ratio": 0.562,
+  "seen": false
+ },
+ {
+  "n": 74,
+  "q": "How many squares of roofing are needed to cover a roof area of 2,400 square feet?",
+  "choices": [
+   "20 squares",
+   "24 squares",
+   "28 squares",
+   "32 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 76,
+  "q": "In a built-up roofing system, what is the typical number of plies in a standard 4-ply BUR?",
+  "choices": [
+   "2 layers of felt and 2 layers of bitumen",
+   "4 layers of felt alternating with 4 layers of bitumen",
+   "4 layers of felt with 5 applications of bitumen",
+   "3 layers of felt with 4 applications of bitumen"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 78,
+  "q": "When installing asphalt shingles, what is the recommended nailing zone?",
+  "choices": [
+   "At the top edge of the shingle",
+   "In the adhesive strip area",
+   "Just below the adhesive strip in the manufacturer's nailing line",
+   "At the bottom exposure area"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 79,
+  "q": "What is the maximum allowable moisture content in a wood roof deck before installing roofing materials?",
+  "choices": [
+   "12%",
+   "15%",
+   "19%",
+   "25%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 88,
+  "q": "In a modified bitumen roofing system, what does the SBS modifier provide?",
+  "choices": [
+   "Increased fire resistance",
+   "Enhanced flexibility and elasticity, especially in cold temperatures",
+   "Faster installation time",
+   "Elimination of the need for flashing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 92,
+  "q": "When using a personal fall arrest system on a roof, what is the maximum free-fall distance allowed by OSHA?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "12 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 93,
+  "q": "What is the OSHA-required minimum width for a walkway on a roofing job site?",
+  "choices": [
+   "16 inches",
+   "18 inches",
+   "20 inches",
+   "24 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 98,
+  "q": "What is the recommended minimum attic ventilation ratio according to the International Building Code?",
+  "choices": [
+   "1:100 (1 sq ft of vent per 100 sq ft of attic space)",
+   "1:150 (1 sq ft of vent per 150 sq ft of attic space)",
+   "1:200 (1 sq ft of vent per 200 sq ft of attic space)",
+   "1:300 (1 sq ft of vent per 300 sq ft of attic space)"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 130,
+  "q": "What is the standard unit of measurement for ordering roofing materials in the industry?",
+  "choices": [
+   "Bundle",
+   "Square (100 sq ft)",
+   "Pallet",
+   "Roll"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 131,
+  "q": "A Michigan residential roof measures 35 feet by 55 feet. How many squares of roofing material are needed before waste factor?",
+  "choices": [
+   "17.5 squares",
+   "19.25 squares",
+   "21 squares",
+   "22 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 132,
+  "q": "What is the OSHA requirement for ladder placement angle when accessing a roof?",
+  "choices": [
+   "1:2 ratio (1 foot out for every 2 feet of height)",
+   "1:3 ratio (1 foot out for every 3 feet of height)",
+   "1:4 ratio (1 foot out for every 4 feet of height)",
+   "Any angle is acceptable as long as the ladder is stable"
+  ],
+  "seen_ratio": 0.345,
+  "seen": false
+ },
+ {
+  "n": 134,
+  "q": "What is the standard exposure for architectural asphalt shingles?",
+  "choices": [
+   "4 inches",
+   "5 inches",
+   "5-5/8 inches",
+   "7 inches"
+  ],
+  "seen_ratio": 0.433,
+  "seen": false
+ },
+ {
+  "n": 139,
+  "q": "What is the standard nailing requirement for asphalt shingles in a normal wind zone?",
+  "choices": [
+   "3 nails per shingle",
+   "4 nails per shingle",
+   "6 nails per shingle",
+   "8 nails per shingle"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

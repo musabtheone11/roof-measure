@@ -1,0 +1,15 @@
+- blocked host: www.iko.com
+- blocked host: c2l.wceruw.org
+- blocked host: cdn.shopify.com
+- blocked host: highered.mheducation.com
+- blocked host: pressbooks.pub
+- blocked host: www.estatepass.ai
+- blocked host: www.fatskills.com
+- blocked host: cdn.goconqr.com
+- blocked host: issuu.com
+- blocked host: docs.google.com
+- blocked host: www.uen.org
+- blocked host: careeremployer.com
+- blocked host: www.eagleview.com
+- blocked host: www.fs.usda.gov
+- https://www.docsity.com/en/docs/roofing-construction-and-estimating-1/11655051/: RC&E exam answers, 403 (likely needs login)

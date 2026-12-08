@@ -1,0 +1,83 @@
+[
+ {
+  "name": "r1-voff-01",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "42 off-scope audits",
+  "timeout_s": 3600,
+  "out": "rounds/r1/verify/r1-voff-01.json",
+  "prompt": "You are agent \"r1-voff-01\", role verifier, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r1 and <name> = r1-voff-01 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r1/verify_tasks/r1-voff-01.json. All tasks are off-scope audits.\n"
+ },
+ {
+  "name": "r1-voff-02",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "42 off-scope audits",
+  "timeout_s": 3600,
+  "out": "rounds/r1/verify/r1-voff-02.json",
+  "prompt": "You are agent \"r1-voff-02\", role verifier, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r1 and <name> = r1-voff-02 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r1/verify_tasks/r1-voff-02.json. All tasks are off-scope audits.\n"
+ },
+ {
+  "name": "r1-voff-03",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "42 off-scope audits",
+  "timeout_s": 3600,
+  "out": "rounds/r1/verify/r1-voff-03.json",
+  "prompt": "You are agent \"r1-voff-03\", role verifier, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r1 and <name> = r1-voff-03 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r1/verify_tasks/r1-voff-03.json. All tasks are off-scope audits.\n"
+ },
+ {
+  "name": "r1-voff-04",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "42 off-scope audits",
+  "timeout_s": 3600,
+  "out": "rounds/r1/verify/r1-voff-04.json",
+  "prompt": "You are agent \"r1-voff-04\", role verifier, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r1 and <name> = r1-voff-04 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r1/verify_tasks/r1-voff-04.json. All tasks are off-scope audits.\n"
+ },
+ {
+  "name": "r1-voff-05",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "42 off-scope audits",
+  "timeout_s": 3600,
+  "out": "rounds/r1/verify/r1-voff-05.json",
+  "prompt": "You are agent \"r1-voff-05\", role verifier, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r1 and <name> = r1-voff-05 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r1/verify_tasks/r1-voff-05.json. All tasks are off-scope audits.\n"
+ },
+ {
+  "name": "r1-voff-06",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "42 off-scope audits",
+  "timeout_s": 3600,
+  "out": "rounds/r1/verify/r1-voff-06.json",
+  "prompt": "You are agent \"r1-voff-06\", role verifier, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r1 and <name> = r1-voff-06 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r1/verify_tasks/r1-voff-06.json. All tasks are off-scope audits.\n"
+ },
+ {
+  "name": "r1-voff-07",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "41 off-scope audits",
+  "timeout_s": 3600,
+  "out": "rounds/r1/verify/r1-voff-07.json",
+  "prompt": "You are agent \"r1-voff-07\", role verifier, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r1 and <name> = r1-voff-07 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r1/verify_tasks/r1-voff-07.json. All tasks are off-scope audits.\n"
+ },
+ {
+  "name": "r1-voff-08",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "41 off-scope audits",
+  "timeout_s": 3600,
+  "out": "rounds/r1/verify/r1-voff-08.json",
+  "prompt": "You are agent \"r1-voff-08\", role verifier, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r1 and <name> = r1-voff-08 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r1/verify_tasks/r1-voff-08.json. All tasks are off-scope audits.\n"
+ },
+ {
+  "name": "r1-voff-09",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "41 off-scope audits",
+  "timeout_s": 3600,
+  "out": "rounds/r1/verify/r1-voff-09.json",
+  "prompt": "You are agent \"r1-voff-09\", role verifier, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r1 and <name> = r1-voff-09 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r1/verify_tasks/r1-voff-09.json. All tasks are off-scope audits.\n"
+ }
+]

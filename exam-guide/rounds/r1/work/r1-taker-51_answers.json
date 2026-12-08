@@ -1,0 +1,262 @@
+{
+ "1": {
+  "answer": 3,
+  "basis": "guess",
+  "loc": ""
+ },
+ "2": {
+  "answer": 0,
+  "basis": "guess",
+  "loc": ""
+ },
+ "3": {
+  "answer": 1,
+  "basis": "guess",
+  "loc": ""
+ },
+ "4": {
+  "answer": 0,
+  "basis": "sheet",
+  "loc": "6 Asphalt (ASTM D312) and coal tar: EVT +/- 25 F"
+ },
+ "5": {
+  "answer": 1,
+  "basis": "guess",
+  "loc": ""
+ },
+ "6": {
+  "answer": 2,
+  "basis": "sheet",
+  "loc": "6 Surfacing: 400 lb gravel or 300 lb slag per square"
+ },
+ "7": {
+  "answer": 2,
+  "basis": "guess",
+  "loc": ""
+ },
+ "8": {
+  "answer": 3,
+  "basis": "reasoned",
+  "loc": "1 Formulas: 26 h / 4 sq = 6.5 h/sq vs 5.0 estimate, 30% over"
+ },
+ "9": {
+  "answer": 0,
+  "basis": "reasoned",
+  "loc": "16 Bids, contracts and bonds: overhead and profit markups apply on cost"
+ },
+ "10": {
+  "answer": 2,
+  "basis": "reasoned",
+  "loc": "1 Formulas: price = cost / (1 - margin)"
+ },
+ "11": {
+  "answer": 3,
+  "basis": "reasoned",
+  "loc": "1 Numbers: 30 + 7.80 + 3.00 + 0.90 = 41.70"
+ },
+ "12": {
+  "answer": 1,
+  "basis": "reasoned",
+  "loc": "16 Numbers: job-specific costs vs office overhead"
+ },
+ "13": {
+  "answer": 0,
+  "basis": "guess",
+  "loc": ""
+ },
+ "14": {
+  "answer": 1,
+  "basis": "guess",
+  "loc": ""
+ },
+ "15": {
+  "answer": 2,
+  "basis": "guess",
+  "loc": ""
+ },
+ "16": {
+  "answer": 0,
+  "basis": "sheet",
+  "loc": "2 Slope and deck: double underlayment 2:12 to under 4:12"
+ },
+ "17": {
+  "answer": 2,
+  "basis": "guess",
+  "loc": ""
+ },
+ "18": {
+  "answer": 1,
+  "basis": "sheet",
+  "loc": "12 Roof drains, sumps and overflows: overflow MIN 2 in above low point"
+ },
+ "19": {
+  "answer": 1,
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic: PVC and KEE resist animal fats"
+ },
+ "20": {
+  "answer": 3,
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic key: passing peel shows film-tearing (FTB)"
+ },
+ "21": {
+  "answer": 0,
+  "basis": "reasoned",
+  "loc": "8 Single-ply: ballast 1,000 to 1,200 lb/sq = 10 to 12 psf"
+ },
+ "22": {
+  "answer": 2,
+  "basis": "reasoned",
+  "loc": "4 Fastening/Battens: stage in uniform stacks, never concentrated"
+ },
+ "23": {
+  "answer": 0,
+  "basis": "sheet",
+  "loc": "14 Tools, rigging and materials: debris chute over 20 ft"
+ },
+ "24": {
+  "answer": 3,
+  "basis": "guess",
+  "loc": ""
+ },
+ "25": {
+  "answer": 1,
+  "basis": "sheet",
+  "loc": "2 Reroofing and venting: tear-off conditions list"
+ },
+ "26": {
+  "answer": 3,
+  "basis": "guess",
+  "loc": ""
+ },
+ "27": {
+  "answer": 0,
+  "basis": "sheet",
+  "loc": "14 PPE and health: asbestos 0.1 f/cc"
+ },
+ "28": {
+  "answer": 0,
+  "basis": "sheet",
+  "loc": "2 Nails and fastening: MIN 3/4 in into deck or through"
+ },
+ "29": {
+  "answer": 1,
+  "basis": "sheet",
+  "loc": "2 Slope and deck: 2:12 to under 4:12 double underlayment"
+ },
+ "30": {
+  "answer": 0,
+  "basis": "guess",
+  "loc": ""
+ },
+ "31": {
+  "answer": 3,
+  "basis": "reasoned",
+  "loc": "4 Laps: field tile head lap MIN 3 in"
+ },
+ "32": {
+  "answer": 2,
+  "basis": "guess",
+  "loc": ""
+ },
+ "33": {
+  "answer": 2,
+  "basis": "sheet",
+  "loc": "14 Sheet metal OSHA note: 10 ft from power lines up to 50 kV"
+ },
+ "34": {
+  "answer": 3,
+  "basis": "sheet",
+  "loc": "14 Ladders: base out 1/4 of height"
+ },
+ "35": {
+  "answer": 1,
+  "basis": "sheet",
+  "loc": "12 Roof drains, sumps and overflows: MIN 2 in MAX 4 in"
+ },
+ "36": {
+  "answer": 0,
+  "basis": "sheet",
+  "loc": "6 Flashing, test cuts and repairs: parapet base flashing MIN 8 in"
+ },
+ "37": {
+  "answer": 1,
+  "basis": "sheet",
+  "loc": "5 Inspection and moisture surveys: 1 to 3 h after sunset"
+ },
+ "38": {
+  "answer": 2,
+  "basis": "sheet",
+  "loc": "6 Flashing, test cuts and repairs: patch plies 6 in then 3 in"
+ },
+ "39": {
+  "answer": 0,
+  "basis": "sheet",
+  "loc": "5 Drainage and slope: ponding gone within 48 hours"
+ },
+ "40": {
+  "answer": 1,
+  "basis": "reasoned",
+  "loc": "1 Step by step: 28.5 sq x 1.15 x 3 bundles = 98.3, round up"
+ },
+ "41": {
+  "answer": 3,
+  "basis": "reasoned",
+  "loc": "1 Math: 32 x 80 x 6 / 215 = 71.4 lb"
+ },
+ "42": {
+  "answer": 0,
+  "basis": "guess",
+  "loc": ""
+ },
+ "43": {
+  "answer": 3,
+  "basis": "sheet",
+  "loc": "7 What it is: SBS rubberized, low-temperature flexibility"
+ },
+ "44": {
+  "answer": 0,
+  "basis": "sheet",
+  "loc": "7 Application rules: fire watch 2 hours"
+ },
+ "45": {
+  "answer": 2,
+  "basis": "sheet",
+  "loc": "7 key: bleed-out 1/8 to 3/8 in"
+ },
+ "46": {
+  "answer": 3,
+  "basis": "sheet",
+  "loc": "1 Slope, pitch: pitch = rise/span, slope per 12 run"
+ },
+ "47": {
+  "answer": 0,
+  "basis": "reasoned",
+  "loc": "1 Step by step: 44 x 64 x 1.202 = 3,385 sq ft"
+ },
+ "48": {
+  "answer": 3,
+  "basis": "reasoned",
+  "loc": "2 Nails and fastening: nails per strip MIN 4, 6 high wind, manufacturer governs"
+ },
+ "50": {
+  "answer": 2,
+  "basis": "sheet",
+  "loc": "9 Roof coatings: 1 gal/sq = 16 wet mils, dry = wet x solids"
+ },
+ "51": {
+  "answer": 2,
+  "basis": "reasoned",
+  "loc": "2 Drip edge: rakes over underlayment, eaves either"
+ },
+ "52": {
+  "answer": 0,
+  "basis": "sheet",
+  "loc": "2 Flashing at chimneys: cricket over 30 in (FBC 1503.6)"
+ },
+ "53": {
+  "answer": 3,
+  "basis": "sheet",
+  "loc": "2 Flashing at walls: step flashing nailed to roof or wall, not both"
+ }
+}

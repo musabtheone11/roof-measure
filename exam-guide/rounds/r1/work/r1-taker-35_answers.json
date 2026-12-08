@@ -1,0 +1,217 @@
+{
+ "1": {
+  "answer": "Overflow opening through the parapet, set 2 to 4 in above the roof, as backup drainage",
+  "basis": "sheet",
+  "loc": "12 Roof drains, sumps and overflows"
+ },
+ "2": {
+  "answer": "A single sheet membrane such as EPDM, TPO, PVC or KEE",
+  "basis": "reasoned",
+  "loc": "8 Single-ply (chapter title and list of membranes)"
+ },
+ "3": {
+  "answer": "A thermoset rubber, seamed with adhesive or tape; color not stated",
+  "basis": "guess",
+  "loc": "8 Thermoset vs thermoplastic"
+ },
+ "4": {
+  "answer": "Hypalon",
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic"
+ },
+ "7": {
+  "answer": "Thermoplastics, since they can be softened and heat-welded again",
+  "basis": "reasoned",
+  "loc": "8 Thermoset vs thermoplastic (thermoplastics heat-weld, EPDM never welded)"
+ },
+ "8": {
+  "answer": "Not stated; liquids are seamless and fit complex shapes",
+  "basis": "guess",
+  "loc": "13 Systems"
+ },
+ "9": {
+  "answer": "At the building's structural expansion joints, where sections move differently",
+  "basis": "sheet",
+  "loc": "5 Drainage and slope / 11 expansion joints"
+ },
+ "12": {
+  "answer": "4:12",
+  "basis": "sheet",
+  "loc": "2 Slope and deck (NRCA normal application MIN 4:12)"
+ },
+ "13": {
+  "answer": "Double underlayment",
+  "basis": "sheet",
+  "loc": "2 Slope and deck (2:12 to under 4:12)"
+ },
+ "15": {
+  "answer": "Not stated; guide gives 3/8 in tile weeps only",
+  "basis": "guess",
+  "loc": "4 Laps, valleys and flashing"
+ },
+ "17": {
+  "answer": "Not stated",
+  "basis": "guess",
+  "loc": ""
+ },
+ "18": {
+  "answer": "Expansive clay used for bentonite waterproofing, needs confinement",
+  "basis": "sheet",
+  "loc": "13 Systems"
+ },
+ "20": {
+  "answer": "Aged long-term R-value of polyiso, 15-year aged per ASTM C1289",
+  "basis": "sheet",
+  "loc": "5 Insulation"
+ },
+ "21": {
+  "answer": "Not stated; vapor retarder needs depend on climate",
+  "basis": "guess",
+  "loc": "5 Vapor and air retarders"
+ },
+ "22": {
+  "answer": "Not stated",
+  "basis": "guess",
+  "loc": ""
+ },
+ "24": {
+  "answer": "Not stated; guide lists it only as loose fill, not a rigid board",
+  "basis": "guess",
+  "loc": "5 Insulation"
+ },
+ "28": {
+  "answer": "Not stated",
+  "basis": "guess",
+  "loc": ""
+ },
+ "29": {
+  "answer": "Not stated",
+  "basis": "guess",
+  "loc": ""
+ },
+ "31": {
+  "answer": "Not stated",
+  "basis": "guess",
+  "loc": ""
+ },
+ "33": {
+  "answer": "Thermoset: EPDM, CSPE. Thermoplastic: TPO, PVC, KEE",
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic"
+ },
+ "34": {
+  "answer": "Rigid faced board to ASTM C1289, about R-5 to R-6 per inch",
+  "basis": "sheet",
+  "loc": "5 Insulation"
+ },
+ "35": {
+  "answer": "polyisocyanurate",
+  "basis": "reasoned",
+  "loc": "5 Insulation (polyiso 5.0 vs perlite 2.78, fiberglass about 3.7)"
+ },
+ "37": {
+  "answer": "About R-3.7 per inch (R-13 for 3.5 in)",
+  "basis": "reasoned",
+  "loc": "5 Insulation"
+ },
+ "38": {
+  "answer": "b. batt insulation between the rafters",
+  "basis": "reasoned",
+  "loc": "2 Underlayment and ice dams (fix: seal air leaks, ventilate)"
+ },
+ "39": {
+  "answer": "R = 1/U",
+  "basis": "sheet",
+  "loc": "5 Insulation"
+ },
+ "40": {
+  "answer": "Only cellular glass is noted noncombustible; rest not stated",
+  "basis": "guess",
+  "loc": "5 Insulation"
+ },
+ "41": {
+  "answer": "By percent movement class under ASTM C920 (e.g. Class 35)",
+  "basis": "reasoned",
+  "loc": "13 Joints, waterstops and grout"
+ },
+ "42": {
+  "answer": "Not stated",
+  "basis": "guess",
+  "loc": ""
+ },
+ "43": {
+  "answer": "Not stated",
+  "basis": "guess",
+  "loc": ""
+ },
+ "44": {
+  "answer": "Material placed in a cold or construction joint to seal it",
+  "basis": "sheet",
+  "loc": "13 Joints, waterstops and grout"
+ },
+ "47": {
+  "answer": "Limited joint movement and only dark colors",
+  "basis": "sheet",
+  "loc": "13 Joints, waterstops and grout"
+ },
+ "51": {
+  "answer": "How much water vapor passes through a material; lower perm is more resistant",
+  "basis": "reasoned",
+  "loc": "5 Vapor and air retarders (perm classes)"
+ },
+ "52": {
+  "answer": "By perm rating; lowest perm is best",
+  "basis": "reasoned",
+  "loc": "5 Vapor and air retarders"
+ },
+ "53": {
+  "answer": "Not stated; guide only gives plastic sheets 0.05 to 0.70",
+  "basis": "guess",
+  "loc": "5 Vapor and air retarders"
+ },
+ "60": {
+  "answer": "Warm side, below the insulation",
+  "basis": "reasoned",
+  "loc": "5 The assembly, bottom up"
+ },
+ "62": {
+  "answer": "Not stated",
+  "basis": "guess",
+  "loc": ""
+ },
+ "64": {
+  "answer": "Under the roof insulation; venting not stated",
+  "basis": "sheet",
+  "loc": "5 The assembly, bottom up"
+ },
+ "65": {
+  "answer": "1 perm or less",
+  "basis": "reasoned",
+  "loc": "5 Vapor and air retarders (Class I and II)"
+ },
+ "66": {
+  "answer": "No, it only stops air leakage",
+  "basis": "reasoned",
+  "loc": "5 Vapor and air retarders"
+ },
+ "68": {
+  "answer": "1/150 net free, or 1/300 with 40 to 50% upper vents",
+  "basis": "sheet",
+  "loc": "2 Reroofing and venting"
+ },
+ "69": {
+  "answer": "Not stated",
+  "basis": "guess",
+  "loc": ""
+ },
+ "70": {
+  "answer": "Not stated",
+  "basis": "guess",
+  "loc": ""
+ },
+ "71": {
+  "answer": "Not stated in full; retarder slows diffusion, air barrier stops air",
+  "basis": "guess",
+  "loc": "5 Vapor and air retarders"
+ }
+}

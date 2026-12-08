@@ -1,0 +1,262 @@
+{
+ "1": {
+  "answer": "6 feet",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "2": {
+  "answer": "Less than or equal to 4:12",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "3": {
+  "answer": "Not less than 6 feet",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "4": {
+  "answer": "Not less than 6 feet from the edge parallel to travel and not less than 10 feet perpendicular",
+  "basis": "reasoned",
+  "loc": "14 Fall protection: warning line 6 ft, 10 ft in equipment path"
+ },
+ "5": {
+  "answer": "The roof is 50 feet or less in width",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "6": {
+  "answer": "Lowest point 34 in, highest 39 in, 500 lb, flagged every 6 ft",
+  "basis": "reasoned",
+  "loc": "14 Fall protection: warning line 34 to 39 in, flags every 6 ft"
+ },
+ "7": {
+  "answer": "Guardrail with toeboards, net, or personal fall arrest",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M), steep roof"
+ },
+ "8": {
+  "answer": "5,000 pounds",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "9": {
+  "answer": "100 square feet",
+  "basis": "sheet",
+  "loc": "1 Quick worked ones"
+ },
+ "10": {
+  "answer": "2,683 square feet",
+  "basis": "reasoned",
+  "loc": "1: 40x60=2,400 x 1.118"
+ },
+ "11": {
+  "answer": "Solidly sheathed decks",
+  "basis": "sheet",
+  "loc": "2 Slope and deck"
+ },
+ "12": {
+  "answer": "On the warm side of the insulation, on or just above the deck",
+  "basis": "sheet",
+  "loc": "5 The assembly, bottom up"
+ },
+ "13": {
+  "answer": "To provide a stable, puncture-resistant substrate for adhesion and protect the foam",
+  "basis": "guess",
+  "loc": "5 Insulation: guide only lists cover board in the assembly"
+ },
+ "14": {
+  "answer": "Install tapered insulation or structural slope giving at least 1/4:12 to the drains",
+  "basis": "sheet",
+  "loc": "5 Drainage and slope"
+ },
+ "15": {
+  "answer": "Remove the wet insulation and any deteriorated deck, replace with dry materials",
+  "basis": "guess",
+  "loc": "5 Inspection and moisture surveys: no removal rule stated"
+ },
+ "16": {
+  "answer": "The top flanges of the deck, in the tested pattern",
+  "basis": "guess",
+  "loc": "5 Decks: silent on flange"
+ },
+ "17": {
+  "answer": "Confirm the deck is dry, clean, and primed if the manufacturer requires",
+  "basis": "reasoned",
+  "loc": "5 Decks: concrete cure 28 days, primer for adhesion"
+ },
+ "18": {
+  "answer": "47 squares",
+  "basis": "reasoned",
+  "loc": "1: 4000 x 1.054 x 1.10 = 4,638 sq ft"
+ },
+ "19": {
+  "answer": "Nailable decks accept nails directly; non-nailable decks need fasteners made for them, adhesive, or a nailable overlay",
+  "basis": "reasoned",
+  "loc": "5 Decks: nonnailable vs nailable substrates"
+ },
+ "20": {
+  "answer": "Inadequate slope to drain, blocked drains, or missing crickets",
+  "basis": "reasoned",
+  "loc": "5 Drainage and slope: no ponding 48 hours"
+ },
+ "21": {
+  "answer": "Department of Business and Professional Regulation",
+  "basis": "guess",
+  "loc": "0: guide silent on licensing agency"
+ },
+ "22": {
+  "answer": "CCC",
+  "basis": "guess",
+  "loc": "0: guide silent on license designation"
+ },
+ "23": {
+  "answer": "70%",
+  "basis": "reasoned",
+  "loc": "0 The exam: pass = 70%"
+ },
+ "24": {
+  "answer": "Certified contractors hold a statewide license; Registered are local",
+  "basis": "guess",
+  "loc": "0: guide silent"
+ },
+ "25": {
+  "answer": "2:12",
+  "basis": "sheet",
+  "loc": "2 Slope and deck"
+ },
+ "26": {
+  "answer": "Use an underlayment system permitted by FBC 1518.2 with product approval",
+  "basis": "sheet",
+  "loc": "15 HVHZ rules / Book and code facts"
+ },
+ "27": {
+  "answer": "Use the applicable FBC wind-speed map for the site",
+  "basis": "reasoned",
+  "loc": "15: Vult from Fig. 1609.3 maps"
+ },
+ "28": {
+  "answer": "EPDM",
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic"
+ },
+ "29": {
+  "answer": "No need for gravel surfacing and improved flexibility",
+  "basis": "guess",
+  "loc": "7: guide does not compare mod bit with BUR"
+ },
+ "30": {
+  "answer": "3 feet",
+  "basis": "sheet",
+  "loc": "14 Ladders and stairs (Subpart X)"
+ },
+ "31": {
+  "answer": "The approved tile-system product approval and the tested attachment",
+  "basis": "reasoned",
+  "loc": "4 Fastening: attach per tested product approval"
+ },
+ "32": {
+  "answer": "1/4:12",
+  "basis": "sheet",
+  "loc": "10 Slopes"
+ },
+ "33": {
+  "answer": "To determine the uplift resistance of the roof assembly",
+  "basis": "sheet",
+  "loc": "8 / 15: FM 4474 and UL 580 are uplift tests"
+ },
+ "34": {
+  "answer": "To limit the arresting force on the body",
+  "basis": "reasoned",
+  "loc": "14: deceleration max 3.5 ft in arrest system"
+ },
+ "35": {
+  "answer": "Stop, inspect for concealed fire, and keep a fire watch with extinguisher",
+  "basis": "sheet",
+  "loc": "7 Application rules / 14 fire"
+ },
+ "36": {
+  "answer": "The slope prevents self-arrest... monitors and lines are low-slope methods only",
+  "basis": "reasoned",
+  "loc": "14: monitors and warning lines listed for low-slope only"
+ },
+ "37": {
+  "answer": "A cover, guardrail, or personal fall arrest system",
+  "basis": "reasoned",
+  "loc": "14: holes need covers, guardrail or arrest"
+ },
+ "38": {
+  "answer": "10 feet",
+  "basis": "sheet",
+  "loc": "14 Min and max: power lines 10 ft"
+ },
+ "39": {
+  "answer": "To restrict water vapor movement from the building interior into the roof",
+  "basis": "sheet",
+  "loc": "5 Vapor and air retarders"
+ },
+ "40": {
+  "answer": "Along the eaves, with the sealant strip positioned toward the eave",
+  "basis": "reasoned",
+  "loc": "2 Laying it out: starter at the eave"
+ },
+ "41": {
+  "answer": "Drip edge under the underlayment at the eaves and over it at the rakes",
+  "basis": "reasoned",
+  "loc": "2 Drip edge: RC&E under felt at eaves"
+ },
+ "42": {
+  "answer": "To seal the deck against water backing up from an ice dam",
+  "basis": "sheet",
+  "loc": "2 Underlayment: ice barrier at eaves"
+ },
+ "43": {
+  "answer": "Individual step flashings woven into each shingle course",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls"
+ },
+ "44": {
+  "answer": "To divert water out of the wall intersection and into the gutter",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls: kickout diverts runoff"
+ },
+ "45": {
+  "answer": "The concrete must be cured, dry, clean, and primed",
+  "basis": "reasoned",
+  "loc": "5 Decks: concrete cure 28 days"
+ },
+ "46": {
+  "answer": "42 inches +/- 3 inches",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "47": {
+  "answer": "3.5 inches",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "48": {
+  "answer": "At least 6 feet",
+  "basis": "guess",
+  "loc": "14: guide silent on stockpile distance"
+ },
+ "49": {
+  "answer": "Prior to each use",
+  "basis": "sheet",
+  "loc": "14 Fall protection: inspect before each use"
+ },
+ "50": {
+  "answer": "4:1 ratio",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (Subpart L)"
+ },
+ "51": {
+  "answer": "2 hours",
+  "basis": "sheet",
+  "loc": "7 Application rules / 3 CERTA fire watch"
+ },
+ "52": {
+  "answer": "A chain or removable guardrail section closed across the opening",
+  "basis": "guess",
+  "loc": "14: guide silent on hoist openings"
+ }
+}

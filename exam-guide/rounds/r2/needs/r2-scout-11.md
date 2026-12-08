@@ -1,0 +1,5 @@
+- blocked host: quizlet.com (captcha challenge, HTTP 403 on every set)
+- blocked host: cram-support.zendesk.com (cram.com now redirects there, Cram is retiring)
+- https://quizlet.com/1111768378/florida-contractor-license-exam-questions-flash-cards/: Florida contractor exam questions, needs login or captcha
+- https://quizlet.com/564369005/roofing-practice-exam-1-flash-cards/: roofing practice exam, needs login or captcha
+- https://quizlet.com/320868558/florida-building-code-good-flash-cards/: FBC questions, needs login or captcha

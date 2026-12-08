@@ -1,0 +1,296 @@
+[
+ {
+  "ref": "r1-r1-taker-01-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books; FL Business and Law reference",
+  "note": "FLSA overtime exemptions not in the 11 trade books."
+ },
+ {
+  "ref": "r1-r1-taker-01-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 48-49 definitions (Liens, no deadline)",
+  "note": "Ch. 713 lien deadline is business and law; Walker's only defines liens."
+ },
+ {
+  "ref": "r1-r1-taker-01-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 32; R200 105.3.5",
+  "note": "Books cover comp rates and permit proof, not compensability test."
+ },
+ {
+  "ref": "r1-r1-taker-01-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books searched",
+  "note": "Civil Rights Act coverage is business and law, not trade books."
+ },
+ {
+  "ref": "r1-r1-taker-03-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books searched",
+  "note": "Ch. 489 license classes are business and law; note roofer is CCC."
+ },
+ {
+  "ref": "r1-r1-taker-04-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books searched",
+  "note": "Arizona exam vendor; not Florida, not in books."
+ },
+ {
+  "ref": "r1-r1-taker-04-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 1926.453, 1926.454",
+  "note": "OSHA requires lift and scaffold training, not a provincial certificate."
+ },
+ {
+  "ref": "r1-r1-taker-04-54",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R38 p. 12 orthographic projection",
+  "note": "Walker's says orthographic projection shows dimensions true; answerable from R38."
+ },
+ {
+  "ref": "r1-r1-taker-05-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 48-49 contracting definitions",
+  "note": "Differing site condition clause not in Walker's list or other books."
+ },
+ {
+  "ref": "r1-taker-07-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R200 1507.2 tabs; R159 ice-dam notes",
+  "note": "FBC has no ice barrier rule; cold-climate IRC topic."
+ },
+ {
+  "ref": "r1-r1-taker-17-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books searched",
+  "note": "South Carolina agencies; not Florida, not in books."
+ },
+ {
+  "ref": "r1-r1-taker-20-07",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R200 FBC 1505.1",
+  "note": "FBC 1505.1 also tests roof assemblies by ASTM E108 or UL 790."
+ },
+ {
+  "ref": "r1-r1-taker-20-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books searched",
+  "note": "Recovery Fund notice is F.S. 489.1425, business and law exam."
+ },
+ {
+  "ref": "r1-r1-taker-21-68",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R160 p. 246; FBC 1202.2.1",
+  "note": "1:150 of attic floor is in R160 p. 246 and FBC."
+ },
+ {
+  "ref": "r1-taker-23-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs; source_index",
+  "note": "Water-cement ratio not in roofing-only book tabs."
+ },
+ {
+  "ref": "r1-r1-taker-24-14",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R200 101.2 Exception 1",
+  "note": "FBC 101.2 exception sends 1-2 family and townhouses to FBC Residential."
+ },
+ {
+  "ref": "r1-taker-25-33",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R38 p. 440; R200 2304 nailing",
+  "note": "Walker's: deck joints land only on supports; FBC edge nailing."
+ },
+ {
+  "ref": "r1-r1-taker-27-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books searched",
+  "note": "Mechanical pipe insulation; not roofing, not in books."
+ },
+ {
+  "ref": "r1-r1-taker-27-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books searched",
+  "note": "Pipe insulation jacketing; not roofing, not in books."
+ },
+ {
+  "ref": "r1-r1-taker-29-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books searched",
+  "note": "Alabama exam vendor; not Florida."
+ },
+ {
+  "ref": "r1-taker-30-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R200 1507.3; FRSA/TRI tabs",
+  "note": "Arizona practice; Florida tile underlayment set by FBC and FRSA manual."
+ },
+ {
+  "ref": "r1-taker-30-38",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R160 p. 246; FBC 1202.2.1",
+  "note": "1:150 of attic floor is in R160 p. 246 and FBC."
+ },
+ {
+  "ref": "r1-taker-34-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95, R38 notes searched",
+  "note": "Galvanized pretreatment failures not covered in book notes."
+ },
+ {
+  "ref": "r1-taker-34-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books searched",
+  "note": "SSPC SP 6 staining limit is not in the books."
+ },
+ {
+  "ref": "r1-taker-34-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books searched",
+  "note": "Abrasive blasting cleanliness is SSPC, not in the books."
+ },
+ {
+  "ref": "r1-r1-taker-47-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs",
+  "note": "HVAC duct gauge tables are not in architectural SMACNA."
+ },
+ {
+  "ref": "r1-r1-taker-47-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs",
+  "note": "Duct hanger sizing is HVAC SMACNA, not R95."
+ },
+ {
+  "ref": "r1-r1-taker-48-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs",
+  "note": "Duct velocity is HVAC design, not in the books."
+ },
+ {
+  "ref": "r1-r1-taker-48-30",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R200 105.3.5; R38 p. 32",
+  "note": "FBC 105.3.5 requires workers' comp proof for permits."
+ },
+ {
+  "ref": "r1-r1-taker-48-57",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs",
+  "note": "Duct seal classes are HVAC SMACNA, not R95."
+ },
+ {
+  "ref": "r1-taker-49-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs",
+  "note": "Duct velocity is HVAC design, not in the books."
+ },
+ {
+  "ref": "r1-taker-49-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs",
+  "note": "Duct airflow is HVAC design, not in the books."
+ },
+ {
+  "ref": "r1-taker-49-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books searched",
+  "note": "Nevada licensing; not Florida."
+ },
+ {
+  "ref": "r1-taker-49-53",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books searched",
+  "note": "Nevada statute; not Florida."
+ },
+ {
+  "ref": "r1-r1-taker-50-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 1926.501(b)(10),(11)",
+  "note": "Florida uses OSHA 6 ft rule; Cal/OSHA 1731 not applicable."
+ },
+ {
+  "ref": "r1-r1-taker-51-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 48-49 change order definition",
+  "note": "California B&P rule; Walker's defines change orders only."
+ },
+ {
+  "ref": "r1-r1-taker-51-34",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R46 1926.1053(b)(5)(i)",
+  "note": "OSHA construction 1/4 working length rule answers it; also RC&E p. 427."
+ },
+ {
+  "ref": "r1-r1-taker-56-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 1926.501(b)(1); 1910.28",
+  "note": "4 ft is general industry; construction uses 6 ft."
+ },
+ {
+  "ref": "r1-taker-61-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books searched",
+  "note": "Home-inspector solarium topic; not in books."
+ },
+ {
+  "ref": "r1-r1-taker-63-30",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R200 1507.2.9.1 item 3",
+  "note": "FBC requires 4 by 4 inch L flashing at walls."
+ },
+ {
+  "ref": "r1-r1-taker-63-45",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R160 pp. 212-213; R157 p. 130",
+  "note": "Vapor retarder placement on warm, high-pressure side is in NRCA books."
+ },
+ {
+  "ref": "r1-r1-taker-64-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 books searched",
+  "note": "Masonry veneer ledge insulation is IRC wall topic, not roofing books."
+ }
+]

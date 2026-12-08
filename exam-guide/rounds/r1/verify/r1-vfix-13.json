@@ -1,0 +1,320 @@
+[
+ {
+  "ref": "r1-taker-13-29",
+  "kind": "fix",
+  "verdict": "conflict",
+  "src_checked": "29 CFR 1910.95 App. B (ii),(iii)",
+  "note": "App B subtracts NRR minus 7 only (gives 77 dBA); halving is OSHA Tech Manual field derating, not regulation."
+ },
+ {
+  "ref": "r1-r1-taker-54-03",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1910.1200(b)(1)",
+  "note": "All employers must inform employees about hazardous chemicals they are exposed to.",
+  "corrected_fact": "HazCom (Right to Know) requires all employers to give exposed employees hazard information via a written program, labels, SDS and training."
+ },
+ {
+  "ref": "r1-r1-taker-47-19",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src all R*.md and tabs sheets",
+  "note": "STC not in any Florida book or FBC roofing source checked."
+ },
+ {
+  "ref": "r1-taker-49-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "SMACNA arch manual tabs; Walker's tabs",
+  "note": "Duct air velocity is HVAC design; not in the 11 Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-09-25",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.651(d); 1926.201(a)",
+  "note": "Rule covers public vehicular traffic; flagger garments per MUTCD Part 6. Equipment part not in rule.",
+  "corrected_fact": "Workers exposed to public vehicle traffic must wear reflective or high-visibility warning vests; flagger garments follow MUTCD Part 6."
+ },
+ {
+  "ref": "r1-r1-taker-52-03",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Ch 15 (up.codes); FBC tabs sheet",
+  "note": "No dry-in or in-progress inspection timing found in FBC text checked."
+ },
+ {
+  "ref": "r1-r1-taker-43-44",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p.357 tabs; R161 notes",
+  "note": "R116 p.357 covers backer rods but detail not readable; puncture claim unsupported."
+ },
+ {
+  "ref": "r1-r1-taker-43-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.129-130 notes",
+  "note": "Only deck-to-membrane placement supported; below-deck cheapest and PMR claims not found."
+ },
+ {
+  "ref": "r1-r1-taker-45-21",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.8.2 (up.codes)",
+  "note": "1507.2.8.2 Ice Barrier is Reserved in FBC 2023; no Florida ice barrier rule."
+ },
+ {
+  "ref": "r1-taker-30-17",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p.59-61 (steep-slope tabs)",
+  "note": "R159 gives 4 nails about 5/8 in above cutouts; no adhesive-strip rule.",
+  "corrected_fact": "Three-tab strip: at least 4 nails about 5/8 in above the tops of the cutouts; six nails may be required in high-wind areas (R159 p. 59-60)."
+ },
+ {
+  "ref": "r1-r1-taker-32-28",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Walker's p.3 (R38 tabs)",
+  "note": "At least 5 to 10%; often cut 50% at 50% complete.",
+  "corrected_fact": "Retainage: at least 5 to 10% held back from progress payments, often halved at 50% completion, released at substantial completion."
+ },
+ {
+  "ref": "r1-taker-59-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R116 notes, all tabs sheets",
+  "note": "No moss or wood rot statement found in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-12-35",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "OSHA tabs, R46.md",
+  "note": "Crush syndrome not in OSHA construction regs or Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-60-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.2.9.3 (up.codes)",
+  "note": "FBC says drip edge goes over the underlayment; key's IRC eave rule is wrong for Florida.",
+  "corrected_fact": "FBC 1507.2.9.3: drip edge is installed over the underlayment; self-adhering D1970 may go over a primed flange, with 4 in roof cement."
+ },
+ {
+  "ref": "r1-taker-61-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 notes; SMACNA tabs 4.26-4.34",
+  "note": "No siding-as-counterflashing rule found in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-56-09",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(d)(16)(ii),(iii)",
+  "note": "1,800 lb with body harness; free fall max 6 ft."
+ },
+ {
+  "ref": "r1-taker-57-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "SMACNA, R159, R160 notes",
+  "note": "No abutment definition found in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-58-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95, R160 notes",
+  "note": "Sheet metal measuring procedure not found in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-48-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src source_index.txt",
+  "note": "Business entity taxation is business-and-law exam, not the 11 trade books."
+ },
+ {
+  "ref": "r1-r1-taker-35-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p.339 Fig 12-6 (tabs)",
+  "note": "R116 has loose fill R-values only; vapor retarder claim unsupported."
+ },
+ {
+  "ref": "r1-r1-taker-43-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R116 notes and tabs",
+  "note": "No asphalt shingle service-life range found."
+ },
+ {
+  "ref": "r1-taker-10-39",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1202 definitions",
+  "note": "Definition matches; adds aspiration or crushing force.",
+  "corrected_fact": "Engulfment: surrounded and captured by liquid or flowable solid, which can be inhaled and suffocate or crush the body."
+ },
+ {
+  "ref": "r1-taker-30-08",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.4.2 (up.codes)",
+  "note": "Standing seam 1/4:12; lapped 3:12 without sealant, 1/2:12 with sealant."
+ },
+ {
+  "ref": "r1-taker-62-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's, R116, FBC tabs",
+  "note": "Knee wall plate sag cause not found in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-46-17",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R160 p.51-53 (R160.md)",
+  "note": "R160 lists Pittsburgh lock among 14 flashing seam types.",
+  "corrected_fact": "Pittsburgh lock is one of the 14 seam types NRCA lists for architectural metal flashing (R160 p. 51-53)."
+ },
+ {
+  "ref": "r1-taker-10-32",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.64 (eCFR)",
+  "note": "1926.64 just points to 1910.119 for construction PSM.",
+  "corrected_fact": "For PSM of highly hazardous chemicals in construction, 1926.64 says follow 29 CFR 1910.119."
+ },
+ {
+  "ref": "r1-r1-taker-56-27",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSH Act sec 18(c)(2), 29 USC 667",
+  "note": "State plans must be at least as effective as federal standards."
+ },
+ {
+  "ref": "r1-r1-taker-12-36",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.850(a),(c)",
+  "note": "Competent person survey with written evidence; utilities shut off or controlled."
+ },
+ {
+  "ref": "r1-taker-39-50",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "osha.gov CPL 02-00-124 (blocked)",
+  "note": "osha.gov returned 403; not verifiable here, likely true."
+ },
+ {
+  "ref": "r1-r1-taker-21-46",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R159 p.43 (steep-slope tabs)",
+  "note": "R159 gives 6 in end laps for self-adhering underlayment; answerable from Florida books."
+ },
+ {
+  "ref": "r1-taker-39-01",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSH Act 1970, 29 USC 651 et seq.",
+  "note": "Act of 1970 under Secretary of Labor; OSHA sets and enforces standards."
+ },
+ {
+  "ref": "r1-r1-taker-31-21",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's tabs, R38.md",
+  "note": "No take-off definition found in Walker's notes."
+ },
+ {
+  "ref": "r1-taker-62-23",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC tabs 2319.5; R116 notes",
+  "note": "I-joist cutting rule not found; 2319.5 covers sawn lumber notches."
+ },
+ {
+  "ref": "r1-r1-taker-63-05",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.4.2 (up.codes)",
+  "note": "Matches all three code minimum slopes."
+ },
+ {
+  "ref": "r1-r1-taker-64-12",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.130 notes; R160 condensation",
+  "note": "No statement that wood decks fail to protect from condensation."
+ },
+ {
+  "ref": "r1-r1-taker-55-48",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926.502(d)(20); R46 notes",
+  "note": "OSHA requires prompt rescue; 6-minute ANSI figure not found.",
+  "corrected_fact": "OSHA 1926.502(d)(20): employer must provide for prompt rescue or self-rescue of fallen employees."
+ },
+ {
+  "ref": "r1-r1-taker-54-48",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(h)(1)(iii)",
+  "note": "Same walking/working surface and within visual sighting distance."
+ },
+ {
+  "ref": "r1-r1-taker-32-36",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Walker's p.30-33 (R38 tabs)",
+  "note": "Walker's separates indirect project costs and home office overhead."
+ },
+ {
+  "ref": "r1-taker-38-23",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R157 p.272 (NRCA membrane tabs)",
+  "note": "NRCA: curbs 8 in above finished membrane; 9 in key not supported."
+ },
+ {
+  "ref": "r1-r1-taker-52-02",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.2.7 (up.codes)",
+  "note": "FBC requires manufacturer's fastener count, at least four; in scope."
+ },
+ {
+  "ref": "r1-r1-taker-26-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 notes, all tabs sheets",
+  "note": "ASTM E1680 and E1646 not found in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-29-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt",
+  "note": "Alabama exam fee is unrelated to Florida books."
+ },
+ {
+  "ref": "r1-taker-44-19",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "explained_study_guide weights; R116",
+  "note": "235 lb per square not found in Florida book notes."
+ },
+ {
+  "ref": "r1-r1-taker-35-03",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's p.524 (R38 tabs)",
+  "note": "Walker's says EPDM comes in various colors including black.",
+  "corrected_fact": "EPDM comes in various colors including black, reinforced or not, 30 to 90 mils (Walker's p. 524)."
+ }
+]

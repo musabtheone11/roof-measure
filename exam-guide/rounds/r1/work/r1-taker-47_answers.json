@@ -1,0 +1,292 @@
+{
+ "1": {
+  "answer": "0.050 Btu/hr·ft²·°F",
+  "basis": "sheet",
+  "loc": "5 Low-slope basics, Insulation"
+ },
+ "2": {
+  "answer": "Thermal radiation",
+  "basis": "guess",
+  "loc": ""
+ },
+ "3": {
+  "answer": "R-19.92",
+  "basis": "reasoned",
+  "loc": "arithmetic from numbers in the question"
+ },
+ "4": {
+  "answer": "Wood has higher thermal conductivity (lower R-value per inch) than cavity insulation, allowing faster heat flow through studs.",
+  "basis": "guess",
+  "loc": ""
+ },
+ "5": {
+  "answer": "Dew point temperature",
+  "basis": "guess",
+  "loc": ""
+ },
+ "6": {
+  "answer": "Flame Spread Index (FSI) and Smoke Developed Index (SDI)",
+  "basis": "guess",
+  "loc": ""
+ },
+ "7": {
+  "answer": "In hours or minutes of structural endurance and temperature containment under standard fire exposure",
+  "basis": "guess",
+  "loc": ""
+ },
+ "8": {
+  "answer": "1.0 inch",
+  "basis": "guess",
+  "loc": ""
+ },
+ "9": {
+  "answer": "High thermal mass delays heat absorption during peak daylight hours and releases it slowly during cooler night hours.",
+  "basis": "guess",
+  "loc": ""
+ },
+ "10": {
+  "answer": "3.0 ACH50",
+  "basis": "guess",
+  "loc": ""
+ },
+ "11": {
+  "answer": "ASTM C518",
+  "basis": "guess",
+  "loc": ""
+ },
+ "12": {
+  "answer": "Because wall studs, plates, and headers create parallel conductive heat paths with lower R-values.",
+  "basis": "guess",
+  "loc": ""
+ },
+ "13": {
+  "answer": "Stack effect (chimney effect)",
+  "basis": "guess",
+  "loc": ""
+ },
+ "14": {
+  "answer": "Climate Zone 2B (Dry / Hot)",
+  "basis": "guess",
+  "loc": ""
+ },
+ "15": {
+  "answer": "R-13 cavity insulation or R-20 cavity insulation",
+  "basis": "guess",
+  "loc": ""
+ },
+ "16": {
+  "answer": "1,578.9 Btu/hr",
+  "basis": "guess",
+  "loc": ""
+ },
+ "17": {
+  "answer": "R = t / k",
+  "basis": "guess",
+  "loc": ""
+ },
+ "18": {
+  "answer": "Rigid Cellular Polystyrene (EPS and XPS)",
+  "basis": "guess",
+  "loc": ""
+ },
+ "19": {
+  "answer": "Sound Transmission Class (STC)",
+  "basis": "guess",
+  "loc": ""
+ },
+ "20": {
+  "answer": "From the warm exterior toward the cooler, lower-vapor-pressure interior",
+  "basis": "reasoned",
+  "loc": "5 Vapor and air retarders: vapor moves from high to low pressure; warm humid exterior has higher pressure"
+ },
+ "21": {
+  "answer": "24 gauge (0.028 inches)",
+  "basis": "guess",
+  "loc": ""
+ },
+ "22": {
+  "answer": "Flat S-cleat joint",
+  "basis": "guess",
+  "loc": ""
+ },
+ "23": {
+  "answer": "10 feet",
+  "basis": "guess",
+  "loc": ""
+ },
+ "24": {
+  "answer": "18 inches",
+  "basis": "reasoned",
+  "loc": "formula and numbers given in the question"
+ },
+ "25": {
+  "answer": "1/2 inch per foot",
+  "basis": "guess",
+  "loc": ""
+ },
+ "26": {
+  "answer": "14 feet",
+  "basis": "guess",
+  "loc": ""
+ },
+ "27": {
+  "answer": "0.10 perms",
+  "basis": "guess",
+  "loc": "5 Vapor retarders: vapor barrier 0.1 perm or less (closest choice)"
+ },
+ "28": {
+  "answer": "Seal Class A",
+  "basis": "guess",
+  "loc": ""
+ },
+ "29": {
+  "answer": "RL-1 continuous spiral lock seam",
+  "basis": "guess",
+  "loc": ""
+ },
+ "30": {
+  "answer": "1,200 FPM",
+  "basis": "guess",
+  "loc": ""
+ },
+ "31": {
+  "answer": "3/8 inch",
+  "basis": "guess",
+  "loc": ""
+ },
+ "32": {
+  "answer": "1.0 duct diameter",
+  "basis": "guess",
+  "loc": ""
+ },
+ "33": {
+  "answer": "Low pressure class",
+  "basis": "guess",
+  "loc": ""
+ },
+ "34": {
+  "answer": "1 inch",
+  "basis": "guess",
+  "loc": ""
+ },
+ "35": {
+  "answer": "Protruding sharp screws catch airborne debris and tear flexible duct cores during installation.",
+  "basis": "guess",
+  "loc": ""
+ },
+ "36": {
+  "answer": "4:1",
+  "basis": "guess",
+  "loc": ""
+ },
+ "37": {
+  "answer": "Duct Leakage Class coefficient",
+  "basis": "guess",
+  "loc": ""
+ },
+ "38": {
+  "answer": "2 inches on center",
+  "basis": "guess",
+  "loc": ""
+ },
+ "39": {
+  "answer": "Reduce turbulent air resistance and pressure drop through the turn.",
+  "basis": "guess",
+  "loc": ""
+ },
+ "40": {
+  "answer": "20 gauge steel",
+  "basis": "guess",
+  "loc": ""
+ },
+ "41": {
+  "answer": "6 feet",
+  "basis": "sheet",
+  "loc": "14 Safety, Fall protection"
+ },
+ "42": {
+  "answer": "Safety monitoring system alone",
+  "basis": "sheet",
+  "loc": "14 Safety, Fall protection"
+ },
+ "43": {
+  "answer": "6 feet",
+  "basis": "sheet",
+  "loc": "14 Safety, Fall protection"
+ },
+ "44": {
+  "answer": "10 feet",
+  "basis": "sheet",
+  "loc": "14 Safety, Fall protection"
+ },
+ "45": {
+  "answer": "5,000 pounds",
+  "basis": "sheet",
+  "loc": "14 Safety, Fall protection"
+ },
+ "47": {
+  "answer": "3 feet (36 inches)",
+  "basis": "sheet",
+  "loc": "14 Safety, Ladders and stairs"
+ },
+ "48": {
+  "answer": "4:1 ratio (75.5 degrees)",
+  "basis": "sheet",
+  "loc": "14 Safety, Ladders and stairs"
+ },
+ "49": {
+  "answer": "50 feet",
+  "basis": "sheet",
+  "loc": "14 Safety, Fall protection"
+ },
+ "51": {
+  "answer": "42 inches +/- 3 inches",
+  "basis": "sheet",
+  "loc": "14 Safety, Fall protection"
+ },
+ "52": {
+  "answer": "3.5 inches",
+  "basis": "sheet",
+  "loc": "14 Safety, Fall protection"
+ },
+ "53": {
+  "answer": "25 feet",
+  "basis": "sheet",
+  "loc": "14 Safety, Fire and hot work: IFC 303.5 extinguisher within 25 ft of kettle (OSHA 10B within 50 ft)"
+ },
+ "54": {
+  "answer": "At least 6 feet",
+  "basis": "reasoned",
+  "loc": "14 Safety: warning line 6 ft from edge; keep stored material back of it"
+ },
+ "55": {
+  "answer": "Prior to each use",
+  "basis": "sheet",
+  "loc": "14 Safety, Fall protection"
+ },
+ "56": {
+  "answer": "4:1 ratio",
+  "basis": "sheet",
+  "loc": "14 Safety, Scaffolds: ties when height over 4x base"
+ },
+ "57": {
+  "answer": "2 hours",
+  "basis": "sheet",
+  "loc": "7 Mod bit, torch: fire watch 2 hours"
+ },
+ "58": {
+  "answer": "A chain or removable guardrail section closed across the opening",
+  "basis": "guess",
+  "loc": ""
+ },
+ "59": {
+  "answer": "4:12",
+  "basis": "reasoned",
+  "loc": "2 Shingles: code 2:12 min, double underlayment under 4:12, so 4:12 single"
+ },
+ "60": {
+  "answer": "Double layer applied with a 19-inch lap of each sheet",
+  "basis": "reasoned",
+  "loc": "2 Shingles: double underlayment 2:12 to 4:12, 19 in starter strip"
+ }
+}

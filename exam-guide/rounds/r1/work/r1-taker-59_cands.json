@@ -1,0 +1,567 @@
+[
+ {
+  "n": 1,
+  "q": "4-year-old well-vented asphalt roof has cracked, bubbled shingles on 25 percent. What to report?",
+  "choices": [
+   "Freeze-thaw damage",
+   "Heavy foot traffic",
+   "Harmless cosmetic issue",
+   "Possible manufacturing defect, shorter life",
+   "Sheathing expansion from humidity"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Which item is a dead load on the roof structure?",
+  "choices": [
+   "Rain",
+   "Snow",
+   "Wind",
+   "A person walking",
+   "Shingles"
+  ],
+  "seen_ratio": 0.396,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Which factor has least influence on roof longevity?",
+  "choices": [
+   "UV exposure",
+   "Ventilation",
+   "Staples versus nails",
+   "Pitch",
+   "Wind exposure"
+  ],
+  "seen_ratio": 0.466,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Low slope is a problem for all these except which?",
+  "choices": [
+   "Asphalt shingles",
+   "Wood shakes",
+   "Roll roofing",
+   "Fiber cement shingles"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Which cedar shingle roof is most rot resistant?",
+  "choices": [
+   "North exposure, 5-in-12",
+   "Shaded south, 4-in-12",
+   "Low-sloped roof",
+   "Downspout discharge path",
+   "12-in-12 roof"
+  ],
+  "seen_ratio": 0.391,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Where is a sagging roof easiest to see from?",
+  "choices": [
+   "Ladder at roof edge",
+   "Standing on the roof",
+   "Attic underside",
+   "Standing back at a distance",
+   "Aerial photo"
+  ],
+  "seen_ratio": 0.322,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Which material is not brittle, unlike the others?",
+  "choices": [
+   "Wood",
+   "Slate",
+   "Roll roofing",
+   "Clay"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Which report term is most likely to get an inspector in trouble?",
+  "choices": [
+   "Asphalt",
+   "Single-ply",
+   "Metal",
+   "Modified bitumen",
+   "Fiber cement"
+  ],
+  "seen_ratio": 0.286,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Typical exposure of a 3-tab asphalt shingle?",
+  "choices": [
+   "5 inches",
+   "6 inches",
+   "11 inches",
+   "12 inches",
+   "15 inches"
+  ],
+  "seen_ratio": 0.253,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Most effective material for ice-dam eave protection?",
+  "choices": [
+   "Modified bitumen",
+   "Roofing felt",
+   "Roll roofing",
+   "Metal",
+   "Polyethylene"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Most common base material of an asphalt shingle today?",
+  "choices": [
+   "Bitumen bedding",
+   "Fiberglass mat",
+   "Cotton rag",
+   "Organic felt",
+   "Carbon-based paper"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Shingle granules do NOT contribute to which property?",
+  "choices": [
+   "UV protection",
+   "Strength",
+   "Color",
+   "Weight",
+   "Fire resistance"
+  ],
+  "seen_ratio": 0.259,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Which material is not brittle, unlike the others?",
+  "choices": [
+   "Wood",
+   "Slate",
+   "Metal",
+   "Fiber cement",
+   "Clay"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Which is NOT a function of a roof?",
+  "choices": [
+   "Providing insulation",
+   "Making an architectural statement",
+   "Supporting mechanical equipment",
+   "Shielding against hail",
+   "Protecting from fire"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Most ice-dam damage results from what?",
+  "choices": [
+   "Ice expanding against structure",
+   "Ice weight tearing off gutters",
+   "Ice weight harming structure",
+   "Water backing up under shingles",
+   "Ice blocking ventilation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "In a wind-prone area, which roof is probably most wind damaged?",
+  "choices": [
+   "Lowest slope",
+   "Re-shingled in cold weather",
+   "Fewest nails",
+   "Two layers of shingles",
+   "No underlayment"
+  ],
+  "seen_ratio": 0.419,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "What does head lap refer to?",
+  "choices": [
+   "Sealing strip above cutouts",
+   "Overhang at eave and rake",
+   "Overhang at gable",
+   "Exposure at ridge",
+   "Shingle coverage of course two rows below"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Which statement about fiber-cement shingles is true?",
+  "choices": [
+   "Flexible like asphalt",
+   "Don't last as long as asphalt",
+   "Health hazard needing removal",
+   "Installed on battens",
+   "Lighter than clay"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Eave protection or ice barrier is most likely on houses in which region?",
+  "choices": [
+   "Northern",
+   "Eastern",
+   "Southern",
+   "Western",
+   "Any"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Chimneys in valleys, material changes, complex flashings and patches are all what?",
+  "choices": [
+   "Potential defects",
+   "Faults",
+   "Vulnerable areas",
+   "Poor design",
+   "Specialized zones"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Which is NOT a sign of possible ice damming?",
+  "choices": [
+   "Large icicles",
+   "Snow guards",
+   "Roof heating cables",
+   "Damaged lower-edge roofing",
+   "Soffit or siding stains"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Which house most likely has an ice dam?",
+  "choices": [
+   "R24, low slope, dark shingles, no ventilation",
+   "R40, steep, light, eave protection",
+   "R50, steep, dark, long soffit",
+   "R32, steep, light, bath fans vented in attic",
+   "R40, low slope, dark, short soffit"
+  ],
+  "seen_ratio": 0.597,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Which is NOT an implication of multiple roofing layers?",
+  "choices": [
+   "More weight and deflection",
+   "Unreplaced flashings weaken",
+   "Sheathing weakened by added nails",
+   "Slower drying, faster deterioration",
+   "Wind damage if nails short"
+  ],
+  "seen_ratio": 0.563,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Which roofing material has the shortest life expectancy?",
+  "choices": [
+   "Concrete",
+   "Fiber cement",
+   "Slate",
+   "Roll roofing"
+  ],
+  "seen_ratio": 0.448,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Which material commonly imitates clay?",
+  "choices": [
+   "Asphalt shingle",
+   "Roll roofing",
+   "Slate",
+   "Concrete"
+  ],
+  "seen_ratio": 0.937,
+  "seen": true
+ },
+ {
+  "n": 26,
+  "q": "Ice dams are most likely on roofs with which combination?",
+  "choices": [
+   "Asphalt shingles",
+   "Low slopes, wide overhangs",
+   "Low slopes, small overhangs",
+   "Steep slopes, small overhangs",
+   "Steep slopes, wide overhangs"
+  ],
+  "seen_ratio": 0.252,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Roof patches almost always indicate what?",
+  "choices": [
+   "Good maintenance",
+   "Prior leakage",
+   "Poor installation",
+   "Multiple layers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Multiple roofing layers are most common with which material?",
+  "choices": [
+   "Clay",
+   "Slate",
+   "Wood",
+   "Asphalt shingles"
+  ],
+  "seen_ratio": 0.342,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Lowest slope for an asphalt shingle application?",
+  "choices": [
+   "6-in-12",
+   "5-in-12",
+   "4-in-12",
+   "2-in-12"
+  ],
+  "seen_ratio": 0.516,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Which is NOT a common asphalt shingle failure mode?",
+  "choices": [
+   "Spalling",
+   "Blisters",
+   "Granule loss",
+   "Cupping or clawing",
+   "Cracking"
+  ],
+  "seen_ratio": 0.624,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Near end of life, slots between asphalt shingle tabs do what?",
+  "choices": [
+   "Lengthen",
+   "Narrow",
+   "Widen",
+   "Disappear",
+   "Shorten"
+  ],
+  "seen_ratio": 0.443,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "New shingles applied in cold weather are prone to what?",
+  "choices": [
+   "Breaking from brittleness",
+   "Blistering from thermal shock",
+   "Tabs tearing off, sealing strips failing",
+   "Surface cracking from felt shrinkage",
+   "Curling from uneven drying"
+  ],
+  "seen_ratio": 0.432,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Where are roofing problems most common?",
+  "choices": [
+   "Eaves",
+   "Ridges",
+   "Above bathrooms and kitchens",
+   "Flashings and roof penetrations"
+  ],
+  "seen_ratio": 0.622,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Two layers of asphalt shingles do what?",
+  "choices": [
+   "Double protection against leaks",
+   "Shorten second layer's life",
+   "Improve attic insulation",
+   "Never permitted due to load"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Which is NOT a common wood roof problem?",
+  "choices": [
+   "Slots too wide",
+   "Splitting",
+   "Rot",
+   "Burn-through"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "On which roof is interlayment most likely found?",
+  "choices": [
+   "Asphalt shingle",
+   "Wood shingle",
+   "Wood shake",
+   "Clay"
+  ],
+  "seen_ratio": 0.438,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "No. 1 blue-grade wood shingles are what?",
+  "choices": [
+   "100% edge-grain",
+   "100% heartwood",
+   "100% clear",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Problem with butting wood shingles too closely?",
+  "choices": [
+   "Reduced attic ventilation",
+   "Slower drying",
+   "More likely leakage",
+   "Buckling when wet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Flat-grain wood shingles are what?",
+  "choices": [
+   "Superior quality",
+   "Only on No. 3 grade",
+   "Identified by flame pattern",
+   "More cupping-resistant than edge-grain"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "What does moss on a wood roof do?",
+  "choices": [
+   "Should never be removed",
+   "Protects from UV",
+   "Insulates from thermal shock",
+   "Holds water, promoting rot"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "How many shingles does a drill hole pierce on a proper wood shingle roof?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "seen_ratio": 0.326,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "How many slates does a drill hole pierce on a proper slate roof?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "seen_ratio": 0.309,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "How many tiles does a drill hole pierce on a Spanish-style clay roof?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "seen_ratio": 0.326,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "How many tiles does a drill hole pierce on a shingle-style flat clay roof?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "seen_ratio": 0.555,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "How many tiles does a drill hole pierce on a flat interlocking tile roof?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

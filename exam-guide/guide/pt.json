@@ -8,12 +8,6 @@
     "id": "fresh-01-01"
    },
    {
-    "q": "Minimum softening point of ASTM D312 Type IV asphalt?",
-    "a": "205 F",
-    "b": "ASTM D312",
-    "id": "fresh-01-03"
-   },
-   {
     "q": "What determines the maximum slope for a BUR system?",
     "a": "Interply bitumen, surfacing bitumen, roof surfacing",
     "b": "RC&E",
@@ -32,34 +26,16 @@
     "id": "fresh-01-09"
    },
    {
-    "q": "Heat load cut by aluminum coating versus a dark roof?",
-    "a": "45%",
-    "b": "RC&E",
-    "id": "fresh-01-12"
-   },
-   {
     "q": "How are seams of BUR underlayment plies sealed?",
     "a": "Hot mopped",
     "b": "key",
     "id": "fresh-01-28"
    },
    {
-    "q": "Type designation of asphalt-treated glass fiber felt?",
-    "a": "Type IV",
-    "b": "key",
-    "id": "fresh-01-32"
-   },
-   {
     "q": "Where does roofing asphalt come from?",
     "a": "Petroleum refining",
     "b": "key",
     "id": "fresh-01-34"
-   },
-   {
-    "q": "Which BUR bitumen is more common, asphalt or coal tar?",
-    "a": "Asphalt",
-    "b": "key",
-    "id": "fresh-01-37"
    },
    {
     "q": "What does the term bitumen mean?",
@@ -80,12 +56,6 @@
     "id": "fresh-01-43"
    },
    {
-    "q": "D312 asphalt type for dead-level roofs?",
-    "a": "Type I",
-    "b": "key",
-    "id": "fresh-01-45"
-   },
-   {
     "q": "Key difference between coal tar pitch and asphalt over time?",
     "a": "Coal tar stays fluid, low softening point; asphalt hardens",
     "b": "key",
@@ -102,12 +72,6 @@
     "a": "BUR felts are perforated so asphalt bleeds through",
     "b": "key",
     "id": "fresh-01-50"
-   },
-   {
-    "q": "ASTM standard for coal tar pitch roofing bitumen?",
-    "a": "ASTM D450",
-    "b": "ASTM D450, FBC",
-    "id": "fresh-01-51"
    },
    {
     "q": "Causes of built-up membrane slippage?",
@@ -146,12 +110,6 @@
     "id": "R2-08"
    },
    {
-    "q": "D312 asphalt types rarely used today?",
-    "a": "Types I and II",
-    "b": "FL key",
-    "id": "R3-02"
-   },
-   {
     "q": "Non-nailable deck with 15 lb felts: plies and bitumen?",
     "a": "4 plies coal tar",
     "b": "FL key",
@@ -162,12 +120,6 @@
     "a": "Asphalt within EVT range; laps shed water",
     "b": "IIBEC",
     "id": "R4-03"
-   },
-   {
-    "q": "Asphalt type when roof temps stay under 125 F?",
-    "a": "Type II",
-    "b": "ASTM D312",
-    "id": "R4-05"
    },
    {
     "q": "Prolonged overheating of bitumen causes?",
@@ -200,16 +152,34 @@
     "id": "fresh3-02-12"
    },
    {
-    "q": "Typical BUR base flashing at a wall?",
-    "a": "2 felt plies mopped up the wall",
-    "b": "key",
-    "id": "fresh3-02-34"
-   },
-   {
     "q": "Gravel stop flange stripping: how far do felt strips extend past metal?",
     "a": "About 4 in, 1 to 2 plies in hot asphalt",
     "b": "key",
     "id": "fresh3-02-38"
+   },
+   {
+    "q": "What is the maximum temperature at which roofing asphalt should typically be heated in a kettle for built-up roofing application?",
+    "a": "500\u00b0F (never exceeding the flash point)",
+    "b": "R157 pp. 191-192 asphalt temps",
+    "id": "r1-r1-taker-16-059"
+   },
+   {
+    "q": "What makes up a standard 4-ply BUR?",
+    "a": "4 layers of felt with 5 applications of bitumen",
+    "b": "RC&E p.287-289; Eq. 10-1",
+    "id": "r1-r1-taker-21-23"
+   },
+   {
+    "q": "Hot asphalt temperature requiring burn protection",
+    "a": "Above 400\u00b0F",
+    "b": "R157 p. 190-191 EVT and D312 550 F; 1926",
+    "id": "r1-r1-taker-46-47"
+   },
+   {
+    "q": "Which roofing material melts in the sun and fuses into one sheet?",
+    "a": "Asphalt",
+    "b": "R157 p. 188 BUR components",
+    "id": "r1-taker-57-22"
    }
   ],
   "Decks, insulation and vapor retarders": [
@@ -224,12 +194,6 @@
     "a": "Sheet metal",
     "b": "FL key",
     "id": "fresh-01-08"
-   },
-   {
-    "q": "Typical weight of a coated BUR vapor retarder per square?",
-    "a": "45 to 80 lb",
-    "b": "RC&E p. 284",
-    "id": "fresh-01-26"
    },
    {
     "q": "Most common cause of BUR membrane splitting?",
@@ -250,28 +214,22 @@
     "id": "R1-02"
    },
    {
-    "q": "Prestressed concrete deck needs what before roofing?",
-    "a": "2 in of 2,500 psi concrete fill",
-    "b": "FL key",
-    "id": "R1-04"
-   },
-   {
     "q": "Fastener for reroofing over gypsum decks?",
     "a": "Nail-Tite Type A",
     "b": "FL key",
     "id": "R2-05"
    },
    {
-    "q": "Common insulation board used over steel decks?",
-    "a": "Perlite",
-    "b": "key",
-    "id": "R3-06"
-   },
-   {
     "q": "Why take test cuts during a low-slope leak investigation?",
     "a": "Verify layers and whether insulation is wet",
     "b": "key",
     "id": "fresh3-02-23"
+   },
+   {
+    "q": "What is a cant strip for?",
+    "a": "Eases transition between horizontal deck and vertical wall",
+    "b": "R157 p. 187 sec. 5.2 BUR definition",
+    "id": "r1-r1-taker-63-08"
    }
   ],
   "Other": [
@@ -292,12 +250,6 @@
     "a": "Walkway materials",
     "b": "key",
     "id": "R1-05"
-   },
-   {
-    "q": "Maximum recommended slope for a coal-tar roof?",
-    "a": "Under 1/4:12",
-    "b": "IIBEC",
-    "id": "R6-04"
    },
    {
     "q": "Best time to run an infrared roof moisture survey?",
@@ -344,40 +296,10 @@
     "id": "fresh-01-11"
    },
    {
-    "q": "Aluminum roof coating application rate per square?",
-    "a": "1 to 2 gal",
-    "b": "RC&E",
-    "id": "fresh-01-13"
-   },
-   {
-    "q": "How is aluminum roof coating applied?",
-    "a": "Brushed",
-    "b": "RC&E",
-    "id": "fresh-01-14"
-   },
-   {
-    "q": "Slope above which aggregate surfacing should not be applied?",
-    "a": "3 in per ft",
-    "b": "RC&E",
-    "id": "fresh-01-17"
-   },
-   {
-    "q": "Which is a less common BUR surfacing aggregate?",
-    "a": "Limestone",
-    "b": "RC&E",
-    "id": "fresh-01-20"
-   },
-   {
     "q": "Life expectancy of a well-installed aggregate-surfaced BUR?",
     "a": "20 years",
     "b": "key",
     "id": "fresh-01-27"
-   },
-   {
-    "q": "ASTM standard for built-up roof aggregate surfacing?",
-    "a": "ASTM D1863",
-    "b": "FL key",
-    "id": "fresh-01-53"
    },
    {
     "q": "At a tar-and-gravel roof wall, how does metal counterflashing end?",
@@ -420,15 +342,15 @@
     "a": "Loose gravel migrates and blocks drains",
     "b": "key",
     "id": "fresh3-02-18"
+   },
+   {
+    "q": "Purpose of gravel surfacing on a BUR?",
+    "a": "Protect from UV, damage, wind uplift",
+    "b": "R157 p.253 surfacing (not p.193)",
+    "id": "r1-r1-taker-31-08"
    }
   ],
   "Flashing, blisters, splits and repairs": [
-   {
-    "q": "Height of a roof expansion joint above the finished roof?",
-    "a": "4 in",
-    "b": "RC&E",
-    "id": "fresh-01-21"
-   },
    {
     "q": "Void size needed to start a BUR blister?",
     "a": "About 3/4 in",
@@ -474,18 +396,6 @@
   ],
   "Felts, plies and base sheets": [
    {
-    "q": "Rafter spacing allowed for BUR over a 1/2 in plywood deck?",
-    "a": "24 in",
-    "b": "RC&E",
-    "id": "fresh-01-22"
-   },
-   {
-    "q": "Porosity of glass fiber felt compared with organic felt?",
-    "a": "More porous",
-    "b": "key",
-    "id": "fresh-01-31"
-   },
-   {
     "q": "Is the first nailed felt (base sheet) counted as a ply?",
     "a": "No",
     "b": "key",
@@ -508,12 +418,6 @@
     "a": "Cant strips up vertical sides 4 in min",
     "b": "RAS 150",
     "id": "fresh-12-07"
-   },
-   {
-    "q": "Rigid board over cementitious wood-fiber deck: preferred first step?",
-    "a": "mech-fastened base sheet/separator",
-    "b": "FL key",
-    "id": "R1-03"
    },
    {
     "q": "Recommended way to install all plies when feasible?",
@@ -562,6 +466,24 @@
     "a": "Angled transition so plies don't bend 90 degrees",
     "b": "key",
     "id": "fresh3-02-20"
+   },
+   {
+    "q": "Standard ply count of commercial BUR?",
+    "a": "4 plies",
+    "b": "RC&E Eq 10-1 (2, 3, 4 plies)",
+    "id": "r1-r1-taker-21-52"
+   },
+   {
+    "q": "Proper way to seal a pipe penetration through a BUR?",
+    "a": "Install a prefabricated pipe boot or field-fabricate a metal flashing collar with stripping plies sealed into the membrane",
+    "b": "R157 p.271-274 pipe flashings",
+    "id": "r1-r1-taker-32-13"
+   },
+   {
+    "q": "What do exposed felts do?",
+    "a": "a. wick water into roof",
+    "b": "R116 p. 37 felts",
+    "id": "r1-taker-61-32"
    }
   ]
  },
@@ -572,18 +494,6 @@
     "a": "1 in",
     "b": "RC&E",
     "id": "fresh-02-01"
-   },
-   {
-    "q": "RC&E: maximum width of EPDM flashing sheets?",
-    "a": "48 in",
-    "b": "RC&E",
-    "id": "fresh-02-02"
-   },
-   {
-    "q": "RC&E: maximum building height for ballasted EPDM systems?",
-    "a": "80 ft",
-    "b": "RC&E",
-    "id": "fresh-02-06"
    },
    {
     "q": "PVC compared with EPDM?",
@@ -708,16 +618,16 @@
     "id": "fresh3-05-35"
    },
    {
-    "q": "Minimum temperature to apply solvent-based bonding adhesive?",
-    "a": "40 F",
-    "b": "key",
-    "id": "fresh3-06-16"
-   },
-   {
     "q": "Main advantage of mechanically attached over fully adhered single-ply?",
     "a": "Faster installation, lower labor cost",
     "b": "key",
     "id": "fresh3-06-21"
+   },
+   {
+    "q": "Main advantage of ballasted single-ply over mechanically attached?",
+    "a": "No membrane penetrations from fasteners, reducing potential leak points",
+    "b": "R157 pp.220-221 single-ply configuration",
+    "id": "r1-r1-taker-17-40"
    }
   ],
   "Other": [
@@ -820,12 +730,6 @@
     "id": "R5-70"
    },
    {
-    "q": "How many thermoplastic membrane subcategories?",
-    "a": "4",
-    "b": "FL key",
-    "id": "R6-69"
-   },
-   {
     "q": "Low-cost blend of polypropylene and ethylene propylene membrane?",
     "a": "TPO",
     "b": "key",
@@ -896,6 +800,12 @@
     "a": "Permanent compatible heat-welded repair after diagnosis",
     "b": "key",
     "id": "fresh3-08-47"
+   },
+   {
+    "q": "What is the difference between TPO and PVC single-ply membranes?",
+    "a": "PVC contains plasticizers for flexibility; TPO does not",
+    "b": "R157 pp. 215-217; NRCA guide via search",
+    "id": "r1-taker-14-11"
    }
   ]
  },
@@ -950,28 +860,10 @@
     "id": "fresh-13-43"
    },
    {
-    "q": "Seam allowing thermal movement in copper copings/gravel stops?",
-    "a": "Loose-lock seam",
-    "b": "key",
-    "id": "R1-34"
-   },
-   {
-    "q": "Maximum cleat spacing for copper counterflashing?",
-    "a": "24 in o.c.",
-    "b": "key",
-    "id": "R2-39"
-   },
-   {
     "q": "When to touch up field-cut metal shingle edges?",
     "a": "Immediately, with approved matching paint",
     "b": "key",
     "id": "R3-33"
-   },
-   {
-    "q": "Which metal is NOT a common coping material?",
-    "a": "zinc",
-    "b": "FL key",
-    "id": "R3-34"
    },
    {
     "q": "Ways to end-lap A-type edge metal?",
@@ -1030,12 +922,6 @@
     "id": "fresh-05-09"
    },
    {
-    "q": "Reglet fastening spacing to concrete forms?",
-    "a": "12 in o.c.",
-    "b": "SMACNA",
-    "id": "fresh-05-10"
-   },
-   {
     "q": "Stepped masonry counterflashing: max step height in bricks?",
     "a": "3 bricks",
     "b": "key",
@@ -1052,12 +938,6 @@
     "a": "Keep moisture out of the building",
     "b": "key",
     "id": "fresh-05-70"
-   },
-   {
-    "q": "Masonry counterflashing: minimum insertion into the mortar joint?",
-    "a": "At least 1 in",
-    "b": "key",
-    "id": "fresh-05-72"
    },
    {
     "q": "When is a reglet fastened to concrete forms?",
@@ -1092,12 +972,6 @@
   ],
   "Other flashing": [
    {
-    "q": "SMACNA valley flashing end lap in direction of flow?",
-    "a": "8 in",
-    "b": "SMACNA",
-    "id": "fresh-05-12"
-   },
-   {
     "q": "Aluminum panels meeting copper flashing: galvanic rule?",
     "a": "No contact; no copper runoff onto aluminum",
     "b": "key",
@@ -1116,12 +990,6 @@
     "id": "fresh-07-41"
    },
    {
-    "q": "Base flashing name where metal roof meets a sloped wall (RAS 133)?",
-    "a": "Rake wall",
-    "b": "RAS 133",
-    "id": "fresh-12-22"
-   },
-   {
     "q": "Primary industry manual for architectural sheet-metal flashing?",
     "a": "NRCA Architectural Metal Flashing manual",
     "b": "NRCA",
@@ -1135,12 +1003,6 @@
    }
   ],
   "Penetrations, curbs and expansion joints": [
-   {
-    "q": "Minimum stainless steel gauge for roof penetration flashing?",
-    "a": "26 ga",
-    "b": "key",
-    "id": "fresh-05-13"
-   },
    {
     "q": "Main use of a pitch pan on a bituminous roof?",
     "a": "Seal irregular penetrations; pocket filled with pourable sealer",
@@ -1224,34 +1086,10 @@
     "id": "fresh-13-26"
    },
    {
-    "q": "Eave sag usually caused by missing what framing?",
-    "a": "lookout rafters",
-    "b": "RC&E ch. 2",
-    "id": "fresh-13-27"
-   },
-   {
-    "q": "Maximum typical wood truss span?",
-    "a": "200 ft",
-    "b": "Walker's",
-    "id": "fresh-14-16"
-   },
-   {
     "q": "Triangular truss with W-shaped web braces is called?",
     "a": "Fink truss",
     "b": "NC key",
     "id": "fresh-14-40"
-   },
-   {
-    "q": "Common nail size that is 3 in long?",
-    "a": "10d",
-    "b": "NC key",
-    "id": "fresh-14-41"
-   },
-   {
-    "q": "Length of a 16d nail?",
-    "a": "3-1/2 in",
-    "b": "NC key",
-    "id": "fresh-14-54"
    },
    {
     "q": "Max spacing of truss bottom-chord diagonal bracing?",
@@ -1324,6 +1162,12 @@
     "a": "No; registered design professional approval needed",
     "b": "FBC 2303.4.5",
     "id": "fresh3-17-37"
+   },
+   {
+    "q": "Wood I-joist capacities established and monitored per ASTM D5055 (true or false)",
+    "a": "True",
+    "b": "FBC 2023 2303.1.2 (up.codes)",
+    "id": "r1-taker-62-22"
    }
   ],
   "Equipment and labor": [
@@ -1350,12 +1194,6 @@
     "a": "3,000 hr",
     "b": "Walker's",
     "id": "fresh-14-18"
-   },
-   {
-    "q": "Hours per month used as the basis for equipment rental rates?",
-    "a": "176",
-    "b": "Walker's",
-    "id": "fresh-14-26"
    },
    {
     "q": "Who pays normal-wear repairs on rented equipment (non-tractor)?",
@@ -1386,6 +1224,18 @@
     "a": "Somewhere other than the roof",
     "b": "key",
     "id": "fresh3-05-30"
+   },
+   {
+    "q": "What four cost categories go into a roofing estimate?",
+    "a": "labor, materials, equipment, overhead",
+    "b": "R38 pp.30-34",
+    "id": "r1-r1-taker-08-25"
+   },
+   {
+    "q": "Which expense group is job overhead (general conditions) only?",
+    "a": "Jobsite office trailer rental, temporary construction power pole, dedi",
+    "b": "R38 pp. 30-34 notes",
+    "id": "r1-r1-taker-53-13"
    }
   ],
   "Drawings, scheduling and contracts": [
@@ -1394,12 +1244,6 @@
     "a": "Arrow diagramming",
     "b": "Walker's",
     "id": "fresh-14-02"
-   },
-   {
-    "q": "Minimum drawing scale for plans and elevations?",
-    "a": "1/8 in = 1 ft",
-    "b": "Walker's",
-    "id": "fresh-14-03"
    },
    {
     "q": "What does CSI Division 2 include?",
@@ -1514,6 +1358,36 @@
     "a": "Cancel and reschedule",
     "b": "key",
     "id": "fresh3-08-60"
+   },
+   {
+    "q": "What do pre-bid conferences give a contractor?",
+    "a": "access to bid specs and chance to question the project manager",
+    "b": "R161 p.12 pre-bid conference",
+    "id": "r1-r1-taker-08-18"
+   },
+   {
+    "q": "A roofing contractor discovers rotted roof decking during a re-roofing project. What should the contractor do?",
+    "a": "Stop work and notify the property owner; prepare a change order for the additional work",
+    "b": "Walker's p. 51 change orders",
+    "id": "r1-r1-taker-15-32"
+   },
+   {
+    "q": "Purpose of a pre-bid inspection for a commercial reroof?",
+    "a": "To assess existing conditions, identify hidden issues, and develop an accurate scope and estimate",
+    "b": "R157 p. 279-284 roof inspection items",
+    "id": "r1-r1-taker-17-21"
+   },
+   {
+    "q": "What is retainage in a construction contract?",
+    "a": "A percentage of each progress payment withheld until project completion to ensure the contractor finishes the work",
+    "b": "Walker's p.3 (R38 tabs)",
+    "id": "r1-r1-taker-32-28"
+   },
+   {
+    "q": "Costs $500,000 plus $50,000 overhead, 12% net margin on price: bid price?",
+    "a": "$625,000.00",
+    "b": "arithmetic; Walker's pp. 30-34",
+    "id": "r1-r1-taker-53-12"
    }
   ],
   "Other estimating facts": [
@@ -1546,6 +1420,24 @@
     "a": "Additional structural support",
     "b": "key",
     "id": "fresh-16-71"
+   },
+   {
+    "q": "What is a punch list?",
+    "a": "A list of incomplete or deficient items that must be corrected before final project acceptance",
+    "b": "Walker's pp. 48 to 49 definitions",
+    "id": "r1-r1-taker-32-09"
+   },
+   {
+    "q": "Direct costs $14,000, 30% gross margin wanted. Selling price?",
+    "a": "$20,000",
+    "b": "Arithmetic; R38 Walker's p. 34",
+    "id": "r1-r1-taker-53-02"
+   },
+   {
+    "q": "Which cost is company overhead, not job overhead?",
+    "a": "The corporate office rent and accounting staff",
+    "b": "Walker's p.32-34 overhead",
+    "id": "r1-r1-taker-53-07"
    }
   ]
  },
@@ -1582,12 +1474,6 @@
     "id": "fresh-02-36"
    },
    {
-    "q": "Minimum insulation fastener distance from board edge?",
-    "a": "6 in",
-    "b": "NRCA",
-    "id": "fresh-02-40"
-   },
-   {
     "q": "How is polyiso thermal performance reported under ASTM C1289?",
     "a": "LTTR, 15-year aged, about R-5.6 to 6.0 per in",
     "b": "ASTM C1289",
@@ -1612,12 +1498,6 @@
     "id": "R1-20"
    },
    {
-    "q": "Four-way tapered slope gives uniform perimeter what?",
-    "a": "thickness",
-    "b": "FL key",
-    "id": "R1-26"
-   },
-   {
     "q": "R-value of asphalt shingles?",
     "a": "0.44",
     "b": "FL key",
@@ -1628,12 +1508,6 @@
     "a": "2 x 4 ft",
     "b": "FL key",
     "id": "R3-17"
-   },
-   {
-    "q": "Vapor retarder selection should consider?",
-    "a": "insulation type",
-    "b": "FL key",
-    "id": "R6-20"
    },
    {
     "q": "Which is NOT a rigid roof insulation type?",
@@ -1688,6 +1562,60 @@
     "a": "Wet insulation holds daytime heat longer and shows as warm spots",
     "b": "ASTM C1153",
     "id": "fresh3-15-16"
+   },
+   {
+    "q": "Which roofing insulation material has the highest R-value per inch?",
+    "a": "Polyisocyanurate (polyiso)",
+    "b": "R157 p. 159; source_index",
+    "id": "r1-taker-14-56"
+   },
+   {
+    "q": "Typical R-value per inch of extruded polystyrene insulation?",
+    "a": "R-5.0",
+    "b": "ASTM C578 (FBC ref); R157 p.145",
+    "id": "r1-r1-taker-17-24"
+   },
+   {
+    "q": "Main reason for a cover board over foam before fully adhered single-ply?",
+    "a": "To provide a stable, puncture-resistant substrate for adhesion and to protect the foam from hail, traffic, and fastener energy",
+    "b": "R157 p.143, 147, 149-150",
+    "id": "r1-r1-taker-18-13"
+   },
+   {
+    "q": "How are k-value and R-value related?",
+    "a": "R = thickness / k (in consistent units)",
+    "b": "R157 pp.132-133 thermal terms k, C, R",
+    "id": "r1-taker-25-15"
+   },
+   {
+    "q": "R-value of 2 in insulation with k = 0.25",
+    "a": "C: R-8.0",
+    "b": "R157 p. 132-133 thermal terms",
+    "id": "r1-r1-taker-27-14"
+   },
+   {
+    "q": "Which insulations are fire-resistant, which flammable, which moisture-resistant?",
+    "a": "**Fire-resistant**: cellular glass (rigid) insulation, fiberglass batt insulation **Flammable**: foamed plastic (rigid) or foamed in place polyurethane \\*need to be protected from interior **Moisture-resistant**: rigid insulation with closed-cell structures - extruded polystyrene, cellular glass",
+    "b": "R157 p. 140, p. 130",
+    "id": "r1-r1-taker-35-26"
+   },
+   {
+    "q": "Why do wood studs thermally bridge a 2x4 wall?",
+    "a": "Wood has higher thermal conductivity (lower R-value per inch) than cavity insulation, allowing faster heat flow through studs.",
+    "b": "R157 p.239 metal fasteners as thermal br",
+    "id": "r1-r1-taker-47-04"
+   },
+   {
+    "q": "Heat loss in Btu/hr through 1,500 sq ft attic at R-38, 40\u00b0F difference?",
+    "a": "1,578.9 Btu/hr",
+    "b": "R157 p. 132-133 thermal terms; arithmeti",
+    "id": "r1-r1-taker-47-16"
+   },
+   {
+    "q": "How is R-value computed from k-value and thickness?",
+    "a": "R = t / k",
+    "b": "R157 pp. 132-133 thermal terms",
+    "id": "r1-r1-taker-47-17"
    }
   ],
   "Decks": [
@@ -1740,12 +1668,6 @@
     "id": "fresh-02-75"
    },
    {
-    "q": "ANSI/SPRI FX-1 minimum pull-test count on an existing deck?",
-    "a": "10 up to 50,000 sq ft, +1 per 10,000",
-    "b": "key",
-    "id": "fresh-02-77"
-   },
-   {
     "q": "Roofer finds questionable deck conditions: what should he do?",
     "a": "Promptly inform owner or responsible parties",
     "b": "key",
@@ -1762,12 +1684,6 @@
     "a": "cold areas (Jan avg 25 F or less) or eave ice risk",
     "b": "key",
     "id": "fresh-13-28"
-   },
-   {
-    "q": "Minimum plywood grade for roof sheathing?",
-    "a": "C-D interior with exterior glue",
-    "b": "key",
-    "id": "fresh-13-29"
    },
    {
     "q": "Minimum span index for unsanded plywood roof sheathing?",
@@ -1810,12 +1726,6 @@
     "a": "1/2 in",
     "b": "FL key",
     "id": "R5-20"
-   },
-   {
-    "q": "Fasteners for insulation to cementitious wood-fiber deck?",
-    "a": "twin-lock with round plates",
-    "b": "FL key",
-    "id": "R5-22"
    },
    {
     "q": "Primary function of the roof deck?",
@@ -1864,6 +1774,60 @@
     "a": "They make the deck act as a shear diaphragm",
     "b": "key",
     "id": "fresh3-08-55"
+   },
+   {
+    "q": "Preferred way to install rigid insulation over cementitious wood-fiber decks?",
+    "a": "Mechanically fastened base sheet or separator first",
+    "b": "R157 p. 87",
+    "id": "r1-r1-taker-02-17"
+   },
+   {
+    "q": "What is structural lightweight concrete made of?",
+    "a": "Shale, clay and expanded slate",
+    "b": "R157 p. 99-100 lightweight structural co",
+    "id": "r1-r1-taker-06-07"
+   },
+   {
+    "q": "Wet polyiso found under failing membrane before recover: correct action?",
+    "a": "Remove the wet insulation and any deteriorated deck, and replace them with dry materials before the new roof is installed",
+    "b": "FBC 1520.5.1 (HVHZ); 1511.3.1.1",
+    "id": "r1-r1-taker-18-15"
+   },
+   {
+    "q": "Where must fasteners engage a steel deck when attaching insulation?",
+    "a": "The top flanges of the deck, in the pattern required by the tested assembly",
+    "b": "RAS 117 sec 4.1 (TAS tabs sheet)",
+    "id": "r1-r1-taker-18-16"
+   },
+   {
+    "q": "Found saturated polyiso under failing membrane: correct action before recover?",
+    "a": "Remove wet insulation and bad deck, replace dry",
+    "b": "FBC 2023 1511.3 item 2 (FBC tabs sheet)",
+    "id": "r1-r1-taker-28-15"
+   },
+   {
+    "q": "Where must fasteners engage on a steel roof deck?",
+    "a": "Top flanges, per tested pattern",
+    "b": "RAS 117 sec 4.1 (TAS tabs sheet)",
+    "id": "r1-r1-taker-28-16"
+   },
+   {
+    "q": "Before adhering membrane to new structural concrete deck, what must be confirmed?",
+    "a": "Confirm dry, clean, primed if required",
+    "b": "R157 p. 103-105",
+    "id": "r1-r1-taker-28-17"
+   },
+   {
+    "q": "When fastening insulation to steel deck, fasteners must engage which part?",
+    "a": "The top flanges of the deck, in the pattern required by the tested assembly",
+    "b": "RAS 117 sec. 4.1 (FBC TP sheet)",
+    "id": "r1-r1-taker-33-32"
+   },
+   {
+    "q": "First check of an existing deck before reroofing?",
+    "a": "A",
+    "b": "R157 pp.279-294; R159 p.584",
+    "id": "r1-taker-49-17"
    }
   ],
   "Drainage, inspection and general": [
@@ -1886,12 +1850,6 @@
     "id": "fresh-07-06"
    },
    {
-    "q": "Where should roof expansion joints be located?",
-    "a": "At the building's structural expansion joints",
-    "b": "key",
-    "id": "fresh-07-09"
-   },
-   {
     "q": "Standard for storing roofing materials?",
     "a": "Manufacturer's temperature range and guidelines",
     "b": "key",
@@ -1902,18 +1860,6 @@
     "a": "ice dam",
     "b": "key",
     "id": "fresh-13-08"
-   },
-   {
-    "q": "Minimum roof live load per RC&E?",
-    "a": "30 psf",
-    "b": "RC&E",
-    "id": "fresh-13-33"
-   },
-   {
-    "q": "Conduit type not recommended in roof assemblies?",
-    "a": "metallic conduit",
-    "b": "FL key",
-    "id": "R1-18"
    },
    {
     "q": "Why seal perimeter detail to the vapour barrier?",
@@ -2010,6 +1956,18 @@
     "a": "On end, dry, covered",
     "b": "key",
     "id": "fresh3-18-19"
+   },
+   {
+    "q": "Which way does moisture in air move between high and low pressure?",
+    "a": "It will always migrate towards the lower air pressure.",
+    "b": "R160 p.212-213 diffusion",
+    "id": "r1-r1-taker-35-42"
+   },
+   {
+    "q": "Flat roofing systems are what kind of system?",
+    "a": "b. watertight",
+    "b": "R157 tabs sheet glossary; R159 p.47",
+    "id": "r1-taker-61-18"
    }
   ],
   "Vapor and air retarders": [
@@ -2024,12 +1982,6 @@
     "a": "6 mil polyethylene sheet and vinyl wall covering",
     "b": "IIBEC",
     "id": "fresh-08-21"
-   },
-   {
-    "q": "Most common vapor barrier material (RC&E)?",
-    "a": "polyethylene",
-    "b": "RC&E",
-    "id": "fresh-13-80"
    },
    {
     "q": "Perm range of plastic sheet vapor retarders?",
@@ -2054,6 +2006,18 @@
     "a": "Sheet metal, removable",
     "b": "key",
     "id": "fresh3-05-08"
+   },
+   {
+    "q": "Why are vapor barriers needed?",
+    "a": "If vapor touches cool surface whose temp is below the dew point of the air, it will condense. - deteriorates wall - vapor retarders stop vapor from getting into the wall - ventilation allows vapor to escape",
+    "b": "R157 p. 86, p. 130",
+    "id": "r1-r1-taker-35-36"
+   },
+   {
+    "q": "Class I vapor retarder perm rating range?",
+    "a": "less than 0.1",
+    "b": "R157 p.86; study guide vapor retarders",
+    "id": "r1-r1-taker-36-19"
    }
   ],
   "Other": [
@@ -2086,6 +2050,24 @@
     "a": "Surface water is removed",
     "b": "key",
     "id": "fresh3-05-31"
+   },
+   {
+    "q": "Heat moving through a solid by molecular vibration is called?",
+    "a": "Conduction",
+    "b": "Walker's p. 488",
+    "id": "r1-taker-25-03"
+   },
+   {
+    "q": "Radiant barrier mainly reduces which heat transfer?",
+    "a": "Radiation across the air space",
+    "b": "Walker's pp. 494 to 495; FBC 1502.1",
+    "id": "r1-taker-25-04"
+   },
+   {
+    "q": "How is an ASTM E119 fire-resistance rating expressed?",
+    "a": "In hours or minutes of structural endurance and temperature containment under standard fire exposure",
+    "b": "FBC 703.2, Table 601 (hours)",
+    "id": "r1-r1-taker-47-07"
    }
   ]
  },
@@ -2116,12 +2098,6 @@
     "id": "fresh-12-01"
    },
    {
-    "q": "Ponding: water depth left 24 hours after rain (RAS 109)?",
-    "a": "1/2 in",
-    "b": "RAS 109",
-    "id": "fresh-12-11"
-   },
-   {
     "q": "Minimum nail diameter for component attachment (TAS 102)?",
     "a": "0.109 in",
     "b": "TAS 102",
@@ -2132,18 +2108,6 @@
     "a": "#8",
     "b": "TAS 102",
     "id": "fresh-12-28"
-   },
-   {
-    "q": "Who inspects a completed polyurethane foam roof in HVHZ (1521.18.2)?",
-    "a": "Manufacturer",
-    "b": "FBC 1521.18.2",
-    "id": "fresh-12-31"
-   },
-   {
-    "q": "Which TAS covers field pull-out testing of deck fasteners?",
-    "a": "TAS 105",
-    "b": "TAS 105",
-    "id": "fresh-12-35"
    },
    {
     "q": "What does a Florida Product Approval or Miami-Dade NOA establish?",
@@ -2168,27 +2132,9 @@
     "a": "System allowed by FBC 1518.2 with product approval",
     "b": "FBC",
     "id": "R3-12"
-   },
-   {
-    "q": "HVHZ definition (1513.1): dry-in is which layer?",
-    "a": "first layer",
-    "b": "FL key",
-    "id": "R4-10"
-   },
-   {
-    "q": "HVHZ: width of tape over roof sheathing joints?",
-    "a": "4 in",
-    "b": "Walker's key",
-    "id": "fresh3-17-09"
    }
   ],
   "Other code rules": [
-   {
-    "q": "Base flashing where a metal roof meets a sloped vertical wall?",
-    "a": "Rake wall flashing",
-    "b": "RAS 133",
-    "id": "fresh-07-46"
-   },
    {
     "q": "FBC 1503.6: what may crickets and saddles be covered with?",
     "a": "Metal flashing or same material as roof covering",
@@ -2220,12 +2166,6 @@
     "id": "fresh-11-29"
    },
    {
-    "q": "Table 1510.10: clearance under rooftop equipment about 30 in wide?",
-    "a": "18 in",
-    "b": "FBC Table 1510.10",
-    "id": "fresh-11-30"
-   },
-   {
     "q": "FBC 1503.2.1: where must flashing be installed?",
     "a": "Wall and roof intersections",
     "b": "FBC 1503.2.1",
@@ -2238,40 +2178,16 @@
     "id": "fresh-11-37"
    },
    {
-    "q": "FBC 1513 definition: ridge vent sits within how far of the ridge?",
-    "a": "18 in",
-    "b": "FBC 1513",
-    "id": "fresh-11-38"
-   },
-   {
-    "q": "Minimum parapet height above the roof, FBC 705.11.1?",
-    "a": "30 in",
-    "b": "FBC 705.11.1",
-    "id": "fresh-11-47"
-   },
-   {
     "q": "After a stop work order is issued, what may continue?",
     "a": "No further work",
     "b": "key",
     "id": "fresh-11-55"
    },
    {
-    "q": "Vent within what distance of the ridge counts as ridge vent (1513)?",
-    "a": "18 in",
-    "b": "FBC 1513",
-    "id": "fresh-12-32"
-   },
-   {
     "q": "How wind pressures change from Exposure B to Exposure D?",
     "a": "Increase; highest in D",
     "b": "key",
     "id": "R1-13"
-   },
-   {
-    "q": "Fiber-cement shingles with adhesive at laps are called?",
-    "a": "sealed",
-    "b": "FL key",
-    "id": "R2-09"
    },
    {
     "q": "Nail material NOT allowed for asphalt shingles?",
@@ -2310,12 +2226,6 @@
     "id": "fresh3-04-71"
    },
    {
-    "q": "Screening required on attic vent openings over 1/4 in?",
-    "a": "Wire cloth with 1/16 to 1/4 in openings",
-    "b": "FBC",
-    "id": "fresh3-04-72"
-   },
-   {
     "q": "What does an FM 1-120 rating describe?",
     "a": "Wind uplift resistance of the assembly",
     "b": "key",
@@ -2332,12 +2242,6 @@
     "a": "Measure resistance to uplift (negative) wind pressure",
     "b": "UL 580",
     "id": "fresh3-06-15"
-   },
-   {
-    "q": "Unit skylight on a 2:12 roof: minimum curb height?",
-    "a": "At least 4 in above the roof plane",
-    "b": "FBC 2405.4, IRC R308.6.8",
-    "id": "fresh3-10-09"
    },
    {
     "q": "Minimum horizontal separation between skylights?",
@@ -2358,12 +2262,6 @@
     "id": "fresh3-17-08"
    },
    {
-    "q": "Rafter or truss anchorage checked within what distance of gable-end corners?",
-    "a": "6 ft",
-    "b": "Walker's key",
-    "id": "fresh3-17-11"
-   },
-   {
     "q": "Roof areas exempt from code underlayment rules (manufacturer instructions instead)?",
     "a": "Exterior walkways and agricultural buildings",
     "b": "FBC 1507.1.1",
@@ -2374,12 +2272,6 @@
     "a": "Within 1 mile of coast, Vult 130 mph or more",
     "b": "FBC 202",
     "id": "fresh3-17-15"
-   },
-   {
-    "q": "Underlayment metal caps required where Vult equals or exceeds?",
-    "a": "170 mph",
-    "b": "FBC 2023",
-    "id": "fresh3-17-16"
    },
    {
     "q": "What does an FM 4474 or UL 580 test measure?",
@@ -2398,18 +2290,6 @@
     "a": "7/16 in",
     "b": "key",
     "id": "fresh3-17-25"
-   },
-   {
-    "q": "Code sections specify different requirements: which one governs?",
-    "a": "The most restrictive",
-    "b": "FBC 102.1",
-    "id": "fresh3-17-28"
-   },
-   {
-    "q": "When is an alternative material or method approved?",
-    "a": "Design satisfactory and complies with code intent",
-    "b": "FBC 104.11",
-    "id": "fresh3-17-29"
    },
    {
     "q": "The code's purpose is to establish what level of requirements?",
@@ -2440,21 +2320,33 @@
     "a": "Individual cases where strict letter is impractical",
     "b": "FBC 104.10",
     "id": "fresh3-17-44"
+   },
+   {
+    "q": "What mainly determines required wind uplift resistance of a commercial roof in a high-wind zone?",
+    "a": "Site-specific calculations based on wind speed, building height, exposure, and roof zone",
+    "b": "R200 1504.3, 1609; R201 RAS 128 \u00a73.2",
+    "id": "r1-r1-taker-17-02"
+   },
+   {
+    "q": "Purpose of hurricane clips (roof-to-wall connectors)?",
+    "a": "To connect the roof structure to the wall framing to resist wind uplif",
+    "b": "FBC 2023 2321.5 (HVHZ anchorage)",
+    "id": "r1-r1-taker-29-26"
+   },
+   {
+    "q": "What plate joins top chord to bottom chord at a truss joint?",
+    "a": "Gusset plate",
+    "b": "R38 Walker's p. 411 truss plates",
+    "id": "r1-taker-57-21"
+   },
+   {
+    "q": "Attic height is measured from top of ceiling framing to underside of roof framing (true or false)",
+    "a": "True",
+    "b": "FBC/IBC 1209.2 attic access",
+    "id": "r1-taker-62-45"
    }
   ],
   "Permits and administration": [
-   {
-    "q": "When is combustible above-deck roof insulation permitted?",
-    "a": "When covered by an approved roof covering",
-    "b": "key",
-    "id": "fresh-11-46"
-   },
-   {
-    "q": "In what form must a building permit application be made?",
-    "a": "In writing",
-    "b": "key",
-    "id": "fresh-11-56"
-   },
    {
     "q": "Temporary structure needs a permit above what floor area?",
     "a": "Over 120 sq ft",
@@ -2480,12 +2372,6 @@
     "id": "fresh3-17-31"
    },
    {
-    "q": "Maximum duration of a temporary structure permit?",
-    "a": "180 days",
-    "b": "FBC 108.1",
-    "id": "fresh3-17-32"
-   },
-   {
     "q": "Who must keep work accessible and exposed for inspection?",
     "a": "Permit holder",
     "b": "FBC 110.1",
@@ -2495,12 +2381,6 @@
  },
  "7": {
   "Mod bit": [
-   {
-    "q": "Asphalt type used to mop SBS membranes?",
-    "a": "Type IV",
-    "b": "key",
-    "id": "fresh-02-27"
-   },
    {
     "q": "What does a dragon wagon lay?",
     "a": "Modified bitumen membrane",
@@ -2560,12 +2440,6 @@
     "a": "First waterproofing layer and cap substrate",
     "b": "key",
     "id": "R4-40"
-   },
-   {
-    "q": "How many weights of polymer-modified bitumen base sheets are common?",
-    "a": "At least 3",
-    "b": "key",
-    "id": "R5-39"
    },
    {
     "q": "Blister repair patch plies: extension beyond the cut?",
@@ -2632,6 +2506,18 @@
     "a": "105,000 Btu or less",
     "b": "CERTA",
     "id": "fresh3-07-40"
+   },
+   {
+    "q": "What ASTM standard covers APP torch-applied granule-surfaced cap sheets?",
+    "a": "ASTM D6222",
+    "b": "explained_study_guide l.538-540 (FBC 150",
+    "id": "r1-taker-07-24"
+   },
+   {
+    "q": "When installing a cold-adhesive-applied modified-bitumen sheet, what indicates that the adhesive has been handled correctly before the sheet",
+    "a": "Coverage, open time, and solvent flash-off follow the adhesive and membrane manufacturer's",
+    "b": "R157 p.229 cold adhesive types",
+    "id": "r1-r1-taker-15-37"
    }
   ]
  },
@@ -2656,22 +2542,10 @@
     "id": "fresh-07-18"
    },
    {
-    "q": "Approximate R-value per inch of closed-cell SPF?",
-    "a": "About R-6 to R-7",
-    "b": "key",
-    "id": "fresh-07-20"
-   },
-   {
     "q": "Which SPF type is vapor-permeable, not a vapor retarder alone?",
     "a": "Open-cell",
     "b": "key",
     "id": "fresh-07-22"
-   },
-   {
-    "q": "Thick closed-cell SPF qualifies as which vapor retarder class?",
-    "a": "Class II",
-    "b": "key",
-    "id": "fresh-07-23"
    },
    {
     "q": "SPF mixing ratio of A-side to B-side?",
@@ -2778,12 +2652,6 @@
     "id": "R6-22"
    },
    {
-    "q": "Single-component water-based elastomeric coating, weak under ponding water?",
-    "a": "Acrylic",
-    "b": "key",
-    "id": "fresh3-09-16"
-   },
-   {
     "q": "Fast-setting plural-component coating with very high build and abrasion resistance?",
     "a": "Polyurea",
     "b": "key",
@@ -2830,24 +2698,6 @@
     "id": "fresh-03-10"
    },
    {
-    "q": "Expansion spacing between wood shingles (RC&E)?",
-    "a": "1/4 in",
-    "b": "RC&E",
-    "id": "fresh-03-12"
-   },
-   {
-    "q": "Max exposure for 16 in No. 1 wood shingles on a 4:12 roof?",
-    "a": "5 in",
-    "b": "FL key",
-    "id": "fresh-03-18"
-   },
-   {
-    "q": "How far do wood shakes overhang the rake fascia?",
-    "a": "1/2 in",
-    "b": "RC&E",
-    "id": "fresh-03-22"
-   },
-   {
     "q": "Shakes at 10 in exposure: nails how far above next butt line?",
     "a": "1 1/2 to 2 in",
     "b": "FL key",
@@ -2860,28 +2710,10 @@
     "id": "fresh-03-37"
    },
    {
-    "q": "Which roof covering requires an open valley?",
-    "a": "Wood shingles or shakes",
-    "b": "key",
-    "id": "fresh-03-39"
-   },
-   {
-    "q": "Bundles per square of No. 1 Blue Label cedar shingles?",
-    "a": "4",
-    "b": "key",
-    "id": "fresh-03-41"
-   },
-   {
     "q": "Exposure of 18 in No. 1 taper-sawn shakes?",
     "a": "7 1/2 in",
     "b": "NC key",
     "id": "fresh-03-54"
-   },
-   {
-    "q": "Clearance between wood siding and the roof at a sidewall?",
-    "a": "1 to 2 in",
-    "b": "key",
-    "id": "fresh-03-75"
    },
    {
     "q": "FBC spacing between adjacent wood shingles?",
@@ -2894,18 +2726,6 @@
     "a": "11 in",
     "b": "FBC 1507.9",
     "id": "fresh-11-59"
-   },
-   {
-    "q": "Minimum end laps for wood shingle valley flashing (RAS 130)?",
-    "a": "12 in",
-    "b": "RAS 130",
-    "id": "fresh-12-17"
-   },
-   {
-    "q": "Step flashing must extend how far past shake exposure (RAS 130)?",
-    "a": "3 in",
-    "b": "RAS 130",
-    "id": "fresh-12-29"
    },
    {
     "q": "Open sheathing under wood shingles: board spacing equals what?",
@@ -2986,18 +2806,6 @@
     "id": "R3-62"
    },
    {
-    "q": "Flashing metal exception for wood shake/shingle systems?",
-    "a": "3 lb lead",
-    "b": "FBC Table 1503.2",
-    "id": "R3-63"
-   },
-   {
-    "q": "Plywood not tongue-and-groove: what avoids blocking at panel edges?",
-    "a": "Edge clips",
-    "b": "key",
-    "id": "fresh3-03-51"
-   },
-   {
     "q": "Which grain pattern gives the highest-quality wood shingles?",
     "a": "Edge grain",
     "b": "key",
@@ -3046,10 +2854,16 @@
     "id": "fresh3-04-79"
    },
    {
-    "q": "Which underlayment standard is not allowed under wood shingles or shakes?",
-    "a": "ASTM D8257",
-    "b": "FBC 1507.1.1.1, ASTM D8257",
-    "id": "fresh3-17-12"
+    "q": "What are open valley metal width and fastener distance for wood shakes?",
+    "a": "valley metal at least 24 in; fasteners 8 in from center",
+    "b": "R159 p. 682; study guide steep-slope ext",
+    "id": "r1-r1-taker-08-31"
+   },
+   {
+    "q": "A wood shake roof is beyond repair when repair cost passes what share of replacement?",
+    "a": "80 percent",
+    "b": "R116 p. 396 notes",
+    "id": "r1-r1-taker-60-02"
    }
   ],
   "Slate": [
@@ -3076,12 +2890,6 @@
     "a": "3 in",
     "b": "FL key",
     "id": "fresh-03-23"
-   },
-   {
-    "q": "Open valley flashing for slate roofs (RC&E)?",
-    "a": "15 in wide copper or 0.0179 zinc-coated",
-    "b": "RC&E",
-    "id": "fresh-03-36"
    },
    {
     "q": "What raises the slate starter course butts at the eave?",
@@ -3144,12 +2952,6 @@
     "id": "fresh3-03-54"
    },
    {
-    "q": "Open slate valley metal must extend at least how far under the slate?",
-    "a": "4 in",
-    "b": "RC&E p. 242",
-    "id": "fresh3-04-07"
-   },
-   {
     "q": "How should a slate roof be inspected?",
     "a": "From ground with binoculars or ladder at eaves",
     "b": "key",
@@ -3179,6 +2981,14 @@
     "b": "key",
     "id": "fresh3-04-58"
    }
+  ],
+  "Fiber-cement": [
+   {
+    "q": "Which statement about fiber-cement shingles is true?",
+    "a": "Lighter than clay",
+    "b": "FBC 1518.5.1",
+    "id": "r1-taker-59-18"
+   }
   ]
  },
  "1": {
@@ -3200,12 +3010,6 @@
     "a": "About 2.5 lb",
     "b": "NC key",
     "id": "fresh-03-47"
-   },
-   {
-    "q": "RC&E labor factor for roof sheathing per sq ft?",
-    "a": "0.026 hr per sq ft",
-    "b": "RC&E",
-    "id": "fresh-13-36"
    },
    {
     "q": "Overcut allowance for gable rakes per linear foot?",
@@ -3242,18 +3046,6 @@
     "a": "176 hours",
     "b": "FL key",
     "id": "fresh-15-03"
-   },
-   {
-    "q": "Roof sheathing labor rate, manhours per sq ft?",
-    "a": "0.026 manhours per sq ft",
-    "b": "RC&E ch. 2",
-    "id": "fresh-15-37"
-   },
-   {
-    "q": "Rafter span 12 ft, unit rise 6 in: total rise?",
-    "a": "72 in (6 ft)",
-    "b": "key",
-    "id": "fresh-15-41"
    },
    {
     "q": "Walker's lap allowance for a single felt layer?",
@@ -3304,12 +3096,6 @@
     "id": "R5-28"
    },
    {
-    "q": "Labor to install Spanish clay tile per square?",
-    "a": "3 to 4 manhours",
-    "b": "FL key",
-    "id": "R6-26"
-   },
-   {
     "q": "Weight of 150 ft of 2 1/2 in angle steel?",
     "a": "460.5 lb",
     "b": "FL key",
@@ -3344,6 +3130,30 @@
     "a": "8 in (1,010 gpm)",
     "b": "FBC",
     "id": "fresh3-16-08"
+   },
+   {
+    "q": "Direct cost $18,000, 30% gross margin: what is the bid price?",
+    "a": "$25,714.29, because price equals cost divided by one minus the margin",
+    "b": "Arithmetic; Walker's p. 34 profit",
+    "id": "r1-r1-taker-03-34"
+   },
+   {
+    "q": "What markup on cost gives a 25% gross margin?",
+    "a": "33.33%",
+    "b": "arithmetic check",
+    "id": "r1-r1-taker-03-41"
+   },
+   {
+    "q": "What is net roof area?",
+    "a": "area covered by material, excluding ridges, hips, valleys, started courses and waste",
+    "b": "RC&E pp.17-18, 21",
+    "id": "r1-r1-taker-08-19"
+   },
+   {
+    "q": "Area formula for a triangular roof section?",
+    "a": "Base times height divided by 2",
+    "b": "explained_study_guide math (Walker's/RC&",
+    "id": "r1-r1-taker-31-28"
    }
   ]
  },
@@ -3360,12 +3170,6 @@
     "a": "A small tear exposes a large deck area",
     "b": "FL key",
     "id": "fresh-03-24"
-   },
-   {
-    "q": "Minimum vent air space between insulation and roof sheathing?",
-    "a": "1 in",
-    "b": "NC key",
-    "id": "fresh-03-56"
    },
    {
     "q": "Replacing a damaged OSB section on 24 in rafters: correct patch?",
@@ -3410,12 +3214,6 @@
     "id": "fresh3-03-49"
    },
    {
-    "q": "RC&E: minimum length of underlayment nails through tin caps?",
-    "a": "3/4 in, or through the sheathing",
-    "b": "RC&E",
-    "id": "fresh3-03-57"
-   },
-   {
     "q": "Why doesn't NRCA recommend OSB roof decks?",
     "a": "More likely to take on moisture",
     "b": "NRCA",
@@ -3426,6 +3224,12 @@
     "a": "Two",
     "b": "FBC 1507.1.1.1",
     "id": "fresh3-17-13"
+   },
+   {
+    "q": "Minimum OSB deck thickness for asphalt shingles",
+    "a": "7/16-inch span-rated OSB",
+    "b": "R157 p. 107; R158 pp. 406-407 notes",
+    "id": "r1-r1-taker-22-11"
    }
   ],
   "Shingle types, application and exposure": [
@@ -3478,12 +3282,6 @@
     "id": "R3-58"
    },
    {
-    "q": "Steep-to-low-slope transition: shingles held back at least?",
-    "a": "10 in",
-    "b": "FL key",
-    "id": "R5-56"
-   },
-   {
     "q": "Minimum vertical joint offset between adjacent shingle courses?",
     "a": "5 to 6 in",
     "b": "key",
@@ -3524,6 +3322,18 @@
     "a": "Hand seal with roof cement dabs",
     "b": "ASTM D4586",
     "id": "fresh3-18-61"
+   },
+   {
+    "q": "What sets the allowed exposure of a three-tab shingle course?",
+    "a": "The shingle's product approval and manufacturer installation instructions",
+    "b": "R201 RAS 130 \u00a73.1 notes",
+    "id": "r1-r1-taker-03-10"
+   },
+   {
+    "q": "Wind-prone area: which roof likely has most damage?",
+    "a": "Re-shingled in cold weather",
+    "b": "R159 p. 49 self-sealing strips",
+    "id": "r1-r1-taker-63-28"
    }
   ],
   "Drip edge and eaves": [
@@ -3538,12 +3348,6 @@
     "a": "9 in",
     "b": "FL key",
     "id": "fresh-03-28"
-   },
-   {
-    "q": "NRCA: eave drip edge vs self-adhering sheet applied to the deck?",
-    "a": "Drip edge goes over the sheet",
-    "b": "NRCA",
-    "id": "fresh-03-59"
    },
    {
     "q": "Extra eave layer that guards against water backup is called?",
@@ -3570,46 +3374,10 @@
     "id": "fresh-13-03"
    },
    {
-    "q": "At rakes, underlayment goes over or under the drip edge?",
-    "a": "under (drip edge on top)",
-    "b": "key",
-    "id": "fresh-13-44"
-   },
-   {
-    "q": "Felt overhang past the drip edge at the eave?",
-    "a": "3/8 in min",
-    "b": "RC&E ch. 3",
-    "id": "fresh-13-49"
-   },
-   {
-    "q": "Starter course overhang past the eave?",
-    "a": "1/4 to 3/8 in",
-    "b": "key",
-    "id": "fresh-13-56"
-   },
-   {
-    "q": "How much is cut off the first starter shingle's end?",
-    "a": "3 in",
-    "b": "RC&E ch. 4",
-    "id": "fresh-13-57"
-   },
-   {
     "q": "Eave ice barrier built from felt how?",
     "a": "two underlayment plies cemented together",
     "b": "NC key",
     "id": "fresh-13-66"
-   },
-   {
-    "q": "Underlayment vs drip edge layering at eaves and at rakes?",
-    "a": "Over drip edge at eaves, under it at rakes",
-    "b": "NC key",
-    "id": "fresh-16-06"
-   },
-   {
-    "q": "Drip edge extends back onto deck how far?",
-    "a": "3 in",
-    "b": "RC&E p. 41 (FBC says 2 in)",
-    "id": "R2-54"
    },
    {
     "q": "Main purpose of an eave starter strip?",
@@ -3634,12 +3402,6 @@
     "a": "6 in",
     "b": "FL key",
     "id": "R4-61"
-   },
-   {
-    "q": "Shingling rakes first, then across: which method?",
-    "a": "diagonal method",
-    "b": "FL key",
-    "id": "R4-65"
    },
    {
     "q": "FORTIFIED drip edge versus IBC minimum?",
@@ -3682,51 +3444,21 @@
     "a": "Seal flue-to-masonry gap; overhang drips water off",
     "b": "key",
     "id": "fresh3-04-26"
+   },
+   {
+    "q": "Purpose of a roof drip edge?",
+    "a": "B: To direct water away from fascia and into gutters",
+    "b": "R159 p.63; FBC 1507.2.8.3",
+    "id": "r1-r1-taker-04-11"
+   },
+   {
+    "q": "What is a self-adhering ice barrier for at eaves?",
+    "a": "To seal the deck so water that backs up from an ice dam cannot reach the interior",
+    "b": "R159 ice-dam protection membrane; FBC 15",
+    "id": "r1-r1-taker-33-41"
    }
   ],
   "Valleys": [
-   {
-    "q": "Minimum roof slope for a woven valley (RC&E)?",
-    "a": "3:12 or steeper",
-    "b": "RC&E",
-    "id": "fresh-03-13"
-   },
-   {
-    "q": "Two-ply roll roofing open valley: width of each layer?",
-    "a": "18 in bottom, 36 in top",
-    "b": "NC key",
-    "id": "fresh-03-53"
-   },
-   {
-    "q": "Center rib height of open-valley metal on a shingle roof?",
-    "a": "1 in",
-    "b": "inspector key",
-    "id": "fresh-03-79"
-   },
-   {
-    "q": "ASTM standards for roll roofing open valley lining, 1507.2.9.2?",
-    "a": "ASTM D6380 or D3909",
-    "b": "FBC 1507.2.9.2",
-    "id": "fresh-11-39"
-   },
-   {
-    "q": "Open valley width increase per foot downslope?",
-    "a": "1/8 in per ft",
-    "b": "key",
-    "id": "fresh-13-62"
-   },
-   {
-    "q": "Ply widths for a two-ply roll roofing open valley?",
-    "a": "18 in and 36 in",
-    "b": "NC key",
-    "id": "fresh-16-29"
-   },
-   {
-    "q": "Metal valley flashing extension each side at low slope?",
-    "a": "10 in",
-    "b": "key",
-    "id": "fresh-16-49"
-   },
    {
     "q": "Where is a roof most likely to leak?",
     "a": "valley",
@@ -3734,28 +3466,10 @@
     "id": "R1-55"
    },
    {
-    "q": "Penetration minimum distance from valley center?",
-    "a": "18 in",
-    "b": "NRCA",
-    "id": "R3-64"
-   },
-   {
     "q": "Which is NOT a basic asphalt shingle valley type?",
     "a": "California-cut",
     "b": "FL key",
     "id": "R4-54"
-   },
-   {
-    "q": "Closed-cut valley: shingle end joints kept how far from centerline?",
-    "a": "10 in min",
-    "b": "FL key",
-    "id": "R5-64"
-   },
-   {
-    "q": "16 ft open valley taper: bottom wider than top by?",
-    "a": "4 in",
-    "b": "FL key",
-    "id": "R5-65"
    },
    {
     "q": "Open valley: shingle clearance for cement along sides?",
@@ -3780,6 +3494,12 @@
     "a": "Upslope at flashings, penetrations, valleys",
     "b": "key",
     "id": "fresh3-04-73"
+   },
+   {
+    "q": "Chimneys in valleys, material changes, complex flashings and patches are all what?",
+    "a": "Vulnerable areas",
+    "b": "R159 p. 67 Flashings",
+    "id": "r1-taker-59-20"
    }
   ],
   "Underlayment and ice dams": [
@@ -3814,12 +3534,6 @@
     "id": "fresh-03-83"
    },
    {
-    "q": "Fiberglass felt cost compared with organic felt?",
-    "a": "about 65% more",
-    "b": "RC&E ch. 3",
-    "id": "fresh-13-39"
-   },
-   {
     "q": "Synthetic underlayment is made of what?",
     "a": "polypropylene",
     "b": "key",
@@ -3838,34 +3552,16 @@
     "id": "fresh-13-46"
    },
    {
-    "q": "Ice barrier extends how far inside the exterior wall line?",
-    "a": "24 in",
-    "b": "NC key",
-    "id": "fresh-13-81"
-   },
-   {
     "q": "How much felt to unroll ahead to limit buckling?",
     "a": "Only what can be covered within an hour",
     "b": "key",
     "id": "fresh-16-77"
    },
    {
-    "q": "No. 30 felt is which Type under ASTM D4869?",
-    "a": "Type IV",
-    "b": "ASTM D4869",
-    "id": "R4-64"
-   },
-   {
     "q": "Why choose synthetic underlayment over felt on windy jobs?",
     "a": "Higher tear strength, less wrinkling",
     "b": "key",
     "id": "fresh3-03-03"
-   },
-   {
-    "q": "150 mph site, single underlayment layer: requirement?",
-    "a": "Type II/Type IV/D6757, 4 in laps, cap nails 12 in grid, 6 in at laps",
-    "b": "FBC, IBC",
-    "id": "fresh3-03-27"
    },
    {
     "q": "Underlayment attachment for shingles where wind is well below 140 mph?",
@@ -3884,12 +3580,6 @@
     "a": "24 in centers",
     "b": "RC&E",
     "id": "fresh3-03-56"
-   },
-   {
-    "q": "RC&E: field felt lap over the 36 in valley felt each side?",
-    "a": "6 in",
-    "b": "RC&E",
-    "id": "fresh3-03-58"
    },
    {
     "q": "NRCA ice-dam protection on slopes under 4:12 extends how far?",
@@ -3942,22 +3632,10 @@
     "id": "fresh-16-17"
    },
    {
-    "q": "Lowest slope for concealed-nail roll roofing?",
-    "a": "2:12",
-    "b": "key",
-    "id": "fresh-16-51"
-   },
-   {
     "q": "Effect of high-nailing laminated shingles?",
     "a": "Lowers wind uplift resistance vs nail-zone nailing",
     "b": "key",
     "id": "R1-64"
-   },
-   {
-    "q": "Shingle fasteners kept back from valley center at least?",
-    "a": "8 in",
-    "b": "NRCA",
-    "id": "R2-56"
    },
    {
     "q": "Mineral roll roofing to 1:12 with 3 in top lap: method?",
@@ -4046,18 +3724,6 @@
     "id": "R5-54"
    },
    {
-    "q": "Wall cladding laps over top of flashing at least?",
-    "a": "2 in",
-    "b": "FL key",
-    "id": "R6-53"
-   },
-   {
-    "q": "Front (vertical) wall flashing: minimum height up the wall?",
-    "a": "5 in",
-    "b": "FL key",
-    "id": "R6-64"
-   },
-   {
     "q": "Why choose lead pipe flashing over rubber-collar boots?",
     "a": "Rubber cracks from UV and heat; lead lasts, sleeve turns into pipe",
     "b": "key",
@@ -4122,6 +3788,18 @@
     "a": "The siding, held 1 to 2 in above roof",
     "b": "key",
     "id": "fresh3-10-31"
+   },
+   {
+    "q": "Purpose of a roof cricket behind a chimney?",
+    "a": "To divert water around the chimney and prevent debris accumulation",
+    "b": "R160 p.112 cricket flashing; FBC 1503.6",
+    "id": "r1-r1-taker-32-14"
+   },
+   {
+    "q": "Ridge flashings can also act as",
+    "a": "Venting systems",
+    "b": "R160 p.254-255; R159 p.115",
+    "id": "r1-taker-62-42"
    }
   ],
   "Roll roofing": [
@@ -4138,10 +3816,10 @@
     "id": "fresh-03-61"
    },
    {
-    "q": "Minimum slope for shingles over old roll roofing?",
-    "a": "2:12",
-    "b": "FL key",
-    "id": "R1-59"
+    "q": "Which material is NOT a problem on low slope?",
+    "a": "Roll roofing",
+    "b": "FBC 1507.2.2, 1507.6.2",
+    "id": "r1-r1-taker-63-16"
    }
   ],
   "Other": [
@@ -4156,12 +3834,6 @@
     "a": "Hand seal with quarter-size dabs of roofing cement",
     "b": "key",
     "id": "fresh3-03-25"
-   },
-   {
-    "q": "24/0 panel without edge support: maximum roof span?",
-    "a": "20 in",
-    "b": "key",
-    "id": "fresh3-03-46"
    },
    {
     "q": "Gable roof: where does RC&E say to start shingling?",
@@ -4180,6 +3852,24 @@
     "a": "At least 12 in (up to 3 ft in snow areas)",
     "b": "key",
     "id": "fresh3-04-39"
+   },
+   {
+    "q": "Minimum slope usually called steep-slope roofing?",
+    "a": "B: 3:12",
+    "b": "R160 intro low slope <=3:12; 1926.500(b)",
+    "id": "r1-r1-taker-04-07"
+   },
+   {
+    "q": "Main purpose of a steep-slope roof system?",
+    "a": "Shed water by gravity and laps",
+    "b": "FBC 1507.2 per explained guide; R159",
+    "id": "r1-r1-taker-31-06"
+   },
+   {
+    "q": "Steep-roof construction usually means a slope steeper than what?",
+    "a": "1:4",
+    "b": "FBC 202 / source_index p. 279; R159 p. 4",
+    "id": "r1-taker-38-25"
    }
   ]
  },
@@ -4196,12 +3886,6 @@
     "a": "Counter-batten system",
     "b": "FL key",
     "id": "fresh-04-05"
-   },
-   {
-    "q": "Maximum distance from ridge apex to face of top batten?",
-    "a": "2 in",
-    "b": "RC&E p. 191",
-    "id": "fresh-04-08"
    },
    {
     "q": "Fasteners required per tile for tile under 9 lb/sq ft?",
@@ -4238,12 +3922,6 @@
     "a": "Restraining moment at least equals overturning moment",
     "b": "RAS 120",
     "id": "fresh-12-41"
-   },
-   {
-    "q": "Counter-batten spacing with nominal 2 x 2 battens?",
-    "a": "24 in o.c.",
-    "b": "FL key",
-    "id": "R2-76"
    },
    {
     "q": "True statement about tile battens?",
@@ -4318,12 +3996,6 @@
     "id": "fresh3-12-36"
    },
    {
-    "q": "Minimum tile head lap to use the code's aerodynamic uplift method?",
-    "a": "2 in",
-    "b": "FBC 1609.5.3",
-    "id": "fresh3-17-04"
-   },
-   {
     "q": "Tile fastening above 12:12 or on mansards?",
     "a": "Two fasteners plus nose clips or ties",
     "b": "FBC, IBC",
@@ -4392,12 +4064,6 @@
     "id": "fresh-04-54"
    },
    {
-    "q": "Longest-lasting roofing: asphalt, wood shake, clay tile or metal?",
-    "a": "Clay tile",
-    "b": "key",
-    "id": "fresh-04-55"
-   },
-   {
     "q": "Drilling a properly laid Spanish clay tile roof hits how many tiles?",
     "a": "1",
     "b": "key",
@@ -4408,12 +4074,6 @@
     "a": "2",
     "b": "key",
     "id": "fresh-04-64"
-   },
-   {
-    "q": "Roofing type where a 'pan' is used?",
-    "a": "Tile",
-    "b": "key",
-    "id": "fresh-16-41"
    },
    {
     "q": "Support for cap tiles on California mission tile?",
@@ -4588,12 +4248,6 @@
     "id": "fresh-04-09"
    },
    {
-    "q": "Battens are required on tile roofs at what slope?",
-    "a": "7:12 and steeper",
-    "b": "FL key",
-    "id": "fresh-04-10"
-   },
-   {
     "q": "What deck should a tile roof be installed over?",
     "a": "Solid sheathing",
     "b": "inspector key",
@@ -4628,12 +4282,6 @@
     "a": "Secondary water barrier draining leaks to gutter",
     "b": "key",
     "id": "fresh-04-59"
-   },
-   {
-    "q": "Tile battens required at what slope?",
-    "a": "7:12 or steeper",
-    "b": "NC key",
-    "id": "fresh-13-78"
    },
    {
     "q": "Felt not recommended as tile valley underlayment?",
@@ -4688,26 +4336,20 @@
     "a": "Under-tile heat degrades asphalt felts",
     "b": "key",
     "id": "fresh3-18-25"
+   },
+   {
+    "q": "What is a batten system used for under tile and slate?",
+    "a": "Strengthens the bond between slate or tile and the deck",
+    "b": "R159 p.195; R201 RAS 119",
+    "id": "r1-r1-taker-06-42"
    }
   ],
   "Valleys, hips, ridges and flashing": [
-   {
-    "q": "Minimum lap of hip and ridge tiles (RC&E)?",
-    "a": "2 in",
-    "b": "RC&E",
-    "id": "fresh-04-11"
-   },
    {
     "q": "Common hip and ridge problems on clay or concrete tile roofs?",
     "a": "Cracked or shrinking mortar and gaps in curved pieces",
     "b": "key",
     "id": "fresh-04-27"
-   },
-   {
-    "q": "Height of the center water diverter on tile valley metal?",
-    "a": "1 in",
-    "b": "inspector key",
-    "id": "fresh-04-36"
    },
    {
     "q": "Concrete tile valley flashing extends how far each side of centerline?",
@@ -4720,12 +4362,6 @@
     "a": "Bedded in cement mortar and pointed",
     "b": "key",
     "id": "fresh-04-58"
-   },
-   {
-    "q": "Top of wall flashing must sit how high above tile (RAS 118/120)?",
-    "a": "2 in",
-    "b": "RAS 118",
-    "id": "fresh-12-14"
    },
    {
     "q": "Why rake tile finishing ends may need flashing or sealant (RAS 119)?",
@@ -4744,12 +4380,6 @@
     "a": "Leave an open waterway for water and leaves",
     "b": "key",
     "id": "fresh3-11-16"
-   },
-   {
-    "q": "How far is tile cut back from roof flashing?",
-    "a": "1/2 in",
-    "b": "key",
-    "id": "fresh3-11-25"
    },
    {
     "q": "Replace a chipped tile when the chip is how large?",
@@ -4783,18 +4413,6 @@
    }
   ],
   "Mortar": [
-   {
-    "q": "Premixed roof tile mortar must be tested to which standard?",
-    "a": "TAS 123",
-    "b": "key",
-    "id": "R1-76"
-   },
-   {
-    "q": "RC&E: eave tile should be set in what?",
-    "a": "Mortar",
-    "b": "RC&E",
-    "id": "fresh3-11-02"
-   },
    {
     "q": "In tiling, what does dry fix mean?",
     "a": "Finishes that need no mortar bed",
@@ -4830,12 +4448,6 @@
     "a": "0.0216 in",
     "b": "key",
     "id": "fresh-05-24"
-   },
-   {
-    "q": "Thickness of 16 gauge galvanized sheet?",
-    "a": "0.064 in",
-    "b": "key",
-    "id": "fresh-05-25"
    },
    {
     "q": "Best ways to minimize oil canning in standing seam?",
@@ -4874,12 +4486,6 @@
     "id": "fresh-05-61"
    },
    {
-    "q": "Noblest of the common roofing metals?",
-    "a": "Copper",
-    "b": "key",
-    "id": "fresh-05-62"
-   },
-   {
     "q": "Electrochemical degradation between metals is called?",
     "a": "Galvanic corrosion",
     "b": "key",
@@ -4892,12 +4498,6 @@
     "id": "fresh-06-18"
    },
    {
-    "q": "Tensile strength of aluminum sheet, psi?",
-    "a": "22,000 psi",
-    "b": "FL key",
-    "id": "fresh-06-27"
-   },
-   {
     "q": "Name for metal heavier than 30 gauge?",
     "a": "Sheet",
     "b": "FL key",
@@ -4908,12 +4508,6 @@
     "a": "Steel coated with lead-tin alloy",
     "b": "key",
     "id": "fresh-06-54"
-   },
-   {
-    "q": "How are flat seams on sheet metal roofs finished?",
-    "a": "Soldered",
-    "b": "key",
-    "id": "fresh-06-55"
    },
    {
     "q": "Washer used to stop galvanic action between metals?",
@@ -4958,12 +4552,6 @@
     "id": "fresh-11-07"
    },
    {
-    "q": "Minimum end lap for metal roof panels (RC&E)?",
-    "a": "6 in",
-    "b": "RC&E",
-    "id": "fresh-13-06"
-   },
-   {
     "q": "Minimum thickness of galvanized steel metal roofing?",
     "a": "0.013 in",
     "b": "FBC Table 1507.4.3",
@@ -4992,12 +4580,6 @@
     "a": "screws, nails, or clips/tabs",
     "b": "FL key",
     "id": "R1-38"
-   },
-   {
-    "q": "Which metal is not solderable?",
-    "a": "Galvalume",
-    "b": "FL key",
-    "id": "R3-32"
    },
    {
     "q": "Besides carbon and galvanized steel, which metal avoids treated wood?",
@@ -5040,12 +4622,6 @@
     "a": "High-temp self-adhering mod bit",
     "b": "key",
     "id": "R5-38"
-   },
-   {
-    "q": "Metal that weathers to a soft blue-gray patina?",
-    "a": "zinc",
-    "b": "FL key",
-    "id": "R6-31"
    },
    {
     "q": "Preferred tool to cut coated metal shingles?",
@@ -5160,6 +4736,24 @@
     "a": "Smallest to largest",
     "b": "key",
     "id": "fresh3-10-52"
+   },
+   {
+    "q": "What do metallic coatings on metal panels do?",
+    "a": "protect steel by decreasing the rate of oxidation",
+    "b": "R158 p.70",
+    "id": "r1-r1-taker-08-35"
+   },
+   {
+    "q": "What does G90 galvanized coating designation indicate?",
+    "a": "0.90 oz zinc per sq ft, both sides",
+    "b": "ASTM A653 coating table (via GalvInfo); ",
+    "id": "r1-r1-taker-28-39"
+   },
+   {
+    "q": "Purpose of flux in soldering",
+    "a": "To clean the metal surface and prevent oxidation so solder can flow and bond properly",
+    "b": "R158 p.98; R160 p.239 acid flux",
+    "id": "r1-r1-taker-46-21"
    }
   ],
   "Panels and metal shingles": [
@@ -5234,6 +4828,12 @@
     "a": "Oversize screw, new EPDM washer",
     "b": "key",
     "id": "fresh3-18-45"
+   },
+   {
+    "q": "What must a ridge cap on standing-seam panels accommodate?",
+    "a": "Thermal movement of panels running from eave to ridge on ...",
+    "b": "R158 p. 118 sec. 5.12 thermal movement",
+    "id": "r1-r1-taker-26-17"
    }
   ],
   "Other": [
@@ -5248,12 +4848,6 @@
     "a": "Hot iron particles embed and rust",
     "b": "key",
     "id": "R1-37"
-   },
-   {
-    "q": "UL 2218 Class 4 impact test?",
-    "a": "2 in ball dropped 20 ft",
-    "b": "UL 2218",
-    "id": "R2-31"
    },
    {
     "q": "Minimum angle for stationary louver blades?",
@@ -5284,23 +4878,23 @@
     "a": "Thirty-seconds of an inch",
     "b": "key",
     "id": "fresh3-10-38"
+   },
+   {
+    "q": "PVDF versus SMP coating: key difference?",
+    "a": "PVDF coatings offer superior color retention, chalk resis...",
+    "b": "R159 p.426; R160 pp.34-37",
+    "id": "r1-r1-taker-26-13"
+   },
+   {
+    "q": "What the SMACNA standard is used for",
+    "a": "Design, fabrication, and installation standards for HVAC duct systems",
+    "b": "R95 sheet and R95.md scope",
+    "id": "r1-r1-taker-46-20"
    }
   ]
  },
  "12": {
   "Gutters and downspouts": [
-   {
-    "q": "SMACNA: conductor heads/downspouts spaced every how many feet?",
-    "a": "40 ft",
-    "b": "SMACNA",
-    "id": "fresh-05-02"
-   },
-   {
-    "q": "How is the 50 ft gutter-per-downspout limit met at an anchor point?",
-    "a": "Two gutter outlets at the same anchor point",
-    "b": "key",
-    "id": "fresh-05-04"
-   },
    {
     "q": "Minimum thickness, corrugated round aluminum downspout?",
     "a": "0.025 in",
@@ -5314,22 +4908,10 @@
     "id": "fresh-05-20"
    },
    {
-    "q": "Minimum aluminum thickness, gutter with 10 in girth?",
-    "a": "0.032 in",
-    "b": "SMACNA",
-    "id": "fresh-05-21"
-   },
-   {
     "q": "Strap size for aluminum gutter with 22 in girth?",
     "a": "1/4 x 2 in",
     "b": "key",
     "id": "fresh-05-22"
-   },
-   {
-    "q": "Minimum galvanized gauge, rectangular gutter with 24 in girth?",
-    "a": "22 ga",
-    "b": "SMACNA",
-    "id": "fresh-05-26"
    },
    {
     "q": "Another name for a leader head?",
@@ -5410,12 +4992,6 @@
     "id": "fresh3-16-17"
    },
    {
-    "q": "When must storm leaders and storm drains be trapped?",
-    "a": "When connected to a combined sanitary and storm sewer",
-    "b": "FBC",
-    "id": "fresh3-16-20"
-   },
-   {
     "q": "Dome strainer inlet area compared with the leader area, minimum?",
     "a": "1.5 times",
     "b": "FBC",
@@ -5470,18 +5046,6 @@
     "a": "Sleeve flashed into field membrane and wall flashing",
     "b": "key",
     "id": "fresh-05-46"
-   },
-   {
-    "q": "NRCA minimum lead flashing weight at roof drains?",
-    "a": "4 lb per sq ft",
-    "b": "NRCA",
-    "id": "R3-14"
-   },
-   {
-    "q": "Minimum size of copper drain flashing for BUR?",
-    "a": "30 in square",
-    "b": "FL key",
-    "id": "R4-14"
    },
    {
     "q": "Interior versus peripheral drainage: which is more effective?",
@@ -5602,12 +5166,6 @@
     "a": "Independent of primary; visible discharge",
     "b": "FBC 1502.3",
     "id": "fresh3-18-66"
-   },
-   {
-    "q": "12,000 sq ft at 5 in/hr, drain at 1/4 in/ft: pipe size?",
-    "a": "8 in",
-    "b": "key",
-    "id": "fresh3-18-68"
    }
   ]
  },
@@ -5666,12 +5224,6 @@
     "a": "About 2 in",
     "b": "key",
     "id": "fresh-08-60"
-   },
-   {
-    "q": "Minimum slope of footing drain pipe?",
-    "a": "1/8 in per ft",
-    "b": "key",
-    "id": "fresh-08-61"
    },
    {
     "q": "May footing drains discharge into a septic drain field?",
@@ -5898,18 +5450,6 @@
     "a": "No cure time; can be applied in cold weather",
     "b": "IIBEC",
     "id": "fresh-08-06"
-   },
-   {
-    "q": "Leaking parking deck with topping slab: two acceptable rehab approaches?",
-    "a": "Remove topping, hot polymer asphalt, new topping; or remove topping, bentonite, new topping",
-    "b": "IIBEC",
-    "id": "fresh-08-09"
-   },
-   {
-    "q": "ASTM C981 built-up plaza over occupied space: required drainage slope?",
-    "a": "1/4 in per ft",
-    "b": "ASTM C981",
-    "id": "fresh-08-11"
    },
    {
     "q": "Concrete poured seven days ago, dynamic cracks expected: which system?",
@@ -6184,10 +5724,16 @@
     "id": "fresh3-15-71"
    },
    {
-    "q": "How far above max groundwater level must waterproofing extend?",
-    "a": "12 in",
-    "b": "Walker's key",
-    "id": "fresh3-17-05"
+    "q": "What digging method is required inside the tolerance zone of marked utilities?",
+    "a": "Mechanized digging equipment is prohibited within the tolerance zone, requiring non-destructive hand digging or vacuum excavation to expose the line",
+    "b": "eCFR 1926.651(b)(3)",
+    "id": "r1-taker-13-12"
+   },
+   {
+    "q": "How high must a trench shield extend above ground when the excavation is sloped?",
+    "a": "The shield sides must extend at least 18 inches above the surrounding ground surface or adjacent slope lip to prevent surface debris roll-in",
+    "b": "1926 Subpart P App B, B-1.2(3), B-1.3(2)",
+    "id": "r1-taker-13-17"
    }
   ]
  },
@@ -6210,12 +5756,6 @@
     "a": "12 in",
     "b": "key",
     "id": "fresh-09-05"
-   },
-   {
-    "q": "Scaffold clearance from insulated power lines under 300 volts?",
-    "a": "3 ft",
-    "b": "1926.451",
-    "id": "fresh-09-07"
    },
    {
     "q": "Max scaffold platform deflection when loaded?",
@@ -6272,22 +5812,10 @@
     "id": "fresh-09-28"
    },
    {
-    "q": "Scaffold access required when platform is how far from access point?",
-    "a": "More than 2 ft above or below",
-    "b": "1926.451",
-    "id": "fresh-09-31"
-   },
-   {
     "q": "Scaffold clearance from power lines over 50 kV?",
     "a": "10 ft plus 0.4 in per kV over 50",
     "b": "key",
     "id": "fresh-09-33"
-   },
-   {
-    "q": "Max height above base to push when moving a mobile scaffold?",
-    "a": "5 ft",
-    "b": "key",
-    "id": "fresh-09-34"
    },
    {
     "q": "Max out-of-level for surfaces a rolling scaffold moves on?",
@@ -6302,22 +5830,10 @@
     "id": "fresh-09-38"
    },
    {
-    "q": "Who inspects scaffolds: the erector or a competent person?",
-    "a": "Competent person",
-    "b": "key",
-    "id": "fresh-09-39"
-   },
-   {
     "q": "Max height of a horse scaffold?",
     "a": "10 ft or two tiers, whichever is less",
     "b": "key",
     "id": "fresh-09-40"
-   },
-   {
-    "q": "Which 1926 subpart holds the scaffold standards?",
-    "a": "Subpart L",
-    "b": "key",
-    "id": "fresh-09-41"
    },
    {
     "q": "Working load for a light-duty scaffold?",
@@ -6368,12 +5884,6 @@
     "id": "fresh3-13-33"
    },
    {
-    "q": "Maximum distance from work face for outrigger scaffolds?",
-    "a": "3 in",
-    "b": "key",
-    "id": "fresh3-13-34"
-   },
-   {
     "q": "Maximum load on a bricklayer's square scaffold?",
     "a": "50 psf",
     "b": "key",
@@ -6408,6 +5918,24 @@
     "a": "Replace them",
     "b": "key",
     "id": "fresh3-13-49"
+   },
+   {
+    "q": "Factors to evaluate before setting mobile crane outriggers?",
+    "a": "B: Soil bearing, pads, slope, utilities, excavation, weather",
+    "b": "eCFR 1926.1402(b),(c)",
+    "id": "r1-taker-10-16"
+   },
+   {
+    "q": "Crane use near an active excavation?",
+    "a": "B: Outrigger loads must not hurt wall stability, competent person evaluates",
+    "b": "29 CFR 1926.651(j)(2)",
+    "id": "r1-taker-10-34"
+   },
+   {
+    "q": "Maximum load class of a light-duty scaffold?",
+    "a": "25 pounds per square foot",
+    "b": "eCFR 1926 Subpart L App. A (1)(a)",
+    "id": "r1-r1-taker-19-42"
    }
   ],
   "Ladders and stairs": [
@@ -6418,22 +5946,10 @@
     "id": "fresh-09-06"
    },
    {
-    "q": "Max platform height for a ladder jack scaffold?",
-    "a": "20 ft",
-    "b": "key",
-    "id": "fresh-09-10"
-   },
-   {
     "q": "First step before placing a scaffold inside power-line clearance?",
     "a": "Notify the power utility",
     "b": "key",
     "id": "fresh-09-19"
-   },
-   {
-    "q": "Max height of the bottom rung on a scaffold access ladder?",
-    "a": "24 in",
-    "b": "key",
-    "id": "fresh-09-32"
    },
    {
     "q": "Minimum clear width between portable ladder side rails?",
@@ -6466,22 +5982,10 @@
     "id": "fresh-09-70"
    },
    {
-    "q": "Max vertical rise between temporary stair landings?",
-    "a": "12 ft",
-    "b": "key",
-    "id": "fresh-09-77"
-   },
-   {
     "q": "May the top step of a stepladder be used as a step?",
     "a": "No",
     "b": "key",
     "id": "fresh-09-79"
-   },
-   {
-    "q": "Max length of a fixed ladder cage or well section?",
-    "a": "50 ft",
-    "b": "key",
-    "id": "fresh-09-80"
    },
    {
     "q": "True/false: employer need not train each employee on ladder use.",
@@ -6520,12 +6024,6 @@
     "id": "fresh3-13-13"
    },
    {
-    "q": "Minimum step width on stairs used to access a scaffold?",
-    "a": "16 in",
-    "b": "key",
-    "id": "fresh3-13-36"
-   },
-   {
     "q": "Stairway under 44 in wide, enclosed both sides: what rail?",
     "a": "At least one handrail",
     "b": "key",
@@ -6554,6 +6052,48 @@
     "a": "Type IA (300 lb)",
     "b": "key",
     "id": "fresh3-18-75"
+   },
+   {
+    "q": "Lockout step after applying lock and tag, before press brake maintenance?",
+    "a": "A: Verify zero energy by attempting to cycle the machine and checking gauges",
+    "b": "OSHA tabs 1910.147; 1910.147(d)(6)",
+    "id": "r1-r1-taker-04-43"
+   },
+   {
+    "q": "Five-step accident investigation approach?",
+    "a": "B: Secure scene, evidence, interviews, analyze causes, corrective action",
+    "b": "osha.gov incident investigation guide",
+    "id": "r1-taker-10-19"
+   },
+   {
+    "q": "What must be provided for excavations 4 feet or deeper?",
+    "a": "A ladder for access and egress",
+    "b": "eCFR 1926.651(c)(2)",
+    "id": "r1-r1-taker-11-26"
+   },
+   {
+    "q": "What are the first steps of lockout/tagout before applying locks?",
+    "a": "Notify employees, shut down, isolate energy",
+    "b": "eCFR 1910.147(c)(9),(d)(1)-(6),(e)(3)",
+    "id": "r1-taker-39-20"
+   },
+   {
+    "q": "Minimum width of a construction stairway?",
+    "a": "22 in",
+    "b": "29 CFR 1926.1052(a)(1)",
+    "id": "r1-taker-39-48"
+   },
+   {
+    "q": "Ladders must not be used on slippery surfaces unless what?",
+    "a": "D",
+    "b": "29 CFR 1926.1053(b)(6)",
+    "id": "r1-r1-taker-54-56"
+   },
+   {
+    "q": "Which ladder duty rating is strongest?",
+    "a": "Type IAA",
+    "b": "ANSI A14 ratings; 1926 Subpart X text",
+    "id": "r1-r1-taker-56-02"
    }
   ],
   "Fall protection": [
@@ -6562,18 +6102,6 @@
     "a": "Only to remove the snow or ice",
     "b": "key",
     "id": "fresh-09-08"
-   },
-   {
-    "q": "Minimum platform width for ladder jack, roof bracket and pump jack scaffolds?",
-    "a": "12 in",
-    "b": "key",
-    "id": "fresh-09-12"
-   },
-   {
-    "q": "Fall protection required on single- or two-point adjustable suspension scaffolds?",
-    "a": "Both PFAS and guardrail",
-    "b": "key",
-    "id": "fresh-09-14"
    },
    {
     "q": "Cross-brace crossing height that lets it serve as a midrail?",
@@ -6588,22 +6116,10 @@
     "id": "fresh-09-17"
    },
    {
-    "q": "Which scaffold workers get fall protection only where feasible?",
-    "a": "Erectors and dismantlers",
-    "b": "key",
-    "id": "fresh-09-37"
-   },
-   {
     "q": "Wire gauge for screening between toeboard and top rail?",
     "a": "No. 18 gauge",
     "b": "key",
     "id": "fresh-09-46"
-   },
-   {
-    "q": "Max safety net mesh opening?",
-    "a": "6 in x 6 in",
-    "b": "key",
-    "id": "fresh-09-49"
    },
    {
     "q": "A floor gap of what least size counts as a hole?",
@@ -6618,52 +6134,16 @@
     "id": "fresh-09-52"
    },
    {
-    "q": "Control line distance from the leading edge?",
-    "a": "6 to 25 ft",
-    "b": "key",
-    "id": "fresh-09-54"
-   },
-   {
     "q": "Max opening between guardrail members?",
     "a": "19 in",
     "b": "key",
     "id": "fresh-09-56"
    },
    {
-    "q": "Minimum diameter of wire rope used as guardrail?",
-    "a": "1/4 in",
-    "b": "key",
-    "id": "fresh-09-57"
-   },
-   {
-    "q": "Tip-over force a warning line stanchion must resist?",
-    "a": "16 lb",
-    "b": "key",
-    "id": "fresh-09-59"
-   },
-   {
-    "q": "How must hole covers be marked?",
-    "a": "HOLE or COVER",
-    "b": "key",
-    "id": "fresh-09-61"
-   },
-   {
     "q": "Which work may use a written fall protection plan instead?",
     "a": "Leading edge, precast, residential",
     "b": "key",
     "id": "fresh-09-62"
-   },
-   {
-    "q": "Which is NOT one of OSHA's construction Focus Four hazards?",
-    "a": "Blindsided (Focus Four: falls, electrocution, struck-by, caught-in/between)",
-    "b": "OSHA quiz",
-    "id": "fresh-10-14"
-   },
-   {
-    "q": "Most flammable liquid stored in a room outside an approved cabinet?",
-    "a": "25 gal",
-    "b": "key",
-    "id": "fresh-10-42"
    },
    {
     "q": "Debris dropped through floor holes: barricade setback from the opening?",
@@ -6676,12 +6156,6 @@
     "a": "42 in",
     "b": "key",
     "id": "fresh-10-81"
-   },
-   {
-    "q": "Most flammable liquid allowed in one storage cabinet?",
-    "a": "60 gal",
-    "b": "key",
-    "id": "fresh-10-83"
    },
    {
     "q": "Added fall protection on 9:12 or steeper roofs?",
@@ -6742,12 +6216,6 @@
     "a": "flagged every 6 ft, high-vis",
     "b": "key",
     "id": "R5-44"
-   },
-   {
-    "q": "Proper eye protection during roof tear-off?",
-    "a": "Safety goggles",
-    "b": "key",
-    "id": "R5-45"
    },
    {
     "q": "Preferred way to keep a fall from happening?",
@@ -6864,22 +6332,10 @@
     "id": "fresh3-13-59"
    },
    {
-    "q": "Max approved flammable-liquid cabinets in one storage area?",
-    "a": "3",
-    "b": "1926.152",
-    "id": "fresh3-14-16"
-   },
-   {
     "q": "Deadline to notify workers of silica monitoring results?",
     "a": "5 working days",
     "b": "1926.1153",
     "id": "fresh3-14-35"
-   },
-   {
-    "q": "Removing asbestos TSI and sprayed fireproofing is which work class?",
-    "a": "Class I",
-    "b": "1926.1101",
-    "id": "fresh3-14-42"
    },
    {
     "q": "Stepladder duty rating covers the worker's weight plus what?",
@@ -6888,16 +6344,262 @@
     "id": "fresh3-14-96"
    },
    {
-    "q": "Containers for flammable waste must have what?",
-    "a": "Covers",
-    "b": "key",
-    "id": "fresh3-14-100"
-   },
-   {
     "q": "IFC 303 rules for an operating asphalt kettle?",
     "a": "20 ft from combustibles, not on roof, 40-B:C within 25 ft",
     "b": "key",
     "id": "fresh3-18-74"
+   },
+   {
+    "q": "Why are warning lines and monitors not allowed alone on steep-slope roofs?",
+    "a": "The slope prevents a worker from self-arresting before reaching the edge",
+    "b": "eCFR 1926.501(b)(11)",
+    "id": "r1-r1-taker-05-26"
+   },
+   {
+    "q": "After a fall, what is the main concern once the victim is stabilized?",
+    "a": "restoring proper blood flow",
+    "b": "eCFR 1926.502(d)(20)",
+    "id": "r1-r1-taker-08-01"
+   },
+   {
+    "q": "Steel erection connector fall protection at 15 to 30 ft?",
+    "a": "B: Connector must have system and be equipped to tie off, trained",
+    "b": "eCFR 29 CFR 1926.760(b)(2),(b)(3)",
+    "id": "r1-taker-10-20"
+   },
+   {
+    "q": "How does crane capacity relate to operating radius?",
+    "a": "B: Falls as radius increases",
+    "b": "OSHA 1926.1417 load chart; OSHA crane tr",
+    "id": "r1-taker-10-22"
+   },
+   {
+    "q": "OSHA requirements for mobile crane assembly and disassembly?",
+    "a": "B: A-to-Z procedures, qualified director, crew fall protection and energy control",
+    "b": "29 CFR 1926.1403, 1926.1404(a)",
+    "id": "r1-taker-10-25"
+   },
+   {
+    "q": "Purpose of an industrial hygiene exposure assessment?",
+    "a": "B: Quantify exposures by sampling and monitoring to judge controls",
+    "b": "eCFR 1926.1153(d)",
+    "id": "r1-taker-10-27"
+   },
+   {
+    "q": "Why did OSHA ban body belts for fall arrest?",
+    "a": "Arrest forces concentrate on the abdomen and spine, causing internal injury and suspension asphyxia.",
+    "b": "29 CFR 1926.502(d)",
+    "id": "r1-r1-taker-12-21"
+   },
+   {
+    "q": "Thumb penetrates easily, penetrometer 0.35 tsf: what soil type?",
+    "a": "Type C soil, because its unconfined compressive strength is equal to or less than 0.5 tsf",
+    "b": "1926 Subpart P App. A (b) definitions",
+    "id": "r1-taker-13-13"
+   },
+   {
+    "q": "Required clearance between skull and hard hat shell, and why?",
+    "a": "To provide an engineered deceleration distance that allows the webbing to stretch and dissipate kinetic impact energy before the shell contacts the cranium",
+    "b": "OSHA PPE guidance quoted (EHSO, HD Suppl",
+    "id": "r1-taker-13-26"
+   },
+   {
+    "q": "Which OSHA Hazard Communication Standard requires Safety Data Sheets (SDS) for chemicals used on roofing jobs?",
+    "a": "29 CFR 1926.59 (HazCom)",
+    "b": "eCFR 29 CFR 1926.59",
+    "id": "r1-r1-taker-16-057"
+   },
+   {
+    "q": "What should a roofer do when an OSHA inspector arrives unannounced?",
+    "a": "Cooperate, assign a competent person to accompany the inspector, and document findings",
+    "b": "eCFR 29 CFR 1903.4, 1903.8",
+    "id": "r1-r1-taker-17-03"
+   },
+   {
+    "q": "Where is the D-ring on a fall arrest harness?",
+    "a": "Between the shoulder blades at the center of the back",
+    "b": "29 CFR 1926.502(d)(17)",
+    "id": "r1-r1-taker-17-39"
+   },
+   {
+    "q": "Protection across an unused material hoist opening at a roof edge?",
+    "a": "A chain or removable guardrail section closed across the opening",
+    "b": "eCFR 1926.502(b)(10)",
+    "id": "r1-r1-taker-18-52"
+   },
+   {
+    "q": "Stockpiled materials distance from unguarded edge when warning line used?",
+    "a": "At least 6 feet",
+    "b": "eCFR 1926.502(j)(7)(i)",
+    "id": "r1-r1-taker-19-36"
+   },
+   {
+    "q": "Before steel erection, what must the controlling contractor confirm?",
+    "a": "Anchor rods were not repaired, replaced, or field-modified w",
+    "b": "29 CFR 1926.752(a)(1)-(2)",
+    "id": "r1-taker-25-51"
+   },
+   {
+    "q": "Minimum anchor rods per column in a metal building?",
+    "a": "Four",
+    "b": "eCFR 1926.755(a)(1)",
+    "id": "r1-taker-25-52"
+   },
+   {
+    "q": "Embedded anchor rod found bent after pour: correct action?",
+    "a": "Obtain approval from the project structural engineer of r...",
+    "b": "29 CFR 1926.755(b)(1)",
+    "id": "r1-r1-taker-26-02"
+   },
+   {
+    "q": "Controlling contractor's written notice before steel erection must confirm what about anchor rods?",
+    "a": "Anchor rods were not repaired, replaced, or field-modifie...",
+    "b": "osha.gov 1926.752(a)",
+    "id": "r1-r1-taker-26-03"
+   },
+   {
+    "q": "Minimum scaffold plank width on roofing work?",
+    "a": "18 in",
+    "b": "29 CFR 1926.451(b)(2)",
+    "id": "r1-r1-taker-31-12"
+   },
+   {
+    "q": "OSHA training before operating a propane roofing kettle?",
+    "a": "Training on safe operation, fire prevention, emergency procedures, and hazards of the specific equipment",
+    "b": "eCFR 1926.21(b)(2),(b)(5)",
+    "id": "r1-r1-taker-32-15"
+   },
+   {
+    "q": "Which stud wall needs a guardrail?",
+    "a": "A stud wall greater than 18 in. on center with a 6 ft drop",
+    "b": "eCFR 1926.500(b) opening; 1926.501(b)(14",
+    "id": "r1-taker-40-04"
+   },
+   {
+    "q": "Why did OSHA add the sample fall protection plan in Appendix E?",
+    "a": "To show what a compliant plan might look like",
+    "b": "eCFR 1926 Subpart M App. E",
+    "id": "r1-taker-40-16"
+   },
+   {
+    "q": "Can a general contractor be cited for a subcontractor's fall hazard?",
+    "a": "Yes, under the multi-employer citation policy",
+    "b": "OSHA CPL 02-00-124",
+    "id": "r1-taker-40-18"
+   },
+   {
+    "q": "A PFAS must limit arrest force to what with a harness?",
+    "a": "1,800 pounds",
+    "b": "29 CFR 1926.502(d)(16)(ii)",
+    "id": "r1-taker-40-23"
+   },
+   {
+    "q": "List the areas of training required when employees use ladders.",
+    "a": "Fall hazards in work area; procedures for erecting/maintaining/disassembling fall protection; proper construction, use, placement and care of stairways and ladders; maximum intended load capacity of ladders; retraining as necessary",
+    "b": "1926.1060(a)(1), (b) (osha.gov)",
+    "id": "r1-r1-taker-41-17"
+   },
+   {
+    "q": "How much fall clearance is needed for a harness with a 6-foot shock-absorbing lanyard?",
+    "a": "18.5 feet",
+    "b": "29 CFR 1926.502(d)(16)(iii),(iv)",
+    "id": "r1-r1-taker-51-30"
+   },
+   {
+    "q": "Roofer with hot dry skin, slurred speech, core over 104F. Immediate action?",
+    "a": "Call 911, move to shade, cool with ice at neck, armpits, groin, no forced fluids",
+    "b": "osha.gov heat-exposure/illness-first-aid",
+    "id": "r1-r1-taker-52-21"
+   },
+   {
+    "q": "Scheduled monitoring with initial results below action level: what follows?",
+    "a": "D",
+    "b": "eCFR 1926.1153(d)(2)(iii)(B), (d)(2)(iv)",
+    "id": "r1-r1-taker-54-21"
+   },
+   {
+    "q": "Do workers inspecting a roof before or after work need fall protection? True or false?",
+    "a": "B",
+    "b": "1926.500(a)(1); OSHA interp 2004-03-12",
+    "id": "r1-r1-taker-54-39"
+   },
+   {
+    "q": "What is the maximum number of workers one safety monitor may monitor?",
+    "a": "A",
+    "b": "eCFR 1926.502(h)(1)",
+    "id": "r1-r1-taker-54-44"
+   },
+   {
+    "q": "A safety monitor must be on the same working level as the workers. True or false?",
+    "a": "True",
+    "b": "29 CFR 1926.502(h)(1)(iii)",
+    "id": "r1-r1-taker-54-48"
+   },
+   {
+    "q": "A crane hook may be a fall arrest anchor if what is true?",
+    "a": "D",
+    "b": "osha.gov 1926.1423(j); 1926.502(d)(15)",
+    "id": "r1-r1-taker-54-51"
+   },
+   {
+    "q": "State-plan workers may follow federal or state fall rules, whichever is more protective. True or false?",
+    "a": "False",
+    "b": "29 CFR 1902.3",
+    "id": "r1-r1-taker-54-55"
+   },
+   {
+    "q": "Pick three requirements of a personal fall arrest system.",
+    "a": "a, b, c",
+    "b": "eCFR 29 CFR 1926.502(d)(16)(ii)-(iv)",
+    "id": "r1-r1-taker-55-26"
+   },
+   {
+    "q": "Which violation topped OSHA's most-cited list in recent years?",
+    "a": "a) Fall protection (general)",
+    "b": "OSHA Top 10 page via search results",
+    "id": "r1-r1-taker-55-35"
+   },
+   {
+    "q": "First step in putting on a full-body harness?",
+    "a": "c) inspect",
+    "b": "eCFR 1926.502(d)(21)",
+    "id": "r1-r1-taker-55-45"
+   },
+   {
+    "q": "Fall arrest is OK if free fall is at most 6 ft and force 1,800 lb.",
+    "a": "True",
+    "b": "29 CFR 1926.502(d)(16)(ii),(iii)",
+    "id": "r1-r1-taker-56-09"
+   },
+   {
+    "q": "Minimum clearance to avoid impact falling with a 6 ft lanyard?",
+    "a": "18 ft",
+    "b": "eCFR 1926.502(d)(16)(iii),(iv)",
+    "id": "r1-r1-taker-56-10"
+   },
+   {
+    "q": "Workers only inspecting a roof before work starts must have fall protection.",
+    "a": "False",
+    "b": "29 CFR 1926.500(a)(1) exception",
+    "id": "r1-r1-taker-56-12"
+   },
+   {
+    "q": "When can a crane hook or load line be a fall arrest anchor?",
+    "a": "all of the above",
+    "b": "eCFR 1926.1423(j)",
+    "id": "r1-r1-taker-56-24"
+   },
+   {
+    "q": "Guardrail systems need an upright every 6 feet.",
+    "a": "False",
+    "b": "eCFR 1926.502(b)(1)-(5)",
+    "id": "r1-r1-taker-56-34"
+   },
+   {
+    "q": "Fall protection does not include which?",
+    "a": "system lockout",
+    "b": "eCFR 1926.502 (b),(c),(d)",
+    "id": "r1-r1-taker-56-47"
    }
   ],
   "Records, training and OSHA rules": [
@@ -6942,12 +6644,6 @@
     "a": "Reasonable fear of imminent danger",
     "b": "key",
     "id": "fresh-10-36"
-   },
-   {
-    "q": "Maximum compressed air pressure allowed for cleaning?",
-    "a": "30 psi",
-    "b": "key",
-    "id": "fresh-10-48"
    },
    {
     "q": "Employer size that may communicate an emergency action plan orally?",
@@ -6998,12 +6694,6 @@
     "id": "fresh3-14-08"
    },
    {
-    "q": "How far should combustibles be kept from hot work?",
-    "a": "35 ft",
-    "b": "key",
-    "id": "fresh3-14-22"
-   },
-   {
     "q": "Heat acclimatization: new worker's day-one workload?",
     "a": "20% of normal",
     "b": "key",
@@ -7020,18 +6710,6 @@
     "a": "By February 1 through April 30",
     "b": "1904.32",
     "id": "fresh3-14-81"
-   },
-   {
-    "q": "OSH Act section for the General Duty Clause?",
-    "a": "Section 5(a)(1)",
-    "b": "key",
-    "id": "fresh3-14-85"
-   },
-   {
-    "q": "Time to file an 11(c) retaliation complaint?",
-    "a": "30 days",
-    "b": "key",
-    "id": "fresh3-14-86"
    },
    {
     "q": "Time for employers to contest an OSHA citation?",
@@ -7086,6 +6764,186 @@
     "a": "5 foot-candles",
     "b": "1926.56",
     "id": "fresh3-14-102"
+   },
+   {
+    "q": "Which condition causes metal fume fever with galvanized sheet metal?",
+    "a": "B: Welding, brazing, or cutting on the zinc-coated surface",
+    "b": "1926.353(c); R158 p. 98",
+    "id": "r1-r1-taker-04-38"
+   },
+   {
+    "q": "Purpose of investigating a construction accident?",
+    "a": "To identify root causes of incidents and implement corrective actions",
+    "b": "osha.gov incident investigation page",
+    "id": "r1-r1-taker-09-11"
+   },
+   {
+    "q": "What does the General Duty Clause require?",
+    "a": "A clause requiring employers to provide a workplace free from recogniz",
+    "b": "OSH Act sec. 5(a)(1)",
+    "id": "r1-r1-taker-09-19"
+   },
+   {
+    "q": "Primary purpose of OSHA?",
+    "a": "To ensure safe and healthful working conditions for workers",
+    "b": "osha.gov OSH Act complete text sec 2(b)",
+    "id": "r1-r1-taker-09-20"
+   },
+   {
+    "q": "What are the OSHA violation categories?",
+    "a": "Other-Than-Serious, Serious, Willful/Repeated, and Failure to Abate , ",
+    "b": "OSH Act sec. 17; 29 CFR 1903.15",
+    "id": "r1-r1-taker-09-40"
+   },
+   {
+    "q": "Role of entry supervisor in permit-required confined space?",
+    "a": "B: Verify conditions, authorize and end entry, cancel permits",
+    "b": "eCFR 29 CFR 1926.1210(b),(c)",
+    "id": "r1-taker-10-11"
+   },
+   {
+    "q": "Difference between Type I and Type II OSHA violations?",
+    "a": "B: No such types; willful, serious, other, repeat, failure to abate",
+    "b": "OSH Act sec. 17",
+    "id": "r1-taker-10-15"
+   },
+   {
+    "q": "What must a construction emergency action plan include?",
+    "a": "B: Escape routes, critical operators, accounting, rescue, reporting, alarms",
+    "b": "eCFR 1926.35(b) and (c)",
+    "id": "r1-taker-10-21"
+   },
+   {
+    "q": "Penalty for failing to report a worker death to OSHA in time?",
+    "a": "B: Willful citation with large fine, possible criminal prosecution",
+    "b": "eCFR 1904.39(a)(1)",
+    "id": "r1-taker-10-26"
+   },
+   {
+    "q": "What is 'employer knowledge' in OSHA citations?",
+    "a": "B: Knew or should have known with reasonable diligence",
+    "b": "OSH Act sec. 17(k)",
+    "id": "r1-taker-10-38"
+   },
+   {
+    "q": "What is engulfment in a confined space?",
+    "a": "B: Buried or submerged by liquid or loose solids",
+    "b": "29 CFR 1926.1202 definitions",
+    "id": "r1-taker-10-39"
+   },
+   {
+    "q": "Post-incident drug testing without breaching anti-retaliation rules?",
+    "a": "B: Test only with reasonable basis, not blanket policy",
+    "b": "1904.35(b)(1)(iv); OSHA memo 2018-10-11",
+    "id": "r1-taker-10-45"
+   },
+   {
+    "q": "Plant manager is absent when OSHA arrives for a programmed inspection; what is correct?",
+    "a": "The compliance officer may proceed with the inspection if another management representative is available, or with no employer representative in an emergency",
+    "b": "eCFR 1903.7(a), 1903.8(a)",
+    "id": "r1-r1-taker-11-03"
+   },
+   {
+    "q": "Is the OSHA poster in a rarely used break room sufficient?",
+    "a": "No, the poster must be displayed in a conspicuous place where employees can see it during normal working hours",
+    "b": "osha.gov 29 CFR 1903.2(a)(1)",
+    "id": "r1-r1-taker-11-12"
+   },
+   {
+    "q": "What limited access zone and bracing rule applies to a 16-foot unsupported masonry wall?",
+    "a": "Zone equal to wall height plus 4 feet (20 ft); bracing once over 8 feet high.",
+    "b": "29 CFR 1926.706(a)(2), (b)",
+    "id": "r1-r1-taker-12-34"
+   },
+   {
+    "q": "Wet-method manufacturer instructions to follow include which items?",
+    "a": "D",
+    "b": "29 CFR 1926.1153 Table 1, (c)(2)(ii)",
+    "id": "r1-r1-taker-37-06"
+   },
+   {
+    "q": "Exposure above the PEL: written notice must describe corrective action being taken.",
+    "a": "True",
+    "b": "1926.1153(d)(2)(vi)(A),(B) (osha.gov)",
+    "id": "r1-r1-taker-37-15"
+   },
+   {
+    "q": "Under the OSH Act, workers have the right to what?",
+    "a": "B",
+    "b": "29 USC 654 (OSH Act sec. 5)",
+    "id": "r1-r1-taker-37-37"
+   },
+   {
+    "q": "Which control is most effective in the hierarchy of controls?",
+    "a": "Elimination",
+    "b": "cdc.gov/niosh hierarchy-of-controls",
+    "id": "r1-taker-39-26"
+   },
+   {
+    "q": "How often is forklift operator performance re-evaluated?",
+    "a": "At least every 3 years",
+    "b": "1926.602(d); 1910.178(l)(4)(iii)",
+    "id": "r1-taker-39-41"
+   },
+   {
+    "q": "When may an aerial lift with an elevated person be moved?",
+    "a": "When the basket is no longer elevated",
+    "b": "eCFR 1926.453(b)(2)(viii)",
+    "id": "r1-taker-40-12"
+   },
+   {
+    "q": "Match duty rating: Type IAA carries how many pounds?",
+    "a": "375 pounds",
+    "b": "OSHA 3660, 3662 fact sheets; Focus Four ",
+    "id": "r1-taker-40-36"
+   },
+   {
+    "q": "Which is a worker right under OSHA?",
+    "a": "A",
+    "b": "OSH Act sec. 8(f)(1), 11(c)",
+    "id": "r1-r1-taker-41-01"
+   },
+   {
+    "q": "Main purpose of a safety and health program?",
+    "a": "B",
+    "b": "eCFR 1926.20(b)(1)-(2)",
+    "id": "r1-r1-taker-41-02"
+   },
+   {
+    "q": "True or false: handrails must support at least 200 lb in any direction.",
+    "a": "False",
+    "b": "29 CFR 1926.1052(c)(5)",
+    "id": "r1-r1-taker-41-19"
+   },
+   {
+    "q": "Right to Know regulation makes what information available to exposed employees?",
+    "a": "B",
+    "b": "29 CFR 1910.1200(b)(1)",
+    "id": "r1-r1-taker-54-03"
+   },
+   {
+    "q": "Pick three realistic heat illness prevention methods for installers.",
+    "a": "a, c, d",
+    "b": "osha.gov heat pages via search results",
+    "id": "r1-r1-taker-55-04"
+   },
+   {
+    "q": "1926.21(b)(2) requires employers to instruct employees on which two items?",
+    "a": "a, c",
+    "b": "eCFR 1926.21(b)(2)",
+    "id": "r1-r1-taker-55-10"
+   },
+   {
+    "q": "Workers are exposed to what types of vehicle traffic in a work zone?",
+    "a": "Heavy equipment and motorist traffic",
+    "b": "osha.gov/highway-workzones",
+    "id": "r1-r1-taker-58-14"
+   },
+   {
+    "q": "What is the purpose of a ruler in sheet metal work?",
+    "a": "To measure and mark the metal accurately before cutting or bending it.",
+    "b": "R95 SMACNA p. 6.4 press brake",
+    "id": "r1-r1-taker-58-35"
    }
   ],
   "PPE, health and hazard communication": [
@@ -7130,12 +6988,6 @@
     "a": "Track workers' hearing over time",
     "b": "key",
     "id": "fresh-10-27"
-   },
-   {
-    "q": "OSHA permissible exposure time at 100 dBA?",
-    "a": "2 hours",
-    "b": "key",
-    "id": "fresh-10-28"
    },
    {
     "q": "Who must provide first aid and medical care for employees?",
@@ -7192,12 +7044,6 @@
     "id": "fresh3-14-33"
    },
    {
-    "q": "When must silica medical surveillance be offered?",
-    "a": "Respirator use 30 or more days a year",
-    "b": "1926.1153",
-    "id": "fresh3-14-34"
-   },
-   {
     "q": "8-hour noise level that triggers a hearing conservation program?",
     "a": "85 dBA",
     "b": "key",
@@ -7214,12 +7060,6 @@
     "a": "10 dB average shift at 2,000, 3,000, 4,000 Hz",
     "b": "key",
     "id": "fresh3-14-39"
-   },
-   {
-    "q": "Is plain cotton acceptable hearing protection?",
-    "a": "No; inserts fitted by a competent person",
-    "b": "key",
-    "id": "fresh3-14-40"
    },
    {
     "q": "Blood lead levels for medical removal and return?",
@@ -7276,25 +7116,217 @@
     "id": "fresh3-14-79"
    },
    {
-    "q": "Which SDS section lists PPE and exposure limits?",
-    "a": "Section 8",
-    "b": "key",
-    "id": "fresh3-14-89"
+    "q": "First action on finding suspected asbestos pipe insulation?",
+    "a": "B: Stop work, leave the material undisturbed, and report it so an abatement assessment can be done",
+    "b": "R46 1926.1101(g)(8)(ii); (o) competent p",
+    "id": "r1-r1-taker-04-45"
    },
    {
-    "q": "Deadline to add significant new hazard information to an SDS?",
-    "a": "Within 3 months",
-    "b": "1910.1200",
-    "id": "fresh3-14-91"
+    "q": "What three things must an employer do under the hazard communication standard?",
+    "a": "write/implement hazard labeling and warning program, keep safety data sheets, train employees",
+    "b": "eCFR 1910.1200(e),(h); 1926.59",
+    "id": "r1-r1-taker-08-02"
+   },
+   {
+    "q": "What must a contractor provide workers when asbestos materials are present?",
+    "a": "training for workers and supervisors on handling and disposal",
+    "b": "eCFR 1926.1101(k)(9)(i),(iv)(A)",
+    "id": "r1-r1-taker-08-05"
+   },
+   {
+    "q": "Health effect of long-term crystalline silica dust exposure?",
+    "a": "Silicosis, lung cancer, and chronic obstructive pulmonary disease (COP",
+    "b": "eCFR 1926.1153 Table 1, (i)(2), App B",
+    "id": "r1-r1-taker-09-18"
+   },
+   {
+    "q": "High-visibility vests are required near which hazard?",
+    "a": "Moving vehicles and equipment",
+    "b": "29 CFR 1926.651(d); 1926.201(a)",
+    "id": "r1-r1-taker-09-25"
+   },
+   {
+    "q": "What is a caught-in or caught-between hazard?",
+    "a": "Being trapped, compressed, or crushed between objects or parts of obje",
+    "b": "OSHA Focus Four caught-in/between traine",
+    "id": "r1-r1-taker-09-29"
+   },
+   {
+    "q": "Which employer is responsible for hazards it created at a shared site?",
+    "a": "The creating employer",
+    "b": "osha.gov CPL 02-00-124",
+    "id": "r1-r1-taker-09-45"
+   },
+   {
+    "q": "How does PSM (1910.119) apply to construction?",
+    "a": "B: Work with highly hazardous chemicals above threshold quantities",
+    "b": "29 CFR 1926.64 (eCFR)",
+    "id": "r1-taker-10-32"
+   },
+   {
+    "q": "What must the employer complete before selecting PPE?",
+    "a": "A workplace hazard assessment",
+    "b": "osha.gov 1910.132(d)(1)-(2)",
+    "id": "r1-r1-taker-11-44"
+   },
+   {
+    "q": "Which eye protection suits chemical splash hazards?",
+    "a": "Chemical splash goggles",
+    "b": "29 CFR 1926.102(a)(1),(a)(3)",
+    "id": "r1-r1-taker-11-45"
+   },
+   {
+    "q": "What practice protects an operator of ROPS-equipped earthmoving equipment in a rollover?",
+    "a": "Wear the seatbelt at all times.",
+    "b": "eCFR 1926.602(a)(2)(i),(iii)",
+    "id": "r1-r1-taker-12-39"
+   },
+   {
+    "q": "APF of a half-mask respirator, and its MUC when the PEL is 25 ppm?",
+    "a": "APF is 10, resulting in a Maximum Use Concentration of 250 ppm",
+    "b": "1910.134(d)(3)(i)(A) Table 1, (b) (osha.",
+    "id": "r1-taker-13-32"
+   },
+   {
+    "q": "What six elements are required on a shipped hazardous chemical label?",
+    "a": "Product identifier, signal word, hazard statements, precautionary statements, supplier identification, and GHS pictograms",
+    "b": "29 CFR 1910.1200(f)(1)(i)-(vi)",
+    "id": "r1-taker-13-34"
+   },
+   {
+    "q": "How does GHS hazard category numbering compare with NFPA 704 numbering?",
+    "a": "GHS assigns Category 1 as the highest degree of hazard and Category 4 or 5 as the lowest, which is the exact inverse of NFPA 704 and HMIS where 4 is the most hazardous",
+    "b": "1910.1200 App A; OSHA HazCom GHS guide",
+    "id": "r1-taker-13-39"
+   },
+   {
+    "q": "Main hazard of handling fiberglass insulation?",
+    "a": "Skin, eye, and respiratory irritation from glass fibers",
+    "b": "29 CFR 1926.95(a)",
+    "id": "r1-r1-taker-32-02"
+   },
+   {
+    "q": "Which serious disease does respirable crystalline silica cause?",
+    "a": "C",
+    "b": "eCFR 1926.1153 App. B s1, s1.6",
+    "id": "r1-r1-taker-37-01"
+   },
+   {
+    "q": "Silica vacuum filters must be HEPA, at least 99.97 percent efficient.",
+    "a": "True",
+    "b": "eCFR 1926.1153(b) and Table 1",
+    "id": "r1-r1-taker-37-07"
+   },
+   {
+    "q": "When is reassessment of silica exposure not required?",
+    "a": "A",
+    "b": "osha.gov 1926.1153(d)(2)(iv)",
+    "id": "r1-r1-taker-37-14"
+   },
+   {
+    "q": "Respirable crystalline silica is about 100 times smaller than a beach sand grain.",
+    "a": "True",
+    "b": "osha.gov/silica-crystalline",
+    "id": "r1-r1-taker-37-18"
+   },
+   {
+    "q": "Construction employees must be trained to work with silica-containing materials.",
+    "a": "True",
+    "b": "eCFR 1926.1153(i)(2)(i)(A)-(F)",
+    "id": "r1-r1-taker-37-19"
+   },
+   {
+    "q": "Respirable silica from an acute exposure causes lung cancer, COPD and kidney disease.",
+    "a": "False",
+    "b": "eCFR 1926.1153 App B 1.2-1.6",
+    "id": "r1-r1-taker-37-20"
+   },
+   {
+    "q": "Work practice controls rank above engineering controls for silica.",
+    "a": "False",
+    "b": "eCFR 1926.1153(d)(3)(i)",
+    "id": "r1-r1-taker-37-22"
+   },
+   {
+    "q": "Employees may have to supply their own respirators for silica work.",
+    "a": "False",
+    "b": "eCFR 1926.1153(e)(1)",
+    "id": "r1-r1-taker-37-23"
+   },
+   {
+    "q": "Silica is found in which materials?",
+    "a": "D",
+    "b": "OSHA silica page (search summary)",
+    "id": "r1-r1-taker-37-27"
+   },
+   {
+    "q": "Which activities create large amounts of visible and invisible silica dust?",
+    "a": "D",
+    "b": "OSHA silica construction page (search su",
+    "id": "r1-r1-taker-37-28"
+   },
+   {
+    "q": "Nearby workers' tasks can give you equal or higher respirable silica exposure.",
+    "a": "True",
+    "b": "1926.1153; OSHA silica construction guid",
+    "id": "r1-r1-taker-37-30"
+   },
+   {
+    "q": "Which pair are both at least APF 25 respirators for tuckpointing over 4 hours?",
+    "a": "C",
+    "b": "1926.1153 Table 1; 1910.134 Table 1",
+    "id": "r1-r1-taker-37-38"
+   },
+   {
+    "q": "Which two items may employees pay for under OSHA PPE rules?",
+    "a": "Safety-toe shoes and prescription safety glasses (non-specialty items)",
+    "b": "eCFR 29 CFR 1926.95(d)(2),(4)",
+    "id": "r1-taker-39-27"
+   },
+   {
+    "q": "Management shows safety leadership by what?",
+    "a": "C",
+    "b": "OSHA Recommended Practices, Management L",
+    "id": "r1-r1-taker-41-03"
+   },
+   {
+    "q": "Under Hazard Communication, employees must be trained on what?",
+    "a": "D",
+    "b": "eCFR 29 CFR 1910.1200(h)(2),(3); 1926.59",
+    "id": "r1-r1-taker-41-15"
+   },
+   {
+    "q": "Main health hazard of silica exposure and best preventive measure?",
+    "a": "Lung cancer; engineering control",
+    "b": "eCFR 1926.1153(c),(d) and App. B",
+    "id": "r1-r1-taker-54-02"
+   },
+   {
+    "q": "Integrated water delivery and vacuum collection are engineering controls; housekeeping and training are workplace controls. True or false?",
+    "a": "True",
+    "b": "eCFR 1926.1153(c),(f)",
+    "id": "r1-r1-taker-54-13"
+   },
+   {
+    "q": "Silica standard for abrasive blasting cross-references which OSHA standard?",
+    "a": "A",
+    "b": "eCFR 29 CFR 1926.1153(d)(3)(ii)",
+    "id": "r1-r1-taker-54-26"
+   },
+   {
+    "q": "True or false: a worksite checklist's main goal is to find and fix hazards.",
+    "a": "True",
+    "b": "eCFR 1926.20(b)(2)",
+    "id": "r1-r1-taker-55-49"
+   },
+   {
+    "q": "Struck by hazards exist any time a worker could _____ or hit by an object",
+    "a": "Collide with",
+    "b": "search: OSHA Focus Four struck-by materi",
+    "id": "r1-r1-taker-58-24"
    }
   ],
   "Tools, rigging and electrical": [
-   {
-    "q": "Hard hat class for high-voltage shock and burn protection?",
-    "a": "Class E",
-    "b": "OSHA quiz",
-    "id": "fresh-10-02"
-   },
    {
     "q": "What must be done before any excavation begins?",
     "a": "Locate underground utilities",
@@ -7308,22 +7340,10 @@
     "id": "fresh-10-15"
    },
    {
-    "q": "Helmet class, often aluminum, with no electrical protection?",
-    "a": "Class C",
-    "b": "OSHA quiz",
-    "id": "fresh-10-18"
-   },
-   {
     "q": "How often must rubber insulating gloves be electrically tested?",
     "a": "Before first issue and every 6 months",
     "b": "OSHA quiz",
     "id": "fresh-10-19"
-   },
-   {
-    "q": "Sling leg at 30 degrees from horizontal keeps what share of vertical capacity?",
-    "a": "50%",
-    "b": "key",
-    "id": "fresh-10-31"
    },
    {
     "q": "Broken-wire count that rejects a wire rope sling?",
@@ -7344,34 +7364,16 @@
     "id": "fresh-10-38"
    },
    {
-    "q": "Minimum distance for stored material from a hoistway or floor opening?",
-    "a": "6 ft",
-    "b": "key",
-    "id": "fresh-10-44"
-   },
-   {
     "q": "Required markings on welded alloy steel chain slings?",
     "a": "Size, grade, rated capacity, maker",
     "b": "key",
     "id": "fresh-10-45"
    },
    {
-    "q": "Pneumatic nailers above what tool pressure need a muzzle safety device?",
-    "a": "100 psi",
-    "b": "key",
-    "id": "fresh-10-56"
-   },
-   {
     "q": "Electric hand tools must be grounded unless they are what?",
     "a": "Double-insulated",
     "b": "key",
     "id": "fresh-10-57"
-   },
-   {
-    "q": "Who may operate a powder-actuated tool?",
-    "a": "Only employees trained on that tool",
-    "b": "key",
-    "id": "fresh-10-68"
    },
    {
     "q": "Portable circular saw guarding requirement?",
@@ -7390,12 +7392,6 @@
     "a": "De-energized and visibly grounded at the work",
     "b": "key",
     "id": "fresh-10-85"
-   },
-   {
-    "q": "Wire rope used as top rail must be treated how?",
-    "a": "Flagged every 6 ft",
-    "b": "key",
-    "id": "R3-47"
    },
    {
     "q": "OSHA silica rule when cutting tile requires what?",
@@ -7440,12 +7436,6 @@
     "id": "fresh3-14-10"
    },
    {
-    "q": "Crane clearance from a 138 kV line per Table A?",
-    "a": "15 ft",
-    "b": "1926.1408",
-    "id": "fresh3-14-13"
-   },
-   {
     "q": "Can a double-insulated tool still shock you?",
     "a": "Yes (true)",
     "b": "key",
@@ -7462,12 +7452,6 @@
     "a": "No; only specialty items like dielectric overboots",
     "b": "1926.95",
     "id": "fresh3-14-54"
-   },
-   {
-    "q": "From whom must a crane operator obey an emergency stop?",
-    "a": "Anyone",
-    "b": "key",
-    "id": "fresh3-14-64"
    },
    {
     "q": "Number one cause of rigging and crane accidents?",
@@ -7488,12 +7472,6 @@
     "id": "fresh3-14-69"
    },
    {
-    "q": "Who is responsible for the safe condition of tools?",
-    "a": "The employer",
-    "b": "key",
-    "id": "fresh3-14-72"
-   },
-   {
     "q": "Which switch stops a power tool when released?",
     "a": "Constant-pressure switch",
     "b": "1926.300",
@@ -7512,10 +7490,76 @@
     "id": "fresh3-14-101"
    },
    {
-    "q": "Crane clearance from power lines of unverified voltage?",
-    "a": "20 ft",
-    "b": "1926.1408",
-    "id": "fresh3-18-18"
+    "q": "Best engineering control against finger amputation on a powered squaring shear?",
+    "a": "B: A fixed or interlocked finger guard over the shear point with the foot treadle clear of obstruction",
+    "b": "eCFR 1926.300(b)(1),(b)(4)",
+    "id": "r1-r1-taker-04-42"
+   },
+   {
+    "q": "What are key points for handling asbestos materials during removal?",
+    "a": "lower by hand, crane, hoist or chute; close air intakes and openings; minimize dust",
+    "b": "1926.1101(g)(8)(ii) (osha.gov)",
+    "id": "r1-r1-taker-08-06"
+   },
+   {
+    "q": "How are continuity test records kept and which tape color means repair?",
+    "a": "recorded quarterly; color tape; brown = needs repair",
+    "b": "29 CFR 1926.404(b)(1)(iii)(E),(G)",
+    "id": "r1-r1-taker-08-10"
+   },
+   {
+    "q": "Required measures for a tandem multi-crane lift?",
+    "a": "B: Lift plan, load calcs, communication, lift director",
+    "b": "eCFR 1926.1432(a),(b)",
+    "id": "r1-taker-10-08"
+   },
+   {
+    "q": "How are double-insulated tools identified, and do they need a grounding conductor?",
+    "a": "Square-within-a-square symbol, non-conductive housing, no equipment grounding conductor needed.",
+    "b": "1926.302(a)(1); 1926.404(f)(7)(iv)",
+    "id": "r1-r1-taker-12-08"
+   },
+   {
+    "q": "How should an operator leave a crane that touched a power line and is burning?",
+    "a": "Jump clear landing with feet together, never touching machine and ground at once, then shuffle away.",
+    "b": "eCFR 1926.1408(g)(1)(i)",
+    "id": "r1-r1-taker-12-11"
+   },
+   {
+    "q": "What is the main duty of a dedicated spotter watching a crane near power lines?",
+    "a": "Continuous communication with the operator, focus only on line clearance, with stop-work authority.",
+    "b": "eCFR 1926.1408(b)(4)(ii); 1926.1401",
+    "id": "r1-r1-taker-12-12"
+   },
+   {
+    "q": "Within what height above the floor must power transmission belts, gears and flywheels be guarded?",
+    "a": "7 feet or less",
+    "b": "eCFR 1910.219(b),(d),(f); 1926.300(b)(2)",
+    "id": "r1-r1-taker-12-32"
+   },
+   {
+    "q": "Safe practice for powder-actuated tools?",
+    "a": "Use the correct charge and fastener, ensure the substrate is",
+    "b": "eCFR 1926.302(e)(1)-(11)",
+    "id": "r1-taker-25-28"
+   },
+   {
+    "q": "What GHS pictogram border color is used?",
+    "a": "Red border on a white background",
+    "b": "eCFR 1910.1200 App. C",
+    "id": "r1-taker-39-25"
+   },
+   {
+    "q": "Electrocution means ____________.",
+    "a": "killed by electrical shock",
+    "b": "OSHA Focus Four construction hazards",
+    "id": "r1-r1-taker-58-07"
+   },
+   {
+    "q": "A safe practice for protecting workers when working around electrical energy is a _______________ system.",
+    "a": "lockout/tagout",
+    "b": "29 CFR 1926.417(a)-(c)",
+    "id": "r1-r1-taker-58-09"
    }
   ],
   "Excavation and material storage": [
@@ -7524,12 +7568,6 @@
     "a": "2 ft",
     "b": "OSHA quiz",
     "id": "fresh-10-04"
-   },
-   {
-    "q": "Who must inspect trenches daily?",
-    "a": "Competent person",
-    "b": "OSHA quiz",
-    "id": "fresh-10-07"
    },
    {
     "q": "True or false: a trench and an excavation are the same thing.",
@@ -7568,18 +7606,6 @@
     "id": "fresh-10-51"
    },
    {
-    "q": "Masonry block stacks over what height must taper back?",
-    "a": "6 ft",
-    "b": "key",
-    "id": "fresh-10-52"
-   },
-   {
-    "q": "Loose brick stacks must taper back above what height?",
-    "a": "4 ft",
-    "b": "key",
-    "id": "fresh-10-53"
-   },
-   {
     "q": "Maximum height of lumber piles handled manually?",
     "a": "16 ft",
     "b": "key",
@@ -7592,18 +7618,6 @@
     "id": "fresh-10-59"
    },
    {
-    "q": "Material stored inside: distance from an exterior wall not above the pile?",
-    "a": "10 ft",
-    "b": "key",
-    "id": "fresh-10-66"
-   },
-   {
-    "q": "Maximum height of brick stacks?",
-    "a": "7 ft",
-    "b": "key",
-    "id": "fresh-10-67"
-   },
-   {
     "q": "Maximum width of an excavation still defined as a trench?",
     "a": "15 ft",
     "b": "key",
@@ -7614,12 +7628,6 @@
     "a": "2 ft",
     "b": "key",
     "id": "fresh-10-79"
-   },
-   {
-    "q": "Cohesive soil with 1.5 tsf or more compressive strength is which type?",
-    "a": "Type A",
-    "b": "key",
-    "id": "fresh-10-80"
    },
    {
     "q": "Trench box in use: what document must be kept on site?",
@@ -7650,6 +7658,30 @@
     "a": "Type B",
     "b": "key",
     "id": "fresh3-14-61"
+   },
+   {
+    "q": "Steepest simple slope for a short-term Type A excavation up to 12 feet?",
+    "a": "1/2:1 (63 degrees)",
+    "b": "1926 Subpart P App. B Table B-1 note 3",
+    "id": "r1-r1-taker-05-14"
+   },
+   {
+    "q": "Can a 2x12 be used as a walkway over an excavation?",
+    "a": "True",
+    "b": "eCFR 29 CFR 1926.651(l), not (c)(2)",
+    "id": "r1-taker-40-50"
+   },
+   {
+    "q": "Downgrading soil must be avoided when which condition exists?",
+    "a": "D",
+    "b": "1926 Subpart P App. A(b) Type A",
+    "id": "r1-r1-taker-41-26"
+   },
+   {
+    "q": "Maximum distance from an employee in an excavation to the nearest egress?",
+    "a": "B",
+    "b": "29 CFR 1926.651(c)(2)",
+    "id": "r1-r1-taker-41-32"
    }
   ],
   "Fire, hot work and flammables": [
@@ -7712,12 +7744,6 @@
     "a": "Warm water",
     "b": "key",
     "id": "fresh-10-71"
-   },
-   {
-    "q": "Minimum separation of stored oxygen cylinders from fuel gas, oil, grease?",
-    "a": "20 ft",
-    "b": "1926.350",
-    "id": "fresh-10-74"
    },
    {
     "q": "Where must the valve wrench stay on an acetylene cylinder in use?",
@@ -7786,12 +7812,6 @@
     "id": "fresh3-07-36"
    },
    {
-    "q": "CERTA minimum extinguishers per lit torch?",
-    "a": "Two 4A60BC within 10 ft of each torch",
-    "b": "CERTA",
-    "id": "fresh3-07-39"
-   },
-   {
     "q": "Class D fires involve what fuel?",
     "a": "Combustible metals",
     "b": "OSHA quiz",
@@ -7850,6 +7870,36 @@
     "a": "Competent attendant continuously",
     "b": "key",
     "id": "fresh3-18-73"
+   },
+   {
+    "q": "When should powder-actuated tools not be used?",
+    "a": "flammable atmospheres; brittle materials like glass block or slate",
+    "b": "eCFR 1926.302(e)(7),(10)",
+    "id": "r1-r1-taker-08-13"
+   },
+   {
+    "q": "Which measures help silica vacuum dust collection work best?",
+    "a": "D",
+    "b": "eCFR 1926.1153 Table 1",
+    "id": "r1-r1-taker-37-08"
+   },
+   {
+    "q": "Normal safe oxygen range in a confined space?",
+    "a": "19.5 to 23.5 percent",
+    "b": "29 CFR 1926.1202 definitions",
+    "id": "r1-taker-39-33"
+   },
+   {
+    "q": "Employee involvement in a safety program helps by what?",
+    "a": "A",
+    "b": "OSHA Recommended Practices, Worker Parti",
+    "id": "r1-r1-taker-41-04"
+   },
+   {
+    "q": "Which three policies help PV projects finish safely?",
+    "a": "a, b, c",
+    "b": "1926.501(a)-(b), 1926.503(a)",
+    "id": "r1-r1-taker-55-24"
    }
   ]
  }

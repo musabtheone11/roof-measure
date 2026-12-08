@@ -1,0 +1,1 @@
+- https://brainscape.com/flashcards/residential-roofing-10284556/packs/18389993: 172 cards, logged-out view shows only cards 1 to 24 (my range 46 to 90 is behind login). Adding ?page=N to the URL returns all cards, but that works around the login limit, so I did not use it.

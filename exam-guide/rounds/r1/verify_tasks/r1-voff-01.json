@@ -1,0 +1,380 @@
+[
+ {
+  "ref": "r1-r1-taker-01-01",
+  "kind": "offscope",
+  "question": "Max combined fine on a contractor business and qualifier for a code violation under 489.129?",
+  "key": "$15,000",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-01-10",
+  "kind": "offscope",
+  "question": "Which insurance covers claims arising from finished work?",
+  "key": "completed operations liability policy",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-01-22",
+  "kind": "offscope",
+  "question": "Which company must carry workers compensation?",
+  "key": "construction company hiring employees",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-01-33",
+  "kind": "offscope",
+  "question": "Which wages are not subject to FUTA?",
+  "key": "wages paid to employer's spouse",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-01-46",
+  "kind": "offscope",
+  "question": "Which of these is NOT insurance?",
+  "key": "surety bonding",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-03-35",
+  "kind": "offscope",
+  "question": "How is an Arizona commercial reroof treated for transaction privilege tax?",
+  "key": "As an MRRA project: the contractor pays retail TPT or use tax on materials at purchase and shows no tax line item on the owner's invoice",
+  "offscope_source": "Arizona TPT rules (A.R.S.)",
+  "claim": "Off-scope: comes from Arizona TPT rules (A.R.S.)",
+  "src": "Arizona TPT rules (A.R.S.)"
+ },
+ {
+  "ref": "r1-r1-taker-04-27",
+  "kind": "offscope",
+  "question": "Minimum wind rating for shingles in Louisiana high-wind zones?",
+  "key": "C: ASTM D3161 Class F or ASTM D7158 Class H",
+  "offscope_source": "Louisiana State Uniform Construction Code",
+  "claim": "Off-scope: comes from Louisiana State Uniform Construction Code",
+  "src": "Louisiana State Uniform Construction Code"
+ },
+ {
+  "ref": "r1-r1-taker-04-49",
+  "kind": "offscope",
+  "question": "Pattern-development method for a square-to-round transition?",
+  "key": "C: Triangulation",
+  "offscope_source": "Red Seal sheet metal pattern development (Canada), not in the 11 books",
+  "claim": "Off-scope: comes from Red Seal sheet metal pattern development (Canada), not in the 11 books",
+  "src": "Red Seal sheet metal pattern development (Canada), not in the 11 books"
+ },
+ {
+  "ref": "r1-r1-taker-04-59",
+  "kind": "offscope",
+  "question": "Net working capital and current ratio: $450,000 current assets, $200,000 current liabilities?",
+  "key": "$250,000 NWC; 2.25 current ratio",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-taker-07-02",
+  "kind": "offscope",
+  "question": "Under Florida Statute 489, what is the designation for a Certified Roofing Contractor license?",
+  "key": "CCC",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-11-18",
+  "kind": "offscope",
+  "question": "Which three fall protection systems does 1910.29 allow on elevated platforms?",
+  "key": "Guardrail systems, safety net systems, and personal fall arrest systems",
+  "offscope_source": "29 CFR 1910.29",
+  "claim": "Off-scope: comes from 29 CFR 1910.29",
+  "src": "29 CFR 1910.29"
+ },
+ {
+  "ref": "r1-r1-taker-17-41",
+  "kind": "offscope",
+  "question": "Cool roof reflectance requirement for commercial roofs in South Carolina?",
+  "key": "A minimum initial solar reflectance of 0.65 for low-slope roofs in most jurisdictions",
+  "offscope_source": "SC energy code",
+  "claim": "Off-scope: comes from SC energy code",
+  "src": "SC energy code"
+ },
+ {
+  "ref": "r1-r1-taker-20-18",
+  "kind": "offscope",
+  "question": "IRC R905.6.2 minimum slope for slate shingles",
+  "key": "4:12",
+  "offscope_source": "IRC R905.6.2",
+  "claim": "Off-scope: comes from IRC R905.6.2",
+  "src": "IRC R905.6.2"
+ },
+ {
+  "ref": "r1-r1-taker-21-36",
+  "kind": "offscope",
+  "question": "Underlayment required in Louisiana high-wind zones?",
+  "key": "Self-adhering polymer-modified bitumen underlayment or approved alternative",
+  "offscope_source": "Louisiana State Uniform Construction Code",
+  "claim": "Off-scope: comes from Louisiana State Uniform Construction Code",
+  "src": "Louisiana State Uniform Construction Code"
+ },
+ {
+  "ref": "r1-taker-23-13",
+  "kind": "offscope",
+  "question": "2021 IBC Table 1020.3 minimum corridor width, Group B office, 60 occupants?",
+  "key": "44 inches",
+  "offscope_source": "2021 IBC Table 1020.3",
+  "claim": "Off-scope: comes from 2021 IBC Table 1020.3",
+  "src": "2021 IBC Table 1020.3"
+ },
+ {
+  "ref": "r1-taker-23-42",
+  "kind": "offscope",
+  "question": "IRC max spacing of 2x4 bearing studs supporting only roof-ceiling assembly?",
+  "key": "24 inches on center",
+  "offscope_source": "IRC Table R602.3(5)",
+  "claim": "Off-scope: comes from IRC Table R602.3(5)",
+  "src": "IRC Table R602.3(5)"
+ },
+ {
+  "ref": "r1-r1-taker-24-20",
+  "kind": "offscope",
+  "question": "IRC R315: when are carbon monoxide alarms required, and where?",
+  "key": "Where the dwelling has a fuel-fired appliance or an attached garage; outside each separate sleeping area in the immediate vicinity of the bedrooms",
+  "offscope_source": "IRC R315 (2018)",
+  "claim": "Off-scope: comes from IRC R315 (2018)",
+  "src": "IRC R315 (2018)"
+ },
+ {
+  "ref": "r1-r1-taker-27-01",
+  "kind": "offscope",
+  "question": "Main reason mechanical piping is insulated",
+  "key": "B: To control heat loss or heat gain, limit condensation, and protect...",
+  "offscope_source": "Mississippi insulation contractor exam (NIA mechanical pipe insulation)",
+  "claim": "Off-scope: comes from Mississippi insulation contractor exam (NIA mechanical pipe insulation)",
+  "src": "Mississippi insulation contractor exam (NIA mechanical pipe insulation)"
+ },
+ {
+  "ref": "r1-r1-taker-27-10",
+  "kind": "offscope",
+  "question": "Weather finish for outdoor high-temperature steam pipe insulation",
+  "key": "B: A weather barrier or breather jacket that sheds rain but allows...",
+  "offscope_source": "Mississippi insulation contractor exam (NIA mechanical pipe insulation)",
+  "claim": "Off-scope: comes from Mississippi insulation contractor exam (NIA mechanical pipe insulation)",
+  "src": "Mississippi insulation contractor exam (NIA mechanical pipe insulation)"
+ },
+ {
+  "ref": "r1-r1-taker-28-24",
+  "kind": "offscope",
+  "question": "Florida certified versus registered contractor: what is the difference?",
+  "key": "Certified statewide, registered local",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-29-24",
+  "kind": "offscope",
+  "question": "Wind zone class for most of Louisiana under the IBC?",
+  "key": "Hurricane-prone region (130-170 mph)",
+  "offscope_source": "Louisiana code wind-zone claim",
+  "claim": "Off-scope: comes from Louisiana code wind-zone claim",
+  "src": "Louisiana code wind-zone claim"
+ },
+ {
+  "ref": "r1-taker-30-28",
+  "kind": "offscope",
+  "question": "Minimum wind rating for asphalt shingles in high-wind zones?",
+  "key": "ASTM D3161 Class F or ASTM D7158 Class H",
+  "offscope_source": "Louisiana State Uniform Construction Code",
+  "claim": "Off-scope: comes from Louisiana State Uniform Construction Code",
+  "src": "Louisiana State Uniform Construction Code"
+ },
+ {
+  "ref": "r1-r1-taker-32-01",
+  "kind": "offscope",
+  "question": "IRC minimum fire classification for roof coverings?",
+  "key": "Class A, B, or C as required by the local jurisdiction",
+  "offscope_source": "IRC R902",
+  "claim": "Off-scope: comes from IRC R902",
+  "src": "IRC R902"
+ },
+ {
+  "ref": "r1-taker-34-10",
+  "kind": "offscope",
+  "question": "Surface condition best for inorganic zinc silicate primer?",
+  "key": "Abrasive-blasted clean steel with adequate profile as specified (often near-white or white metal)",
+  "offscope_source": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "claim": "Off-scope: comes from SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "src": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books"
+ },
+ {
+  "ref": "r1-taker-34-24",
+  "kind": "offscope",
+  "question": "Thicker polymer coatings on concrete need what profile?",
+  "key": "A rougher CSP (higher number) than thin-film sealers",
+  "offscope_source": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "claim": "Off-scope: comes from SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "src": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books"
+ },
+ {
+  "ref": "r1-r1-taker-45-09",
+  "kind": "offscope",
+  "question": "License designation for a Certified Roofing Contractor under Ch. 489?",
+  "key": "B: CCC",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-47-26",
+  "kind": "offscope",
+  "question": "IMC 603.6 maximum length of flexible air connector?",
+  "key": "14 feet",
+  "offscope_source": "SMACNA HVAC duct standards/IMC, not R95 (not in the 11 books)",
+  "claim": "Off-scope: comes from SMACNA HVAC duct standards/IMC, not R95 (not in the 11 books)",
+  "src": "SMACNA HVAC duct standards/IMC, not R95 (not in the 11 books)"
+ },
+ {
+  "ref": "r1-r1-taker-47-35",
+  "kind": "offscope",
+  "question": "Why must screws not penetrate flex duct liner airstream?",
+  "key": "Protruding sharp screws catch airborne debris and tear flexible duct cores during installation.",
+  "offscope_source": "SMACNA HVAC duct standards/IMC, not R95 (not in the 11 books)",
+  "claim": "Off-scope: comes from SMACNA HVAC duct standards/IMC, not R95 (not in the 11 books)",
+  "src": "SMACNA HVAC duct standards/IMC, not R95 (not in the 11 books)"
+ },
+ {
+  "ref": "r1-r1-taker-48-23",
+  "kind": "offscope",
+  "question": "Essential component of a contractor's business plan?",
+  "key": "A marketing plan and pro forma financial statements",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-48-36",
+  "kind": "offscope",
+  "question": "Primary purpose of a draw request?",
+  "key": "Obtain progress payment for work completed and materials stored",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-48-69",
+  "kind": "offscope",
+  "question": "Usual longitudinal lock seam on rectangular galvanized duct?",
+  "key": "Pittsburgh lock",
+  "offscope_source": "HVAC duct work (SMACNA HVAC Duct Construction Standards), not one of the 11 books",
+  "claim": "Off-scope: comes from HVAC duct work (SMACNA HVAC Duct Construction Standards), not one of the 11 books",
+  "src": "HVAC duct work (SMACNA HVAC Duct Construction Standards), not one of the 11 books"
+ },
+ {
+  "ref": "r1-taker-49-28",
+  "kind": "offscope",
+  "question": "UMC limits on plastic air ducts and maximum temperature?",
+  "key": "D",
+  "offscope_source": "2018 UMC (HVAC code)",
+  "claim": "Off-scope: comes from 2018 UMC (HVAC code)",
+  "src": "2018 UMC (HVAC code)"
+ },
+ {
+  "ref": "r1-taker-49-37",
+  "kind": "offscope",
+  "question": "Approved closure for UL 181 flexible air duct?",
+  "key": "D",
+  "offscope_source": "HVAC duct design (SMACNA HVAC standards), not roofing trade",
+  "claim": "Off-scope: comes from HVAC duct design (SMACNA HVAC standards), not roofing trade",
+  "src": "HVAC duct design (SMACNA HVAC standards), not roofing trade"
+ },
+ {
+  "ref": "r1-taker-49-48",
+  "kind": "offscope",
+  "question": "NRS 624.305 rule on transferring a contractor license?",
+  "key": "C",
+  "offscope_source": "Nevada law and licensing (NRS/NAC 624, PSI Nevada)",
+  "claim": "Off-scope: comes from Nevada law and licensing (NRS/NAC 624, PSI Nevada)",
+  "src": "Nevada law and licensing (NRS/NAC 624, PSI Nevada)"
+ },
+ {
+  "ref": "r1-r1-taker-50-19",
+  "kind": "offscope",
+  "question": "From $180,000 overhead, what lowers break-even more: $20,000 overhead cut or margin 28% to 32%?",
+  "key": "C",
+  "offscope_source": "FL business and law exam, not trade (CA business finance page)",
+  "claim": "Off-scope: comes from FL business and law exam, not trade (CA business finance page)",
+  "src": "FL business and law exam, not trade (CA business finance page)"
+ },
+ {
+  "ref": "r1-r1-taker-50-33",
+  "kind": "offscope",
+  "question": "Extension ladder to a roof landing 16 ft up. Base placement and rail extension?",
+  "key": "D",
+  "offscope_source": "Cal/OSHA 1675 and 3276",
+  "claim": "Off-scope: comes from Cal/OSHA 1675 and 3276",
+  "src": "Cal/OSHA 1675 and 3276"
+ },
+ {
+  "ref": "r1-r1-taker-51-17",
+  "kind": "offscope",
+  "question": "What are the minimum aged reflectance and emittance for a new nonresidential low-slope cool roof?",
+  "key": "Aged solar reflectance 0.63, thermal emittance 0.75, or aged SRI 75",
+  "offscope_source": "California Energy Code Title 24 Part 6",
+  "claim": "Off-scope: comes from California Energy Code Title 24 Part 6",
+  "src": "California Energy Code Title 24 Part 6"
+ },
+ {
+  "ref": "r1-r1-taker-52-10",
+  "kind": "offscope",
+  "question": "Chimney width needing a cricket on the ridge side?",
+  "key": "More than 30 inches",
+  "offscope_source": "CBC 1503.2, CRC R903.2.2 (California)",
+  "claim": "Off-scope: comes from CBC 1503.2, CRC R903.2.2 (California)",
+  "src": "CBC 1503.2, CRC R903.2.2 (California)"
+ },
+ {
+  "ref": "r1-taker-57-47",
+  "kind": "offscope",
+  "question": "Which waterproofing item must carry a 5-year minimum warranty?",
+  "key": "Roof deck waterproofing",
+  "offscope_source": "Philippine corrugated GI and polycarbonate roofing quiz, not Florida trade",
+  "claim": "Off-scope: comes from Philippine corrugated GI and polycarbonate roofing quiz, not Florida trade",
+  "src": "Philippine corrugated GI and polycarbonate roofing quiz, not Florida trade"
+ },
+ {
+  "ref": "r1-taker-62-38",
+  "kind": "offscope",
+  "question": "Minimum gauge galvanized sheet metal for open valley flashing, asphalt shingles",
+  "key": "26 gauge",
+  "offscope_source": "IRC R905.8.8",
+  "claim": "Off-scope: comes from IRC R905.8.8",
+  "src": "IRC R905.8.8"
+ },
+ {
+  "ref": "r1-r1-taker-63-39",
+  "kind": "offscope",
+  "question": "Base flashing metal minimum nominal thickness?",
+  "key": "0.019 in",
+  "offscope_source": "IRC R905.2.8.1",
+  "claim": "Off-scope: comes from IRC R905.2.8.1",
+  "src": "IRC R905.2.8.1"
+ },
+ {
+  "ref": "r1-r1-taker-64-31",
+  "kind": "offscope",
+  "question": "Drip edge is required at eaves and gables of shingle roofs. True or false?",
+  "key": "TRUE",
+  "offscope_source": "IRC R905.2.8.5",
+  "claim": "Off-scope: comes from IRC R905.2.8.5",
+  "src": "IRC R905.2.8.5"
+ }
+]

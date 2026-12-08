@@ -1,0 +1,505 @@
+[
+ {
+  "n": 1,
+  "q": "Maximum slope that defines a low-slope roof?",
+  "choices": [],
+  "seen_ratio": 0.833,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "General minimum roof slope for drainage?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Which roof membrane type softens again when heated?",
+  "choices": [
+   "Thermoset",
+   "Thermoplastic"
+  ],
+  "seen_ratio": 0.354,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Why can thermoset membranes not be re-softened by heat?",
+  "choices": [],
+  "seen_ratio": 0.943,
+  "seen": true
+ },
+ {
+  "n": 5,
+  "q": "Lowest slope for prefabricated metal roof panels per this deck?",
+  "choices": [],
+  "seen_ratio": 0.814,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "What slope counts as a steep roof?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Which roof insulation placement is generally best?",
+  "choices": [
+   "Below deck",
+   "Between deck and membrane",
+   "Above membrane"
+  ],
+  "seen_ratio": 0.435,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Which is the oldest low-slope roof membrane system?",
+  "choices": [],
+  "seen_ratio": 0.544,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "What is a cant strip for?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "What is counter-flashing for?",
+  "choices": [],
+  "seen_ratio": 0.902,
+  "seen": true
+ },
+ {
+  "n": 11,
+  "q": "What is a cricket on a roof?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Drain strainer area compared with drain pipe area?",
+  "choices": [],
+  "seen_ratio": 0.863,
+  "seen": true
+ },
+ {
+  "n": 13,
+  "q": "What is the purpose of back-up (secondary) drains?",
+  "choices": [],
+  "seen_ratio": 0.245,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What does a roof scupper do?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Which single-ply membrane is thermoset rubber with glued or taped seams?",
+  "choices": [
+   "EPDM",
+   "TPO",
+   "PVC"
+  ],
+  "seen_ratio": 0.613,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What is coping?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Which is a dead load on a roof structure?",
+  "choices": [
+   "Rain",
+   "Snow",
+   "Wind",
+   "Person on roof",
+   "Shingles"
+  ],
+  "seen_ratio": 0.5,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Which factor least affects roof longevity?",
+  "choices": [
+   "UV exposure",
+   "Ventilation",
+   "Staples versus nails",
+   "Pitch",
+   "Wind exposure"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Which material is NOT a problem on low slope?",
+  "choices": [
+   "Asphalt shingles",
+   "Wood shakes",
+   "Roll roofing",
+   "Fiber cement shingles"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Easiest place to spot a sagging roof?",
+  "choices": [
+   "Ladder at edge",
+   "Standing on roof",
+   "Attic underside",
+   "Standing back at a distance",
+   "Aerial"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Which roofing material is NOT brittle?",
+  "choices": [
+   "Wood",
+   "Slate",
+   "Roll roofing",
+   "Clay"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Typical exposure of a 3-tab asphalt shingle?",
+  "choices": [
+   "5 in",
+   "6 in",
+   "11 in",
+   "12 in",
+   "15 in"
+  ],
+  "seen_ratio": 0.253,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Most effective material for ice-dam eave protection?",
+  "choices": [
+   "Modified bitumen",
+   "Roofing felt",
+   "Roll roofing",
+   "Metal",
+   "Polyethylene"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Most common base material of asphalt shingles today?",
+  "choices": [
+   "Bitumen bedding",
+   "Fiberglass mat",
+   "Cotton rag",
+   "Organic felt",
+   "Carbon paper"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Shingle granules do NOT contribute to which property?",
+  "choices": [
+   "UV protection",
+   "Strength",
+   "Color",
+   "Weight",
+   "Fire resistance"
+  ],
+  "seen_ratio": 0.259,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Most ice-dam damage comes from what?",
+  "choices": [
+   "Ice expanding on structure",
+   "Ice weight tearing gutters",
+   "Ice weight on structure",
+   "Water backing up under shingles",
+   "Ice blocking ventilation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Head lap refers to what?",
+  "choices": [
+   "Self-seal strip position",
+   "Eave and rake overhang",
+   "Gable overhang",
+   "Ridge exposure",
+   "Shingles covering the shingle two rows below"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Which roofing material has the shortest life expectancy?",
+  "choices": [
+   "Concrete",
+   "Fiber cement",
+   "Slate",
+   "Roll roofing"
+  ],
+  "seen_ratio": 0.448,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Which is NOT an implication of multiple roofing layers?",
+  "choices": [
+   "Added weight and deflection",
+   "Flashings not replaced",
+   "Sheathing strength weakened by extra nails",
+   "Slower drying of shingles",
+   "Wind damage if nails too short"
+  ],
+  "seen_ratio": 0.563,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Which cedar shingle is most rot resistant?",
+  "choices": [
+   "North 5 in 12",
+   "Shaded south 4 in 12",
+   "Low slope",
+   "Under downspout discharge",
+   "12 in 12 roof"
+  ],
+  "seen_ratio": 0.391,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Wind-prone area: which roof likely has most damage?",
+  "choices": [
+   "Lowest slope",
+   "Re-shingled in cold weather",
+   "Fewest nails",
+   "Two layers",
+   "No underlayment"
+  ],
+  "seen_ratio": 0.35,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Drip edge at shingle eaves and gables: overlap needed between pieces?",
+  "choices": [
+   "1 in",
+   "2 in",
+   "3 in",
+   "4 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Base flashing at a vertical sidewall must be how high and wide?",
+  "choices": [],
+  "seen_ratio": 0.475,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Minimum rafter end bearing on wood or metal?",
+  "choices": [],
+  "seen_ratio": 0.354,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Minimum rafter end bearing on masonry or concrete?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "May truss members be cut or altered without a design professional?",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "seen_ratio": 0.92,
+  "seen": true
+ },
+ {
+  "n": 37,
+  "q": "Must trusses be braced against rotation and for lateral stability?",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "seen_ratio": 0.383,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Wood decks on roofs: which is NOT a benefit?",
+  "choices": [
+   "UV protection",
+   "Mechanical protection",
+   "Harder inspection",
+   "Condensation protection"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Minimum membrane thickness for polymer-modified asphalt foundation waterproofing?",
+  "choices": [
+   "10 mil",
+   "20 mil",
+   "30 mil",
+   "40 mil"
+  ],
+  "seen_ratio": 0.601,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Which walls need waterproofing where water table is high?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Which acceptable waterproofing: 2-ply hot-mopped felts, 55 lb roll roofing, or 6-mil PVC?",
+  "choices": [
+   "Hot-mopped felts only",
+   "Roll roofing only",
+   "PVC only",
+   "All of them"
+  ],
+  "seen_ratio": 0.867,
+  "seen": true
+ },
+ {
+  "n": 42,
+  "q": "Gutter slope per 15 ft run, per this deck?",
+  "choices": [
+   "1 in",
+   "2 in",
+   "3 in",
+   "4 in"
+  ],
+  "seen_ratio": 0.275,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Lot grading away from foundation: minimum fall in first 10 ft?",
+  "choices": [
+   "4 in",
+   "5 in",
+   "6 in",
+   "10 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Base flashing metal minimum nominal thickness?",
+  "choices": [],
+  "seen_ratio": 0.43,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Mineral roll roofing base flashing minimum weight?",
+  "choices": [],
+  "seen_ratio": 0.4,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Is a drip edge required at shingle eaves and gables?",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Must base flashing against a vertical sidewall be continuous?",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "seen_ratio": 0.293,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Rafter ridge board must be what size relative to rafter cut?",
+  "choices": [
+   "Same as rafter",
+   "1 in bigger",
+   "Same as rafter end cut"
+  ],
+  "seen_ratio": 0.226,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Exterior wall paper lap: minimum horizontal and vertical?",
+  "choices": [
+   "2 in and 6 in",
+   "2 in and 4 in",
+   "1 in and 4 in",
+   "3 in and 6 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Vapor barrier faces which side in insulation?",
+  "choices": [
+   "Unconditioned space",
+   "Conditioned space",
+   "Unfaced"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

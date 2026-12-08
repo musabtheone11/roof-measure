@@ -1,0 +1,252 @@
+{
+ "1": {
+  "answer": "Have an engineer check the framing for the added tile load (9 to 12 psf vs light shingles)",
+  "basis": "reasoned",
+  "loc": "Ch 4 Tile materials and weights (tile about 5x shingles)"
+ },
+ "2": {
+  "answer": "Follow the manufacturer's six nails; four is only the code minimum",
+  "basis": "reasoned",
+  "loc": "Ch 2 Nails and fastening (min 4, 6 high wind; manufacturer governs)"
+ },
+ "3": {
+  "answer": "Not stated; guessed after underlayment and metal, before covering",
+  "basis": "guess",
+  "loc": "Ch 15 Permits (dry-in named, timing not given)"
+ },
+ "4": {
+  "answer": "18 in strip of 30 lb felt, first course at 2x exposure; shakes spaced 3/8 to 5/8 in",
+  "basis": "sheet",
+  "loc": "Ch 3 Wood shingles vs shakes"
+ },
+ "5": {
+  "answer": "Clips let the panel move with expansion; use high-temp self-adhering underlayment",
+  "basis": "reasoned",
+  "loc": "Ch 10 Galvanic action and expansion; Minimums (high-temp membrane)"
+ },
+ "6": {
+  "answer": "(18-3)/2 = 7.5 in exposure; copper or stainless nails",
+  "basis": "sheet",
+  "loc": "Ch 3 Slate"
+ },
+ "7": {
+  "answer": "40 to 50 percent of vent area high, within 3 ft of ridge, rest at eaves",
+  "basis": "sheet",
+  "loc": "Ch 2 Reroofing and venting (FBC 1203.2)"
+ },
+ "8": {
+  "answer": "32 ft: 2,400/300 = 8 sq ft = 1,152 sq in; half = 576; /18 = 32",
+  "basis": "reasoned",
+  "loc": "Ch 1 Formulas (1:300 with 40 to 50% high)"
+ },
+ "10": {
+  "answer": "Underlayment over drip edge at eaves; drip edge over underlayment at rakes",
+  "basis": "sheet",
+  "loc": "Ch 2 Drip edge: four books"
+ },
+ "11": {
+  "answer": "Wider than 30 in",
+  "basis": "sheet",
+  "loc": "Ch 2 Flashing at walls, chimneys (FBC 1503.6)"
+ },
+ "12": {
+  "answer": "Individual piece per course, nailed to one surface only, not both wall and roof",
+  "basis": "reasoned",
+  "loc": "Ch 2 Flashing at walls (step flashing one piece per course; wall or roof, not both)"
+ },
+ "13": {
+  "answer": "Double underlayment: 19 in starter then full sheets lapped 19 in",
+  "basis": "sheet",
+  "loc": "Ch 2 Underlayment (FBC 1507.2.2)"
+ },
+ "14": {
+  "answer": "24 in inside the interior wall line (IRC/IBC; FBC has none)",
+  "basis": "sheet",
+  "loc": "Ch 2 Underlayment (ice barrier note)"
+ },
+ "15": {
+  "answer": "Not stated; guessed 40 mils",
+  "basis": "guess",
+  "loc": "Ch 2 Underlayment (D1970 named, thickness not given)"
+ },
+ "16": {
+  "answer": "1,118 sq ft",
+  "basis": "sheet",
+  "loc": "Ch 1 Step by step"
+ },
+ "18": {
+  "answer": "Raise waste for hip and valley scrap; hip waste is 15 to 20 percent; list hip/ridge separately",
+  "basis": "reasoned",
+  "loc": "Ch 1 Formulas (hip waste)"
+ },
+ "19": {
+  "answer": "11 squares: 948.6 sq ft = 9.486 sq, +10% = 10.43, round up",
+  "basis": "reasoned",
+  "loc": "Ch 1 Step by step (round up only at end)"
+ },
+ "20": {
+  "answer": "One nail in roof deck near top, none in wall (guess; guide says one surface only)",
+  "basis": "guess",
+  "loc": "Ch 2 Flashing at walls (wall or roof not specified)"
+ },
+ "21": {
+  "answer": "Diverts roof runoff away from the wall",
+  "basis": "sheet",
+  "loc": "Ch 2 practice questions (kickout)"
+ },
+ "23": {
+  "answer": "Within 1 mile of coast at 130 mph Vult, or anywhere 140 mph or more",
+  "basis": "sheet",
+  "loc": "Ch 15 Book and code facts (FBC 202)"
+ },
+ "26": {
+  "answer": "Move to shade and give water; guide does not give 911 or cooling steps",
+  "basis": "guess",
+  "loc": "Ch 14 PPE and health (heat stroke sign only)"
+ },
+ "27": {
+  "answer": "20 percent of normal on day one, then add 20 percent a day",
+  "basis": "sheet",
+  "loc": "Ch 14 PPE and health"
+ },
+ "30": {
+  "answer": "72 lb: 6 x 80 x 32 = 15,360 nails / 215",
+  "basis": "reasoned",
+  "loc": "Ch 1 Step 5 (80 shingles per square) plus question data"
+ },
+ "31": {
+  "answer": "More tiles needed, because exposure drops by an inch",
+  "basis": "reasoned",
+  "loc": "Ch 4 Estimating (head lap reduces exposure)"
+ },
+ "32": {
+  "answer": "1/4 pitch, 6:12 slope",
+  "basis": "sheet",
+  "loc": "Ch 1 Slope, pitch (pitch x 24 = slope)"
+ },
+ "33": {
+  "answer": "3,384.8 sq ft: 64 x 44 x 1.202",
+  "basis": "sheet",
+  "loc": "Ch 1 Slope factors 8:12 = 1.202"
+ },
+ "35": {
+  "answer": "3/4 in into deck or through it",
+  "basis": "sheet",
+  "loc": "Ch 2 Minimums (FBC 1507.2.6)"
+ },
+ "36": {
+  "answer": "Manufacturer's steep-slope instructions: six nails and hand seal the tabs",
+  "basis": "reasoned",
+  "loc": "Ch 2 practice (mansard: manufacturer governs; 6 nails high wind; hand seal)"
+ },
+ "37": {
+  "answer": "3 in headlap; eave closure weep holes 3/8 in, one per tile",
+  "basis": "sheet",
+  "loc": "Ch 4 Minimums; Eave closure (FRSA/TRI)"
+ },
+ "38": {
+  "answer": "Counter-battens or 1/2 in weep gaps so water drains",
+  "basis": "sheet",
+  "loc": "Ch 4 Battens"
+ },
+ "39": {
+  "answer": "Less headlap, so leaks",
+  "basis": "reasoned",
+  "loc": "Ch 3 Slate (exposure = (length - head lap)/2)"
+ },
+ "40": {
+  "answer": "Copper or stainless slating nails",
+  "basis": "sheet",
+  "loc": "Ch 3 Slate practice"
+ },
+ "44": {
+  "answer": "Less headlap and more leaks",
+  "basis": "reasoned",
+  "loc": "Ch 3 Wood shakes (max exposure table)"
+ },
+ "46": {
+  "answer": "Let panels move with temperature change",
+  "basis": "reasoned",
+  "loc": "Ch 10 Galvanic action and expansion"
+ },
+ "49": {
+  "answer": "Intake low at eaves, exhaust high at ridge",
+  "basis": "sheet",
+  "loc": "Ch 2 Reroofing and venting"
+ },
+ "51": {
+  "answer": "8 sq ft: 1,200/150",
+  "basis": "sheet",
+  "loc": "Ch 1 Formulas (1 sq ft per 150)"
+ },
+ "52": {
+  "answer": "720 sq in: 3,000/300 = 10 sq ft = 1,440 sq in, half",
+  "basis": "reasoned",
+  "loc": "Ch 1 Formulas (1:300)"
+ },
+ "54": {
+  "answer": "43.33 squares: 4,000 x 1.083",
+  "basis": "sheet",
+  "loc": "Ch 1 Slope factors"
+ },
+ "55": {
+  "answer": "23.45 ft: 15 x 1.563",
+  "basis": "sheet",
+  "loc": "Ch 1 Hip factor 8:12"
+ },
+ "58": {
+  "answer": "3 boxes: 16,800/7,200 = 2.33",
+  "basis": "reasoned",
+  "loc": "Ch 1 Step by step (round up)"
+ },
+ "59": {
+  "answer": "18 pieces: 176/10 = 17.6",
+  "basis": "reasoned",
+  "loc": "Ch 1 Step by step (round up)"
+ },
+ "60": {
+  "answer": "Lower wind uplift: tabs blow off",
+  "basis": "sheet",
+  "loc": "Ch 2 practice (high-nailing)"
+ },
+ "61": {
+  "answer": "12 ga, 3/8 in head corrosion-resistant nail, through the sheathing",
+  "basis": "sheet",
+  "loc": "Ch 2 Minimums (FBC 1507.2.6)"
+ },
+ "63": {
+  "answer": "Type II/Type IV/D6757, 4 in laps, cap nails 12 in grid, 6 in at laps",
+  "basis": "sheet",
+  "loc": "Ch 2 practice (150 mph single layer)"
+ },
+ "65": {
+  "answer": "Membrane is a vapor retarder; attic cannot dry outward",
+  "basis": "sheet",
+  "loc": "Ch 2 practice (D1970 and attic ventilation)"
+ },
+ "66": {
+  "answer": "Guardrail with toeboards, net, or personal fall arrest; no warning line",
+  "basis": "sheet",
+  "loc": "Ch 2 OSHA on a shingle roof (1926.501(b)(11))"
+ },
+ "67": {
+  "answer": "5,000 lb",
+  "basis": "sheet",
+  "loc": "Ch 2 OSHA on shingle roof"
+ },
+ "68": {
+  "answer": "Safety monitor alone, since width is 50 ft or less",
+  "basis": "sheet",
+  "loc": "Ch 5 Minimums (1926.501(b)(10))"
+ },
+ "69": {
+  "answer": "1/4:12",
+  "basis": "sheet",
+  "loc": "Ch 10 Slopes (FBC 1507.4.2)"
+ },
+ "72": {
+  "answer": "Eaves and rakes, 2 in onto roof, 12 in nails, 1/4 in below sheathing, 3 in laps",
+  "basis": "sheet",
+  "loc": "Ch 2 Drip edge (FBC 1507.2.9.3; IBC 1/4 in)"
+ }
+}

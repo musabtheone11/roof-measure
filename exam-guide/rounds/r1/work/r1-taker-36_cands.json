@@ -1,0 +1,492 @@
+[
+ {
+  "n": 1,
+  "q": "What is damp proofing and where is it not used?",
+  "choices": [],
+  "seen_ratio": 0.449,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Damproofing coatings go on which side of the element?",
+  "choices": [],
+  "seen_ratio": 0.419,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Name four methods of damproofing.",
+  "choices": [],
+  "seen_ratio": 0.389,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Why should bituminous damproofing go on smooth surfaces?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Which damproofing is mortar troweled on, often with powdered iron?",
+  "choices": [
+   "bituminous",
+   "cementitious",
+   "plastic",
+   "admixture"
+  ],
+  "seen_ratio": 0.39,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Silicone and polyurethane coatings are used for what kind of damproofing?",
+  "choices": [],
+  "seen_ratio": 0.397,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Waterproofing controls water under what condition?",
+  "choices": [],
+  "seen_ratio": 0.528,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Name the three waterproofing placement conditions.",
+  "choices": [],
+  "seen_ratio": 0.565,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Waterproofing applied before the element, against shored excavation, is called what side?",
+  "choices": [
+   "positive",
+   "negative",
+   "blind",
+   "dry"
+  ],
+  "seen_ratio": 0.278,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Name the five types of waterproofing materials.",
+  "choices": [],
+  "seen_ratio": 0.892,
+  "seen": true
+ },
+ {
+  "n": 11,
+  "q": "What protects sheet membrane waterproofing from backfill damage?",
+  "choices": [],
+  "seen_ratio": 0.391,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Which waterproofing is bentonite clay panels, often with geotextile?",
+  "choices": [],
+  "seen_ratio": 0.264,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Which waterproofing expands to fill cracks in concrete and can be an admixture?",
+  "choices": [
+   "bentonite",
+   "crystalline",
+   "fluid-applied",
+   "sheet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What are waterstops used for?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "What is the barrier concept for water control?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What is a rainscreen system?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "A vapor retarder goes on which side of the insulation?",
+  "choices": [
+   "warm side",
+   "cold side"
+  ],
+  "seen_ratio": 0.533,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What perm rating should a vapor retarder have?",
+  "choices": [
+   "under 1",
+   "1 to 10",
+   "over 10",
+   "over 50"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What materials are used for vapor retarders?",
+  "choices": [],
+  "seen_ratio": 0.535,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Vapor condensation problems start when air reaches what?",
+  "choices": [],
+  "seen_ratio": 0.4,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Class I vapor retarder perm rating range?",
+  "choices": [
+   "under 0.1",
+   "0.1 to 1",
+   "1 to 10",
+   "over 10"
+  ],
+  "seen_ratio": 0.524,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Class II vapor retarder perm range?",
+  "choices": [
+   "under 0.1",
+   "0.1 to 1",
+   "1 to 10",
+   "over 10"
+  ],
+  "seen_ratio": 0.59,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Class III vapor retarder perm range?",
+  "choices": [
+   "under 0.1",
+   "0.1 to 1",
+   "1 to 10",
+   "over 10"
+  ],
+  "seen_ratio": 0.582,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Perm rating of polyethylene sheet is about what?",
+  "choices": [],
+  "seen_ratio": 0.311,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Perm rating of gypsum wallboard is about what?",
+  "choices": [
+   "0.5",
+   "5",
+   "50",
+   "500"
+  ],
+  "seen_ratio": 0.211,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "What do air barriers prevent?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Two types of rainscreen walls?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What must be continuous in a pressure-equalized rainscreen?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "What does LTTR rate?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "How many square feet is a roofing square?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Minimum slope for shingle roofing or roofing tile in this deck?",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.538,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Minimum slope for standing seam sheet metal roofing here?",
+  "choices": [
+   "1:12",
+   "3:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.598,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Minimum slope for membrane roofing here?",
+  "choices": [
+   "1/4:12",
+   "1/2:12",
+   "1:12",
+   "2:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Name the three types of membrane roofing.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "What is an inverted membrane roof?",
+  "choices": [],
+  "seen_ratio": 0.412,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "What is needed at a BUR parapet base for felts?",
+  "choices": [],
+  "seen_ratio": 0.323,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Two categories of single-ply roofing?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Most common thermoset single-ply?",
+  "choices": [
+   "EPDM",
+   "PVC",
+   "TPO",
+   "CSPE"
+  ],
+  "seen_ratio": 0.667,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Which single-ply is Hypalon and comes only white?",
+  "choices": [
+   "EPDM",
+   "CSPE",
+   "PVC",
+   "TPO"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Which thermoplastics are PVC and what?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Roof expansion joint spacing in masonry buildings?",
+  "choices": [
+   "50 to 75 ft",
+   "100 to 150 ft",
+   "200 ft",
+   "300 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Roof expansion joint spacing in concrete buildings?",
+  "choices": [
+   "100 ft",
+   "150 ft",
+   "200 ft",
+   "300 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Where else are roof expansion joints placed?",
+  "choices": [],
+  "seen_ratio": 0.773,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Caulking versus sealant: which is low performance?",
+  "choices": [],
+  "seen_ratio": 0.34,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Movement capability of a low-performance sealant?",
+  "choices": [
+   "5%",
+   "12.5%",
+   "25%",
+   "50%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Movement capability of a medium-performance sealant?",
+  "choices": [
+   "5%",
+   "12.5%",
+   "25%",
+   "50%"
+  ],
+  "seen_ratio": 0.429,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "High-performance sealant movement capability?",
+  "choices": [
+   "5%",
+   "12.5%",
+   "25% or more",
+   "10%"
+  ],
+  "seen_ratio": 0.205,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Sealant joint depth when joint width is 1/2 in or less?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Sealant joint depth when joint width exceeds 1/2 in?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Skylight curb requirement on low-slope roof?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Where must a vapor barrier on the inside of insulation permit drying?",
+  "choices": [],
+  "seen_ratio": 0.438,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Control joint spacing for polymer-modified EIFS?",
+  "choices": [
+   "10 to 12 ft or 150 sf",
+   "20 ft",
+   "50 ft",
+   "none"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "R-value per inch of loose-fill insulation range?",
+  "choices": [],
+  "seen_ratio": 0.409,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Cellulose insulation R-value per inch?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "Smoke vents are required above what locations?",
+  "choices": [],
+  "seen_ratio": 0.581,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "Aluminum windows need what to resist galvanic action?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

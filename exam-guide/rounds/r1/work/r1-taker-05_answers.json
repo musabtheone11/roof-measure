@@ -1,0 +1,222 @@
+{
+ "1": {
+  "answer": "Subcontractor quotes",
+  "basis": "reasoned",
+  "loc": "1: arithmetic on the four stated amounts"
+ },
+ "2": {
+  "answer": "3 feet",
+  "basis": "sheet",
+  "loc": "14 LADDERS AND STAIRS (SUBPART X)"
+ },
+ "3": {
+  "answer": "Finish-to-start",
+  "basis": "guess",
+  "loc": "16 SCHEDULING AND DRAWINGS (CPM named, no link types)"
+ },
+ "4": {
+  "answer": "On the date stated in the notice to proceed",
+  "basis": "guess",
+  "loc": "16 BIDS, CONTRACTS AND BONDS (no NTP fact)"
+ },
+ "5": {
+  "answer": "5 feet",
+  "basis": "sheet",
+  "loc": "14 Excavation and material storage"
+ },
+ "6": {
+  "answer": "Office rent and administrative salaries",
+  "basis": "guess",
+  "loc": "16 BIDS, CONTRACTS AND BONDS (office overhead mentioned only)"
+ },
+ "7": {
+  "answer": "10 feet",
+  "basis": "sheet",
+  "loc": "14 SCAFFOLDS (SUBPART L)"
+ },
+ "8": {
+  "answer": "Detailed unit-price takeoff",
+  "basis": "guess",
+  "loc": "16 (guide has no parametric fact)"
+ },
+ "9": {
+  "answer": "The controlling employer",
+  "basis": "guess",
+  "loc": "14 (no multi-employer fact)"
+ },
+ "10": {
+  "answer": "A reasonable forecast of delay damages",
+  "basis": "guess",
+  "loc": "16 (no liquidated damages fact)"
+ },
+ "11": {
+  "answer": "An implied warranty of owner-provided design specifications",
+  "basis": "guess",
+  "loc": "16 (no Spearin fact)"
+ },
+ "12": {
+  "answer": "The employer",
+  "basis": "reasoned",
+  "loc": "14 PPE AND HEALTH: employer pays only for specialty items such as dielectric overboots [1926.95]"
+ },
+ "13": {
+  "answer": "To provide a known elevation",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "14": {
+  "answer": "1-1/2:1 (34 degrees)",
+  "basis": "guess",
+  "loc": "14 Type C 1.5:1 only; Type A slope absent"
+ },
+ "15": {
+  "answer": "To relieve groundwater pressure",
+  "basis": "sheet",
+  "loc": "13 footing drain purpose"
+ },
+ "16": {
+  "answer": "Differing site condition",
+  "basis": "guess",
+  "loc": "16 (no clause fact)"
+ },
+ "17": {
+  "answer": "6 feet",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION (SUBPART M)"
+ },
+ "18": {
+  "answer": "6 feet",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION (SUBPART M)"
+ },
+ "19": {
+  "answer": "On low-slope roofs, often combined with a warning line system",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION (SUBPART M)"
+ },
+ "20": {
+  "answer": "To limit the arresting forces on the body during a fall",
+  "basis": "reasoned",
+  "loc": "14 FALL PROTECTION: deceleration distance limited to 3.5 ft"
+ },
+ "21": {
+  "answer": "5,000 pounds",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION (SUBPART M)"
+ },
+ "22": {
+  "answer": "Severe burns from hot bitumen and flash fires",
+  "basis": "sheet",
+  "loc": "14 practice keys: kettle operator hazard"
+ },
+ "23": {
+  "answer": "Stop, inspect for concealed fire, and keep a fire watch and extinguisher ready",
+  "basis": "sheet",
+  "loc": "14 practice keys: torch flame in fascia void"
+ },
+ "25": {
+  "answer": "3 feet",
+  "basis": "sheet",
+  "loc": "14 LADDERS AND STAIRS (SUBPART X)"
+ },
+ "26": {
+  "answer": "The slope prevents a worker from self-arresting before reaching the edge",
+  "basis": "guess",
+  "loc": "14 steep roofs need guardrail, net or arrest; reason not stated"
+ },
+ "27": {
+  "answer": "Respirable crystalline silica dust",
+  "basis": "sheet",
+  "loc": "14 PPE AND HEALTH: silica, cut tile wet"
+ },
+ "28": {
+  "answer": "A cover, guardrail, or personal fall arrest system",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION: holes and covers; skylight keys"
+ },
+ "29": {
+  "answer": "10 feet",
+  "basis": "sheet",
+  "loc": "14 minimums: power lines 10 ft"
+ },
+ "30": {
+  "answer": "4 inches of vertical rise for every 12 inches of horizontal run",
+  "basis": "sheet",
+  "loc": "1 SLOPE, PITCH AND THE FACTOR TABLES"
+ },
+ "31": {
+  "answer": "Less than 3:12 (often stated as 4:12 or less)",
+  "basis": "reasoned",
+  "loc": "14 low-slope roof is 4:12 or less; 5 NRCA under 4:12 = low-slope"
+ },
+ "32": {
+  "answer": "To restrict the movement of water vapor from the building interior into the roof assembly",
+  "basis": "reasoned",
+  "loc": "5 vapor retarder rule; exterior retarder traps vapor"
+ },
+ "33": {
+  "answer": "Dark roof surfaces and reflected sun greatly raise rooftop temperatures",
+  "basis": "sheet",
+  "loc": "14 practice keys: heat stress"
+ },
+ "34": {
+  "answer": "To detect cuts, frays, chemical damage, or deployed indicators that make the gear unsafe",
+  "basis": "sheet",
+  "loc": "14 practice keys: inspect before each use for cuts, frays"
+ },
+ "35": {
+  "answer": "Warning line systems used alone in all situations",
+  "basis": "sheet",
+  "loc": "14 FALL PROTECTION (SUBPART M)"
+ },
+ "37": {
+  "answer": "Four times",
+  "basis": "sheet",
+  "loc": "14 SCAFFOLDS (SUBPART L)"
+ },
+ "38": {
+  "answer": "10 feet",
+  "basis": "sheet",
+  "loc": "14 SCAFFOLDS (SUBPART L)"
+ },
+ "39": {
+  "answer": "Type C soil",
+  "basis": "sheet",
+  "loc": "14 Excavation: Type C 1.5:1"
+ },
+ "40": {
+  "answer": "A safe means of egress (ladder, stairway, or ramp) within 25 feet of lateral travel",
+  "basis": "sheet",
+  "loc": "13 OSHA below-grade: ladder within 25 ft at 4 ft deep"
+ },
+ "41": {
+  "answer": "Sloping, shoring, or shielding (trench boxes)",
+  "basis": "sheet",
+  "loc": "13 OSHA below-grade: sloping, shoring or a shield"
+ },
+ "42": {
+  "answer": "10 feet",
+  "basis": "reasoned",
+  "loc": "14 minimums: power lines 10 ft, up to 50 kV"
+ },
+ "43": {
+  "answer": "Protection against ground faults that could cause electrocution, by tripping when a current imbalance of 5 milliamps or more is detected",
+  "basis": "sheet",
+  "loc": "14 GFCI trips about 4 to 6 mA"
+ },
+ "44": {
+  "answer": "The controlling employer (typically the general contractor)",
+  "basis": "guess",
+  "loc": "14 (no multi-employer fact)"
+ },
+ "45": {
+  "answer": "Within 8 hours",
+  "basis": "sheet",
+  "loc": "14 RECORDS AND REPORTING (1904)"
+ },
+ "46": {
+  "answer": "Inspect the excavation and adjacent areas for evidence of potential cave-in, hazardous atmospheres, and other hazards",
+  "basis": "reasoned",
+  "loc": "14 Excavation: competent person inspects trenches daily"
+ }
+}

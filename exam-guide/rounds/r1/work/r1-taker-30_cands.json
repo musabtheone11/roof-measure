@@ -1,0 +1,674 @@
+[
+ {
+  "n": 1,
+  "q": "Minimum roof slope for asphalt shingles under the Florida Building Code?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.462,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Which counties make up Florida's High-Velocity Hurricane Zone?",
+  "choices": [
+   "Miami-Dade, Broward, and Palm Beach Counties",
+   "Miami-Dade and Broward Counties only",
+   "All coastal counties from Key West to Jacksonville",
+   "Monroe, Miami-Dade, Broward, and Palm Beach Counties"
+  ],
+  "seen_ratio": 0.397,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Main purpose of a roof cricket (saddle)?",
+  "choices": [
+   "To increase attic ventilation",
+   "To divert water away from chimneys and other roof penetrations",
+   "To add structural support to the ridge",
+   "To secure roof tiles during hurricanes"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 4,
+  "q": "How is underlayment chosen for an HVHZ reroof under FBC 8th edition?",
+  "choices": [
+   "Use 15-pound asphalt-saturated felt only",
+   "Use 30-pound asphalt-saturated felt only",
+   "Use an underlayment system permitted by FBC Section 1518.2 and the applicable product approval",
+   "Use any synthetic sheet, even if it is not listed or approved"
+  ],
+  "seen_ratio": 0.687,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "OSHA fall protection trigger height for low-slope roofing work?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.897,
+  "seen": true
+ },
+ {
+  "n": 6,
+  "q": "How is basic design wind speed set for a Florida roofing job?",
+  "choices": [
+   "Use 90 mph everywhere in the state",
+   "Use the applicable FBC wind-speed map for the site's location and risk category",
+   "Use 130 mph everywhere outside the HVHZ",
+   "Use 180 mph for every Florida building"
+  ],
+  "seen_ratio": 0.881,
+  "seen": true
+ },
+ {
+  "n": 7,
+  "q": "Which single-ply membrane is a thermoset?",
+  "choices": [
+   "TPO (Thermoplastic Polyolefin)",
+   "PVC (Polyvinyl Chloride)",
+   "EPDM (Ethylene Propylene Diene Monomer)",
+   "KEE (Ketone Ethylene Ester)"
+  ],
+  "seen_ratio": 0.86,
+  "seen": true
+ },
+ {
+  "n": 8,
+  "q": "What controls permitted exposure of a three-tab shingle course in Florida?",
+  "choices": [
+   "A universal 4-inch code rule",
+   "The shingle's product approval and manufacturer installation instructions",
+   "A universal 5-5/8-inch code rule",
+   "A universal 6-inch code rule"
+  ],
+  "seen_ratio": 0.833,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Main advantage of modified bitumen over traditional BUR?",
+  "choices": [
+   "Lower material cost",
+   "No need for gravel surfacing and improved flexibility at low temperatures",
+   "Higher fire resistance rating",
+   "Unlimited lifespan without maintenance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "How far must a roof-access ladder extend above the upper landing?",
+  "choices": [
+   "2 feet",
+   "3 feet",
+   "4 feet",
+   "5 feet"
+  ],
+  "seen_ratio": 0.84,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "In the HVHZ, what controls the attachment method for concrete tile?",
+  "choices": [
+   "Foam adhesive is always the only permitted method",
+   "The approved tile-system product approval and the attachment needed for the calculated design pressures",
+   "Self-adhering strips are always sufficient for every tile",
+   "Wire ties to battens are always the only permitted method"
+  ],
+  "seen_ratio": 0.62,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Minimum slope for a standing seam metal roof under the FBC?",
+  "choices": [
+   "1/4:12",
+   "1/2:12",
+   "3:12",
+   "4:12"
+  ],
+  "seen_ratio": 0.71,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Purpose of a roof assembly wind uplift test (FM 4474 or UL 580)?",
+  "choices": [
+   "To measure thermal insulation value",
+   "To determine the resistance of the roof assembly to negative (uplift) wind pressure",
+   "To test fire resistance of roofing materials",
+   "To evaluate waterproofing of the membrane"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Primary purpose of roof decking?",
+  "choices": [
+   "To provide insulation",
+   "To serve as the structural base for roofing materials",
+   "To act as a vapor barrier",
+   "To channel water to drains"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Minimum slope usually called steep-slope roofing?",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Primary function of roof flashing?",
+  "choices": [
+   "To add aesthetic appeal",
+   "To prevent water infiltration at joints and transitions",
+   "To provide structural support",
+   "To increase insulation value"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 17,
+  "q": "Standard width of a typical asphalt shingle?",
+  "choices": [
+   "24 inches",
+   "36 inches",
+   "42 inches",
+   "48 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Purpose of a drip edge?",
+  "choices": [
+   "To secure shingles to the deck",
+   "To direct water away from fascia and into gutters",
+   "To provide ventilation at the eave",
+   "To support the weight of ice dams"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Squares needed to cover 2,400 square feet of roof?",
+  "choices": [
+   "20 squares",
+   "24 squares",
+   "28 squares",
+   "32 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Underlayment commonly required under tile roofing in Arizona?",
+  "choices": [
+   "15-lb organic felt only",
+   "Self-adhering modified bitumen membrane",
+   "Polyethylene sheeting",
+   "No underlayment is required for tile"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "In a standard 4-ply BUR, how many plies and bitumen applications?",
+  "choices": [
+   "2 layers of felt and 2 layers of bitumen",
+   "4 layers of felt alternating with 4 layers of bitumen",
+   "4 layers of felt with 5 applications of bitumen",
+   "3 layers of felt with 4 applications of bitumen"
+  ],
+  "seen_ratio": 0.898,
+  "seen": true
+ },
+ {
+  "n": 22,
+  "q": "Standard exposure of a three-tab asphalt shingle?",
+  "choices": [
+   "4 inches",
+   "5 inches",
+   "5-5/8 inches",
+   "6 inches"
+  ],
+  "seen_ratio": 0.475,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Where is the recommended nailing zone on an asphalt shingle?",
+  "choices": [
+   "At the top edge of the shingle",
+   "In the adhesive strip area",
+   "Just below the adhesive strip in the manufacturer's nailing line",
+   "At the bottom exposure area"
+  ],
+  "seen_ratio": 0.454,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Maximum wood roof deck moisture content before roofing is installed?",
+  "choices": [
+   "12%",
+   "15%",
+   "19%",
+   "25%"
+  ],
+  "seen_ratio": 0.565,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Main advantage of TPO over EPDM membrane?",
+  "choices": [
+   "TPO is significantly cheaper to install",
+   "TPO has heat-welded seams that create a stronger bond",
+   "TPO does not require any maintenance",
+   "TPO is only suitable for residential applications"
+  ],
+  "seen_ratio": 0.873,
+  "seen": true
+ },
+ {
+  "n": 26,
+  "q": "Minimum slope for asphalt shingles per manufacturer standards?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.557,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "What does an SBS modifier give a modified bitumen membrane?",
+  "choices": [
+   "Increased fire resistance",
+   "Enhanced flexibility and elasticity, especially in cold temperatures",
+   "Faster installation time",
+   "Elimination of the need for flashing"
+  ],
+  "seen_ratio": 0.527,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Underlayment required in ice dam-prone areas?",
+  "choices": [
+   "Standard 15 lb. asphalt felt",
+   "Ice and water shield (self-adhering membrane)",
+   "Synthetic non-woven underlayment",
+   "House wrap material"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Maximum free-fall distance allowed for a personal fall arrest system?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "12 feet"
+  ],
+  "seen_ratio": 0.889,
+  "seen": true
+ },
+ {
+  "n": 30,
+  "q": "OSHA minimum width of a roofing job walkway?",
+  "choices": [
+   "16 inches",
+   "18 inches",
+   "20 inches",
+   "24 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Fire extinguisher class needed with a hot tar kettle?",
+  "choices": [
+   "Class A (ordinary combustibles)",
+   "Class B (flammable liquids)",
+   "Class C (electrical)",
+   "Class D (combustible metals)"
+  ],
+  "seen_ratio": 0.378,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Correct nailing pattern for three-tab shingles in a high-wind zone?",
+  "choices": [
+   "4 nails per shingle in the nailing strip",
+   "6 nails per shingle in the nailing strip",
+   "4 nails per shingle plus adhesive at all tabs",
+   "8 nails per shingle evenly spaced"
+  ],
+  "seen_ratio": 0.331,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Minimum attic ventilation ratio per the building code?",
+  "choices": [
+   "1:100 (1 sq ft of vent per 100 sq ft of attic space)",
+   "1:150 (1 sq ft of vent per 150 sq ft of attic space)",
+   "1:200 (1 sq ft of vent per 200 sq ft of attic space)",
+   "1:300 (1 sq ft of vent per 300 sq ft of attic space)"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Minimum roof live load for ordinary flat roofs in the code?",
+  "choices": [
+   "10 psf",
+   "15 psf",
+   "20 psf",
+   "30 psf"
+  ],
+  "seen_ratio": 0.441,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Wind classification of most of Louisiana under the IBC?",
+  "choices": [
+   "Basic wind speed zone (90 mph)",
+   "High wind speed zone (110-130 mph)",
+   "Hurricane-prone region (130-170 mph)",
+   "Tornado zone (200+ mph)"
+  ],
+  "seen_ratio": 0.255,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Minimum wind rating for asphalt shingles in high-wind zones?",
+  "choices": [
+   "ASTM D3161 Class A",
+   "ASTM D3161 Class D",
+   "ASTM D3161 Class F or ASTM D7158 Class H",
+   "No specific wind rating is required"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Purpose of hurricane clips (roof-to-wall connectors)?",
+  "choices": [
+   "To hold the roofing shingles in place during storms",
+   "To connect the roof structure to the wall framing to resist wind uplift",
+   "To attach gutters to the fascia board",
+   "To secure the roof decking to the underlayment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Nails per shingle where design wind speed exceeds 110 mph?",
+  "choices": [
+   "4 nails per shingle",
+   "6 nails per shingle",
+   "8 nails per shingle",
+   "Nailing pattern is at the contractor's discretion"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Underlayment required in high-wind zones?",
+  "choices": [
+   "Standard 15 lb. felt only",
+   "No underlayment is required in Louisiana",
+   "Self-adhering polymer-modified bitumen underlayment or approved alternative",
+   "Only synthetic underlayment"
+  ],
+  "seen_ratio": 0.562,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Fire extinguisher rating and distance required near a tar kettle?",
+  "choices": [
+   "One ABC extinguisher within 50 feet",
+   "One 10-BC rated extinguisher within 25 feet",
+   "Any size extinguisher on the roof",
+   "Fire extinguishers are only required for indoor work"
+  ],
+  "seen_ratio": 0.826,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Roof deck nail type and spacing in high-wind areas?",
+  "choices": [
+   "Staples are acceptable for all applications",
+   "8d ring-shank nails at 6 inches on center at edges and 6 inches in",
+   "Standard smooth-shank nails at 12 inches on center",
+   "Adhesive-only attachment is permitted"
+  ],
+  "seen_ratio": 0.747,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "What does wind uplift resistance mean for a roof?",
+  "choices": [
+   "The ability of roofing to generate electricity from wind",
+   "The capacity of a roof system to resist being pulled away from the structure",
+   "The weight of the roofing material",
+   "The slope of the roof relative to wind direction"
+  ],
+  "seen_ratio": 0.495,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Underlayment required in ice-damming areas, and how far up the roof?",
+  "choices": [
+   "Single layer of 15-lb felt paper",
+   "Self-adhering polymer-modified bitumen membrane (ice and water shield) from the eave edge to at",
+   "Double layer of tar paper",
+   "No special underlayment is required in Michigan"
+  ],
+  "seen_ratio": 0.535,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "35 ft by 55 ft roof: squares before waste?",
+  "choices": [
+   "17.5 squares",
+   "19.25 squares",
+   "21 squares",
+   "22 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "OSHA ladder setup angle for roof access?",
+  "choices": [
+   "1:2 ratio (1 foot out for every 2 feet of height)",
+   "1:3 ratio (1 foot out for every 3 feet of height)",
+   "1:4 ratio (1 foot out for every 4 feet of height)",
+   "Any angle is acceptable as long as the ladder is stable"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Minimum net free attic ventilation area under the IRC?",
+  "choices": [
+   "1/100 of the attic floor area",
+   "1/150 of the attic floor area",
+   "1/200 of the attic floor area",
+   "1/300 of the attic floor area"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Flashing type where a sloped roof meets a vertical sidewall?",
+  "choices": [
+   "Valley flashing",
+   "Step flashing",
+   "Base flashing",
+   "Cap flashing"
+  ],
+  "seen_ratio": 0.75,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Nails per asphalt shingle in a normal wind zone?",
+  "choices": [
+   "3 nails per shingle",
+   "4 nails per shingle",
+   "6 nails per shingle",
+   "8 nails per shingle"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Standard exposure of architectural asphalt shingles?",
+  "choices": [
+   "4 inches",
+   "5 inches",
+   "5-5/8 inches",
+   "7 inches"
+  ],
+  "seen_ratio": 0.317,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Minimum anchorage strength per worker for personal fall arrest?",
+  "choices": [
+   "1,000 pounds per worker",
+   "2,500 pounds per worker",
+   "5,000 pounds per worker",
+   "10,000 pounds per worker"
+  ],
+  "seen_ratio": 0.762,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "OSHA guardrail top rail height?",
+  "choices": [
+   "30 inches",
+   "36 inches",
+   "42 inches (+/- 3 inches)",
+   "48 inches"
+  ],
+  "seen_ratio": 0.82,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "OSHA standard governing scaffolds?",
+  "choices": [
+   "29 CFR 1926.451",
+   "29 CFR 1926.501",
+   "29 CFR 1910.134",
+   "29 CFR 1926.652"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "How far must an access ladder extend above the roof edge?",
+  "choices": [
+   "12 inches",
+   "24 inches",
+   "36 inches (3 feet)",
+   "48 inches"
+  ],
+  "seen_ratio": 0.509,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Which OSHA standard requires safety data sheets for jobsite chemicals?",
+  "choices": [
+   "29 CFR 1926.59 (HazCom)",
+   "29 CFR 1926.451",
+   "29 CFR 1926.501",
+   "29 CFR 1926.251"
+  ],
+  "seen_ratio": 0.229,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "Maximum kettle heating temperature for BUR asphalt?",
+  "choices": [
+   "325°F",
+   "400°F",
+   "500°F (never exceeding the flash point)",
+   "600°F"
+  ],
+  "seen_ratio": 0.816,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "PPE needed when handling hot bitumen?",
+  "choices": [
+   "Safety glasses only",
+   "Long sleeves, long pants, gloves, face shield or safety goggles, and heat-resistant boots",
+   "No PPE is required for experienced roofers",
+   "Hard hat only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

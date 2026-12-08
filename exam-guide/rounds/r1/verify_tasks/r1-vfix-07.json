@@ -1,0 +1,339 @@
+[
+ {
+  "ref": "r1-taker-25-32",
+  "kind": "offscope",
+  "question": "Purpose of a window sill pan?",
+  "key": "To catch and direct incidental water that enters the opening",
+  "offscope_source": "Alabama GC exam topic (concrete, framing, site work), not roofing trade",
+  "claim": "Off-scope: comes from Alabama GC exam topic (concrete, framing, site work), not roofing trade",
+  "src": "Alabama GC exam topic (concrete, framing, site work), not roofing trade"
+ },
+ {
+  "ref": "r1-r1-taker-47-24",
+  "kind": "offscope",
+  "question": "Equivalent round diameter for a 24 by 12 inch rectangular duct?",
+  "key": "18 inches",
+  "offscope_source": "SMACNA HVAC duct standards/IMC, not R95 (not in the 11 books)",
+  "claim": "Off-scope: comes from SMACNA HVAC duct standards/IMC, not R95 (not in the 11 books)",
+  "src": "SMACNA HVAC duct standards/IMC, not R95 (not in the 11 books)"
+ },
+ {
+  "ref": "r1-r1-taker-17-06",
+  "kind": "offscope",
+  "question": "South Carolina mechanic's lien filing period after last furnishing labor or materials?",
+  "key": "90 days",
+  "offscope_source": "SC mechanic's lien law",
+  "claim": "Off-scope: comes from SC mechanic's lien law",
+  "src": "SC mechanic's lien law"
+ },
+ {
+  "ref": "r1-r1-taker-18-29",
+  "kind": "fix",
+  "ch": "7",
+  "claim": "Modified bitumen needs no gravel surfacing and flexes better, especially at low temperatures, than traditional BUR.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-64-16",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "On a closed-cut valley, check that the shingle points were cut off the lapping course.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-55-02",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Cut, drill and pre-assemble PV rails and hardware on the ground first; only brackets and modules go up on the roof, so less work at height.",
+  "src": "key: osha.gov PV Lesson 3"
+ },
+ {
+  "ref": "r1-r1-taker-16-057",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "SDS requirement for construction comes from HazCom, 29 CFR 1926.59, which points to 1910.1200.",
+  "src": "1926.59"
+ },
+ {
+  "ref": "r1-r1-taker-08-32",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "Slate started course goes face down with the back up; all other slates are face up to show beveled edges.",
+  "src": "key: Brainscape Residential Roofing"
+ },
+ {
+  "ref": "r1-r1-taker-35-10",
+  "kind": "fix",
+  "ch": "4",
+  "claim": "Masonry wall weep holes: minimum 1/4 in diameter.",
+  "src": "key: Brainscape deck 19347724"
+ },
+ {
+  "ref": "r1-r1-taker-36-04",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Bituminous dampproofing goes on smooth surfaces because it will not seal cracks that form later",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-taker-14-18",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Wood deck moisture before roofing: max 19% by the key. The sheet shows 15% for panel decking; 19% is the stated maximum.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-17-40",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "Ballasted single-ply has no fastener penetrations of the membrane, so fewer leak points than mechanically attached.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-06-17",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "A properly designed and installed roof system must be waterproof, long-lasting, give enough thermal resistance and match the building specifications.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-taker-14-42",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Step flashing pieces overlap at least 2 in, per the key.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-34-33",
+  "kind": "offscope",
+  "question": "How is dust removed after abrasive blasting before coating?",
+  "key": "Vacuuming, clean dry air blow-down, or other methods that leave a dust-free surface without",
+  "offscope_source": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "claim": "Off-scope: comes from SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "src": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books"
+ },
+ {
+  "ref": "r1-r1-taker-11-24",
+  "kind": "dispute",
+  "question": "What hard hat color do visitors typically wear on construction sites?",
+  "key": "White",
+  "florida_rule": "OSHA 1926.100 sets no hard hat color; color is a site convention, not a rule.",
+  "claim": "The key 'White' is wrong for Florida: OSHA 1926.100 sets no hard hat color; color is a site convention, not a rule.",
+  "src": "OSHA 1926.100 sets no hard hat color; color is a site convention, not a rule."
+ },
+ {
+  "ref": "r1-r1-taker-50-27",
+  "kind": "offscope",
+  "question": "Table 1 control for cutting concrete roof tile with a handheld saw?",
+  "key": "B",
+  "offscope_source": "Cal/OSHA 1532.3",
+  "claim": "Off-scope: comes from Cal/OSHA 1532.3",
+  "src": "Cal/OSHA 1532.3"
+ },
+ {
+  "ref": "r1-taker-62-20",
+  "kind": "fix",
+  "ch": "16",
+  "claim": "A truss bottom chord pulling from a center bearing wall is caused by cupping (chord bowing).",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-36-06",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Silicone and polyurethane plastic coatings are used for above-grade dampproofing",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-36-51",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Loose-fill insulation runs about R-2.1 to R-3.8 per inch",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-04-34",
+  "kind": "offscope",
+  "question": "Main concern when re-roofing a pre-1978 Louisiana home?",
+  "key": "B: Potential lead-based paint on fascia and soffits",
+  "offscope_source": "Louisiana re-roof practice",
+  "claim": "Off-scope: comes from Louisiana re-roof practice",
+  "src": "Louisiana re-roof practice"
+ },
+ {
+  "ref": "r1-taker-10-16",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Before outrigger setup check soil bearing, pad size, slope, buried utilities and recent excavation or weather.",
+  "src": "1926.1402"
+ },
+ {
+  "ref": "r1-r1-taker-16-029",
+  "kind": "fix",
+  "ch": 15,
+  "claim": "HVHZ reroof underlayment follows FBC 1518.2 and the product approval, not a fixed felt weight.",
+  "src": "FBC 1518.2"
+ },
+ {
+  "ref": "r1-r1-taker-12-11",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Crane touching a live line: stay inside if possible; if fire forces exit, jump clear with feet together, never touching machine and ground at once, then shuffle away.",
+  "src": "1926.1408(d)"
+ },
+ {
+  "ref": "r1-r1-taker-54-04",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Respirable crystalline silica comes from sand, concrete, brick, stone, mortar and tile; cutting or grinding them makes the dust.",
+  "src": "1926.1153(a)"
+ },
+ {
+  "ref": "r1-r1-taker-02-33",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "BUR roof drain copper flashing is at least 30 in square.",
+  "src": "R157 p. 398"
+ },
+ {
+  "ref": "r1-r1-taker-64-38",
+  "kind": "offscope",
+  "question": "Wood rot is usually found near ground, dormers and board ends. True or false?",
+  "key": "TRUE",
+  "offscope_source": "Principles of Home Inspection (home-inspector text)",
+  "claim": "Off-scope: comes from Principles of Home Inspection (home-inspector text)",
+  "src": "Principles of Home Inspection (home-inspector text)"
+ },
+ {
+  "ref": "r1-r1-taker-04-62",
+  "kind": "offscope",
+  "question": "How is Florida sales tax handled on lump-sum residential re-roofing contracts?",
+  "key": "Contractor pays tax on materials, does not charge customer",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-21-48",
+  "kind": "dispute",
+  "question": "OSHA maximum rung spacing on portable ladders?",
+  "key": "12 inches",
+  "florida_rule": "1926.1053(a)(3)(i): portable ladder rungs are 10 to 14 in on center; 14 in is the max, not 12.",
+  "claim": "The key '12 inches' is wrong for Florida: 1926.1053(a)(3)(i): portable ladder rungs are 10 to 14 in on center; 14 in is the max, not 12.",
+  "src": "1926.1053(a)(3)(i): portable ladder rungs are 10 to 14 in on center; 14 in is the max, not 12."
+ },
+ {
+  "ref": "r1-r1-taker-50-09",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Written (figured) dimensions on drawings govern over scaled measurements from the plan.",
+  "src": "key: open-exam-prep.com architectural-plan-reading-roof-plans"
+ },
+ {
+  "ref": "r1-r1-taker-36-23",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Polyethylene sheet is about 0.03 perm, Class I; plastic sheets overall run roughly 0.03 to 0.7 perm",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-taker-14-16",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "A 4-ply BUR is 4 felts with 5 bitumen applications: under ply 1, between plies, and the flood coat.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-62-44",
+  "kind": "fix",
+  "ch": "15",
+  "claim": "Attic access needed where attic area exceeds 30 sq ft and height is 30 in or more.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-37-01",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Respirable crystalline silica causes silicosis, lung cancer, COPD and kidney disease.",
+  "src": "OSHA 3681"
+ },
+ {
+  "ref": "r1-r1-taker-56-47",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Fall protection means guardrails, safety nets and personal fall arrest systems; lockout is energy control, not fall protection.",
+  "src": "1926.502"
+ },
+ {
+  "ref": "r1-r1-taker-37-19",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Employer must train covered workers on silica health hazards, exposure tasks, controls, respirators, the competent person and the medical program.",
+  "src": "1926.1153(i)(2)(i)"
+ },
+ {
+  "ref": "r1-r1-taker-42-33",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Polyurethane sealant: movement up to 1,000%, high isocyanate and VOC content.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-19-42",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Scaffold duty ratings: light-duty 25 psf, medium-duty 50 psf, heavy-duty 75 psf.",
+  "src": "1926.451(a); App. A"
+ },
+ {
+  "ref": "r1-r1-taker-47-11",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "ASTM C518 heat flow meter test measures steady-state thermal transmission, giving insulation R-value.",
+  "src": "key: open-exam-prep.com d189a0"
+ },
+ {
+  "ref": "r1-r1-taker-36-53",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Automatic smoke vents are required over elevator shafts, stages and hazardous occupancies",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-46-23",
+  "kind": "fix",
+  "ch": "11",
+  "claim": "Radial line development makes patterns for tapered or conical shapes such as cones and round tapers.",
+  "src": "key: open-exam-prep nccer-sheet-metal"
+ },
+ {
+  "ref": "r1-taker-59-45",
+  "kind": "fix",
+  "ch": 4,
+  "claim": "A drill through a properly laid flat interlocking tile roof passes through 1 tile.",
+  "src": "key: brainscape.com Roofing"
+ },
+ {
+  "ref": "r1-r1-taker-64-05",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Brass is not a common valley flashing metal; galvanized steel, aluminum and roll roofing are.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-27-39",
+  "kind": "offscope",
+  "question": "Is polyiso above a steel deck within a roofing specialty",
+  "key": "B: Yes,",
+  "offscope_source": "Virginia 18VAC50-22 ROC specialty",
+  "claim": "Off-scope: comes from Virginia 18VAC50-22 ROC specialty",
+  "src": "Virginia 18VAC50-22 ROC specialty"
+ },
+ {
+  "ref": "r1-r1-taker-55-45",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Inspect the harness for cuts, damage and defects before each use, then put it on: legs, chest, D-ring between shoulder blades.",
+  "src": "1926.502(d)(21)"
+ }
+]

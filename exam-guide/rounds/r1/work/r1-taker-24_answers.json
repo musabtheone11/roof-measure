@@ -1,0 +1,247 @@
+{
+ "1": {
+  "answer": "12.8 cubic yards",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating, Quick worked ones (27 cu ft per cu yd; 26x40x(1/3)/27)"
+ },
+ "2": {
+  "answer": "384 board feet",
+  "basis": "sheet",
+  "loc": "1 Math and estimating, Formulas that get asked (board feet formula W x T x L / 12, times 24)"
+ },
+ "3": {
+  "answer": "128 square feet",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (triangle area = half base x height, arithmetic)"
+ },
+ "4": {
+  "answer": "5.5 cubic yards",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating, Quick worked ones (27 cu ft per cu yd; footing 148 ft x 1.5 ft x 0.667 ft)"
+ },
+ "5": {
+  "answer": "459 square feet",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (480 sq ft gross less door about 20 sq ft)"
+ },
+ "6": {
+  "answer": "USD 2,918",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (16 x 158 + 390 arithmetic)"
+ },
+ "7": {
+  "answer": "21 feet 0 inches",
+  "basis": "reasoned",
+  "loc": "16 Walker's, Scheduling and drawings (5.25 in / 0.25 in per ft; scale reading, Walker's scale note)"
+ },
+ "8": {
+  "answer": "1,440 square feet",
+  "basis": "sheet",
+  "loc": "1 Math and estimating, Step by step (footprint x slope factor 6:12 = 1.118)"
+ },
+ "9": {
+  "answer": "473 blocks",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (400 sq ft wall x 1.125 blocks per sq ft x 1.05)"
+ },
+ "10": {
+  "answer": "68.1 cubic yards",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (1,470 cu ft /27 x 1.25 swell)"
+ },
+ "11": {
+  "answer": "USD 60,260",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (unit cost x 1,840 sq ft summed)"
+ },
+ "12": {
+  "answer": "A numbered section or detail reference",
+  "basis": "guess",
+  "loc": "16 Walker's, Scheduling and drawings (guide silent on plan callout symbols)"
+ },
+ "13": {
+  "answer": "69 sheets",
+  "basis": "sheet",
+  "loc": "1 Math and estimating, Formulas that get asked (plywood sheets = area x waste / 32 sq ft, round up)"
+ },
+ "14": {
+  "answer": "One- and two-family dwellings and townhouses not more than three stories above grade plane",
+  "basis": "guess",
+  "loc": "15 Code (guide has no IRC scope text; others clearly wrong)"
+ },
+ "15": {
+  "answer": "In each sleeping room, outside each separate sleeping area, and on each story including basements and habitable attics",
+  "basis": "guess",
+  "loc": "15 Code (guide silent on IRC smoke alarms; others clearly wrong)"
+ },
+ "16": {
+  "answer": "5.7 square feet of net clear area, 24-inch minimum height, 20-inch minimum width, 44-inch maximum sill height",
+  "basis": "guess",
+  "loc": "15 Code (guide silent on IRC R310)"
+ },
+ "17": {
+  "answer": "30 psf, 40 psf, and 50 psf",
+  "basis": "guess",
+  "loc": "15 Code (guide silent on IRC live loads)"
+ },
+ "18": {
+  "answer": "A side-hinged door with not less than 32 inches of clear width and 78 inches of clear height, openable from the inside without a key",
+  "basis": "guess",
+  "loc": "15 Code (guide silent on IRC egress door; others clearly wrong)"
+ },
+ "19": {
+  "answer": "Not less than 1/2-inch gypsum board or equivalent applied to the garage side",
+  "basis": "guess",
+  "loc": "15 Code (guide silent on garage separation)"
+ },
+ "20": {
+  "answer": "Where the dwelling has a fuel-fired appliance or an attached garage; outside each separate sleeping area in the immediate vicinity of the bedrooms",
+  "basis": "guess",
+  "loc": "15 Code (guide silent on CO alarms; others clearly wrong)"
+ },
+ "21": {
+  "answer": "Division 03 Concrete",
+  "basis": "guess",
+  "loc": "16 Walker's, Bids, contracts and bonds (guide mentions only CSI Division 07 and Division 2)"
+ },
+ "22": {
+  "answer": "To cover cutting loss, over-excavation, spillage, and placement waste that the neat geometry does not include",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating, Step by step (guide gives waste percentages so neat takeoff excludes cutting loss)"
+ },
+ "23": {
+  "answer": "360 units",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (320 sq ft x 1.125)"
+ },
+ "24": {
+  "answer": "240 square feet",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (2 sides x 1 ft x 120 ft)"
+ },
+ "25": {
+  "answer": "A building or wall section",
+  "basis": "guess",
+  "loc": "16 Walker's, Practice questions drawings (guide lists elevation and plot plan only; others clearly wrong)"
+ },
+ "26": {
+  "answer": "1,400 bricks",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (200 sq ft x 7)"
+ },
+ "27": {
+  "answer": "USD 44,400",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (240 x 185)"
+ },
+ "28": {
+  "answer": "An addendum",
+  "basis": "sheet",
+  "loc": "16 Walker's, Bids, contracts and bonds (Addenda come before bids; change orders after signing)"
+ },
+ "29": {
+  "answer": "3 percent",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating, Slope and percent (rise 2.40 over run 80 ft = 3 percent)"
+ },
+ "30": {
+  "answer": "132 cubic yards",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (8,000 sq ft x 5/12 /27 x 1.07)"
+ },
+ "31": {
+  "answer": "60 feet",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (3-4-5 triangle scaled by 12 gives 60)"
+ },
+ "32": {
+  "answer": "24 squares",
+  "basis": "sheet",
+  "loc": "1 Math and estimating, Step by step (a square = 100 sq ft; 2,400 sq ft = 24 squares)"
+ },
+ "33": {
+  "answer": "1,008 pounds",
+  "basis": "guess",
+  "loc": "16 Walker's, Framing and trusses (guide silent on W-shape weight)"
+ },
+ "34": {
+  "answer": "96 cubic yards",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (80 x 1.20)"
+ },
+ "35": {
+  "answer": "533 board feet",
+  "basis": "sheet",
+  "loc": "1 Math and estimating, Formulas that get asked (board feet W x T x L / 12)"
+ },
+ "36": {
+  "answer": "13 feet 5 inches",
+  "basis": "sheet",
+  "loc": "1 Math and estimating, Step by step (rafter = run x slope factor 1.118; 12 ft run = 13.42 ft)"
+ },
+ "37": {
+  "answer": "1,069 pounds",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (80 x 20 x 0.668)"
+ },
+ "38": {
+  "answer": "7.3 cubic yards",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (196 cu ft / 27)"
+ },
+ "39": {
+  "answer": "46 cubic yards",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (1,240 cu ft / 27)"
+ },
+ "40": {
+  "answer": "42 inches",
+  "basis": "guess",
+  "loc": "15 Code (guide silent on IBC guard height)"
+ },
+ "41": {
+  "answer": "Group A-2",
+  "basis": "guess",
+  "loc": "15 Code (guide silent on IBC occupancy groups; others clearly wrong)"
+ },
+ "42": {
+  "answer": "1,304 pounds",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (bars each way at 12 in o.c. incl. edges x 1.043 lb/ft)"
+ },
+ "43": {
+  "answer": "12,800 pounds",
+  "basis": "guess",
+  "loc": "16 Walker's, Framing and trusses (guide silent on W-shape weight per ft)"
+ },
+ "44": {
+  "answer": "USD 290,304",
+  "basis": "sheet",
+  "loc": "1 Math and estimating, Quick worked ones (markups compound: 240,000 x 1.12 x 1.08)"
+ },
+ "45": {
+  "answer": "1.8 hours",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (1,800 / (4 x 250))"
+ },
+ "46": {
+  "answer": "A 3-foot fill of about 889 cubic yards before compaction adjustment",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (floor 3 ft above grade means fill; 8,000 sq ft x 3 /27)"
+ },
+ "47": {
+  "answer": "The beam is 16 inches deep and weighs about 36 pounds per linear foot",
+  "basis": "guess",
+  "loc": "16 Walker's, Framing and trusses (guide silent on W-shape designation)"
+ },
+ "48": {
+  "answer": "183 occupants",
+  "basis": "reasoned",
+  "loc": "1 Math and estimating (2,700/15 + 600/200)"
+ },
+ "49": {
+  "answer": "18.2 tons",
+  "basis": "guess",
+  "loc": "16 Walker's, Framing and trusses (guide silent on W-shape weights)"
+ }
+}

@@ -1,0 +1,554 @@
+[
+ {
+  "n": 1,
+  "q": "OSHA fall protection trigger height for residential roofing?",
+  "choices": [
+   "6 ft",
+   "4 ft",
+   "10 ft",
+   "8 ft"
+  ],
+  "seen_ratio": 0.525,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Primary function of the roof deck?",
+  "choices": [
+   "Structural base carrying all loads",
+   "Main waterproofing",
+   "Insulation",
+   "Finished ceiling"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 3,
+  "q": "Recommended minimum slope for BUR?",
+  "choices": [
+   "1/4:12",
+   "1:12",
+   "2:12",
+   "0:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "What is an elastomeric roof coating?",
+  "choices": [
+   "Flexible, stretches and recovers",
+   "Rigid hardening",
+   "Gravel with hot bitumen",
+   "Metallic paint"
+  ],
+  "seen_ratio": 0.583,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "OSHA guardrail top rail height on a work platform?",
+  "choices": [
+   "42 in plus or minus 3",
+   "36 in",
+   "48 in",
+   "30 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Hot asphalt interply mopping rate in BUR?",
+  "choices": [
+   "25 lb per square",
+   "10 lb",
+   "50 lb",
+   "5 lb"
+  ],
+  "seen_ratio": 0.697,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Main purpose of a steep-slope roof system?",
+  "choices": [
+   "Shed water by gravity and laps",
+   "Full membrane",
+   "Solar support",
+   "Structure"
+  ],
+  "seen_ratio": 0.494,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Function of the flood coat on a BUR?",
+  "choices": [
+   "Final waterproofing and embeds aggregate",
+   "Attach first ply",
+   "Vapor barrier",
+   "Seal edge metal"
+  ],
+  "seen_ratio": 0.875,
+  "seen": true
+ },
+ {
+  "n": 9,
+  "q": "Fire extinguisher needed near hot asphalt work?",
+  "choices": [
+   "Multipurpose ABC dry chemical",
+   "Water only",
+   "CO2 only",
+   "None required"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Minimum dry film thickness for elastomeric coating as full system?",
+  "choices": [
+   "20 mils",
+   "5 mils",
+   "10 mils",
+   "50 mils"
+  ],
+  "seen_ratio": 0.881,
+  "seen": true
+ },
+ {
+  "n": 11,
+  "q": "Purpose of gravel surfacing on a BUR?",
+  "choices": [
+   "Protect from UV, damage, wind uplift",
+   "Extra waterproofing",
+   "Structural load",
+   "Appearance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Application temperature range for Type III asphalt in BUR?",
+  "choices": [
+   "375 to 450 F",
+   "200 to 275 F",
+   "500 to 575 F",
+   "300 to 325 F"
+  ],
+  "seen_ratio": 0.84,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Asphalt kettle temperature limit relative to flash point?",
+  "choices": [
+   "25 F below flash point",
+   "At flash point",
+   "50 F above",
+   "No limit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Preparing a substrate before elastomeric coating?",
+  "choices": [
+   "Wash, repair, dry, prime if required",
+   "Coat directly",
+   "Sand smooth",
+   "Hot asphalt base"
+  ],
+  "seen_ratio": 0.265,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Minimum scaffold plank width on roofing work?",
+  "choices": [
+   "18 in",
+   "12 in",
+   "24 in",
+   "10 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Purpose of a bid bond?",
+  "choices": [
+   "Guarantee contractor signs contract at bid price",
+   "Pay materials",
+   "Pay wages",
+   "Pay insurance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Before repairing an existing BUR, what must be done?",
+  "choices": [
+   "Remove damaged material, clean, dry, prime",
+   "Cover directly",
+   "Plastic sheet",
+   "Latex paint"
+  ],
+  "seen_ratio": 0.4,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Test standard for roof wind uplift resistance?",
+  "choices": [
+   "ASTM E1592 or FM 4474",
+   "ASTM D4869",
+   "UL 790",
+   "ASTM D3462"
+  ],
+  "seen_ratio": 0.188,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Proper storage of BUR felt rolls on site?",
+  "choices": [
+   "Upright, covered, on dry raised surface",
+   "Flat in open",
+   "Sunlight",
+   "Any way"
+  ],
+  "seen_ratio": 0.35,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "IRC minimum slope for shingles with double underlayment?",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "1:12"
+  ],
+  "seen_ratio": 0.536,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Purpose of a cant strip at a parapet base?",
+  "choices": [
+   "Avoid 90 degree turn, ease membrane transition",
+   "Structure",
+   "Drainage",
+   "Anchor cap"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Stored roof materials: OSHA height limit?",
+  "choices": [
+   "Prevent sliding, falling, collapse at any height",
+   "6 ft",
+   "10 ft",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Typical 3-ply BUR make-up, bottom to top?",
+  "choices": [
+   "Base sheet, 2 felts, flood coat, aggregate",
+   "Membrane, insulation, gravel",
+   "3 shingle layers",
+   "Deck, vapor barrier, single-ply"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Meaning of take-off in estimating?",
+  "choices": [
+   "Measuring and listing materials from plans",
+   "Tear-off",
+   "Start-up",
+   "Cleanup"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Type I versus Type IV asphalt difference?",
+  "choices": [
+   "Type I lower softening point; Type IV higher, steeper",
+   "New vs repair",
+   "Price",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "When is a written fall protection plan required?",
+  "choices": [
+   "When conventional systems are infeasible or more hazardous",
+   "All projects",
+   "Over 4 stories",
+   "Inspector request"
+  ],
+  "seen_ratio": 0.388,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Reinforcing membrane at inside corners?",
+  "choices": [
+   "Extra plies or fabric embedded in bitumen",
+   "Extra adhesive",
+   "Duct tape",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Correct hot-mopping of a felt ply?",
+  "choices": [
+   "Mop hot bitumen, roll felt in immediately, broom",
+   "Dry felt then pour",
+   "Dip roll",
+   "Torch felt"
+  ],
+  "seen_ratio": 0.429,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "IRC maximum shingle layers before tear-off?",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "PPE when handling hot asphalt?",
+  "choices": [
+   "Long sleeves, gloves, eye protection, footwear",
+   "Glasses only",
+   "Gloves only",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Area formula for a triangular roof section?",
+  "choices": [
+   "Base times height divided by 2",
+   "Base times height",
+   "Base plus height times 2",
+   "Base squared times height"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Purpose of steep-slope underlayment?",
+  "choices": [
+   "Secondary weather barrier under covering",
+   "Primary membrane",
+   "Insulation",
+   "Vapor barrier"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Bitumen type used in cold-applied BUR?",
+  "choices": [
+   "Asphalt emulsion or cutback",
+   "Hot asphalt 400 F",
+   "Coal tar pitch",
+   "Portland cement"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Purpose of roof cricket or saddle?",
+  "choices": [
+   "Divert water around chimneys and penetrations",
+   "Ventilation",
+   "Ridge support",
+   "Secure tile"
+  ],
+  "seen_ratio": 0.857,
+  "seen": true
+ },
+ {
+  "n": 35,
+  "q": "HVHZ reroof underlayment selection under FBC 1518.2?",
+  "choices": [
+   "System permitted by 1518.2 and approval",
+   "15 lb felt only",
+   "30 lb felt only",
+   "Any synthetic"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Counties in the HVHZ?",
+  "choices": [
+   "Miami-Dade and Broward",
+   "Plus Palm Beach",
+   "All coastal",
+   "Plus Monroe and Palm Beach"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "FBC minimum roof slope for asphalt shingles?",
+  "choices": [
+   "2:12",
+   "1:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 38,
+  "q": "Roofing system of layered bitumen and reinforcing fabric?",
+  "choices": [
+   "BUR",
+   "Single-ply",
+   "Standing seam",
+   "Concrete tile"
+  ],
+  "seen_ratio": 0.386,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Two 40 by 18 ft roof planes: squares before waste?",
+  "choices": [
+   "14.4",
+   "7.2",
+   "16",
+   "28.8"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Eave underlayment where January average is 25 F or less?",
+  "choices": [
+   "Self-adhering ice barrier",
+   "Felt only",
+   "None",
+   "Rosin paper"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "How are TPO membrane seams joined?",
+  "choices": [
+   "Hot-air welding",
+   "Torch",
+   "Cold adhesive tape only",
+   "Mopping"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 42,
+  "q": "Which roof fire classification gives the highest resistance?",
+  "choices": [
+   "Class A",
+   "Class B",
+   "Class C",
+   "All equal"
+  ],
+  "seen_ratio": 0.917,
+  "seen": true
+ },
+ {
+  "n": 43,
+  "q": "Standard attic ventilation ratio?",
+  "choices": [
+   "1:150",
+   "1:100",
+   "1:50",
+   "1:500"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Ice-dam areas: self-adhering underlayment extends how far inside the exterior wall line?",
+  "choices": [
+   "24 in",
+   "12 in",
+   "36 in",
+   "6 in"
+  ],
+  "seen_ratio": 0.407,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Minimum slope for asphalt shingles on a Florida roof?",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "1:12"
+  ],
+  "seen_ratio": 0.716,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Which standards rate high-wind shingles for wind resistance?",
+  "choices": [
+   "ASTM D3161 Class F or D7158 Class H",
+   "ASTM D226",
+   "UL 790",
+   "ASTM D312"
+  ],
+  "seen_ratio": 0.407,
+  "seen": false
+ }
+]

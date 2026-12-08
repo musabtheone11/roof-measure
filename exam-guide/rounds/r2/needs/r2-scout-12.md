@@ -1,0 +1,2 @@
+- blocked host: proprofs.com (bare domain; www.proprofs.com works)
+- https://www.brainscape.com/subjects/roofing: Roofing Essentials deck (~203 cards), only first cards visible, needs login

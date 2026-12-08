@@ -1,0 +1,202 @@
+{
+ "1": {
+  "answer": "Section 2 \u2014 Hazard Identification",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, SDS"
+ },
+ "2": {
+  "answer": "Cal/OSHA and the local Air Quality Management District (AQMD)",
+  "basis": "guess",
+  "loc": "guide only covers OSHA 1926.1101 and FBC 105.9; no CA agency"
+ },
+ "3": {
+  "answer": "100 square feet",
+  "basis": "sheet",
+  "loc": "1 Math, slope and factor tables"
+ },
+ "4": {
+  "answer": "24 squares",
+  "basis": "reasoned",
+  "loc": "1 Math: 2,400 sq ft footprint / 100 sq ft per square"
+ },
+ "5": {
+  "answer": "The roof rises 6 inches for every 12 inches of horizontal run",
+  "basis": "sheet",
+  "loc": "1 Math, slope factor derivation"
+ },
+ "6": {
+  "answer": "1.118",
+  "basis": "sheet",
+  "loc": "1 Math, slope factor table"
+ },
+ "7": {
+  "answer": "A circle with crosshairs",
+  "basis": "guess",
+  "loc": "not in guide"
+ },
+ "8": {
+  "answer": "15-20%",
+  "basis": "sheet",
+  "loc": "1 Math, waste: RC&E 15%, Walker's 20% hip"
+ },
+ "9": {
+  "answer": "To remove moisture and heat from the attic space",
+  "basis": "reasoned",
+  "loc": "2 Shingles, venting: inadequate venting causes moisture"
+ },
+ "10": {
+  "answer": "1:150 of the attic floor area",
+  "basis": "sheet",
+  "loc": "2 Shingles, venting FBC 1203.2 (1/150)"
+ },
+ "11": {
+  "answer": "Ridge vent",
+  "basis": "sheet",
+  "loc": "15 Code, ridge vent definition 1513"
+ },
+ "12": {
+  "answer": "Synthetic rubber (ethylene propylene diene monomer)",
+  "basis": "reasoned",
+  "loc": "8 Single-ply, thermoset vs thermoplastic"
+ },
+ "13": {
+  "answer": "Seam failure due to improper welding or adhesion",
+  "basis": "guess",
+  "loc": "8 Single-ply silent on most common cause"
+ },
+ "14": {
+  "answer": "Water that remains on the roof 48 hours after rainfall",
+  "basis": "sheet",
+  "loc": "5 Low-slope basics, drainage and slope (R157 48 hours)"
+ },
+ "15": {
+  "answer": "1/4 inch per foot",
+  "basis": "sheet",
+  "loc": "5 Low-slope basics, code minimum 1/4:12"
+ },
+ "17": {
+  "answer": "Greater than 30 inches",
+  "basis": "sheet",
+  "loc": "4/2 Shingles, cricket FBC 1503.6 over 30 in"
+ },
+ "18": {
+  "answer": "Drip edge on eaves first, then underlayment, then drip edge on rakes",
+  "basis": "reasoned",
+  "loc": "2 Shingles, drip edge: eave drip edge first; HVHZ drip edge over underlayment"
+ },
+ "19": {
+  "answer": "Polyisocyanurate (polyiso) rigid board",
+  "basis": "reasoned",
+  "loc": "5 Low-slope basics, tapered rigid boards (type not named)"
+ },
+ "20": {
+  "answer": "An opening in a parapet wall for roof drainage",
+  "basis": "sheet",
+  "loc": "12 Drains, scupper opening"
+ },
+ "21": {
+  "answer": "To serve as the first layer that is mechanically fastened or adhered to the roof deck",
+  "basis": "sheet",
+  "loc": "6 BUR, felts and plies: base sheet nailed to deck"
+ },
+ "22": {
+  "answer": "Galvanized steel",
+  "basis": "guess",
+  "loc": "guide notes lead in Florida; no CA answer"
+ },
+ "23": {
+  "answer": "A lead or rubber pipe boot",
+  "basis": "sheet",
+  "loc": "2 Shingles, penetrations: boot flashing, lead"
+ },
+ "24": {
+  "answer": "They provide a thicker, multi-dimensional appearance and improved wind resistance",
+  "basis": "sheet",
+  "loc": "2 Shingles, laminated vs 3-tab"
+ },
+ "25": {
+  "answer": "To prevent moisture from migrating into the insulation and roof system from the building interior",
+  "basis": "sheet",
+  "loc": "5 Low-slope basics, vapor retarders"
+ },
+ "26": {
+  "answer": "A system installed without the use of hot asphalt, torches, or heat",
+  "basis": "reasoned",
+  "loc": "7 Mod bit: cold-applied is a non-torch method"
+ },
+ "27": {
+  "answer": "4 inches",
+  "basis": "reasoned",
+  "loc": "2 Shingles, underlayment: side laps 4 in, end laps 6 in"
+ },
+ "28": {
+  "answer": "Clay or concrete tile (50-100+ years)",
+  "basis": "reasoned",
+  "loc": "4 Tile: tile 40 to 60 yr, slate 80 yr, others shorter"
+ },
+ "29": {
+  "answer": "Concealed fasteners eliminate potential leak points at screw holes",
+  "basis": "guess",
+  "loc": "10 Metal silent on advantage"
+ },
+ "30": {
+  "answer": "1/4:12",
+  "basis": "sheet",
+  "loc": "10 Metal, slopes: standing seam 1/4:12"
+ },
+ "31": {
+  "answer": "Tiles are about three times as heavy (900-1,200 lbs vs. 200-350 lbs)",
+  "basis": "reasoned",
+  "loc": "4 Tile weights: concrete about 900 lb/sq"
+ },
+ "32": {
+  "answer": "To hold the membrane in place with heavy stone or pavers instead of adhesive or fasteners",
+  "basis": "reasoned",
+  "loc": "8 Single-ply: ballast weight 1,000 to 1,200 lb/sq"
+ },
+ "33": {
+  "answer": "Stop work and notify the property owner; prepare a change order for the additional work",
+  "basis": "guess",
+  "loc": "16 Business: change orders only; no decking procedure"
+ },
+ "34": {
+  "answer": "4",
+  "basis": "reasoned",
+  "loc": "1 Math: 288 / 72"
+ },
+ "35": {
+  "answer": "8 hours",
+  "basis": "sheet",
+  "loc": "14 Safety, 1904.39 recordkeeping"
+ },
+ "36": {
+  "answer": "24 hours",
+  "basis": "sheet",
+  "loc": "14 Safety, 1904.39 recordkeeping"
+ },
+ "37": {
+  "answer": "The approved adhesive, substrate, coverage rate, application pattern, flash time, and mating",
+  "basis": "sheet",
+  "loc": "8 Single-ply, three ways to attach, fully adhered"
+ },
+ "38": {
+  "answer": "Coverage, open time, and solvent flash-off follow the adhesive and membrane manufacturer's",
+  "basis": "guess",
+  "loc": "7 Mod bit silent on adhesive handling"
+ },
+ "39": {
+  "answer": "To close the three-dimensional corner where cuts and folds can otherwise leave a fishmouth",
+  "basis": "guess",
+  "loc": "7 Mod bit silent on inside corners"
+ },
+ "40": {
+  "answer": "Maintain the approved open or closed valley geometry, secure cut tiles, and keep mortar, f",
+  "basis": "guess",
+  "loc": "4 Tile silent on valley drainage detail"
+ },
+ "41": {
+  "answer": "The approved tile-system installation and design-pressure requirements for the tile and ro",
+  "basis": "reasoned",
+  "loc": "4 Tile: foam adhesive per product approval"
+ }
+}

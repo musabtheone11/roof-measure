@@ -1,0 +1,316 @@
+[
+ {
+  "ref": "r1-r1-taker-04-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "question text names Louisiana code",
+  "note": "Asks for Louisiana code rule; not a Florida book or FBC question."
+ },
+ {
+  "ref": "r1-taker-62-30",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src grep G-60, AZ-50, A792: none",
+  "note": "Steel framing coating is IRC/FBC Residential, not in the 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-43-38",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.355-356 sealant types",
+  "note": "Book lists silicone caulk; cure types not found in any Florida source."
+ },
+ {
+  "ref": "r1-taker-57-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "no question text given; proprofs key only",
+  "note": "No question or source to check; key alone is unverifiable."
+ },
+ {
+  "ref": "r1-r1-taker-20-44",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(16)(iv)",
+  "note": "PFAS must limit deceleration distance to 3.5 ft."
+ },
+ {
+  "ref": "r1-taker-59-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src grep brittle: none",
+  "note": "No book support found for brittleness comparison."
+ },
+ {
+  "ref": "r1-r1-taker-17-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R200 1504.3, 1609; R201 RAS 128 §3.2",
+  "note": "C&C pressures per 1609 by wind speed, height, exposure and zone.",
+  "corrected_fact": "Roof covering uplift comes from 1609 components-and-cladding pressures: wind speed, height, exposure, roof zone."
+ },
+ {
+  "ref": "r1-r1-taker-32-14",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R160 p.112 cricket flashing; FBC 1503.6",
+  "note": "Crickets on upslope side of chimneys divert water; FBC 1503.6 over 30 in wide."
+ },
+ {
+  "ref": "r1-taker-62-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src grep A1003, A792: none",
+  "note": "Framing steel grades are IRC/FBC Residential, not in the 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-04-60",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 Walker's notes: no payroll tax content",
+  "note": "Payroll burden with FICA/FUTA/SUTA is business-law exam material."
+ },
+ {
+  "ref": "r1-r1-taker-47-58",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(b)(10)",
+  "note": "Rule is correct but it is (b)(10), not (b)(7).",
+  "corrected_fact": "At hoisting areas, a chain, gate or removable guardrail section closes the opening when not hoisting [1926.502(b)(10)]."
+ },
+ {
+  "ref": "r1-taker-25-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep window flashing: none",
+  "note": "Window flashing sequence is not in the roofing books or FBC roofing chapter."
+ },
+ {
+  "ref": "r1-r1-taker-36-52",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.338-342 R-value tables; notes",
+  "note": "Cellulose R per inch not found in notes; unverifiable."
+ },
+ {
+  "ref": "r1-taker-13-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.651(b)(3)",
+  "note": "OSHA: exact location found by safe, acceptable means; tolerance zone wording is not OSHA.",
+  "corrected_fact": "Near estimated utility locations, find the exact location by safe and acceptable means such as hand digging [1926.651(b)(3)]."
+ },
+ {
+  "ref": "r1-r1-taker-31-38",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC tabs 1507.2.2",
+  "note": "FBC 1507.2.2: shingles on 2:12 or greater; key 4:12 wrong for Florida."
+ },
+ {
+  "ref": "r1-taker-34-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep amine: none",
+  "note": "Amine blush on epoxy is an industrial coating topic, not in the books."
+ },
+ {
+  "ref": "r1-r1-taker-06-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159/R116 slate notes; grep slate nail",
+  "note": "Slate nail-head rule not found in notes."
+ },
+ {
+  "ref": "r1-r1-taker-08-20",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 p.17 net vs gross; study guide ch.1-3",
+  "note": "Net is surface covered; total material adds allowance factors."
+ },
+ {
+  "ref": "r1-r1-taker-03-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "F.S. 489.1425; not in 11 books",
+  "note": "Recovery fund notice is Florida statute, business-law exam topic."
+ },
+ {
+  "ref": "r1-r1-taker-42-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.355-356 butyl caulk definition",
+  "note": "Book defines butyl caulk; movement and weathering specifics not verifiable."
+ },
+ {
+  "ref": "r1-taker-59-30",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src grep spalling: none",
+  "note": "Shingle failure list not found in notes."
+ },
+ {
+  "ref": "r1-r1-taker-47-18",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.141-147 EPS/XPS notes",
+  "note": "C578 type range not found in notes."
+ },
+ {
+  "ref": "r1-r1-taker-18-13",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p.143, 147, 149-150",
+  "note": "NRCA: cover board over foam protects it and gives membrane substrate."
+ },
+ {
+  "ref": "r1-r1-taker-35-42",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R160 p.212-213 diffusion",
+  "note": "Book: vapor moves high to low vapor pressure, not air pressure.",
+  "corrected_fact": "Water vapor diffuses from high to low vapor pressure; air leakage carries moisture from high to low air pressure."
+ },
+ {
+  "ref": "r1-r1-taker-32-13",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p.271-274 pipe flashings",
+  "note": "Prefabricated pipe flashings are NRCA premanufactured accessories."
+ },
+ {
+  "ref": "r1-taker-61-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src grep leak travel: none",
+  "note": "Leak migration statement not found in book notes."
+ },
+ {
+  "ref": "r1-r1-taker-04-43",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA tabs 1910.147; 1910.147(d)(6)",
+  "note": "(d)(6) requires verifying isolation before work starts."
+ },
+ {
+  "ref": "r1-r1-taker-43-28",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 roll roofing notes pp.122-127",
+  "note": "Service life range not found in notes."
+ },
+ {
+  "ref": "r1-r1-taker-21-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC tabs; R157 wood deck notes",
+  "note": "19% deck moisture rule not found in Florida notes."
+ },
+ {
+  "ref": "r1-r1-taker-05-26",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(b)(11)",
+  "note": "Steep roofs: guardrails with toeboards, nets or PFAS only."
+ },
+ {
+  "ref": "r1-taker-59-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116/R159 reroof notes",
+  "note": "Second-layer shingle life claim not found in notes."
+ },
+ {
+  "ref": "r1-taker-13-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.102(a),(b)",
+  "note": "1926.102 has no secondary-protector rule; Z87.1 not readable."
+ },
+ {
+  "ref": "r1-r1-taker-04-45",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R46 1926.1101(g)(8)(ii); (o) competent person",
+  "note": "Suspected ACM stays undisturbed until assessed by competent person."
+ },
+ {
+  "ref": "r1-r1-taker-36-45",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.355-356 sealant notes",
+  "note": "25% movement class not found in notes."
+ },
+ {
+  "ref": "r1-r1-taker-04-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src grep sharp edge, glove: none",
+  "note": "No specific OSHA or book rule on sheet metal gloves found."
+ },
+ {
+  "ref": "r1-r1-taker-41-47",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpart M App. B",
+  "note": "App. B wood, pipe, steel posts max 8 ft o.c.; (b) sets heights, strength."
+ },
+ {
+  "ref": "r1-r1-taker-47-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "no thermal mass content in notes",
+  "note": "Hot-dry climate masonry is an energy code topic, not roofing books."
+ },
+ {
+  "ref": "r1-r1-taker-46-19",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95 SMACNA notes; grep pattern development",
+  "note": "Parallel line development not found in notes."
+ },
+ {
+  "ref": "r1-r1-taker-52-12",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.1.1 underlayment table",
+  "note": "FBC also sets 2:12 to 4:12 double-layer underlayment; in scope."
+ },
+ {
+  "ref": "r1-taker-62-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R200 notes; grep ceiling joist: none",
+  "note": "3 in ceiling joist lap not found in Florida notes."
+ },
+ {
+  "ref": "r1-r1-taker-16-040",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1504.3.1 (FM 4474, UL 580, UL 1897)",
+  "note": "Uplift tests for membrane and metal panel roofs.",
+  "corrected_fact": "FBC 1504.3.1: membrane and metal panel roofs are uplift tested to FM 4474, UL 580 or UL 1897."
+ },
+ {
+  "ref": "r1-r1-taker-45-41",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95 SMACNA, R160 notes; grep loose lock",
+  "note": "Loose-lock seam not found in notes."
+ },
+ {
+  "ref": "r1-r1-taker-41-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.20(b)(1)-(2)",
+  "note": "Employer runs program with frequent inspections by competent persons.",
+  "corrected_fact": "The employer must start and keep safety programs with frequent job-site inspections by competent persons [1926.20(b)]."
+ },
+ {
+  "ref": "r1-r1-taker-42-30",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.355-356 polysulfide caulk",
+  "note": "Primer and 12.5% movement not found in notes."
+ }
+]

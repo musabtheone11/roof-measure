@@ -1,0 +1,217 @@
+{
+ "1": {
+  "answer": "B: To control heat loss or heat gain, limit condensation, and protect...",
+  "basis": "guess",
+  "loc": "ch5 Insulation (silent on pipe)"
+ },
+ "2": {
+  "answer": "A: On the warm (outer) side of the insulation, continuously sealed",
+  "basis": "guess",
+  "loc": "ch5 Vapor and air retarders (roof only)"
+ },
+ "3": {
+  "answer": "B: All-service jacket",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "4": {
+  "answer": "B: A self-sealing lap that closes the longitudinal jacket joint",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "5": {
+  "answer": "C: Calcium silicate pipe and block insulation",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "6": {
+  "answer": "B: Flexible elastomeric (closed-cell rubber) pipe insulation",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "7": {
+  "answer": "B: Fitting insulation must provide thermal performance equal to the...",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "8": {
+  "answer": "B: Replace the crushed section with a high-compressive insert and a...",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "9": {
+  "answer": "B: Flame spread not more than 25 and smoke-developed not more than 450",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "10": {
+  "answer": "B: A weather barrier or breather jacket that sheds rain but allows...",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "11": {
+  "answer": "B: Allow the insulation to dry and replace any water-damaged sections...",
+  "basis": "reasoned",
+  "loc": "ch15 HVHZ insulation must be dry; ch5 wet insulation found by IR survey"
+ },
+ "12": {
+  "answer": "C: Insulating hydronic heating pipe and HVAC supply duct",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "13": {
+  "answer": "C: 2.22 square feet per linear foot",
+  "basis": "reasoned",
+  "loc": "arithmetic: OD 4.5+2x2=8.5 in, x3.14 /12"
+ },
+ "14": {
+  "answer": "C: R-8.0",
+  "basis": "guess",
+  "loc": "ch5 Insulation (no k formula)"
+ },
+ "15": {
+  "answer": "C: 1.50 inches",
+  "basis": "reasoned",
+  "loc": "R=t/k given in question: 6 x 0.24=1.44, next size 1.50"
+ },
+ "16": {
+  "answer": "C: 600 Btu/h",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "17": {
+  "answer": "A: To block longitudinal moisture migration so one damaged section...",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "18": {
+  "answer": "B: A high-compressive insulation insert or manufactured thermal...",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "19": {
+  "answer": "A: Longitudinal and circumferential laps of at least 2 inches,...",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "20": {
+  "answer": "B: Stagger (break) longitudinal and circumferential joints between...",
+  "basis": "reasoned",
+  "loc": "ch5 Insulation: 2+ layers, joints offset"
+ },
+ "21": {
+  "answer": "C: On the warm side of the insulation, typically on or just above the...",
+  "basis": "sheet",
+  "loc": "ch5 Vapor and air retarders; assembly bottom up"
+ },
+ "22": {
+  "answer": "A: To provide a stable, puncture-resistant substrate for adhesion and...",
+  "basis": "reasoned",
+  "loc": "ch5 Insulation: cover board prevents crushing; ch8 cover board"
+ },
+ "23": {
+  "answer": "D: Install tapered insulation (or a structural slope) that produces...",
+  "basis": "sheet",
+  "loc": "ch5 Drainage and slope: 4 ways to slope, 1/4:12"
+ },
+ "24": {
+  "answer": "C: The top flanges of the deck, in the pattern required by the tested...",
+  "basis": "reasoned",
+  "loc": "ch5 Decks: fasten per uplift listing, edges bearing on flanges"
+ },
+ "25": {
+  "answer": "A: Confirm the deck is sufficiently dry, clean, and primed if the...",
+  "basis": "reasoned",
+  "loc": "ch5 Decks: concrete nonnailable, max 75% RH"
+ },
+ "26": {
+  "answer": "D: 47 squares",
+  "basis": "sheet",
+  "loc": "ch1 step by step: 4216 sq ft x 1.10 = 46.4, round up to 47"
+ },
+ "27": {
+  "answer": "B: Nailable decks (wood sheathing, nailable lightweight concrete,...",
+  "basis": "sheet",
+  "loc": "ch5 Decks: nonnailable vs nailable"
+ },
+ "28": {
+  "answer": "A: Inadequate slope to drain, blocked drains, or missing crickets on...",
+  "basis": "reasoned",
+  "loc": "ch5 Drainage: no ponding after 48 hr; crickets on high side of curbs"
+ },
+ "29": {
+  "answer": "B: Mechanically fastened or adhered to the deck (or to a...",
+  "basis": "reasoned",
+  "loc": "ch5 Insulation: fasten first layer per listing"
+ },
+ "30": {
+  "answer": "B: Remove wet insulation and wet substrate materials and replace them...",
+  "basis": "reasoned",
+  "loc": "ch5 Inspection and moisture surveys; HVHZ dry insulation"
+ },
+ "31": {
+  "answer": "B: With tapered insulation, sloped fill, or a sloped structural deck",
+  "basis": "sheet",
+  "loc": "ch5 Drainage and slope: ways to create slope"
+ },
+ "32": {
+  "answer": "B: To restrict the movement of water vapor from the building interior...",
+  "basis": "sheet",
+  "loc": "ch5 Vapor and air retarders: retarder slows diffusion"
+ },
+ "33": {
+  "answer": "A: Thermal resistance to conductive heat flow",
+  "basis": "reasoned",
+  "loc": "ch5 Insulation: R higher is better, R=1/U"
+ },
+ "34": {
+  "answer": "B: U-factor equals 1 divided by R-value",
+  "basis": "sheet",
+  "loc": "ch5 Insulation: R=1/U"
+ },
+ "35": {
+  "answer": "B: Reduced effective R-value",
+  "basis": "reasoned",
+  "loc": "ch5 Insulation: R scales with thickness"
+ },
+ "36": {
+  "answer": "B: Gaps, compression, voids, and air leakage can reduce installed...",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "37": {
+  "answer": "A: R = thickness / k (in consistent units)",
+  "basis": "guess",
+  "loc": "ch5 Insulation (no k formula)"
+ },
+ "38": {
+  "answer": "C: R-13, the typical value of a 3.5-inch fiberglass batt",
+  "basis": "sheet",
+  "loc": "ch5 Insulation: 3.5 in batt = R-13"
+ },
+ "39": {
+  "answer": "B: Yes,",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "40": {
+  "answer": "C: 100 square feet",
+  "basis": "sheet",
+  "loc": "ch1 step by step: square = 100 sq ft"
+ },
+ "42": {
+  "answer": "B: 13.4 squares",
+  "basis": "sheet",
+  "loc": "ch1 step by step: 1200 x 1.118 = 13.42 squares"
+ },
+ "43": {
+  "answer": "C: 2,683 square feet",
+  "basis": "sheet",
+  "loc": "ch1 slope factors: 6:12 = 1.118"
+ },
+ "44": {
+  "answer": "B: 20 squares",
+  "basis": "sheet",
+  "loc": "ch1: square = 100 sq ft"
+ }
+}

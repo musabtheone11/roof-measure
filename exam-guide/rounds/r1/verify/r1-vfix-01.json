@@ -1,0 +1,323 @@
+[
+ {
+  "ref": "r1-taker-39-42",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.352(e); 1910.252(a)(2)(iii)(A)",
+  "note": "1926.352(e) says sufficient period, no minutes; half hour is 1910.252 general industry. CERTA 2 hr not checked."
+ },
+ {
+  "ref": "r1-r1-taker-64-25",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.9.3; R159 p.63 drip edge",
+  "note": "No 45 degree bend found. FBC: eave drip edge extends 1/2 in below sheathing, 2 in onto roof."
+ },
+ {
+  "ref": "r1-r1-taker-36-30",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.4.2 item 3",
+  "note": "Key wrong: FBC standing seam minimum is 1/4:12; 3:12 is lapped nonsoldered without sealant. Florida_rule cited wrong sections.",
+  "corrected_fact": "FBC 1507.4.2: standing-seam metal panels minimum slope 1/4:12; lapped nonsoldered seams without lap sealant 3:12."
+ },
+ {
+  "ref": "r1-r1-taker-43-42",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p.357 Backer Rods (tabs sheet heading only)",
+  "note": "Book page exists but its rule text is not in readable notes; key-only support."
+ },
+ {
+  "ref": "r1-taker-25-19",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.338-342 R-value tables; R200 ch.15",
+  "note": "Wall batt takeoff method not found in books or FBC roofing."
+ },
+ {
+  "ref": "r1-r1-taker-46-21",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R158 p.98; R160 p.239 acid flux",
+  "note": "Books support right flux and neutralizing flux right after; cleaning/oxide role not stated.",
+  "corrected_fact": "Use the proper flux; neutralize or remove flux residue right after soldering (lead, stainless, zinc)."
+ },
+ {
+  "ref": "r1-taker-62-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "up.codes FBC Residential 2023 Table R802.4(1)",
+  "note": "Florida ceiling joist span tables are Reserved; not in Walker's notes either."
+ },
+ {
+  "ref": "r1-r1-taker-16-033",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.1 Scope",
+  "note": "Supported by 1507.1 (manufacturer's instructions), not 1507.2.7, which is fastener count.",
+  "corrected_fact": "Roof coverings go on per FBC 1507 and the manufacturer's instructions (1507.1); 1507.2.7 sets four nails per strip shingle."
+ },
+ {
+  "ref": "r1-r1-taker-26-12",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R160 p.42 oil canning; FBC 1507.4.3",
+  "note": "Gauge choice rule not found; NRCA says oil canning is cosmetic only."
+ },
+ {
+  "ref": "r1-taker-10-21",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.35(b) and (c)",
+  "note": "Matches six plan elements plus alarm system; also contact names."
+ },
+ {
+  "ref": "r1-r1-taker-48-58",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "explained_study_guide math: circle = pi r^2",
+  "note": "Correct if 20 in is diameter: 3.1416 x 10 x 10 = 314.16 sq in."
+ },
+ {
+  "ref": "r1-r1-taker-54-58",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.35; osha.gov blocked (403)",
+  "note": "No readable source states call 911 as rescue first step."
+ },
+ {
+  "ref": "r1-r1-taker-46-16",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R160, R95 notes; source_index",
+  "note": "Pattern development methods not found in book notes."
+ },
+ {
+  "ref": "r1-r1-taker-54-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153(c),(d) and App. B",
+  "note": "Silicosis and lung cancer listed; engineering and work practice controls first, respirators supplement."
+ },
+ {
+  "ref": "r1-r1-taker-55-43",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.751 defs; 1926.500(b) PFAS def",
+  "note": "Restraint defined in 1926.751 (steel erection), not 1926.500(b); arrest in 1926.500(b)."
+ },
+ {
+  "ref": "r1-r1-taker-08-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.153; R46 notes",
+  "note": "Soapy water leak test not in 1926.153 or book notes."
+ },
+ {
+  "ref": "r1-r1-taker-28-38",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R160, R95, R158 notes",
+  "note": "Bend allowance not found in any book note."
+ },
+ {
+  "ref": "r1-taker-39-25",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.1200 App. C",
+  "note": "Black symbol on white background, red square frame set on a point."
+ },
+ {
+  "ref": "r1-taker-10-26",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1904.39(a)(1)",
+  "note": "8 hour fatality report confirmed; willful label not supported by the rule.",
+  "corrected_fact": "Report a work-related death to OSHA within 8 hours (1904.39); failing to report risks citation and penalty."
+ },
+ {
+  "ref": "r1-taker-39-06",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA FOM ch. 2 Table 2-1 (via search results)",
+  "note": "Order matches; it is FOM chapter 2, not 3. osha.gov blocked for direct read."
+ },
+ {
+  "ref": "r1-taker-61-23",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p.122 roll roofing types",
+  "note": "RC&E lists modified bitumen asphalt (MBA) as a roll roofing type; flexibility claim not found."
+ },
+ {
+  "ref": "r1-r1-taker-15-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R46 notes; source_index",
+  "note": "California agencies only; not in Florida books or federal OSHA."
+ },
+ {
+  "ref": "r1-r1-taker-04-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index; no Louisiana rule in books",
+  "note": "Louisiana licensing rule; not answerable from Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-55-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes; osha.gov blocked (403)",
+  "note": "Attic hazard list not found in readable sources."
+ },
+ {
+  "ref": "r1-r1-taker-55-35",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA Top 10 page via search results",
+  "note": "1926.501 fall protection general is the top cited standard, 15 straight years."
+ },
+ {
+  "ref": "r1-r1-taker-47-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p.239 metal fasteners as thermal bridges",
+  "note": "Thermal bridge concept supported; wood stud example is general physics."
+ },
+ {
+  "ref": "r1-taker-10-28",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR Part 1926; osha.gov blocked (403)",
+  "note": "Prevention through design not found in books or regulations."
+ },
+ {
+  "ref": "r1-r1-taker-41-09",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153 App. B",
+  "note": "Silicosis, lung cancer, COPD, kidney disease listed."
+ },
+ {
+  "ref": "r1-r1-taker-35-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p.353 vapor barrier perms",
+  "note": "Book gives polyethylene .02 to .08 only; foil, paint, gypsum values not found."
+ },
+ {
+  "ref": "r1-taker-25-15",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 pp.132-133 thermal terms k, C, R",
+  "note": "Book defines k, C, R; R = thickness / k follows."
+ },
+ {
+  "ref": "r1-r1-taker-35-41",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R160 p.246; FBC notes",
+  "note": "Only attic 1:150 found; crawl space rule not in books."
+ },
+ {
+  "ref": "r1-r1-taker-37-08",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153 Table 1",
+  "note": "Table 1: dust collector 99% or greater filter efficiency and filter-cleaning mechanism; hose tips unchecked.",
+  "corrected_fact": "1926.1153 Table 1 dust collectors need filters of 99% or greater efficiency and a filter-cleaning mechanism."
+ },
+ {
+  "ref": "r1-r1-taker-58-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.250, 1926.251",
+  "note": "No lifting-evenly rule found; 1926.250(a)(1) covers stored material only."
+ },
+ {
+  "ref": "r1-r1-taker-43-34",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.8.5; R116 p.152",
+  "note": "FBC requires naturally durable wood for wood shingles; RC&E covers red cedar."
+ },
+ {
+  "ref": "r1-taker-34-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4 notes, no flash rust entry",
+  "note": "Industrial blast-cleaning coating topic; not in the 11 books."
+ },
+ {
+  "ref": "r1-taker-38-01",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 p.498 hip roof; R116 notes",
+  "note": "Plane counts by roof type not found in books."
+ },
+ {
+  "ref": "r1-r1-taker-55-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov heat pages via search results",
+  "note": "Water, rest, shade, training supported. OSHA lists schedule changes as a control, so night work claim wrong.",
+  "corrected_fact": "Heat illness: train on symptoms, give water, rest and shade, acclimatize new workers; schedule changes also help."
+ },
+ {
+  "ref": "r1-taker-39-09",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.28(b)(1)(i)",
+  "note": "General industry 4 ft confirmed; construction 6 ft per 1926.501(b)(1)."
+ },
+ {
+  "ref": "r1-r1-taker-58-16",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.251(a)(1)",
+  "note": "Rule: inspect prior to use on each shift; key 'before each use' is close enough."
+ },
+ {
+  "ref": "r1-r1-taker-08-17",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 1926.150-153 notes; R157 notes",
+  "note": "Kettle lid placement and stirring rule not found."
+ },
+ {
+  "ref": "r1-taker-25-54",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 roofing tabs; source_index",
+  "note": "Concrete mix water not in roofing tabs; roof fill only. Full Walker's concrete chapters unchecked."
+ },
+ {
+  "ref": "r1-r1-taker-63-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159/steep-slope notes; R116 p.152",
+  "note": "Slope and downspout durability claim not found."
+ },
+ {
+  "ref": "r1-r1-taker-15-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp.18-20 symbols (electrical only)",
+  "note": "Roof drain plan symbol not found."
+ },
+ {
+  "ref": "r1-taker-62-28",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp.377-380 light gage framing",
+  "note": "Straightness requirement not found."
+ },
+ {
+  "ref": "r1-taker-57-44",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R116 notes",
+  "note": "Sprocket not found in any book note."
+ }
+]

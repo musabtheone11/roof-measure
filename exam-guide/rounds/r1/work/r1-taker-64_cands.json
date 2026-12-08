@@ -1,0 +1,481 @@
+[
+ {
+  "n": 91,
+  "q": "Which membrane is known to shatter in cold weather?",
+  "choices": [
+   "PVC",
+   "Mod bit",
+   "Unprotected roll roofing",
+   "EPDM"
+  ],
+  "seen_ratio": 0.87,
+  "seen": true
+ },
+ {
+  "n": 92,
+  "q": "What causes wrinkling and tautness of a membrane at wall intersections?",
+  "choices": [
+   "Improper base flashing",
+   "Membrane shrinkage",
+   "Deck movement relative to wall",
+   "Fascia securement"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 93,
+  "q": "Thermoplastic single-ply has a minimum design slope of 1/4 in 12. True or false?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 94,
+  "q": "Why should metal valley flashings be no longer than 10 ft?",
+  "choices": [
+   "Expansion and contraction buckling",
+   "Looks",
+   "Metal too expansive",
+   "Handling"
+  ],
+  "seen_ratio": 0.372,
+  "seen": false
+ },
+ {
+  "n": 95,
+  "q": "Why do shingle valley flashings widen toward the bottom?",
+  "choices": [
+   "Looks",
+   "Easier shingle install",
+   "Nailing pattern",
+   "More water accumulates"
+  ],
+  "seen_ratio": 0.455,
+  "seen": false
+ },
+ {
+  "n": 96,
+  "q": "Which valley flashing material is NOT common?",
+  "choices": [
+   "Galvanized steel",
+   "Aluminum",
+   "Roll roofing",
+   "Brass"
+  ],
+  "seen_ratio": 0.506,
+  "seen": false
+ },
+ {
+  "n": 97,
+  "q": "With no ponding now, what clues show past ponding?",
+  "choices": [
+   "Algae and vegetation",
+   "Dirt, algae and vegetation",
+   "Dirt and vegetation",
+   "Dirt and algae"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 98,
+  "q": "On a skylight curb, does the frame go over or under the base flashing?",
+  "choices": [
+   "Frame over base flashing",
+   "Base flashing up the sides",
+   "Both",
+   "Neither"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 99,
+  "q": "How can modified bitumen be told apart from roll roofing?",
+  "choices": [
+   "Roll 39 in, mod bit 36 in",
+   "Mod bit more brittle",
+   "Roll used for flashings",
+   "Roll not used for flashings, mod bit flexible, mod bit sheets 39 in wide, roll 36 in"
+  ],
+  "seen_ratio": 0.315,
+  "seen": false
+ },
+ {
+  "n": 100,
+  "q": "Flat roofing systems must be what?",
+  "choices": [
+   "Shedding",
+   "Spalling",
+   "Watertight",
+   "Evaporating"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 101,
+  "q": "Which statement about dormer flashings is best?",
+  "choices": [
+   "Gable dormer is a valley",
+   "Siding cannot be valley flashing",
+   "Complex",
+   "Should not have step flashing"
+  ],
+  "seen_ratio": 0.409,
+  "seen": false
+ },
+ {
+  "n": 102,
+  "q": "What is a scupper?",
+  "choices": [
+   "Gravel stop",
+   "Roof to wall flashing",
+   "Flood coat movement",
+   "Roof drain opening through a wall"
+  ],
+  "seen_ratio": 0.703,
+  "seen": false
+ },
+ {
+  "n": 103,
+  "q": "What is a parapet wall?",
+  "choices": [
+   "Dormer sidewall",
+   "Skylight curb wall",
+   "Perimeter wall extending above the roofline",
+   "Interior wall meeting flat roof"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 104,
+  "q": "Wood roof decks may do all of these EXCEPT which?",
+  "choices": [
+   "Protect from UV",
+   "Protect from mechanical damage",
+   "Make inspection and repair harder",
+   "Protect from condensation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 105,
+  "q": "A pitch pocket is most likely used at what?",
+  "choices": [
+   "Skylight",
+   "Chimney",
+   "Plumbing stack",
+   "Antenna base"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 106,
+  "q": "Which cedar shingle roof is most rot resistant?",
+  "choices": [
+   "North exposure, 5 in 12",
+   "Shaded south, 4 in 12",
+   "Low slope",
+   "12 in 12"
+  ],
+  "seen_ratio": 0.391,
+  "seen": false
+ },
+ {
+  "n": 107,
+  "q": "Typical roll roofing open valley build?",
+  "choices": [
+   "2 layers, 18 in and 36 in",
+   "2 layers each 18 in",
+   "2 layers 12 in and 18 in",
+   "3 layers each 18 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 108,
+  "q": "What is the critical check on a closed valley?",
+  "choices": [
+   "Points have been cut",
+   "Valley widens down",
+   "Lift shingles for roll roofing",
+   "Metal valley not over 10 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 110,
+  "q": "What causes a plumbing stack flange to pull away?",
+  "choices": [
+   "Structural settlement",
+   "Stack settlement",
+   "Too many nails",
+   "Incompatible flashing materials"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 111,
+  "q": "How high should counter flashing on wood siding extend above the roof?",
+  "choices": [
+   "Under 1 in",
+   "1 to 2 in",
+   "2 to 3 in",
+   "3 to 4 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 112,
+  "q": "Ridge flashings can also act as what?",
+  "choices": [
+   "Venting systems",
+   "Rain gutters",
+   "Lightning protection",
+   "Structural braces"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 113,
+  "q": "What is the preferred valley flashing material?",
+  "choices": [
+   "Metal",
+   "Heavy felts",
+   "Ice and water shield",
+   "Roll roofing"
+  ],
+  "seen_ratio": 0.353,
+  "seen": false
+ },
+ {
+  "n": 114,
+  "q": "Which part of chimney flashing is most prone to leaking?",
+  "choices": [
+   "Through the ridge",
+   "Next to gutters",
+   "Facing the high side of the roof",
+   "Facing east"
+  ],
+  "seen_ratio": 0.41,
+  "seen": false
+ },
+ {
+  "n": 115,
+  "q": "Where flashings typically are located?",
+  "choices": [
+   "Valleys",
+   "Roof penetrations",
+   "Material intersections",
+   "All of the above"
+  ],
+  "seen_ratio": 0.342,
+  "seen": false
+ },
+ {
+  "n": 116,
+  "q": "Which is NOT a cause of mechanical skylight damage?",
+  "choices": [
+   "Animals",
+   "Re-roofing",
+   "Building shifting",
+   "Snow and ice removal"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 117,
+  "q": "A good skylight inspection does NOT include which?",
+  "choices": [
+   "Looking from inside",
+   "Looking at flashings",
+   "Standing on the glazing",
+   "Tapping glazing"
+  ],
+  "seen_ratio": 0.288,
+  "seen": false
+ },
+ {
+  "n": 118,
+  "q": "Which describes drip edge flashing?",
+  "choices": [
+   "Over eave protection",
+   "Over starter strip",
+   "Bottom edge between gutter and fascia",
+   "45 degree bend in bottom half inch"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 119,
+  "q": "A drip edge that sits proud of the sheathing may do what?",
+  "choices": [
+   "Prevent ice dams",
+   "Show two roof layers",
+   "Only on wood roofs",
+   "Trap water like a dam"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 120,
+  "q": "Which does a shed dormer never have?",
+  "choices": [
+   "Base flashings",
+   "Counter flashings",
+   "Roof intersections with walls above",
+   "Valley flashings"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 201,
+  "q": "Ridge board size relative to rafters?",
+  "choices": [
+   "Same size",
+   "1 in bigger",
+   "2 in bigger",
+   "Same size as rafter end cut"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 202,
+  "q": "Base flashing must be corrosion resistant metal at least 0.019 in thick. True or false?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 203,
+  "q": "Base flashing against a vertical sidewall must be continuous. True or false?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 204,
+  "q": "Drip edge is required at eaves and gables of shingle roofs. True or false?",
+  "choices": [],
+  "seen_ratio": 0.443,
+  "seen": false
+ },
+ {
+  "n": 205,
+  "q": "How to tell an attic roof leak from condensation?",
+  "choices": [
+   "Leaks are uniform",
+   "Leaks are seasonal",
+   "Condensation is uniform and widespread, leaks run down slope by gravity",
+   "Condensation smells"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 206,
+  "q": "How far must a chimney extend above the roof?",
+  "choices": [
+   "3 ft min, 3 ft above within 10 ft",
+   "3 ft min, 2 ft above within 15 ft",
+   "3 ft min, 2 ft above within 10 ft",
+   "2 ft min, 3 ft above within 10 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 207,
+  "q": "Exterior walls must provide a weather resistant exterior wall envelope. True or false?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 208,
+  "q": "Minimum paper lap over exterior wall framing, horizontal and vertical?",
+  "choices": [
+   "2 in and 4 in",
+   "2 in and 6 in",
+   "1 in and 4 in",
+   "3 in and 6 in"
+  ],
+  "seen_ratio": 0.44,
+  "seen": false
+ },
+ {
+  "n": 209,
+  "q": "Is a vapor barrier protection against air movement moisture?",
+  "choices": [
+   "Yes",
+   "No, only vapor diffusion"
+  ],
+  "seen_ratio": 0.291,
+  "seen": false
+ },
+ {
+  "n": 210,
+  "q": "Which way should insulation vapor barrier face?",
+  "choices": [
+   "Unconditioned space",
+   "Unfaced",
+   "Conditioned space",
+   "Both b and c"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 211,
+  "q": "Wood rot is usually found near ground, dormers and board ends. True or false?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 212,
+  "q": "Truss bottom separating from the top of a corner wall is called what?",
+  "choices": [
+   "Cupping",
+   "Doming",
+   "Horizontal twisting",
+   "Horizontal shearing"
+  ],
+  "seen_ratio": 0.309,
+  "seen": false
+ },
+ {
+  "n": 213,
+  "q": "Max eave projection of a detached garage within 2 ft of a lot line?",
+  "choices": [
+   "4 in",
+   "6 in",
+   "8 in",
+   "12 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 214,
+  "q": "Insulation is required on the foundation ledge supporting masonry veneer. True or false?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

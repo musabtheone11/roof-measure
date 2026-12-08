@@ -1,0 +1,702 @@
+[
+ {
+  "n": 1,
+  "q": "Where do batten bars go in a mechanically attached EPDM system?",
+  "choices": [
+   "Every 2 ft",
+   "Perimeter only",
+   "Laps and intermediate rows per uplift design",
+   "Insulation joints only"
+  ],
+  "_set": "NRCA EPDM",
+  "seen_ratio": 0.417,
+  "seen": false,
+  "old": 1
+ },
+ {
+  "n": 2,
+  "q": "Minimum ballast weight for ballasted EPDM under standard conditions?",
+  "choices": [
+   "5 lb/sf",
+   "8 lb/sf",
+   "10 lb/sf",
+   "15 lb/sf"
+  ],
+  "_set": "NRCA EPDM",
+  "seen_ratio": 0.477,
+  "seen": false,
+  "old": 2
+ },
+ {
+  "n": 3,
+  "q": "Which ballast is specified for ballasted EPDM?",
+  "choices": [
+   "Crushed limestone screenings",
+   "Washed smooth river rock",
+   "Pea gravel and sand",
+   "Pavers only"
+  ],
+  "_set": "NRCA EPDM",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 3
+ },
+ {
+  "n": 4,
+  "q": "How does a good welded thermoplastic seam respond to probing?",
+  "choices": [
+   "Probe slides under",
+   "Probe tears edge",
+   "Probe cannot enter, small melt bead at edge",
+   "Probe goes 0.5 in"
+  ],
+  "_set": "NRCA Thermoplastic",
+  "seen_ratio": 0.122,
+  "seen": false,
+  "old": 4
+ },
+ {
+  "n": 5,
+  "q": "Purpose of a thermoplastic T-joint patch?",
+  "choices": [
+   "Reinforce flashing corner",
+   "Cover three-membrane junction of end and side lap",
+   "Anchor perimeter",
+   "Add center uplift resistance"
+  ],
+  "_set": "NRCA Thermoplastic",
+  "seen_ratio": 0.627,
+  "seen": false,
+  "old": 5
+ },
+ {
+  "n": 6,
+  "q": "Where do fasteners and plates go in a mechanically attached thermoplastic sheet?",
+  "choices": [
+   "Random field spacing",
+   "Along side laps, covered by overlapping sheet",
+   "Perimeter only",
+   "Insulation corners"
+  ],
+  "_set": "NRCA Thermoplastic",
+  "seen_ratio": 0.372,
+  "seen": false,
+  "old": 6
+ },
+ {
+  "n": 7,
+  "q": "What defines induction-welded attachment systems?",
+  "choices": [
+   "Heat-activated insulation adhesive",
+   "Fasteners through membrane then patched",
+   "Induction welder bonds membrane to plates beneath",
+   "Ballast over heated plates"
+  ],
+  "_set": "NRCA Thermoplastic",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 7
+ },
+ {
+  "n": 8,
+  "q": "Which Florida agency licenses certified roofing contractors?",
+  "choices": [
+   "DOT",
+   "DBPR through the CILB",
+   "Dept. of Health",
+   "Dept. of Revenue"
+  ],
+  "_set": "FL Roofing Contractor",
+  "seen_ratio": 0.404,
+  "seen": false,
+  "old": 8
+ },
+ {
+  "n": 9,
+  "q": "License designation for a Certified Roofing Contractor under Ch. 489?",
+  "choices": [
+   "CGC",
+   "CCC",
+   "CBC",
+   "CRC"
+  ],
+  "_set": "FL Roofing Contractor",
+  "seen_ratio": 0.378,
+  "seen": false,
+  "old": 9
+ },
+ {
+  "n": 10,
+  "q": "Minimum passing score per CCC exam portion?",
+  "choices": [
+   "60%",
+   "65%",
+   "70%",
+   "75%"
+  ],
+  "_set": "FL Roofing Contractor",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 10
+ },
+ {
+  "n": 11,
+  "q": "Difference between Certified and Registered roofing contractors?",
+  "choices": [
+   "Certified is one county",
+   "Registered is statewide",
+   "Certified is statewide, Registered is local",
+   "None"
+  ],
+  "_set": "FL Roofing Contractor",
+  "seen_ratio": 0.375,
+  "seen": false,
+  "old": 11
+ },
+ {
+  "n": 12,
+  "q": "Which roof system alternates bitumen with reinforcing felts?",
+  "choices": [
+   "Single-ply",
+   "Built-up roofing",
+   "Standing seam",
+   "Concrete tile"
+  ],
+  "_set": "FL Roofing Contractor",
+  "seen_ratio": 0.767,
+  "seen": false,
+  "old": 12
+ },
+ {
+  "n": 13,
+  "q": "OSHA fall protection height trigger for low-slope roofing?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "10 ft",
+   "15 ft"
+  ],
+  "_set": "FL Roofing Contractor",
+  "seen_ratio": 0.811,
+  "seen": false,
+  "old": 13
+ },
+ {
+  "n": 14,
+  "q": "Which modified bitumen type uses SBS modification?",
+  "choices": [
+   "APP",
+   "SBS",
+   "BUR",
+   "EPDM"
+  ],
+  "_set": "FL Roofing Contractor",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 14
+ },
+ {
+  "n": 15,
+  "q": "ASTM D6162 governs which product?",
+  "choices": [
+   "APP torch cap sheets",
+   "SBS sheets with combination reinforcement",
+   "APP granule cap sheets",
+   "SBS self-adhering base"
+  ],
+  "_set": "NRCA Mod Bit",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 15
+ },
+ {
+  "n": 16,
+  "q": "Certification expected before torch-applied modified bitumen work?",
+  "choices": [
+   "NRCA CertifiedPro",
+   "NRCA CERTA",
+   "OSHA 30-Hour",
+   "FM Approved Installer"
+  ],
+  "_set": "NRCA Mod Bit",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 16
+ },
+ {
+  "n": 17,
+  "q": "Minimum fire watch after torch work?",
+  "choices": [
+   "30 min",
+   "1 hour",
+   "2 hours",
+   "4 hours"
+  ],
+  "_set": "NRCA Mod Bit",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 17
+ },
+ {
+  "n": 18,
+  "q": "Granule surface typically on SBS or APP cap sheets?",
+  "choices": [
+   "Ceramic-coated mineral granules",
+   "Smooth bitumen",
+   "Sand film",
+   "Aluminum foil"
+  ],
+  "_set": "NRCA Mod Bit",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 18
+ },
+ {
+  "n": 19,
+  "q": "Minimum OSB decking thickness for asphalt shingles?",
+  "choices": [
+   "7/16 in span-rated",
+   "3/8 in",
+   "1/2 in",
+   "5/8 in"
+  ],
+  "_set": "NRCA Asphalt Shingle Installer",
+  "seen_ratio": 0.64,
+  "seen": false,
+  "old": 19
+ },
+ {
+  "n": 20,
+  "q": "ASTM standard for Type II (#30) felt?",
+  "choices": [
+   "D226",
+   "D1970",
+   "D4869",
+   "D6757"
+  ],
+  "_set": "NRCA Asphalt Shingle Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 20
+ },
+ {
+  "n": 21,
+  "q": "Where is ASTM D1970 ice-barrier required?",
+  "choices": [
+   "Eaves, valleys, penetrations",
+   "Ridge only",
+   "Whole deck",
+   "North slopes only"
+  ],
+  "_set": "NRCA Asphalt Shingle Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 21
+ },
+ {
+  "n": 22,
+  "q": "Drip edge sequence at the eave?",
+  "choices": [
+   "Under underlayment",
+   "Over underlayment",
+   "Over at eave and rake",
+   "Not required"
+  ],
+  "_set": "NRCA Asphalt Shingle Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 22
+ },
+ {
+  "n": 23,
+  "q": "Purpose of a starter strip?",
+  "choices": [
+   "Seal eave and back first course",
+   "Decoration",
+   "Ridge thickness",
+   "Replace drip edge"
+  ],
+  "_set": "NRCA Asphalt Shingle Installer",
+  "seen_ratio": 0.222,
+  "seen": false,
+  "old": 23
+ },
+ {
+  "n": 24,
+  "q": "Correct nail placement on 3-tab shingles?",
+  "choices": [
+   "Nail zone above adhesive, below cutouts",
+   "Top edge",
+   "1 in above butt",
+   "Through adhesive"
+  ],
+  "_set": "NRCA Asphalt Shingle Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 24
+ },
+ {
+  "n": 25,
+  "q": "Nails per shingle in 130+ mph wind?",
+  "choices": [
+   "6",
+   "4",
+   "2",
+   "8"
+  ],
+  "_set": "NRCA Asphalt Shingle Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 25
+ },
+ {
+  "n": 26,
+  "q": "Exposure for a 36-in 3-tab shingle?",
+  "choices": [
+   "5 in",
+   "6 in",
+   "4 in",
+   "7 in"
+  ],
+  "_set": "NRCA Asphalt Shingle Installer",
+  "seen_ratio": 0.743,
+  "seen": false,
+  "old": 26
+ },
+ {
+  "n": 27,
+  "q": "Minimum shingle joint offset between courses?",
+  "choices": [
+   "5 to 6 in",
+   "1 to 2 in",
+   "12 in",
+   "Full tab"
+  ],
+  "_set": "NRCA Asphalt Shingle Installer",
+  "seen_ratio": 0.774,
+  "seen": false,
+  "old": 27
+ },
+ {
+  "n": 28,
+  "q": "What do tile battens do?",
+  "choices": [
+   "Elevate tile for drainage and air",
+   "Needed only above 12:12",
+   "Replace underlayment",
+   "Mortar-set only"
+  ],
+  "_set": "NRCA Tile Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 29
+ },
+ {
+  "n": 29,
+  "q": "Primary mechanical attachment of tile?",
+  "choices": [
+   "Two nails through tile holes",
+   "Foam at three points",
+   "Mortar dabs",
+   "Head clip only"
+  ],
+  "_set": "NRCA Tile Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 30
+ },
+ {
+  "n": 30,
+  "q": "Purpose of polyurethane foam on tile?",
+  "choices": [
+   "Supplement fasteners for uplift",
+   "Replace underlayment",
+   "Stop ponding",
+   "Bond ridge mortar"
+  ],
+  "_set": "NRCA Tile Installer",
+  "seen_ratio": 0.846,
+  "seen": false,
+  "old": 31
+ },
+ {
+  "n": 31,
+  "q": "Typical concrete tile dead load?",
+  "choices": [
+   "9 to 12 psf",
+   "3 to 5 psf",
+   "15 to 20 psf",
+   "1 to 2 psf"
+  ],
+  "_set": "NRCA Tile Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 32
+ },
+ {
+  "n": 32,
+  "q": "Typical clay tile dead load?",
+  "choices": [
+   "7 to 10 psf",
+   "9 to 12 psf",
+   "2 to 4 psf",
+   "12 to 16 psf"
+  ],
+  "_set": "NRCA Tile Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 33
+ },
+ {
+  "n": 33,
+  "q": "What is a birdstop at the tile eave?",
+  "choices": [
+   "Eave closure sealing bottom-course gap, allowing drainage",
+   "Ridge nesting metal",
+   "Foam adhesive",
+   "Rake pest barrier"
+  ],
+  "_set": "NRCA Tile Installer",
+  "seen_ratio": 0.267,
+  "seen": false,
+  "old": 34
+ },
+ {
+  "n": 34,
+  "q": "Primary NRCA manual for architectural flashing?",
+  "choices": [
+   "Membrane Roof Systems",
+   "Architectural Metal Flashing",
+   "SMACNA HVAC",
+   "Metal Panel and SPF"
+  ],
+  "_set": "NRCA Metal Flashings Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 35
+ },
+ {
+  "n": 35,
+  "q": "Minimum copper flashing weight?",
+  "choices": [
+   "12 oz",
+   "16 oz",
+   "20 oz",
+   "24 oz"
+  ],
+  "_set": "NRCA Metal Flashings Installer",
+  "seen_ratio": 0.585,
+  "seen": false,
+  "old": 36
+ },
+ {
+  "n": 36,
+  "q": "Common aluminum flashing thickness?",
+  "choices": [
+   "0.019 in",
+   "0.032 in",
+   "0.050 in",
+   "0.125 in"
+  ],
+  "_set": "NRCA Metal Flashings Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 37
+ },
+ {
+  "n": 37,
+  "q": "Copper expansion per 100 ft per 100 F?",
+  "choices": [
+   "0.7 in",
+   "1.1 in",
+   "1.4 in",
+   "2.2 in"
+  ],
+  "_set": "NRCA Metal Flashings Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 38
+ },
+ {
+  "n": 38,
+  "q": "Aluminum expansion per 100 ft per 100 F?",
+  "choices": [
+   "0.9 in",
+   "1.1 in",
+   "1.4 in",
+   "1.8 in"
+  ],
+  "_set": "NRCA Metal Flashings Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 39
+ },
+ {
+  "n": 39,
+  "q": "Maximum copper cleat spacing?",
+  "choices": [
+   "6 in",
+   "12 in",
+   "24 in",
+   "36 in"
+  ],
+  "_set": "NRCA Metal Flashings Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 40
+ },
+ {
+  "n": 40,
+  "q": "Which edge treatment removes sharp edges?",
+  "choices": [
+   "Wire",
+   "Hemmed",
+   "Flanged",
+   "Notched"
+  ],
+  "_set": "NRCA Metal Flashings Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 41
+ },
+ {
+  "n": 41,
+  "q": "Which seam permits longitudinal movement?",
+  "choices": [
+   "Soldered lap",
+   "Loose-lock",
+   "Riveted butt",
+   "Caulked butt"
+  ],
+  "_set": "NRCA Metal Flashings Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 42
+ },
+ {
+  "n": 42,
+  "q": "Field tool for a 180 degree mechanical seam?",
+  "choices": [
+   "Crimping pliers",
+   "Power seamer",
+   "Hand roller",
+   "Brake"
+  ],
+  "_set": "NRCA Metal Panel Installer",
+  "seen_ratio": 0.795,
+  "seen": false,
+  "old": 43
+ },
+ {
+  "n": 43,
+  "q": "Purpose of a floating clip?",
+  "choices": [
+   "Shear strength",
+   "Movement without oil-canning",
+   "Stop lateral movement",
+   "Fewer fasteners"
+  ],
+  "_set": "NRCA Metal Panel Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 44
+ },
+ {
+  "n": 44,
+  "q": "Movement of 100 ft aluminum run, 100 F swing, coefficient 0.0000131?",
+  "choices": [
+   "0.79 in",
+   "1.57 in",
+   "0.39 in",
+   "3.14 in"
+  ],
+  "_set": "NRCA Metal Panel Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 45
+ },
+ {
+  "n": 45,
+  "q": "ASTM standard for panel air infiltration?",
+  "choices": [
+   "E1592",
+   "E283",
+   "E1646",
+   "E331"
+  ],
+  "_set": "NRCA Metal Panel Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 46
+ },
+ {
+  "n": 46,
+  "q": "Which test measures water penetration under static pressure?",
+  "choices": [
+   "E1646",
+   "E1592",
+   "E283",
+   "E1680"
+  ],
+  "_set": "NRCA Metal Panel Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 47
+ },
+ {
+  "n": 47,
+  "q": "Underlayment for high-temperature metal on solid deck?",
+  "choices": [
+   "Type I felt",
+   "D1970 SBS",
+   "High-temp self-adhering",
+   "Poly geotextile"
+  ],
+  "_set": "NRCA Metal Panel Installer",
+  "seen_ratio": 0.514,
+  "seen": false,
+  "old": 48
+ },
+ {
+  "n": 48,
+  "q": "Preferred cutting tool for metal shingles?",
+  "choices": [
+   "Abrasive disc",
+   "Aviation snips or nibblers",
+   "Reciprocating saw",
+   "Carbide saw"
+  ],
+  "_set": "NRCA Metal Shingle Installer",
+  "seen_ratio": 0.738,
+  "seen": false,
+  "old": 49
+ },
+ {
+  "n": 49,
+  "q": "What does UL 2218 Class 4 test?",
+  "choices": [
+   "1-in ball at 12 ft",
+   "2-in ball at 20 ft, no substrate cracking",
+   "1.75-in ball",
+   "Hail-proof coating"
+  ],
+  "_set": "NRCA Metal Shingle Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 50
+ },
+ {
+  "n": 50,
+  "q": "Underlayment for metal roofs over 180 F?",
+  "choices": [
+   "15-lb felt",
+   "Synthetic slip sheet",
+   "Self-adhering high-temp membrane",
+   "EPDM"
+  ],
+  "_set": "NRCA Metal Shingle Installer",
+  "seen_ratio": 0.0,
+  "seen": false,
+  "old": 51
+ }
+]

@@ -1,0 +1,576 @@
+[
+ {
+  "n": 1,
+  "q": "What SDS section contains information about a roofing material's health hazards?",
+  "choices": [
+   "Section 2 — Hazard Identification",
+   "Section 4 — First Aid Measures",
+   "Section 8 — Exposure Controls/Personal Protection",
+   "Section 11 — Toxicological Information"
+  ],
+  "src": "ca",
+  "src_n": 46,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "When removing an old roof that may contain asbestos, what California agency must be notified?",
+  "choices": [
+   "CSLB",
+   "Cal/OSHA and the local Air Quality Management District (AQMD)",
+   "The local fire department",
+   "The California Roofing Contractors Association"
+  ],
+  "src": "ca",
+  "src_n": 47,
+  "seen_ratio": 0.301,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What is a \"square\" in roofing measurement?",
+  "choices": [
+   "10 square feet",
+   "50 square feet",
+   "100 square feet",
+   "144 square feet"
+  ],
+  "src": "ca",
+  "src_n": 48,
+  "seen_ratio": 0.42,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "A roof measures 40 feet by 60 feet. How many squares of roofing material are needed?",
+  "choices": [
+   "20 squares",
+   "24 squares",
+   "28 squares",
+   "30 squares"
+  ],
+  "src": "ca",
+  "src_n": 49,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "What does a roof slope of 6:12 mean?",
+  "choices": [
+   "The roof rises 6 inches for every 12 feet of horizontal run",
+   "The roof rises 6 inches for every 12 inches of horizontal run",
+   "The roof has a 6% slope",
+   "The roof angle is 6 degrees from horizontal"
+  ],
+  "src": "ca",
+  "src_n": 50,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "What is the slope factor multiplier used to calculate the actual roof area for a 6:12 slope?",
+  "choices": [
+   "1.083",
+   "1.118",
+   "1.155",
+   "1.202"
+  ],
+  "src": "ca",
+  "src_n": 51,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "When reading architectural plans, which symbol typically represents a roof drain on a flat roof?",
+  "choices": [
+   "A triangle",
+   "A circle with crosshairs",
+   "A square with an X",
+   "A dashed line"
+  ],
+  "src": "ca",
+  "src_n": 52,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What is the typical waste factor added to a roofing material estimate for a hip roof?",
+  "choices": [
+   "5%",
+   "10-15%",
+   "15-20%",
+   "25-30%"
+  ],
+  "src": "ca",
+  "src_n": 53,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "What is the primary purpose of roof ventilation?",
+  "choices": [
+   "To increase attic temperature in winter",
+   "To remove moisture and heat from the attic space",
+   "To improve the fire rating of the roof assembly",
+   "To reduce the weight on the roof structure"
+  ],
+  "src": "ca",
+  "src_n": 54,
+  "seen_ratio": 0.495,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "What is the minimum net free ventilation area (NFVA) ratio required by the California Building Code for attic ventilation?",
+  "choices": [
+   "1:100 of the attic floor area",
+   "1:150 of the attic floor area",
+   "1:200 of the attic floor area",
+   "1:300 of the attic floor area"
+  ],
+  "src": "ca",
+  "src_n": 55,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Which type of roof vent is installed along the peak of the roof?",
+  "choices": [
+   "Soffit vent",
+   "Ridge vent",
+   "Turbine vent",
+   "Gable vent"
+  ],
+  "src": "ca",
+  "src_n": 56,
+  "seen_ratio": 0.331,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "What material is EPDM roofing membrane made from?",
+  "choices": [
+   "Polyvinyl chloride (PVC)",
+   "Thermoplastic polyolefin (TPO)",
+   "Synthetic rubber (ethylene propylene diene monomer)",
+   "Modified asphalt with fiberglass reinforcement"
+  ],
+  "src": "ca",
+  "src_n": 57,
+  "seen_ratio": 0.694,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "What is the most common cause of failure in single-ply membrane roofing systems?",
+  "choices": [
+   "UV degradation of the membrane surface",
+   "Seam failure due to improper welding or adhesion",
+   "Punctures from foot traffic",
+   "Wind uplift of the entire membrane"
+  ],
+  "src": "ca",
+  "src_n": 58,
+  "seen_ratio": 0.42,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What is ponding water on a flat roof defined as?",
+  "choices": [
+   "Any visible water after rainfall",
+   "Water that remains on the roof 24 hours after rainfall",
+   "Water that remains on the roof 48 hours after rainfall",
+   "Water that remains on the roof 72 hours after rainfall"
+  ],
+  "src": "ca",
+  "src_n": 59,
+  "seen_ratio": 0.452,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "What is the minimum slope recommended for positive drainage on a low-slope roof?",
+  "choices": [
+   "1/8 inch per foot",
+   "1/4 inch per foot",
+   "1/2 inch per foot",
+   "1 inch per foot"
+  ],
+  "src": "ca",
+  "src_n": 60,
+  "seen_ratio": 0.365,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What is the purpose of a roof cricket (saddle)?",
+  "choices": [
+   "To provide additional structural support at valleys",
+   "To divert water around a chimney or other roof penetration",
+   "To connect two different roof slopes",
+   "To ventilate the area behind a dormer"
+  ],
+  "src": "ca",
+  "src_n": 61,
+  "seen_ratio": 0.864,
+  "seen": true
+ },
+ {
+  "n": 17,
+  "q": "What width chimney requires a cricket per the California Building Code?",
+  "choices": [
+   "Greater than 12 inches",
+   "Greater than 24 inches",
+   "Greater than 30 inches",
+   "Greater than 36 inches"
+  ],
+  "src": "ca",
+  "src_n": 62,
+  "seen_ratio": 0.425,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What is the proper sequence for installing underlayment and drip edge on an asphalt shingle roof?",
+  "choices": [
+   "Drip edge on eaves first, then underlayment, then drip edge on rakes",
+   "Underlayment first everywhere, then drip edge on eaves and rakes",
+   "Drip edge on rakes first, then underlayment, then drip edge on eaves",
+   "Underlayment and drip edge are installed simultaneously"
+  ],
+  "src": "ca",
+  "src_n": 63,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What type of insulation is commonly used in a tapered system to create slope on a flat roof?",
+  "choices": [
+   "Fiberglass batts",
+   "Spray foam only",
+   "Polyisocyanurate (polyiso) rigid board",
+   "Cellulose blown-in"
+  ],
+  "src": "ca",
+  "src_n": 64,
+  "seen_ratio": 0.356,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "What is a scupper in roofing?",
+  "choices": [
+   "A type of roof vent",
+   "An opening in a parapet wall for roof drainage",
+   "A metal flashing around a pipe penetration",
+   "A waterproof coating applied to the roof deck"
+  ],
+  "src": "ca",
+  "src_n": 65,
+  "seen_ratio": 0.233,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "What is the purpose of a base sheet in a built-up or modified bitumen roofing system?",
+  "choices": [
+   "To provide the finished walking surface",
+   "To serve as the first layer that is mechanically fastened or adhered to the roof deck",
+   "To act as a vapor retarder only",
+   "To provide insulation value"
+  ],
+  "src": "ca",
+  "src_n": 66,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Which metal is most commonly used for residential roof flashing in California?",
+  "choices": [
+   "Copper",
+   "Lead",
+   "Galvanized steel",
+   "Stainless steel"
+  ],
+  "src": "ca",
+  "src_n": 67,
+  "seen_ratio": 0.397,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "When flashing a plumbing vent pipe through a shingle roof, which component is typically used?",
+  "choices": [
+   "Step flashing pieces",
+   "A lead or rubber pipe boot",
+   "Counter flashing only",
+   "A roof cricket"
+  ],
+  "src": "ca",
+  "src_n": 68,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What is the main benefit of using architectural (dimensional/laminated) shingles over three-tab shingles?",
+  "choices": [
+   "They are significantly lighter in weight",
+   "They provide a thicker, multi-dimensional appearance and improved wind resistance",
+   "They are less expensive to install",
+   "They require fewer nails per shingle"
+  ],
+  "src": "ca",
+  "src_n": 69,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "What is the purpose of a vapor retarder in a roofing assembly?",
+  "choices": [
+   "To prevent heat loss through the roof",
+   "To prevent moisture from migrating into the insulation and roof system from the building i",
+   "To stop wind-driven rain from entering the building",
+   "To provide fire resistance"
+  ],
+  "src": "ca",
+  "src_n": 70,
+  "seen_ratio": 0.529,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "What is a \"cold-applied\" roofing system?",
+  "choices": [
+   "A system designed for cold climates only",
+   "A system installed without the use of hot asphalt, torches, or heat",
+   "A system that uses refrigerated adhesives",
+   "A system with high reflectivity for cooling"
+  ],
+  "src": "ca",
+  "src_n": 71,
+  "seen_ratio": 0.429,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "What is the standard overlap for horizontal seams when installing synthetic roof underlayment?",
+  "choices": [
+   "2 inches",
+   "4 inches",
+   "6 inches",
+   "12 inches"
+  ],
+  "src": "ca",
+  "src_n": 72,
+  "seen_ratio": 0.242,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What type of roofing material has the longest expected service life?",
+  "choices": [
+   "Asphalt shingles (20-30 years)",
+   "Metal roofing (40-70 years)",
+   "Clay or concrete tile (50-100+ years)",
+   "Single-ply membrane (20-30 years)"
+  ],
+  "src": "ca",
+  "src_n": 81,
+  "seen_ratio": 0.429,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "What is the primary advantage of standing seam metal roofing over exposed fastener metal roofing?",
+  "choices": [
+   "Lower cost",
+   "Concealed fasteners eliminate potential leak points at screw holes",
+   "Lighter weight per square",
+   "Easier installation on low slopes"
+  ],
+  "src": "ca",
+  "src_n": 82,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What is the minimum recommended slope for a standing seam metal roof?",
+  "choices": [
+   "1/4:12",
+   "1/2:12",
+   "3:12",
+   "4:12"
+  ],
+  "src": "ca",
+  "src_n": 83,
+  "seen_ratio": 0.423,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "What is a \"roof square\" of clay tiles compared to asphalt shingles in terms of weight?",
+  "choices": [
+   "About the same weight (200-300 lbs)",
+   "Tiles are about twice as heavy (600-800 lbs vs. 200-350 lbs)",
+   "Tiles are about three times as heavy (900-1,200 lbs vs. 200-350 lbs)",
+   "Tiles are lighter than shingles"
+  ],
+  "src": "ca",
+  "src_n": 84,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "What is the purpose of a ballasted single-ply roofing system?",
+  "choices": [
+   "To provide additional insulation",
+   "To hold the membrane in place with heavy stone or pavers instead of adhesive or fasteners",
+   "To improve the fire rating of the membrane",
+   "To create a green (vegetated) roof"
+  ],
+  "src": "ca",
+  "src_n": 85,
+  "seen_ratio": 0.403,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "A roofing contractor discovers rotted roof decking during a re-roofing project. What should the contractor do?",
+  "choices": [
+   "Roof over the damaged area and note it in the warranty",
+   "Stop work and notify the property owner; prepare a change order for the additional work",
+   "Replace the decking without notifying the owner and add it to the final bill",
+   "Contact the building inspector before doing anything"
+  ],
+  "src": "ca",
+  "src_n": 89,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "A crew installs 72 squares in 288 labor-hours. What is actual labor productivity in labor-hours per square?",
+  "choices": [
+   "0.25",
+   "4",
+   "72",
+   "216"
+  ],
+  "src": "fl",
+  "src_n": 246,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Within what time must an employer report a work-related fatality to OSHA after learning of the reportable death?",
+  "choices": [
+   "8 hours",
+   "24 hours",
+   "3 calendar days",
+   "30 days"
+  ],
+  "src": "fl",
+  "src_n": 283,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Within what time must an employer report a qualifying work-related inpatient hospitalization to OSHA after learning of it?",
+  "choices": [
+   "8 hours",
+   "24 hours",
+   "7 days",
+   "At the end of the calendar year"
+  ],
+  "src": "fl",
+  "src_n": 284,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "During installation of a fully adhered single-ply membrane, what should the crew verify about bonding-adhesive application?",
+  "choices": [
+   "The approved adhesive, substrate, coverage rate, application pattern, flash time, and mati",
+   "A thicker uncontrolled coat is always better than the listed coverage",
+   "Adhesive can be omitted wherever the sheet appears flat",
+   "Any solvent can be mixed in when the pail becomes difficult to spread"
+  ],
+  "src": "fl",
+  "src_n": 289,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "When installing a cold-adhesive-applied modified-bitumen sheet, what indicates that the adhesive has been handled correctly before the sheet",
+  "choices": [
+   "Coverage, open time, and solvent flash-off follow the adhesive and membrane manufacturer's",
+   "The adhesive has formed deep puddles that will remain wet under the sheet",
+   "The adhesive has been spread over dust and loose granules to save cleaning time",
+   "The adhesive was diluted at the jobsite without written authorization"
+  ],
+  "src": "fl",
+  "src_n": 290,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "At an inside corner in modified-bitumen base flashing, why may the approved detail require a separate reinforcing piece?",
+  "choices": [
+   "To close the three-dimensional corner where cuts and folds can otherwise leave a fishmouth",
+   "To replace every field and flashing ply across the roof",
+   "To establish structural roof-deck capacity",
+   "To allow the counterflashing to terminate below the roof surface"
+  ],
+  "src": "fl",
+  "src_n": 291,
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "At a tile-roof valley, which installation concern is most important for preserving drainage?",
+  "choices": [
+   "Maintain the approved open or closed valley geometry, secure cut tiles, and keep mortar, f",
+   "Pack the valley solid with mortar so no water can move downslope",
+   "Leave every cut tile loose to permit adjustment during storms",
+   "Direct underlayment drainage beneath the valley metal"
+  ],
+  "src": "fl",
+  "src_n": 292,
+  "seen_ratio": 0.235,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "For an adhesive-set tile system, what controls the permitted size and placement of foam adhesive paddies?",
+  "choices": [
+   "The approved tile-system installation and design-pressure requirements for the tile and ro",
+   "One universal paddy centered under every tile regardless of tile profile or roof zone",
+   "The installer's estimate of contact after the tile has concealed the adhesive",
+   "The generic foam container coverage rate without the tile-system approval detail"
+  ],
+  "src": "fl",
+  "src_n": 293,
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

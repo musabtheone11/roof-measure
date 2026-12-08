@@ -1,0 +1,666 @@
+[
+ {
+  "n": 1,
+  "q": "Three key steps to prevent heat stroke: which of water, light clothing, dark clothing, rest, shade?",
+  "choices": [
+   "Water every 15 min",
+   "Light clothing",
+   "Dark clothing",
+   "Rest",
+   "Shade"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Main health hazard of silica exposure and best preventive measure?",
+  "choices": [
+   "Lung cancer",
+   "Exhaustion",
+   "Respirators",
+   "Sweeping",
+   "Engineering control"
+  ],
+  "seen_ratio": 0.361,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Right to Know regulation makes what information available to exposed employees?",
+  "choices": [
+   "Chemicals imported by employer",
+   "Hazardous chemicals present in workplace",
+   "Only large companies",
+   "Only construction"
+  ],
+  "seen_ratio": 0.147,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Crystalline silica is found in which construction materials?",
+  "choices": [
+   "Sand",
+   "Concrete",
+   "Brick",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "What serious disease results from respirable crystalline silica exposure?",
+  "choices": [
+   "Salmonella",
+   "Tombosis",
+   "Silicosis",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "How do you determine how much silica dust is at a worksite?",
+  "choices": [
+   "Sample air",
+   "Sample blood",
+   "Sample material",
+   "Sample water"
+  ],
+  "seen_ratio": 0.367,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Which best indicates respirable silica is too high under the OSHA silica standard?",
+  "choices": [
+   "Visible dust",
+   "Permissible exposure limit",
+   "Eye irritation",
+   "Difficult breathing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Silica PEL and action level in ug/m3 over 8 hours?",
+  "choices": [
+   "100 and 10",
+   "75 and 50",
+   "50 and 25",
+   "25 and 30"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Following Table 1 controls fully means employer need not comply with the silica PEL. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Wet methods on powered tools: water may come from pressurized portable supply or hose. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Manufacturer instructions for wet dust methods include which items?",
+  "choices": [
+   "Water flow rates",
+   "Frequency of changing water",
+   "Model specs incl. electrical fault protection",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Silica vacuum needs a HEPA filter at least 99.97 percent efficient. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Integrated water delivery and vacuum collection are engineering controls; housekeeping and training are workplace controls. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Which measure helps vacuum dust collection perform well?",
+  "choices": [
+   "Keep hose clear of kinks",
+   "Regular filter cleaning schedule",
+   "Maintain airflow at shroud and ducts",
+   "All of the above"
+  ],
+  "seen_ratio": 0.222,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Use compressed air instead of dry sweeping for silica housekeeping. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.397,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Table 1 respirator for silica must be NIOSH approved with APF of at least what?",
+  "choices": [
+   "10 or 25",
+   "35 or 50",
+   "75 or 100",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "When silica tasks require respirators, employees must do what?",
+  "choices": [
+   "Ensure proper fit",
+   "Use same make model size as fit tested",
+   "No facial hair",
+   "All of the above"
+  ],
+  "seen_ratio": 0.347,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "If employer skips Table 1 for silica, what must they do?",
+  "choices": [
+   "Use Hazard Communication",
+   "Use alternative exposure control approach",
+   "Collect objective data",
+   "None"
+  ],
+  "seen_ratio": 0.233,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "TWA silica of 40 ug/m3: does the standard apply?",
+  "choices": [
+   "No, below PEL",
+   "Yes, above AL of 25",
+   "Yes, above AL of 30",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Performance option of silica exposure assessment must be done when?",
+  "choices": [
+   "Before work begins",
+   "After first 8 hours",
+   "Weekly",
+   "Daily"
+  ],
+  "seen_ratio": 0.394,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Scheduled monitoring with initial results below action level: what follows?",
+  "choices": [
+   "Repeat in six months",
+   "Repeat in three months",
+   "Repeat end of shift",
+   "No more unless changes"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Silica reassessment is NOT required when?",
+  "choices": [
+   "Task moved indoor to outdoor or lower silica product",
+   "Task moved outdoor to indoor",
+   "Below PEL",
+   "Always required"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Employers must notify employees of silica assessment results within how long?",
+  "choices": [
+   "10 working days",
+   "5 working days",
+   "With respirators only",
+   "No requirement"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Silica notification above the PEL must describe corrective action. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Hierarchy of controls for silica: when may respirators be used?",
+  "choices": [
+   "Instead of controls",
+   "Not needed if controls implemented",
+   "Only in addition when controls cannot reach below PEL",
+   "Never allowed"
+  ],
+  "seen_ratio": 0.466,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Silica standard for abrasive blasting cross-references which OSHA standard?",
+  "choices": [
+   "Ventilation",
+   "Fall protection",
+   "Hazard Communication",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Silica standard 1926.1153 enforcement start date for construction?",
+  "choices": [
+   "Sept 23, 2017",
+   "June 23, 2018",
+   "2 years after",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Any material may be used to cover a hole during construction. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.219,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Roofers do not need OSHA Subpart M fall protection. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.479,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "A 2x12 may be used as a walkway over an excavation. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Anchorage choice does not matter as long as you are tied off. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.441,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Skylights are safe to sit on. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "How many points of contact are needed when climbing a ladder?",
+  "choices": [
+   "2",
+   "3",
+   "4"
+  ],
+  "seen_ratio": 0.355,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Top three construction fall hazard types?",
+  "choices": [
+   "Trenches, roofs, tree trimming",
+   "Piping, ladders, roofs",
+   "Tree trimming, trenches, ladders",
+   "Roofs, scaffolding, portable ladders"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Scaffold builders need fall protection at what height above lower level?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "10 ft",
+   "Never"
+  ],
+  "seen_ratio": 0.358,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Ladder top must extend how high above the landing?",
+  "choices": [
+   "1 ft",
+   "2 ft",
+   "3 ft",
+   "4 ft"
+  ],
+  "seen_ratio": 0.596,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "A personal fall arrest system consists of what?",
+  "choices": [
+   "Harness and lanyard",
+   "Anchorage and body belt",
+   "Anchorage, full body harness, lanyard or retractable",
+   "Anchorage, body belt, lanyard"
+  ],
+  "seen_ratio": 0.694,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "How many pounds per worker must an anchorage support?",
+  "choices": [
+   "5,000",
+   "3,000",
+   "2,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Do workers inspecting a roof before or after work need fall protection? True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.469,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "OSHA construction fall protection applies at what height in feet?",
+  "choices": [
+   "4",
+   "6",
+   "7.5",
+   "10"
+  ],
+  "seen_ratio": 0.367,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Scaffold fall protection is required above how many feet?",
+  "choices": [
+   "4",
+   "6",
+   "10",
+   "20"
+  ],
+  "seen_ratio": 0.365,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Where must the body harness attachment point be located under OSHA rules?",
+  "choices": [
+   "Wherever D-rings are",
+   "Waist front",
+   "Chest front",
+   "Center of back near shoulders"
+  ],
+  "seen_ratio": 0.338,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "What height must roofing warning lines be above the roof surface?",
+  "choices": [
+   "No limit",
+   "39 to 45 in",
+   "34 to 39 in",
+   "42 in"
+  ],
+  "seen_ratio": 0.443,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "What is the maximum number of workers one safety monitor may monitor?",
+  "choices": [
+   "No stated max",
+   "8",
+   "10",
+   "12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Anchors for personal fall arrest must support how many pounds per employee?",
+  "choices": [
+   "900",
+   "1,800",
+   "3,500",
+   "5,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Guardrails must withstand how many pounds applied within 2 inches of top edge?",
+  "choices": [
+   "200",
+   "500",
+   "1,000",
+   "5,000"
+  ],
+  "seen_ratio": 0.314,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "An unprotected side or edge lacks a wall or guardrail at least how many inches high?",
+  "choices": [
+   "34",
+   "36",
+   "39",
+   "42"
+  ],
+  "seen_ratio": 0.212,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "A safety monitor must be on the same working level as the workers. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "No mechanical equipment in areas with a safety monitor on low-slope roofing. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.112,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Ladder top must extend at least how far above upper landing?",
+  "choices": [
+   "1",
+   "3",
+   "4",
+   "5"
+  ],
+  "seen_ratio": 0.688,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "A crane hook may be a fall arrest anchor if what is true?",
+  "choices": [
+   "Qualified person finds 5,000 lb",
+   "Operator informed",
+   "No load suspended",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Residential written fall protection plan allowed when conventional fall protection does what?",
+  "choices": [
+   "Not possible or greater hazard",
+   "Too costly",
+   "Limits production",
+   "Not trained"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Where should anchors be placed to prevent swing falls?",
+  "choices": [
+   "As close as possible to worker",
+   "Directly above",
+   "30 degree angle",
+   "Immediately below"
+  ],
+  "seen_ratio": 0.618,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Roof hole covers must support how much load?",
+  "choices": [
+   "200 lb",
+   "500 lb",
+   "2 times imposed weight",
+   "10 times imposed weight"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "State-plan workers may follow federal or state fall rules, whichever is more protective. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "Ladders must not be used on slippery surfaces unless what?",
+  "choices": [
+   "Ladder not above landing",
+   "One hand on ladder",
+   "Level ground",
+   "Secured or slip-resistant feet"
+  ],
+  "seen_ratio": 0.474,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "OSHA construction rules give detailed rescue procedures after a fall arrest. True or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "First step in any rescue emergency?",
+  "choices": [
+   "Alert supervisor",
+   "Contact owner",
+   "Call 911",
+   "Call family"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

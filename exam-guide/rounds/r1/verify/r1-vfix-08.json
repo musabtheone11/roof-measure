@@ -1,0 +1,328 @@
+[
+ {
+  "ref": "r1-r1-taker-64-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 notes; SMACNA dormer pp. 4.26-4.34",
+  "note": "No book support; shed dormers do meet main roof and walls."
+ },
+ {
+  "ref": "r1-r1-taker-58-24",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "search: OSHA Focus Four struck-by material",
+  "note": "Struck-by = forcible contact or impact with object; osha.gov blocked, secondary sources.",
+  "corrected_fact": "Struck-by: injury from forcible contact or impact with a flying, falling, swinging or rolling object or equipment."
+ },
+ {
+  "ref": "r1-r1-taker-54-26",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.1153(d)(3)(ii)",
+  "note": "Blasting paragraph is (d)(3)(ii), not (f); it points to 1926.57.",
+  "corrected_fact": "Silica abrasive blasting: besides the silica rule, follow 1926.57 Ventilation [1926.1153(d)(3)(ii)]."
+ },
+ {
+  "ref": "r1-r1-taker-05-10",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "Walker's pp. 48-49 contracting definitions",
+  "note": "Walker's defines Liquidated Damages; answerable from R38."
+ },
+ {
+  "ref": "r1-taker-57-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 src all notes (knee wall)",
+  "note": "No knee wall definition found in Florida book notes or FBC sheet."
+ },
+ {
+  "ref": "r1-taker-40-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 R46 notes; osha.gov blocked",
+  "note": "Could not read NAHB/OSHA guide; no 1926 text found for this."
+ },
+ {
+  "ref": "r1-r1-taker-33-32",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "RAS 117 sec. 4.1 (FBC TP sheet)",
+  "note": "Fasteners penetrate steel deck top flange at least 1/2 in.",
+  "corrected_fact": "Fasten insulation to steel deck through the top flanges, at least 1/2 in penetration, per the tested pattern [RAS 117 4.1]."
+ },
+ {
+  "ref": "r1-taker-25-03",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Walker's p. 488",
+  "note": "Walker's: convection air movement, conduction through material, radiation from surface.",
+  "corrected_fact": "Heat moves three ways: conduction through a material, convection by air movement, radiation emitted from a surface [Walker's p. 488]."
+ },
+ {
+  "ref": "r1-taker-62-26",
+  "kind": "fix",
+  "verdict": "conflict",
+  "src_checked": "NRCA steep p. 31; FBC 2322.2.3",
+  "note": "NRCA wants 15/32 in at 16 in; HVHZ needs 19/32 in; 3/8 unsupported.",
+  "corrected_fact": "NRCA: at least 15/32 in (nominal 1/2) panels at 16 in rafters; HVHZ plywood at least 19/32 in."
+ },
+ {
+  "ref": "r1-r1-taker-47-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "SMACNA R95 sheet contents",
+  "note": "R95 is architectural sheet metal; HVAC duct ratios not covered."
+ },
+ {
+  "ref": "r1-r1-taker-17-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "task text; Florida books",
+  "note": "South Carolina rule; not a Florida trade topic."
+ },
+ {
+  "ref": "r1-r1-taker-41-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "OSHA NSC sheet, 1926 subparts",
+  "note": "No 1926 manual-lifting rule; general ergonomics advice."
+ },
+ {
+  "ref": "r1-r1-taker-04-42",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.300(b)(1),(b)(4)",
+  "note": "Point of operation must be guarded; guards required when tool designed for them."
+ },
+ {
+  "ref": "r1-r1-taker-53-06",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "arithmetic; Walker's pp. 30-34 profit",
+  "note": "80,000 / 0.80 = 100,000 checks out."
+ },
+ {
+  "ref": "r1-taker-59-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "NRCA steep wood shingle pages; RC&E sheet",
+  "note": "No grain-pattern statement found in the books' notes."
+ },
+ {
+  "ref": "r1-taker-23-34",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC Building 1804.4 (not fetched)",
+  "note": "FBC Building 1804.4 carries the same 6 in in 10 ft grading rule."
+ },
+ {
+  "ref": "r1-r1-taker-15-32",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Walker's p. 51 change orders",
+  "note": "Change orders modify work after the contract; get extra deck work in writing."
+ },
+ {
+  "ref": "r1-r1-taker-56-30",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(20)",
+  "note": "Prompt rescue rule confirmed; 'call 911 first' is not in the rule.",
+  "corrected_fact": "Employer must provide prompt rescue after a fall or assure workers can rescue themselves [1926.502(d)(20)]."
+ },
+ {
+  "ref": "r1-r1-taker-18-48",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.502(f), 1926.250(b)",
+  "note": "No 6 ft stockpile rule found; 6 ft is the warning line distance."
+ },
+ {
+  "ref": "r1-r1-taker-21-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC sheet 1507.2; SMACNA 6.28-6.31",
+  "note": "No Florida ice-barrier underlayment rule found; SMACNA only shows eave details."
+ },
+ {
+  "ref": "r1-r1-taker-20-04",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.2",
+  "note": "FBC also sets asphalt shingles at 2:12 minimum; answerable."
+ },
+ {
+  "ref": "r1-taker-61-10",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "SMACNA dormer 4.32; practice4 notes",
+  "note": "No book support found for this statement."
+ },
+ {
+  "ref": "r1-r1-taker-42-09",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E p. 355",
+  "note": "RC&E says a sealant is a lower grade; no service lives given."
+ },
+ {
+  "ref": "r1-r1-taker-08-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Walker's pp. 30-34, 48-49 notes",
+  "note": "Payroll tax law is business and law exam content."
+ },
+ {
+  "ref": "r1-r1-taker-56-24",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1423(j)",
+  "note": "Rule cites 1926.502(d)(15); operator must be on site and informed.",
+  "corrected_fact": "PFAS on crane hook only if qualified person finds it meets 1926.502(d)(15), operator on site and told, no load [1926.1423(j)]."
+ },
+ {
+  "ref": "r1-r1-taker-63-16",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.2, 1507.6.2",
+  "note": "Roll roofing 1:12 minimum; shingles 2:12; others steeper."
+ },
+ {
+  "ref": "r1-r1-taker-58-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "SMACNA sheet; OSHA NSC sheet",
+  "note": "No book support found; generic tool trivia."
+ },
+ {
+  "ref": "r1-r1-taker-37-07",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153(b) and Table 1",
+  "note": "HEPA 99.97% at 0.3 um; Table 1 collectors 99% or greater."
+ },
+ {
+  "ref": "r1-r1-taker-17-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "NRCA Membrane sheet (TPO pp. 217-220)",
+  "note": "No TPO warranty term found in the books."
+ },
+ {
+  "ref": "r1-taker-61-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "NRCA Membrane, RC&E sheets",
+  "note": "No matching flashing-requirements list found."
+ },
+ {
+  "ref": "r1-r1-taker-17-03",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1903.4, 1903.8",
+  "note": "Employer rep may accompany officer; refusal leads to a warrant.",
+  "corrected_fact": "OSHA inspection: an employer representative may accompany the officer [1903.8]; refusing entry can bring a warrant [1903.4]."
+ },
+ {
+  "ref": "r1-taker-10-12",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "OSHA NSC sheet; 1926 notes",
+  "note": "No ergonomics assessment rule in Florida books or 1926."
+ },
+ {
+  "ref": "r1-r1-taker-47-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 src all notes (stack effect)",
+  "note": "Stack effect not found in any Florida book notes."
+ },
+ {
+  "ref": "r1-r1-taker-16-093",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.451(b)(2), 1926.502",
+  "note": "No 24 in roof walkway rule; scaffold walkways need 18 in."
+ },
+ {
+  "ref": "r1-r1-taker-05-09",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "search: CPL 02-00-124 summaries",
+  "note": "Creating employer citable even if only others exposed; osha.gov blocked."
+ },
+ {
+  "ref": "r1-r1-taker-36-26",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "NRCA Waterproofing sheet; all notes",
+  "note": "No rainscreen types found in the books."
+ },
+ {
+  "ref": "r1-r1-taker-05-03",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's pp. 63-64 CPM",
+  "note": "Walker's covers CPM and float; no finish-to-start link text found."
+ },
+ {
+  "ref": "r1-r1-taker-21-20",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.9.3",
+  "note": "Code sets drip edge at eaves and gables, 1/2 in below sheathing.",
+  "corrected_fact": "Drip edge at eaves and gables; laps 3 in, extends 1/2 in below sheathing, 2 in onto roof [FBC 1507.2.9.3]."
+ },
+ {
+  "ref": "r1-r1-taker-37-37",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 USC 654 (OSH Act sec. 5)",
+  "note": "Employer must furnish workplace free of recognized serious hazards.",
+  "corrected_fact": "OSH Act sec. 5(a)(1): employers must provide a workplace free of recognized hazards likely to cause death or serious harm."
+ },
+ {
+  "ref": "r1-taker-40-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.500(b) opening; 1926.501(b)(14)",
+  "note": "Opening 30 in high, 18 in wide; 6 ft drop, sill under 39 in."
+ },
+ {
+  "ref": "r1-taker-57-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "SMACNA, NRCA metal notes",
+  "note": "Philippine GI quiz; metric lap not in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-53-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "arithmetic; Walker's pp. 30-34",
+  "note": "550,000 / 0.88 = 625,000 checks out."
+ },
+ {
+  "ref": "r1-taker-44-24",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.6.2",
+  "note": "Mineral-surfaced roll roofing not below 1:12."
+ },
+ {
+  "ref": "r1-r1-taker-20-33",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.7, 1507.2 sheet",
+  "note": "Code defers to manufacturer; no exposure number found in sheet."
+ },
+ {
+  "ref": "r1-r1-taker-54-14",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153 Table 1",
+  "note": "Table 1 needs maker's airflow and filter cleaning; hose tips unverified.",
+  "corrected_fact": "Table 1 dust collectors: airflow at maker's rate or more, 99% filter, filter-cleaning mechanism [1926.1153 Table 1]."
+ }
+]

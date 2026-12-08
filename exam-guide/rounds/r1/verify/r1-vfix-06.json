@@ -1,0 +1,324 @@
+[
+ {
+  "ref": "r1-r1-taker-09-29",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA Focus Four caught-in/between trainer guide",
+  "note": "OSHA lists cave-ins and machinery as caught-in or between hazards."
+ },
+ {
+  "ref": "r1-taker-10-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.1210(b),(c)",
+  "note": "Supervisor verifies permit tests, endorses entry, terminates entry, cancels or suspends permit."
+ },
+ {
+  "ref": "r1-r1-taker-35-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src all notes; no cellulose entry",
+  "note": "No Florida book or code support found for cellulose composition."
+ },
+ {
+  "ref": "r1-r1-taker-28-39",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "ASTM A653 coating table (via GalvInfo); FBC 1517.6",
+  "note": "G90 is 0.90 oz/sq ft minimum, total both sides, triple-spot average.",
+  "corrected_fact": "G-90 galvanized means at least 0.90 oz of zinc per sq ft of sheet, both sides combined (ASTM A653)."
+ },
+ {
+  "ref": "r1-r1-taker-15-29",
+  "kind": "dispute",
+  "verdict": "conflict",
+  "src_checked": "FBC 2023 1507.4.2 (up.codes); R158 pp.104,149",
+  "note": "FBC minimum standing seam 1/4:12; NRCA recommends 1/2:12 for structural panels. Key fits 'recommended'."
+ },
+ {
+  "ref": "r1-r1-taker-60-21",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 pp.129-130 roll roofing (study notes)",
+  "note": "36 in sheets: 19 in selvage plus 17 in exposure; 12 x 36 strips."
+ },
+ {
+  "ref": "r1-taker-40-50",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.651(l), not (c)(2)",
+  "note": "Walkways over excavations; guardrails at 6 ft or more. 2x12 not in OSHA text.",
+  "corrected_fact": "Walkways are required to cross excavations; guardrails per 1926.502(b) where the walkway is 6 ft or more above lower levels [1926.651(l)]."
+ },
+ {
+  "ref": "r1-r1-taker-15-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 notes, NRCA membrane tabs sheet",
+  "note": "No book support found for seam-failure or probing claim."
+ },
+ {
+  "ref": "r1-r1-taker-35-27",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 notes, waterproofing tabs sheet, R116",
+  "note": "No sealant movement class or depth ratio found in Florida books."
+ },
+ {
+  "ref": "r1-taker-07-24",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "explained_study_guide l.538-540 (FBC 1507 tables)",
+  "note": "SBS D6162 to D6164, APP D6222 to D6223 confirmed."
+ },
+ {
+  "ref": "r1-taker-13-26",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA PPE guidance quoted (EHSO, HD Supply)",
+  "note": "Suspension holds shell 1 to 1-1/4 in from head; OSHA/ANSI Z89.1 wording."
+ },
+ {
+  "ref": "r1-taker-62-24",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38, R116 notes; no ledger entry",
+  "note": "No book support found for ledger board claim."
+ },
+ {
+  "ref": "r1-r1-taker-52-09",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.2.9.3 (up.codes); R116 p.41",
+  "note": "In scope: FBC says drip edge goes over underlayment; key wrong for Florida."
+ },
+ {
+  "ref": "r1-taker-62-32",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159 notes; FBC 1507.2.9.3",
+  "note": "No book support found for fascia rot statement."
+ },
+ {
+  "ref": "r1-taker-61-38",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R160, R95 notes, SMACNA sheet",
+  "note": "No support found for horizontal exposed fastener rule."
+ },
+ {
+  "ref": "r1-taker-23-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 notes, Walker's tabs sheet",
+  "note": "Parametric estimating not found in Walker's or RC&E notes."
+ },
+ {
+  "ref": "r1-r1-taker-58-41",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "florida_rule text; no Florida source",
+  "note": "Quiz-structure trivia; no Florida rule contradicts the key."
+ },
+ {
+  "ref": "r1-r1-taker-55-26",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.502(d)(16)(ii)-(iv)",
+  "note": "1,800 lb harness, 6 ft free fall, 3.5 ft deceleration all match."
+ },
+ {
+  "ref": "r1-r1-taker-42-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp.355-356, R161 notes",
+  "note": "Silicone listed, but no paintability or dirt pickup support found."
+ },
+ {
+  "ref": "r1-r1-taker-21-09",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R201 RAS 130 §3.1; RC&E 5 in exposure",
+  "note": "Exposure per table or product approval; 1507.2.7 covers fasteners, not exposure.",
+  "corrected_fact": "Shingle exposure comes from the product approval and maker's instructions (RAS 130 §3.1); 5 in is typical. FBC 1507.2.7 is fastening."
+ },
+ {
+  "ref": "r1-taker-40-38",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "ANSI A14 duty ratings via OSHA ladder guidance",
+  "note": "Type I heavy-duty 250 lb; Type IA 300 lb."
+ },
+ {
+  "ref": "r1-taker-39-27",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1926.95(d)(2),(4)",
+  "note": "Exempt only if employer lets items be worn off the job site.",
+  "corrected_fact": "Employer need not pay for non-specialty safety-toe shoes or prescription safety glasses if allowed off site, or everyday clothing [1926.95(d)]."
+ },
+ {
+  "ref": "r1-r1-taker-56-45",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA Stop Falls campaign page",
+  "note": "OSHA names ladders, scaffolds and roofs as the common fall hazards.",
+  "corrected_fact": "OSHA's Stop Falls campaign targets falls from roofs, scaffolds and ladders as the main construction fall hazards."
+ },
+ {
+  "ref": "r1-r1-taker-54-01",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA water-rest-shade; DOL 2017 heat release",
+  "note": "Water every 15 min, rest, shade confirmed; clothing color not seen."
+ },
+ {
+  "ref": "r1-r1-taker-41-15",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 29 CFR 1910.1200(h)(2),(3); 1926.59",
+  "note": "Training covers hazards, protective measures, SDS location."
+ },
+ {
+  "ref": "r1-taker-61-18",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs sheet glossary; R159 p.47",
+  "note": "NRCA: steep-slope systems are water-shedding; low-slope membranes are waterproof."
+ },
+ {
+  "ref": "r1-r1-taker-21-41",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1511.3 item 3 (up.codes)",
+  "note": "In scope: FBC requires tear-off with two or more existing applications."
+ },
+ {
+  "ref": "r1-taker-39-20",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.147(c)(9),(d)(1)-(6),(e)(3)",
+  "note": "Sequence and removal-by-applier rule match."
+ },
+ {
+  "ref": "r1-r1-taker-60-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp.193-198 notes, R116 notes",
+  "note": "No support found for hot-mopping base sheet seams."
+ },
+ {
+  "ref": "r1-r1-taker-32-07",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 notes, SPF tabs sheet, R157 p.258-268",
+  "note": "No fabric overlap value found in Florida books."
+ },
+ {
+  "ref": "r1-r1-taker-33-17",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1518.2 (up.codes)",
+  "note": "HVHZ underlayment must meet listed standards and 1518 attachment rules.",
+  "corrected_fact": "HVHZ underlayment must meet the chapter's standards and be applied and attached per FBC 1518.2 and related 1518 sections."
+ },
+ {
+  "ref": "r1-r1-taker-53-14",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "arithmetic check; Walker's overhead/profit notes",
+  "note": "450,000 / 0.15 = 3,000,000 is correct."
+ },
+ {
+  "ref": "r1-r1-taker-31-28",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "explained_study_guide math (Walker's/RC&E)",
+  "note": "Triangle = 1/2 base x height; hip ends are triangles."
+ },
+ {
+  "ref": "r1-r1-taker-63-42",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.2.9.1 (up.codes); R160 p.113",
+  "note": "In scope: FBC gives continuous L flashing as one option, step flashing allowed."
+ },
+ {
+  "ref": "r1-taker-10-07",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "BLS incidence rate method (bls.gov)",
+  "note": "Cases x 200,000 / total hours worked; matches."
+ },
+ {
+  "ref": "r1-taker-10-22",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA 1926.1417 load chart; OSHA crane training",
+  "note": "Rated capacity falls as load radius increases."
+ },
+ {
+  "ref": "r1-r1-taker-20-09",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1506.2.1 (up.codes)",
+  "note": "In scope: FBC 1506.2.1 has the same compatibility rule."
+ },
+ {
+  "ref": "r1-r1-taker-03-39",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "arithmetic check; Walker's profit notes",
+  "note": "600,000/0.8 = 750,000; 120,000/720,000 = 16.7%."
+ },
+ {
+  "ref": "r1-r1-taker-03-10",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R201 RAS 130 §3.1 notes",
+  "note": "Exposure per table unless product approval says otherwise."
+ },
+ {
+  "ref": "r1-r1-taker-27-37",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "explained_study_guide l.235; R-value definition",
+  "note": "R = resistance; R = thickness / k is the standard relation."
+ },
+ {
+  "ref": "r1-taker-62-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.271-273, R158 p.175, R159 notes",
+  "note": "No support found for double-glazed skylight types."
+ },
+ {
+  "ref": "r1-r1-taker-31-08",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p.253 surfacing (not p.193)",
+  "note": "Surfacing guards against sun, UV, weather, fire, traffic, hail; wind not stated.",
+  "corrected_fact": "BUR surfacing protects the membrane from sun, UV and weather and can add fire, traffic and hail resistance [R157 p. 253]."
+ },
+ {
+  "ref": "r1-r1-taker-08-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 SPF tabs pp.410-434; R201 RAS 109",
+  "note": "No 50 F limit found in Florida book notes."
+ },
+ {
+  "ref": "r1-r1-taker-32-04",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp.258-268; R158 p.443",
+  "note": "No cross-coat or wet film gauge support found."
+ },
+ {
+  "ref": "r1-r1-taker-63-18",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159, R116 notes",
+  "note": "No support found for brittleness or walking claim."
+ }
+]

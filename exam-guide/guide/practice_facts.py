@@ -204,7 +204,8 @@ for r in rows:
         b = str(r['fold']['src'])[:40]
     if r.get('id') == 'R2-54':
         b = 'RC&E p. 41 (FBC says 2 in)'
-    out[ch][st].append({'q': q, 'a': r['key'].strip(), 'b': b, 'id': r['id']})
+    _nd = lambda t: t.replace('\u2014', ', ').replace('\u2013', ' to ')
+    out[ch][st].append({'q': _nd(q), 'a': _nd(r['key'].strip()), 'b': _nd(b), 'id': r['id']})
 
 def dd(rs):
     keep = []
@@ -227,6 +228,30 @@ def dd(rs):
 
 
 res = {ch: {st: dd(v) for st, v in subs.items()} for ch, subs in out.items()}
+
+# drop practice rows the chapter rules (or min/max rows) already state: same numbers and most of the words on one line
+_STOP = set('the a an and or of to in on for with at by from is are be as it its that this than then into per each any all not no must shall may can use used under over what which how when where who does do required minimum maximum'.split())
+_W = lambda t: {w for w in re.findall(r'[a-z][a-z\-]+', t.lower()) if w not in _STOP and len(w) > 3}
+_N = lambda t: set(re.findall(r'\d+(?:[./]\d+)?', t))
+import glob as _g2
+_md = '\n'.join(open(p, encoding='utf-8').read() for p in sorted(_g2.glob(ROOT + '/guide/p[0-9].md'))) + open(ROOT + '/guide/minmax.md', encoding='utf-8').read()
+_LW = [(_W(l), _N(l)) for l in _md.split('\n') if l.strip()]
+def _stated(r):
+    aw, an, qw = _W(r['a']), _N(r['a']), _W(r['q'])
+    if not (aw or an):
+        return False
+    for lw, ln in _LW:
+        if an and not an <= ln:
+            continue
+        if aw and len(aw & lw) / len(aw) < 0.7:
+            continue
+        if qw and len(qw & lw) / len(qw) < 0.5:
+            continue
+        return True
+    return False
+_before = sum(len(v) for subs in res.values() for v in subs.values())
+res = {ch: {st: [r for r in v if not _stated(r)] for st, v in subs.items()} for ch, subs in res.items()}
+print('practice rows already stated in the rules, dropped:', _before - sum(len(v) for subs in res.values() for v in subs.values()))
 json.dump(res, open(ROOT + '/guide/pt.json', 'w'), indent=1)
 tot = 0
 for ch in sorted(res):

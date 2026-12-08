@@ -1,0 +1,310 @@
+[
+ {
+  "url": "https://www.floridabuilding.org/fbc/commission/FBC_0817/Commission/reThink_Wood-Designing_for_High_Winds.pdf",
+  "title": "reThink Wood: Designing for High Winds (CE article, 10 quiz questions)",
+  "type": "PDF key",
+  "est_count": 10,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "wind loads",
+   "risk category",
+   "exposure category",
+   "roof edge zone pressures"
+  ],
+  "notes": "Opened. 10 multiple-choice questions on ASCE 7 wind basics (risk category, exposure, edge zones larger than interior). No answer key in the PDF; keys must be derived from the article text. Wood-framing slant, only q5-q10 useful."
+ },
+ {
+  "url": "https://www.floridabuilding.org/fbc/thecode/2026_Code_Development/Analysis_Code_Changes/Analysis_of_Changes_9th_Edition-2026-FBC-Test_Protocols_HVHZ.pdf",
+  "title": "Analysis of Changes 9th Ed 2026 FBC Test Protocols HVHZ (5 pages)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "TAS 114",
+   "TAS 124",
+   "RAS",
+   "HVHZ test protocols"
+  ],
+  "notes": "Official change summary, no questions. Useful only as fact source for 2026 changes; exam uses 2023 (8th ed), so treat changes with care."
+ },
+ {
+  "url": "https://iibec.org/publication-post/the-florida-building-code-high-velocity-hurricane-zones-and-the-registered-roof-consultant/",
+  "title": "IIBEC: FBC HVHZ and the Registered Roof Consultant",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "HVHZ",
+   "RAS 111",
+   "RAS 117",
+   "TAS"
+  ],
+  "notes": "Article abstract page, no questions. Fact source only."
+ },
+ {
+  "url": "https://www.floridabuilding.org/fbc/commission/FBC_1226/Education_POC/1425/1425.html",
+  "title": "FBC course 1425: Advanced FBC 9th Ed roofing changes (FRSA)",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "FBC Ch 15",
+   "Residential Ch 9",
+   "Existing Bldg Ch 7",
+   "HVHZ test protocols"
+  ],
+  "notes": "Course listing only; exam and keys held by provider."
+ },
+ {
+  "url": "https://www.floridabuilding.org/fbc/commission/FBC_1226/Education_POC/1400/1400.html",
+  "title": "FBC course 1400: Concrete tile for high-wind regions (8th Ed)",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "tile",
+   "wind uplift",
+   "HVHZ"
+  ],
+  "notes": "Course listing only; no questions public."
+ },
+ {
+  "url": "https://floridabuilding.org/fbc/commission/FBC_1205/Education_POC/Residential_Roofing_and_Hurricanes/coursedescr.htm",
+  "title": "FBC course 66: Residential Roofing and Hurricanes (UF)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "hurricane roofing performance",
+   "2004 FBC Residential"
+  ],
+  "notes": "Materials PDF (8 pages) has no usable quiz. Old code edition, low value."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch9/fbc-general-roofing-requirements",
+  "title": "OEP FL roofing guide 9.3 FBC general roofing requirements",
+  "type": "quiz",
+  "est_count": 2,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "FBC Ch 15",
+   "secondary drains 1503.4.1"
+  ],
+  "notes": "Already used in known_sources4 (2 taken). Page has only about 2 quiz items; likely exhausted."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch9/hvhz-standards-miami-dade-broward",
+  "title": "OEP FL roofing guide 9.4 HVHZ",
+  "type": "quiz",
+  "est_count": 2,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "HVHZ"
+  ],
+  "notes": "Already used (2 taken). Likely exhausted."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch9/roof-drains-scuppers-gutters",
+  "title": "OEP FL roofing guide 9.2 roof drains, scuppers, gutters",
+  "type": "quiz",
+  "est_count": 2,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roof drains",
+   "overflow",
+   "Plumbing Ch 11"
+  ],
+  "notes": "Already used (1 taken). Its overflow-drain independence claim is unverified against code text, check before use."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch9/membrane-waterproofing-dampproofing",
+  "title": "OEP FL roofing guide 9.x membrane waterproofing and dampproofing",
+  "type": "quiz",
+  "est_count": 2,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "waterproofing"
+  ],
+  "notes": "Listed in site nav; not seen in known_sources4 grep for ch9 drains/FBC. Check whether used; small page."
+ },
+ {
+  "url": "https://www.floridabuilding.org/fbc/thecode/2023_Code_Development/Post_December_2022/SupplementTo2020FBC/Test-Protocol.docx",
+  "title": "Supplement to FBC Test Protocols (2023 cycle)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "TAS",
+   "RAS"
+  ],
+  "notes": "Official text, no questions. Fact source (paraphrase only)."
+ },
+ {
+  "url": "https://www.floridabuilding.org/fbc/commission/FBC_0813/Roofing_TAC/Testing_Application_Standard_114.htm",
+  "title": "TAS 114-11 text",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "TAS 114",
+   "HVHZ roof assembly testing"
+  ],
+  "notes": "Official standard text, older edition. Fact source only."
+ },
+ {
+  "url": "https://shop.iccsafe.org/media/wysiwyg/material/5602L26-Sample.pdf",
+  "title": "ICC sample pages, Test Protocols HVHZ (5602L26)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "test protocols"
+  ],
+  "notes": "blocked host: shop.iccsafe.org (also 5602L14, 5602L20, 5621L14, 5621L17 samples)."
+ },
+ {
+  "url": "https://cdn11.bigcommerce.com/s-die3xeedyr/content/Architect/Course_PDF/Florida_Building_Code_8th_Edition.pdf",
+  "title": "FBC 8th Ed CE course with review questions and final exam",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "FBC Ch 15"
+  ],
+  "notes": "blocked host: cdn11.bigcommerce.com. Search snippet says answers to review questions and a final exam are included. Best lead for Ch 15 questions if owner can open it by hand."
+ },
+ {
+  "url": "https://www.miamidade.gov/building/library/checklists/roof-inspection.pdf",
+  "title": "Miami-Dade roof inspection checklist",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "HVHZ inspection",
+   "RAS 111",
+   "RAS 117"
+  ],
+  "notes": "URL returned 404 now. Search snippet maps RAS to BUR inspection items."
+ },
+ {
+  "url": "https://www.miami.gov/files/sharedassets/public/v/1/building/8thed_fbc-b1525.pdf",
+  "title": "8th ed FBC 1525 (HVHZ roof assemblies)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "HVHZ 1525"
+  ],
+  "notes": "blocked host: www.miami.gov. Fact source only."
+ },
+ {
+  "url": "https://www.slideshare.net/acorneng/the-high-velocity-hurricane-zone-roof-drainage-requirements",
+  "title": "HVHZ roof drainage requirements (slides)",
+  "type": "video",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "HVHZ drainage"
+  ],
+  "notes": "blocked host: www.slideshare.net."
+ },
+ {
+  "url": "https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022PC_Chapter11_StormDrainageWBwm.pdf",
+  "title": "NYC Plumbing Code ch 11 storm drainage",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "storm drainage"
+  ],
+  "notes": "blocked host: www.nyc.gov. Not Florida anyway."
+ },
+ {
+  "url": "https://ibhs.org/guidance/ricowi-roof-guide-codes-and-standards/",
+  "title": "IBHS RICOWI roof guide: codes and standards",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roof codes and standards"
+  ],
+  "notes": "blocked host: ibhs.org."
+ },
+ {
+  "url": "https://issuu.com/roofingflorida/docs/september_2020/24",
+  "title": "Florida Roofing magazine Sept 2020 (roof drains article)",
+  "type": "forum",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roof drains"
+  ],
+  "notes": "blocked host: issuu.com. Also floridaroof.com/Wheres-the-Roof-Drain failed to connect."
+ },
+ {
+  "url": "https://www.iccsafe.org/wp-content/uploads/DemystifyingLoads_24IBC_ASCE7-22_EC-85122-Part1.pdf",
+  "title": "ICC webinar deck: Demystifying Loads, 2024 IBC / ASCE 7-22",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "wind loads"
+  ],
+  "notes": "Not fetched. Search snippet only: slides, no sample questions seen. IBC 2024, not FBC 2023."
+ },
+ {
+  "url": "https://goldcoastschools.com/online/construction-ce/wind-mitigation-methodologies",
+  "title": "Gold Coast Schools: Wind Mitigation Methodologies (CE)",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "wind mitigation"
+  ],
+  "notes": "Paid CE course."
+ }
+]

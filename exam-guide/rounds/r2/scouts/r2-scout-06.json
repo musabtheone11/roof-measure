@@ -1,0 +1,428 @@
+[
+ {
+  "url": "https://www.osha.gov/sites/default/files/2022-01/Pre-test%20with%20Answers.pdf",
+  "title": "Electrical Safety in Construction pre-test with answers (Harwood SH-31209-SH7)",
+  "type": "PDF key",
+  "est_count": 8,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "electrical",
+   "shock",
+   "GFCI",
+   "power lines"
+  ],
+  "notes": "Correct choices are in bold in the PDF (not in extracted text); read the rendered page. Fetch needs a browser User-Agent. Post-test with Answers.pdf (same folder, same 8 items) is near-duplicate."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2022-01/Post-test%20with%20Answers.pdf",
+  "title": "Electrical Safety in Construction post-test with answers (SH-31209-SH7)",
+  "type": "PDF key",
+  "est_count": 8,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "electrical"
+  ],
+  "notes": "Same 8 items as the pre-test; take only items not already used. Answers bold."
+ },
+ {
+  "url": "https://www.osha.gov/harwoodgrants/grantmaterials/fy2017/sh-31209-sh7",
+  "title": "Chicagoland Construction Safety Council SH-31209-SH7 materials page",
+  "type": "PDF key",
+  "est_count": 16,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "electrical",
+   "construction"
+  ],
+  "notes": "Hub page; also has Level 2 Evaluation pre/post with answers (Spanish-language PDFs Pre-prueba con Respuestas, Post-test con Respuestas), same topic. Use the English pair above."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2021-04/General%20Electrical%20Safety%20outline_tests.pdf",
+  "title": "General Electrical Safety and Hazard Recognition outline with pretest/post-test answer key (SH-31231-SH7)",
+  "type": "PDF key",
+  "est_count": 15,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "electrical",
+   "hazard recognition",
+   "OSHA basics"
+  ],
+  "notes": "Key is a separate section in the text (\"Answer Key\" heading, text-extractable). General industry flavored, some items not construction."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2021-04/Electrical%20Theory%20outline%20_tests.pdf",
+  "title": "Basic Electrical Theory outline with pretest/post-test key (SH-31231-SH7)",
+  "type": "PDF key",
+  "est_count": 15,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "electrical theory",
+   "Ohm's law",
+   "current"
+  ],
+  "notes": "Answers marked (answer) in extracted text. Mostly theory math; low value for roofing."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2021-05/Training%20Test_support%20docs.pdf",
+  "title": "Electrical safety support docs: pre/post tests and solutions (SH-05044-SH8)",
+  "type": "PDF key",
+  "est_count": 30,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "electrical",
+   "employer duties",
+   "shock"
+  ],
+  "notes": "30 questions (Q1 to Q30 pre-test); solutions section is at the end of the PDF. Check solutions page before use."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2018-12/fy07_sh-16600-07_pre_test_answer_key.pdf",
+  "title": "Residential construction pre-test answers (Harwood SH-16600-07)",
+  "type": "PDF key",
+  "est_count": 10,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "GFCI",
+   "scaffold fall protection",
+   "ladder jack",
+   "competent person",
+   "residential fall protection",
+   "hard hats"
+  ],
+  "notes": "10 items, answers marked in the PDF image (check visually). Not in known sources."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2019-04/Fall%20Hazards%20Pre_post%20test%20English.pdf",
+  "title": "Fall Hazards PRE/post student evaluation (SH-31220-SH7)",
+  "type": "PDF key",
+  "est_count": 10,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "falls",
+   "guardrails",
+   "ladders",
+   "scaffolds",
+   "harness inspection",
+   "floor holes"
+  ],
+  "notes": "10 questions, no key in the file. Answers are standard 1926 facts (6 ft, falls leading cause, inspect ladder); a key can be built from eCFR but mark as derived."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2018-12/fy15_sh-27664-sh5_YW_Fall_and_Electrical_Participant_Quiz.pdf",
+  "title": "Fall Hazards and Electrical Hazards quizzes with ANSWER KEY pages (SH-27664-SH5, young workers)",
+  "type": "PDF key",
+  "est_count": 14,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "ladders (4:1 rule)",
+   "falls",
+   "fall arrest",
+   "electrical",
+   "LOTO"
+  ],
+  "notes": "Key pages are in the same PDF (\"ANSWER KEY\" headings, text-extractable). 7 fall + 7 electrical items. Young-worker framing, content is general."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2018-12/fy15_sh-27683-sh5_Level_2_Evaluation_Fall_Prevention_Exam_English.pdf",
+  "title": "Fall Protection, Ladder & Scaffold Safety Exam (8 items, SH-27683-SH5)",
+  "type": "PDF key",
+  "est_count": 8,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "fall protection 6 ft",
+   "scaffold 10 ft",
+   "ladders"
+  ],
+  "notes": "No key in file; answers derivable from 1926.501, 1926.451, 1926.1053. Good thresholds drill."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2020-02/Pre-test.pdf",
+  "title": "OSHA intro/fall protection Pre-test (SH-31204-SH7) and Post-test",
+  "type": "PDF key",
+  "est_count": 10,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "OSHA basics",
+   "fall protection triggers"
+  ],
+  "notes": "Pre and Post (2020-02/Post-test.pdf) have no keys. Low priority unless a key is derived."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2020-01/Pre-Test_Answer_Key.pdf",
+  "title": "Construction Site Pre-Test answer key (SH-31248-SH7), work zone traffic",
+  "type": "PDF key",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "struck-by",
+   "equipment",
+   "hi-viz",
+   "MUTCD",
+   "spotters"
+  ],
+  "notes": "Struck-by by vehicles and equipment; traffic control focus. Text-extractable key."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/66e08b633eb4fa48b169fe07/osha-10-exam",
+  "title": "OSHA 10 Exam: 50-question practice test (Wayground)",
+  "type": "quiz",
+  "est_count": 50,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA 10 general",
+   "falls",
+   "electrical",
+   "scaffolds",
+   "PPE"
+  ],
+  "notes": "Answer index is in the page data (open the quiz page, keys readable); user-made, may be AI-generated, check each key against 29 CFR 1926."
+ },
+ {
+  "url": "https://www.wayground.com/admin/quiz/66d8e7740ace21671ad278fd/osha-10-construction-safety-quiz",
+  "title": "OSHA 10 Construction Safety Quiz, 15 questions (Wayground)",
+  "type": "quiz",
+  "est_count": 15,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA 10 construction",
+   "Focus Four"
+  ],
+  "notes": "Answer index is in the page data (open the quiz page, keys readable); user-made, may be AI-generated, check each key against 29 CFR 1926."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/6648a1ceb60dd556a9d0bae0/osha-focus-4-quiz",
+  "title": "OSHA Focus 4 Quiz, 19 questions (Wayground)",
+  "type": "quiz",
+  "est_count": 19,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "falls",
+   "electrocution",
+   "struck-by",
+   "caught-in"
+  ],
+  "notes": "Answer index is in the page data (open the quiz page, keys readable); user-made, may be AI-generated, check each key against 29 CFR 1926."
+ },
+ {
+  "url": "https://www.wayground.com/admin/quiz/6797dc04857ed07815c38c33/fall-hazards-osha-quiz",
+  "title": "Fall Hazards OSHA Quiz, 12 questions (Wayground)",
+  "type": "quiz",
+  "est_count": 12,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "falls",
+   "scaffold accidents",
+   "guardrails"
+  ],
+  "notes": "Answer index is in the page data (open the quiz page, keys readable); user-made, may be AI-generated, check each key against 29 CFR 1926."
+ },
+ {
+  "url": "https://www.wayground.com/admin/quiz/679a7c672c960bbb380a0dbd/scaffolds-osha",
+  "title": "Scaffolds OSHA Quiz, 8 questions (Wayground)",
+  "type": "quiz",
+  "est_count": 8,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "scaffold types",
+   "competent person"
+  ],
+  "notes": "Answer index is in the page data (open the quiz page, keys readable); user-made, may be AI-generated, check each key against 29 CFR 1926."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/66de368adc98eb5e81a84020/construction-site-safety-ladders-stairways",
+  "title": "Construction Site Safety: Ladders & Stairways, 12 questions (Wayground)",
+  "type": "quiz",
+  "est_count": 12,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "ladders",
+   "stairways",
+   "clearances"
+  ],
+  "notes": "Answer index is in the page data (open the quiz page, keys readable); user-made, may be AI-generated, check each key against 29 CFR 1926."
+ },
+ {
+  "url": "https://www.wayground.com/admin/quiz/68b59ecea5aaea8368df7d16/unit-1-pre-test-construction-safety",
+  "title": "Unit 1 Pre Test, Construction Safety, 15 questions (Wayground)",
+  "type": "quiz",
+  "est_count": 15,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "ladder inspection",
+   "construction safety basics"
+  ],
+  "notes": "Answer index is in the page data (open the quiz page, keys readable); user-made, may be AI-generated, check each key against 29 CFR 1926."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/66b52068f43008b290a09c54/osha-standards-quiz",
+  "title": "OSHA Standards Quiz, 25 questions (Wayground)",
+  "type": "quiz",
+  "est_count": 25,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA standards",
+   "fall protection"
+  ],
+  "notes": "Answer index is in the page data (open the quiz page, keys readable); user-made, may be AI-generated, check each key against 29 CFR 1926."
+ },
+ {
+  "url": "https://www.wayground.com/admin/quiz/6759d88b20a8a115d7f697c6/construction-safety-quiz",
+  "title": "Construction Safety Quiz, 50 questions (Wayground)",
+  "type": "quiz",
+  "est_count": 50,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "construction safety general"
+  ],
+  "notes": "Answer index is in the page data (open the quiz page, keys readable); user-made, may be AI-generated, check each key against 29 CFR 1926."
+ },
+ {
+  "url": "https://www.wayground.com/admin/quiz/670d0518a3f8c029bfe03f7a/construction-health-and-safety-quiz",
+  "title": "Construction Health and Safety Quiz, 30 questions (Wayground)",
+  "type": "quiz",
+  "est_count": 30,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "construction safety general"
+  ],
+  "notes": "Answer index is in the page data (open the quiz page, keys readable); user-made, may be AI-generated, check each key against 29 CFR 1926."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/66cf79ecc2c89f5ecf59df8b/osha-safety-standards-quiz",
+  "title": "OSHA Safety Standards Quiz, 24 questions (Wayground)",
+  "type": "quiz",
+  "est_count": 24,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA standards"
+  ],
+  "notes": "Answer index is in the page data (open the quiz page, keys readable); user-made, may be AI-generated, check each key against 29 CFR 1926."
+ },
+ {
+  "url": "https://www.wayground.com/admin/quiz/6644cbee2be31b818e0dbd5c/construction-site-safety-quiz",
+  "title": "Construction Site Safety Quiz, 21 questions (Wayground)",
+  "type": "quiz",
+  "est_count": 21,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "site safety"
+  ],
+  "notes": "Answer index is in the page data (open the quiz page, keys readable); user-made, may be AI-generated, check each key against 29 CFR 1926."
+ },
+ {
+  "url": "https://www.360training.com/blog/osha-10-practice-test",
+  "title": "360training OSHA 10 free practice test (construction and general industry)",
+  "type": "practice test",
+  "est_count": 15,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA 10 construction",
+   "falls",
+   "electrical"
+  ],
+  "notes": "Construction section about 15 items with explanations; the OSHA 30 sibling page was used before, this OSHA 10 page is not listed."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/osha-10-construction",
+  "title": "Open Exam Prep OSHA 10 Construction practice (132 questions)",
+  "type": "practice test",
+  "est_count": 132,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "OSHA 10 construction"
+  ],
+  "notes": "Questions load by script after page open; not in static HTML (only FAQ). Needs a browser run (Playwright) to read keys; the osha-10 general industry page (104 q) behaves the same."
+ },
+ {
+  "url": "https://ysu.edu/sites/default/files/eohs/OSHA-10-Practice.pdf",
+  "title": "YSU OSHA 10 Practice PDF",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "OSHA 10"
+  ],
+  "notes": "Host ysu.edu refused by the proxy; also ysu OSHA-30-ANSWER-shpfrq.pdf."
+ },
+ {
+  "url": "https://www.hseblog.com/quizzes/osha-10-construction-quiz/",
+  "title": "HSEBlog OSHA 10 Construction quiz (25 items with explanations)",
+  "type": "quiz",
+  "est_count": 25,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "OSHA 10 construction"
+  ],
+  "notes": "Host unreachable from this network (hseblog.com refused, though other hseblog pages were used earlier; retry via browser)."
+ },
+ {
+  "url": "https://obis.osha.gov/dte/grant_materials/fy07/sh-16596-07/fall_hazards_test.pdf",
+  "title": "OSHA obis fall hazards test, plus Electrical post test (sh-22249-11) and Post Test with Answers (sh-21009-10)",
+  "type": "PDF key",
+  "est_count": 30,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "falls",
+   "electrical"
+  ],
+  "notes": "Host obis.osha.gov refused. Same files may be mirrored under www.osha.gov/sites/default/files; search by title."
+ }
+]

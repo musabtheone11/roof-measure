@@ -1,0 +1,197 @@
+{
+ "1": {
+  "answer": "6 ft",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection (Subpart M)"
+ },
+ "3": {
+  "answer": "1/4:12",
+  "basis": "sheet",
+  "loc": "6 BUR, Minimums and maximums (slope 1/4:12, FBC 1507.10)"
+ },
+ "4": {
+  "answer": "Flexible, stretches and recovers",
+  "basis": "sheet",
+  "loc": "9 Roof coatings (elastomeric = flexible, returns to shape)"
+ },
+ "5": {
+  "answer": "42 in plus or minus 3",
+  "basis": "reasoned",
+  "loc": "14 Safety, guardrail top rail 39 to 45 in = 42 in plus or minus 3"
+ },
+ "6": {
+  "answer": "25 lb per square",
+  "basis": "sheet",
+  "loc": "6 BUR, Felts and plies (25 lb per square interply)"
+ },
+ "7": {
+  "answer": "Shed water by gravity and laps",
+  "basis": "guess",
+  "loc": ""
+ },
+ "9": {
+  "answer": "Multipurpose ABC dry chemical",
+  "basis": "reasoned",
+  "loc": "6 BUR OSHA note: 10B extinguisher near flammables; water-only not enough"
+ },
+ "11": {
+  "answer": "Protect from UV, damage, wind uplift",
+  "basis": "guess",
+  "loc": ""
+ },
+ "12": {
+  "answer": "375 to 450 F",
+  "basis": "guess",
+  "loc": "6 BUR asphalt: Type III safe heat 475 F, max 550 F; no choice matches"
+ },
+ "13": {
+  "answer": "25 F below flash point",
+  "basis": "sheet",
+  "loc": "6 BUR, Asphalt, coal tar and the kettle (25 F below flash point)"
+ },
+ "14": {
+  "answer": "Wash, repair, dry, prime if required",
+  "basis": "guess",
+  "loc": ""
+ },
+ "15": {
+  "answer": "18 in",
+  "basis": "guess",
+  "loc": ""
+ },
+ "16": {
+  "answer": "Guarantee contractor signs contract at bid price",
+  "basis": "sheet",
+  "loc": "16 Business, Bids, contracts and bonds (bid bond: winner signs or forfeits)"
+ },
+ "17": {
+  "answer": "Remove damaged material, clean, dry, prime",
+  "basis": "guess",
+  "loc": ""
+ },
+ "18": {
+  "answer": "ASTM E1592 or FM 4474",
+  "basis": "sheet",
+  "loc": "15 Code and HVHZ, FBC 1504.3 (E1592, FM 4474)"
+ },
+ "19": {
+  "answer": "Upright, covered, on dry raised surface",
+  "basis": "sheet",
+  "loc": "2 Shingles, roll roofing/underlayment storage: on end, dry, covered"
+ },
+ "20": {
+  "answer": "2:12",
+  "basis": "reasoned",
+  "loc": "2 Shingles, Slope and deck: 2:12 to under 4:12 uses double underlayment"
+ },
+ "21": {
+  "answer": "Avoid 90 degree turn, ease membrane transition",
+  "basis": "sheet",
+  "loc": "6 BUR, flashing: cant strip gives angled transition, plies don't bend 90 degrees"
+ },
+ "22": {
+  "answer": "Prevent sliding, falling, collapse at any height",
+  "basis": "reasoned",
+  "loc": "14 Safety, Tools, rigging and materials: guide gives distances (6 ft, 10 ft), no height limit"
+ },
+ "23": {
+  "answer": "Base sheet, 2 felts, flood coat, aggregate",
+  "basis": "reasoned",
+  "loc": "6 BUR, Felts and plies and Surfacing: base sheet, ply sheets, flood coat, gravel"
+ },
+ "24": {
+  "answer": "Measuring and listing materials from plans",
+  "basis": "guess",
+  "loc": ""
+ },
+ "25": {
+  "answer": "Type I lower softening point; Type IV higher, steeper",
+  "basis": "sheet",
+  "loc": "6 BUR, asphalt types: I dead-level 135 F, III steep 185 F, IV higher"
+ },
+ "26": {
+  "answer": "When conventional systems are infeasible or more hazardous",
+  "basis": "sheet",
+  "loc": "14 Safety, 1926.502(k) plan only when conventional protection infeasible"
+ },
+ "27": {
+  "answer": "Extra plies or fabric embedded in bitumen",
+  "basis": "guess",
+  "loc": ""
+ },
+ "28": {
+  "answer": "Mop hot bitumen, roll felt in immediately, broom",
+  "basis": "reasoned",
+  "loc": "6 BUR: brooming felts into mopping; never solid-mop"
+ },
+ "29": {
+  "answer": "2",
+  "basis": "reasoned",
+  "loc": "2 Shingles, Reroofing: tear off at 2 layers (FBC 1511.3)"
+ },
+ "30": {
+  "answer": "Long sleeves, gloves, eye protection, footwear",
+  "basis": "sheet",
+  "loc": "6 BUR OSHA: gloves, long sleeves, eye protection (also ch14 keys)"
+ },
+ "31": {
+  "answer": "Base times height (no triangle formula in guide)",
+  "basis": "guess",
+  "loc": ""
+ },
+ "32": {
+  "answer": "Secondary weather barrier under covering",
+  "basis": "sheet",
+  "loc": "2 Shingles, Underlayment: secondary weather barrier"
+ },
+ "33": {
+  "answer": "Asphalt emulsion or cutback",
+  "basis": "sheet",
+  "loc": "6 BUR: emulsion and cutback are the cold-applied bitumens"
+ },
+ "35": {
+  "answer": "System permitted by 1518.2 and approval",
+  "basis": "sheet",
+  "loc": "15 Code and HVHZ, reroof underlayment FBC 1518.2"
+ },
+ "36": {
+  "answer": "Miami-Dade and Broward",
+  "basis": "sheet",
+  "loc": "15 Code and HVHZ rules (HVHZ = Miami-Dade and Broward)"
+ },
+ "38": {
+  "answer": "BUR",
+  "basis": "reasoned",
+  "loc": "6 BUR, What BUR is: bitumens plus reinforcement"
+ },
+ "39": {
+  "answer": "14.4",
+  "basis": "reasoned",
+  "loc": "1 Math: 1 square = 100 sq ft; 2 x 720 = 1,440 = 14.4"
+ },
+ "40": {
+  "answer": "Self-adhering ice barrier",
+  "basis": "reasoned",
+  "loc": "2 Shingles, Underlayment and ice dams: self-adhered membrane is the ice barrier"
+ },
+ "43": {
+  "answer": "1:150",
+  "basis": "sheet",
+  "loc": "2 Shingles, Reroofing and venting (FBC 1203.2, 1/150)"
+ },
+ "44": {
+  "answer": "24 in",
+  "basis": "sheet",
+  "loc": "2 Shingles, Underlayment and ice dams (24 in inside wall line)"
+ },
+ "45": {
+  "answer": "2:12",
+  "basis": "sheet",
+  "loc": "2 Shingles, Slope and deck: FBC 1507.2.2 min 2:12"
+ },
+ "46": {
+  "answer": "ASTM D3161 Class F or D7158 Class H",
+  "basis": "sheet",
+  "loc": "2 Shingles, shingle itself (D7158 H = 150 mph; D3161 Class F)"
+ }
+}

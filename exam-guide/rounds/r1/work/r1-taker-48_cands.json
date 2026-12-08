@@ -1,0 +1,602 @@
+[
+ {
+  "n": 1,
+  "q": "Velocity in 24x12 in duct at 2,400 CFM?",
+  "choices": [
+   "1,200 feet per minute average velocity",
+   "1,400 feet per minute average velocity",
+   "1,600 feet per minute average velocity",
+   "1,800 feet per minute average velocity"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Weight of 150 sq ft of 24-gauge galvanized at 1.156 lb/sq ft?",
+  "choices": [
+   "161.2 pounds of galvanized sheet steel",
+   "173.4 pounds of galvanized sheet steel",
+   "185.6 pounds of galvanized sheet steel",
+   "197.8 pounds of galvanized sheet steel"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Net sheet area of 20 ft duct, 18x12 in?",
+  "choices": [
+   "80 square feet of total sheet metal only",
+   "90 square feet of total sheet metal",
+   "95 square feet of total sheet metal",
+   "100 square feet of total sheet metal"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Plan length 5.5 in at 1/4 in = 1 ft; actual length?",
+  "choices": [
+   "18.0 feet in actual installed length",
+   "22.0 feet in actual installed length",
+   "24.5 feet in actual installed length",
+   "26.0 feet in actual installed length"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Waste factor for complex rectangular fittings (elbows, transitions, offsets)?",
+  "choices": [
+   "3 percent to 5 percent material waste",
+   "6 percent to 8 percent material waste",
+   "15 percent to 20 percent material waste",
+   "25 percent to 30 percent material waste"
+  ],
+  "seen_ratio": 0.333,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Velocity in 12 in round duct at 1,100 CFM?",
+  "choices": [
+   "1,050 feet per minute air velocity",
+   "1,200 feet per minute air velocity",
+   "1,320 feet per minute air velocity",
+   "1,400 feet per minute air velocity"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Rectangular size equal in area to 14 in round duct?",
+  "choices": [
+   "10 inches wide by 10 inches deep duct",
+   "12 inches wide by 10 inches deep duct",
+   "14 inches wide by 10 inches deep duct",
+   "14 inches wide by 11 inches deep duct"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Nominal weight per sq ft of 16-ounce copper?",
+  "choices": [
+   "1.00 pound per square foot sheet",
+   "1.25 pounds per square foot sheet",
+   "1.50 pounds per square foot sheet",
+   "2.00 pounds per square foot sheet"
+  ],
+  "seen_ratio": 0.35,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Labor hours for 16 fittings at 1.5 hours each?",
+  "choices": [
+   "16.0 labor hours for fitting job",
+   "20.0 labor hours for fitting job",
+   "24.0 labor hours for fitting job",
+   "28.0 labor hours for fitting job"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Weight of 4x8 ft sheet of 0.050 in aluminum at 0.098 lb/cu in?",
+  "choices": [
+   "18.2 pounds per aluminum sheet",
+   "22.6 pounds per aluminum sheet",
+   "28.4 pounds per aluminum sheet",
+   "34.1 pounds per aluminum sheet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Sole proprietor personal liability for business debts in Florida?",
+  "choices": [
+   "The owner has unlimited personal liability for all",
+   "The owner's liability is limited to the amount inv",
+   "The owner is liable only up to the value of busine",
+   "The owner is shielded from liability by Florida st"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Which structure gives pass-through taxation plus liability shield in Florida?",
+  "choices": [
+   "Sole proprietorship",
+   "General partnership",
+   "Limited liability company (LLC)",
+   "Doing business as (DBA)"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Essential component of a contractor's business plan?",
+  "choices": [
+   "A marketing plan and pro forma financial statement",
+   "A copy of the contractor's personal tax return",
+   "A list of competitors' employee names",
+   "The building permit for the contractor's office"
+  ],
+  "seen_ratio": 0.252,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Straight-line yearly depreciation: $40,000 cost, 5 years, $5,000 salvage?",
+  "choices": [
+   "$$6,000",
+   "$$7,000",
+   "$$8,000",
+   "$$10,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Which policy covers third-party injury and property damage from operations?",
+  "choices": [
+   "Commercial general liability (CGL) insurance",
+   "Workers' compensation insurance",
+   "Commercial auto insurance",
+   "Builder's risk insurance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Which professional prepares and reviews financial statements?",
+  "choices": [
+   "A certified public accountant (CPA)",
+   "A registered architect",
+   "A title insurance agent",
+   "A building official"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Default tax treatment of a Florida LLC?",
+  "choices": [
+   "As a pass-through entity, with profits taxed on me",
+   "As a C corporation, taxed at the entity level",
+   "As a nonprofit, exempt from income tax",
+   "As a sole proprietorship regardless of member coun"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "What are pro forma financial statements?",
+  "choices": [
+   "Projected financial statements based on forecasted",
+   "Audited historical financial statements from prior",
+   "Tax returns filed with the IRS",
+   "Bank statements submitted with the loan applicatio"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Coverage generally required for Florida contractor with employees?",
+  "choices": [
+   "Workers' compensation insurance",
+   "Builder's risk insurance",
+   "Professional liability insurance",
+   "Key person life insurance"
+  ],
+  "seen_ratio": 0.344,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Default profit sharing in a Florida general partnership without agreement?",
+  "choices": [
+   "Equally among the partners",
+   "In proportion to each partner's capital contributi",
+   "In proportion to hours worked",
+   "Determined by the partner who filed the partnershi"
+  ],
+  "seen_ratio": 0.434,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Which cost is overhead rather than direct job cost?",
+  "choices": [
+   "Office rent and administrative salaries",
+   "Lumber installed in a project",
+   "Hourly wages of carpenters on a job",
+   "Permits pulled for a specific project"
+  ],
+  "seen_ratio": 0.408,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Overhead applied to $50,000 job: overhead $120,000, direct $600,000?",
+  "choices": [
+   "$$10,000",
+   "$$12,000",
+   "$$20,000",
+   "$$25,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "What is a lump-sum bid?",
+  "choices": [
+   "A single fixed total price",
+   "The actual cost plus an agreed fee",
+   "A price per unit of work completed",
+   "Whatever the market will bear at completion"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Bid price: direct $80,000, overhead $16,000, 10% profit on total cost?",
+  "choices": [
+   "$$105,600",
+   "$$96,000",
+   "$$88,000",
+   "$$104,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Primary purpose of a draw request?",
+  "choices": [
+   "Obtain progress payment for work completed and mat",
+   "Request a change order for additional work",
+   "File a claim of lien against the owner",
+   "Terminate the contract for convenience"
+  ],
+  "seen_ratio": 0.765,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Under OSHA construction, who is ultimately responsible for site safety?",
+  "choices": [
+   "The employer (contractor)",
+   "The property owner",
+   "The building official",
+   "The architect of record"
+  ],
+  "seen_ratio": 0.519,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "What does adding the owner as additional insured do?",
+  "choices": [
+   "Provides the owner coverage under the contractor's",
+   "Transfers all the contractor's coverage limits to ",
+   "Releases the contractor from liability entirely",
+   "Doubles the policy premium automatically"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Florida certified sheet metal contractor limited to which maximum gauge?",
+  "choices": [
+   "U.S. No. 10 gauge or its equivalent or lighter",
+   "U.S. No. 8 gauge or its equivalent or lighter",
+   "U.S. No. 12 gauge or its equivalent or lighter",
+   "U.S. No. 14 gauge or its equivalent or lighter"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Pattern development method for rectangular-to-round transition?",
+  "choices": [
+   "Triangulation",
+   "Parallel line development",
+   "Radial line development",
+   "Single-line projection"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Circumference of 24 in diameter round duct?",
+  "choices": [
+   "75.40 in",
+   "62.83 in",
+   "452.39 in",
+   "37.70 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "How does higher gauge number affect sheet steel thickness?",
+  "choices": [
+   "Higher gauge number means thinner metal",
+   "Higher gauge number means thicker metal",
+   "Gauge number has no relation to thickness",
+   "Gauge number doubles thickness each step"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Kerf allowance when shearing along a layout line?",
+  "choices": [
+   "Kerf (material lost to the cut) must be added outs",
+   "Kerf is subtracted from the layout line",
+   "Kerf is ignored because it is too small to matter",
+   "Kerf is added only on inside cuts"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Meaning of duct labeled 24 x 12 with arrow?",
+  "choices": [
+   "Duct cross-section is 24 in wide by 12 in deep, wi",
+   "Duct length is 24 ft by 12 ft",
+   "Duct is 24 in deep by 12 in wide",
+   "Duct runs 24 in above the floor with a 12 in branc"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "What must be field-verified before fabricating duct that drawings cannot guarantee?",
+  "choices": [
+   "Actual clearances, offsets, and structural interfe",
+   "The designer's pressure class selection",
+   "The SMACNA seal class requirement",
+   "The contractor's license number"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Primary purpose of sheet metal shop drawings?",
+  "choices": [
+   "To show how the contractor will fabricate and inst",
+   "To replace the contract drawings as the design doc",
+   "To restate the project specifications verbatim",
+   "To serve as the building permit application"
+  ],
+  "seen_ratio": 0.366,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Most common material for commercial HVAC supply and return duct?",
+  "choices": [
+   "Galvanized steel sheet",
+   "Aluminum sheet",
+   "Stainless steel sheet",
+   "Black steel sheet"
+  ],
+  "seen_ratio": 0.325,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Meaning of bend allowance in sheet metal bending?",
+  "choices": [
+   "The length of material consumed along the neutral ",
+   "The angle the brake opens after forming",
+   "The springback correction added to the bend angle",
+   "The clearance between male and female die"
+  ],
+  "seen_ratio": 0.237,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Recommended first step before fabricating duct from contract drawings?",
+  "choices": [
+   "Field-verify routing, dimensions, and clearances a",
+   "Immediately begin cutting full sheets to save time",
+   "Submit a change order before any measurement",
+   "Order material by the contract drawing linear foot"
+  ],
+  "seen_ratio": 0.403,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Best layout tool for long fixed-radius arcs in radial development?",
+  "choices": [
+   "Trammel",
+   "Combination square",
+   "Scratch awl",
+   "Dividers"
+  ],
+  "seen_ratio": 0.382,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "When drawings and specs conflict, which governs by default?",
+  "choices": [
+   "Specifications govern over drawings",
+   "Drawings govern over specifications",
+   "The contractor picks whichever is cheaper",
+   "The contractor's shop drawing governs"
+  ],
+  "seen_ratio": 0.309,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Accepted tolerance on transverse joint lengths in galvanized duct?",
+  "choices": [
+   "Plus or minus 1/16 inch",
+   "Plus or minus 1/2 inch",
+   "Plus or minus 1 inch",
+   "Plus or minus 1/4 inch"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "Meaning of G90 galvanized coating designation?",
+  "choices": [
+   "0.90 oz of zinc per square foot of sheet (total bo",
+   "90 percent zinc purity",
+   "0.090 in minimum thickness",
+   "A 90-day corrosion warranty"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "Which SMACNA seal class seals transverse joints, seams and wall penetrations?",
+  "choices": [
+   "Seal Class A",
+   "Seal Class B",
+   "Seal Class C",
+   "Seal Class D"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "Minimum seal class for duct at 3 in. w.g. pressure class?",
+  "choices": [
+   "Seal Class B",
+   "Seal Class A",
+   "Seal Class C",
+   "No sealing required"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "Cross-sectional area of 20 in diameter round duct?",
+  "choices": [
+   "314.16 sq in",
+   "125.66 sq in",
+   "62.83 sq in",
+   "400.00 sq in"
+  ],
+  "seen_ratio": 0.327,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "Which joint suits the drive cleat (S-cleat)?",
+  "choices": [
+   "Low-pressure rectangular duct joints 2 in. w.g. an",
+   "High-pressure round duct joints over 6 in. w.g.",
+   "Longitudinal seams on 10 in. w.g. ducts",
+   "Industrial exhaust carrying corrosive fumes"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "Which seam folds an edge into a pocket and hooks a flange?",
+  "choices": [
+   "Pittsburgh lock seam",
+   "Button punch snap lock",
+   "Groove seam",
+   "Standing seam"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "Under NAC 624.300, which task is outside Nevada C-13 sheet metal?",
+  "choices": [
+   "Fabricating and installing a galvanized rain leade",
+   "Installing a packaged rooftop unit that uses refri",
+   "Forming and installing a standing-seam metal roof ",
+   "Fabricating a stainless-steel steam-table pan for "
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 69,
+  "q": "Usual longitudinal lock seam on rectangular galvanized duct?",
+  "choices": [
+   "Standing-seam roof clip",
+   "Grooved lock used only on copper roofing",
+   "Pittsburgh lock",
+   "Dovetail lock used only on round spiral"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 70,
+  "q": "Transverse joint with flat S-slip on long sides, drive cleats on short sides?",
+  "choices": [
+   "S-and-drive (flat S-cleat) joint",
+   "TDC/TDF 4-bolt flange only",
+   "Companion-angle bolted flange",
+   "Welded standing seam"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

@@ -1,0 +1,8 @@
+- blocked host: ysu.edu
+- blocked host: obis.osha.gov
+- blocked host: hseblog.com
+- blocked host: practicetestgeeks.com
+- blocked host: webarchive.library.unt.edu
+- blocked host: safetytraining.fiu.edu
+- blocked host: oshaoutreachcourses.com
+- https://open-exam-prep.com/practice/osha-10-construction: 132 q, keys load by script, needs a browser run

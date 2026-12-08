@@ -1,0 +1,568 @@
+[
+ {
+  "n": 1,
+  "q": "Which Florida agency licenses certified roofing contractors?",
+  "choices": [
+   "Florida Department of Transportation",
+   "Department of Business and Professional Regulation (DBPR) through the Construction Industry Licensing Board (C",
+   "Florida Department of Health",
+   "Florida Department of Revenue"
+  ],
+  "seen_ratio": 0.404,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Under chapter 489, what license designation does a certified roofing contractor hold?",
+  "choices": [
+   "CGC",
+   "CCC",
+   "CBC",
+   "CRC"
+  ],
+  "seen_ratio": 0.304,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Minimum passing score on each Florida CCC roofing exam portion?",
+  "choices": [
+   "60%",
+   "65%",
+   "70%",
+   "75%"
+  ],
+  "seen_ratio": 0.417,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "How do certified and registered roofing contractors differ in Florida?",
+  "choices": [
+   "Certified contractors can only work in one county",
+   "Registered contractors hold a statewide license",
+   "Certified contractors hold a statewide license; Registered contractors hold a local license",
+   "There is no difference; both are statewide"
+  ],
+  "seen_ratio": 0.295,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Per FBC, minimum roof slope for asphalt shingles?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.956,
+  "seen": true
+ },
+ {
+  "n": 6,
+  "q": "Which counties make up the Florida HVHZ?",
+  "choices": [
+   "Miami-Dade, Broward, and Palm Beach Counties",
+   "Miami-Dade and Broward Counties only",
+   "All coastal counties from Key West to Jacksonville",
+   "Monroe, Miami-Dade, Broward, and Palm Beach Counties"
+  ],
+  "seen_ratio": 0.921,
+  "seen": true
+ },
+ {
+  "n": 7,
+  "q": "Which roof system uses layers of bitumen with reinforcing fabrics?",
+  "choices": [
+   "Single-ply membrane",
+   "Built-up roofing (BUR)",
+   "Metal standing seam",
+   "Concrete tile"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What is the main purpose of a roof cricket or saddle?",
+  "choices": [
+   "To increase attic ventilation",
+   "To divert water away from chimneys and other roof penetrations",
+   "To add structural support to the ridge",
+   "To secure roof tiles during hurricanes"
+  ],
+  "seen_ratio": 0.466,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "How is underlayment chosen for an HVHZ reroof under 8th edition FBC?",
+  "choices": [
+   "Use 15-pound asphalt-saturated felt only",
+   "Use 30-pound asphalt-saturated felt only",
+   "Use an underlayment system permitted by FBC Section 1518.2 and the applicable product approval",
+   "Use any synthetic sheet, even if it is not listed or approved"
+  ],
+  "seen_ratio": 0.733,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "OSHA fall protection height trigger for roofing on low-slope roofs?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.833,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "How is basic design wind speed found for a Florida roof?",
+  "choices": [
+   "Use 90 mph everywhere in the state",
+   "Use the applicable FBC wind-speed map for the site's location and risk category",
+   "Use 130 mph everywhere outside the HVHZ",
+   "Use 180 mph for every Florida building"
+  ],
+  "seen_ratio": 0.779,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Which single-ply membrane is a thermoset?",
+  "choices": [
+   "TPO (Thermoplastic Polyolefin)",
+   "PVC (Polyvinyl Chloride)",
+   "EPDM (Ethylene Propylene Diene Monomer)",
+   "KEE (Ketone Ethylene Ester)"
+  ],
+  "seen_ratio": 0.86,
+  "seen": true
+ },
+ {
+  "n": 13,
+  "q": "What sets the allowed exposure of a three-tab shingle course?",
+  "choices": [
+   "A universal 4-inch code rule",
+   "The shingle's product approval and manufacturer installation instructions",
+   "A universal 5-5/8-inch code rule",
+   "A universal 6-inch code rule"
+  ],
+  "seen_ratio": 0.773,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Main advantage of modified bitumen over traditional BUR?",
+  "choices": [
+   "Lower material cost",
+   "No need for gravel surfacing and improved flexibility at low temperatures",
+   "Higher fire resistance rating",
+   "Unlimited lifespan without maintenance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "How far must a roof-access ladder extend above the landing?",
+  "choices": [
+   "2 feet",
+   "3 feet",
+   "4 feet",
+   "5 feet"
+  ],
+  "seen_ratio": 0.885,
+  "seen": true
+ },
+ {
+  "n": 16,
+  "q": "In the HVHZ, what controls the attachment method for concrete tile?",
+  "choices": [
+   "Foam adhesive is always the only permitted method",
+   "The approved tile-system product approval and the attachment needed for the calculated design pressures",
+   "Self-adhering strips are always sufficient for every tile",
+   "Wire ties to battens are always the only permitted method"
+  ],
+  "seen_ratio": 0.62,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "What notice must a residential contract over $2,500 carry in Florida?",
+  "choices": [
+   "A performance bond",
+   "The statutory Florida Homeowners' Construction Recovery Fund notice",
+   "A letter of credit from a bank",
+   "An architect's certification"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Per FBC, minimum slope for standing seam metal roof?",
+  "choices": [
+   "1/4:12",
+   "1/2:12",
+   "3:12",
+   "4:12"
+  ],
+  "seen_ratio": 0.848,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Penalty in Florida for contracting without a license?",
+  "choices": [
+   "A written warning for the first offense",
+   "A civil fine of up to $500",
+   "A first-degree misdemeanor (up to $1,000 fine and/or 1 year in jail); repeat offense is a third-degree felony",
+   "Automatic permanent ban from licensure"
+  ],
+  "seen_ratio": 0.447,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "What does a wind uplift test per FM 4474 or UL 580 measure?",
+  "choices": [
+   "To measure thermal insulation value",
+   "To determine the resistance of the roof assembly to negative (uplift) wind pressure",
+   "To test fire resistance of roofing materials",
+   "To evaluate waterproofing of the membrane"
+  ],
+  "seen_ratio": 0.752,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Standard tile underlayment system in low-to-moderate wind zones per NRCA?",
+  "choices": [
+   "Two-ply hot-mopped or self-adhering underlayment (ASTM D1970)",
+   "Single layer of 15-lb felt stapled directly to the deck",
+   "30-lb felt installed with cap nails alone",
+   "Synthetic underlayment only, no secondary layer required"
+  ],
+  "seen_ratio": 0.812,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "ASTM D1970 covers which underlayment type?",
+  "choices": [
+   "Self-adhering polymer-modified bitumen underlayment (ice-and-water type)",
+   "Organic felt base sheets impregnated with asphalt",
+   "Fiberglass-reinforced 30-lb dry felt",
+   "Perforated felt underlayment used under composition shingles"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Which statement about tile battens is correct?",
+  "choices": [
+   "Battens elevate tiles off the deck to promote drainage and air circulation beneath the tile",
+   "Battens are used only on slopes greater than 12:12 to prevent tile slippage",
+   "Battens eliminate the need for underlayment on concrete tile roofs",
+   "Battens are required only for mortar-set installations, not mechanically fastened tile"
+  ],
+  "seen_ratio": 0.435,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Main mechanical attachment method for most concrete and clay tile?",
+  "choices": [
+   "Two nails per tile driven through the nail holes provided by the manufacturer",
+   "Foam adhesive applied at three points on the underside of each tile",
+   "Mortar dabs at the head and tail of every course",
+   "Metal clips installed at the head of each tile only"
+  ],
+  "seen_ratio": 0.746,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Which attachment combination is common for tile in hurricane zones?",
+  "choices": [
+   "One nail plus foam adhesive applied per the tested system's approval",
+   "Mortar bedding alone without mechanical fasteners",
+   "Stainless steel clips with no underlayment modification",
+   "Two nails only, with no supplemental adhesive or clip"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Purpose of polyurethane foam adhesive in tile attachment?",
+  "choices": [
+   "To supplement mechanical fasteners in achieving required wind-uplift resistance",
+   "To replace the need for underlayment on low-slope tile applications",
+   "To eliminate ponding water under S-tiles in valley areas",
+   "To bond mortar at ridge caps without the need for nailing"
+  ],
+  "seen_ratio": 0.755,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Approximate dead load of concrete tile, psf?",
+  "choices": [
+   "9 to 12 pounds per square foot (psf)",
+   "3 to 5 psf",
+   "15 to 20 psf",
+   "1 to 2 psf"
+  ],
+  "seen_ratio": 0.894,
+  "seen": true
+ },
+ {
+  "n": 28,
+  "q": "Approximate dead load of clay tile, psf?",
+  "choices": [
+   "7 to 10 pounds per square foot (psf)",
+   "9 to 12 psf",
+   "2 to 4 psf",
+   "12 to 16 psf"
+  ],
+  "seen_ratio": 0.883,
+  "seen": true
+ },
+ {
+  "n": 29,
+  "q": "What must a tile roof eave flashing do?",
+  "choices": [
+   "Direct water that travels under the tile at the eave back onto the roof or into the gutter",
+   "Increase the wind-uplift resistance at the bottom course of tile",
+   "Serve as the sole waterproofing membrane at the eave",
+   "Prevent ice dam formation in all climate zones"
+  ],
+  "seen_ratio": 0.439,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What is a birdstop in tile roofing?",
+  "choices": [
+   "A closure piece at the eave that seals the open space at the bottom of the first tile course while allowing wa",
+   "A metal flashing installed at the ridge to prevent bird nesting only",
+   "A type of foam adhesive applied at the eave to supplement nailing",
+   "A code-required pest barrier installed at gable rake edges"
+  ],
+  "seen_ratio": 0.48,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Which flashing joins a tile field to a vertical wall?",
+  "choices": [
+   "Step flashing integrated into the tile coursing with a counter-flashing over the base flashing",
+   "A single continuous piece of lead flashing lapped over the top of each tile course",
+   "A birdstop foam closure extended up the wall",
+   "Mortar packed into the joint between the tile edge and the wall"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Most common valley flashing on tile roofs?",
+  "choices": [
+   "Open valley flashing with a metal liner (typically galvanized steel or copper) that remains exposed",
+   "Woven valley formed by interweaving tiles from each adjacent plane",
+   "Closed-cut valley with tile cut to the valley centerline and no metal flashing",
+   "Sheet rubber valley liner applied directly over the tiles"
+  ],
+  "seen_ratio": 0.943,
+  "seen": true
+ },
+ {
+  "n": 33,
+  "q": "How are tile ridge and hip caps traditionally set?",
+  "choices": [
+   "Mortar bedding or polyurethane weatherblock to seat and seal the cap tiles",
+   "Two nails only with no sealant at ridge and hip junctions",
+   "ASTM D1970 self-adhering membrane folded over the ridge",
+   "Spray foam applied from inside the attic to fill the ridge gap"
+  ],
+  "seen_ratio": 0.539,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "What does weatherblock mean in tile roofing?",
+  "choices": [
+   "A polyurethane foam closure used at ridge and hip ends to seal the open spaces beneath cap tiles",
+   "A type of high-wind nailing schedule for field tiles",
+   "The OSHA-required fall protection barrier at roof edges",
+   "The mortar mixture used to bed clay tile in historic restorations"
+  ],
+  "seen_ratio": 0.429,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "What is an anti-ponding detail at a tile eave for?",
+  "choices": [
+   "Prevent water from backing up behind the eave course and ponding on the flat fascia or first batten due to ins",
+   "Increase the slope of the tile above the eave to shed water faster",
+   "Eliminate the need for gutters on tile roofs with overhangs",
+   "Provide a drainage path for condensation from the attic"
+  ],
+  "seen_ratio": 0.804,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Which tool is required to cut tile at valleys and rakes?",
+  "choices": [
+   "A wet saw with a diamond blade",
+   "An angle grinder with a dry-cut masonry blade",
+   "A circular saw with a carbide-tipped wood blade",
+   "A tile nipper or hammer to score and snap the tile"
+  ],
+  "seen_ratio": 0.417,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "What does OSHA silica rule 1926.1153 require when cutting tile?",
+  "choices": [
+   "Use a wet saw with integrated water delivery or apply engineering controls that reduce silica exposure to the ",
+   "Wear a standard dust mask rated N95 only when cutting more than 10 tiles per shift",
+   "Cut tile only outdoors so that natural ventilation disperses the dust",
+   "File a silica exposure report only after confirmed diagnoses of silicosis among workers"
+  ],
+  "seen_ratio": 0.618,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Which OSHA regulation covers fall protection for steep-slope tile work?",
+  "choices": [
+   "29 CFR 1926.502 — Fall Protection Systems Criteria and Practices",
+   "29 CFR 1910.23 — Walking-Working Surfaces",
+   "29 CFR 1926.1153 — Crystalline Silica Standard",
+   "29 CFR 1926.100 — Head Protection"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Correct way to walk on installed S-tile or flat tile?",
+  "choices": [
+   "Step on the lower third of the tile near the fastener head and walk parallel to the batten lines",
+   "Walk on the high crown of each barrel tile for maximum support",
+   "Step across tiles randomly to distribute body weight over as many tiles as possible",
+   "Kneel on the roof plane and shuffle forward without standing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "First structural check before reroofing with tile?",
+  "choices": [
+   "Verifying that the existing roof framing can support the additional dead load of tile (7–12 psf) vs. the origi",
+   "Confirming the existing attic insulation R-value meets current energy codes",
+   "Ensuring the gutters are properly sized for tile runoff volume",
+   "Checking that the attic ventilation ratio meets the 1:150 rule"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Direct cost $18,000, 30% gross margin: what is the bid price?",
+  "choices": [
+   "$25,714.29, because price equals cost divided by one minus the margin",
+   "$23,400.00, because a 30% margin is achieved by adding 30% to the direct cost",
+   "$21,600.00, because a 30% margin means direct cost represents 120% of the price",
+   "$18,000.00 plus a flat 30% overhead allowance applied after profit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "How is an Arizona commercial reroof treated for transaction privilege tax?",
+  "choices": [
+   "As prime contracting: the contractor charges TPT on gross receipts less the 35% standard deduction and buys ma",
+   "As an MRRA project: the contractor pays retail TPT or use tax on materials at purchase and shows no tax line i",
+   "As a retail sale: the contractor collects TPT from the owner on the full contract amount including labor",
+   "As fully exempt work: no Arizona tax of any kind attaches to commercial reroofing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Crew of three, 14 squares/day, 42 squares plus 1.5 days, $25, 1.55 burden: labor cost?",
+  "choices": [
+   "Approximately $2,700, because 108 labor hours at the $25.00 base wage is the true labor cost",
+   "Approximately $3,375, because only the field production days carry the burden multiplier",
+   "Approximately $4,185, because 4.5 crew-days equals 108 labor hours at a burdened rate of $38.75",
+   "Approximately $6,278, because a 1.55 multiplier is applied twice, once for burden and once for overhead"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Tear-off reveals hidden rotted plywood. What is the correct response?",
+  "choices": [
+   "Absorb the cost silently to preserve the customer relationship and avoid a change order",
+   "Stop work and file a complaint with the Registrar of Contractors against the previous roofing contractor",
+   "Replace all twelve sheets immediately and invoice the owner for time and materials at completion",
+   "Apply the per-sheet decking unit price stated in the contract, document the condition, execute a written chang"
+  ],
+  "seen_ratio": 0.403,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Carpenter $30 base, 8.5% tax, 14.5% comp, 2% GL, $4 benefits: burdened rate?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Cost $600,000 with 20% gross margin: what is the bid price?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Which formula computes daily unabsorbed home office overhead from owner delay?",
+  "choices": [
+   "The Marshall & Swift Cost Index",
+   "The RSMeans Productivity Multiplier",
+   "The Eichleay Formula",
+   "The Critical Path Method Float Formula"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "What markup on cost gives a 25% gross margin?",
+  "choices": [
+   "20.00%",
+   "25.00%",
+   "30.00%",
+   "33.33%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

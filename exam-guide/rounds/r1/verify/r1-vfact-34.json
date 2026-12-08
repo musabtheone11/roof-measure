@@ -1,0 +1,346 @@
+[
+ {
+  "ref": "r1-miner-03-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.3.3 Exception (up.codes 2023)",
+  "note": "Exception matches: existing SA mod bit stays if renailing per FBCEB 706.7.1 verified; two-ply over all."
+ },
+ {
+  "ref": "r1-miner-06-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs p. 64 valley flashing materials",
+  "note": "Tabs list 26/29 ga, 16 oz copper, 12 oz tin, 3 lb hard lead, 11 ga zinc."
+ },
+ {
+  "ref": "r1-miner-02-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.155(l) eCFR",
+  "note": "Definition matches: 5 gal max, flash-arresting screen, spring lid, spout cover."
+ },
+ {
+  "ref": "r1-miner-05-108",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs p. 324 EPDM",
+  "note": "EPDM never installed with plastic cement or dead-level asphalt."
+ },
+ {
+  "ref": "r1-miner-01-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1053(a)(10) eCFR",
+  "note": "Separate ladders offset with platform or landing between them."
+ },
+ {
+  "ref": "r1-miner-06-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA steep-slope tabs pp. 69, 92",
+  "note": "Backer limited to 24 in or less; cricket for 24 in or wider."
+ },
+ {
+  "ref": "r1-miner-11-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1105.1 (up.codes)",
+  "note": "Text matches exactly."
+ },
+ {
+  "ref": "r1-miner-08-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA Waterproofing tabs p. 60, 2.6.16",
+  "note": "Multiple coats, primer usually, base coat one- or two-part self-leveling."
+ },
+ {
+  "ref": "r1-miner-04-175",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 120 sec. 2 Note #1, TP tabs",
+  "note": "Underlayment systems usable only on pitches designated in Table 1."
+ },
+ {
+  "ref": "r1-miner-08-099",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.52(d)(2)(ii) eCFR",
+  "note": "Fe = sum of T/L; over unity means exposure exceeds limit."
+ },
+ {
+  "ref": "r1-miner-07-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs p. 30 stainless steel",
+  "note": "Matches book text."
+ },
+ {
+  "ref": "r1-miner-09-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.602(a)(2)(ii),(iii) eCFR",
+  "note": "Exceptions are in (a)(2)(ii) standup and (iii) no ROPS/canopy."
+ },
+ {
+  "ref": "r1-miner-04-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1520.5.8 (up.codes 2023)",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r1-miner-05-115",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p. 237 attachment",
+  "note": "Fastener service life should equal roof system's."
+ },
+ {
+  "ref": "r1-miner-07-116",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs p. 8.1 penetrations",
+  "note": "Wider than 18 in or one pan width, cricket preferred."
+ },
+ {
+  "ref": "r1-miner-03-139",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBCEB 2023 706.7 (up.codes)",
+  "note": "2023 text covers any existing wood-deck structure, not only site-built homes.",
+  "corrected_fact": "FBCEB 706.7: on reroof of an existing wood-deck structure not permitted under FBC, roofer may renail deck and add secondary water barrier."
+ },
+ {
+  "ref": "r1-miner-07-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs p. 130 insulation",
+  "note": "Matches book text."
+ },
+ {
+  "ref": "r1-miner-02-142",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1101(g)(1),(3) eCFR",
+  "note": "HEPA vacuums and wet methods required; dry sweeping/shoveling prohibited."
+ },
+ {
+  "ref": "r1-miner-09-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.350(d)(1) eCFR",
+  "note": "Crack valve, stand to side of outlet; fuel gas not near sparks or flame."
+ },
+ {
+  "ref": "r1-miner-02-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.20(d)(1) eCFR",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-01-125",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.452(m)(1),(2) eCFR",
+  "note": "Peak to eaves; secured by ridge hooks or equivalent."
+ },
+ {
+  "ref": "r1-miner-06-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs pp. 79-80, Fig. 4-15",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-10-106",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1504.3.1 (up.codes 2023)",
+  "note": "Matches; single-ply is fully adhered or mechanically attached."
+ },
+ {
+  "ref": "r1-miner-04-150",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2.11.1 (up.codes 2023)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-01-107",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.451(f)(7) eCFR",
+  "note": "Also dismantled; experienced, trained employees selected by competent person."
+ },
+ {
+  "ref": "r1-miner-09-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.600(a)(2) eCFR",
+  "note": "Also dismounting; rack, cage or equivalent."
+ },
+ {
+  "ref": "r1-miner-12-117",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1203.2 (up.codes)",
+  "note": "1/150 cross ventilation, rain protected; 1/300 exception exists."
+ },
+ {
+  "ref": "r1-miner-07-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs pp. 33-34 terne, FreedomGray",
+  "note": "Terne II steel with 50/50 zinc-tin; FreedomGray copper with same alloy."
+ },
+ {
+  "ref": "r1-miner-03-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1504.3.1 (up.codes 2023)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-04-171",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 118 sec. 1.01 A, TP tabs",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-08-137",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.859(b) eCFR",
+  "note": "Matches; whichever is lesser."
+ },
+ {
+  "ref": "r1-miner-10-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1502.1 Radiant barrier (up.codes)",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r1-miner-11-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1111.1 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-01-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(c)(4)(i) eCFR",
+  "note": "Matches; 400 lb sand bag drop test."
+ },
+ {
+  "ref": "r1-miner-12-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 115 sec. 5.3, TP tabs",
+  "note": "12 gauge annular ring shank, max 4 in o.c., 4 in laps."
+ },
+ {
+  "ref": "r1-miner-04-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1514.2.3.1 (up.codes 2023)",
+  "note": "Section is 1514.2.3.1, text matches."
+ },
+ {
+  "ref": "r1-miner-04-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1512.2.4 (up.codes 2023)",
+  "note": "Matches; official may approve if code met."
+ },
+ {
+  "ref": "r1-miner-04-120",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1521.13 (up.codes 2023)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-05-113",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs p. 320 elastomeric systems",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-10-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1504.3.3 (up.codes 2023)",
+  "note": "110 to 129 mph D or F; 142 mph and up F."
+ },
+ {
+  "ref": "r1-miner-11-097",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs p. 1.10 item D",
+  "note": "Ends of gutter sections no more than 50 ft apart."
+ },
+ {
+  "ref": "r1-miner-11-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1101.3 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-02-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.104(a) eCFR",
+  "note": "In-service loading means immediate permanent removal from service."
+ },
+ {
+  "ref": "r1-miner-03-101",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1108.3 (up.codes)",
+  "note": "Matches; primary flow not considered."
+ },
+ {
+  "ref": "r1-miner-01-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1052(c)(5) eCFR",
+  "note": "Matches; any downward or outward direction."
+ },
+ {
+  "ref": "r1-miner-09-083",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.353(b)(3) eCFR",
+  "note": "Matches; attendant with pre-planned rescue procedure."
+ },
+ {
+  "ref": "r1-miner-04-126",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1521.18.1 (up.codes 2023)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-04-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1517.6.2.5 (up.codes 2023)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-01-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(d)(8) eCFR",
+  "note": "Matches; part of complete PFAS."
+ }
+]

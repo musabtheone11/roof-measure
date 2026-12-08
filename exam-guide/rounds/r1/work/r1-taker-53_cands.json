@@ -1,0 +1,532 @@
+[
+ {
+  "n": 1,
+  "q": "120 labor hours at $25 with 28% burden: burdened labor cost?",
+  "choices": [
+   "$3,000",
+   "$3,280",
+   "$3,840",
+   "$4,200"
+  ]
+ },
+ {
+  "n": 2,
+  "q": "Direct costs $14,000, 30% gross margin wanted. Selling price?",
+  "choices": [
+   "$18,200",
+   "$20,000",
+   "$19,600",
+   "$21,000"
+  ]
+ },
+ {
+  "n": 3,
+  "q": "3,600 sq ft net area, 15% waste, 3 bundles per square: bundles to order?",
+  "choices": [
+   "108 bundles",
+   "114 bundles",
+   "125 bundles",
+   "135 bundles"
+  ]
+ },
+ {
+  "n": 4,
+  "q": "35 squares, 480 nails per square, 7,200 nails per box: boxes needed?",
+  "choices": [
+   "2 boxes",
+   "3 boxes",
+   "4 boxes",
+   "5 boxes"
+  ]
+ },
+ {
+  "n": 5,
+  "q": "160 ft eave, 10 ft drip edge pieces, 10% allowance: pieces to order?",
+  "choices": [
+   "16 pieces",
+   "17 pieces",
+   "18 pieces",
+   "20 pieces"
+  ]
+ },
+ {
+  "n": 6,
+  "q": "Project cost 80,000, 20% margin on selling price: bid amount?",
+  "choices": [
+   "96,000",
+   "100,000",
+   "104,000",
+   "88,000"
+  ]
+ },
+ {
+  "n": 7,
+  "q": "Which cost is company overhead, not job overhead?",
+  "choices": [
+   "The on-site project superintendent's wages",
+   "The corporate office rent and accounting staff",
+   "The project dumpster and portable toilets",
+   "The building permit for this project"
+  ]
+ },
+ {
+  "n": 8,
+  "q": "25% markup on $80,000 cost: what is the margin on selling price?",
+  "choices": [
+   "20%",
+   "25%",
+   "33%",
+   "75%"
+  ]
+ },
+ {
+  "n": 9,
+  "q": "Compliant fall protection for shingling a 6:12 roof 22 ft up?",
+  "choices": [
+   "A warning line system erected 6 feet back from the eaves combined with",
+   "A Personal Fall Arrest System (PFAS) anchored to structural trusses, o",
+   "A safety monitoring system alone, provided the width of the residentia",
+   "Full body belts with 6-foot non-shock-absorbing positioning lanyards a"
+  ]
+ },
+ {
+  "n": 10,
+  "q": "Minimum anchorage strength per worker for a personal fall arrest system?",
+  "choices": [
+   "1,800 lbs (8.0 kN)",
+   "3,000 lbs (13.3 kN)",
+   "5,000 lbs (22.2 kN)",
+   "10,000 lbs (44.4 kN)"
+  ]
+ },
+ {
+  "n": 11,
+  "q": "Low-slope BUR roof 42 ft wide: which fall protection is permitted?",
+  "choices": [
+   "A safety monitoring system alone, because the roof is 50 feet or less ",
+   "Controlled access zones marked solely with yellow caution tape at the ",
+   "Standard hard hats and high-visibility vests without active tie-off or",
+   "Horizontal static lifelines attached with roofing cement directly to p"
+  ]
+ },
+ {
+  "n": 12,
+  "q": "Costs $500,000 plus $50,000 overhead, 12% net margin on price: bid price?",
+  "choices": [
+   "$616,000.00",
+   "$625,000.00",
+   "$605,000.00",
+   "$640,000.00"
+  ]
+ },
+ {
+  "n": 13,
+  "q": "Which expense group is job overhead (general conditions) only?",
+  "choices": [
+   "Corporate legal retainers, home office rent, advertising campaigns, an",
+   "Direct framing lumber, electrical wire, HVAC rooftop units, and drywal",
+   "Jobsite office trailer rental, temporary construction power pole, dedi",
+   "Annual corporate tax accounting fees, central office estimating softwa"
+  ]
+ },
+ {
+  "n": 14,
+  "q": "Overhead $450,000 and 15% gross margin: breakeven revenue?",
+  "choices": [
+   "$67,500",
+   "$529,412",
+   "$2,550,000",
+   "$3,000,000"
+  ]
+ },
+ {
+  "n": 16,
+  "q": "Typical starter shingle overhang past the metal drip edge?",
+  "choices": [
+   "Flush with zero overhang",
+   "About 1/4 inch to 3/4 inch",
+   "1-1/2 to 2 inches",
+   "At least 3 inches to clear the gutter"
+  ]
+ },
+ {
+  "n": 17,
+  "q": "Effect of nailing laminated shingles 1-1/2 in above the nail line?",
+  "choices": [
+   "The shingle will fail the ASTM E108 Class A burning brand fire test.",
+   "The fasteners miss the laminated common bond backing strip, drasticall",
+   "The roofing nails will corrode rapidly from exposure to attic humidity",
+   "The shingle tabs will permanently curl upward within 24 hours of insta"
+  ]
+ },
+ {
+  "n": 18,
+  "q": "How should roofing nails be driven into steep-slope decking?",
+  "choices": [
+   "Driven at a 45-degree angle pointing upward toward the ridge line",
+   "Countersunk at least 1/8 inch into the shingle surface to conceal the ",
+   "Driven perpendicular to the roof deck surface and seated flush without",
+   "Driven with at least 1/16 inch of the shank exposed above the shingle "
+  ]
+ },
+ {
+  "n": 19,
+  "q": "Where do you start ridge cap shingles and which nails?",
+  "choices": [
+   "At the end facing the prevailing wind, using 1-inch staples at an 8-in",
+   "From the center outward to both gables, using wire brads.",
+   "At the end opposite the prevailing wind direction, working toward the ",
+   "Only after the valleys are sealed with silicone, using drywall screws."
+  ]
+ },
+ {
+  "n": 20,
+  "q": "What does kick-out flashing do at an eave meeting a sidewall?",
+  "choices": [
+   "It holds the end of the gutter against the fascia in high winds.",
+   "It provides intake air for attic ventilation.",
+   "It diverts the runoff from the step flashing away from the wall coveri",
+   "It grounds the drip edge against lightning."
+  ]
+ },
+ {
+  "n": 21,
+  "q": "What does equiviscous temperature (EVT) mean for BUR asphalt?",
+  "choices": [
+   "The temperature at which asphalt flashes into vapor, requiring applica",
+   "The temperature at which asphalt achieves a viscosity of 125 centipois",
+   "The maximum heating kettle threshold of 525\u00b0F, requiring application w",
+   "The softening point temperature where asphalt liquefies, requiring app"
+  ]
+ },
+ {
+  "n": 23,
+  "q": "Typical flood coat and gravel per square on an aggregate BUR?",
+  "choices": [
+   "About 60 pounds of hot asphalt flood coat with about 400 pounds of gra",
+   "About 20 pounds of asphalt with 150 pounds of gravel.",
+   "About 100 pounds of asphalt with 800 pounds of slag.",
+   "About 35 pounds of asphalt with 200 pounds of pea gravel."
+  ]
+ },
+ {
+  "n": 25,
+  "q": "Torch-applied mod bit safety: extinguisher, fire watch and combustibles?",
+  "choices": [
+   "A 5-pound water extinguisher at the ladder and a 15-minute look-around",
+   "Extinguishers are optional if a garden hose is on the roof, and the fi",
+   "A CO2 extinguisher within 50 feet of the kettle and a 45-minute attic ",
+   "Never torch directly on combustible decks or insulation, keep an ABC e"
+  ]
+ },
+ {
+  "n": 26,
+  "q": "What must show at laps of a mod bit cap sheet?",
+  "choices": [
+   "Laps must be butted tightly with zero bleed-out, and end laps must be ",
+   "Laps must exhibit a 2-inch wide asphalt puddle, and end laps must be n",
+   "Laps must be taped with foil-faced butyl tape, and end laps must be ov",
+   "Laps must exhibit a continuous 1/4-inch to 1/2-inch bead of molten bit"
+  ]
+ },
+ {
+  "n": 27,
+  "q": "Which single-ply is specified over restaurant grease exhaust, and why?",
+  "choices": [
+   "EPDM, because vulcanized rubber is unaffected by animal fats and cooki",
+   "PVC, because its chemistry resists animal fats, cooking oils, and grea",
+   "Non-reinforced TPO, because thin membranes absorb grease without harmi",
+   "A coal-tar single-ply, because asphalt flux oils neutralize kitchen ex"
+  ]
+ },
+ {
+  "n": 28,
+  "q": "How do thermoplastic seams differ from EPDM seams?",
+  "choices": [
+   "Thermoplastic seams are glued with latex adhesive, while EPDM is torch",
+   "Thermoplastic seams are joined with barbed staples, while EPDM needs h",
+   "Thermoplastics melt and fuse under hot air, while EPDM is cross-linked",
+   "Thermoplastic membranes have no seams, while EPDM uses silicone ribbon"
+  ]
+ },
+ {
+  "n": 29,
+  "q": "Why must copper runoff never drain onto Galvalume, galvanized or aluminum panels?",
+  "choices": [
+   "Copper ions carried in the runoff deposit on the less noble metal and ",
+   "Copper expands faster than steel and crushes the standing seams.",
+   "Copper reacts with asphalt underlayment and gives off flammable gas.",
+   "Copper gutters are too heavy for rafter tails."
+  ]
+ },
+ {
+  "n": 30,
+  "q": "New worker heat acclimatization schedule?",
+  "choices": [
+   "The worker drinks 20 percent more water than experienced workers.",
+   "The worker rests 20 percent of each hour in an air-conditioned trailer",
+   "No more than 20 percent of the usual time in the heat on Day 1, increa",
+   "Full shifts from Day 1, with a 20 percent pay reduction during trainin"
+  ]
+ },
+ {
+  "n": 31,
+  "q": "Ladder setback and rail extension above landing for a 24 ft eave?",
+  "choices": [
+   "Base 6 feet out from the wall; side rails extend at least 3 feet above",
+   "Base 4 feet out from the wall; side rails extend at least 2 feet above",
+   "Base 8 feet out from the wall; side rails extend flush with the eave e",
+   "Base 12 feet out from the wall; side rails extend at least 4 feet abov"
+  ]
+ },
+ {
+  "n": 32,
+  "q": "Height at which Subpart L requires fall protection on supported scaffolds?",
+  "choices": [
+   "4 feet or more",
+   "6 feet or more",
+   "10 feet or more",
+   "15 feet or more"
+  ]
+ },
+ {
+  "n": 33,
+  "q": "Lowest ladder duty rating for a 275 lb roofer with tools?",
+  "choices": [
+   "Type I (250 pounds)",
+   "Type IA (300 pounds)",
+   "Type II (225 pounds)",
+   "Type III (200 pounds)"
+  ]
+ },
+ {
+  "n": 34,
+  "q": "Which engineering control lets you cut concrete tile outdoors without a respirator?",
+  "choices": [
+   "Holding a standard shop vacuum hose 12 inches away from the blade whil",
+   "Misting the ambient air with a hand-pump garden sprayer every 15 minut",
+   "Spraying silicone waterproofing spray directly onto the tile prior to ",
+   "Operating a handheld saw equipped with an integrated continuous water "
+  ]
+ },
+ {
+  "n": 35,
+  "q": "1,500 sq ft roof at 5.4 in/hr: gutter flow and size needed?",
+  "choices": [
+   "About 40 gpm; a 4-inch gutter (39 gpm) is adequate.",
+   "About 84 gpm; a 6-inch gutter (110 gpm) is needed because a 5-inch gut",
+   "About 84 gpm; a 5-inch gutter (74 gpm) is adequate.",
+   "About 160 gpm; an 8-inch gutter (247 gpm) is needed."
+  ]
+ },
+ {
+  "n": 36,
+  "q": "12,000 sq ft roof at 5 in/hr: minimum horizontal storm drain size?",
+  "choices": [
+   "3-inch, which carries 79 gpm at 1/4 inch per foot.",
+   "6-inch, which carries 487 gpm at 1/4 inch per foot.",
+   "8-inch, which carries 1,010 gpm at 1/4 inch per foot.",
+   "10-inch, which is required on all commercial roofs."
+  ]
+ },
+ {
+  "n": 37,
+  "q": "Water load from 4 in ponding over 4,000 sq ft, and why dangerous?",
+  "choices": [
+   "About 4,160 pounds (1.04 psf), which no roof would notice.",
+   "About 83,200 pounds (20.8 psf), more than the 20 psf minimum roof live",
+   "About 16,640 pounds (4.16 psf), which only stains ceiling tiles.",
+   "About 249,600 pounds (62.4 psf), because each inch of water weighs 62."
+  ]
+ },
+ {
+  "n": 38,
+  "q": "Plan at 1/4 in = 1 ft shows a 11-1/2 in ridge. Actual length?",
+  "choices": [
+   "23 feet 0 inches",
+   "34 feet 6 inches",
+   "46 feet 0 inches",
+   "57 feet 6 inches"
+  ]
+ },
+ {
+  "n": 40,
+  "q": "4,000 sq ft footprint at 5:12: sloped area in squares?",
+  "choices": [
+   "40.00 squares",
+   "43.33 squares",
+   "44.72 squares",
+   "48.08 squares"
+  ]
+ },
+ {
+  "n": 41,
+  "q": "8:12 hip roof, common run 15 ft: hip rafter length?",
+  "choices": [
+   "18.03 feet",
+   "20.25 feet",
+   "21.65 feet",
+   "23.45 feet"
+  ]
+ },
+ {
+  "n": 42,
+  "q": "Why do hip and gable roofs with same footprint have equal area?",
+  "choices": [
+   "Because every square foot of flat projected horizontal area on both ro",
+   "Because hip roofs use steeper pitches at the ends to compensate for re",
+   "Because gable rakes create triangular waste planes that cancel out the",
+   "Because hip roofs do not have horizontal ridgelines, allowing equal su"
+  ]
+ },
+ {
+  "n": 44,
+  "q": "Mod bit torching ends 3 p.m.: when can the fire watch end?",
+  "choices": [
+   "Immediately, if no smoke is visible",
+   "After 30 minutes",
+   "After 1 hour",
+   "No earlier than 5:00 p.m., because CERTA requires at least a 2-hour fi"
+  ]
+ },
+ {
+  "n": 45,
+  "q": "Why can't EPDM be seamed with a hot-air welder?",
+  "choices": [
+   "EPDM is a thermoset rubber that cannot be heat-welded, so its seams us",
+   "EPDM seams must be torched rather than hot-air welded",
+   "EPDM is thermoplastic and must be welded with solvent",
+   "EPDM seams must be sewn and then coated"
+  ]
+ },
+ {
+  "n": 46,
+  "q": "After hot-air welding TPO seams, what should the installer do?",
+  "choices": [
+   "Coat each seam with asphalt roof cement",
+   "Apply seam tape over the welds",
+   "Nothing, because welded seams are always watertight",
+   "Let the seams cool and probe them with a blunt probe to find and repai"
+  ]
+ },
+ {
+  "n": 47,
+  "q": "Current assets $150,000, current liabilities $100,000: ratio and working capital?",
+  "choices": [
+   "Current ratio 0.67 and working capital $50,000",
+   "Current ratio 1.5 and working capital $50,000",
+   "Current ratio 1.5 and working capital $250,000",
+   "Current ratio 2.5 and working capital $150,000"
+  ]
+ },
+ {
+  "n": 48,
+  "q": "Direct cost $9,000, 25% gross margin: selling price?",
+  "choices": [
+   "$11,250",
+   "$9,250",
+   "$12,000",
+   "$13,500"
+  ]
+ },
+ {
+  "n": 49,
+  "q": "$40,000 contract 60% complete, 10% retainage: payment due?",
+  "choices": [
+   "$24,000",
+   "$21,600",
+   "$20,000",
+   "$18,000"
+  ]
+ },
+ {
+  "n": 50,
+  "q": "Critical path task finishes a day late: what happens to completion?",
+  "choices": [
+   "Nothing, because critical path tasks always have float",
+   "Only the noncritical tasks are delayed",
+   "The contract automatically extends by one week",
+   "The project completion date is delayed by one day"
+  ]
+ },
+ {
+  "n": 51,
+  "q": "8:12 roof, 2,400 sq ft footprint: true area before waste?",
+  "choices": [
+   "2,529.6 square feet",
+   "2,683.2 square feet",
+   "2,884.8 square feet",
+   "3,393.6 square feet"
+  ]
+ },
+ {
+  "n": 52,
+  "q": "Regular hip roof, common run 16 ft, 6:12: hip length?",
+  "choices": [
+   "17.9 feet",
+   "19.3 feet",
+   "22.6 feet",
+   "24.0 feet"
+  ]
+ },
+ {
+  "n": 53,
+  "q": "Acceptable fall protection on a 7:12 residential roof 12 ft up?",
+  "choices": [
+   "A safety monitor alone, because the house is only one story",
+   "A warning line 6 feet from the eave",
+   "No protection, because fall protection starts at 15 feet on residentia",
+   "Guardrails with toeboards, safety nets, or personal fall arrest system"
+  ]
+ },
+ {
+  "n": 54,
+  "q": "Which skylight opening cover meets 1926.502(i)?",
+  "choices": [
+   "The existing plastic dome left in place",
+   "A tarp stapled over the opening",
+   "Loose plywood laid over the hole",
+   "Plywood strong enough to support twice the expected load, secured agai"
+  ]
+ },
+ {
+  "n": 55,
+  "q": "Cutting concrete tile 3 hours a shift: required approach under silica table?",
+  "choices": [
+   "Use a saw with an integrated water delivery system that continuously f",
+   "Soak the tiles in water before dry cutting",
+   "Dry cut while wearing a disposable paper dust mask",
+   "Dry cut on the downwind side of the house"
+  ]
+ },
+ {
+  "n": 56,
+  "q": "Ladder support at 16 ft: maximum base distance from wall?",
+  "choices": [
+   "3 feet",
+   "4 feet",
+   "5 feet",
+   "8 feet"
+  ]
+ },
+ {
+  "n": 57,
+  "q": "Hourly roofer at $24 works 46 hours: gross pay under overtime rules?",
+  "choices": [
+   "$1,104",
+   "$1,176",
+   "$1,248",
+   "$1,656"
+  ]
+ },
+ {
+  "n": 58,
+  "q": "Why include a unit price for deck replacement in the contract?",
+  "choices": [
+   "Michigan law caps deck replacement at a fixed number of sheets",
+   "It lets the contractor avoid writing change orders",
+   "It sets an agreed, written price for concealed damage, which is then d",
+   "It lets the contractor skip the permit when decking is replaced"
+  ]
+ }
+]

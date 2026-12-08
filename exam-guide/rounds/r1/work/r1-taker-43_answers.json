@@ -1,0 +1,227 @@
+{
+ "1": {
+  "answer": "Membrane (waterproof) roofing",
+  "basis": "reasoned",
+  "loc": "5 The assembly: two roof families, water-shedding and waterproof (membrane)"
+ },
+ "2": {
+  "answer": "Ponding",
+  "basis": "sheet",
+  "loc": "5 Drainage and slope"
+ },
+ "3": {
+  "answer": "Built-up roofing (BUR)",
+  "basis": "sheet",
+  "loc": "6 What BUR is"
+ },
+ "4": {
+  "answer": "Nailed base sheet (not counted as a ply), then plies of felt in bitumen; ply count not stated",
+  "basis": "reasoned",
+  "loc": "6 Felts and plies"
+ },
+ "6": {
+  "answer": "Gravel or slag",
+  "basis": "sheet",
+  "loc": "6 Surfacing"
+ },
+ "7": {
+  "answer": "Overflow drains",
+  "basis": "sheet",
+  "loc": "12 Roof drains, sumps and overflows"
+ },
+ "8": {
+  "answer": "Scuppers (secondary/overflow)",
+  "basis": "sheet",
+  "loc": "12 Roof drains, sumps and overflows"
+ },
+ "9": {
+  "answer": "Cant strip",
+  "basis": "sheet",
+  "loc": "6 Flashing, test cuts and repairs"
+ },
+ "10": {
+  "answer": "Pitch pan (pitch pocket)",
+  "basis": "sheet",
+  "loc": "11 Penetrations, expansion joints, dividers"
+ },
+ "11": {
+  "answer": "2:12 (below it is membrane territory)",
+  "basis": "reasoned",
+  "loc": "2 Slope and deck: shingle minimum 2:12; membranes 1/4:12"
+ },
+ "12": {
+  "answer": "No, minimum 1/4:12 for membranes",
+  "basis": "reasoned",
+  "loc": "5 Drainage and slope"
+ },
+ "13": {
+  "answer": "1/4 in per foot (1/4:12)",
+  "basis": "sheet",
+  "loc": "5 Drainage and slope"
+ },
+ "14": {
+  "answer": "Structural base carrying the roof loads and system",
+  "basis": "sheet",
+  "loc": "5 Decks"
+ },
+ "15": {
+  "answer": "Below deck, between deck and membrane, or above membrane (protected membrane)",
+  "basis": "reasoned",
+  "loc": "5 Insulation (substrate for membrane; PMR above membrane; under deck in attics)"
+ },
+ "16": {
+  "answer": "Below the deck (guess)",
+  "basis": "guess",
+  "loc": "5 Insulation: not stated"
+ },
+ "17": {
+  "answer": "Above the membrane (guess)",
+  "basis": "guess",
+  "loc": "5 Insulation: PMR mentioned, 'best' not stated"
+ },
+ "18": {
+  "answer": "Bituminous, single-ply, fluid/liquid-applied",
+  "basis": "reasoned",
+  "loc": "Chapters 6 to 9 and slope table (liquid)"
+ },
+ "19": {
+  "answer": "Built-up and modified bitumen",
+  "basis": "sheet",
+  "loc": "Chapters 6 and 7"
+ },
+ "20": {
+  "answer": "Built-up roof (guess)",
+  "basis": "guess",
+  "loc": "6 What BUR is: not stated as oldest"
+ },
+ "21": {
+  "answer": "Torching",
+  "basis": "sheet",
+  "loc": "7 Application rules; 4 roll roofing torched down"
+ },
+ "22": {
+  "answer": "One factory-made sheet of thermoset or thermoplastic material",
+  "basis": "reasoned",
+  "loc": "8 Thermoset vs thermoplastic"
+ },
+ "23": {
+  "answer": "Thermoplastic",
+  "basis": "reasoned",
+  "loc": "8 Thermoset vs thermoplastic (heat-welded; thermoset cannot re-soften)"
+ },
+ "25": {
+  "answer": "At the seams: heat-welded joints, easier repair",
+  "basis": "reasoned",
+  "loc": "8 Thermoset vs thermoplastic (seams)"
+ },
+ "26": {
+  "answer": "Penetrations and odd shapes (guess)",
+  "basis": "guess",
+  "loc": "5 and 9: not stated"
+ },
+ "27": {
+  "answer": "1/4:12 (standing seam)",
+  "basis": "sheet",
+  "loc": "10 Slopes"
+ },
+ "28": {
+  "answer": "Over 2:12",
+  "basis": "reasoned",
+  "loc": "2 Slope: 2:12 is the shingle/low-slope line"
+ },
+ "29": {
+  "answer": "About 20 years (guess)",
+  "basis": "guess",
+  "loc": "2 Asphalt shingles: life not stated"
+ },
+ "30": {
+  "answer": "5 to 10 years (guide lists for roll roofing)",
+  "basis": "sheet",
+  "loc": "2 key: service life roll roofing"
+ },
+ "31": {
+  "answer": "4:12",
+  "basis": "sheet",
+  "loc": "3 Slate: MIN 4:12 FBC 1507.7.2"
+ },
+ "32": {
+  "answer": "Up to about 80 years",
+  "basis": "reasoned",
+  "loc": "4 Renovation key: max lifespan slate and tile 80 years"
+ },
+ "33": {
+  "answer": "Code 2.5:12; NRCA 4:12",
+  "basis": "sheet",
+  "loc": "4 Slope and deck"
+ },
+ "34": {
+  "answer": "40 to 60 years (concrete tile)",
+  "basis": "sheet",
+  "loc": "4 key: concrete tile life"
+ },
+ "35": {
+  "answer": "Slate",
+  "basis": "reasoned",
+  "loc": "4 and 3: slate 80 years vs tile 40 to 60"
+ },
+ "36": {
+  "answer": "Western red cedar (redwood not in guide)",
+  "basis": "sheet",
+  "loc": "3 key: primary wood species"
+ },
+ "37": {
+  "answer": "Shakes are split and thicker",
+  "basis": "sheet",
+  "loc": "3 Wood shingles vs shakes"
+ },
+ "38": {
+  "answer": "Silicone (guess)",
+  "basis": "guess",
+  "loc": "13 Joints: not stated"
+ },
+ "39": {
+  "answer": "Movement (guess)",
+  "basis": "guess",
+  "loc": "13 Joints: not stated"
+ },
+ "40": {
+  "answer": "Not in guide (guess)",
+  "basis": "guess",
+  "loc": "13 Joints: not stated"
+ },
+ "41": {
+  "answer": "Not in guide (guess)",
+  "basis": "guess",
+  "loc": "13 Joints: not stated"
+ },
+ "42": {
+  "answer": "One-half the joint width",
+  "basis": "sheet",
+  "loc": "13 Joints: width-to-depth about 2:1"
+ },
+ "44": {
+  "answer": "Not in guide (guess)",
+  "basis": "guess",
+  "loc": "13 Joints: not stated"
+ },
+ "45": {
+  "answer": "Not in guide (guess)",
+  "basis": "guess",
+  "loc": "13 Joints: not stated"
+ },
+ "46": {
+  "answer": "Not in guide (guess)",
+  "basis": "guess",
+  "loc": "13 Joints: not stated"
+ },
+ "47": {
+  "answer": "Not in guide (guess)",
+  "basis": "guess",
+  "loc": "13 Joints: not stated"
+ },
+ "48": {
+  "answer": "A highly reflective roof (albedo)",
+  "basis": "reasoned",
+  "loc": "16 key: Energy Star rating recognizes albedo"
+ }
+}

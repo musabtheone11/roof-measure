@@ -1,0 +1,351 @@
+[
+ {
+  "ref": "r1-miner-06-072",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA steep-slope sheet p. 539",
+  "note": "Book: NRCA recommends slate roof slopes of 4:12 or more."
+ },
+ {
+  "ref": "r1-miner-04-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1518.2",
+  "note": "Label shows standard and type; list D226, D1970, D4869, D6757, D8257."
+ },
+ {
+  "ref": "r1-miner-07-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA metal panel sheet pp. 137, 157 (6.8, 7.7)",
+  "note": "Both sections require localized positive drainage, no internal drains."
+ },
+ {
+  "ref": "r1-miner-02-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.151(a)(3)",
+  "note": "Text matches the No Smoking or Open Flame sign rule."
+ },
+ {
+  "ref": "r1-miner-03-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1504.5.1",
+  "note": "Gutters securing membrane edge tested per SPRI GT-1 methods G-1 and G-2."
+ },
+ {
+  "ref": "r1-miner-03-134",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 1511.1.1 Exc.; FBCEB 706.1.1 Exc.",
+  "note": "Applies when 25% or more is reroofed; built, repaired or replaced under 2007 FBC or later.",
+  "corrected_fact": "If the roof was built, repaired or replaced under the 2007 FBC or later, only the reroofed portion must meet current code; locals may not amend this exception."
+ },
+ {
+  "ref": "r1-miner-07-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs sheet pp. 51 to 53",
+  "note": "Sheet lists 14 seam types including all named."
+ },
+ {
+  "ref": "r1-miner-02-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.52(a),(c)",
+  "note": "A-scale slow response; maxima at 1 second or less intervals count as continuous."
+ },
+ {
+  "ref": "r1-miner-11-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA sheet p. 1.82",
+  "note": "Elbow ends about 1 in above the back of the splash pan."
+ },
+ {
+  "ref": "r1-miner-04-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1 definitions",
+  "note": "Both definitions match the HVHZ definitions section."
+ },
+ {
+  "ref": "r1-miner-02-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.151(c)(1),(5)",
+  "note": "20 ft pile height max; no outdoor combustibles within 10 ft of building."
+ },
+ {
+  "ref": "r1-miner-12-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.7.1",
+  "note": "Wrappers labeled with a required classification per Table 1507.2.7.1."
+ },
+ {
+  "ref": "r1-miner-07-112",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA sheet p. 5.2",
+  "note": "Gauges match: 26 ga stainless, 16 oz copper, 24 ga galv, 0.040 in aluminum."
+ },
+ {
+  "ref": "r1-miner-04-072",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "TAS sheet RAS 115 sec. 6.1; up.codes 1518.7.3.3",
+  "note": "Both say no more than 1/4 in beyond eave and rake drip."
+ },
+ {
+  "ref": "r1-miner-01-133",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.454(a),(b)",
+  "note": "Users by qualified person; erect, move, inspect etc. by competent person."
+ },
+ {
+  "ref": "r1-miner-03-118",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 102.2.5 items 1, 2",
+  "note": "Numbers right but section is 102.2.5, not 102.2(f); optional local single-family exemption.",
+  "corrected_fact": "Optional local exemption (FBC 102.2.5): owner additions or alterations up to 1,000 sq ft or primary structure size, whichever is less; nonowner repairs up to $5,000 in 12 months."
+ },
+ {
+  "ref": "r1-miner-01-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.500(b) definitions",
+  "note": "Definition matches word for word in substance."
+ },
+ {
+  "ref": "r1-miner-09-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.251(c)(4)(iv)",
+  "note": "8 diameters, over 10% broken wires, or wear, corrosion, defect: not used."
+ },
+ {
+  "ref": "r1-miner-01-129",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.452(r)(1); Subpart L App. A 2(r)",
+  "note": "Max 2 platforms, one between pickups; App. A 500 lb, 2 employees."
+ },
+ {
+  "ref": "r1-miner-07-077",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA sheet p. 6.6",
+  "note": "Sheet garbled but shows PT wood sleeper or 20 gage (0.912 mm) support.",
+  "corrected_fact": "SMACNA p. 6.6: roof support systems use pressure-treated wood sleepers or 20 gage (0.912 mm) metal supports for adequate support."
+ },
+ {
+  "ref": "r1-miner-03-149",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBCEB 2023 706.1 Exc.",
+  "note": "Positive drainage waives 1/4:12; HVHZ follows 1515.2.2.1 and 1516.2.4."
+ },
+ {
+  "ref": "r1-miner-04-090",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1519.3A",
+  "note": "Type IV is special steep, all roof tile systems, no slope value."
+ },
+ {
+  "ref": "r1-miner-12-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 44",
+  "note": "32 gauge caps at least 1 5/8 in diameter, 3/4 in long nails."
+ },
+ {
+  "ref": "r1-miner-05-119",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane sheet p. 268",
+  "note": "Wind preferably under 6 mph; most coatings applied 40 F to 100 F."
+ },
+ {
+  "ref": "r1-miner-08-124",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.552(b)(2)(i)",
+  "note": "2 x 4 in wood bars, 2 ft from hoistway line, 36 to 42 in high."
+ },
+ {
+  "ref": "r1-miner-10-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1",
+  "note": "Recovering definition matches."
+ },
+ {
+  "ref": "r1-miner-04-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1512.3.4",
+  "note": "Two copies; list also includes other component approvals and AHJ data.",
+  "corrected_fact": "HVHZ permit documents in two copies: owner's notification, fire directory pages, product approvals and details, other component approvals, municipal application, AHJ data."
+ },
+ {
+  "ref": "r1-miner-05-101",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane sheet p. 216",
+  "note": "Resistance list and solvents to avoid match."
+ },
+ {
+  "ref": "r1-miner-07-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "source_index R158 p. 177; R158 gap notes",
+  "note": "Reroof when repairs cannot stop leaks; 10 other reasons listed."
+ },
+ {
+  "ref": "r1-miner-04-157",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "floridabuilding.org RAS 127 comment attachment",
+  "note": "Tables for 175 mph, RC II, Exp C/D, gable/hip with overhangs; else PE analysis."
+ },
+ {
+  "ref": "r1-miner-01-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov Subpart M App. C II(k)",
+  "note": "Says at or above harness connection point; working surface tie-off adds to 6 ft.",
+  "corrected_fact": "Tie off at or above the harness attachment point; tying to the working surface adds that distance to a 6 ft lanyard's free fall."
+ },
+ {
+  "ref": "r1-miner-06-094",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 198",
+  "note": "Rake tile nails at least 3/4 in into framing."
+ },
+ {
+  "ref": "r1-miner-06-088",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 188",
+  "note": "Both terms defined on p. 188; sheet lacks definition wording."
+ },
+ {
+  "ref": "r1-miner-08-062",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 43",
+  "note": "CM reports cost, payment status, contracts, cash flow; federally sponsored work."
+ },
+ {
+  "ref": "r1-miner-05-095",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane sheet p. 207",
+  "note": "Films removed by hand or burned off during installation."
+ },
+ {
+  "ref": "r1-miner-06-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA steep-slope sheet p. 31",
+  "note": "OSB nominal 1/2 in (15/32) at 16 in; 5/8 in at 24 in."
+ },
+ {
+  "ref": "r1-miner-02-134",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.62(b),(c)(1)",
+  "note": "Action level 30, PEL 50 micrograms per cubic meter, 8-hr TWA."
+ },
+ {
+  "ref": "r1-miner-12-126",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1203.3 item 3",
+  "note": "1/4 in vented airspace between shingles or shakes and underlayment."
+ },
+ {
+  "ref": "r1-miner-01-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.502(d)(14)",
+  "note": "Ropes and webbing must be synthetic fibers."
+ },
+ {
+  "ref": "r1-miner-04-132",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 Table 1522.3",
+  "note": "49 to 60 in: 30 in legs; 61 in and wider: 48 in."
+ },
+ {
+  "ref": "r1-miner-10-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1513.1",
+  "note": "Reroofing definition matches."
+ },
+ {
+  "ref": "r1-miner-12-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1507.2.9.2 item 3",
+  "note": "Main option is 36 in D6380 Class S roll roofing; claim lists alternatives.",
+  "corrected_fact": "Closed valley lining: 36 in D6380 Class S smooth roll roofing, or item 1 or 2 linings; 36 in D1970 self-adhered may replace the lining."
+ },
+ {
+  "ref": "r1-miner-02-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha.gov 1926.20(b)(3)",
+  "note": "Tag or lock controls inoperable, or physically remove."
+ },
+ {
+  "ref": "r1-miner-06-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E p. 112 via explained guide",
+  "note": "Laminated with factory hip/ridge: 2% gable, 3% hip."
+ },
+ {
+  "ref": "r1-miner-06-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA steep-slope sheet pp. 60 to 61",
+  "note": "High-wind codes may need 6 nails; laminated minimum 4 nails."
+ },
+ {
+  "ref": "r1-miner-08-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 50",
+  "note": "Unit prices complete with all costs, profit and overhead."
+ },
+ {
+  "ref": "r1-miner-08-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 484",
+  "note": "Text is on p. 484, not 485; numbers match."
+ },
+ {
+  "ref": "r1-miner-07-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA metal panel sheet p. 75",
+  "note": "Bronze, brown or blue-green from protective copper sulfate layer."
+ },
+ {
+  "ref": "r1-miner-07-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA metal panel sheet p. 89",
+  "note": "Exclusions vary by manufacturer; review in corrosive environments."
+ }
+]

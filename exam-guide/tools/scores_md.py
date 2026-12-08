@@ -25,13 +25,16 @@ def main():
     areas = []
     for p in sorted(glob.glob(os.path.join(ROOT, 'rounds', 'r*', 'merged.json')), key=lambda x: int(re.search(r'/r(\d+)/', x).group(1))):
         S = json.load(open(p, encoding='utf-8'))['summary']
+        if not S.get('new_questions'):
+            continue
         r, s = S['round'], S['in_scope_scores']
         out.append(f"| {r} | {runs(r)} | {S['new_questions']} | {S['in_scope']} | {s['coverage']}% | {s['acc_when_covered']}% | {s['guide_backed']}% | "
                    f"**{s['as_graded']}%** | {s['strict']}% | {S['all_questions_as_graded']}% | {S['offscope_share']}% | {S['disputed_C']} | {S.get('pages') or ''} |")
-        areas.append((r, S['by_area'], S.get('in_scope_weighted', {})))
+        areas.append((r, S['by_area'], S.get('in_scope_weighted', {}) | {'audit': S.get('offscope_audit', {}), 'mc': S.get('miss_classes', {})}))
     for r, ba, wt in areas:
         out += ['', f'### Round {r} by area (in-scope)', '',
-                f"Blueprint-weighted: as graded {wt.get('as_graded')}%, guide-backed {wt.get('guide_backed')}%, strict {wt.get('strict')}%.", '',
+                f"Blueprint-weighted: as graded {wt.get('as_graded')}%, guide-backed {wt.get('guide_backed')}%, strict {wt.get('strict')}%. "
+                f"Miss classes: {wt.get('mc')}. Off-scope labels audited: {wt['audit'].get('audited')}, rejected (moved back in scope): {wt['audit'].get('rejected')}.", '',
                 '| Area | n | Coverage | Guide-backed | As graded | Strict |', '|---|---|---|---|---|---|']
         for a, v in sorted(ba.items(), key=lambda kv: kv[1]['as_graded']):
             out.append(f"| {a} | {v['n']} | {v['coverage']}% | {v['guide_backed']}% | {v['as_graded']}% | {v['strict']}% |")

@@ -1,0 +1,202 @@
+{
+ "1": {
+  "answer": "About 1,000 ohms or less, so about 120 mA flows",
+  "basis": "guess",
+  "loc": ""
+ },
+ "2": {
+  "answer": "About 10 to 20 mA",
+  "basis": "guess",
+  "loc": ""
+ },
+ "3": {
+  "answer": "Arc blast is the pressure wave; arc flash is the heat and light",
+  "basis": "guess",
+  "loc": ""
+ },
+ "4": {
+  "answer": "4 to 6 mA difference, trips in about 1/40 second",
+  "basis": "sheet",
+  "loc": "14 Tools, rigging and materials / practice: GFCI trip threshold"
+ },
+ "5": {
+  "answer": "Before first use, after repairs, after suspected damage, and every 3 months",
+  "basis": "sheet",
+  "loc": "14 Tools, rigging and materials (AEGCP tests)"
+ },
+ "6": {
+  "answer": "Hot and neutral are swapped so the tool stays live when switched off",
+  "basis": "guess",
+  "loc": ""
+ },
+ "7": {
+  "answer": "Check meter on live source, test dead circuit, recheck meter on live source",
+  "basis": "guess",
+  "loc": ""
+ },
+ "8": {
+  "answer": "Double-insulated tools need no ground; the marking is not in the guide",
+  "basis": "sheet",
+  "loc": "14 Tools, rigging and materials"
+ },
+ "9": {
+  "answer": "Each worker uses own lock and key; only that worker may remove it",
+  "basis": "reasoned",
+  "loc": "14 practice: only the worker who installed the lock removes it"
+ },
+ "10": {
+  "answer": "15 feet",
+  "basis": "sheet",
+  "loc": "14 practice: crane clearance from a 138 kV line per Table A"
+ },
+ "11": {
+  "answer": "Jump clear with feet together and shuffle away",
+  "basis": "guess",
+  "loc": ""
+ },
+ "12": {
+  "answer": "Watch the clearance and warn the operator",
+  "basis": "guess",
+  "loc": ""
+ },
+ "13": {
+  "answer": "Top rail 42 in plus or minus 3, 200 lb; midrail 150 lb",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "15": {
+  "answer": "Drop test with a 400 lb bag",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M), safety nets"
+ },
+ "16": {
+  "answer": "About 5 ft out (1/4 of working length); rails 3 ft above landing",
+  "basis": "reasoned",
+  "loc": "14 Ladders and stairs (4:1 angle, 3 ft above landing)"
+ },
+ "17": {
+  "answer": "Type IA",
+  "basis": "sheet",
+  "loc": "14 Ladders and stairs, practice duty ratings"
+ },
+ "18": {
+  "answer": "4 or more risers or over 30 in high",
+  "basis": "sheet",
+  "loc": "14 Ladders and stairs (Subpart X)"
+ },
+ "19": {
+  "answer": "5,000 lb per worker",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M)"
+ },
+ "20": {
+  "answer": "18.5 feet",
+  "basis": "reasoned",
+  "loc": "14 Fall protection: decel 3.5 ft max; sum the given distances"
+ },
+ "21": {
+  "answer": "Body belts injure the body in a fall",
+  "basis": "guess",
+  "loc": ""
+ },
+ "23": {
+  "answer": "Top rail if crossing 38 to 48 in; midrail if crossing 20 to 30 in",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (Subpart L); Fall protection practice"
+ },
+ "24": {
+  "answer": "Competent person inspects; red tag means unsafe, do not use",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (Subpart L); practice scaffolds"
+ },
+ "25": {
+  "answer": "Overhang at least 6 in; max 12 in, or 18 in if platform over 10 ft long",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (Subpart L)"
+ },
+ "26": {
+  "answer": "Gaps max 1 in; deflection max 1/60 of span",
+  "basis": "sheet",
+  "loc": "14 Min and max from the practice keys"
+ },
+ "27": {
+  "answer": "No, climbing cross braces is prohibited; use ladders, stair towers, ladder stands or ramps",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (Subpart L), access"
+ },
+ "28": {
+  "answer": "Heavy duty, 75 psf, holds 4 times the intended load",
+  "basis": "sheet",
+  "loc": "14 Scaffolds practice; Scaffolds (Subpart L)"
+ },
+ "29": {
+  "answer": "No; use base plates on mudsills or a firm foundation",
+  "basis": "sheet",
+  "loc": "14 Scaffolds practice"
+ },
+ "30": {
+  "answer": "Ties above 16 ft (4 x 4 ft base), then every 26 ft",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (Subpart L), ties"
+ },
+ "31": {
+  "answer": "Remove loose items and keep hair back",
+  "basis": "guess",
+  "loc": ""
+ },
+ "32": {
+  "answer": "Within 7 feet",
+  "basis": "guess",
+  "loc": ""
+ },
+ "33": {
+  "answer": "Constant-pressure switch",
+  "basis": "sheet",
+  "loc": "14 Tools, rigging and electrical practice"
+ },
+ "34": {
+  "answer": "A zone around the wall and bracing as it rises",
+  "basis": "guess",
+  "loc": ""
+ },
+ "35": {
+  "answer": "Sudden release can cause a dangerous toxic reaction",
+  "basis": "guess",
+  "loc": ""
+ },
+ "36": {
+  "answer": "A survey of the structure and utilities shut off",
+  "basis": "guess",
+  "loc": ""
+ },
+ "37": {
+  "answer": "Class 3 apparel",
+  "basis": "guess",
+  "loc": ""
+ },
+ "38": {
+  "answer": "Barricades or warning lines around the swing area",
+  "basis": "guess",
+  "loc": ""
+ },
+ "39": {
+  "answer": "Wear the seatbelt",
+  "basis": "guess",
+  "loc": ""
+ },
+ "40": {
+  "answer": "3.5 in high, withstand 50 lb, gap 1/4 in",
+  "basis": "sheet",
+  "loc": "14 Fall protection (Subpart M), toeboard; practice scaffold toeboard"
+ },
+ "41": {
+  "answer": "Class E, tested to 20,000 V",
+  "basis": "sheet",
+  "loc": "14 PPE and health; practice hard hat classes"
+ },
+ "42": {
+  "answer": "Ring test, work rest 1/8 in, tongue guard 1/4 in",
+  "basis": "guess",
+  "loc": ""
+ }
+}

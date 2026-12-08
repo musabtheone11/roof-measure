@@ -127,19 +127,21 @@ def main():
     a = ap.parse_args()
     R = a.round
     RD = os.path.join(ROOT, 'rounds', R)
-    bank = [norm(l.rstrip('\n').split('\t')[3]) for l in open(os.path.join(ROOT, 'bank', 'bank_all.tsv'), encoding='utf-8')][1:]
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    from simq import Index
+    bank = Index(norm(l.rstrip('\n').split('\t')[3]) for l in list(open(os.path.join(ROOT, 'bank', 'bank_all.tsv'), encoding='utf-8'))[1:] if l.count('\t') >= 4)
 
     raw = [clean_row(r) for r in load_json_list(os.path.join(RD, 'results', '*.json')) if r.get('q') and r.get('key')]
-    rows, kept_n, d_old, d_dup = [], [], 0, 0
+    rows, kept, d_old, d_dup = [], Index(), 0, 0
     for r in raw:
         n = norm(r['q'])
-        if any(ratio(n, o) >= SEEN for o in bank):
+        if bank.best(n, SEEN) >= SEEN:
             d_old += 1
             continue
-        if any(ratio(n, k) >= SEEN for k in kept_n):
+        if kept.best(n, SEEN) >= SEEN:
             d_dup += 1
             continue
-        kept_n.append(n)
+        kept.add(n)
         rows.append(r)
 
     # verifier verdicts

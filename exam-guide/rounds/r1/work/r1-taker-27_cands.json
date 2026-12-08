@@ -1,0 +1,518 @@
+[
+ {
+  "n": 1,
+  "q": "Main reason mechanical piping is insulated",
+  "choices": [
+   "To hide hanger rods and make the mechanical room look finished",
+   "To control heat loss or heat gain, limit condensation, and protect...",
+   "To increase the pipe's pressure rating so thinner-wall pipe can be...",
+   "To replace the need for pipe hangers by making the line..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Vapor retarder location on chilled-water pipe insulation",
+  "choices": [
+   "On the warm (outer) side of the insulation, continuously sealed",
+   "Against the pipe wall, under the insulation",
+   "Only on the bottom half of the pipe where condensate would drip",
+   "Omitted entirely if a metal jacket is installed"
+  ],
+  "seen_ratio": 0.417,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What ASJ stands for on insulation jackets",
+  "choices": [
+   "Aluminum seam jacket",
+   "All-service jacket",
+   "Asbestos sealant joint",
+   "Applied spray jacket"
+  ],
+  "seen_ratio": 0.42,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "What SSL means on factory-jacketed pipe insulation",
+  "choices": [
+   "Stainless steel lagging used in place of the paper jacket",
+   "A self-sealing lap that closes the longitudinal jacket joint",
+   "A steam-service label required on every stick of insulation",
+   "A shop-applied silicone lubricant that lets sections slide on the pipe"
+  ],
+  "seen_ratio": 0.433,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Insulation with high compressive strength for hangers and hot steam",
+  "choices": [
+   "Low-density fiberglass duct wrap",
+   "Open-cell polyurethane spray foam",
+   "Calcium silicate pipe and block insulation",
+   "Unfaced mineral-wool batt from the attic package"
+  ],
+  "seen_ratio": 0.391,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Usual closed-cell insulation for refrigerant suction lines",
+  "choices": [
+   "Unfaced fiberglass pipe covering without a jacket",
+   "Flexible elastomeric (closed-cell rubber) pipe insulation",
+   "Loose-fill cellulose packed around the tube",
+   "Perlite masonry-fill poured into a sheet-metal trough"
+  ],
+  "seen_ratio": 0.342,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Fitting insulation compared with adjacent straight pipe insulation",
+  "choices": [
+   "Fittings may be left bare if the straight pipe is insulated",
+   "Fitting insulation must provide thermal performance equal to the...",
+   "Fittings should be insulated to half the pipe thickness to leave...",
+   "Only 90-degree elbows need insulation; tees and valves may stay bare"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Fix for crushed pipe insulation at a clevis hanger",
+  "choices": [
+   "Leave it; crushing improves contact and lowers heat loss",
+   "Replace the crushed section with a high-compressive insert and a...",
+   "Wrap extra duct tape around the crushed jacket and keep going",
+   "Remove the hanger and let the insulation carry the pipe"
+  ],
+  "seen_ratio": 0.489,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "ASTM E84 flame and smoke limits for pipe insulation in buildings",
+  "choices": [
+   "Flame spread not more than 75 and smoke-developed not more than 450",
+   "Flame spread not more than 25 and smoke-developed not more than 450",
+   "Flame spread not more than 25 and smoke-developed not more than 50",
+   "No flame-spread test is required if the insulation is painted"
+  ],
+  "seen_ratio": 0.413,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Weather finish for outdoor high-temperature steam pipe insulation",
+  "choices": [
+   "A sealed low-perm vapor retarder with all joints vapor-tight, same...",
+   "A weather barrier or breather jacket that sheds rain but allows...",
+   "No jacket if the calcium silicate is water-resistant",
+   "Polyethylene sheeting taped only at the top of the pipe"
+  ],
+  "seen_ratio": 0.371,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Wet chilled-water pipe insulation before jacketing: what to do",
+  "choices": [
+   "Install the jacket immediately so the wet insulation can dry...",
+   "Allow the insulation to dry and replace any water-damaged sections...",
+   "Torch-dry the wet fiberglass in place, then jacket",
+   "Add a second vapor retarder against the pipe to squeeze the water out"
+  ],
+  "seen_ratio": 0.459,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Which work falls in a state insulation contractor classification",
+  "choices": [
+   "Blowing cellulose into a residential attic",
+   "Installing rigid foam on the exterior of a wood-framed wall",
+   "Insulating hydronic heating pipe and HVAC supply duct",
+   "Spray-foaming the underside of a roof deck as building-envelope..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Outer surface area per foot of 4.5 in pipe with 2 in insulation",
+  "choices": [
+   "1.18 square feet per linear foot",
+   "1.83 square feet per linear foot",
+   "2.22 square feet per linear foot",
+   "2.67 square feet per linear foot"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "R-value of 2 in insulation with k = 0.25",
+  "choices": [
+   "R-2.0",
+   "R-4.0",
+   "R-8.0",
+   "R-12.5"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Thickness for R-6 with k = 0.24",
+  "choices": [
+   "0.75 inch",
+   "1.00 inch",
+   "1.50 inches",
+   "3.00 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Heat loss of 120 sq ft duct, R-8, 40F difference",
+  "choices": [
+   "240 Btu/h",
+   "375 Btu/h",
+   "600 Btu/h",
+   "3,840 Btu/h"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Purpose of vapor dams in cold pipe insulation",
+  "choices": [
+   "To block longitudinal moisture migration so one damaged section...",
+   "To increase the flame-spread rating of the ASJ",
+   "To let rainwater drain out of outdoor jacket laps",
+   "To replace the need for a continuous outer vapor retarder"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Correct support detail at chilled-water pipe hanger",
+  "choices": [
+   "Rest the bare pipe in the clevis and start the insulation 2 inches...",
+   "A high-compressive insulation insert or manufactured thermal...",
+   "A wood block nailed to the pipe and wrapped with duct wrap",
+   "Two extra wraps of ASJ tape in place of insulation under the clamp"
+  ],
+  "seen_ratio": 0.314,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Lapping metal jacketing on outdoor pipe insulation",
+  "choices": [
+   "Longitudinal and circumferential laps of at least 2 inches,...",
+   "Butt the jacket edges tight with no overlap so expansion is not...",
+   "Lap the downhill piece over the uphill piece so wind cannot lift...",
+   "Spot-solder every seam and skip banding"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Joint arrangement for two-layer cold pipe insulation",
+  "choices": [
+   "Align all longitudinal and butt joints so they can be taped as one...",
+   "Stagger (break) longitudinal and circumferential joints between...",
+   "Install the inner layer loosely so the outer layer can be removed...",
+   "Put the vapor retarder between the two layers and leave the outer..."
+  ],
+  "seen_ratio": 0.408,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Vapor retarder location on a low-slope roof in cold climate",
+  "choices": [
+   "On top of the membrane as a sacrificial traffic sheet",
+   "Between the flood coat and the gravel",
+   "On the warm side of the insulation, typically on or just above the...",
+   "Vapor retarders are never used under single-ply membranes"
+  ],
+  "seen_ratio": 0.295,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Why a cover board goes over foam under adhered single-ply",
+  "choices": [
+   "To provide a stable, puncture-resistant substrate for adhesion and...",
+   "To replace the need for a vapor retarder in every climate",
+   "To increase the finished roof slope from 1/8:12 to 1/2:12 without...",
+   "To serve as the finished waterproofing layer if the membrane is..."
+  ],
+  "seen_ratio": 0.436,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Getting 1/4:12 slope on a dead-level steel deck",
+  "choices": [
+   "Rely on the membrane's inherent drainage; no slope is required on...",
+   "Install a flood coat of Type I dead-level asphalt and omit drains",
+   "Increase fastener density in the field of the roof",
+   "Install tapered insulation (or a structural slope) that produces..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What fasteners must engage on steel deck for insulation or base sheet",
+  "choices": [
+   "The bottom flange of every flute so the screw is hidden",
+   "Only the side laps of the deck panels",
+   "The top flanges of the deck, in the pattern required by the tested...",
+   "A wood nailer laid loosely in the flutes"
+  ],
+  "seen_ratio": 0.164,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Preparing a new structural concrete deck before adhering insulation",
+  "choices": [
+   "Confirm the deck is sufficiently dry, clean, and primed if the...",
+   "Saturate the slab with water so the asphalt will foam and key into...",
+   "Apply the first ply while bleed water is still on the surface",
+   "Skip primer"
+  ],
+  "seen_ratio": 0.394,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Squares of underlayment for 50 by 80 ft gable at 4:12 with 10% waste",
+  "choices": [
+   "40 squares",
+   "42 squares",
+   "44 squares",
+   "47 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Nailable versus non-nailable roof decks",
+  "choices": [
+   "Any deck that can hold a screw is nailable, including bare...",
+   "Nailable decks (wood sheathing, nailable lightweight concrete,...",
+   "Steel decks are nailable and concrete decks are nailable if they...",
+   "Non-nailable decks cannot receive any roof covering"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What ponding water on a low-slope roof usually indicates",
+  "choices": [
+   "Inadequate slope to drain, blocked drains, or missing crickets on...",
+   "An ice barrier that was extended more than 24 inches inside the...",
+   "Use of Type IV instead of Type III asphalt",
+   "Installation of a cover board under the membrane"
+  ],
+  "seen_ratio": 0.4,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "How roof insulation attaches over steel deck",
+  "choices": [
+   "Nailed through the flutes with common 8d nails",
+   "Mechanically fastened or adhered to the deck (or to a...",
+   "Loose-laid with no attachment if the membrane is fully adhered",
+   "Hot-mopped directly to galvanized flutes with no insulation"
+  ],
+  "seen_ratio": 0.494,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Wet polyiso found in a test cut: substrate decision",
+  "choices": [
+   "Recover over the wet insulation; the new sheet will dry it out",
+   "Remove wet insulation and wet substrate materials and replace them...",
+   "Install a second layer of wet insulation to average out the moisture",
+   "Torch a cap sheet over the wet area to drive the water out"
+  ],
+  "seen_ratio": 0.33,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "How minimum slope is built on a dead-level new roof",
+  "choices": [
+   "By relying on camber alone",
+   "With tapered insulation, sloped fill, or a sloped structural deck",
+   "By increasing membrane thickness from 45 mil to 80 mil",
+   "By adding extra gravel at the drains"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Purpose of a vapor retarder under roof insulation",
+  "choices": [
+   "To increase the roof's slope",
+   "To restrict the movement of water vapor from the building interior...",
+   "To provide the wearing surface",
+   "To act as the structural deck"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "What R-value measures",
+  "choices": [
+   "Thermal resistance to conductive heat flow",
+   "The product's flame-spread rating",
+   "Moisture absorption as a percentage of weight",
+   "Air leakage rate through the material"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Relationship between U-factor and R-value",
+  "choices": [
+   "U-factor equals R-value squared",
+   "U-factor equals 1 divided by R-value",
+   "U-factor equals R-value times thickness",
+   "U-factor and R-value are identical measurements"
+  ],
+  "seen_ratio": 0.326,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Main loss from compressing a fiberglass batt",
+  "choices": [
+   "Increased fire resistance",
+   "Reduced effective R-value",
+   "Automatic conversion to an air barrier",
+   "Elimination of the need for vapor control"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Labeled R-value versus installed performance",
+  "choices": [
+   "Labeled R-value always equals field performance regardless of...",
+   "Gaps, compression, voids, and air leakage can reduce installed...",
+   "Installed performance is always higher than labeled R-value",
+   "Only loose-fill products have labeled R-values"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Relationship of k-value to R-value",
+  "choices": [
+   "R = thickness / k (in consistent units)",
+   "R = k \u00d7 thickness\u00b2",
+   "R = k only, independent of thickness",
+   "R = 1 / (k \u00d7 thickness)"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Installed R of an R-19 batt crushed into a 2x4 wall",
+  "choices": [
+   "R-19,",
+   "R-30,",
+   "R-13, the typical value of a 3.5-inch fiberglass batt",
+   "R-5,"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Is polyiso above a steel deck within a roofing specialty",
+  "choices": [
+   "No,",
+   "Yes,",
+   "No,",
+   "Yes, but only if the boards are installed below the deck in the attic"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Area of one roofing square",
+  "choices": [
+   "10 square feet",
+   "50 square feet",
+   "100 square feet",
+   "144 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Roof area in squares: 40 by 30 ft gable at 6:12",
+  "choices": [
+   "12.0 squares",
+   "13.4 squares",
+   "15.0 squares",
+   "18.0 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Roof surface area: 40 by 60 ft gable at 6:12",
+  "choices": [
+   "2,400 square feet",
+   "2,540 square feet",
+   "2,683 square feet",
+   "3,394 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Squares of membrane for a flat 40 by 50 ft roof",
+  "choices": [
+   "2.0 squares",
+   "20 squares",
+   "45 squares",
+   "200 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

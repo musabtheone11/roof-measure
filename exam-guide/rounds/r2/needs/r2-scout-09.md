@@ -1,0 +1,7 @@
+- blocked host: goconqr.com (CertainTeed Self-Test sections 2 and 5, https://goconqr.com/quiz/20249956/certainteed-self-test-section-2, cdn.goconqr.com/quiz/20250393/...)
+- blocked host: practicetestgeeks.com (GAF Certified Contractor question sets, many pages)
+- blocked host: rooferscoffeeshop.com (CertainTeed quiz post, credential program post)
+- blocked host: carlislesyntec.com (applicator training webinars, no quiz seen in search)
+- blocked host: certainteed.com, certainteed.ca (Shingle Quality Specialist open-book test and Shingle Technology Manual)
+- blocked host: owenscorning.com (install instructions, technical bulletins)
+- blocked host: usa.sika.com (Sarnafil training and CEU pages)

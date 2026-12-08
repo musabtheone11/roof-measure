@@ -1,0 +1,542 @@
+[
+ {
+  "n": 46,
+  "q": "Which document sets materials, methods and quality standards for a commercial roofing job?",
+  "choices": [
+   "The building permit",
+   "The project specifications",
+   "The change order log",
+   "The safety plan"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "What mainly determines required wind uplift resistance of a commercial roof in a high-wind zone?",
+  "choices": [
+   "The color of the roofing membrane",
+   "Site-specific calculations based on wind speed, building height, exposure, and roof zone",
+   "The age of the building",
+   "The number of stories below the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "What should a roofer do when an OSHA inspector arrives unannounced?",
+  "choices": [
+   "Refuse entry until a warrant is obtained",
+   "Cooperate, assign a competent person to accompany the inspector, and document findings",
+   "Immediately stop all work and send workers home",
+   "Continue working and ignore the inspector"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "What is a roof curb used for?",
+  "choices": [
+   "Decorative edge treatment at the roof perimeter",
+   "A raised frame to support HVAC units and equipment above the membrane level",
+   "A walkway path across the roof surface",
+   "A drainage channel at the base of parapet walls"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "4 workers at $42/hr install 20 squares in 8 hours. Labor cost per square?",
+  "choices": [
+   "$50.40",
+   "$57.60",
+   "$67.20",
+   "$84.00"
+  ],
+  "seen_ratio": 0.496,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "South Carolina mechanic's lien filing period after last furnishing labor or materials?",
+  "choices": [
+   "30 days",
+   "60 days",
+   "90 days",
+   "120 days"
+  ],
+  "seen_ratio": 0.368,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Main concern with reroofing over wet existing insulation?",
+  "choices": [
+   "The new membrane may not match the color of adjacent sections",
+   "Trapped moisture will cause blistering, delamination, and premature system failure",
+   "The additional weight exceeds the waste factor calculation",
+   "Wet insulation improves adhesion to the new membrane"
+  ],
+  "seen_ratio": 0.393,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "OSHA guardrail top rail height range on construction sites?",
+  "choices": [
+   "30 inches",
+   "36 inches",
+   "39 inches minimum to 45 inches maximum",
+   "48 inches"
+  ],
+  "seen_ratio": 0.43,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Which method finds trapped moisture in roof insulation using surface temperature differences?",
+  "choices": [
+   "Core cut sampling",
+   "Infrared thermography",
+   "Visual inspection",
+   "Hammer sounding"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "What extra roofing consideration matters in coastal high-wind zones versus inland?",
+  "choices": [
+   "Using darker-colored membranes for heat absorption",
+   "Enhanced wind uplift resistance with closer fastener spacing in perimeter and corner zones",
+   "Using thinner membrane to reduce wind loading",
+   "Eliminating drainage systems to prevent water intrusion during storms"
+  ],
+  "seen_ratio": 0.393,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "Proper way to terminate single-ply membrane at a parapet wall?",
+  "choices": [
+   "Stop the membrane at the base of the parapet",
+   "Extend up the wall, secure with termination bar, and seal above the bar",
+   "Fold the membrane over the parapet top and glue to the exterior wall",
+   "Apply caulk at the membrane-to-wall junction"
+  ],
+  "seen_ratio": 0.836,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "What is a night seal on a commercial roof?",
+  "choices": [
+   "To prevent workers from accessing the roof after hours",
+   "To provide temporary waterproofing at the boundary of finished and unfinished work",
+   "To seal the building from nocturnal animals",
+   "To improve the building's energy efficiency overnight"
+  ],
+  "seen_ratio": 0.5,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "Correct action if asbestos is found unexpectedly during tear-off?",
+  "choices": [
+   "Continue work wearing dust masks",
+   "Stop work, secure the area, and contact a licensed asbestos abatement contractor",
+   "Cover the asbestos with the new roofing and document it",
+   "Call the fire department for removal"
+  ],
+  "seen_ratio": 0.488,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "Typical warranty period for a manufacturer-certified TPO roof system?",
+  "choices": [
+   "5 years",
+   "10 years",
+   "15-20 years",
+   "Lifetime"
+  ],
+  "seen_ratio": 0.199,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "What does dead load mean in roof structural design?",
+  "choices": [
+   "Weight of snow accumulated on the roof",
+   "Permanent weight of the roof assembly and fixed equipment",
+   "Weight of construction workers during installation",
+   "Wind pressure pushing down on the roof"
+  ],
+  "seen_ratio": 0.49,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "Correct storage of membrane rolls on a job site?",
+  "choices": [
+   "Standing upright in direct sunlight",
+   "Laid flat on pallets, stacked no more than 3 high, covered from weather",
+   "Stored directly on the ground without protection",
+   "Hung from scaffold framing to save ground space"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 62,
+  "q": "South Carolina Residential Builders Commission versus Contractors' Licensing Board roles?",
+  "choices": [
+   "They are the same agency",
+   "The Residential Builders Commission licenses residential builders; the Contractors' Licensing Board licenses commercial contractors",
+   "The RBC handles complaints; the CLB handles licensing",
+   "The RBC is a federal agency; the CLB is a state agency"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 63,
+  "q": "What is thermal bridging in a roof system and why does it matter?",
+  "choices": [
+   "Heat transfer across the roof deck causing condensation — increases energy loss",
+   "Sunlight reflecting off the membrane — causes glare",
+   "Temperature difference between indoor and outdoor air — causes wind",
+   "Heat stored in ballast stones — causes membrane damage"
+  ],
+  "seen_ratio": 0.307,
+  "seen": false
+ },
+ {
+  "n": 64,
+  "q": "How often must personal fall arrest equipment be inspected under OSHA?",
+  "choices": [
+   "Weekly",
+   "Before each use",
+   "Monthly",
+   "Annually"
+  ],
+  "seen_ratio": 0.508,
+  "seen": false
+ },
+ {
+  "n": 65,
+  "q": "Which component sits at 45 degrees where roof deck meets a vertical surface?",
+  "choices": [
+   "Termination bar",
+   "Cant strip",
+   "Gravel stop",
+   "Expansion joint"
+  ],
+  "seen_ratio": 0.267,
+  "seen": false
+ },
+ {
+  "n": 66,
+  "q": "Purpose of a pre-bid inspection for a commercial reroof?",
+  "choices": [
+   "To determine the owner's color preferences",
+   "To assess existing conditions, identify hidden issues, and develop an accurate scope and estimate",
+   "To count the number of parking spaces available",
+   "To take photographs for marketing purposes"
+  ],
+  "seen_ratio": 0.291,
+  "seen": false
+ },
+ {
+  "n": 67,
+  "q": "Correct way to seam EPDM membrane?",
+  "choices": [
+   "Hot-air welding with an automatic welder",
+   "Solvent cement application",
+   "Seam adhesive or seam tape specifically formulated for EPDM",
+   "Overlapping sheets without any adhesive"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 68,
+  "q": "What code provision limits layers of roof coverings, and what is the limit?",
+  "choices": [
+   "No limit — as many layers as the structure can support",
+   "Maximum of 2 roof coverings (original plus one recover)",
+   "Maximum of 3 roof coverings",
+   "Only 1 covering is permitted; tear-off is always required"
+  ],
+  "seen_ratio": 0.294,
+  "seen": false
+ },
+ {
+  "n": 69,
+  "q": "Typical R-value per inch of extruded polystyrene insulation?",
+  "choices": [
+   "R-3.0",
+   "R-4.0",
+   "R-5.0",
+   "R-6.5"
+  ],
+  "seen_ratio": 0.306,
+  "seen": false
+ },
+ {
+  "n": 70,
+  "q": "When may an owner withhold retainage from a roofing contractor in South Carolina?",
+  "choices": [
+   "Retainage cannot be withheld in South Carolina",
+   "Retainage may be withheld as specified in the contract, typically until satisfactory completion",
+   "Retainage can only be withheld on government projects",
+   "Retainage is automatically 20% of the contract"
+  ],
+  "seen_ratio": 0.369,
+  "seen": false
+ },
+ {
+  "n": 71,
+  "q": "Primary purpose of a roof expansion joint?",
+  "choices": [
+   "To increase the roof's load-bearing capacity",
+   "To accommodate thermal expansion, contraction, and structural movement",
+   "To provide access for roof maintenance",
+   "To separate different membrane colors"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 72,
+  "q": "Best roof system for heavy rooftop HVAC equipment needing frequent maintenance access?",
+  "choices": [
+   "Spray polyurethane foam (SPF)",
+   "Single-ply membrane with designated walk pads",
+   "Wood shake roofing",
+   "Green (vegetative) roof system"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 73,
+  "q": "Minimum slope for a standing seam metal roof?",
+  "choices": [
+   "1/4:12",
+   "1/2:12",
+   "2:12",
+   "3:12"
+  ],
+  "seen_ratio": 0.817,
+  "seen": false
+ },
+ {
+  "n": 74,
+  "q": "OSHA minimum toeboard height on scaffold platforms?",
+  "choices": [
+   "2 inches minimum height",
+   "3.5 inches minimum height",
+   "4 inches minimum height",
+   "6 inches minimum height"
+  ],
+  "seen_ratio": 0.417,
+  "seen": false
+ },
+ {
+  "n": 75,
+  "q": "How is wind uplift rating expressed in the FM Global system?",
+  "choices": [
+   "In miles per hour",
+   "In pounds per square foot (e.g., FM 1-60, 1-90, 1-120)",
+   "In Newtons per square meter",
+   "In Saffir-Simpson categories"
+  ],
+  "seen_ratio": 0.4,
+  "seen": false
+ },
+ {
+  "n": 76,
+  "q": "Area of a triangle with base 24 ft and height 16 ft?",
+  "choices": [
+   "160 square feet",
+   "192 square feet",
+   "256 square feet",
+   "384 square feet"
+  ],
+  "seen_ratio": 0.218,
+  "seen": false
+ },
+ {
+  "n": 77,
+  "q": "Purpose of a bond (pull) test on a commercial roof?",
+  "choices": [
+   "To test the contractor's surety bond validity",
+   "To measure the adhesion strength between roofing layers",
+   "To verify electrical bonding of metal components",
+   "To test the bond between roof and walls at perimeters"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 78,
+  "q": "Standard width of commercial TPO and PVC membrane sheets?",
+  "choices": [
+   "5 feet",
+   "8 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.415,
+  "seen": false
+ },
+ {
+  "n": 79,
+  "q": "South Carolina prompt payment: days for contractor to pay subcontractor after owner pays?",
+  "choices": [
+   "Immediately",
+   "Within 7 days",
+   "Within 14 days",
+   "Within 30 days"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 80,
+  "q": "Ice and water shield underlayment requirement for steep slope roofs in South Carolina?",
+  "choices": [
+   "Not required in South Carolina",
+   "Required at eaves, valleys, and around penetrations per the IRC",
+   "Required on the entire roof surface",
+   "Only required above 2,500 feet elevation"
+  ],
+  "seen_ratio": 0.335,
+  "seen": false
+ },
+ {
+  "n": 81,
+  "q": "What share of commercial roof leaks start at flashings and seams?",
+  "choices": [
+   "About 30%",
+   "About 50%",
+   "About 80%",
+   "About 95%"
+  ],
+  "seen_ratio": 0.367,
+  "seen": false
+ },
+ {
+  "n": 82,
+  "q": "Correct way to torch-apply a modified bitumen cap sheet?",
+  "choices": [
+   "Heat only the substrate, then lay the sheet on top",
+   "Heat the underside of the sheet while unrolling, creating a visible flow line at the leading edge",
+   "Heat both the substrate and the sheet until smoking, then press together",
+   "No heat is needed for modified bitumen installation"
+  ],
+  "seen_ratio": 0.327,
+  "seen": false
+ },
+ {
+  "n": 83,
+  "q": "Correct procedure for handling a change order?",
+  "choices": [
+   "Make the changes verbally and adjust the final invoice",
+   "Document the change in writing, including scope, cost impact, and schedule impact, and obtain owner approval before proceeding",
+   "Complete the additional work first and bill the owner later",
+   "Ignore changes and complete only the original scope"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 84,
+  "q": "Where is the D-ring on a fall arrest harness?",
+  "choices": [
+   "At the waist",
+   "On the chest",
+   "Between the shoulder blades at the center of the back",
+   "On either hip"
+  ],
+  "seen_ratio": 0.366,
+  "seen": false
+ },
+ {
+  "n": 85,
+  "q": "Main advantage of ballasted single-ply over mechanically attached?",
+  "choices": [
+   "Better performance in high-wind zones",
+   "No membrane penetrations from fasteners, reducing potential leak points",
+   "Lower total installed cost on small roofs",
+   "Easier repairs and maintenance"
+  ],
+  "seen_ratio": 0.582,
+  "seen": false
+ },
+ {
+  "n": 86,
+  "q": "Cool roof reflectance requirement for commercial roofs in South Carolina?",
+  "choices": [
+   "No cool roof requirements exist in South Carolina",
+   "A minimum initial solar reflectance of 0.65 for low-slope roofs in most jurisdictions",
+   "All roofs must be painted white",
+   "Cool roof requirements only apply to buildings over 50,000 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 87,
+  "q": "Most common cause of premature single-ply roof failure?",
+  "choices": [
+   "Manufacturer material defects",
+   "Incorrect membrane color selection",
+   "Poor seam quality and inadequate flashing installation",
+   "Membrane thickness being too great"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 88,
+  "q": "South Carolina requirement for displaying a contractor license number?",
+  "choices": [
+   "Not required to be displayed anywhere",
+   "Must be displayed in advertising, contracts, and on the job site",
+   "Only required on the contractor's website",
+   "Only required on vehicles"
+  ],
+  "seen_ratio": 0.388,
+  "seen": false
+ },
+ {
+  "n": 89,
+  "q": "Minimum headlap for mod bit cap sheet on slopes 1:12 to 2:12?",
+  "choices": [
+   "2 inches",
+   "4 inches",
+   "6 inches",
+   "8 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 90,
+  "q": "Typical share of commercial roofing project cost that is labor?",
+  "choices": [
+   "20-30%",
+   "40-50%",
+   "60-70%",
+   "80-90%"
+  ],
+  "seen_ratio": 0.359,
+  "seen": false
+ }
+]

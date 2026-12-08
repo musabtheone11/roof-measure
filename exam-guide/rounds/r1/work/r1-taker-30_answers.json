@@ -1,0 +1,242 @@
+{
+ "1": {
+  "answer": "2:12",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, Slope and deck"
+ },
+ "2": {
+  "answer": "Miami-Dade and Broward Counties only",
+  "basis": "sheet",
+  "loc": "0 Start here / 15 Code and HVHZ"
+ },
+ "4": {
+  "answer": "Use an underlayment system permitted by FBC Section 1518.2 and the applicable product approval",
+  "basis": "guess",
+  "loc": "guide silent on 1518.2 selection; others contradict HVHZ RAS 115 approved systems"
+ },
+ "8": {
+  "answer": "The shingle's product approval and manufacturer installation instructions",
+  "basis": "guess",
+  "loc": "guide has no universal exposure rule"
+ },
+ "9": {
+  "answer": "No need for gravel surfacing and improved flexibility at low temperatures",
+  "basis": "reasoned",
+  "loc": "7 Mod bit: modifiers improve low-temperature flexibility; BUR gravel 6"
+ },
+ "10": {
+  "answer": "3 feet",
+  "basis": "sheet",
+  "loc": "14 OSHA, ladders 1926.1053"
+ },
+ "11": {
+  "answer": "The approved tile-system product approval and the attachment needed for the calculated design pressures",
+  "basis": "reasoned",
+  "loc": "4 Tile: HVHZ attachment per RAS 118 to 120 by system"
+ },
+ "12": {
+  "answer": "3:12",
+  "basis": "guess",
+  "loc": "guide silent on standing seam slope"
+ },
+ "13": {
+  "answer": "To determine the resistance of the roof assembly to negative (uplift) wind pressure",
+  "basis": "sheet",
+  "loc": "8 Single-ply, FM ratings: FM 4474 and UL 580 are uplift tests"
+ },
+ "14": {
+  "answer": "To serve as the structural base for roofing materials",
+  "basis": "reasoned",
+  "loc": "5 Low-slope basics, Decks"
+ },
+ "15": {
+  "answer": "4:12",
+  "basis": "reasoned",
+  "loc": "14/2 OSHA: over 4:12 = steep roof"
+ },
+ "17": {
+  "answer": "36 inches",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, The shingle itself: 12 x 36 in"
+ },
+ "18": {
+  "answer": "To direct water away from fascia and into gutters",
+  "basis": "reasoned",
+  "loc": "2 Drip edge sections: overhang below sheathing, onto roof"
+ },
+ "19": {
+  "answer": "24 squares",
+  "basis": "sheet",
+  "loc": "1 Math: a square = 100 sq ft"
+ },
+ "20": {
+  "answer": "Self-adhering modified bitumen membrane",
+  "basis": "sheet",
+  "loc": "4 Tile, Underlayment: self-adhered 40 mil SBS/APP"
+ },
+ "22": {
+  "answer": "5 inches",
+  "basis": "sheet",
+  "loc": "1 Math / 2 Shingles: 12 x 36 at 5 in exposure"
+ },
+ "23": {
+  "answer": "Just below the adhesive strip in the manufacturer's nailing line",
+  "basis": "guess",
+  "loc": "guide silent; other options obviously wrong"
+ },
+ "24": {
+  "answer": "19%",
+  "basis": "sheet",
+  "loc": "5 Low-slope basics, Decks: code max 18 to 19%"
+ },
+ "26": {
+  "answer": "2:12",
+  "basis": "sheet",
+  "loc": "2 Shingles, Slope and deck: code min 2:12"
+ },
+ "27": {
+  "answer": "Enhanced flexibility and elasticity, especially in cold temperatures",
+  "basis": "sheet",
+  "loc": "7 Mod bit, What it is: SBS improves low-temp flexibility"
+ },
+ "28": {
+  "answer": "Ice and water shield (self-adhering membrane)",
+  "basis": "sheet",
+  "loc": "2 Shingles, Underlayment: self-adhering ice-and-water membrane"
+ },
+ "30": {
+  "answer": "18 inches",
+  "basis": "guess",
+  "loc": "guide silent on roof walkway width; only scaffold platform 18 in"
+ },
+ "31": {
+  "answer": "Class B (flammable liquids)",
+  "basis": "sheet",
+  "loc": "6 BUR, OSHA hot BUR: 10B extinguisher"
+ },
+ "32": {
+  "answer": "6 nails per shingle in the nailing strip",
+  "basis": "sheet",
+  "loc": "2 Shingles, nails: 6 in high-wind areas"
+ },
+ "33": {
+  "answer": "1:150 (1 sq ft of vent per 150 sq ft of attic space)",
+  "basis": "sheet",
+  "loc": "2 Shingles, Reroofing and venting: 1/150 net free area"
+ },
+ "34": {
+  "answer": "30 psf",
+  "basis": "sheet",
+  "loc": "2 Shingles / loads: minimum roof live load 30 psf [RC&E]"
+ },
+ "35": {
+  "answer": "Hurricane-prone region (130-170 mph)",
+  "basis": "guess",
+  "loc": "guide has no Louisiana wind zone fact"
+ },
+ "36": {
+  "answer": "ASTM D3161 Class F or ASTM D7158 Class H",
+  "basis": "sheet",
+  "loc": "2 Shingles, shingle itself: wind classes D3161 F, D7158 H at high Vult"
+ },
+ "37": {
+  "answer": "To connect the roof structure to the wall framing to resist wind uplift",
+  "basis": "guess",
+  "loc": "guide has storm clips only for tile; other options obviously wrong"
+ },
+ "38": {
+  "answer": "6 nails per shingle",
+  "basis": "sheet",
+  "loc": "2 Shingles, nails: 6 per strip at high wind (Vasd 110+)"
+ },
+ "39": {
+  "answer": "Self-adhering polymer-modified bitumen underlayment or approved alternative",
+  "basis": "guess",
+  "loc": "guide silent on Louisiana; other options obviously wrong"
+ },
+ "40": {
+  "answer": "One ABC extinguisher within 50 feet",
+  "basis": "sheet",
+  "loc": "6 BUR, OSHA: 10B within 50 ft of more than 5 gal flammables"
+ },
+ "41": {
+  "answer": "8d ring-shank nails at 6 inches on center at edges and 6 inches in the field",
+  "basis": "sheet",
+  "loc": "15 Code and HVHZ / 2 Shingles HVHZ deck: 8d ring shank 6 in o.c."
+ },
+ "42": {
+  "answer": "The capacity of a roof system to resist being pulled away from the structure by wind suction",
+  "basis": "reasoned",
+  "loc": "8 Single-ply: uplift classes are wind uplift tests"
+ },
+ "43": {
+  "answer": "Self-adhering polymer-modified bitumen membrane (ice and water shield) from the eave edge to at least 24 inches inside the exterior wall",
+  "basis": "sheet",
+  "loc": "2 Shingles, Underlayment: 24 in inside wall rule is IRC/IBC"
+ },
+ "44": {
+  "answer": "19.25 squares",
+  "basis": "reasoned",
+  "loc": "1 Math: 35 x 55 = 1,925 sq ft, square = 100 sq ft"
+ },
+ "45": {
+  "answer": "1:4 ratio (1 foot out for every 4 feet of height)",
+  "basis": "sheet",
+  "loc": "1 Math / 11 flashing OSHA: base out 1/4 of height"
+ },
+ "46": {
+  "answer": "1/150 of the attic floor area",
+  "basis": "sheet",
+  "loc": "2 Shingles, Reroofing and venting: FBC 1203.2 1/150"
+ },
+ "47": {
+  "answer": "Step flashing",
+  "basis": "sheet",
+  "loc": "2 Shingles, Flashing at walls: step flashing 4 in x 4 in"
+ },
+ "48": {
+  "answer": "4 nails per shingle",
+  "basis": "sheet",
+  "loc": "2 Shingles, nails: min 4 per strip"
+ },
+ "49": {
+  "answer": "5 inches",
+  "basis": "guess",
+  "loc": "guide gives 5 in for 12 x 36 three-tab only"
+ },
+ "50": {
+  "answer": "5,000 pounds per worker",
+  "basis": "sheet",
+  "loc": "14 OSHA: anchor 5,000 lb [1926.502(d)]"
+ },
+ "51": {
+  "answer": "42 inches (+/- 3 inches)",
+  "basis": "guess",
+  "loc": "guide has no guardrail height"
+ },
+ "52": {
+  "answer": "29 CFR 1926.451",
+  "basis": "sheet",
+  "loc": "14 OSHA, Scaffolds (Subpart L) 1926.451"
+ },
+ "53": {
+  "answer": "36 inches (3 feet)",
+  "basis": "sheet",
+  "loc": "14 OSHA: ladder 3 ft above landing"
+ },
+ "54": {
+  "answer": "29 CFR 1926.59 (HazCom)",
+  "basis": "reasoned",
+  "loc": "14 OSHA: SDS is HazCom; other options are scaffold, fall, rigging"
+ },
+ "55": {
+  "answer": "500\u00b0F (never exceeding the flash point)",
+  "basis": "reasoned",
+  "loc": "6 BUR: heat max 550 F and 25 F below flash point"
+ },
+ "56": {
+  "answer": "Long sleeves, long pants, gloves, face shield or safety goggles, and heat-resistant boots",
+  "basis": "guess",
+  "loc": "guide has no hot bitumen PPE list; other options obviously wrong"
+ }
+}

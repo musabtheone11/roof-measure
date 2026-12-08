@@ -1,0 +1,222 @@
+{
+ "1": {
+  "answer": "Possible manufacturing defect, shorter life",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "2": {
+  "answer": "Shingles",
+  "basis": "sheet",
+  "loc": "ch.1/2 Loads: dead load = the roofing itself"
+ },
+ "3": {
+  "answer": "Staples versus nails",
+  "basis": "guess",
+  "loc": "guide silent; ch.2 Nails says nails required (FBC 1507.2.6)"
+ },
+ "4": {
+  "answer": "Roll roofing",
+  "basis": "guess",
+  "loc": "guide silent on low-slope trouble list"
+ },
+ "5": {
+  "answer": "12-in-12 roof",
+  "basis": "guess",
+  "loc": "guide silent; steepest slope sheds water"
+ },
+ "6": {
+  "answer": "Standing back at a distance",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "7": {
+  "answer": "Roll roofing",
+  "basis": "guess",
+  "loc": "guide ch.2/4 says tile and slate are brittle; wood unclear"
+ },
+ "8": {
+  "answer": "Modified bitumen",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "9": {
+  "answer": "5 inches",
+  "basis": "sheet",
+  "loc": "ch.2 The shingle itself: 12 in shingle at 5 in exposure"
+ },
+ "10": {
+  "answer": "Modified bitumen",
+  "basis": "sheet",
+  "loc": "ch.2 Underlayment and ice dams: self-adhering polymer-modified bitumen"
+ },
+ "11": {
+  "answer": "Fiberglass mat",
+  "basis": "reasoned",
+  "loc": "ch.2: standard is ASTM D3462 fiberglass shingles"
+ },
+ "12": {
+  "answer": "Strength",
+  "basis": "reasoned",
+  "loc": "ch.6/7: granules give fire resistance and UV protection"
+ },
+ "13": {
+  "answer": "Metal",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "14": {
+  "answer": "Providing insulation",
+  "basis": "guess",
+  "loc": "ch.5 lists insulation in the roof assembly"
+ },
+ "15": {
+  "answer": "Water backing up under shingles",
+  "basis": "sheet",
+  "loc": "ch.2 Underlayment and ice dams: ice dam = water backed up under shingles"
+ },
+ "16": {
+  "answer": "Re-shingled in cold weather",
+  "basis": "reasoned",
+  "loc": "ch.2: cold-weather shingles fail to seal, need hand sealing"
+ },
+ "17": {
+  "answer": "Shingle coverage of course two rows below",
+  "basis": "reasoned",
+  "loc": "ch.2: 12 in shingle, 5 in exposure = 2 in head lap"
+ },
+ "18": {
+  "answer": "Lighter than clay",
+  "basis": "guess",
+  "loc": "ch.3 Fiber-cement gives only ASTM C1225"
+ },
+ "19": {
+  "answer": "Northern",
+  "basis": "reasoned",
+  "loc": "ch.2: ice barrier is for cold climates"
+ },
+ "20": {
+  "answer": "Vulnerable areas",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "21": {
+  "answer": "Snow guards",
+  "basis": "guess",
+  "loc": "guide silent; other choices are ice signs"
+ },
+ "22": {
+  "answer": "R24, low slope, dark shingles, no ventilation",
+  "basis": "reasoned",
+  "loc": "ch.2: ice dams on low slopes; fix is insulation and ventilation"
+ },
+ "23": {
+  "answer": "Sheathing weakened by added nails",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "24": {
+  "answer": "Roll roofing",
+  "basis": "guess",
+  "loc": "guide says clay tile lasts longest; others durable"
+ },
+ "26": {
+  "answer": "Low slopes, wide overhangs",
+  "basis": "sheet",
+  "loc": "ch.2 Drip edge and eaves: ice dams on low slopes with wide overhangs"
+ },
+ "27": {
+  "answer": "Prior leakage",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "28": {
+  "answer": "Asphalt shingles",
+  "basis": "reasoned",
+  "loc": "ch.2: recover rules apply to shingles; wood needs open sheathing"
+ },
+ "29": {
+  "answer": "2-in-12",
+  "basis": "sheet",
+  "loc": "ch.2 Slope and deck: MIN 2:12 (FBC 1507.2.2)"
+ },
+ "30": {
+  "answer": "Spalling",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "31": {
+  "answer": "Widen",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "32": {
+  "answer": "Tabs tearing off, sealing strips failing",
+  "basis": "reasoned",
+  "loc": "ch.2: cold weather, seal strips will not activate"
+ },
+ "33": {
+  "answer": "Flashings and roof penetrations",
+  "basis": "sheet",
+  "loc": "ch.2: most roofing failures at penetrations and flashings"
+ },
+ "34": {
+  "answer": "Shorten second layer's life",
+  "basis": "guess",
+  "loc": "guide allows second layer; other choices wrong"
+ },
+ "35": {
+  "answer": "Slots too wide",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "36": {
+  "answer": "Wood shake",
+  "basis": "sheet",
+  "loc": "ch.3 Wood shingles: shakes need 18 in interlayment"
+ },
+ "37": {
+  "answer": "All of the above",
+  "basis": "reasoned",
+  "loc": "ch.3: No. 1 shakes are 100% heartwood, clear, edge grain"
+ },
+ "38": {
+  "answer": "Buckling when wet",
+  "basis": "reasoned",
+  "loc": "ch.3: 1/4 in expansion gap between wood shingles"
+ },
+ "39": {
+  "answer": "Identified by flame pattern",
+  "basis": "guess",
+  "loc": "ch.3 says wide flat-grain shingles cup and crack"
+ },
+ "40": {
+  "answer": "Holds water, promoting rot",
+  "basis": "guess",
+  "loc": "guide silent; other choices wrong"
+ },
+ "41": {
+  "answer": "3",
+  "basis": "guess",
+  "loc": "guide silent for wood"
+ },
+ "42": {
+  "answer": "2",
+  "basis": "reasoned",
+  "loc": "ch.3 Slate: exposure = (length - head lap) / 2, so two layers"
+ },
+ "43": {
+  "answer": "1",
+  "basis": "sheet",
+  "loc": "ch.4 Tile types and weights: Spanish clay = 1"
+ },
+ "44": {
+  "answer": "2",
+  "basis": "sheet",
+  "loc": "ch.4 Tile types and weights: shingle-style flat clay = 2"
+ },
+ "45": {
+  "answer": "1",
+  "basis": "guess",
+  "loc": "guide covers Spanish and flat clay only"
+ }
+}

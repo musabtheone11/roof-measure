@@ -1,0 +1,1719 @@
+{
+ "counts": {
+  "bullet": 285,
+  "minmax_row": 10,
+  "dup": 27
+ },
+ "placed": [
+  {
+   "id": "r1-r1-taker-02-17",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "Over cementitious wood-fiber decks, NRCA prefers a mechanically fastened base sheet or separator layer before adhering insulation."
+  },
+  {
+   "id": "r1-r1-taker-02-31",
+   "ch": 9,
+   "section": "Roof coatings",
+   "fact": "Common roof coating application methods: airless spray, roller, and brush or broom. Pressure spray is not a listed method."
+  },
+  {
+   "id": "r1-r1-taker-02-42",
+   "ch": 5,
+   "section": "Drainage and slope",
+   "fact": "NRCA calls membrane roof systems low-slope at 3:12 or less."
+  },
+  {
+   "id": "r1-r1-taker-03-10",
+   "ch": 2,
+   "section": "The shingle itself",
+   "fact": "Shingle exposure comes from the product approval and manufacturer instructions; the code gives no single universal exposure number."
+  },
+  {
+   "id": "r1-r1-taker-03-34",
+   "ch": 1,
+   "section": "Formulas that get asked",
+   "fact": "Price for a target margin = cost ÷ (1 − margin). $18,000 at 30% margin = $25,714.29. Cost × 1.30 gives only 23.1% margin."
+  },
+  {
+   "id": "r1-r1-taker-03-38",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "Burdened wage = base + base × (payroll tax + comp + GL %) + hourly benefits. $30 × 1.25 + $4 = $41.50 per hour."
+  },
+  {
+   "id": "r1-r1-taker-03-39",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "Bid for a target margin = total cost ÷ (1 − margin). $600,000 at 20% = $750,000; cost × 1.20 = $720,000 is only 16.7%."
+  },
+  {
+   "id": "r1-r1-taker-03-41",
+   "ch": 1,
+   "section": "Formulas that get asked",
+   "fact": "Markup on cost = margin ÷ (1 − margin). A 25% margin needs a 33.33% markup on cost; a 20% margin needs 25%."
+  },
+  {
+   "id": "r1-r1-taker-04-07",
+   "ch": 2,
+   "section": "Slope and deck",
+   "fact": "NRCA steep-slope means slope over 3:12; OSHA treats over 4:12 as steep roof for fall rules. Keep the two thresholds apart."
+  },
+  {
+   "id": "r1-r1-taker-04-11",
+   "ch": 2,
+   "section": "Drip edge: four books, four answers",
+   "fact": "A drip edge sheds water clear of the fascia and into the gutter, and protects the deck edge."
+  },
+  {
+   "id": "r1-r1-taker-04-38",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Welding, brazing or torch cutting on galvanized steel vaporizes zinc and causes metal fume fever. Cold cutting does not."
+  },
+  {
+   "id": "r1-r1-taker-04-42",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Powered shear: a fixed or interlocked guard over the blade point is the main control against amputation. Gloves and signs are not."
+  },
+  {
+   "id": "r1-r1-taker-04-43",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Lockout/tagout: after lock and tag go on, verify zero energy (try to cycle the machine, check gauges) before any maintenance."
+  },
+  {
+   "id": "r1-r1-taker-04-45",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Suspected asbestos insulation: stop work, leave it undisturbed and report it so a competent person can assess and abate."
+  },
+  {
+   "id": "r1-r1-taker-05-06",
+   "ch": 16,
+   "section": "Bids, contracts and bonds",
+   "fact": "Home-office overhead is indirect: office rent and administrative salaries. Site supervision and temporary facilities are job overhead."
+  },
+  {
+   "id": "r1-r1-taker-05-09",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "Multi-employer policy: the creating employer caused the hazard and can be cited even when only other employers' workers are exposed."
+  },
+  {
+   "id": "r1-r1-taker-05-14",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Type A soil simple slope is 3/4:1; short-term Type A excavations 12 ft deep or less may use 1/2:1 (63 degrees)."
+  },
+  {
+   "id": "r1-r1-taker-05-26",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Steep roofs (over 4:12) need guardrails, net or arrest because workers cannot stop a slide to the edge; warning lines and monitors do not work there."
+  },
+  {
+   "id": "r1-r1-taker-05-44",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "Controlling employer: general supervisory authority over the site, can correct or require correction of hazards; must use reasonable care to prevent and detect violations."
+  },
+  {
+   "id": "r1-r1-taker-06-04",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "Labor cost includes employer-paid taxes and insurance (burden) on top of wages. These are not paid to the worker but must be in the bid."
+  },
+  {
+   "id": "r1-r1-taker-06-07",
+   "ch": 5,
+   "section": "Decks",
+   "fact": "Lightweight structural concrete (95 to 120 pcf) uses lightweight aggregate, most commonly expanded shale [R157]."
+  },
+  {
+   "id": "r1-r1-taker-06-14",
+   "ch": 5,
+   "section": "Decks",
+   "fact": "Lightweight insulating concrete is portland cement with perlite or vermiculite aggregate, or preformed foam as the air-entraining agent."
+  },
+  {
+   "id": "r1-r1-taker-06-42",
+   "ch": 4,
+   "section": "Battens",
+   "fact": "Battens are horizontal strips fastened over the deck; tile head lugs hook over them to hold tile [R159 p.195]."
+  },
+  {
+   "id": "r1-taker-07-24",
+   "ch": 7,
+   "section": "Book and code facts",
+   "fact": "APP modified bitumen sheets are covered by ASTM D6222 (polyester reinforcement) and D6223 (polyester plus glass); D6162 to D6164 are the SBS sheet standards."
+  },
+  {
+   "id": "r1-r1-taker-08-01",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Employer must provide prompt rescue after a fall or ensure workers can rescue themselves."
+  },
+  {
+   "id": "r1-r1-taker-08-02",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Hazard communication: written hazard labeling and warning program, safety data sheets on hand, and employee training."
+  },
+  {
+   "id": "r1-r1-taker-08-04",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "To tell if a roof contains asbestos, take core cuts and have a qualified lab analyze them."
+  },
+  {
+   "id": "r1-r1-taker-08-05",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Employer must train each employee doing asbestos work at no cost; asbestos roofing removal is Class II, 8-hour hands-on course."
+  },
+  {
+   "id": "r1-r1-taker-08-06",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Asbestos roofing: do not drop or throw; lower via covered dust-tight chute, crane or hoist; isolate roof air intakes; use wet methods [1926.1101(g)]."
+  },
+  {
+   "id": "r1-r1-taker-08-07",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "Employers with more than 10 employees need a written emergency action plan with escape routes and a loud, distinctive alarm, inspected periodically."
+  },
+  {
+   "id": "r1-r1-taker-08-10",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Assured grounding: test before first use, after repair or damage, every 3 months; record by logs or color coding."
+  },
+  {
+   "id": "r1-r1-taker-08-13",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "No powder-actuated tools in explosive or flammable atmospheres; no driving into hard or brittle material: cast iron, glazed tile, glass block, face brick, hollow tile."
+  },
+  {
+   "id": "r1-r1-taker-08-18",
+   "ch": 16,
+   "section": "Bids, contracts and bonds",
+   "fact": "A pre-bid conference gives bidders access to the bid specifications and a chance to question the project manager."
+  },
+  {
+   "id": "r1-r1-taker-08-19",
+   "ch": 1,
+   "section": "Formulas that get asked",
+   "fact": "Net roof area is the surface to cover, overhangs included; ridge, hip, valley, starter and waste allowances are added on top [RC&E pp.18, 21]."
+  },
+  {
+   "id": "r1-r1-taker-08-20",
+   "ch": 1,
+   "section": "Formulas that get asked",
+   "fact": "Gross roof area is net roof area plus the extra material needed to complete the roof covering."
+  },
+  {
+   "id": "r1-r1-taker-08-25",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "A job estimate includes labor, materials, equipment and overhead (profit added after)."
+  },
+  {
+   "id": "r1-r1-taker-08-31",
+   "ch": 3,
+   "section": "Wood shingles vs shakes",
+   "fact": "NRCA: wood shake and shingle valley metal at least 24 in wide, nails at least 8 in from valley center."
+  },
+  {
+   "id": "r1-r1-taker-08-35",
+   "ch": 10,
+   "section": "The metals",
+   "fact": "Metallic coatings on steel panels protect against the environment by slowing oxidation."
+  },
+  {
+   "id": "r1-r1-taker-09-11",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "Accident investigation aims to find root causes and prevent repeats, not to assign blame."
+  },
+  {
+   "id": "r1-r1-taker-09-16",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Confined space: big enough to enter and work, limited ways in or out, not built for continuous occupancy."
+  },
+  {
+   "id": "r1-r1-taker-09-18",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Long-term silica dust exposure causes silicosis, lung cancer, COPD and kidney disease; control with wet cutting or HEPA vacuums."
+  },
+  {
+   "id": "r1-r1-taker-09-20",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "OSHA exists to assure safe and healthful working conditions for working men and women."
+  },
+  {
+   "id": "r1-r1-taker-09-22",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Hard hat colors for roles (white for visitors or supervisors) are site custom, not an OSHA rule; class E, G, C is the OSHA-relevant rating."
+  },
+  {
+   "id": "r1-r1-taker-09-25",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Workers exposed to public vehicle traffic must wear reflective or high-visibility warning vests; flagger garments follow MUTCD Part 6."
+  },
+  {
+   "id": "r1-r1-taker-09-29",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Caught-in or caught-between: trapped, crushed or squeezed between objects, such as a trench cave-in or machinery."
+  },
+  {
+   "id": "r1-r1-taker-09-38",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Construction rule for lockout and tagging of circuits is 1926.417; 1910.147 is the general industry rule."
+  },
+  {
+   "id": "r1-r1-taker-09-43",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "Serious violation: substantial probability of death or serious physical harm where employer knew or should have known of the hazard."
+  },
+  {
+   "id": "r1-r1-taker-09-45",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "Multi-employer policy: creating employer caused the hazard; others are exposing, correcting and controlling (GC) employers."
+  },
+  {
+   "id": "r1-taker-10-07",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "TRIR = recordable cases x 200,000 divided by total hours worked by all employees."
+  },
+  {
+   "id": "r1-taker-10-08",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Multiple-crane lift: plan developed by a qualified person, directed by a lift director who reviews the plan with all workers [1926.1432]."
+  },
+  {
+   "id": "r1-taker-10-11",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Entry supervisor verifies entry conditions, authorizes entry, ends entry and cancels the permit in a permit space."
+  },
+  {
+   "id": "r1-taker-10-15",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "OSHA violation classes: willful, serious, other-than-serious, repeat, failure to abate. No Type I or II."
+  },
+  {
+   "id": "r1-taker-10-16",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Before crane setup, ground must be firm, drained and graded, with mats or blocking as needed; controlling entity reports voids, tanks, utilities [1926.1402]."
+  },
+  {
+   "id": "r1-taker-10-19",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Accident investigation: secure scene, collect evidence, interview witnesses, analyze causes, fix them."
+  },
+  {
+   "id": "r1-taker-10-20",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Steel erection connectors at 15 to 30 ft need tie-off equipment available and connector training."
+  },
+  {
+   "id": "r1-taker-10-22",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Crane capacity drops as operating radius grows."
+  },
+  {
+   "id": "r1-taker-10-25",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Crane assembly/disassembly: follow manufacturer or qualifying employer procedures, directed by a competent and qualified A/D director."
+  },
+  {
+   "id": "r1-taker-10-26",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "Report a work-related death to OSHA within 8 hours (1904.39); failing to report risks citation and penalty."
+  },
+  {
+   "id": "r1-taker-10-27",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Exposure assessment samples worker exposure (e.g. respirable silica) to judge controls [1926.1153(d)]."
+  },
+  {
+   "id": "r1-taker-10-32",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "For PSM of highly hazardous chemicals in construction, 1926.64 says follow 29 CFR 1910.119."
+  },
+  {
+   "id": "r1-taker-10-34",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Keep equipment at least 2 ft from an excavation edge or use retaining devices; competent person inspects."
+  },
+  {
+   "id": "r1-taker-10-36",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "HAZWOPER on construction: written site safety and health plan covering hazards, PPE, monitoring, decon, emergency, medical."
+  },
+  {
+   "id": "r1-taker-10-38",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "OSHA employer knowledge: knew, or with reasonable diligence should have known, of the hazard."
+  },
+  {
+   "id": "r1-taker-10-39",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Engulfment: surrounded and captured by liquid or flowable solid, which can be inhaled and suffocate or crush the body."
+  },
+  {
+   "id": "r1-taker-10-41",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "National Safety Stand-Down to Prevent Falls is a voluntary annual pause for fall training."
+  },
+  {
+   "id": "r1-taker-10-43",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Construction confined space rule (Subpart AA, 1926.1200s) allows continuous monitoring and multi-employer coordination, unlike 1910.146."
+  },
+  {
+   "id": "r1-taker-10-45",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "Post-incident drug testing is allowed if drug use could have contributed; testing only to punish reporting violates 1904.35(b)(1)(iv)."
+  },
+  {
+   "id": "r1-r1-taker-11-03",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "Compliance officers may proceed with an inspection when another management representative is present; the plant manager need not be there."
+  },
+  {
+   "id": "r1-r1-taker-11-04",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "Maximum OSHA penalty for a willful or repeated violation is $165,514 per violation (osha.gov, assessed after Jan. 15, 2026)."
+  },
+  {
+   "id": "r1-r1-taker-11-11",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "Creating employer is cited for hazards it creates, even when only other employers' workers are exposed; controlling employer must exercise reasonable care."
+  },
+  {
+   "id": "r1-r1-taker-11-12",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "OSHA Job Safety and Health poster must hang where employees can easily see it, not in a rarely used room."
+  },
+  {
+   "id": "r1-r1-taker-11-26",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Trench 4 ft or deeper where workers enter needs a ladder, stairway or ramp within 25 ft of lateral travel."
+  },
+  {
+   "id": "r1-r1-taker-11-44",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Before choosing PPE the employer assesses workplace hazards and certifies the assessment in writing (1910.132(d))."
+  },
+  {
+   "id": "r1-r1-taker-11-45",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Chemical splash needs eye or face protection; prescription glasses alone are not enough (use Rx protectors or wear over)."
+  },
+  {
+   "id": "r1-r1-taker-12-08",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Double-insulated tools need not be grounded but must be marked as double insulated."
+  },
+  {
+   "id": "r1-r1-taker-12-11",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "On power line contact, stay in cab unless fire or emergency; never touch equipment and ground together; beware step potential [1926.1408(g)(1)(i)]."
+  },
+  {
+   "id": "r1-r1-taker-12-12",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Dedicated spotter's sole job is watching power line clearance, in continuous contact with the operator, giving timely information [1926.1401, 1408(b)(4)(ii)]."
+  },
+  {
+   "id": "r1-r1-taker-12-21",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Body belts are banned for fall arrest since 1998: arrest force lands on the abdomen and spine, and suspension in a belt can cause asphyxia."
+  },
+  {
+   "id": "r1-r1-taker-12-32",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Flywheels, pulleys, belts, sprockets 7 ft or less above floor must be guarded; gears enclosed or standard guard (1910.219)."
+  },
+  {
+   "id": "r1-r1-taker-12-34",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Masonry wall under construction: limited access zone equal to wall height plus 4 ft, run the wall length; brace the wall once over 8 ft high."
+  },
+  {
+   "id": "r1-r1-taker-12-36",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Before demolition: a competent person makes a written engineering survey of the structure, and utilities are shut off or controlled."
+  },
+  {
+   "id": "r1-r1-taker-12-38",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Crane or excavator swing radius: mark the hazard area with control lines, warning lines, railings or barriers and train workers to recognize it."
+  },
+  {
+   "id": "r1-r1-taker-12-39",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Seat belts must be provided on earthmoving equipment (not needed without ROPS or standup-only); OSHA expects operators to use them."
+  },
+  {
+   "id": "r1-r1-taker-12-42",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Before mounting a grinder wheel, ring test it; work rest within 1/8 in of the wheel, tongue guard within 1/4 in."
+  },
+  {
+   "id": "r1-taker-13-12",
+   "ch": 13,
+   "section": "Testing and job rules",
+   "fact": "Near estimated utility locations, find the exact location by safe and acceptable means such as hand digging [1926.651(b)(3)]."
+  },
+  {
+   "id": "r1-taker-13-13",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Cohesive soil at 0.5 tsf or less, thumb pushed in easily, is Type C. Over 0.5 up to under 1.5 tsf is Type B. 1.5 tsf or more is Type A."
+  },
+  {
+   "id": "r1-taker-13-17",
+   "ch": 13,
+   "section": "Testing and job rules",
+   "fact": "When a trench is sloped or benched above a shield, the shield extends at least 18 in above the point where the slope begins."
+  },
+  {
+   "id": "r1-taker-13-26",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "A hard hat suspension keeps about 1 to 1.25 in between head and shell so the straps can stretch and absorb impact."
+  },
+  {
+   "id": "r1-taker-13-32",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Half-mask air-purifying respirators have an APF of 10. Maximum use concentration = APF x exposure limit; PEL 25 ppm gives 250 ppm."
+  },
+  {
+   "id": "r1-taker-13-34",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Shipped chemical labels need six items: product identifier, signal word, hazard statements, precautionary statements, supplier identity, pictograms."
+  },
+  {
+   "id": "r1-taker-13-39",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "GHS hazard categories run Category 1 most severe to higher numbers less severe; NFPA 704 and HMIS use 4 as most severe, the reverse."
+  },
+  {
+   "id": "r1-taker-14-11",
+   "ch": 8,
+   "section": "Thermoset vs thermoplastic",
+   "fact": "PVC sheet holds plasticizers for flexibility; TPO is a polyolefin without them. Both are thermoplastic and hot-air welded."
+  },
+  {
+   "id": "r1-taker-14-13",
+   "ch": 2,
+   "section": "Slope and deck",
+   "fact": "Steep slope is greater than 3:12 (FBC); NRCA shingle normal application is 4:12 or more."
+  },
+  {
+   "id": "r1-taker-14-37",
+   "ch": 3,
+   "section": "Wood shingles vs shakes",
+   "fact": "Shingles are machine-sawn and smooth on both faces; shakes are hand-split or resawn with a textured face."
+  },
+  {
+   "id": "r1-taker-14-42",
+   "ch": 2,
+   "section": "Flashing at walls, chimneys and penetrations",
+   "fact": "NRCA step flashing 7 in long by 8 in wide per course; with 5 in exposure each piece laps about 2 in [R159 p. 68]."
+  },
+  {
+   "id": "r1-taker-14-56",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "Polyiso has the highest R per inch of common roof insulations; NRCA design value R-5.0 per inch [R157 p. 159]."
+  },
+  {
+   "id": "r1-r1-taker-15-32",
+   "ch": 16,
+   "section": "Bids, contracts and bonds",
+   "fact": "Rotted deck found at tear-off: stop, tell the owner, get a written change order for the extra deck repair before replacing it."
+  },
+  {
+   "id": "r1-r1-taker-15-37",
+   "ch": 7,
+   "section": "Application rules",
+   "fact": "Cold-adhesive mod bit: follow the maker for coverage rate, open time and flash-off before setting the sheet."
+  },
+  {
+   "id": "r1-r1-taker-16-057",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "SDS requirement for construction comes from HazCom, 29 CFR 1926.59, which points to 1910.1200."
+  },
+  {
+   "id": "r1-r1-taker-16-059",
+   "ch": 6,
+   "section": "Asphalt (ASTM D312) and coal tar",
+   "fact": "D312 asphalt max heating 550 F; keep kettles more than 25 F below actual flash point, never at it."
+  },
+  {
+   "id": "r1-r1-taker-17-01",
+   "ch": 16,
+   "section": "Bids, contracts and bonds",
+   "fact": "Project specifications state the materials, methods, quality standards, testing and warranty terms; they are part of the contract documents."
+  },
+  {
+   "id": "r1-r1-taker-17-02",
+   "ch": 15,
+   "section": "Rooftop structures and loads",
+   "fact": "Roof covering uplift comes from 1609 components-and-cladding pressures: wind speed, height, exposure, roof zone."
+  },
+  {
+   "id": "r1-r1-taker-17-03",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "OSHA inspection: an employer representative may accompany the officer [1903.8]; refusing entry can bring a warrant [1903.4]."
+  },
+  {
+   "id": "r1-r1-taker-17-04",
+   "ch": 11,
+   "section": "Penetrations, expansion joints, dividers",
+   "fact": "A roof curb is a raised frame that supports rooftop equipment such as HVAC units above the membrane."
+  },
+  {
+   "id": "r1-r1-taker-17-21",
+   "ch": 16,
+   "section": "Bids, contracts and bonds",
+   "fact": "A pre-bid inspection checks existing conditions and hidden problems so scope and estimate are accurate."
+  },
+  {
+   "id": "r1-r1-taker-17-24",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "XPS insulation is about R-5.0 per inch."
+  },
+  {
+   "id": "r1-r1-taker-17-39",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Harness fall arrest attachment point: center of the back near shoulder level, or above the head."
+  },
+  {
+   "id": "r1-r1-taker-18-13",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "Cover board over rigid insulation gives a firm, puncture-resistant, adherable base under a fully adhered membrane and protects the foam."
+  },
+  {
+   "id": "r1-r1-taker-18-15",
+   "ch": 5,
+   "section": "Inspection and moisture surveys",
+   "fact": "Wet insulation found under a failing membrane is removed with any damaged deck and replaced with dry material before the new roof goes on."
+  },
+  {
+   "id": "r1-r1-taker-18-16",
+   "ch": 5,
+   "section": "Decks",
+   "fact": "Fasteners to steel deck penetrate the top flange at least 1/2 in (RAS 117 4.1)."
+  },
+  {
+   "id": "r1-r1-taker-18-52",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "At hoisting areas, a chain, gate or removable guardrail section closes the access opening when not hoisting [1926.502(b)(10)]."
+  },
+  {
+   "id": "r1-r1-taker-19-42",
+   "ch": 14,
+   "section": "Scaffolds (Subpart L)",
+   "fact": "Scaffold duty ratings: light-duty 25 psf, medium-duty 50 psf, heavy-duty 75 psf."
+  },
+  {
+   "id": "r1-r1-taker-20-51",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Steep roofs (over 4:12) need guardrail with toeboards, net or arrest; warning line or monitor alone is not allowed because workers cannot self-arrest on the slope."
+  },
+  {
+   "id": "r1-r1-taker-21-23",
+   "ch": 6,
+   "section": "Felts and plies",
+   "fact": "A 4-ply BUR has 4 felt plies and 5 bitumen applications, counting the flood coat; felt never touches felt."
+  },
+  {
+   "id": "r1-r1-taker-21-52",
+   "ch": 6,
+   "section": "Felts and plies",
+   "fact": "A standard commercial BUR is commonly 4 plies; 3 plies is also used."
+  },
+  {
+   "id": "r1-r1-taker-22-11",
+   "ch": 2,
+   "section": "Slope and deck",
+   "fact": "NRCA minimum deck is 15/32 in at 16 in o.c.; 7/16 in OSB (IRC) is below it."
+  },
+  {
+   "id": "r1-r1-taker-22-12",
+   "ch": 2,
+   "section": "Underlayment",
+   "fact": "ASTM D1970 self-adhered ice barrier goes at eaves, valleys and penetrations in cold climates; FBC 2023 does not require it."
+  },
+  {
+   "id": "r1-r1-taker-22-34",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "During roofing work, do not store materials within 6 ft of a roof edge unless guardrails are erected there."
+  },
+  {
+   "id": "r1-taker-23-04",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "Home-office overhead is indirect business cost such as office rent and administrative salaries, not job-specific field labor or materials."
+  },
+  {
+   "id": "r1-taker-23-10",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Appendix B to Subpart P: Type A soil simple slope is 3/4:1, but 1/2:1 (63 degrees) if the cut is 12 ft deep or less and open 24 hours or less."
+  },
+  {
+   "id": "r1-taker-25-03",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "Heat moves three ways: conduction through a material, convection by air movement, radiation emitted from a surface [Walker's p. 488]."
+  },
+  {
+   "id": "r1-taker-25-04",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "A radiant barrier facing an air space cuts radiant heat flow across the gap."
+  },
+  {
+   "id": "r1-taker-25-15",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "R = thickness / k, where k is thermal conductivity in consistent units."
+  },
+  {
+   "id": "r1-taker-25-20",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "A loose-fill coverage chart gives bags and settled thickness for a target R-value and area."
+  },
+  {
+   "id": "r1-taker-25-28",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Powder-actuated tools: right charge and fastener, suitable base material, clear people from the area, eye protection."
+  },
+  {
+   "id": "r1-taker-25-51",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "1926.752(a): controlling contractor notifies erector in writing that footing concrete has adequate strength and anchor rod repairs were approved."
+  },
+  {
+   "id": "r1-taker-25-52",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Steel columns need at least four anchor rods."
+  },
+  {
+   "id": "r1-r1-taker-26-02",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Anchor rods may be repaired, replaced or field-modified only with the engineer of record's approval."
+  },
+  {
+   "id": "r1-r1-taker-26-03",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Before steel erection the controlling contractor gives written notice: footing concrete at 75% design strength or enough, anchor bolt repairs done per 1926.755(b)."
+  },
+  {
+   "id": "r1-r1-taker-26-13",
+   "ch": 10,
+   "section": "The metals",
+   "fact": "PVDF (Kynar 500) fluoropolymer finish holds color and resists chalking better than silicone-modified polyester (SMP)."
+  },
+  {
+   "id": "r1-r1-taker-26-17",
+   "ch": 10,
+   "section": "Panels",
+   "fact": "Ridge cap on standing-seam panels must allow thermal movement of panels from both slopes."
+  },
+  {
+   "id": "r1-r1-taker-27-14",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "R of a layer = thickness divided by k (conductivity), so R per inch = 1/k. Example: 2 in at k 0.25 = R-8."
+  },
+  {
+   "id": "r1-r1-taker-27-16",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "Heat flow Q = area x temperature difference / R. Example: 120 sq ft x 40 F / R-8 = 600 Btu/h."
+  },
+  {
+   "id": "r1-r1-taker-27-37",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "R = thickness / k, where k is thermal conductivity; lower k means better insulation."
+  },
+  {
+   "id": "r1-r1-taker-28-15",
+   "ch": 5,
+   "section": "Inspection and moisture surveys",
+   "fact": "Water-soaked or deteriorated existing roofing found in a recover survey must be removed to the deck (FBC 1511.3)."
+  },
+  {
+   "id": "r1-r1-taker-28-17",
+   "ch": 5,
+   "section": "Decks",
+   "fact": "NRCA: structural concrete deck should be dry (about 75% internal RH max) before roofing [R157 p. 105]."
+  },
+  {
+   "id": "r1-r1-taker-28-39",
+   "ch": 10,
+   "section": "The metals",
+   "fact": "G-90 galvanized means at least 0.90 oz of zinc per sq ft of sheet, both sides combined (ASTM A653)."
+  },
+  {
+   "id": "r1-r1-taker-28-47",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "Markup is a percent added to cost; margin is profit as a percent of the selling price."
+  },
+  {
+   "id": "r1-r1-taker-29-26",
+   "ch": 15,
+   "section": "Book and code facts",
+   "fact": "Hurricane clips (roof-to-wall connectors) tie the roof framing to the wall frame to resist uplift."
+  },
+  {
+   "id": "r1-r1-taker-29-39",
+   "ch": 15,
+   "section": "Rooftop structures and loads",
+   "fact": "FBC Table 1607.1 ordinary flat roof live load is 20 psf; RC&E 30 psf is a design figure. Code answer for code questions: 20 psf."
+  },
+  {
+   "id": "r1-taker-30-04",
+   "ch": 2,
+   "section": "The shingle itself",
+   "fact": "Three-tab exposure is set by the shingle's product approval and maker instructions; the code gives no one universal figure."
+  },
+  {
+   "id": "r1-r1-taker-31-06",
+   "ch": 2,
+   "section": "Underlayment",
+   "fact": "Steep-slope roofs shed water by gravity and overlapping laps; underlayment is the secondary barrier beneath the covering."
+  },
+  {
+   "id": "r1-r1-taker-31-08",
+   "ch": 6,
+   "section": "Surfacing",
+   "fact": "BUR surfacing protects the membrane from sun, UV and weather and can add fire, traffic and hail resistance [R157 p. 253]."
+  },
+  {
+   "id": "r1-r1-taker-31-12",
+   "ch": 14,
+   "section": "Scaffolds (Subpart L)",
+   "fact": "Scaffold platform: each work platform at least 18 in wide, except where the work space is too narrow."
+  },
+  {
+   "id": "r1-r1-taker-31-28",
+   "ch": 1,
+   "section": "Book and code facts",
+   "fact": "Triangle area = base times height divided by 2. A hip end or gable cut-off is often a triangle."
+  },
+  {
+   "id": "r1-r1-taker-32-02",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Glass fibers from fiberglass insulation irritate skin, eyes and lungs; wear gloves, long sleeves, eye and dust protection."
+  },
+  {
+   "id": "r1-r1-taker-32-09",
+   "ch": 16,
+   "section": "Bids, contracts and bonds",
+   "fact": "Punch list: closeout list of incomplete or defective items to fix before final acceptance and payment."
+  },
+  {
+   "id": "r1-r1-taker-32-13",
+   "ch": 6,
+   "section": "Flashing, test cuts and repairs",
+   "fact": "BUR pipe penetration: prefabricated pipe boot or metal collar flashing, with stripping plies sealed into the membrane."
+  },
+  {
+   "id": "r1-r1-taker-32-14",
+   "ch": 2,
+   "section": "Flashing at walls, chimneys and penetrations",
+   "fact": "A chimney cricket (saddle) diverts water around the chimney and keeps debris from collecting behind it."
+  },
+  {
+   "id": "r1-r1-taker-32-15",
+   "ch": 14,
+   "section": "Fire and hot work (Subpart F)",
+   "fact": "Train workers before use to recognize equipment hazards and handle flammable liquids and gases safely [1926.21(b)(2), (b)(5)]."
+  },
+  {
+   "id": "r1-r1-taker-32-28",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "Retainage: at least 5 to 10% held back from progress payments, often halved at 50% completion, released at substantial completion."
+  },
+  {
+   "id": "r1-r1-taker-32-36",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "Direct costs tie to one job (materials, labor); indirect costs are general business expenses such as office and insurance."
+  },
+  {
+   "id": "r1-r1-taker-33-32",
+   "ch": 5,
+   "section": "Decks",
+   "fact": "Fasten insulation to steel deck through the top flanges, at least 1/2 in penetration, per the tested pattern [RAS 117 4.1]."
+  },
+  {
+   "id": "r1-r1-taker-33-41",
+   "ch": 2,
+   "section": "Underlayment",
+   "fact": "Self-adhering ice barrier at eaves seals the deck so water backed up by an ice dam cannot reach the interior."
+  },
+  {
+   "id": "r1-taker-34-40",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Flash point: lowest temperature where a liquid gives off enough vapor to ignite in air near its surface."
+  },
+  {
+   "id": "r1-r1-taker-35-26",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "Cellular glass is noncombustible and moisture-stable (R 3.44); foamed plastic insulations are combustible."
+  },
+  {
+   "id": "r1-r1-taker-35-36",
+   "ch": 5,
+   "section": "Vapor and air retarders",
+   "fact": "Vapor reaching a surface below the dew point condenses and damages the assembly; vapor retarders keep vapor out."
+  },
+  {
+   "id": "r1-r1-taker-35-42",
+   "ch": 5,
+   "section": "Vapor and air retarders",
+   "fact": "Water vapor diffuses from high to low vapor pressure; air leakage carries moisture from high to low air pressure."
+  },
+  {
+   "id": "r1-r1-taker-36-19",
+   "ch": 5,
+   "section": "Vapor and air retarders",
+   "fact": "Vapor condensation starts when migrating warm moist air cools to its dew point"
+  },
+  {
+   "id": "r1-r1-taker-37-06",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Operate and maintain Table 1 tools per manufacturer instructions to minimize dust; wet methods apply water at flow rates sufficient to minimize visible dust [(c)(2)(ii)]."
+  },
+  {
+   "id": "r1-r1-taker-37-07",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "A HEPA filter is at least 99.97 percent efficient on 0.3 micrometer particles. Table 1 dust collectors need 99 percent filters."
+  },
+  {
+   "id": "r1-r1-taker-37-08",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "1926.1153 Table 1 dust collectors need filters of 99% or greater efficiency and a filter-cleaning mechanism."
+  },
+  {
+   "id": "r1-r1-taker-37-14",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Reassess silica exposure when production, process, control equipment, personnel or work practices change in a way that may add exposure at or above the action level."
+  },
+  {
+   "id": "r1-r1-taker-37-15",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Employees get assessment results in writing within 5 working days. If above the PEL, the notice must describe corrective action to get to or below it."
+  },
+  {
+   "id": "r1-r1-taker-37-18",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Respirable silica particles are at least 100 times smaller than ordinary beach sand."
+  },
+  {
+   "id": "r1-r1-taker-37-19",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Employer must train covered workers on silica health hazards, exposure tasks, controls, respirators, the competent person and the medical program."
+  },
+  {
+   "id": "r1-r1-taker-37-20",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Chronic exposure over years causes silicosis, lung cancer, COPD and kidney disease. Acute silicosis needs very high exposure over a short time."
+  },
+  {
+   "id": "r1-r1-taker-37-22",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Use engineering and work practice controls first; where not enough to reach PEL, supplement with respirators (1926.1153(d)(3)(i))."
+  },
+  {
+   "id": "r1-r1-taker-37-23",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "The employer must provide each employee an appropriate respirator meeting 1910.134. Workers do not supply their own."
+  },
+  {
+   "id": "r1-r1-taker-37-27",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Crystalline silica is in stone, rock, sand, concrete, brick, block and mortar."
+  },
+  {
+   "id": "r1-r1-taker-37-28",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Cutting, sawing, grinding and drilling stone, concrete, brick, block and mortar create respirable crystalline silica dust."
+  },
+  {
+   "id": "r1-r1-taker-37-29",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Respirable silica particles are at least 100 times smaller than sand, too fine to see; they are what reaches the lungs."
+  },
+  {
+   "id": "r1-r1-taker-37-30",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Tasks beside, above or below you can give equal or higher respirable silica exposure than your own task."
+  },
+  {
+   "id": "r1-r1-taker-37-38",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Respirators meeting APF 25 include loose-fitting PAPR (APF 25) and full-face air-purifying (APF 50). Half masks, incl. N95, are APF 10."
+  },
+  {
+   "id": "r1-taker-38-17",
+   "ch": 11,
+   "section": "Edge metal and gravel stops",
+   "fact": "A gravel stop keeps gravel and bitumen from running over a BUR roof edge."
+  },
+  {
+   "id": "r1-taker-38-25",
+   "ch": 2,
+   "section": "Slope and deck",
+   "fact": "Key calls a roof steep-slope construction when slope is steeper than 1:4 (3:12); NRCA normal application starts at 4:12."
+  },
+  {
+   "id": "r1-taker-39-01",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "OSHA is the federal agency in the Department of Labor created by the 1970 OSH Act; it sets and enforces workplace standards."
+  },
+  {
+   "id": "r1-taker-39-06",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "OSHA inspection order: imminent danger first, then fatalities and catastrophes, complaints, programmed inspections, follow-ups."
+  },
+  {
+   "id": "r1-taker-39-07",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "Willful: intentional disregard or plain indifference. Repeated: same or similar violation within 5 years of prior final order. Failure to abate: penalty per day."
+  },
+  {
+   "id": "r1-taker-39-09",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "General industry fall protection trigger is 4 ft; construction is 6 ft; shipyards 5 ft."
+  },
+  {
+   "id": "r1-taker-39-10",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Shipyard edge guarding trigger is over 5 ft [1915.73(d)]; construction 6 ft; general industry 4 ft [1910.28(b)(1)]."
+  },
+  {
+   "id": "r1-taker-39-14",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Midrail goes midway between the top rail and the walking surface, about 21 in with a 42 in top rail."
+  },
+  {
+   "id": "r1-taker-39-20",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Lockout steps: notify, shut down, isolate energy, apply locks and tags, release stored energy, verify zero energy. Only the person who applied a lock removes it."
+  },
+  {
+   "id": "r1-taker-39-25",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "GHS pictograms are diamonds with a red border on a white background."
+  },
+  {
+   "id": "r1-taker-39-26",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Hierarchy of controls, best to worst: elimination, substitution, engineering, administrative, PPE."
+  },
+  {
+   "id": "r1-taker-39-33",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Safe oxygen is 19.5 to 23.5 percent. Below 19.5 is deficient; above 23.5 is enriched."
+  },
+  {
+   "id": "r1-taker-39-41",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Powered industrial truck operators are evaluated at least every 3 years; construction forklift rule 1926.602(d) adopts 1910.178(l)."
+  },
+  {
+   "id": "r1-taker-39-48",
+   "ch": 14,
+   "section": "Ladders and stairs (Subpart X)",
+   "fact": "Temporary stair landings are at least 30 in deep and 22 in wide every 12 ft of rise. Stairway width itself is not set in 1926.1052."
+  },
+  {
+   "id": "r1-taker-39-49",
+   "ch": 14,
+   "section": "Records and reporting (1904)",
+   "fact": "Controlling employer: has general supervisory authority over the site, usually the general contractor, and can be cited for hazards it could correct."
+  },
+  {
+   "id": "r1-taker-39-51",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Table A: up to 50 kV 10 ft, over 50 to 200 kV 15 ft. Option 2 keeps 20 ft without determining voltage [1926.1408(a)(2)]."
+  },
+  {
+   "id": "r1-taker-40-02",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Fall protection plan: prepared and changed by a qualified person; its implementation is supervised by a competent person."
+  },
+  {
+   "id": "r1-taker-40-04",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Wall opening 30 in high, 18 in wide, sill under 39 in, drop 6 ft or more needs guardrail, net or PFAS. Wide stud bays qualify."
+  },
+  {
+   "id": "r1-taker-40-12",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Do not move an aerial lift truck with the boom elevated and workers in the basket, unless the lift is designed for it [1926.453(b)(2)(viii)]."
+  },
+  {
+   "id": "r1-taker-40-16",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Subpart M Appendix E is a non-mandatory sample fall protection plan for leading edge, precast and residential work under 1926.502(k)."
+  },
+  {
+   "id": "r1-taker-40-18",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Under OSHA's multi-employer citation policy, a general contractor can be cited for a subcontractor's fall hazard on the site."
+  },
+  {
+   "id": "r1-taker-40-23",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "A harness-based PFAS limits maximum arresting force on the worker to 1,800 lb."
+  },
+  {
+   "id": "r1-taker-40-36",
+   "ch": 14,
+   "section": "Ladders and stairs (Subpart X)",
+   "fact": "Ladder duty ratings: Type IAA 375 lb, IA 300, I 250, II 225, III 200."
+  },
+  {
+   "id": "r1-taker-40-50",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Walkways are required to cross excavations; guardrails per 1926.502(b) where the walkway is 6 ft or more above lower levels [1926.651(l)]."
+  },
+  {
+   "id": "r1-r1-taker-41-01",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Workers may request an OSHA inspection if they believe a violation threatens harm, and cannot be punished for it."
+  },
+  {
+   "id": "r1-r1-taker-41-03",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Management shows safety leadership by providing resources, training and time to find and fix hazards, not by leaving safety to workers."
+  },
+  {
+   "id": "r1-r1-taker-41-04",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Worker involvement improves hazard reporting, since workers often spot hazards first."
+  },
+  {
+   "id": "r1-r1-taker-41-09",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Breathing respirable crystalline silica can cause silicosis and other lung disease."
+  },
+  {
+   "id": "r1-r1-taker-41-15",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Hazard communication training covers chemical hazards, protective measures and where SDS are kept."
+  },
+  {
+   "id": "r1-r1-taker-41-17",
+   "ch": 14,
+   "section": "Ladders and stairs (Subpart X)",
+   "fact": "Ladder training by a competent person: fall hazards, fall protection setup and care, ladder use and care, load capacities [1926.1060(a)(1)]; retraining [(b)]."
+  },
+  {
+   "id": "r1-r1-taker-41-19",
+   "ch": 14,
+   "section": "Ladders and stairs (Subpart X)",
+   "fact": "Stair handrails must withstand 200 lb applied within 2 in of the top edge, downward or outward."
+  },
+  {
+   "id": "r1-r1-taker-41-26",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "No soil is Type A if fissured, vibrated, previously disturbed, or layered dipping in at 4H:1V or greater."
+  },
+  {
+   "id": "r1-r1-taker-41-35",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Shoring holds the trench walls to stop cave-in; a shield (trench box) only protects workers inside and does not hold soil back."
+  },
+  {
+   "id": "r1-r1-taker-41-37",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Excavations over 4 ft deep get atmosphere tests where a hazard is expected; hazardous air calls for rescue gear and precautions."
+  },
+  {
+   "id": "r1-r1-taker-41-47",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "1926.502(b) sets rail heights, strength and 19 in openings, not 6 ft posts; the Appendix B sample guardrail posts are 8 ft apart at most."
+  },
+  {
+   "id": "r1-r1-taker-43-34",
+   "ch": 3,
+   "section": "Wood shingles vs shakes",
+   "fact": "Cedar and redwood are common shingle woods because they resist decay naturally."
+  },
+  {
+   "id": "r1-taker-44-24",
+   "ch": 2,
+   "section": "Underlayment",
+   "fact": "Mineral-surfaced roll roofing is not applied on slopes below 1:12."
+  },
+  {
+   "id": "r1-r1-taker-45-35",
+   "ch": 10,
+   "section": "The metals",
+   "fact": "Standard flashing copper is 16 oz per sq ft, the usual minimum [FBC 1517.6, SMACNA]."
+  },
+  {
+   "id": "r1-r1-taker-46-12",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Construction hazard communication is 29 CFR 1926.59, which adopts 1910.1200: employers keep Safety Data Sheets for each chemical, readily accessible to workers every shift."
+  },
+  {
+   "id": "r1-r1-taker-46-20",
+   "ch": 10,
+   "section": "The metals",
+   "fact": "SMACNA's Architectural Sheet Metal Manual (R95) covers design, fabrication and installation of architectural sheet metal."
+  },
+  {
+   "id": "r1-r1-taker-46-21",
+   "ch": 10,
+   "section": "The metals",
+   "fact": "Use the proper flux; neutralize or remove flux residue right after soldering (lead, stainless, zinc)."
+  },
+  {
+   "id": "r1-r1-taker-46-47",
+   "ch": 6,
+   "section": "Asphalt (ASTM D312) and coal tar",
+   "fact": "Hot asphalt used at about 400 F or more causes severe burns: wear face shield, gloves, long sleeves and boots."
+  },
+  {
+   "id": "r1-r1-taker-47-02",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "Solar heat on a hot dark deck reaches ceiling insulation by thermal radiation across the attic air space, not conduction."
+  },
+  {
+   "id": "r1-r1-taker-47-04",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "Wood studs conduct heat faster than cavity insulation, so thermal bridging lowers whole-wall R."
+  },
+  {
+   "id": "r1-r1-taker-47-07",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "ASTM E119 (FBC 703.2) gives fire-resistance rating as time, in hours, under standard fire exposure."
+  },
+  {
+   "id": "r1-r1-taker-47-16",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "Heat flow Btu/hr = area x temperature difference / R. 1,500 sq ft, 40 F difference, R-38 gives about 1,579 Btu/hr."
+  },
+  {
+   "id": "r1-r1-taker-47-17",
+   "ch": 5,
+   "section": "Insulation",
+   "fact": "Thermal resistance R = thickness in inches / k (conductivity per inch). R and U are reciprocals."
+  },
+  {
+   "id": "r1-r1-taker-48-58",
+   "ch": 1,
+   "section": "Formulas that get asked",
+   "fact": "Area of a circle = 3.1416 x radius squared; a 20 in round duct is 314.16 sq in."
+  },
+  {
+   "id": "r1-taker-49-17",
+   "ch": 5,
+   "section": "The assembly, bottom up",
+   "fact": "Before reroofing, check the existing deck is dry, sound and able to hold fasteners and the new load; replace wet or rotted sheathing."
+  },
+  {
+   "id": "r1-r1-taker-51-30",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Fall clearance estimate: 6 ft free fall + 3.5 ft deceleration (OSHA) + about 6 ft worker + 3 ft margin = about 18.5 ft."
+  },
+  {
+   "id": "r1-r1-taker-52-21",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Heat stroke (confusion, slurred speech, hot dry skin): call 911, move to a cool area, cool fast with ice or cold wet towels on head, neck, armpits and groin."
+  },
+  {
+   "id": "r1-r1-taker-53-02",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "Margin is a share of the selling price: price = cost / (1 - margin). 30% margin on $14,000 cost gives $20,000. Markup is a share of cost."
+  },
+  {
+   "id": "r1-r1-taker-53-07",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "Company (G&A) overhead covers office costs; job overhead (site supervision, job facilities) is carried in the job's cost."
+  },
+  {
+   "id": "r1-r1-taker-53-08",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "A 25% markup on cost equals a 20% margin on price (0.25 / 1.25). Margin is always lower than markup."
+  },
+  {
+   "id": "r1-r1-taker-53-12",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "Net margin on price: price = (direct cost + overhead) / (1 - margin). $550,000 / 0.88 = $625,000."
+  },
+  {
+   "id": "r1-r1-taker-53-13",
+   "ch": 16,
+   "section": "Numbers",
+   "fact": "Job overhead (general conditions) is site trailer, temporary power, project superintendent. Company overhead is home office rent, accounting, advertising."
+  },
+  {
+   "id": "r1-r1-taker-54-01",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Heat stroke prevention: drink water about every 15 minutes, wear light clothing, work in shade or take shade rest. Dark clothing raises heat load."
+  },
+  {
+   "id": "r1-r1-taker-54-02",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Silica dust causes lung cancer and silicosis. Best control is engineering control at the source, such as water or dust collection, before respirators."
+  },
+  {
+   "id": "r1-r1-taker-54-03",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "HazCom (Right to Know) requires all employers to give exposed employees hazard information via a written program, labels, SDS and training."
+  },
+  {
+   "id": "r1-r1-taker-54-05",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Breathing respirable crystalline silica causes silicosis, an incurable lung disease. It also raises lung cancer and kidney disease risk."
+  },
+  {
+   "id": "r1-r1-taker-54-13",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Engineering controls (water delivery, ventilation, vacuum collection) are separate from work practice controls (housekeeping, training, wet sweeping)."
+  },
+  {
+   "id": "r1-r1-taker-54-14",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Table 1 dust collectors: airflow at maker's rate or more, 99% filter, filter-cleaning mechanism [1926.1153 Table 1]."
+  },
+  {
+   "id": "r1-r1-taker-54-20",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Silica performance option: assess each worker's 8-hour TWA using any combination of air monitoring data or objective data."
+  },
+  {
+   "id": "r1-r1-taker-54-21",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Scheduled monitoring: initial result below 25 ug/m3 action level lets monitoring stop; reassess if process, controls, personnel or practices change [1926.1153(d)(2)(iii)(B), (iv)]."
+  },
+  {
+   "id": "r1-r1-taker-54-24",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Written silica result notice must say what corrective action the employer will take when exposure is above the 50 µg/m3 PEL."
+  },
+  {
+   "id": "r1-r1-taker-54-26",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Silica abrasive blasting: besides the silica rule, follow 1926.57 Ventilation [1926.1153(d)(3)(ii)]."
+  },
+  {
+   "id": "r1-r1-taker-54-39",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Roof inspection before construction starts is not construction work, so Subpart M fall protection is not required for it (key). Confirm for your case."
+  },
+  {
+   "id": "r1-r1-taker-54-44",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Safety monitor rule sets no maximum number of workers; the monitor must be competent, in sight and voice, with no other duties."
+  },
+  {
+   "id": "r1-r1-taker-54-48",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Safety monitor must be on the same working surface and within sight of the employee being monitored."
+  },
+  {
+   "id": "r1-r1-taker-54-51",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "A crane hook or load line may anchor fall arrest if a qualified person certifies 5,000 lb, operator is informed and no load is on the line."
+  },
+  {
+   "id": "r1-r1-taker-54-55",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "A state plan must be at least as effective as federal OSHA; the key says workers do not choose between federal and state fall rules."
+  },
+  {
+   "id": "r1-r1-taker-54-56",
+   "ch": 14,
+   "section": "Ladders and stairs (Subpart X)",
+   "fact": "Use ladders only on stable, level surfaces unless secured to prevent accidental displacement."
+  },
+  {
+   "id": "r1-r1-taker-55-04",
+   "ch": 14,
+   "section": "PPE and health",
+   "fact": "Heat illness: train on symptoms, give water, rest and shade, acclimatize new workers; schedule changes also help."
+  },
+  {
+   "id": "r1-r1-taker-55-10",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "1926.21(b)(2): employer instructs each worker to recognize and avoid unsafe conditions and to know the regulations that control or remove hazards."
+  },
+  {
+   "id": "r1-r1-taker-55-13",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Do not walk, stand or lean on PV modules: falls when wet or dusty, hidden cell cracks, and it breaks maker instructions."
+  },
+  {
+   "id": "r1-r1-taker-55-15",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "The employer must provide fall protection, equipment and training for workers exposed to fall hazards."
+  },
+  {
+   "id": "r1-r1-taker-55-24",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Employers must plan the job ahead, supply the needed fall protection equipment, and train every worker exposed to fall hazards."
+  },
+  {
+   "id": "r1-r1-taker-55-26",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "A harness arrest system limits arresting force to 1,800 lb, free fall to 6 ft and deceleration to 3.5 ft."
+  },
+  {
+   "id": "r1-r1-taker-55-35",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Fall protection (general) is OSHA's most-cited construction standard year after year; falls lead construction deaths."
+  },
+  {
+   "id": "r1-r1-taker-55-43",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Fall restraint keeps a worker from reaching the edge; fall arrest stops a fall after it starts. They are different systems."
+  },
+  {
+   "id": "r1-r1-taker-55-45",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Inspect personal fall arrest systems before each use for wear, damage, deterioration; remove defective parts [1926.502(d)(21)]."
+  },
+  {
+   "id": "r1-r1-taker-55-46",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Ropes and straps in lifelines, lanyards and harness strength parts must be synthetic fiber, not natural fiber."
+  },
+  {
+   "id": "r1-r1-taker-56-10",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Clearance below a 6 ft lanyard is roughly 18 ft: 6 ft free fall, up to 3.5 ft deceleration [1926.502(d)(16)], stretch, body height, margin."
+  },
+  {
+   "id": "r1-r1-taker-56-12",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Workers only inspecting or assessing a roof before construction starts or after it ends are exempt from fall protection."
+  },
+  {
+   "id": "r1-r1-taker-56-24",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "PFAS on crane hook only if qualified person finds it meets 1926.502(d)(15), operator on site and told, no load [1926.1423(j)]."
+  },
+  {
+   "id": "r1-r1-taker-56-27",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "State-plan states enforce their own standards, which must be at least as effective as federal OSHA; employers follow the state rules."
+  },
+  {
+   "id": "r1-r1-taker-56-28",
+   "ch": 14,
+   "section": "Ladders and stairs (Subpart X)",
+   "fact": "Ladders must not be used on slippery surfaces unless secured or fitted with slip-resistant feet."
+  },
+  {
+   "id": "r1-r1-taker-56-34",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "OSHA sets no guardrail post spacing; the system just must pass the strength tests: 200 lb top rail, 150 lb midrail."
+  },
+  {
+   "id": "r1-r1-taker-56-47",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Fall protection means guardrails, safety nets and personal fall arrest systems; lockout is energy control, not fall protection."
+  },
+  {
+   "id": "r1-taker-57-08",
+   "ch": 2,
+   "section": "Nails and fastening",
+   "fact": "Asphalt shingles need at least 4 nails per strip shingle and 2 per individual shingle, or more if the maker says."
+  },
+  {
+   "id": "r1-taker-57-11",
+   "ch": 11,
+   "section": "Penetrations, expansion joints, dividers",
+   "fact": "Metal flashing must be corrosion resistant; galvanized steel at least 0.0179 in (No. 26 gage, G90) per Table 1503.2 [FBC 1503.2.1]."
+  },
+  {
+   "id": "r1-taker-57-21",
+   "ch": 15,
+   "section": "Book and code facts",
+   "fact": "Metal connector plates (truss plates or gussets) join truss chord and web members."
+  },
+  {
+   "id": "r1-taker-57-22",
+   "ch": 6,
+   "section": "What BUR is",
+   "fact": "Asphalt softens with heat; hot asphalt is the bitumen that bonds BUR plies into one membrane."
+  },
+  {
+   "id": "r1-taker-57-31",
+   "ch": 15,
+   "section": "Book and code facts",
+   "fact": "A valley jack rafter runs from a valley rafter up to the ridge board."
+  },
+  {
+   "id": "r1-r1-taker-58-02",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "A pinch point is any spot where a worker's body part can be caught between machine parts, or a moving and a fixed part."
+  },
+  {
+   "id": "r1-r1-taker-58-07",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Electrocution means death by electric shock; electrocution is one of OSHA's Focus Four construction hazards, with falls, struck-by and caught-in."
+  },
+  {
+   "id": "r1-r1-taker-58-09",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "1926.417: tag controls and deenergized circuits at all points of energizing and render them inoperative."
+  },
+  {
+   "id": "r1-r1-taker-58-14",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Work-zone workers face struck-by hazards from both heavy equipment and passing motorist traffic."
+  },
+  {
+   "id": "r1-r1-taker-58-24",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Struck-by: injury from forcible contact or impact with a flying, falling, swinging or rolling object or equipment."
+  },
+  {
+   "id": "r1-r1-taker-58-35",
+   "ch": 14,
+   "section": "Tools, rigging and materials",
+   "fact": "Sheet metal tools: a ruler measures and marks metal before cutting or bending, shears cut it, and a brake bends it."
+  },
+  {
+   "id": "r1-taker-59-18",
+   "ch": 3,
+   "section": "Fiber-cement shingles",
+   "fact": "HVHZ nonasbestos fiber-cement shingles conform to ASTM C1225 [FBC 1518.5.1]."
+  },
+  {
+   "id": "r1-taker-59-20",
+   "ch": 2,
+   "section": "Flashing at walls, chimneys and penetrations",
+   "fact": "Flashed areas (valleys, walls, chimneys, vent pipes) are where roofs most often leak."
+  },
+  {
+   "id": "r1-r1-taker-60-21",
+   "ch": 10,
+   "section": "Metal shingles",
+   "fact": "Standard roll roofing is 36 in wide."
+  },
+  {
+   "id": "r1-taker-61-18",
+   "ch": 5,
+   "section": "Drainage and slope",
+   "fact": "Flat (low-slope) roofs are watertight systems that hold water out, unlike steep-slope shedding roofs."
+  },
+  {
+   "id": "r1-taker-61-32",
+   "ch": 6,
+   "section": "Felts and plies",
+   "fact": "Exposed organic felts can wick water and rot; fiberglass felts do not."
+  },
+  {
+   "id": "r1-taker-62-22",
+   "ch": 16,
+   "section": "Framing and trusses",
+   "fact": "Wood I-joist capacities are set and monitored under ASTM D5055."
+  },
+  {
+   "id": "r1-taker-62-45",
+   "ch": 15,
+   "section": "Book and code facts",
+   "fact": "Attic height is measured from the top of the ceiling framing to the underside of the roof framing."
+  },
+  {
+   "id": "r1-r1-taker-63-08",
+   "ch": 6,
+   "section": "What BUR is",
+   "fact": "BUR: multiple plies of saturated or coated felts laid shingle fashion with alternating bitumen layers, then surfaced [R157 p. 187]."
+  },
+  {
+   "id": "r1-r1-taker-63-16",
+   "ch": 2,
+   "section": "Slope and deck",
+   "fact": "Roll roofing can be laid on low slopes. Asphalt shingles, wood shakes and fiber-cement shingles need steeper slopes."
+  },
+  {
+   "id": "r1-r1-taker-63-28",
+   "ch": 2,
+   "section": "Nails and fastening",
+   "fact": "Shingles laid in cold weather may not seal; unsealed tabs lift in wind, so hand-seal with roofing cement dabs."
+  },
+  {
+   "id": "r1-r1-taker-63-38",
+   "ch": 13,
+   "section": "The basics",
+   "fact": "Grade the ground away from the foundation, falling at least 6 in in the first 10 ft."
+  }
+ ]
+}

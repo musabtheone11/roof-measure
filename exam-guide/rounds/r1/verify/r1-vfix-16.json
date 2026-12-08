@@ -1,0 +1,316 @@
+[
+ {
+  "ref": "r1-r1-taker-06-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.3.4; R159/R116 notes",
+  "note": "FBC gives only ASTM C1167; composition not found in book notes"
+ },
+ {
+  "ref": "r1-taker-40-16",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926 Subpart M App. E",
+  "note": "Non-mandatory sample plan for 502(k); covers leading edge, precast and residential",
+  "corrected_fact": "Subpart M Appendix E is a non-mandatory sample fall protection plan for leading edge, precast and residential work under 1926.502(k)."
+ },
+ {
+  "ref": "r1-r1-taker-20-03",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.5; R200 notes",
+  "note": "FBC 1507.2.5 also requires ASTM D3462; answerable from Florida code"
+ },
+ {
+  "ref": "r1-r1-taker-29-36",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.451(b)(2)",
+  "note": "Platforms and walkways at least 18 in wide; no 20 in rule found"
+ },
+ {
+  "ref": "r1-taker-39-49",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA CPL 02-00-124 (multi-employer policy)",
+  "note": "Matches controlling employer definition: general supervisory authority, can correct hazards"
+ },
+ {
+  "ref": "r1-r1-taker-63-17",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R157 notes",
+  "note": "No support found in book notes; key-only source"
+ },
+ {
+  "ref": "r1-r1-taker-55-15",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(b), 1926.503(a)",
+  "note": "501 requires employer protect employees; 503(a) requires employer training program"
+ },
+ {
+  "ref": "r1-r1-taker-36-15",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161, R116 notes",
+  "note": "No support found in book notes; key-only source"
+ },
+ {
+  "ref": "r1-r1-taker-42-03",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 pp. 106-107; R38 p. 532",
+  "note": "No support found in book notes; key-only source; cost comparison not found"
+ },
+ {
+  "ref": "r1-r1-taker-20-46",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes; eCFR 1926",
+  "note": "No support found in book notes; key-only source; no OSHA 1926 heat rule"
+ },
+ {
+  "ref": "r1-r1-taker-54-21",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153(d)(2)(iii)(B), (d)(2)(iv)",
+  "note": "Correct rule; cite is (d)(2)(iii)(B) plus reassessment (d)(2)(iv)",
+  "corrected_fact": "Scheduled monitoring: initial result below 25 ug/m3 action level lets monitoring stop; reassess if process, controls, personnel or practices change [1926.1153(d)(2)(iii)(B), (iv)]."
+ },
+ {
+  "ref": "r1-r1-taker-19-36",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(j)(7)(i)",
+  "note": "Correct; cite is (j)(7)(i), not (j)(5)",
+  "corrected_fact": "During roofing work, no materials or equipment stored within 6 ft of a roof edge unless guardrails are at the edge [1926.502(j)(7)(i)]."
+ },
+ {
+  "ref": "r1-r1-taker-36-42",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p. 355 sheet",
+  "note": "Movement ratings not found; R116 sheet reads sealant is lower grade"
+ },
+ {
+  "ref": "r1-taker-38-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p. 256; SMACNA 6.18 notes",
+  "note": "No support found in book notes; key-only source; wording doubtful"
+ },
+ {
+  "ref": "r1-r1-taker-56-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "ANSI A14 ratings; 1926 Subpart X text",
+  "note": "Values match ANSI A14 duty ratings; 1926 text does not list them"
+ },
+ {
+  "ref": "r1-r1-taker-06-14",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 88 LWIC",
+  "note": "LWIC topic at R157 p. 88; aggregate or cellular types per NRCA"
+ },
+ {
+  "ref": "r1-r1-taker-43-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95 p. 8.1; R116 pp. 355-356",
+  "note": "Only butyl tape found; foam not supported"
+ },
+ {
+  "ref": "r1-r1-taker-15-28",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158, SMACNA notes",
+  "note": "No support found in book notes; key-only source"
+ },
+ {
+  "ref": "r1-r1-taker-48-56",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA arch manual index",
+  "note": "Duct seal classes are HVAC standard, not in R95 or other books"
+ },
+ {
+  "ref": "r1-taker-14-10",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 notes (SBS/APP)",
+  "note": "Abbreviation expansions not found in book notes"
+ },
+ {
+  "ref": "r1-r1-taker-35-18",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157, R200 notes",
+  "note": "No support found in book notes; key-only source"
+ },
+ {
+  "ref": "r1-taker-14-56",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 159; source_index",
+  "note": "NRCA design R-value for polyiso 5.0 per inch; highest listed",
+  "corrected_fact": "Polyiso has the highest R per inch of common roof insulations; NRCA design value R-5.0 per inch [R157 p. 159]."
+ },
+ {
+  "ref": "r1-r1-taker-12-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes; eCFR 1926.300-303",
+  "note": "No support found in book notes; key-only source"
+ },
+ {
+  "ref": "r1-r1-taker-55-40",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(b)(1)",
+  "note": "Construction trigger is 6 ft; 4 ft is general industry"
+ },
+ {
+  "ref": "r1-r1-taker-42-04",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 notes",
+  "note": "No support found in book notes; key-only source; copper or zinc usually cost more"
+ },
+ {
+  "ref": "r1-r1-taker-12-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1408(b)(4)(ii); 1926.1401",
+  "note": "Sole duty per 1401 definition; 'can stop work' not in text",
+  "corrected_fact": "Dedicated spotter's sole job is watching power line clearance, in continuous contact with the operator, giving timely information [1926.1401, 1408(b)(4)(ii)]."
+ },
+ {
+  "ref": "r1-taker-23-20",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 notes",
+  "note": "No support found in book notes; key-only source"
+ },
+ {
+  "ref": "r1-taker-57-41",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 notes",
+  "note": "No support found in book notes; key-only source"
+ },
+ {
+  "ref": "r1-taker-25-28",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.302(e)(1)-(11)",
+  "note": "Supported: training, PPE, base material limits, correct shield; don't point at people"
+ },
+ {
+  "ref": "r1-taker-14-51",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp. 190-192",
+  "note": "Not found; NRCA cites 550 F max heating, no 400 F rule"
+ },
+ {
+  "ref": "r1-r1-taker-06-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 30-32",
+  "note": "Walker's lists unemployment tax, insurance, workers' comp as costs"
+ },
+ {
+  "ref": "r1-r1-taker-12-42",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.303(c)(2),(c)(7); 1910.215(b)(9)",
+  "note": "Ring test and 1/8 in rest in 1926.303; 1/4 in tongue guard in 1910.215"
+ },
+ {
+  "ref": "r1-taker-10-38",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSH Act sec. 17(k)",
+  "note": "Serious violation unless employer could not know with reasonable diligence"
+ },
+ {
+  "ref": "r1-taker-25-49",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157, R38, R116 notes",
+  "note": "Concrete slump test not found in the roofing books"
+ },
+ {
+  "ref": "r1-r1-taker-06-21",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p. 297 phasing heading",
+  "note": "No support found in book notes; key-only source; only page heading visible"
+ },
+ {
+  "ref": "r1-taker-34-27",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R157 pp. 104-105",
+  "note": "NRCA covers concrete internal RH (75% max); in scope"
+ },
+ {
+  "ref": "r1-taker-38-03",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R38 notes",
+  "note": "No support found in book notes; key-only source"
+ },
+ {
+  "ref": "r1-r1-taker-04-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R157 BUR notes",
+  "note": "No support found in book notes; key-only source; mopping count depends on base attachment"
+ },
+ {
+  "ref": "r1-taker-61-03",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p. 63; SMACNA notes",
+  "note": "No support found in book notes; key-only source"
+ },
+ {
+  "ref": "r1-r1-taker-03-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 mod bit notes",
+  "note": "No support found in book notes; key-only source"
+ },
+ {
+  "ref": "r1-r1-taker-24-21",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 notes",
+  "note": "No support found in book notes; key-only source; MasterFormat not in notes"
+ },
+ {
+  "ref": "r1-taker-44-10",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 p. 101; R159 notes",
+  "note": "No support found in book notes; key-only source"
+ },
+ {
+  "ref": "r1-r1-taker-20-51",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.501(b)(11)",
+  "note": "Steep roof: guardrail with toeboards, nets or PFAS only"
+ },
+ {
+  "ref": "r1-taker-59-18",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1518.5.1",
+  "note": "C1225 confirmed; weight comparison not in code",
+  "corrected_fact": "HVHZ nonasbestos fiber-cement shingles conform to ASTM C1225 [FBC 1518.5.1]."
+ }
+]

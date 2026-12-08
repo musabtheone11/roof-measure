@@ -1,0 +1,337 @@
+[
+ {
+  "ref": "r1-r1-taker-54-24",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Written silica result notice must say what corrective action the employer will take when exposure is above the 50 µg/m3 PEL.",
+  "src": "1926.1153(d)(6)"
+ },
+ {
+  "ref": "r1-taker-25-17",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Insulation R-values appear in energy notes, wall and roof sections, or the insulation schedule of the plans.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-09-18",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Long-term silica dust exposure causes silicosis, lung cancer, COPD and kidney disease; control with wet cutting or HEPA vacuums.",
+  "src": "1926.1153"
+ },
+ {
+  "ref": "r1-r1-taker-05-13",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A benchmark is a survey point of known elevation used to set and check grades and elevations.",
+  "src": "key: open-exam-prep.com nascla-contractor"
+ },
+ {
+  "ref": "r1-r1-taker-09-01",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A safety management system finds, assesses and controls hazards through a continuing improvement cycle, with worker participation.",
+  "src": "OSHA 3885 safety and health programs; key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-35-23",
+  "kind": "dispute",
+  "question": "Average R-value per inch of fiberglass insulation?",
+  "key": "3.3",
+  "florida_rule": "Deck is inconsistent (3.1 and 3.3 per inch); guide R-13 for 3.5 in batt gives about 3.7.",
+  "claim": "The key '3.3' is wrong for Florida: Deck is inconsistent (3.1 and 3.3 per inch); guide R-13 for 3.5 in batt gives about 3.7.",
+  "src": "Deck is inconsistent (3.1 and 3.3 per inch); guide R-13 for 3.5 in batt gives about 3.7."
+ },
+ {
+  "ref": "r1-taker-34-20",
+  "kind": "offscope",
+  "question": "What does SSPC-SP 3 power-tool cleaning remove?",
+  "key": "Loose mill scale, loose rust, and loose paint by power tools, without necessarily producing",
+  "offscope_source": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "claim": "Off-scope: comes from SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "src": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books"
+ },
+ {
+  "ref": "r1-r1-taker-46-44",
+  "kind": "dispute",
+  "question": "OSHA maximum rung spacing on portable ladders",
+  "key": "12 inches",
+  "florida_rule": "1926.1053(a)(3)(i) says rungs 10 to 14 in on center; key's 12 in is not the OSHA maximum",
+  "claim": "The key '12 inches' is wrong for Florida: 1926.1053(a)(3)(i) says rungs 10 to 14 in on center; key's 12 in is not the OSHA maximum",
+  "src": "1926.1053(a)(3)(i) says rungs 10 to 14 in on center; key's 12 in is not the OSHA maximum"
+ },
+ {
+  "ref": "r1-r1-taker-47-15",
+  "kind": "offscope",
+  "question": "IECC compliant wood-frame wall insulation for Climate Zone 2B?",
+  "key": "R-13 cavity insulation or R-20 cavity insulation",
+  "offscope_source": "IECC residential wall table",
+  "claim": "Off-scope: comes from IECC residential wall table",
+  "src": "IECC residential wall table"
+ },
+ {
+  "ref": "r1-r1-taker-42-05",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Asphalt roll roofing is laid in layers with roofing cement and nails with 4 in overlaps (flashcard); end lap parallel to eaves is 6 in.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-taker-57-25",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Galvanized steel carries its zinc coating on all faces; cut edges are the weak spot.",
+  "src": "key: proprofs"
+ },
+ {
+  "ref": "r1-taker-10-14",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Arc flash analysis finds incident energy at energized equipment to set boundaries and PPE.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-24-12",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A circle on a rectangle holding a number on plans marks a detail or section reference to another sheet.",
+  "src": "key: open-exam-prep.com TN BC-A"
+ },
+ {
+  "ref": "r1-r1-taker-31-35",
+  "kind": "offscope",
+  "question": "Eave underlayment where January average is 25 F or less?",
+  "key": "Self-adhering ice barrier",
+  "offscope_source": "IRC R905.1.2 (ice barrier; FBC reserved)",
+  "claim": "Off-scope: comes from IRC R905.1.2 (ice barrier; FBC reserved)",
+  "src": "IRC R905.1.2 (ice barrier; FBC reserved)"
+ },
+ {
+  "ref": "r1-r1-taker-15-38",
+  "kind": "fix",
+  "ch": 7,
+  "claim": "At inside corners the base flashing detail adds a reinforcing patch so folds do not leave a fishmouth or void.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-24-47",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Steel W-shape name gives depth in inches x weight in lb per ft: W16x36 is 16 in deep, 36 lb per ft. Weight = lb/ft x length.",
+  "src": "key: open-exam-prep.com TN BC"
+ },
+ {
+  "ref": "r1-r1-taker-08-01",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "After a fall, once the victim is stabilized, restoring proper blood flow (preventing suspension trauma) is the main concern; rescue must be prompt.",
+  "src": "1926.502(d)(20)"
+ },
+ {
+  "ref": "r1-r1-taker-08-38",
+  "kind": "dispute",
+  "question": "How close to dew point may the substrate be when applying SPF?",
+  "key": "within 5 degrees of dew point",
+  "florida_rule": "Key says within 5 degrees; R158 says spray at least 5 F above the dew point.",
+  "claim": "The key 'within 5 degrees of dew point' is wrong for Florida: Key says within 5 degrees; R158 says spray at least 5 F above the dew point.",
+  "src": "Key says within 5 degrees; R158 says spray at least 5 F above the dew point."
+ },
+ {
+  "ref": "r1-r1-taker-43-36",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Butyl sealant suits non-exposed metal-to-metal joints and zone dam seals; polyurethane suits window and curtain wall perimeters.",
+  "src": "key: brainscape brainscape unit-5-a-o-sealants"
+ },
+ {
+  "ref": "r1-r1-taker-22-11",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Key accepts 7/16 in span-rated OSB as minimum shingle deck (IRC and NRCA); Florida code and NRCA sheet show 15/32 in at 16 in o.c.",
+  "src": "key: open-exam-prep.com nrca-asphalt-shingle"
+ },
+ {
+  "ref": "r1-taker-62-05",
+  "kind": "fix",
+  "ch": "16",
+  "claim": "Ledger strip for joists framed into the side of a wood girder is 2x2.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-16-076",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "A standard 4-ply BUR has 4 felt plies with 5 mopped applications of bitumen (one under, between, on top).",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-30-48",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "Hot bitumen PPE: long sleeves, long pants, gloves, face shield or goggles, heat-resistant boots.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-taker-39-11",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "With a full-body harness, a fall arrest system must limit maximum arresting force to 1,800 lb.",
+  "src": "1926.502(d)(16)(ii)"
+ },
+ {
+  "ref": "r1-r1-taker-21-63",
+  "kind": "offscope",
+  "question": "Minimum roof drains required by IBC for a single-drain area?",
+  "key": "1 primary drain plus 1 overflow drain or scupper",
+  "offscope_source": "IBC roof drain rule",
+  "claim": "Off-scope: comes from IBC roof drain rule",
+  "src": "IBC roof drain rule"
+ },
+ {
+  "ref": "r1-r1-taker-06-31",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Vaulted ceilings gather heat under shingles; nail-base insulation adds to it, so extra ventilation is needed.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-47-05",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Dew point is the temperature where air is 100% saturated with vapor and condensation starts on cold surfaces.",
+  "src": "key: open-exam-prep.com d189a0"
+ },
+ {
+  "ref": "r1-r1-taker-60-02",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "A wood shake or shingle roof is beyond repair when repair cost exceeds 80 percent of replacement cost.",
+  "src": "key: brainscape RC&E deck"
+ },
+ {
+  "ref": "r1-r1-taker-42-18",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Sealant viscosity rises as it gets colder (thicker, pastier) and falls as it warms.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-taker-62-14",
+  "kind": "fix",
+  "ch": "16",
+  "claim": "Knee walls are also called dwarf walls, struts or strongbacks.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-04-24",
+  "kind": "offscope",
+  "question": "Which organization administers the Louisiana roofing exam?",
+  "key": "B: PSI",
+  "offscope_source": "Louisiana Act 422 licensing rule",
+  "claim": "Off-scope: comes from Louisiana Act 422 licensing rule",
+  "src": "Louisiana Act 422 licensing rule"
+ },
+ {
+  "ref": "r1-r1-taker-31-09",
+  "kind": "dispute",
+  "question": "Application temperature range for Type III asphalt in BUR?",
+  "key": "375 to 450 F",
+  "florida_rule": "RC&E Type III safe heating 475 F; ASTM D312 caps at 550 F; key 375 to 450 F",
+  "claim": "The key '375 to 450 F' is wrong for Florida: RC&E Type III safe heating 475 F; ASTM D312 caps at 550 F; key 375 to 450 F",
+  "src": "RC&E Type III safe heating 475 F; ASTM D312 caps at 550 F; key 375 to 450 F"
+ },
+ {
+  "ref": "r1-r1-taker-42-34",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Polyurethane sealant bubbles in high humidity or on damp substrates and has poor adhesion when damp.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-taker-38-25",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Key calls a roof steep-slope construction when slope is steeper than 1:4 (3:12); NRCA normal application starts at 4:12.",
+  "src": "key: Brainscape 110201a; R159"
+ },
+ {
+  "ref": "r1-taker-10-24",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Behavior-based safety reinforces safe acts but can miss systemic hazards and management failures.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-11-26",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Trench 4 ft or deeper where workers enter needs a ladder, stairway or ramp within 25 ft of lateral travel.",
+  "src": "1926.651(c)(2)"
+ },
+ {
+  "ref": "r1-r1-taker-16-017",
+  "kind": "offscope",
+  "question": "According to the IBC, what is the minimum slope required for asphalt shingles with double-layer underlayment?",
+  "key": "2:12",
+  "offscope_source": "IBC (question cites IBC)",
+  "claim": "Off-scope: comes from IBC (question cites IBC)",
+  "src": "IBC (question cites IBC)"
+ },
+ {
+  "ref": "r1-taker-14-31",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Allowed shingle exposure follows the approved product and its installation instructions, not one fixed code number.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-53-13",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Job overhead (general conditions) is site trailer, temporary power, project superintendent. Company overhead is home office rent, accounting, advertising.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-taker-14-47",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "Type III asphalt is applied at 375 to 450 F, per the key; kettle heating stays 25 F under flash point.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-37-20",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Chronic exposure over years causes silicosis, lung cancer, COPD and kidney disease. Acute silicosis needs very high exposure over a short time.",
+  "src": "key: osha.gov 4-hr silica test"
+ },
+ {
+  "ref": "r1-taker-59-04",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Roll roofing has the same 2:12 minimum slope as shingles but can go lower in some systems; wood shakes and fiber cement need steeper slopes.",
+  "src": "key: brainscape.com Roofing"
+ },
+ {
+  "ref": "r1-taker-57-08",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Asphalt shingles need at least 4 nails per strip shingle and 2 per individual shingle, or more if the maker says.",
+  "src": "FBC 1507.2.7"
+ },
+ {
+  "ref": "r1-taker-62-43",
+  "kind": "fix",
+  "ch": "15",
+  "claim": "Required attic access rough opening: at least 22 by 30 in.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-taker-14-13",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Steep-slope is generally 3:12 and greater by the key; NRCA normal application 4:12 is a different threshold. Check which the question names.",
+  "src": "key: open-exam-prep"
+ }
+]

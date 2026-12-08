@@ -28,10 +28,13 @@ def main():
     for p in glob.glob(os.path.join(ROOT, 'rounds', '*', 'sources_open.json')):
         if f'/rounds/{r}/' in p:
             continue
-        used |= {norm_url(s['url']) for s in json.load(open(p, encoding='utf-8'))}
+        for s in json.load(open(p, encoding='utf-8')):
+            used |= {norm_url(u) for u in (s.get('bundle') or [s['url']])}
     known = open(os.path.join(ROOT, 'practice4', 'known_sources4.md'), encoding='utf-8').read().lower()
     allsrc, seen = [], set()
-    for f in sorted(glob.glob(os.path.join(ROOT, 'rounds', r, 'scouts', '*.json'))):
+    rn = int(r[1:])
+    scout_files = [f for f in glob.glob(os.path.join(ROOT, 'rounds', 'r*', 'scouts', '*.json')) if int(re.search(r'/r(\d+)/scouts', f).group(1)) <= rn]
+    for f in sorted(scout_files, key=lambda f: (-int(re.search(r'/r(\d+)/scouts', f).group(1)), f)):
         try:
             for s in json.load(open(f, encoding='utf-8')):
                 u = norm_url(s.get('url'))
@@ -45,6 +48,16 @@ def main():
     ok = [s for s in allsrc if str(s.get('access', '')).lower() == 'open' and str(s.get('key_included', '')).lower().startswith('y')
           and norm_url(s['url']) not in used]
     rank = {'high': 0, 'med': 1, 'medium': 1, 'low': 2}
+    KW = ('roof', 'osha', 'florida', 'fl-', 'waterproof', 'sheet-metal', 'sheet metal', 'nrca', 'iibec', 'shingle', 'membrane',
+          'flashing', 'gutter', 'fall protection', 'scaffold', 'ladder', 'building code', 'fbc', 'hvhz', 'sealant', 'estimat')
+    def relevant(s):
+        txt = (s['url'] + ' ' + str(s.get('title', '')) + ' ' + ' '.join(s.get('areas') or [])).lower()
+        if any(w in txt for w in ('business', 'depreciation', 'accou', 'financ', 'lien', 'payroll', 'aia-a', 'aia a')) and 'roof' not in txt:
+            return False
+        return str(s.get('fl_relevance', '')).lower() == 'high' or any(w in txt for w in KW)
+    dropped = [s for s in ok if not relevant(s)]
+    ok = [s for s in ok if relevant(s)]
+    print('dropped as not roofing-related:', len(dropped))
     ok.sort(key=lambda s: (rank.get(str(s.get('fl_relevance', 'low')).lower(), 2), -est(s)))
     picks, small = [], []
     for s in ok:
@@ -56,6 +69,8 @@ def main():
         txt = (s['url'] + ' ' + str(s.get('title', ''))).lower()
         if not any(w in txt for w in ('roof', 'osha', 'florida', 'fl-', 'waterproof', 'sheet-metal', 'sheet metal', 'nrca', 'iibec')):
             parts = 1
+        if 'brainscape' in txt:
+            parts = 1  # public Brainscape pages show only the first 15 to 24 cards
         for i in range(parts):
             q = dict(s)
             if parts > 1:
@@ -80,7 +95,10 @@ def main():
     picks.sort(key=lambda s: rank.get(str(s.get('fl_relevance', 'low')).lower(), 2))
     picks = picks[:mx]
     json.dump(picks, open(os.path.join(ROOT, 'rounds', r, 'sources_open.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
-    with open(os.path.join(ROOT, 'sources_master.md'), 'a', encoding='utf-8') as f:
+    sm = os.path.join(ROOT, 'sources_master.md')
+    keep = [l for l in open(sm, encoding='utf-8').read().split('\n') if not l.startswith(f'| {r} |')]
+    open(sm, 'w', encoding='utf-8').write('\n'.join(keep).rstrip('\n') + '\n')
+    with open(sm, 'a', encoding='utf-8') as f:
         for s in ok:
             f.write(f"| {r} | {s['url']} | {str(s.get('title',''))[:60].replace('|','/')} | open | yes | {s.get('est_count','')} | {s.get('fl_relevance','')} | {', '.join(s.get('areas') or [])[:50]} |\n")
     closed = [s for s in allsrc if str(s.get('access', '')).lower() in ('login', 'paywall')]

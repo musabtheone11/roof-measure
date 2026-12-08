@@ -1,0 +1,324 @@
+[
+ {
+  "ref": "r1-r1-taker-54-24",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153(d)(6)",
+  "note": "Written notice must describe corrective action when exposure is above the PEL (50 ug/m3)."
+ },
+ {
+  "ref": "r1-taker-25-17",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 notes R38 drawings, R116",
+  "note": "Not found in Florida books; key-only claim."
+ },
+ {
+  "ref": "r1-r1-taker-09-18",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153 Table 1, (i)(2), App B",
+  "note": "Rule lists cancer, lung and kidney effects; Table 1 uses wet methods and HEPA vacuums."
+ },
+ {
+  "ref": "r1-r1-taker-05-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4 notes R38, R116 (no benchmark)",
+  "note": "No benchmark definition in Florida book notes; key-only claim."
+ },
+ {
+  "ref": "r1-r1-taker-09-01",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes; osha.gov 403",
+  "note": "OSHA 3885 page blocked; not in R46 notes. Could not verify."
+ },
+ {
+  "ref": "r1-r1-taker-35-23",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 338-342 Fig. 12-4 not in notes",
+  "note": "No Florida book value found contradicting 3.3 per inch."
+ },
+ {
+  "ref": "r1-taker-34-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep SSPC/power tool in all practice4 notes",
+  "note": "SSPC surface prep is not in the 11 books, FBC or OSHA notes."
+ },
+ {
+  "ref": "r1-r1-taker-46-44",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1053(a)(3)(i)",
+  "note": "Rungs 10 to 14 in on center; 12 in is not the maximum."
+ },
+ {
+  "ref": "r1-r1-taker-47-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157 climate notes; FBC Energy not a book",
+  "note": "Wall insulation by climate zone is IECC/FBC Energy, not the 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-42-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 123-127 notes; guide underlay laps",
+  "note": "4 in overlap not found; 6 in end lap in notes is for underlayment."
+ },
+ {
+  "ref": "r1-taker-57-25",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 p. 70, R160 p. 19 notes",
+  "note": "Books say metallic coatings protect steel; cut-edge point not found."
+ },
+ {
+  "ref": "r1-taker-10-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes (no arc flash)",
+  "note": "Arc flash is NFPA 70E, not in Florida books or 1926 notes."
+ },
+ {
+  "ref": "r1-r1-taker-24-12",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 pp. 11-20 notes",
+  "note": "Section/detail symbol not found in R38 notes; key-only claim."
+ },
+ {
+  "ref": "r1-r1-taker-31-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.8.2 (up.codes)",
+  "note": "FBC ice barrier sections are Reserved; IRC-only question."
+ },
+ {
+  "ref": "r1-r1-taker-15-38",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 notes p. 332, fishmouth pp. 316-317",
+  "note": "Reinforcing patch at inside corners not found; key-only claim."
+ },
+ {
+  "ref": "r1-r1-taker-24-47",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 notes (no W-shape)",
+  "note": "W-shape naming not in roofing-only Walker's notes."
+ },
+ {
+  "ref": "r1-r1-taker-08-01",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(20)",
+  "note": "Rule requires prompt rescue only; blood-flow wording is not in the rule.",
+  "corrected_fact": "Employer must provide prompt rescue after a fall or ensure workers can rescue themselves."
+ },
+ {
+  "ref": "r1-r1-taker-08-38",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "R158 SPF weather, guide [R158] 5 F",
+  "note": "Key's 5 F matches R158; key wording is loose, not wrong number.",
+  "corrected_fact": "Substrate must be at least 5 F above the dew point when spraying SPF."
+ },
+ {
+  "ref": "r1-r1-taker-43-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 355-356 sealant list",
+  "note": "Books list butyl and polyurethane; specific uses not found."
+ },
+ {
+  "ref": "r1-r1-taker-22-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 107; R158 pp. 406-407 notes",
+  "note": "NRCA minimum is 15/32 in at 16 in; NRCA does not accept 7/16 in.",
+  "corrected_fact": "NRCA minimum deck is 15/32 in at 16 in o.c.; 7/16 in OSB (IRC) is below it."
+ },
+ {
+  "ref": "r1-taker-62-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 roofing-only notes",
+  "note": "Ledger strip size not found; key-only claim."
+ },
+ {
+  "ref": "r1-r1-taker-16-076",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 BUR notes",
+  "note": "Mopping count for 4-ply not found in notes."
+ },
+ {
+  "ref": "r1-taker-30-48",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 1926.95(a) notes",
+  "note": "Only general PPE rule found; specific hot bitumen list not found."
+ },
+ {
+  "ref": "r1-taker-39-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(16)(ii)",
+  "note": "1,800 lb with body harness; 900 lb with body belt."
+ },
+ {
+  "ref": "r1-r1-taker-21-63",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1503.4, 1503.4.1 (up.codes)",
+  "note": "In scope: FBC 1503.4.1 requires secondary drains or scuppers."
+ },
+ {
+  "ref": "r1-r1-taker-06-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157/R159 notes (no vaulted)",
+  "note": "Not found in Florida book notes; key-only claim."
+ },
+ {
+  "ref": "r1-r1-taker-47-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p. 86 notes",
+  "note": "Book uses dew-point calc but no definition found; key-only."
+ },
+ {
+  "ref": "r1-r1-taker-60-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 p. 396 notes",
+  "note": "Beyond economical repair when repair cost exceeds 80% of replacement."
+ },
+ {
+  "ref": "r1-r1-taker-42-18",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 pp. 355-356; all notes",
+  "note": "Sealant viscosity vs temperature not found in book notes."
+ },
+ {
+  "ref": "r1-taker-62-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R38 roofing-only notes",
+  "note": "Knee wall synonyms not found; key-only claim."
+ },
+ {
+  "ref": "r1-r1-taker-04-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4 notes (no Louisiana)",
+  "note": "Louisiana exam administration is not Florida book content."
+ },
+ {
+  "ref": "r1-r1-taker-31-09",
+  "kind": "dispute",
+  "verdict": "conflict",
+  "src_checked": "R157 p. 191-192 notes",
+  "note": "Books use EVT plus or minus 25 F, 550 F max; neither 375-450 nor 475 F found."
+ },
+ {
+  "ref": "r1-r1-taker-42-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116 sealant notes",
+  "note": "Not found in Florida book notes; key-only claim."
+ },
+ {
+  "ref": "r1-taker-38-25",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 / source_index p. 279; R159 p. 41",
+  "note": "Steep slope is over 3:12; NRCA shingle normal application at 4:12 or more."
+ },
+ {
+  "ref": "r1-taker-10-24",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 notes",
+  "note": "Behavior-based safety not in Florida books or 1926 notes."
+ },
+ {
+  "ref": "r1-r1-taker-11-26",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.651(c)(2)",
+  "note": "Trenches 4 ft or deeper need egress within 25 ft lateral travel."
+ },
+ {
+  "ref": "r1-r1-taker-16-017",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.2 (up.codes)",
+  "note": "In scope: FBC 1507.2.2 also sets 2:12 minimum for shingles."
+ },
+ {
+  "ref": "r1-taker-14-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2 (up.codes)",
+  "note": "No FBC text found tying exposure only to product instructions."
+ },
+ {
+  "ref": "r1-r1-taker-53-13",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 30-34 notes",
+  "note": "Walker's puts job overhead in job cost, separate from G&A overhead."
+ },
+ {
+  "ref": "r1-taker-14-47",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp. 191-192 notes",
+  "note": "375-450 F not in books; books use EVT plus or minus 25 F.",
+  "corrected_fact": "Apply asphalt within 25 F of EVT; keep kettles at least 25 F below actual flash point."
+ },
+ {
+  "ref": "r1-r1-taker-37-20",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153 App B 1.2-1.6",
+  "note": "Chronic after 10+ years; acute from extremely high levels in months."
+ },
+ {
+  "ref": "r1-taker-59-04",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.6.2 (up.codes)",
+  "note": "FBC allows mineral-surfaced roll roofing down to 1:12, not 2:12.",
+  "corrected_fact": "Mineral-surfaced roll roofing minimum slope is 1:12 (FBC 1507.6.2); shingles 2:12."
+ },
+ {
+  "ref": "r1-taker-57-08",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.7 (up.codes)",
+  "note": "Four per strip shingle, two per individual shingle, or more per maker."
+ },
+ {
+  "ref": "r1-taker-62-43",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1209.2 (up.codes)",
+  "note": "FBC Building requires 20 by 30 in; 22 by 30 is IRC.",
+  "corrected_fact": "FBC 1209.2 attic access opening: at least 20 by 30 in."
+ },
+ {
+  "ref": "r1-taker-14-13",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 / source_index p. 279; R159 p. 41",
+  "note": "FBC steep slope is greater than 3:12, not 3:12 and greater.",
+  "corrected_fact": "Steep slope is greater than 3:12 (FBC); NRCA shingle normal application is 4:12 or more."
+ }
+]

@@ -1,0 +1,302 @@
+{
+"1": {
+"answer": 2,
+"basis": "guess",
+"loc": "",
+"text": "$30,000"
+},
+"7": {
+"answer": 1,
+"basis": "guess",
+"loc": "",
+"text": "Serve a Notice to Lien Agent within 15 days of first furnishing labor or materials"
+},
+"8": {
+"answer": 1,
+"basis": "guess",
+"loc": "",
+"text": "To serve as a central clearinghouse for lien notices from subcontractors and suppliers"
+},
+"9": {
+"answer": 2,
+"basis": "guess",
+"loc": "",
+"text": "120 days"
+},
+"10": {
+"answer": 1,
+"basis": "sheet",
+"loc": "14 Safety: OSHA, Fall protection",
+"text": "6 feet"
+},
+"11": {
+"answer": 1,
+"basis": "sheet",
+"loc": "14 Safety: OSHA, Fall protection",
+"text": "Personal fall arrest system (PFAS)"
+},
+"12": {
+"answer": 2,
+"basis": "sheet",
+"loc": "14 Safety: OSHA, Fall protection",
+"text": "5,000 pounds per worker"
+},
+"13": {
+"answer": 2,
+"basis": "sheet",
+"loc": "14 Safety: OSHA, Fall protection",
+"text": "42 inches (+/- 3 inches)"
+},
+"14": {
+"answer": 0,
+"basis": "sheet",
+"loc": "14 Safety: OSHA, Scaffolds",
+"text": "29 CFR 1926.451"
+},
+"15": {
+"answer": 2,
+"basis": "sheet",
+"loc": "14 Safety: OSHA, Ladders and stairs",
+"text": "36 inches (3 feet)"
+},
+"16": {
+"answer": 0,
+"basis": "sheet",
+"loc": "14 Safety: OSHA, Ladders and stairs",
+"text": "A 1:4 ratio (1 foot out for every 4 feet of height)"
+},
+"17": {
+"answer": 0,
+"basis": "guess",
+"loc": "",
+"text": "29 CFR 1926.59 (HazCom)"
+},
+"18": {
+"answer": 1,
+"basis": "reasoned",
+"loc": "14 Safety: OSHA, Fire and hot work (10B within 50 ft)",
+"text": "Class B (flammable liquids) rated extinguisher"
+},
+"19": {
+"answer": 2,
+"basis": "reasoned",
+"loc": "6 BUR, Asphalt and coal tar (heat max 550 F, 25 F under flash point)",
+"text": "500\u00b0F (never exceeding the flash point)"
+},
+"20": {
+"answer": 1,
+"basis": "sheet",
+"loc": "6 BUR, Asphalt, coal tar and the kettle (PPE face shield, gloves, footwear)",
+"text": "Long sleeves, long pants, gloves, face shield or safety goggles, and heat-resistant boots"
+},
+"21": {
+"answer": 1,
+"basis": "guess",
+"loc": "",
+"text": "To create flat templates that can be bent or formed into three-dimensional duct and fitting shapes"
+},
+"24": {
+"answer": 1,
+"basis": "guess",
+"loc": "",
+"text": "To mechanically join two edges of sheet metal to form a longitudinal seam on rectangular duct"
+},
+"25": {
+"answer": 1,
+"basis": "reasoned",
+"loc": "10 Metal roofing, The metals (50-50 lead-tin solder)",
+"text": "Soft soldering using tin-lead or lead-free solder"
+},
+"26": {
+"answer": 1,
+"basis": "guess",
+"loc": "",
+"text": "Developing patterns for rectangular duct and fittings with parallel elements"
+},
+"28": {
+"answer": 1,
+"basis": "guess",
+"loc": "",
+"text": "Design, fabrication, and installation standards for HVAC duct systems"
+},
+"29": {
+"answer": 1,
+"basis": "guess",
+"loc": "",
+"text": "To clean the metal surface and prevent oxidation so solder can flow and bond properly"
+},
+"30": {
+"answer": 1,
+"basis": "sheet",
+"loc": "10 Metal roofing, The metals (filler above 800 F is brazing)",
+"text": "Brazing uses filler metal that melts above 840\u00b0F; soldering uses filler metal that melts below 840\u00b0F"
+},
+"33": {
+"answer": 1,
+"basis": "guess",
+"loc": "",
+"text": "Developing patterns for tapered or conical shapes like round tapers and cones"
+},
+"35": {
+"answer": 1,
+"basis": "sheet",
+"loc": "10 Metal roofing, Galvanic action (lower gauge = thicker)",
+"text": "A standardized number indicating the thickness of the sheet metal \u2014 lower gauge means thicker metal"
+},
+"36": {
+"answer": 1,
+"basis": "guess",
+"loc": "",
+"text": "To mechanically join two sections of rectangular duct together at a transverse joint"
+},
+"39": {
+"answer": 1,
+"basis": "guess",
+"loc": "",
+"text": "A method that divides irregular surfaces into triangles to determine true lengths for pattern layout"
+},
+"42": {
+"answer": 1,
+"basis": "sheet",
+"loc": "0 Start here (R95 SMACNA Architectural Sheet Metal)",
+"text": "SMACNA Architectural Sheet Metal Manual"
+},
+"43": {
+"answer": 1,
+"basis": "reasoned",
+"loc": "11 Flashing (16 oz copper minimums for gutters and scuppers)",
+"text": "16 oz"
+},
+"44": {
+"answer": 1,
+"basis": "sheet",
+"loc": "11 Flashing, Edge metal and gravel stops (aluminum 0.032 in)",
+"text": "0.032 in (approx. 20 gauge)"
+},
+"46": {
+"answer": 2,
+"basis": "guess",
+"loc": "",
+"text": "1.4 in"
+},
+"48": {
+"answer": 1,
+"basis": "sheet",
+"loc": "11 Flashing, Edge metal (hemmed edge)",
+"text": "Hemmed edge"
+},
+"51": {
+"answer": 2,
+"basis": "sheet",
+"loc": "10 Metal roofing, Galvanic action (no copper runoff onto aluminum)",
+"text": "Copper and aluminum"
+},
+"52": {
+"answer": 1,
+"basis": "sheet",
+"loc": "10 Metal roofing, Galvanic action (no copper runoff onto galvanized)",
+"text": "Copper runoff water carries copper ions that accelerate corrosion of the galvanized coating"
+},
+"54": {
+"answer": 0,
+"basis": "reasoned",
+"loc": "10 Metal roofing (flat seams soldered)",
+"text": "Solder creates a rigid, permanent, watertight metallic bond; sealant provides a flexible, maintenance-requiring joint"
+},
+"56": {
+"answer": 1,
+"basis": "sheet",
+"loc": "11 Flashing, Edge metal (ES-1, FBC 1504.5)",
+"text": "ANSI/SPRI ES-1"
+},
+"57": {
+"answer": 1,
+"basis": "reasoned",
+"loc": "11 Flashing, Edge metal and gravel stops",
+"text": "To retain gravel ballast and provide a finished edge termination for the roofing system"
+},
+"58": {
+"answer": 2,
+"basis": "reasoned",
+"loc": "2 Asphalt shingles, Valleys (NRCA valley metal 24 in vs FBC 16 in)",
+"text": "24 in"
+},
+"59": {
+"answer": 1,
+"basis": "sheet",
+"loc": "2 Asphalt shingles, Flashing at walls (kickout diverts runoff)",
+"text": "To divert water away from the wall face and into the gutter at the end of a step-flashing run"
+},
+"60": {
+"answer": 1,
+"basis": "reasoned",
+"loc": "2 Shingles flashing at walls (step covered by counterflashing/siding)",
+"text": "Counterflashing laps down over the top of the step flashing, concealing the step flashing's upper edge"
+},
+"66": {
+"answer": 1,
+"basis": "guess",
+"loc": "",
+"text": "10% or $1,000, whichever is less"
+},
+"69": {
+"answer": 1,
+"basis": "sheet",
+"loc": "14 Safety: OSHA, Fall protection",
+"text": "6 feet"
+},
+"70": {
+"answer": 1,
+"basis": "sheet",
+"loc": "14 Safety: OSHA, Fall protection (warning line 6 ft)",
+"text": "6 feet from the edge"
+},
+"71": {
+"answer": 1,
+"basis": "sheet",
+"loc": "14 Safety: OSHA, Fall protection (free fall 6 ft)",
+"text": "6 feet"
+},
+"72": {
+"answer": 2,
+"basis": "sheet",
+"loc": "14 Safety: OSHA, Ladders (rungs 10 to 14 in)",
+"text": "14 inches"
+},
+"73": {
+"answer": 1,
+"basis": "sheet",
+"loc": "14 Safety: OSHA, Ladders (3 ft above landing)",
+"text": "3 feet"
+},
+"74": {
+"answer": 2,
+"basis": "sheet",
+"loc": "14 Safety: OSHA, Ladders (base out 1/4)",
+"text": "1:4 ratio (base to height)"
+},
+"75": {
+"answer": 2,
+"basis": "guess",
+"loc": "",
+"text": "Above 400\u00b0F"
+},
+"76": {
+"answer": 2,
+"basis": "reasoned",
+"loc": "14 Safety: OSHA, Fire and hot work (3-A:40-B:C on roof)",
+"text": "Class ABC multipurpose"
+},
+"79": {
+"answer": 2,
+"basis": "sheet",
+"loc": "2 Asphalt shingles, Slope and deck (NRCA 4:12 normal application)",
+"text": "4:12"
+},
+"80": {
+"answer": 2,
+"basis": "sheet",
+"loc": "2 Asphalt shingles, Nails and fastening (6 HVHZ and high wind)",
+"text": "6 nails"
+}
+}

@@ -1,0 +1,56 @@
+[
+ {
+  "name": "r1-editor-p1",
+  "role": "editor",
+  "model": "opus",
+  "desc": "tidy guide/p1.md",
+  "timeout_s": 3600,
+  "out": "rounds/r1/logs/r1-editor-p1.done.json",
+  "prompt": "You are agent \"r1-editor-p1\", role editor, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/editor.md, and follow them exactly. Use <round> = r1 and <name> = r1-editor-p1 in every path.\n\nYOUR ASSIGNMENT:\nFile: guide/p1.md. Corrections file: rounds/r1/corrections_p1.md.\n\nWhen finished, also write rounds/r1/logs/r1-editor-p1.done.json containing {\"file\": \"guide/p1.md\", \"summary\": \"<your one line>\"}."
+ },
+ {
+  "name": "r1-editor-p2",
+  "role": "editor",
+  "model": "opus",
+  "desc": "tidy guide/p2.md",
+  "timeout_s": 3600,
+  "out": "rounds/r1/logs/r1-editor-p2.done.json",
+  "prompt": "You are agent \"r1-editor-p2\", role editor, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/editor.md, and follow them exactly. Use <round> = r1 and <name> = r1-editor-p2 in every path.\n\nYOUR ASSIGNMENT:\nFile: guide/p2.md. Corrections file: rounds/r1/corrections_p2.md.\n\nWhen finished, also write rounds/r1/logs/r1-editor-p2.done.json containing {\"file\": \"guide/p2.md\", \"summary\": \"<your one line>\"}."
+ },
+ {
+  "name": "r1-editor-p3",
+  "role": "editor",
+  "model": "opus",
+  "desc": "tidy guide/p3.md",
+  "timeout_s": 3600,
+  "out": "rounds/r1/logs/r1-editor-p3.done.json",
+  "prompt": "You are agent \"r1-editor-p3\", role editor, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/editor.md, and follow them exactly. Use <round> = r1 and <name> = r1-editor-p3 in every path.\n\nYOUR ASSIGNMENT:\nFile: guide/p3.md. Corrections file: rounds/r1/corrections_p3.md.\n\nWhen finished, also write rounds/r1/logs/r1-editor-p3.done.json containing {\"file\": \"guide/p3.md\", \"summary\": \"<your one line>\"}."
+ },
+ {
+  "name": "r1-editor-p4",
+  "role": "editor",
+  "model": "opus",
+  "desc": "tidy guide/p4.md",
+  "timeout_s": 3600,
+  "out": "rounds/r1/logs/r1-editor-p4.done.json",
+  "prompt": "You are agent \"r1-editor-p4\", role editor, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/editor.md, and follow them exactly. Use <round> = r1 and <name> = r1-editor-p4 in every path.\n\nYOUR ASSIGNMENT:\nFile: guide/p4.md. Corrections file: rounds/r1/corrections_p4.md.\n\nWhen finished, also write rounds/r1/logs/r1-editor-p4.done.json containing {\"file\": \"guide/p4.md\", \"summary\": \"<your one line>\"}."
+ },
+ {
+  "name": "r1-editor-p5",
+  "role": "editor",
+  "model": "opus",
+  "desc": "tidy guide/p5.md",
+  "timeout_s": 3600,
+  "out": "rounds/r1/logs/r1-editor-p5.done.json",
+  "prompt": "You are agent \"r1-editor-p5\", role editor, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/editor.md, and follow them exactly. Use <round> = r1 and <name> = r1-editor-p5 in every path.\n\nYOUR ASSIGNMENT:\nFile: guide/p5.md. Corrections file: rounds/r1/corrections_p5.md.\n\nWhen finished, also write rounds/r1/logs/r1-editor-p5.done.json containing {\"file\": \"guide/p5.md\", \"summary\": \"<your one line>\"}."
+ },
+ {
+  "name": "r1-editor-p6",
+  "role": "editor",
+  "model": "opus",
+  "desc": "tidy guide/p6.md",
+  "timeout_s": 3600,
+  "out": "rounds/r1/logs/r1-editor-p6.done.json",
+  "prompt": "You are agent \"r1-editor-p6\", role editor, round r1 of the Florida roofing exam guide project. First read agents/common.md, then agents/editor.md, and follow them exactly. Use <round> = r1 and <name> = r1-editor-p6 in every path.\n\nYOUR ASSIGNMENT:\nFile: guide/p6.md. Corrections file: rounds/r1/corrections_p6.md.\n\nWhen finished, also write rounds/r1/logs/r1-editor-p6.done.json containing {\"file\": \"guide/p6.md\", \"summary\": \"<your one line>\"}."
+ }
+]

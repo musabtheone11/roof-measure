@@ -1,0 +1,5 @@
+- blocked host: practicetestgeeks.com
+- blocked host: www.estatepass.ai
+- blocked host: rocketcert.com
+- blocked host: the9thfloor.com
+- https://buildersbook.com/c-39-roofing-contractor-exam-quickpass-flash-cards-online-access-key.html: 370+ C-39 flash cards, needs paid access key

@@ -1,0 +1,347 @@
+[
+ {
+  "ref": "r1-miner-07-140",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs p. 212-213 Diffusion",
+  "note": "Tabs sheet matches: vapor pressure difference, permeability and permeance."
+ },
+ {
+  "ref": "r1-miner-07-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs p. 107 Standing Seam",
+  "note": "Tabs quote matches."
+ },
+ {
+  "ref": "r1-miner-03-144",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBCEB 2023 706.7.1.2 (up.codes)",
+  "note": "Matches: polyurethane adhesive, 6d smooth shank nails 6 in edge/12 in field, 200 psf min."
+ },
+ {
+  "ref": "r1-miner-08-146",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1053(a)(16) eCFR",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r1-miner-05-082",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs/R157.md p. 198",
+  "note": "Matches book note; list ends with cap sheets or other surfacing."
+ },
+ {
+  "ref": "r1-miner-10-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1620.2 (up.codes)",
+  "note": "Broward: I 156, II 170, III 180, IV 185 mph. Matches."
+ },
+ {
+  "ref": "r1-miner-09-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.251(c)(13) eCFR",
+  "note": "Matches: 10x, 40x, 96x circumferential."
+ },
+ {
+  "ref": "r1-miner-03-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.10.2 (up.codes)",
+  "note": "Matches code text."
+ },
+ {
+  "ref": "r1-miner-05-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157.md p. 105",
+  "note": "Matches book note."
+ },
+ {
+  "ref": "r1-miner-10-073",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1609.6.1, 1609.6.2 (up.codes)",
+  "note": "Matches; deck also designed for tornado loads where required."
+ },
+ {
+  "ref": "r1-miner-01-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.500(b) Opening, eCFR",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r1-miner-10-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1513 definitions (up.codes)",
+  "note": "Matches definition and cross references."
+ },
+ {
+  "ref": "r1-miner-01-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(d)(6) eCFR",
+  "note": "D-ring item means one with another snaphook or connector already attached.",
+  "corrected_fact": "Unless locking and designed for it, snaphooks may not clip to webbing, rope, each other, a D-ring already holding another connector, or a horizontal lifeline."
+ },
+ {
+  "ref": "r1-miner-01-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.501(b)(10) eCFR",
+  "note": "Matches; safety monitor alone also allowed on roofs 50 ft wide or less."
+ },
+ {
+  "ref": "r1-miner-05-093",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p. 200 mod bit reinforcement",
+  "note": "Matches tabs text."
+ },
+ {
+  "ref": "r1-miner-01-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.503(c) eCFR",
+  "note": "Matches; also retrain when fall protection system types change."
+ },
+ {
+  "ref": "r1-miner-04-143",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1523.6.5.2.2.1 (up.codes)",
+  "note": "Matches: TAS 108 if air permeable per TAS 116; gives aerodynamic multiplier."
+ },
+ {
+  "ref": "r1-miner-03-121",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1505.1 (up.codes)",
+  "note": "Matches table."
+ },
+ {
+  "ref": "r1-miner-04-095",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1519.5.3.1 (up.codes)",
+  "note": "Matches; calcs by Florida-registered architect or engineer."
+ },
+ {
+  "ref": "r1-miner-02-116",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.651(h)(1)-(2) eCFR",
+  "note": "Matches regulation."
+ },
+ {
+  "ref": "r1-miner-02-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.151(d)(3),(5),(7) eCFR",
+  "note": "Matches; also 24 in clearance around fire door travel path."
+ },
+ {
+  "ref": "r1-miner-09-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.251(c)(14) eCFR",
+  "note": "Matches regulation."
+ },
+ {
+  "ref": "r1-miner-02-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.50(d)(2) eCFR",
+  "note": "Matches regulation."
+ },
+ {
+  "ref": "r1-miner-02-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.150(c)(2)(i) eCFR",
+  "note": "Matches, if hose reaches all points in the area."
+ },
+ {
+  "ref": "r1-miner-10-111",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1504.5 (up.codes)",
+  "note": "Matches; applies to BUR, mod bit, single-ply under 2:12."
+ },
+ {
+  "ref": "r1-miner-07-133",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "SMACNA tabs p. 1.22",
+  "note": "Matches tabs sheet."
+ },
+ {
+  "ref": "r1-miner-04-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1517.6.2.1 (up.codes)",
+  "note": "Matches code text."
+ },
+ {
+  "ref": "r1-miner-10-082",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 2304.8(3) (up.codes)",
+  "note": "Matches; 40/20 is 19/32, 5/8, 3/4, 7/8."
+ },
+ {
+  "ref": "r1-miner-04-097",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1519.7.1, 1521.8 (up.codes)",
+  "note": "Matches; results submitted with permit application."
+ },
+ {
+  "ref": "r1-miner-10-101",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1516.2.2, 1516.2.3 (up.codes)",
+  "note": "Matches code text."
+ },
+ {
+  "ref": "r1-miner-07-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs p. 429 Surface Texture",
+  "note": "Book lists six SPF texture terms on p. 429."
+ },
+ {
+  "ref": "r1-miner-04-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1517.6.2.6 (up.codes)",
+  "note": "Matches code text."
+ },
+ {
+  "ref": "r1-miner-12-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs p. 45",
+  "note": "Matches tabs sheet."
+ },
+ {
+  "ref": "r1-miner-12-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.9.3 (up.codes)",
+  "note": "Matches; otherwise 12 in o.c."
+ },
+ {
+  "ref": "r1-miner-07-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs p. 86",
+  "note": "Matches tabs quote."
+ },
+ {
+  "ref": "r1-miner-12-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1507.2.7.1 (up.codes)",
+  "note": "Matches table rows 168, 181, 194."
+ },
+ {
+  "ref": "r1-miner-10-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Ch 15 definitions, Roof repair",
+  "note": "Matches definition text."
+ },
+ {
+  "ref": "r1-miner-12-095",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs p. 81",
+  "note": "Matches; book says hip roofs and gable roofs."
+ },
+ {
+  "ref": "r1-miner-06-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 tabs p. 455, 461; source_index",
+  "note": "p. 455 is general reroofing chapter, not metal shingle specific.",
+  "corrected_fact": "NRCA lists 10 situations when reroofing should be considered (p. 455) and 16 conditions that hurt steep-slope covering performance (p. 461)."
+ },
+ {
+  "ref": "r1-miner-10-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1513 Roofing maintenance",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r1-miner-12-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.1.1.1 item 3 (up.codes)",
+  "note": "Matches code text."
+ },
+ {
+  "ref": "r1-miner-09-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.251(c)(4)(i),(iii) eCFR",
+  "note": "Matches; other equally efficient splices allowed."
+ },
+ {
+  "ref": "r1-miner-09-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.601(b)(1)-(3) eCFR",
+  "note": "Matches; headlights (b)(2)(i), brake lights (b)(2)(ii), horn (b)(3)."
+ },
+ {
+  "ref": "r1-miner-02-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.152(d)(2) eCFR",
+  "note": "Matches regulation."
+ },
+ {
+  "ref": "r1-miner-01-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(i)(1) eCFR",
+  "note": "Matches regulation."
+ },
+ {
+  "ref": "r1-miner-04-158",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 128-20 sec 3 (FBC workshop draft PDF)",
+  "note": "Draft text shows slope 1-1/2:12 max, eave 60 ft max, Risk Cat II; tables C and D."
+ },
+ {
+  "ref": "r1-miner-08-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 tabs p. 54 sec 2.6.10.1",
+  "note": "Matches tabs text."
+ },
+ {
+  "ref": "r1-miner-03-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.1.1.1, Table 1507.1.1.1",
+  "note": "Matches for asphalt shingle row; D8257 exception confirmed."
+ },
+ {
+  "ref": "r1-miner-04-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1519.3A (up.codes)",
+  "note": "Matches: mop 350/400/425/450, mechanical 25 F higher."
+ }
+]

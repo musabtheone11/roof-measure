@@ -1,0 +1,710 @@
+[
+ {
+  "n": 1,
+  "q": "FBC minimum roof slope for asphalt shingles",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 2,
+  "q": "Which counties make up the Florida HVHZ",
+  "choices": [
+   "Miami-Dade, Broward, and Palm Beach Counties",
+   "Miami-Dade and Broward Counties only",
+   "All coastal counties from Key West to Jacksonville",
+   "Monroe, Miami-Dade, Broward, and Palm Beach Counties"
+  ],
+  "seen_ratio": 0.921,
+  "seen": true
+ },
+ {
+  "n": 3,
+  "q": "How is HVHZ reroof underlayment chosen under FBC 1518.2",
+  "choices": [
+   "Use 15-pound asphalt-saturated felt only",
+   "Use 30-pound asphalt-saturated felt only",
+   "Use an underlayment system permitted by FBC Section 1518.2 and the applicable product approval",
+   "Use any synthetic sheet, even if it is not listed or approved"
+  ],
+  "seen_ratio": 0.807,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "OSHA fall protection trigger height for low-slope roofing",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.937,
+  "seen": true
+ },
+ {
+  "n": 5,
+  "q": "How is design wind speed set for a Florida roof",
+  "choices": [
+   "Use 90 mph everywhere in the state",
+   "Use the applicable FBC wind-speed map for the site's location and risk category",
+   "Use 130 mph everywhere outside the HVHZ",
+   "Use 180 mph for every Florida building"
+  ],
+  "seen_ratio": 0.895,
+  "seen": true
+ },
+ {
+  "n": 6,
+  "q": "What controls shingle exposure for three-tab shingles",
+  "choices": [
+   "A universal 4-inch code rule",
+   "The shingle's product approval and manufacturer installation instructions",
+   "A universal 5-5/8-inch code rule",
+   "A universal 6-inch code rule"
+  ],
+  "seen_ratio": 0.804,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Ladder extension above roof landing under OSHA",
+  "choices": [
+   "2 feet",
+   "3 feet",
+   "4 feet",
+   "5 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What controls HVHZ concrete tile attachment method",
+  "choices": [
+   "Foam adhesive is always the only permitted method",
+   "The approved tile-system product approval and the attachment needed for the calculated design pressures",
+   "Self-adhering strips are always sufficient for every tile",
+   "Wire ties to battens are always the only permitted method"
+  ],
+  "seen_ratio": 0.632,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "FBC minimum slope for standing seam metal roof",
+  "choices": [
+   "1/4:12",
+   "1/2:12",
+   "3:12",
+   "4:12"
+  ],
+  "seen_ratio": 0.884,
+  "seen": true
+ },
+ {
+  "n": 10,
+  "q": "Slope range defining a low-slope roof",
+  "choices": [
+   "0:12 to 1:12",
+   "1/4:12 to 3:12",
+   "4:12 to 6:12",
+   "6:12 to 9:12"
+  ],
+  "seen_ratio": 0.872,
+  "seen": true
+ },
+ {
+  "n": 11,
+  "q": "Minimum slope where asphalt shingles are typically approved",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Minimum head lap for 3-tab asphalt shingles",
+  "choices": [
+   "1 inch",
+   "2 inches",
+   "4 inches",
+   "6 inches"
+  ],
+  "seen_ratio": 0.638,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Standard exposure for a 36-inch 3-tab shingle",
+  "choices": [
+   "4 inches",
+   "5 inches",
+   "5-5/8 inches",
+   "6 inches"
+  ],
+  "seen_ratio": 0.864,
+  "seen": true
+ },
+ {
+  "n": 14,
+  "q": "Flashing used where roof meets a vertical wall",
+  "choices": [
+   "Valley flashing",
+   "Step flashing",
+   "Drip edge",
+   "Ridge flashing"
+  ],
+  "seen_ratio": 0.843,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Purpose of drip edge",
+  "choices": [
+   "To ventilate the attic space",
+   "To direct water away from the fascia and into the gutter",
+   "To secure the ridge cap shingles",
+   "To prevent ice dam formation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Squares needed for 2,400 square feet of roof",
+  "choices": [
+   "20 squares",
+   "24 squares",
+   "28 squares",
+   "30 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Correct nailing zone for asphalt shingles",
+  "choices": [
+   "Above the adhesive strip and below the exposure line of the course above",
+   "At the very top edge of the shingle",
+   "Below the adhesive strip in the exposure area",
+   "Anywhere along the center of the shingle"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Minimum OSB deck thickness for asphalt shingles",
+  "choices": [
+   "7/16-inch span-rated OSB",
+   "3/8-inch OSB",
+   "1/2-inch OSB",
+   "5/8-inch OSB"
+  ],
+  "seen_ratio": 0.674,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Where is ASTM D1970 self-adhering underlayment required",
+  "choices": [
+   "Eaves, valleys, and all penetrations in cold climates",
+   "Only at ridge vents and hip caps",
+   "Entire deck surface in all climates",
+   "Only on north-facing slopes"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Drip edge sequence at the eave versus underlayment",
+  "choices": [
+   "Drip edge first (under the underlayment) at the eave",
+   "Underlayment first, then drip edge over it at the eave",
+   "Drip edge installed over underlayment at both eave and rake",
+   "Drip edge is not required at the eave, only at the rake"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Purpose of a starter strip course",
+  "choices": [
+   "To seal the eave edge and provide backing for the first course of shingles",
+   "To add a decorative border along the fascia",
+   "To increase the total thickness at the ridge",
+   "To replace the drip edge at the eave"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Nail placement for 3-tab shingles per NRCA",
+  "choices": [
+   "In the nail zone just above the adhesive strip, below the top of the cut-out slots",
+   "Along the top edge of the shingle to minimize splitting",
+   "1 inch above the butt edge for maximum holding power",
+   "Through the adhesive strip to seal the nail heads"
+  ],
+  "seen_ratio": 0.368,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Nails per shingle in 130+ mph wind zone",
+  "choices": [
+   "6 nails per shingle",
+   "4 nails per shingle",
+   "2 nails per shingle",
+   "8 nails per shingle"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Exposure for a 3-tab shingle, 36-inch length",
+  "choices": [
+   "5 inches",
+   "6 inches",
+   "4 inches",
+   "7 inches"
+  ],
+  "seen_ratio": 0.598,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Minimum offset of vertical joints between shingle courses",
+  "choices": [
+   "5 to 6 inches",
+   "1 to 2 inches",
+   "12 inches",
+   "Equal to one full tab width (12 inches for 3-tab)"
+  ],
+  "seen_ratio": 0.79,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Open metal valley minimum clear channel width",
+  "choices": [
+   "At least 3 inches wide at the top, expanding 1/8 inch per foot toward the eave",
+   "Exactly 6 inches wide throughout",
+   "The full width of the metal flashing, with no shingles along the edge",
+   "1 inch wide — only enough to direct water to the metal"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Size of each step flashing piece",
+  "choices": [
+   "At least as tall as the shingle exposure plus 2 inches, and wide enough to extend at least 4 inches onto the deck",
+   "Equal to the full shingle height with no overlap required",
+   "6 inches by 6 inches for all shingle exposures",
+   "One continuous piece running the full length of the wall"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Net free vent area for 1,500 sq ft attic at 1:300",
+  "choices": [
+   "60 square inches (half intake, half exhaust)",
+   "150 square inches total",
+   "30 square inches total",
+   "300 square inches at the ridge only"
+  ],
+  "seen_ratio": 0.939,
+  "seen": true
+ },
+ {
+  "n": 29,
+  "q": "OSHA 1926.501 roofing fall protection height",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Warning line distance from edge with no mechanical equipment",
+  "choices": [
+   "3 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.79,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Anchorage strength per worker for personal fall arrest",
+  "choices": [
+   "1,000 pounds",
+   "3,000 pounds",
+   "5,000 pounds",
+   "10,000 pounds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Guardrail top rail minimum force capacity",
+  "choices": [
+   "100 pounds",
+   "150 pounds",
+   "200 pounds",
+   "400 pounds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Ladder extension above upper landing",
+  "choices": [
+   "1 foot",
+   "3 feet",
+   "5 feet",
+   "8 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Minimum distance from power lines up to 50 kV",
+  "choices": [
+   "3 feet",
+   "10 feet",
+   "20 feet",
+   "35 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Purpose of vapor retarder below insulation",
+  "choices": [
+   "To increase the roof's slope",
+   "To restrict the movement of water vapor from the building interior into the roof assembly",
+   "To provide the wearing surface",
+   "To act as the structural deck"
+  ],
+  "seen_ratio": 0.368,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Fall protection allowed on 50-ft-wide low-slope roof",
+  "choices": [
+   "Safety monitoring system alone",
+   "Warning line system alone without any monitor",
+   "Catch platforms without guardrails",
+   "Controlled access zone with no monitor"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Anchorage capacity per employee, 1926.502(d)(15)",
+  "choices": [
+   "2,500 pounds",
+   "3,000 pounds",
+   "4,000 pounds",
+   "5,000 pounds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Maximum free fall distance with personal fall arrest",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.764,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Ladder angle ratio, base to height",
+  "choices": [
+   "3:1 ratio (70 degrees)",
+   "4:1 ratio (75.5 degrees)",
+   "5:1 ratio (78.5 degrees)",
+   "6:1 ratio (80.5 degrees)"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Guardrail top rail height above surface",
+  "choices": [
+   "36 inches +/- 3 inches",
+   "39 inches +/- 3 inches",
+   "42 inches +/- 3 inches",
+   "48 inches +/- 3 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Minimum toeboard height",
+  "choices": [
+   "2.0 inches",
+   "3.5 inches",
+   "4.5 inches",
+   "6.0 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Distance of stockpiled materials from roof edge with warning line",
+  "choices": [
+   "At least 3 feet",
+   "At least 6 feet",
+   "At least 10 feet",
+   "At least 12 feet"
+  ],
+  "seen_ratio": 0.597,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "How often to inspect fall arrest equipment",
+  "choices": [
+   "Prior to each use",
+   "Weekly",
+   "Monthly",
+   "Annually by a competent person only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Fire watch time after torch-applied mod bit",
+  "choices": [
+   "30 minutes",
+   "1 hour",
+   "2 hours",
+   "4 hours"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Organic felt underlayment on 2:12 to 4:12 slope per IRC",
+  "choices": [
+   "Single layer with 2-inch headlap",
+   "Double layer applied with a 19-inch lap of each sheet",
+   "Single layer of self-adhered membrane at eaves only",
+   "Triple layer with lap cement between all plies"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Area of one roofing square",
+  "choices": [
+   "10 square feet",
+   "50 square feet",
+   "100 square feet",
+   "144 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Bundles of shingles per square",
+  "choices": [
+   "2 bundles",
+   "3 bundles",
+   "4 bundles",
+   "5 bundles"
+  ],
+  "seen_ratio": 0.545,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Squares covered by one roll of No. 15 felt",
+  "choices": [
+   "1 square",
+   "2 squares",
+   "4 squares",
+   "10 squares"
+  ],
+  "seen_ratio": 0.927,
+  "seen": true
+ },
+ {
+  "n": 49,
+  "q": "IRC shingle nail length into sheathing",
+  "choices": [
+   "Not less than 1/2 inch into the sheathing, even if the sheathing is thinner than that",
+   "Through the roofing materials and not less than 3/4 inch into the sheathing, or through the sheathing if it is less than 3/4 inch thick",
+   "Only into the shingle, because the sealant strip holds the roof",
+   "Not less than 1-1/2 inches into a rafter, regardless of sheathing thickness"
+  ],
+  "seen_ratio": 0.253,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "IRC minimum slope for mineral roll roofing",
+  "choices": [
+   "1/4:12",
+   "1:12",
+   "2:12",
+   "4:12"
+  ],
+  "seen_ratio": 0.854,
+  "seen": true
+ },
+ {
+  "n": 51,
+  "q": "IRC minimum slope for clay and concrete tile",
+  "choices": [
+   "2:12, with single-layer underlayment",
+   "2-1/2:12, with double underlayment required up to 4:12",
+   "3:12 on spaced sheathing only",
+   "4:12 in all cases"
+  ],
+  "seen_ratio": 0.899,
+  "seen": true
+ },
+ {
+  "n": 52,
+  "q": "IRC minimum slope for standing seam metal",
+  "choices": [
+   "1/4 unit vertical in 12 units horizontal (1/4:12)",
+   "1/2:12 without lap sealant",
+   "2:12",
+   "3:12"
+  ],
+  "seen_ratio": 0.561,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "OSHA definition of a low-slope roof",
+  "choices": [
+   "Less than 2:12",
+   "Less than 3:12",
+   "Less than or equal to 4:12",
+   "Less than or equal to 6:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "OSHA warning line distance with no mechanical equipment",
+  "choices": [
+   "Not less than 6 feet (1.8 m)",
+   "Not less than 4 feet (1.2 m)",
+   "Not less than 10 feet (3.1 m)",
+   "Not less than 15 feet (4.6 m)"
+  ],
+  "seen_ratio": 0.267,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "Warning line placement with mechanical equipment travel",
+  "choices": [
+   "6 feet from every edge, regardless of travel direction",
+   "10 feet from every edge",
+   "15 feet from the leading edge and 6 feet from the sides",
+   "Not less than 6 feet from the edge parallel to travel and not less than 10 feet from the edge perpendicular to travel"
+  ],
+  "seen_ratio": 0.793,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "Anchorage load per worker unless engineered",
+  "choices": [
+   "1,800 pounds (8 kN)",
+   "5,000 pounds (22.2 kN)",
+   "3,000 pounds (13.3 kN)",
+   "200 pounds (890 N)"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "Roof area of 40x60 plan at 6:12 before waste",
+  "choices": [
+   "2,400 square feet",
+   "2,540 square feet",
+   "2,683 square feet",
+   "3,394 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "Vapor retarder location in cold-climate low-slope roof",
+  "choices": [
+   "On top of the membrane as a sacrificial traffic sheet",
+   "Between the flood coat and the gravel",
+   "On the warm side of the insulation, typically on or just above the deck, so interior moisture cannot reach the cold insulation",
+   "Vapor retarders are never used under single-ply membranes"
+  ],
+  "seen_ratio": 0.171,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "Why cover board goes over foam insulation under adhered single-ply",
+  "choices": [
+   "To provide a stable, puncture-resistant substrate for adhesion and to protect the foam from hail, traffic, and fastener energy",
+   "To replace the need for a vapor retarder in every climate",
+   "To increase the finished roof slope from 1/8:12 to 1/2:12 without tapered insulation",
+   "To serve as the finished waterproofing layer if the membrane is delayed"
+  ],
+  "seen_ratio": 0.296,
+  "seen": false
+ }
+]

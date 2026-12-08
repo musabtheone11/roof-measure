@@ -1,0 +1,247 @@
+{
+ "1": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "guide silent; distractors obviously wrong"
+ },
+ "2": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent; distractors obviously wrong"
+ },
+ "3": {
+  "answer": "C",
+  "basis": "guess",
+  "loc": "guide silent; distractors obviously wrong"
+ },
+ "4": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "guide silent; distractors obviously wrong"
+ },
+ "5": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent; distractors obviously wrong"
+ },
+ "6": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Fall protection (Subpart M): prevent falls (guardrails) before arresting"
+ },
+ "7": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Ladders and stairs: nonconductive side rails near energized equipment; fiberglass"
+ },
+ "8": {
+  "answer": "C",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA / PPE and health: employer pays for and ensures adequate PPE"
+ },
+ "9": {
+  "answer": "C",
+  "basis": "guess",
+  "loc": "guide gives silica limits only; distractors obviously wrong"
+ },
+ "10": {
+  "answer": "C",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA / PPE and health: PPE is least effective in the hierarchy, so control at the source first"
+ },
+ "11": {
+  "answer": "B",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA / Fall protection: holes 2 in or more get covers (2x load, marked HOLE or COVER)"
+ },
+ "12": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Tools, rigging and materials: AEGCP visual inspection of cord sets and plugs before each day"
+ },
+ "13": {
+  "answer": "B",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA / PPE and health: employer pays for required PPE"
+ },
+ "14": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on lifting; distractors obviously wrong"
+ },
+ "15": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "guide has SDS access and section 8 PPE, not HazCom training content"
+ },
+ "17": {
+  "answer": "Training by a competent person, covering the ladder's maximum intended load",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Ladders and stairs: Training (1926.1060)"
+ },
+ "18": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Ladders and stairs: stairway or ladder at break of 19 in or more"
+ },
+ "19": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "guide has guardrail 200 lb, not stair handrail strength"
+ },
+ "20": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / practice keys: door opening onto stairs, platform 20 in past swing"
+ },
+ "21": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Ladders and stairs: base out 1/4 of working length"
+ },
+ "22": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Ladders and stairs: portable ladder top 3 ft above landing"
+ },
+ "23": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / practice keys: falls leading cause of construction deaths, electrocution not"
+ },
+ "24": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Fall protection: anchor 5,000 lb"
+ },
+ "25": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Fall protection: guardrail top rail 42 in plus or minus 3 (39 to 45)"
+ },
+ "26": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on soil downgrading"
+ },
+ "27": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / practice keys: competent person inspects trenches daily"
+ },
+ "28": {
+  "answer": "C",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA / PPE and health: competent person defined by spotting hazards and authority, not a license"
+ },
+ "29": {
+  "answer": "True",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA / practice keys: PE designs protection for 22 ft trench (deep)"
+ },
+ "30": {
+  "answer": "C",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA / Fall protection/PPE: hard hat is PPE, not a cave-in system; hierarchy puts PPE last"
+ },
+ "31": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / practice keys: benching prohibited in Type C"
+ },
+ "32": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on excavation egress distance"
+ },
+ "33": {
+  "answer": "B",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA / Ladders and stairs: ladder extends 3 ft above landing, applied to trench exit"
+ },
+ "34": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / MIN/MAX list: spoil and materials 2 ft from excavation edge"
+ },
+ "35": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "guide silent on shoring vs shielding"
+ },
+ "36": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA / Scaffolds: power line clearances; overhead lines treated as energized"
+ },
+ "37": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "guide has excavation atmospheric tests only"
+ },
+ "38": {
+  "answer": "True",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA / Fall protection: barricade used as a protective measure at openings"
+ },
+ "39": {
+  "answer": "D",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA / Fall protection: falling objects; practice keys: struck-by by heavy equipment"
+ },
+ "40": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA / practice keys: confined space attendant does not enter; same rescue logic"
+ },
+ "41": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Tools, rigging and materials: debris chutes for drops over 20 ft"
+ },
+ "42": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Tools, rigging and materials: GFCI on 120V 15 and 20 A receptacles"
+ },
+ "43": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Fall protection: low-slope 4:12 or less vs steep over 4:12"
+ },
+ "44": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Ladders and stairs: 4:1 angle, base out 1/4"
+ },
+ "45": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Fall protection: anchor 5,000 lb"
+ },
+ "46": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Fall protection: free fall 6 ft max"
+ },
+ "47": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "guide silent on guardrail upright spacing"
+ },
+ "48": {
+  "answer": "D",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / practice keys: Type IA is 300 lb"
+ },
+ "49": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA / Ladders and stairs: stair rails at 4 risers or over 30 in"
+ },
+ "50": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA / Fall protection: 6 ft trigger; residential has plan option, not exemption"
+ }
+}

@@ -1,0 +1,764 @@
+[
+ {
+  "n": 1,
+  "q": "Which agency licenses roofing contractors in Arizona?",
+  "choices": [
+   "Arizona Department of Commerce",
+   "Arizona Registrar of Contractors (AZ ROC)",
+   "Arizona Department of Labor",
+   "Arizona Building Safety Division"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Arizona roofing contractor license classification code?",
+  "choices": [
+   "CR-40",
+   "CR-42",
+   "CR-44",
+   "CR-46"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Years of experience needed for Arizona CR-42 roofing license?",
+  "choices": [
+   "2 years",
+   "3 years",
+   "4 years",
+   "5 years"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Minimum passing score on the Arizona CR-42 roofing trade exam?",
+  "choices": [
+   "60%",
+   "65%",
+   "70%",
+   "75%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Which company delivers the Arizona CR-42 roofing exam?",
+  "choices": [
+   "Prometric",
+   "Pearson VUE",
+   "PSI",
+   "NASCLA"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Main purpose of roof decking?",
+  "choices": [
+   "To provide insulation",
+   "To serve as the structural base for roofing materials",
+   "To act as a vapor barrier",
+   "To channel water to drains"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Minimum slope usually called steep-slope roofing?",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Most common steep-slope residential roofing material in Arizona?",
+  "choices": [
+   "Built-up roofing",
+   "TPO membrane",
+   "Concrete tile or asphalt shingles",
+   "EPDM rubber"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "What does BUR stand for?",
+  "choices": [
+   "Building Under Repair",
+   "Built-Up Roofing",
+   "Base Underlayment Roof",
+   "Bitumen Utility Reinforcement"
+  ],
+  "seen_ratio": 0.913,
+  "seen": true
+ },
+ {
+  "n": 10,
+  "q": "Primary function of roof flashing?",
+  "choices": [
+   "To add aesthetic appeal",
+   "To prevent water infiltration at joints and transitions",
+   "To provide structural support",
+   "To increase insulation value"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 11,
+  "q": "Height at which OSHA requires fall protection for roofing work?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.393,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Standard width of an asphalt shingle?",
+  "choices": [
+   "24 inches",
+   "36 inches",
+   "42 inches",
+   "48 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Purpose of a roof drip edge?",
+  "choices": [
+   "To secure shingles to the deck",
+   "To direct water away from fascia and into gutters",
+   "To provide ventilation at the eave",
+   "To support the weight of ice dams"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "How many squares cover 2,400 square feet of roof?",
+  "choices": [
+   "20 squares",
+   "24 squares",
+   "28 squares",
+   "32 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Underlayment commonly required in Arizona under tile?",
+  "choices": [
+   "15-lb organic felt only",
+   "Self-adhering modified bitumen membrane",
+   "Polyethylene sheeting",
+   "No underlayment is required for tile"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Plies in a standard 4-ply built-up roof?",
+  "choices": [
+   "2 layers of felt and 2 layers of bitumen",
+   "4 layers of felt alternating with 4 layers of bitumen",
+   "4 layers of felt with 5 applications of bitumen",
+   "3 layers of felt with 4 applications of bitumen"
+  ],
+  "seen_ratio": 0.693,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Purpose of a cricket (saddle) on a roof?",
+  "choices": [
+   "To provide additional ventilation",
+   "To divert water around a chimney or obstruction",
+   "To reinforce the ridge line",
+   "To support solar panel mounting"
+  ],
+  "seen_ratio": 0.73,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Standard exposure of a three-tab asphalt shingle?",
+  "choices": [
+   "4 inches",
+   "5 inches",
+   "5-5/8 inches",
+   "6 inches"
+  ],
+  "seen_ratio": 0.475,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Recommended nailing zone for asphalt shingles?",
+  "choices": [
+   "At the top edge of the shingle",
+   "In the adhesive strip area",
+   "Just below the adhesive strip in the manufacturer's nailing ",
+   "At the bottom exposure area"
+  ],
+  "seen_ratio": 0.356,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Maximum moisture content of wood roof deck before roofing?",
+  "choices": [
+   "12%",
+   "15%",
+   "19%",
+   "25%"
+  ],
+  "seen_ratio": 0.86,
+  "seen": true
+ },
+ {
+  "n": 21,
+  "q": "Which Louisiana agency administers roofing licensing under Act 422?",
+  "choices": [
+   "Louisiana Department of Labor",
+   "Louisiana State Licensing Board for Contractors (LSLBC)",
+   "Louisiana Department of Revenue",
+   "Louisiana Real Estate Commission"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Passing score for the Louisiana roofing contractor exam?",
+  "choices": [
+   "60%",
+   "65%",
+   "70%",
+   "75%"
+  ],
+  "seen_ratio": 0.425,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Dollar threshold that triggers Louisiana roofing license under Act 422?",
+  "choices": [
+   "$5,000",
+   "$7,500",
+   "$10,000",
+   "$15,000"
+  ],
+  "seen_ratio": 0.294,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Exam fee per Louisiana roofing classification?",
+  "choices": [
+   "$75",
+   "$100",
+   "$120",
+   "$150"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Type of roofing license Louisiana issues under Act 422?",
+  "choices": [
+   "General Roofing Contractor license",
+   "Residential Roofing Contractor license",
+   "Commercial Roofing Contractor license",
+   "Master Roofer license"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Number of questions on the PSI Louisiana roofing exam?",
+  "choices": [
+   "30 questions",
+   "50 questions",
+   "80 questions",
+   "115 questions"
+  ],
+  "seen_ratio": 0.336,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Which organization administers the Louisiana roofing exam?",
+  "choices": [
+   "Prometric",
+   "PSI",
+   "Pearson VUE",
+   "NASCLA"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Most common residential roofing material in Louisiana?",
+  "choices": [
+   "Clay tiles",
+   "Wood shakes",
+   "Asphalt shingles",
+   "Metal panels"
+  ],
+  "seen_ratio": 0.453,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Wind zone classification of most of Louisiana under the IBC?",
+  "choices": [
+   "Basic wind speed zone (90 mph)",
+   "High wind speed zone (110-130 mph)",
+   "Hurricane-prone region (130-170 mph)",
+   "Tornado zone (200+ mph)"
+  ],
+  "seen_ratio": 0.278,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Minimum wind rating for shingles in Louisiana high-wind zones?",
+  "choices": [
+   "ASTM D3161 Class A",
+   "ASTM D3161 Class D",
+   "ASTM D3161 Class F or ASTM D7158 Class H",
+   "No specific wind rating is required"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Purpose of hurricane clips in residential construction?",
+  "choices": [
+   "To hold the roofing shingles in place during storms",
+   "To connect the roof structure to the wall framing to resist ",
+   "To attach gutters to the fascia board",
+   "To secure the roof decking to the underlayment"
+  ],
+  "seen_ratio": 0.472,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Louisiana nails per shingle where design wind speed exceeds 110 mph?",
+  "choices": [
+   "4 nails per shingle",
+   "6 nails per shingle",
+   "8 nails per shingle",
+   "Nailing pattern is at the contractor's discretion"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Underlayment Louisiana code requires in high-wind zones?",
+  "choices": [
+   "Standard 15 lb. felt only",
+   "No underlayment is required in Louisiana",
+   "Self-adhering polymer-modified bitumen underlayment or appro",
+   "Only synthetic underlayment"
+  ],
+  "seen_ratio": 0.28,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Who is exempt from Louisiana residential roofing license under Act 422?",
+  "choices": [
+   "Any contractor with more than 10 years of experience",
+   "Homeowners performing roofing work on their own primary resi",
+   "Contractors working in rural parishes only",
+   "No exemptions exist under the law"
+  ],
+  "seen_ratio": 0.394,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "OSHA minimum height for fall protection in roofing construction?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "OSHA fire extinguisher requirement near a roofing hot tar kettle?",
+  "choices": [
+   "One ABC extinguisher within 50 feet",
+   "One 10-BC rated extinguisher within 25 feet",
+   "Any size extinguisher on the roof",
+   "Fire extinguishers are only required for indoor work"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Main concern when re-roofing a pre-1978 Louisiana home?",
+  "choices": [
+   "Outdated electrical wiring in the attic",
+   "Potential lead-based paint on fascia and soffits",
+   "Insufficient rafter spacing",
+   "Non-standard shingle sizes"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "What is a blue tarp situation in Louisiana roofing?",
+  "choices": [
+   "A decorative roofing trend in coastal Louisiana",
+   "A temporary emergency roof covering after hurricane damage p",
+   "A type of roof underlayment used in humid climates",
+   "A marketing term for budget roofing materials"
+  ],
+  "seen_ratio": 0.449,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Louisiana roof deck attachment requirement in high-wind areas?",
+  "choices": [
+   "Staples are acceptable for all applications",
+   "8d ring-shank nails at 6 inches on center at edges and 6 inc",
+   "Standard smooth-shank nails at 12 inches on center",
+   "Adhesive-only attachment is permitted"
+  ],
+  "seen_ratio": 0.311,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "What does wind uplift resistance mean?",
+  "choices": [
+   "The ability of roofing to generate electricity from wind",
+   "The capacity of a roof system to resist being pulled away fr",
+   "The weight of the roofing material",
+   "The slope of the roof relative to wind direction"
+  ],
+  "seen_ratio": 0.507,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Which condition causes metal fume fever with galvanized sheet metal?",
+  "choices": [
+   "Cutting cold galvanized stock with snips",
+   "Welding, brazing, or cutting on the zinc-coated surface",
+   "Bending the metal in a press brake",
+   "Storing the metal in a humid shop"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Why wear cut-resistant gloves and deburr freshly sheared sheet metal?",
+  "choices": [
+   "To improve grip on oily stock",
+   "To protect against the razor-sharp burred edges that cause l",
+   "To keep fingerprints off finished surfaces",
+   "To reduce static electricity"
+  ],
+  "seen_ratio": 0.304,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Certification needed before operating a scissor lift on a commercial site?",
+  "choices": [
+   "Confined space entry",
+   "Elevating work platform (aerial/scissor lift) operation",
+   "Crane signalling",
+   "First aid only"
+  ],
+  "seen_ratio": 0.408,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Two extra elements besides name, supplier and statements on a WHMIS label?",
+  "choices": [
+   "A barcode and a lot number",
+   "Pictograms and a signal word",
+   "The shelf life and a recycling symbol",
+   "The MSDS revision date and a CSA stamp"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Best engineering control against finger amputation on a powered squaring shear?",
+  "choices": [
+   "Wearing leather gloves",
+   "A fixed or interlocked finger guard over the shear point wit",
+   "Posting a warning sign",
+   "Working only with thin-gauge stock"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Lockout step after applying lock and tag, before press brake maintenance?",
+  "choices": [
+   "Verify zero energy by attempting to cycle the machine and ch",
+   "Remove the lock to test the start button",
+   "Notify the supplier",
+   "Replace the hydraulic fluid"
+  ],
+  "seen_ratio": 0.329,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Fall exposure distance requiring fall arrest under most Canadian OHS rules?",
+  "choices": [
+   "1 metre (3 ft) or more",
+   "3 metres (10 ft) or more, or as specified provincially aroun",
+   "10 metres or more",
+   "Only when working on a roof edge"
+  ],
+  "seen_ratio": 0.479,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "First action on finding suspected asbestos pipe insulation?",
+  "choices": [
+   "Continue working but wear an N95 mask",
+   "Stop work, leave the material undisturbed, and report it so ",
+   "Wet the insulation and remove it quickly",
+   "Vacuum the debris with a shop vacuum"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Why is a choker hitch's sling capacity reduced versus vertical?",
+  "choices": [
+   "The bundle is heavier in a choker",
+   "The choke point creates a sharp bend and side loading that l",
+   "Choker hitches are illegal for sheet metal",
+   "The sling stretches more"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Respirator for spraying solvent mastic in a poorly ventilated room?",
+  "choices": [
+   "A surgical mask",
+   "An air-purifying respirator with organic-vapour cartridges o",
+   "A dust mask (N95)",
+   "No respirator if a fan is running"
+  ],
+  "seen_ratio": 0.444,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Pattern-development method for a round tapered cone?",
+  "choices": [
+   "Parallel line development",
+   "Radial line development",
+   "Triangulation",
+   "Geometric projection of true shape only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Pattern-development method for a square-to-round transition?",
+  "choices": [
+   "Parallel line development",
+   "Radial line development",
+   "Triangulation",
+   "Stretch-out by circumference only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Stretch-out length in parallel line development of a round pipe?",
+  "choices": [
+   "The diameter of the pipe",
+   "The circumference of the pipe (pi x diameter)",
+   "Twice the radius",
+   "The slant height"
+  ],
+  "seen_ratio": 0.333,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Radius used to swing the arc in radial line cone development?",
+  "choices": [
+   "Base radius of the cone",
+   "True length of the slant height (taken from the elevation)",
+   "Vertical height of the cone",
+   "Half the circumference"
+  ],
+  "seen_ratio": 0.444,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "What is a frustum in pattern development?",
+  "choices": [
+   "A full cone with a pointed apex",
+   "A cone or pyramid with its top cut off parallel to the base",
+   "A cylindrical pipe section",
+   "A 90-degree elbow throat"
+  ],
+  "seen_ratio": 0.507,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "What does a dimension reading 450 with a duct symbol indicate?",
+  "choices": [
+   "The gauge of the metal",
+   "A duct dimension (e.g., 450 mm) for that side",
+   "The number of fasteners",
+   "The air velocity"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "What does true length of a line mean?",
+  "choices": [
+   "The line as it appears in the plan view only",
+   "The actual full length of the line, undistorted by foreshort",
+   "The hypotenuse of the duct",
+   "The stretch-out divided by 12"
+  ],
+  "seen_ratio": 0.447,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "Which line type marks a fold or bend line on a pattern?",
+  "choices": [
+   "A continuous heavy outline",
+   "A series of long dashes or a phantom/bend line as specified ",
+   "A centreline of long-short dashes",
+   "A hidden short-dash line"
+  ],
+  "seen_ratio": 0.342,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "Mitre cut angle at the joint of a two-piece 90-degree round elbow?",
+  "choices": [
+   "90 degrees",
+   "45 degrees",
+   "30 degrees",
+   "22.5 degrees"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "Mitre angle of end pieces on a three-piece 90-degree elbow?",
+  "choices": [
+   "45 degrees",
+   "22.5 degrees",
+   "30 degrees",
+   "15 degrees"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "$500,000 contract, $350,000 est. cost, $175,000 incurred, $270,000 billed: balance sheet classification?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 62,
+  "q": "Net working capital and current ratio: $450,000 current assets, $200,000 current liabilities?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 63,
+  "q": "Burdened hourly cost of $30 wage with FICA, FUTA, SUTA 2.7%, workers comp 15%?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 64,
+  "q": "Net FUTA for 10 roofers earning $35,000 each, with maximum credit?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 65,
+  "q": "How is Florida sales tax handled on lump-sum residential re-roofing contracts?",
+  "choices": [],
+  "seen_ratio": 0.43,
+  "seen": false
+ },
+ {
+  "n": 66,
+  "q": "Initial Florida reemployment tax rate for new employers on first $7,000?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

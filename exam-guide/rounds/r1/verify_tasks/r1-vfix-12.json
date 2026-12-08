@@ -1,0 +1,326 @@
+[
+ {
+  "ref": "r1-r1-taker-48-45",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "When shearing to a layout line, add the kerf outside the line so the part is not undersized.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-22-34",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Keep stockpiled roofing materials at least 6 ft from the unguarded roof edge when a warning line is used.",
+  "src": "key: open-exam-prep.com us-azroc-cr42-roofing"
+ },
+ {
+  "ref": "r1-r1-taker-22-08",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Drip edge sheds water off the roof edge clear of the fascia and into the gutter.",
+  "src": "key: open-exam-prep.com al-roofing-contractor"
+ },
+ {
+  "ref": "r1-taker-62-12",
+  "kind": "fix",
+  "ch": "16",
+  "claim": "Where rafters are 24 in o.c., collar ties go on every other rafter.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-taker-34-17",
+  "kind": "offscope",
+  "question": "What must white metal blast (SP 5) leave visible?",
+  "key": "Oil, grease, dust, dirt, mill scale, rust, coating, oxides, corrosion products, and other foreign",
+  "offscope_source": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "claim": "Off-scope: comes from SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "src": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books"
+ },
+ {
+  "ref": "r1-taker-40-23",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A harness-based PFAS limits maximum arresting force on the worker to 1,800 lb.",
+  "src": "1926.502(d)(16)(ii)"
+ },
+ {
+  "ref": "r1-r1-taker-36-50",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Polymer-modified EIFS control joints about every 10 to 12 ft or 150 sq ft",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-taker-30-41",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Architectural (laminated) shingles are commonly exposed 5-5/8 in; three-tab 12x36 at 5 in.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-36-03",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Four dampproofing methods: admixtures, bituminous coatings, cementitious coatings, plastics",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-06-20",
+  "kind": "dispute",
+  "question": "What can be used to stir heated bitumen in a kettle?",
+  "key": "Wood stick",
+  "florida_rule": "Key says wood stick; no Florida book names a stirring tool. R157 p. 192 says only to circulate kettle bitumen so it heats evenly. Key not book-backed.",
+  "claim": "The key 'Wood stick' is wrong for Florida: Key says wood stick; no Florida book names a stirring tool. R157 p. 192 says only to circulate kettle bitumen so it heats evenly. Key not book-backed.",
+  "src": "Key says wood stick; no Florida book names a stirring tool. R157 p. 192 says only to circulate kettle bitumen so it heats evenly. Key not book-backed."
+ },
+ {
+  "ref": "r1-r1-taker-03-38",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Burdened wage = base + base × (payroll tax + comp + GL %) + hourly benefits. $30 × 1.25 + $4 = $41.50 per hour.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-62-11",
+  "kind": "fix",
+  "ch": "16",
+  "claim": "Collar ties or ridge straps resisting wind uplift go in the upper third of the attic.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-taker-57-37",
+  "kind": "dispute",
+  "question": "Which roof type has four sloping sides?",
+  "key": "Mansard roof",
+  "florida_rule": "Four sloping sides is a hip roof; a mansard has two slopes on each side. Terminology, no FBC section.",
+  "claim": "The key 'Mansard roof' is wrong for Florida: Four sloping sides is a hip roof; a mansard has two slopes on each side. Terminology, no FBC section.",
+  "src": "Four sloping sides is a hip roof; a mansard has two slopes on each side. Terminology, no FBC section."
+ },
+ {
+  "ref": "r1-r1-taker-17-04",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "A roof curb is a raised frame that supports rooftop equipment such as HVAC units above the membrane.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-20-39",
+  "kind": "offscope",
+  "question": "Penalty for unlicensed contracting under F.S. 489",
+  "key": "A first-degree misdemeanor (up to $1,000 fine and/or 1 year in jail); repeat offense",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-54-56",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Use ladders on stable, level surfaces unless secured against slipping or fitted with slip-resistant feet.",
+  "src": "1926.1053(b)(6)"
+ },
+ {
+  "ref": "r1-taker-10-13",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Multi-employer policy: creating, exposing, correcting and controlling employers can each be cited.",
+  "src": "OSHA CPL 02-00-124"
+ },
+ {
+  "ref": "r1-taker-57-21",
+  "kind": "fix",
+  "ch": 15,
+  "claim": "A gusset plate joins truss chord and web members at a joint.",
+  "src": "key: proprofs"
+ },
+ {
+  "ref": "r1-r1-taker-42-06",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Polysulfide sealant: polymer linked by sulfur; movement under 12.5%, poor recovery, often needs primer, good for submerged joints, high VOC.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-taker-62-02",
+  "kind": "fix",
+  "ch": "16",
+  "claim": "Rafter ties spaced at most 4 ft o.c.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-50-42",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Heavy designer shingles at about 450 lb per square take 4 or 5 bundles per square, versus 3 for standard.",
+  "src": "key: open-exam-prep.com material-takeoffs"
+ },
+ {
+  "ref": "r1-taker-14-20",
+  "kind": "offscope",
+  "question": "Which type of underlayment is required in valleys and along eaves in areas prone to",
+  "key": "Self-adhering polymer-modified bitumen membrane",
+  "offscope_source": "California Building Code",
+  "claim": "Off-scope: comes from California Building Code",
+  "src": "California Building Code"
+ },
+ {
+  "ref": "r1-r1-taker-29-14",
+  "kind": "fix",
+  "ch": 7,
+  "claim": "SBS means styrene-butadiene-styrene, a rubber modifier; sheets follow ASTM D6162 to D6164.",
+  "src": "key: open-exam-prep.com AL"
+ },
+ {
+  "ref": "r1-r1-taker-11-32",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "High-visibility vests are worn where workers face moving vehicles and equipment, such as flaggers and road work.",
+  "src": "1926.201(a)"
+ },
+ {
+  "ref": "r1-r1-taker-52-29",
+  "kind": "offscope",
+  "question": "Minimum headlap for field tiles and bird stop weep hole design?",
+  "key": "3 in headlap; bird stops with min 1/4 in weep holes",
+  "offscope_source": "CBC 1507.3.7, TRI/WSRCA (California)",
+  "claim": "Off-scope: comes from CBC 1507.3.7, TRI/WSRCA (California)",
+  "src": "CBC 1507.3.7, TRI/WSRCA (California)"
+ },
+ {
+  "ref": "r1-taker-13-34",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Shipped chemical labels need six items: product identifier, signal word, hazard statements, precautionary statements, supplier identity, pictograms.",
+  "src": "1910.1200(f)(1)"
+ },
+ {
+  "ref": "r1-taker-62-04",
+  "kind": "fix",
+  "ch": "16",
+  "claim": "Header to trimmed joist bearing at a roof opening with a single header: max 4 ft.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-r1-taker-12-38",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Crane or excavator swing radius: mark the hazard area with control lines, warning lines, railings or barriers and train workers to recognize it.",
+  "src": "1926.1424(a)(2)"
+ },
+ {
+  "ref": "r1-r1-taker-46-01",
+  "kind": "offscope",
+  "question": "NC dollar threshold above which a roofing license is required",
+  "key": "$30,000",
+  "offscope_source": "NC licensing rule",
+  "claim": "Off-scope: comes from NC licensing rule",
+  "src": "NC licensing rule"
+ },
+ {
+  "ref": "r1-r1-taker-58-22",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "OSHA Focus Four training puts struck-by at about 10 percent of construction deaths, behind falls.",
+  "src": "key: wayground"
+ },
+ {
+  "ref": "r1-taker-62-34",
+  "kind": "fix",
+  "ch": "2",
+  "claim": "Solarium glass roofs usually leak where the house wall meets the glass roof.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-taker-10-34",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Place crane so outriggers do not load excavation walls; competent person checks soil and loads.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-04-56",
+  "kind": "offscope",
+  "question": "Mitre cut angle at the joint of a two-piece 90-degree round elbow?",
+  "key": "B: 45 degrees",
+  "offscope_source": "Red Seal sheet metal pattern development (Canada), not in the 11 books",
+  "claim": "Off-scope: comes from Red Seal sheet metal pattern development (Canada), not in the 11 books",
+  "src": "Red Seal sheet metal pattern development (Canada), not in the 11 books"
+ },
+ {
+  "ref": "r1-r1-taker-54-55",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A state plan must be at least as effective as federal OSHA; the key says workers do not choose between federal and state fall rules.",
+  "src": "key: osha.gov SH-23536"
+ },
+ {
+  "ref": "r1-taker-62-22",
+  "kind": "fix",
+  "ch": "16",
+  "claim": "Wood I-joist capacities are set and monitored under ASTM D5055.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-taker-10-40",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Before demolishing an old building, survey for asbestos, lead paint, PCBs, mercury and other hazards.",
+  "src": "1926.850(a)"
+ },
+ {
+  "ref": "r1-r1-taker-16-059",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "Kettle asphalt may reach about 500 F maximum, never at or above its flash point; stay 25 F below it.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-31-06",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Steep-slope roofs shed water by gravity and overlapping laps; underlayment is the secondary barrier beneath the covering.",
+  "src": "FBC 1507.1; key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-61-31",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "A wood deck over a roof protects from sun and mechanical damage but not condensation, and makes inspection and repair harder.",
+  "src": "key: Brainscape Roofing"
+ },
+ {
+  "ref": "r1-r1-taker-28-47",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Markup is a percent added to cost; margin is profit as a percent of the selling price.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-taker-30-22",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Key says roof walkway minimum 20 in wide; not verified in 1926. Scaffold platforms are 18 in min.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-53-02",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "Margin is a share of the selling price: price = cost / (1 - margin). 30% margin on $14,000 cost gives $20,000. Markup is a share of cost.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-taker-10-44",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Cumulative trauma disorders build from repeated stress: carpal tunnel, tendinitis, rotator cuff injuries.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-25-20",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "A loose-fill coverage chart gives bags and settled thickness for a target R-value and area.",
+  "src": "key: open-exam-prep.com"
+ }
+]

@@ -1,0 +1,380 @@
+[
+ {
+  "ref": "r1-r1-taker-01-05",
+  "kind": "offscope",
+  "question": "Which is NOT a cause of production-efficiency delay?",
+  "key": "financial incentives",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-01-15",
+  "kind": "offscope",
+  "question": "Who initiates safety programs?",
+  "key": "employer",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-01-27",
+  "kind": "offscope",
+  "question": "What is required to file a construction claim of lien?",
+  "key": "recorded with clerk of court",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-01-41",
+  "kind": "offscope",
+  "question": "How is accounts receivable classified?",
+  "key": "assets",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-03-01",
+  "kind": "offscope",
+  "question": "Which Florida agency licenses certified roofing contractors?",
+  "key": "Department of Business and Professional Regulation (DBPR) through the Construction Industry Licensing Board (CILB)",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-04-03",
+  "kind": "offscope",
+  "question": "Years of experience needed for Arizona CR-42 roofing license?",
+  "key": "C: 4 years",
+  "offscope_source": "Arizona ROC licensing rule",
+  "claim": "Off-scope: comes from Arizona ROC licensing rule",
+  "src": "Arizona ROC licensing rule"
+ },
+ {
+  "ref": "r1-r1-taker-04-36",
+  "kind": "offscope",
+  "question": "Louisiana roof deck attachment requirement in high-wind areas?",
+  "key": "B: 8d ring-shank nails at 6 inches on center at edges and 6 inches in the field",
+  "offscope_source": "Louisiana State Uniform Construction Code",
+  "claim": "Off-scope: comes from Louisiana State Uniform Construction Code",
+  "src": "Louisiana State Uniform Construction Code"
+ },
+ {
+  "ref": "r1-r1-taker-04-53",
+  "kind": "offscope",
+  "question": "What does a dimension reading 450 with a duct symbol indicate?",
+  "key": "B: A duct dimension (e.g., 450 mm) for that side",
+  "offscope_source": "Red Seal sheet metal pattern development (Canada), not in the 11 books",
+  "claim": "Off-scope: comes from Red Seal sheet metal pattern development (Canada), not in the 11 books",
+  "src": "Red Seal sheet metal pattern development (Canada), not in the 11 books"
+ },
+ {
+  "ref": "r1-r1-taker-05-11",
+  "kind": "offscope",
+  "question": "Spearin doctrine: owner-provided defective specs create what right for the contractor?",
+  "key": "An implied warranty of owner-provided design specifications",
+  "offscope_source": "FL business and law exam, not trade (Spearin doctrine)",
+  "claim": "Off-scope: comes from FL business and law exam, not trade (Spearin doctrine)",
+  "src": "FL business and law exam, not trade (Spearin doctrine)"
+ },
+ {
+  "ref": "r1-taker-07-41",
+  "kind": "offscope",
+  "question": "What is the minimum thickness of OSB decking required by NRCA and IRC for steep-slope asphalt shingle applications?",
+  "key": "7/16-inch span-rated OSB",
+  "offscope_source": "IRC R905 deck table (question names IRC)",
+  "claim": "Off-scope: comes from IRC R905 deck table (question names IRC)",
+  "src": "IRC R905 deck table (question names IRC)"
+ },
+ {
+  "ref": "r1-r1-taker-16-098",
+  "kind": "offscope",
+  "question": "What is the recommended minimum attic ventilation ratio according to the International Building Code?",
+  "key": "1:150 (1 sq ft of vent per 150 sq ft of attic space)",
+  "offscope_source": "IBC (question cites IBC)",
+  "claim": "Off-scope: comes from IBC (question cites IBC)",
+  "src": "IBC (question cites IBC)"
+ },
+ {
+  "ref": "r1-r1-taker-20-05",
+  "kind": "offscope",
+  "question": "IRC 2021 R905.1.2 ice barrier extension inside exterior wall line",
+  "key": "24 inches",
+  "offscope_source": "IRC R905.1.2",
+  "claim": "Off-scope: comes from IRC R905.1.2",
+  "src": "IRC R905.1.2"
+ },
+ {
+  "ref": "r1-r1-taker-20-24",
+  "kind": "offscope",
+  "question": "Certified versus registered roofing contractor in Florida",
+  "key": "Certified contractors hold a statewide license; Registered contractors hold a local license",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-21-44",
+  "kind": "offscope",
+  "question": "Minimum plywood sheathing thickness on 24 inch trusses?",
+  "key": "1/2 inch",
+  "offscope_source": "MN Residential Code 2020",
+  "claim": "Off-scope: comes from MN Residential Code 2020",
+  "src": "MN Residential Code 2020"
+ },
+ {
+  "ref": "r1-taker-23-31",
+  "kind": "offscope",
+  "question": "Best hot-weather measure to limit evaporation and plastic shrinkage cracking?",
+  "key": "Use evaporation retarders, fog spraying, and windbreaks to limit surface moisture loss",
+  "offscope_source": "ACI concrete practice",
+  "claim": "Off-scope: comes from ACI concrete practice",
+  "src": "ACI concrete practice"
+ },
+ {
+  "ref": "r1-taker-23-46",
+  "kind": "offscope",
+  "question": "IRC maximum stair riser height?",
+  "key": "7-3/4 inches",
+  "offscope_source": "IRC R318",
+  "claim": "Off-scope: comes from IRC R318",
+  "src": "IRC R318"
+ },
+ {
+  "ref": "r1-taker-25-25",
+  "kind": "offscope",
+  "question": "Which federal rule governs lead-paint renovation work?",
+  "key": "EPA Renovation, Repair and Painting (RRP) Rule",
+  "offscope_source": "EPA RRP rule 40 CFR 745, federal not trade",
+  "claim": "Off-scope: comes from EPA RRP rule 40 CFR 745, federal not trade",
+  "src": "EPA RRP rule 40 CFR 745, federal not trade"
+ },
+ {
+  "ref": "r1-r1-taker-27-05",
+  "kind": "offscope",
+  "question": "Insulation with high compressive strength for hangers and hot steam",
+  "key": "C: Calcium silicate pipe and block insulation",
+  "offscope_source": "Mississippi insulation contractor exam (NIA mechanical pipe insulation)",
+  "claim": "Off-scope: comes from Mississippi insulation contractor exam (NIA mechanical pipe insulation)",
+  "src": "Mississippi insulation contractor exam (NIA mechanical pipe insulation)"
+ },
+ {
+  "ref": "r1-r1-taker-27-18",
+  "kind": "offscope",
+  "question": "Correct support detail at chilled-water pipe hanger",
+  "key": "B: A high-compressive insulation insert or manufactured thermal...",
+  "offscope_source": "Mississippi insulation contractor exam (NIA mechanical pipe insulation)",
+  "claim": "Off-scope: comes from Mississippi insulation contractor exam (NIA mechanical pipe insulation)",
+  "src": "Mississippi insulation contractor exam (NIA mechanical pipe insulation)"
+ },
+ {
+  "ref": "r1-r1-taker-29-01",
+  "kind": "offscope",
+  "question": "Minimum commercial project value needing an Alabama contractor license?",
+  "key": "$100,000",
+  "offscope_source": "Alabama contractor licensing rule",
+  "claim": "Off-scope: comes from Alabama contractor licensing rule",
+  "src": "Alabama contractor licensing rule"
+ },
+ {
+  "ref": "r1-r1-taker-29-29",
+  "kind": "offscope",
+  "question": "Roof deck nail requirement in high-wind areas?",
+  "key": "8d ring-shank nails at 6 inches on center at edges and 6 inches in the",
+  "offscope_source": "Louisiana code deck attachment",
+  "claim": "Off-scope: comes from Louisiana code deck attachment",
+  "src": "Louisiana code deck attachment"
+ },
+ {
+  "ref": "r1-taker-30-35",
+  "kind": "offscope",
+  "question": "Underlayment required in ice-damming areas, and how far up the roof?",
+  "key": "Self-adhering polymer-modified bitumen membrane (ice and water shield) from the eave edge to at least 24 inches inside the exterior wall",
+  "offscope_source": "Michigan Residential Code / IRC R905.1.2",
+  "claim": "Off-scope: comes from Michigan Residential Code / IRC R905.1.2",
+  "src": "Michigan Residential Code / IRC R905.1.2"
+ },
+ {
+  "ref": "r1-taker-34-01",
+  "kind": "offscope",
+  "question": "What protection does galvanizing give steel?",
+  "key": "A metallurgically bonded zinc coating that offers barrier and sacrificial protection",
+  "offscope_source": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "claim": "Off-scope: comes from SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "src": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books"
+ },
+ {
+  "ref": "r1-taker-34-18",
+  "kind": "offscope",
+  "question": "Staining allowed per unit area under near-white blast (SP 10)?",
+  "key": "5%",
+  "offscope_source": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "claim": "Off-scope: comes from SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "src": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books"
+ },
+ {
+  "ref": "r1-taker-34-31",
+  "kind": "offscope",
+  "question": "What can soluble salts left on steel cause?",
+  "key": "Osmotic blistering and premature coating failure, especially in immersion or humid service",
+  "offscope_source": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "claim": "Off-scope: comes from SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books",
+  "src": "SSPC/NACE/ICRI/ASTM industrial coating standard, not in the 11 DBPR books"
+ },
+ {
+  "ref": "r1-r1-taker-47-08",
+  "kind": "offscope",
+  "question": "IECC minimum insulation thickness for hot water pipes above 105°F?",
+  "key": "1.0 inch",
+  "offscope_source": "IECC pipe insulation",
+  "claim": "Off-scope: comes from IECC pipe insulation",
+  "src": "IECC pipe insulation"
+ },
+ {
+  "ref": "r1-r1-taker-47-30",
+  "kind": "offscope",
+  "question": "Average velocity of 2,400 CFM in a 24 by 12 inch duct?",
+  "key": "1,200 FPM",
+  "offscope_source": "SMACNA HVAC duct standards/IMC, not R95 (not in the 11 books)",
+  "claim": "Off-scope: comes from SMACNA HVAC duct standards/IMC, not R95 (not in the 11 books)",
+  "src": "SMACNA HVAC duct standards/IMC, not R95 (not in the 11 books)"
+ },
+ {
+  "ref": "r1-r1-taker-47-60",
+  "kind": "offscope",
+  "question": "IRC R905.2.7 underlayment for shingles on 2:12 to 4:12?",
+  "key": "Double layer applied with a 19-inch lap of each sheet",
+  "offscope_source": "IRC R905.2.7",
+  "claim": "Off-scope: comes from IRC R905.2.7",
+  "src": "IRC R905.2.7"
+ },
+ {
+  "ref": "r1-r1-taker-48-29",
+  "kind": "offscope",
+  "question": "What are pro forma financial statements?",
+  "key": "Projected financial statements based on forecasted assumptions",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-48-54",
+  "kind": "offscope",
+  "question": "Accepted tolerance on transverse joint lengths in galvanized duct?",
+  "key": "Plus or minus 1/16 inch",
+  "offscope_source": "HVAC duct work (SMACNA HVAC Duct Construction Standards), not one of the 11 books",
+  "claim": "Off-scope: comes from HVAC duct work (SMACNA HVAC Duct Construction Standards), not one of the 11 books",
+  "src": "HVAC duct work (SMACNA HVAC Duct Construction Standards), not one of the 11 books"
+ },
+ {
+  "ref": "r1-taker-49-22",
+  "kind": "offscope",
+  "question": "Velocity in 24x12 inch duct carrying 2,400 CFM?",
+  "key": "C",
+  "offscope_source": "HVAC duct design (SMACNA HVAC standards), not roofing trade",
+  "claim": "Off-scope: comes from HVAC duct design (SMACNA HVAC standards), not roofing trade",
+  "src": "HVAC duct design (SMACNA HVAC standards), not roofing trade"
+ },
+ {
+  "ref": "r1-taker-49-32",
+  "kind": "offscope",
+  "question": "SMACNA recommended maximum duct aspect ratio?",
+  "key": "D",
+  "offscope_source": "HVAC duct design (SMACNA HVAC standards), not roofing trade",
+  "claim": "Off-scope: comes from HVAC duct design (SMACNA HVAC standards), not roofing trade",
+  "src": "HVAC duct design (SMACNA HVAC standards), not roofing trade"
+ },
+ {
+  "ref": "r1-taker-49-42",
+  "kind": "offscope",
+  "question": "Reference allowed into the open-book Nevada CMS exam?",
+  "key": "B",
+  "offscope_source": "Nevada law and licensing (NRS/NAC 624, PSI Nevada)",
+  "claim": "Off-scope: comes from Nevada law and licensing (NRS/NAC 624, PSI Nevada)",
+  "src": "Nevada law and licensing (NRS/NAC 624, PSI Nevada)"
+ },
+ {
+  "ref": "r1-taker-49-52",
+  "kind": "offscope",
+  "question": "Effect of owner-builder listing house for sale after eight months?",
+  "key": "B",
+  "offscope_source": "Nevada law and licensing (NRS/NAC 624, PSI Nevada)",
+  "claim": "Off-scope: comes from Nevada law and licensing (NRS/NAC 624, PSI Nevada)",
+  "src": "Nevada law and licensing (NRS/NAC 624, PSI Nevada)"
+ },
+ {
+  "ref": "r1-r1-taker-50-24",
+  "kind": "offscope",
+  "question": "Under California rules, residential roofing 0:12 to 7:12 requires fall protection at what height?",
+  "key": "D",
+  "offscope_source": "Cal/OSHA 1731",
+  "claim": "Off-scope: comes from Cal/OSHA 1731",
+  "src": "Cal/OSHA 1731"
+ },
+ {
+  "ref": "r1-r1-taker-51-03",
+  "kind": "offscope",
+  "question": "After a public bid opening, how must a contractor seek relief for a clerical bid mistake?",
+  "key": "Give the public entity written notice within five working days after the bid opening specifying in detail how the mistake ...",
+  "offscope_source": "California public bid relief (PCC 5103); FL business and law exam, not trade",
+  "claim": "Off-scope: comes from California public bid relief (PCC 5103); FL business and law exam, not trade",
+  "src": "California public bid relief (PCC 5103); FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-r1-taker-51-33",
+  "kind": "offscope",
+  "question": "What minimum clearance from high-voltage lines applies to roofers, ladders and tools?",
+  "key": "10 feet",
+  "offscope_source": "Cal/OSHA Title 8 CCR 2946",
+  "claim": "Off-scope: comes from Cal/OSHA Title 8 CCR 2946",
+  "src": "Cal/OSHA Title 8 CCR 2946"
+ },
+ {
+  "ref": "r1-r1-taker-53-57",
+  "kind": "offscope",
+  "question": "Hourly roofer at $24 works 46 hours: gross pay under overtime rules?",
+  "key": "$1,176",
+  "offscope_source": "FL business and law exam, not trade (labor law overtime)",
+  "claim": "Off-scope: comes from FL business and law exam, not trade (labor law overtime)",
+  "src": "FL business and law exam, not trade (labor law overtime)"
+ },
+ {
+  "ref": "r1-r1-taker-60-39",
+  "kind": "offscope",
+  "question": "How far inside the wall line should an ice dam membrane reach?",
+  "key": "24 in",
+  "offscope_source": "IRC R905.1.2 ice barrier (FBC 1507.2.8.2 is reserved)",
+  "claim": "Off-scope: comes from IRC R905.1.2 ice barrier (FBC 1507.2.8.2 is reserved)",
+  "src": "IRC R905.1.2 ice barrier (FBC 1507.2.8.2 is reserved)"
+ },
+ {
+  "ref": "r1-r1-taker-63-29",
+  "kind": "offscope",
+  "question": "Drip edge at shingle eaves and gables: overlap needed between pieces?",
+  "key": "2 in",
+  "offscope_source": "IRC R905.2.8.5",
+  "claim": "Off-scope: comes from IRC R905.2.8.5",
+  "src": "IRC R905.2.8.5"
+ },
+ {
+  "ref": "r1-r1-taker-63-44",
+  "kind": "offscope",
+  "question": "Exterior wall paper lap: minimum horizontal and vertical?",
+  "key": "2 in and 6 in",
+  "offscope_source": "IRC R703.2",
+  "claim": "Off-scope: comes from IRC R703.2",
+  "src": "IRC R703.2"
+ },
+ {
+  "ref": "r1-r1-taker-64-40",
+  "kind": "offscope",
+  "question": "Max eave projection of a detached garage within 2 ft of a lot line?",
+  "key": "a) 4 in",
+  "offscope_source": "IRC R302.1",
+  "claim": "Off-scope: comes from IRC R302.1",
+  "src": "IRC R302.1"
+ }
+]

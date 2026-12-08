@@ -1,0 +1,134 @@
+[
+ {
+  "url": "https://www.studystack.com/flashcard-1029017",
+  "title": "StudyStack 3E351B3 (built-up and single-ply roofing, Air Force CDC 401 items)",
+  "type": "flashcards",
+  "est_count": 124,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "BUR",
+   "single-ply",
+   "roof decks",
+   "copper seams",
+   "felts and bitumen",
+   "coal tar pitch"
+  ],
+  "notes": "Question/answer table is in the page HTML, no login. Page is a military deck, so some cards are not roofing. Filter to roofing cards. Not in sources_master or known_sources4."
+ },
+ {
+  "url": "https://www.studystack.com/flashcard-3310939",
+  "title": "StudyStack Chapter 19 (roof design terms)",
+  "type": "flashcards",
+  "est_count": 23,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "cornice",
+   "gable",
+   "flashing",
+   "sheathing",
+   "roof terms"
+  ],
+  "notes": "Term/definition pairs in page JSON-LD. Terminology only, good for vocabulary checks. Unused."
+ },
+ {
+  "url": "https://www.studystack.com/flashcard-2064582",
+  "title": "StudyStack Trade4 (felt rolls, insulation R-value)",
+  "type": "flashcards",
+  "est_count": 29,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "felt roll math",
+   "insulation R-value",
+   "energy"
+  ],
+  "notes": "Question/answer table in HTML. Mixed trade content. Only the felt-roll math card is roofing. Unused."
+ },
+ {
+  "url": "https://www.studystack.com/flashcard-3217459",
+  "title": "StudyStack Roofing abbreviation (rafter layout)",
+  "type": "flashcards",
+  "est_count": 14,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "rafter layout abbreviations"
+  ],
+  "notes": "Carpentry rafter terms (TL, PC, SC). Little exam value. Unused."
+ },
+ {
+  "url": "https://www.cram.com/flashcards/roofing-12247085",
+  "title": "Cram roofing deck (flashing, shingle pitch, low-slope life)",
+  "type": "flashcards",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "flashing",
+   "shingles",
+   "low-slope"
+  ],
+  "notes": "Cram is retiring. Every cram.com URL returns 301 to a cram-support.zendesk.com notice, and that host is refused by the proxy. Same for chapter-16-roofing-bldg-construction-263011, roofing-14579647 and final-exam-545001. Cram is not usable."
+ },
+ {
+  "url": "https://quizlet.com/320868558/florida-building-code-good-flash-cards/",
+  "title": "Quizlet Florida Building Code (Good)",
+  "type": "flashcards",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "FBC",
+   "metal flashing thickness",
+   "scuppers"
+  ],
+  "notes": "Quizlet returns a captcha challenge (HTTP 403). Not bypassed."
+ },
+ {
+  "url": "https://quizlet.com/468916178/florida-building-code-building-flash-cards/",
+  "title": "Quizlet Florida Building Code - Building",
+  "type": "flashcards",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "FBC Building"
+  ],
+  "notes": "Captcha wall. Needs musab if he can open it in his own browser."
+ },
+ {
+  "url": "https://quizlet.com/37151488/metal-roofing-flash-cards/",
+  "title": "Quizlet Metal Roofing",
+  "type": "flashcards",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "metal roofing materials"
+  ],
+  "notes": "Captcha wall."
+ },
+ {
+  "url": "https://quizlet.com/601036734/roofing-flash-cards/",
+  "title": "Quizlet Roofing (601036734)",
+  "type": "flashcards",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roofing terms"
+  ],
+  "notes": "Captcha wall. Other roofing sets seen in search, all blocked the same way: 681710201, 19022216, 359419693, 561794356, 564369005 (Roofing Practice Exam 1), 1111768378 (Florida contractor exam questions), 897305205 (C39 roofing)."
+ }
+]

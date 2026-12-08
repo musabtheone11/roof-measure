@@ -1,0 +1,516 @@
+[
+ {
+  "n": 1,
+  "q": "Max span, 2x8 Hem-fir #1 rafter, 24 in o.c., 50 psf snow, ties at top plate",
+  "choices": [
+   "9'9\"",
+   "10'6\"",
+   "11'6\"",
+   "11'10\""
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Maximum allowed spacing of rafter ties",
+  "choices": [
+   "16 in",
+   "4 ft",
+   "5 ft",
+   "8 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Rafter span is measured along the horizontal projection (true or false)",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.29,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Max distance from header to trimmed joist bearing at roof opening, single header",
+  "choices": [
+   "3 ft",
+   "4 ft",
+   "6 ft",
+   "12 ft"
+  ],
+  "seen_ratio": 0.411,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Ledger strip size for joists framed into side of wood girder",
+  "choices": [
+   "1x3",
+   "2x2",
+   "2x3",
+   "2x4"
+  ],
+  "seen_ratio": 0.373,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Minimum bearing at ceiling joist ends on wood and on metal",
+  "choices": [
+   "1 1/2 in wood, 1 1/2 in metal",
+   "1 1/2 in wood, 3 in metal",
+   "3 in wood, 1 1/2 in metal",
+   "3 in wood, 3 in metal"
+  ],
+  "seen_ratio": 0.852,
+  "seen": true
+ },
+ {
+  "n": 7,
+  "q": "Max span, 2x6 SPF #2 ceiling joists, 24 in o.c., attic without storage",
+  "choices": [
+   "11'2\"",
+   "14'5\"",
+   "14'9\"",
+   "15'11\""
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Minimum ceiling joist lap length unless butted and toenailed",
+  "choices": [
+   "1 1/2 in",
+   "3 in",
+   "4 in",
+   "6 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Notch location limit and depth limit in solid sawn ceiling joists",
+  "choices": [
+   "1/4 span, 1/6 depth",
+   "1/4 span, 1/3 depth",
+   "1/3 span, 1/6 depth",
+   "1/3 span, 1/3 depth"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Collar ties are minimum 1x4 nominal, spaced max 4 ft o.c. (true or false)",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Collar ties or ridge straps resisting wind uplift go in upper third of attic (true or false)",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Collar ties on every other rafter where rafters are 24 in o.c. (true or false)",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Cause of top plate sagging on a knee wall",
+  "choices": [
+   "Single plate, studs not aligned with rafters",
+   "Double plate, studs not aligned with rafters",
+   "Single plate, studs aligned with rafters",
+   "Single plate, studs not aligned with ridge"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Knee walls are also called dwarf walls, struts or strongbacks (true or false)",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Difference between a knee wall and a purlin",
+  "choices": [
+   "Both top support; knee walls carry loads down",
+   "Both midpoint support; knee walls carry loads up",
+   "Both bottom support; knee walls carry loads down",
+   "Both midpoint support; knee walls carry loads down, purlins are beams under rafters"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Max unbraced length of purlin braces and max brace spacing o.c.",
+  "choices": [
+   "8 ft, 4 ft",
+   "8 ft, 6 ft",
+   "12 ft, 4 ft",
+   "12 ft, 6 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Purlins sized no smaller than the rafters they support (true or false)",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.422,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Purlin braces at a slope no less than 90 degrees from horizontal (true or false)",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.12,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Which is NOT an advantage of truss systems",
+  "choices": [
+   "Uniform construction",
+   "Less expensive to build",
+   "Wide spans",
+   "Lots of attic storage"
+  ],
+  "seen_ratio": 0.78,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Cause of truss bottom chord separating from center supporting wall",
+  "choices": [
+   "Cupping",
+   "Doming",
+   "Horizontal twisting",
+   "Horizontal shearing"
+  ],
+  "seen_ratio": 0.341,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Truss members may not be cut, notched, drilled or spliced without registered designer approval (true or false)",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Wood I-joist capacities established and monitored per ASTM D5055 (true or false)",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "I-joist cuts, notches and holes prohibited unless manufacturer permits or designer approves (true or false)",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "How a ledger board supports joists",
+  "choices": [
+   "Near top of beam, joist rests on top",
+   "Near bottom, joist rests on bottom",
+   "Near bottom, beam rests on ledger",
+   "Near bottom, joist rests on top of ledger"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Max unsupported span for 15/32 in panels rated 32/16 as roof sheathing",
+  "choices": [
+   "16 in",
+   "24 in",
+   "28 in",
+   "32 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Minimum roof decking thickness for rafters at 16 in o.c.",
+  "choices": [
+   "3/8 in plywood",
+   "1/4 in plywood",
+   "1/2 in plywood",
+   "5/8 in plywood"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Spaced lumber sheathing allowed in Seismic Design Category D2 (true or false)",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.44,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Cold-formed steel members must be straight and free of defects (true or false)",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Sheet steel standards for cold-formed load-bearing framing",
+  "choices": [
+   "ASTM A653 Gr 33 and 50",
+   "ASTM A792 Gr 33 and 50A",
+   "ASTM A1003 Gr 33H and 50H",
+   "All of the above"
+  ],
+  "seen_ratio": 0.362,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Metallic coating required with the steel framing standard",
+  "choices": [
+   "Min G-60 per A653",
+   "Min AZ-50 per A792",
+   "Both A and B",
+   "None"
+  ],
+  "seen_ratio": 0.435,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Purpose of cutting the points on shingles in a valley",
+  "choices": [
+   "Stops water along bottom edges from valley sides",
+   "Stops water along top edges of shingles from valley sides",
+   "Stops water along top edges from valley ends",
+   "Stops condensation"
+  ],
+  "seen_ratio": 0.356,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Result of missing drip edge flashing",
+  "choices": [
+   "Rot in brick frieze",
+   "Rot in siding",
+   "Rot in fascia",
+   "Rot in frieze board"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "On expansive soil, roof drainage must discharge at least how far from foundation",
+  "choices": [
+   "3 ft",
+   "5 ft",
+   "6 ft",
+   "10 ft"
+  ],
+  "seen_ratio": 0.359,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Where solarium enclosures tend to leak",
+  "choices": [
+   "Double-glazed seals",
+   "Glass roof meets glass wall at eave",
+   "Glass roof meets gable top",
+   "Intersection of house wall and glass roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Most typical skylight problem",
+  "choices": [
+   "Rust",
+   "Lack of curb",
+   "Mechanical damage",
+   "Leakage"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Double-glazed skylight characteristics",
+  "choices": [
+   "Hermetically sealed",
+   "Vented",
+   "More leak resistant than single",
+   "Either A or B"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Where flashings are typically located",
+  "choices": [
+   "Valleys",
+   "Roof penetrations",
+   "Intersections with other materials",
+   "All of the above"
+  ],
+  "seen_ratio": 0.421,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Minimum gauge galvanized sheet metal for open valley flashing, asphalt shingles",
+  "choices": [
+   "22",
+   "26",
+   "28",
+   "30"
+  ],
+  "seen_ratio": 0.64,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Minimum cricket width on ridge side of chimney, asphalt shingle roof",
+  "choices": [
+   "30 in",
+   "32 in",
+   "36 in",
+   "42 in"
+  ],
+  "seen_ratio": 0.343,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Min air space between insulation and roof sheathing with eave vents",
+  "choices": [
+   "1/2 in",
+   "1 in",
+   "2 in",
+   "3 in"
+  ],
+  "seen_ratio": 0.803,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Min and max opening size of corrosion-resistant mesh over roof vents",
+  "choices": [
+   "1/16 by 1/4 in",
+   "1/8 by 3/8 in",
+   "1/4 by 3/8 in",
+   "1/4 by 1/3 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Ridge flashings can also act as",
+  "choices": [
+   "Venting systems",
+   "Rain gutters",
+   "Lightning protection",
+   "Structural braces"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Minimum rough opening for a required attic access",
+  "choices": [
+   "18 by 24 in",
+   "18 by 30 in",
+   "22 by 30 in",
+   "24 by 36 in"
+  ],
+  "seen_ratio": 0.419,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Attic area size above which an access opening is required (height 30 in or more)",
+  "choices": [
+   "30 sq ft",
+   "50 sq ft",
+   "100 sq ft",
+   "120 sq ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Attic height is measured from top of ceiling framing to underside of roof framing (true or false)",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

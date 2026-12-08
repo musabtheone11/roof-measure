@@ -1,0 +1,6 @@
+- blocked host: prometric.com
+- blocked host: goldcoastschools.com
+- blocked host: practicetestgeeks.com
+- examzify S3 florida-roofing sample PDF: HTTP 403
+- https://1examprep.com/products/florida-state-roofing-contractors-cram-course: Florida roofing practice, paid
+- https://rocketcert.com/books/florida-roofing-exam-prep-detail: Florida roofing prep, paid

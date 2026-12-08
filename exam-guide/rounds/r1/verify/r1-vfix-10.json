@@ -1,0 +1,326 @@
+[
+ {
+  "ref": "r1-taker-57-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 p.216; R161 notes",
+  "note": "Books say EPDM resists some acids and alkalis; no general damage rule found."
+ },
+ {
+  "ref": "r1-r1-taker-51-23",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1926.252(a)",
+  "note": "Federal OSHA 1926.252(a) has the same 20 ft enclosed chute rule; in scope."
+ },
+ {
+  "ref": "r1-r1-taker-54-20",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1153(d)(2)(ii)",
+  "note": "Performance option uses any mix of air monitoring or objective data; no before-work wording.",
+  "corrected_fact": "Silica performance option: assess each worker's 8-hour TWA using any combination of air monitoring data or objective data."
+ },
+ {
+  "ref": "r1-r1-taker-08-35",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R158 p.70",
+  "note": "Metallic coatings protect base steel and slow rapid oxidation."
+ },
+ {
+  "ref": "r1-r1-taker-51-30",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(d)(16)(iii),(iv)",
+  "note": "OSHA sets 6 ft free fall and 3.5 ft decel; height and margin are industry convention.",
+  "corrected_fact": "Fall clearance estimate: 6 ft free fall + 3.5 ft deceleration (OSHA) + about 6 ft worker + 3 ft margin = about 18.5 ft."
+ },
+ {
+  "ref": "r1-r1-taker-17-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157, R160 notes; source_index",
+  "note": "No book or code source found for the 80% figure."
+ },
+ {
+  "ref": "r1-r1-taker-55-11",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "osha-nsc tabs; R46 notes",
+  "note": "PV trip hazard list not found in OSHA construction regs or books."
+ },
+ {
+  "ref": "r1-taker-38-17",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 p.42; R160 p.64 A-type edge",
+  "note": "Gravel stop (A-type edge) holds back aggregate at BUR edges."
+ },
+ {
+  "ref": "r1-r1-taker-32-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.95(a)",
+  "note": "PPE required against mechanical irritants; fiberglass specifics are general knowledge."
+ },
+ {
+  "ref": "r1-taker-30-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.7; FBC tabs sheet",
+  "note": "FBC gives no single three-tab exposure; follow approval and maker."
+ },
+ {
+  "ref": "r1-r1-taker-15-37",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p.229 cold adhesive types",
+  "note": "Cold adhesives follow maker's instructions; thinning ban not explicitly found.",
+  "corrected_fact": "Cold-adhesive mod bit: follow the maker for coverage rate, open time and flash-off before setting the sheet."
+ },
+ {
+  "ref": "r1-r1-taker-35-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "All book notes in practice4/src",
+  "note": "EIFS classes not found in any of the 11 books or FBC roofing chapters."
+ },
+ {
+  "ref": "r1-taker-57-33",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p.214-218 tile profiles",
+  "note": "Pantile and Mission definitions not found; R159 shows S-tile category only."
+ },
+ {
+  "ref": "r1-r1-taker-17-28",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.4.2; R158 p.104",
+  "note": "FBC standing seam min 1/4:12; 1/2:12 is lapped with sealant and NRCA structural."
+ },
+ {
+  "ref": "r1-r1-taker-47-14",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R160 pp.269, 273-283 climate zones",
+  "note": "R160 includes the climate zone map and charts, so it is in scope."
+ },
+ {
+  "ref": "r1-r1-taker-21-52",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "RC&E Eq 10-1 (2, 3, 4 plies)",
+  "note": "RC&E covers 3 and 4 ply BUR exposures; 4 ply common."
+ },
+ {
+  "ref": "r1-taker-14-37",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 wood shingles and shakes section",
+  "note": "Shingles are sawn; shakes split or split-and-resawn with textured face."
+ },
+ {
+  "ref": "r1-r1-taker-17-24",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "ASTM C578 (FBC ref); R157 p.145",
+  "note": "XPS nominal R-5.0 per inch is the standard published value."
+ },
+ {
+  "ref": "r1-taker-10-15",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSH Act sec. 17",
+  "note": "Sec. 17 penalties: willful, repeated, serious, not serious, failure to correct."
+ },
+ {
+  "ref": "r1-r1-taker-54-05",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1153 preamble",
+  "note": "Silica causes silicosis; raises lung cancer and kidney disease risk."
+ },
+ {
+  "ref": "r1-taker-38-21",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "SMACNA 8.22 equipment support flashing",
+  "note": "Pitch pan sized 2 in larger than support; no fixed 4x4 size.",
+  "corrected_fact": "SMACNA 8.22: a pitch pan is 2 in larger than the support it flashes; size follows the penetration."
+ },
+ {
+  "ref": "r1-taker-14-52",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 notes; nrca membrane tabs",
+  "note": "No book gives TPO weld temperatures; follow manufacturer."
+ },
+ {
+  "ref": "r1-r1-taker-41-26",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart P App. A(b) Type A",
+  "note": "Matches; layers dipping into excavation at 4H:1V or greater.",
+  "corrected_fact": "No soil is Type A if fissured, vibrated, previously disturbed, or layered dipping in at 4H:1V or greater."
+ },
+ {
+  "ref": "r1-r1-taker-08-18",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R161 p.12 pre-bid conference",
+  "note": "Pre-bid conference before award, lets bidders review specs and ask questions."
+ },
+ {
+  "ref": "r1-taker-30-32",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.150(c)(1)(vi); R46 notes",
+  "note": "OSHA: 10B within 50 ft; 25 ft is fire code, not the books."
+ },
+ {
+  "ref": "r1-r1-taker-42-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "All book notes in practice4/src",
+  "note": "STP sealant properties not found in any book."
+ },
+ {
+  "ref": "r1-taker-61-04",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.9.3; R159 p.63",
+  "note": "45 degree bend not in books; FBC gives 1/2 in below sheathing, 2 in back."
+ },
+ {
+  "ref": "r1-r1-taker-08-10",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.404(b)(1)(iii)(E),(G)",
+  "note": "Tests before first use and every 3 months; colors not set by OSHA.",
+  "corrected_fact": "Assured grounding: test before first use, after repair or damage, every 3 months; record by logs or color coding."
+ },
+ {
+  "ref": "r1-r1-taker-01-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 and RC&E notes",
+  "note": "Transport speed percentage not found in any of the 11 books."
+ },
+ {
+  "ref": "r1-taker-10-04",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "OSHA regs; R46 notes",
+  "note": "Ergonomics of overhead work not found in OSHA construction regs or books."
+ },
+ {
+  "ref": "r1-r1-taker-48-51",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 index; smacna-USE-THIS sheet",
+  "note": "R95 is architectural sheet metal; HVAC duct fabrication not covered."
+ },
+ {
+  "ref": "r1-r1-taker-26-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.755(b)(1)",
+  "note": "Needs approval of the project structural engineer of record."
+ },
+ {
+  "ref": "r1-r1-taker-22-10",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p.58-59; FBC 1507.2.7",
+  "note": "Nail zone is per maker; three-tab about 5/8 in above cutouts.",
+  "corrected_fact": "Nail in the maker's nailing zone; three-tab nails about 5/8 in above the cutouts (R159 p.58)."
+ },
+ {
+  "ref": "r1-r1-taker-29-39",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1607.1 roofs ordinary",
+  "note": "Ordinary flat, pitched, curved roofs 20 psf; trusses 30 psf in 2319."
+ },
+ {
+  "ref": "r1-taker-10-25",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1403, 1926.1404(a)",
+  "note": "Manufacturer or employer procedures; A/D director is competent and qualified.",
+  "corrected_fact": "Crane assembly/disassembly: follow manufacturer or qualifying employer procedures, directed by a competent and qualified A/D director."
+ },
+ {
+  "ref": "r1-r1-taker-36-31",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "FBC Table 1507 slopes; R200 notes",
+  "note": "Key right: BUR, mod bit and single-ply need 1/4:12 in FBC."
+ },
+ {
+  "ref": "r1-taker-25-16",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "All book notes in practice4/src",
+  "note": "Foundation insulation not found in the books; off topic for roofing."
+ },
+ {
+  "ref": "r1-r1-taker-35-13",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "ASTM C1289; guide LTTR note",
+  "note": "LTTR is a 15-year time-weighted aged value, not five years."
+ },
+ {
+  "ref": "r1-r1-taker-42-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "All book notes in practice4/src",
+  "note": "Silicone sealant property list not found in any book."
+ },
+ {
+  "ref": "r1-taker-62-45",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC/IBC 1209.2 attic access",
+  "note": "Headroom measured from top of ceiling framing to underside of roof framing."
+ },
+ {
+  "ref": "r1-taker-61-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 flashing figures; source_index",
+  "note": "Dormer valley rule not found in book notes."
+ },
+ {
+  "ref": "r1-r1-taker-55-41",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(d)(16)(ii)-(iv)",
+  "note": "Harness 1,800 lb, 6 ft free fall, 3.5 ft deceleration."
+ },
+ {
+  "ref": "r1-r1-taker-58-09",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.417(a)-(c)",
+  "note": "1926.417 requires tags and rendering inoperative; lock removal rule is 1910.147.",
+  "corrected_fact": "1926.417: tag controls and deenergized circuits at all points of energizing and render them inoperative."
+ },
+ {
+  "ref": "r1-r1-taker-42-24",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "Sealant joint physics; R160 movement",
+  "note": "Joints narrow in heat so sealant compresses; key reversed."
+ },
+ {
+  "ref": "r1-r1-taker-04-07",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R160 intro low slope <=3:12; 1926.500(b)",
+  "note": "NRCA low slope at or under 3:12; OSHA steep roof over 4:12."
+ }
+]

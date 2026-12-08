@@ -1,0 +1,448 @@
+[
+ {
+  "n": 1,
+  "q": "Which serious disease does respirable crystalline silica cause?",
+  "choices": [
+   "Salmonella",
+   "Tombosis",
+   "Silicosis",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "How do you find out how much silica dust is in the air at a site?",
+  "choices": [
+   "Sample the air",
+   "Sample the blood",
+   "Sample the material",
+   "Sample the water"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What best shows respirable silica is too high under the OSHA rule?",
+  "choices": [
+   "Difficult breathing",
+   "Permissible exposure limit",
+   "Eye irritation",
+   "None of these"
+  ],
+  "seen_ratio": 0.328,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Silica PEL and action level, in µg/m3 for an 8-hour shift?",
+  "choices": [
+   "100 and 10",
+   "75 and 50",
+   "50 and 25",
+   "25 and 30"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "If Table 1 controls are fully used, must you still meet the PEL?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Wet-method manufacturer instructions to follow include which items?",
+  "choices": [
+   "Water flow rates",
+   "Water change frequency",
+   "Model-specific operating specs incl. electrical fault protection",
+   "All of the above"
+  ],
+  "seen_ratio": 0.358,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Silica vacuum filters must be HEPA, at least 99.97 percent efficient.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Which measures help silica vacuum dust collection work best?",
+  "choices": [
+   "Clear hose, no kinks",
+   "Regular filter cleaning",
+   "Keep airflow at peak",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Compressed air is a feasible housekeeping practice instead of dry sweeping for silica dust.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Table 1 respirator needs an assigned protection factor of at least what?",
+  "choices": [
+   "10 or 25",
+   "35 or 50",
+   "75 or 100",
+   "None"
+  ],
+  "seen_ratio": 0.331,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "When a silica task needs respirators, employees must do what?",
+  "choices": [
+   "Get a proper fit",
+   "Use same make, model, size as fit tested",
+   "No facial hair under the seal",
+   "All of the above"
+  ],
+  "seen_ratio": 0.333,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "If an employer skips Table 1 for silica, what must be used?",
+  "choices": [
+   "Hazard Communication Standard",
+   "Alternative exposure control approach",
+   "Start collecting objective data",
+   "None"
+  ],
+  "seen_ratio": 0.204,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "TWA silica of 40 µg/m3: does the standard apply?",
+  "choices": [
+   "No, below PEL 50",
+   "Yes, above AL 25",
+   "Yes, above AL 30",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "When is reassessment of silica exposure not required?",
+  "choices": [
+   "Task moved indoors to outdoors or lower-silica product, same process",
+   "Task moved outdoors to indoors or lower-silica product",
+   "Concentration below PEL",
+   "Always required"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Exposure above the PEL: written notice must describe corrective action being taken.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Under the silica hierarchy of controls, when may respirators be used?",
+  "choices": [
+   "Instead of engineering controls",
+   "Not needed if controls are used above PEL",
+   "In addition to controls, when they cannot get below PEL",
+   "Never allowed"
+  ],
+  "seen_ratio": 0.361,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Crystalline silica is found in all construction materials.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.31,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Respirable crystalline silica is about 100 times smaller than a beach sand grain.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Construction employees must be trained to work with silica-containing materials.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.373,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Respirable silica from an acute exposure causes lung cancer, COPD and kidney disease.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "PPE is the most effective control for respirable silica exposure.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Work practice controls rank above engineering controls for silica.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Employees may have to supply their own respirators for silica work.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.345,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Dry sweeping with a broom is the best way to prevent silica exposure.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.312,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "OSHA requires a written plan covering silica sources, controls, housekeeping and restricted access.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "A silica competent person must be a registered Professional Engineer.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.366,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Silica is found in which materials?",
+  "choices": [
+   "Granite and other rock",
+   "Concrete",
+   "Some drywall joint compound",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Which activities create large amounts of visible and invisible silica dust?",
+  "choices": [
+   "Cutting",
+   "Grinding",
+   "Drywall finishing",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Respirable silica is too small to see.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Nearby workers' tasks can give you equal or higher respirable silica exposure.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Chronic silicosis develops slowly over years as dust reaches deep in the lungs.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Which controls reduce respirable silica exposure?",
+  "choices": [
+   "Wet cutting",
+   "Shrouds and HEPA collection",
+   "Equipment in good condition",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Except hood types, respirators need a tight facial seal.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.362,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "You can check a product for silica using its label and SDS.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.222,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Wet methods work best with a continuous water feed built into the equipment.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "A handkerchief or one-strap mask protects against respirable silica.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.328,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Under the OSH Act, workers have the right to what?",
+  "choices": [
+   "Two ten-minute breaks",
+   "A safe workplace",
+   "Overtime pay",
+   "Two weeks vacation"
+  ],
+  "seen_ratio": 0.317,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Which pair are both at least APF 25 respirators for tuckpointing over 4 hours?",
+  "choices": [
+   "Half-face and full-face elastomeric",
+   "Half-face elastomeric and PAPR",
+   "Full-face elastomeric and PAPR",
+   "Half-face and N95"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "When should compressed air be used to clean up silica dust?",
+  "choices": [
+   "Clean surfaces indoors",
+   "Clean surfaces outdoors",
+   "Clean clothing at day end",
+   "Never"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Visible silica dust probably means invisible silica levels are too high.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Same task, same conditions: dust levels are higher indoors than outdoors.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.183,
+  "seen": false
+ }
+]

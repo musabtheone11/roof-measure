@@ -1,0 +1,2 @@
+- blocked host: www.osha.gov
+- blocked host: codes.iccsafe.org

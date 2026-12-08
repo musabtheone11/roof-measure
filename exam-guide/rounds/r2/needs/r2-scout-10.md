@@ -1,0 +1,9 @@
+- blocked host: pressbooks.pub
+- blocked host: constructionmanuals.tpub.com
+- blocked host: bctradesmodules.gov.bc.ca
+- blocked host: icevonline.com
+- blocked host: highered.mheducation.com
+- blocked host: academics.triton.edu
+- blocked host: tradesecrets.alberta.ca
+- blocked host: docsity.com (403)
+- Goodheart-Willcox, Pearson, Delmar chapter quiz keys: instructor portals only, no open keys found

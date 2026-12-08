@@ -1,0 +1,329 @@
+[
+ {
+  "ref": "r1-r1-taker-11-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha.gov/penalties (after Jan 15 2026)",
+  "note": "osha.gov lists $165,514 willful/repeated for penalties after Jan 15, 2026.",
+  "corrected_fact": "Maximum OSHA penalty for a willful or repeated violation is $165,514 per violation (osha.gov, assessed after Jan. 15, 2026)."
+ },
+ {
+  "ref": "r1-r1-taker-22-27",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 113 vapor retarder definition",
+  "note": "R157 says a vapor retarder significantly impedes water vapor transmission."
+ },
+ {
+  "ref": "r1-taker-57-26",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src R116 p.13 rafter defs, all sheets",
+  "note": "Ridge beam not defined in any readable book source."
+ },
+ {
+  "ref": "r1-taker-57-09",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Table 1505.1 note 2 (up.codes)",
+  "note": "FBC allows nonclassified roofs on Group U only, 6 ft separation; R-3 not listed.",
+  "corrected_fact": "FBC Table 1505.1: nonclassified roof assemblies are allowed on Group U buildings with at least 6 ft fire separation distance."
+ },
+ {
+  "ref": "r1-r1-taker-46-20",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R95 sheet and R95.md scope",
+  "note": "R95 is SMACNA's architectural sheet metal manual; duct standards are not in R95.",
+  "corrected_fact": "SMACNA's Architectural Sheet Metal Manual (R95) covers design, fabrication and installation of architectural sheet metal."
+ },
+ {
+  "ref": "r1-taker-57-07",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.9.2 item 1 (up.codes)",
+  "note": "FBC says metal open valley lining at least 16 in wide; 24 in key is wrong."
+ },
+ {
+  "ref": "r1-r1-taker-41-05",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926.20(b)(2) (osha.gov)",
+  "note": "(b)(2) requires frequent, regular inspections of sites, materials, equipment by competent persons.",
+  "corrected_fact": "Safety programs must provide frequent and regular inspections of job sites, materials and equipment by competent persons [1926.20(b)(2)]."
+ },
+ {
+  "ref": "r1-taker-62-17",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "practice4/src all sheets (purlin)",
+  "note": "Purlin sizing rule not found in any book source."
+ },
+ {
+  "ref": "r1-taker-49-56",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Nevada licensing; FL books scope",
+  "note": "Nevada endorsement licensing is not covered by Florida books, FBC or OSHA."
+ },
+ {
+  "ref": "r1-taker-38-35",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95 sheet, R158 sheet (galvanic)",
+  "note": "Listed galvanic insulators not found in any book sheet."
+ },
+ {
+  "ref": "r1-taker-14-53",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.11 (up.codes); R157 sheet",
+  "note": "No 6 in SA cap headlap in FBC 1507.11 or R157 notes."
+ },
+ {
+  "ref": "r1-r1-taker-01-49",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926.251(b)(6)(i), (a)(6) (osha.gov)",
+  "note": "Periodic alloy chain sling inspection max every 12 months is (b)(6)(i), not (c)(15).",
+  "corrected_fact": "Alloy steel chain slings: thorough periodic inspection at least every 12 months [1926.251(b)(6)(i)]; daily check before use [(a)(6)]."
+ },
+ {
+  "ref": "r1-taker-62-25",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E sheet p.27-28",
+  "note": "RC&E p.27 confirms 32 in max span; 28 in no-edge-support figure not found."
+ },
+ {
+  "ref": "r1-r1-taker-51-42",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1507.7.6 (up.codes)",
+  "note": "FBC headlap 4 in at 4:12 to under 8:12, exposure 7 in. NRCA uses 3 in."
+ },
+ {
+  "ref": "r1-r1-taker-41-17",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.1060(a)(1), (b) (osha.gov)",
+  "note": "Topics are in (a)(1); retraining is (b), not (a).",
+  "corrected_fact": "Ladder training by a competent person: fall hazards, fall protection setup and care, ladder use and care, load capacities [1926.1060(a)(1)]; retraining [(b)]."
+ },
+ {
+  "ref": "r1-taker-59-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E sheet p.24",
+  "note": "RC&E p.24 says a sagging deck stretches shingles; viewing tip not found."
+ },
+ {
+  "ref": "r1-r1-taker-60-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E sheet pp.35-36",
+  "note": "RC&E lists six underlayment purposes but list text not readable locally."
+ },
+ {
+  "ref": "r1-r1-taker-28-29",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2 (up.codes), RAS 130 notes",
+  "note": "Not found as stated; FBC sets shingle rules via 1507.2 and manufacturer."
+ },
+ {
+  "ref": "r1-r1-taker-37-31",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926.1153 notes; all sheets",
+  "note": "Silicosis description not in any book or OSHA text read."
+ },
+ {
+  "ref": "r1-taker-59-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "all sheets",
+  "note": "Not found in any book source."
+ },
+ {
+  "ref": "r1-r1-taker-64-01",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 sheet, all sheets",
+  "note": "Shrinkage and wrinkled membrane not found in book sources."
+ },
+ {
+  "ref": "r1-r1-taker-37-15",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.1153(d)(2)(vi)(A),(B) (osha.gov)",
+  "note": "Five working days, written notice; above PEL describe corrective action."
+ },
+ {
+  "ref": "r1-taker-44-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p. 13, p. 17 (source_index)",
+  "note": "NRCA defines steep-slope as slopes greater than 3:12, not 4:12.",
+  "corrected_fact": "NRCA: steep-slope roof systems are water-shedding coverings on slopes greater than 3:12 [R159 p. 13]."
+ },
+ {
+  "ref": "r1-r1-taker-01-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "11 trade book list",
+  "note": "Employment tax record keeping is business and law exam content."
+ },
+ {
+  "ref": "r1-r1-taker-27-36",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E R-value tables; R157 sheet",
+  "note": "Installed vs labeled R loss not found in book sources."
+ },
+ {
+  "ref": "r1-r1-taker-45-22",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.9.3 (up.codes)",
+  "note": "Key wrong: FBC puts eave drip edge over underlayment (D1970 exception), not under."
+ },
+ {
+  "ref": "r1-r1-taker-47-10",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "all sheets",
+  "note": "Math is right (3.0) but no book source has ACH50."
+ },
+ {
+  "ref": "r1-taker-59-03",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.2.6 (up.codes)",
+  "note": "FBC requires roofing nails for shingles; staples not allowed, so key is dubious."
+ },
+ {
+  "ref": "r1-r1-taker-43-43",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E sheet p.357",
+  "note": "RC&E backer rod page exists but content not readable locally."
+ },
+ {
+  "ref": "r1-r1-taker-47-06",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "all sheets",
+  "note": "ASTM E84 not found in local book sheets; not checked online."
+ },
+ {
+  "ref": "r1-r1-taker-06-28",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1507.2.9.3 (up.codes)",
+  "note": "FBC: eave drip edge goes over underlayment; only D1970 may lap over primed flange.",
+  "corrected_fact": "FBC 1507.2.9.3: drip edge at eaves and gables, installed over the underlayment; self-adhered D1970 may go over a primed drip edge flange."
+ },
+ {
+  "ref": "r1-taker-39-51",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.1408(a)(2)(ii), Table A (osha.gov)",
+  "note": "Table A correct. No unknown-voltage rule; Option 2 uses 20 ft without knowing voltage.",
+  "corrected_fact": "Table A: up to 50 kV 10 ft, over 50 to 200 kV 15 ft. Option 2 keeps 20 ft without determining voltage [1926.1408(a)(2)]."
+ },
+ {
+  "ref": "r1-taker-59-35",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116, R159 wood shingle notes",
+  "note": "Wood roof problem list not found in book sources."
+ },
+ {
+  "ref": "r1-taker-57-20",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R116/explained guide math notes",
+  "note": "Span and run definitions not found in readable sources."
+ },
+ {
+  "ref": "r1-taker-10-17",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 sheet, all sheets",
+  "note": "Biological hazard list not found in OSHA notes or books."
+ },
+ {
+  "ref": "r1-r1-taker-15-39",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p.228-231; RAS 118/120 notes",
+  "note": "Tile valley types found; mortar and debris rule not found."
+ },
+ {
+  "ref": "r1-r1-taker-08-06",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.1101(g)(8)(ii) (osha.gov)",
+  "note": "Lower via dust-tight chute, crane or hoist; isolate roof intakes. By hand not confirmed.",
+  "corrected_fact": "Asbestos roofing: do not drop or throw; lower via covered dust-tight chute, crane or hoist; isolate roof air intakes; use wet methods [1926.1101(g)]."
+ },
+ {
+  "ref": "r1-taker-14-38",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.8 (up.codes); R159 p.678",
+  "note": "FBC gives no headlap; NRCA 1-1/2 in is joint offset, not headlap.",
+  "corrected_fact": "NRCA: offset joints at least 1-1/2 in from joints in the course below [R159 p. 678]."
+ },
+ {
+  "ref": "r1-r1-taker-12-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R46 sheet, all sheets",
+  "note": "Let-go current values not found in sources."
+ },
+ {
+  "ref": "r1-r1-taker-63-21",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.5 ASTM D3462; R116 p.72",
+  "note": "D3462 covers glass-felt shingles with mineral granules."
+ },
+ {
+  "ref": "r1-taker-13-32",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1910.134(d)(3)(i)(A) Table 1, (b) (osha.gov)",
+  "note": "Half-mask APF 10; MUC = APF x PEL; 10 x 25 = 250 ppm."
+ },
+ {
+  "ref": "r1-r1-taker-02-17",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 87",
+  "note": "NRCA wants mechanically fastened base sheet or separator; no direct adhering."
+ },
+ {
+  "ref": "r1-r1-taker-42-13",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E sheet p.355-357",
+  "note": "Sealant success keys not found in book sources."
+ },
+ {
+  "ref": "r1-r1-taker-42-32",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "RC&E sheet p.355-356",
+  "note": "Silicone 350% movement not found in book sources."
+ },
+ {
+  "ref": "r1-r1-taker-28-17",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 103-105",
+  "note": "R157: concrete must be dry, max 75% internal RH; clean/prime not found.",
+  "corrected_fact": "NRCA: structural concrete deck should be dry (about 75% internal RH max) before roofing [R157 p. 105]."
+ }
+]

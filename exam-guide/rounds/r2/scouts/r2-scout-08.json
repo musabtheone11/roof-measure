@@ -1,0 +1,182 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/nrca-foreman",
+  "title": "OEP NRCA ProCertified Roofing Foreman practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "safety leadership",
+   "quality control",
+   "job planning",
+   "documentation",
+   "material estimating",
+   "crew coordination"
+  ],
+  "notes": "Unused (not in known_sources4). Page HTML has 20 initialQuestions with correctAnswer index and explanation (site claims 100 total; only 20 in page). Estimating waste factors and OSHA items useful for ch 1, 14, 16."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nrca-asphalt-shingle",
+  "title": "OEP NRCA Asphalt Shingle Installer practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "shingle layout",
+   "nailing",
+   "underlayment",
+   "valley flashing",
+   "ridge vent",
+   "starter strip",
+   "drip edge",
+   "warranty",
+   "fall protection"
+  ],
+  "notes": "Unused. 20 questions with correctAnswer and explanation in page HTML (site claims 100). Matches guide chapter 2 and R159. Compare against FBC wind and nailing rules (Florida wins)."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/csi-cdt",
+  "title": "OEP CSI CDT practice questions",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "construction documents",
+   "specifications",
+   "project delivery",
+   "procurement",
+   "design process"
+  ],
+  "notes": "Page now shows 20 questions with correctAnswer in HTML (r1 scout saw no key). CSI credential, low relevance. Only useful for contract documents, submittals, specs vocabulary (ch 16)."
+ },
+ {
+  "url": "https://nrcawebstorage.blob.core.windows.net/files/nrca_website/documents/procert/foreman-example-questions.pdf",
+  "title": "NRCA Foreman Knowledge Exam example questions (official)",
+  "type": "PDF key",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "foreman duties",
+   "safety",
+   "quality"
+  ],
+  "notes": "Network failure (curl exit, no response). Official NRCA sample PDF with answers per search result. Do not retry."
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2026/05/2026-IIBEC-RRC-Handbook-Exam-Study-Guide.pdf",
+  "title": "2026 IIBEC RRC Handbook and Exam Study Guide",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "login",
+  "key_included": "yes",
+  "areas": [
+   "roof consulting",
+   "membrane",
+   "investigation"
+  ],
+  "notes": "302 redirect (auth gate) from this network. 2025 RRC guide is already used (known_sources4). Possibly new sample questions in 2026 edition if Musab can open it in a browser."
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRO-Exam-Study-Guide.pdf",
+  "title": "2025 IIBEC RRO Exam Study Guide",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "login",
+  "key_included": "yes",
+  "areas": [
+   "roof observation",
+   "membrane",
+   "flashing"
+  ],
+  "notes": "Redirects to iibec.org/auth-check. 2024 RRO edition already used."
+ },
+ {
+  "url": "https://examzify-study-guides.s3.us-east-2.amazonaws.com/iibec-gck-and-registered-roof-consultant-rrc-roofing-standards-wind-and-astm-fundamentals-practice-test-1774198579-0769d-sample.pdf",
+  "title": "Examzify IIBEC GCK/RRC roofing standards, wind, ASTM sample",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "wind",
+   "ASTM standards"
+  ],
+  "notes": "HTTP 403 from S3. Examzify sample PDFs have been the only accessible form before; this one is not."
+ },
+ {
+  "url": "https://examzify-study-guides.s3.us-east-2.amazonaws.com/rrc-professional-practice-and-ethics-practice-exam-1769477270-0c021-sample.pdf",
+  "title": "Examzify RRC professional practice and ethics sample",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "ethics"
+  ],
+  "notes": "HTTP 403. Low value for the Florida exam anyway."
+ },
+ {
+  "url": "https://wayground.com/admin/flashcard/67e6da14f044f6bae58d2a0f/rrc-2025",
+  "title": "Wayground 'RRC 2025' flashcards",
+  "type": "flashcards",
+  "est_count": 23,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "banking compliance"
+  ],
+  "notes": "Not roofing. Cards are anti-money-laundering and cyber risk. Ignore."
+ },
+ {
+  "url": "https://practicetestgeeks.com/rrc-registered-roof-consultant/study-guide",
+  "title": "PracticeTestGeeks RRC Registered Roof Consultant study guide",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "roof consulting"
+  ],
+  "notes": "Not fetched. Topics and answers unverified per search summary; site appears auto-generated. Skip unless time allows."
+ },
+ {
+  "url": "https://www.csiresources.org/certification/cdt-exam-prep",
+  "title": "CSI CDT exam prep (handbook, 2020 workbook, flash cards)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "construction documents"
+  ],
+  "notes": "Host unreachable from here. CSI credential, low relevance."
+ },
+ {
+  "url": "https://nrca.net/procertification/roofing-foreman/resources",
+  "title": "NRCA ProCert Foreman resources",
+  "type": "forum",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "foreman"
+  ],
+  "notes": "Host unreachable. Resource list only."
+ }
+]

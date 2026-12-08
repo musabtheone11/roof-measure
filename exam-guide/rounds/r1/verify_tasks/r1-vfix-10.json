@@ -1,0 +1,337 @@
+[
+ {
+  "ref": "r1-taker-57-40",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Acids and alkalis in direct contact damage waterproofing membranes.",
+  "src": "key: proprofs"
+ },
+ {
+  "ref": "r1-r1-taker-51-23",
+  "kind": "offscope",
+  "question": "At what drop height is an enclosed debris chute required?",
+  "key": "Whenever materials are dropped from a height greater than 20 feet to any point lying outside the exterior walls of ...",
+  "offscope_source": "Cal/OSHA Title 8 CCR 1736",
+  "claim": "Off-scope: comes from Cal/OSHA Title 8 CCR 1736",
+  "src": "Cal/OSHA Title 8 CCR 1736"
+ },
+ {
+  "ref": "r1-r1-taker-54-20",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Silica performance option: assess each worker's 8-hour TWA exposure before work begins, using air monitoring and objective data.",
+  "src": "1926.1153(d)(2)"
+ },
+ {
+  "ref": "r1-r1-taker-08-35",
+  "kind": "fix",
+  "ch": 10,
+  "claim": "Metallic coatings on steel panels protect against the environment by slowing oxidation.",
+  "src": "key: Brainscape Residential Roofing"
+ },
+ {
+  "ref": "r1-r1-taker-51-30",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Fall clearance with a 6 ft shock-absorbing lanyard: 6 ft lanyard plus 3.5 ft deceleration plus 6 ft worker height plus 3 ft margin, about 18.5 ft.",
+  "src": "key: open-exam-prep.com; 1926.502(d)(16)"
+ },
+ {
+  "ref": "r1-r1-taker-17-36",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "Roughly 80% of commercial roof leaks start at flashings and seams, not in the field membrane.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-55-11",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Common roof trip hazards: loose DC wiring, loose tools, lifelines and cords, and co-workers; keep the roof tidy.",
+  "src": "key: osha.gov PV Lesson 3"
+ },
+ {
+  "ref": "r1-taker-38-17",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "A gravel stop keeps gravel and bitumen from running over a BUR roof edge.",
+  "src": "key: Brainscape 110201a"
+ },
+ {
+  "ref": "r1-r1-taker-32-02",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Glass fibers from fiberglass insulation irritate skin, eyes and lungs; wear gloves, long sleeves, eye and dust protection.",
+  "src": "1926.95; key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-30-04",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Three-tab exposure is set by the shingle's product approval and maker instructions; the code gives no one universal figure.",
+  "src": "FBC 1507.2.7"
+ },
+ {
+  "ref": "r1-r1-taker-15-37",
+  "kind": "fix",
+  "ch": 7,
+  "claim": "Cold-adhesive mod bit: follow the maker for coverage rate, open time and solvent flash-off before setting the sheet. No jobsite thinning.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-35-29",
+  "kind": "fix",
+  "ch": "13",
+  "claim": "EIFS classes: polymer-based (PB, EPS with mesh), polymer-modified (PM) and a third class, per deck key.",
+  "src": "key: Brainscape deck 19347724"
+ },
+ {
+  "ref": "r1-taker-57-33",
+  "kind": "fix",
+  "ch": 4,
+  "claim": "Pantile is the S-shaped roof tile; Mission is the two-piece barrel tile.",
+  "src": "key: proprofs"
+ },
+ {
+  "ref": "r1-r1-taker-17-28",
+  "kind": "dispute",
+  "question": "Minimum slope for a standing seam metal roof?",
+  "key": "1/2:12",
+  "florida_rule": "FBC 1507.4.2 sets standing seam minimum at 1/4:12; key says 1/2:12 (1/2:12 is the lapped-sealed panel slope).",
+  "claim": "The key '1/2:12' is wrong for Florida: FBC 1507.4.2 sets standing seam minimum at 1/4:12; key says 1/2:12 (1/2:12 is the lapped-sealed panel slope).",
+  "src": "FBC 1507.4.2 sets standing seam minimum at 1/4:12; key says 1/2:12 (1/2:12 is the lapped-sealed panel slope)."
+ },
+ {
+  "ref": "r1-r1-taker-47-14",
+  "kind": "offscope",
+  "question": "Which IECC climate zone are Phoenix and Tucson in?",
+  "key": "Climate Zone 2B (Dry / Hot)",
+  "offscope_source": "IECC climate zone map",
+  "claim": "Off-scope: comes from IECC climate zone map",
+  "src": "IECC climate zone map"
+ },
+ {
+  "ref": "r1-r1-taker-21-52",
+  "kind": "fix",
+  "ch": 6,
+  "claim": "A standard commercial BUR is commonly 4 plies; 3 plies is also used.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-14-37",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "Shingles are machine-sawn and smooth on both faces; shakes are hand-split or resawn with a textured face.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-17-24",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "XPS insulation is about R-5.0 per inch.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-taker-10-15",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "OSHA violation classes: willful, serious, other-than-serious, repeat, failure to abate. No Type I or II.",
+  "src": "OSH Act sec. 17"
+ },
+ {
+  "ref": "r1-r1-taker-54-05",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Breathing respirable crystalline silica causes silicosis, an incurable lung disease. It also raises lung cancer and kidney disease risk.",
+  "src": "1926.1153 preamble; key: osha.gov SH-29666"
+ },
+ {
+  "ref": "r1-taker-38-21",
+  "kind": "dispute",
+  "question": "What is the typical size of a pitch pan (gum box)?",
+  "key": "4 x 4 in",
+  "florida_rule": "SMACNA 8.22: pitch pan 2 in clear each side, so 2 in pipe = 6x6; key says 4x4",
+  "claim": "The key '4 x 4 in' is wrong for Florida: SMACNA 8.22: pitch pan 2 in clear each side, so 2 in pipe = 6x6; key says 4x4",
+  "src": "SMACNA 8.22: pitch pan 2 in clear each side, so 2 in pipe = 6x6; key says 4x4"
+ },
+ {
+  "ref": "r1-taker-14-52",
+  "kind": "fix",
+  "ch": 8,
+  "claim": "TPO hot-air welding runs about 700 to 900 F, per the key.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-41-26",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "No soil is Type A if fissured, vibrated by traffic, previously disturbed, or layered dipping 4H:1V or steeper; it is classed lower.",
+  "src": "1926 Subpart P App. A(b)"
+ },
+ {
+  "ref": "r1-r1-taker-08-18",
+  "kind": "fix",
+  "ch": 16,
+  "claim": "A pre-bid conference gives bidders access to the bid specifications and a chance to question the project manager.",
+  "src": "R161 p. 12"
+ },
+ {
+  "ref": "r1-taker-30-32",
+  "kind": "dispute",
+  "question": "Fire extinguisher rating and distance required near a tar kettle?",
+  "key": "One 10-BC rated extinguisher within 25 feet",
+  "florida_rule": "29 CFR 1926.150(c)(1)(vi): a 10B extinguisher within 50 ft of more than 5 gal of flammable liquid; key says 25 ft.",
+  "claim": "The key 'One 10-BC rated extinguisher within 25 feet' is wrong for Florida: 29 CFR 1926.150(c)(1)(vi): a 10B extinguisher within 50 ft of more than 5 gal of flammable liquid; key says 25 ft.",
+  "src": "29 CFR 1926.150(c)(1)(vi): a 10B extinguisher within 50 ft of more than 5 gal of flammable liquid; key says 25 ft."
+ },
+ {
+  "ref": "r1-r1-taker-42-36",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "STP sealant is isocyanate-free, 100% solids, with no VOCs.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-taker-61-04",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Drip edge usually has a 45 degree bend in its bottom half inch. Over the eave underlayment, under it at rakes.",
+  "src": "key: Brainscape Roofing"
+ },
+ {
+  "ref": "r1-r1-taker-08-10",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Assured grounding test records are kept; tests every 3 months and before first use. Color-coded tape marks tested gear; brown means needs repair (key).",
+  "src": "1926.404(b)(1)(iii)"
+ },
+ {
+  "ref": "r1-r1-taker-01-40",
+  "kind": "offscope",
+  "question": "How is equipment transport time estimated against speed limits?",
+  "key": "40% to 65% of speed limits",
+  "offscope_source": "FL business and law exam, not trade",
+  "claim": "Off-scope: comes from FL business and law exam, not trade",
+  "src": "FL business and law exam, not trade"
+ },
+ {
+  "ref": "r1-taker-10-04",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Overhead work (drywall, fixtures) most often causes awkward neck, shoulder and arm posture, leading to musculoskeletal disorders.",
+  "src": "key: open-exam-prep"
+ },
+ {
+  "ref": "r1-r1-taker-48-51",
+  "kind": "offscope",
+  "question": "Recommended first step before fabricating duct from contract drawings?",
+  "key": "Field-verify routing, dimensions, and clearances against actual conditions",
+  "offscope_source": "HVAC duct work (SMACNA HVAC Duct Construction Standards), not one of the 11 books",
+  "claim": "Off-scope: comes from HVAC duct work (SMACNA HVAC Duct Construction Standards), not one of the 11 books",
+  "src": "HVAC duct work (SMACNA HVAC Duct Construction Standards), not one of the 11 books"
+ },
+ {
+  "ref": "r1-r1-taker-26-02",
+  "kind": "fix",
+  "ch": "14",
+  "claim": "Anchor rods may be repaired, replaced or field-modified only with the engineer of record's approval.",
+  "src": "1926.755(b)"
+ },
+ {
+  "ref": "r1-r1-taker-22-10",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Nail shingles in the manufacturer's nail zone: just above the adhesive strip, below the cutouts or exposure line of the course above.",
+  "src": "key: open-exam-prep.com nrca-asphalt-shingle"
+ },
+ {
+  "ref": "r1-r1-taker-29-39",
+  "kind": "fix",
+  "ch": 15,
+  "claim": "FBC Table 1607.1 ordinary flat roof live load is 20 psf; RC&E 30 psf is a design figure. Code answer for code questions: 20 psf.",
+  "src": "FBC Table 1607.1"
+ },
+ {
+  "ref": "r1-taker-10-25",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Crane assembly and disassembly: follow the directed procedure under a qualified person with crew fall protection.",
+  "src": "1926.1403-1406"
+ },
+ {
+  "ref": "r1-r1-taker-36-31",
+  "kind": "dispute",
+  "question": "Minimum slope for membrane roofing here?",
+  "key": "1/4:12 (2%)",
+  "florida_rule": "FBC 1507.4.2 standing seam metal min 1/4:12; 3:12 is for lapped nonsoldered seam panels without sealant",
+  "claim": "The key '1/4:12 (2%)' is wrong for Florida: FBC 1507.4.2 standing seam metal min 1/4:12; 3:12 is for lapped nonsoldered seam panels without sealant",
+  "src": "FBC 1507.4.2 standing seam metal min 1/4:12; 3:12 is for lapped nonsoldered seam panels without sealant"
+ },
+ {
+  "ref": "r1-taker-25-16",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Exterior foundation insulation cuts heat loss and warms the inside wall surface; it does not replace drainage.",
+  "src": "key: open-exam-prep.com"
+ },
+ {
+  "ref": "r1-r1-taker-35-13",
+  "kind": "dispute",
+  "question": "What does LTTR mean for closed-cell foam insulation?",
+  "key": "thermal resistance value of a **closed cell foam** insulation product measured after storage for **five years** under prescribed laboratory conditions",
+  "florida_rule": "Guide and ASTM C1289 give a 15-year aged LTTR; deck key says five years.",
+  "claim": "The key 'thermal resistance value of a **closed cell foam** insulation product measured after storage for **five years** under prescribed laboratory conditions' is wrong for Florida: Guide and ASTM C1289 give a 15-year aged LTTR; deck key says five years.",
+  "src": "Guide and ASTM C1289 give a 15-year aged LTTR; deck key says five years."
+ },
+ {
+  "ref": "r1-r1-taker-42-08",
+  "kind": "fix",
+  "ch": 13,
+  "claim": "Silicone sealant: chemical resistant, temperature insensitive, good UV stability, movement to 350%, hard to paint, picks up dirt.",
+  "src": "key: brainscape"
+ },
+ {
+  "ref": "r1-taker-62-45",
+  "kind": "fix",
+  "ch": "15",
+  "claim": "Attic height is measured from the top of the ceiling framing to the underside of the roof framing.",
+  "src": "key: Brainscape"
+ },
+ {
+  "ref": "r1-taker-61-08",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Gable dormers have valley flashings, shed dormers never do. Dormer siding can act as counterflashing.",
+  "src": "key: Brainscape Roofing"
+ },
+ {
+  "ref": "r1-r1-taker-55-41",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Harness arrest system must also limit maximum arresting force to 1,800 lb; the all-of-the-above answer includes 6 ft free fall and 3.5 ft deceleration.",
+  "src": "1926.502(d)(16)"
+ },
+ {
+  "ref": "r1-r1-taker-58-09",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Lockout/tagout locks and tags de-energized electrical circuits so no one can restart them during work; only the person who placed a lock removes it.",
+  "src": "1926.417"
+ },
+ {
+  "ref": "r1-r1-taker-42-24",
+  "kind": "dispute",
+  "question": "What happens to a sealed joint at high temperature?",
+  "key": "extension",
+  "florida_rule": "Key says extension in heat; physics says joints close (compress) when warm. No Florida section; flashcard key looks reversed.",
+  "claim": "The key 'extension' is wrong for Florida: Key says extension in heat; physics says joints close (compress) when warm. No Florida section; flashcard key looks reversed.",
+  "src": "Key says extension in heat; physics says joints close (compress) when warm. No Florida section; flashcard key looks reversed."
+ },
+ {
+  "ref": "r1-r1-taker-04-07",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "NRCA steep-slope means slope over 3:12; OSHA treats over 4:12 as steep roof for fall rules. Keep the two thresholds apart.",
+  "src": "key: open-exam-prep AZ (3:12); OSHA 1926.501(b)(11)"
+ }
+]

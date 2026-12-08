@@ -1,0 +1,3 @@
+- https://rocketcert.com/construction/arizona/cr-42-roofing-license: AZ CR-42 and NV C-15 simulators, paywall
+- https://1examprep.com/products/arizona-cr-42-roofing-residential-commercial: paid courses
+- no free Quizlet, Brainscape or Wayground sets found for AZ CR-42 or NV C-15

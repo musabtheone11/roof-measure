@@ -1,0 +1,326 @@
+[
+ {
+  "ref": "r1-r1-taker-18-52",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(b)(10)",
+  "note": "Rule is (b)(10), not (b)(7).",
+  "corrected_fact": "At hoisting areas, a chain, gate or removable guardrail section closes the access opening when not hoisting [1926.502(b)(10)]."
+ },
+ {
+  "ref": "r1-r1-taker-54-30",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.651(l)",
+  "note": "Rule is 651(l); 651(c)(2) is trench egress. No 2x12 plank in text.",
+  "corrected_fact": "Walkways are required where workers or equipment cross excavations; walkways 6 ft or more above lower levels need 1926.502(b) guardrails [1926.651(l)]."
+ },
+ {
+  "ref": "r1-r1-taker-05-44",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "CPL 02-00-124 via NC OSH and search summaries",
+  "note": "osha.gov blocked; NC OSH copy states supervisory authority and correction power.",
+  "corrected_fact": "Controlling employer: general supervisory authority over the site, can correct or require correction of hazards; must use reasonable care to prevent and detect violations."
+ },
+ {
+  "ref": "r1-taker-10-37",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1910.119(l) recalled; no book source",
+  "note": "PSM is general industry, not 1926 or the books; (l) lists chemicals, technology, equipment, procedures."
+ },
+ {
+  "ref": "r1-taker-57-43",
+  "kind": "dispute",
+  "verdict": "conflict",
+  "src_checked": "FBC 1507.2.6 (up.codes); RC&E pp. 103-104",
+  "note": "FBC requires nails only; RC&E allows 16 ga staples. Key fails under FBC.",
+  "corrected_fact": "FBC 1507.2.6: asphalt shingle fasteners are galvanized, stainless, aluminum or copper roofing nails, 12 ga shank, 3/8 in head."
+ },
+ {
+  "ref": "r1-r1-taker-02-42",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 13 tabs sheet",
+  "note": "Low-slope is 3:12 or less; steep-slope above 3:12."
+ },
+ {
+  "ref": "r1-taker-34-28",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R158 notes p. 410 Weather and Temperature",
+  "note": "No dew point margin or 5 F figure found in R158 notes."
+ },
+ {
+  "ref": "r1-taker-10-35",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "none found in books or 1926",
+  "note": "Ergonomics list from open-exam-prep; no Florida book or OSHA 1926 source found."
+ },
+ {
+  "ref": "r1-r1-taker-56-10",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(d)(16)(iii),(iv)",
+  "note": "OSHA gives 6 ft free fall plus 3.5 ft deceleration; 18 ft total is an estimate.",
+  "corrected_fact": "Clearance below a 6 ft lanyard is roughly 18 ft: 6 ft free fall, up to 3.5 ft deceleration [1926.502(d)(16)], stretch, body height, margin."
+ },
+ {
+  "ref": "r1-taker-40-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.453(b)(2)(viii)",
+  "note": "Rule bans moving with boom elevated and workers aboard, unless designed for it.",
+  "corrected_fact": "Do not move an aerial lift truck with the boom elevated and workers in the basket, unless the lift is designed for it [1926.453(b)(2)(viii)]."
+ },
+ {
+  "ref": "r1-taker-23-47",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1030.2.1 (up.codes ch. 10)",
+  "note": "In scope: FBC emergency escape openings need 20 in net clear width, 24 in height."
+ },
+ {
+  "ref": "r1-r1-taker-02-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 p. 50-51 notes",
+  "note": "Book says backfill or wearing surface within 24 to 72 hours; no hot-weather 24 h rule.",
+  "corrected_fact": "EPDM and PVC waterproofing: install wearing surface or backfill within 24 to 72 hours after completing the waterproofing [R161 p. 50-51]."
+ },
+ {
+  "ref": "r1-r1-taker-29-26",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 2321.5 (HVHZ anchorage)",
+  "note": "FBC requires uplift anchorage straps tying framing down; clip term itself is generic."
+ },
+ {
+  "ref": "r1-r1-taker-42-23",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R158 p. 118 thermal movement",
+  "note": "Materials shrink in cold, so joints widen and sealant stretches; key 'compression' is reversed."
+ },
+ {
+  "ref": "r1-r1-taker-63-08",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 187 sec. 5.2 BUR definition",
+  "note": "Definition supported; 'oldest system' not stated in notes.",
+  "corrected_fact": "BUR: multiple plies of saturated or coated felts laid shingle fashion with alternating bitumen layers, then surfaced [R157 p. 187]."
+ },
+ {
+  "ref": "r1-r1-taker-06-07",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 99-100 lightweight structural concrete",
+  "note": "Notes say expanded shale is the most common lightweight aggregate.",
+  "corrected_fact": "Lightweight structural concrete (95 to 120 pcf) uses lightweight aggregate, most commonly expanded shale [R157]."
+ },
+ {
+  "ref": "r1-r1-taker-54-44",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.502(h)(1)",
+  "note": "Text sets no worker limit; competent, same surface, sight, voice, no other duties."
+ },
+ {
+  "ref": "r1-taker-23-09",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's and RC&E notes",
+  "note": "No benchmark definition found in book notes or code."
+ },
+ {
+  "ref": "r1-r1-taker-54-10",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "eCFR 1926.1153 Table 1",
+  "note": "Table 1 requires water at the tool; no portable or constant-supply wording found.",
+  "corrected_fact": "Table 1 wet methods: tool with integrated water delivery supplying a continuous stream or spray at the cut or impact point [1926.1153]."
+ },
+ {
+  "ref": "r1-r1-taker-37-28",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA silica construction page (search summary)",
+  "note": "OSHA lists cutting, sawing, grinding, drilling stone, concrete, brick, block, mortar; drywall not confirmed.",
+  "corrected_fact": "Cutting, sawing, grinding and drilling stone, concrete, brick, block and mortar create respirable crystalline silica dust."
+ },
+ {
+  "ref": "r1-r1-taker-37-40",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "1926.1153; OSHA silica pages",
+  "note": "No source found saying visible dust means respirable levels too high."
+ },
+ {
+  "ref": "r1-r1-taker-54-13",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1153(c),(f)",
+  "note": "Text separates engineering controls from work practices; housekeeping is (f)."
+ },
+ {
+  "ref": "r1-r1-taker-16-031",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1609.3 (up.codes ch. 16)",
+  "note": "Vult from Figs. 1609.3(1) to (4) by risk category and location."
+ },
+ {
+  "ref": "r1-r1-taker-47-16",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 132-133 thermal terms; arithmetic",
+  "note": "1,500 x 40 / 38 = 1,578.9 Btu/hr. Math checks."
+ },
+ {
+  "ref": "r1-r1-taker-55-12",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "osha.gov blocked; no 1926 text",
+  "note": "PV lesson unreadable; no book or 1926 rule supports this list."
+ },
+ {
+  "ref": "r1-r1-taker-19-17",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R157 pp. 191-192 tabs sheet",
+  "note": "Book: apply within 25 F of EVT, max heating 550 F, kettle 25 F below FP. No 470 F.",
+  "corrected_fact": "Apply asphalt within 25 F of its EVT; D312 max heating 550 F; keep kettles more than 25 F below actual flash point [R157 pp. 191-192]."
+ },
+ {
+  "ref": "r1-r1-taker-36-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R161 and FBC ch. 14 checked",
+  "note": "No barrier-wall concept definition found in books or FBC text read."
+ },
+ {
+  "ref": "r1-r1-taker-48-50",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R95 SMACNA notes",
+  "note": "Bend allowance definition not found in SMACNA notes."
+ },
+ {
+  "ref": "r1-r1-taker-04-33",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.150(c)(1)(vi); R46 tabs",
+  "note": "OSHA: 10B within 50 ft of over 5 gal flammables; no 25 ft rule. Key wrong."
+ },
+ {
+  "ref": "r1-r1-taker-08-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1910.1200(e),(h); 1926.59",
+  "note": "Written program covers labels, SDS, training per (f),(g),(h)."
+ },
+ {
+  "ref": "r1-taker-57-14",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1504.8 (up.codes ch. 15)",
+  "note": "FBC Table 1504.8 is Reserved; aggregate allowed only at 3:12 or less. IBC 2009 not checked.",
+  "corrected_fact": "FBC 1504.8: aggregate surfacing only on slopes 3:12 or less, at least 400 lb gravel or 300 lb slag per square; height table reserved."
+ },
+ {
+  "ref": "r1-r1-taker-50-02",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1403.2, 1404.2 (up.codes ch. 14)",
+  "note": "WRB required with drainage; no shingle-lap wording found in text read."
+ },
+ {
+  "ref": "r1-r1-taker-08-13",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.302(e)(7),(10)",
+  "note": "Glass block yes; slate not in the list.",
+  "corrected_fact": "No powder-actuated tools in explosive or flammable atmospheres; no driving into hard or brittle material: cast iron, glazed tile, glass block, face brick, hollow tile."
+ },
+ {
+  "ref": "r1-r1-taker-05-08",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "Walker's notes",
+  "note": "No parametric estimate definition found in Walker's or RC&E notes."
+ },
+ {
+  "ref": "r1-taker-10-08",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "eCFR 1926.1432(a),(b)",
+  "note": "Plan by qualified person, lift director reviews plan with crew; 'written' not stated.",
+  "corrected_fact": "Multiple-crane lift: plan developed by a qualified person, directed by a lift director who reviews the plan with all workers [1926.1432]."
+ },
+ {
+  "ref": "r1-r1-taker-21-49",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M and R157 checked",
+  "note": "No 400 F PPE threshold in OSHA or the books; key unsupported."
+ },
+ {
+  "ref": "r1-taker-40-54",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "osha.gov blocked; 1926 Subpart M",
+  "note": "Pre-test unreadable; no book or code source for this ranking."
+ },
+ {
+  "ref": "r1-r1-taker-26-34",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p. 371-438 metal shingle notes",
+  "note": "No batten ventilation claim for metal shingles found; battens cited only for tile."
+ },
+ {
+  "ref": "r1-r1-taker-37-27",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "OSHA silica page (search summary)",
+  "note": "Stone, rock, concrete, brick, block, mortar confirmed; drywall compound not confirmed.",
+  "corrected_fact": "Crystalline silica is in stone, rock, sand, concrete, brick, block and mortar."
+ },
+ {
+  "ref": "r1-taker-14-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R157 pp. 215-217; NRCA guide via search",
+  "note": "PVC thermoplastic, hot-air welded; plasticizers per NRCA guide; TPO plasticizer-free per NRC."
+ },
+ {
+  "ref": "r1-r1-taker-52-18",
+  "kind": "fix",
+  "verdict": "reject",
+  "src_checked": "R159 p. 68 step flashing notes",
+  "note": "Notes give 7 x 8 in size only; fastening rule not found."
+ },
+ {
+  "ref": "r1-taker-62-10",
+  "kind": "fix",
+  "verdict": "conflict",
+  "src_checked": "FBC 2319.12.2; IRC R802.4.6 (secondary)",
+  "note": "IRC/FBC-R: 1x4, 4 ft o.c.; FBC-B HVHZ requires engineer-designed collar ties."
+ },
+ {
+  "ref": "r1-r1-taker-03-34",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Arithmetic; Walker's p. 34 profit",
+  "note": "18,000 / 0.70 = 25,714.29; 23,400 gives 23.1% margin. Math checks."
+ },
+ {
+  "ref": "r1-r1-taker-63-38",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1804.4 (up.codes ch. 18)",
+  "note": "Slope 1:20 for 10 ft equals 6 in fall in first 10 ft."
+ }
+]

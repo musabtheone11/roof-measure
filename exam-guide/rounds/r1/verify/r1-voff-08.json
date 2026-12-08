@@ -1,0 +1,289 @@
+[
+ {
+  "ref": "r1-r1-taker-01-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Ch. 489 business/law; none of 11 books",
+  "note": "Qualifier duties are FL business and law, not in trade books."
+ },
+ {
+  "ref": "r1-r1-taker-01-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FS 865.09; not in 11 books",
+  "note": "Fictitious name law is business and law exam material."
+ },
+ {
+  "ref": "r1-r1-taker-01-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 49 insurance terms (floaters only)",
+  "note": "Walker's lists floaters, not builder's risk endorsements. Business exam topic."
+ },
+ {
+  "ref": "r1-r1-taker-01-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FS 713.16; not in 11 books",
+  "note": "Lien law sworn statement is business and law material."
+ },
+ {
+  "ref": "r1-r1-taker-03-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Ch. 489 licensing; not in 11 books",
+  "note": "Licensing categories belong to business and law exam."
+ },
+ {
+  "ref": "r1-r1-taker-04-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of 11 books",
+  "note": "Louisiana licensing law, no Florida book source."
+ },
+ {
+  "ref": "r1-r1-taker-04-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926.501(b) uses 6 ft, not 3 m",
+  "note": "Canadian rule; OSHA construction trigger differs (6 ft)."
+ },
+ {
+  "ref": "r1-r1-taker-04-57",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95/R160 notes: no elbow pattern development",
+  "note": "Duct elbow pattern layout not in the 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-06-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of 11 books",
+  "note": "Payroll withholding is business and law exam material."
+ },
+ {
+  "ref": "r1-r1-taker-11-16",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R46 1926.502(b)(1) guardrail 42 in",
+  "note": "Same 42 in answer is in OSHA construction; reframe to 1926.502(b)(1)."
+ },
+ {
+  "ref": "r1-r1-taker-17-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of 11 books",
+  "note": "South Carolina payment law, not Florida."
+ },
+ {
+  "ref": "r1-r1-taker-20-11",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.7.1, Table 1507.2.7.1",
+  "note": "FBC uses ASTM D7158 classes D, G, H too; answerable from FBC."
+ },
+ {
+  "ref": "r1-r1-taker-21-34",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC Table 1507.2.7.1",
+  "note": "FBC table requires D3161 F or D7158 H at high winds; reframe for Florida."
+ },
+ {
+  "ref": "r1-r1-taker-22-40",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1507.2.6 fasteners",
+  "note": "FBC also requires 3/4 in into sheathing; answerable from FBC."
+ },
+ {
+  "ref": "r1-taker-23-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157 p.103-104; R38 tabs p. 81",
+  "note": "Books mention curing only for deck drying; 7-day moist cure is ACI."
+ },
+ {
+  "ref": "r1-r1-taker-24-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of 11 books (IRC egress)",
+  "note": "Residential egress doors not roofing; FBC Building figures differ."
+ },
+ {
+  "ref": "r1-taker-25-48",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157 p.103-104 curing as deck factor",
+  "note": "General concrete curing purpose is GC material, not roofing books."
+ },
+ {
+  "ref": "r1-r1-taker-27-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of 11 books",
+  "note": "Mechanical pipe insulation, not roofing trade."
+ },
+ {
+  "ref": "r1-r1-taker-28-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Ch. 489; not in 11 books",
+  "note": "Licensing agency is business and law exam content."
+ },
+ {
+  "ref": "r1-r1-taker-29-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of 11 books",
+  "note": "Alabama exam format, irrelevant to Florida."
+ },
+ {
+  "ref": "r1-taker-30-26",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC Table 1607.1 item 27 Roofs",
+  "note": "FBC Table 1607.1 gives 20 psf ordinary flat roofs; in scope."
+ },
+ {
+  "ref": "r1-r1-taker-31-26",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1511.3 item (two or more applications)",
+  "note": "FBC 1511.3 requires tear-off over two or more layers; in scope."
+ },
+ {
+  "ref": "r1-taker-34-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R158/R161 notes: no stripe coat entry",
+  "note": "Industrial coating term, not found in the books' notes."
+ },
+ {
+  "ref": "r1-taker-34-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of 11 books",
+  "note": "Replica tape blast profile is industrial coatings, not roofing books."
+ },
+ {
+  "ref": "r1-taker-44-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.8.2 Ice Barrier Reserved",
+  "note": "IRC ice barrier rule; Florida reserves it."
+ },
+ {
+  "ref": "r1-r1-taker-47-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 notes: architectural, no HVAC duct",
+  "note": "HVAC duct hanger spacing not in R95 or other books."
+ },
+ {
+  "ref": "r1-r1-taker-47-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 notes: no duct pressure classes",
+  "note": "HVAC duct pressure class not in the 11 books."
+ },
+ {
+  "ref": "r1-r1-taker-48-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of 11 books",
+  "note": "HVAC airflow question, not roofing books."
+ },
+ {
+  "ref": "r1-r1-taker-48-32",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R38 pp. 30 to 34 overhead",
+  "note": "Walker's covers overhead versus direct cost; in scope."
+ },
+ {
+  "ref": "r1-r1-taker-48-60",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R160 p. 51-53 seam types",
+  "note": "R160 seam list includes Pittsburgh lock; in scope."
+ },
+ {
+  "ref": "r1-taker-49-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of 11 books",
+  "note": "UMC duct sizing is mechanical code, not Florida roofing."
+ },
+ {
+  "ref": "r1-taker-49-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of 11 books",
+  "note": "HVAC duct hanger spacing not in the books."
+ },
+ {
+  "ref": "r1-taker-49-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of 11 books",
+  "note": "Nevada licensing law."
+ },
+ {
+  "ref": "r1-r1-taker-50-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 30 to 34 (no break-even)",
+  "note": "Break-even analysis is business finance, not in Walker's notes."
+ },
+ {
+  "ref": "r1-r1-taker-50-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of 11 books (Cal/OSHA)",
+  "note": "California kettle rules; Florida uses federal OSHA."
+ },
+ {
+  "ref": "r1-r1-taker-51-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of 11 books",
+  "note": "California retention law, not Florida."
+ },
+ {
+  "ref": "r1-r1-taker-52-05",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R158 p. 118 thermal movement; clips",
+  "note": "Clip and thermal movement is R158 content; reframe to NRCA."
+ },
+ {
+  "ref": "r1-taker-57-42",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R161 notes: membrane under topping/wearing",
+  "note": "Waterproofing under topping is R161 content; source label wrong."
+ },
+ {
+  "ref": "r1-taker-62-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none of 11 books (IRC R803.1)",
+  "note": "Seismic category rule is IRC; Florida books do not cover it."
+ },
+ {
+  "ref": "r1-r1-taker-63-35",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1805.3.2 waterproofing",
+  "note": "FBC 1805.3.2 also lists 40-mil polymer-modified asphalt."
+ },
+ {
+  "ref": "r1-r1-taker-64-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.9.1 (refers to Table 1503.2)",
+  "note": "FBC uses Table 1503.2 or 77 lb roll roofing, not 0.019 in."
+ }
+]

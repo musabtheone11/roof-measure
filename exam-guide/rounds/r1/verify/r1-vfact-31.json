@@ -1,0 +1,347 @@
+[
+ {
+  "ref": "r1-miner-10-126",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1512.3.1 (up.codes)",
+  "note": "Text matches: all work incl. recover, repair, maintenance; executed by licensed contractor."
+ },
+ {
+  "ref": "r1-miner-02-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.101(b),(c) eCFR",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r1-miner-07-084",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 p. 64 (arch metal tabs sheet)",
+  "note": "A-type called gravel stop; L-type for no aggregate or draining smooth edges."
+ },
+ {
+  "ref": "r1-miner-10-118",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1511.3 (up.codes)",
+  "note": "Both conditions listed in 1511.3."
+ },
+ {
+  "ref": "r1-miner-03-085",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.4.4 (up.codes)",
+  "note": "Matches; applies absent manufacturer recommendations. Copper alloy also allowed."
+ },
+ {
+  "ref": "r1-miner-07-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 p. 193 (metal panel tabs sheet)",
+  "note": "Matches NRCA re-cover guidance; reuse of edge metal 'not recommended'."
+ },
+ {
+  "ref": "r1-miner-06-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 p. 117 tabs sheet, Example 4-12",
+  "note": "Tabs sheet says example factors in starter course and waste."
+ },
+ {
+  "ref": "r1-miner-02-100",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.305(a),(d) eCFR",
+  "note": "Matches; 6 month interval for constant or intermittent use at one locality."
+ },
+ {
+  "ref": "r1-miner-07-115",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 p. 8.1 (SMACNA tabs sheet)",
+  "note": "Matches: rectangular penetration flashing, 12 in min lap, double sealant or butyl rows."
+ },
+ {
+  "ref": "r1-miner-12-122",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1203.3 (up.codes)",
+  "note": "Zones 1, 2A, 2B, 3A, 3B, 3C need R-5; 2B/3B tile roofs need none."
+ },
+ {
+  "ref": "r1-miner-05-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 221 (membrane tabs sheet)",
+  "note": "Seldom need field securement other than perimeter and base flashing."
+ },
+ {
+  "ref": "r1-miner-05-122",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 254 (membrane tabs sheet)",
+  "note": "Definitions match NRCA 7.1."
+ },
+ {
+  "ref": "r1-miner-08-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 43 (Walker's tabs sheet)",
+  "note": "Matches Walker's: bonds often public, maybe not private; bid bond cost minimal, contractor pays."
+ },
+ {
+  "ref": "r1-miner-02-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.153(b),(j) eCFR",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r1-miner-01-100",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.451(e)(4) eCFR",
+  "note": "All values match (vii), (viii), (ix), (xi)."
+ },
+ {
+  "ref": "r1-miner-10-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Ch. 2 Steep Slope (up.codes)",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r1-miner-11-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 Table 1106.2 (up.codes)",
+  "note": "1/8 in/ft column values match."
+ },
+ {
+  "ref": "r1-miner-12-128",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1511.1.1 and 1521.4 (up.codes)",
+  "note": "Both sections carry the same 25 percent in 12 months rule."
+ },
+ {
+  "ref": "r1-miner-08-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 508 (Walker's tabs sheet)",
+  "note": "Matches Walker's text."
+ },
+ {
+  "ref": "r1-miner-08-122",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.300(d)(3) eCFR",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r1-miner-09-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1419(h),(j) eCFR",
+  "note": "Rule says anyone aware of a safety problem must give the stop signal, not may.",
+  "corrected_fact": "Only one person signals a crane at a time, but anyone aware of a safety problem must give the stop or emergency stop signal."
+ },
+ {
+  "ref": "r1-miner-01-119",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.452(b)(10),(c)(6),(i)(8) eCFR",
+  "note": "All three match."
+ },
+ {
+  "ref": "r1-miner-10-114",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1504.8 (up.codes)",
+  "note": "Matches; or per product approval for embedment."
+ },
+ {
+  "ref": "r1-miner-10-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Ch. 2 Repair (up.codes)",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r1-miner-10-099",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1505.6 (up.codes)",
+  "note": "Matches; bundle also marked with manufacturer and unit."
+ },
+ {
+  "ref": "r1-miner-06-104",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 p. 588 (steep-slope tabs sheet)",
+  "note": "NRCA 24 in; note FBC 1503.6 requires cricket over 30 in."
+ },
+ {
+  "ref": "r1-miner-07-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 p. 19 (R160.md, arch metal sheet)",
+  "note": "Matches NRCA naturally weathering definition."
+ },
+ {
+  "ref": "r1-miner-09-106",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 USC 654(a) (OSH Act sec. 5)",
+  "note": "Matches statute text."
+ },
+ {
+  "ref": "r1-miner-03-083",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1507.4.3(1) (up.codes)",
+  "note": "Copper 16 oz sheet, 12 oz shingles; hard lead 2, soft lead 3 lb/sq ft."
+ },
+ {
+  "ref": "r1-miner-06-108",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 p. 434 (steep-slope tabs sheet)",
+  "note": "Matches: through all layers and through wood panel decks under 3/4 in."
+ },
+ {
+  "ref": "r1-miner-03-112",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 105.4.1.3 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-02-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.153(k) Table F-3 eCFR",
+  "note": "All distances match."
+ },
+ {
+  "ref": "r1-miner-04-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1515.1.1 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-11-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1106.2.1, Table 1106.2",
+  "note": "12,000x5x0.0104=624; 1/4 in column 6 in 487, 8 in 1,010. Correct."
+ },
+ {
+  "ref": "r1-miner-10-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Ch. 2 Roof Recover (up.codes)",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r1-miner-06-097",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 p. 226 (steep-slope tabs sheet)",
+  "note": "Matches: 3 in generally, 2 in min on very steep slopes."
+ },
+ {
+  "ref": "r1-miner-05-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 293 (membrane tabs sheet)",
+  "note": "Matches NRCA: not over wood panel decks under 15/32 in."
+ },
+ {
+  "ref": "r1-miner-03-075",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1507.15.1-1507.15.3 (up.codes)",
+  "note": "Matches; installation per manufacturer is 1507.15.3.",
+  "corrected_fact": "Liquid-applied roofing: 1/4:12 min slope; ASTM C836, C957 or D3468; install per manufacturer (1507.15.3)."
+ },
+ {
+  "ref": "r1-miner-08-138",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1051(a)(2) eCFR",
+  "note": "Matches; also for 25 or more employees with ladder-only access."
+ },
+ {
+  "ref": "r1-miner-04-101",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1519.15 (up.codes)",
+  "note": "Matches regulation text."
+ },
+ {
+  "ref": "r1-miner-10-119",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1511.3 Exceptions (up.codes)",
+  "note": "Both exceptions match."
+ },
+ {
+  "ref": "r1-miner-11-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1106.5 (up.codes)",
+  "note": "Matches; scupper openings also min 4 in high."
+ },
+ {
+  "ref": "r1-miner-09-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.350(a)(1),(a)(5) eCFR",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-11-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FPC 2023 1110.3 (up.codes)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r1-miner-02-139",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1101(g)(8)(ii)(E) eCFR",
+  "note": "Matches; non-intact ACM lowered no later than end of shift."
+ },
+ {
+  "ref": "r1-miner-05-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 218 (membrane tabs sheet)",
+  "note": "NRCA: PVC alloy membranes typically produced as reinforced sheets."
+ },
+ {
+  "ref": "r1-miner-04-135",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1523.4 (up.codes)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r1-miner-01-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(e)(5),(6),(9) eCFR",
+  "note": "Matches; snaphooks also proof-tested 3,600 lb."
+ },
+ {
+  "ref": "r1-miner-04-119",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1521.12 (up.codes)",
+  "note": "Matches."
+ }
+]

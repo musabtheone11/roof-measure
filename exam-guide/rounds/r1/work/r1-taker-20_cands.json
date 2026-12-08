@@ -1,0 +1,452 @@
+[
+ {
+  "n": 1,
+  "q": "Area in square feet of one roofing square",
+  "choices": [
+   "10 square feet",
+   "50 square feet",
+   "100 square feet",
+   "144 square feet"
+  ]
+ },
+ {
+  "n": 2,
+  "q": "Standard shingle bundles needed per roofing square",
+  "choices": [
+   "2 bundles",
+   "3 bundles",
+   "4 bundles",
+   "5 bundles"
+  ]
+ },
+ {
+  "n": 3,
+  "q": "IRC 2021 R905.2.4 material standard for asphalt shingles",
+  "choices": [
+   "ASTM D226",
+   "ASTM D1970",
+   "ASTM D3462",
+   "ASTM E108"
+  ]
+ },
+ {
+  "n": 4,
+  "q": "IRC 2021 minimum slope for asphalt shingles",
+  "choices": [
+   "1 unit vertical in 12 units horizontal (1:12)",
+   "2 units vertical in 12 units horizontal (2:12)",
+   "3 units vertical in 12 units horizontal (3:12)",
+   "4 units vertical in 12 units horizontal (4:12)"
+  ]
+ },
+ {
+  "n": 5,
+  "q": "IRC 2021 R905.1.2 ice barrier extension inside exterior wall line",
+  "choices": [
+   "12 inches",
+   "18 inches",
+   "24 inches",
+   "36 inches, measured only along the eave"
+  ]
+ },
+ {
+  "n": 6,
+  "q": "Standard label for self-adhering polymer-modified bitumen ice barrier underlayment",
+  "choices": [
+   "ASTM D226 Type I",
+   "ASTM D1970",
+   "ASTM D4869 Type I",
+   "ASTM D6757"
+  ]
+ },
+ {
+  "n": 7,
+  "q": "IRC 2021 R902.1 test standards for Class A, B, C roof coverings",
+  "choices": [
+   "ASTM D7158 or ASTM D3161",
+   "ASTM E108 or UL 790",
+   "ASTM D3462 or ASTM D3909",
+   "UL 2218 or FM 4473"
+  ]
+ },
+ {
+  "n": 8,
+  "q": "Squares covered per roll of No. 15 felt in estimating",
+  "choices": [
+   "1 square",
+   "2 squares",
+   "4 squares",
+   "10 squares"
+  ]
+ },
+ {
+  "n": 9,
+  "q": "IRC 2021 R904.2 requirement for roof assembly materials",
+  "choices": [
+   "Cheapest products",
+   "Compatible with each other and the building",
+   "All from one manufacturer",
+   "Unlabeled bulk materials"
+  ]
+ },
+ {
+  "n": 10,
+  "q": "Underlayment method for asphalt shingles on 3:12 slope, no wind design (IRC)",
+  "choices": [
+   "One layer, 2 in lap",
+   "Two layers: 19 in starter, 36 in sheets lapped 19 in",
+   "None below 4:12",
+   "One layer 30 lb felt, vertical"
+  ]
+ },
+ {
+  "n": 11,
+  "q": "Standard used to classify asphalt shingle wind resistance, IRC Table R905.2.4.1",
+  "choices": [
+   "ASTM D7158 (classifications D, G, or H)",
+   "ASTM C1167",
+   "ASTM D226 Type II only",
+   "AWPA C1"
+  ]
+ },
+ {
+  "n": 12,
+  "q": "IRC R905.2.5 shingle nail shank, head size and penetration depth",
+  "choices": [
+   "1/2 in into sheathing",
+   "Through roofing and 3/4 in into sheathing or through it",
+   "Into shingle only",
+   "1-1/2 in into rafter"
+  ]
+ },
+ {
+  "n": 17,
+  "q": "IRC minimum slope for standing-seam metal roof panels",
+  "choices": [
+   "1/4 unit vertical in 12 units horizontal (1/4:12)",
+   "1/2:12 without lap sealant",
+   "2:12",
+   "3:12"
+  ]
+ },
+ {
+  "n": 18,
+  "q": "IRC R905.6.2 minimum slope for slate shingles",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "8:12"
+  ]
+ },
+ {
+  "n": 19,
+  "q": "IRC minimum design slope for modified bitumen roofing",
+  "choices": [
+   "1/8:12",
+   "1/4:12 (2-percent slope)",
+   "1:12",
+   "2:12"
+  ]
+ },
+ {
+  "n": 20,
+  "q": "Roof area in squares of 40x30 plan gable at 6:12, factor 1.118",
+  "choices": [
+   "12.0 squares",
+   "13.4 squares",
+   "15.0 squares",
+   "18.0 squares"
+  ]
+ },
+ {
+  "n": 21,
+  "q": "Florida agency that licenses certified roofing contractors",
+  "choices": [
+   "Florida Department of Transportation",
+   "Department of Business and Professional Regulation (DBPR) through the Construction Industry Licensing Board (CILB)",
+   "Florida Department of Health",
+   "Florida Department of Revenue"
+  ]
+ },
+ {
+  "n": 22,
+  "q": "Florida license designation for a certified roofing contractor",
+  "choices": [
+   "CGC",
+   "CCC",
+   "CBC",
+   "CRC"
+  ]
+ },
+ {
+  "n": 23,
+  "q": "Minimum passing score per portion of Florida CCC exam",
+  "choices": [
+   "60%",
+   "65%",
+   "70%",
+   "75%"
+  ]
+ },
+ {
+  "n": 24,
+  "q": "Certified versus registered roofing contractor in Florida",
+  "choices": [
+   "Certified contractors can only work in one county",
+   "Registered contractors hold a statewide license",
+   "Certified contractors hold a statewide license; Registered contractors hold a local license",
+   "There is no difference; both are statewide"
+  ]
+ },
+ {
+  "n": 26,
+  "q": "Counties in Florida's High-Velocity Hurricane Zone",
+  "choices": [
+   "Miami-Dade, Broward, and Palm Beach Counties",
+   "Miami-Dade and Broward Counties only",
+   "All coastal counties from Key West to Jacksonville",
+   "Monroe, Miami-Dade, Broward, and Palm Beach Counties"
+  ]
+ },
+ {
+  "n": 29,
+  "q": "8th Edition FBC underlayment selection for an HVHZ reroof",
+  "choices": [
+   "Use 15-pound asphalt-saturated felt only",
+   "Use 30-pound asphalt-saturated felt only",
+   "Use an underlayment system permitted by FBC Section 1518.2 and the applicable product approval",
+   "Use any synthetic sheet, even if it is not listed or approved"
+  ]
+ },
+ {
+  "n": 30,
+  "q": "OSHA fall protection height trigger for low-slope roofing",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ]
+ },
+ {
+  "n": 31,
+  "q": "How basic design wind speed is found under the FBC",
+  "choices": [
+   "Use 90 mph everywhere in the state",
+   "Use the applicable FBC wind-speed map for the site's location and risk category",
+   "Use 130 mph everywhere outside the HVHZ",
+   "Use 180 mph for every Florida building"
+  ]
+ },
+ {
+  "n": 32,
+  "q": "Which single-ply membrane type is a thermoset",
+  "choices": [
+   "TPO (Thermoplastic Polyolefin)",
+   "PVC (Polyvinyl Chloride)",
+   "EPDM (Ethylene Propylene Diene Monomer)",
+   "KEE (Ketone Ethylene Ester)"
+  ]
+ },
+ {
+  "n": 33,
+  "q": "What controls the exposure of three-tab shingle courses",
+  "choices": [
+   "A universal 4-inch code rule",
+   "The shingle's product approval and manufacturer installation instructions",
+   "A universal 5-5/8-inch code rule",
+   "A universal 6-inch code rule"
+  ]
+ },
+ {
+  "n": 34,
+  "q": "Main advantage of modified bitumen over traditional BUR",
+  "choices": [
+   "Lower material cost",
+   "No need for gravel surfacing and improved flexibility at low temperatures",
+   "Higher fire resistance rating",
+   "Unlimited lifespan without maintenance"
+  ]
+ },
+ {
+  "n": 35,
+  "q": "Ladder extension above upper landing for roof access, OSHA",
+  "choices": [
+   "2 feet",
+   "3 feet",
+   "4 feet",
+   "5 feet"
+  ]
+ },
+ {
+  "n": 36,
+  "q": "What controls HVHZ concrete tile attachment method",
+  "choices": [
+   "Foam adhesive is always the only permitted method",
+   "The approved tile-system product approval and the attachment needed for the calculated design pressures",
+   "Self-adhering strips are always sufficient for every tile",
+   "Wire ties to battens are always the only permitted method"
+  ]
+ },
+ {
+  "n": 37,
+  "q": "Required notice in Florida contract over $2,500 residential",
+  "choices": [
+   "A performance bond",
+   "The statutory Florida Homeowners' Construction Recovery Fund notice",
+   "A letter of credit from a bank",
+   "An architect's certification"
+  ]
+ },
+ {
+  "n": 39,
+  "q": "Penalty for unlicensed contracting under F.S. 489",
+  "choices": [
+   "A written warning for the first offense",
+   "A civil fine of up to $500",
+   "A first-degree misdemeanor (up to $1,000 fine and/or 1 year in jail); repeat offense",
+   "Automatic permanent ban from licensure"
+  ]
+ },
+ {
+  "n": 40,
+  "q": "Purpose of roof wind uplift testing per FM 4474 or UL 580",
+  "choices": [
+   "To measure thermal insulation value",
+   "To determine the resistance of the roof assembly to negative (uplift) wind pressure",
+   "To test fire resistance of roofing materials",
+   "To evaluate waterproofing of the membrane"
+  ]
+ },
+ {
+  "n": 41,
+  "q": "OSHA 1926.501 fall protection height for roofing workers",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ]
+ },
+ {
+  "n": 42,
+  "q": "Warning line distance from roof edge on low-slope roof, no equipment",
+  "choices": [
+   "3 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ]
+ },
+ {
+  "n": 43,
+  "q": "When a safety monitoring system is allowed as fall protection",
+  "choices": [
+   "On any roof regardless of slope",
+   "On low-slope roofs, often combined with a warning line system",
+   "On steep-slope roofs above 4:12",
+   "Only when scaffolds are present"
+  ]
+ },
+ {
+  "n": 44,
+  "q": "Purpose of the deceleration device in a personal fall arrest system",
+  "choices": [
+   "To increase the worker's free-fall distance",
+   "To limit the arresting forces on the body during a fall",
+   "To anchor the lifeline to the deck",
+   "To connect two lanyards together"
+  ]
+ },
+ {
+  "n": 45,
+  "q": "Minimum anchorage strength per worker attached for personal fall arrest",
+  "choices": [
+   "1,000 pounds",
+   "3,000 pounds",
+   "5,000 pounds",
+   "10,000 pounds"
+  ]
+ },
+ {
+  "n": 46,
+  "q": "Why heat stress is a major hazard for roofers",
+  "choices": [
+   "Roofing is performed only at night",
+   "Dark roof surfaces and reflected sun greatly raise rooftop temperatures",
+   "Roofing materials release coolant gases",
+   "Roofers wear no protective clothing"
+  ]
+ },
+ {
+  "n": 48,
+  "q": "Response when a torch flame enters an eave or fascia void",
+  "choices": [
+   "Continue torching to dry the area",
+   "Stop, inspect for concealed fire, and keep a fire watch and extinguisher ready",
+   "Pour water into all roof drains",
+   "Ignore it because bitumen is non-combustible"
+  ]
+ },
+ {
+  "n": 49,
+  "q": "Required top rail force strength for a roof guardrail system",
+  "choices": [
+   "100 pounds",
+   "150 pounds",
+   "200 pounds",
+   "400 pounds"
+  ]
+ },
+ {
+  "n": 50,
+  "q": "Portable ladder extension above upper landing for roof access",
+  "choices": [
+   "1 foot",
+   "3 feet",
+   "5 feet",
+   "8 feet"
+  ]
+ },
+ {
+  "n": 51,
+  "q": "Why warning lines and monitors alone are not allowed on steep roofs",
+  "choices": [
+   "They are too expensive",
+   "The slope prevents a worker from self-arresting before reaching the edge",
+   "They block drainage",
+   "They are only for metal roofs"
+  ]
+ },
+ {
+  "n": 52,
+  "q": "Respiratory hazard from power-cutting concrete or clay tile",
+  "choices": [
+   "Carbon monoxide",
+   "Respirable crystalline silica dust",
+   "Asbestos fibers",
+   "Ammonia vapor"
+  ]
+ },
+ {
+  "n": 53,
+  "q": "Action when lightning approaches the jobsite",
+  "choices": [
+   "Continue working until rain begins",
+   "Stop work and move the crew off the roof to a safe location",
+   "Stand near the metal kettle for grounding",
+   "Hold metal tools up to dissipate charge"
+  ]
+ },
+ {
+  "n": 54,
+  "q": "Protection required for roof skylight openings and hatches",
+  "choices": [
+   "A painted warning circle only",
+   "A cover, guardrail, or personal fall arrest system",
+   "Caution tape strung across it",
+   "Nothing if it is smaller than 6 feet"
+  ]
+ }
+]
