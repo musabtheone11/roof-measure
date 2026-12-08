@@ -469,3 +469,8 @@
 | 2026-12-08 23:28 | r3-editor-p2 | editor | opus | ok | 139s | $1.21 |
 | 2026-12-08 23:28 | r3-editor-p5 | editor | opus | ok | 131s | $1.14 |
 | 2026-12-08 23:32 | r3-editor-p6 | editor | opus | ok | 333s | $3.32 |
+| 2026-12-08 23:41 | r5-scout-02 | scout | sonnet | ok | 68s | $0.45 |
+| 2026-12-08 23:41 | r5-scout-09 | scout | sonnet | ok | 49s | $0.28 |
+| 2026-12-08 23:42 | r5-scout-01 | scout | sonnet | ok | 91s | $0.54 |
+| 2026-12-08 23:42 | r5-scout-10 | scout | sonnet | ok | 70s | $0.47 |
+| 2026-12-08 23:42 | r5-scout-14 | scout | sonnet | ok | 61s | $0.35 |

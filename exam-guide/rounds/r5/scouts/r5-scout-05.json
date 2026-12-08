@@ -1,0 +1,330 @@
+[
+ {
+  "url": "https://open-exam-prep.com/study-guides/ut-general-contractor/safety-uosh-regulations/fall-protection-ppe",
+  "title": "UT GC study guide: fall protection and PPE (UOSH)",
+  "type": "quiz",
+  "est_count": 5,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA 1926.501/.502/.1053",
+   "guardrails",
+   "anchorage",
+   "ladders"
+  ],
+  "notes": "Not in known sources. Keys are in the page FAQ JSON (acceptedAnswer). Cites 29 CFR 1926, so each fact can be checked against R46."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/tn-general-contractor/tosha-safety-environmental/osha-fall-protection-excavation",
+  "title": "TN GC study guide: TOSHA fall protection and excavation",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA fall protection",
+   "excavation"
+  ],
+  "notes": "Unused. Keys in FAQ JSON acceptedAnswer. Check each against 1926 Subpart M/P in R46."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/nascla-contractor/nascla-masonry/nascla-8-3-lintels-joints-flashing",
+  "title": "NASCLA 8.3 lintels, joints, flashing",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "through-wall flashing",
+   "weeps",
+   "joints"
+  ],
+  "notes": "Unused (only 10.x, 3.x, 5.2 were used). Keys in FAQ JSON. Flashing facts may match R160/R161 notes."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/nascla-contractor/nascla-sitework/nascla-6-4-foundations-footings-drainage",
+  "title": "NASCLA 6.4 foundations, footings, drainage",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "drainage",
+   "footings"
+  ],
+  "notes": "Unused. Keys in FAQ JSON. Low roofing value; drainage cards only."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ga-general-contractor/building-envelope-thermal-doors-windows/insulation-vapor-air-barriers",
+  "title": "GA GC study guide: insulation, vapor and air barriers",
+  "type": "quiz",
+  "est_count": 5,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "insulation",
+   "vapor retarders",
+   "air barriers"
+  ],
+  "notes": "Unused (only low-slope-roofing-drainage and steep-roof-flashing from this guide were used). Keys in FAQ JSON."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ga-general-contractor/building-envelope-thermal-doors-windows/glazing-safety-water-control",
+  "title": "GA GC study guide: glazing safety and water control",
+  "type": "quiz",
+  "est_count": 5,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "water control",
+   "sealants"
+  ],
+  "notes": "Unused. Keys in FAQ JSON. Check for flashing or water-shedding cards."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ga-general-contractor/structural-steel-metals-framing/steel-joists-decking-metal-framing",
+  "title": "GA GC study guide: steel joists, decking, metal framing",
+  "type": "quiz",
+  "est_count": 5,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "steel deck",
+   "fasteners",
+   "roof deck"
+  ],
+  "notes": "Unused. Keys in FAQ JSON. Deck attachment cards relate to ch.5 decks."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ga-general-contractor/structural-steel-metals-framing/wood-framing-sheathing",
+  "title": "GA GC study guide: wood framing and sheathing",
+  "type": "quiz",
+  "est_count": 5,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "sheathing",
+   "nailing",
+   "roof framing"
+  ],
+  "notes": "Unused. Keys in FAQ JSON."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/sc-general-contractor/framing-envelope-building-codes/wood-framing-carpentry",
+  "title": "SC GC study guide: wood framing and carpentry",
+  "type": "quiz",
+  "est_count": 5,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "rafters",
+   "framing"
+  ],
+  "notes": "Unused sibling of the used roofing-thermal-moisture page. Keys in FAQ JSON."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/ut-general-contractor",
+  "title": "UT General Contractor practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "law",
+   "estimating",
+   "safety"
+  ],
+  "notes": "Not in sources_master. 20 questions with keys in page data; rest through the site practice pager. Mostly business and law; safety and estimating cards only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/or-general-contractor",
+  "title": "OR General Contractor practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "law",
+   "safety",
+   "estimating"
+  ],
+  "notes": "Not used before. Keys in page data. Mostly law, take only OSHA, estimating, envelope cards."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/tn-general-contractor",
+  "title": "TN General Contractor practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "TOSHA",
+   "estimating",
+   "codes"
+  ],
+  "notes": "Not used before. Keys in page data. Take safety and math cards only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-ga-business-law",
+  "title": "GA Business and Law practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "business",
+   "estimating",
+   "law"
+  ],
+  "notes": "Not used before. Keys in page data. Low roofing value; only math and safety cards."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-tn-business-law",
+  "title": "TN Business and Law practice (OEP)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "business",
+   "law"
+  ],
+  "notes": "Not used before. Keys in page data. Low value."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-sc-contractors-roofing",
+  "title": "SC Contractors Roofing (OEP), re-check",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA 1926.501",
+   "roofing",
+   "code",
+   "estimating"
+  ],
+  "notes": "Already used in r1 but 100 questions; many cards likely unused. Use pager beyond first 20."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/al-roofing-contractor",
+  "title": "AL Roofing Contractor (OEP), re-check",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "wind uplift",
+   "code"
+  ],
+  "notes": "Used r1. Many cards likely unused, say so. Keys in page data."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/ms-roofing-contractor",
+  "title": "MS Roofing Contractor (OEP), re-check",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA",
+   "estimating"
+  ],
+  "notes": "Used r1. Many cards likely unused."
+ },
+ {
+  "url": "https://rocketcert.com/books/alabama-roofing-sheet-metal-contractor-exam-prep-detail",
+  "title": "RocketCert Alabama Roofing and Sheet Metal exam prep",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "AL roofing and sheet metal"
+  ],
+  "notes": "Sold prep bundle, no free keys."
+ },
+ {
+  "url": "https://rocketcert.com/books/mississippi-roofing-bundle-detail",
+  "title": "RocketCert Mississippi Roofing bundle",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "MS roofing"
+  ],
+  "notes": "Sold prep bundle, no free keys."
+ },
+ {
+  "url": "https://contractortrainingcenter.com/collections/mississippi-residential-roofer",
+  "title": "ContractorTrainingCenter MS Residential Roofer",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "MS roofing"
+  ],
+  "notes": "Sold book bundles, no free keys."
+ },
+ {
+  "url": "https://examzify-study-guides.s3.us-east-2.amazonaws.com/utah-contractor-practice-exam-1772750063-c41f6-sample.pdf",
+  "title": "Examzify Utah contractor sample PDF",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "unknown",
+  "areas": [
+   "Utah general"
+  ],
+  "notes": "Fetch returned 403 from S3 here. Generic contractor questions, not roofing."
+ },
+ {
+  "url": "https://commerce.utah.gov/dopl/contracting/exam-information/",
+  "title": "Utah DOPL contracting exam information",
+  "type": "forum",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "Utah licensing"
+  ],
+  "notes": "Official page lists Business and Law exam only for B100/E100/R100; no roofing sample questions found. S280 roofing exam existence disputed by third parties."
+ },
+ {
+  "url": "https://hblb.alabama.gov/wp-content/uploads/2024/03/AHBLB_CIB-2024.03.27.pdf",
+  "title": "Alabama HBLB candidate bulletin",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "AL home builders"
+  ],
+  "notes": "Host blocked by network. Bulletin only, no sample keys expected."
+ }
+]

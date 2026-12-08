@@ -1,0 +1,217 @@
+{
+ "1": {
+  "answer": "Built-Up Roofing",
+  "basis": "sheet",
+  "loc": "6 BUR, What BUR is"
+ },
+ "2": {
+  "answer": "36 inches",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, The shingle itself (12 x 36)"
+ },
+ "3": {
+  "answer": "30 squares",
+  "basis": "sheet",
+  "loc": "1 Math, A square = 100 sq ft"
+ },
+ "4": {
+  "answer": "1/8 to 1/4 inch",
+  "basis": "reasoned",
+  "loc": "3 Wood shingles: spacing 1/4 in min (FBC 1/4 to 3/8); closest choice 1/8 to 1/4"
+ },
+ "5": {
+  "answer": "6 feet from the edge",
+  "basis": "reasoned",
+  "loc": "14 Safety, Fall protection: warning line 6 ft from edge"
+ },
+ "6": {
+  "answer": "Architectural (laminated) shingles",
+  "basis": "reasoned",
+  "loc": "2 Asphalt shingles: laminated shingles listed as a type; dimensional implied"
+ },
+ "7": {
+  "answer": "5 inches",
+  "basis": "sheet",
+  "loc": "2 Asphalt shingles, 12x36 at 5 in exposure"
+ },
+ "8": {
+  "answer": "To prevent moisture buildup and excessive heat in the attic space",
+  "basis": "reasoned",
+  "loc": "2 Reroofing and venting: FBC 1203.2 venting; other choices implausible"
+ },
+ "9": {
+  "answer": "Step flashing",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls: step flashing at wall"
+ },
+ "10": {
+  "answer": "29 CFR 1926.501(b)(10)",
+  "basis": "sheet",
+  "loc": "14 Safety, Fall protection low-slope roofs"
+ },
+ "11": {
+  "answer": "6 feet",
+  "basis": "sheet",
+  "loc": "14 Safety, Fall protection at 6 ft"
+ },
+ "12": {
+  "answer": "Guardrails, safety nets, personal fall arrest systems, or a combination of a warning line system and safety monitor",
+  "basis": "sheet",
+  "loc": "14 Safety, low-slope roof 1926.501(b)(10)"
+ },
+ "13": {
+  "answer": "All roof openings must be covered or guarded with guardrails to prevent falls; covers secured and marked",
+  "basis": "reasoned",
+  "loc": "14 Safety: fall protection for holes; other choices implausible"
+ },
+ "14": {
+  "answer": "The kettle must be at least 10 feet from the building, have a fire extinguisher nearby, a thermometer to monitor temperature, and a lid",
+  "basis": "reasoned",
+  "loc": "6 BUR kettle: extinguisher 10B within 50 ft, circulate and watch temperature; other choices implausible"
+ },
+ "15": {
+  "answer": "4 feet",
+  "basis": "guess",
+  "loc": "guide silent on general industry trigger height"
+ },
+ "16": {
+  "answer": "Self-adhering modified bitumen membrane",
+  "basis": "guess",
+  "loc": "guide silent on Arizona tile underlayment; FRSA manual not in guide"
+ },
+ "17": {
+  "answer": "To connect the roof structure to the wall framing to resist wind uplift",
+  "basis": "reasoned",
+  "loc": "4 Tile/uplift: uplift resisted by attachment; others implausible"
+ },
+ "18": {
+  "answer": "6 nails per shingle",
+  "basis": "reasoned",
+  "loc": "2 Shingles Nails: 6 for high wind/HVHZ"
+ },
+ "19": {
+  "answer": "Self-adhering polymer-modified bitumen underlayment or approved alternative",
+  "basis": "reasoned",
+  "loc": "2 Underlayment: Statewide option full-deck D1970 self-adhered"
+ },
+ "20": {
+  "answer": "One 10-BC rated extinguisher within 25 feet",
+  "basis": "reasoned",
+  "loc": "6 BUR OSHA: 10B within 50 ft; choice with 10-BC closest"
+ },
+ "21": {
+  "answer": "8d ring-shank nails at 6 inches on center at edges and 6 inches in the field",
+  "basis": "reasoned",
+  "loc": "2 Deck: HVHZ sheathing 8d ring shank 6 in o.c. FBC 2322.2.5"
+ },
+ "22": {
+  "answer": "The capacity of a roof system to resist being pulled away from the structure by wind suction",
+  "basis": "reasoned",
+  "loc": "4 Tile: uplift definition; others implausible"
+ },
+ "23": {
+  "answer": "6 feet",
+  "basis": "sheet",
+  "loc": "14 Safety, Fall protection at 6 ft"
+ },
+ "24": {
+  "answer": "6 feet",
+  "basis": "sheet",
+  "loc": "14 Safety, Fall protection at 6 ft"
+ },
+ "25": {
+  "answer": "6 feet",
+  "basis": "sheet",
+  "loc": "14 Safety, warning line MIN 6 ft from edge"
+ },
+ "26": {
+  "answer": "On low-slope roofs, often combined with a warning line system",
+  "basis": "sheet",
+  "loc": "14 Safety, steep roof no monitor; low-slope warning line + monitor"
+ },
+ "27": {
+  "answer": "To limit the arresting forces on the body during a fall",
+  "basis": "reasoned",
+  "loc": "14 Safety: deceleration max 3.5 ft, arresting force limit 1,800 lb"
+ },
+ "28": {
+  "answer": "5,000 pounds",
+  "basis": "sheet",
+  "loc": "14 Safety, Fall arrest anchor MIN 5,000 lb"
+ },
+ "29": {
+  "answer": "Dark roof surfaces and reflected sun greatly raise rooftop temperatures",
+  "basis": "reasoned",
+  "loc": "guide silent on heat stress; only plausible choice"
+ },
+ "30": {
+  "answer": "Severe burns from hot bitumen and flash fires",
+  "basis": "sheet",
+  "loc": "6 BUR, Burns: hot asphalt, flash"
+ },
+ "31": {
+  "answer": "Stop, inspect for concealed fire, and keep a fire watch and extinguisher ready",
+  "basis": "sheet",
+  "loc": "7 Mod bit: fire watch after torching 1926.352(e)"
+ },
+ "32": {
+  "answer": "200 pounds",
+  "basis": "sheet",
+  "loc": "14 Safety, top rail holds 200 lb"
+ },
+ "33": {
+  "answer": "3 feet",
+  "basis": "sheet",
+  "loc": "14 Safety, ladders: 3 ft above landing"
+ },
+ "34": {
+  "answer": "The slope prevents a worker from self-arresting before reaching the edge",
+  "basis": "sheet",
+  "loc": "14 Safety, steep roof no warning line or monitor"
+ },
+ "35": {
+  "answer": "Respirable crystalline silica dust",
+  "basis": "sheet",
+  "loc": "14 Safety, silica: cut tile wet"
+ },
+ "36": {
+  "answer": "Stop work and move the crew off the roof to a safe location",
+  "basis": "guess",
+  "loc": "guide silent on lightning; obviously wrong distractors"
+ },
+ "37": {
+  "answer": "A cover, guardrail, or personal fall arrest system",
+  "basis": "reasoned",
+  "loc": "14 Safety fall protection for holes; others implausible"
+ },
+ "38": {
+  "answer": "Hazard, handling, PPE, and first-aid information for the chemical",
+  "basis": "sheet",
+  "loc": "14 Safety, HazCom: SDS 16 sections"
+ },
+ "39": {
+  "answer": "10 feet",
+  "basis": "sheet",
+  "loc": "14 Safety, power lines up to 50 kV 10 ft"
+ },
+ "40": {
+  "answer": "To detect cuts, frays, chemical damage, or deployed indicators that make the gear unsafe",
+  "basis": "reasoned",
+  "loc": "14 Safety: inspect before each use"
+ },
+ "41": {
+  "answer": "4 inches of vertical rise for every 12 inches of horizontal run",
+  "basis": "sheet",
+  "loc": "1 Math, slope = rise per 12 in of run"
+ },
+ "42": {
+  "answer": "Less than 3:12 (often stated as 4:12 or less)",
+  "basis": "reasoned",
+  "loc": "5 Low-slope: NRCA 3:12 or less; closest choice"
+ },
+ "43": {
+  "answer": "To restrict the movement of water vapor from the building interior into the roof assembly",
+  "basis": "sheet",
+  "loc": "5 Vapor and air retarders"
+ }
+}

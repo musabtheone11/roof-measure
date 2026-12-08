@@ -1,0 +1,669 @@
+[
+ {
+  "n": 1,
+  "q": "PFAS anchorage point must support how many pounds per worker?",
+  "choices": [
+   "2000",
+   "3000",
+   "4000",
+   "5000"
+  ],
+  "seen_ratio": 0.899,
+  "seen": true
+ },
+ {
+  "n": 2,
+  "q": "Guardrail section removed to receive fork truck materials: best fall protection?",
+  "choices": [
+   "Avoid the edge",
+   "Personal fall arrest",
+   "Fall restraint",
+   "Grab handles"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What is the first line of defense against falls?",
+  "choices": [
+   "Control the fall after it occurs",
+   "Eliminate the fall hazard",
+   "Prevent the fall with hazard present",
+   "Use PPE"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Which is NOT a proper means of access?",
+  "choices": [
+   "Ladders",
+   "Stair towers",
+   "Walkways",
+   "Cross braces"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Who must design scaffolds?",
+  "choices": [
+   "Competent person",
+   "Qualified person",
+   "Site manager",
+   "Experienced scaffold worker"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Who trains employees who work on scaffolds?",
+  "choices": [
+   "No training needed",
+   "Employees themselves",
+   "Employer-designated competent person",
+   "Experienced coworkers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Portable ladder to an upper landing: how far must side rails extend above it?",
+  "choices": [
+   "2 ft",
+   "4 ft",
+   "3 ft",
+   "5 ft"
+  ],
+  "seen_ratio": 0.569,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "True or false: you may use a metal ladder near energized power lines.",
+  "choices": [
+   "False, never",
+   "True, only if no other option"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Handrail must withstand how many pounds applied within 2 in of top edge?",
+  "choices": [
+   "200 lbs",
+   "250 lbs",
+   "175 lbs",
+   "300 lbs"
+  ],
+  "seen_ratio": 0.932,
+  "seen": true
+ },
+ {
+  "n": 10,
+  "q": "True or false: stairways with four or more risers must have a stair rail.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Non-self-supporting ladder set-up angle, horizontal to working length?",
+  "choices": [
+   "90 degrees",
+   "1 to 4",
+   "1 to 2",
+   "30 degrees"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "About 45% of crane accidents involve the boom touching what?",
+  "choices": [
+   "Another crane",
+   "Barricades",
+   "Energized power lines",
+   "Ground workers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Minimum distance to keep excavated material and tools back from excavation edge?",
+  "choices": [
+   "1 ft",
+   "7.5 ft",
+   "5 ft",
+   "2 ft"
+  ],
+  "seen_ratio": 0.624,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "At what trench depth must a ladder, ramp or steps be provided for exit?",
+  "choices": [
+   "Never required",
+   "10 ft",
+   "5 ft",
+   "4 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Greatest hazard to a worker in a trench?",
+  "choices": [
+   "Falls",
+   "Cave-ins",
+   "Falling objects",
+   "Hazardous atmosphere"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Unless in stable rock, at what trench depth is a protective system required?",
+  "choices": [
+   "Any depth if competent person says so",
+   "Both a and b",
+   "5 ft and deeper",
+   "Never required"
+  ],
+  "seen_ratio": 0.746,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Who is responsible for providing PPE?",
+  "choices": [
+   "Employer",
+   "OSHA",
+   "Employee",
+   "Workers compensation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Correct order of priority for safety controls?",
+  "choices": [
+   "Substitution, PPE, workaround, administrative",
+   "Workaround, stop work, PPE, engineering",
+   "Stop work, PPE, engineering, substitution",
+   "Substitution, engineering, administrative, PPE"
+  ],
+  "seen_ratio": 0.6,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Which hard hat class gives most protection from electrical hazards?",
+  "choices": [
+   "Class A",
+   "Class C",
+   "Class G",
+   "Class E"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Hearing protection need is triggered at what decibel level?",
+  "choices": [
+   "Over 90",
+   "Over 110",
+   "Over 100",
+   "Over 80"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "True or false: arc flash can reach only 350 F maximum.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Which wire gauge carries the most current?",
+  "choices": [
+   "12",
+   "00",
+   "10",
+   "14"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "What does GFCI stand for?",
+  "choices": [
+   "Ground Flexible Conduit Insulator",
+   "Ground Floor Connection Intersector",
+   "Ground Fault Circuit Interrupter",
+   "Ground Flow Current Interceptor"
+  ],
+  "seen_ratio": 0.851,
+  "seen": true
+ },
+ {
+  "n": 24,
+  "q": "Who must ensure overhead power lines are de-energized?",
+  "choices": [
+   "Employee",
+   "Employer",
+   "Municipality",
+   "Power company"
+  ],
+  "seen_ratio": 0.661,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "How long must a fire watch continue after hot work?",
+  "choices": [
+   "30 minutes",
+   "45 minutes",
+   "60 minutes",
+   "20 minutes"
+  ],
+  "seen_ratio": 0.745,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "What are the A, B and C of fall protection? (select all)",
+  "choices": [
+   "Anchorage",
+   "Body harness",
+   "Components",
+   "Composure"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "What is the hierarchy of fall hazard control?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Name the 3 main categories of respiratory hazard. (select all)",
+  "choices": [
+   "Oxygen deficiency",
+   "Toxic respiratory chemicals",
+   "Toxic contaminants",
+   "Biological agents"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "How far above the building surface should ladder side rails extend?",
+  "choices": [
+   "3 ft",
+   "2 ft",
+   "6 ft",
+   "1.5 ft"
+  ],
+  "seen_ratio": 0.555,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "25 or more employees use one access to work area: what ladder setup? (select all)",
+  "choices": [
+   "Fixed ladder",
+   "Two or more ladders",
+   "Platform ladder",
+   "Double cleated ladder"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "A supported scaffold means ____ or more platforms that are supported.",
+  "choices": [
+   "one",
+   "two",
+   "three",
+   "four"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Fall protection must be provided for scaffolds over how many feet?",
+  "choices": [
+   "20",
+   "10",
+   "5",
+   "30"
+  ],
+  "seen_ratio": 0.784,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Anytime scaffolds are assembled or __________, a competent person must oversee the operation.",
+  "choices": [
+   "climbed",
+   "disassembled",
+   "photographed",
+   "located"
+  ],
+  "seen_ratio": 0.537,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Personal fall arrest system or guardrails are required on scaffolding at what height?",
+  "choices": [
+   "6'",
+   "4'",
+   "10'",
+   "20'"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "The four main hazards associated with scaffolding are falls from heights, scaffold collapse or plank",
+  "choices": [
+   "Caught in between",
+   "Hand injuries",
+   "eye injuries",
+   "electrocution"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "The three types of scaffolds include: Aerial lifts, suspended, and ( )",
+  "choices": [
+   "Overhead",
+   "Supported",
+   "Ladder jack",
+   "Skyclimber"
+  ],
+  "seen_ratio": 0.748,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "When guardrails are the primary method of fall protection, the top rail should be at",
+  "choices": [
+   "24\"",
+   "38\"",
+   "36\"",
+   "Top rail height doesn't matter"
+  ],
+  "seen_ratio": 0.596,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Unless otherwise noted, scaffolding should not be used within ( ) feet of energized power",
+  "choices": [
+   "10'",
+   "3'",
+   "20'",
+   "50'"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 39,
+  "q": "In general, scaffolding should be no more than ( ) inches from the face of",
+  "choices": [
+   "10\"",
+   "8\"",
+   "24\"",
+   "14\""
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 40,
+  "q": "Scaffolds higher than a ( ) ratio must be anchored to prevent tipping",
+  "choices": [
+   "2:1",
+   "3:1",
+   "4:1",
+   "5:1"
+  ],
+  "seen_ratio": 0.635,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "If platforms are more than 2 feet above or below a point of access, then",
+  "choices": [
+   "Relay adapter",
+   "stairways, ladders, or personal hoists",
+   "Base plates",
+   "climb the frames"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "For platforms less than 10 feet, planks should extend over the supports at least",
+  "choices": [
+   "6 inches, but not more than 14 inches",
+   "12 inches, but not more than 6 inches",
+   "8 inches, but not more than 12 inches",
+   "6 inches, but not more than 12 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Scaffold grade wood planks are",
+  "choices": [
+   "very light and cannot withstand heavy weight",
+   "not required for scaffold decks",
+   "stamped with a special mark or markings",
+   "never used when building scaffolding"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "The OSHA standards for scaffolding are found in",
+  "choices": [
+   "Subpart L",
+   "Subpart X",
+   "Subpart E",
+   "Subpart F"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "How do scaffolds legs attach to mudsills?",
+  "choices": [
+   "Mudsills",
+   "Base plates or tie ins",
+   "Base plates or base plates with screw jacks",
+   "Cylinder exchanges"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Toprails on supported scaffolds must be capable of withstanding a force of",
+  "choices": [
+   "50 lbs",
+   "100 lbs",
+   "600 lbs",
+   "200 lbs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Workers on suspension scaffolds must wear personal fall protection",
+  "choices": [
+   "At all Times",
+   "Only when over 10 feet",
+   "Only when over 6 feet",
+   "Only when over 3 feet"
+  ],
+  "seen_ratio": 0.438,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "If any ladder is used where the worker could be exposed to energized electrical equipment,",
+  "choices": [
+   "Metal Pans",
+   "Conductive siderails",
+   "A cage",
+   "Non-conductive siderails"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "If the total length of the climb on a fixed ladder equals or exceeds 24",
+  "choices": [
+   "Metal Pans",
+   "Tread",
+   "Portable stairways",
+   "Ladder safety devices"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Ladders can be tied or fastened together to create longer sections even if they are",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Non self supporting and self supporting portable ladders should support at least _____ times the",
+  "choices": [
+   "4",
+   "1",
+   "15",
+   "None of the above"
+  ],
+  "seen_ratio": 0.867,
+  "seen": true
+ },
+ {
+  "n": 52,
+  "q": "Stairways must be installed at least ____ degrees, but no more than _____ degrees from",
+  "choices": [
+   "20, 30",
+   "30, 20",
+   "20, 50",
+   "30, 50"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Fixed ladders without cages or wells must have at least 15 inch clear width to",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Stair rails installed after March 15. 1991 must be no less than 36 inches in",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "What is the correct order of atmospheric testing?",
+  "choices": [
+   "flammables, toxics, oxygen, other",
+   "toxics, oxygen, flammables, other",
+   "oxygen, toxics, flammables, other",
+   "oxygen, flammables, toxics, other"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "A space that meets the definition of a confined space and contains other recognized serious",
+  "choices": [
+   "a confined space",
+   "a permit-required confined space",
+   "a non-permit-required confined space",
+   "not a confined space"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "How many feet away do you store combustibles from welding cylinders?",
+  "choices": [
+   "5",
+   "10",
+   "20",
+   "30"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

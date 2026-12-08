@@ -1,0 +1,590 @@
+[
+ {
+  "n": 1,
+  "q": "When is a construction change directive appropriate to issue?",
+  "choices": [
+   "When agreement on change order terms can't be reached in time",
+   "After owner and contractor agree on price and time for unforeseen condition",
+   "When change exceeds 10% of contract",
+   "When the observer submits a non-compliance statement"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Who controls delivery, storage and handling of project materials?",
+  "choices": [
+   "designer of record",
+   "roof observer",
+   "building owner",
+   "the contractor"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Who must provide the roof observer's personal protective equipment?",
+  "choices": [
+   "project manager",
+   "contractor",
+   "observer's employer",
+   "building owner"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Minimum ambient temperature margin above dew point when applying SPF?",
+  "choices": [
+   "2 F",
+   "5 F",
+   "7 F",
+   "10 F"
+  ],
+  "seen_ratio": 0.604,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Which instrument measures coating thickness during application over a metal roof?",
+  "choices": [
+   "optical comparator",
+   "wet-and-dry-bulb psychrometer",
+   "wet-mil gauge",
+   "loupe"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Per NRCA, which two metals are solderable?",
+  "choices": [
+   "prefinished aluminum",
+   "galvanized steel",
+   "Galvalume",
+   "stainless steel"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 7,
+  "q": "Which nail must be used for fire- and pressure-treated wood shakes and shingles?",
+  "choices": [
+   "copper",
+   "316 stainless steel",
+   "electro-galvanized steel",
+   "hot-dipped galvanized steel"
+  ],
+  "seen_ratio": 0.292,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Which two deck types are considered nailable?",
+  "choices": [
+   "precast concrete",
+   "steel deck",
+   "lightweight insulating concrete",
+   "channel slabs"
+  ],
+  "seen_ratio": 0.786,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Observer sees 1/2 in wood fiber cover board where specs call for 3/4 in perlite. What to do?",
+  "choices": [
+   "Assume it was approved",
+   "Assume contractor is using wrong material",
+   "Contact owner immediately",
+   "Notify contractor, record deviation, contact designer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "How is a specification changed before bids are submitted?",
+  "choices": [
+   "Change order",
+   "Change directive",
+   "Purchase order",
+   "Addendum"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Which seaming method is appropriate for TPO membranes?",
+  "choices": [
+   "Hot-air welding",
+   "Solvent welding",
+   "Liquid-applied adhesive",
+   "Mastic"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Asphalt temperature at application is too low. How to find the proper temperature?",
+  "choices": [
+   "Review flash point",
+   "Review finish blowing temperature",
+   "Review the EVT of the asphalt",
+   "Check kettle gauge"
+  ],
+  "seen_ratio": 0.571,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Which is a possible cause of blistering on an SBS roof?",
+  "choices": [
+   "Voids in interply moppings",
+   "Excessive asphalt",
+   "Incorrect asphalt type",
+   "Improper underlayment installation"
+  ],
+  "seen_ratio": 0.887,
+  "seen": true
+ },
+ {
+  "n": 14,
+  "q": "Which surface textures are acceptable for SPF?",
+  "choices": [
+   "Smooth, orange peel, coarse orange peel, popcorn",
+   "Smooth, orange peel, coarse orange peel, treebark",
+   "Smooth, orange peel, popcorn, verge of popcorn",
+   "Smooth, orange peel, coarse orange peel, verge of popcorn"
+  ],
+  "seen_ratio": 0.75,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Per OSHA, how far from the wall should a ladder base be placed?",
+  "choices": [
+   "one-fifth working height",
+   "one-fourth working height",
+   "one-third working height",
+   "one-half working height"
+  ],
+  "seen_ratio": 0.583,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Which task would the roof observer be involved in?",
+  "choices": [
+   "Direct construction means and methods",
+   "Document and quantify unforeseen conditions",
+   "Accept material substitutions",
+   "Help enforce project schedule"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Steel deck cut for a pipe opening 8 to 13 in. What should the observer do?",
+  "choices": [
+   "Have pipe removed and deck repaired",
+   "Require plate reinforcement on top of deck",
+   "Require plate reinforcement under deck",
+   "Document it and contact designer of record"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "A roof is 85 squares and 1/8 remains. What area is complete?",
+  "choices": [
+   "10 squares",
+   "70 squares",
+   "1,063 sq ft",
+   "7,438 sq ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Minimum nail penetration through plywood deck for asphalt shingles?",
+  "choices": [
+   "1/8 in",
+   "1/4 in",
+   "1/2 in",
+   "3/4 in"
+  ],
+  "seen_ratio": 0.701,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Per NRCA, termination bar fastener spacing on single-ply base flashing?",
+  "choices": [
+   "6 in",
+   "8 in",
+   "12 in",
+   "18 in"
+  ],
+  "seen_ratio": 0.889,
+  "seen": true
+ },
+ {
+  "n": 21,
+  "q": "Maximum recommended slope for a coal-tar roof?",
+  "choices": [
+   "less than 1/4 in per ft",
+   "less than 1/2 in per ft",
+   "less than 3/4 in per ft",
+   "less than 1 in per ft"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 22,
+  "q": "What can documentation of crew size, manpower and weather stoppages determine?",
+  "choices": [
+   "Contractor crew efficiency",
+   "Whether contractor should be paid",
+   "Whether to direct more manpower",
+   "Time extensions or financial penalties"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Preferred ASTM D312 asphalt type for BUR on slope over 1:12?",
+  "choices": [
+   "Type I",
+   "Type II",
+   "Type III",
+   "Type IV"
+  ],
+  "seen_ratio": 0.772,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What belongs in a roof observer's daily report?",
+  "choices": [
+   "Work activities, installation procedures, observer's opinion of performance",
+   "Work activities, materials used, installation procedures",
+   "Work activities, equipment, apprentices",
+   "Work activities, break times, weather"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Which CSI division holds thermal roof insulation criteria?",
+  "choices": [
+   "Division 6",
+   "Division 7",
+   "Division 8",
+   "Division 9"
+  ],
+  "seen_ratio": 0.909,
+  "seen": true
+ },
+ {
+  "n": 26,
+  "q": "NRCA recommended maximum board size for polyiso in adhered application?",
+  "choices": [
+   "2x4 ft",
+   "3x4 ft",
+   "4x4 ft",
+   "4x8 ft"
+  ],
+  "seen_ratio": 0.556,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Recommended head lap for 12x24 in slate at 10:12 pitch?",
+  "choices": [
+   "2 in",
+   "3 in",
+   "4 in",
+   "6 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Observer sees materials stored improperly each day. Appropriate action?",
+  "choices": [
+   "Record in field report, report to contractor and designer",
+   "Tell contractor and give chance to correct",
+   "Tell owner contractor violates specs",
+   "Help contractor correct it"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Waterproofing goes on prepared grade before any mud slab. Which material?",
+  "choices": [
+   "acrylic modified cementitious",
+   "bentonite clay panels",
+   "rubberized asphalt membrane",
+   "thermoplastic CPE membrane"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Which material only becomes waterproof when exposed to moisture?",
+  "choices": [
+   "acrylic modified cement",
+   "bentonite clay panels",
+   "hot rubberized asphalt",
+   "thermoplastic membrane"
+  ],
+  "seen_ratio": 0.873,
+  "seen": true
+ },
+ {
+  "n": 31,
+  "q": "Which two systems waterproof the top of a concrete pedestrian walkway structure?",
+  "choices": [
+   "two-ply mod-bit with foil surfacing",
+   "polyurethane coating with sand aggregate",
+   "cardboard bentonite panels with pavers",
+   "PVC single-ply with metal walkway planks"
+  ],
+  "seen_ratio": 0.278,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Pavers on pedestals over plaza waterproofing: which two materials go between pedestals and membrane?",
+  "choices": [
+   "high-density polyiso board",
+   "extruded polystyrene board",
+   "exterior glass mat gypsum",
+   "prefabricated drainage composite"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Crystalline coating on interior of below-grade walls, corrosive soils, freeze-thaw. Which two considerations?",
+  "choices": [
+   "Negative-side leaves concrete exposed to corrosive environment",
+   "Freeze-thaw may damage concrete with trapped moisture",
+   "Crystalline coatings have high vapor transmission, raising humidity",
+   "Garage carbon dioxide damages coating"
+  ],
+  "seen_ratio": 0.681,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Which two application advantages does hot rubberized asphalt have over solvent liquid membrane?",
+  "choices": [
+   "low odor",
+   "no cure time",
+   "works at lower ambient temperatures",
+   "compatible with PVC flashings"
+  ],
+  "seen_ratio": 0.8,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Substituting hydrophilic rubber waterstop for PVC waterstop in foundation joints: what condition?",
+  "choices": [
+   "Not in the keyway",
+   "Not inboard of rebar",
+   "Not within 1 in of concrete face",
+   "Not at top and side of keyway"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Tunnel exposed to seasonal hydrostatic pressure: which exterior material?",
+  "choices": [
+   "fiber-reinforced cement parging",
+   "self-adhered modified-bitumen membrane",
+   "siloxane compound",
+   "clay emulsified asphalt"
+  ],
+  "seen_ratio": 0.754,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "With void carton forms over expansive soils, which two positive-side underslab systems?",
+  "choices": [
+   "adhesive-coated HDPE sheet",
+   "bentonite sheet",
+   "thermoplastic sheet",
+   "cementitious waterproofing"
+  ],
+  "seen_ratio": 0.397,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Chronic leaks in parking deck with concrete topping over membrane. Which two repairs?",
+  "choices": [
+   "Clean topping and apply crystalline",
+   "Remove topping, hot-fluid asphalt, new 6 in topping",
+   "Remove topping, bentonite panels, new topping",
+   "Prep topping and apply hot-fluid asphalt on top"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Deck joints expect 50% movement. Per ASTM C920, which sealant?",
+  "choices": [
+   "Type M, Grade NS, Class 25",
+   "Type M, Grade P, Class 50, Use T",
+   "Type M, Grade P, Class 25, Use T",
+   "Type M, Grade NS, Class 50, Use NT"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Per ASTM C981, drainage condition for concrete plaza over occupied space with built-up asphalt waterproofing?",
+  "choices": [
+   "Deck can be level",
+   "Slope 1/4 in per ft",
+   "Slope 1/8 in per ft",
+   "Level only with drainage board"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Which waterproofing suits concrete placed seven days ago that may have dynamic cracks?",
+  "choices": [
+   "bentonite geocomposite sheet",
+   "fully adhered polymer-modified bitumen sheet",
+   "crystalline cementitious",
+   "liquid bitumen-extended urethane"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Concrete joints 30 ft on center, 40 to 140 F, 50% sealant movement. Movement and joint width?",
+  "choices": [
+   "0.2232 in; 3/8 in",
+   "0.2232 in; 1/2 in",
+   "0.3125 in; 5/8 in",
+   "0.3125 in; 3/8 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Expansion joint 1 in wide must take 1/2 in movement. Which sealant?",
+  "choices": [
+   "Type S, NS, T, 25%",
+   "Type M, NS, T, 50%",
+   "Type S, P, NT, 125%",
+   "Type M, P, NT, 25%"
+  ],
+  "seen_ratio": 0.827,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Vegetated assembly: two advantages of a 4 ft ballasted strip over a concrete traffic slab at perimeter?",
+  "choices": [
+   "access to repair flashings",
+   "prevent root growth to flashings",
+   "ventilate root systems",
+   "meet wind uplift"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "What is a water table?",
+  "choices": [
+   "underground lake meeting footings",
+   "level in ground below which soil is saturated",
+   "water held by clay layer",
+   "water flowing across foundation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Safe oxygen level for people in an excavation over four feet deep?",
+  "choices": [
+   "10.5% to 12.8%",
+   "16.5% to 19.5%",
+   "19.5% to 23.5%",
+   "23.5% to 33.3%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Self-adhering rubberized asphalt on below-grade wall: which two spec considerations?",
+  "choices": [
+   "Treat cracks under 1/16 in",
+   "Substrate clean, dry, frost free",
+   "Prime the substrate",
+   "Fill voids with silicone sealant"
+  ],
+  "seen_ratio": 0.726,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Leaks at joints of precast double-tees in 30-year-old garage roof. Which two investigations?",
+  "choices": [
+   "25 random 4 in cores with moisture tests",
+   "Expose membrane at roof/wall edge",
+   "Chloride tests plus electronic leak detection",
+   "Dig three 6x6 ft openings over leaks"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Quality control test on garden roof, 15 degree slope, black fully adhered EPDM over rigid insulation?",
+  "choices": [
+   "EFVM",
+   "nuclear",
+   "capacitance",
+   "ASTM D5957 flood test"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

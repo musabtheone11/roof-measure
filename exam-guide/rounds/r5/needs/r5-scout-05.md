@@ -1,0 +1,7 @@
+- blocked host: hblb.alabama.gov
+- blocked host: test-takers.psiexams.com
+- blocked host: examzify-study-guides.s3.us-east-2.amazonaws.com (403)
+- https://rocketcert.com/books/alabama-roofing-sheet-metal-contractor-exam-prep-detail: AL roofing and sheet metal prep, needs purchase
+- https://rocketcert.com/books/mississippi-roofing-bundle-detail: MS roofing prep, needs purchase
+- https://contractortrainingcenter.com/collections/mississippi-residential-roofer: MS residential roofer book bundles, needs purchase
+- No Oregon, Washington or Utah roofing-specific exam sources found (Utah S280 and OR/WA have no free roofing keys).

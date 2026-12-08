@@ -1,0 +1,8 @@
+- blocked host: rocketcert.com
+- blocked host: 1examprep.com
+- blocked host: practicetestgeeks.com
+- blocked host: flroofingtrade.examzify.com
+- blocked host: goldcoastschools.com
+- blocked host: roofpredict-v2.pages.dev
+- https://examzify-study-guides.s3.us-east-2.amazonaws.com/florida-roofing-trade-knowledge-practice-test-1773413694-669eb-sample.pdf: FL roofing trade sample with keys, 403 denied
+- https://www.lulu.com/shop/mike-yu/florida-construction-license-exam-roofing-practice-review-questions/paperback/product-95kpj4j.html: paid book, needs purchase

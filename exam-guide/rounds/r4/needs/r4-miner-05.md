@@ -1,0 +1,1 @@
+- https://up.codes/viewer/florida/fl-test-protocols-2023/chapter/roof_app_std_no-115_ (and RAS 130-20): full RAS 115 sec. 8 to 9 and RAS 130 Table 1 text, needs login

@@ -1,0 +1,3 @@
+- https://practicetestgeeks.com, goconqr.com, roofingcontractor.com, rooferscoffeeshop.com: blocked host (proxy refused)
+- Carlisle C.R.E.W., OCU, CertainTeed, Elevate, JM, Firestone, Tremco training portals: quizzes need a login, none public
+- Manufacturer quizzes are not an allowed source under common.md anyway

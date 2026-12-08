@@ -1,0 +1,8 @@
+- blocked host: getjobber.com
+- blocked host: www.stuvia.com
+- blocked host: the9thfloor.com
+- blocked host: cslb.ca.gov (only the PreparingForTheExam PDF path; www.cslb.ca.gov study guides were reachable earlier)
+- blocked host: www.contractorsischool.com
+- blocked host: ccpia.org
+- blocked host: wbdg.org
+- https://buildersbook.com/c-39-roofing-contractor-exam-quickpass-flash-cards-online-access-key.html: 370+ C-39 flash cards, needs paid key

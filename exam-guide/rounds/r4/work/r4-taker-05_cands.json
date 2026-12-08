@@ -1,0 +1,588 @@
+[
+ {
+  "n": 1,
+  "q": "Is fall protection required for workers only inspecting a roof before work starts or after it ends?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.538,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Fall protection is required by OSHA construction rules at what height?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "7.5 ft",
+   "10 ft"
+  ],
+  "seen_ratio": 0.676,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Scaffold fall protection is required above what height?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "10 ft",
+   "20 ft"
+  ],
+  "seen_ratio": 0.891,
+  "seen": true
+ },
+ {
+  "n": 4,
+  "q": "Where must a body harness attachment point be located under OSHA rules?",
+  "choices": [
+   "Wherever D-rings were installed",
+   "Waist level in front",
+   "Chest level in front",
+   "Center of back near shoulder level"
+  ],
+  "seen_ratio": 0.972,
+  "seen": true
+ },
+ {
+  "n": 5,
+  "q": "At what height above the roof surface must a roofing warning line be?",
+  "choices": [
+   "No height rule",
+   "39 to 45 in.",
+   "34 to 39 in.",
+   "42 in."
+  ],
+  "seen_ratio": 0.515,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "What is the maximum number of workers one safety monitor may monitor?",
+  "choices": [
+   "No stated maximum",
+   "8",
+   "10",
+   "12"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 7,
+  "q": "Personal fall arrest anchors must support how many pounds per attached worker?",
+  "choices": [
+   "900",
+   "1,800",
+   "3,500",
+   "5,000"
+  ],
+  "seen_ratio": 0.755,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Guardrails must withstand how many pounds applied within 2 in. of the top edge?",
+  "choices": [
+   "200",
+   "500",
+   "1,000",
+   "5,000"
+  ],
+  "seen_ratio": 0.948,
+  "seen": true
+ },
+ {
+  "n": 9,
+  "q": "An unprotected side or edge lacks a wall or guardrail at least how many inches high?",
+  "choices": [
+   "34",
+   "36",
+   "39",
+   "42"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 10,
+  "q": "Must a safety monitor be on the same working level as the monitored workers?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.779,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "May mechanical equipment be used or stored where a safety monitor protects low-slope roofers?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.905,
+  "seen": true
+ },
+ {
+  "n": 12,
+  "q": "A ladder must extend at least how far above the upper landing surface?",
+  "choices": [
+   "1 ft",
+   "3 ft",
+   "4 ft",
+   "5 ft"
+  ],
+  "seen_ratio": 0.859,
+  "seen": true
+ },
+ {
+  "n": 13,
+  "q": "When can a crane hook or load line serve as a fall arrest anchor?",
+  "choices": [
+   "Qualified person says 5,000 lb",
+   "Operator on site and informed",
+   "No load on the line",
+   "All of the above"
+  ],
+  "seen_ratio": 0.934,
+  "seen": true
+ },
+ {
+  "n": 14,
+  "q": "When may a residential written fall protection plan be used?",
+  "choices": [
+   "Conventional protection infeasible or greater hazard",
+   "Too costly",
+   "Limits production",
+   "Not in worker training"
+  ],
+  "seen_ratio": 0.741,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "To prevent swing falls, anchors should be placed where relative to the worker?",
+  "choices": [
+   "As close as possible",
+   "Directly above",
+   "30 degrees off",
+   "Immediately below"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Roof hole covers must support what load?",
+  "choices": [
+   "200 lb",
+   "500 lb",
+   "2 times weight imposed",
+   "10 times weight imposed"
+  ],
+  "seen_ratio": 0.932,
+  "seen": true
+ },
+ {
+  "n": 17,
+  "q": "Workers in state-plan states may follow either federal or state fall rules, whichever protects more.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.747,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "A ladder may be used on a slippery surface only if what?",
+  "choices": [
+   "It does not extend above landing",
+   "One hand on ladder",
+   "Ground is level",
+   "Secured or slip-resistant feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Do OSHA construction rules give detailed rescue procedures after a fall on a PFAS?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.871,
+  "seen": true
+ },
+ {
+  "n": 20,
+  "q": "What is the first step in any rescue emergency?",
+  "choices": [
+   "Alert supervisor",
+   "Contact building owner",
+   "Call 911",
+   "Call victim's family"
+  ],
+  "seen_ratio": 0.85,
+  "seen": true
+ },
+ {
+  "n": 21,
+  "q": "A fully enclosed chute is needed when materials drop more than 20 ft outside a building.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.678,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "GFCIs are required on all 120 volt single-phase 15 and 20 amp receptacle outlets.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.818,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Fall protection systems on residential roofs change at what pitch?",
+  "choices": [
+   "4/12",
+   "5/12",
+   "8/12",
+   "None of the above"
+  ],
+  "seen_ratio": 0.452,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "OSHA requires extension ladders at a 4.5 to 1 ratio.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.879,
+  "seen": true
+ },
+ {
+  "n": 25,
+  "q": "What is the maximum free fall allowed by OSHA in a fall arrest system?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "10 ft",
+   "12 ft"
+  ],
+  "seen_ratio": 0.772,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Guardrail systems need an upright member every 6 feet.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.929,
+  "seen": true
+ },
+ {
+  "n": 27,
+  "q": "Type IA ladders are rated for how many pounds?",
+  "choices": [
+   "150",
+   "200",
+   "250",
+   "300"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 28,
+  "q": "Steps or stairs more than 30 in. high need a stair rail or guardrail.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.73,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Are workers placing decking on a second floor of a house exempt from fall protection?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.952,
+  "seen": true
+ },
+ {
+  "n": 30,
+  "q": "Who is capable of identifying hazards and authorized to correct them promptly?",
+  "choices": [
+   "Qualified person",
+   "Competent person",
+   "Foreman",
+   "Registered professional engineer"
+  ],
+  "seen_ratio": 0.797,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Who designates the competent person for a job site?",
+  "choices": [
+   "OSHA",
+   "Employer",
+   "Union",
+   "Workers"
+  ],
+  "seen_ratio": 0.547,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "What is worn to spread fall arrest forces over thighs, pelvis, waist, chest and shoulders?",
+  "choices": [
+   "Body belt",
+   "Body harness",
+   "Lanyard",
+   "Guardrail"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Proper extension ladder setup uses what angle and how much extension above the landing?",
+  "choices": [
+   "45 deg, 1 ft",
+   "33 deg, 3 ft",
+   "75 deg, 1 ft",
+   "75 deg, 3 ft"
+  ],
+  "seen_ratio": 0.611,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "What must a supported scaffold built above 10 ft have?",
+  "choices": [
+   "Access ladder",
+   "Guardrails",
+   "Base plates",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Which ladder is best for work next to utility power lines?",
+  "choices": [
+   "Aluminum extension",
+   "Telescoping",
+   "Fiberglass extension",
+   "Orchard"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Is an employer exempt from a ladder training program?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "A 24 ft ladder is set against a parapet. How far out should the base sit?",
+  "choices": [
+   "3 ft",
+   "4 ft",
+   "6 ft",
+   "8 ft"
+  ],
+  "seen_ratio": 0.642,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "May a worker carry one solar module up a ladder on a one-story building?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Do workers on crawling boards (chicken ladders) need no extra fall protection?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Which 29 CFR part covers the construction industry?",
+  "choices": [
+   "1926",
+   "1930",
+   "1690",
+   "1906"
+  ],
+  "seen_ratio": 0.809,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Is a job hazard analysis done before work starts and when site conditions change?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Most scissor lift injuries come from operators not addressing which two things?",
+  "choices": [
+   "Speed",
+   "Stabilization",
+   "Positioning",
+   "Operating temperature"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Is electrocution the leading cause of death in the construction industry?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.754,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "A personal fall arrest system limits maximum arresting force on a worker to how many pounds with a harness?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "A personal fall arrest system must limit deceleration distance to how many feet?",
+  "choices": [],
+  "seen_ratio": 0.4,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "A positioning device system must limit free fall to how many feet?",
+  "choices": [],
+  "seen_ratio": 0.652,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Must rusty roof anchors, D-rings and snaphooks be removed from service?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.938,
+  "seen": true
+ },
+ {
+  "n": 48,
+  "q": "Which two methods stop a fall of more than 6 ft through a skylight?",
+  "choices": [
+   "Safety net",
+   "Guardrails",
+   "Close skylight mechanically",
+   "Show skylights on plans",
+   "Personal fall arrest system"
+  ],
+  "seen_ratio": 0.729,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Must ropes and lanyards in fall protection be made of synthetic fibers?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.611,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "D-rings and snaphooks in a PFAS must meet what?",
+  "choices": [
+   "5,000 lb tensile strength",
+   "3,600 lb proof test",
+   "Compatible sizing",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "What must happen to a fall arrest system after it arrests a fall?",
+  "choices": [
+   "Keep using if clean",
+   "Remove from service at once",
+   "Praise it",
+   "Give to entry-level worker"
+  ],
+  "seen_ratio": 0.839,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "When vertical lifelines are used, how many workers per lifeline?",
+  "choices": [
+   "Each worker has a separate lifeline",
+   "Two share a harness",
+   "Only when climbing",
+   "Anchor holds all workers"
+  ],
+  "seen_ratio": 0.843,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Inspecting fall protection equipment means checking what?",
+  "choices": [
+   "Cuts, frays of webbing",
+   "Deformed buckles and D-rings",
+   "Rust or damaged anchors",
+   "All of the above"
+  ],
+  "seen_ratio": 0.649,
+  "seen": false
+ }
+]

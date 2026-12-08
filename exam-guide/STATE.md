@@ -22,3 +22,8 @@
   osha_book_cfr.txt (eCFR 1926, 1903, 1904, 1910.12/.134/.147/.1020/.1200), fl_keys.tsv (tools/fl_keys.py).
   Rebuild with the curl commands in the session log if missing. RAS/TAS text is paywalled on up.codes: use
   practice4/src notes and FBC 1512 to 1525.
+- R3 done (commit after b53634c): 68.8% in-scope as graded, 144 pages. R4 launched (16 takers, 13 miners); r5 scouts
+  launched early. IMPORTANT: re-run `python3 tools/jobs.py init r5` after the R4 build so rounds/r5/guide.txt is R4.
+- pick_sources.py now drops aircraft/HVAC/plumbing/inspection/GC/remodel/tiling sources; r4 list hand-trimmed to 16.
+- practice_facts.py INCLUDE_ROUNDS=True: round misses (A/B) from Florida decks become practice rows.
+- Bank round labels r1..r3 mix the earlier project's rounds with this repo's (dedupe ignores labels).

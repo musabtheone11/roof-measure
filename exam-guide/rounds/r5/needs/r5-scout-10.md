@@ -1,0 +1,7 @@
+- blocked host: pressbooks.pub
+- blocked host: www.gov.mb.ca
+- blocked host: inspectapedia.com
+- blocked host: oklahoma.gov
+- blocked host: practicetestgeeks.com
+- blocked host: www.discountpdh.com
+- Goodheart-Willcox, Pearson and Delmar textbook chapter quizzes with keys are not public (instructor resources only).

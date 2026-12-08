@@ -1,0 +1,417 @@
+[
+ {
+  "n": 1,
+  "q": "When was the OSH Act passed?",
+  "choices": [
+   "1970",
+   "1940",
+   "1950",
+   "1980"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Which CFR parts hold the OSHA construction standards?",
+  "choices": [
+   "1926 and 1910",
+   "1910 and 1940",
+   "1917 and 1926",
+   "1940 and 1970"
+  ],
+  "seen_ratio": 0.862,
+  "seen": true
+ },
+ {
+  "n": 3,
+  "q": "Which OSHA inspection type applies when death or serious harm is imminent?",
+  "choices": [
+   "Imminent Danger",
+   "Complaint",
+   "Programmed",
+   "Referral"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Which four hazards are the focus of a focused inspection?",
+  "choices": [
+   "Falls, Struck Bys, Electrocution, Caught in Between",
+   "Falls, Compliance, Electrocution, Struck Bys",
+   "Compliance, Electrocution, Struck Bys, Caught in Between",
+   "Falls, Compliance, Caught in Between, Electrocution"
+  ],
+  "seen_ratio": 0.552,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Impact force of 36 times body weight happens in a fall of how far?",
+  "choices": [
+   "Six feet",
+   "Ten feet",
+   "Twelve feet",
+   "One foot"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Leading edge workers 6 ft above a lower level are protected by which methods?",
+  "choices": [
+   "All of the above",
+   "Guardrails",
+   "Personal fall arrest",
+   "Safety nets/hole covers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "What is the leading cause of death in construction?",
+  "choices": [
+   "Falls",
+   "Electrocution",
+   "Cancer",
+   "Struck bys"
+  ],
+  "seen_ratio": 0.864,
+  "seen": true
+ },
+ {
+  "n": 8,
+  "q": "True or false: check extension cords weekly for damage.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Which kind of person is authorized to take prompt corrective action on hazards?",
+  "choices": [
+   "Competent",
+   "Qualified",
+   "Certified",
+   "Union"
+  ],
+  "seen_ratio": 0.755,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Most PPE must meet standards set by which body?",
+  "choices": [
+   "ANSI",
+   "OSHA",
+   "ASME",
+   "ASTM"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Which plan covers private sector workers in Illinois?",
+  "choices": [
+   "Federal OSHA",
+   "Illinois State Plan",
+   "Midwest OSHA",
+   "Local union practice"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Which respirator type filters the air you breathe in?",
+  "choices": [
+   "Air purifying",
+   "Supplied air",
+   "SCBA",
+   "SCUBA"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "What three elements does a fire need?",
+  "choices": [
+   "Fuel, oxygen, heat",
+   "Fuel, oxygen, water",
+   "Oxygen, heat, water",
+   "Fuel, heat, water"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "An extension ladder should lean at about what angle?",
+  "choices": [
+   "75",
+   "30",
+   "45",
+   "95"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Four chemicals have different PELs. Which is most harmful?",
+  "choices": [
+   "1 ppm",
+   "10 ppm",
+   "20 ppm",
+   "1,000 ppm"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Which sling angle puts the most tension on a sling?",
+  "choices": [
+   "5 degrees",
+   "30 degrees",
+   "45 degrees",
+   "60 degrees"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "A guardrail system must withstand how much force?",
+  "choices": [
+   "200 pounds",
+   "100 pounds",
+   "300 pounds",
+   "400 pounds"
+  ],
+  "seen_ratio": 0.854,
+  "seen": true
+ },
+ {
+  "n": 18,
+  "q": "A flash point is a what?",
+  "choices": [
+   "Temperature",
+   "Concentration",
+   "Spark",
+   "Time period"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "About 36% of confined space deaths are who?",
+  "choices": [
+   "Would-be rescuers",
+   "Painters",
+   "Fire fighters",
+   "Farm workers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Which four confined space roles does OSHA training list?",
+  "choices": [
+   "Entrant, Attendant, Entry Supervisor, Rescue Team",
+   "Attendant, Entry Supervisor, Entry Manager, Observer",
+   "Attendant, Entrant, Entry Supervisor, Observer",
+   "Entrant, Attendant, Entry Supervisor, Back-up Team"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "True or false: hardhats are the only PPE required on construction sites.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.724,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Why should materials on a construction site be stored properly?",
+  "choices": [],
+  "seen_ratio": 0.595,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "What describes a struck-by hazard?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What vehicle traffic exposes workers in a work zone?",
+  "choices": [],
+  "seen_ratio": 0.593,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "To keep lifted materials from slipping: secure tightly, lift evenly, both, or neither?",
+  "choices": [
+   "Tightly secure",
+   "Lift evenly",
+   "Both",
+   "Neither"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "When must all rigging used to lift materials be inspected?",
+  "choices": [],
+  "seen_ratio": 0.862,
+  "seen": true
+ },
+ {
+  "n": 27,
+  "q": "True or false: hardhats are not required on interior construction jobs.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.452,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "True or false: struck-by hazards cause only minor injuries.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "True or false: grinding or striking materials can create flying object hazards.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.9,
+  "seen": true
+ },
+ {
+  "n": 30,
+  "q": "True or false: store materials properly so they do not slip.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.213,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "True or false: all traffic on construction sites can create struck-by hazards.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.899,
+  "seen": true
+ },
+ {
+  "n": 32,
+  "q": "OSHA statistics: what share of construction deaths are struck-by?",
+  "choices": [],
+  "seen_ratio": 0.744,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Struck-by hazards exist whenever a worker could ___ or be hit by an object.",
+  "choices": [],
+  "seen_ratio": 0.891,
+  "seen": true
+ },
+ {
+  "n": 34,
+  "q": "Air pressurized above 30 psi driving particles through skin is what hazard?",
+  "choices": [],
+  "seen_ratio": 0.853,
+  "seen": true
+ },
+ {
+  "n": 35,
+  "q": "What does OSHA stand for?",
+  "choices": [],
+  "seen_ratio": 0.894,
+  "seen": true
+ },
+ {
+  "n": 36,
+  "q": "What is a confined space?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "What is the purpose of OSHA?",
+  "choices": [],
+  "seen_ratio": 0.857,
+  "seen": true
+ },
+ {
+  "n": 38,
+  "q": "What should you do on seeing a safety hazard at work?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "What is PPE?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "What is the role of the Attendant in confined space work?",
+  "choices": [],
+  "seen_ratio": 0.443,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "What is the purpose of a rescue team in a confined space?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "What is the first step in fire safety?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

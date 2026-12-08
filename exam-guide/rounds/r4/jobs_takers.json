@@ -1,0 +1,146 @@
+[
+ {
+  "name": "r4-taker-01",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.brainscape.com/flashcards/florida-building-code-2023-1-19563003/packs/22724045",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-01.json",
+  "prompt": "You are agent \"r4-taker-01\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-01 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.brainscape.com/flashcards/florida-building-code-2023-1-19563003/packs/22724045\nTitle: bundle of 2 pages on brainscape.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://www.brainscape.com/flashcards/florida-building-code-2023-1-19563003/packs/22724045 ; https://www.brainscape.com/flashcards/nrca-steep-slope-roof-systems-2021-18287405/packs/22724045. Scout notes: Tim Pulice Florida Exams pack (37 decks, index https://www.brainscape.com/packs/florida-exams-22724045). Deck page HTML  / Tim Pulice Florida Exams pack (37 decks, index https://www.brainscape.com/packs/florida-exams-22724045). Deck page HTML \nAreas: FBC Ch 15, HVHZ, R159, R200, shingles, slate, tile, underlayment\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r4-taker-02",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.brainscape.com/flashcards/code-of-federal-regulations-osha-29-cfr-18284538/packs/22724045",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-02.json",
+  "prompt": "You are agent \"r4-taker-02\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-02 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.brainscape.com/flashcards/code-of-federal-regulations-osha-29-cfr-18284538/packs/22724045\nTitle: Brainscape Code of Federal Regulations OSHA 29 CFR (Pulice)\nNotes from the scout: Tim Pulice Florida Exams pack (37 decks, index https://www.brainscape.com/packs/florida-exams-22724045). Deck page HTML shows the first 24 cards with answers (card-face question/answer blocks); rest need the app. Deck URL not in sources_master or known_sources4. 187 cards, large. Check each card against 1926 text before use; only 24 visible on the page.\nAreas: R46, 1926 fall protection, scaffolds, ladders\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r4-taker-03",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.brainscape.com/flashcards/osha-30-construction-focus-four-fall-haz-14929621/packs/21825823",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-03.json",
+  "prompt": "You are agent \"r4-taker-03\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-03 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.brainscape.com/flashcards/osha-30-construction-focus-four-fall-haz-14929621/packs/21825823\nTitle: Brainscape OSHA 30 Focus Four Fall Hazards (Daniel Moore)\nNotes from the scout: Answers visible, 79 cards, cards 15 and 16 are roofing (roof access, hazard analysis, retraining). Not in known sources. Best new OSHA deck.\nAreas: fall protection thresholds, guardrails, safety nets, PFAS, anchorage, roof access training\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r4-taker-04",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/study-guides/ca-roofing-contractor",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-04.json",
+  "prompt": "You are agent \"r4-taker-04\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-04 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/study-guides/ca-roofing-contractor\nTitle: OpenExamPrep CA C-39 study-guide index\nNotes from the scout: Index only. All 75 chapter pages under it are already in sources_master (r1, r2). Exhausted.\nAreas: all C-39 chapters\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r4-taker-05",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.osha.gov/sites/default/files/2018-11/fy14_sh-26317-sh4_Pre-andPost-testwithAnswerKey.pdf",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-05.json",
+  "prompt": "You are agent \"r4-taker-05\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-05 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.osha.gov/sites/default/files/2018-11/fy14_sh-26317-sh4_Pre-andPost-testwithAnswerKey.pdf\nTitle: NRCA Roofing Industry Fall Protection from A to Z pre/post test with Answer Key (Harwood SH-26317-SH4)\nNotes from the scout: 4 pages, about 40 numbered lines (questions plus an Answer Key list at the end, letters A to D). Roofing specific, best new find. Not in sources_master or known_sources4. Fetch via web-fetch agent (curl gets 403); pdftotext works.\nAreas: roof fall protection, 6 ft trigger, warning lines, scaffold falls, ladders\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r4-taker-06",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.osha.gov/sites/default/files/2018-12/fy15_sh-27662-sh5_Electrical_Safety_pre-_post-test_and_answer_key.pdf",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-06.json",
+  "prompt": "You are agent \"r4-taker-06\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-06 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.osha.gov/sites/default/files/2018-12/fy15_sh-27662-sh5_Electrical_Safety_pre-_post-test_and_answer_key.pdf\nTitle: Electrical Safety pre-test, post-test and answer key (Harwood SH-27662-SH5)\nNotes from the scout: 8 pages, about 40 numbered items, headed 'Answer Key' for pre and post. Sibling excavation test from same grant is already known, this electrical one is not.\nAreas: electrical hazards, damaged cords, GFCI, ladders near power, water\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r4-taker-07",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.brainscape.com/flashcards/composition-shingles-14360613/packs/21630138",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-07.json",
+  "prompt": "You are agent \"r4-taker-07\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-07 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.brainscape.com/flashcards/composition-shingles-14360613/packs/21630138\nTitle: bundle of 3 pages on brainscape.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://www.brainscape.com/flashcards/composition-shingles-14360613/packs/21630138 ; https://brainscape.com/flashcards/joint-design-5669909/packs/8584260 ; https://www.brainscape.com/flashcards/osha-30-construction-scaffolding-14966438/packs/21825823. Scout notes: Opened and confirmed: 22 cards, answers visible. Generic school deck, not manufacturer training. Not in known_sources4.  / Listed, 1 taken of 10; 9 unused. / Answers visible. Unused deck in a pack where other decks were used. Some answers are user shorthand; verify against 1926\nAreas: access, asphalt shingles, backer rod, bundles per square, cohesive vs adhesive failure, electrical clearance, exposure, guardrail heights, movement, planking, scaffold loads, sealant joint width to depth, slope\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r4-taker-08",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://brainscape.com/flashcards/roofing-flashings-review-17603470/packs/22543831",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-08.json",
+  "prompt": "You are agent \"r4-taker-08\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-08 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://brainscape.com/flashcards/roofing-flashings-review-17603470/packs/22543831\nTitle: bundle of 3 pages on brainscape.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://brainscape.com/flashcards/roofing-flashings-review-17603470/packs/22543831 ; https://www.brainscape.com/flashcards/seams-fasteners-sealants-and-insulation-14876238/packs/21712689 ; https://www.brainscape.com/flashcards/week-10-moisture-10064356/packs/17933129. Scout notes: Listed, 6 taken of 10; ~4 unused. / Listed, 3 taken of 29; ~26 unused. Duct liner cards are low value. / All 24 answers visible. Study button goes to signup, not needed. Residential architecture course, not Florida.\nAreas: apron, blind rivets, boot, counter, drip edge, eave flashing, kickout, metal roofing seams, notches, pan, ridge, roof drainage, roof underlayment, screws, seams, shingle and tile types, step, valley, wall cladding\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r4-taker-09",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRO-Exam-Study-Guide.pdf",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-09.json",
+  "prompt": "You are agent \"r4-taker-09\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-09 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRO-Exam-Study-Guide.pdf\nTitle: bundle of 2 pages on iibec.org\nNotes from the scout: Take every keyed question from ALL of these pages: https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRO-Exam-Study-Guide.pdf ; https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RWC-Exam-Study-Guide.pdf. Scout notes: Needs cookie jar: curl -sL -b cj -c cj -A Mozilla/5.0 (plain fetch loops on redirects). 13 pages, samples pp17-20, answe / Same cookie-jar curl. 15 pages, answers p33 of the numbering. 2024 RWC guide used heavily (16 taken); check for new item\nAreas: below-grade membranes, coatings, contracts and change orders, drainage, membrane inspection, plaza decks, roof observation, waterproofing\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r4-taker-10",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://iibec.org/wp-content/uploads/2026/05/2026-IIBEC-RRC-Handbook-Exam-Study-Guide.pdf",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-10.json",
+  "prompt": "You are agent \"r4-taker-10\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-10 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://iibec.org/wp-content/uploads/2026/05/2026-IIBEC-RRC-Handbook-Exam-Study-Guide.pdf\nTitle: bundle of 1 pages on iibec.org\nNotes from the scout: Take every keyed question from ALL of these pages: https://iibec.org/wp-content/uploads/2026/05/2026-IIBEC-RRC-Handbook-Exam-Study-Guide.pdf. Scout notes: Same cookie-jar curl. 41 pages, about 10,800 words, answers at p33. Only the 2025 RRC exam guide is listed as used; this\nAreas: insulation, membranes, roof consulting, specifications, wind uplift\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r4-taker-11",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/hi-roofing-contractor",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-11.json",
+  "prompt": "You are agent \"r4-taker-11\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-11 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/hi-roofing-contractor\nTitle: bundle of 3 pages on open-exam-prep.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://open-exam-prep.com/practice/hi-roofing-contractor ; https://open-exam-prep.com/practice/ma-roofing-contractor ; https://open-exam-prep.com/practice/nm-roofing-contractor. Scout notes: Not in sources_master or known_sources4. Keys in page JSON (20 question ids, correct flag). Mostly generic roofing; skip / Not in sources_master or known_sources4. Keys in page JSON (20 question ids, correct flag). Mostly generic roofing; skip / Not in sources_master or known_sources4. Keys in page JSON (20 question ids, correct flag). Mostly generic roofing; skip\nAreas: estimating, roofing systems, safety, state law\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r4-taker-12",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://osha.gov/sites/default/files/2018-12/fy07_sh-16600-07_post_test_answer_key.pdf",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-12.json",
+  "prompt": "You are agent \"r4-taker-12\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-12 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://osha.gov/sites/default/files/2018-12/fy07_sh-16600-07_post_test_answer_key.pdf\nTitle: bundle of 4 pages on osha.gov\nNotes from the scout: Take every keyed question from ALL of these pages: https://osha.gov/sites/default/files/2018-12/fy07_sh-16600-07_post_test_answer_key.pdf ; https://www.osha.gov/sites/default/files/2018-12/fy15_sh-27683-sh5_Level_2_Evaluation_Fall_Prevention_Exam_English_Answers.pdf ; https://www.osha.gov/sites/default/files/2020-02/Post-test%20%20Answers.pdf ; https://www.osha.gov/sites/default/files/2020-11/Electrical_Jeopardy_Answer_Key.pdf. Scout notes: 2 pages, 11 questions; title says Post Test Answers but the key itself was not seen on the pages read (check page 2 or r / 2 pages, 8 questions, correct choice underlined. Rendered page to confirm. New. / 2 pages, 14 questions, answers in red italics. New. Page 1 is OSHA role and rights, Pos 8 to 14 are falls, ladders, scaf / 1 page jeopardy grid, clue and answer pairs, about 25 clues. Short factual pairs, good for definitions.\nAreas: 5000 lb anchor, GFCI, OSHA rights, chute 20 ft, competent person, electrical terms, electrocution, fall protection 6 ft, falls, grounding, inspections, ladder 4 to 1, ladders, ladders 3 ft extension, power line distance, residential falls, roof pitch, scaffold 10 ft\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r4-taker-13",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://wayground.com/admin/flashcard/675093d15aed83f59660d707/osha-30-05-focus-4-struck-by",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-13.json",
+  "prompt": "You are agent \"r4-taker-13\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-13 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://wayground.com/admin/flashcard/675093d15aed83f59660d707/osha-30-05-focus-4-struck-by\nTitle: bundle of 3 pages on wayground.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://wayground.com/admin/flashcard/675093d15aed83f59660d707/osha-30-05-focus-4-struck-by ; https://wayground.com/admin/flashcard/67548cbc85d660c1f4c1d6c1/osha-30-pretest ; https://wayground.com/admin/quiz/5cb33589618a30001a949c17/osha-30-pretest. Scout notes: Quiz version is already used (653becf...); flashcard deck is a different URL, likely the same cards. Low value. / Not in known lists; not fetched. Flashcards show answer on back. / Not in known lists. Title only fetched; keys in quiz page data.\nAreas: OSHA 30 general, PPE, struck-by\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r4-taker-14",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://wayground.com/admin/quiz/67fbbdb8d11c42ac35fc96c6/osha-30-test-practice",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-14.json",
+  "prompt": "You are agent \"r4-taker-14\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-14 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://wayground.com/admin/quiz/67fbbdb8d11c42ac35fc96c6/osha-30-test-practice\nTitle: bundle of 1 pages on wayground.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://wayground.com/admin/quiz/67fbbdb8d11c42ac35fc96c6/osha-30-test-practice. Scout notes: Not in known lists. Fetch via page data returned only the title here; keys are in the quiz JSON on Wayground, as in earl\nAreas: OSHA 30 general, competent person, scaffolds\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r4-taker-15",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.brainscape.com/flashcards/roofing-and-flashing-18454286/packs/22560503",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-15.json",
+  "prompt": "You are agent \"r4-taker-15\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-15 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.brainscape.com/flashcards/roofing-and-flashing-18454286/packs/22560503\nTitle: Brainscape Roofing and Flashing (103 cards)\nNotes from the scout: Home inspection terms, answers in page text; some cards blank. NEW, not in known lists.\nAreas: flashing types, slope and pitch, ice dams, drainage\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r4-taker-16",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.brainscape.com/flashcards/roof-flashing-18894854/packs/22880879",
+  "timeout_s": 3600,
+  "out": "rounds/r4/results/r4-taker-16.json",
+  "prompt": "You are agent \"r4-taker-16\", role taker, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r4 and <name> = r4-taker-16 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.brainscape.com/flashcards/roof-flashing-18894854/packs/22880879\nTitle: bundle of 1 pages on brainscape.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://www.brainscape.com/flashcards/roof-flashing-18894854/packs/22880879. Scout notes: Ontario OBC metric, check against FBC/R160 before use. NEW.\nAreas: flashing, stack and vent terminals\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ }
+]

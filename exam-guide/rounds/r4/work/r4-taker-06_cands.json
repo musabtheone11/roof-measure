@@ -1,0 +1,409 @@
+[
+ {
+  "n": 1,
+  "q": "Most dangerous place to use electrical equipment?",
+  "choices": [
+   "indoors",
+   "outdoors",
+   "near water",
+   "near other electrical equipment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Drill cord is damaged, insulation missing. What do you do?",
+  "choices": [
+   "wrap tape around it",
+   "check if drill works",
+   "tag out of service and notify maintenance",
+   "keep cord off floor"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Safest ladder to use around electricity?",
+  "choices": [
+   "wood",
+   "fiberglass",
+   "aluminum",
+   "step stool"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Earth, water, concrete and the human body all conduct electricity.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Shock effects depend on all EXCEPT which?",
+  "choices": [
+   "current",
+   "path",
+   "duration",
+   "body weight"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Injuries from electricity can include which?",
+  "choices": [
+   "shock or electrocution",
+   "falls",
+   "burns",
+   "all of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Open knockouts on outlet boxes:",
+  "choices": [
+   "must be reported and repaired soon",
+   "permitted by OSHA",
+   "common, replacing is costly",
+   "pose no hazard"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Which is acceptable under OSHA?",
+  "choices": [
+   "unqualified person resetting breakers",
+   "plugging extension cord into another cord",
+   "removing a ground pin",
+   "qualified person repairing an extension cord"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Flexible cords can be used:",
+  "choices": [
+   "instead of permanent wiring",
+   "run behind walls",
+   "if heavy or extra heavy duty for temporary use",
+   "if splices are taped"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "All employees are responsible for understanding and using electrical safety.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "A stairway or ladder is required at a break in elevation of more than 15 in.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.812,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Handrails must withstand at least 200 lb in any direction.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Door opening onto stairs needs a platform 24 in beyond the door swing.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Portable ladder base set out 1/4 of the working length.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.839,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Portable ladder side rails extend at least 3 ft above the upper landing.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.899,
+  "seen": true
+ },
+ {
+  "n": 16,
+  "q": "Falls are the leading cause of construction deaths.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Anchorage points must support at least 5,000 lb.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.87,
+  "seen": true
+ },
+ {
+  "n": 18,
+  "q": "Top rails must be between 36 and 47 in high.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Is a GFCI required even if the extension cord is in good condition?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Which is NOT a result of good housekeeping?",
+  "choices": [
+   "fewer trip hazards",
+   "pest control",
+   "reminds you to clean your house",
+   "lower fire risk"
+  ],
+  "seen_ratio": 0.913,
+  "seen": true
+ },
+ {
+  "n": 21,
+  "q": "OSHA allows electricians to splice and repair extension cords in residential work.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.929,
+  "seen": true
+ },
+ {
+  "n": 22,
+  "q": "Scaffold fall protection is required above how many feet?",
+  "choices": [
+   "6",
+   "8",
+   "10",
+   "12"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 23,
+  "q": "Class C hard hats are rated at how many volts?",
+  "choices": [
+   "0",
+   "200",
+   "2,000",
+   "20,000"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 24,
+  "q": "Wall openings above 6 ft wider than how many inches need guarding?",
+  "choices": [
+   "18",
+   "24",
+   "32",
+   "36"
+  ],
+  "seen_ratio": 0.767,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Eye protection is only required for the person creating the hazard.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 26,
+  "q": "Residential construction is exempt from OSHA fall protection standards.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 27,
+  "q": "Top brace on a ladder jack scaffold can be made of what?",
+  "choices": [
+   "wood",
+   "fiberglass",
+   "metal",
+   "rope"
+  ],
+  "seen_ratio": 0.965,
+  "seen": true
+ },
+ {
+  "n": 28,
+  "q": "A competent person:",
+  "choices": [
+   "can recognize hazards",
+   "finished high school",
+   "has authority to correct problems",
+   "a and b",
+   "a and c"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Portable ladder side rails must extend how far above the upper landing?",
+  "choices": [
+   "2 rungs",
+   "3 ft",
+   "1.6 ft",
+   "6 ft"
+  ],
+  "seen_ratio": 0.95,
+  "seen": true
+ },
+ {
+  "n": 30,
+  "q": "Best ladder for conduit work near utility power lines?",
+  "choices": [
+   "aluminum extension",
+   "telescoping",
+   "fiberglass extension",
+   "orchard"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Employers need not train each employee who uses ladders.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.864,
+  "seen": true
+ },
+ {
+  "n": 32,
+  "q": "Extension ladder to a 24 ft wall: base distance from the wall?",
+  "choices": [
+   "3 ft",
+   "4 ft",
+   "6 ft",
+   "8 ft"
+  ],
+  "seen_ratio": 0.816,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "A worker may carry a solar module up a ladder on a one-story house.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.773,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Workers on crawling boards need no additional fall protection.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Which 29 CFR part covers construction?",
+  "choices": [
+   "1926",
+   "1930",
+   "1690",
+   "1906"
+  ],
+  "seen_ratio": 0.84,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "A roof worker unloading a ladder hoist needs no fall protection if not working.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.662,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "A job hazard analysis should precede work or follow site changes.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

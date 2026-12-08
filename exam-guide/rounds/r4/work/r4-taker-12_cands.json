@@ -1,0 +1,524 @@
+[
+ {
+  "n": 1,
+  "q": "Chute needed when dropping materials over how many feet outside the building?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.481,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "GFCIs required on all 120 V single-phase 15 and 20 A receptacle outlets, true or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.72,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Roof fall protection rules change at what pitch?",
+  "choices": [
+   "4/12",
+   "5/12",
+   "8/12",
+   "None of the above"
+  ],
+  "seen_ratio": 0.848,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "OSHA requires extension ladders set at a 4 1/2 to 1 ratio, true or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.735,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Fall arrest tie-off point must be rated at least 5000 pounds, true or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.753,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Maximum free fall allowed by OSHA?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "12 feet"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 7,
+  "q": "Guardrail systems need an upright every 6 feet, true or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.868,
+  "seen": true
+ },
+ {
+  "n": 8,
+  "q": "Type IA ladders are rated for how many pounds?",
+  "choices": [
+   "150",
+   "200",
+   "250",
+   "300"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 9,
+  "q": "Steps or stairs over 30 inches high need a stair rail or guardrail, true or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.8,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Placing decking on a second floor of a house exempts workers from fall protection, true or false?",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.804,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Subpart M: at what height must workers (not on scaffolds) be protected from falls?",
+  "choices": [
+   "6 feet",
+   "10 feet",
+   "15 feet",
+   "30 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Subpart L: at what height must scaffold workers be protected from falls?",
+  "choices": [
+   "10 feet",
+   "15 feet",
+   "20 feet",
+   "30 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Who can identify hazards and has authority to fix them promptly?",
+  "choices": [
+   "Qualified Person",
+   "Competent Person",
+   "Foreman",
+   "Registered Professional Engineer"
+  ],
+  "seen_ratio": 0.863,
+  "seen": true
+ },
+ {
+  "n": 14,
+  "q": "Who designates the competent person on a job site?",
+  "choices": [
+   "OSHA",
+   "Employer",
+   "Union",
+   "Workers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "What distributes fall arrest forces over thighs, pelvis, waist, chest and shoulders?",
+  "choices": [
+   "Body Belt",
+   "Body Harness",
+   "Lanyard",
+   "Guardrail"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Fall arrest anchorages must support at least how many pounds?",
+  "choices": [
+   "500",
+   "1000",
+   "2500",
+   "5000"
+  ],
+  "seen_ratio": 0.69,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Proper extension ladder angle, and how far it extends above the landing?",
+  "choices": [
+   "45 degrees, 1 foot",
+   "33 degrees, 3 feet",
+   "75 degrees, 1 foot",
+   "75 degrees, 3 feet"
+  ],
+  "seen_ratio": 0.744,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What is required on any supported scaffold built above 10 feet?",
+  "choices": [
+   "Access ladder",
+   "Guardrails",
+   "Base plates",
+   "All of the above"
+  ],
+  "seen_ratio": 0.623,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "OSHA is responsible for which?",
+  "choices": [
+   "Improving worker health and safety protection",
+   "Developing job performance standards",
+   "Enforcing worker compensation",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "OSHA is NOT responsible for which?",
+  "choices": [
+   "Developing safety standards",
+   "Developing health standards",
+   "Providing skill training",
+   "Inspecting worksites"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "OSHA enforces standards by which means?",
+  "choices": [
+   "Inspecting worksites",
+   "Answering worker complaints",
+   "Inspecting repeat violators",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "OSHA gives covered workers a right to what?",
+  "choices": [
+   "Review current injury logs",
+   "Apprenticeship training",
+   "Regular work hours",
+   "Holiday time off"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "The OSH Act requires employers to do what?",
+  "choices": [
+   "Be inspected annually",
+   "Be notified of inspections",
+   "Allow inspectors into the workplace",
+   "Not participate in inspections"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "OSHA inspections are which?",
+  "choices": [
+   "Without advance notice",
+   "Limited to high-risk jobs",
+   "Once a year at most",
+   "Never spur-of-the-moment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Employers are required to do what?",
+  "choices": [
+   "Report only fatalities",
+   "Post annual injury and illness summary",
+   "Report only serious injuries",
+   "Give each employee a medical exam"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Which is not a fall protection method?",
+  "choices": [
+   "Guardrails",
+   "Safety nets",
+   "System lockout",
+   "Personal arrest systems"
+  ],
+  "seen_ratio": 0.86,
+  "seen": true
+ },
+ {
+  "n": 27,
+  "q": "Construction fall protection applies at a fall distance of 6 feet or more on what?",
+  "choices": [
+   "Roofs",
+   "Steel work",
+   "Scaffolds",
+   "Ladders"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Which factors contribute to fall injuries?",
+  "choices": [
+   "Little training",
+   "Improper equipment use",
+   "Horse play",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "What matters in ladder safety?",
+  "choices": [
+   "Three points of contact",
+   "Extend 3 feet past landing",
+   "Ladder training",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Scaffolds and platforms require what?",
+  "choices": [
+   "Daily competent person inspection",
+   "PFAS if over 10 feet",
+   "Guardrails",
+   "All of the above"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 31,
+  "q": "Bucket and aerial lift use requires what?",
+  "choices": [
+   "Height no more than 30 feet",
+   "Outriggers",
+   "Two workers present",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Residential fall protection is NOT required when?",
+  "choices": [
+   "Working alone",
+   "Flat roof with 40 inch parapet",
+   "8 foot scaffold",
+   "Experienced worker"
+  ],
+  "seen_ratio": 0.819,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "How soon must fatalities be reported?",
+  "choices": [
+   "As soon as practical",
+   "Within 8 hours",
+   "Within 24 hours",
+   "By end of work week"
+  ],
+  "seen_ratio": 0.676,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Jeopardy: what is the flow of electrical energy?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Jeopardy: material through which current moves easily?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Jeopardy: glass, rubber, plastic, dry wood, paper, ceramics and air are what?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Jeopardy: what is inversely proportional to current, opposing flow?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Jeopardy: what is a fatal electric shock called?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Jeopardy: accidentally becoming part of this can cause injury or death?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Jeopardy: threshold current for ventricular fibrillation?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Jeopardy: three factors that affect shock severity?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Jeopardy: what is said to push current through a conductor?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Jeopardy: what measures strength of current flow?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Jeopardy: what protects electrical systems from overcurrent?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Jeopardy: luminous electrical discharge through the air?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Jeopardy: primary source of construction electrocutions?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Jeopardy: minimum safe distance from overhead lines of 50,000 volts or less?",
+  "choices": [],
+  "seen_ratio": 0.782,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Jeopardy: the only ladders allowed near energized circuits?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Jeopardy: when conductor shield is worn, frayed or cut, what is exposed?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Jeopardy: conductor added to circuits for a low-resistance path to earth?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Jeopardy: safety device OSHA requires on construction site circuits?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Jeopardy: a ground conductor loses connectivity if what is missing from a plug?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Jeopardy: what do cord codes S, ST, SO, STO indicate?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

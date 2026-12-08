@@ -1,0 +1,6 @@
+- blocked host: www.eagleview.com
+- blocked host: c2l.wceruw.org
+- blocked host: highered.mheducation.com
+- blocked host: cdn.goconqr.com
+- blocked host: www.easynotecards.com
+- https://brainscape.com/flashcards/math-test-18170018/packs/22684056: contractor math cards, needs login (private class)

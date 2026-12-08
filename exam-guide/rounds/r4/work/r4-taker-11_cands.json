@@ -1,0 +1,432 @@
+[
+ {
+  "n": 1,
+  "q": "What does BUR stand for in roofing terminology?",
+  "choices": [
+   "Building Under Repair",
+   "Built-Up Roofing",
+   "Base Underlayment Roof",
+   "Bitumen Utility Reinforcement"
+  ]
+ },
+ {
+  "n": 2,
+  "q": "What is the standard width of a typical asphalt shingle?",
+  "choices": [
+   "24 inches",
+   "36 inches",
+   "42 inches",
+   "48 inches"
+  ]
+ },
+ {
+  "n": 3,
+  "q": "How many squares of roofing are needed to cover a roof area of 3,000 square feet?",
+  "choices": [
+   "25 squares",
+   "30 squares",
+   "35 squares",
+   "40 squares"
+  ]
+ },
+ {
+  "n": 4,
+  "q": "What is the recommended spacing gap between adjacent wood shingles?",
+  "choices": [
+   "No gap \u2014 butt tightly",
+   "1/8 to 1/4 inch",
+   "1/2 inch",
+   "1 inch"
+  ]
+ },
+ {
+  "n": 5,
+  "q": "What is the OSHA-required minimum width for a safety monitoring zone on a low-slope roof?",
+  "choices": [
+   "3 feet from the edge",
+   "6 feet from the edge",
+   "10 feet from the edge",
+   "15 feet from the edge"
+  ]
+ },
+ {
+  "n": 6,
+  "q": "Which type of asphalt shingle is most commonly used in residential roofing and provides a dimensional appearance?",
+  "choices": [
+   "Three-tab shingles",
+   "Architectural (laminated) shingles",
+   "Interlocking shingles",
+   "Strip shingles"
+  ]
+ },
+ {
+  "n": 7,
+  "q": "What is the standard exposure for a three-tab asphalt shingle with a 12-inch by 36-inch dimension?",
+  "choices": [
+   "4 inches",
+   "5 inches",
+   "5-5/8 inches",
+   "6 inches"
+  ]
+ },
+ {
+  "n": 8,
+  "q": "What is the primary purpose of roof ventilation in a residential roofing system?",
+  "choices": [
+   "To reduce heating costs in winter only",
+   "To prevent moisture buildup and excessive heat in the attic space",
+   "To increase the structural strength of the roof deck",
+   "To allow emergency access through the roof"
+  ]
+ },
+ {
+  "n": 9,
+  "q": "What type of flashing is used where a roof slope meets a vertical wall?",
+  "choices": [
+   "Valley flashing",
+   "Step flashing",
+   "Ridge flashing",
+   "Drip edge flashing"
+  ]
+ },
+ {
+  "n": 10,
+  "q": "Which OSHA standard specifically addresses roofing work on low-slope roofs?",
+  "choices": [
+   "29 CFR 1926.500",
+   "29 CFR 1926.501(b)(10)",
+   "29 CFR 1926.502(b)",
+   "29 CFR 1926.503"
+  ]
+ },
+ {
+  "n": 11,
+  "q": "What is the minimum fall protection trigger height per OSHA for roofing work?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ]
+ },
+ {
+  "n": 12,
+  "q": "What fall protection methods are acceptable for workers on low-slope roofs (4:12 or less)?",
+  "choices": [
+   "No protection needed on low slopes",
+   "Guardrails, safety nets, personal fall arrest systems, or a combination of a warning line system and safety monitor",
+   "Only harnesses",
+   "Only guardrails"
+  ]
+ },
+ {
+  "n": 13,
+  "q": "What is the OSHA requirement for covering or guarding roof openings?",
+  "choices": [
+   "Roof openings do not need to be covered",
+   "All roof openings must be covered or guarded with guardrails to prevent falls \u2014 covers must be secured and marked 'HOLE' or 'COVER'",
+   "Only skylights need guarding",
+   "Only openings larger than 12 inches need covering"
+  ]
+ },
+ {
+  "n": 14,
+  "q": "What safety precautions are required when using a roofing kettle to heat bitumen?",
+  "choices": [
+   "No special precautions needed",
+   "The kettle must be at least 10 feet from the building, have a fire extinguisher nearby, a thermometer to monitor temperature, and a lid to control flames",
+   "Only keep the kettle lid closed",
+   "Only a fire extinguisher is needed"
+  ]
+ },
+ {
+  "n": 15,
+  "q": "Which OSHA standard triggers fall protection requirements for roofing work in general industry?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ]
+ },
+ {
+  "n": 16,
+  "q": "What type of underlayment is commonly required in Arizona for tile roofing installations?",
+  "choices": [
+   "15-lb organic felt only",
+   "Self-adhering modified bitumen membrane",
+   "Polyethylene sheeting",
+   "No underlayment is required for tile"
+  ]
+ },
+ {
+  "n": 17,
+  "q": "What is the purpose of hurricane clips (roof-to-wall connectors) in Louisiana residential construction?",
+  "choices": [
+   "To hold the roofing shingles in place during storms",
+   "To connect the roof structure to the wall framing to resist wind uplift",
+   "To attach gutters to the fascia board",
+   "To secure the roof decking to the underlayment"
+  ]
+ },
+ {
+  "n": 18,
+  "q": "What nailing requirement does Louisiana building code specify for asphalt shingles in areas with design wind speeds over 110 mph?",
+  "choices": [
+   "4 nails per shingle",
+   "6 nails per shingle",
+   "8 nails per shingle",
+   "Nailing pattern is at the contractor's discretion"
+  ]
+ },
+ {
+  "n": 19,
+  "q": "What type of roof underlayment does Louisiana building code require in high-wind zones?",
+  "choices": [
+   "Standard 15 lb. felt only",
+   "No underlayment is required in Louisiana",
+   "Self-adhering polymer-modified bitumen underlayment or approved alternative",
+   "Only synthetic underlayment"
+  ]
+ },
+ {
+  "n": 20,
+  "q": "What is the OSHA requirement for a fire extinguisher near a roofing hot tar kettle?",
+  "choices": [
+   "One ABC extinguisher within 50 feet",
+   "One 10-BC rated extinguisher within 25 feet",
+   "Any size extinguisher on the roof",
+   "Fire extinguishers are only required for indoor work"
+  ]
+ },
+ {
+  "n": 21,
+  "q": "What is the Louisiana building code requirement for roof deck attachment in high-wind areas?",
+  "choices": [
+   "Staples are acceptable for all applications",
+   "8d ring-shank nails at 6 inches on center at edges and 6 inches in the field",
+   "Standard smooth-shank nails at 12 inches on center",
+   "Adhesive-only attachment is permitted"
+  ]
+ },
+ {
+  "n": 22,
+  "q": "What does 'wind uplift resistance' mean in the context of Louisiana roofing?",
+  "choices": [
+   "The ability of roofing to generate electricity from wind",
+   "The capacity of a roof system to resist being pulled away from the structure by wind suction",
+   "The weight of the roofing material",
+   "The slope of the roof relative to wind direction"
+  ]
+ },
+ {
+  "n": 23,
+  "q": "What is the minimum OSHA-required trigger height for fall protection in roofing work?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ]
+ },
+ {
+  "n": 24,
+  "q": "Under OSHA 1926.501, at what height above a lower level must roofing workers be protected from falls on a construction site?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ]
+ },
+ {
+  "n": 25,
+  "q": "On a low-slope roof, when no mechanical equipment is being used, OSHA requires that a warning line be erected at least how far from the roof edge?",
+  "choices": [
+   "3 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ]
+ },
+ {
+  "n": 26,
+  "q": "A safety monitoring system is permitted by OSHA as a fall-protection method only under which condition?",
+  "choices": [
+   "On any roof regardless of slope",
+   "On low-slope roofs, often combined with a warning line system",
+   "On steep-slope roofs above 4:12",
+   "Only when scaffolds are present"
+  ]
+ },
+ {
+  "n": 27,
+  "q": "In a personal fall arrest system (PFAS), what is the primary purpose of the deceleration device (shock absorber)?",
+  "choices": [
+   "To increase the worker's free-fall distance",
+   "To limit the arresting forces on the body during a fall",
+   "To anchor the lifeline to the deck",
+   "To connect two lanyards together"
+  ]
+ },
+ {
+  "n": 28,
+  "q": "OSHA requires that an anchorage point used for personal fall arrest be capable of supporting at least how much weight per attached worker?",
+  "choices": [
+   "1,000 pounds",
+   "3,000 pounds",
+   "5,000 pounds",
+   "10,000 pounds"
+  ]
+ },
+ {
+  "n": 29,
+  "q": "Why is heat stress a significant hazard for roofing workers in particular?",
+  "choices": [
+   "Roofing is performed only at night",
+   "Dark roof surfaces and reflected sun greatly raise rooftop temperatures",
+   "Roofing materials release coolant gases",
+   "Roofers wear no protective clothing"
+  ]
+ },
+ {
+  "n": 30,
+  "q": "When working with hot asphalt (bitumen) for a built-up roof, what is the single greatest immediate hazard to the kettle operator?",
+  "choices": [
+   "Electrical shock",
+   "Severe burns from hot bitumen and flash fires",
+   "Silica inhalation",
+   "Hearing loss"
+  ]
+ },
+ {
+  "n": 31,
+  "q": "What is the correct response if a propane roofing torch flame is accidentally directed into a roof's eave or fascia void during modified-bitumen installation?",
+  "choices": [
+   "Continue torching to dry the area",
+   "Stop, inspect for concealed fire, and keep a fire watch and extinguisher ready",
+   "Pour water into all roof drains",
+   "Ignore it because bitumen is non-combustible"
+  ]
+ },
+ {
+  "n": 32,
+  "q": "A guardrail system used as fall protection on a roof's leading edge must have a top rail capable of withstanding a force of at least how much?",
+  "choices": [
+   "100 pounds",
+   "150 pounds",
+   "200 pounds",
+   "400 pounds"
+  ]
+ },
+ {
+  "n": 33,
+  "q": "Before climbing a portable extension ladder to access a roof, the ladder should extend at least how far above the upper landing surface?",
+  "choices": [
+   "1 foot",
+   "3 feet",
+   "5 feet",
+   "8 feet"
+  ]
+ },
+ {
+  "n": 34,
+  "q": "On a steep-slope roof, why are warning line systems and safety monitors NOT permitted as the sole means of fall protection?",
+  "choices": [
+   "They are too expensive",
+   "The slope prevents a worker from self-arresting before reaching the edge",
+   "They block drainage",
+   "They are only for metal roofs"
+  ]
+ },
+ {
+  "n": 35,
+  "q": "Which respiratory hazard is most associated with cutting concrete or clay roof tile with a power saw?",
+  "choices": [
+   "Carbon monoxide",
+   "Respirable crystalline silica dust",
+   "Asbestos fibers",
+   "Ammonia vapor"
+  ]
+ },
+ {
+  "n": 36,
+  "q": "What is the recommended action for roofing materials and a crew when lightning is observed approaching the jobsite?",
+  "choices": [
+   "Continue working until rain begins",
+   "Stop work and move the crew off the roof to a safe location",
+   "Stand near the metal kettle for grounding",
+   "Hold metal tools up to dissipate charge"
+  ]
+ },
+ {
+  "n": 37,
+  "q": "A roof opening such as a skylight curb or hatch that a worker could fall through must be protected by which of the following?",
+  "choices": [
+   "A painted warning circle only",
+   "A cover, guardrail, or personal fall arrest system",
+   "Caution tape strung across it",
+   "Nothing if it is smaller than 6 feet"
+  ]
+ },
+ {
+  "n": 38,
+  "q": "What does a Safety Data Sheet (SDS) for a roofing adhesive or sealant primarily provide to the worker?",
+  "choices": [
+   "The product's retail price",
+   "Hazard, handling, PPE, and first-aid information for the chemical",
+   "The manufacturer's stock levels",
+   "Installation warranty terms only"
+  ]
+ },
+ {
+  "n": 39,
+  "q": "When a roofer must work near energized overhead power lines, what is the minimum safe approach distance for lines up to 50 kV that an unqualified worker and equipment must maintain?",
+  "choices": [
+   "3 feet",
+   "10 feet",
+   "20 feet",
+   "35 feet"
+  ]
+ },
+ {
+  "n": 40,
+  "q": "What is the main reason roofing crews perform a daily inspection of harnesses, lanyards, and lifelines before use?",
+  "choices": [
+   "To record warranty serial numbers",
+   "To detect cuts, frays, chemical damage, or deployed indicators that make the gear unsafe",
+   "To clean the hardware for appearance",
+   "To adjust the color coding"
+  ]
+ },
+ {
+  "n": 41,
+  "q": "In a roofing drawing, what does the term 'roof slope' expressed as 4:12 indicate?",
+  "choices": [
+   "4 inches of run for every 12 inches of rise",
+   "4 inches of vertical rise for every 12 inches of horizontal run",
+   "A 4-foot by 12-foot roof section",
+   "4 plies over 12 inches of insulation"
+  ]
+ },
+ {
+  "n": 42,
+  "q": "By common industry definition, a roof is considered 'low-slope' when its slope is which of the following?",
+  "choices": [
+   "Less than 1:12",
+   "2:12 or less",
+   "Less than 3:12 (often stated as 4:12 or less)",
+   "Greater than 6:12"
+  ]
+ },
+ {
+  "n": 43,
+  "q": "What is the primary purpose of a vapor retarder installed below the insulation in a low-slope roof assembly?",
+  "choices": [
+   "To increase the roof's slope",
+   "To restrict the movement of water vapor from the building interior into the roof assembly",
+   "To provide the wearing surface",
+   "To act as the structural deck"
+  ]
+ }
+]
