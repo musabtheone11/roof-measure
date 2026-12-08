@@ -1,0 +1,208 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/nc-roofing-contractor",
+  "title": "OEP NC Roofing Contractor practice (100 claimed)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing systems",
+   "OSHA",
+   "state law",
+   "hot asphalt"
+  ],
+  "notes": "Already in sources_master (r1). Page JSON holds only ids 001-020 with correctAnswer; ?q=nc-roofing-contractor-021..100 returns the same 20. Questions 21-100 have no key anywhere open. Nothing new."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/la-roofing-contractor",
+  "title": "OEP LA Roofing Contractor practice (139 claimed)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "hurricane wind",
+   "fasteners",
+   "underlayment",
+   "OSHA"
+  ],
+  "notes": "Already in sources_master (r1). Same limit: 20 keyed questions per page, ?q= deep links repeat them."
+ },
+ {
+  "url": "https://open-exam-prep.com/feed/nc-roofing-contractor",
+  "title": "OEP NC roofing feed (about 45 question cards)",
+  "type": "quiz",
+  "est_count": 45,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "NC state law",
+   "licensing",
+   "lien law",
+   "OSHA"
+  ],
+  "notes": "Question text and options only, no key in page data. Mostly NC law (thresholds, board, fees), which is not an allowed source topic. Only useful if a key is found elsewhere."
+ },
+ {
+  "url": "https://open-exam-prep.com/feed/la-roofing-contractor",
+  "title": "OEP LA roofing feed",
+  "type": "quiz",
+  "est_count": 45,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "LA Act 422",
+   "LSLBC",
+   "wind",
+   "roofing"
+  ],
+  "notes": "Text and options only, no keys. Same as NC feed."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/la-roofing-contractor",
+  "title": "OEP LA roofing study guide (39 subpages, about 3 questions each)",
+  "type": "quiz",
+  "est_count": 117,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "shingles",
+   "low-slope",
+   "flashing",
+   "drainage",
+   "OSHA",
+   "estimating"
+  ],
+  "notes": "Checked all 39 subpage URLs: every one is in known_sources4.md or sources_master.md. The 13 not in known_sources4 (step flashing, fortified roof, wind zones, Act 239/422, LSLBC penalties, liens, contracts, insurance, heat illness, Subpart M, tarping, takeoff) are in sources_master (r1), so already used. No unused page left."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/nc-roofing-contractor",
+  "title": "OEP NC roofing study guide",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [],
+  "notes": "Redirects to the practice page. No NC study-guide subpages exist."
+ },
+ {
+  "url": "https://open-exam-prep.com/books/la-roofing-contractor",
+  "title": "OEP LA roofing books list",
+  "type": "forum",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [],
+  "notes": "Amazon affiliate book list, no questions."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/tx-roofing-contractor",
+  "title": "OEP Texas roofing practice",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [],
+  "notes": "404. OEP has no Texas roofing pages (Texas has no state roofing license; RCAT licensing is voluntary). Only tx-hvac and tx-low-voltage exist, unrelated."
+ },
+ {
+  "url": "https://lslbc.louisiana.gov/wp-content/uploads/cib/cib_com_roofing_sheet_metal.pdf",
+  "title": "LSLBC candidate bulletin, Roofing, Sheet Metal, Siding",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "exam format"
+  ],
+  "notes": "Proxy 403. Exam info only, probably no sample questions."
+ },
+ {
+  "url": "https://prometric.com/media/372/download",
+  "title": "Prometric Texas RCAT exam info (also 371, 370, 377, 375)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "exam format",
+   "NRCA manual references"
+  ],
+  "notes": "Proxy 403. Search snippets say the RCAT exam is open book, 50 questions, 70 percent, drawn from the NRCA Roofing Manual. No sample questions seen."
+ },
+ {
+  "url": "https://1examprep.com/products/north-carolina-roofing-contractor-exam-online-practice-questions",
+  "title": "1ExamPrep NC / LA roofing practice questions",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roofing",
+   "state law"
+  ],
+  "notes": "Proxy 403 and the product is paid. Also LA residential and LA roofing-sheet metal-siding products."
+ },
+ {
+  "url": "https://www.stuvia.com/doc/11123734/louisiana-7-803-residential-roofing-exam-questions-with-verified-correct-answers-a",
+  "title": "Stuvia LA 7-803 residential roofing question banks",
+  "type": "PDF key",
+  "est_count": 200,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "yes",
+  "areas": [
+   "LA residential roofing"
+  ],
+  "notes": "Proxy 403 and a paid user-upload marketplace. Unverified answers. Not used."
+ },
+ {
+  "url": "https://www.rocketcert.com/construction/louisiana/commercial-roofing-license",
+  "title": "RocketCert LA roofing prep",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [],
+  "notes": "Proxy 403, paid."
+ },
+ {
+  "url": "https://www.examprep.org/contractors-license/seminars/north-carolina/north-carolina-roofing",
+  "title": "ExamPrep.org NC roofing required books",
+  "type": "forum",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "exam format"
+  ],
+  "notes": "Proxy 403. Book list only (NRCA Steep Slope, NC code, NC OSHA)."
+ },
+ {
+  "url": "https://nrcawebstorage.blob.core.windows.net/files/nrca_website/documents/procert/foreman-example-questions.pdf",
+  "title": "NRCA ProCertified foreman example questions",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "NRCA foreman"
+  ],
+  "notes": "Fetch failed (proxy). Worth a retry via another agent only if the host is allowed; the OEP nrca-foreman page is already in sources_master."
+ }
+]

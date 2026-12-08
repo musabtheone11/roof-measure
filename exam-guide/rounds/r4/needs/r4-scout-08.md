@@ -1,0 +1,2 @@
+- https://nrca.net/procertification/roofing-foreman/resources: sample questions and JTA, blocked host: nrca.net
+- NRCA ProCert free practice tests (25 q each): needs login

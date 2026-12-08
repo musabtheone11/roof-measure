@@ -1,0 +1,8 @@
+- blocked host: bctradesmodules.gov.bc.ca
+- blocked host: www.discountpdh.com
+- blocked host: constructionmanuals.tpub.com
+- blocked host: pressbooks.pub (fetch refused this run, though used in earlier rounds)
+- blocked host: highered.mheducation.com
+- blocked host: www.gov.mb.ca
+- blocked host: www.docsity.com (403)
+- Goodheart-Willcox, Pearson, Delmar chapter keys: instructor resources only, not found open.

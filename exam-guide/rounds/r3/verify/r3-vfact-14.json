@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "r3-miner-03-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.604(a)(2)(i),(ii)",
+  "note": "Rollover guards; canopy 1/8 in plate or 1/4 in woven mesh, openings 1 in max."
+ },
+ {
+  "ref": "r3-miner-09-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs sheet, nrca-metal-panel-spf-2024 l.3",
+  "note": "Tab list matches; tab reads \"Construction Detail\" p. 479."
+ },
+ {
+  "ref": "r3-miner-09-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 p. 118 sec. 5.12, tabs sheet",
+  "note": "Book says change is proportional to temperature change; coefficient is material specific.",
+  "corrected_fact": "R158 Fig. 5-11: thermal movement is proportional to the net temperature change times the metal's coefficient of thermal expansion."
+ },
+ {
+  "ref": "r3-miner-07-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 tabs sheet pp. 1.58, 1.76",
+  "note": "Both pages match."
+ },
+ {
+  "ref": "r3-miner-12-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1520.5.3",
+  "note": "Matches code text."
+ },
+ {
+  "ref": "r3-miner-04-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1052(a)(6)",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r3-miner-06-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1609.6.3 limitations list",
+  "note": "Solid sheathing designed as C&C; underlayment per Chapter 15."
+ },
+ {
+  "ref": "r3-miner-12-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1518.11.2; 1507.17.7",
+  "note": "HVHZ product approval; statewide manufacturer installation instructions."
+ },
+ {
+  "ref": "r3-miner-02-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1209(f)(1)-(4),(g)",
+  "note": "All four evacuation conditions and rescue summons match."
+ },
+ {
+  "ref": "r3-miner-06-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R201.md RAS 118/119/120 sec. 3.01",
+  "note": "R201 notes: RAS 118 four options, RAS 119 and 120 five."
+ },
+ {
+  "ref": "r3-miner-12-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 102.7",
+  "note": "Not an alteration; new location wind speed and flood hazard rules."
+ },
+ {
+  "ref": "r3-miner-03-100",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.854(d)",
+  "note": "Matches; floor beams may be cut for material disposal or equipment."
+ },
+ {
+  "ref": "r3-miner-03-074",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.757(a)(9); 1926.758(g)",
+  "note": "Both require written approval of a qualified person."
+ },
+ {
+  "ref": "r3-miner-06-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1512.4.2.4, 1523.6.5.2.3.4",
+  "note": "Formal TAS 106 title not readable; scope confirmed in FBC.",
+  "corrected_fact": "TAS 106: field verification static uplift test of mortar or adhesive set tile; may be required for mechanically attached tile."
+ },
+ {
+  "ref": "r3-miner-12-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 117.1",
+  "note": "Local flood plain management ordinance variance procedures apply to 1612.4."
+ },
+ {
+  "ref": "r3-miner-02-128",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.650(b) definitions",
+  "note": "Exact definition."
+ },
+ {
+  "ref": "r3-miner-04-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1053(a)(18)",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r3-miner-04-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.502(i)(1),(i)(3)",
+  "note": "Twice max axle load; secured against wind, equipment, employees."
+ },
+ {
+  "ref": "r3-miner-03-126",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1207(a),(b),(d)",
+  "note": "No cost, understandable, before first and changed duties; records name, trainers, dates."
+ },
+ {
+  "ref": "r3-miner-03-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.703(d)(2)",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r3-miner-03-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.760(a)(2)",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r3-miner-12-102",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1607.15",
+  "note": "Over 6 ft, including finishes, minimum 5 psf horizontal."
+ },
+ {
+  "ref": "r3-miner-06-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1518.8.10; R201.md RAS 120 3.07 N.11",
+  "note": "Flashing cement seals all tile fastener penetrations, all inclines."
+ },
+ {
+  "ref": "r3-miner-04-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.502(b)(11),(b)(14)",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r3-miner-12-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1519.16.1",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r3-miner-01-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Nominal Size (Lumber)",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r3-miner-02-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1205(f); 1926.1204(n)",
+  "note": "Kept at least 1 year; review within 1 year after each entry."
+ },
+ {
+  "ref": "r3-miner-04-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.451(f)(8)",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r3-miner-06-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1609.6.3 Eq. 16-18 where list",
+  "note": "Ma in ft-lb (N-mm) raising tail of tile."
+ },
+ {
+  "ref": "r3-miner-12-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Wood Structural Panel",
+  "note": "Matches; waterproof synthetic resins or other suitable bonding systems."
+ },
+ {
+  "ref": "r3-miner-06-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R201 tabs sheet RAS 120 2.01 B (aa)",
+  "note": "Nails minimum 12 gage."
+ },
+ {
+  "ref": "r3-miner-03-083",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.759(a),(b)",
+  "note": "Both parts match."
+ },
+ {
+  "ref": "r3-miner-09-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs sheet, arch-metal-flashing-2022",
+  "note": "Tab reads \"Steep-Slope Condensation Control/Ventilation\" p. 237; others match."
+ },
+ {
+  "ref": "r3-miner-04-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1051(a)",
+  "note": "Matches; applies at breaks of 19 in or more."
+ },
+ {
+  "ref": "r3-miner-04-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M App. C II(a)(1)",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r3-miner-02-098",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) definitions",
+  "note": "Exact definition."
+ },
+ {
+  "ref": "r3-miner-08-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Tbl 1507.12.2; R157 tabs p.216; R38 p.524",
+  "note": "All three names confirmed in book notes and FBC table."
+ },
+ {
+  "ref": "r3-miner-09-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs sheet pp. 193, 194, 319",
+  "note": "Appendixes 193, Appendix 1 p. 194, Glossary 319."
+ },
+ {
+  "ref": "r3-miner-01-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Wall, Load-Bearing",
+  "note": "Metal or wood stud over 100 plf; masonry or concrete over 200 plf."
+ },
+ {
+  "ref": "r3-miner-04-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.452(j)(7)",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r3-miner-10-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2304.9.5.1",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r3-miner-02-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.32(k)",
+  "note": "Book says \"within the meaning of the Act and of this part\"."
+ },
+ {
+  "ref": "r3-miner-02-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.150 Table F-1 (govinfo CFR image)",
+  "note": "Foam: Class A yes, B yes, C no."
+ },
+ {
+  "ref": "r3-miner-04-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M App. D I(a)(3)-(4)",
+  "note": "Exact match."
+ }
+]

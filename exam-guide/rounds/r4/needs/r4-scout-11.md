@@ -1,0 +1,2 @@
+- blocked host: quizlet.com (HTTP 403 to fetcher; FL decks 320868558, 813362629, 468916178 need a browser)
+- blocked host: cram.com (retiring, redirects to support notice)

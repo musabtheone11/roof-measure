@@ -1,0 +1,522 @@
+[
+ {
+  "n": 1,
+  "q": "Which construction activities fall within the scope of a Florida Certified Structural Masonry Specialty Contractor?",
+  "choices": [
+   "Load-bearing and reinforced masonry work using concrete masonry units, brick, and similar masonry elements",
+   "Wood frame and truss erection only",
+   "Sheet metal and gutter installation",
+   "Underground utility trenching and pipe installation"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "A candidate seeking Florida structural masonry certification must pass which set of examinations?",
+  "choices": [
+   "The Structural Masonry Trade Knowledge exam and the Business and Finance exam",
+   "Contract Administration and Project Management only",
+   "The trade exam alone",
+   "Business and Finance plus a separate Sign Specialty exam"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What is the minimum experience generally required to qualify for the Florida Structural Masonry Specialty Contractor license?",
+  "choices": [
+   "Four years of structurally related experience, including at least one year as a foreman",
+   "Two years of any construction work",
+   "Four years exclusively in concrete finishing",
+   "One year as a laborer with no supervisory time"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "What are the administration details of the Florida Structural Masonry Trade Knowledge examination?",
+  "choices": [
+   "55 scored questions, 2.5 hours, open-book, computer-based through Pearson VUE, 70% to pass",
+   "120 questions, 6.5 hours, closed-book",
+   "80 questions, 5 hours, open-book",
+   "55 questions, 2 hours, closed-book"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Which ASTM C270 mortar type has the highest minimum compressive strength and is used for below-grade, heavy-load masonry?",
+  "choices": [
+   "Type M (2,500 psi)",
+   "Type S (1,800 psi)",
+   "Type N (750 psi)",
+   "Type O (350 psi)"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "What are the nominal dimensions of a standard full-length concrete masonry unit used in structural walls?",
+  "choices": [
+   "8 in x 8 in x 16 in",
+   "6 in x 8 in x 12 in",
+   "4 in x 4 in x 8 in",
+   "12 in x 12 in x 24 in"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "What distinguishes masonry cement from Portland cement as a mortar ingredient?",
+  "choices": [
+   "Masonry cement is a pre-blended mix of Portland cement, plasticizers, and air-entraining agents formulated for workability and water retention",
+   "Masonry cement is pure ground clinker with no additives",
+   "Masonry cement cures to a higher compressive strength than Portland cement",
+   "Masonry cement is used only in concrete, not mortar"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Which ASTM standard governs load-bearing concrete masonry units?",
+  "choices": [
+   "ASTM C90",
+   "ASTM C91",
+   "ASTM C270",
+   "ASTM C144"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "How is coarse masonry grout distinguished from fine grout under ASTM C476?",
+  "choices": [
+   "Coarse grout includes both fine and coarse aggregate (up to 1/2 in), while fine grout uses only fine aggregate (up to 3/8 in)",
+   "Coarse grout has a lower slump than fine grout",
+   "Fine grout achieves higher compressive strength",
+   "Coarse grout is used only above grade"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "What minimum compressive strength must masonry grout meet at 28 days per TMS 602 and ASTM C476?",
+  "choices": [
+   "2,000 psi, or equal to the specified masonry strength f'm when f'm exceeds 2,000 psi",
+   "1,000 psi in all cases",
+   "3,000 psi minimum regardless of design",
+   "2,500 psi, matching Type M mortar"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "In hot-weather masonry construction, what is the primary purpose of adding a retarding admixture to mortar?",
+  "choices": [
+   "To extend workability and board life by slowing cement hydration",
+   "To increase the 28-day compressive strength",
+   "To reduce the water-cement ratio",
+   "To darken the mortar color"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Which ASTM brick weathering grade is recommended for severe exposure where freezing of saturated brick is likely?",
+  "choices": [
+   "Grade SW (severe weathering)",
+   "Grade MW (moderate weathering)",
+   "Grade NW (no weathering)",
+   "Grade AW (all-weather)"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "How does sand gradation most directly affect field mortar performance?",
+  "choices": [
+   "Well-graded sand improves workability and water retention while reducing bleeding and shrinkage",
+   "Finer sand always produces higher compressive strength",
+   "A single-size sand reduces water demand",
+   "Sand gradation affects only color, not performance"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What does the designation Grade 60 refer to for reinforcing bars used in masonry and concrete?",
+  "choices": [
+   "A minimum yield strength of 60,000 psi",
+   "A bar diameter of 60 mm",
+   "A tensile strength of 60,000 psi",
+   "A mill heat number"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Which Portland cement type is specified when moderate sulfate resistance is needed, such as in some below-grade applications?",
+  "choices": [
+   "Type II (moderate sulfate resistance)",
+   "Type I (general use)",
+   "Type III (high early strength)",
+   "Type V (high sulfate resistance)"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Why is masonry grout mixed to a much higher slump (8 to 11 in) than structural concrete?",
+  "choices": [
+   "The grout must flow into narrow cells and around reinforcement, then lose excess water to the absorptive masonry units",
+   "High slump grout achieves higher compressive strength",
+   "High slump reduces the cement content needed",
+   "High slump is required only for cold-weather grouting"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Using the estimator's rule that one 80-lb bag of Type S mortar lays about 8 blocks, approximately how many bags are needed for a 200 sq ft single-wythe CMU wall (before waste)?",
+  "choices": [
+   "About 28 bags",
+   "About 14 bags",
+   "About 56 bags",
+   "About 8 bags"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What is the purpose of a form release agent applied to form surfaces before placing concrete?",
+  "choices": [
+   "To prevent concrete from bonding to the forms and allow clean stripping without surface damage",
+   "To accelerate concrete setting",
+   "To waterproof the form material",
+   "To increase the concrete's compressive strength"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What function do form ties serve in wall formwork?",
+  "choices": [
+   "They hold the two form faces apart at the correct spacing and resist the lateral pressure of fresh concrete",
+   "They are decorative and have no structural role",
+   "They eliminate the need for any bracing",
+   "They vibrate the concrete during placement"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "What is the purpose of reshoring after stripping slab or beam formwork?",
+  "choices": [
+   "To support the green concrete and any construction loads until the member gains enough strength to carry them",
+   "To permanently replace the original shoring",
+   "To eliminate the need for curing",
+   "To speed up form removal without regard to strength"
+  ],
+  "src": "us-fl-cilb-structural-masonry",
+  "seen_ratio": 0.519,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Which ASTM specification is the long-standing standard for carbon structural steel plate, bars, and shapes with a minimum yield strength of 36 ksi?",
+  "choices": [
+   "ASTM A36",
+   "ASTM A572",
+   "ASTM A992",
+   "ASTM A500"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "A W12x50 beam has a nominal depth of 12 inches. What does the \"50\" in the designation represent, and what is the weight of a 20 ft piece?",
+  "choices": [
+   "50 lb/ft; a 20 ft piece weighs 1,000 lb",
+   "50 lb/ft; a 20 ft piece weighs 50 lb",
+   "50 ksi yield; a 20 ft piece weighs 1,000 lb",
+   "50 in flange width; a 20 ft piece weighs 1,000 lb"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Which steel grade is the contemporary ASTM standard for W-shapes (rolled wide-flange beams) used in building construction, with Fy = 50 ksi and Fu = 65 ksi?",
+  "choices": [
+   "ASTM A992",
+   "ASTM A36",
+   "ASTM A500 Grade B",
+   "ASTM A307"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What is the approximate unit weight of structural steel used for calculating self-weight in takeoffs and tonnage estimates?",
+  "choices": [
+   "490 lb/ft³",
+   "390 lb/ft³",
+   "150 lb/ft³",
+   "620 lb/ft³"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Which ASTM specification covers cold-formed welded and seamless carbon steel structural tubing used for HSS columns and struts?",
+  "choices": [
+   "ASTM A500",
+   "ASTM A572",
+   "ASTM A913",
+   "ASTM A1085"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "What is the primary purpose of mill test reports (MTRs) provided with structural steel deliveries?",
+  "choices": [
+   "Document chemical composition and mechanical properties of each heat",
+   "Show the erection sequence for the project",
+   "List the welding procedures used in the shop",
+   "Certify that the fabricator is licensed in Florida"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Which corrosion protection method is most commonly specified for exposed structural steel in a Florida coastal environment?",
+  "choices": [
+   "Hot-dip galvanizing per ASTM A123",
+   "Shop-applied latex primer only",
+   "Untreated bare steel with no coating",
+   "Wrap with house-wrap vapor barrier"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What is the minimum yield strength (Fy) of ASTM A572 Grade 50 structural steel?",
+  "choices": [
+   "50 ksi",
+   "36 ksi",
+   "65 ksi",
+   "100 ksi"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "On a set of structural steel construction drawings, which document takes precedence when a conflict exists between the drawings and the written specifications?",
+  "choices": [
+   "The specifications govern unless the drawings note otherwise",
+   "The drawings always govern over specifications",
+   "The shop drawings take precedence over both",
+   "The contractor's field sketches always govern"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What is the purpose of an erection drawing in a structural steel project?",
+  "choices": [
+   "Show the location and sequence of each member as it is assembled in the field",
+   "Document the welder qualification records",
+   "List the mill test reports for each heat of steel",
+   "Provide the contractor's payroll schedule"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.625,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "What is the difference between a shop drawing and an erection drawing?",
+  "choices": [
+   "Shop drawings detail each piece for fabrication; erection drawings show where each piece goes in the field",
+   "Shop drawings are produced by the owner; erection drawings by the engineer",
+   "Shop drawings show the building floor plans; erection drawings show the foundation only",
+   "They are the same document with two names"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.711,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "On a structural steel plan, what does the abbreviation \"WT\" designate?",
+  "choices": [
+   "A structural tee cut or rolled from a W-shape",
+   "A welded tube",
+   "A wood timber beam",
+   "A window tube"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "On a steel framing plan, what does the callout \"L4x4x1/2\" represent?",
+  "choices": [
+   "An equal-leg angle 4 in x 4 in with 1/2 in thickness",
+   "A W-shape 4 in deep weighing 4 lb/ft with 1/2 in flange",
+   "A 4 in x 4 in square HSS with 1/2 in wall",
+   "A channel 4 in deep with 1/2 in web"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "On a set of structural drawings, what is the standard architectural scale typically used for framing plans of small commercial buildings?",
+  "choices": [
+   "1/8 inch = 1 foot",
+   "1 inch = 1 foot",
+   "1:1 full size",
+   "1/4 inch = 1 mile"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "A fabricator must verify the piece count of W12x40 beams on a project. The plan calls for 18 beams, each 25 ft long. What is the total weight of steel to be furnished for these beams?",
+  "choices": [
+   "18,000 lb",
+   "1,000 lb",
+   "450 lb",
+   "10,000 lb"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "A 3/4 in diameter ASTM A325 bolt in a standard 13/16 in hole has what minimum tensile strength (Fub) per the RCSC and AISC specifications?",
+  "choices": [
+   "120 ksi",
+   "90 ksi",
+   "150 ksi",
+   "60 ksi"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "A project specification requires a slip-critical connection. What does \"slip-critical\" mean under the RCSC Specification?",
+  "choices": [
+   "Bolts are pretensioned so the connected plies are clamped together and shear is transferred by friction",
+   "Bolts are installed snug-tight only, with no pretension",
+   "The connection relies entirely on weld metal, not bolts",
+   "The connection is designed to slip freely under service load"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Under AISC 360, what is the standard hole diameter used for a 3/4 in bolt in a standard (normal) round hole?",
+  "choices": [
+   "13/16 in",
+   "3/4 in",
+   "7/8 in",
+   "1 in"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "What is the typical AISC tolerance for the plumbness of a steel column in a building up to 20 stories under the AISC Code of Standard Practice?",
+  "choices": [
+   "1/500 of the distance to the nearest work point, generally not to exceed 1 in per 10 stories",
+   "1/8 in per floor regardless of height",
+   "No tolerance is permitted; columns must be perfectly plumb",
+   "3 in per floor"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "A fabrication shop drawing is submitted to the engineer of record for review. What is the primary purpose of this review?",
+  "choices": [
+   "Confirm that the shop drawing conforms to the design intent shown in the contract documents",
+   "Transfer design responsibility from the engineer to the fabricator",
+   "Approve the fabricator's safety program",
+   "Set the project labor wage rates"
+  ],
+  "src": "us-fl-cilb-structural-steel",
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

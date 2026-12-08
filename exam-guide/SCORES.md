@@ -18,6 +18,7 @@ Guide-backed = found in the guide and right, no guessing. As graded = a guess co
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | r1 | 160 | 2689 | 2330 | 70.1% | 97.5% | 68.3% | **77.9%** | 75.8% | 71.8% | 12.3% | 28 | 139 |
 | r2 | 132 | 2188 | 1762 | 69.9% | 96.8% | 67.6% | **76.7%** | 75.1% | 68.2% | 17.3% | 49 | 150 |
+| r3 | 108 | 1821 | 1232 | 61.5% | 99.2% | 61.0% | **68.8%** | 70.7% | 52.4% | 30.8% | 28 | 144 |
 
 Pages = the guide built at the end of that round (the next round answers from it).
 - r2: After round 2 the owner set the book-only rule: nothing stays unless it comes from the 11 books or a Florida roofing exam deck confirms it. Checkers re-verified 482 flagged guide lines: 291 claims removed, 165 re-cited to a book, 24 kept on Florida deck keys (FL key). Practice rows cut to Florida decks (199). The R2 guide (150 pages) is the cleaned one. Rounds 1 and 2 were scored on guides that still held non-book facts.
@@ -59,3 +60,22 @@ Blueprint-weighted: as graded 76.6%, guide-backed 70.3%, strict 76.9%. Miss clas
 | BUR | 69 | 84.1% | 81.2% | 82.6% | 85.1% |
 | Safety | 484 | 74.8% | 73.8% | 84.3% | 80.1% |
 | Math/estimating | 228 | 83.3% | 81.6% | 89.5% | 85.7% |
+
+### Round r3 by area (in-scope)
+
+Blueprint-weighted: as graded 74.5%, guide-backed 68.2%, strict 76.1%. Miss classes: {'A': 478, 'D': 548, 'B': 2, 'C': 28}. Off-scope labels audited: 589, rejected (moved back in scope): 28.
+
+| Area | n | Coverage | Guide-backed | As graded | Strict |
+|---|---|---|---|---|---|
+| Metal | 115 | 38.3% | 38.3% | 41.7% | 53.7% |
+| Code/HVHZ | 95 | 32.6% | 31.6% | 42.1% | 48.4% |
+| Waterproofing | 110 | 48.2% | 48.2% | 52.7% | 61.1% |
+| General | 177 | 40.7% | 39.5% | 59.3% | 54.4% |
+| Math/estimating | 154 | 66.2% | 66.2% | 68.8% | 74.7% |
+| Tile | 18 | 55.6% | 55.6% | 72.2% | 66.7% |
+| BUR | 39 | 76.9% | 76.9% | 79.5% | 82.7% |
+| Shingles | 163 | 76.1% | 74.2% | 79.8% | 80.2% |
+| Drains/gutters | 16 | 81.2% | 81.2% | 81.2% | 85.9% |
+| Mod bit | 6 | 83.3% | 83.3% | 83.3% | 87.5% |
+| Safety | 322 | 81.1% | 81.1% | 88.2% | 85.8% |
+| Single-ply | 17 | 76.5% | 76.5% | 88.2% | 82.4% |

@@ -1,0 +1,396 @@
+[
+ {
+  "ref": "r3-r3-taker-36-14",
+  "kind": "offscope",
+  "question": "Fiberglass laminate damage not exceeding the first layer or ply can be repaired by",
+  "key": "filling with a putty consisting of a compatible resin and clean, short glass fibers.",
+  "offscope_source": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "claim": "Off-scope: comes from FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "src": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926"
+ },
+ {
+  "ref": "r3-r3-taker-13-23",
+  "kind": "offscope",
+  "question": "Limits for a 3 in soil stack with three branch intervals or fewer?",
+  "key": "48 DFU total on the stack, with a maximum of 20 DFU per branch interval",
+  "offscope_source": "Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books",
+  "claim": "Off-scope: comes from Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books",
+  "src": "Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books"
+ },
+ {
+  "ref": "r3-taker-10-04",
+  "kind": "offscope",
+  "question": "What does Virginia's ROC specialty expressly include besides the roof covering?",
+  "key": "B",
+  "offscope_source": "Virginia 18VAC50-22-30 contractor licensing rules; no Florida roofing book or FBC covers it",
+  "claim": "Off-scope: comes from Virginia 18VAC50-22-30 contractor licensing rules; no Florida roofing book or FBC covers it",
+  "src": "Virginia 18VAC50-22-30 contractor licensing rules; no Florida roofing book or FBC covers it"
+ },
+ {
+  "ref": "r3-r3-taker-11-30",
+  "kind": "offscope",
+  "question": "For a roof inspector to detect a broken self-seal adhesive strip on asphalt shingles, what method is required?",
+  "key": "Physically lifting shingle tabs by hand to check the seal",
+  "offscope_source": "Haag inspection method",
+  "claim": "Off-scope: comes from Haag inspection method",
+  "src": "Haag inspection method"
+ },
+ {
+  "ref": "r3-r3-taker-01-43",
+  "kind": "offscope",
+  "question": "Where deck end laps fall, and minimum end bearing?",
+  "key": "center of support; 1-1/2 in",
+  "offscope_source": "SDI Manual of Construction with Steel Deck (floor and composite deck practice), not covered by the 11 books",
+  "claim": "Off-scope: comes from SDI Manual of Construction with Steel Deck (floor and composite deck practice), not covered by the 11 books",
+  "src": "SDI Manual of Construction with Steel Deck (floor and composite deck practice), not covered by the 11 books"
+ },
+ {
+  "ref": "r3-r3-taker-34-16",
+  "kind": "offscope",
+  "question": "Who makes the final decision to enter a crawl space?",
+  "key": "by the home inspector.",
+  "offscope_source": "Home inspector exam (NHIE style), not in the Florida roofing books",
+  "claim": "Off-scope: comes from Home inspector exam (NHIE style), not in the Florida roofing books",
+  "src": "Home inspector exam (NHIE style), not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-40-26",
+  "kind": "offscope",
+  "question": "How do you keep from burning through thin metal when welding?",
+  "key": "Clamping an aluminum bar in the corner",
+  "offscope_source": "DIY sheet-metal welding video quiz, not in the Florida roofing books",
+  "claim": "Off-scope: comes from DIY sheet-metal welding video quiz, not in the Florida roofing books",
+  "src": "DIY sheet-metal welding video quiz, not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-13-11",
+  "kind": "offscope",
+  "question": "Maximum distance from exterior wall for a two-way junction cleanout?",
+  "key": "10 feet",
+  "offscope_source": "Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books",
+  "claim": "Off-scope: comes from Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books",
+  "src": "Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-41-01",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Steel erection (Subpart R) connectors at 15 to 30 ft need tie-off gear; a controlled decking zone is allowed 15 to 30 ft up with unsecured decking max 3,000 sq ft.",
+  "src": "1926.760(b),(c)"
+ },
+ {
+  "ref": "r3-r3-taker-34-43",
+  "kind": "offscope",
+  "question": "Likely cause of heavy efflorescence on block basement wall?",
+  "key": "The blocks are not grouted.",
+  "offscope_source": "Home inspector exam (NHIE style), not in the Florida roofing books",
+  "claim": "Off-scope: comes from Home inspector exam (NHIE style), not in the Florida roofing books",
+  "src": "Home inspector exam (NHIE style), not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-09-16",
+  "kind": "offscope",
+  "question": "Temporary sediment control at downhill lot limit?",
+  "key": "A",
+  "offscope_source": "Tennessee erosion/site-work (silt fence); no Florida roofing book or FBC roof rule covers it",
+  "claim": "Off-scope: comes from Tennessee erosion/site-work (silt fence); no Florida roofing book or FBC roof rule covers it",
+  "src": "Tennessee erosion/site-work (silt fence); no Florida roofing book or FBC roof rule covers it"
+ },
+ {
+  "ref": "r3-r3-taker-02-06",
+  "kind": "fix",
+  "ch": 5,
+  "claim": "Vapor moves by diffusion from high to low vapor pressure; how readily a material passes it is its permeability (per unit thickness) and permeance.",
+  "src": "R160 pp. 212 to 213",
+  "question": "By what mechanism does water vapor pass through envelope materials?",
+  "key": "B permeability"
+ },
+ {
+  "ref": "r3-taker-12-41",
+  "kind": "offscope",
+  "question": "General minimum vent size under the UPC?",
+  "key": "1-1/4 inches and at least half the drain diameter",
+  "offscope_source": "2024 UPC as adopted in Iowa (plumbing code)",
+  "claim": "Off-scope: comes from 2024 UPC as adopted in Iowa (plumbing code)",
+  "src": "2024 UPC as adopted in Iowa (plumbing code)"
+ },
+ {
+  "ref": "r3-taker-12-23",
+  "kind": "offscope",
+  "question": "DFU value of a residential lavatory?",
+  "key": "1 DFU",
+  "offscope_source": "IPC as adopted in Colorado (plumbing code)",
+  "claim": "Off-scope: comes from IPC as adopted in Colorado (plumbing code)",
+  "src": "IPC as adopted in Colorado (plumbing code)"
+ },
+ {
+  "ref": "r3-r3-taker-36-19",
+  "kind": "offscope",
+  "question": "How many MS20470 AD-4-6 rivets will be required to attach a 10 x 5 inch plate, using a single row of rivets, minimum edge distance, and 4D spacing?",
+  "key": "56",
+  "offscope_source": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "claim": "Off-scope: comes from FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "src": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926"
+ },
+ {
+  "ref": "r3-taker-12-32",
+  "kind": "offscope",
+  "question": "Minimum air gap for a commercial dishwasher indirect waste?",
+  "key": "The air gap must equal twice the effective opening of the drain",
+  "offscope_source": "IPC as adopted in Alabama (plumbing code)",
+  "claim": "Off-scope: comes from IPC as adopted in Alabama (plumbing code)",
+  "src": "IPC as adopted in Alabama (plumbing code)"
+ },
+ {
+  "ref": "r3-r3-taker-40-21",
+  "kind": "offscope",
+  "question": "What are the elements of a solid ground floor?",
+  "key": "Hardcore, Blinding, Concrete, DPM",
+  "offscope_source": "Malaysian polytechnic Building Technology course (building construction), not in the Florida roofing books",
+  "claim": "Off-scope: comes from Malaysian polytechnic Building Technology course (building construction), not in the Florida roofing books",
+  "src": "Malaysian polytechnic Building Technology course (building construction), not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-38-36",
+  "kind": "offscope",
+  "question": "A 3/4 in diameter ASTM A325 bolt in a standard 13/16 in hole has what minimum tensile strength (Fub) per the RCSC and AISC specifications?",
+  "key": "120 ksi",
+  "offscope_source": "FL CILB structural steel specialty exam (AISC 360, RCSC, ASTM A36/A992); not in the Florida roofing books",
+  "claim": "Off-scope: comes from FL CILB structural steel specialty exam (AISC 360, RCSC, ASTM A36/A992); not in the Florida roofing books",
+  "src": "FL CILB structural steel specialty exam (AISC 360, RCSC, ASTM A36/A992); not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-32-22",
+  "kind": "offscope",
+  "question": "What is the 2024 IRC prescriptive minimum thickness for a residential concrete slab-on-ground floor?",
+  "key": "3-1/2 inches",
+  "offscope_source": "IRC residential code (not FBC Building)",
+  "claim": "Off-scope: comes from IRC residential code (not FBC Building)",
+  "src": "IRC residential code (not FBC Building)"
+ },
+ {
+  "ref": "r3-r3-taker-29-36",
+  "kind": "offscope",
+  "question": "Which 29 CFR standard requires employer-provided PPE (manufacturing plant)?",
+  "key": "29 CFR 1910.132",
+  "offscope_source": "General industry (29 CFR 1910.132/.95, manufacturing plant); not in the construction rules or allowed 1910 list",
+  "claim": "Off-scope: comes from General industry (29 CFR 1910.132/.95, manufacturing plant); not in the construction rules or allowed 1910 list",
+  "src": "General industry (29 CFR 1910.132/.95, manufacturing plant); not in the construction rules or allowed 1910 list"
+ },
+ {
+  "ref": "r3-r3-taker-35-28",
+  "kind": "offscope",
+  "question": "What is a relief hole in sheet metal for?",
+  "key": "Prevents strain at the intersection of inside bend tangent lines",
+  "offscope_source": "FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC",
+  "claim": "Off-scope: comes from FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC",
+  "src": "FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC"
+ },
+ {
+  "ref": "r3-r3-taker-36-61",
+  "kind": "offscope",
+  "question": "Which of these methods may be used to inspect fiberglass/honeycomb structures for entrapped water?",
+  "key": "X-ray and backlighting",
+  "offscope_source": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "claim": "Off-scope: comes from FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "src": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926"
+ },
+ {
+  "ref": "r3-r3-taker-21-15",
+  "kind": "dispute",
+  "question": "Typical slope range for bituminous roofs?",
+  "key": "0:12 to 3:12",
+  "florida_rule": "FBC 1507.10 sets BUR minimum 1/4:12, key says 0:12",
+  "claim": "The key '0:12 to 3:12' is wrong for Florida: FBC 1507.10 sets BUR minimum 1/4:12, key says 0:12",
+  "src": "FBC 1507.10 sets BUR minimum 1/4:12, key says 0:12"
+ },
+ {
+  "ref": "r3-r3-taker-01-51",
+  "kind": "offscope",
+  "question": "Weight range of 1-5/16 in extra heavy form deck?",
+  "key": "1 to 2.8 psf",
+  "offscope_source": "SDI Manual of Construction with Steel Deck (floor and composite deck practice), not covered by the 11 books",
+  "claim": "Off-scope: comes from SDI Manual of Construction with Steel Deck (floor and composite deck practice), not covered by the 11 books",
+  "src": "SDI Manual of Construction with Steel Deck (floor and composite deck practice), not covered by the 11 books"
+ },
+ {
+  "ref": "r3-r3-taker-19-26",
+  "kind": "offscope",
+  "question": "What does Xactimate code RFG MTL describe?",
+  "key": "Metal roofing",
+  "offscope_source": "Xactimate price list category/selector codes (Verisk), not in the 11 Florida books, FBC or OSHA",
+  "claim": "Off-scope: comes from Xactimate price list category/selector codes (Verisk), not in the 11 Florida books, FBC or OSHA",
+  "src": "Xactimate price list category/selector codes (Verisk), not in the 11 Florida books, FBC or OSHA"
+ },
+ {
+  "ref": "r3-r3-taker-36-44",
+  "kind": "offscope",
+  "question": "When repairing puncture-type damage to a metal-faced laminated honeycomb panel, the edges of the doubler should be tapered to",
+  "key": "100 times the thickness of the metal",
+  "offscope_source": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "claim": "Off-scope: comes from FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "src": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926"
+ },
+ {
+  "ref": "r3-r3-taker-32-07",
+  "kind": "offscope",
+  "question": "Per IRC R311.7.5, the maximum riser height for residential stairs is:",
+  "key": "7 3/4 inches",
+  "offscope_source": "IRC residential code (not FBC Building)",
+  "claim": "Off-scope: comes from IRC residential code (not FBC Building)",
+  "src": "IRC residential code (not FBC Building)"
+ },
+ {
+  "ref": "r3-r3-taker-36-33",
+  "kind": "offscope",
+  "question": "What should be the included angle of a twist drill for soft metals?",
+  "key": "90°",
+  "offscope_source": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "claim": "Off-scope: comes from FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "src": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926"
+ },
+ {
+  "ref": "r3-r3-taker-19-39",
+  "kind": "offscope",
+  "question": "What does Xactimate code HVC VENTCAP describe?",
+  "key": "Exterior cover for ventilation duct, 5 or 6 in (cap only)",
+  "offscope_source": "Xactimate price list category/selector codes (Verisk), not in the 11 Florida books, FBC or OSHA",
+  "claim": "Off-scope: comes from Xactimate price list category/selector codes (Verisk), not in the 11 Florida books, FBC or OSHA",
+  "src": "Xactimate price list category/selector codes (Verisk), not in the 11 Florida books, FBC or OSHA"
+ },
+ {
+  "ref": "r3-r3-taker-34-35",
+  "kind": "offscope",
+  "question": "Minimum height of service wires above walkable flat roof?",
+  "key": "10 feet",
+  "offscope_source": "Home inspector exam (NHIE style), not in the Florida roofing books",
+  "claim": "Off-scope: comes from Home inspector exam (NHIE style), not in the Florida roofing books",
+  "src": "Home inspector exam (NHIE style), not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-33-30",
+  "kind": "offscope",
+  "question": "IRC min tread depth, straight stair",
+  "key": "10 inches",
+  "offscope_source": "IRC (FBC Residential), not a Florida roofing book source",
+  "claim": "Off-scope: comes from IRC (FBC Residential), not a Florida roofing book source",
+  "src": "IRC (FBC Residential), not a Florida roofing book source"
+ },
+ {
+  "ref": "r3-r3-taker-40-40",
+  "kind": "offscope",
+  "question": "Material in plenums must be noncombustible or have what maximum flame-spread rating?",
+  "key": "True",
+  "offscope_source": "NFPA 90A / mechanical code plenum rules, not a source",
+  "claim": "Off-scope: comes from NFPA 90A / mechanical code plenum rules, not a source",
+  "src": "NFPA 90A / mechanical code plenum rules, not a source"
+ },
+ {
+  "ref": "r3-r3-taker-27-19",
+  "kind": "offscope",
+  "question": "Average lifespan of a flat roof?",
+  "key": "15 years",
+  "offscope_source": "UK flat-roof timber carpentry and ladder training course (chipboard, underfelt, firrings, BS/EN ladder classes, mm units)",
+  "claim": "Off-scope: comes from UK flat-roof timber carpentry and ladder training course (chipboard, underfelt, firrings, BS/EN ladder classes, mm units)",
+  "src": "UK flat-roof timber carpentry and ladder training course (chipboard, underfelt, firrings, BS/EN ladder classes, mm units)"
+ },
+ {
+  "ref": "r3-taker-12-14",
+  "kind": "offscope",
+  "question": "Underground potable service pipe needing 160 psi at 73.4 F: which submittal fits?",
+  "key": "PVC ASTM D1785 potable-water service pipe rated 160 psi at 73.4°F",
+  "offscope_source": "FBC Plumbing 2023 / Florida Statutes 489, not in the 11 books or FBC Building",
+  "claim": "Off-scope: comes from FBC Plumbing 2023 / Florida Statutes 489, not in the 11 books or FBC Building",
+  "src": "FBC Plumbing 2023 / Florida Statutes 489, not in the 11 books or FBC Building"
+ },
+ {
+  "ref": "r3-taker-10-02",
+  "kind": "offscope",
+  "question": "Besides ROC, which Virginia licenses also cover the roofing function?",
+  "key": "A",
+  "offscope_source": "Virginia 18VAC50-22-30 contractor licensing rules; no Florida roofing book or FBC covers it",
+  "claim": "Off-scope: comes from Virginia 18VAC50-22-30 contractor licensing rules; no Florida roofing book or FBC covers it",
+  "src": "Virginia 18VAC50-22-30 contractor licensing rules; no Florida roofing book or FBC covers it"
+ },
+ {
+  "ref": "r3-r3-taker-32-10",
+  "kind": "offscope",
+  "question": "Per IRC R403.1.4.1, the minimum depth of footings below undisturbed ground surface for frost protection",
+  "key": "The local frost line depth as established by the building official",
+  "offscope_source": "IRC residential code (not FBC Building)",
+  "claim": "Off-scope: comes from IRC residential code (not FBC Building)",
+  "src": "IRC residential code (not FBC Building)"
+ },
+ {
+  "ref": "r3-r3-taker-09-35",
+  "kind": "offscope",
+  "question": "Garage-to-dwelling wall: garage side covering at minimum?",
+  "key": "B",
+  "offscope_source": "IRC R302.6 garage separation",
+  "claim": "Off-scope: comes from IRC R302.6 garage separation",
+  "src": "IRC R302.6 garage separation"
+ },
+ {
+  "ref": "r3-r3-taker-36-42",
+  "kind": "offscope",
+  "question": "Composite fabric material is considered to be the strongest in what direction?",
+  "key": "warp",
+  "offscope_source": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "claim": "Off-scope: comes from FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "src": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926"
+ },
+ {
+  "ref": "r3-r3-taker-35-41",
+  "kind": "offscope",
+  "question": "What is the rivet spacing standard?",
+  "key": "Minimum three diameters, maximum twelve diameters",
+  "offscope_source": "FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC",
+  "claim": "Off-scope: comes from FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC",
+  "src": "FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC"
+ },
+ {
+  "ref": "r3-r3-taker-31-03",
+  "kind": "offscope",
+  "question": "Which part of a foundation transfers structural load to the ground?",
+  "key": "footing",
+  "offscope_source": "home inspector exam, foundation terms",
+  "claim": "Off-scope: comes from home inspector exam, foundation terms",
+  "src": "home inspector exam, foundation terms"
+ },
+ {
+  "ref": "r3-taker-12-03",
+  "kind": "offscope",
+  "question": "48 ft of 3-inch drain with 5 in of fall: extra fall needed per table?",
+  "key": "1 inch",
+  "offscope_source": "FBC Plumbing 2023 / Florida Statutes 489, not in the 11 books or FBC Building",
+  "claim": "Off-scope: comes from FBC Plumbing 2023 / Florida Statutes 489, not in the 11 books or FBC Building",
+  "src": "FBC Plumbing 2023 / Florida Statutes 489, not in the 11 books or FBC Building"
+ },
+ {
+  "ref": "r3-r3-taker-34-06",
+  "kind": "offscope",
+  "question": "What roof information must a home inspection report include?",
+  "key": "the type of roof material and the method of observation.",
+  "offscope_source": "Home inspector exam (NHIE style), not in the Florida roofing books",
+  "claim": "Off-scope: comes from Home inspector exam (NHIE style), not in the Florida roofing books",
+  "src": "Home inspector exam (NHIE style), not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-04-33",
+  "kind": "offscope",
+  "question": "Max metal gauge a Florida certified sheet metal contractor may work?",
+  "key": "U.S. No. 10 gauge or its equivalent or lighter",
+  "offscope_source": "Florida sheet metal (HVAC) specialty license scope, Fla. Stat. 489.105, not roofing books",
+  "claim": "Off-scope: comes from Florida sheet metal (HVAC) specialty license scope, Fla. Stat. 489.105, not roofing books",
+  "src": "Florida sheet metal (HVAC) specialty license scope, Fla. Stat. 489.105, not roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-25-32",
+  "kind": "offscope",
+  "question": "10 kW array, 5.5 sun hours, 0.80 ratio: daily kWh?",
+  "key": "A",
+  "offscope_source": "FL CILB solar exam: NEC (NFPA 70) Art. 690/705 and PV sizing, not in Florida roofing books",
+  "claim": "Off-scope: comes from FL CILB solar exam: NEC (NFPA 70) Art. 690/705 and PV sizing, not in Florida roofing books",
+  "src": "FL CILB solar exam: NEC (NFPA 70) Art. 690/705 and PV sizing, not in Florida roofing books"
+ }
+]

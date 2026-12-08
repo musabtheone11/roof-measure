@@ -1,0 +1,8 @@
+- blocked host: the9thfloor.com
+- blocked host: getjobber.com
+- blocked host: servicetitan.com
+- blocked host: buildersbook.com
+- blocked host: rocketcert.com
+- blocked host: cslb.ca.gov (no www; www.cslb.ca.gov works)
+- https://buildersbook.com/c-39-roofing-contractor-exam-quickpass-flash-cards-online-access-key.html: C-39 flash cards, needs paid access key
+- https://rocketcert.com/books/california-c-39-roofing-exam-prep-detail: C-39 practice tests, paywall

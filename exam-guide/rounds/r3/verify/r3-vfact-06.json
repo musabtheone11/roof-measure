@@ -1,0 +1,320 @@
+[
+ {
+  "ref": "r3-miner-10-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1519.5.1 (fbc15.txt)",
+  "note": "Matches: 12 ga, 20 rings/in, 3/8 in head, 3/16 in through deck or into 1 in lumber."
+ },
+ {
+  "ref": "r3-miner-03-078",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.758(b),(c)",
+  "note": "Rigid frame 50% or maker's count, whichever greater; columns 4 anchor rods."
+ },
+ {
+  "ref": "r3-miner-03-073",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.757(b)(1),(2)",
+  "note": "Weld and bolt sizes match exactly."
+ },
+ {
+  "ref": "r3-miner-11-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet pp. 44-47",
+  "note": "Sheet: AIA document titles pp. 44-45 (11 items); supply and subcontractor bonds p. 47."
+ },
+ {
+  "ref": "r3-miner-03-102",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.855(f),(g)",
+  "note": "Area underneath barred; arches and 20 ft around cleared first."
+ },
+ {
+  "ref": "r3-miner-02-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.21(b)(2)",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r3-miner-02-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1204(d)(4)",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r3-miner-12-099",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "source_index RAS 117 Table 1; R201.md",
+  "note": "Table 1 sq ft per fastener for base sheet patterns; Zone 1 to 3."
+ },
+ {
+  "ref": "r3-miner-12-098",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "TP tabs sheet RAS 120 3.07, Note 11",
+  "note": "Elevate eave edge, 3/8 in weep flush, one per tile; penetrations sealed."
+ },
+ {
+  "ref": "r3-miner-06-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2.2.2, .2.3.2",
+  "note": "TAS 101/102 results as Mf with multiplier and Mg in RAS 127 moment-based."
+ },
+ {
+  "ref": "r3-miner-08-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.4; HVHZ reroof bonding text",
+  "note": "Title not readable; FBC uses TAS 124 for existing membrane and field uplift QC tests."
+ },
+ {
+  "ref": "r3-miner-02-129",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1101(c)(2)",
+  "note": "1 f/cc over 30 minutes; TWA 0.1 f/cc in (c)(1)."
+ },
+ {
+  "ref": "r3-miner-01-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 (fbc_ch2.txt)",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r3-miner-12-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 105.3.1.2 (fbc_ch1.txt)",
+  "note": "Applies to new building or addition; engineer per Ch. 471."
+ },
+ {
+  "ref": "r3-miner-02-117",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.650(b) Benching",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r3-miner-02-090",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.500(b)",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r3-miner-05-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet pp. 28-29",
+  "note": "Fig 2-6 with panel clips (low slope), 2-7 min spaces, 2-8 waferboard."
+ },
+ {
+  "ref": "r3-miner-06-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.3.2 (fbc15.txt)",
+  "note": "No slope number; FRSA/TRI 7th ed. where Vasd per 1609.3.1."
+ },
+ {
+  "ref": "r3-miner-03-120",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1205(f); 1926.1204(n)",
+  "note": "Retain 1 year; review within 1 year after each entry."
+ },
+ {
+  "ref": "r3-miner-11-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 447",
+  "note": "Corner boards, fascia, cornices, verge boards on p. 447."
+ },
+ {
+  "ref": "r3-miner-10-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1507.10.2",
+  "note": "Listed as 'thermoplastic fabrics used in roofing'.",
+  "corrected_fact": "Thermoplastic fabrics used in roofing (BUR table) meet ASTM D5665 or D5726."
+ },
+ {
+  "ref": "r3-miner-06-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1505.2 Exceptions",
+  "note": "Tile or slate on noncombustible decks listed as Class A."
+ },
+ {
+  "ref": "r3-miner-12-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 102.1.1 (fbc_ch1.txt)",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r3-miner-02-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1202; 1926.32(f)",
+  "note": "Same wording; 1202 adds 'the' before authorization."
+ },
+ {
+  "ref": "r3-miner-12-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Nailing, boundary/edge/field",
+  "note": "Definitions match."
+ },
+ {
+  "ref": "r3-miner-12-062",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1519.14",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r3-miner-12-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 105.3.4.2 (fbc_ch1.txt)",
+  "note": "Local ordinance timeframes more stringent win."
+ },
+ {
+  "ref": "r3-miner-02-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1203(d)",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r3-miner-11-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA WP tabs sheet pp. 48, 51, 54, 55",
+  "note": "No ASTM standards for all four; matches pages."
+ },
+ {
+  "ref": "r3-miner-03-084",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.750(b)(1); 1926.751 metal decking",
+  "note": "Decking and siding in 750(b)(1); standing seam in decking definition."
+ },
+ {
+  "ref": "r3-miner-04-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.452(c)(5)(i)",
+  "note": "Brackets for cantilevered loads; text matches."
+ },
+ {
+  "ref": "r3-miner-08-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs sheet p. 193; R157.md",
+  "note": "Mechanically attached base sheet as separation layer or bond break."
+ },
+ {
+  "ref": "r3-miner-11-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 400",
+  "note": "Matches stud estimating steps."
+ },
+ {
+  "ref": "r3-miner-10-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1519.10",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r3-miner-02-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.150(c)(1)(ix)",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r3-miner-10-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2303.2.8 Moisture Content",
+  "note": "19% lumber, 15% wood structural panels."
+ },
+ {
+  "ref": "r3-miner-11-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet index",
+  "note": "Tab reads 'Thermal Protection/Insulation 487'.",
+  "corrected_fact": "Walker's tabs: Gable End p. 405, Wood Roof Trusses p. 413, Insulating Roof Decking p. 441, Thermal Protection/Insulation p. 487."
+ },
+ {
+  "ref": "r3-miner-06-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.3.7 (fbc15.txt)",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r3-miner-06-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.3.2, .3.3, .3.3.1, .3.7, .3.8",
+  "note": "1507.3.3 exception two-ply FRSA reference lacks Vasd clause; 'every' overstated.",
+  "corrected_fact": "FRSA/TRI references in 1507.3.2, 1507.3.3, 1507.3.3.1, 1507.3.7 and 1507.3.8 apply where Vasd is determined per Section 1609.3.1."
+ },
+ {
+  "ref": "r3-miner-01-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Preservative-Treated Wood",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r3-miner-01-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1502.1 Penthouse",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r3-miner-04-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.502(d)(11)",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r3-miner-03-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.850(k)",
+  "note": "Employee entrances to multi-story structures; 8 ft, 2 ft wider, 150 psf."
+ },
+ {
+  "ref": "r3-miner-02-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.500(b)",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r3-miner-03-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.552(c)(4)",
+  "note": "Hoistway doors or gates; text matches."
+ }
+]

@@ -1,0 +1,8 @@
+- blocked host: 1examprep.com
+- blocked host: goldcoastschools.com
+- blocked host: rocketcert.com
+- blocked host: practicetestgeeks.com
+- blocked host: prometric.com
+- blocked host: roofpredict-v2.pages.dev
+- blocked host: api.brainscape.com (use www.brainscape.com)
+- https://examzify-study-guides.s3.us-east-2.amazonaws.com/florida-roofing-trade-knowledge-practice-test-1773413694-669eb-sample.pdf: Florida roofing sample with key, 403 AccessDenied to curl and WebFetch, may open in a real browser

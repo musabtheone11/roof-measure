@@ -1,0 +1,33 @@
+
+## Round r3 (28 keys, verifier confirmed)
+
+| Id | Question | Key says | Florida rule | Source |
+|---|---|---|---|---|
+| r3-r3-taker-16-27 | Roof slope for standing seam metal versus flat (welded) seam? | Standing seam 3:12 or greater, flat seam 3:12 or less | FBC 1507.4.2: lapped, nonsoldered seam panels without lap sealant need 3:12; guide gives standing seam 1/4:12 min. Key mixes the two. | Brainscape |
+| r3-r3-taker-16-37 | Full name of EPDM? | Ethylene propylene diene monomer | R157 pp. 215 to 216 (in guide) names EPDM ethylene propylene diene terpolymer; key says monomer. | Brainscape |
+| r3-taker-18-12 | When should ladders be inspected? | A Each day before use | 1926.1053(b)(15) says ladders are inspected periodically and after any occurrence, not each day | OSHA Susan Harwood Fall Prevention Training Guide |
+| r3-taker-18-36 | Scaffolding needs guardrails when workers are above what height? | 6 ft (marked correct) | 1926.451(g)(1) sets scaffold fall protection at 10 ft | OSHA Susan Harwood Fall Protection verbal pre/post questions |
+| r3-r3-taker-21-15 | Typical slope range for bituminous roofs? | 0:12 to 3:12 | FBC 1507.10 sets BUR minimum 1/4:12, key says 0:12 | Brainscape |
+| r3-r3-taker-21-18 | Minimum width of a gravel stop? | At least 4 in | R160 gravel stop flange min 3 in; SMACNA cover plate 6 in | Brainscape |
+| r3-r3-taker-21-51 | Minimum scaffold platform width? | 24 in | 1926.451(b)(2) platforms at least 18 in wide | Brainscape |
+| r3-r3-taker-21-52 | Minimum aerial lift distance from power lines? | 5 ft | 1926.451(f)(6) and 1926.1408: 10 ft from lines up to 50 kV | Brainscape |
+| r3-r3-taker-22-42 | Minimum recommended slope for asphalt shingles? | 4:12 | FBC 1507.2.2 sets 2:12 minimum for asphalt shingles; key 4:12 is a manufacturer/other-state value | Open Exam Prep |
+| r3-r3-taker-27-14 | Minimum scaffold deck width? | 600 mm | 1926.451(b)(2): scaffold platform at least 18 in (about 460 mm) wide; key 600 mm is a UK figure. | wayground |
+| r3-r3-taker-27-35 | OSHA requires fall protection at what exposed fall height, per one quiz? | 4 ft | 1926.501(b)(1): construction fall protection at 6 ft; 4 ft is the general-industry 1910.28 figure. | wayground |
+| r3-r3-taker-27-48 | Fire extinguisher OSHA requires on the job site? | 10B | 1926.150(c)(1)(i): one 2A extinguisher per 3,000 sq ft is the base rule; 10B applies only near flammable liquids (1926.152). | wayground |
+| r3-r3-taker-28-26 | Staging boards may overhang supports by at most? | 4 times their thickness | 1926.451(b) says planks overhang their supports 6 to 12 in (18 in max on long platforms), not 4 times thickness | wayground.com |
+| r3-r3-taker-37-31 | Minimum slope for BUR in this deck? | 3:12 | FBC 1507.10.1 BUR minimum slope is 1/4:12, not 3:12 | Brainscape |
+| r3-r3-taker-37-47 | Drip edge dimensions: extends below and onto the deck how far? | 1/4 inch below, 2 inches onto deck | FBC 1507.2.9.3 drip edge extends 1/2 in below sheathing, 2 in onto deck; 1/4 in is IRC | Brainscape |
+| r3-taker-39-06 | 6:12 gable, 40x25 footprint, 1.118 multiplier, 10% waste: squares of shingles? | 12 squares. Footprint = 40 x 25 = 1,000 ft2. Roof area = 1,000 x 1.118 = 1,118 ft2. Add 10% waste: 1,118 x 1.10 = 1,230 ft2 = 12.3 squares, which rounds up to 12 full squares of coverage (a square = 100 ft2). Apply the slope multiplier first, then waste. | Guide ch1 says round up only at the end: 12.3 squares orders 13; key rounds down to 12 | Open Exam Prep (NASCLA) |
+| r3-r3-taker-41-02 | For CDZ (Controlled Decking Zone), the maximum area that can be designated is | 400 square meters | 1926.760(c)(5): unsecured decking in a CDZ max 3,000 sq ft (914 m2); CDZ max 90 x 90 ft. Key says 400 m2. | Wayground |
+| r3-r3-taker-41-04 | What is the minimum required width for a guardrail system on a construction site? | 4 inches | No guardrail width rule; 1926.502(b)(9): rails at least 1/4 in thick, top rail 42 in +/-3. | Wayground |
+| r3-r3-taker-41-05 | Under OSHA regulations, what is the maximum allowable height for a ladder used in construction without additional fall protection measures? | 20 feet | 1926.1053(a)(19): fixed ladders of 24 ft or more need a safety device or cage; no 20 ft portable rule. | Wayground |
+| r3-r3-taker-41-09 | What is the minimum height at which a safety harness is required for workers on scaffolding? | 6 feet | 1926.451(g)(1): scaffold fall protection from 10 ft, not 6 ft. | Wayground |
+| r3-r3-taker-41-11 | What is the maximum allowable slope for a temporary ramp used for material handling on a construction site? | 1:12 | 1926.451(e)(5): scaffold ramp max 1 in 3 slope; 1:12 is an ADA figure, not OSHA. | Wayground |
+| r3-r3-taker-41-12 | What is the minimum height at which a worker must use a personal fall arrest system when working on a roof? | 10 feet | 1926.501(b)(10),(11): roof fall protection trigger is 6 ft, not 10 ft. | Wayground |
+| r3-r3-taker-41-34 | A worker is required to remove a section of guardrail in order to receive materials from a fork truck; which of the following provides the best protections to prevent a fall? | Use a fall restraint system | 1926.502(b)(10) and 1926.501(b)(3): worker leaning through removed guardrail section must use a personal fall arrest system; key says restraint. | Wayground |
+| r3-r3-taker-41-49 | According to OSHA CFR 1926, what is the maximum allowable distance between scaffold planks? | 2 inches | 1926.451(b)(4)(i): planks no more than 1 in apart (wider only if shown necessary); 2 in is not the rule. | Wayground |
+| r3-r3-taker-41-51 | Which of the following is NOT considered personal protective equipment (PPE) under OSHA CFR 1926? | Work gloves | 1926.95: gloves and hearing protection are both PPE; the question key (gloves not PPE) contradicts 1926.95(a). | Wayground |
+| r3-r3-taker-41-54 | What is the maximum allowable slope for an excavation less than 20 feet deep in Type B soil according to OSHA CFR 1926? | 1.5:1 | 1926 Subpart P App. B Table B-1: Type B simple slope is 1:1 (45 deg); 1.5:1 is Type C. | Wayground |
+| r3-r3-taker-41-60 | According to OSHA CFR 1926, what is the minimum height at which a guardrail system must be installed on scaffolding? | 42 inches | 1926.451(g)(4)(ii): scaffold top rail 38 to 45 in; 42 in is inside the range, not the minimum. | Wayground |
+| r3-r3-taker-41-67 | What is the minimum height at which a safety net system must be installed below a working surface according to OSHA CFR 1926? | 10 feet | 1926.502(c)(1): nets as close as practicable, 30 ft max below; 1926.105(a): required over 25 ft. Key 10 ft wrong. | Wayground |

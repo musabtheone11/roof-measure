@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "r3-r3-taker-05-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc15.txt: no OIR-B1-1802",
+  "note": "Mitigation form and InterNACHI course not in books or FBC Building."
+ },
+ {
+  "ref": "r3-r3-taker-35-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src R95/R116/R158 notes searched",
+  "note": "Generic airframe mechanics; no book text on bending stresses."
+ },
+ {
+  "ref": "r3-r3-taker-40-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt, R95.md; FBC 717.7",
+  "note": "HVAC flex duct straps not in R95; FBC 717.7 silent on strap width."
+ },
+ {
+  "ref": "r3-r3-taker-33-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg 1208.2 (fbc_ch12.txt)",
+  "note": "FBC Building requires 7 ft 6 in for habitable rooms; 7 ft is IRC."
+ },
+ {
+  "ref": "r3-r3-taker-32-26",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC Bldg 2023 406.3.2.1 (up.codes ch. 4)",
+  "note": "FBC Building requires 1/2 in gypsum on garage side; answerable from R200."
+ },
+ {
+  "ref": "r3-r3-taker-36-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes searched",
+  "note": "Aircraft rivet types not in any roofing book."
+ },
+ {
+  "ref": "r3-r3-taker-35-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt, R95.md, R158 notes",
+  "note": "No aluminum alloy series content found in book notes."
+ },
+ {
+  "ref": "r3-r3-taker-02-32",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R158 p. 169 Fig. 8-1 (metal-panel tabs sheet)",
+  "note": "Fig. 8-1 lists common sheet metal fasteners; count from key, not contradicted.",
+  "corrected_fact": "R158 p. 169 Fig. 8-1 shows 13 fasteners commonly used with sheet metal {FL key}."
+ },
+ {
+  "ref": "r3-taker-39-34",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "29 CFR 1903.1 (ecfr_1903.xml)",
+  "note": "1903.1 states employer duty to be free of recognized hazards; R46 covers it."
+ },
+ {
+  "ref": "r3-r3-taker-32-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "IRC R802.3 named in question",
+  "note": "Explicitly IRC rafter span table; not FBC Building or books."
+ },
+ {
+  "ref": "r3-r3-taker-25-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes searched",
+  "note": "HVAC duct sizing tool; not in roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-04-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc_ch1.txt",
+  "note": "Statute 489.129 discipline grounds; not one of 11 books."
+ },
+ {
+  "ref": "r3-r3-taker-01-50",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157/R116 notes; no 'shear lug'",
+  "note": "Composite floor deck practice not in books."
+ },
+ {
+  "ref": "r3-r3-taker-05-51",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc15.txt: no 'Andrew'",
+  "note": "Hurricane Andrew history not found in books or FBC."
+ },
+ {
+  "ref": "r3-r3-taker-05-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R159/steep-slope notes: no hail forensics",
+  "note": "Haag functional damage definition not in books."
+ },
+ {
+  "ref": "r3-r3-taker-38-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes searched",
+  "note": "Masonry license exam structure; not in roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-34-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, FBC ch18 notes",
+  "note": "Retaining wall movement is home inspector content."
+ },
+ {
+  "ref": "r3-r3-taker-38-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "walkers tabs sheet; R116 notes",
+  "note": "Steel erection drawing purpose not in book notes."
+ },
+ {
+  "ref": "r3-taker-12-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src; FBC Bldg ch1",
+  "note": "Plumbing licensing is statute content, not in books."
+ },
+ {
+  "ref": "r3-r3-taker-36-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes searched",
+  "note": "Dzus aircraft fastener not in roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-13-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg 1816 (up.codes ch. 18)",
+  "note": "FBC 1816 covers sleeves but gives no shrinkage reason; key reason off-book."
+ },
+ {
+  "ref": "r3-r3-taker-11-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R159/R116 notes: no hail on soft metals",
+  "note": "Haag hail forensics not in books."
+ },
+ {
+  "ref": "r3-r3-taker-38-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes searched",
+  "note": "Masonry license scope is statute content."
+ },
+ {
+  "ref": "r3-r3-taker-35-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt, R116.md",
+  "note": "Aviation snips not found in book notes."
+ },
+ {
+  "ref": "r3-r3-taker-05-56",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes searched",
+  "note": "InterNACHI CE approval not in books."
+ },
+ {
+  "ref": "r3-r3-taker-29-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "osha_book_cfr.txt: 1910.95 not allowed",
+  "note": "1910.95 noise is outside allowed 1910 sections."
+ },
+ {
+  "ref": "r3-r3-taker-24-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "walkers tabs sheet; R38.md",
+  "note": "Fla. Stat. 255.05 bond notice not in books."
+ },
+ {
+  "ref": "r3-r3-taker-16-51",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes searched",
+  "note": "IIBEC ethics code not in books."
+ },
+ {
+  "ref": "r3-taker-30-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, other state",
+  "note": "Tennessee licensing is not Florida book content."
+ },
+ {
+  "ref": "r3-r3-taker-34-20",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC Bldg 2023 454.2.17 pool barriers",
+  "note": "FBC Building pool barrier rules use 4 in sphere; in R200. Not fully page-verified."
+ },
+ {
+  "ref": "r3-r3-taker-01-48",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157/R116 notes searched",
+  "note": "SDI deck erection posture not in books."
+ },
+ {
+  "ref": "r3-r3-taker-05-62",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src; FBC 1609 notes",
+  "note": "Mitigation form roof geometry category not in books."
+ },
+ {
+  "ref": "r3-r3-taker-34-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes searched",
+  "note": "Home inspector site grading content."
+ },
+ {
+  "ref": "r3-r3-taker-34-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "steep-slope, R116 p.388 chimney notes",
+  "note": "Chimney lean from mortar expansion not in book notes."
+ },
+ {
+  "ref": "r3-r3-taker-19-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes searched",
+  "note": "Xactimate codes not in books."
+ },
+ {
+  "ref": "r3-r3-taker-36-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt, R116.md",
+  "note": "Aircraft rivet sizing rule not in book notes."
+ },
+ {
+  "ref": "r3-r3-taker-03-54",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt, R95.md",
+  "note": "HVAC shop V notch not in book notes."
+ },
+ {
+  "ref": "r3-r3-taker-03-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt, R95.md",
+  "note": "Duct button lock not in architectural sheet metal notes."
+ },
+ {
+  "ref": "r3-r3-taker-36-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes searched",
+  "note": "Aircraft honeycomb repair not in books."
+ },
+ {
+  "ref": "r3-r3-taker-13-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src; FBC Plumbing not a book",
+  "note": "Plumbing DFU values not in books."
+ },
+ {
+  "ref": "r3-r3-taker-24-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, other state",
+  "note": "Virginia licensing is not Florida book content."
+ },
+ {
+  "ref": "r3-r3-taker-41-34",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.501(b)(3)",
+  "note": "Leaning through removed guardrail at hoist area requires PFAS, not restraint.",
+  "corrected_fact": "1926.501(b)(3): worker leaning through removed guardrail at a hoist area must use personal fall arrest."
+ },
+ {
+  "ref": "r3-taker-12-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src; FBC Bldg cached chapters",
+  "note": "Water heater ignition height is mechanical/plumbing code."
+ },
+ {
+  "ref": "r3-r3-taker-19-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all notes searched",
+  "note": "Xactimate codes not in books."
+ }
+]

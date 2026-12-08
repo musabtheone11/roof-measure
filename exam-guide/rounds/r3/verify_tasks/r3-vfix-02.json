@@ -1,0 +1,398 @@
+[
+ {
+  "ref": "r3-r3-taker-31-31",
+  "kind": "offscope",
+  "question": "What is the metal channel that supports metal studs called?",
+  "key": "track",
+  "offscope_source": "home inspector exam, steel framing",
+  "claim": "Off-scope: comes from home inspector exam, steel framing",
+  "src": "home inspector exam, steel framing"
+ },
+ {
+  "ref": "r3-r3-taker-04-11",
+  "kind": "offscope",
+  "question": "Which Florida board adopts contractor rules and disciplines licenses?",
+  "key": "The Construction Industry Licensing Board (CILB), under the Department of Business and Professional Regulation (DBPR)",
+  "offscope_source": "Florida licensing law (Fla. Stat. 489, CILB), not in the 11 books or FBC",
+  "claim": "Off-scope: comes from Florida licensing law (Fla. Stat. 489, CILB), not in the 11 books or FBC",
+  "src": "Florida licensing law (Fla. Stat. 489, CILB), not in the 11 books or FBC"
+ },
+ {
+  "ref": "r3-r3-taker-02-20",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "A-type edge metal end laps can be joined by several methods (sealant, cover plate, lap with fasteners); see R160 p. 64.",
+  "src": "FL key",
+  "question": "How can end-lap joining of A-type edge metal be done?",
+  "key": "D all of the above"
+ },
+ {
+  "ref": "r3-r3-taker-41-54",
+  "kind": "dispute",
+  "question": "What is the maximum allowable slope for an excavation less than 20 feet deep in Type B soil according to OSHA CFR 1926?",
+  "key": "1.5:1",
+  "florida_rule": "1926 Subpart P App. B Table B-1: Type B simple slope is 1:1 (45 deg); 1.5:1 is Type C.",
+  "claim": "The key '1.5:1' is wrong for Florida: 1926 Subpart P App. B Table B-1: Type B simple slope is 1:1 (45 deg); 1.5:1 is Type C.",
+  "src": "1926 Subpart P App. B Table B-1: Type B simple slope is 1:1 (45 deg); 1.5:1 is Type C."
+ },
+ {
+  "ref": "r3-r3-taker-34-05",
+  "kind": "offscope",
+  "question": "Normal maximum rise of residential stair treads?",
+  "key": "7 3/4 inches.",
+  "offscope_source": "Home inspector exam (NHIE style), not in the Florida roofing books",
+  "claim": "Off-scope: comes from Home inspector exam (NHIE style), not in the Florida roofing books",
+  "src": "Home inspector exam (NHIE style), not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-33-39",
+  "kind": "offscope",
+  "question": "Min joist bearing on wood or metal",
+  "key": "1-1/2 inches",
+  "offscope_source": "IRC (FBC Residential), not a Florida roofing book source",
+  "claim": "Off-scope: comes from IRC (FBC Residential), not a Florida roofing book source",
+  "src": "IRC (FBC Residential), not a Florida roofing book source"
+ },
+ {
+  "ref": "r3-r3-taker-13-21",
+  "kind": "offscope",
+  "question": "Does a 3 in horizontal branch carry three closets and two lavatories?",
+  "key": "Yes — the load is 11 dfu against the 20 dfu that Table 710.1(2) allows on a 3-inch horizontal branch, and the 2023 table carries no water-closet count limit",
+  "offscope_source": "Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books",
+  "claim": "Off-scope: comes from Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books",
+  "src": "Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-40-22",
+  "kind": "offscope",
+  "question": "What are the elements of a suspended timber ground floor?",
+  "key": "Floor joist, DPM, Hardcore, Sleeper Wall, Wall Plate",
+  "offscope_source": "Malaysian polytechnic Building Technology course (building construction), not in the Florida roofing books",
+  "claim": "Off-scope: comes from Malaysian polytechnic Building Technology course (building construction), not in the Florida roofing books",
+  "src": "Malaysian polytechnic Building Technology course (building construction), not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-32-09",
+  "kind": "offscope",
+  "question": "Per IRC R314.3, smoke alarms in new dwellings shall be installed in:",
+  "key": "Each sleeping room, outside each separate sleeping area in the immediate vicinity of bedrooms, and on each additional story",
+  "offscope_source": "IRC residential code (not FBC Building)",
+  "claim": "Off-scope: comes from IRC residential code (not FBC Building)",
+  "src": "IRC residential code (not FBC Building)"
+ },
+ {
+  "ref": "r3-r3-taker-24-24",
+  "kind": "offscope",
+  "question": "What is the time limit for the Virginia roofing contractor trade exam?",
+  "key": "120 minutes",
+  "offscope_source": "Virginia DPOR licensing and exam rules, not Florida",
+  "claim": "Off-scope: comes from Virginia DPOR licensing and exam rules, not Florida",
+  "src": "Virginia DPOR licensing and exam rules, not Florida"
+ },
+ {
+  "ref": "r3-r3-taker-31-29",
+  "kind": "offscope",
+  "question": "Studs rest on sills secured to the foundation wall.",
+  "key": "True",
+  "offscope_source": "home inspector exam, wood damage",
+  "claim": "Off-scope: comes from home inspector exam, wood damage",
+  "src": "home inspector exam, wood damage"
+ },
+ {
+  "ref": "r3-r3-taker-34-30",
+  "kind": "offscope",
+  "question": "Purpose of a trap in drainage system?",
+  "key": "block sewer gases.",
+  "offscope_source": "Home inspector exam (NHIE style), not in the Florida roofing books",
+  "claim": "Off-scope: comes from Home inspector exam (NHIE style), not in the Florida roofing books",
+  "src": "Home inspector exam (NHIE style), not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-34-10",
+  "kind": "offscope",
+  "question": "Columns typically support what?",
+  "key": "girders.",
+  "offscope_source": "Home inspector exam (NHIE style), not in the Florida roofing books",
+  "claim": "Off-scope: comes from Home inspector exam (NHIE style), not in the Florida roofing books",
+  "src": "Home inspector exam (NHIE style), not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-04-21",
+  "kind": "offscope",
+  "question": "Best tool for anchor holes in reinforced concrete block?",
+  "key": "A hammer drill with a carbide-tipped masonry bit",
+  "offscope_source": "Door frame anchoring in CMU: manufacturer/installer practice for window and door trade, not roofing books",
+  "claim": "Off-scope: comes from Door frame anchoring in CMU: manufacturer/installer practice for window and door trade, not roofing books",
+  "src": "Door frame anchoring in CMU: manufacturer/installer practice for window and door trade, not roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-25-16",
+  "kind": "offscope",
+  "question": "2,000 CFM removing 30 grains/lb: latent capacity?",
+  "key": "A",
+  "offscope_source": "FL CILB mechanical exam: ACCA/ASHRAE HVAC psychrometrics and load formulas, not in roofing books",
+  "claim": "Off-scope: comes from FL CILB mechanical exam: ACCA/ASHRAE HVAC psychrometrics and load formulas, not in roofing books",
+  "src": "FL CILB mechanical exam: ACCA/ASHRAE HVAC psychrometrics and load formulas, not in roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-25-19",
+  "kind": "offscope",
+  "question": "3-ton AC drawing 3,000 W: EER?",
+  "key": "B",
+  "offscope_source": "FL CILB mechanical exam: ACCA/ASHRAE HVAC psychrometrics and load formulas, not in roofing books",
+  "claim": "Off-scope: comes from FL CILB mechanical exam: ACCA/ASHRAE HVAC psychrometrics and load formulas, not in roofing books",
+  "src": "FL CILB mechanical exam: ACCA/ASHRAE HVAC psychrometrics and load formulas, not in roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-38-20",
+  "kind": "offscope",
+  "question": "What is the purpose of reshoring after stripping slab or beam formwork?",
+  "key": "To support the green concrete and any construction loads until the member gains enough strength to carry them",
+  "offscope_source": "FL CILB structural masonry specialty exam (ASTM C270/C90/C476, TMS 602); not in the Florida roofing books",
+  "claim": "Off-scope: comes from FL CILB structural masonry specialty exam (ASTM C270/C90/C476, TMS 602); not in the Florida roofing books",
+  "src": "FL CILB structural masonry specialty exam (ASTM C270/C90/C476, TMS 602); not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-02-24",
+  "kind": "fix",
+  "ch": 11,
+  "claim": "Equipment stand height for 12-in-wide equipment is 18 in per NRCA metal panel manual table.",
+  "src": "FL key",
+  "question": "Height of mechanical equipment stand supporting 12-inch-wide equipment?",
+  "key": "B 18 inches"
+ },
+ {
+  "ref": "r3-r3-taker-40-34",
+  "kind": "offscope",
+  "question": "Reducing the height of a transition requires what change to its width?",
+  "key": "An increase of",
+  "offscope_source": "SMACNA HVAC duct construction standard / mechanical code, not R95 architectural sheet metal",
+  "claim": "Off-scope: comes from SMACNA HVAC duct construction standard / mechanical code, not R95 architectural sheet metal",
+  "src": "SMACNA HVAC duct construction standard / mechanical code, not R95 architectural sheet metal"
+ },
+ {
+  "ref": "r3-r3-taker-05-05",
+  "kind": "offscope",
+  "question": "On an asphalt composition shingle, what is the defining characteristic that distinguishes a true hail",
+  "key": "A soft, fractured spot in the reinforcing mat felt beneath the granules",
+  "offscope_source": "Haag Engineering hail and wind forensics course; not in the 11 books",
+  "claim": "Off-scope: comes from Haag Engineering hail and wind forensics course; not in the 11 books",
+  "src": "Haag Engineering hail and wind forensics course; not in the 11 books"
+ },
+ {
+  "ref": "r3-r3-taker-41-51",
+  "kind": "dispute",
+  "question": "Which of the following is NOT considered personal protective equipment (PPE) under OSHA CFR 1926?",
+  "key": "Work gloves",
+  "florida_rule": "1926.95: gloves and hearing protection are both PPE; the question key (gloves not PPE) contradicts 1926.95(a).",
+  "claim": "The key 'Work gloves' is wrong for Florida: 1926.95: gloves and hearing protection are both PPE; the question key (gloves not PPE) contradicts 1926.95(a).",
+  "src": "1926.95: gloves and hearing protection are both PPE; the question key (gloves not PPE) contradicts 1926.95(a)."
+ },
+ {
+  "ref": "r3-taker-10-09",
+  "kind": "offscope",
+  "question": "Can a Virginia HIC contractor reroof a townhouse without an ROC specialty?",
+  "key": "B",
+  "offscope_source": "Virginia 18VAC50-22-30 contractor licensing rules; no Florida roofing book or FBC covers it",
+  "claim": "Off-scope: comes from Virginia 18VAC50-22-30 contractor licensing rules; no Florida roofing book or FBC covers it",
+  "src": "Virginia 18VAC50-22-30 contractor licensing rules; no Florida roofing book or FBC covers it"
+ },
+ {
+  "ref": "r3-r3-taker-05-25",
+  "kind": "offscope",
+  "question": "Which roof covering typically has the longest service life under normal residential conditions?",
+  "key": "Slate",
+  "offscope_source": "InterNACHI roof inspector course (service life, impact class); not in the 11 books",
+  "claim": "Off-scope: comes from InterNACHI roof inspector course (service life, impact class); not in the 11 books",
+  "src": "InterNACHI roof inspector course (service life, impact class); not in the 11 books"
+ },
+ {
+  "ref": "r3-r3-taker-35-38",
+  "kind": "offscope",
+  "question": "What is a squaring shear used for?",
+  "key": "Cutting to a line, squaring, multiple cutting to size",
+  "offscope_source": "FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC",
+  "claim": "Off-scope: comes from FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC",
+  "src": "FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC"
+ },
+ {
+  "ref": "r3-taker-30-28",
+  "kind": "offscope",
+  "question": "Years of experience for an Arizona qualifying party?",
+  "key": "4 years",
+  "offscope_source": "Arizona ROC licensing exam, not in the Florida roofing books",
+  "claim": "Off-scope: comes from Arizona ROC licensing exam, not in the Florida roofing books",
+  "src": "Arizona ROC licensing exam, not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-19-31",
+  "kind": "offscope",
+  "question": "What does Xactimate code RFG RIDGC+ describe?",
+  "key": "Ridge cap, high profile, composition shingles",
+  "offscope_source": "Xactimate price list category/selector codes (Verisk), not in the 11 Florida books, FBC or OSHA",
+  "claim": "Off-scope: comes from Xactimate price list category/selector codes (Verisk), not in the 11 Florida books, FBC or OSHA",
+  "src": "Xactimate price list category/selector codes (Verisk), not in the 11 Florida books, FBC or OSHA"
+ },
+ {
+  "ref": "r3-taker-26-44",
+  "kind": "offscope",
+  "question": "True or false: an escorted unqualified worker in PPE may cross the limited approach boundary.",
+  "key": "True",
+  "offscope_source": "NFPA 70E",
+  "claim": "Off-scope: comes from NFPA 70E",
+  "src": "NFPA 70E"
+ },
+ {
+  "ref": "r3-r3-taker-03-30",
+  "kind": "offscope",
+  "question": "What is the female pocket depth on a Pittsburgh?",
+  "key": "3/8” this will never change.",
+  "offscope_source": "SMACNA HVAC duct / sheet metal apprenticeship shop practice (machine settings, allowances, duct joints), not in the 11 Florida roofing books",
+  "claim": "Off-scope: comes from SMACNA HVAC duct / sheet metal apprenticeship shop practice (machine settings, allowances, duct joints), not in the 11 Florida roofing books",
+  "src": "SMACNA HVAC duct / sheet metal apprenticeship shop practice (machine settings, allowances, duct joints), not in the 11 Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-05-07",
+  "kind": "offscope",
+  "question": "Hail spatter marks on a roof are best described as which type of evidence?",
+  "key": "Cosmetic evidence that confirms a hailstorm occurred",
+  "offscope_source": "Haag Engineering hail and wind forensics course; not in the 11 books",
+  "claim": "Off-scope: comes from Haag Engineering hail and wind forensics course; not in the 11 books",
+  "src": "Haag Engineering hail and wind forensics course; not in the 11 books"
+ },
+ {
+  "ref": "r3-r3-taker-34-21",
+  "kind": "offscope",
+  "question": "What does a GFCI do?",
+  "key": "disconnects the power when sensing current leakage to ground.",
+  "offscope_source": "Home inspector exam (NHIE style), not in the Florida roofing books",
+  "claim": "Off-scope: comes from Home inspector exam (NHIE style), not in the Florida roofing books",
+  "src": "Home inspector exam (NHIE style), not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-36-46",
+  "kind": "offscope",
+  "question": "What type loads cause the most rivet failures?",
+  "key": "shear",
+  "offscope_source": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "claim": "Off-scope: comes from FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "src": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926"
+ },
+ {
+  "ref": "r3-r3-taker-13-17",
+  "kind": "offscope",
+  "question": "Sizing standard for a pipe sleeve through a concrete foundation wall?",
+  "key": "Two pipe sizes larger than the pipe served or providing at least 1/2-inch annular clearance",
+  "offscope_source": "Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books",
+  "claim": "Off-scope: comes from Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books",
+  "src": "Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-16-52",
+  "kind": "offscope",
+  "question": "Mean January temperature at or below which ice-dam membranes are required?",
+  "key": "25 F",
+  "offscope_source": "IRC R905.1.2 (FBC 1507.2.8.2 ice barrier is Reserved)",
+  "claim": "Off-scope: comes from IRC R905.1.2 (FBC 1507.2.8.2 ice barrier is Reserved)",
+  "src": "IRC R905.1.2 (FBC 1507.2.8.2 ice barrier is Reserved)"
+ },
+ {
+  "ref": "r3-r3-taker-05-08",
+  "kind": "offscope",
+  "question": "On an asphalt shingle roof, what visual sign most reliably indicates that wind has broken",
+  "key": "A dark horizontal crease line across the upper third of a tab",
+  "offscope_source": "Haag Engineering hail and wind forensics course; not in the 11 books",
+  "claim": "Off-scope: comes from Haag Engineering hail and wind forensics course; not in the 11 books",
+  "src": "Haag Engineering hail and wind forensics course; not in the 11 books"
+ },
+ {
+  "ref": "r3-r3-taker-34-38",
+  "kind": "offscope",
+  "question": "Where is safety glazing expected in windows?",
+  "key": "less than 18 inches above the floor",
+  "offscope_source": "Home inspector exam (NHIE style), not in the Florida roofing books",
+  "claim": "Off-scope: comes from Home inspector exam (NHIE style), not in the Florida roofing books",
+  "src": "Home inspector exam (NHIE style), not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-taker-30-02",
+  "kind": "offscope",
+  "question": "Georgia residential scope: work value or pay must exceed what dollar amount?",
+  "key": "$2,500",
+  "offscope_source": "Georgia licensing exam, not in the Florida roofing books",
+  "claim": "Off-scope: comes from Georgia licensing exam, not in the Florida roofing books",
+  "src": "Georgia licensing exam, not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-taker-26-15",
+  "kind": "offscope",
+  "question": "Which idea is part of a culture of safety?",
+  "key": "Never work alone",
+  "offscope_source": "Solar Energy International course 'culture of safety'; no 1926 rule",
+  "claim": "Off-scope: comes from Solar Energy International course 'culture of safety'; no 1926 rule",
+  "src": "Solar Energy International course 'culture of safety'; no 1926 rule"
+ },
+ {
+  "ref": "r3-r3-taker-25-17",
+  "kind": "offscope",
+  "question": "1,500 CFM, enthalpy 31.5 to 23.0 BTU/lb: total cooling load?",
+  "key": "A",
+  "offscope_source": "FL CILB mechanical exam: ACCA/ASHRAE HVAC psychrometrics and load formulas, not in roofing books",
+  "claim": "Off-scope: comes from FL CILB mechanical exam: ACCA/ASHRAE HVAC psychrometrics and load formulas, not in roofing books",
+  "src": "FL CILB mechanical exam: ACCA/ASHRAE HVAC psychrometrics and load formulas, not in roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-05-55",
+  "kind": "offscope",
+  "question": "Which of the following is FALSE regarding the OIR-B1-1802 Building Code section?",
+  "key": "Mobile/manufactured homes are inspected using the same questions as site-built homes",
+  "offscope_source": "Florida OIR-B1-1802 mitigation form and InterNACHI course; not in the 11 books",
+  "claim": "Off-scope: comes from Florida OIR-B1-1802 mitigation form and InterNACHI course; not in the 11 books",
+  "src": "Florida OIR-B1-1802 mitigation form and InterNACHI course; not in the 11 books"
+ },
+ {
+  "ref": "r3-r3-taker-16-37",
+  "kind": "dispute",
+  "question": "Full name of EPDM?",
+  "key": "Ethylene propylene diene monomer",
+  "florida_rule": "R157 pp. 215 to 216 (in guide) names EPDM ethylene propylene diene terpolymer; key says monomer.",
+  "claim": "The key 'Ethylene propylene diene monomer' is wrong for Florida: R157 pp. 215 to 216 (in guide) names EPDM ethylene propylene diene terpolymer; key says monomer.",
+  "src": "R157 pp. 215 to 216 (in guide) names EPDM ethylene propylene diene terpolymer; key says monomer."
+ },
+ {
+  "ref": "r3-r3-taker-24-33",
+  "kind": "offscope",
+  "question": "Does Virginia require roofing contractors to carry general liability insurance as a licensing condition?",
+  "key": "No, Virginia does not require liability insurance for licensing",
+  "offscope_source": "Virginia DPOR licensing and exam rules, not Florida",
+  "claim": "Off-scope: comes from Virginia DPOR licensing and exam rules, not Florida",
+  "src": "Virginia DPOR licensing and exam rules, not Florida"
+ },
+ {
+  "ref": "r3-r3-taker-19-37",
+  "kind": "offscope",
+  "question": "What does Xactimate code RFG VENTR describe?",
+  "key": "Ridge vent, shingle over",
+  "offscope_source": "Xactimate price list category/selector codes (Verisk), not in the 11 Florida books, FBC or OSHA",
+  "claim": "Off-scope: comes from Xactimate price list category/selector codes (Verisk), not in the 11 Florida books, FBC or OSHA",
+  "src": "Xactimate price list category/selector codes (Verisk), not in the 11 Florida books, FBC or OSHA"
+ },
+ {
+  "ref": "r3-r3-taker-05-09",
+  "kind": "offscope",
+  "question": "At approximately what wind speed can asphalt shingles begin to lift and crease, breaking their",
+  "key": "Around 40 mph",
+  "offscope_source": "Haag Engineering hail and wind forensics course; not in the 11 books",
+  "claim": "Off-scope: comes from Haag Engineering hail and wind forensics course; not in the 11 books",
+  "src": "Haag Engineering hail and wind forensics course; not in the 11 books"
+ },
+ {
+  "ref": "r3-taker-30-23",
+  "kind": "offscope",
+  "question": "California contractor bond amount?",
+  "key": "$25,000",
+  "offscope_source": "California CSLB licensing exam, not in the Florida roofing books",
+  "claim": "Off-scope: comes from California CSLB licensing exam, not in the Florida roofing books",
+  "src": "California CSLB licensing exam, not in the Florida roofing books"
+ }
+]

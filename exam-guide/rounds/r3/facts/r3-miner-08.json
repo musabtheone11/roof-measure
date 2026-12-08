@@ -1,0 +1,260 @@
+[
+ {
+  "id": "r3-miner-08-001",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "Code minimum design slope for single-ply membrane roofs is 1/4:12 (2 percent slope) for drainage.",
+  "src": "FBC 1507.12.1",
+  "conflict": "Ch. 8 MINIMUMS AND MAXIMUMS gives no code slope for single-ply.",
+  "item": "Single-ply slope (code)",
+  "mm": {
+   "item": "Single-ply design slope",
+   "min": "1/4:12",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-08-002",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "Code defines a single-ply membrane as field applied in one layer of membrane material, homogeneous or composite, rather than multiple layers.",
+  "src": "FBC 1502.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-08-003",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "In FBC 2023 all single-ply rules sit in 1507.12 (slope, Table 1507.12.2 standards, ballast); section 1507.13 is Reserved.",
+  "src": "FBC 1507.12, 1507.13",
+  "conflict": "Ch. 8 book line cites R200 FBC 1507.12 to .13 as if 1507.13 had single-ply rules."
+ },
+ {
+  "id": "r3-miner-08-004",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "FBC Table 1507.12.2 names EPDM 'ethylene propylene diene monomer' (ASTM D4637); NRCA calls it terpolymer, Walker's 'methylene'. Name as the book asked.",
+  "src": "FBC Table 1507.12.2; R157 p. 216; R38 p. 524",
+  "conflict": "Guide says EPDM is terpolymer, 'not monomer'; the FBC table itself says monomer."
+ },
+ {
+  "id": "r3-miner-08-005",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "R157 gives only the most common EPDM thicknesses, 45 and 60 mil; the 30 to 90 mil range is Walker's.",
+  "src": "R157 p. 216; R38 p. 524",
+  "conflict": "MIN/MAX line 'EPDM thickness MIN 45 | MAX 90 mil' is tagged [R157]; the 90 mil max is Walker's.",
+  "item": "EPDM thickness range",
+  "mm": {
+   "item": "EPDM sheet thickness (Walker's)",
+   "min": "30 mil",
+   "max": "90 mil"
+  }
+ },
+ {
+  "id": "r3-miner-08-006",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "NRCA: unroll single-ply sheets and let them relax and lie flat before application; makers commonly set at least 30 minutes.",
+  "src": "R157 p. 220",
+  "conflict": "Guide says relax 30 min 'before seaming'; NRCA says before application.",
+  "item": "Sheet relax time",
+  "mm": {
+   "item": "Single-ply relax before application",
+   "min": "30 min",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-08-007",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "Code ballast rule: ballasted low-slope means slope under 2:12; install per 1504.4 (ANSI/SPRI RP-4); stone to ASTM D448 or D7655. NRCA: generally 2:12 or less.",
+  "src": "FBC 1507.12.3; R157 p. 256",
+  "conflict": "MIN/MAX 'Ballasted roof slope MAX 2:12' cites R157 only, no page; code says under 2:12."
+ },
+ {
+  "id": "r3-miner-08-008",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "RAS 137 is titled for mechanical attachment of single-ply roof coverings to various substrates, so it covers fastened sheets, not adhered ones.",
+  "src": "R201 RAS 137 (title)",
+  "conflict": "Guide lists RAS 137 only as 'single-ply'."
+ },
+ {
+  "id": "r3-miner-08-009",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "TAS 131-20 sets requirements for unreinforced thermoplastic olefin elastomer (TPO) sheet used in single-ply roof systems.",
+  "src": "R201 TAS 131-20 (title)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-08-010",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "Heat induction welding: an electromagnetic tool heat-welds thermoplastic sheet to specially coated fastening plates, an alternative to seam fastening.",
+  "src": "R157 p. 224",
+  "conflict": "Guide cites induction plates at p. 222 only; the method itself is p. 224."
+ },
+ {
+  "id": "r3-miner-08-011",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "Mechanically attached sheets: row spacing and in-row fastener spacing are the two parameters that set uplift resistance (Fig. 6-9, p. 248).",
+  "src": "R157 p. 247",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-08-012",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "PVC sheets are chemically incompatible with bituminous materials and must be separated from asphalt products.",
+  "src": "R157 p. 217",
+  "conflict": "Guide gives this from RC&E p. 319 only."
+ },
+ {
+  "id": "r3-miner-08-013",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "KEE sheets are asphalt-compatible, generally white or light gray, and can be made in custom colors.",
+  "src": "R157 p. 219",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-08-014",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "NRCA: no seam-fastened, mechanically attached single-ply over lightweight insulating concrete decks; aligned fastener holes can badly weaken the deck.",
+  "src": "R157 p. 91",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-08-015",
+  "ch": 8,
+  "section": "Three ways to attach",
+  "fact": "Single-ply, BUR and mod bit adhered or fastened (nonballasted) are wind tested to FM 4474, UL 580 or UL 1897.",
+  "src": "FBC 1504.3.1",
+  "conflict": "Ch. 8 cites FM 4474 and UL 580 as FL key only; UL 1897 missing there."
+ },
+ {
+  "id": "r3-miner-08-016",
+  "ch": 7,
+  "section": "What it is",
+  "fact": "APP gives asphalt a plasticized nature, SBS a rubberized nature; the page is R157 p. 201.",
+  "src": "R157 p. 201",
+  "conflict": "Guide cites R157 p. 196 for APP plastic / SBS rubber; p. 196 is SBS base sheets for flashing."
+ },
+ {
+  "id": "r3-miner-08-017",
+  "ch": 7,
+  "section": "What it is",
+  "fact": "Mod bit base layer means a base sheet or interply sheets; interply sheets often go in multiple layers under APP or SBS caps.",
+  "src": "R157 pp. 201, 205",
+  "conflict": "Guide lists the component as 'base sheet' only."
+ },
+ {
+  "id": "r3-miner-08-018",
+  "ch": 7,
+  "section": "Standards and slope",
+  "fact": "Code minimum design slope for mod bit is 1/4:12, stated as a 2 percent slope, for drainage.",
+  "src": "FBC 1507.11.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-08-019",
+  "ch": 7,
+  "section": "Application rules",
+  "fact": "HVHZ: no roofing material may be fully or partly adhered directly to a nailable deck unless the roof assembly approval says so.",
+  "src": "FBC 1519.5.1",
+  "conflict": "Ch. 7 gives only the NRCA advice (p. 109), not the HVHZ code rule."
+ },
+ {
+  "id": "r3-miner-08-020",
+  "ch": 7,
+  "section": "Application rules",
+  "fact": "NRCA does not recommend torching mod bit directly to combustible substrates such as wood panel decks; nail a base sheet instead of adhering.",
+  "src": "R157 p. 109",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-08-021",
+  "ch": 7,
+  "section": "Application rules",
+  "fact": "If it rains before the membrane is finished, dry the substrate and membrane surface in the work area before resuming; trapped moisture blisters membranes.",
+  "src": "R157 p. 187",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-08-022",
+  "ch": 7,
+  "section": "Application rules",
+  "fact": "HVHZ membrane flashings are installed per the maker's literature and RAS 111, embedded in hot bitumen or an approved adhesive.",
+  "src": "FBC 1514.2.2, 1514.2.2.1",
+  "conflict": "Not in ch. 7; only in ch. 15."
+ },
+ {
+  "id": "r3-miner-08-023",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "A mechanically attached base sheet works as a separation layer or adhesive bond break, so the roof moves thermally independent of the deck.",
+  "src": "R157 p. 193",
+  "conflict": "Guide says 'fastened base sheet = bond break' but not why (independent movement)."
+ },
+ {
+  "id": "r3-miner-08-024",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 114 is the HVHZ roofing assembly test set: App. A above-deck combustibility (ASTM E108), B dynamic uplift of mechanically attached, D uplift of adhered assemblies.",
+  "src": "R201 TAS 114-11 App. A, B, D (titles)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-08-025",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 114 App. E corrosion of fasteners, batten bars, stress plates; F hail; G leakage; I static and dynamic puncture; J 12 x 24 ft uplift.",
+  "src": "R201 TAS 114-11 App. E, F, G, I, J (titles)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-08-026",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 117: (A) fastener withdrawal resistance, (B) dynamic pull-through of membranes over fastener heads or plates, (C) dynamic pull-off of fastener heads or plates.",
+  "src": "R201 TAS 117(A), (B), (C)-95 (titles)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-08-027",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 124-20 tests field uplift of existing membrane roofs and in-situ uplift for reroof and new construction.",
+  "src": "R201 TAS 124-20 (title)",
+  "conflict": "Guide calls TAS 124 a field uplift QC test without the existing-membrane and new-construction scope."
+ },
+ {
+  "id": "r3-miner-08-028",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 121 covers testing and approval of roofing adhesives, mastics and coatings; TAS 132 covers roofing sealants.",
+  "src": "R201 TAS 121-95, TAS 132-95 (titles)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-08-029",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 117-20 covers bonding or fastening insulation panels and mechanical attachment of anchor or base sheets to substrates.",
+  "src": "R201 RAS 117-20 (title)",
+  "conflict": "Guide shortens it to 'insulation and base sheets'; anchor sheets omitted."
+ },
+ {
+  "id": "r3-miner-08-030",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 143 covers white elastomeric roof coatings used over built-up roofs and metal roofing systems.",
+  "src": "R201 TAS 143-95 (title)",
+  "conflict": ""
+ }
+]

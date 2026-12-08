@@ -1,0 +1,352 @@
+{
+ "1": {
+  "answer": "the work is performed in a controlled access zone or the connector is not exposed to a fall hazard.",
+  "basis": "guess",
+  "loc": "14 Fall protection (CAZ); steel erection connectors 15 to 30 ft"
+ },
+ "2": {
+  "answer": "250 square meters",
+  "basis": "guess",
+  "loc": "guide silent on CDZ"
+ },
+ "3": {
+  "answer": "when the work is done in a controlled access zone",
+  "basis": "reasoned",
+  "loc": "14 Fall protection, controlled access zone and fall protection plan"
+ },
+ "4": {
+  "answer": "2 inches",
+  "basis": "guess",
+  "loc": "guide has no guardrail width rule"
+ },
+ "5": {
+  "answer": "25 feet",
+  "basis": "guess",
+  "loc": "14 Ladders: fixed ladder 24 ft"
+ },
+ "6": {
+  "answer": "Rotation or uncontrolled movement is possible",
+  "basis": "reasoned",
+  "loc": "14 Scaffolds: tag lines on swinging loads"
+ },
+ "7": {
+  "answer": "4",
+  "basis": "sheet",
+  "loc": "14 Book and code facts: four anchor rods"
+ },
+ "8": {
+  "answer": "Erection of steel structures and elevated platforms.",
+  "basis": "reasoned",
+  "loc": "14 steel erection facts"
+ },
+ "9": {
+  "answer": "10 feet",
+  "basis": "sheet",
+  "loc": "14 Minimums: scaffolds 10 ft"
+ },
+ "10": {
+  "answer": "Operating heavy machinery",
+  "basis": "guess",
+  "loc": "14 PPE and health"
+ },
+ "11": {
+  "answer": "1:6",
+  "basis": "guess",
+  "loc": "14 scaffold ramp 1 in 3 is not a choice"
+ },
+ "12": {
+  "answer": "5 feet",
+  "basis": "guess",
+  "loc": "guide trigger is 6 ft, not offered"
+ },
+ "13": {
+  "answer": "Working near an unprotected edge",
+  "basis": "reasoned",
+  "loc": "14 Fall protection: nets"
+ },
+ "14": {
+  "answer": "75 degrees",
+  "basis": "sheet",
+  "loc": "14 Ladders: 4:1, tested 75.5 deg"
+ },
+ "15": {
+  "answer": "Hard hat, safety glasses, gloves, steel-toed boots, and high-visibility clothing, FBH",
+  "basis": "guess",
+  "loc": "14 PPE"
+ },
+ "16": {
+  "answer": "To eliminate fall hazards",
+  "basis": "reasoned",
+  "loc": "14 Fall protection: prevent before arrest"
+ },
+ "17": {
+  "answer": "6 feet",
+  "basis": "guess",
+  "loc": "guide gives construction trigger only"
+ },
+ "18": {
+  "answer": "Eliminate the hazard",
+  "basis": "reasoned",
+  "loc": "14 Fall protection preferred order"
+ },
+ "19": {
+  "answer": "Prevents a worker from reaching the edge",
+  "basis": "sheet",
+  "loc": "14 Book and code facts: fall restraint"
+ },
+ "20": {
+  "answer": "Anchor, body wear, and connector",
+  "basis": "guess",
+  "loc": "14 PFAS facts"
+ },
+ "21": {
+  "answer": "5000 pounds",
+  "basis": "sheet",
+  "loc": "14 Minimums: anchor 5,000 lb"
+ },
+ "22": {
+  "answer": "To prevent suspension trauma",
+  "basis": "reasoned",
+  "loc": "14 prompt rescue after a fall"
+ },
+ "23": {
+  "answer": "How to recognize and minimize fall hazards",
+  "basis": "sheet",
+  "loc": "14 Training 1926.503"
+ },
+ "24": {
+  "answer": "6 feet",
+  "basis": "sheet",
+  "loc": "14 Minimums trigger 6 ft"
+ },
+ "25": {
+  "answer": "1:4",
+  "basis": "sheet",
+  "loc": "14 Ladders angle 4:1"
+ },
+ "26": {
+  "answer": "At least 3 feet",
+  "basis": "sheet",
+  "loc": "14 Ladder above landing 3 ft"
+ },
+ "32": {
+  "answer": "One foot",
+  "basis": "reasoned",
+  "loc": "14 Ladders rungs 10 to 14 in"
+ },
+ "33": {
+  "answer": "3 steps",
+  "basis": "reasoned",
+  "loc": "14 ladder 3 ft above landing, 12 in rungs"
+ },
+ "34": {
+  "answer": "It can hide ladder defects",
+  "basis": "reasoned",
+  "loc": "14 wood ladders not painted opaque"
+ },
+ "42": {
+  "answer": "Falling",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "43": {
+  "answer": "Safety harness",
+  "basis": "reasoned",
+  "loc": "14 fall protection means guardrails, nets, PFAS"
+ },
+ "48": {
+  "answer": "5000 lbs",
+  "basis": "sheet",
+  "loc": "14 anchor 5,000 lb"
+ },
+ "53": {
+  "answer": "Eliminate the fall hazard",
+  "basis": "reasoned",
+  "loc": "14 prevent falls first"
+ },
+ "54": {
+  "answer": "Use a personal fall arrest system",
+  "basis": "sheet",
+  "loc": "14 hoist area removed guardrail needs PFAS"
+ },
+ "55": {
+  "answer": "5,000",
+  "basis": "sheet",
+  "loc": "14 anchor"
+ },
+ "56": {
+  "answer": "All of the above",
+  "basis": "reasoned",
+  "loc": "14 Training list"
+ },
+ "57": {
+  "answer": "Prevent the fall",
+  "basis": "reasoned",
+  "loc": "14 preferred order"
+ },
+ "58": {
+  "answer": "Control the fall",
+  "basis": "guess",
+  "loc": "guide silent on hierarchy ordering"
+ },
+ "59": {
+  "answer": "42\u201d (+/\u2212 3\u201d)",
+  "basis": "sheet",
+  "loc": "14 Guardrail top rail"
+ },
+ "60": {
+  "answer": "All of the above",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "61": {
+  "answer": "All of the above",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "62": {
+  "answer": "Keeps workers from falling, while allowing their hands to be free to perform work",
+  "basis": "sheet",
+  "loc": "14 positioning device definition"
+ },
+ "63": {
+  "answer": "Yes",
+  "basis": "reasoned",
+  "loc": "14 6 ft trigger, tie off"
+ },
+ "64": {
+  "answer": "Yes",
+  "basis": "reasoned",
+  "loc": "14 ladder 3 ft above landing, secure top"
+ },
+ "65": {
+  "answer": "Guardrail",
+  "basis": "reasoned",
+  "loc": "14 prevent falls with guardrails"
+ },
+ "66": {
+  "answer": "As close as possible below the work surface",
+  "basis": "sheet",
+  "loc": "14 nets as close as practical"
+ },
+ "69": {
+  "answer": "6 feet",
+  "basis": "sheet",
+  "loc": "14 trigger"
+ },
+ "70": {
+  "answer": "Ladder safety systems",
+  "basis": "reasoned",
+  "loc": "14 fall protection means guardrails, nets, PFAS"
+ },
+ "71": {
+  "answer": "1 inch",
+  "basis": "sheet",
+  "loc": "14 plank gaps 1 in"
+ },
+ "72": {
+  "answer": "4 times the intended load",
+  "basis": "sheet",
+  "loc": "14 scaffold strength 4x"
+ },
+ "73": {
+  "answer": "Earplugs",
+  "basis": "guess",
+  "loc": "guide: earplugs are hearing PPE; unclear"
+ },
+ "74": {
+  "answer": "To provide information on the hazards of chemicals",
+  "basis": "sheet",
+  "loc": "14 SDS"
+ },
+ "75": {
+  "answer": "Daily",
+  "basis": "reasoned",
+  "loc": "14 excavation: before work and as needed"
+ },
+ "76": {
+  "answer": "1:1",
+  "basis": "guess",
+  "loc": "guide has Type A only"
+ },
+ "77": {
+  "answer": "Use of double-insulated tools",
+  "basis": "sheet",
+  "loc": "14 tools double-insulated or grounded"
+ },
+ "78": {
+  "answer": "10 feet",
+  "basis": "sheet",
+  "loc": "14 power lines 10 ft"
+ },
+ "79": {
+  "answer": "How to repair fall protection",
+  "basis": "reasoned",
+  "loc": "14 training list"
+ },
+ "80": {
+  "answer": "10 feet",
+  "basis": "sheet",
+  "loc": "14 scaffold 10 ft"
+ },
+ "81": {
+  "answer": "Safety net",
+  "basis": "reasoned",
+  "loc": "14 PFAS parts"
+ },
+ "82": {
+  "answer": "38 inches",
+  "basis": "sheet",
+  "loc": "14 scaffold top rail 38 in"
+ },
+ "83": {
+  "answer": "To ensure that all workers are aware of the hazards they may be exposed to",
+  "basis": "sheet",
+  "loc": "14 HazCom"
+ },
+ "84": {
+  "answer": "Use of wooden shoring for all trenches",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "85": {
+  "answer": "120 volts",
+  "basis": "reasoned",
+  "loc": "14 wet locations 12 V or 120 V GFCI"
+ },
+ "86": {
+  "answer": "Use of wooden planks only",
+  "basis": "reasoned",
+  "loc": "14 scaffold planks"
+ },
+ "87": {
+  "answer": "2 feet",
+  "basis": "reasoned",
+  "loc": "14 equipment 2 ft from excavation edge"
+ },
+ "88": {
+  "answer": "PPE must be used only for specific tasks",
+  "basis": "reasoned",
+  "loc": "14 PPE rules"
+ },
+ "89": {
+  "answer": "25 feet",
+  "basis": "reasoned",
+  "loc": "14 Subpart E nets over 25 ft"
+ },
+ "90": {
+  "answer": "Monthly safety meetings",
+  "basis": "reasoned",
+  "loc": "14 HazCom elements"
+ },
+ "91": {
+  "answer": "30 feet",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "92": {
+  "answer": "Use of metal ladders",
+  "basis": "reasoned",
+  "loc": "14 nonconductive rails near energized"
+ }
+}

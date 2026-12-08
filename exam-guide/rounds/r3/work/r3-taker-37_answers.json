@@ -1,0 +1,257 @@
+{
+ "1": {
+  "answer": "Slope = rise per 12 in of run; pitch = rise over span",
+  "basis": "sheet",
+  "loc": "1 Math, Slope, pitch"
+ },
+ "2": {
+  "answer": "Top lap (RC&E top lap term)",
+  "basis": "guess",
+  "loc": "2 Underlayment"
+ },
+ "3": {
+  "answer": "End lap, 6 in min",
+  "basis": "reasoned",
+  "loc": "2 Underlayment: end lap 6 in"
+ },
+ "4": {
+  "answer": "Common on strip and laminated shingles; seal tabs against wind lift",
+  "basis": "sheet",
+  "loc": "2 The shingle itself"
+ },
+ "5": {
+  "answer": "Water-soaked, wood shake, slate, clay or cement tile, 2 or more layers, blisters",
+  "basis": "sheet",
+  "loc": "2/15 Reroofing tear-off"
+ },
+ "6": {
+  "answer": "Yes",
+  "basis": "guess",
+  "loc": "2 Reroofing"
+ },
+ "7": {
+  "answer": "3/8 in",
+  "basis": "sheet",
+  "loc": "2 Nails and fastening"
+ },
+ "8": {
+  "answer": "12 gauge",
+  "basis": "sheet",
+  "loc": "2 Nails and fastening"
+ },
+ "9": {
+  "answer": "4",
+  "basis": "sheet",
+  "loc": "2 Shingle traps: nails 4 statewide"
+ },
+ "10": {
+  "answer": "Single layer, shingle fashion",
+  "basis": "sheet",
+  "loc": "2 Underlayment, Table 1507.1.1.1"
+ },
+ "11": {
+  "answer": "Two-layer method",
+  "basis": "sheet",
+  "loc": "2 Underlayment"
+ },
+ "12": {
+  "answer": "Penetration, wall, valley and edge flashing",
+  "basis": "guess",
+  "loc": "2 Flashing"
+ },
+ "13": {
+  "answer": "Apron, step, cricket/backer, counter",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls"
+ },
+ "14": {
+  "answer": "Where roof meets a head wall",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls"
+ },
+ "15": {
+  "answer": "Cricket (over 30 in FBC)",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls"
+ },
+ "16": {
+  "answer": "Drip edge goes over underlayment at rake",
+  "basis": "reasoned",
+  "loc": "2 Drip edge: FBC installs over underlayment"
+ },
+ "17": {
+  "answer": "Underlayment goes over drip edge at eaves (RC&E under felt)",
+  "basis": "sheet",
+  "loc": "2 Drip edge: RC&E under the felt at eaves"
+ },
+ "18": {
+  "answer": "6 in",
+  "basis": "guess",
+  "loc": "2"
+ },
+ "20": {
+  "answer": "1 in",
+  "basis": "guess",
+  "loc": "2 Valleys"
+ },
+ "21": {
+  "answer": "2 in from centerline",
+  "basis": "sheet",
+  "loc": "2 Valleys closed-cut"
+ },
+ "22": {
+  "answer": "6 in",
+  "basis": "guess",
+  "loc": "2 Valleys (guide gives 8 in NRCA, 6 in RC&E woven)"
+ },
+ "23": {
+  "answer": "12 in",
+  "basis": "guess",
+  "loc": "2 Valleys"
+ },
+ "24": {
+  "answer": "36 in",
+  "basis": "sheet",
+  "loc": "2 Valleys"
+ },
+ "25": {
+  "answer": "12 in",
+  "basis": "guess",
+  "loc": "2"
+ },
+ "26": {
+  "answer": "4 in",
+  "basis": "sheet",
+  "loc": "2 Flashing, base flashing 4x4 in"
+ },
+ "27": {
+  "answer": "Kickout flashing",
+  "basis": "guess",
+  "loc": "2 Flashing"
+ },
+ "28": {
+  "answer": "Counter-flashing",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls"
+ },
+ "29": {
+  "answer": "1 in",
+  "basis": "guess",
+  "loc": "2 Flashing"
+ },
+ "30": {
+  "answer": "Pan flashing",
+  "basis": "guess",
+  "loc": "4 Tile"
+ },
+ "31": {
+  "answer": "24 in or less (NRCA)",
+  "basis": "sheet",
+  "loc": "2 Flashing: backer only for 24 in or less"
+ },
+ "33": {
+  "answer": "3:12",
+  "basis": "guess",
+  "loc": "6 BUR slope"
+ },
+ "34": {
+  "answer": "Alligatoring",
+  "basis": "guess",
+  "loc": "6 BUR"
+ },
+ "35": {
+  "answer": "Blistering",
+  "basis": "sheet",
+  "loc": "6 Flashing, blisters: FL key"
+ },
+ "36": {
+  "answer": "36 in",
+  "basis": "sheet",
+  "loc": "2/6 roll roofing"
+ },
+ "38": {
+  "answer": "About 5 times",
+  "basis": "sheet",
+  "loc": "4 Tile materials and weights"
+ },
+ "40": {
+  "answer": "Two layers",
+  "basis": "reasoned",
+  "loc": "4 Underlayment: code 2:12 to under 4:12 two layer"
+ },
+ "41": {
+  "answer": "One",
+  "basis": "guess",
+  "loc": "4 Fastening"
+ },
+ "42": {
+  "answer": "Copper or stainless",
+  "basis": "guess",
+  "loc": "4 Fastening"
+ },
+ "43": {
+  "answer": "Not kiln-fired (clay is kiln-fired)",
+  "basis": "reasoned",
+  "loc": "4 Tile materials: clay kiln-fired"
+ },
+ "44": {
+  "answer": "4:12",
+  "basis": "guess",
+  "loc": "3 Wood slope: NRCA 4:12"
+ },
+ "45": {
+  "answer": "3/8 to 5/8 in",
+  "basis": "sheet",
+  "loc": "3 Wood shakes gap"
+ },
+ "46": {
+  "answer": "Shingle machine-sawn, shake hand-split",
+  "basis": "sheet",
+  "loc": "3 Wood shingles vs shakes"
+ },
+ "47": {
+  "answer": "1/16 in",
+  "basis": "guess",
+  "loc": "3"
+ },
+ "48": {
+  "answer": "2:12",
+  "basis": "sheet",
+  "loc": "2 Slope and deck"
+ },
+ "49": {
+  "answer": "Two (FBC tear off at 2)",
+  "basis": "sheet",
+  "loc": "2 Reroofing"
+ },
+ "50": {
+  "answer": "Organic felt or fiberglass",
+  "basis": "sheet",
+  "loc": "2 The shingle itself"
+ },
+ "51": {
+  "answer": "1/2 in below sheathing, 2 in onto roof",
+  "basis": "sheet",
+  "loc": "2 Drip edge"
+ },
+ "52": {
+  "answer": "12 in",
+  "basis": "guess",
+  "loc": "2"
+ },
+ "53": {
+  "answer": "Through deck or 3/4 in into it",
+  "basis": "sheet",
+  "loc": "2 Nails and fastening"
+ },
+ "54": {
+  "answer": "24 in inside the exterior wall line",
+  "basis": "sheet",
+  "loc": "2 Underlayment: a key puts ice-dam at 24 in"
+ },
+ "55": {
+  "answer": "3 ft above roof and 2 ft above anything within 10 ft",
+  "basis": "sheet",
+  "loc": "15 Chimney termination FBC 2113.9"
+ }
+}

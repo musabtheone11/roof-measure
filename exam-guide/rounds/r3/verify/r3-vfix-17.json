@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "r3-r3-taker-21-52",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926.451(f)(6) table; 1926.1408(a)",
+  "note": "OSHA gives 10 ft for lines up to 50 kV; 3 ft only for insulated lines under 300 V."
+ },
+ {
+  "ref": "r3-r3-taker-25-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-35-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-36-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-13-26",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.1203(e)(2)(iii); 1926.1204(e)(3)",
+  "note": "Wording is 1926.1203(e)(2)(iii), not 1204(e)(1)(iii); 1204(e)(3) says oxygen, combustible, then toxic.",
+  "corrected_fact": "Permit-space entry: test the air first for oxygen, then combustible (flammable) gases and vapors, then toxic gases and vapors [1926.1204(e)(3); 1926.1203(e)(2)(iii)]."
+ },
+ {
+  "ref": "r3-r3-taker-36-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-35-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-38-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-38-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-19-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-31-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-34-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-28-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-19-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-31-48",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-11-17",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "R159 p.43; FBC 1507.1.1.1 Table",
+  "note": "6 in matches NRCA self-adhered end lap; FBC table 4 in/6 in is for felt, not self-adhered."
+ },
+ {
+  "ref": "r3-r3-taker-04-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-31-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-taker-30-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-35-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-28-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-40-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-20-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-21-18",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R160 p.64 notes; RAS 111 s5.2.1; FBC 1503",
+  "note": "No 4 in rule: R160 flange 3 in; RAS 111 and FBC HVHZ deck flange 2 in min."
+ },
+ {
+  "ref": "r3-r3-taker-05-52",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-34-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-40-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-21-58",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.200(b)(2), (c)(2)",
+  "note": "Danger: red upper panel, black border, white lower. Caution: yellow with black panel and lettering.",
+  "corrected_fact": "Danger signs: red upper panel, black borders, white lower panel. Caution signs: yellow, with black upper panel, borders and lettering [1926.200(b),(c)]."
+ },
+ {
+  "ref": "r3-r3-taker-41-67",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926.502(c)(1); 1926.105(a)",
+  "note": "Nets as close as practicable, max 30 ft below; required above 25 ft. No 10 ft minimum."
+ },
+ {
+  "ref": "r3-r3-taker-40-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-32-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none; question cites IRC R310.1",
+  "note": "Question framed on IRC section; FBC Building 1031 has a parallel rule, not checked here."
+ },
+ {
+  "ref": "r3-r3-taker-03-49",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-36-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-34-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-19-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-36-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-04-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-35-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-04-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-34-46",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-31-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-r3-taker-03-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "SMACNA R95 notes, RC&E notes searched",
+  "note": "Bar folder finger setting not in book notes; shop practice."
+ },
+ {
+  "ref": "r3-taker-30-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ },
+ {
+  "ref": "r3-taker-12-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src notes, fbc15, osha cfr searched",
+  "note": "Topic not in the Florida books, FBC roofing or OSHA 1926; source is non-Florida as named."
+ }
+]

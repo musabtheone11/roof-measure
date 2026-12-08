@@ -1,0 +1,274 @@
+[
+ {
+  "id": "r3-miner-09-001",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "R158 metal panel tabs: Roof System Configurations p. 21, Structural Substrates p. 43, Metal Guidelines p. 69, Metal Panel Roof Guidelines p. 103.",
+  "src": "R158 tabs pp. 21 to 103",
+  "conflict": "",
+  "item": "R158 tabs, first half"
+ },
+ {
+  "id": "r3-miner-09-002",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "R158 tabs: Architectural Metal Panel p. 123, Metal Panel Assemblies (structural) p. 149, Fasteners p. 167, Roof Accessories p. 173, Re-roofing p. 177.",
+  "src": "R158 tabs pp. 123 to 177",
+  "conflict": "",
+  "item": "R158 tabs, second half"
+ },
+ {
+  "id": "r3-miner-09-003",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "R158 metal panel Construction Details tab is p. 205 (penetration details from p. 211); metal panel appendixes start p. 339.",
+  "src": "R158 pp. 205, 211, 339",
+  "conflict": "",
+  "item": "R158 details and appendixes"
+ },
+ {
+  "id": "r3-miner-09-004",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "R158 SPF part tabs: SPF contents p. 351, configurations p. 355, SPF roof decks p. 383, other substrates p. 411, SPF application p. 423.",
+  "src": "R158 tabs pp. 351 to 423",
+  "conflict": "",
+  "item": "R158 SPF tabs, first half"
+ },
+ {
+  "id": "r3-miner-09-005",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "R158 SPF tabs: Protective Surfacing p. 435, Roof Accessories p. 449, Reroofing p. 453, Construction Details p. 479, Appendixes p. 563.",
+  "src": "R158 tabs pp. 435 to 563",
+  "conflict": "",
+  "item": "R158 SPF tabs, second half"
+ },
+ {
+  "id": "r3-miner-09-006",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "R158 Fig. 4-11 (p. 85) gives thickness and weight of zinc-tin-coated copper sheets; Fig. 4-17 (p. 98) shows welded and soldered joint examples.",
+  "src": "R158 pp. 85, 98",
+  "conflict": "",
+  "item": "R158 Figs. 4-11, 4-17"
+ },
+ {
+  "id": "r3-miner-09-007",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "R158 Fig. 5-2 shows the nonsoldered flat seam laid shingle fashion; Fig. 5-3 shows the soldered flat seam used on low slopes.",
+  "src": "R158 pp. 106 to 107",
+  "conflict": "",
+  "item": "Flat seam figures"
+ },
+ {
+  "id": "r3-miner-09-008",
+  "ch": 10,
+  "section": "Galvanic action and expansion",
+  "fact": "R158 Fig. 5-11 illustrates thermal movement: change in length equals temperature change times the metal's coefficient of thermal expansion.",
+  "src": "R158 p. 118",
+  "conflict": "",
+  "item": "Thermal movement figure"
+ },
+ {
+  "id": "r3-miner-09-009",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "R158 structural metal roof panel profiles are shown in Figure 6-3 (section 7.4); NRCA names 3 general profiles.",
+  "src": "R158 pp. 152 to 153",
+  "conflict": "",
+  "item": "Structural panel profiles"
+ },
+ {
+  "id": "r3-miner-09-010",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "R160 tabs: Architectural Metal Flashing p. 17, Low-Slope Roof Guidelines p. 55, Steep-Slope Roof Guidelines p. 97, Construction Details p. 119, Index of Details p. 129.",
+  "src": "R160 tabs pp. 17 to 129",
+  "conflict": "",
+  "item": "R160 flashing tabs"
+ },
+ {
+  "id": "r3-miner-09-011",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "R160 Appendixes for architectural metal start p. 193 (Appendix 1, expansion coefficients of metals, p. 194); the R160 Glossary starts p. 319.",
+  "src": "R160 pp. 193, 194, 319",
+  "conflict": "",
+  "item": "R160 appendix and glossary"
+ },
+ {
+  "id": "r3-miner-09-012",
+  "ch": 5,
+  "section": "Vapor and air retarders",
+  "fact": "R160 condensation tabs: Fundamentals p. 207, Low-Slope Condensation Control p. 217, Steep-Slope Condensation and Ventilation p. 237, Air Retarders p. 257.",
+  "src": "R160 tabs pp. 207 to 257",
+  "conflict": "",
+  "item": "R160 condensation tabs"
+ },
+ {
+  "id": "r3-miner-09-013",
+  "ch": 5,
+  "section": "Vapor and air retarders",
+  "fact": "R160 Fig. 1-4 (p. 214) lists typical water vapor permeance or permeability values for common building materials.",
+  "src": "R160 p. 214",
+  "conflict": "",
+  "item": "Permeance value table"
+ },
+ {
+  "id": "r3-miner-09-014",
+  "ch": 5,
+  "section": "Vapor and air retarders",
+  "fact": "R160 appendixes: psychrometric chart p. 272, climate zone charts pp. 273 to 283, thermal properties of building materials pp. 284 to 285.",
+  "src": "R160 pp. 271 to 285",
+  "conflict": "",
+  "item": "R160 condensation appendixes"
+ },
+ {
+  "id": "r3-miner-09-015",
+  "ch": 5,
+  "section": "Vapor and air retarders",
+  "fact": "R160 Figure 4-4 (p. 269) is the U.S. climate zone map.",
+  "src": "R160 p. 269",
+  "conflict": "",
+  "item": "Climate zone map"
+ },
+ {
+  "id": "r3-miner-09-016",
+  "ch": 5,
+  "section": "Vapor and air retarders",
+  "fact": "R160 splits vapor retarders into bituminous (today mostly self-adhered mod bit) and nonbituminous; the nonbituminous category lists 2 types.",
+  "src": "R160 p. 233",
+  "conflict": "",
+  "item": "Vapor retarder categories"
+ },
+ {
+  "id": "r3-miner-09-017",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "R160: preventing condensation in steep-slope assemblies takes some combination of 5 listed measures, chosen by climate zone.",
+  "src": "R160 p. 238",
+  "conflict": "",
+  "item": "Steep-slope condensation measures"
+ },
+ {
+  "id": "r3-miner-09-018",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "R160: attic ventilation uses one of 2 methods, static (non-mechanical, most common) or mechanical (1.0 cfm per sq ft of attic floor).",
+  "src": "R160 p. 246",
+  "conflict": "",
+  "item": "Two attic ventilation methods"
+ },
+ {
+  "id": "r3-miner-09-019",
+  "ch": 5,
+  "section": "Vapor and air retarders",
+  "fact": "R160 pp. 257 to 258 also define the air retarder terms (air leakage, infiltration, retarder, system, continuity, accessory, leakage rates).",
+  "src": "R160 pp. 257 to 258",
+  "conflict": "",
+  "item": "R160 air retarder terms"
+ },
+ {
+  "id": "r3-miner-09-020",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "A-type edge metal (gravel stop): roof flange at least 3 in, recessed at least 1/2 in from the back of the wood nailer.",
+  "src": "R160 p. 64",
+  "conflict": "Guide says the flange is set back 1/2 in from the nailer edge; R160 says from the back of the nailer.",
+  "item": "Gravel stop flange recess",
+  "mm": {
+   "item": "Gravel stop flange recess from back of nailer",
+   "min": "1/2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-09-021",
+  "ch": 11,
+  "section": "Counterflashing and reglets",
+  "fact": "SMACNA: lower edge of metal counterflashing at least 1 in above the cant; in existing masonry cut the reglet in the mortar joint at least 1 1/2 in deep.",
+  "src": "R95 p. 4.6",
+  "conflict": "Guide says counterflashing goes at least 1 in into a mortar joint; the SMACNA p. 4.6 note gives 1 in only as clearance above the cant.",
+  "item": "Counterflashing above cant",
+  "mm": {
+   "item": "Counterflashing lower edge above cant",
+   "min": "1 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-09-022",
+  "ch": 11,
+  "section": "Counterflashing and reglets",
+  "fact": "SMACNA Fig. 4-7C (base and counterflashing): use 4 in laps at joints in all the figures.",
+  "src": "R95 p. 4.12",
+  "conflict": "",
+  "item": "Fig. 4-7C joint laps",
+  "mm": {
+   "item": "Base/counterflashing joint lap (Fig. 4-7C)",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-09-023",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "R160 Fig. 3-15 shows a wood cricket on the upslope side of a chimney; Fig. 3-16 shows metal cricket flashing for a masonry chimney.",
+  "src": "R160 p. 112",
+  "conflict": "",
+  "item": "Cricket figures"
+ },
+ {
+  "id": "r3-miner-09-024",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "R160 Fig. 3-13 metal thickness guide covers apron, headwall, backer, cricket, sidewall and pipe penetration flashings by steep-slope covering.",
+  "src": "R160 p. 111",
+  "conflict": "",
+  "item": "Fig. 3-13 flashing types"
+ },
+ {
+  "id": "r3-miner-09-025",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "SMACNA Fig. 1-5C: two gutter outlets at one anchor point meet the 50 ft maximum gutter per downspout rule; no expansion joint there (Fig. 1-5H).",
+  "src": "R95 p. 1.20",
+  "conflict": "",
+  "item": "Two outlets at anchor point",
+  "mm": {
+   "item": "Gutter length per downspout",
+   "min": "",
+   "max": "50 ft"
+  }
+ },
+ {
+  "id": "r3-miner-09-026",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "SMACNA Appendix A pp. A.1 to A.5: weight and thickness tables for metals; Table A-8 expansion p. A.6; Table A-9 metric conversion p. A.7.",
+  "src": "R95 pp. A.1 to A.7",
+  "conflict": "",
+  "item": "SMACNA App. A tables"
+ },
+ {
+  "id": "r3-miner-09-027",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "SMACNA Appendix B pp. B.1 to B.10: metal application and specification references; B.7 covers terne-coated stainless.",
+  "src": "R95 pp. B.1 to B.10",
+  "conflict": "",
+  "item": "SMACNA App. B"
+ },
+ {
+  "id": "r3-miner-09-028",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "R158 snap-lock seam example is Figure 4-4; snap-on and hooked seams are described on the same page.",
+  "src": "R158 p. 110",
+  "conflict": "",
+  "item": "Snap-lock seam figure"
+ }
+]

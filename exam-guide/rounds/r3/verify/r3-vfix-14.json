@@ -1,0 +1,313 @@
+[
+ {
+  "ref": "r3-r3-taker-25-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "NEC not a book; FBC 1512-1525 grep",
+  "note": "NEC Art. 690/705 is NFPA 70, not a Florida roofing book."
+ },
+ {
+  "ref": "r3-taker-26-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926/1910.1200 cache; no IH program text",
+  "note": "Opinion item from IH quiz; no 1926 or book text answers it."
+ },
+ {
+  "ref": "r3-r3-taker-03-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95.md, smacna-USE-THIS.txt: no dovetail",
+  "note": "HVAC duct joint; not in SMACNA Architectural notes."
+ },
+ {
+  "ref": "r3-r3-taker-19-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all: no Xactimate codes",
+  "note": "Xactimate selector code, not in any of the 11 books."
+ },
+ {
+  "ref": "r3-taker-30-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source list; Georgia law not a book",
+  "note": "Georgia licensing agency; out of scope for Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-38-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "osha/fbc cache: no slip-critical text",
+  "note": "RCSC bolting definition; not in roofing books, FBC text or 1926."
+ },
+ {
+  "ref": "r3-r3-taker-24-03",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch2.txt Sec 202 Laminated Veneer Lumber",
+  "note": "Code says veneers 0.25 in or less; does not say glued.",
+  "corrected_fact": "LVL is a composite of wood veneer sheets 0.25 in thick or less, fibers mainly along the member length (FBC 202)."
+ },
+ {
+  "ref": "r3-taker-30-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Allowed sources: FL Statutes 713 excluded",
+  "note": "Ch. 713 lien law is Florida Statutes, not a listed book."
+ },
+ {
+  "ref": "r3-r3-taker-38-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache: no mortar admixture",
+  "note": "Masonry mortar admixture; not in roofing books or cached FBC."
+ },
+ {
+  "ref": "r3-r3-taker-13-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Plumbing excluded per common rules",
+  "note": "Plumbing fitting table, FBC Plumbing is not a source."
+ },
+ {
+  "ref": "r3-r3-taker-25-11",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch23.txt FBC 2304.10.5, 2304.10.5.1",
+  "note": "A153 coating weight is in 2304.10.5; staples must be stainless.",
+  "corrected_fact": "Fasteners touching preservative-treated wood: hot-dipped zinc-coated galvanized steel, stainless, silicon bronze or copper; zinc coating per ASTM A153 (FBC 2304.10.5, .5.1)."
+ },
+ {
+  "ref": "r3-taker-30-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source list; Georgia law not a book",
+  "note": "Georgia license tier limits; out of scope."
+ },
+ {
+  "ref": "r3-r3-taker-36-60",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no aircraft rivet text",
+  "note": "Aircraft rivet heat treat; FAA content only."
+ },
+ {
+  "ref": "r3-taker-12-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Plumbing excluded per common rules",
+  "note": "Drain cleanout spacing is FBC Plumbing, not a source."
+ },
+ {
+  "ref": "r3-taker-26-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "osha_book_cfr.txt: no Focus Four",
+  "note": "Focus Four is OSHA outreach, not 1926 text."
+ },
+ {
+  "ref": "r3-r3-taker-03-20",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "task key; fbc15 1507.7.6; R159/R116 notes",
+  "note": "Key states copper slating nails; no book text contradicts."
+ },
+ {
+  "ref": "r3-r3-taker-36-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no composite tap test",
+  "note": "Aircraft composite inspection; FAA content only."
+ },
+ {
+  "ref": "r3-taker-30-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source list; Arkansas law not a book",
+  "note": "Arkansas license threshold; out of scope."
+ },
+ {
+  "ref": "r3-r3-taker-36-56",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no rivet head marks",
+  "note": "Aircraft rivet head markings; FAA content only."
+ },
+ {
+  "ref": "r3-r3-taker-35-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no toughness definition",
+  "note": "Aircraft metal property definition; not in the books."
+ },
+ {
+  "ref": "r3-taker-39-06",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "explained_study_guide.txt: round up",
+  "note": "12.3 squares cannot round up to 12; order 13 squares."
+ },
+ {
+  "ref": "r3-r3-taker-36-65",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no rivet spacing",
+  "note": "Aircraft rivet spacing; FAA content only."
+ },
+ {
+  "ref": "r3-r3-taker-05-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "steep-slope notes: no wind forensics",
+  "note": "Haag forensics; no book covers wind vs defect diagnosis."
+ },
+ {
+  "ref": "r3-r3-taker-31-11",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "fbc_ch23.txt; practice4/src: no decay %",
+  "note": "FBC 19% defines dry lumber, not decay threshold; nothing contradicts 20%."
+ },
+ {
+  "ref": "r3-r3-taker-32-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "IRC R702 not a source; FBC Ch25 not cached",
+  "note": "IRC gypsum item; question cites IRC, not FBC Building."
+ },
+ {
+  "ref": "r3-taker-39-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38/R116 notes: no Spearin doctrine",
+  "note": "Contract law doctrine; not in Walker's or RC&E notes."
+ },
+ {
+  "ref": "r3-r3-taker-40-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Plumbing excluded per common rules",
+  "note": "Plumbing drainage design; not a book source."
+ },
+ {
+  "ref": "r3-r3-taker-33-23",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1809.5 Frost protection (up.codes)",
+  "note": "FBC Building 1809.5 requires footings below frost line; answerable from FBC."
+ },
+ {
+  "ref": "r3-r3-taker-19-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all: no Xactimate codes",
+  "note": "Xactimate selector code, not in any of the 11 books."
+ },
+ {
+  "ref": "r3-r3-taker-19-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all: no Xactimate codes",
+  "note": "Xactimate selector code, not in any of the 11 books."
+ },
+ {
+  "ref": "r3-r3-taker-33-34",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "fbc_ch12.txt FBC 1208.3 Room Area",
+  "note": "FBC Building 1208.3 also sets 70 sq ft for other habitable rooms."
+ },
+ {
+  "ref": "r3-r3-taker-24-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source list; Virginia DPOR not a book",
+  "note": "Virginia agency; out of scope for Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-35-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no 2000 series alloy",
+  "note": "Aluminum alloy series chemistry; FAA content only."
+ },
+ {
+  "ref": "r3-r3-taker-38-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache: no C270 psi",
+  "note": "Mortar type strengths from ASTM C270; not in cached books."
+ },
+ {
+  "ref": "r3-taker-30-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source list; Minnesota law not a book",
+  "note": "Minnesota statute; out of scope."
+ },
+ {
+  "ref": "r3-r3-taker-41-20",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha_book_cfr.txt 1926.500(b), 1926.502(d)",
+  "note": "Anchorage, connectors, body harness required; body belts barred since 1998.",
+  "corrected_fact": "A personal fall arrest system consists of an anchorage, connectors and a body harness; body belts not allowed for fall arrest (1926.500(b), 502(d))."
+ },
+ {
+  "ref": "r3-r3-taker-07-03",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "explained_study_guide Mensuration p.853-871",
+  "note": "Walker's mensuration: cubic feet divided by 27; inches to feet divide by 12."
+ },
+ {
+  "ref": "r3-r3-taker-27-09",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "osha_book_cfr.txt 1926.1053(b)(15)",
+  "note": "Text matches exactly."
+ },
+ {
+  "ref": "r3-r3-taker-36-54",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no DD rivet text",
+  "note": "Aircraft rivet heat treat; FAA content only."
+ },
+ {
+  "ref": "r3-r3-taker-38-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src: no masonry cement text",
+  "note": "Masonry cement makeup; not in roofing books or cached FBC."
+ },
+ {
+  "ref": "r3-r3-taker-09-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch12.txt 1208.2 says 7 ft 6 in",
+  "note": "Asks IRC R305.1; FBC 1208.2 differs (7 ft 6 in), so IRC-only."
+ },
+ {
+  "ref": "r3-taker-10-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source list; Virginia 18VAC50 not a book",
+  "note": "Virginia license scope rule; out of scope."
+ },
+ {
+  "ref": "r3-r3-taker-27-14",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "osha_book_cfr.txt 1926.451(b)(2)",
+  "note": "OSHA requires 18 in (46 cm) minimum; 600 mm is not the Florida rule."
+ },
+ {
+  "ref": "r3-r3-taker-21-59",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "osha_book_cfr.txt 1910.1200: no NFPA 704",
+  "note": "NFPA 704 diamond not in HazCom text; NFPA not a source."
+ }
+]

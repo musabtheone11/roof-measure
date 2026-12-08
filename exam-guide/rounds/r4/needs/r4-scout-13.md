@@ -1,0 +1,7 @@
+- blocked host: tradesecrets.alberta.ca
+- blocked host: red-seal.ca
+- blocked host: jobtestprep.com
+- blocked host: www.buildingenclosureonline.com
+- blocked host: continuingeducation.bnpmedia.com
+- blocked host: www.easy-quizzz.com
+- https://allrounder.ai/pavement-materials/joint-fillers-and-sealers-in-concrete-pavements/backer-rod-placement-1872-practice-688bc9: backer rod practice, needs login

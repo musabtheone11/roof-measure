@@ -1,0 +1,321 @@
+[
+ {
+  "ref": "r3-miner-03-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.553(a)(1)-(3)",
+  "note": "Matches; power-failure device applies to electric motor hoists.",
+  "corrected_fact": "Base-mounted drum hoists: guard hazardous moving parts, controls within the operator's easy reach; electric hoists cut all motors on power failure, no restart until controller is at off."
+ },
+ {
+  "ref": "r3-miner-09-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 p.112 arch-metal-flashing sheet",
+  "note": "Figure captions match the tabs sheet."
+ },
+ {
+  "ref": "r3-miner-04-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.451(d)(18),(19)",
+  "note": "Matches; window cleaners' anchors not for sway ties."
+ },
+ {
+  "ref": "r3-miner-12-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 119 s3.02, 3.03; RAS 120 s3.02, 3.03",
+  "note": "Gable treatment is RAS 119 only; RAS 120 3.03 is valleys.",
+  "corrected_fact": "RAS 119 and 120 drip edge: choose two-ply or single-ply underlayment method. RAS 119 gable treatment: underlayment-wrapped gable or metal finish."
+ },
+ {
+  "ref": "r3-miner-05-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 pp.32, 157 (RC&E tabs, R116.md)",
+  "note": "Fig. 2-13 p.32 and Fig. 6-10 p.157 match."
+ },
+ {
+  "ref": "r3-miner-11-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 pp.499-500 slope factor table",
+  "note": "5:12 factor 13/12 = 1.083; arithmetic correct."
+ },
+ {
+  "ref": "r3-miner-04-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.453(b)(1)",
+  "note": "Matches: cab-top lock and manual base device."
+ },
+ {
+  "ref": "r3-miner-05-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 p.584 steep-slope sheet",
+  "note": "Matches; sheet places it in roof replacement considerations."
+ },
+ {
+  "ref": "r3-miner-12-083",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1518.9.1",
+  "note": "Metal panels/shingles tested per Section 1523 and TAS 125."
+ },
+ {
+  "ref": "r3-miner-01-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1502.1 Aggregate",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r3-miner-11-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 p.359 Walker's tabs sheet",
+  "note": "Matches: A307 60,000 psi, secondary connections, about 15% less."
+ },
+ {
+  "ref": "r3-miner-04-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.451(g)(3)",
+  "note": "Matches; vertical lifeline ban is for single/two-point adjustable suspension."
+ },
+ {
+  "ref": "r3-miner-11-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 p.401 Walker's tabs sheet",
+  "note": "Table title matches."
+ },
+ {
+  "ref": "r3-miner-05-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.1.1.1 item 1",
+  "note": "Matches; method not permitted for wood shingles or shakes."
+ },
+ {
+  "ref": "r3-miner-01-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1502.1 Single-ply membrane",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r3-miner-04-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpt M App C I(d)(3)(ii),(d)(5)",
+  "note": "Matches; it is the test weight's free fall distance.",
+  "corrected_fact": "App. C force test, non-lanyard systems: test weight free falls the most the system allows in normal use, up to 6 ft; record max elongation and deceleration distance."
+ },
+ {
+  "ref": "r3-miner-08-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.11.1",
+  "note": "Matches: 1/4:12 (2 percent) for drainage."
+ },
+ {
+  "ref": "r3-miner-04-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.451(d)(12)(iii)-(v)",
+  "note": "Matches; applies to clips on suspension scaffolds."
+ },
+ {
+  "ref": "r3-miner-12-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1604.3.3, 1604.3.5, 1604.3.6",
+  "note": "Matches; steel list also has AISI S100, ASCE 8."
+ },
+ {
+  "ref": "r3-miner-10-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1519.3A footnote",
+  "note": "Matches: measured at point of application."
+ },
+ {
+  "ref": "r3-miner-03-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.760(c)(2)-(4)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-03-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.751 CDZ definition",
+  "note": "Matches; decking is given as an example."
+ },
+ {
+  "ref": "r3-miner-05-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 p.81 RC&E tabs sheet",
+  "note": "Matches: 4 in 2-3:12, 5 in hips, 6 in gables."
+ },
+ {
+  "ref": "r3-miner-12-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1518.2.2-1518.2.4",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-03-092",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.850(j)",
+  "note": "Matches; prep work like chute holes excepted."
+ },
+ {
+  "ref": "r3-miner-06-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2.10, .2.11",
+  "note": "Tile fastener test: 1000 hr salt spray; copper, monel, aluminum, stainless exempt.",
+  "corrected_fact": "HVHZ roofing nails, tin caps and tile fasteners: corrosion tested per TAS 114 App. E Sec. 2 (ASTM G85); tile fasteners 1000 hr, copper, monel, aluminum, stainless exempt."
+ },
+ {
+  "ref": "r3-miner-12-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 110.3.7",
+  "note": "Matches; also covers smoke barriers and smoke partitions."
+ },
+ {
+  "ref": "r3-miner-02-093",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) definitions",
+  "note": "Matches both definitions."
+ },
+ {
+  "ref": "r3-miner-04-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpt M App C II(h)(5)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-03-098",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.854(b)",
+  "note": "Matches; unless designed and safe to stand alone."
+ },
+ {
+  "ref": "r3-miner-02-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.150(c)(1)(iii)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-02-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1204(e)(2) eCFR",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-01-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Skylights and sloped glazing",
+  "note": "Matches: 15 degrees or more from vertical."
+ },
+ {
+  "ref": "r3-miner-12-101",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 128 s3.2 (R201 tabs sheet)",
+  "note": "Matches; Tables 1 (Exp C) and 2 (Exp D)."
+ },
+ {
+  "ref": "r3-miner-09-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 p.4.6 SMACNA sheet",
+  "note": "Matches: 1 in above cant, reglet 1 1/2 in deep."
+ },
+ {
+  "ref": "r3-miner-01-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1513.1 Roof covering",
+  "note": "Matches HVHZ definition."
+ },
+ {
+  "ref": "r3-miner-12-089",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 111 s5.2.2",
+  "note": "Matches; pieces max 12 ft long."
+ },
+ {
+  "ref": "r3-miner-11-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 p.372 Walker's tabs sheet",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-08-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p.220 NRCA membrane tabs",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-02-120",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.650(b) Sheeting, Uprights",
+  "note": "Matches both definitions."
+ },
+ {
+  "ref": "r3-miner-10-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 109 tabs sheet",
+  "note": "Sec. 6 is General Practices; job log at 6.1."
+ },
+ {
+  "ref": "r3-miner-03-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.754(e)(3)(i),(iv); 1926.751",
+  "note": "Matches; twice the imposed load."
+ },
+ {
+  "ref": "r3-miner-03-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.600(a)(6)(iv)",
+  "note": "Matches; context is power line clearance."
+ },
+ {
+  "ref": "r3-miner-05-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.8, 1507.8.7, 1507.8.8",
+  "note": "Reserved confirmed; 1507.8 sends to maker, CSSB manual or RAS 130."
+ },
+ {
+  "ref": "r3-miner-06-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1518.8.1",
+  "note": "Matches."
+ }
+]

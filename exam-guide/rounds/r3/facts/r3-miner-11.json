@@ -1,0 +1,591 @@
+[
+ {
+  "id": "r3-miner-11-001",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "NRCA divides waterproofing systems into two primary categories: positive (exterior) side and negative (interior) side.",
+  "src": "R161 p. 28",
+  "conflict": "",
+  "item": "Two waterproofing categories"
+ },
+ {
+  "id": "r3-miner-11-002",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "EPDM waterproofing membranes are factory-fabricated sheets of ethylene propylene diene terpolymer, also called vulcanized-rubber sheet membranes.",
+  "src": "R161 p. 49",
+  "conflict": "Guide calls it only vulcanized-rubber sheet; terpolymer not stated for waterproofing",
+  "item": "EPDM waterproofing makeup"
+ },
+ {
+  "id": "r3-miner-11-003",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "No ASTM material standard exists for self-adhering mod bit (p. 48), PVC sheet (p. 51), bentonite (p. 54) or crystalline (p. 55) waterproofing.",
+  "src": "R161 pp. 48, 51, 54, 55",
+  "conflict": "Guide states each one separately, some without a page",
+  "item": "No-ASTM waterproofing list"
+ },
+ {
+  "id": "r3-miner-11-004",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Fluid-applied elastomeric waterproofing must conform to one of three recognized standards listed on R161 p. 52.",
+  "src": "R161 p. 52",
+  "conflict": "Guide says 'one of 3 standards' with pages 51-52 only"
+ },
+ {
+  "id": "r3-miner-11-005",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Butyl rubber waterproofing: generally do not install when substrate surface temperature is below 40 F.",
+  "src": "R161 p. 49",
+  "conflict": "Guide MIN row cites [R161] with no page",
+  "item": "Butyl minimum temperature",
+  "mm": {
+   "item": "Butyl waterproofing substrate temperature",
+   "min": "40 F",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-11-006",
+  "ch": 13,
+  "section": "Systems",
+  "fact": "Crystalline waterproofing: generally do not install when substrate surface temperature is below 40 F.",
+  "src": "R161 p. 55",
+  "conflict": "Guide MIN row cites [R161] with no page",
+  "item": "Crystalline minimum temperature",
+  "mm": {
+   "item": "Crystalline waterproofing substrate temperature",
+   "min": "40 F",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-11-007",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "NRCA recommends membrane base flashing at least 4 in above the surface of the topping material (section 14.1).",
+  "src": "R161 p. 20",
+  "conflict": "Guide gives 4 in with no page",
+  "item": "Membrane base flashing height",
+  "mm": {
+   "item": "Waterproofing base flashing above topping",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-11-008",
+  "ch": 13,
+  "section": "Testing and job rules",
+  "fact": "Flood test and flowing-water test are the long-established membrane integrity tests (section 15, quality-assurance inspection).",
+  "src": "R161 p. 21",
+  "conflict": "Guide lists both tests with no page"
+ },
+ {
+  "id": "r3-miner-11-009",
+  "ch": 13,
+  "section": "Book and code facts",
+  "fact": "R161 tabs: General Project Considerations p. 9, Guidelines p. 25, Bitumen p. 47, EPDM p. 49, PVC and Elastomeric p. 51, Crystalline p. 55.",
+  "src": "R161 tab sheet",
+  "conflict": "",
+  "item": "R161 page locator"
+ },
+ {
+  "id": "r3-miner-11-010",
+  "ch": 13,
+  "section": "Book and code facts",
+  "fact": "R161 tabs: Waterstops p. 67, Dampproofing p. 69, List of Details p. 75, Glossary p. 141.",
+  "src": "R161 tab sheet",
+  "conflict": "",
+  "item": "R161 page locator 2"
+ },
+ {
+  "id": "r3-miner-11-011",
+  "ch": 13,
+  "section": "Book and code facts",
+  "fact": "Asphalt built-up waterproofing alternates asphalt with reinforcing ply sheets; Table 2 gives minimum recommended plies by hydrostatic head.",
+  "src": "R161 p. 43",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-012",
+  "ch": 13,
+  "section": "Book and code facts",
+  "fact": "Walker's tabs: Waterproofing p. 479; membrane felt or fabric quantity p. 484; applying membrane waterproofing p. 485.",
+  "src": "R38 pp. 479, 484, 485",
+  "conflict": "",
+  "item": "Walker's waterproofing pages"
+ },
+ {
+  "id": "r3-miner-11-013",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Walker's lists indirect project costs (escalation, finance, FUTA, state unemployment, workers' comp, liability insurance) separately from home office overhead (G&A).",
+  "src": "R38 pp. 30 to 33",
+  "conflict": "Guide says indirect costs are general business expenses such as office and insurance",
+  "item": "Indirect project costs"
+ },
+ {
+  "id": "r3-miner-11-014",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Retainage worked: $200,000 contract, 10% held, 90% complete: earned $180,000, held $18,000, paid $162,000, so $38,000 remains unpaid.",
+  "src": "R38 p. 3; arithmetic",
+  "conflict": "Key $38,000 marked unverified in r2; guide has no worked retainage example"
+ },
+ {
+  "id": "r3-miner-11-015",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Retainage at 10% cut 50% at 50% completion means 5% is held on later work; full release only at substantial completion.",
+  "src": "R38 p. 3; arithmetic",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-016",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Walker's p. 2 lists the requisites of a good estimator; p. 6 the main sources of money; p. 7 Selling the Lender.",
+  "src": "R38 pp. 2, 6, 7",
+  "conflict": "",
+  "item": "Walker's money pages"
+ },
+ {
+  "id": "r3-miner-11-017",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Bid security amounts are typical, not minimums: certified check usually 5% of bid, bid bond usually 10%.",
+  "src": "R38 p. 46",
+  "conflict": "Guide MIN/MAX row lists 5% and 10% as minimums",
+  "item": "Bid security"
+ },
+ {
+  "id": "r3-miner-11-018",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Construction Management: a general contractor or engineering company contracts with the owner before bidding, in a managerial and advisory role.",
+  "src": "R38 p. 43",
+  "conflict": "Guide says only 'CM is hired before bidding'",
+  "item": "CM definition"
+ },
+ {
+  "id": "r3-miner-11-019",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Under CM, bid packages are usually taken under the construction manager's supervision.",
+  "src": "R38 p. 43",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-020",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Walker's pp. 44-45 list 11 AIA document titles; p. 47 covers supply and subcontractor bonds.",
+  "src": "R38 pp. 44 to 47",
+  "conflict": "",
+  "item": "AIA document list"
+ },
+ {
+  "id": "r3-miner-11-021",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Total float: time an activity can be delayed without delaying the project end date; LS minus ES (not EF minus ES).",
+  "src": "R38 p. 64",
+  "conflict": "Guide gives LS minus ES formula only, no definition",
+  "item": "Total float"
+ },
+ {
+  "id": "r3-miner-11-022",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Walker's general requirements: project staff and mobilization (p. 59); temporary utilities, buildings, demobilization, outside services (pp. 68 to 69).",
+  "src": "R38 pp. 59, 68, 69",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-023",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Architect's scale divides the inch into 1/4, 1/8, 1/16 and 1/32 and is the US standard for building construction.",
+  "src": "R38 p. 16",
+  "conflict": "Guide MIN row '1/8 in = 1 ft' for plans has no Walker's page found on the tab sheet",
+  "item": "Architect's scale"
+ },
+ {
+  "id": "r3-miner-11-024",
+  "ch": 16,
+  "section": "Scheduling and drawings",
+  "fact": "Scale worked: lot 15.0 x 22.5 in at 1 in = 12 ft is 180 x 270 ft = 48,600 sq ft.",
+  "src": "R38 p. 16; arithmetic",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-025",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Truss spacing: usually 2 ft o.c. when trusses carry sheathing directly; 4 ft to 4 ft 10 in is advantageous for light loads with no ceiling.",
+  "src": "R38 p. 412",
+  "conflict": "Guide MIN/MAX table says 'Truss spacing MAX 2 ft o.c.'",
+  "item": "Truss spacing"
+ },
+ {
+  "id": "r3-miner-11-026",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Truss bracing lumber at least 2 x 4 x 10 ft, with at least two 16d double-head nails at each connection.",
+  "src": "R38 p. 419",
+  "conflict": "Guide says two 16d nails, omits double-head",
+  "item": "Truss bracing nails",
+  "mm": {
+   "item": "Truss bracing lumber",
+   "min": "2 x 4 x 10 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-11-027",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Insulating roof decking: face nail to all framing members with galvanized common nails penetrating supports at least 1 1/2 in.",
+  "src": "R38 p. 440",
+  "conflict": "Guide omits galvanized common and face nailing",
+  "item": "Insulating decking nails",
+  "mm": {
+   "item": "Insulating decking nail penetration into supports",
+   "min": "1 1/2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-11-028",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Bolt unit = bolt, washers and nut. A307 carbon steel bolts: 60,000 psi tensile, for secondary connections, about 15% cheaper per unit.",
+  "src": "R38 p. 359",
+  "conflict": "Guide omits bolt unit and A307 tensile strength",
+  "item": "Bolt unit"
+ },
+ {
+  "id": "r3-miner-11-029",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Walker's lists more truss types on p. 414: modified queen post, three-hinged arch, inverted, vaulted ceiling, mono-pitch and dual-pitch.",
+  "src": "R38 p. 414",
+  "conflict": "",
+  "item": "Other truss types"
+ },
+ {
+  "id": "r3-miner-11-030",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Walker's p. 412 lists the conditions that govern wood truss prices; bowstring bolted roof truss is on the same page.",
+  "src": "R38 p. 412",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-031",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Truss labor: erection tables by machine and by hand p. 419; labor framing wood roof trusses p. 446; placing insulating roof decking p. 441.",
+  "src": "R38 pp. 419, 441, 446",
+  "conflict": "",
+  "item": "Truss labor pages"
+ },
+ {
+  "id": "r3-miner-11-032",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Truss openings: center duct depth and opening table is on p. 416 with truss installation.",
+  "src": "R38 pp. 415 to 416",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-033",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Rafters: gable and hip framing p. 426; roof saddles on flat roofs and wood sheathing on flat roofs p. 427; pitch-roof sheathing p. 439.",
+  "src": "R38 pp. 426, 427, 439",
+  "conflict": "",
+  "item": "Walker's rafter pages"
+ },
+ {
+  "id": "r3-miner-11-034",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Studs: take each partition length, total all partitions, then convert lineal feet to board feet.",
+  "src": "R38 p. 400",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-035",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Stud partition table p. 401: feet of lumber per sq ft for 2 x 4 studs at 16 in o.c. with single top and bottom plate.",
+  "src": "R38 p. 401",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-036",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Metal joists p. 373, metal decking p. 375, light gage framing p. 377; rebar sizes and weights table p. 146.",
+  "src": "R38 pp. 146, 373, 375, 377",
+  "conflict": "",
+  "item": "Walker's steel pages"
+ },
+ {
+  "id": "r3-miner-11-037",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Structural steel: p. 356 lists items to include in a structural steel estimate; p. 357 basis for estimating all classes.",
+  "src": "R38 pp. 356, 357",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-038",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Junior beams: when much cutting, punching or coping is needed, refer plans to a local fabricator or warehouse for a sub bid.",
+  "src": "R38 p. 372",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-039",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Nail tables: common nails p. 388, roofing nails pp. 390 to 392, masonry nails p. 392, pole barn nails p. 394.",
+  "src": "R38 pp. 388 to 394",
+  "conflict": "",
+  "item": "Walker's nail tables"
+ },
+ {
+  "id": "r3-miner-11-040",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Metal roof nails come with rubber washers or silicone washers (p. 393).",
+  "src": "R38 p. 393",
+  "conflict": "",
+  "item": "Metal roof nail washers"
+ },
+ {
+  "id": "r3-miner-11-041",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Walker's roofing nail table heading: hand-driven nails for asphalt and fiberglass shingles.",
+  "src": "R38 p. 389",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-042",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Joist tables: wood floor joists for any spacing and board feet per 100 sq ft for studs, joists, rafters, furring (pp. 398 to 399).",
+  "src": "R38 pp. 398 to 399",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-043",
+  "ch": 16,
+  "section": "Book and code facts",
+  "fact": "Walker's insulation pages: R-value table p. 488, board insulation p. 489, roof and deck insulation and weather barriers p. 495.",
+  "src": "R38 pp. 488, 489, 495",
+  "conflict": "",
+  "item": "Walker's insulation pages"
+ },
+ {
+  "id": "r3-miner-11-044",
+  "ch": 16,
+  "section": "Book and code facts",
+  "fact": "Walker's tabs: Estimating p. 1, Drawings p. 11, Symbols p. 19, Definitions p. 49, General Requirements p. 55, Critical Path Scheduling p. 63.",
+  "src": "R38 tab sheet",
+  "conflict": "",
+  "item": "Walker's tab locator 1"
+ },
+ {
+  "id": "r3-miner-11-045",
+  "ch": 16,
+  "section": "Book and code facts",
+  "fact": "Walker's tabs: Concrete p. 81, Lightweight Roof Fill p. 191, Structural Metal p. 355, Wood p. 385, Nails p. 387, Board Feet p. 399.",
+  "src": "R38 tab sheet",
+  "conflict": "",
+  "item": "Walker's tab locator 2"
+ },
+ {
+  "id": "r3-miner-11-046",
+  "ch": 16,
+  "section": "Book and code facts",
+  "fact": "Walker's tabs: Gable End p. 405, Wood Roof Trusses p. 413, Insulating Roof Decking p. 441, Thermal Insulation p. 487.",
+  "src": "R38 tab sheet",
+  "conflict": "",
+  "item": "Walker's tab locator 3"
+ },
+ {
+  "id": "r3-miner-11-047",
+  "ch": 16,
+  "section": "Book and code facts",
+  "fact": "Finishing lightweight concrete floor and roof fill p. 190; cast decks and underlayment p. 223.",
+  "src": "R38 pp. 190, 223",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-048",
+  "ch": 16,
+  "section": "Book and code facts",
+  "fact": "Exterior finish carpentry (corner boards, fascia boards, cornices, verge boards) is on p. 447.",
+  "src": "R38 p. 447",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-049",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Walker's short method: entire flat (horizontal) roof area times the slope factor gives roof area.",
+  "src": "R38 pp. 499 to 500",
+  "conflict": "",
+  "item": "Short method"
+ },
+ {
+  "id": "r3-miner-11-050",
+  "ch": 1,
+  "section": "Quick worked ones",
+  "fact": "100 x 100 ft building, 12 in overhang, 1/4 pitch: 102 x 102 = 10,404 x 1.118 = 11,632 sq ft.",
+  "src": "R38 pp. 499 to 500; arithmetic",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-051",
+  "ch": 1,
+  "section": "Quick worked ones",
+  "fact": "40 x 60 ft hip roof at 5:12: 2,400 x 1.083 = 2,599, about 2,600 sq ft.",
+  "src": "R38 pp. 499 to 500; arithmetic",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-052",
+  "ch": 1,
+  "section": "Quick worked ones",
+  "fact": "Walker's hip example: ridge 10 ft, eaves 30 ft; each side trapezoid = (10 + 30) / 2 x slant height.",
+  "src": "R38 p. 498",
+  "conflict": "",
+  "item": "Walker's hip example"
+ },
+ {
+  "id": "r3-miner-11-053",
+  "ch": 1,
+  "section": "Quick worked ones",
+  "fact": "Lumber price: 2 x 6 x 8 = 8 bd ft; at $0.25 per bd ft each costs $2, so $100 buys 50 pieces.",
+  "src": "R38 p. 397; arithmetic",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-054",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Painting flat or nearly flat roofs: measure the actual area with no add-on.",
+  "src": "R38 p. 651",
+  "conflict": "Guide gives only the 25/33 1/3/50% pitched add-ons"
+ },
+ {
+  "id": "r3-miner-11-055",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Flat roof measuring rule (outside of walls, all 4 sides) applies to composition, tar and gravel, tin, metal or prepared roofing.",
+  "src": "R38 p. 521",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-056",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Porcelain enamel shingles have a self-cleaning fused finish that will not peel or blister.",
+  "src": "R38 p. 503",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-057",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "V-crimp table: quantity to cover 100 sq ft of roof with end laps from 1 in to 6 in.",
+  "src": "R38 p. 530",
+  "conflict": "",
+  "item": "V-crimp table"
+ },
+ {
+  "id": "r3-miner-11-058",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Skylight labor (8 to 10 hr) applies to single pitch, double pitch or hip skylights up to 8 x 12 ft.",
+  "src": "R38 p. 577",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-059",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "Skylight side sash cost varies with the number of sash and whether they are stationary or pivoted.",
+  "src": "R38 p. 578",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-060",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "Walker's slate: p. 504 lists items a complete slate estimate must include; p. 505 slate roofing table.",
+  "src": "R38 pp. 504, 505",
+  "conflict": "",
+  "item": "Slate estimate pages"
+ },
+ {
+  "id": "r3-miner-11-061",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "Walker's roofing tabs: Roof Area p. 499, Asphalt Shingles p. 503, Wood Shingles p. 509, Clay Tile p. 511, Built-Up p. 521.",
+  "src": "R38 tab sheet",
+  "conflict": "",
+  "item": "Walker's roofing tabs 1"
+ },
+ {
+  "id": "r3-miner-11-062",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "Walker's roofing tabs: EPDM p. 525, Roll and Sheet Metal Roofing p. 527, Painting Roofs p. 651; roll roofing p. 526.",
+  "src": "R38 tab sheet",
+  "conflict": "",
+  "item": "Walker's roofing tabs 2"
+ },
+ {
+  "id": "r3-miner-11-063",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "Walker's figures: Fig. 1 gable and Fig. 2 conical building p. 497; Figs. 3 and 4 hip roofs p. 498.",
+  "src": "R38 pp. 497, 498",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-064",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "Walker's flat roof figures: Fig. 1 flat roof with parapet walls p. 520; Fig. 2 flat roof overhanging walls p. 521.",
+  "src": "R38 pp. 520, 521",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-065",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "Walker's wood shingle table p. 508 gives number of shingles and quantity of nails required.",
+  "src": "R38 p. 508",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-11-066",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "Walker's p. 500 factor table converts flat areas into areas for various slopes.",
+  "src": "R38 p. 500",
+  "conflict": ""
+ }
+]

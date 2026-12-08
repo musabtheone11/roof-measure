@@ -1,0 +1,247 @@
+{
+ "1": {
+  "answer": "36 ft",
+  "basis": "reasoned",
+  "loc": "ch1 plan scale rule x4 for 1/4; 1/8 doubles to x8"
+ },
+ "2": {
+  "answer": "03",
+  "basis": "guess",
+  "loc": ""
+ },
+ "3": {
+  "answer": "132",
+  "basis": "guess",
+  "loc": ""
+ },
+ "5": {
+  "answer": "360",
+  "basis": "guess",
+  "loc": ""
+ },
+ "6": {
+  "answer": "183",
+  "basis": "guess",
+  "loc": ""
+ },
+ "7": {
+  "answer": "40",
+  "basis": "guess",
+  "loc": ""
+ },
+ "8": {
+  "answer": "Wall section",
+  "basis": "guess",
+  "loc": ""
+ },
+ "10": {
+  "answer": "64",
+  "basis": "guess",
+  "loc": ""
+ },
+ "11": {
+  "answer": "60 ft",
+  "basis": "guess",
+  "loc": ""
+ },
+ "12": {
+  "answer": "24",
+  "basis": "sheet",
+  "loc": "ch1 Step by step: square = 100 sq ft"
+ },
+ "14": {
+  "answer": "13 ft 5 in",
+  "basis": "sheet",
+  "loc": "ch1 Step by step: rafter = run x slope factor 1.118"
+ },
+ "15": {
+  "answer": "96",
+  "basis": "guess",
+  "loc": ""
+ },
+ "17": {
+  "answer": "128 sf",
+  "basis": "sheet",
+  "loc": "ch1 Formulas: triangle = base x height / 2"
+ },
+ "19": {
+  "answer": "459",
+  "basis": "reasoned",
+  "loc": "ch1 rectangle area, wall perimeter x height minus door"
+ },
+ "20": {
+  "answer": "68.1",
+  "basis": "guess",
+  "loc": ""
+ },
+ "22": {
+  "answer": "14",
+  "basis": "sheet",
+  "loc": "ch1 Step by step: area x 1.118, waste 10% gable"
+ },
+ "23": {
+  "answer": "8 ft",
+  "basis": "reasoned",
+  "loc": "ch1 Formulas: rise = run x slope / 12"
+ },
+ "24": {
+  "answer": "1,980",
+  "basis": "reasoned",
+  "loc": "ch1 waste added as percent"
+ },
+ "25": {
+  "answer": "31",
+  "basis": "guess",
+  "loc": ""
+ },
+ "26": {
+  "answer": "$2,918",
+  "basis": "reasoned",
+  "loc": "ch16 Numbers: qty x price plus lump sum"
+ },
+ "27": {
+  "answer": "2,503",
+  "basis": "reasoned",
+  "loc": "ch16 Numbers: qty x unit weight"
+ },
+ "28": {
+  "answer": "13.3",
+  "basis": "guess",
+  "loc": ""
+ },
+ "29": {
+  "answer": "240",
+  "basis": "reasoned",
+  "loc": "ch1 rectangle area: 2 sides x 120 ft x 1 ft"
+ },
+ "30": {
+  "answer": "Registered design professional",
+  "basis": "guess",
+  "loc": ""
+ },
+ "32": {
+  "answer": "Safety monitor alone",
+  "basis": "sheet",
+  "loc": "ch14 Fall protection: monitor alone only 50 ft wide or less"
+ },
+ "35": {
+  "answer": "5,000",
+  "basis": "sheet",
+  "loc": "ch2 OSHA shingle: anchor 5,000 lb; ch14 lanyard 5,000 lb"
+ },
+ "37": {
+  "answer": "3 ft",
+  "basis": "sheet",
+  "loc": "ch14 Ladders: 3 ft above landing"
+ },
+ "38": {
+  "answer": "4:1",
+  "basis": "sheet",
+  "loc": "ch14 Ladders: base out 1/4 of working length (4:1)"
+ },
+ "39": {
+  "answer": "50 ft",
+  "basis": "sheet",
+  "loc": "ch14 Fall protection: monitor alone max 50 ft wide"
+ },
+ "40": {
+  "answer": "Same surface, visual contact",
+  "basis": "sheet",
+  "loc": "ch14 Fall protection: monitor same surface, within sight and voice"
+ },
+ "41": {
+  "answer": "1,008",
+  "basis": "guess",
+  "loc": ""
+ },
+ "43": {
+  "answer": "111",
+  "basis": "guess",
+  "loc": ""
+ },
+ "44": {
+  "answer": "119",
+  "basis": "guess",
+  "loc": ""
+ },
+ "45": {
+  "answer": "5.5",
+  "basis": "guess",
+  "loc": ""
+ },
+ "46": {
+  "answer": "32",
+  "basis": "guess",
+  "loc": ""
+ },
+ "47": {
+  "answer": "473",
+  "basis": "guess",
+  "loc": ""
+ },
+ "48": {
+  "answer": "14 ft",
+  "basis": "sheet",
+  "loc": "ch1 Plan scale 1/4 in = 1 ft: x4"
+ },
+ "49": {
+  "answer": "450",
+  "basis": "guess",
+  "loc": ""
+ },
+ "51": {
+  "answer": "1,138",
+  "basis": "guess",
+  "loc": ""
+ },
+ "52": {
+  "answer": "$16,680",
+  "basis": "reasoned",
+  "loc": "ch16 Numbers: qty x price plus lump sum"
+ },
+ "53": {
+  "answer": "1,304",
+  "basis": "guess",
+  "loc": ""
+ },
+ "54": {
+  "answer": "12,800",
+  "basis": "guess",
+  "loc": ""
+ },
+ "55": {
+  "answer": "128",
+  "basis": "guess",
+  "loc": ""
+ },
+ "56": {
+  "answer": "30 ft",
+  "basis": "reasoned",
+  "loc": "ch1 plan scale rule extended to 1/8 (x8)"
+ },
+ "57": {
+  "answer": "2,160",
+  "basis": "guess",
+  "loc": ""
+ },
+ "58": {
+  "answer": "Hidden or overhead work",
+  "basis": "guess",
+  "loc": ""
+ },
+ "59": {
+  "answer": "Floor plan",
+  "basis": "guess",
+  "loc": ""
+ },
+ "60": {
+  "answer": "10 ft",
+  "basis": "sheet",
+  "loc": "ch1 Plan scale 1/4 in = 1 ft: x4"
+ },
+ "61": {
+  "answer": "Vertical relationships at cut",
+  "basis": "guess",
+  "loc": ""
+ }
+}

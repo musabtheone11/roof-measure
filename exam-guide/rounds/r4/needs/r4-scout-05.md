@@ -1,0 +1,3 @@
+- blocked host: examzify-study-guides.s3.us-east-2.amazonaws.com (403 from proxy, Oregon CCB sample PDFs)
+- Utah S280 roofing: no trade exam found, no sample questions public
+- Oregon CCB, Washington L&I roofing, Mississippi, Alabama board: no official keyed samples found

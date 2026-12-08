@@ -1,0 +1,492 @@
+[
+ {
+  "n": 1,
+  "q": "Which act created OSHA to set and enforce workplace safety standards?",
+  "choices": [
+   "Worker's Safety Act of 1970",
+   "National Worker Protection Association",
+   "Industrial Health and Safety Administration",
+   "Occupational Safety and Health Act of 1970",
+   "NIOSH"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Which is NOT protected under whistleblower protection: complaint filed nine months after retaliation?",
+  "choices": [
+   "Filing an OSHA complaint",
+   "Reporting an injury",
+   "Seeking access to exposure and injury records",
+   "Complaint filed nine months after retaliation",
+   "Raising a safety complaint with employer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Which CFR part applies to construction?",
+  "choices": [
+   "CPUC Rule 21",
+   "CFR Part 825 Title 29",
+   "CEC Title 24",
+   "CFR Part 1926 Title 24",
+   "CFR Part 1926 Title 29"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Employers must train employees on recognizing unsafe conditions and what else?",
+  "choices": [
+   "Reporting unproductive workers",
+   "Working efficiently",
+   "Applicable regulations and methods to control or eliminate hazards",
+   "Marketing",
+   "Billing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Which term means a person assigned by the employer to perform a specific duty or be at a specific location?",
+  "choices": [
+   "Qualified",
+   "Authorized",
+   "Capable",
+   "Specified",
+   "Competent"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Which term means one with a degree, certificate or extensive training who has proven ability to solve problems on the subject?",
+  "choices": [
+   "Qualified",
+   "Authorized",
+   "Capable",
+   "Specified",
+   "Competent"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Which term means one who can identify hazards and has authority to take prompt corrective action?",
+  "choices": [
+   "Qualified",
+   "Authorized",
+   "Capable",
+   "Specified",
+   "Competent"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "True or false: general contractors may not exceed OSHA minimum requirements.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "How often should site safety meetings be held?",
+  "choices": [
+   "Monthly",
+   "Weekly or when conditions change",
+   "Daily or when conditions change",
+   "Hourly",
+   "Once"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Which item would NOT be found on a site safety plan?",
+  "choices": [
+   "Emergency action plan",
+   "Racking attachment details",
+   "Incident notification",
+   "Minimum PPE",
+   "Safety meeting details"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "What form is used to identify, eliminate and control hazards of a task?",
+  "choices": [
+   "Job hazard analysis form",
+   "Task control form",
+   "Worker safety identification form",
+   "Hazard control form",
+   "Hazard identification form"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "True or false: new workers entering a task zone must read and sign the job hazard analysis.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "In the hierarchy of controls, which hazard control is least effective?",
+  "choices": [
+   "Training and procedures",
+   "Elimination or substitution",
+   "Warnings",
+   "Personal protective equipment",
+   "Engineering controls"
+  ],
+  "seen_ratio": 0.651,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "In the hierarchy of controls, which hazard control is most effective?",
+  "choices": [
+   "PPE",
+   "Elimination or substitution",
+   "Engineering controls",
+   "Warnings",
+   "Training and procedures"
+  ],
+  "seen_ratio": 0.63,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Which idea is part of a culture of safety?",
+  "choices": [
+   "Work alone to save resources",
+   "Watch only your own task",
+   "Work as fast as possible",
+   "Never work alone",
+   "Put many people on one task"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Which is NOT a Focus Four hazard?",
+  "choices": [
+   "Falls",
+   "Struck-by",
+   "Caught-in/between",
+   "Blindsided",
+   "Electrocution"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "On a large construction site, workers are commonly exposed to how many of the Focus Four hazards?",
+  "choices": [
+   "One",
+   "All",
+   "None",
+   "Two",
+   "Three"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "True or false: Industrial hygiene is the science of anticipating, recognizing, evaluating and controlling workplace conditions that cause injury or illness.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "True or false: an eyewash station is required when working with toxic or corrosive materials.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "True or false: the proper hierarchy of controls order is administrative, PPE, engineering.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "True or false: noise, silica dust, asbestos and heat stress are common construction health hazards.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "True or false: the four routes of entry are inhalation, injection, absorption and ingestion.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "True or false: HAZCOM requires a written program, training, SDS and container labels.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "True or false: exposure to substances in 1910.1000 Tables Z-1, Z-2, Z-3 cannot exceed the table limits.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "True or false: TLVs are legally required limits and PELs are recommendations.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "True or false: acute exposures occur over long periods of time.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "True or false: employee education and participation are the most effective ways to protect employees in an IH program.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Minimum cool drinking water an employer must provide per worker for heat illness prevention?",
+  "choices": [
+   "Five gallons per day",
+   "One cup per hour",
+   "One gallon per hour",
+   "One pint per hour",
+   "Unlimited"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Which equipment is below the OSHA noise limit and needs no hearing protection nearby?",
+  "choices": [
+   "Central inverter",
+   "Pile driver",
+   "Impact driver",
+   "Forklift",
+   "Bulldozer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "If thunder follows lightning in under how long, lightning is a threat?",
+  "choices": [
+   "30 minutes",
+   "10 seconds",
+   "30 seconds",
+   "1 minute",
+   "1 second"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "True or false: flammable chemicals may be found on a construction site.",
+  "choices": [],
+  "seen_ratio": 0.531,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "What percent of struck-by fatalities involve heavy equipment?",
+  "choices": [
+   "100%",
+   "50%",
+   "25%",
+   "95%",
+   "75%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Rank the controls from most to least effective: warnings, engineering, PPE, elimination, training.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "True or false: standard prescription eye glasses are acceptable as safety eye PPE.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Which hard hat class gives high-voltage shock and burn protection?",
+  "choices": [
+   "Class C",
+   "Class D",
+   "Class E",
+   "Class G",
+   "Class F"
+  ],
+  "seen_ratio": 0.885,
+  "seen": true
+ },
+ {
+  "n": 36,
+  "q": "Which sign is required for an immediate hazard threatening death or serious injury?",
+  "choices": [
+   "Danger",
+   "Caution",
+   "Beware",
+   "Warning",
+   "Stop"
+  ],
+  "seen_ratio": 0.755,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "How far from an excavation edge must materials and equipment be kept?",
+  "choices": [
+   "1 foot",
+   "2 feet",
+   "3 feet",
+   "6 inches",
+   "6 feet"
+  ],
+  "seen_ratio": 0.662,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "What must be done before any excavation work?",
+  "choices": [
+   "Choose stepladder",
+   "Erect shade",
+   "Locate staging areas",
+   "Locate underground utilities",
+   "Install fences"
+  ],
+  "seen_ratio": 0.889,
+  "seen": true
+ },
+ {
+  "n": 39,
+  "q": "Which utility marking color means gas, oil, steam or petroleum?",
+  "choices": [
+   "White",
+   "Pink",
+   "Red",
+   "Yellow",
+   "Orange"
+  ],
+  "seen_ratio": 0.831,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Trenches must be inspected every day by which kind of person?",
+  "choices": [
+   "Qualified",
+   "Authorized",
+   "Competent",
+   "Reasonable",
+   "Senior"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "True or false: anyone on a site may operate a forklift.",
+  "choices": [],
+  "seen_ratio": 0.9,
+  "seen": true
+ },
+ {
+  "n": 42,
+  "q": "Choosing a stepladder duty rating depends on worker weight and what else?",
+  "choices": [
+   "Racking components",
+   "Manufacturer",
+   "Ladder material",
+   "Weight of equipment carried",
+   "Color"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "True or false: an escorted unqualified worker in PPE may cross the restricted approach boundary.",
+  "choices": [],
+  "seen_ratio": 0.737,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "True or false: an escorted unqualified worker in PPE may cross the limited approach boundary.",
+  "choices": [],
+  "seen_ratio": 0.684,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "An arc flash boundary is where a worker could suffer at least which burns?",
+  "choices": [
+   "First degree",
+   "Shock",
+   "Third degree",
+   "Second degree",
+   "Fibrillation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "A worker touches a metal rack during a ground fault. What hazard is present?",
+  "choices": [
+   "Falling",
+   "Wires",
+   "Arc flash",
+   "Shock",
+   "Arc fault"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

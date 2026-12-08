@@ -1,0 +1,5 @@
+- blocked host: test-takers.psiexams.com (PSI bulletins 5617 AZ ROC, 270/291/297 NV contractors: official outlines and sample questions)
+- blocked host: www.nvcontractorsboard.com
+- blocked host: rocketcert.com
+- https://1examprep.com/products/arizona-cr-42-roofing-residential-commercial: paid CR-42 course, needs payment
+- https://1examprep.com/products/nevada-roofing-and-siding-contractor-c-15-exam-online-exam-prep: paid C-15 course, needs payment

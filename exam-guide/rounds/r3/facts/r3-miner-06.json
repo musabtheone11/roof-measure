@@ -1,0 +1,426 @@
+[
+ {
+  "id": "r3-miner-06-001",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "FBC 1507.3.2 (Deck Slope) states no slope number; clay and concrete tile follow the FRSA/TRI Florida High Wind manual, Seventh Edition.",
+  "src": "FBC 1507.3.2",
+  "conflict": "MINIMUMS lists 'Slope (code): MIN 2½:12 [FBC 1507.3.2]' and 'Double underlayment MIN 2½:12, MAX under 4:12 [FBC 1507.3.2]'; FBC 2023 text has no such numbers.",
+  "item": "Code tile slope"
+ },
+ {
+  "id": "r3-miner-06-002",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "FBC 1507.3.7: tile fastened per Section 1609 or the FRSA/TRI Florida High Wind tile manual, Seventh Edition (Vasd per 1609.3.1).",
+  "src": "FBC 1507.3.7",
+  "conflict": "Guide 'FRSA/TRI edition trap' says 1507.3.7 cites the Sixth Edition; FBC 2023 text cites the Seventh Edition, same as 1507.3.2, 1507.3.3, 1507.3.8, 1507.3.9.",
+  "item": "Tile attachment reference"
+ },
+ {
+  "id": "r3-miner-06-003",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "FBC 1507.3.9 covers only flashing and counterflashing where the roof meets vertical surfaces, per maker's instructions or FRSA/TRI 7th ed.; it gives no valley width.",
+  "src": "FBC 1507.3.9",
+  "conflict": "MINIMUMS lists 'Valley metal each side of center: MIN 11 in, with a 1 in rib [FBC 1507.3.9]'; the guide body itself says those are IBC numbers.",
+  "item": "Code tile flashing"
+ },
+ {
+  "id": "r3-miner-06-004",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "FBC 1507.3.6 names nails and wire only (11 ga, 5/16 in head, 0.083 in wire); it gives no tile screw size.",
+  "src": "FBC 1507.3.6",
+  "conflict": "Guide cites FBC 1507.3.6 for '#8 or #10 tile screw, 3/4 in into deck'; that size is only from an FL key, not the code text."
+ },
+ {
+  "id": "r3-miner-06-005",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile fasteners must penetrate the deck 3/4 in or go through the deck thickness, whichever is less.",
+  "src": "FBC 1507.3.6",
+  "conflict": "Guide says '3/4 in into the deck or through it' without 'whichever is less'.",
+  "item": "Tile nail penetration",
+  "mm": {
+   "item": "Tile nail deck penetration",
+   "min": "3/4 in or full deck thickness, whichever less",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-06-006",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "Statewide tile underlayment follows the underlayment maker's installation instructions or the FRSA/TRI manual, Seventh Edition, unless otherwise noted.",
+  "src": "FBC 1507.3.3",
+  "conflict": "Guide says 'follow the FRSA/TRI manual' only; the code also allows the underlayment manufacturer's instructions."
+ },
+ {
+  "id": "r3-miner-06-007",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "FBC 1507.3.3.2 High-Slope Roofs, 1507.3.3.3 High Wind Attachment and Table 1507.3.7 Tile Attachment are all Reserved in FBC 2023.",
+  "src": "FBC 1507.3.3.2, 1507.3.3.3, Table 1507.3.7",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-008",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Every FRSA/TRI reference in 1507.3 applies where the basic wind speed Vasd is determined per Section 1609.3.1.",
+  "src": "FBC 1507.3.2, 1507.3.7",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-009",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Wind tunnel test for tile is required when tiles do not meet the Chapter 16 rigid tile limits; use Chapter 15 and SSTD 11 or ASTM C1569.",
+  "src": "FBC 1504.2.1.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-010",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Rigid tile uplift: axis of rotation is the tile head for direct deck, the top edge of the batten for battened tile; side-nailed tile set by testing.",
+  "src": "FBC 1609.6.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-011",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Battened tile held only by a tail clip: moment arm taken about the batten top edge, allowing for straight or broken bond and tile profile.",
+  "src": "FBC 1609.6.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-012",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Ma in Equation 16-18 is the aerodynamic uplift moment, in ft-lb, acting to raise the tail of the tile.",
+  "src": "FBC 1609.6.3 (Eq. 16-18)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-013",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile uplift equation: roof pressure coefficients GCp come from ASCE 7 Chapter 30 and are not adjusted for internal pressure.",
+  "src": "FBC 1609.6.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-014",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Tiles designed by the 1609.6.3 moment method sit on solid sheathing designed as components and cladding, with underlayment per Chapter 15.",
+  "src": "FBC 1609.6.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-015",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Fire: clay or concrete tile and slate count as Class A without testing only when installed on noncombustible decks.",
+  "src": "FBC 1505.2 Exceptions",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-016",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "HVHZ: all tile installed per RAS 118, RAS 119 and RAS 120, as applicable, over solid sheathed decks.",
+  "src": "FBC 1518.8.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-017",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "HVHZ tile systems must be shingle lapped and interlocking, with head lap as the tile system product approval specifies.",
+  "src": "FBC 1518.8.11",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-018",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "HVHZ tile underlayment nails: 12 ga ring shank, 20 rings per inch, head at least 3/8 in diameter.",
+  "src": "FBC 1517.5.1; RAS 118, 119 sec. 2.01 B",
+  "conflict": "Guide tile notes give 12 ga and 20 rings but omit the 3/8 in head.",
+  "item": "Underlayment nail head",
+  "mm": {
+   "item": "HVHZ underlayment nail head",
+   "min": "3/8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-06-019",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "RAS 118 offers 4 underlayment choices (A to D); RAS 119 and RAS 120 offer 5 (A to E), adding self-adhered single ply.",
+  "src": "RAS 118, 119, 120 sec. 3.01",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-020",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "RAS 118, 119 and 120 underlayment options: hot mop 30/90, hot-applied approved, cold-applied approved, approved anchor/base sheet/self-adhered system; choose one.",
+  "src": "RAS 118, 119, 120 sec. 3.01",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-021",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "HVHZ tile valleys (RAS 118, 120): choose a two-ply system or a single-ply system; single-ply valley metal is stripped in (Drawing 4).",
+  "src": "RAS 118 sec. 3.03; RAS 120 sec. 3.03",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-022",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "RAS 119 and 120 drip edge: choose a two-ply underlayment detail or a single-ply underlayment detail.",
+  "src": "RAS 119, 120 sec. 3.02",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-023",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "HVHZ tile metal per RAS: 28 ga stainless and 0.024 in aluminum; FBC 1517.6 says 26 ga G-90 galvanized or stainless and 0.025 in aluminum.",
+  "src": "RAS 118, 119, 120 sec. 2.02.1; FBC 1517.6",
+  "conflict": "Guide HVHZ tile box gives the RAS list only; the FBC 1517.6 numbers differ.",
+  "item": "Tile flashing metal trap"
+ },
+ {
+  "id": "r3-miner-06-024",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Lead sheet of 2.5 psf minimum is listed as a tile metal accessory only in RAS 118, not RAS 119 or 120.",
+  "src": "RAS 118 sec. 2.02.1; RAS 119, 120 sec. 2.02.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-025",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "RAS 119 tile fasteners: 1/2 in through deck or batten, whichever is less; RAS 120 (mortar set): 1/2 in through deck or 1 in into lumber.",
+  "src": "RAS 119, 120 sec. 2.01 A.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-026",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "RAS 120 underlayment nails: minimum 12 gage.",
+  "src": "RAS 120 sec. 2.01 B",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-027",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "RAS 120 eave: mortar is placed to elevate the eave edge of the tile, with weep holes flush with the underlayment.",
+  "src": "RAS 120 sec. 3.07.5",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-028",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "All tile fastener penetrations are sealed with approved flashing cement in mortar or adhesive set tile, at every incline.",
+  "src": "FBC 1518.8.10; RAS 120 sec. 3.07 Note 11",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-029",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "HVHZ adhesive-set tile foam: dimensional stability, max +0.07% volume change at -40 F and +6.0% at 158 F, 100% RH, two weeks each.",
+  "src": "FBC 1523.6.5.2.17.4",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-030",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "Adhesive for adhesive-set tile systems: TAS 110 and TAS 123; adhesive for tile repair or supplemental attachment: TAS 110 and TAS 123(A).",
+  "src": "FBC 1523.6.5.2.16, 1523.6.5.2.17",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-031",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "Premixed bagged tile mortar: TAS 110 and TAS 123, plus a quality control program by an independent listing agency with unannounced visits.",
+  "src": "FBC 1523.6.5.2.15",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-032",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Mechanically attached tile systems: static uplift per TAS 102, or TAS 102(A) for clipped systems; results listed in the NOA.",
+  "src": "FBC 1523.6.5.2.3; TAS 102(A)-95 title",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-033",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "TAS 108 wind tunnel testing is optional, allowed only if TAS 116 shows the system air permeable and tiles meet TAS 108 size limits.",
+  "src": "FBC 1523.6.5.2.2.1, 1523.6.5.2.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-034",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "TAS 108-tested tile: TAS 101 or 102 results become attachment resistance moment Mf, used with multiplier and gravity moment Mg in RAS 127 (moment-based).",
+  "src": "FBC 1523.6.5.2.2.2, 1523.6.5.2.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-035",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile not TAS 108 tested: approval based on minimum characteristic resistance force F' from TAS 101 or 102; RAS 127 uplift-based calculation.",
+  "src": "FBC 1523.6.5.2.2.3, 1523.6.5.2.3.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-036",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "RAS 127 tile attachment calculations, moment-based or uplift-based, are submitted to the building official for review.",
+  "src": "FBC 1523.6.5.2.2.2, 1523.6.5.2.2.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-037",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "HVHZ: every roof tile must resist the minimum uplift set by Chapter 16 and RAS 127.",
+  "src": "FBC 1523.6.5.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-038",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "HVHZ tile physical properties: clay per ASTM C1167; concrete per TAS 112; makers file a quarterly TAS 112 Appendix A report.",
+  "src": "FBC 1523.6.5.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-039",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "HVHZ concrete and clay tile fasteners and tin caps: corrosion tested per TAS 114 Appendix E Section 2 (ASTM G85).",
+  "src": "FBC 1523.6.5.2.10, 1523.6.5.2.11",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-040",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 101: static uplift of mortar or adhesive set tile. TAS 102: mechanically attached rigid systems. TAS 102(A): clipped rigid systems.",
+  "src": "R201 TAS 101-95, 102-95, 102(A)-95 titles",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-041",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 103-20 tests self-adhered underlayment for tile; TAS 104-20 tests nail-on underlayment for tile.",
+  "src": "R201 TAS 103-20, 104-20 titles",
+  "conflict": "Guide says only 'tile underlayment tests' without which is self-adhered and which is nail-on."
+ },
+ {
+  "id": "r3-miner-06-042",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 106: field verification of bonding of mortar or adhesive set tile and mechanically attached rigid discontinuous systems.",
+  "src": "R201 TAS 106 title",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-043",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 112-95: standard requirements for concrete roof tiles; its Appendix A clarifies testing frequency and sampling method.",
+  "src": "R201 TAS 112-95 and App. A titles",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-044",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 123-95: mortar for mortar set tile systems; TAS 123 Appendix A: tile adhesive used to repair or supplement tile attachment.",
+  "src": "R201 TAS 123-95 and App. A titles",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-045",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 127-20: moment of resistance and minimum characteristic resistance load for tile at a given slope and height, ASD per ASCE 7.",
+  "src": "R201 RAS 127-20 title",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-046",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 119-20 covers mechanically fastened tile, direct deck and horizontal battens only, using preformed metals with edge returns.",
+  "src": "R201 RAS 119-20 title",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-047",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 107-20: wind resistance of non-rigid discontinuous roof assemblies, modified from ASTM D3161.",
+  "src": "R201 TAS 107-20 title",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-048",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 105-20: field withdrawal resistance testing of fasteners.",
+  "src": "R201 TAS 105-20 title",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-049",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Rigid metal shingle systems may be tested the same way as nail-on or batten tile systems.",
+  "src": "FBC 1523.6.5.2.4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-06-050",
+  "ch": 4,
+  "section": "Battens",
+  "fact": "NRCA: battens may be set with aligned or staggered joints, ends about 1/2 in apart so moisture can drain.",
+  "src": "R159 p. 196",
+  "conflict": "Guide gives the 1/2 in gap but not that joints may be aligned or staggered."
+ },
+ {
+  "id": "r3-miner-06-051",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "NRCA: asphalt-saturated and asphalt-impregnated felts have traditionally been the most commonly used steep-slope underlayments, including under tile.",
+  "src": "R159 p. 202",
+  "conflict": ""
+ }
+]

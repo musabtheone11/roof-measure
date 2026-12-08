@@ -1,0 +1,530 @@
+[
+ {
+  "n": 1,
+  "q": "Building drain, 40 DFU, 3 water closets, 1/4 in per ft: does a 3-inch drain work?",
+  "choices": [
+   "A 2-inch drain is adequate because each water closet flushes only 1...",
+   "A 3-inch drain is prohibited whenever a third water closet is added",
+   "A 3-inch drain satisfies these load and minimum-diameter checks",
+   "A 4-inch drain is required because 40 DFU exceeds the 3-inch horizo..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Plan shows sewer west, drainage arrow east. What correction is needed?",
+  "choices": [
+   "Reverse the north arrow while retaining the drainage arrow",
+   "Reverse the mislabeled east-pointing drainage arrow toward the west...",
+   "Retain the east-pointing arrow as the downstream viewing direction",
+   "Reverse the east/west labels while retaining the north arrow"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "48 ft of 3-inch drain with 5 in of fall: extra fall needed per table?",
+  "choices": [
+   "0 inches",
+   "1 inch",
+   "7 inches",
+   "19 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Table 709.1 DFU for a private 1.6-gpf tank water closet?",
+  "choices": [
+   "2 DFU",
+   "3 DFU",
+   "4 DFU",
+   "6 DFU"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Which credential gives statewide plumbing contracting authority in Florida?",
+  "choices": [
+   "A journeyman license issued by one Florida county",
+   "A DBPR certified plumbing contractor credential",
+   "A DBPR registered contractor credential for only one local jurisdic...",
+   "A local plumbing apprentice registration"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Before choosing books for a local journeyman test, what must be matched?",
+  "choices": [
+   "Use the contractor list whenever it contains a newer code edition",
+   "Use the edition on the newest practice-book cover regardless of tes...",
+   "Match the county authorization, provider test code and current appr...",
+   "Combine all editions because open-book tests accept any published code"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Backflow corrections for chemical process, private well cross-connection and AVB before valves?",
+  "choices": [
+   "A: double check; B: retain with RP; C: retain AVB and downstream va...",
+   "A: RP; B: retain with RP; C: correct the AVB/valve conflict",
+   "A: RP; B: remove cross-connection; C: retain AVB and downstream valves",
+   "A: RP; B: remove cross-connection; C: correct the AVB/valve conflict"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Minimum trap liquid seal depth for an ordinary fixture trap?",
+  "choices": [
+   "1 inch",
+   "2 inches",
+   "3 inches",
+   "4 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Supply at 94 psi static: maximum pressure after the regulator?",
+  "choices": [
+   "60 psi",
+   "80 psi",
+   "100 psi",
+   "125 psi"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "How to mark a solid drain line that also acts as a wet vent?",
+  "choices": [
+   "Change it to dashed line and delete its drainage load",
+   "Keep it solid and label its wet-vent function, size and connected f...",
+   "Show the segment as dashed dry vent but retain its connected draina...",
+   "Keep it solid but mark wet vent only on the upstream dry-vent riser"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Minimum diameter of an individual vent for a 3-inch drain, 30 ft long?",
+  "choices": [
+   "1-1/4 inches",
+   "1-1/2 inches",
+   "2 inches",
+   "3 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "What must a county do for a journeyman licensed by another Florida municipality?",
+  "choices": [
+   "The worker must first obtain a DBPR certified contractor license",
+   "The receiving county must recognize that person as a journeyman in ...",
+   "The existing license is recognized only within the issuing municipa...",
+   "The existing license automatically grants independent statewide con..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Straight drain with cleanouts at 0 and 190 ft: where to add one for 100 ft limit?",
+  "choices": [
+   "Station 75 feet",
+   "Station 85 feet",
+   "Station 95 feet",
+   "Station 105 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Underground potable service pipe needing 160 psi at 73.4 F: which submittal fits?",
+  "choices": [
+   "PVC DWV pipe listed only for nonpressure drainage",
+   "PVC potable-water pressure pipe rated 100 psi at 73.4°F",
+   "PVC ASTM D1785 potable-water service pipe rated 160 psi at 73.4°F",
+   "PVC pressure pipe rated 160 psi at 73.4°F but excluded from potable..."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Gas water heater in garage, not ignition resistant: minimum ignition source height?",
+  "choices": [
+   "At floor level",
+   "12 inches above the floor",
+   "18 inches above the floor",
+   "24 inches above the floor"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Isometric runs of 8 ft, 6 ft and a 4 ft riser: takeoff length?",
+  "choices": [
+   "10 feet, using the diagonal between the horizontal endpoints",
+   "18 feet, adding the three dimensioned pipe runs",
+   "14 feet, replacing the two horizontal runs with their diagonal",
+   "22 feet, counting the riser once on each horizontal axis"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Minimum clear distance in front of a water closet to wall or fixture?",
+  "choices": [
+   "15 inches",
+   "18 inches",
+   "21 inches",
+   "24 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Outlet with 3/4 in opening sits 1-1/4 in above rim: what air gap change?",
+  "choices": [
+   "Lower the outlet 1/4 inch",
+   "Raise the outlet at least 1/4 inch",
+   "Leave the outlet because the gap exceeds 1 inch",
+   "Measure the existing gap from the normal water surface instead"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Minimum individual vent diameter for a 3-inch drain with a 46 ft vent?",
+  "choices": [
+   "1-1/4 inches throughout",
+   "2 inches throughout",
+   "1-1/2 inches throughout",
+   "1-1/2 inches except for a 2-inch roof terminal"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Which cement standard applies to solvent-cemented ABS socket joints?",
+  "choices": [
+   "ASTM D2235, ABS solvent cement",
+   "ASTM D2564, PVC solvent cement only",
+   "ASTM F493, CPVC solvent cement only",
+   "ASTM F656, plastic-pipe primer only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Minimum drain pipe size for a water closet under IPC?",
+  "choices": [
+   "2 inches",
+   "3 inches",
+   "4 inches",
+   "1-1/2 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Minimum slope for a 4-inch horizontal drain pipe under IPC?",
+  "choices": [
+   "1/16 inch per foot",
+   "1/8 inch per foot",
+   "1/4 inch per foot",
+   "1/2 inch per foot"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "DFU value of a residential lavatory?",
+  "choices": [
+   "1 DFU",
+   "2 DFU",
+   "3 DFU",
+   "0.5 DFU"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Cleanout interval on horizontal drains 4 inches and smaller?",
+  "choices": [
+   "Every 50 feet",
+   "Every 75 feet",
+   "Every 100 feet",
+   "Every 150 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Maximum DFU on a 3-inch horizontal branch?",
+  "choices": [
+   "12 DFU",
+   "20 DFU",
+   "36 DFU",
+   "42 DFU"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Required slope for a 2-inch horizontal drain pipe?",
+  "choices": [
+   "1/16 inch per foot",
+   "1/8 inch per foot",
+   "1/4 inch per foot",
+   "1/2 inch per foot"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Minimum building sewer size serving more than one water closet?",
+  "choices": [
+   "3 inches",
+   "4 inches",
+   "6 inches",
+   "2 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "DFU value of a residential bathtub with shower?",
+  "choices": [
+   "1 DFU",
+   "2 DFU",
+   "3 DFU",
+   "4 DFU"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Maximum trap arm length for a 1-1/2-inch drain?",
+  "choices": [
+   "3 feet 6 inches",
+   "5 feet",
+   "6 feet",
+   "8 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Minimum cleanout size on a 4-inch drain?",
+  "choices": [
+   "2 inches",
+   "3 inches",
+   "4 inches — same size as the pipe",
+   "2-1/2 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Maximum DFU into a 2-inch horizontal branch?",
+  "choices": [
+   "3 DFU",
+   "6 DFU",
+   "8 DFU",
+   "12 DFU"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Minimum air gap for a commercial dishwasher indirect waste?",
+  "choices": [
+   "1 inch or one pipe diameter, whichever is greater",
+   "2 inches or two pipe diameters, whichever is greater",
+   "1 inch",
+   "The air gap must equal twice the effective opening of the drain"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Which joint type is prohibited on underground drainage piping?",
+  "choices": [
+   "Solvent cement joints on PVC",
+   "Compression joints on cast iron",
+   "Slip joints",
+   "Mechanical joints on cast iron"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Required cleanout intervals on horizontal drainage piping?",
+  "choices": [
+   "Every 50 feet",
+   "Every 75 feet",
+   "Every 100 feet",
+   "Every 150 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Minimum height a vent terminal extends above a roof?",
+  "choices": [
+   "3 inches",
+   "6 inches",
+   "12 inches",
+   "24 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Minimum building sewer pipe size?",
+  "choices": [
+   "3 inches",
+   "4 inches",
+   "6 inches",
+   "2 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "How is the minimum building sewer size determined under the UPC?",
+  "choices": [
+   "It is always 2 inches",
+   "It is always 3 inches",
+   "It is based on drainage load and cannot be smaller than the buildin...",
+   "It is always 6 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Slope rule for a 4-inch horizontal drain under the UPC?",
+  "choices": [
+   "1/16 inch per foot",
+   "1/8 inch per foot automatically",
+   "1/4 inch per foot, unless the AHJ approves 1/8 inch where 1/4 inch ...",
+   "No minimum slope"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "UPC DFU for a private 1.6-gpf water closet?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "6"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Maximum distance between cleanouts on a horizontal drain?",
+  "choices": [
+   "50 feet",
+   "75 feet",
+   "100 feet",
+   "150 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "General minimum vent size under the UPC?",
+  "choices": [
+   "1 inch",
+   "1-1/4 inches and at least half the drain diameter",
+   "1-1/2 inches in every case",
+   "2 inches in every case"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Minimum vent size for a water closet on a 3-inch drain?",
+  "choices": [
+   "1-1/4 inches",
+   "1-1/2 inches",
+   "2 inches",
+   "3 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Minimum height a vent pipe extends above the roof?",
+  "choices": [
+   "4 inches",
+   "6 inches",
+   "8 inches",
+   "12 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "How can an open vent terminal clear a window, door or air intake?",
+  "choices": [
+   "3 feet away only",
+   "6 feet away only",
+   "10 feet away horizontally or 3 feet above the opening",
+   "Anywhere above the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

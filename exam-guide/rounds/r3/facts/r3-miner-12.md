@@ -1,0 +1,7 @@
+# r3-miner-12 (code and HVHZ, third pass)
+
+- 109 facts, all chapter 15: permits and administration (Ch. 1) 30, definitions (FBC 202) 16, HVHZ code rules (1512 to 1523) 30, RAS and TAS 25, rooftop structures and loads (1604, 1607.15, 1616, 718) 8.
+- I compared every section number in the FBC 1501 to 1525 and chapter 1 cache files with guide.txt. The guide already cites almost all of 1501 to 1511 and covers nearly every RAS fact in R201.md. The facts here fill the remaining uncited sections.
+- Biggest gaps: chapter 1 rules on the 10 business days for revisions and the 20% per day fee cut (105.3.4.6 and .7), the permit notice text (105.3.3), engineer and contractor affidavits (107.6, 107.3.4.2) and threshold building shoring (110.7, 110.8.4). Definitions: susceptible bay, substantial damage and improvement (50%), MWFRS, single-ply and mod bit coverings, and boundary, edge and field nailing. HVHZ: the three discontinuous-roof inspections, the TAS 101/102/108 moment-based and uplift-based tile paths, ridge vent height limits, and the HVHZ deflection list (1616.3.1, metal panels L/180).
+- From misses_r2.md: book support found for the partition load of 5 psf (FBC 1607.15) and the 10 ft fireblocking interval (FBC 718.2.2). I found no book text in the cache for the IBC stair, guard, occupancy, weep screed or masonry weephole rows, so I left them out.
+- No guide errors found. One fact adds detail where the guide is incomplete: it gives only the 10% fee cut (105.3.4.5), and 105.3.4.7 adds a 20% per day cut for late decisions on revisions.

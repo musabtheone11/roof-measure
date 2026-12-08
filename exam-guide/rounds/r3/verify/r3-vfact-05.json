@@ -1,0 +1,320 @@
+[
+ {
+  "ref": "r3-miner-04-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M App. C II(m)",
+  "note": "Text matches: horizontal to jack-knifed position; avoid obstructions, minimize swinging."
+ },
+ {
+  "ref": "r3-miner-03-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.552(c)(8),(11),(13)",
+  "note": "(8) door contacts, (11) no IC direct drive, (13) Stop switch in car. Matches."
+ },
+ {
+  "ref": "r3-miner-08-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2.12; R201 TAS 121-95, 132-95 titles",
+  "note": "TAS 121 adhesives, mastics, coatings; TAS 132 sealants used in roofing."
+ },
+ {
+  "ref": "r3-miner-11-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet: tab 479; pp. 484, 485",
+  "note": "Waterproofing tab 479, felt quantity 484, applying membrane 485."
+ },
+ {
+  "ref": "r3-miner-02-079",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.500(b) Rope grab",
+  "note": "Definition matches, inertial and cam/level locking."
+ },
+ {
+  "ref": "r3-miner-02-077",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1202 Blanking or blinding",
+  "note": "Definition matches: solid plate, withstands max pressure, no leakage."
+ },
+ {
+  "ref": "r3-miner-10-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1519.3B (ASTM D450)",
+  "note": "Type I Coal Tar Pitch, Type II Coal Tar Bitumen, both 1/4 in/ft max."
+ },
+ {
+  "ref": "r3-miner-12-078",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2.2.2, 1523.6.5.2.3.2",
+  "note": "Mortar/adhesive uses multiplier lambda; mechanically fastened uses multiplier k, not lambda.",
+  "corrected_fact": "TAS 108 tested tile: TAS 101 or TAS 102 results become Mf and Mg, used with multiplier (lambda mortar/adhesive, k fastened) in RAS 127 moment calcs."
+ },
+ {
+  "ref": "r3-miner-09-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs sheet: tabs 205, 339; p. 211",
+  "note": "Construction Details 205, Penetrations 211, Appendixes 339."
+ },
+ {
+  "ref": "r3-miner-12-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Preservative-Treated Wood",
+  "note": "Code says reduced susceptibility to fungi, insects, marine borers; pressure process or other means.",
+  "corrected_fact": "Preservative-treated wood: conditioned with chemicals by pressure or other means, reducing damage by fungi, insects or marine borers."
+ },
+ {
+  "ref": "r3-miner-04-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1053(a)(24),(a)(26)",
+  "note": "Side rails extend 42 in; side-step rails and steps continuous in extension."
+ },
+ {
+  "ref": "r3-miner-12-085",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1519.7.1",
+  "note": "Existing steel deck under 22 gage: TAS 105 withdrawal test for Ch. 16 wind loads."
+ },
+ {
+  "ref": "r3-miner-04-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.452(b)(3)",
+  "note": "Straight runs: diagonal both directions, end post base to top, about 45 degrees."
+ },
+ {
+  "ref": "r3-miner-11-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet p. 46 Bid Bonds",
+  "note": "Certified check usually 5%, bid bond usually 10% of bid."
+ },
+ {
+  "ref": "r3-miner-09-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs sheet tab list",
+  "note": "Tabs 21, 43, 69, 103 match."
+ },
+ {
+  "ref": "r3-miner-02-112",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1050(b) Single-rail ladder",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r3-miner-02-125",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.650(b) Structural ramp",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r3-miner-01-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Structural Composite Lumber, LVL",
+  "note": "Veneer 0.25 in or less, fibers mainly along member length."
+ },
+ {
+  "ref": "r3-miner-04-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M App. C II(i)",
+  "note": "Matches; elevator shaft work allows two per lifeline."
+ },
+ {
+  "ref": "r3-miner-03-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.552(c)(15)",
+  "note": "Competent person test before service, after major alteration, 3-month max, certification record."
+ },
+ {
+  "ref": "r3-miner-02-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1202 Permit-required confined space",
+  "note": "Four characteristics match."
+ },
+ {
+  "ref": "r3-miner-02-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1202 Retrieval system",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r3-miner-02-073",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1203(f)",
+  "note": "Competent person reevaluates on use/configuration change; reclassify if necessary."
+ },
+ {
+  "ref": "r3-miner-03-106",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.859(c),(d),(f)",
+  "note": "Boom and loadline short; swivel connection; cornices removed before pulling walls."
+ },
+ {
+  "ref": "r3-miner-04-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M App. C I(e)(3)",
+  "note": "Matches: lock each of 1,000 times as in normal service."
+ },
+ {
+  "ref": "r3-miner-04-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.451(e)(9)(ii)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-07-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA p. 4.2",
+  "note": "Within 1/2 in of exterior face; wherever water may enter."
+ },
+ {
+  "ref": "r3-miner-02-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.32(l)",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r3-miner-12-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 105.3.4.4",
+  "note": "Matches; policy covers permits and development orders."
+ },
+ {
+  "ref": "r3-miner-11-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet pp. 30 to 33",
+  "note": "Indirect costs listed pp. 30-32; home office overhead (G&A) separate p. 32-33."
+ },
+ {
+  "ref": "r3-miner-07-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1514.4.2",
+  "note": "Inlet flow line 2 to 4 in above low point, excluding sumps."
+ },
+ {
+  "ref": "r3-miner-06-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1609.6.3 (La definition)",
+  "note": "Clip-only battened tile: moment arm about batten top edge, bond and profile."
+ },
+ {
+  "ref": "r3-miner-08-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.12.3; R157 tabs p. 256 (7.3)",
+  "note": "Code slope under 2:12, 1504.4, D448/D7655; NRCA 2:12 or less."
+ },
+ {
+  "ref": "r3-miner-02-108",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1050(b) Cleat, Single-cleat ladder",
+  "note": "Both definitions match."
+ },
+ {
+  "ref": "r3-miner-03-076",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.758(h)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-03-055",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.760(a)(1)",
+  "note": "More than 15 ft above lower level. Matches."
+ },
+ {
+  "ref": "r3-miner-03-129",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1153 Table 1 (iii)",
+  "note": "Outdoors only, dust collection, respirator: none."
+ },
+ {
+  "ref": "r3-miner-05-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.7.1 to 1507.7.6",
+  "note": "1507.7 has headlap table, two fasteners; no fastener length stated."
+ },
+ {
+  "ref": "r3-miner-12-103",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 718.2.2",
+  "note": "Vertically at ceiling and floor; horizontally 10 ft max."
+ },
+ {
+  "ref": "r3-miner-08-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p. 91",
+  "note": "Matches NRCA recommendation and reason."
+ },
+ {
+  "ref": "r3-miner-06-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2.15-.16; R201 TAS 123-95 titles",
+  "note": "TAS 123 mortar; App. A tile adhesive for repair/supplement (FBC calls it TAS 123(A))."
+ },
+ {
+  "ref": "r3-miner-12-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Substantial Improvement",
+  "note": "50% of market value before work; any repair after substantial damage."
+ },
+ {
+  "ref": "r3-miner-01-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1502.1; FBC 202 Rooftop Structure",
+  "note": "Ch. 2 says structure erected on top of roof deck or any part of building.",
+  "corrected_fact": "Rooftop structure: 1502.1 says an enclosed structure on or above the roof of any part of a building; Ch. 2 says any structure on the roof deck or building."
+ },
+ {
+  "ref": "r3-miner-12-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 107.7",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-03-081",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.753(c)(1),(2)",
+  "note": "Competent person visual crane inspection each shift; qualified rigger inspects rigging each shift."
+ }
+]

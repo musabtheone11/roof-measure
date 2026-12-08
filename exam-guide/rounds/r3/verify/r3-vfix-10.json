@@ -1,0 +1,310 @@
+[
+ {
+  "ref": "r3-r3-taker-19-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-40-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-19-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-36-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-taker-12-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg cache; practice4/src",
+  "note": "Plumbing clearance; not in FBC Building or the 11 books."
+ },
+ {
+  "ref": "r3-r3-taker-40-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-04-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg cache; practice4/src",
+  "note": "Stucco thickness from ASTM C926; not in roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-05-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-36-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-35-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-32-30",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "up.codes FBC Bldg 2023 1015.2",
+  "note": "FBC Building 1015.2: guards where drop exceeds 30 in. In scope."
+ },
+ {
+  "ref": "r3-r3-taker-33-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "fbc ch18 1807 text; NRCA waterproofing notes",
+  "note": "Backfill bracing wording is IRC R404; not in readable books."
+ },
+ {
+  "ref": "r3-r3-taker-41-11",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926.451(e)(5)(ii) osha_book_cfr.txt",
+  "note": "OSHA max ramp/walkway slope 1 in 3 (20 deg); 1:12 not in 1926."
+ },
+ {
+  "ref": "r3-r3-taker-35-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-taker-30-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-taker-12-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-36-57",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-13-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg cache; practice4/src",
+  "note": "Plumbing code cleanout clearance; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-32-29",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "up.codes FBC Bldg 2023 1015.3 Exc. 2",
+  "note": "FBC Building 1015.3 exception: R-3 stair guard 34 in. In scope."
+ },
+ {
+  "ref": "r3-r3-taker-38-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-13-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch2.txt; practice4/src",
+  "note": "Plumbing code definition distance; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-32-11",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "fbc_ch23.txt 2318.1.4.1 (HVHZ)",
+  "note": "FBC Building HVHZ: 1/2 in bolts embedded 7 in into concrete. Answerable."
+ },
+ {
+  "ref": "r3-r3-taker-05-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-11-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-28-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-taker-12-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-38-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep precedence/govern",
+  "note": "No book states spec vs drawing precedence for steel."
+ },
+ {
+  "ref": "r3-taker-12-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-03-52",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-35-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-11-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-taker-30-48",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-03-47",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-36-62",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-29-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart E; allowed 1910 list",
+  "note": "1910.132 not an allowed book part; 1926.95 has no training clause."
+ },
+ {
+  "ref": "r3-r3-taker-27-48",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926.150(c)(1)(i) osha_book_cfr.txt",
+  "note": "2A per 3,000 sq ft confirmed; 10B is the flammable-liquid case only."
+ },
+ {
+  "ref": "r3-r3-taker-40-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-taker-26-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "osha_book_cfr.txt grep 'job hazard'",
+  "note": "JHA form not in 1926 or allowed 1910 text."
+ },
+ {
+  "ref": "r3-r3-taker-33-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch23.txt; no joist span table found",
+  "note": "IRC span table; no FBC Building table found in cache."
+ },
+ {
+  "ref": "r3-r3-taker-05-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-35-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-27-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-r3-taker-35-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ },
+ {
+  "ref": "r3-taker-12-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src and FBC cache grep",
+  "note": "Not found in the 11 books, FBC Building or OSHA 1926; off scope."
+ }
+]

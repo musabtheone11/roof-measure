@@ -1,0 +1,315 @@
+[
+ {
+  "ref": "r3-miner-08-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1504.3.1 (fbc15.txt)",
+  "note": "Text lists BUR, mod bit, adhered or fastened single-ply; FM 4474, UL 580, UL 1897."
+ },
+ {
+  "ref": "r3-miner-03-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.754(e)(1)(i),(ii)",
+  "note": "Rule is for metal decking bundles; loose dunnage or flashing on top secured.",
+  "corrected_fact": "Metal decking bundle packaging and strapping may not be used to hoist unless designed for it; loose items on bundles must be secured."
+ },
+ {
+  "ref": "r3-miner-10-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1507.10.2",
+  "note": "Table lists asphalt-saturated organic felt (perforated) as ASTM D226."
+ },
+ {
+  "ref": "r3-miner-09-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 p. 64 (arch-metal tabs sheet)",
+  "note": "Roof flange min 3 in, recessed min 1/2 in from back of wood nailer."
+ },
+ {
+  "ref": "r3-miner-02-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.150(c)(1)(ii)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r3-miner-12-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2.13, .13.1",
+  "note": "Matches; plastic vents also tested per Chapter 26."
+ },
+ {
+  "ref": "r3-miner-11-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 577 (Walker's tabs sheet)",
+  "note": "Average skylight up to 8x12 ft, about 100 sq ft, erected and glazed in 8 to 10 hr."
+ },
+ {
+  "ref": "r3-miner-02-100",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) Rated load",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r3-miner-03-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.552(a)(3)(ii),(iii)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r3-miner-09-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 pp. 272 to 285 (tabs sheet, index)",
+  "note": "Appendixes 1 to 3 at those pages."
+ },
+ {
+  "ref": "r3-miner-03-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.706(b)",
+  "note": "Applies to masonry walls over 8 ft; bracing stays until permanent supports in place."
+ },
+ {
+  "ref": "r3-miner-02-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.32(c)",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r3-miner-02-084",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.500(a)(1) exception",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r3-miner-03-101",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.855(b),(c),(e)",
+  "note": "Matches; planks 2 x 10 full size undressed, walkway planks 2 in thick."
+ },
+ {
+  "ref": "r3-miner-03-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.751 Erection bridging",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r3-miner-04-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.451(d)(4)(i)-(v)",
+  "note": "Suspension scaffold outrigger beams; matches."
+ },
+ {
+  "ref": "r3-miner-12-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2.12.1, .12.2",
+  "note": "Matches; approved independent listing agency."
+ },
+ {
+  "ref": "r3-miner-04-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M App. C II(n)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r3-miner-02-101",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) Bearer, Runner",
+  "note": "Matches definitions."
+ },
+ {
+  "ref": "r3-miner-06-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 118, 119, 120 sec. 2.02.1 (TP tabs)",
+  "note": "Lead 2.5 psf only in RAS 118 list."
+ },
+ {
+  "ref": "r3-miner-12-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Susceptible Bay (fbc_ch2.txt)",
+  "note": "Impounded water case: secondary drains functional, primary blocked.",
+  "corrected_fact": "Susceptible bay: slope under 1/4 in per ft, or water impounded with primary drains blocked and secondary working; 1/4 in per ft to free drainage is not one."
+ },
+ {
+  "ref": "r3-miner-03-087",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.853",
+  "note": "Matches; openings max 25 percent of aggregate total floor area."
+ },
+ {
+  "ref": "r3-miner-02-022",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "1926.150(c)(1)(x) Table F-1 (image)",
+  "note": "Table F-1 is an image; ecfr graphics host blocked; circle symbol not verified."
+ },
+ {
+  "ref": "r3-miner-09-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 App. A (SMACNA tabs sheet)",
+  "note": "Matches pages A.1 to A.7."
+ },
+ {
+  "ref": "r3-miner-11-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 389 (Walker's tabs sheet)",
+  "note": "Matches heading."
+ },
+ {
+  "ref": "r3-miner-04-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.453(b)(2)(vi),(xi)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r3-miner-07-012",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "FBC 202 Exterior Wall Covering",
+  "note": "Trim, soffits, gutters list is in Exterior Wall Covering, not Envelope.",
+  "corrected_fact": "Exterior wall covering includes architectural trim such as cornices, soffits, fascias, gutters and leaders."
+ },
+ {
+  "ref": "r3-miner-10-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1519.7.3",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r3-miner-03-114",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1204(e)(3)",
+  "note": "Matches order: oxygen, combustibles, toxics."
+ },
+ {
+  "ref": "r3-miner-04-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.452(i)(4),(5)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r3-miner-12-088",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 111 sec. 7.2.1, 7.5.3 (TP tabs)",
+  "note": "Both overlap min 4 in or per counterflashing product approval."
+ },
+ {
+  "ref": "r3-miner-02-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1203(a)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r3-miner-02-096",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) Roof bracket scaffold",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r3-miner-04-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.453(b)(4)",
+  "note": "Matches; critical parts are those whose failure frees boom fall or rotation."
+ },
+ {
+  "ref": "r3-miner-02-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.32(g)",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r3-miner-12-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 105.3.3 (fbc_ch1.txt)",
+  "note": "Notice says additional restrictions in county public records, not deed restrictions.",
+  "corrected_fact": "Every building permit must carry or attach a notice that other restrictions in county public records and other agencies' permits (water management districts, state, federal) may apply."
+ },
+ {
+  "ref": "r3-miner-03-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.555(a)(1),(3)",
+  "note": "Stop means at operator station; emergency stop switches reset before restart."
+ },
+ {
+  "ref": "r3-miner-10-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 106 (NRCA membrane tabs sheet)",
+  "note": "Layers vary in number according to panel thickness.",
+  "corrected_fact": "Plywood is cross-laminated layers that vary in number with thickness; OSB is layers of compressed, glued wood strands."
+ },
+ {
+  "ref": "r3-miner-11-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 393 (Walker's tabs sheet)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-06-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 119, 120 sec. 2.01 A.2 (TP tabs)",
+  "note": "Matches; lumber 1 in or thicker."
+ },
+ {
+  "ref": "r3-miner-12-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 110.8.6 (fbc_ch1.txt)",
+  "note": "Matches; threshold buildings."
+ },
+ {
+  "ref": "r3-miner-11-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 488, 489, 495 (Walker's tabs)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-11-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 498 to 500 (Walker's tabs)",
+  "note": "Matches; factor table on p. 500."
+ },
+ {
+  "ref": "r3-miner-06-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1609.6.3 (fbc_ch16.txt)",
+  "note": "Matches text."
+ }
+]

@@ -1,0 +1,2 @@
+- https://up.codes/viewer/florida/fl-test-protocols-2023 (RAS 130-20 and RAS 115 chapters): full text of RAS 130 sec. 3 to 7 (wood exposure Table 1, underlayment on solid vs spaced sheathing, valley and step flashing) and RAS 115 sec. 8 to 9 (valley and flashing details), needs login
+- blocked host: codes.iccsafe.org (403 on FLTEST2023P1)

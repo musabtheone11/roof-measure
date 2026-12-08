@@ -1,0 +1,2 @@
+- https://up.codes/viewer/florida/fl-test-protocols-2023 (TAS 110, RAS 117, RAS 109 chapters): full text of insulation, attachment and SPF protocols, needs login
+- blocked host: codes.iccsafe.org

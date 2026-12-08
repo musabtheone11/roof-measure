@@ -1,0 +1,590 @@
+[
+ {
+  "n": 1,
+  "q": "Diagonal of a 36x48 ft rectangle that confirms it is square?",
+  "choices": [
+   "42 feet",
+   "48 feet",
+   "84 feet",
+   "60 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Plan scale 1/4 in = 1 ft; a 3-1/2 in corridor is how long?",
+  "choices": [
+   "7 feet",
+   "10 feet",
+   "28 feet",
+   "14 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Cubic yards of concrete in a 30x40 ft slab, 4 in thick?",
+  "choices": [
+   "14.8 cubic yards",
+   "11.1 cubic yards",
+   "18.5 cubic yards",
+   "44.4 cubic yards"
+  ],
+  "seen_ratio": 0.873,
+  "seen": true
+ },
+ {
+  "n": 4,
+  "q": "Squares of plan area for a 40x60 ft gable roof, no overhang?",
+  "choices": [
+   "24 squares",
+   "12 squares",
+   "36 squares",
+   "48 squares"
+  ],
+  "seen_ratio": 0.695,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Cubic yards in a trench 200 ft long, 3 ft wide, 5 ft deep?",
+  "choices": [
+   "37 cubic yards",
+   "74 cubic yards",
+   "167 cubic yards",
+   "111 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "80 bank cubic yards with 20 percent swell: loose yards hauled?",
+  "choices": [
+   "64 cubic yards",
+   "80 cubic yards",
+   "100 cubic yards",
+   "96 cubic yards"
+  ],
+  "seen_ratio": 0.605,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Board feet in twenty 2x10 boards, each 16 ft?",
+  "choices": [
+   "267 board feet",
+   "320 board feet",
+   "400 board feet",
+   "533 board feet"
+  ],
+  "seen_ratio": 0.884,
+  "seen": true
+ },
+ {
+  "n": 8,
+  "q": "Rafter length for 6:12 pitch, 24 ft span, no overhang?",
+  "choices": [
+   "13 feet 5 inches",
+   "12 feet 0 inches",
+   "16 feet 0 inches",
+   "18 feet 0 inches"
+  ],
+  "seen_ratio": 0.257,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "4,500 sq ft business floor at 150 gross sq ft each: occupants?",
+  "choices": [
+   "30 occupants",
+   "15 occupants",
+   "45 occupants",
+   "90 occupants"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "60x80 ft slab, 5 in thick, 8 percent waste: yards to order?",
+  "choices": [
+   "80 cubic yards",
+   "74 cubic yards",
+   "86 cubic yards",
+   "99 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "IBC occupancy group for a restaurant or tavern?",
+  "choices": [
+   "Group A-2",
+   "Group B",
+   "Group M",
+   "Group R-1"
+  ],
+  "seen_ratio": 0.948,
+  "seen": true
+ },
+ {
+  "n": 12,
+  "q": "Which buildings fall under the IRC instead of the IBC?",
+  "choices": [
+   "A one- or two-family dwelling and a townhouse not more than ",
+   "A four-story apartment building",
+   "A 12,000-square-foot retail store",
+   "An industrial manufacturing plant"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Minimum guard height at open sides over 30 in above grade, IBC?",
+  "choices": [
+   "34 inches",
+   "36 inches",
+   "48 inches",
+   "42 inches"
+  ],
+  "seen_ratio": 0.729,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "2,400 sq ft business office at 150 gross sq ft per person: load?",
+  "choices": [
+   "16 occupants",
+   "12 occupants",
+   "24 occupants",
+   "48 occupants"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Maximum occupant load for a B, M or A space with one exit?",
+  "choices": [
+   "49 occupants",
+   "29 occupants",
+   "10 occupants",
+   "100 occupants"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "IBC commercial stair maximum riser and minimum tread?",
+  "choices": [
+   "Maximum 7-inch riser and minimum 11-inch tread",
+   "Maximum 7-3/4-inch riser and minimum 10-inch tread",
+   "Maximum 8-inch riser and minimum 9-inch tread",
+   "Maximum 9-1/2-inch riser and minimum 9-1/2-inch tread"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Sprinklers throughout an A-2 story: which fire-area trigger applies?",
+  "choices": [
+   "The fire area exceeds 5,000 square feet, the fire area has a",
+   "The fire area exceeds 12,000 square feet only",
+   "The building is more than one story, regardless of area",
+   "Sprinklers are never required in restaurants under 20,000 sq"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "High-rise building: occupied floor more than how high above fire access?",
+  "choices": [
+   "75 feet",
+   "55 feet",
+   "120 feet",
+   "420 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Minimum clear width of a means-of-egress door open 90 degrees?",
+  "choices": [
+   "32 inches",
+   "28 inches",
+   "36 inches",
+   "44 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "1,800 sq ft restaurant dining room at 15 net sq ft each: load and exits?",
+  "choices": [
+   "Occupant load is 120, so at least two exits are required and",
+   "Occupant load is 90, so one exit is adequate and sprinklers ",
+   "Occupant load is 36, using the business factor of 50 square ",
+   "Occupant load is 180, using 10 square feet per person"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "3,600 sq ft room: maximum aggregate mezzanine area?",
+  "choices": [
+   "1,200 square feet",
+   "900 square feet",
+   "600 square feet",
+   "1,800 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "9,000 sq ft mercantile floor at 60 gross per person: load and exits?",
+  "choices": [
+   "150 occupants and at least two exits",
+   "300 occupants and at least two exits",
+   "90 occupants and one exit",
+   "45 occupants and one exit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Cubic yards removed from a 50x30 ft pad, 4 ft deep?",
+  "choices": [
+   "222 cubic yards",
+   "200 cubic yards",
+   "167 cubic yards",
+   "267 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "120 bank cubic yards swelling 15 percent: loose yards hauled?",
+  "choices": [
+   "102 cubic yards",
+   "120 cubic yards",
+   "135 cubic yards",
+   "138 cubic yards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "400 bank yards, 25 percent swell, 12-yard trucks: how many loads?",
+  "choices": [
+   "42 loads",
+   "39 loads",
+   "34 loads",
+   "50 loads"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Cubic yards in a footing 60 ft long, 20 in wide, 10 in thick?",
+  "choices": [
+   "3.1 cubic yards",
+   "2.1 cubic yards",
+   "4.6 cubic yards",
+   "9.3 cubic yards"
+  ],
+  "seen_ratio": 0.711,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "How many cubic feet in one cubic yard?",
+  "choices": [
+   "27 cubic feet",
+   "12 cubic feet",
+   "9 cubic feet",
+   "36 cubic feet"
+  ],
+  "seen_ratio": 0.862,
+  "seen": true
+ },
+ {
+  "n": 28,
+  "q": "Cubic yards in a 40x25 ft slab, 4 in thick?",
+  "choices": [
+   "9.3 cubic yards",
+   "37.0 cubic yards",
+   "15.4 cubic yards",
+   "12.3 cubic yards"
+  ],
+  "seen_ratio": 0.278,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Number of 8x8x16 blocks for a wall 8 ft high, 50 ft long?",
+  "choices": [
+   "400 blocks",
+   "563 blocks",
+   "500 blocks",
+   "450 blocks"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What is the purpose of a bond beam course in a CMU wall?",
+  "choices": [
+   "Create a decorative soldier-course appearance only",
+   "Vent the drainage cavity",
+   "Replace the footing under the wall",
+   "Provide a continuous grouted, horizontally reinforced beam a"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Bricks to order: 10x40 ft veneer, 6.75 per sq ft, 5 percent waste?",
+  "choices": [
+   "2,700 bricks",
+   "3,240 bricks",
+   "3,000 bricks",
+   "2,835 bricks"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Blocks for a 12x80 ft wall with 80 sq ft openings at 1.125 per sq ft?",
+  "choices": [
+   "880 blocks",
+   "960 blocks",
+   "990 blocks",
+   "1,080 blocks"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Steel erection: fall protection needed above what height at an unprotected edge?",
+  "choices": [
+   "6 feet",
+   "10 feet",
+   "15 feet",
+   "30 feet"
+  ],
+  "seen_ratio": 0.733,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "30 ft simple beam carrying 1.2 kips per ft: vertical end reaction?",
+  "choices": [
+   "12 kips",
+   "18 kips",
+   "24 kips",
+   "36 kips"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Board feet of 2x12 joists in a 16x32 ft floor, 16 in on center?",
+  "choices": [
+   "640 board feet",
+   "800 board feet",
+   "960 board feet",
+   "1,024 board feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Flame-spread index range for Class A interior finish?",
+  "choices": [
+   "0 to 25",
+   "26 to 75",
+   "76 to 200",
+   "201 to 450"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "In roofing estimating, one square of roof covering equals what area?",
+  "choices": [
+   "10 square feet",
+   "32 square feet",
+   "100 square feet",
+   "144 square feet"
+  ],
+  "seen_ratio": 0.613,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "How many shingle bundles typically cover one square?",
+  "choices": [
+   "One bundle",
+   "Two bundles",
+   "Three bundles",
+   "Five bundles"
+  ],
+  "seen_ratio": 0.495,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Where an ice barrier is required, how far must it extend up the roof?",
+  "choices": [
+   "12 inches up the roof slope, measured on the shingle",
+   "24 inches inside the exterior wall line of the building",
+   "36 inches beyond the ridge",
+   "The first course of shingles only"
+  ],
+  "seen_ratio": 0.522,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Minimum net free ventilating area of a vented attic, as a ratio of attic floor area?",
+  "choices": [
+   "1/75 of the area of the vented space",
+   "1/150 of the area of the vented space",
+   "1/300 of the area of the vented space without conditions",
+   "1/600 of the area of the vented space"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "What is the main purpose of a water-resistive barrier on wood walls?",
+  "choices": [
+   "Replace flashing at windows and decks",
+   "Drain incidental water that passes the cladding and keep it ",
+   "Serve as the interior vapor retarder",
+   "Eliminate the need for exterior cladding"
+  ],
+  "seen_ratio": 0.847,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "40x60 ft gable, 6:12 pitch, slope factor 1.118, 10 percent waste: squares?",
+  "choices": [
+   "24.0 squares",
+   "26.8 squares",
+   "29.5 squares",
+   "35.8 squares"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "A 2-in drain runs 40 ft at 1/4 in per ft: total fall?",
+  "choices": [
+   "5 inches",
+   "8 inches",
+   "10 inches",
+   "20 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Construction fall protection is required at what height above a lower level?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.857,
+  "seen": true
+ },
+ {
+  "n": 45,
+  "q": "Height of the top edge of a guardrail system above the walking surface?",
+  "choices": [
+   "36 inches exactly",
+   "42 inches, plus or minus 3 inches",
+   "48 inches minimum",
+   "21 inches, with a toeboard only"
+  ],
+  "seen_ratio": 0.614,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Portable ladder side rails must extend how far above the upper landing?",
+  "choices": [
+   "2 feet above the landing, set at 1:1",
+   "3 feet above the landing, with the base about one-quarter of",
+   "4 feet above the landing, set vertical",
+   "6 feet above the landing, set at 6:1"
+  ],
+  "seen_ratio": 0.95,
+  "seen": true
+ },
+ {
+  "n": 47,
+  "q": "Scaffold fall protection is required when the platform is above what height?",
+  "choices": [
+   "6 feet, and 2 times the intended load",
+   "10 feet, and 4 times its own weight plus the maximum intende",
+   "15 feet, and 6 times the intended load",
+   "20 feet, and 1.5 times the intended load"
+  ],
+  "seen_ratio": 0.725,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Which statement about trench protective systems is correct (Subpart P)?",
+  "choices": [
+   "Protective systems are never required in soil; a ladder is r",
+   "A protective system is required at 5 feet or more unless in ",
+   "A registered engineer must design every trench deeper than 3",
+   "Type C soil may be cut vertical to 15 feet if the competent "
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Type C soil, 8 ft deep, 2.5 ft bottom width, simple slope: top width?",
+  "choices": [
+   "8 feet 0 inches",
+   "14 feet 6 inches",
+   "26 feet 6 inches",
+   "32 feet 0 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

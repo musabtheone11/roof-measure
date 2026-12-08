@@ -1,0 +1,222 @@
+{
+ "1": {
+  "answer": "Metals containing iron, such as steel",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "2": {
+  "answer": "A metal without iron, such as aluminum or copper",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "3": {
+  "answer": "A mix of two or more metals",
+  "basis": "guess",
+  "loc": "guide mentions alloys only by name"
+ },
+ "4": {
+  "answer": "Sheet slit and stretched into a mesh",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "5": {
+  "answer": "Wire mesh screen",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "6": {
+  "answer": "1/4 in and 1/2 in openings",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "7": {
+  "answer": "Can be stretched or bent without breaking",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "8": {
+  "answer": "Springs back to shape",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "9": {
+  "answer": "It gets harder and stronger",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "10": {
+  "answer": "Can be hammered or shaped without cracking",
+  "basis": "guess",
+  "loc": "guide gives zinc and copper as malleable only"
+ },
+ "11": {
+  "answer": "Metal reacts with oxygen and forms a surface layer",
+  "basis": "sheet",
+  "loc": "5 Metals, Book and code facts: corrosion is steel reacting with oxygen; coatings slow oxidation"
+ },
+ "12": {
+  "answer": "Corrosion when dissimilar metals touch in moisture",
+  "basis": "reasoned",
+  "loc": "10 Galvanic action and expansion: separate dissimilar metals, no copper runoff on aluminum"
+ },
+ "13": {
+  "answer": "Keep dissimilar metals apart with a separator or coating",
+  "basis": "reasoned",
+  "loc": "10 Galvanic action and expansion: separate dissimilar metals"
+ },
+ "14": {
+  "answer": "Galvanized sheet gauge",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "15": {
+  "answer": "Brown and Sharpe",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "16": {
+  "answer": "Yes, same",
+  "basis": "guess",
+  "loc": "guide gives 16 ga galvanized = 0.064 in, no comparison"
+ },
+ "17": {
+  "answer": "More than 2 percent carbon",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "18": {
+  "answer": "Sheet and bar",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "19": {
+  "answer": "Cold rolled",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "20": {
+  "answer": "1/4 in",
+  "basis": "guess",
+  "loc": "guide only says heavier than 30 ga is sheet"
+ },
+ "21": {
+  "answer": "Yes",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "22": {
+  "answer": "Hot dip and electroplating",
+  "basis": "guess",
+  "loc": "guide gives G-90 coating only"
+ },
+ "23": {
+  "answer": "302 and 304",
+  "basis": "guess",
+  "loc": "guide mentions 304 and 316 stainless for nails only"
+ },
+ "24": {
+  "answer": "1 times thickness",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "25": {
+  "answer": "By weight in ounces per square foot",
+  "basis": "reasoned",
+  "loc": "10 Metals: 16 oz copper = 0.0216 in, so copper is sized by oz weight"
+ },
+ "26": {
+  "answer": "Copper and tin",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "27": {
+  "answer": "Galvanized steel",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "28": {
+  "answer": "Subtract material thickness",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "29": {
+  "answer": "Add material thickness",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "30": {
+  "answer": "Diameter at the outside edge",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "33": {
+  "answer": "Strips sealing cold joints in concrete, rubber or PVC",
+  "basis": "sheet",
+  "loc": "13 Joints, waterstops and grout: waterstops go in cold joints [R161 p. 66]"
+ },
+ "34": {
+  "answer": "Slows water vapor movement so it does not condense in the assembly",
+  "basis": "sheet",
+  "loc": "5 Vapor and air retarders: retarders keep migrating vapor out of the assembly"
+ },
+ "35": {
+  "answer": "Inside, warm side",
+  "basis": "guess",
+  "loc": "guide silent on placement"
+ },
+ "36": {
+  "answer": "0.1 perm or less",
+  "basis": "sheet",
+  "loc": "5 Vapor and air retarders: Class I max 0.1 perm"
+ },
+ "37": {
+  "answer": "1 to 10 perms",
+  "basis": "reasoned",
+  "loc": "5 Vapor and air retarders: Class I/II/III max 0.1/1/10, so III is above 1 up to 10"
+ },
+ "38": {
+  "answer": "Dense foam with no air gaps",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "40": {
+  "answer": "1/4:12",
+  "basis": "sheet",
+  "loc": "6 Slope: code minimum 1/4:12 [FBC 1507.10]"
+ },
+ "41": {
+  "answer": "2 to 4 plies",
+  "basis": "guess",
+  "loc": "guide gives 3-ply and 4-ply examples only"
+ },
+ "42": {
+  "answer": "4 in per ft",
+  "basis": "sheet",
+  "loc": "4 Tile traps: NRCA tile slope 4:12"
+ },
+ "43": {
+  "answer": "Every 200 ft",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "44": {
+  "answer": "Sheds water at joints and edges",
+  "basis": "guess",
+  "loc": "guide silent as a definition"
+ },
+ "45": {
+  "answer": "1/8 in per ft",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "46": {
+  "answer": "An air space facing the reflective surface",
+  "basis": "sheet",
+  "loc": "5 Insulation: radiant barrier faces an air space [Walker's pp. 494-495]"
+ },
+ "47": {
+  "answer": "Cellulose, fiberglass, vermiculite",
+  "basis": "guess",
+  "loc": "guide lists vermiculite as loose fill only"
+ }
+}

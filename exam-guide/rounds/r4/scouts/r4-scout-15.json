@@ -1,0 +1,332 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/fl-general-contractor",
+  "title": "OEP Florida General Contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "FBC HVHZ wind speed",
+   "asphalt shingle slope",
+   "FBC structure"
+  ],
+  "notes": "Not in known lists. 20 questions in page JSON with correctAnswer index; 2 are on HVHZ wind speed and shingle slope. FL-key tag only; check each against R200."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/icc-building-plans-examiner/interior-finishes-envelope-environment/roof-assemblies-drainage",
+  "title": "OEP ICC Building Plans Examiner: roof assemblies and drainage",
+  "type": "study guide",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "IBC ch 15 roof assemblies",
+   "1502 drainage",
+   "1503 weather protection",
+   "1507 coverings",
+   "secondary drains"
+  ],
+  "notes": "New. 4 in-page Q&As with answer and explanation; mentions 1502, 1503, 1507, 1510. IBC not Florida: use only if R200 FBC text confirms."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/icc-building-plans-examiner/interior-finishes-envelope-environment/roof-ceiling-assemblies-ventilation",
+  "title": "OEP ICC Plans Examiner: roof-ceiling assemblies, ventilation",
+  "type": "study guide",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "1503 weather protection",
+   "roof ventilation",
+   "flashing"
+  ],
+  "notes": "New. 4 Q&As with explanations, 17 mentions of 1503."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/icc-building-plans-examiner/structural-provisions-foundations-materials/structural-design-loads",
+  "title": "OEP ICC Plans Examiner: structural design loads",
+  "type": "study guide",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "wind loads",
+   "roof live load",
+   "snow"
+  ],
+  "notes": "New. 4 Q&As with explanations. Wind loads per IBC ch 16; check against R200 ch 16."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/il-roofing-contractor/non-residential-unlimited/structural-loads-fire-energy",
+  "title": "OEP IL Roofing: structural loads, fire, energy",
+  "type": "study guide",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "wind uplift",
+   "roof loads",
+   "fire classification"
+  ],
+  "notes": "New. 4 Q&As with explanations."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/il-roofing-contractor/codes-estimating-business/building-codes-permits",
+  "title": "OEP IL Roofing: building codes and permits (mentions HVHZ)",
+  "type": "study guide",
+  "est_count": 3,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "building codes",
+   "HVHZ mention",
+   "permits"
+  ],
+  "notes": "New. 3 Q&As with explanations; 9 HVHZ mentions, so some Florida content."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-general-contractor/florida-building-code-and-structural-systems/innovative-construction-techniques",
+  "title": "OEP FL General Contractor: innovative construction (FBC)",
+  "type": "study guide",
+  "est_count": 3,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "FBC wind",
+   "HVHZ",
+   "product approval"
+  ],
+  "notes": "New (sibling pages envelope-roofing and fbc-overview already used). 3 Q&As, heavy Florida content."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/icc-building-plans-examiner",
+  "title": "OEP ICC Building Plans Examiner practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "IBC general"
+  ],
+  "notes": "New. 20 keyed questions in page JSON but none on roofs: skip for roof topics."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/icc-master-code-professional",
+  "title": "OEP ICC Master Code Professional practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "IRC roof live load",
+   "egress"
+  ],
+  "notes": "New. 2 of 20 on roof or wind. IRC, so not a source alone."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-fl-cilb-residential",
+  "title": "OEP FL CILB Residential Contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "FBC residential"
+  ],
+  "notes": "New. 20 keyed; no roof or wind hits in the questions."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/icc-commercial",
+  "title": "OEP ICC Commercial practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "IBC"
+  ],
+  "notes": "New. No roof questions."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/icc-permit-technician",
+  "title": "OEP ICC Permit Technician practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "permits"
+  ],
+  "notes": "New. No roof questions."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/icc-structural-masonry-inspector",
+  "title": "OEP ICC Structural Masonry Inspector practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "masonry"
+  ],
+  "notes": "New. No roof questions."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/hi-roofing-contractor",
+  "title": "OEP Hawaii Roofing Contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "licensing law, roofing"
+  ],
+  "notes": "New. 14 of 20 roofing, but mostly Hawaii licensing facts. Not Florida."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/ma-roofing-contractor",
+  "title": "OEP Massachusetts Roof Covering CSL practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "licensing law, roofing"
+  ],
+  "notes": "New. Mostly Massachusetts law."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nm-roofing-contractor",
+  "title": "OEP New Mexico GS-21 roofing practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "licensing law"
+  ],
+  "notes": "New. Mostly NM law."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/wv-roofing-contractor",
+  "title": "OEP West Virginia roofing practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "licensing law"
+  ],
+  "notes": "New. Mostly WV law."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/icc-commercial-plumbing",
+  "title": "OEP ICC Commercial Plumbing practice (2024 IPC)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "IPC admin, drains"
+  ],
+  "notes": "New. IPC, not a source for the guide. Roof drain lesson pages: study-guides/icc-commercial-plumbing/storm-drainage-systems/roof-drains-conductors (in-page Q&A, 'answer' index, secondary and controlled-flow drains)."
+ },
+ {
+  "url": "https://www.iccsafe.org/wp-content/uploads/b3-Sample-Questions.pdf",
+  "title": "ICC B3 sample examination questions (PDF)",
+  "type": "PDF key",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "IFC, NEC, IPMC, LEED"
+  ],
+  "notes": "Keys shown, but ICC says it is not a study tool and the items are not roof topics. Skip."
+ },
+ {
+  "url": "https://iibec.org/secondary-drainage-ponding-requirements-ibc-iebc/",
+  "title": "IIBEC: secondary drainage and ponding requirements (IBC, IEBC)",
+  "type": "article",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "secondary drains",
+   "ponding"
+  ],
+  "notes": "Not a quiz. Background only; IBC/IEBC are not allowed sources."
+ },
+ {
+  "url": "https://www.floridabuilding.org/fbc/thecode/2023_Code_Development/June_2022/Tracking_and_detail_reports/Detail/Roofing-2023-Detail.pdf",
+  "title": "FBC 2023 roofing code change detail report",
+  "type": "PDF",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "chapter 15 changes"
+  ],
+  "notes": "Code change text, no questions. Reading aid for R200 only."
+ },
+ {
+  "url": "https://www.miamidade.gov:443/building/library/2023-fbc-roofing-code-changes.pdf",
+  "title": "Miami-Dade 2023 FBC roofing code changes",
+  "type": "PDF",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "chapter 15, HVHZ changes"
+  ],
+  "notes": "No questions. Reading aid."
+ },
+ {
+  "url": "https://www.brainscape.com/flashcards/24-hour-roof-systems-quiz-7946348/packs/13155161",
+  "title": "Brainscape 24 Hour Roof Systems Quiz",
+  "type": "flashcards",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "structural roof loads"
+  ],
+  "notes": "Already known; structural not roofing. Skip."
+ },
+ {
+  "url": "https://prometric.com/media/788/download",
+  "title": "Prometric Florida roofing exam outline",
+  "type": "PDF",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "exam outline"
+  ],
+  "notes": "Connection failed from this network (also media/786, 789). Search snippet says open book, 2012 outline, so not trusted."
+ }
+]

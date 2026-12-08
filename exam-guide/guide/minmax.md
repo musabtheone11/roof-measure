@@ -86,6 +86,9 @@
 | Sidewall L-flashing legs | 4 x 4 in | – | FBC 1507.2.9.1 item 3 |
 | Two-layer starter strip (36 in roll) | 18 in | – | FBC 1507.1.1.1 item 3 |
 | Counterflash lap | 4.0 | – | RC&E p. 96; FBC 1514.2.4.1; R160 p. 66 |
+| 4 in offset pattern (RC&E) | 2:12 | 3:12 | R116 p. 81 |
+| Cap flashing over base (RC&E) | 3 in | – | R116 p. 96 |
+| Roof panel thickness, 24/16 rating | 7/16 in | – | FBC_ch23 Table 2304.8(3); R157 tabs p.107 |
 
 @@ 3
 | Wood shingle slope | 3:12 | – | RC&E p. 160 |
@@ -114,6 +117,8 @@
 | Wood shingle and shake slope (NRCA) | 4:12 | – | R159 p. 661 |
 | Slate slope (NRCA) | 4:12 | – | R159 pp. 528, 539 |
 | Wood shingle nail penetration | 3/4 in | – | FBC 1507.8.6.1, 1507.9.7.1 |
+| Slate headlap 4:12 to under 8:12 | 4 in | – | FBC Table 1507.7.6 |
+| Deck gap needing fill (NRCA reroof) | – | 1/4 in | R159 p. 584 |
 
 @@ 4
 | Slope (code) | **2½:12** | – | FBC 1507.3.2 |
@@ -155,6 +160,7 @@
 | Wire mesh exposure, first tile course | 12 in | – | FBC 1518.8.10 |
 | Underlayment exposure limit | – | 180 days | TAS 110; TAS 104-20 sec. 20 |
 | HVHZ first-course mesh opening | 1/2 in | 1-1/2 in | FBC 1518.8.10 |
+| HVHZ underlayment nail head | 3/8 in | – | FBC 1517.5.1; RAS 118, 119 sec. 2.01 B |
 
 @@ 5
 | Slope, membranes (code) | **1/4:12** | – | FBC 1507.10 to .15 |
@@ -203,6 +209,11 @@
 | Crawl space vent ratio | 1/150 | – | FBC 1203.4.1, 1203.4.2 |
 | Air-impermeable insulation, zones 1 to 3 | R-5 | – | FBC Table 1203.3 |
 | plank deck thickness | 1 in nominal | – | R157 p.294; R159 p.32 |
+| 2 in T&G decking moisture content | – | 15% | FBC 2304.9.4.1 |
+| Edge spikes in 3-4 in decking | – | 30 in apart | FBC 2304.9.5.2 |
+| End joint offset, 2 in decking / 3-4 in decking | 24 in / 48 in | – | FBC 2304.9.4.3, 2304.9.5.3 |
+| FRT moisture, lumber / panels | – | 19% / 15% | FBC 2303.2.8 |
+| Treated wood moisture before covering | – | 19% | FBC 2303.1.9.2 |
 
 @@ 6
 | Slope | 1/4:12 (coal tar 1/8:12) | – | FBC 1507.10 |
@@ -227,6 +238,7 @@
 | RAS 150 prescriptive building height | – | 40 ft | RAS 150 sec. 5.1.4.3 |
 | Parapet flashing onto roof | 5 in | – | R116 p. 302 |
 | Penetration flange nails | – | 3 in o.c. | R116 p. 305 |
+| HVHZ base sheet nail penetration through plywood | 3/16 in | – | FBC 1519.5.1 |
 
 @@ 7
 | Slope | 1/4:12 | – | FBC 1507.11 |
@@ -251,6 +263,8 @@
 | Flammable adhesives stored | – | 25 gal per room; 60 gal per cabinet | 1926.152 |
 | PVC sheet thickness | 45 mil | – | R157 pp. 217 to 218 |
 | Crack width needing protection course | 1/4 in | – | R116 p. 324 |
+| Single-ply design slope | 1/4:12 | – | FBC 1507.12.1 |
+| Single-ply relax before application | 30 min | – | R157 p. 220 |
 
 @@ 9
 | Slope | 1/4:12 | – | FBC 1507.14 |
@@ -353,6 +367,9 @@
 | Coping single lap joint | 3 in | – | R95 p. 3.1 |
 | Counterflashing receiver above roof | 10 in | – | R95 p. 4.6 |
 | Reglet depth, existing masonry | 1 1/2 in | – | R95 p. 4.6 |
+| Gravel stop flange recess from back of nailer | 1/2 in | – | R160 p. 64 |
+| Counterflashing lower edge above cant | 1 in | – | R95 p. 4.6 |
+| Base/counterflashing joint lap (Fig. 4-7C) | 4 in | – | R95 p. 4.12 |
 
 @@ 12
 | Gutter length per downspout | – | 50 ft | SMACNA |
@@ -375,6 +392,7 @@
 | Outlet flange width | 3/8 in | – | R95 p. 1.76 |
 | Drain sump size | bowl diameter + 24 in | – | R157 p. 324 |
 | Downspout strap spacing | – | 10 ft | R95 p. 1.80 |
+| HVHZ overflow inlet flow line above low point | 2 in | 4 in | FBC 1514.4.2 |
 
 @@ 13
 | Slope over occupied space | 1/8:12 (NRCA) | – | R161 p. 17 |
@@ -402,6 +420,8 @@
 | Basement floor base course | 4 in | 10% fines | FBC 1805.4.1 |
 | Foundation drain beyond footing / above footing | 12 in / 6 in | – | FBC 1805.4.2 |
 | Gravel under / over drain pipe | 2 in / 6 in | – | FBC 1805.4.2 |
+| Butyl waterproofing substrate temperature | 40 F | – | R161 p. 49 |
+| Waterproofing base flashing above topping | 4 in | – | R161 p. 20 |
 
 @@ 14
 | Fall protection trigger | 6 ft (scaffolds 10 ft) | – | 1926.501, .451 |
@@ -552,6 +572,41 @@
 | Ignition sources from flammable liquid use | 50 ft | – | 1926.152(f)(1),(3) |
 | Debris drop zone barricade | 42 in high, 6 ft back | – | 1926.252(b) |
 | Provide 1904 records to OSHA | – | 4 business hours | 1904.40(a) |
+| Water drum replacing a 2A extinguisher | 55 gal with 2 fire pails | – | 1926.150(c)(1)(ii) |
+| Garden hose replacing a 2A extinguisher | 5 gpm, 30 ft stream | 100 ft long, 1/2 in | 1926.150(c)(1)(iii) |
+| Flammable gas in a permit space | – | 10% of LFL | 1926.1202 |
+| Vertical permit space needing a mechanical retrieval device | over 5 ft deep | – | 1926.1211(c)(1),(2) |
+| Permit space rescue practice | – | every 12 months | 1926.1211(b)(3),(4) |
+| Keep canceled entry permits | 1 year | – | 1926.1205(f); 1926.1204(n) |
+| Asbestos excursion limit (30 min) | – | 1.0 f/cc | 1926.1101(c)(2) |
+| Hoist cage overhead planking | 2 in plank or 3/4 in plywood | – | 1926.552(b)(3),(4) |
+| Hoist tower ground enclosure | 6 ft | – | 1926.552(b)(5)(ii) |
+| Personnel hoist tower enclosure, lowest landing | 10 ft | – | 1926.552(c)(1) |
+| Personnel hoist gate height | 6 ft 6 in | – | 1926.552(c)(4) |
+| Personnel hoist rope diameter | 1/2 in | – | 1926.552(c)(14)(i),(ii) |
+| Personnel hoist inspection interval | – | 3 months | 1926.552(c)(15) |
+| Concrete pump pipe support overload | 100% | – | 1926.702(e) |
+| Controlled decking zone height | over 15 ft | 30 ft | 1926.760(c) |
+| CDZ unsecured decking | – | 3,000 sq ft | 1926.760(c)(5),(6) |
+| Steel erection fall protection | over 15 ft | – | 1926.760(a)(1) |
+| Connector fall protection | – | 2 stories or 30 ft | 1926.760(b) |
+| Perimeter column above floor | 48 in | – | 1926.756(e) |
+| Stories between erection and permanent floor | – | 8 | 1926.754(b)(1) |
+| Metal building load zone from support | – | 8 ft | 1926.758(i) |
+| Floor opening for material disposal | – | 25% of floor area | 1926.853 |
+| Hole cover in roadway | 2x max axle load | – | 1926.502(i)(1), (i)(3) |
+| PFAS test anchorage deflection | – | 0.04 in at 2,250 lb | 1926 Subpart M App. C I(b)(2); App. D I(a)(2) |
+| Scaffold platform deflection | – | 1/60 of span | 1926.451(f)(16) |
+| Crossbrace as midrail | 20 in | 30 in | 1926.451(g)(4)(xv) |
+| Scaffold baluster spacing | – | 19 in | 1926.451(g)(4)(iii)-(vi) |
+| Scaffold toeboard height | 3 1/2 in | – | 1926.451(h)(4) |
+| Aerial lift noncritical bursting factor | 2:1 | – | 1926.453(b)(4) |
+| Platform width with door swing | 20 in | – | 1926.1052(a)(4) |
+| Caged ladder section length | – | 50 ft | 1926.1053(a)(19)(iii) |
+| Report newly found ACM | – | 24 hours | 1926.1101(k)(4) |
+| Report remaining ACM after work | – | 10 days | 1926.1101(k)(3)(iii) |
+| Decking bundle weight on joists (lb) | – | 4000 | 1926.757(e)(4)(ii),(v) |
+| Anchor rods per column | 4 | – | 1926.755(a)(1) |
 
 @@ 15
 | Penthouse height | – | 18 ft (28 ft for tanks or elevators) | FBC 1510.2 |
@@ -621,6 +676,12 @@
 | Vapor permeable rating | 5 perms | – | FBC 202 |
 | Sheathing over roof foam plastic | 0.47 in | – | R200 2603.4.1.5 |
 | RAS 111 weep hole diameter | 1/2 in | – | RAS 111 sec. 8.1.4 |
+| Fireblocking horizontal interval | – | 10 ft | FBC 718.2.2 |
+| Stored materials from street intersection | 20 ft | – | FBC 3308.1, 3308.2 |
+| Applicant revisions after deficiency notice | – | 10 business days | FBC 105.3.4.6 |
+| Substantial damage cost | 50% of market value | – | FBC 202 |
+| RAS 111 sill flashing nail spacing | – | 12 in o.c. | RAS 111 sec. 8.1.3 |
+| Partition horizontal load (over 6 ft tall) | 5 psf | – | FBC 1607.15 |
 
 @@ 16
 | Retainage | 5% | 10% | Walker's p. 3 |
@@ -647,4 +708,7 @@
 | Truss clear span needing bracing design | 60 ft | – | FBC 2303.4.1.3 |
 | Attic access opening | 20 x 30 in | – | FBC 1209.2 |
 | Crawl space access | 18 x 24 in | – | FBC 1209.1 |
+| Truss bracing lumber | 2 x 4 x 10 ft | – | R38 p. 419 |
+| Insulating decking nail penetration into supports | 1 1/2 in | – | R38 p. 440 |
+| Wood moisture content | – | 19 | FBC 2303.1.9.2; FBC 2319.17.2.2 (HVHZ trusses) |
 

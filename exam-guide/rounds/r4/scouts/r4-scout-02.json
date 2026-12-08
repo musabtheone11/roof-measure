@@ -1,0 +1,249 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/hi-roofing-contractor",
+  "title": "OpenExamPrep Hawaii roofing contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing systems",
+   "safety",
+   "estimating",
+   "state law"
+  ],
+  "notes": "Not in sources_master or known_sources4. Keys in page JSON (20 question ids, correct flag). Mostly generic roofing; skip state-law items. Fetch with curl and the proxy CA bundle."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/ma-roofing-contractor",
+  "title": "OpenExamPrep Massachusetts roofing contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing systems",
+   "safety",
+   "estimating",
+   "state law"
+  ],
+  "notes": "Not in sources_master or known_sources4. Keys in page JSON (20 question ids, correct flag). Mostly generic roofing; skip state-law items. Fetch with curl and the proxy CA bundle."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nm-roofing-contractor",
+  "title": "OpenExamPrep New Mexico roofing contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing systems",
+   "safety",
+   "estimating",
+   "state law"
+  ],
+  "notes": "Not in sources_master or known_sources4. Keys in page JSON (20 question ids, correct flag). Mostly generic roofing; skip state-law items. Fetch with curl and the proxy CA bundle."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/wv-roofing-contractor",
+  "title": "OpenExamPrep West Virginia roofing contractor practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing systems",
+   "safety",
+   "estimating",
+   "state law"
+  ],
+  "notes": "Not in sources_master or known_sources4. Keys in page JSON (20 question ids, correct flag). Mostly generic roofing; skip state-law items. Fetch with curl and the proxy CA bundle."
+ },
+ {
+  "url": "https://open-exam-prep.com/feed/ca-roofing-contractor",
+  "title": "OpenExamPrep CA C-39 feed",
+  "type": "quiz",
+  "est_count": 35,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "roofing",
+   "CA law"
+  ],
+  "notes": "Same question pool as the already-used /practice/ca-roofing-contractor page (ids ca-roofing-contractor-001..). Feed shows no extra keys. Nothing new."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor",
+  "title": "OpenExamPrep CA C-39 study-guide index",
+  "type": "study guide",
+  "est_count": 75,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "all C-39 chapters"
+  ],
+  "notes": "Index only. All 75 chapter pages under it are already in sources_master (r1, r2). Exhausted."
+ },
+ {
+  "url": "https://open-exam-prep.com/blog/free-roofing-contractor-practice-test-by-state-2026",
+  "title": "OpenExamPrep roofing practice by state 2026",
+  "type": "blog",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "index of 19 states"
+  ],
+  "notes": "Index of state pages. New states: hi, ma, nm, wv (listed above). Others already used."
+ },
+ {
+  "url": "https://www.cslb.ca.gov/Resources/StudyGuides/C02StudyGuide.pdf",
+  "title": "CSLB C02 Insulation study guide",
+  "type": "PDF key",
+  "est_count": 3,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "sample questions, starred key"
+  ],
+  "notes": "Opened. Only a few sample questions, none about roofing (C02 has one suspended-ceiling item). Not useful."
+ },
+ {
+  "url": "https://www.cslb.ca.gov/Resources/StudyGuides/C33StudyGuide.pdf",
+  "title": "CSLB C33 Painting study guide",
+  "type": "PDF key",
+  "est_count": 3,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "sample questions, starred key"
+  ],
+  "notes": "Opened. Only a few sample questions, none about roofing (C02 has one suspended-ceiling item). Not useful."
+ },
+ {
+  "url": "https://www.cslb.ca.gov/Resources/StudyGuides/C05StudyGuide.pdf",
+  "title": "CSLB C05 Framing study guide",
+  "type": "PDF key",
+  "est_count": 3,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "sample questions, starred key"
+  ],
+  "notes": "Opened. Only a few sample questions, none about roofing (C02 has one suspended-ceiling item). Not useful."
+ },
+ {
+  "url": "https://www.cslb.ca.gov/Resources/StudyGuides/C39StudyGuide.pdf",
+  "title": "CSLB C-39 study guide",
+  "type": "PDF key",
+  "est_count": 3,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "estimating math"
+  ],
+  "notes": "Already used (r1). Re-checked: only 3 starred samples. Exhausted."
+ },
+ {
+  "url": "https://www.cslb.ca.gov/contractors/applicants/examination_study_guides",
+  "title": "CSLB study guide index",
+  "type": "index",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "index of 48 trade guides"
+  ],
+  "notes": "Every guide is a short sample set (about 3 to 8 questions). C-39, C-43 and the Law guide are already used. No other trade guide covers roofing."
+ },
+ {
+  "url": "https://the9thfloor.com/?p=1559",
+  "title": "The 9th Floor C-39 study guide",
+  "type": "article",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "licensing info"
+  ],
+  "notes": "host blocked (403 CONNECT)"
+ },
+ {
+  "url": "https://getjobber.com/academy/roofing-license/california/",
+  "title": "Jobber CA roofing license article",
+  "type": "article",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "licensing info"
+  ],
+  "notes": "host blocked; article only, no question bank"
+ },
+ {
+  "url": "https://servicetitan.com/licensing/roofing/california",
+  "title": "ServiceTitan CA roofing licensing",
+  "type": "article",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "licensing info"
+  ],
+  "notes": "host blocked; article only"
+ },
+ {
+  "url": "https://buildersbook.com/c-39-roofing-contractor-exam-quickpass-flash-cards-online-access-key.html",
+  "title": "Builders Book C-39 QuickPass flash cards",
+  "type": "flashcards",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "licensing info"
+  ],
+  "notes": "paid access key; also host blocked"
+ },
+ {
+  "url": "https://rocketcert.com/books/california-c-39-roofing-exam-prep-detail",
+  "title": "RocketCert C-39 exam prep",
+  "type": "flashcards",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "licensing info"
+  ],
+  "notes": "paid course about $199; host blocked"
+ },
+ {
+  "url": "https://contractorlicenserequirements.com/california/roofing-license-requirements/",
+  "title": "CA roofing license requirements",
+  "type": "article",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "licensing info"
+  ],
+  "notes": "article only, no questions (not fetched)"
+ }
+]

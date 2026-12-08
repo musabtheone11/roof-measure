@@ -1,0 +1,8 @@
+- blocked host: buildrightacademy.us
+- blocked host: www.e-safetypro.com
+- blocked host: www.osha.net
+- blocked host: www.passflexam.com
+- blocked host: garyklinka.com
+- blocked host: static1.squarespace.com
+- blocked host: www.discountpdh.com
+- https://www.proprofs.com/quiz-school/story.php?title=odiznju04es5: NRCA metal flashing quiz, 20 questions, keys only after submitting in a browser

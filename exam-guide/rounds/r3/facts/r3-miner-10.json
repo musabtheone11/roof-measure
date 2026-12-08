@@ -1,0 +1,360 @@
+[
+ {
+  "id": "r3-miner-10-001",
+  "ch": 6,
+  "section": "What BUR is",
+  "fact": "BUR material table: asphalt adhesive used in roofing must meet ASTM D3747.",
+  "src": "FBC Table 1507.10.2",
+  "conflict": "",
+  "item": "BUR asphalt adhesive"
+ },
+ {
+  "id": "r3-miner-10-002",
+  "ch": 6,
+  "section": "What BUR is",
+  "fact": "BUR roofing cements: asphalt cements meet ASTM D3019, D2822 or D4586; coal-tar cements meet ASTM D4022 or D5643.",
+  "src": "FBC Table 1507.10.2",
+  "conflict": "",
+  "item": "Roofing cements"
+ },
+ {
+  "id": "r3-miner-10-003",
+  "ch": 6,
+  "section": "What BUR is",
+  "fact": "Thermoplastic fabrics used in built-up roofing meet ASTM D5665 or D5726.",
+  "src": "FBC Table 1507.10.2",
+  "conflict": "",
+  "item": "Thermoplastic fabrics"
+ },
+ {
+  "id": "r3-miner-10-004",
+  "ch": 6,
+  "section": "Surfacing",
+  "fact": "BUR coating standards: acrylic ASTM D6083; asphalt coatings ASTM D1227, D2823, D2824 or D4479.",
+  "src": "FBC Table 1507.10.2",
+  "conflict": "",
+  "item": "BUR coatings"
+ },
+ {
+  "id": "r3-miner-10-005",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "The BUR table lists ASTM D226 asphalt-saturated organic felt as the perforated type.",
+  "src": "FBC Table 1507.10.2",
+  "conflict": "",
+  "item": "Perforated organic felt"
+ },
+ {
+  "id": "r3-miner-10-006",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "HVHZ carton EVT is the temperature giving 125 cP (25 cP for coal tar), determined by ASTM D4402 Brookfield viscosity test.",
+  "src": "FBC 1519.2.3",
+  "conflict": "",
+  "item": "EVT test method"
+ },
+ {
+  "id": "r3-miner-10-007",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "HVHZ Table 1519.3A slope and mopping temperatures are measured at the point of application, not at the kettle.",
+  "src": "FBC Table 1519.3A note",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-008",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "HVHZ: ASTM D312 asphalt types are used in all roofing assemblies, applied per Tables 1519.3A and 1519.3B or the product approval.",
+  "src": "FBC 1519.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-009",
+  "ch": 6,
+  "section": "Flashing, test cuts and repairs",
+  "fact": "HVHZ BUR flashing follows the roof assembly maker's published details and RAS 111.",
+  "src": "FBC 1519.8",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-010",
+  "ch": 6,
+  "section": "Flashing, test cuts and repairs",
+  "fact": "HVHZ parapet wall details follow the roofing system product approval, the maker's published details and RAS 111 methods.",
+  "src": "FBC 1519.10",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-011",
+  "ch": 6,
+  "section": "Flashing, test cuts and repairs",
+  "fact": "HVHZ expansion joint covers and components are built and installed per the roofing assembly maker's published literature.",
+  "src": "FBC 1519.14",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-012",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "HVHZ base sheet nails on wood decks: 12 ga ring shank, 20 rings per inch, 3/8 in head, 3/16 in through plywood or plank, or 1 in into lumber.",
+  "src": "FBC 1519.5.1",
+  "conflict": "",
+  "item": "HVHZ base sheet nails",
+  "mm": {
+   "item": "HVHZ base sheet nail penetration through plywood",
+   "min": "3/16 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-10-013",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "HVHZ base sheet nails are hot-dipped, electro or mechanically galvanized per TAS 114 App. E; cartons labeled for corrosion compliance; tin caps per 1517.5.2.",
+  "src": "FBC 1519.5.1, 1519.5.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-014",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "HVHZ base sheet fastener spacing follows the roofing assembly product approval; prefabricated fastener systems need their own product approval.",
+  "src": "FBC 1519.5.1.2, 1519.5.1.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-015",
+  "ch": 6,
+  "section": "Surfacing",
+  "fact": "Code definition: aggregate is crushed stone, crushed slag or water-worn gravel used to surface roof coverings.",
+  "src": "FBC 1502.1",
+  "conflict": "",
+  "item": "Aggregate (code)"
+ },
+ {
+  "id": "r3-miner-10-016",
+  "ch": 6,
+  "section": "Surfacing",
+  "fact": "HVHZ aggregate goes into a flood coat of bitumen applied over a prepared top ply.",
+  "src": "FBC 1519.12",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-017",
+  "ch": 6,
+  "section": "Surfacing",
+  "fact": "Statewide, aggregate is 50% embedded in the flood coat or installed per its product approval.",
+  "src": "FBC 1504.8",
+  "conflict": "Guide gives only the 50% flood coat embedment."
+ },
+ {
+  "id": "r3-miner-10-018",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "HVHZ Table 1519.3B coal tar: Type I is named coal tar pitch, Type II coal tar bitumen.",
+  "src": "FBC Table 1519.3B",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-019",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "2 in sawn tongue-and-groove decking: max 15% moisture content, single tongue-and-groove, each piece nailed to each support.",
+  "src": "FBC 2304.9.4.1",
+  "conflict": "Guide gives no wood plank deck moisture limit.",
+  "item": "2 in T&G decking moisture",
+  "mm": {
+   "item": "2 in T&G decking moisture content",
+   "min": "",
+   "max": "15%"
+  }
+ },
+ {
+  "id": "r3-miner-10-020",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "3 in and 4 in sawn decking: max 19% moisture content, double tongue-and-groove, pieces interconnected and nailed to supports.",
+  "src": "FBC 2304.9.5.1",
+  "conflict": "Guide gives no wood plank deck moisture limit; a FL key asks 19% (misses r2-r2-taker-14-16).",
+  "item": "3-4 in T&G decking moisture",
+  "mm": {
+   "item": "3 and 4 in T&G decking moisture content",
+   "min": "",
+   "max": "19%"
+  }
+ },
+ {
+  "id": "r3-miner-10-021",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "2 in T&G decking nailing: at each support, one 16d toenail through the tongue and one 16d face nail.",
+  "src": "FBC 2304.9.4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-022",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "3-4 in decking: one 40d toenail, one 60d face nail per support; 8 in edge spikes max 30 in apart, one within 10 in of each end.",
+  "src": "FBC 2304.9.5.2",
+  "conflict": "",
+  "mm": {
+   "item": "Edge spikes in 3-4 in decking",
+   "min": "",
+   "max": "30 in apart"
+  }
+ },
+ {
+  "id": "r3-miner-10-023",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Controlled random decking pattern: end joints in adjacent courses at least 24 in apart for 2 in decking, 48 in for 3 and 4 in decking.",
+  "src": "FBC 2304.9.4.3, 2304.9.5.3",
+  "conflict": "",
+  "mm": {
+   "item": "End joint offset, 2 in decking / 3-4 in decking",
+   "min": "24 in / 48 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-10-024",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Fire-retardant-treated wood is dried to 19% moisture or less for lumber and 15% or less for wood structural panels.",
+  "src": "FBC 2303.2.8",
+  "conflict": "",
+  "mm": {
+   "item": "FRT moisture, lumber / panels",
+   "min": "",
+   "max": "19% / 15%"
+  }
+ },
+ {
+  "id": "r3-miner-10-025",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Preservative-treated wood in enclosed spots that cannot dry is at 19% moisture or less before insulation or finishes cover it.",
+  "src": "FBC 2303.1.9.2",
+  "conflict": "",
+  "mm": {
+   "item": "Treated wood moisture before covering",
+   "min": "",
+   "max": "19%"
+  }
+ },
+ {
+  "id": "r3-miner-10-026",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "NRCA names two LWIC kinds: lightweight-aggregate and lightweight-cellular insulating concrete, a fill over form deck, structural concrete, wood or other structure.",
+  "src": "R157 p. 88",
+  "conflict": "Guide names the ingredients (perlite, vermiculite, foam), not the two kinds."
+ },
+ {
+  "id": "r3-miner-10-027",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Plywood is cross-laminated layers that increase in number with thickness; OSB is layers of compressed, glued wood strands.",
+  "src": "R157 p. 106",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-028",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Steel roof decks are cold-rolled steel sheets with formed ribs for strength and rigidity, made in several gauges, rib depths, flute spacings and yield strengths.",
+  "src": "R157 p. 92",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-029",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "A roof deck transfers live and dead loads to its supporting framing members, such as joists, purlins and subpurlins.",
+  "src": "R157 p. 82",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-030",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "HVHZ: strip or spot mopping of insulation panels is allowed only when the roof assembly product approval permits it.",
+  "src": "FBC 1520.5.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-031",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Fiber-reinforced gypsum (ASTM C1278) R-values by thickness are tabled on R157 p. 151; glass-faced gypsum table is p. 149.",
+  "src": "R157 pp. 149, 151; FBC Table 1508.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-032",
+  "ch": 5,
+  "section": "The assembly, bottom up",
+  "fact": "Code roof system excludes the deck, unless one component serves as both roof covering and roof deck.",
+  "src": "FBC 1502.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-033",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "HVHZ composite wood and insulation panels on steel decks are fastened per the insulation approval and must meet the code's minimum sheathing rules.",
+  "src": "FBC 1519.7.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-034",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "SPF roofing is installed per FBC 1507.14 or per RAS 109 and RAS 109-A.",
+  "src": "FBC 1507.14",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-035",
+  "ch": 9,
+  "section": "Roof coatings",
+  "fact": "Table 1509.2 lists seven coating standards: acrylic D6083, emulsion D1227, asphalt D2823 and D4479, aluminum D2824, silicone D6694, moisture-cured polyurethane D6947.",
+  "src": "FBC Table 1509.2",
+  "conflict": "Guide's 1509 line omits silicone D6694 and moisture-cured polyurethane D6947.",
+  "item": "Roof coating standards"
+ },
+ {
+  "id": "r3-miner-10-036",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "RAS 109 sec. 17.2: the SPF protective coating must be one of seven listed coating types.",
+  "src": "RAS 109 sec. 17.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-037",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "RAS 109 sec. 1.1: the standard sets how to judge whether a substrate is acceptable for a spray foam roof assembly.",
+  "src": "RAS 109 sec. 1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-038",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "RAS 109 locator: sec. 4 general requirements, sec. 6 job log, sec. 7 adhesion to substrate, sec. 17 coatings, sec. 21 final inspection.",
+  "src": "RAS 109 secs. 4, 6, 7, 17, 21",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-10-039",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "SPF foam is foamed-in-place roof insulation installed per the manufacturer's instructions, then coated within the 2 to 72 hour window.",
+  "src": "FBC 1507.14.3",
+  "conflict": ""
+ }
+]

@@ -1,0 +1,5 @@
+- blocked host: goconqr.com
+- blocked host: practicetestgeeks.com
+- blocked host: carlislesyntec.com
+- blocked host: rooferscoffeeshop.com
+- https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRC-Exam-Study-Guide.pdf: sample questions with answers per search snippet, redirect loop (maybe login), check in a browser

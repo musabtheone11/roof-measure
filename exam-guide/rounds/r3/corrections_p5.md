@@ -1,0 +1,9 @@
+# Verified corrections for guide/p5.md (round r3)
+
+Each item: what the guide says now, then the verified rule. The book or code wins. Change the guide text (keep or update its source tag). If the guide already states the verified rule, leave it.
+
+- Ch 12, Roof drains, sumps and overflows: guide says "Practice line credits 'primary 100-yr 1-hr' to [FBC]; that primary rate is FBC Plumbing, not one of the books. The Building code backs only the 15-minute secondary storm.". Verified: FBC Building sets no primary drain rainfall rate. Its storm rule: secondary drainage (SDSL) hydraulic head uses at least the 15-minute storm, 100-yr return for Risk I and II. {FBC 1611.1, Table 1611.1}
+- Ch 12, Code: guide says "Guide states the metal rule only; the non-metal lining rule is missing.". Verified: Scupper lining: if metal, the same metal as the covering's required flashing; any other lining material follows the manufacturer's specifications. {FBC 1503.4.2}
+- Ch 12, SMACNA gutters and downspouts: guide says "Guide cites p. 1.76 for the 4 in outlet tube; the tube length is on p. 1.58.". Verified: Outlet tube at least 4 in long after a 3/8 in flange is turned at the top is on SMACNA p. 1.58; p. 1.76 gives the 3/8 in minimum outlet flange width. {R95 pp. 1.58, 1.76}
+- Ch 11, Edge metal and gravel stops: guide says "Guide says the flange is set back 1/2 in from the nailer edge; R160 says from the back of the nailer.". Verified: A-type edge metal (gravel stop): roof flange at least 3 in, recessed at least 1/2 in from the back of the wood nailer. {R160 p. 64}
+- Ch 11, Counterflashing and reglets: guide says "Guide says counterflashing goes at least 1 in into a mortar joint; the SMACNA p. 4.6 note gives 1 in only as clearance above the cant.". Verified: SMACNA: lower edge of metal counterflashing at least 1 in above the cant; in existing masonry cut the reglet in the mortar joint at least 1 1/2 in deep. {R95 p. 4.6}

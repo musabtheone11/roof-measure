@@ -1,0 +1,1141 @@
+[
+ {
+  "id": "r3-miner-03-001",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Hoist wire rope comes out of service at 6 randomly broken wires in one rope lay, or 3 broken wires in one strand in one lay.",
+  "src": "1926.552(a)(3)(i)",
+  "conflict": "",
+  "item": "Hoist rope broken wires"
+ },
+ {
+  "id": "r3-miner-03-002",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Hoist wire rope also retires when outside wires lose over one-third of diameter, or with any torch heat or electrical contact damage.",
+  "src": "1926.552(a)(3)(ii),(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-003",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Live booms on hoists are prohibited, and endless belt-type manlifts may not be used in construction.",
+  "src": "1926.552(a)(5),(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-004",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Material hoists: post operating rules at the operator station and 'No Riders Allowed' on the car; riding only for inspection and maintenance.",
+  "src": "1926.552(b)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-005",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Hoistway entrance gates or bars guard the full landing width and need a latching device.",
+  "src": "1926.552(b)(2),(b)(2)(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-006",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Material hoist cage top: overhead cover of 2 in planking, 3/4 in plywood or equal; operator station roof equal to 2 in tight planking.",
+  "src": "1926.552(b)(3),(4)",
+  "conflict": "",
+  "item": "Hoist overhead cover",
+  "mm": {
+   "item": "Hoist cage overhead planking",
+   "min": "2 in plank or 3/4 in plywood",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-03-007",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Enclosed hoist tower: screened all sides full height with 1/2 in mesh, No. 18 gauge wire. Unenclosed tower: car caged with 1/2 in mesh No. 14 gauge.",
+  "src": "1926.552(b)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-008",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Unenclosed material hoist tower needs a 6 ft high enclosure on its unused sides at ground level.",
+  "src": "1926.552(b)(5)(ii)",
+  "conflict": "",
+  "mm": {
+   "item": "Hoist tower ground enclosure",
+   "min": "6 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-03-009",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Material hoists need car arresting devices for rope failure, and every material hoist tower is designed by a licensed professional engineer.",
+  "src": "1926.552(b)(6),(7)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-010",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Personnel hoist tower outside a structure: entrance sides enclosed full height; other sides at least 10 ft at lowest landing.",
+  "src": "1926.552(c)(1)",
+  "conflict": "",
+  "mm": {
+   "item": "Personnel hoist tower enclosure, lowest landing",
+   "min": "10 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-03-011",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Personnel hoist doors or gates at least 6 ft 6 in high, with locks that can't be worked from the landing side.",
+  "src": "1926.552(c)(4)",
+  "conflict": "",
+  "item": "Personnel hoist gate height",
+  "mm": {
+   "item": "Personnel hoist gate height",
+   "min": "6 ft 6 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-03-012",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Personnel hoist ropes: at least three for traction hoists, two for drum hoists; rope diameter at least 1/2 in.",
+  "src": "1926.552(c)(14)(i),(ii)",
+  "conflict": "",
+  "mm": {
+   "item": "Personnel hoist rope diameter",
+   "min": "1/2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-03-013",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Personnel hoist rope safety factor rises with speed: 7.60 at 50 fpm, 8.60 at 200 fpm, 10.70 at 600 fpm.",
+  "src": "1926.552(c)(14)(iii) table",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-014",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Personnel hoists: competent person tests all functions before service and after major alteration, then at intervals of no more than 3 months, with a certification record.",
+  "src": "1926.552(c)(15)",
+  "conflict": "",
+  "item": "Personnel hoist test interval",
+  "mm": {
+   "item": "Personnel hoist inspection interval",
+   "min": "",
+   "max": "3 months"
+  }
+ },
+ {
+  "id": "r3-miner-03-015",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Personnel hoists: no internal combustion direct drive; emergency stop switch in the car marked 'Stop'; door contacts stop movement when open.",
+  "src": "1926.552(c)(8),(11),(13)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-016",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Bridge tower personnel hoists are inspected weekly, and re-inspected after winds over 35 mph before reuse.",
+  "src": "1926.552(c)(17)(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-017",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Base-mounted drum hoists: guard exposed moving parts, controls within easy reach, and power-failure cutout that won't restart until the handle is at off.",
+  "src": "1926.553(a)(1) to (3)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-018",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Overhead hoist: safe working load marked and never exceeded; supporting structure rated equal to the hoist; operator stands clear of the load.",
+  "src": "1926.554(a)(1),(2),(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-019",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Conveyors need a stop at the operator station and an audible warning sounded just before start-up; stop switches must be reset before restart.",
+  "src": "1926.555(a)(1),(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-020",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Conveyors under repair are locked out or made inoperable and tagged 'Do Not Operate'; guards required where conveyors pass over work areas.",
+  "src": "1926.555(a)(5),(7)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-021",
+  "ch": 14,
+  "section": "Vehicles and equipment (Subpart O)",
+  "fact": "All equipment cab glass must be safety glass or equivalent with no visible distortion.",
+  "src": "1926.600(a)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-022",
+  "ch": 14,
+  "section": "Vehicles and equipment (Subpart O)",
+  "fact": "Equipment in transit, boom down, no load: 4 ft under 50 kV, 10 ft over 50 to 345 kV, 16 ft up to 750 kV.",
+  "src": "1926.600(a)(6)(iii)",
+  "conflict": "Guide gives only the 4 ft value"
+ },
+ {
+  "id": "r3-miner-03-023",
+  "ch": 14,
+  "section": "Vehicles and equipment (Subpart O)",
+  "fact": "Treat any overhead wire as energized until the owner or utility says it is not and it is visibly grounded.",
+  "src": "1926.600(a)(6)(vi)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-024",
+  "ch": 14,
+  "section": "Vehicles and equipment (Subpart O)",
+  "fact": "Where clearance is hard for the operator to judge, a designated person watches clearance and warns in time.",
+  "src": "1926.600(a)(6)(iv)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-025",
+  "ch": 14,
+  "section": "Vehicles and equipment (Subpart O)",
+  "fact": "Site clearing equipment needs rollover guards; rider-operated machines also need an overhead and rear canopy of 1/8 in steel plate or 1/4 in mesh.",
+  "src": "1926.604(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-026",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Limited access zone: area alongside a masonry wall under construction, clearly marked to limit access by employees.",
+  "src": "1926.700(b)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-027",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Limited access zone is set up before wall construction starts, on the unscaffolded side, and only wall-building workers may enter.",
+  "src": "1926.706(a)(1),(3),(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-028",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Limited access zone stays until the wall is supported; for walls over 8 ft it stays until bracing is installed.",
+  "src": "1926.706(a)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-029",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Masonry wall bracing stays in place until the permanent supporting elements of the structure are in place.",
+  "src": "1926.706(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-030",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Bulk cement bins and silos need conical or tapered bottoms; no entry unless the ejection system is shut down, locked out and tagged.",
+  "src": "1926.702(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-031",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Concrete mixers with 1 cu yd or larger skips need a device to clear the skip and guardrails on each side of the skip.",
+  "src": "1926.702(b)",
+  "conflict": "Guide says only 'need guards'"
+ },
+ {
+  "id": "r3-miner-03-032",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Concrete buggy handles may not extend beyond the wheels on either side.",
+  "src": "1926.702(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-033",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Concrete pump discharge pipe supports are designed for 100 percent overload; air hoses need positive fail-safe joint connectors.",
+  "src": "1926.702(e)",
+  "conflict": "",
+  "item": "Pump pipe supports",
+  "mm": {
+   "item": "Concrete pump pipe support overload",
+   "min": "100%",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-03-034",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Concrete buckets with hydraulic or pneumatic gates need positive safety latches against premature dumping.",
+  "src": "1926.702(f)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-035",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Tremie sections are secured with wire rope or equivalent in addition to the regular couplings.",
+  "src": "1926.702(g)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-036",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Bull float handles that might touch energized conductors must be nonconductive or insulated with a nonconductive sheath.",
+  "src": "1926.702(h)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-037",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Masonry saws need a semicircular blade guard that also retains blade fragments.",
+  "src": "1926.702(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-038",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Concrete and masonry equipment under repair: lock out and tag all hazardous energy; tags read 'Do Not Start' or similar.",
+  "src": "1926.702(j)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-039",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Formwork drawings and plans, including jack layout, shoring, working decks and scaffolds, must be available at the jobsite.",
+  "src": "1926.703(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-040",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Shoring is inspected before erection against the formwork drawings; damaged shoring is not used, or is reinforced immediately if found after erection.",
+  "src": "1926.703(b)(1),(2),(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-041",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Tiered single post shores: designed by a qualified designer, inspected by an engineer qualified in structural design, aligned, spliced and braced two ways.",
+  "src": "1926.703(b)(8)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-042",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Single post shores may not be adjusted to raise formwork after concrete is placed.",
+  "src": "1926.703(b)(9)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-043",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Forms and shores stay until concrete can carry its weight and loads, per the plans or ASTM compressive strength tests.",
+  "src": "1926.703(e)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-044",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Take measures to keep unrolled wire mesh from recoiling, such as securing each end or turning the roll over.",
+  "src": "1926.703(d)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-045",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Lifting inserts: tilt-up members 2 times the maximum intended load; other precast members 4 times; lifting hardware 5 times.",
+  "src": "1926.704(b) to (d)",
+  "conflict": "",
+  "item": "Precast lifting factors"
+ },
+ {
+  "id": "r3-miner-03-046",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Only erection workers may be under precast concrete members being lifted or tilted into position.",
+  "src": "1926.704(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-047",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Precast wall units and tilt-up panels are supported against overturning and collapse until permanent connections are complete.",
+  "src": "1926.704(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-048",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Lift-slab jacking equipment holds at least 2.5 times the lifted load; slab kept within 1/2 in of level; max 14 manual jacks per slab.",
+  "src": "1926.705(d),(g),(j)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-049",
+  "ch": 14,
+  "section": "Concrete and masonry (Subpart Q)",
+  "fact": "Lift-slab operations are designed and planned by a registered professional engineer experienced in lift-slab construction.",
+  "src": "1926.705(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-050",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Controlled decking zone (CDZ): area where initial metal decking goes down without guardrails, PFAS, restraint or nets, with access controlled.",
+  "src": "1926.751 CDZ",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-051",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "CDZ may be set only over 15 ft and up to 30 ft above a lower level, where decking forms the leading edge.",
+  "src": "1926.760(c)",
+  "conflict": "",
+  "item": "CDZ height",
+  "mm": {
+   "item": "Controlled decking zone height",
+   "min": "over 15 ft",
+   "max": "30 ft"
+  }
+ },
+ {
+  "id": "r3-miner-03-052",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "CDZ max 90 ft wide by 90 ft deep from the leading edge, marked by control lines; only leading-edge workers with CDZ training enter.",
+  "src": "1926.760(c)(2) to (4)",
+  "conflict": "",
+  "item": "CDZ size",
+  "mm": {
+   "item": "Controlled decking zone size",
+   "min": "",
+   "max": "90 x 90 ft"
+  }
+ },
+ {
+  "id": "r3-miner-03-053",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Unsecured decking in a CDZ may not exceed 3,000 sq ft; at least two safety deck attachments per panel.",
+  "src": "1926.760(c)(5),(6)",
+  "conflict": "",
+  "item": "CDZ unsecured decking",
+  "mm": {
+   "item": "CDZ unsecured decking",
+   "min": "",
+   "max": "3,000 sq ft"
+  }
+ },
+ {
+  "id": "r3-miner-03-054",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Final deck attachments and shear connectors are not installed inside a CDZ.",
+  "src": "1926.760(c)(7); 1926.754(c)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-055",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Steel erection fall protection trigger: more than 15 ft above a lower level.",
+  "src": "1926.760(a)(1)",
+  "conflict": "",
+  "item": "Steel erection trigger",
+  "mm": {
+   "item": "Steel erection fall protection",
+   "min": "over 15 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-03-056",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Connectors must be protected above two stories or 30 ft, whichever is less; between 15 and 30 ft they carry tie-off gear.",
+  "src": "1926.760(b)",
+  "conflict": "",
+  "item": "Connector protection",
+  "mm": {
+   "item": "Connector fall protection",
+   "min": "",
+   "max": "2 stories or 30 ft"
+  }
+ },
+ {
+  "id": "r3-miner-03-057",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Multi-story steel: perimeter safety cables go at final interior and exterior floor perimeters as soon as metal decking is installed.",
+  "src": "1926.760(a)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-058",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Perimeter columns extend at least 48 in above the floor, with cable holes at 42 to 45 in and at the midpoint.",
+  "src": "1926.756(e)",
+  "conflict": "",
+  "item": "Perimeter column height",
+  "mm": {
+   "item": "Perimeter column above floor",
+   "min": "48 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-03-059",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Steel erection decking hole: gap over 2 in least dimension and under 12 in greatest. Opening: 12 in or more least dimension.",
+  "src": "1926.751 defs",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-060",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Steel erection roof and floor opening covers carry twice the imposed weight, are secured, and painted high-visibility or marked HOLE or COVER.",
+  "src": "1926.754(e)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-061",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Installed skylights and smoke domes are not covers unless they hold twice the imposed load; otherwise they count as openings.",
+  "src": "1926.754(e)(3)(iv); 1926.751",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-062",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Metal decking is laid tightly and secured immediately; secure it against displacement at end of shift.",
+  "src": "1926.754(e)(1)(v),(5)(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-063",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Deck holes are not cut until just before permanently filled, or are covered immediately; gaps around columns get wire mesh or plywood.",
+  "src": "1926.754(e)(2)(iii),(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-064",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Bundle packaging and strapping may not be used to hoist decking unless designed for it; loose items on bundles must be secured.",
+  "src": "1926.754(e)(1)(i),(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-065",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Fully planked or decked floor or nets within two stories or 30 ft, whichever is less, directly under erection work.",
+  "src": "1926.754(b)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-066",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Multi-story steel: no more than eight stories between the erection floor and the uppermost permanent floor.",
+  "src": "1926.754(b)(1)",
+  "conflict": "",
+  "mm": {
+   "item": "Stories between erection and permanent floor",
+   "min": "",
+   "max": "8"
+  }
+ },
+ {
+  "id": "r3-miner-03-067",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Shear connectors and studs are not attached to top flanges until decking is in place, to avoid tripping hazards.",
+  "src": "1926.754(c)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-068",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Solid web members: load not released until at least two bolts per connection are wrench-tight; diagonal bracing needs at least one bolt.",
+  "src": "1926.756(a)(1),(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-069",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Column anchor assembly resists 300 lb eccentric load placed 18 in from the column face.",
+  "src": "1926.755(a)(2); 1926.756(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-070",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Steel joist spans 60 ft or less: one worker may release the hoisting cable without erection bridging. Over 60 ft: set in tandem with all bridging.",
+  "src": "1926.757(a)(3),(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-071",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Erection bridging: bolted diagonal bridging required before hoisting cables are released from steel joists.",
+  "src": "1926.751 defs",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-072",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Bridging terminus point (wall, beam or tandem joists) is established before bridging is installed.",
+  "src": "1926.757(a)(10); 1926.751",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-073",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "K joist ends: two 1/8 in welds 1 in long or two 1/2 in bolts. LH, DLH, girders: two 1/4 in welds 2 in long or two 3/4 in bolts.",
+  "src": "1926.757(b)(1),(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-074",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Steel joists, joist girders, purlins and girts are not fall arrest anchorages without written approval from a qualified person.",
+  "src": "1926.757(a)(9); 1926.758(g)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-075",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "On joists that need no erection bridging, only one worker is on the joist until all bridging is installed and anchored.",
+  "src": "1926.757(c)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-076",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Metal buildings: purlins are walking surfaces only to install safety systems, after permanent bridging and with fall protection.",
+  "src": "1926.758(h)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-077",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Metal buildings: construction loads only within 8 ft of the center line of the primary support member.",
+  "src": "1926.758(i)",
+  "conflict": "",
+  "mm": {
+   "item": "Metal building load zone from support",
+   "min": "",
+   "max": "8 ft"
+  }
+ },
+ {
+  "id": "r3-miner-03-078",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Metal building rigid frames: 50 percent of bolts or the maker's number, whichever greater, tightened before hoist release; columns need 4 anchor rods.",
+  "src": "1926.758(b),(c)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-079",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Critical lift: over 75 percent of crane or derrick rated capacity, or one needing more than one crane.",
+  "src": "1926.751 defs",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-080",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Multiple lift: max five members per lift, beams only, rigged at least 7 ft apart, set from the bottom up; rigging 5 to 1 safety factor.",
+  "src": "1926.753(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-081",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Steel erection: cranes visually inspected by a competent person before each shift; a qualified rigger inspects rigging each shift.",
+  "src": "1926.753(c)(1),(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-082",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Steel erection: only initial connectors and hook-up workers may be directly below a suspended load.",
+  "src": "1926.753(d)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-083",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Controlling contractor bars other work below steel erection unless overhead protection is provided; idle tools aloft are secured.",
+  "src": "1926.759",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-084",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Steel erection activities include installing metal decking, siding systems and standing seam metal roofs (metal decking definition).",
+  "src": "1926.750(b)(1); 1926.751",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-085",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Steel erection fall protection left for other trades: controlling contractor must direct it left and inspect and accept responsibility.",
+  "src": "1926.760(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-086",
+  "ch": 14,
+  "section": "Steel erection (Subpart R)",
+  "fact": "Steel erection training is given by a qualified person, covering fall hazards and fall protection use, plus special connector and CDZ training.",
+  "src": "1926.761(a) to (c)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-087",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Floor openings for dropping material may not exceed 25 percent of total floor area unless lateral supports of removed flooring stay.",
+  "src": "1926.853",
+  "conflict": "",
+  "item": "Demolition floor openings",
+  "mm": {
+   "item": "Floor opening for material disposal",
+   "min": "",
+   "max": "25% of floor area"
+  }
+ },
+ {
+  "id": "r3-miner-03-088",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Debris chutes steeper than 45 degrees from horizontal are fully enclosed except closable openings; lower-floor openings closed when not in use.",
+  "src": "1926.852(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-089",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Demolition chute: substantial gate near the discharge end run by a competent employee; discharge area closed off when idle.",
+  "src": "1926.852(c),(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-090",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Chute dumping openings: guardrail about 42 in high. Dumping from equipment or wheelbarrows: toeboard or bumper at least 4 in thick, 6 in high.",
+  "src": "1926.852(e),(f)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-091",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "No material dropped outside exterior walls unless the area is effectively protected.",
+  "src": "1926.852(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-092",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Demolition of exterior walls and floors starts at the top and proceeds downward, one story at a time.",
+  "src": "1926.850(j)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-093",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Fire-, flood- or explosion-damaged structures: shore or brace walls or floors before workers go inside.",
+  "src": "1926.850(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-094",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Before demolition: shut off or cap utilities outside the building line and notify utilities; test and purge hazardous substances in pipes or tanks.",
+  "src": "1926.850(c),(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-095",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Wall openings with fall hazard protected to about 42 in; floor openings not used as drops are covered and secured.",
+  "src": "1926.850(g),(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-096",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Demolition entrance canopies: protect 8 ft from the building face, 2 ft wider than the opening, and carry 150 psf.",
+  "src": "1926.850(k)",
+  "conflict": "",
+  "item": "Demolition canopy"
+ },
+ {
+  "id": "r3-miner-03-097",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Demolition stairwells in use are covered at least two floors below the working floor.",
+  "src": "1926.851(c)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-098",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Wall sections over one story may not stand alone without bracing; walls left stable at end of each shift.",
+  "src": "1926.854(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-099",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Floor openings within 10 ft of a wall being demolished are planked solid unless workers are kept out below.",
+  "src": "1926.854(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-100",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Structural members on a floor are not cut until all stories above are demolished and removed.",
+  "src": "1926.854(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-101",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Floor arch removal: stand on 2 x 10 in planks, gaps under 16 in; walkways at least 18 in wide; planks overlap 1 ft.",
+  "src": "1926.855(b),(c),(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-102",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Floor arches and 20 ft around them are cleared of debris before demolition; nobody allowed directly underneath.",
+  "src": "1926.855(f),(g)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-103",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Mechanical demolition equipment needs floors strong enough, and floor openings need curbs or stop-logs.",
+  "src": "1926.856(a),(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-104",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Debris storage may not exceed allowable floor loads; floor arches up to 25 ft above grade may be removed for storage.",
+  "src": "1926.857(a),(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-105",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Steel is dismantled column length by column length and tier by tier.",
+  "src": "1926.858(c)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-106",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "Wrecking ball: swivel connection to the load line; boom and load line as short as possible; cornices removed before pulling walls.",
+  "src": "1926.859(c),(d),(f)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-107",
+  "ch": 14,
+  "section": "Demolition (Subpart T)",
+  "fact": "During demolition a competent person inspects continuously for weakened floors, walls or loose material.",
+  "src": "1926.859(g)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-108",
+  "ch": 14,
+  "section": "Power transmission (Subpart V)",
+  "fact": "Power line work: a job briefing covers hazards, procedures, special precautions, energy-source controls and PPE before each job, at least once per shift.",
+  "src": "1926.952(b),(c)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-109",
+  "ch": 14,
+  "section": "Power transmission (Subpart V)",
+  "fact": "Power line work on lines 50 V or more: at least two first-aid trained persons for field crews of two or more; fixed sites reach victims within 4 minutes.",
+  "src": "1926.951(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-110",
+  "ch": 14,
+  "section": "Power transmission (Subpart V)",
+  "fact": "Subpart V training must be classroom or on-the-job; employer checks compliance by supervision and at least annual inspection.",
+  "src": "1926.950(b)(3),(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-111",
+  "ch": 14,
+  "section": "Power transmission (Subpart V)",
+  "fact": "Contract employer reports unanticipated hazards to the host employer within 2 working days of discovery.",
+  "src": "1926.950(c)(2)(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-112",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Before work begins, a competent person identifies all confined spaces and which ones are permit spaces.",
+  "src": "1926.1203(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-113",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Permit spaces are posted with danger signs such as 'DANGER, PERMIT-REQUIRED CONFINED SPACE, DO NOT ENTER'.",
+  "src": "1926.1203(b)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-114",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Test a permit space atmosphere first for oxygen, then combustible gases and vapors, then toxic gases.",
+  "src": "1926.1204(e)(3); 1926.1203(e)(2)(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-115",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Alternate entry: only hazard is atmospheric and continuous forced air ventilation alone keeps it safe; documented with a signed certification.",
+  "src": "1926.1203(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-116",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Forced air ventilation does not count as eliminating hazards for reclassifying a permit space as non-permit.",
+  "src": "1926.1203(g)(2) note",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-117",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Entry happens as soon as any part of the body breaks the plane of the opening.",
+  "src": "1926.1202 Entry",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-118",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "At least one attendant stays outside the permit space for the entire entry, keeps a count, and never enters until relieved.",
+  "src": "1926.1204(f); 1926.1209(c),(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-119",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Entry supervisor signs the permit before entry; permit posted at the entry portal; duration no longer than the task.",
+  "src": "1926.1205(b) to (d)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-120",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Canceled entry permits are kept at least 1 year; the permit program is reviewed within 1 year after each entry.",
+  "src": "1926.1205(f); 1926.1204(n)",
+  "conflict": "",
+  "mm": {
+   "item": "Canceled entry permit retention",
+   "min": "1 year",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-03-121",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "If the atmosphere can't be brought below 10 percent LFL, entry only if the space is inerted and PPE covers other hazards.",
+  "src": "1926.1204(c)(4) note",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-122",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Rescue teams practice permit space rescue at least every 12 months; at least one member holds current first aid and CPR.",
+  "src": "1926.1211(b)(3),(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-123",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Non-entry rescue: entrant wears chest or full body harness with retrieval line; mechanical retrieval device for vertical spaces over 5 ft deep.",
+  "src": "1926.1211(c)(1),(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-124",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Entrants exit at once on an evacuation order, warning sign or symptom, a prohibited condition, or an evacuation alarm.",
+  "src": "1926.1208(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-125",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Attendant orders evacuation for a prohibited condition, behavioral effects in an entrant, an outside danger, or when unable to do the job.",
+  "src": "1926.1209(f)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-126",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Confined space training is free, understandable, given before first assignment and duty changes; records show name, trainer and date.",
+  "src": "1926.1207(a),(b),(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-127",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Job-made hoisting system for confined space entry needs written registered professional engineer approval before use.",
+  "src": "1926.1203(e)(2)(viii)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-128",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Lockout means a lockout device on an energy isolating device, by established procedure, so equipment can't operate until the device is removed.",
+  "src": "1926.1202 Lockout",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-129",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Handheld saw cutting fiber-cement board (blade 8 in or less): outdoors only, with dust collection; no respirator required.",
+  "src": "1926.1153 Table 1 (iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-03-130",
+  "ch": 14,
+  "section": "Hoists and conveyors (Subpart N)",
+  "fact": "Crane and hoist signaling follows applicable ANSI standards.",
+  "src": "1926.201(b)",
+  "conflict": ""
+ }
+]

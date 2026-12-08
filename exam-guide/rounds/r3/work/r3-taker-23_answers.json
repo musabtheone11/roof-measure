@@ -1,0 +1,254 @@
+{
+ "1": {
+  "answer": "6 feet",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Minimums and maximums: fall protection trigger 6 ft"
+ },
+ "2": {
+  "answer": "A hard hat",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 PPE and health: hard hats"
+ },
+ "3": {
+  "answer": "White",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 hard hat colors, white for visitors"
+ },
+ "4": {
+  "answer": "Falls from heights",
+  "idx": 2,
+  "basis": "guess",
+  "loc": "14: guide silent on leading cause"
+ },
+ "5": {
+  "answer": "A workplace free from recognized hazards that are causing or likely to cause death or serious physical harm",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "14: guide silent on General Duty wording; 1926.20b1 employer duty"
+ },
+ "6": {
+  "answer": "Set it at a 4:1 ratio (1 foot out for every 4 feet of height)",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "6 steep-slope OSHA line: base out 1/4 of height; ch14 ladders"
+ },
+ "7": {
+  "answer": "To detect ground faults and shut off power quickly to prevent electrocution",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 electrical: GFCI deenergizes on ground current"
+ },
+ "8": {
+  "answer": "Sloping at 1.5:1 (horizontal to vertical), shoring, or a trench box",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 excavations: Type C 1.5:1, systems needed at 5 ft"
+ },
+ "9": {
+  "answer": "The employer",
+  "idx": 0,
+  "basis": "reasoned",
+  "loc": "14 safety programs: employer responsible 1926.20b1"
+ },
+ "10": {
+  "answer": "The compliance officer may proceed with the inspection if another management representative is available, or with no employer representative in an emergency",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "14 inspections: walkaround with an employer representative"
+ },
+ "11": {
+  "answer": "A reasonable person would agree the situation poses a real danger and there was no time to eliminate the hazard through normal channels",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Section 11(c): refusal protected only for real danger, good faith"
+ },
+ "12": {
+  "answer": "February 1 through April 30",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 recordkeeping: post 300A Feb 1 to Apr 30"
+ },
+ "13": {
+  "answer": "Within 24 hours of learning of the reportable hospitalization (by noon Tuesday)",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "14 recordkeeping: hospitalization within 24 hr"
+ },
+ "14": {
+  "answer": "The creating employer",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "14: multi-employer policy not stated; wording says created"
+ },
+ "15": {
+  "answer": "No, the poster must be displayed in a conspicuous place where employees can see it during normal working hours",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 inspections: poster in conspicuous place"
+ },
+ "16": {
+  "answer": "4 feet",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 ladders: base out 1/4 of height (16 ft = 4 ft)"
+ },
+ "17": {
+  "answer": "The worker should never stand on the top two steps of a step ladder",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "14 ladders: do not use top step of stepladder"
+ },
+ "18": {
+  "answer": "Elimination \u2192 Substitution \u2192 Engineering Controls \u2192 Administrative Controls \u2192 PPE",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "14 PPE: PPE last (only that part stated)"
+ },
+ "19": {
+  "answer": "Signal word, hazard statement, and pictogram(s)",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 HazCom: label items signal word, hazard statements, pictograms"
+ },
+ "23": {
+  "answer": "Train employees on when PPE is necessary, what PPE is needed, how to use and care for it, and its limitations",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "14 PPE: employer must train on hazards 1926.21b3"
+ },
+ "24": {
+  "answer": "The General Duty Clause",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "14: General Duty not stated"
+ },
+ "25": {
+  "answer": "8 hours",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "14 recordkeeping: death within 8 hr"
+ },
+ "26": {
+  "answer": "Willful violation",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "14 penalties: willful max 165,514"
+ },
+ "27": {
+  "answer": "The employer",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 PPE: PPE is employer paid 1926.95d"
+ },
+ "28": {
+  "answer": "A workplace hazard assessment",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "14 PPE: hazard assessment not stated"
+ },
+ "29": {
+  "answer": "Chemical splash goggles",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "14 PPE: only says eye or face protection for splash"
+ },
+ "34": {
+  "answer": "A space large enough to enter, has limited entry/exit, and is not designed for continuous worker occupancy",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 confined space definition"
+ },
+ "36": {
+  "answer": "Controlling employer",
+  "idx": 0,
+  "basis": "guess",
+  "loc": "14: controlling employer not defined"
+ },
+ "37": {
+  "answer": "Three working days or until the violation is abated, whichever is longer",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 citations: posted 3 working days or until abated"
+ },
+ "38": {
+  "answer": "Can identify existing and predictable hazards and has authorization to take prompt corrective measures",
+  "idx": 3,
+  "basis": "sheet",
+  "loc": "14 competent person 1926.32f"
+ },
+ "39": {
+  "answer": "10",
+  "idx": 0,
+  "basis": "sheet",
+  "loc": "14 Minimums: injury log exemption max 10 employees"
+ },
+ "40": {
+  "answer": "6 feet",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Minimums: fall protection trigger 6 ft"
+ },
+ "45": {
+  "answer": "Type C soil",
+  "idx": 2,
+  "basis": "sheet",
+  "loc": "14 excavations: Type C slope 1-1/2:1"
+ },
+ "46": {
+  "answer": "A safe means of egress (ladder, stairway, or ramp) within 25 feet of lateral travel",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 excavations: ladder within 25 ft of lateral travel"
+ },
+ "47": {
+  "answer": "Sloping, shoring, or shielding (trench boxes)",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "14 excavations: sloping, shoring, shield (trench box) all described"
+ },
+ "49": {
+  "answer": "10 feet",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 Minimums: power lines 10 ft"
+ },
+ "50": {
+  "answer": "Protection against ground faults that could cause electrocution, by tripping when a current imbalance of 5 milliamps or more is detected",
+  "idx": 1,
+  "basis": "reasoned",
+  "loc": "14 electrical: GFCI trips on ground current; no 5 mA stated"
+ },
+ "52": {
+  "answer": "The controlling employer (typically the general contractor)",
+  "idx": 1,
+  "basis": "guess",
+  "loc": "14: controlling employer not defined"
+ },
+ "53": {
+  "answer": "Within 8 hours",
+  "idx": 1,
+  "basis": "sheet",
+  "loc": "14 recordkeeping: death within 8 hr"
+ },
+ "54": {
+  "answer": "Willful violation",
+  "idx": 0,
+  "basis": "guess",
+  "loc": "14 penalties: violation types listed, willful not defined"
+ },
+ "55": {
+  "answer": "cutting, breakage, and off-cuts during installation",
+  "idx": 0,
+  "basis": "reasoned",
+  "loc": "1 waste and cutting; off-cuts"
+ },
+ "59": {
+  "answer": "$54,000",
+  "idx": 0,
+  "basis": "reasoned",
+  "loc": "arithmetic 4.50 x 12000 = 54000"
+ }
+}

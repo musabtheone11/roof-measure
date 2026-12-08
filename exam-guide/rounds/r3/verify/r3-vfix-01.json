@@ -1,0 +1,313 @@
+[
+ {
+  "ref": "r3-r3-taker-13-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep practice4/src, fbc15; no interceptors",
+  "note": "Plumbing topic; no roofing book or FBC Building text covers it."
+ },
+ {
+  "ref": "r3-taker-30-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt; FBC ch1 licensing absent",
+  "note": "Virginia licensing rule; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-03-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt, R95.md: no peen seam",
+  "note": "Duct shop term; SMACNA architectural notes do not cover it."
+ },
+ {
+  "ref": "r3-r3-taker-03-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt, R95.md: no fastener pitch",
+  "note": "Shop practice term; not in the roofing book notes."
+ },
+ {
+  "ref": "r3-r3-taker-04-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep practice4/src: no rough opening plumb",
+  "note": "Window/carpentry practice; not in Florida roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-24-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt; no Virginia licensing",
+  "note": "Virginia licensing rule; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-24-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt; no Virginia licensing",
+  "note": "Virginia licensing rule; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-31-47",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "fbc15.txt, practice4/src: no plumbing traps",
+  "note": "FBC Plumbing topic, not a book."
+ },
+ {
+  "ref": "r3-r3-taker-03-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt, R95.md: no seam allowances",
+  "note": "Duct seam allowance; not in SMACNA architectural notes."
+ },
+ {
+  "ref": "r3-taker-26-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "osha_book_cfr.txt 1926 Subpart K: no arc flash",
+  "note": "NFPA 70E concept; not in 1926 or listed 1910 parts."
+ },
+ {
+  "ref": "r3-r3-taker-01-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157.md, R158.md, fbc15: no #12 deck screw",
+  "note": "SDI deck practice; no book text found."
+ },
+ {
+  "ref": "r3-r3-taker-31-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep practice4/src: no 80% statistic",
+  "note": "Home inspector statistic; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-20-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt, R95.md: no hardware cloth",
+  "note": "Shop hardware item; not in the roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-24-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.8.2 Ice Barrier: Reserved",
+  "note": "Florida FBC reserves ice barrier rule; Virginia practice."
+ },
+ {
+  "ref": "r3-r3-taker-19-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep practice4/src: no Xactimate codes",
+  "note": "Proprietary price list code; not a book."
+ },
+ {
+  "ref": "r3-r3-taker-35-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep practice4/src: metal hardness not defined",
+  "note": "Aircraft sheet metal definition; NRCA hardness refers only to asphalt."
+ },
+ {
+  "ref": "r3-r3-taker-35-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep practice4/src: no brittleness definition",
+  "note": "Aircraft sheet metal definition; not in Florida books."
+ },
+ {
+  "ref": "r3-taker-18-36",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926.451(g)(1)",
+  "note": "Scaffold fall protection required above 10 ft, so 6 ft key is wrong.",
+  "corrected_fact": "Scaffold workers more than 10 ft above a lower level need fall protection [1926.451(g)(1)]."
+ },
+ {
+  "ref": "r3-r3-taker-05-65",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "fbc15.txt, practice4/src: no Type A/B/C",
+  "note": "OIR-B1-1802 form categories; not in the books."
+ },
+ {
+  "ref": "r3-taker-30-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt; no Massachusetts rules",
+  "note": "Massachusetts licensing; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-34-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep practice4/src: no lintel cracking",
+  "note": "Home inspector topic; not in Florida roofing books."
+ },
+ {
+  "ref": "r3-taker-30-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt; no exam format data",
+  "note": "Business and law exam format; not in the 11 books."
+ },
+ {
+  "ref": "r3-taker-12-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch1.txt; practice4/src: no journeyman rule",
+  "note": "FBC Plumbing/F.S. 489 topic; not a book."
+ },
+ {
+  "ref": "r3-taker-10-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt; no Virginia licensing",
+  "note": "Virginia licensing rule; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-34-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep practice4/src: no driveway joints",
+  "note": "Home inspector topic; not in Florida roofing books."
+ },
+ {
+  "ref": "r3-taker-26-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926.20, 1926.21: no meeting frequency",
+  "note": "1926 sets no safety meeting frequency."
+ },
+ {
+  "ref": "r3-r3-taker-02-17",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "fl_keys fl0304; R160 p.269 Fig. 4-4",
+  "note": "FL key gives 1A; map not readable; dropped unsupported zones 1 to 3 clause.",
+  "corrected_fact": "Miami-Dade County is US climate zone 1A {FL key}."
+ },
+ {
+  "ref": "r3-r3-taker-05-46",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "fbc15.txt, practice4/src: no OIR form",
+  "note": "OIR-B1-1802 form detail; not in the books."
+ },
+ {
+  "ref": "r3-r3-taker-40-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep practice4/src: no stair function list",
+  "note": "Building technology course; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-03-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt, R95.md: no fastener order",
+  "note": "Shop practice; not in the roofing book notes."
+ },
+ {
+  "ref": "r3-taker-30-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt; no North Carolina rules",
+  "note": "North Carolina licensing; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-17-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "osha_book_cfr.txt: no Focus Four",
+  "note": "Outreach training content, not CFR text."
+ },
+ {
+  "ref": "r3-taker-10-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt; no Virginia licensing",
+  "note": "Virginia licensing rule; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-21-54",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1910.147(a)(1)(i)",
+  "note": "Scope covers servicing where unexpected start up or stored energy release could injure.",
+  "corrected_fact": "Lockout/tagout protects workers servicing machines from unexpected start up or release of stored energy [1910.147(a)(1)]."
+ },
+ {
+  "ref": "r3-r3-taker-34-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep practice4/src: no foundation cracks",
+  "note": "Home inspector topic; not in Florida roofing books."
+ },
+ {
+  "ref": "r3-taker-18-02",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "1926.20(b)(1)",
+  "note": "Employer is responsible; the contractor taking exam is the employer, so key fits."
+ },
+ {
+  "ref": "r3-r3-taker-32-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Building uses Table 2304.10.2, not IRC R602",
+  "note": "Asks for IRC table name; not a book."
+ },
+ {
+  "ref": "r3-r3-taker-38-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt; no masonry license rule",
+  "note": "Masonry specialty licensing; not in roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-24-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt; no Virginia licensing",
+  "note": "Virginia licensing rule; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-05-50",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "fbc15.txt, practice4/src: no OIR form",
+  "note": "OIR-B1-1802 form detail; not in the books."
+ },
+ {
+  "ref": "r3-r3-taker-34-47",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep practice4/src: no adhered veneer analogy",
+  "note": "Home inspector framing; not in Florida roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-24-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index.txt; no Virginia exam format",
+  "note": "Virginia exam format; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-36-69",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep practice4/src: no acrylic plastics",
+  "note": "Aircraft A&P content; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-33-22",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1011.5.2 Exception 3 (R-3: 7.75 in)",
+  "note": "FBC Building gives 7-3/4 in max riser for R-3 dwellings; answerable."
+ }
+]

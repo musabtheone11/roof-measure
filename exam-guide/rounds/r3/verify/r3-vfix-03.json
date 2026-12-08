@@ -1,0 +1,310 @@
+[
+ {
+  "ref": "r3-r3-taker-05-61",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1504-1512, R200 notes; OIR form absent",
+  "note": "OIR-B1-1802 insurance mitigation form is not in the 11 books or FBC Building."
+ },
+ {
+  "ref": "r3-r3-taker-03-48",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R160 p. 51-53 seam types; R95 notes",
+  "note": "Slip and drive are HVAC duct joint terms; R160 lists drive cleat and S cleat seams, not this framing."
+ },
+ {
+  "ref": "r3-r3-taker-22-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, Michigan code not a Florida book",
+  "note": "Michigan Residential Code is another state's code, not a Florida book."
+ },
+ {
+  "ref": "r3-r3-taker-19-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all books: no Xactimate codes",
+  "note": "Xactimate selector codes appear in none of the 11 books."
+ },
+ {
+  "ref": "r3-r3-taker-13-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Building ch. 15, R200 notes",
+  "note": "Buried piping encasement is FBC Plumbing, not a roofing book."
+ },
+ {
+  "ref": "r3-r3-taker-35-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95, R160 notes: no chassis punch",
+  "note": "Aircraft sheet metal tool; not in the roofing books."
+ },
+ {
+  "ref": "r3-taker-30-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, Virginia DPOR rules",
+  "note": "Virginia licensing fee, not in Florida books."
+ },
+ {
+  "ref": "r3-taker-12-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Building chapters cached; no backflow",
+  "note": "Backflow devices are FBC Plumbing content, not a roofing book."
+ },
+ {
+  "ref": "r3-r3-taker-05-66",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1504-1512, R200 notes; OIR form absent",
+  "note": "Hip roof discount rule is from the OIR insurance form, not the books."
+ },
+ {
+  "ref": "r3-r3-taker-07-08",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 Mensuration p. 853 to 871 (study notes)",
+  "note": "Walker's mensuration: cubic yards = cubic feet / 27; inches / 12 to feet."
+ },
+ {
+  "ref": "r3-r3-taker-36-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95, R160 notes: no aircraft rivet spacing",
+  "note": "Aircraft rivet spacing is FAA airframe content."
+ },
+ {
+  "ref": "r3-r3-taker-27-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926.1053 ladders; no class 3 rating",
+  "note": "UK BS/EN ladder classes; OSHA 1926 uses no such class."
+ },
+ {
+  "ref": "r3-r3-taker-13-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Building cached chapters; no cleanouts",
+  "note": "Drain cleanout spacing is FBC Plumbing."
+ },
+ {
+  "ref": "r3-taker-12-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Building cached chapters; no DWV joints",
+  "note": "Underground drainage joints are plumbing code (IPC), not a roofing book."
+ },
+ {
+  "ref": "r3-r3-taker-31-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R159, R116 notes; no foundation diagnosis",
+  "note": "Home inspector diagnosis item, not in the books."
+ },
+ {
+  "ref": "r3-r3-taker-41-62",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.652(a)(1)(i)-(ii)",
+  "note": "Matches: protective system unless stable rock or under 5 ft with competent person finding no cave-in sign."
+ },
+ {
+  "ref": "r3-r3-taker-13-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Building cached chapters; no DWV fittings",
+  "note": "Drainage fittings are FBC Plumbing content."
+ },
+ {
+  "ref": "r3-r3-taker-31-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 EIFS def; no 8 in grade rule",
+  "note": "8 in EIFS grade clearance is home inspector content, not FBC Building text found."
+ },
+ {
+  "ref": "r3-r3-taker-33-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "IRC R602.3(1); FBC uses Table 2304.10.1",
+  "note": "Key cites an IRC table; IRC/FBC Residential is not a book."
+ },
+ {
+  "ref": "r3-r3-taker-17-08",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.451(f)(8)",
+  "note": "Matches the rule text exactly."
+ },
+ {
+  "ref": "r3-r3-taker-24-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, Virginia DPOR exam rules",
+  "note": "Virginia passing score, not Florida."
+ },
+ {
+  "ref": "r3-r3-taker-27-35",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.501(b)(1)",
+  "note": "1926 trigger is 6 ft; 4 ft is not a 1926 figure."
+ },
+ {
+  "ref": "r3-r3-taker-05-60",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1504-1512, R200 notes; OIR form absent",
+  "note": "OIR form relationship question; form is not in the books."
+ },
+ {
+  "ref": "r3-r3-taker-36-55",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95, R160 notes; no 2024-T3 alclad",
+  "note": "Aircraft aluminum handling, FAA content."
+ },
+ {
+  "ref": "r3-r3-taker-40-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 notes; no HVAC load analysis",
+  "note": "HVAC load sizing is mechanical, not R95."
+ },
+ {
+  "ref": "r3-taker-18-12",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.1053(b)(15)",
+  "note": "1926 requires periodic and after-occurrence inspection by competent person, not daily."
+ },
+ {
+  "ref": "r3-taker-30-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, West Virginia exam fee",
+  "note": "West Virginia fee, not Florida."
+ },
+ {
+  "ref": "r3-r3-taker-19-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src all books: no Xactimate codes",
+  "note": "Xactimate code; valley metal itself is in books, the code is not."
+ },
+ {
+  "ref": "r3-r3-taker-37-47",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.9.3 Drip Edge",
+  "note": "FBC: eave drip edge 1/2 in below sheathing, 2 in back on roof."
+ },
+ {
+  "ref": "r3-taker-26-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926 subparts; no fatality statistics",
+  "note": "eTool statistic; OSHA web pages are not the book."
+ },
+ {
+  "ref": "r3-taker-26-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926.21 training; no JHA sign rule",
+  "note": "JHA signing is outreach booklet practice, not 1926 text."
+ },
+ {
+  "ref": "r3-r3-taker-13-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Building cached chapters; no sewer",
+  "note": "Building sewer cleanout size is FBC Plumbing."
+ },
+ {
+  "ref": "r3-r3-taker-25-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38, R116 notes; no HVAC tonnage",
+  "note": "HVAC capacity formula, mechanical exam content."
+ },
+ {
+  "ref": "r3-r3-taker-01-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926.754, 1926.760 notes; no 12 ft platform",
+  "note": "SDI deck manual content; not in books."
+ },
+ {
+  "ref": "r3-r3-taker-40-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 notes; no mechanical drawing CFM",
+  "note": "HVAC drawing term, not R95 architectural sheet metal."
+ },
+ {
+  "ref": "r3-r3-taker-32-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "IRC R312.1.2; FBC 1015.3 guards",
+  "note": "Question asks IRC; note FBC 1015.3 guard is 42 in, so rephrase if kept."
+ },
+ {
+  "ref": "r3-r3-taker-25-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38, R116 notes; no psychrometrics",
+  "note": "Psychrometrics is mechanical exam content."
+ },
+ {
+  "ref": "r3-r3-taker-24-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Water-Resistive Barrier",
+  "note": "Matches FBC 202 definition."
+ },
+ {
+  "ref": "r3-r3-taker-36-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95, R160 notes; no clad aircraft alloys",
+  "note": "Aircraft alloy content, FAA."
+ },
+ {
+  "ref": "r3-taker-30-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, Minnesota DLI exam rules",
+  "note": "Minnesota retake rule, not Florida."
+ },
+ {
+  "ref": "r3-r3-taker-35-46",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95, R160 notes; no damage classes",
+  "note": "Aircraft damage classification, FAA."
+ },
+ {
+  "ref": "r3-r3-taker-38-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 roofing-only notes; no CMU sizes",
+  "note": "Masonry specialty content, not in roofing books read."
+ },
+ {
+  "ref": "r3-r3-taker-25-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38, R116 notes; no PV sizing",
+  "note": "Solar PV sizing is NEC content."
+ },
+ {
+  "ref": "r3-r3-taker-03-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95, R160 notes; no hammerlock",
+  "note": "Duct shop practice, not in the roofing books."
+ }
+]

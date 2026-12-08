@@ -1,0 +1,479 @@
+[
+ {
+  "n": 1,
+  "q": "Basement wall below known high groundwater table: dampproofing or waterproofing treatment required?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Footing-drain gravel trench 1 ft x 1 ft around 50x40 ft foundation: cubic yards?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Basement wall below seasonal high water table: what protection level is required?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Wall with R-13 batt, R-5 foam, R-1 air films: U-factor?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Cold climate zone 6: which side of the wall gets a Class I vapor retarder?",
+  "choices": [],
+  "seen_ratio": 0.737,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Window rated U-0.25: what is its R-value?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "6:12 gable, 40x25 footprint, 1.118 multiplier, 10% waste: squares of shingles?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Subpart M fall protection trigger height for roofing work in construction?",
+  "choices": [],
+  "seen_ratio": 0.633,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Roof slope 1.5:12: which roofing type suits it?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Working sealant joint 1/2 in. wide: target depth and what controls it?",
+  "choices": [],
+  "seen_ratio": 0.833,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Why use vapor-permeable housewrap instead of polyethylene sheet as wall air barrier?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Why install a backer rod in an expansion joint before sealant?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Noted dimension conflicts with a scaled dimension on a plan: which governs?",
+  "choices": [
+   "scaled dimension",
+   "noted dimension governs",
+   "whichever is larger",
+   "stop until RFI"
+  ],
+  "seen_ratio": 0.875,
+  "seen": true
+ },
+ {
+  "n": 14,
+  "q": "In CSI MasterFormat, which division is Concrete?",
+  "choices": [
+   "Division 02",
+   "Division 03",
+   "Division 04",
+   "Division 09"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Plan scales 23'-2\" but written dimension reads 23'-6\": which do you build to?",
+  "choices": [
+   "23'-2\" scaled",
+   "23'-6\" written",
+   "average 23'-4\"",
+   "whatever architect says verbally"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Footing 60 ft x 2 ft x 1 ft: cubic yards of concrete before waste?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Board feet in a 2x6 stud 8 ft long?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Cubic yards in a footing 60 ft long, 2 ft wide, 1 ft deep, before waste?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Project cost 80,000 and 20 percent margin on selling price: what bid?",
+  "choices": [],
+  "seen_ratio": 0.574,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Which cost is general company overhead rather than job overhead?",
+  "choices": [],
+  "seen_ratio": 0.793,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Job cost $80,000 with 25% markup: resulting profit margin on price?",
+  "choices": [],
+  "seen_ratio": 0.455,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Unit price $38/CY, estimate 200 CY, actual 250 CY: what does owner owe?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Before performing owner-directed extra work, contractor should obtain what document?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Flooring allowance $12/SF, owner picks $18/SF, 500 SF: change order result?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Drawing beam size conflicts with specification: which controls quality requirement?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Spearin Doctrine in design-bid-build: owner impliedly warrants what?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Design-build design error causes rework: who generally bears responsibility?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "A(5)->B(7)->D(6) and A(5)->C(3)->D(6): total float of C?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Project behind schedule: which action most reliably shortens completion date?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Paths A-B-D 12, A-C-D 9, A-E-D 11 days: duration and float of C?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "To whom does an IBC Chapter 17 Special Inspector primarily report?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Slab 40 ft x 30 ft x 4 in: cubic yards before waste?",
+  "choices": [],
+  "seen_ratio": 0.4,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "At which milestone do warranties begin and risk of loss transfer to owner?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Subpart M: height above lower level where fall protection generally required in construction?",
+  "choices": [],
+  "seen_ratio": 0.756,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Trench depth at which Subpart P generally requires a protective system?",
+  "choices": [],
+  "seen_ratio": 0.508,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Framing rough-in inspection not yet done: what must contractor not do?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Worker hospitalized in-patient after fall: time limit to report to OSHA?",
+  "choices": [],
+  "seen_ratio": 0.462,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Recognized hazard with no specific 1926 standard: which OSHA authority is used?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Worker admitted inpatient within 24 hours of fall, no fatality: reporting deadline?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "28 ft extension ladder, 24 ft working height, 4:1 rule: base setback?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Height at which Subpart L requires fall protection on a scaffold?",
+  "choices": [],
+  "seen_ratio": 0.92,
+  "seen": true
+ },
+ {
+  "n": 42,
+  "q": "Height where Subpart M requires fall protection on a general construction surface?",
+  "choices": [],
+  "seen_ratio": 0.711,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "18 ft trench in Type C soil, sloping only: maximum slope and PE needed?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Which SDS section identifies the chemical's hazards?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Trench depth at which OSHA Subpart P requires a protective system?",
+  "choices": [],
+  "seen_ratio": 0.661,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Confined space atmosphere test order before entry?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Class E hard hat is tested to what voltage?",
+  "choices": [],
+  "seen_ratio": 0.535,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Which fire extinguisher class is for energized electrical equipment?",
+  "choices": [],
+  "seen_ratio": 0.793,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Hard cost $80,000, 25% gross margin on price: selling price?",
+  "choices": [],
+  "seen_ratio": 0.678,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Toilets required on a site with 20 or fewer workers under 1926.51?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Who usually bears cost of temporary facilities like trailer, power, toilets?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Continuous footing 2 ft wide, 12 in deep, 90 ft long: cubic yards before waste?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Minimum required fall of finished grade away from foundation within first 10 feet?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Column load 24,000 lb on 2,000 psf soil: minimum footing area?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "Slab specified 3 in slump, delivered 6 in slump: likely cause and consequence?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "6-inch test cylinder fails at 113,000 lb: compressive strength?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "Bleed water on fresh slab: correct action before troweling?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "CMU wall movement: which joint type and why?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "Reinforced masonry lintel, 72 in clear opening, 4 in bearing each end: length?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "Clay brick veneer movement: which joint type and why?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "Stud designator 600S162-43: web depth and base steel thickness?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 62,
+  "q": "32 ft partition, studs at 24 in on center: stud count before openings?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 63,
+  "q": "18-gauge vs 25-gauge steel studs: which is thicker?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 64,
+  "q": "2x10 floor joist: actual depth for span calculations?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 65,
+  "q": "Lumber in contact with concrete foundation requires what fasteners?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 66,
+  "q": "Why hot-dip galvanized or stainless fasteners with ACQ treated lumber?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

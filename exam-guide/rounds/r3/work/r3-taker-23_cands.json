@@ -1,0 +1,710 @@
+[
+ {
+  "n": 1,
+  "q": "Construction fall protection trigger height above a lower level?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.8,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Which item is PPE?",
+  "choices": [
+   "A guardrail system",
+   "A hard hat",
+   "A fire extinguisher",
+   "A first aid kit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Typical visitor hard hat color on a site?",
+  "choices": [
+   "Yellow",
+   "White",
+   "Orange",
+   "Green"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Leading cause of construction deaths?",
+  "choices": [
+   "Electrocution",
+   "Struck-by incidents",
+   "Falls from heights",
+   "Caught-in/between hazards"
+  ],
+  "seen_ratio": 0.784,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "General Duty Clause: what must employers provide?",
+  "choices": [
+   "Free lunch for all employees",
+   "A workplace free from recognized hazards that are causing or likely to cause death or serious physical harm",
+   "Health insurance for all employees",
+   "Company vehicles for transportation"
+  ],
+  "seen_ratio": 0.5,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Correct portable ladder setup ratio?",
+  "choices": [
+   "Place it on an unstable surface to reach higher",
+   "Set it at a 4:1 ratio (1 foot out for every 4 feet of height)",
+   "Lean it against a window frame",
+   "Stand on the top rung for maximum reach"
+  ],
+  "seen_ratio": 0.605,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Purpose of a GFCI?",
+  "choices": [
+   "To prevent electrical overloads",
+   "To detect ground faults and shut off power quickly to prevent electrocution",
+   "To increase voltage for power tools",
+   "To protect circuits from lightning strikes"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Required protection for a 6 ft deep Type C excavation?",
+  "choices": [
+   "No protection needed at this depth",
+   "Sloping at 1.5:1 (horizontal to vertical), shoring, or a trench box",
+   "Sloping at 0.75:1 only",
+   "A warning sign at the edge is sufficient"
+  ],
+  "seen_ratio": 0.779,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Who bears primary responsibility for workplace safety under OSH Act?",
+  "choices": [
+   "The employer",
+   "OSHA compliance officers",
+   "The employees through their union representatives",
+   "The state government where the business operates"
+  ],
+  "seen_ratio": 0.672,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Manager absent at programmed inspection: what is correct?",
+  "choices": [
+   "OSHA must reschedule the inspection for a date when management is present",
+   "The compliance officer may proceed with the inspection if another management representative is available, or with no employer representative in an emergency",
+   "The compliance officer must obtain a search warrant before entering the facility without the plant manager",
+   "Only employees may accompany the compliance officer when management is absent"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "When is a refusal for imminent danger protected?",
+  "choices": [
+   "The employee has filed a formal OSHA complaint within the previous 30 days",
+   "A reasonable person would agree the situation poses a real danger and there was no time to eliminate the hazard through normal channels",
+   "The employee belongs to a union and the refusal is authorized by the union steward",
+   "The employer has received at least one prior OSHA citation for the same condition"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Posting period for the OSHA 300A summary?",
+  "choices": [
+   "January 1 through March 31",
+   "February 1 through April 30",
+   "January 1 through December 31",
+   "Only when an OSHA inspection is expected"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Latest report time for an in-patient hospitalization?",
+  "choices": [
+   "Within 24 hours of learning of the reportable hospitalization (by noon Tuesday)",
+   "Within 24 hours of the injury itself (by 8 a.m. Tuesday)",
+   "Within 3 business days of the incident",
+   "Only if the employee is hospitalized for more than 72 hours"
+  ],
+  "seen_ratio": 0.768,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Multi-employer policy: who answers for hazards they created?",
+  "choices": [
+   "The exposing employer",
+   "The creating employer",
+   "The controlling employer",
+   "The correcting employer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Is a poster in a rarely used break room enough?",
+  "choices": [
+   "Yes, as long as the poster is displayed in the workplace building",
+   "No, the poster must be displayed in a conspicuous place where employees can see it during normal working hours",
+   "Yes, the poster only needs to be provided to new employees during orientation",
+   "No, a separate poster must be placed at every individual workstation"
+  ],
+  "seen_ratio": 0.816,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Setback for a 16 ft extension ladder?",
+  "choices": [
+   "2 feet",
+   "4 feet",
+   "6 feet",
+   "8 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Most accurate rule on stepladder use?",
+  "choices": [
+   "The worker may stand on the top cap of a step ladder if only light work is being performed",
+   "The worker should never stand on the top two steps of a step ladder",
+   "Step ladders must be used only by workers who have completed a fall protection training course",
+   "Step ladders may be used on any surface including sloped floors without additional precautions"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Hierarchy of controls from most to least effective?",
+  "choices": [
+   "PPE → Administrative Controls → Engineering Controls → Substitution → Elimination",
+   "Elimination → Substitution → Engineering Controls → Administrative Controls → PPE",
+   "Engineering Controls → Elimination → Substitution → Administrative Controls → PPE",
+   "Administrative Controls → Engineering Controls → Substitution → Elimination → PPE"
+  ],
+  "seen_ratio": 0.382,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Three key elements on a GHS chemical container label?",
+  "choices": [
+   "Product name, weight, and price",
+   "Signal word, hazard statement, and pictogram(s)",
+   "Manufacturer phone number, email, and website",
+   "Batch number, expiration date, and lot size"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Maximum load classification of a light-duty scaffold?",
+  "choices": [
+   "25 pounds per square foot",
+   "50 pounds per square foot",
+   "75 pounds per square foot",
+   "100 pounds per square foot"
+  ],
+  "seen_ratio": 0.905,
+  "seen": true
+ },
+ {
+  "n": 21,
+  "q": "Which is NOT an acceptable 1926.502 fall protection method?",
+  "choices": [
+   "Guardrail systems",
+   "Safety net systems",
+   "Personal fall arrest systems (PFAS)",
+   "Warning line systems used alone in all situations"
+  ],
+  "seen_ratio": 0.916,
+  "seen": true
+ },
+ {
+  "n": 22,
+  "q": "Which is a worker right under the OSH Act?",
+  "choices": [
+   "The right to set their own safety standards",
+   "The right to file a complaint about unsafe conditions without retaliation",
+   "The right to refuse all assigned work tasks",
+   "The right to conduct their own OSHA inspections"
+  ],
+  "seen_ratio": 0.907,
+  "seen": true
+ },
+ {
+  "n": 23,
+  "q": "Minimum employer requirement for PPE training?",
+  "choices": [
+   "Post a notice in the break room about PPE",
+   "Train employees on when PPE is necessary, what PPE is needed, how to use and care for it, and its limitations",
+   "Distribute PPE without instruction",
+   "Allow employees to select their own PPE without guidance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Which clause requires a workplace free from recognized hazards?",
+  "choices": [
+   "The Equal Protection Clause",
+   "The General Duty Clause",
+   "The Commerce Clause",
+   "The Due Process Clause"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Time limit to report a worker fatality to OSHA?",
+  "choices": [
+   "24 hours",
+   "48 hours",
+   "8 hours",
+   "72 hours"
+  ],
+  "seen_ratio": 0.792,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Which violation type carries the highest penalty?",
+  "choices": [
+   "Other-than-serious violation",
+   "Serious violation",
+   "Willful violation",
+   "De minimis violation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Who must provide and pay for required PPE?",
+  "choices": [
+   "The employee",
+   "The employer",
+   "OSHA directly",
+   "The PPE manufacturer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What must be done before selecting PPE?",
+  "choices": [
+   "A cost-benefit analysis",
+   "A workplace hazard assessment",
+   "A competitive bid process",
+   "A worker satisfaction survey"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Eye protection required for chemical splash?",
+  "choices": [
+   "Safety glasses with side shields",
+   "Chemical splash goggles",
+   "A face shield alone",
+   "Prescription eyeglasses"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What does a Class E hard hat protect against?",
+  "choices": [
+   "Chemical splashes only",
+   "Electrical shock up to 20,000 volts",
+   "Temperature extremes only",
+   "Falling objects but no electrical protection"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 31,
+  "q": "8-hour noise level that triggers hearing conservation?",
+  "choices": [
+   "75 dBA",
+   "85 dBA",
+   "90 dBA",
+   "100 dBA"
+  ],
+  "seen_ratio": 0.914,
+  "seen": true
+ },
+ {
+  "n": 32,
+  "q": "How many sections does a GHS safety data sheet have?",
+  "choices": [
+   "8 sections",
+   "12 sections",
+   "16 sections",
+   "20 sections"
+  ],
+  "seen_ratio": 0.959,
+  "seen": true
+ },
+ {
+  "n": 33,
+  "q": "Purpose of a fall protection plan?",
+  "choices": [
+   "To document the cost of fall protection equipment",
+   "To outline how the employer will protect workers from fall hazards and identify the methods of fall protection to be used",
+   "To list the names of workers who are afraid of heights",
+   "To plan the schedule for scaffold construction"
+  ],
+  "seen_ratio": 0.892,
+  "seen": true
+ },
+ {
+  "n": 34,
+  "q": "Define a confined space on a construction site.",
+  "choices": [
+   "Any space that is uncomfortable to work in",
+   "A space large enough to enter, has limited entry/exit, and is not designed for continuous worker occupancy",
+   "A small tool shed",
+   "An indoor work area"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Health effects of long-term crystalline silica dust?",
+  "choices": [
+   "Temporary headache",
+   "Silicosis, lung cancer, and chronic obstructive pulmonary disease (COPD)",
+   "Minor skin irritation only",
+   "No health effects if exposure is gradual"
+  ],
+  "seen_ratio": 0.909,
+  "seen": true
+ },
+ {
+  "n": 36,
+  "q": "General contractor cited for sub's scaffold violation is which employer type?",
+  "choices": [
+   "Controlling employer",
+   "Exposing employer",
+   "Host employer",
+   "Leasing employer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "How long must a received citation stay posted?",
+  "choices": [
+   "Until the penalty is paid",
+   "Three working days or until the violation is abated, whichever is longer",
+   "Ten calendar days in all cases",
+   "Thirty days regardless of abatement"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "1926.32(f) definition of competent person?",
+  "choices": [
+   "Holds a degree or professional certification in occupational safety",
+   "Has completed the OSHA 30-hour construction course",
+   "Can demonstrate ten years of trade experience",
+   "Can identify existing and predictable hazards and has authorization to take prompt corrective measures"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Peak employee count for partial recordkeeping exemption?",
+  "choices": [
+   "10",
+   "15",
+   "20",
+   "25"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "1926.501(b)(1) fall protection height above lower level?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Maximum free fall in a personal fall arrest system?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.926,
+  "seen": true
+ },
+ {
+  "n": 42,
+  "q": "Scaffolds must support own weight plus how many times intended load?",
+  "choices": [
+   "Two times",
+   "Three times",
+   "Four times",
+   "Five times"
+  ],
+  "seen_ratio": 0.918,
+  "seen": true
+ },
+ {
+  "n": 43,
+  "q": "Who inspects scaffolding before each shift?",
+  "choices": [
+   "The general contractor's project manager",
+   "A competent person",
+   "An OSHA compliance officer",
+   "Any worker assigned to use the scaffold"
+  ],
+  "seen_ratio": 0.944,
+  "seen": true
+ },
+ {
+  "n": 44,
+  "q": "Height at which scaffold fall protection is required?",
+  "choices": [
+   "6 feet",
+   "10 feet",
+   "12 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.953,
+  "seen": true
+ },
+ {
+  "n": 45,
+  "q": "Soil type needing a 1.5:1 slope?",
+  "choices": [
+   "Type A soil",
+   "Type B soil",
+   "Type C soil",
+   "Stable rock"
+  ],
+  "seen_ratio": 0.848,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Requirement for trenches 4 feet or deeper?",
+  "choices": [
+   "Full shoring on all four sides",
+   "A safe means of egress (ladder, stairway, or ramp) within 25 feet of lateral travel",
+   "Continuous atmospheric monitoring",
+   "Barricades only around the perimeter"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Allowed excavation protective systems?",
+  "choices": [
+   "Only sloping — shoring is not permitted in construction",
+   "Sloping, shoring, or shielding (trench boxes)",
+   "Shielding only — sloping requires engineer approval",
+   "Shoring only for excavations under 20 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "What must a competent person do before workers enter an excavation?",
+  "choices": [
+   "Contact the local building department for a permit",
+   "Inspect the excavation and adjacent areas for evidence of potential cave-in, hazardous atmospheres, and other hazards",
+   "Complete a hazard communication form for silica dust",
+   "Verify that an engineer has approved the protective system design"
+  ],
+  "seen_ratio": 0.97,
+  "seen": true
+ },
+ {
+  "n": 49,
+  "q": "Equipment clearance from overhead lines of 50 kV or below?",
+  "choices": [
+   "5 feet",
+   "10 feet",
+   "15 feet",
+   "20 feet"
+  ],
+  "seen_ratio": 0.714,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "What does construction GFCI protection provide?",
+  "choices": [
+   "Protection against circuit overloads from heavy equipment",
+   "Protection against ground faults that could cause electrocution, by tripping when a current imbalance of 5 milliamps or more is detected",
+   "Protection against arc flash events on high-voltage systems",
+   "Protection against lightning strikes on temporary wiring"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "Which construction standard covers lockout and tagging of circuits?",
+  "choices": [
+   "29 CFR 1926.400 — General Electrical",
+   "29 CFR 1926.417 — Lockout and Tagging of Circuits",
+   "29 CFR 1910.147 — Control of Hazardous Energy (general industry)",
+   "29 CFR 1926.1053 — Ladders"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 52,
+  "q": "Which employer has general supervisory authority and must prevent violations?",
+  "choices": [
+   "The specialty subcontractor whose workers are exposed",
+   "The controlling employer (typically the general contractor)",
+   "The host employer that owns the property",
+   "The employer that created the hazard, regardless of size"
+  ],
+  "seen_ratio": 0.775,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "1904.39 time limit to report a fatality?",
+  "choices": [
+   "Within 24 hours",
+   "Within 8 hours",
+   "Within 3 business days",
+   "By the next business day"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Violation class for knowing or plain-indifference noncompliance?",
+  "choices": [
+   "Willful violation",
+   "Serious violation",
+   "Other-than-serious violation",
+   "Repeated violation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "Why is a waste factor applied in a takeoff?",
+  "choices": [
+   "cutting, breakage, and off-cuts during installation",
+   "errors in the architect's drawings",
+   "weather delays during construction",
+   "overhead and profit margin"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "Overhead $240,000, revenue $1,200,000, direct cost $85,000: allocated overhead?",
+  "choices": [
+   "$17,000",
+   "$20,000",
+   "$24,000",
+   "$85,000"
+  ],
+  "seen_ratio": 0.874,
+  "seen": true
+ },
+ {
+  "n": 57,
+  "q": "Liquidated damages $750 per day, 15 days late: total?",
+  "choices": [
+   "$11,250",
+   "$7,500",
+   "$15,000",
+   "$22,500"
+  ],
+  "seen_ratio": 0.875,
+  "seen": true
+ },
+ {
+  "n": 58,
+  "q": "Fixed costs $50,000, price $25, variable $15: break-even units?",
+  "choices": [
+   "5,000 units",
+   "2,000 units",
+   "3,334 units",
+   "1,667 units"
+  ],
+  "seen_ratio": 0.889,
+  "seen": true
+ },
+ {
+  "n": 59,
+  "q": "Unit price $4.50 per sq ft times 12,000 sq ft?",
+  "choices": [
+   "$54,000",
+   "$48,000",
+   "$60,000",
+   "$5,400"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

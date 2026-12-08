@@ -1,0 +1,340 @@
+[
+ {
+  "n": 1,
+  "q": "Most common cause of injury on a construction site?",
+  "choices": [
+   "Fires",
+   "Falling objects",
+   "Falls",
+   "Faulty equipment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Who holds ultimate responsibility for on-the-job safety?",
+  "choices": [
+   "You",
+   "Your supervisor",
+   "Human resources",
+   "OSHA"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "A Type 1A ladder is rated for what duty and load?",
+  "choices": [
+   "200 lb light",
+   "225 lb medium",
+   "250 lb heavy",
+   "300 lb extra heavy"
+  ],
+  "seen_ratio": 0.297,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Ladder top must extend how many feet above the upper landing when stepping off?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Why report an accident immediately?",
+  "choices": [
+   "Someone else can use machine",
+   "First aid can be applied",
+   "Others can see",
+   "Supervisor can hide evidence"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "What happens to fall protection equipment after a worker falls into it?",
+  "choices": [
+   "Inspect and return to service",
+   "Remove from service immediately",
+   "Cut up if no injury",
+   "Keep using it"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Anchorage for a fall restraint system must support how much?",
+  "choices": [
+   "5,000 lb",
+   "1,500 lb",
+   "12,000 lb",
+   "3,000 lb"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "A floor hole wider than what must be protected?",
+  "choices": [
+   "12 in",
+   "24 in",
+   "2 in",
+   "19 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "When fall arrest equipment is used, employers must assure what?",
+  "choices": [
+   "Inspected before each use",
+   "Total fall distance calculated",
+   "Rescue plan in place",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Fall arrest system is required at what working height in construction?",
+  "choices": [
+   "3 ft",
+   "6 ft",
+   "10 ft",
+   "None"
+  ],
+  "seen_ratio": 0.688,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Who is primarily responsible for providing a fall protection system?",
+  "choices": [
+   "Manufacturer",
+   "Employer",
+   "Employee",
+   "Insurer"
+  ],
+  "seen_ratio": 0.582,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "When should ladders be inspected?",
+  "choices": [
+   "Each day before use",
+   "Weekly",
+   "Monthly",
+   "Yearly"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "At what height do open-sided floors in construction need guardrails?",
+  "choices": [
+   "1 ft",
+   "2 ft",
+   "4 ft",
+   "6 ft"
+  ],
+  "seen_ratio": 0.578,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Which approaches help prevent falls during roof construction?",
+  "choices": [
+   "Guardrails",
+   "Covering holes with sheathing",
+   "Training workers",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Scaffold inspections must be done when and by whom?",
+  "choices": [
+   "Competent person",
+   "Before each shift",
+   "After erection or change",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Worker took down window guardrails to unload carpet and fell. What fall protection should be used?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Worker removed harness at lunch near open edge, forgot to put it back, and fell. What should have been done?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Worker removed floor-opening guardrails and left opening uncovered. How to prevent this fall?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Worker fell through unprotected skylight while cleaning a gravel roof. How to prevent?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Fall protection is required above what height in residential construction?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "8 ft",
+   "10 ft"
+  ],
+  "seen_ratio": 0.788,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Which three policies keep PV projects safe (plan ahead, equipment, training, work fast)?",
+  "choices": [
+   "Plan ahead",
+   "Provide equipment",
+   "Train workers",
+   "Work fast"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Which three are fall protection systems?",
+  "choices": [
+   "Personal fall arrest",
+   "Flat roofs only",
+   "Guardrails",
+   "Safety nets",
+   "Video monitoring"
+  ],
+  "seen_ratio": 0.821,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Which three things must a personal fall arrest system do?",
+  "choices": [
+   "Limit force to 1,800 lb",
+   "Limit fall to 6 ft",
+   "Stop within 3.5 ft deceleration",
+   "Allow two on one anchor",
+   "Same for every job"
+  ],
+  "seen_ratio": 0.778,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "True or false: harness attachment point for fall arrest is center of back.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.803,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "What must a positioning device system do (choose two)?",
+  "choices": [
+   "Hands free while leaning",
+   "Accurate layout",
+   "Free fall max 2 ft",
+   "Lower worker from 10 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "D-rings and snaphooks in a fall arrest system must meet what?",
+  "choices": [
+   "5,000 lb tensile",
+   "Proof test 3,600 lb",
+   "Compatible with connected parts",
+   "All of the above"
+  ],
+  "seen_ratio": 0.738,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "After a worker falls into a fall arrest system, what happens to it?",
+  "choices": [
+   "Keep using if clean",
+   "Remove from service immediately",
+   "Praise it",
+   "Give to trainee"
+  ],
+  "seen_ratio": 0.603,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "With vertical lifelines, how must employees be attached?",
+  "choices": [
+   "Separate lifeline each",
+   "Share a harness",
+   "Only when climbing",
+   "Anchor holds all"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Scaffolding needs guardrails when workers are above what height?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "15 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Roof work needs a harness above what height?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "15 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

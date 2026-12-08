@@ -1,0 +1,311 @@
+[
+ {
+  "ref": "r3-r3-taker-40-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep practice4/src all books: angle iron",
+  "note": "Shop cutting tip; no Florida book covers it."
+ },
+ {
+  "ref": "r3-taker-12-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg cache; IPC not a book",
+  "note": "Plumbing code drain slope; not in FBC Building or books."
+ },
+ {
+  "ref": "r3-r3-taker-01-47",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157 steel deck notes; fbc15 grep",
+  "note": "SDI hole cover plate thickness not in books or FBC."
+ },
+ {
+  "ref": "r3-r3-taker-32-05",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC Bldg 1031.3.1 (up.codes, not fully read)",
+  "note": "FBC Building egress openings also require 5.7 sq ft; answerable from R200."
+ },
+ {
+  "ref": "r3-r3-taker-31-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 110.3 lists slab type; no definition",
+  "note": "Foundation term definition not in roofing books."
+ },
+ {
+  "ref": "r3-taker-12-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg cache; IPC not a book",
+  "note": "Plumbing DFU sizing; not in FBC Building or books."
+ },
+ {
+  "ref": "r3-r3-taker-03-51",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt, R95.md grep",
+  "note": "HVAC duct shop term; not in R95 architectural manual."
+ },
+ {
+  "ref": "r3-r3-taker-35-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: twist drill",
+  "note": "Aircraft drill angle; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-36-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: rivet overlap",
+  "note": "Aircraft skin splice rule; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-31-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg cache; FBC Plumbing not a book",
+  "note": "Water heater T&P is plumbing code, not a book."
+ },
+ {
+  "ref": "r3-taker-12-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg cache; UPC not a book",
+  "note": "Plumbing vent clearance; not in FBC Building or books."
+ },
+ {
+  "ref": "r3-r3-taker-25-12",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2303.1.9.2; FBC 2319.17.2.2 (HVHZ trusses)",
+  "note": "Both 19 percent confirmed; truss limit is HVHZ 2319.17.2.2.",
+  "corrected_fact": "Preservative-treated wood in enclosed spaces must be 19 percent moisture or less before covering; HVHZ truss lumber max 19 percent."
+ },
+ {
+  "ref": "r3-taker-30-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none; SC licensing",
+  "note": "Other state licensing; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-19-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: Xactimate",
+  "note": "Xactimate codes are not in the 11 books."
+ },
+ {
+  "ref": "r3-r3-taker-35-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: elasticity",
+  "note": "Aircraft materials definition; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-27-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: firring, fall",
+  "note": "UK carpentry course content; not in books."
+ },
+ {
+  "ref": "r3-taker-30-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none; Ch. 489/61G4 not a book",
+  "note": "Business and law exam topic, not the 11 roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-28-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926.1053 ladders; no tie rod rule",
+  "note": "UK ladder quiz; 1926 has no tie rod rule."
+ },
+ {
+  "ref": "r3-r3-taker-28-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926.451 scaffolds; no trestle base rule",
+  "note": "UK trestle quiz; answer not in 1926."
+ },
+ {
+  "ref": "r3-r3-taker-27-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: chipboard",
+  "note": "UK flat roof carpentry; not in books."
+ },
+ {
+  "ref": "r3-taker-12-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg cache; IPC not a book",
+  "note": "Plumbing cleanout size; not in FBC Building or books."
+ },
+ {
+  "ref": "r3-r3-taker-40-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: solid wall",
+  "note": "Malaysian course term; not in Florida books."
+ },
+ {
+  "ref": "r3-taker-12-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none; FBC Plumbing/489 not books",
+  "note": "Plumbing journeyman test prep; not in roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-31-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: frost, soil",
+  "note": "Soil frost heave not in Florida roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-32-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none; IPMC not a book",
+  "note": "Property maintenance code scenario; not a Florida book."
+ },
+ {
+  "ref": "r3-r3-taker-02-28",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "fl_keys fl0157, fl0371",
+  "note": "Keys: at structural expansion joints; not in a valley."
+ },
+ {
+  "ref": "r3-taker-12-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg cache; IPC not a book",
+  "note": "Plumbing vent height; not in FBC Building or books."
+ },
+ {
+  "ref": "r3-r3-taker-40-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: daylight",
+  "note": "Window daylight design; not in roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-35-49",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: icebox",
+  "note": "Aircraft rivet alloys; not in Florida books."
+ },
+ {
+  "ref": "r3-taker-12-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg cache; IPC not a book",
+  "note": "Plumbing drain sizing; not in FBC Building or books."
+ },
+ {
+  "ref": "r3-r3-taker-19-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: Xactimate",
+  "note": "Xactimate codes are not in the 11 books."
+ },
+ {
+  "ref": "r3-r3-taker-27-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: clear span",
+  "note": "UK flat roof carpentry; not in books."
+ },
+ {
+  "ref": "r3-r3-taker-25-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none; solar exam outline",
+  "note": "Solar exam outline, not roofing books."
+ },
+ {
+  "ref": "r3-taker-12-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg cache; UPC not a book",
+  "note": "Plumbing vent height; not in FBC Building or books."
+ },
+ {
+  "ref": "r3-r3-taker-27-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1502 defs; no 10 degree rule",
+  "note": "UK flat roof definition; FBC uses slope ratios."
+ },
+ {
+  "ref": "r3-r3-taker-34-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg cache grep: backsiphon",
+  "note": "Plumbing backflow; not in FBC Building or books."
+ },
+ {
+  "ref": "r3-r3-taker-34-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg cache grep: 80 psi",
+  "note": "Plumbing water pressure; not in FBC Building or books."
+ },
+ {
+  "ref": "r3-r3-taker-32-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1208.2 (fbc_ch12.txt)",
+  "note": "IRC 7 ft; FBC Building 1208.2 differs, 7 ft 6 in habitable."
+ },
+ {
+  "ref": "r3-r3-taker-01-52",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157 steel deck notes grep: weld",
+  "note": "SDI deck weld practice; not in books."
+ },
+ {
+  "ref": "r3-r3-taker-36-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: warp clock",
+  "note": "Aircraft composites; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-35-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: torsion",
+  "note": "Aircraft stress term; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-01-53",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: deck length",
+  "note": "SDI deck length; not in books."
+ },
+ {
+  "ref": "r3-taker-30-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "none; Ch. 489 not a book",
+  "note": "Licensing law topic, not the 11 roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-32-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC Bldg cache; IRC not a book",
+  "note": "IRC concrete table; not in roofing books."
+ }
+]

@@ -1,0 +1,482 @@
+[
+ {
+  "n": 1,
+  "q": "What ratings does IBC Table 601 list for the Type I-A primary structural frame and floor construction?",
+  "choices": [
+   "1-hour structural frame and 1-hour floor construction",
+   "2-hour structural frame and 1.5-hour floor construction",
+   "3-hour structural frame and 2-hour floor construction",
+   "4-hour structural frame and 3-hour floor construction"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "What is the maximum allowable height (tabular, nonsprinklered) for a Type V-B building with a B (Business) occupancy per IBC Table 504.3?",
+  "choices": [
+   "40 feet",
+   "50 feet",
+   "60 feet",
+   "75 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "In the IBC, which occupancy classification applies to a building used primarily for office work?",
+  "choices": [
+   "Group A-3",
+   "Group B",
+   "Group M",
+   "Group S-1"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Under IBC Table 1020.3, what is the general minimum clear corridor width where no special row applies and the corridor serves at least 50 occupants?",
+  "choices": [
+   "36 inches",
+   "44 inches",
+   "48 inches",
+   "60 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "A Group B office space has 50 occupants. Under IBC Table 1006.2.1, what occupant-load threshold has it crossed, requiring two exits or exit access doorways from the space?",
+  "choices": [
+   "25 occupants",
+   "49 occupants",
+   "100 occupants",
+   "500 occupants"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Under Table 1006.2.1, what is the maximum common path in a Group B space in a building equipped throughout with an NFPA 13 sprinkler system?",
+  "choices": [
+   "75 feet",
+   "100 feet",
+   "200 feet",
+   "250 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Which fire-protection system is required for all new commercial buildings exceeding 5,000 square feet per the IBC?",
+  "choices": [
+   "An automatic fire alarm system",
+   "An automatic sprinkler system",
+   "A standpipe system",
+   "No universal system at that area"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "How do you determine the required separation rating between two adjacent occupancies using the separated-occupancies method?",
+  "choices": [
+   "Use their intersection in Table 508.4",
+   "Use the highest value in Table 601",
+   "Use the shaft rating under §713.4",
+   "Use the corridor rating in Table 1020.2"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "What is the general maximum riser height for an IBC egress stairway, absent a stair-specific exception?",
+  "choices": [
+   "6 inches",
+   "7 inches",
+   "7.75 inches",
+   "8 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "What is the general minimum rectangular tread depth for an IBC egress stairway?",
+  "choices": [
+   "9 inches",
+   "10 inches",
+   "11 inches",
+   "12 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Which occupancy group normally applies to restaurant dining and banquet halls when the small-assembly exceptions do not apply?",
+  "choices": [
+   "Group A-1",
+   "Group A-2",
+   "Group B",
+   "Group M"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "What is the occupant load factor for business areas in square feet per occupant per the IBC?",
+  "choices": [
+   "50 gross",
+   "100 gross",
+   "150 gross",
+   "200 gross"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Ignoring the specific door hardware exception, what headroom must be maintained over a circulation path where projections are allowed below the minimum egress ceiling height?",
+  "choices": [
+   "6 feet 6 inches",
+   "6 feet 8 inches",
+   "7 feet",
+   "7 feet 6 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What is the effect of a qualifying fire wall on the fire area used for sprinkler scoping?",
+  "choices": [
+   "It can bound separate fire areas",
+   "It is disregarded for fire area",
+   "It counts only if rated 3 hours",
+   "It counts only at the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Under ICC A117.1-2017, what is the baseline clear width for an interior accessible route, outside allowed narrow segments?",
+  "choices": [
+   "32 inches",
+   "36 inches",
+   "44 inches",
+   "48 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What share of public entrances generally must be accessible under IBC §1105.1, in addition to other specifically required accessible entrances?",
+  "choices": [
+   "At least 25%",
+   "At least 50%",
+   "At least 60%",
+   "100%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "What is the maximum opening force for a manually operated, non-fire-rated interior swinging egress door under IBC §1010.1.3?",
+  "choices": [
+   "3 pounds",
+   "5 pounds",
+   "8.5 pounds",
+   "15 pounds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Where does the IBC list minimum plumbing fixture counts for a restaurant based on actual use and occupant load?",
+  "choices": [
+   "IBC Table 2902.1",
+   "IBC Table 1004.5",
+   "IBC Table 1106.2",
+   "IBC Table 1607.1"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "When more than one exit or exit access doorway is required and no exception applies, what is the general maximum dead-end corridor length under §1020.5?",
+  "choices": [
+   "20 feet",
+   "30 feet",
+   "40 feet",
+   "50 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Which construction type permits approved combustible materials in both exterior and interior elements under §602.5 and has a zero-hour primary frame in Table 601?",
+  "choices": [
+   "Type III-B",
+   "Type IV-HT",
+   "Type V-B",
+   "Type II-B"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "According to the IRC, what is the minimum width of a hallway in a residential dwelling?",
+  "choices": [
+   "30 inches",
+   "36 inches",
+   "42 inches",
+   "48 inches"
+  ],
+  "seen_ratio": 0.52,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "What is the maximum riser height for a conventional residential stair under the 2024 IRC?",
+  "choices": [
+   "7 inches",
+   "7-3/4 inches",
+   "8 inches",
+   "8-1/4 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "When the footing-depth method of frost protection applies, where must the footing extend relative to the local frost line?",
+  "choices": [
+   "Exactly 6 inches below the frost line",
+   "Exactly 12 inches below the frost line",
+   "Below the frost line",
+   "Exactly 24 inches below grade"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What is the 2024 IRC prescriptive minimum thickness for a residential concrete slab-on-ground floor?",
+  "choices": [
+   "2-1/2 inches",
+   "3 inches",
+   "3-1/2 inches",
+   "4 inches"
+  ],
+  "seen_ratio": 0.469,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "What is the general minimum ceiling height for a flat-ceiling habitable room in a new dwelling?",
+  "choices": [
+   "6 feet 8 inches",
+   "7 feet",
+   "7 feet 6 inches",
+   "8 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Under 2024 IRC Table R403.1(1), what is the minimum footing width for a two-story light-frame dwelling plus a basement, with 50 psf ground snow load and 2,000 psf soil bearing capacity?",
+  "choices": [
+   "10 inches",
+   "12 inches",
+   "15 inches",
+   "18 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Under the 2024 IRC, what is the maximum span of a No. 2 Douglas fir-larch 2×10 floor joist at 16 inches on center with 40 psf live load and 10 psf dead load?",
+  "choices": [
+   "14 feet 3 inches",
+   "15 feet 7 inches",
+   "16 feet 5 inches",
+   "17 feet 4 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "For a garage beside a dwelling, what is the minimum garage-side wall separation material under 2024 IRC Table R302.6?",
+  "choices": [
+   "No separation required",
+   "1/2-inch gypsum board or equivalent",
+   "5/8-inch Type X gypsum board",
+   "One-hour fire-resistance rated assembly"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "What is the required minimum width for an emergency escape and rescue opening (egress window) per the IRC?",
+  "choices": [
+   "18 inches",
+   "20 inches",
+   "22 inches",
+   "24 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What minimum tread depth applies to a conventional straight residential stair under the 2024 IRC?",
+  "choices": [
+   "9 inches",
+   "10 inches",
+   "11 inches",
+   "12 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "A foundation wall will support five feet of unbalanced backfill. The floor framing above is not installed. Under R404.1.7, what must be in place before backfill?",
+  "choices": [
+   "The wall must have adequate strength and be adequately braced",
+   "Only the dampproofing must have cured",
+   "The basement slab alone replaces bracing",
+   "A footing inspection allows immediate backfill"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "What is the minimum guard height at the open side of a conventional residential stair under the 2024 IRC?",
+  "choices": [
+   "30 inches",
+   "34 inches",
+   "36 inches",
+   "42 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "An open deck edge has level grade below it. At what drop threshold does the 2024 IRC require a guard?",
+  "choices": [
+   "More than 24 inches",
+   "More than 30 inches",
+   "More than 36 inches",
+   "More than 42 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "What is the minimum size of a habitable room per the IRC (excluding kitchens)?",
+  "choices": [
+   "50 square feet",
+   "70 square feet",
+   "80 square feet",
+   "120 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Where should an inspector verify the IRC fastening schedule for wood structural panels over wood roof framing?",
+  "choices": [
+   "The floor joist span table",
+   "The wall stud size table",
+   "The fastening schedule in Table R602.3(1)",
+   "The roof underlayment table"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Under the standard row of 2024 IRC Table R602.3(5), what maximum spacing applies to 2×4 bearing studs supporting only a roof-ceiling assembly, when the applicable table notes are met?",
+  "choices": [
+   "12 inches on center",
+   "16 inches on center",
+   "24 inches on center",
+   "32 inches on center"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "What is the purpose of anchor bolts in residential foundation construction?",
+  "choices": [
+   "To reinforce the concrete footing",
+   "To anchor the wood sill to the foundation",
+   "To drain water behind the wall",
+   "To hold rebar above the footing base"
+  ],
+  "seen_ratio": 0.7,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "What is the minimum net clear area for a grade-floor emergency escape and rescue opening under the 2024 IRC?",
+  "choices": [
+   "4.0 square feet",
+   "5.0 square feet",
+   "5.7 square feet",
+   "6.0 square feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Under R502.6, what is the minimum direct bearing for a floor joist on wood or metal?",
+  "choices": [
+   "1 inch",
+   "1-1/2 inches",
+   "2 inches",
+   "3 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Under 2024 IRC Table R402.2, what is the specified minimum compressive strength for a typical basement wall not exposed to weather, assuming no special footing exception?",
+  "choices": [
+   "2,000 psi",
+   "2,500 psi",
+   "3,000 psi",
+   "3,500 psi"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

@@ -1,0 +1,227 @@
+{
+ "1": {
+  "answer": "Waterproofing",
+  "basis": "sheet",
+  "loc": "13 Waterproofing, code rule of choice"
+ },
+ "2": {
+  "answer": "About 6.7 cu yd",
+  "basis": "guess",
+  "loc": "guide silent on cu ft per cu yd"
+ },
+ "4": {
+  "answer": "About 0.05",
+  "basis": "guess",
+  "loc": "guide gives U and R terms only"
+ },
+ "5": {
+  "answer": "Interior side of insulation",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "6": {
+  "answer": "R-4",
+  "basis": "guess",
+  "loc": "guide silent on reciprocal"
+ },
+ "7": {
+  "answer": "13 squares",
+  "basis": "sheet",
+  "loc": "1 Math, slope factor and waste"
+ },
+ "8": {
+  "answer": "6 ft",
+  "basis": "sheet",
+  "loc": "14 OSHA, fall protection trigger"
+ },
+ "9": {
+  "answer": "Low-slope membrane roofing",
+  "basis": "reasoned",
+  "loc": "membranes min 1/4:12, shingles min 2:12 so 1.5:12 is membrane"
+ },
+ "10": {
+  "answer": "1/4 in depth, set by backer rod",
+  "basis": "guess",
+  "loc": "backer rod sets depth, ratio not stated"
+ },
+ "11": {
+  "answer": "Lets wall dry outward",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "12": {
+  "answer": "Sets sealant depth and stops three-sided adhesion",
+  "basis": "sheet",
+  "loc": "11 Flashing, sealants"
+ },
+ "14": {
+  "answer": "Division 03",
+  "basis": "guess",
+  "loc": "guide lists only Division 07"
+ },
+ "15": {
+  "answer": "23'-6\" written",
+  "basis": "guess",
+  "loc": "guide silent on dimension precedence"
+ },
+ "16": {
+  "answer": "About 4.4 cu yd",
+  "basis": "guess",
+  "loc": "27 cu ft/cu yd not in guide"
+ },
+ "17": {
+  "answer": "8 board feet",
+  "basis": "sheet",
+  "loc": "1 Math, board feet formula"
+ },
+ "19": {
+  "answer": "100,000",
+  "basis": "sheet",
+  "loc": "1 Math, price for a margin"
+ },
+ "20": {
+  "answer": "Corporate office rent and accounting",
+  "basis": "sheet",
+  "loc": "16 Walker's, company overhead"
+ },
+ "21": {
+  "answer": "20%",
+  "basis": "sheet",
+  "loc": "1 Math, markup for a margin"
+ },
+ "22": {
+  "answer": "9,500",
+  "basis": "reasoned",
+  "loc": "unit price: quantity risk with owner; 250 x 38"
+ },
+ "23": {
+  "answer": "Written change order",
+  "basis": "sheet",
+  "loc": "16 Walker's, change orders"
+ },
+ "24": {
+  "answer": "3,000 add",
+  "basis": "reasoned",
+  "loc": "allowance = budget; 500 x (18-12)"
+ },
+ "25": {
+  "answer": "Specifications",
+  "basis": "reasoned",
+  "loc": "specs state materials and quality standards (R38 p.44)"
+ },
+ "26": {
+  "answer": "Plans and specs are adequate and buildable",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "27": {
+  "answer": "Design-builder",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "28": {
+  "answer": "4 days",
+  "basis": "reasoned",
+  "loc": "total float = LS-ES; path ABD 18 vs ACD 14"
+ },
+ "29": {
+  "answer": "Shorten activities on the critical path",
+  "basis": "reasoned",
+  "loc": "zero-float activities are critical path"
+ },
+ "30": {
+  "answer": "12 days, C float 3",
+  "basis": "reasoned",
+  "loc": "longest path sets duration; C path 9"
+ },
+ "31": {
+  "answer": "Building official / enforcement agency",
+  "basis": "reasoned",
+  "loc": "threshold special inspector answers to enforcement agency, FBC 110.8.5"
+ },
+ "32": {
+  "answer": "About 14.8 cu yd",
+  "basis": "guess",
+  "loc": "27 cu ft/cu yd not in guide"
+ },
+ "33": {
+  "answer": "Substantial completion",
+  "basis": "guess",
+  "loc": "guide ties only retainage release to it"
+ },
+ "35": {
+  "answer": "5 ft",
+  "basis": "sheet",
+  "loc": "14 OSHA, trench rules / 13 below-grade OSHA"
+ },
+ "36": {
+  "answer": "Cover the work (insulation, drywall)",
+  "basis": "reasoned",
+  "loc": "never past first inspection, FBC 105.12"
+ },
+ "37": {
+  "answer": "24 hours",
+  "basis": "sheet",
+  "loc": "14 OSHA, 1904.39 reporting"
+ },
+ "38": {
+  "answer": "General Duty Clause",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "40": {
+  "answer": "6 ft",
+  "basis": "sheet",
+  "loc": "14 OSHA ladders, base 1/4 of height"
+ },
+ "43": {
+  "answer": "1.5:1, no PE",
+  "basis": "reasoned",
+  "loc": "Type C 1-1/2H:1V per 1926.652b1i; PE rule not in guide"
+ },
+ "44": {
+  "answer": "Section 2",
+  "basis": "sheet",
+  "loc": "14 OSHA, SDS sections"
+ },
+ "46": {
+  "answer": "Oxygen, flammable, toxic",
+  "basis": "guess",
+  "loc": "guide silent on test order"
+ },
+ "47": {
+  "answer": "20,000 V",
+  "basis": "guess",
+  "loc": "guide lists classes only"
+ },
+ "48": {
+  "answer": "Class C",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "49": {
+  "answer": "106,667",
+  "basis": "sheet",
+  "loc": "1 Math, price for a margin"
+ },
+ "50": {
+  "answer": "One toilet",
+  "basis": "sheet",
+  "loc": "14 OSHA, 1926.51c"
+ },
+ "51": {
+  "answer": "Contractor, job overhead",
+  "basis": "sheet",
+  "loc": "16 Walker's, job overhead"
+ },
+ "52": {
+  "answer": "About 6.7 cu yd",
+  "basis": "guess",
+  "loc": "27 cu ft/cu yd not in guide"
+ },
+ "53": {
+  "answer": "6 in",
+  "basis": "guess",
+  "loc": "guide silent"
+ }
+}

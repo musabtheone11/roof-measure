@@ -1,0 +1,578 @@
+[
+ {
+  "n": 1,
+  "q": "Most important safety measure for working at height?",
+  "choices": [
+   "Use fall protection equipment",
+   "No safety equipment",
+   "Ignore safety guidelines",
+   "Wear heavy boots"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Fall protection equipment suitable for roof work?",
+  "choices": [
+   "Seat belt and bungee cord",
+   "Helmet and knee pads",
+   "Roofing harness and lanyard",
+   "Life jacket and rope"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Where do the rules for working at height come from?",
+  "choices": [
+   "Same in every country",
+   "None exist",
+   "Workers set own standards",
+   "Vary by country; government or safety organizations"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Immediate steps after a fall at height?",
+  "choices": [
+   "Rest a while",
+   "Call a friend",
+   "Assess, first aid if needed, seek medical attention",
+   "Ignore and keep working"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Why inspect fall protection equipment regularly?",
+  "choices": [
+   "To keep it shiny",
+   "To get a break",
+   "To ensure good working condition and protection",
+   "To avoid trouble with supervisor"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Key components of a fall arrest system?",
+  "choices": [
+   "Tool belt, gloves, knee pads",
+   "Steel-toe boots, vest, earplugs",
+   "Full-body harness, lanyard or lifeline, anchor",
+   "Helmet, gloves, glasses"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "How does weather affect working at height?",
+  "choices": [
+   "No impact",
+   "Easier in extreme weather",
+   "Makes it safer",
+   "Can make it more dangerous"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Ladder precautions for working at height?",
+  "choices": [
+   "Use on slippery surface",
+   "Use unsupported",
+   "Good condition, secured, three points of contact",
+   "Use with broken steps"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Role of a safety harness at height?",
+  "choices": [
+   "Look professional",
+   "Carry tools",
+   "Prevent falls and reduce impact",
+   "Make worker uncomfortable"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Why is training needed for working at height?",
+  "choices": [
+   "Not necessary",
+   "To get a certificate",
+   "To take a break",
+   "Understand risks, measures, equipment use"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Purpose of a fall arrest system?",
+  "choices": [
+   "Feel secure but no safety",
+   "Arrest worker for illegal acts",
+   "Look professional",
+   "Stop a fall in progress, minimize injury"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Role of a spotter in height work?",
+  "choices": [
+   "Cheer up workers",
+   "Spot job opportunities",
+   "Spot wildlife",
+   "Observe worker and ensure protocols followed"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Why have a rescue plan when working at height?",
+  "choices": [
+   "Not important",
+   "To show authorities",
+   "To scare workers",
+   "Quick effective response to an accident"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Main hazard to a scaffold user?",
+  "choices": [
+   "Dropping tools",
+   "Scaffold collapsing",
+   "Tripping over equipment",
+   "Falling off"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Who gets scaffold fault reports?",
+  "choices": [
+   "Company safety officer",
+   "Employer",
+   "Site agent",
+   "Your supervisor"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Which scaffold inspection interval is NOT correct?",
+  "choices": [
+   "Every 7 days",
+   "After an accident",
+   "After bad weather",
+   "Monthly"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Stiles, treads, ropes and swingback belong to which equipment?",
+  "choices": [
+   "Platform trestles",
+   "Ladders",
+   "Stepladders",
+   "Mobile towers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Hoop ends and metal straps are found on what?",
+  "choices": [
+   "Staging boards",
+   "Hop-ups",
+   "Scaffold boards",
+   "Platforms"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Correct ladder angle ratio?",
+  "choices": [
+   "3 up : 1 out",
+   "4 up : 1 out",
+   "5 up : 1 out",
+   "2 up : 1 out"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "PPE not required when erecting scaffolding?",
+  "choices": [
+   "Hard hat",
+   "Hi-viz waistcoat",
+   "Safety boots",
+   "Boiler suit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Guard rails on trestle platforms only needed when working above?",
+  "choices": [
+   "1.0 metre",
+   "Any height",
+   "3.0 metres",
+   "Not required"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Purpose of tie rods under rungs of a timber ladder?",
+  "choices": [
+   "Keep joints tight",
+   "Prevent stiles separating",
+   "Reinforce stiles",
+   "Prevent rungs breaking"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Main purpose of a level base for a trestle scaffold?",
+  "choices": [
+   "Sinking",
+   "Movement",
+   "Collapse",
+   "Vibration"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Least effective way to secure a ladder in use?",
+  "choices": [
+   "Tied to ringbolt at top",
+   "Tied to stake at base",
+   "Tied mid-way to ringbolt",
+   "Footed by another worker"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "How should a timber ladder be stored?",
+  "choices": [
+   "Hung by one stile",
+   "Stood against wall",
+   "Laid flat, supported off ground",
+   "Supported on one stile by bracket"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Staging boards may overhang supports by at most?",
+  "choices": [
+   "2 times",
+   "3 times",
+   "4 times",
+   "6 times"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Ideal base for a trestle scaffold?",
+  "choices": [
+   "Grass",
+   "Blacktop",
+   "Clay",
+   "Concrete"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "First step when self-erecting a ladder at a wall?",
+  "choices": [
+   "Base close to wall",
+   "Base against wall",
+   "Raise ladder before touching wall",
+   "Base away from wall"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Purpose of inserts on aluminium ladder stile ends?",
+  "choices": [
+   "Protect stile ends",
+   "Provide a finish",
+   "Help erect scaffold",
+   "Prevent slipping"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "First step dismantling a trestle platform over 2 m?",
+  "choices": [
+   "Remove platform",
+   "Slide a trestle aside",
+   "Lift platform off crossbearers",
+   "Remove guard rails and supports"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "How should a stepladder be carried?",
+  "choices": [
+   "Arm through, horizontal",
+   "Over shoulder, horizontal",
+   "Arm through, 45 degrees",
+   "Arm through, 30 degrees"
+  ],
+  "seen_ratio": 0.613,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Who inspects scaffolding on site?",
+  "choices": [
+   "Supervisor",
+   "Employer",
+   "Safety officer",
+   "Competent person"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "A ladder should NOT be used for what?",
+  "choices": [
+   "Static tubular scaffold access",
+   "Short-duration work",
+   "Where other scaffolds are unsuitable",
+   "Accessing mobile towers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Common residential roof coverings?",
+  "choices": [
+   "Rubber roofing",
+   "Fiberglass shingles",
+   "Aluminum siding",
+   "Asphalt, metal, tile, wood, slate"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Benefits of asphalt shingles?",
+  "choices": [
+   "Prone to mold",
+   "Short lifespan",
+   "Hard to maintain",
+   "Cost-effective, easy install, durable, versatile"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Common metal roof covering materials?",
+  "choices": [
+   "Titanium",
+   "Iron",
+   "Bronze",
+   "Aluminum, steel, copper, zinc"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Clay tile durability versus wood shingles?",
+  "choices": [
+   "Same",
+   "Not a factor",
+   "Clay more durable",
+   "Wood more durable"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Slate cost-effectiveness versus asphalt shingles?",
+  "choices": [
+   "Slate cheaper due to maintenance",
+   "Asphalt lasts longer",
+   "Slate more cost-effective, durable",
+   "Slate install cost lower"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Suitable roof covering for extreme weather region?",
+  "choices": [
+   "Glass",
+   "Rubber",
+   "Metal",
+   "Thatch"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Key features of a flat roof covering?",
+  "choices": [
+   "Sloped to drain",
+   "Glass or metal",
+   "Attracts birds",
+   "Near-horizontal; asphalt, EPDM, PVC; prevents ponding"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Advantages of concrete tile roofing?",
+  "choices": [
+   "Not attractive",
+   "Not cost-effective",
+   "Prone to cracking",
+   "Durable, fire resistant, low maintenance"
+  ],
+  "seen_ratio": 0.783,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Environmentally friendly roof covering options?",
+  "choices": [
+   "Asphalt shingles",
+   "Metal roofs",
+   "Wood shakes",
+   "Solar panels, green roofs, cool roofs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Rubber roofing durability versus asphalt shingles?",
+  "choices": [
+   "Not a factor",
+   "Same",
+   "Rubber more durable",
+   "Rubber less durable"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Why maintain a roof covering?",
+  "choices": [
+   "Unnecessary",
+   "Causes more damage",
+   "Ignoring helps it last",
+   "Finds problems early, prevents damage"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Effect of roof color on energy efficiency?",
+  "choices": [
+   "Metal best regardless of color",
+   "No impact",
+   "Dark roofs improve efficiency",
+   "Light roofs reflect sun, cut cooling cost"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Cost-effective roof covering for a tight budget?",
+  "choices": [
+   "Slate",
+   "Metal",
+   "Cedar shakes",
+   "Asphalt shingles"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Solar roof tiles versus solar panels energy output?",
+  "choices": [
+   "More",
+   "Same",
+   "Less",
+   "Not comparable"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Most critical factor for choosing roof slope?",
+  "choices": [
+   "Homeowner taste",
+   "Material cost",
+   "Climate and weather",
+   "Material color"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

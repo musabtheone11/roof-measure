@@ -1,0 +1,1 @@
+- blocked host: obis.osha.gov (proxy refused); osha.gov/harwoodgrants pages 403; curl to osha.gov PDFs 403 (WebFetch works)

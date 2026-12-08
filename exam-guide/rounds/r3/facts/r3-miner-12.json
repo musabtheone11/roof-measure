@@ -1,0 +1,917 @@
+[
+ {
+  "id": "r3-miner-12-001",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Every building permit must carry or attach a notice that other deed restrictions and other agencies' permits (water management districts, state, federal) may apply.",
+  "src": "FBC 105.3.3",
+  "conflict": "",
+  "item": "Permit notice: other restrictions"
+ },
+ {
+  "id": "r3-miner-12-002",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Local permit review timeframes in 105.3.4 apply unless a local ordinance sets stricter (shorter) timeframes.",
+  "src": "FBC 105.3.4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-003",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Agency avoids the fee cut if it e-mails or mails written reasons the application fails; applicant then has 10 business days to submit revisions or the application is denied.",
+  "src": "FBC 105.3.4.6",
+  "conflict": "",
+  "item": "Revision window after deficiency notice",
+  "mm": {
+   "item": "Applicant revisions after deficiency notice",
+   "min": "",
+   "max": "10 business days"
+  }
+ },
+ {
+  "id": "r3-miner-12-004",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "After revisions arrive, the agency has 10 business days to approve or deny; missing that cuts the permit fee 20 percent per business day late.",
+  "src": "FBC 105.3.4.7",
+  "conflict": "Guide gives only the 10% per day cut for the 5-day completeness notice (105.3.4.5).",
+  "item": "Late decision on revisions"
+ },
+ {
+  "id": "r3-miner-12-005",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Local governments must keep on their website a policy for expedited processing of permits required by law to be expedited.",
+  "src": "FBC 105.3.4.4",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-006",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "A local government may not require a builder-owner contract to issue a permit or to accept a permit application.",
+  "src": "FBC 105.3.8",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-007",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Fees for renewing, reissuing or extending a permit are set by the administrative authority.",
+  "src": "FBC 105.4.1.4",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-008",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Owner-occupied home not for sale or lease: owner may remove asbestos as own abatement contractor if they personally appear, sign the permit and get the disclosure statement.",
+  "src": "FBC 105.3.6",
+  "conflict": "",
+  "item": "Owner asbestos exemption"
+ },
+ {
+  "id": "r3-miner-12-009",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permit applicant must give engineer-prepared plumbing documents for over 250 fixture units or over $125,000, and fire sprinkler documents for 50 or more heads.",
+  "src": "FBC 105.3.1.2",
+  "conflict": "",
+  "item": "Engineer documents required"
+ },
+ {
+  "id": "r3-miner-12-010",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Building official may accept a sworn affidavit from a registered architect or engineer that plans meet the technical codes, without examination, if they file inspection reports and a completion certification.",
+  "src": "FBC 107.6",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-011",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Contractor certifications under 489.115(4)(b) equal sealed plans for wind-resistance plan review of one- and two-family dwellings.",
+  "src": "FBC 107.3.4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-012",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "An inspector finding noncompliant plans must identify the specific plan features and the specific code chapters and sections the finding rests on.",
+  "src": "FBC 107.7",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-013",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Construction documents must be dimensioned, clear enough to show location, nature and extent of work; electronic documents allowed where the building official approves.",
+  "src": "FBC 107.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-014",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Site plans may be kept as an electronic copy at the worksite for inspection and record retention.",
+  "src": "FBC 107.2.6.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-015",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Balconies or elevated walking surfaces exposed to rain with an impervious moisture barrier: documents must detail every barrier element and include the maker's instructions.",
+  "src": "FBC 107.2.5",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-016",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Impervious moisture barrier on a weather-exposed balcony or walking surface may not be concealed until inspected and approved.",
+  "src": "FBC 110.3.6",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-017",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Fire-resistance-rated joint and penetration protection may not be concealed until inspected and approved.",
+  "src": "FBC 110.3.7",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-018",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Energy inspections cover envelope insulation R- and U-values, fenestration U-value, duct R-value and HVAC and water-heating efficiency.",
+  "src": "FBC 110.3.8",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-019",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Threshold buildings: shoring and formwork designed and inspected by a Florida licensed PE before the threshold inspector's mandatory inspections.",
+  "src": "FBC 110.7",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-020",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Threshold building special inspector files a signed, sealed statement before the CO that structural load-bearing work and shoring match the permitted documents.",
+  "src": "FBC 110.8.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-021",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Threshold buildings: the contractor supervises, inspects and certifies each shoring and reshoring installation; procedures are filed with the agency.",
+  "src": "FBC 110.8.4.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-022",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Building department may let a special inspector do the minimum threshold structural inspections without duplicate inspection by the department.",
+  "src": "FBC 110.8.6",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-023",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Relocating an existing manufactured building is not an alteration; it must meet the new location's wind speed and flood requirements.",
+  "src": "FBC 102.7",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-024",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Moved residential buildings need not meet the current code if sound, same occupancy, not substantially remodeled, egress meets fire code and systems are safe.",
+  "src": "FBC 102.2.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-025",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "FBC does not govern zoning, land use or owner programmatic requirements unrelated to design and construction.",
+  "src": "FBC 102.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-026",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Sealed drawings are not needed for same-size window, door or garage door replacement in an existing one- or two-family home or townhouse meeting FBC Residential pressures.",
+  "src": "FBC 107.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-027",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Accessibility provisions are in the Florida Building Code, Accessibility, not FBC Building.",
+  "src": "FBC 101.4.8",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-028",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Swings and playground equipment accessory to a one- or two-family dwelling are exempt from the code, except their electrical service.",
+  "src": "FBC 102.2.6",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-029",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Permits on an affidavit in flood hazard areas do not extend to flood load and flood resistance; the building official reviews and inspects those.",
+  "src": "FBC 105.14.1, 107.6.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-030",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Flood variances to FBC 1612.4 use the local floodplain management ordinance variance procedures.",
+  "src": "FBC 117.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-031",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Susceptible bay: roof slope under 1/4 in per ft, or where water is impounded with the primary drains blocked; 1/4 in per ft toward free drainage is not one.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Susceptible bay"
+ },
+ {
+  "id": "r3-miner-12-032",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Substantial damage: restoring to pre-damage condition costs 50 percent or more of the structure's market value before the damage.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Substantial damage",
+  "mm": {
+   "item": "Substantial damage cost",
+   "min": "50% of market value",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-12-033",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Substantial improvement: repair or improvement costing 50 percent or more of market value before work; any repair after substantial damage counts.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Substantial improvement"
+ },
+ {
+  "id": "r3-miner-12-034",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Main windforce-resisting system: structural elements supporting the overall structure, usually loaded by wind from more than one surface.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "MWFRS"
+ },
+ {
+  "id": "r3-miner-12-035",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Single-ply membrane (code definition): roofing membrane field applied as one layer of homogeneous or composite material, not multiple layers.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Single-ply membrane def."
+ },
+ {
+  "id": "r3-miner-12-036",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Modified bitumen roof covering: one or more layers of polymer-modified asphalt sheets, fully adhered, mechanically attached or held by approved ballast.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Mod bit covering def."
+ },
+ {
+  "id": "r3-miner-12-037",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Roof live load: load from maintenance workers, equipment and materials, or movable non-occupancy objects such as planters during the structure's life.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Roof live load def."
+ },
+ {
+  "id": "r3-miner-12-038",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Light-transmitting plastic roof panels: structural plastic panels other than skylights, fastened to structural members, used as light media in the roof plane.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-039",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Skylights and sloped glazing: glazing installed at 15 degrees or more from vertical; a unit skylight is factory assembled with one glazing panel.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-040",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Tubular daylighting device: non-operable unit sending daylight from the roof to the ceiling through a reflective tube; factory or field assembled.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-041",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Boundary nailing is at diaphragm boundaries; edge nailing at each panel's edges; field nailing is all other sheathing-to-framing nailing.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Boundary, edge, field nailing"
+ },
+ {
+  "id": "r3-miner-12-042",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Diaphragm: horizontal or sloped system, such as roof sheathing, transmitting lateral forces to the vertical force-resisting elements.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-043",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Wood structural panel: veneers, strands or wafers bonded with waterproof resin; composite panels, OSB and plywood are examples.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-044",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Gypsum sheathing: gypsum panel products made with enhanced water resistance as a substrate for exterior materials; glass mat gypsum has a noncombustible core.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-045",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Preservative-treated wood: pressure or otherwise chemically treated so it resists fungi, insects or marine borers.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-046",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Hurricane-prone regions also include Hawaii, Puerto Rico, Guam, Virgin Islands and American Samoa.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-047",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ Sections 1512 to 1525 set minimum requirements for materials and installation of roofing components, systems and assemblies and their waterproofing.",
+  "src": "FBC 1512.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-048",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ discontinuous roofs need three inspections: base or anchor sheet or underlayment, cap sheet, and prepared covering such as shingles, tile, slate or shakes.",
+  "src": "FBC 1512.4.2.1 to 1512.4.2.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-049",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ continuous roofs: the building official performs the final inspection after all roofing work is complete.",
+  "src": "FBC 1512.4.3.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-050",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ roof coverings, systems and assemblies must resist the HVHZ wind loads of Chapter 16 and be maintained per the code and maker.",
+  "src": "FBC 1514.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-051",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ copings are designed for Chapter 16 HVHZ wind loads and installed per RAS 111; metal flashing conforms to RAS 111.",
+  "src": "FBC 1514.2.1, 1514.3",
+  "conflict": "",
+  "item": "HVHZ copings"
+ },
+ {
+  "id": "r3-miner-12-052",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ roof drains, gutters, conductors and leaders sized and discharged per FBC Plumbing and ASCE 7 Chapter 8.",
+  "src": "FBC 1514.4.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-053",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ underlayment where the underside appearance is preserved is secured per 1519.5.2; tin caps per 1517.5.2; nails per 1517.5.1.",
+  "src": "FBC 1518.2.2 to 1518.2.4",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-054",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ quarry slate: all terminations and intersections flashed in metal per 1517.6 and RAS 111; slates tested per Section 1523.",
+  "src": "FBC 1518.6.2, 1518.6.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-055",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ BIPV roofing modules or shingles are attached per the manufacturer's product approval (statewide: per maker's instructions).",
+  "src": "FBC 1518.11.2, 1507.17.7",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-056",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ base sheet nails on wood decks: 12 ga ring shank, 20 rings per inch, 3/8 in heads, 3/16 in through plywood or 1 in into lumber; cartons labeled.",
+  "src": "FBC 1519.5.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-057",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ base sheet fastener spacing follows the roofing assembly product approval; prefabricated fastener systems allowed if product approved.",
+  "src": "FBC 1519.5.1.2, 1519.5.1.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-058",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: attaching roofing to other nailable decks is governed by the roofing assembly product approval.",
+  "src": "FBC 1519.5.4",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-059",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ low-slope flashing and parapet details follow the product approval, maker's published details and RAS 111.",
+  "src": "FBC 1519.8, 1519.10",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-060",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ low-slope insulation is applied per the roofing system product approval and RAS 117.",
+  "src": "FBC 1519.11",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-061",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ edge metal and terminations installed per maker's literature, but meeting at least RAS 111 and Chapter 16.",
+  "src": "FBC 1519.13",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-062",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ expansion joint covers and components follow the roofing assembly maker's published literature.",
+  "src": "FBC 1519.14",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-063",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ waterproofing in lieu of roofing must hold a current, valid product approval.",
+  "src": "FBC 1519.16.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-064",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: strip or spot mopping of insulation is allowed only when the roof assembly product approval permits it.",
+  "src": "FBC 1520.5.3",
+  "conflict": "",
+  "item": "Strip or spot mopping"
+ },
+ {
+  "id": "r3-miner-12-065",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ recover over existing roof: insulation must be product approved as part of the assembly, bonded or fastened per the approval and RAS 117.",
+  "src": "FBC 1521.14.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-066",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: permanently mounted rooftop equipment installed with Table 1522.3 clearances so the roof can be repaired, replaced or maintained.",
+  "src": "FBC 1522.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-067",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ rooftop structures are designed and built per the Florida Building Code.",
+  "src": "FBC 1522.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-068",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "FBC 2023 HVHZ Reserved sections: 1512.3.3, 1517.2 compatibility, 1517.3 material specs, 1518.3, 1518.4, 1520.3 cellulose fiberboard, 1521.21.",
+  "src": "FBC 1512.3.3, 1517.2, 1517.3, 1518.3, 1518.4, 1520.3, 1521.21",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-069",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ liquid acrylic membrane assemblies: physical properties per ASTM D6083 and federal spec TT-C-555B wind-driven rain.",
+  "src": "FBC 1523.6.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-070",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ adhesives, mastics and coatings need a QC program by an independent listing agency with unannounced follow-up visits; acrylic coatings per ASTM D6083.",
+  "src": "FBC 1523.6.5.2.12.1, 1523.6.5.2.12.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-071",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ ridge vents are limited to the roof mean height tested under TAS 100(A), listed in the product approval; plastic vents also tested per TAS 110.",
+  "src": "FBC 1523.6.5.2.13, 1523.6.5.2.13.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-072",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ wood shingles and shakes: the same TAS 100 specimens are tested for pull-through tear resistance, values listed in the product approval.",
+  "src": "FBC 1523.6.5.2.5",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-073",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ quarry roof slate is tested per TAS 100 and TAS 110.",
+  "src": "FBC 1523.6.5.2.7",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-074",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ fiber cement shingles or tiles: TAS 100 wind-driven water, physical properties TAS 110 and TAS 135, plus uplift resistance.",
+  "src": "FBC 1523.6.5.2.6",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-075",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Rigid metal shingle systems may be tested the same way as nail-on or batten tile systems.",
+  "src": "FBC 1523.6.5.2.4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-076",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: physical property testing of all roofing products follows TAS 110.",
+  "src": "FBC 1523.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-077",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ testing of substrates, components, systems and assemblies follows FBC Building plus the listed TAS and RAS.",
+  "src": "FBC 1523.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-078",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "Tile tested per TAS 108: TAS 101 (mortar or adhesive) or TAS 102 (fastened) results become Mf and Mg, used with lambda in RAS 127 moment-based calcs.",
+  "src": "FBC 1523.6.5.2.2.2, 1523.6.5.2.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-079",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "Tile not tested per TAS 108: product approval uses minimum characteristic resistance force F' from TAS 101 or 102 static uplift, uplift-based RAS 127 calcs.",
+  "src": "FBC 1523.6.5.2.2.3, 1523.6.5.2.3.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-080",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 108 testing allowed only if TAS 116 shows the tile system is air permeable and tiles meet TAS 108 size criteria; result is aerodynamic multiplier in the approval.",
+  "src": "FBC 1523.6.5.2.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-081",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "Fiber cement tile not tested per TAS 108 uses uplift-based calcs per RAS 115, with F' from TAS 102 or 102(A).",
+  "src": "FBC 1523.6.5.2.6.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-082",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "Tile and fiber cement uplift calculations (moment or uplift based) must be submitted to the building official for review.",
+  "src": "FBC 1523.6.5.2.2.2, 1523.6.5.2.6.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-083",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 125 is the HVHZ test for metal panel and metal shingle assemblies, along with Section 1523.",
+  "src": "FBC 1518.9.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-084",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 124 field uplift: building official may request it on a continuous roof; system must resist Chapter 16 design pressures as in TAS 124 Section 4.",
+  "src": "FBC 1523.6.4",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-085",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 105 is required when an existing steel deck is thinner than 22 gage, to confirm Chapter 16 wind load compliance.",
+  "src": "FBC 1519.7.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-086",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 126 moisture survey results are submitted with the Uniform Roofing Permit application.",
+  "src": "FBC 1521.12",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-087",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 103 and TAS 104 apply to underlayments in discontinuous tile systems unless the applicable RAS lists otherwise.",
+  "src": "FBC 1523.6.5.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-088",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 111: counterflashing joints overlap at least 4 in, or as the counterflashing product approval states; stucco counterflashing the same.",
+  "src": "RAS 111 sec. 7.2.1, 7.5.3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-089",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 111: drip edge and gravel stop sections join by butt-joint method or overlap method.",
+  "src": "RAS 111 sec. 5.2.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-090",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 111: coping cap and metal profile vertical flange extends below the wood blocking at least 1/2 in.",
+  "src": "RAS 111 sec. 6.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-091",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 111 Table 2 gives hook strip or continuous cleat thickness by edge metal face dimension, for mean roof height under 54 ft.",
+  "src": "RAS 111 sec. 4.4.1, Table 2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-092",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 111 sill flashing (metal panel flashing) nailed with approved ring shank roofing nails at 12 in o.c. max.",
+  "src": "RAS 111 sec. 8.1.3",
+  "conflict": "",
+  "mm": {
+   "item": "RAS 111 sill flashing nail spacing",
+   "min": "",
+   "max": "12 in o.c."
+  }
+ },
+ {
+  "id": "r3-miner-12-093",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 111: parapets under 8 in above the roof are flashed to the outside edge, with metal at least 1 in below the finished exterior.",
+  "src": "RAS 111 sec. 7.5.5",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-094",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 109 SPF: job log kept on site in a ring binder; coatings must be one of seven listed types; a final inspection section applies.",
+  "src": "RAS 109 sec. 6.1, 17.2, 21",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-095",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 115: shingle underlayment nails 12 ga by 1 1/4 in; 3/4 in nails allowed only where architectural appearance is preserved.",
+  "src": "RAS 115 sec. 3.3, 4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-096",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 119 and 120 drip edge: choose two-ply or single-ply underlayment method; gable treatment is underlayment-wrapped gable or metal finish.",
+  "src": "RAS 119 sec. 3.02, 3.03",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-097",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 120: drip edge over two-ply underlayment set in 3/16 in bead of ASTM D4586 roof cement, nailed 4 in o.c. with 1 1/4 in nails.",
+  "src": "RAS 120 sec. 3.02 B",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-098",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 120: eave mortar raises the eave edge; 3/8 in weep hole flush with underlayment, at least one per tile; all fastener penetrations sealed.",
+  "src": "RAS 120 sec. 3.07",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-099",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 117 Table 1 gives square feet per fastener for common anchor or base sheet attachment patterns, Zone 1 to Zone 3.",
+  "src": "RAS 117 Table 1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-100",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 150 wood deck: anchor sheet fastener spacing along laps and both ways in the field comes from Table 1 by height above grade.",
+  "src": "RAS 150 sec. 4.3.4",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-101",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "RAS 128 pressures are minimum ASD design uplift pressures, picked per roof area for the building's height range.",
+  "src": "RAS 128 sec. 3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-102",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Interior walls and partitions over 6 ft tall, with finishes, must resist at least 5 psf horizontal load.",
+  "src": "FBC 1607.15",
+  "conflict": "",
+  "item": "Interior partition lateral load",
+  "mm": {
+   "item": "Partition horizontal load (over 6 ft tall)",
+   "min": "5 psf",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-12-103",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Fireblocking in concealed stud walls: vertically at ceiling and floor levels and horizontally at intervals of 10 ft max.",
+  "src": "FBC 718.2.2",
+  "conflict": "",
+  "item": "Fireblocking interval",
+  "mm": {
+   "item": "Fireblocking horizontal interval",
+   "min": "",
+   "max": "10 ft"
+  }
+ },
+ {
+  "id": "r3-miner-12-104",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "HVHZ deflection: plaster-supporting roofs L/360; roofs not supporting plaster L/240; cold-formed steel structural metal roof panels L/180.",
+  "src": "FBC 1616.3.1",
+  "conflict": "",
+  "item": "HVHZ deflection limits"
+ },
+ {
+  "id": "r3-miner-12-105",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "HVHZ deflection: walls with brittle finish L/360, other walls L/180; carports, canopies, marquees over 12 ft span L/180.",
+  "src": "FBC 1616.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-106",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "HVHZ stadium seat sway force: at least 24 plf, applied with gravity loads.",
+  "src": "FBC 1616.2.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-107",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "HVHZ fences 6 ft or less may be designed for 115 mph 3-second gust (75 mph fastest mile); wood fences per 2328.",
+  "src": "FBC 1616.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-108",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "HVHZ prefabricated roof units transferring forces to the frame must resist loads in both vertical and both horizontal directions.",
+  "src": "FBC 1616.1.6",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-12-109",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Deflection limits of 1604.3.1 apply unless a referenced standard for the element or finish is stricter; steel per AISC 360 or SJI, aluminum per AA ADM1.",
+  "src": "FBC 1604.3.3, 1604.3.5, 1604.3.6",
+  "conflict": ""
+ }
+]

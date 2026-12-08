@@ -1,0 +1,10 @@
+- blocked host: books.byui.edu (BYU construction estimating ch 2)
+- blocked host: www.waketech.edu (Roof Pitch Teacher Notes PDF)
+- blocked host: pressbooks.pub (carpentryrefresher ?p=2548)
+- blocked host: www.iko.com (Estimating How Much Roofing Is Required PDF)
+- blocked host: c2l.wceruw.org (BSH Voc Math final review and quizzes PDFs)
+- blocked host: cdn.goconqr.com (CertainTeed self-test section 3)
+- blocked host: www.fs.usda.gov, www.slideshare.net, highered.mheducation.com (Wood Technology math quizzes 10 to 14), issuu.com, www.uen.org
+- https://www.wayground.com/admin/quiz/60218ec8db3c70001b7b6e41/calculating-board-feet: 10 board-foot questions, text empty without JS, may need a browser
+- https://www.wayground.com/admin/quiz/66155912493fb36ec5d8ea03/understanding-common-rafter-layout: 15 rafter questions, needs free signup
+- https://brainscape.com/flashcards/math-test-18170018/packs/22684056: private class, needs login

@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "r3-miner-12-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "TP tabs RAS 111 4.4.1, Table 2",
+  "note": "Table 2 for roof mean height under 54 ft; 54 ft or more needs PE/architect."
+ },
+ {
+  "ref": "r3-miner-02-138",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1101(b) Removal, Renovation defs",
+  "note": "Removal of ACM includes demolition operations; renovation definition matches."
+ },
+ {
+  "ref": "r3-miner-12-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Skylight unit; Skylights/sloped glazing",
+  "note": "Both definitions match."
+ },
+ {
+  "ref": "r3-miner-03-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.702(e)(1),(2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-03-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.757(a)(3),(4)",
+  "note": "Matches; joists at or near columns, alternate method by qualified person allowed."
+ },
+ {
+  "ref": "r3-miner-10-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "TP tabs RAS 109 sec. 17.2",
+  "note": "Coating shall be one of seven bulleted types."
+ },
+ {
+  "ref": "r3-miner-11-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs p. 43 Construction Management",
+  "note": "Matches book wording."
+ },
+ {
+  "ref": "r3-miner-11-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs p. 3 retainage; arithmetic",
+  "note": "Retainage 5 to 10% per book; arithmetic checks out."
+ },
+ {
+  "ref": "r3-miner-02-092",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) Scaffold definition",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-12-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1519.5.1",
+  "note": "Matches; penetration into 1 in or thicker lumber at least 1 in."
+ },
+ {
+  "ref": "r3-miner-06-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2.15",
+  "note": "Approved independent listing agency with unannounced follow-up visits."
+ },
+ {
+  "ref": "r3-miner-02-133",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1101(b) Amended water",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-10-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2304.9.4.3, 2304.9.5.3",
+  "note": "24 in for 2 in sawn T&G; 48 in for 3 and 4 in sawn T&G."
+ },
+ {
+  "ref": "r3-miner-11-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs p. 64 Total Float",
+  "note": "LS minus ES; zero float means critical path."
+ },
+ {
+  "ref": "r3-miner-03-086",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.761(a),(b),(c)",
+  "note": "Qualified person trains; fall hazard plus special connector, CDZ, multiple lift."
+ },
+ {
+  "ref": "r3-miner-09-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 tabs sheet (metal panel/SPF)",
+  "note": "Tab reads Metal Panel Assemblies 149, no 'structural'.",
+  "corrected_fact": "R158 tabs: Architectural Metal Panel p. 123, Metal Panel Assemblies p. 149, Fasteners p. 167, Roof Accessories p. 173, Re-Roofing p. 177."
+ },
+ {
+  "ref": "r3-miner-11-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 tabs p. 55 crystalline",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-03-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.700(b)(4)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-11-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's p. 500 factor table; arithmetic",
+  "note": "1/4 pitch = 6:12, factor 1.118; 10,404 x 1.118 = 11,632."
+ },
+ {
+  "ref": "r3-miner-11-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs p. 16 Scale",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-03-130",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.201(b)",
+  "note": "Crane and hoist signals per applicable ANSI standards."
+ },
+ {
+  "ref": "r3-miner-10-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1519.5.1, 1519.5.1.1",
+  "note": "Matches; nails also need product approval."
+ },
+ {
+  "ref": "r3-miner-10-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1519.14",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-05-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.7.7",
+  "note": "Matches; valley flashing also at least 16 in wide."
+ },
+ {
+  "ref": "r3-miner-02-106",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) Two-point suspension scaffold",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-12-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 107.2.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-06-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.3.3.2, 1507.3.3.3, Table 1507.3.7",
+  "note": "All three read Reserved."
+ },
+ {
+  "ref": "r3-miner-07-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1514.4.3",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-03-094",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.850(c),(e)",
+  "note": "Utility companies notified in advance; hazard eliminated before demolition."
+ },
+ {
+  "ref": "r3-miner-05-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1203.2.1",
+  "note": "Code says building intended for human occupancy.",
+  "corrected_fact": "Exterior openings into the attic of any building intended for human occupancy must keep out birds, squirrels, rodents, snakes and similar creatures."
+ },
+ {
+  "ref": "r3-miner-03-113",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1203(b)(1) and note",
+  "note": "Sign wording given as example; other similar language or equally effective means allowed."
+ },
+ {
+  "ref": "r3-miner-09-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R160 tabs sheet",
+  "note": "Tab is 'Index of Construction Details' p. 129."
+ },
+ {
+  "ref": "r3-miner-02-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.20(b)(1),(2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-06-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "TP tabs RAS 119, 120 sec. 3.02",
+  "note": "Drip edge metal: choose two-ply or single-ply underlayment detail."
+ },
+ {
+  "ref": "r3-miner-02-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1202 Lower flammable limit def",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-06-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FL TP 2023 TAS 112-95 titles",
+  "note": "Both titles match; FBC 1523.6.5.2 also cites TAS 112 App. A."
+ },
+ {
+  "ref": "r3-miner-01-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 718.2.2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-05-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "TP tabs RAS 130 sec. 3.2",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-02-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) Walkway",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-02-020",
+  "kind": "fact",
+  "verdict": "reject",
+  "src_checked": "1926.150(c)(1)(x); eCFR cache",
+  "note": "Table F-1 content not readable in cache; triangle symbol not in book text found."
+ },
+ {
+  "ref": "r3-miner-02-072",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1203(g)(2) note",
+  "note": "Matches."
+ },
+ {
+  "ref": "r3-miner-03-104",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.857(a),(d)",
+  "note": "Matches; only if removal does not endanger stability."
+ },
+ {
+  "ref": "r3-miner-10-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1504.8",
+  "note": "At least 50% embedded in flood coat of bitumen or per product approval."
+ },
+ {
+  "ref": "r3-miner-02-103",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) Exposed power lines",
+  "note": "Matches."
+ }
+]

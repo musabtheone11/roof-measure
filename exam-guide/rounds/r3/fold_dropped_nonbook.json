@@ -1,0 +1,42 @@
+[
+ {
+  "id": "r3-r3-taker-02-28",
+  "ch": 11,
+  "section": "Penetrations, expansion joints, dividers",
+  "fact": "Roof expansion joints go at the building's structural expansion joints, never in a valley.",
+  "src": "fl_keys fl0157, fl0371",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-03-15",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "Drip edge under clay or concrete tile is nailed 12 in on center {FL key}.",
+  "src": "fl_keys fl0469",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-07-03",
+  "ch": 1,
+  "section": "FORMULAS THAT GET ASKED",
+  "fact": "Cubic yards = cubic feet divided by 27. Convert inches to feet first (divide by 12).",
+  "src": "explained_study_guide Mensuration p.853-871",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-24-03",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "LVL is a composite of wood veneer sheets 0.25 in thick or less, fibers mainly along the member length (FBC 202).",
+  "src": "fbc_ch2.txt Sec 202 Laminated Veneer Lumber",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ }
+]

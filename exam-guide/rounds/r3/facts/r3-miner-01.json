@@ -1,0 +1,376 @@
+[
+ {
+  "id": "r3-miner-01-001",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "FBC steep slope means a roof slope of 2:12 (17 percent) or greater; NRCA, not FBC, draws its steep line above 3:12.",
+  "src": "FBC 202; R157 p. 279",
+  "conflict": "Ch. 2 Slope and deck line says 'FBC: steep slope = steeper than 3:12 (1:4)'; FBC 202 says 2:12 or greater (ch. 15 lists 2:12 correctly)",
+  "item": "Steep slope (FBC vs NRCA)"
+ },
+ {
+  "id": "r3-miner-01-002",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Diaphragm: a horizontal or sloped system, such as a roof deck, that carries lateral forces to the vertical elements of the lateral force-resisting system; includes horizontal bracing.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Diaphragm"
+ },
+ {
+  "id": "r3-miner-01-003",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Blocked diaphragm: in light-frame construction, every sheathing edge not landing on a framing member is supported on and fastened to blocking.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Blocked diaphragm"
+ },
+ {
+  "id": "r3-miner-01-004",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Boundary nailing is the designed pattern at diaphragm boundaries; edge nailing at each panel edge; field nailing is all other sheathing-to-framing nailing.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Boundary, edge, field nailing"
+ },
+ {
+  "id": "r3-miner-01-005",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Wood structural panel: veneers, wood strands or wafers bonded with waterproof synthetic resins; the code's examples are composite panels, OSB and plywood.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Wood structural panel"
+ },
+ {
+  "id": "r3-miner-01-006",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "OSB: mat-formed wood structural panel of thin rectangular strands in cross-aligned layers, surface layers usually run the long panel direction, bonded with waterproof adhesive.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Oriented strand board (OSB)"
+ },
+ {
+  "id": "r3-miner-01-007",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Plywood: wood structural panel of veneer plies in cross-aligned layers, bonded with waterproof adhesive cured by heat and pressure.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Plywood"
+ },
+ {
+  "id": "r3-miner-01-008",
+  "ch": 5,
+  "section": "The assembly, bottom up",
+  "fact": "Aggregate (roofing): crushed stone, crushed slag or water-worn gravel used to surface roof coverings.",
+  "src": "FBC 1502.1; FBC 202",
+  "conflict": "",
+  "item": "Aggregate"
+ },
+ {
+  "id": "r3-miner-01-009",
+  "ch": 5,
+  "section": "Book and code facts",
+  "fact": "Dead load: weight of built-in construction (walls, floors, roofs, ceilings, finishes, cladding) plus fixed service equipment.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Dead load"
+ },
+ {
+  "id": "r3-miner-01-010",
+  "ch": 5,
+  "section": "Book and code facts",
+  "fact": "Live load comes from use and occupancy; it excludes construction and environmental loads such as wind, rain, flood and dead load.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Live load"
+ },
+ {
+  "id": "r3-miner-01-011",
+  "ch": 5,
+  "section": "Book and code facts",
+  "fact": "Roof live load: load from maintenance workers, equipment and materials, or over the building's life from movable objects such as planters not tied to occupancy.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Roof live load"
+ },
+ {
+  "id": "r3-miner-01-012",
+  "ch": 5,
+  "section": "Book and code facts",
+  "fact": "Main windforce-resisting system: structural elements giving support and stability to the whole structure; it usually takes wind from more than one surface.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Main windforce-resisting system"
+ },
+ {
+  "id": "r3-miner-01-013",
+  "ch": 8,
+  "section": "Thermoset vs thermoplastic",
+  "fact": "Single-ply membrane (code): a roofing membrane field applied as one layer of membrane material, homogeneous or composite, rather than multiple layers.",
+  "src": "FBC 1502.1; FBC 202",
+  "conflict": "",
+  "item": "Single-ply membrane"
+ },
+ {
+  "id": "r3-miner-01-014",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "Spray-applied foam plastic: one- or multi-component foam insulation applied liquid or frothed, allowed to free-rise and cure in place.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Spray-applied foam plastic"
+ },
+ {
+  "id": "r3-miner-01-015",
+  "ch": 9,
+  "section": "Roof coatings",
+  "fact": "HVHZ roofing coatings, adhesives and mastics: liquids put on the membrane for UV, fire or reflectivity performance; they may not contain asbestos.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "Roofing coatings (HVHZ)"
+ },
+ {
+  "id": "r3-miner-01-016",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Light-transmitting plastic roof panels: structural plastic panels, not skylights, fastened to structural members, panels or sheathing as light-transmitting media in the roof plane.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Light-transmitting plastic roof panel"
+ },
+ {
+  "id": "r3-miner-01-017",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "Flashing (code): the roofing component that seals a roofing system where the system is interrupted or terminated.",
+  "src": "FBC 1502.1; FBC 1513.1",
+  "conflict": "",
+  "item": "Flashing"
+ },
+ {
+  "id": "r3-miner-01-018",
+  "ch": 11,
+  "section": "Counterflashing and reglets",
+  "fact": "HVHZ counterflashing: formed metal or elastomeric sheeting fastened on or into a wall, curb, pipe or rooftop unit, covering the base flashing's top edge and fasteners.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "Counterflashing (HVHZ)"
+ },
+ {
+  "id": "r3-miner-01-019",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Penthouse (1502.1 wording): enclosed, unoccupied structure above the roof, other than a tank, tower, spire, dome, cupola or bulkhead.",
+  "src": "FBC 1502.1",
+  "conflict": "Guide gives only the Ch. 2 wording (shelters equipment, elevators, shafts) and cites 1502.1 for it",
+  "item": "Penthouse (1502.1)"
+ },
+ {
+  "id": "r3-miner-01-020",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Mechanical equipment screen (1502.1 wording): a partially enclosed rooftop structure hiding HVAC, electrical or mechanical equipment from view.",
+  "src": "FBC 1502.1",
+  "conflict": "Guide gives the Ch. 2 wording (not covered by a roof) and cites 1502.1 for it",
+  "item": "Mechanical equipment screen (1502.1)"
+ },
+ {
+  "id": "r3-miner-01-021",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Rooftop structure (1502.1 wording): an enclosed structure on or above the roof of any part of a building; Ch. 2 says any structure erected on the roof deck.",
+  "src": "FBC 1502.1; FBC 202",
+  "conflict": "",
+  "item": "Rooftop structure (1502.1)"
+ },
+ {
+  "id": "r3-miner-01-022",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Building integrated photovoltaic (BIPV) roofing: a roofing product with an electricity-generating photovoltaic component built into the roof covering.",
+  "src": "FBC 1502.1",
+  "conflict": "",
+  "item": "BIPV roofing"
+ },
+ {
+  "id": "r3-miner-01-023",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Photovoltaic module: complete, environmentally protected unit of solar cells and optics, without tracker, that makes DC power in sunlight.",
+  "src": "FBC 1502.1",
+  "conflict": "",
+  "item": "Photovoltaic module"
+ },
+ {
+  "id": "r3-miner-01-024",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Unit skylight: factory-assembled glazed unit with one glazing panel that lights through a roof opening while keeping the roof's weather barrier.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Unit skylight"
+ },
+ {
+  "id": "r3-miner-01-025",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Skylights and sloped glazing: glass or other transparent or translucent glazing installed at 15 degrees or more from vertical.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Sloped glazing"
+ },
+ {
+  "id": "r3-miner-01-026",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Fireblocking: materials installed to resist free passage of flame to other areas through concealed spaces.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Fireblocking"
+ },
+ {
+  "id": "r3-miner-01-027",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Concealed stud wall spaces: fireblock vertically at ceiling and floor levels and horizontally at intervals not over 10 ft.",
+  "src": "FBC 718.2.2",
+  "conflict": "",
+  "item": "Fireblocking interval",
+  "mm": {
+   "item": "Fireblocking horizontal interval",
+   "min": "",
+   "max": "10 ft"
+  }
+ },
+ {
+  "id": "r3-miner-01-028",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Fireblocking materials include 2 in nominal lumber, two layers of 1 in lumber with broken lap joints, or 0.719 in wood structural panel with backed joints.",
+  "src": "FBC 718.2.1",
+  "conflict": "",
+  "item": "Fireblocking materials"
+ },
+ {
+  "id": "r3-miner-01-029",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Threshold building height is taken at the mean between eaves and ridge; over 50 ft from grade to that line makes it a threshold building.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Threshold building height"
+ },
+ {
+  "id": "r3-miner-01-030",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ roof covering: field-applied components or a single component that weatherproofs a building's top surface; it may be a roofing assembly or part of one.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "Roof covering (HVHZ)"
+ },
+ {
+  "id": "r3-miner-01-031",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ roof section is divided by existing expansion joints, parapets, flashing (not valleys), elevation change (not hips, ridges), roof type or legal description.",
+  "src": "FBC 1513.1",
+  "conflict": "Guide quotes 1502.1 wording 'existing joints'; HVHZ wording says expansion joints",
+  "item": "Roof section (HVHZ)"
+ },
+ {
+  "id": "r3-miner-01-032",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ roofing component: a roofing product built into various roofing assemblies; a roofing accessory is a product type described in 1517.6.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "Roofing component / accessory"
+ },
+ {
+  "id": "r3-miner-01-033",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Gable (code): the triangular part of a wall under the end of a dual-slope, pitched or mono-slope roof, above the top plates or ceiling level.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Gable"
+ },
+ {
+  "id": "r3-miner-01-034",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ collar ties and their connections are provided to resist the thrust of rafters, designed by a registered engineer or architect.",
+  "src": "FBC 2319.12.2.1",
+  "conflict": "",
+  "item": "Collar tie"
+ },
+ {
+  "id": "r3-miner-01-035",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Light-frame construction: vertical and horizontal structural elements formed mainly by repetitive wood or cold-formed steel framing members.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Light-frame construction"
+ },
+ {
+  "id": "r3-miner-01-036",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Load-bearing wall: stud wall carrying more than 100 lb per linear ft beyond its own weight; masonry or concrete wall more than 200 lb per ft.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Load-bearing wall"
+ },
+ {
+  "id": "r3-miner-01-037",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Prefabricated wood I-joist: sawn or structural composite lumber flanges with wood structural panel webs, bonded with exterior adhesive into an I shape.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Wood I-joist"
+ },
+ {
+  "id": "r3-miner-01-038",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Laminated veneer lumber (LVL): wood veneer layers 0.25 in thick or less, fibers running mainly along the member's length.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "LVL"
+ },
+ {
+  "id": "r3-miner-01-039",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Nominal lumber size: the commercial width and depth label, somewhat larger than the actual net size of dressed lumber.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Nominal size (lumber)"
+ },
+ {
+  "id": "r3-miner-01-040",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Naturally durable wood: heartwood (90 percent of each side); decay resistant: redwood, cedar, black locust, black walnut; termite resistant: redwood, Alaska yellow, Eastern and Western red cedar.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Naturally durable wood"
+ },
+ {
+  "id": "r3-miner-01-041",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Preservative-treated wood: wood conditioned with chemicals by pressure or other means so it resists fungi, insects or marine borers.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Preservative-treated wood"
+ }
+]

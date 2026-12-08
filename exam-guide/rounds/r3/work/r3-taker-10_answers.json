@@ -1,0 +1,230 @@
+{
+ "1": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on Virginia definition; distractors obviously wrong",
+  "note": "guide silent on Virginia definition; distractors obviously wrong"
+ },
+ "2": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "guide silent on Virginia licenses; others unrelated trades",
+  "note": "guide silent on Virginia licenses; others unrelated trades"
+ },
+ "3": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on Virginia scope; roof insulation is roofing work (ch 5 Insulation)",
+  "note": "guide silent on Virginia scope; roof insulation is roofing work (ch 5 Insulation)"
+ },
+ "4": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on Virginia scope; waterproofing is a roofing-related trade",
+  "note": "guide silent on Virginia scope; waterproofing is a roofing-related trade"
+ },
+ "5": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on Virginia definition",
+  "note": "guide silent on Virginia definition"
+ },
+ "6": {
+  "answer": "B",
+  "basis": "reasoned",
+  "loc": "roofing licence does not cover HVAC or electrical work",
+  "note": "roofing licence does not cover HVAC or electrical work"
+ },
+ "7": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on Virginia licensing",
+  "note": "guide silent on Virginia licensing"
+ },
+ "8": {
+  "answer": "A",
+  "basis": "reasoned",
+  "loc": "decking repair is part of reroof prep; others absurd",
+  "note": "decking repair is part of reroof prep; others absurd"
+ },
+ "9": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on Virginia HIC",
+  "note": "guide silent on Virginia HIC"
+ },
+ "10": {
+  "answer": "C",
+  "basis": "guess",
+  "loc": "guide silent on Virginia classifications",
+  "note": "guide silent on Virginia classifications"
+ },
+ "11": {
+  "answer": "B",
+  "basis": "reasoned",
+  "loc": "2 Laying it out",
+  "note": "starter course sits at the eave, nailed 3 to 4 in above it"
+ },
+ "12": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "2 Drip edge: four books, four answers",
+  "note": "drip edge at eaves and gables [FBC 1507.2.9.3]"
+ },
+ "14": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "1 Slope, pitch and the factor tables",
+  "note": "slope = rise per 12 in of run"
+ },
+ "18": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls, chimneys and penetrations",
+  "note": "step flashing 4 in on roof, 4 in up wall, one piece per course, counterflashing over"
+ },
+ "20": {
+  "answer": "C",
+  "basis": "reasoned",
+  "loc": "1 formulas; 2 Underlayment ice-dam line",
+  "note": "24 in inside wall + 12 in overhang = 36 in horizontal; slope factor sqrt(1+(4/12)^2)=1.054 gives about 38 in"
+ },
+ "21": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "2 Nails and fastening",
+  "note": "nails per strip MIN 4"
+ },
+ "22": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "2 Nails and fastening",
+  "note": "6 nails in HVHZ and high wind"
+ },
+ "23": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "2 Slope and deck",
+  "note": "2:12 to under 4:12 uses double underlayment"
+ },
+ "24": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls, chimneys and penetrations",
+  "note": "counterflashing goes over base, apron, step, cricket flashings"
+ },
+ "25": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls, chimneys and penetrations",
+  "note": "cricket diverts water around chimney"
+ },
+ "26": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide has no hip and ridge cap detail; B is the only sensible choice",
+  "note": "guide has no hip and ridge cap detail; B is the only sensible choice"
+ },
+ "27": {
+  "answer": "B",
+  "basis": "reasoned",
+  "loc": "6 What BUR is / Felts and plies",
+  "note": "ch 6 felts, bitumen, flood coat, aggregate"
+ },
+ "28": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic",
+  "note": "EPDM thermoset; TPO, PVC, KEE thermoplastic"
+ },
+ "29": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic",
+  "note": "thermoplastics heat-welded"
+ },
+ "30": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic",
+  "note": "EPDM adhesive or seam tape only, never welded"
+ },
+ "31": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "7 What it is",
+  "note": "APP usually torched; SBS mopped, cold, self-adhered or torched"
+ },
+ "32": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide has no fully adhered vs mechanical comparison; others obviously wrong",
+  "note": "guide has no fully adhered vs mechanical comparison; others obviously wrong"
+ },
+ "33": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "5 Decks / traps",
+  "note": "ballast is dead load"
+ },
+ "34": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "5 Insulation",
+  "note": "cover board protects foam"
+ },
+ "35": {
+  "answer": "C",
+  "basis": "reasoned",
+  "loc": "1 Quick worked ones",
+  "note": "90x60=5,400 sq ft; 100 sq ft per square gives 54"
+ },
+ "36": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "guide only gives HVHZ termination bar spacing, not the purpose",
+  "note": "guide only gives HVHZ termination bar spacing, not the purpose"
+ },
+ "37": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "6 Flashing, test cuts and repairs",
+  "note": "cant strip 45 degrees, 3.5 to 4 in face"
+ },
+ "38": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide gives embedding rule but not the purpose",
+  "note": "guide gives embedding rule but not the purpose"
+ },
+ "39": {
+  "answer": "A",
+  "basis": "reasoned",
+  "loc": "10 Panels",
+  "note": "guide: standing seam = raised vertical seam with clips; exposed fasteners through the face"
+ },
+ "42": {
+  "answer": "A",
+  "basis": "reasoned",
+  "loc": "10 Panels / Galvanic action and expansion",
+  "note": "long pans need expansion cleats; thermal movement"
+ },
+ "43": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "11 Counterflashing and reglets",
+  "note": "counterflashing covers top edge of base flashing"
+ },
+ "44": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "10 Galvanic action and expansion",
+  "note": "separate dissimilar metals; no copper runoff onto galvanized"
+ },
+ "45": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "guide silent on hemmed edge over cleat",
+  "note": "guide silent on hemmed edge over cleat"
+ }
+}

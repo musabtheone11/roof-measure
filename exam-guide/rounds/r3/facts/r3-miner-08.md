@@ -1,0 +1,6 @@
+# r3-miner-08: single-ply and mod bit, third pass
+- 30 facts: ch 8 = 15, ch 7 = 7, ch 15 = 7, ch 6 = 1. Sources: R157 tabs sheet and R157.md, FBC 2023 Ch. 15 (cached), R38 p. 524, R201 titles (free up.codes table of contents).
+- Guide errors: EPDM "not monomer" contradicts FBC Table 1507.12.2 (says monomer); EPDM MAX 90 mil tagged R157 but is Walker's; relax 30 min is "before application", not "before seaming" (R157 p. 220); APP/SBS nature is R157 p. 201, not p. 196; ch. 8 cites FBC 1507.13, which is Reserved in FBC 2023.
+- Unsourced guide lines (no page found in book notes, left alone): EPDM seam tape 3 in / 6 in T-joints, hot-air weld 1 1/2 in, water-based adhesive 50 F, paver 2,600 psi (all tagged [R157] without page). FBC 1507.11.2 lists the mod bit ASTM numbers but does not say which are SBS or APP or polyester/glass, so the [FBC] tag on those splits is wrong.
+- misses_r2: only r2-r2-taker-26-53 (separator sheet) found book support (R157 p. 193). Life expectancy, first-step, repair, bleed-out, 8 in patch and "most common" rows have no book text in the allowed sources.
+- Biggest gap: RAS 137 and TAS 114/124 body text are behind the up.codes login (titles only), so fastener spacing, half sheets and extrapolation rules stay unsourced.

@@ -1,0 +1,257 @@
+{
+ "1": {
+  "answer": "5 F above dew point",
+  "basis": "sheet",
+  "loc": "9 SPF basics"
+ },
+ "2": {
+  "answer": "40 F",
+  "basis": "guess",
+  "loc": ""
+ },
+ "3": {
+  "answer": "100 F",
+  "basis": "guess",
+  "loc": ""
+ },
+ "4": {
+  "answer": "Yes, a base sheet is needed",
+  "basis": "guess",
+  "loc": ""
+ },
+ "5": {
+  "answer": "Channel slabs",
+  "basis": "sheet",
+  "loc": "5 Decks"
+ },
+ "6": {
+  "answer": "Equiviscous temperature",
+  "basis": "sheet",
+  "loc": "6 Asphalt (ASTM D312) and coal tar"
+ },
+ "7": {
+  "answer": "Point of application",
+  "basis": "reasoned",
+  "loc": "6 Asphalt and coal tar: EVT at the point of application"
+ },
+ "8": {
+  "answer": "EVT plus or minus 25 F",
+  "basis": "sheet",
+  "loc": "6 Asphalt and coal tar"
+ },
+ "9": {
+  "answer": "550 F",
+  "basis": "sheet",
+  "loc": "6 Asphalt and coal tar"
+ },
+ "10": {
+  "answer": "More than 25 F below flash point",
+  "basis": "sheet",
+  "loc": "6 Asphalt and coal tar"
+ },
+ "12": {
+  "answer": "Type I (dead-level), max slope 1/4 in per ft",
+  "basis": "sheet",
+  "loc": "6 Asphalt and coal tar"
+ },
+ "13": {
+  "answer": "Type II (flat), max 1/2 in per ft",
+  "basis": "sheet",
+  "loc": "6 Asphalt and coal tar"
+ },
+ "14": {
+  "answer": "Type III (steep), up to 3 in per ft (HVHZ table)",
+  "basis": "sheet",
+  "loc": "6 Asphalt and coal tar"
+ },
+ "15": {
+  "answer": "Type IV (special steep)",
+  "basis": "sheet",
+  "loc": "6 Asphalt and coal tar"
+ },
+ "16": {
+  "answer": "Blistering",
+  "basis": "sheet",
+  "loc": "7 Mod bit / 6 Flashing, blisters"
+ },
+ "17": {
+  "answer": "3/4 in",
+  "basis": "sheet",
+  "loc": "2 Nails and fastening"
+ },
+ "18": {
+  "answer": "1/8 in through the deck",
+  "basis": "sheet",
+  "loc": "2 Nails and fastening"
+ },
+ "20": {
+  "answer": "Coal tar flows more and asphalt hardens",
+  "basis": "guess",
+  "loc": ""
+ },
+ "22": {
+  "answer": "4x4",
+  "basis": "guess",
+  "loc": ""
+ },
+ "23": {
+  "answer": "4 in at 4:12 to 8:12, 3 in at 8:12 to 20:12, 2 in at 20:12 and up",
+  "basis": "sheet",
+  "loc": "3 Slate"
+ },
+ "24": {
+  "answer": "ASTM D312",
+  "basis": "sheet",
+  "loc": "6 Asphalt (ASTM D312) and coal tar"
+ },
+ "25": {
+  "answer": "Free of water and uniform",
+  "basis": "guess",
+  "loc": ""
+ },
+ "26": {
+  "answer": "ASTM D3462",
+  "basis": "sheet",
+  "loc": "2 The shingle itself"
+ },
+ "27": {
+  "answer": "Standing seam 1/4:12 minimum",
+  "basis": "sheet",
+  "loc": "10 Slopes"
+ },
+ "28": {
+  "answer": "3 ft (36 in)",
+  "basis": "reasoned",
+  "loc": "6 Felts and plies: 36 in felt"
+ },
+ "30": {
+  "answer": "Extruded polystyrene (XPS)",
+  "basis": "reasoned",
+  "loc": "5 Insulation / 13: XPS doesn't soak up water"
+ },
+ "31": {
+  "answer": "6 in",
+  "basis": "sheet",
+  "loc": "5 Insulation"
+ },
+ "32": {
+  "answer": "Equiviscous temperature (EVT)",
+  "basis": "reasoned",
+  "loc": "6: EVT viscosity 125 cP / 75 cP"
+ },
+ "33": {
+  "answer": "Same felt, no difference",
+  "basis": "guess",
+  "loc": ""
+ },
+ "34": {
+  "answer": "APP is torched, SBS is mopped",
+  "basis": "sheet",
+  "loc": "7 What it is"
+ },
+ "35": {
+  "answer": "PVC",
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic"
+ },
+ "37": {
+  "answer": "Ethylene propylene diene terpolymer",
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic"
+ },
+ "38": {
+  "answer": "Asphalt",
+  "basis": "sheet",
+  "loc": "8 Thermoset vs thermoplastic: PVC sensitive to hydrocarbons (asphalt)"
+ },
+ "40": {
+  "answer": "TPO and EPDM",
+  "basis": "reasoned",
+  "loc": "8: PVC and KEE resist fats; EPDM does not; TPO asphalt-incompatible"
+ },
+ "41": {
+  "answer": "PVC and KEE",
+  "basis": "sheet",
+  "loc": "8 Grease: PVC and KEE resist animal fats"
+ },
+ "43": {
+  "answer": "TPO",
+  "basis": "reasoned",
+  "loc": "8: TPO is asphalt-incompatible"
+ },
+ "44": {
+  "answer": "ASTM D450",
+  "basis": "sheet",
+  "loc": "6 Asphalt and coal tar"
+ },
+ "45": {
+  "answer": "Low-rise foam adhesive as primary attachment",
+  "basis": "sheet",
+  "loc": "5 Insulation: no low-rise foam over steel deck"
+ },
+ "47": {
+  "answer": "12 in between pipes and curbs, 24 in between walls and curbs",
+  "basis": "sheet",
+  "loc": "5 Flashing/penetrations"
+ },
+ "48": {
+  "answer": "Yes, seal it",
+  "basis": "guess",
+  "loc": ""
+ },
+ "49": {
+  "answer": "3 in",
+  "basis": "guess",
+  "loc": ""
+ },
+ "50": {
+  "answer": "Drain bowl diameter plus 24 in",
+  "basis": "sheet",
+  "loc": "12 Roof drains, sumps"
+ },
+ "51": {
+  "answer": "Quality of work",
+  "basis": "guess",
+  "loc": ""
+ },
+ "52": {
+  "answer": "40 F",
+  "basis": "guess",
+  "loc": ""
+ },
+ "53": {
+  "answer": "24 in inside the exterior wall line",
+  "basis": "sheet",
+  "loc": "2 Underlayment, ice barrier"
+ },
+ "54": {
+  "answer": "1:1",
+  "basis": "sheet",
+  "loc": "9 SPF basics"
+ },
+ "55": {
+  "answer": "Time to cure",
+  "basis": "guess",
+  "loc": ""
+ },
+ "56": {
+  "answer": "Applicator speed",
+  "basis": "guess",
+  "loc": ""
+ },
+ "57": {
+  "answer": "Smooth",
+  "basis": "guess",
+  "loc": ""
+ },
+ "58": {
+  "answer": "8 in above the deck/membrane",
+  "basis": "sheet",
+  "loc": "6 Flashing: 8 in above roof"
+ },
+ "59": {
+  "answer": "1/2 in per lift and 1 in total",
+  "basis": "sheet",
+  "loc": "9 SPF basics"
+ }
+}

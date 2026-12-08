@@ -1,0 +1,806 @@
+[
+{
+"n": 1,
+"q": "A building permit issued in Florida becomes invalid if work authorized is not commenced within",
+"choices": [],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 2,
+"q": "Which of the following structures is classified as a 'Threshold Building' under Florida Statute 553.71?",
+"choices": [],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 3,
+"q": "Building envelope products installed within Miami-Dade or Broward Counties (HVHZ) must demonstrate compliance through which",
+"choices": [],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 4,
+"q": "What document must be submitted by the Special Inspector to the Building Official before a",
+"choices": [],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 5,
+"q": "On an asphalt composition shingle, what is the defining characteristic that distinguishes a true hail",
+"choices": [
+"Loss of surface granules only, with the asphalt layer intact",
+"A raised blister filled with trapped moisture",
+"A bright clean spot where oxidation was removed",
+"A soft, fractured spot in the reinforcing mat felt beneath t"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 6,
+"q": "What is the primary purpose of marking a 10-foot by 10-foot test square during a",
+"choices": [
+"To measure the total roof area for material ordering",
+"To verify the shingle manufacturer's warranty terms",
+"To count functional hail impacts in a representative sample ",
+"To locate the roof's primary ventilation paths"
+],
+"seen_ratio": 0.553,
+"seen": false
+},
+{
+"n": 7,
+"q": "Hail spatter marks on a roof are best described as which type of evidence?",
+"choices": [
+"Functional damage requiring full roof replacement",
+"Evidence of long-term ultraviolet weathering",
+"Proof of manufacturing defect in the shingles",
+"Cosmetic evidence that confirms a hailstorm occurred"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 8,
+"q": "On an asphalt shingle roof, what visual sign most reliably indicates that wind has broken",
+"choices": [
+"Uniform fading of granule color across the slope",
+"A dark horizontal crease line across the upper third of a ta",
+"Cupping of the shingle edges due to moisture",
+"A network of fine craze cracks on the surface"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 9,
+"q": "At approximately what wind speed can asphalt shingles begin to lift and crease, breaking their",
+"choices": [
+"Around 40 mph",
+"Around 90 mph",
+"Around 130 mph",
+"Around 15 mph"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 10,
+"q": "Under the UL 2218 impact resistance standard, what is the highest class a roofing product",
+"choices": [
+"Class 1",
+"Class 2",
+"Class 4",
+"Class A"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 11,
+"q": "To qualify as a Class 4 product under UL 2218, a shingle must resist cracking",
+"choices": [
+"1.25 inches",
+"1.50 inches",
+"1.75 inches",
+"2.00 inches"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 12,
+"q": "A roof slope is conventionally classified as 'low-slope' when its pitch is less than which",
+"choices": [
+"2:12",
+"4:12",
+"6:12",
+"8:12"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 13,
+"q": "OSHA generally requires fall protection for workers exposed to falls of what minimum height in",
+"choices": [
+"4 feet",
+"15 feet",
+"10 feet",
+"6 feet"
+],
+"seen_ratio": 0.492,
+"seen": false
+},
+{
+"n": 14,
+"q": "Which condition is most commonly mistaken for hail damage but is actually a weathering or",
+"choices": [
+"Shingle blistering",
+"Wind creasing",
+"Granule spatter",
+"Flashing corrosion"
+],
+"seen_ratio": 0.542,
+"seen": false
+},
+{
+"n": 15,
+"q": "Which underlayment type is a self-adhering membrane installed primarily to protect vulnerable roof areas from",
+"choices": [
+"No. 15 organic felt",
+"No. 30 saturated felt",
+"Ice-and-water shield membrane",
+"Synthetic polypropylene underlayment"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 16,
+"q": "When setting an extension ladder for roof access, what is the recommended approximate angle against",
+"choices": [
+"45 degrees",
+"60 degrees",
+"75 degrees",
+"90 degrees"
+],
+"seen_ratio": 0.237,
+"seen": false
+},
+{
+"n": 17,
+"q": "For a roof inspector to detect a broken self-seal adhesive strip on asphalt shingles, what",
+"choices": [
+"Viewing the roof through binoculars from the ground",
+"Counting granules in the gutters",
+"Measuring surface temperature with an infrared camera",
+"Physically lifting shingle tabs by hand to check the seal"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 18,
+"q": "In hail damage forensics, what does 'functional damage' to a roofing material specifically mean?",
+"choices": [
+"Any cosmetic mark caused by a hailstone",
+"A bright spatter spot where oxidation was removed",
+"Damage that reduces the material's ability to shed water or ",
+"Discoloration of the granule surface"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 19,
+"q": "Which component directs water away from roof penetrations and wall intersections, and is a frequent",
+"choices": [
+"Flashing",
+"Ridge cap",
+"Drip edge",
+"Soffit"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 20,
+"q": "What is the most reliable indicator that a wind event, rather than a manufacturing defect,",
+"choices": [
+"The shingle below shows no fastener and a clean torn line",
+"A fine craze-crack pattern around the gap",
+"Uniform granule loss across the whole slope",
+"Exposed nail heads and torn shingle material with directiona"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 21,
+"q": "When inspecting soft metals such as gutters, vents, and flashing for hail, what feature confirms",
+"choices": [
+"Uniform oxidation across the surface",
+"A chalky white residue over the entire surface",
+"Straight scratch marks running in one direction",
+"Random dents with bright, unoxidized metal exposed at the im"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 22,
+"q": "Which statement best describes the difference between roof 'slope' and roof 'pitch' as commonly used",
+"choices": [
+"They are unrelated measurements with no overlap",
+"Slope expresses rise over a 12-inch run; pitch is sometimes ",
+"Pitch always uses metric units while slope uses imperial",
+"Slope measures roof thickness; pitch measures roof color"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 23,
+"q": "A primary reason a Haag Certified Inspector is trained in forensic engineering principles is to:",
+"choices": [
+"Understand damage mechanisms so storm damage can be distingu",
+"Increase the size of every insurance claim",
+"Replace the role of the licensed structural engineer of reco",
+"Eliminate the need for any field documentation"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 24,
+"q": "Why should an inspector evaluate multiple slopes and orientations when documenting a hail event?",
+"choices": [
+"To confirm the roof color matches the siding",
+"Because hail and wind are directional, so damage concentrati",
+"Because only the north slope is ever damaged by hail",
+"To reduce the number of photographs required"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 25,
+"q": "Which roof covering typically has the longest service life under normal residential conditions?",
+"choices": [
+"3-tab asphalt shingles",
+"Architectural (laminated) asphalt shingles",
+"Wood shake",
+"Slate"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 26,
+"q": "What is the primary visual difference between 3-tab and architectural asphalt shingles?",
+"choices": [
+"3-tab shingles have a thicker base mat",
+"Architectural shingles are laminated with multiple layers fo",
+"3-tab shingles are only available in dark colors",
+"Architectural shingles do not use ceramic granules"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 27,
+"q": "Architectural asphalt shingles are typically rated for wind speeds in what range?",
+"choices": [
+"30 to 50 mph",
+"60 to 70 mph",
+"80 to 130 mph",
+"150 to 200 mph"
+],
+"seen_ratio": 0.51,
+"seen": false
+},
+{
+"n": 28,
+"q": "Which characteristic best identifies a concrete tile roof versus a clay tile roof during a",
+"choices": [
+"Concrete tiles are always flat and rectangular",
+"Clay tiles are noticeably heavier per square foot than concr",
+"Concrete tiles are typically heavier and may show a coated f",
+"Only clay tiles can be installed on battens"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 29,
+"q": "Which is the MOST significant inspection concern with an exposed-fastener metal roof compared to a",
+"choices": [
+"Exposed-fastener panels cannot be painted",
+"The rubber washers under exposed fasteners degrade and leak ",
+"Exposed-fastener panels do not require underlayment",
+"Exposed-fastener panels cannot be installed on residential s"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 30,
+"q": "What is the typical service-life range for a wood shake roof in a temperate climate?",
+"choices": [
+"5 to 10 years",
+"10 to 20 years",
+"25 to 40 years",
+"75 to 100 years"
+],
+"seen_ratio": 0.515,
+"seen": false
+},
+{
+"n": 31,
+"q": "Modified bitumen membranes are typically modified with which two compounds?",
+"choices": [
+"APP (atactic polypropylene) and SBS (styrene-butadiene-styre",
+"EPDM and PVC",
+"TPO and HDPE",
+"Coal tar and pitch"
+],
+"seen_ratio": 0.347,
+"seen": false
+},
+{
+"n": 32,
+"q": "EPDM membranes are best classified as which type of roof membrane?",
+"choices": [
+"Thermoplastic single-ply",
+"Thermoset single-ply rubber",
+"Built-up bituminous",
+"Modified bitumen"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 33,
+"q": "How are TPO membrane seams typically joined in the field?",
+"choices": [
+"Cold-applied contact adhesive only",
+"Hot asphalt mopping",
+"Hot-air welding",
+"Mechanical clip seaming"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 34,
+"q": "A built-up roof (BUR) is best described as which assembly?",
+"choices": [
+"A single layer of rubber sheeting fully adhered",
+"Alternating plies of bituminous felts and asphalt or coal-ta",
+"Concrete panels topped with elastomeric paint",
+"Metal panels with foam insulation between"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 35,
+"q": "Which roof covering is heaviest per square (100 sq ft of installed area) and typically",
+"choices": [
+"3-tab asphalt shingle",
+"TPO membrane",
+"Concrete or clay tile",
+"Standing-seam aluminum"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 36,
+"q": "Which residential roof covering is MOST susceptible to fire damage and is restricted by some",
+"choices": [
+"Untreated wood shake",
+"Concrete tile",
+"Standing-seam metal",
+"Class A asphalt shingle"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 37,
+"q": "What is the typical impact (hail) classification of a standard architectural asphalt shingle compared to",
+"choices": [
+"3-tab is Class 4; architectural is Class 1",
+"3-tab has no impact classification; architectural is typical",
+"Both are routinely Class 4",
+"Neither is rated for impact"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 38,
+"q": "A homeowner reports that their 15-year-old slate roof has several cracked tiles after a hailstorm.",
+"choices": [
+"Replace the entire roof; slate cannot be repaired",
+"Identify and replace only the damaged tiles, matching color ",
+"Coat the slate with asphalt emulsion to seal the cracks",
+"Cover the damaged area with asphalt shingles"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 39,
+"q": "Which low-slope membrane is most commonly identified by its white reflective top surface specified for",
+"choices": [
+"EPDM",
+"Modified bitumen with mineral cap",
+"TPO",
+"Coal-tar BUR"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 40,
+"q": "Concrete and clay tile roofs primarily fail due to which mechanism that an inspector should",
+"choices": [
+"Cracked or broken tiles allowing water to reach the underlay",
+"Granule loss from the tile surface",
+"Algae growth on the tile body",
+"UV-induced tile fading"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 41,
+"q": "Which roof decking material is more susceptible to edge swelling and delamination when exposed to",
+"choices": [
+"Plywood",
+"OSB (oriented strand board)",
+"Plank (tongue-and-groove)",
+"Concrete deck"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 42,
+"q": "Per IRC R905.2.2, what is the minimum roof slope on which asphalt shingles may be",
+"choices": [
+"1:12",
+"2:12",
+"3:12",
+"4:12"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 43,
+"q": "For asphalt shingles installed on slopes between 2:12 and 4:12, what is the typical IRC",
+"choices": [
+"Single layer of 15# felt",
+"Two layers of underlayment or an ice-and-water barrier acros",
+"No underlayment is required",
+"Synthetic underlayment only over the eaves"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 44,
+"q": "Which standard governs Type I asphalt-saturated felt underlayment?",
+"choices": [
+"ASTM D226 Type I",
+"ASTM E108",
+"ASTM C90",
+"ASTM A36"
+],
+"seen_ratio": 0.681,
+"seen": false
+},
+{
+"n": 45,
+"q": "Which Florida form does the InterNACHI Certified Wind Mitigation Inspector course train inspectors to complete?",
+"choices": [
+"Florida Form 1040-WM",
+"OIR-B1-1802 Uniform Mitigation Verification Inspection Form",
+"FBC-WIND-2026 Inspection Form",
+"DBPR HI-WMC Inspection Form"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 46,
+"q": "How many primary inspection sections (questions) are on the OIR-B1-1802 form that determine wind mitigation",
+"choices": [
+"Five",
+"Seven",
+"Ten",
+"Twelve"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 47,
+"q": "Which two Florida counties make up the High-Velocity Hurricane Zone (HVHZ) under the Florida Building",
+"choices": [
+"Miami-Dade and Broward",
+"Monroe and Collier",
+"Palm Beach and Martin",
+"Lee and Charlotte"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 48,
+"q": "The first edition of the Florida Building Code (FBC) was adopted statewide and took effect",
+"choices": [
+"1992",
+"1998",
+"2001",
+"2006"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 49,
+"q": "For non-HVHZ homes, the OIR-B1-1802 'Building Code' question generally distinguishes structures permitted before what date",
+"choices": [
+"January 1, 1995",
+"March 1, 2002",
+"October 1, 2007",
+"July 1, 2020"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 50,
+"q": "Inside the HVHZ (Miami-Dade and Broward), the OIR-B1-1802 'Building Code' question uses an earlier permitting",
+"choices": [
+"HVHZ counties had stricter wind codes in place under the Sou",
+"HVHZ counties adopted the IRC two decades before Florida did",
+"Federal wind code applies to HVHZ counties and bypasses stat",
+"HVHZ counties have no permitting requirements before 2001"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 51,
+"q": "Which event most directly drove Florida to overhaul its wind-resistance building codes in the 1990s?",
+"choices": [
+"Hurricane Hugo (1989)",
+"Hurricane Andrew (1992)",
+"Hurricane Charley (2004)",
+"Hurricane Wilma (2005)"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 52,
+"q": "Per the OIR-B1-1802, what document or evidence is the BEST primary source for confirming the",
+"choices": [
+"Realtor MLS listing",
+"Property appraiser/tax record",
+"Original building permit and/or local jurisdiction permit re",
+"Owner verbal statement"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 53,
+"q": "An HVHZ home was permitted on March 15, 1994. Under the OIR-B1-1802, what is the",
+"choices": [
+"Built in compliance with the FBC and SFBC requirements (HVHZ",
+"Not built to the modern code",
+"Built to the 2017 FBC",
+"Unknown - cannot be determined"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 54,
+"q": "Which agency publishes and maintains the Florida Building Code?",
+"choices": [
+"Florida Office of Insurance Regulation (OIR)",
+"Florida Building Commission under DBPR",
+"U.S. Department of Housing and Urban Development",
+"International Code Council exclusively"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 55,
+"q": "Which of the following is FALSE regarding the OIR-B1-1802 Building Code section?",
+"choices": [
+"Garages, screen enclosures, and post-construction additions ",
+"Mobile/manufactured homes are inspected using the same quest",
+"If the main dwelling and a major addition have different per",
+"An unpermitted addition can disqualify a building code credi"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 56,
+"q": "Which Florida regulatory body approved the InterNACHI Wind Mitigation Inspection Course for continuing education credit?",
+"choices": [
+"Florida OIR",
+"Florida DBPR (Department of Business and Professional Regula",
+"FEMA Region IV",
+"ASCE Florida Section"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 57,
+"q": "Under Florida law, the OIR-B1-1802 form must be signed by a qualified inspector. Which of",
+"choices": [
+"A Florida-licensed home inspector",
+"A Florida-licensed building contractor or general contractor",
+"A Florida-licensed cosmetologist",
+"A Florida-licensed professional engineer"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 58,
+"q": "Which design wind speed is broadly associated with the HVHZ region under modern Florida Building",
+"choices": [
+"100 mph",
+"130 mph",
+"150 mph",
+"175 mph or greater"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 59,
+"q": "What is the typical validity period for an OIR-B1-1802 wind mitigation inspection submitted to a",
+"choices": [
+"1 year",
+"5 years",
+"10 years",
+"Lifetime of the structure"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 60,
+"q": "Which of the following is the BEST description of the relationship between the OIR-B1-1802 and",
+"choices": [
+"The OIR-B1-1802 replaces the FBC for residential constructio",
+"The FBC sets construction standards; the OIR-B1-1802 documen",
+"Both documents are issued by the same agency",
+"The OIR-B1-1802 is an enforcement code; the FBC is voluntary"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 61,
+"q": "On the OIR-B1-1802, what percentage of total roof perimeter may be 'non-hip' features for a",
+"choices": [
+"10% or less",
+"25% or less",
+"50% or less",
+"Any percentage as long as the largest plane is hipped"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 62,
+"q": "A home has a primarily hip-roofed main body, but a 12% (by perimeter) gable-end addition.",
+"choices": [
+"Hip Roof",
+"Gable Roof",
+"Other",
+"Flat Roof"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 63,
+"q": "Which of the following best defines a hip roof?",
+"choices": [
+"A roof with vertical end walls extending to the ridge",
+"A roof with slopes on all four sides meeting at hips or a ri",
+"A roof with a single slope to one side",
+"A roof with a low slope of less than 2:12"
+],
+"seen_ratio": 0.634,
+"seen": false
+},
+{
+"n": 64,
+"q": "Why do hip roofs generally perform better than gable roofs in hurricane-force winds?",
+"choices": [
+"Hip roofs are always heavier",
+"Hip roofs have sloped surfaces on all sides, reducing uplift",
+"Hip roofs always use stronger materials",
+"Hip roofs have shorter rafters"
+],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 65,
+"q": "What is the difference between Type A, Type B, and Type C roof deck attachment?",
+"choices": [],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 66,
+"q": "What roof shape qualifies for the hip-roof discount on the OIR-B1-1802 form?",
+"choices": [],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 67,
+"q": "What is Secondary Water Resistance (SWR) and how does it earn a discount?",
+"choices": [],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 68,
+"q": "Does opening protection require all openings to be protected?",
+"choices": [],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 69,
+"q": "What is the primary functional requirement for the discharge termination of a secondary (emergency) roof",
+"choices": [],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 70,
+"q": "Using the standard Florida Building Code - Plumbing conversion factor of 0.0104 GPM per square",
+"choices": [],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 71,
+"q": "When sizing an emergency overflow scupper in a roof parapet wall under FPC Sections 1106.5",
+"choices": [],
+"seen_ratio": 0.0,
+"seen": false
+},
+{
+"n": 72,
+"q": "Under FPC Chapter 11, why must a secondary roof drainage system have an end point",
+"choices": [],
+"seen_ratio": 0.0,
+"seen": false
+}
+]

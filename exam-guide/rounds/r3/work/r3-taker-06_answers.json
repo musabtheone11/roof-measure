@@ -1,0 +1,217 @@
+{
+ "1": {
+  "answer": "60 feet",
+  "basis": "reasoned",
+  "loc": "Ch1 slope factor Pythagorean formula (hypotenuse of right triangle)"
+ },
+ "2": {
+  "answer": "14 feet",
+  "basis": "sheet",
+  "loc": "Ch1 Slope, pitch and factor tables (plan scale 1/4 in = 1 ft)"
+ },
+ "4": {
+  "answer": "24 squares",
+  "basis": "sheet",
+  "loc": "Ch1 Step by step (square = 100 sq ft)"
+ },
+ "5": {
+  "answer": "111 cubic yards",
+  "basis": "guess",
+  "loc": "Ch1 silent on cubic yards"
+ },
+ "6": {
+  "answer": "96 cubic yards",
+  "basis": "reasoned",
+  "loc": "Ch1 waste as percent multiplier (x 1.10 method), applied to 1.20"
+ },
+ "8": {
+  "answer": "13 feet 5 inches",
+  "basis": "sheet",
+  "loc": "Ch1 Step by step (rafter = run x 1.118; 12 x 1.118 = 13.42 ft)"
+ },
+ "9": {
+  "answer": "30 occupants",
+  "basis": "reasoned",
+  "loc": "Arithmetic 4,500 / 150 using the factor in the question; Ch1 math"
+ },
+ "10": {
+  "answer": "74 cubic yards",
+  "basis": "guess",
+  "loc": "Ch1 silent on cubic yards"
+ },
+ "12": {
+  "answer": "A one- or two-family dwelling and a townhouse",
+  "basis": "guess",
+  "loc": "Guide silent on IRC scope; other choices obviously commercial"
+ },
+ "13": {
+  "answer": "42 inches",
+  "basis": "reasoned",
+  "loc": "Ch14 Min/max: guardrail top rail 39 to 45 in; only 42 fits"
+ },
+ "14": {
+  "answer": "16 occupants",
+  "basis": "reasoned",
+  "loc": "Arithmetic 2,400 / 150"
+ },
+ "15": {
+  "answer": "49 occupants",
+  "basis": "guess",
+  "loc": "Guide silent on IBC exit table"
+ },
+ "16": {
+  "answer": "Maximum 7-inch riser and minimum 11-inch tread",
+  "basis": "guess",
+  "loc": "Ch14 stairs only (OSHA); IBC stairs silent"
+ },
+ "17": {
+  "answer": "The fire area exceeds 5,000 square feet, the fire area has a",
+  "basis": "guess",
+  "loc": "Guide silent on IBC 903"
+ },
+ "18": {
+  "answer": "75 feet",
+  "basis": "guess",
+  "loc": "Guide silent on high-rise definition"
+ },
+ "19": {
+  "answer": "32 inches",
+  "basis": "guess",
+  "loc": "Guide silent on egress door width"
+ },
+ "20": {
+  "answer": "Occupant load is 120, so at least two exits are required and",
+  "basis": "reasoned",
+  "loc": "Arithmetic 1,800 / 15 = 120; other options use wrong factors"
+ },
+ "21": {
+  "answer": "1,200 square feet",
+  "basis": "guess",
+  "loc": "Guide silent on mezzanine limits"
+ },
+ "22": {
+  "answer": "150 occupants and at least two exits",
+  "basis": "reasoned",
+  "loc": "Arithmetic 9,000 / 60 = 150"
+ },
+ "23": {
+  "answer": "222 cubic yards",
+  "basis": "guess",
+  "loc": "Ch1 silent on cubic yards"
+ },
+ "24": {
+  "answer": "138 cubic yards",
+  "basis": "reasoned",
+  "loc": "Ch1 percent multiplier: 120 x 1.15"
+ },
+ "25": {
+  "answer": "42 loads",
+  "basis": "reasoned",
+  "loc": "Percent multiplier 400 x 1.25 = 500, / 12 = 41.7, round up only at the end (Ch1)"
+ },
+ "26": {
+  "answer": "3.1 cubic yards",
+  "basis": "guess",
+  "loc": "Ch1 silent on cubic yards"
+ },
+ "28": {
+  "answer": "12.3 cubic yards",
+  "basis": "guess",
+  "loc": "Ch1 silent on cubic yards"
+ },
+ "29": {
+  "answer": "450 blocks",
+  "basis": "guess",
+  "loc": "Guide silent on blocks per sq ft"
+ },
+ "30": {
+  "answer": "Provide a continuous grouted, horizontally reinforced beam",
+  "basis": "guess",
+  "loc": "Guide silent on CMU; other choices obviously wrong"
+ },
+ "31": {
+  "answer": "2,835 bricks",
+  "basis": "reasoned",
+  "loc": "Ch1 waste method: 400 sq ft x 6.75 = 2,700 x 1.05"
+ },
+ "32": {
+  "answer": "990 blocks",
+  "basis": "reasoned",
+  "loc": "Area math: 960 - 80 = 880 sq ft x 1.125"
+ },
+ "33": {
+  "answer": "15 feet",
+  "basis": "reasoned",
+  "loc": "Ch14 steel erection connectors at 15 to 30 ft (1926.760b2) implies 15 ft trigger"
+ },
+ "34": {
+  "answer": "18 kips",
+  "basis": "guess",
+  "loc": "Guide silent on beam reactions"
+ },
+ "35": {
+  "answer": "800 board feet",
+  "basis": "reasoned",
+  "loc": "Ch1 board feet: 2x12x16 = 32 bd ft; 25 joists (32 x 12/16 + 1)"
+ },
+ "36": {
+  "answer": "0 to 25",
+  "basis": "guess",
+  "loc": "Guide only gives 25 or less for screens (FBC 1510.6.2) and foam 75 max"
+ },
+ "37": {
+  "answer": "100 square feet",
+  "basis": "sheet",
+  "loc": "Ch1 Step by step (a square = 100 sq ft)"
+ },
+ "38": {
+  "answer": "Three bundles",
+  "basis": "sheet",
+  "loc": "Ch1 Step by step (bundles: 3 per square)"
+ },
+ "39": {
+  "answer": "24 inches inside the exterior wall line of the building",
+  "basis": "sheet",
+  "loc": "Ch2 Underlayment: ice-dam membrane 24 in inside exterior wall line [FL key]"
+ },
+ "40": {
+  "answer": "1/150 of the area of the vented space",
+  "basis": "sheet",
+  "loc": "Ch2 Venting (FBC 1203.2 1/150; 1/300 only with conditions)"
+ },
+ "41": {
+  "answer": "Drain incidental water that passes the cladding and keep it",
+  "basis": "guess",
+  "loc": "Guide silent on WRB; other choices obviously wrong"
+ },
+ "42": {
+  "answer": "29.5 squares",
+  "basis": "sheet",
+  "loc": "Ch1 Step by step: 2,400 x 1.118 x 1.10 / 100"
+ },
+ "43": {
+  "answer": "10 inches",
+  "basis": "reasoned",
+  "loc": "Arithmetic 40 ft x 1/4 in"
+ },
+ "45": {
+  "answer": "42 inches, plus or minus 3 inches",
+  "basis": "sheet",
+  "loc": "Ch14 Min/max: guardrail top rail 39 to 45 in [1926.502(b)]"
+ },
+ "47": {
+  "answer": "10 feet, and 4 times its own weight plus the maximum intended load",
+  "basis": "sheet",
+  "loc": "Ch14 Scaffolds: fall protection at 10 ft, strength 4x [1926.451]"
+ },
+ "48": {
+  "answer": "A protective system is required at 5 feet or more unless in stable rock",
+  "basis": "sheet",
+  "loc": "Ch13/14 trench: protective system at 5 ft unless stable rock [1926.652a1]"
+ },
+ "49": {
+  "answer": "26 feet 6 inches",
+  "basis": "reasoned",
+  "loc": "Type C slope 1-1/2 H:1 V [1926.652b1i]: 12 ft each side + 2.5 ft"
+ }
+}

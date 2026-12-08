@@ -1,0 +1,326 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/us-azroc-cr42-roofing",
+  "title": "AZ ROC CR-42 Roofing practice (OEP)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA",
+   "roofing systems",
+   "estimating",
+   "ROC rules"
+  ],
+  "notes": "20 questions in page JSON with keys. Known file lists only 'sample 10' taken, so about 10 unused. Page says 100 in bank but serves 20."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/az-roofing-contractor",
+  "title": "AZ Roofing Contractor practice (OEP)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "licensing",
+   "steep slope",
+   "decking",
+   "AZ basics"
+  ],
+  "notes": "20 keyed questions in page JSON. Listed 'taken 1' in known_sources4, so most cards likely unused."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nv-roofing-contractor",
+  "title": "NV Roofing Contractor practice (OEP)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "NRS/NAC 624",
+   "steep slope",
+   "low slope",
+   "flashing",
+   "OSHA"
+  ],
+  "notes": "20 keyed questions. Not in known_sources4 (only sources_master r1), so likely unused."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-nv-contractors-c15-roofing-siding",
+  "title": "NV C-15 Roofing and Siding practice (OEP)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing",
+   "siding",
+   "fall protection",
+   "NAC 624"
+  ],
+  "notes": "20 keyed questions in page JSON. Not in known_sources4."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-nv-contractors-c15a-roofing",
+  "title": "NV C-15A Roofing practice (OEP)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "steep slope",
+   "BUR",
+   "safety"
+  ],
+  "notes": "20 keyed questions. known_sources4 says 'taken 2' and 'sample 10'; about 10 may remain."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-nv-contractors-c13-sheet-metal",
+  "title": "NV C-13 Sheet Metal practice (OEP)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "sheet metal",
+   "flashing",
+   "NAC 624.300"
+  ],
+  "notes": "20 keyed questions. Not in known_sources4. Use only flashing, gutter and metal items."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-azroc-c3-awnings-canopies-patio-covers",
+  "title": "AZ ROC C-3 Awnings, Canopies, Patio Covers practice (OEP)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "SMACNA gutter sizing",
+   "metal roof panel slope",
+   "IBC 1507.4",
+   "open-book note"
+  ],
+  "notes": "20 keyed questions. Probe found about 20 questions mention roof, SMACNA gutters or standing seam slope. Never used. Check each against books before use."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-azroc-c45-sheet-metal",
+  "title": "AZ ROC C-45 Sheet Metal practice (OEP)",
+  "type": "practice test",
+  "est_count": 19,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "sheet metal",
+   "SMACNA",
+   "duct"
+  ],
+  "notes": "19 keyed questions. Not in known_sources4. Mostly duct, take SMACNA flashing items only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-azroc-c40-insulation",
+  "title": "AZ ROC C-40 Insulation practice (OEP)",
+  "type": "practice test",
+  "est_count": 19,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "insulation",
+   "R-value",
+   "vapor retarder"
+  ],
+  "notes": "19 keyed questions. Not in known_sources4. Use vapor retarder and insulation items for ch. 5."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-nv-contractors-management-survey",
+  "title": "NV Management and Law survey practice (OEP)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "contracts",
+   "lien",
+   "estimating",
+   "business"
+  ],
+  "notes": "20 keyed questions. Possible use for ch. 16 business items. Not in known_sources4."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-nv-contractors-c1c-pipe-duct-insulation",
+  "title": "NV C-1c Pipe and Duct Insulation practice (OEP)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "insulation",
+   "vapor retarder",
+   "R-value"
+  ],
+  "notes": "20 keyed questions, about 14 mention insulation or vapor retarder. UMC pipe focus, so only vapor retarder basics apply. Never used."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-nv-contractors-c20-tiling",
+  "title": "NV C-20 Tiling practice (OEP)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "waterproof membrane",
+   "shower pan",
+   "TCNA"
+  ],
+  "notes": "20 keyed questions. Only waterproof membrane items touch ch. 13. Never used."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-azroc-cr48-tile",
+  "title": "AZ ROC CR-48 Tile practice (OEP)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "waterproof membrane",
+   "slope to drain",
+   "MVER"
+  ],
+  "notes": "20 keyed questions. Never used. Low relevance, ch. 13 only."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-general-contractor",
+  "title": "AZ General Contractor study guide index (OEP)",
+  "type": "study guide quiz",
+  "est_count": 60,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "envelope",
+   "thermal moisture",
+   "roofing finishes"
+  ],
+  "notes": "Only 3 AZ GC pages are listed as used. Other topic pages (roofing, waterproofing, finishes) may hold unused quiz items. Pages carry keys in quiz JSON."
+ },
+ {
+  "url": "https://open-exam-prep.com/feed/az-roofing-contractor",
+  "title": "AZ Roofing Contractor feed (OEP)",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "licensing",
+   "decking",
+   "steep slope"
+  ],
+  "notes": "Feed shows about 10 short Q and A items that repeat the practice and study pages. Little new. Keys appear as the first listed option, unconfirmed."
+ },
+ {
+  "url": "https://open-exam-prep.com/blog/free-roofing-contractor-practice-test-by-state-2026",
+  "title": "Free roofing contractor practice test by state (OEP blog)",
+  "type": "index",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "state index"
+  ],
+  "notes": "Index page only, links to the per-state practice pages. No new questions."
+ },
+ {
+  "url": "https://test-takers.psiexams.com/api/content/bulletin/5617",
+  "title": "PSI bulletin for AZ ROC exams (sample questions section)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "official outline",
+   "sample questions"
+  ],
+  "notes": "Fetch failed: proxy refused connection. Host noted in needs file."
+ },
+ {
+  "url": "https://test-takers.psiexams.com/api/content/bulletin/270",
+  "title": "PSI Nevada contractor bulletin (C-15 per OEP citation)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "official outline"
+  ],
+  "notes": "Fetch failed: proxy refused connection. Same for bulletins 291 and 297."
+ },
+ {
+  "url": "https://www.nvcontractorsboard.com/licensing/license-examinations/",
+  "title": "Nevada State Contractors Board exam page",
+  "type": "forum",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "exam outline"
+  ],
+  "notes": "Fetch failed: proxy refused connection."
+ },
+ {
+  "url": "https://rocketcert.com/construction/arizona/cr-42-roofing-license",
+  "title": "RocketCert AZ CR-42 page",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "paid prep"
+  ],
+  "notes": "Fetch failed: proxy refused. Paid prep product, no free keys."
+ },
+ {
+  "url": "https://1examprep.com/products/arizona-cr-42-roofing-residential-commercial",
+  "title": "1 Exam Prep AZ CR-42 course",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "paid prep"
+  ],
+  "notes": "Paid course ($250). No free keys. Do not use."
+ },
+ {
+  "url": "https://1examprep.com/products/nevada-roofing-and-siding-contractor-c-15-exam-online-exam-prep",
+  "title": "1 Exam Prep NV C-15 course",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "paid prep"
+  ],
+  "notes": "Paid course. No free keys. Do not use."
+ }
+]

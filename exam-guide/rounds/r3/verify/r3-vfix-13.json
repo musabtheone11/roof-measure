@@ -1,0 +1,310 @@
+[
+ {
+  "ref": "r3-r3-taker-03-19",
+  "kind": "fix",
+  "verdict": "conflict",
+  "src_checked": "fl_keys.tsv fl0426; R159 transition figure",
+  "note": "Task key says 8 in; cached J Williams FL key says 10 in. Book figure text not readable."
+ },
+ {
+  "ref": "r3-r3-taker-34-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-22-42",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.2; fl_keys fl0273",
+  "note": "FBC sets 2:12 minimum; FL key agrees. NRCA 4:12 is underlayment threshold, not minimum."
+ },
+ {
+  "ref": "r3-r3-taker-19-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-25-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-40-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-taker-26-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926.55; osha_book_cfr.txt",
+  "note": "TLV vs PEL legal status quiz is ACGIH/IH material, not stated in books."
+ },
+ {
+  "ref": "r3-r3-taker-34-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-32-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1202.2.1 (fbc_ch12.txt)",
+  "note": "Cites IRC. FBC base is 1/150; 1/300 only with upper vent exception."
+ },
+ {
+  "ref": "r3-r3-taker-38-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-taker-30-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-33-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-taker-30-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-36-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-05-04",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 110.8.4.1 (fbc_ch1.txt)",
+  "note": "Special inspector files signed, sealed statement before CO. Matches."
+ },
+ {
+  "ref": "r3-r3-taker-25-26",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-07-39",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Walker's pp. 853-862, explained_study_guide",
+  "note": "Cubic yards = cu ft / 27; inches to feet divide by 12."
+ },
+ {
+  "ref": "r3-r3-taker-03-46",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA notes; practice4/src grep",
+  "note": "HVAC duct pipe seams, not architectural sheet metal."
+ },
+ {
+  "ref": "r3-r3-taker-35-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-35-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA notes; practice4/src grep",
+  "note": "No bend allowance definition in the book notes."
+ },
+ {
+  "ref": "r3-r3-taker-28-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-19-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-35-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-taker-18-27",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "29 CFR 1926.502(d)(17)",
+  "note": "Belt at center of back; harness center back near shoulder level or above head."
+ },
+ {
+  "ref": "r3-r3-taker-05-49",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-35-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-36-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-35-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-taker-10-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-taker-26-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926.51(a); osha_book_cfr.txt",
+  "note": "1926.51 requires adequate potable water; no pint-per-hour rule."
+ },
+ {
+  "ref": "r3-r3-taker-31-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-05-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157 p. 253; practice4/src grep hail",
+  "note": "Books mention hail resistance only, not forensic slope documentation."
+ },
+ {
+  "ref": "r3-r3-taker-13-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-20-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 SMACNA notes; practice4/src grep",
+  "note": "HVAC duct layout formula, not in book notes."
+ },
+ {
+  "ref": "r3-taker-30-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-01-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157 decks; source_index",
+  "note": "Books mention cellular concrete/glass, not cellular steel floor deck."
+ },
+ {
+  "ref": "r3-r3-taker-40-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-40-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-34-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-32-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-07-32",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Walker's pp. 853-862, explained_study_guide",
+  "note": "Cubic yards = cu ft / 27; inches to feet divide by 12."
+ },
+ {
+  "ref": "r3-r3-taker-24-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-taker-30-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ },
+ {
+  "ref": "r3-r3-taker-36-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache, osha_book_cfr grep",
+  "note": "Not covered by the 11 books, FBC Building or OSHA construction."
+ }
+]

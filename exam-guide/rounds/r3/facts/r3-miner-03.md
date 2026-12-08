@@ -1,0 +1,8 @@
+# r3-miner-03 (miner, round r3): OSHA Subparts N, O, Q, R, T, V, AA
+
+- 130 facts, all chapter 14, all from the cached 29 CFR 1926 text (rounds/cache/osha_book_cfr.txt).
+- By topic: steel erection (R) 37, concrete and masonry (Q) 24, hoists and conveyors (N) 21, demolition (T) 21, confined spaces (AA) 17, vehicles and equipment (O) 5, power transmission (V) 4, PPE 1.
+- Biggest gaps: the guide had no controlled decking zone (CDZ: over 15 to 30 ft, 90 x 90 ft, 3,000 sq ft unsecured), no steel erection decking hole or opening definitions, no permit-space entry steps (test oxygen, then combustibles, then toxics; attendant; 1-year permit retention), no precast lifting-insert factors (2x, 4x, 5x), and no demolition floor-opening limit (25%), chute 45 degree enclosure, or top-down sequence.
+- Guide differences: 1926.600(a)(6)(iii) transit clearance gives only 4 ft (under 50 kV); the rule also sets 10 ft (to 345 kV) and 16 ft (to 750 kV). The guide says 1 cu yd mixers "need guards"; the rule asks for a skip-clearing device plus guardrails on each side.
+- misses_r2 safety rows: most are general safety training questions with no book text (first aid, ergonomics, electrical theory, scaffold tags), so they were left out. Book support was added for: fiber-cement saw dust control (1926.1153 Table 1, row r2-r2-taker-04-36) and the lockout definition (1926.1202, row r2-taker-29-22: lockout means a device on an energy isolating device, not just switching power off). Flagger garments under MUTCD Part 6 (row r2-r2-taker-33-36) are already in the guide.
+- No guide errors found in chapter 14 for these subparts. No class B rows fall in chapter 14.

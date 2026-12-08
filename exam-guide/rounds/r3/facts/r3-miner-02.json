@@ -1,0 +1,1251 @@
+[
+ {
+  "id": "r3-miner-02-001",
+  "ch": 14,
+  "section": "OSHA definitions (1926.32)",
+  "fact": "Approved: sanctioned, endorsed, accredited, certified or accepted as satisfactory by a duly constituted, nationally recognized authority or agency.",
+  "src": "1926.32(c)",
+  "conflict": "",
+  "item": "Approved"
+ },
+ {
+  "id": "r3-miner-02-002",
+  "ch": 14,
+  "section": "OSHA definitions (1926.32)",
+  "fact": "Employer means a contractor or subcontractor under the Construction Safety Act and Part 1926.",
+  "src": "1926.32(k)",
+  "conflict": "",
+  "item": "Employer"
+ },
+ {
+  "id": "r3-miner-02-003",
+  "ch": 14,
+  "section": "OSHA definitions (1926.32)",
+  "fact": "Employee means every laborer or mechanic under the Act, whatever contract relationship is claimed with the contractor or subcontractor who hired them.",
+  "src": "1926.32(j)",
+  "conflict": "",
+  "item": "Employee"
+ },
+ {
+  "id": "r3-miner-02-004",
+  "ch": 14,
+  "section": "OSHA definitions (1926.32)",
+  "fact": "Construction work means construction, alteration and/or repair work, including painting and decorating.",
+  "src": "1926.32(g)",
+  "conflict": "",
+  "item": "Construction work"
+ },
+ {
+  "id": "r3-miner-02-005",
+  "ch": 14,
+  "section": "OSHA definitions (1926.32)",
+  "fact": "Defect: any characteristic or condition that tends to weaken or reduce the strength of the tool, object or structure it is part of.",
+  "src": "1926.32(h)",
+  "conflict": "",
+  "item": "Defect"
+ },
+ {
+  "id": "r3-miner-02-006",
+  "ch": 14,
+  "section": "OSHA definitions (1926.32)",
+  "fact": "Hazardous substance: explosive, flammable, poisonous, corrosive, oxidizing, irritating or otherwise harmful substance likely to cause death or injury.",
+  "src": "1926.32(l)",
+  "conflict": "",
+  "item": "Hazardous substance"
+ },
+ {
+  "id": "r3-miner-02-007",
+  "ch": 14,
+  "section": "OSHA definitions (1926.32)",
+  "fact": "Suitable means that which fits and has the qualities to meet a given purpose, occasion, condition, function or circumstance.",
+  "src": "1926.32(s)",
+  "conflict": "",
+  "item": "Suitable"
+ },
+ {
+  "id": "r3-miner-02-008",
+  "ch": 14,
+  "section": "OSHA definitions (1926.32)",
+  "fact": "Qualified (1926.32 general definition): recognized degree, certificate or professional standing, or extensive knowledge, training and experience, and has shown ability to solve problems in the subject.",
+  "src": "1926.32(m)",
+  "conflict": "Guide cites the qualified definition to 1926.450(b) only; the Part 1926 general definition is 1926.32(m).",
+  "item": "Qualified"
+ },
+ {
+  "id": "r3-miner-02-009",
+  "ch": 14,
+  "section": "OSHA definitions (1926.32)",
+  "fact": "The Act in Part 1926 means section 107 of the Contract Work Hours and Safety Standards Act, commonly called the Construction Safety Act.",
+  "src": "1926.32(a)",
+  "conflict": "",
+  "item": "The Act (Part 1926)"
+ },
+ {
+  "id": "r3-miner-02-010",
+  "ch": 14,
+  "section": "OSHA definitions (1926.32)",
+  "fact": "Competent person in the confined space rule uses the same wording as 1926.32(f): identifies existing and predictable hazards and is authorized to take prompt corrective measures.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Competent person (Subpart AA)"
+ },
+ {
+  "id": "r3-miner-02-011",
+  "ch": 14,
+  "section": "OSHA definitions (1926.32)",
+  "fact": "Asbestos competent person: meets 1926.32(f), can identify asbestos hazards and select the control strategy; for Class I and II work, trained to EPA Model Accreditation Plan level.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "Competent person (asbestos)"
+ },
+ {
+  "id": "r3-miner-02-012",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "First aid services and provisions for medical care must be made available by the employer for every employee covered by Part 1926.",
+  "src": "1926.23",
+  "conflict": "",
+  "item": "First aid duty"
+ },
+ {
+  "id": "r3-miner-02-013",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Training duty: the employer must instruct each employee to recognize and avoid unsafe conditions and know the regulations for the work environment.",
+  "src": "1926.21(b)(2)",
+  "conflict": "",
+  "item": "Employer training duty"
+ },
+ {
+  "id": "r3-miner-02-014",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "The employer should use the safety and health training programs the Secretary of Labor provides (a recommendation, 'should').",
+  "src": "1926.21(b)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-015",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Safety programs are the employer's responsibility to start and maintain; job sites, materials and equipment get frequent, regular inspections by competent persons the employer designates.",
+  "src": "1926.20(b)(1),(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-016",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Respiratory hazards: first prevent contamination with engineering controls (enclosure, ventilation, substitution of less toxic materials); respirators only when those are not feasible or being installed.",
+  "src": "1910.134(a)(1)",
+  "conflict": "",
+  "item": "Respirator vs engineering controls"
+ },
+ {
+  "id": "r3-miner-02-017",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Air contaminants: administrative or engineering controls first whenever feasible; protective equipment only when those controls cannot achieve full compliance.",
+  "src": "1926.55(b)",
+  "conflict": "",
+  "item": "Control order for air contaminants"
+ },
+ {
+  "id": "r3-miner-02-018",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "In a permit space, PPE is provided only insofar as feasible engineering and work-practice controls do not adequately protect employees.",
+  "src": "1926.1204(d)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-019",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "PPE is not a control under the confined space rule; control means reducing a hazard by engineering methods such as ventilation.",
+  "src": "1926.1202 (Control)",
+  "conflict": "",
+  "item": "Control (Subpart AA)"
+ },
+ {
+  "id": "r3-miner-02-020",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Class A fire: wood, paper and trash having glowing embers (ordinary combustibles, triangle symbol).",
+  "src": "1926.150(c)(1)(x) Table F-1",
+  "conflict": "",
+  "item": "Class A fire"
+ },
+ {
+  "id": "r3-miner-02-021",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Class B fire: flammable liquids, such as gasoline, oil, paints and grease (square symbol).",
+  "src": "1926.150(c)(1)(x) Table F-1",
+  "conflict": "",
+  "item": "Class B fire"
+ },
+ {
+  "id": "r3-miner-02-022",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Class C fire: electrical equipment (circle symbol).",
+  "src": "1926.150(c)(1)(x) Table F-1",
+  "conflict": "",
+  "item": "Class C fire"
+ },
+ {
+  "id": "r3-miner-02-023",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Class D fire: combustible metals (star symbol); use special extinguishing agents approved by recognized testing laboratories.",
+  "src": "1926.150(c)(1)(x) Table F-1",
+  "conflict": "",
+  "item": "Class D fire"
+ },
+ {
+  "id": "r3-miner-02-024",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Water-type extinguishers (stored pressure, cartridge, pump tank, soda acid): Class A only; NO for Class B and Class C fires.",
+  "src": "1926.150(c)(1)(x) Table F-1",
+  "conflict": "",
+  "item": "Water extinguisher"
+ },
+ {
+  "id": "r3-miner-02-025",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Foam extinguisher: Class A and Class B fires; NOT Class C (electrical).",
+  "src": "1926.150(c)(1)(x) Table F-1",
+  "conflict": "",
+  "item": "Foam extinguisher"
+ },
+ {
+  "id": "r3-miner-02-026",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Carbon dioxide (CO2) extinguisher: Class B and Class C fires; not Class A, though it will control small surface fires.",
+  "src": "1926.150(c)(1)(x) Table F-1",
+  "conflict": "",
+  "item": "CO2 extinguisher"
+ },
+ {
+  "id": "r3-miner-02-027",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Sodium or potassium bicarbonate dry chemical: Class B and C; not Class A (controls small surface fires only). Multipurpose ABC dry chemical: A, B and C.",
+  "src": "1926.150(c)(1)(x) Table F-1",
+  "conflict": "",
+  "item": "Dry chemical extinguisher"
+ },
+ {
+  "id": "r3-miner-02-028",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Extinguisher range: water types and foam 30 to 40 ft; carbon dioxide 3 to 8 ft; dry chemical 5 to 20 ft.",
+  "src": "1926.150(c)(1)(x) Table F-1",
+  "conflict": "",
+  "item": "Extinguisher range"
+ },
+ {
+  "id": "r3-miner-02-029",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "CO2 extinguisher maintenance: weigh semiannually. Stored-pressure water: check air pressure gauge monthly. Soda acid, foam, pump tank: discharge and recharge annually.",
+  "src": "1926.150(c)(1)(x) Table F-1",
+  "conflict": "",
+  "item": "Extinguisher maintenance"
+ },
+ {
+  "id": "r3-miner-02-030",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Operation: CO2 and stored-pressure units, pull pin and squeeze; soda acid and foam, turn upside down; cartridge water, turn upside down and bump.",
+  "src": "1926.150(c)(1)(x) Table F-1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-031",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Table F-1 is placed in 1926.150(c)(1)(x) as a guide for selecting portable extinguishers.",
+  "src": "1926.150(c)(1)(x)",
+  "conflict": "Guide cites Table F-1 as 1926.151; the regulation places it at 1926.150(c)(1)(x) (NSC book prints it near 1926.151)."
+ },
+ {
+  "id": "r3-miner-02-032",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "One 55-gallon open drum of water with two fire pails may replace a 2A-rated fire extinguisher.",
+  "src": "1926.150(c)(1)(ii)",
+  "conflict": "",
+  "item": "55 gal drum substitute",
+  "mm": {
+   "item": "Water drum replacing a 2A extinguisher",
+   "min": "55 gal with 2 fire pails",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-02-033",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "A 1/2 in garden hose up to 100 ft with nozzle, 5 gpm minimum and 30 ft stream range, may replace a 2A extinguisher.",
+  "src": "1926.150(c)(1)(iii)",
+  "conflict": "",
+  "item": "Garden hose substitute",
+  "mm": {
+   "item": "Garden hose replacing a 2A extinguisher",
+   "min": "5 gpm, 30 ft stream",
+   "max": "100 ft long, 1/2 in"
+  }
+ },
+ {
+  "id": "r3-miner-02-034",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Fire extinguishers used must be listed or approved by a nationally recognized testing laboratory.",
+  "src": "1926.150(c)(1)(ix)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-035",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "As warranted by the project, the employer provides a trained and equipped fire brigade.",
+  "src": "1926.150(a)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-036",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Fire protection program is the employer's duty for all phases; firefighting equipment provided with no delay as fire hazards occur.",
+  "src": "1926.150(a)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-037",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Water supply of enough volume, duration and pressure must be available as soon as combustible materials accumulate.",
+  "src": "1926.150(b)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-038",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Smoking prohibited near fire-hazard operations, posted 'No Smoking or Open Flame'.",
+  "src": "1926.151(a)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-039",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Battery lighting used with flammable gases or liquids must be approved for hazardous locations.",
+  "src": "1926.151(a)(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-040",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Weeds and grass in open yard storage must be kept down; land with underground fire danger not used for combustible storage.",
+  "src": "1926.151(c)(3),(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-041",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Before work begins, each employer must have a competent person identify all confined spaces employees may work in and which are permit spaces.",
+  "src": "1926.1203(a)",
+  "conflict": "",
+  "item": "Confined space survey"
+ },
+ {
+  "id": "r3-miner-02-042",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Permit spaces: inform exposed employees by danger signs, e.g. 'DANGER, PERMIT-REQUIRED CONFINED SPACE, DO NOT ENTER', or equally effective means.",
+  "src": "1926.1203(b)(1)",
+  "conflict": "",
+  "item": "Permit space sign"
+ },
+ {
+  "id": "r3-miner-02-043",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "An employer whose employees will enter a permit space must have a written permit space program, available before and during entry.",
+  "src": "1926.1203(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-044",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Attendant: stationed outside one or more permit spaces, assesses status of authorized entrants and performs 1926.1209 duties.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Attendant"
+ },
+ {
+  "id": "r3-miner-02-045",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Authorized entrant: an employee authorized by the entry supervisor to enter a permit space.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Authorized entrant"
+ },
+ {
+  "id": "r3-miner-02-046",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Entry supervisor: qualified person (employer, foreman, crew chief) who checks acceptable entry conditions, authorizes and oversees entry, and terminates it. May also serve as attendant or entrant if trained.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Entry supervisor"
+ },
+ {
+  "id": "r3-miner-02-047",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Entry occurs as soon as any part of the entrant's body breaks the plane of an opening into the permit space.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Entry"
+ },
+ {
+  "id": "r3-miner-02-048",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Hazardous atmosphere: flammable gas over 10% of LFL; combustible dust at LFL (obscures vision at 5 ft); oxygen under 19.5% or over 23.5%; over a PEL; IDLH.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Hazardous atmosphere",
+  "mm": {
+   "item": "Flammable gas in a permit space",
+   "min": "",
+   "max": "10% of LFL"
+  }
+ },
+ {
+  "id": "r3-miner-02-049",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Permit-required confined space: hazardous atmosphere potential, engulfment material, inwardly converging walls or tapering floor that could trap or asphyxiate, or any other serious hazard.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Permit-required confined space"
+ },
+ {
+  "id": "r3-miner-02-050",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Non-permit confined space: meets the confined space definition but none of the permit space hazards.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Non-permit confined space"
+ },
+ {
+  "id": "r3-miner-02-051",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "IDLH: any condition that would stop unaided escape from a permit space and threatens life or causes irreversible health effects.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "IDLH"
+ },
+ {
+  "id": "r3-miner-02-052",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Inerting displaces the atmosphere with a noncombustible gas such as nitrogen; it produces an IDLH oxygen-deficient atmosphere.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Inerting"
+ },
+ {
+  "id": "r3-miner-02-053",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Lower flammable (explosive) limit: the minimum concentration of a substance in air needed for an ignition source to cause flame or explosion.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "LFL / LEL"
+ },
+ {
+  "id": "r3-miner-02-054",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Hot work: operations that can provide an ignition source, such as riveting, welding, cutting, burning and heating.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Hot work"
+ },
+ {
+  "id": "r3-miner-02-055",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Host employer owns or manages the property; controlling contractor has overall responsibility for construction at the site; entry employer decides its employees will enter.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Host vs controlling contractor"
+ },
+ {
+  "id": "r3-miner-02-056",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Retrieval system: retrieval line, chest or full body harness (wristlets or anklets if appropriate), and a lifting device or anchor, used for non-entry rescue.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Retrieval system"
+ },
+ {
+  "id": "r3-miner-02-057",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Non-entry rescue (usually by the attendant) is required unless retrieval equipment increases overall risk or would not help; otherwise designate an entry rescue service.",
+  "src": "1926.1211(c)",
+  "conflict": "",
+  "item": "Non-entry rescue"
+ },
+ {
+  "id": "r3-miner-02-058",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Retrieval line attached at center of back near shoulder level or above the head; a mechanical device is required for vertical permit spaces more than 5 ft deep.",
+  "src": "1926.1211(c)(1),(2)",
+  "conflict": "",
+  "item": "Mechanical retrieval device",
+  "mm": {
+   "item": "Vertical permit space needing a mechanical retrieval device",
+   "min": "over 5 ft deep",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-02-059",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Rescue team members practice permit space rescue at least once every 12 months with dummies, manikins or persons; at least one member holds current first aid and CPR.",
+  "src": "1926.1211(b)(3),(4)",
+  "conflict": "",
+  "item": "Rescue practice",
+  "mm": {
+   "item": "Permit space rescue practice",
+   "min": "",
+   "max": "every 12 months"
+  }
+ },
+ {
+  "id": "r3-miner-02-060",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Atmospheric test order: oxygen first, then combustible gases and vapors, then toxic gases and vapors.",
+  "src": "1926.1204(e)(3)",
+  "conflict": "",
+  "item": "Air test order"
+ },
+ {
+  "id": "r3-miner-02-061",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Continuous atmospheric monitoring required unless continuous equipment is not commercially available or periodic monitoring is shown sufficient.",
+  "src": "1926.1204(e)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-062",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "At least one attendant stays outside the permit space for the whole entry; one attendant may cover several spaces if duties can be done for each.",
+  "src": "1926.1204(f)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-063",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Attendant remains outside until relieved by another attendant, keeps an accurate count of entrants, and performs no duties that interfere with protecting entrants.",
+  "src": "1926.1209(c),(d),(j)",
+  "conflict": "",
+  "item": "Attendant duties"
+ },
+ {
+  "id": "r3-miner-02-064",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Attendant orders evacuation on a prohibited condition, behavioral effects, outside danger, or inability to do duties; summons rescue when entrants may need help.",
+  "src": "1926.1209(f),(g)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-065",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Entry supervisor signs the entry permit before entry begins; the permit is posted at the entry portal or made available to entrants.",
+  "src": "1926.1205(b),(c)",
+  "conflict": "",
+  "item": "Entry permit signature"
+ },
+ {
+  "id": "r3-miner-02-066",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Entry permit duration may not exceed the time needed to complete the task or job on the permit.",
+  "src": "1926.1205(d)",
+  "conflict": "",
+  "item": "Permit duration"
+ },
+ {
+  "id": "r3-miner-02-067",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Canceled entry permits are kept at least 1 year; the permit space program is reviewed within 1 year after each entry.",
+  "src": "1926.1205(f); 1926.1204(n)",
+  "conflict": "",
+  "item": "Canceled permit retention",
+  "mm": {
+   "item": "Keep canceled entry permits",
+   "min": "1 year",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-02-068",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Entrants exit immediately when ordered by the attendant or entry supervisor, on warning signs or symptoms, on a prohibited condition, or when an evacuation alarm sounds.",
+  "src": "1926.1208(e)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-069",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Alternate entry procedures allowed only when continuous forced air ventilation alone keeps the space safe, supported by monitoring data and a written certification.",
+  "src": "1926.1203(e)",
+  "conflict": "",
+  "item": "Alternate procedures"
+ },
+ {
+  "id": "r3-miner-02-070",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Under alternate procedures, a job-made personnel hoist needs written approval by a registered professional engineer before use.",
+  "src": "1926.1203(e)(2)(viii)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-071",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Confined space training: before first assigned, before duty changes, on new hazards, or on procedure deviations; records list employee, trainers and dates.",
+  "src": "1926.1207(b),(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-072",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Forced air ventilation of hazards does not count as eliminating or isolating them for reclassifying a permit space as non-permit.",
+  "src": "1926.1203(g)(2) note",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-073",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "A competent person reevaluates a non-permit space when use or configuration changes might increase hazards, and reclassifies it if needed.",
+  "src": "1926.1203(f)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-074",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "If an injured entrant was exposed to a substance needing an SDS on site, the SDS goes to the treating medical facility.",
+  "src": "1926.1211(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-075",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Employers must consult affected employees and their representatives on developing and running the permit space program.",
+  "src": "1926.1212(a)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-076",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Double block and bleed: close and lock or tag two in-line valves and open and lock or tag a drain or vent valve between them.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Double block and bleed"
+ },
+ {
+  "id": "r3-miner-02-077",
+  "ch": 14,
+  "section": "Confined spaces (Subpart AA)",
+  "fact": "Blanking or blinding: absolute closure of a pipe, line or duct with a solid plate (spectacle or skillet blind) that holds full line pressure without leakage.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Blanking or blinding"
+ },
+ {
+  "id": "r3-miner-02-078",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Body harness: straps that distribute fall arrest forces over at least the thighs, pelvis, waist, chest and shoulders.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Body harness"
+ },
+ {
+  "id": "r3-miner-02-079",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Rope grab: a deceleration device that travels on a lifeline and locks by friction to arrest a fall (inertial or cam/lever locking).",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Rope grab"
+ },
+ {
+  "id": "r3-miner-02-080",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Anchorage: a secure point of attachment for lifelines, lanyards or deceleration devices.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Anchorage"
+ },
+ {
+  "id": "r3-miner-02-081",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Self-retracting lifeline/lanyard: drum-wound line that pays out and retracts under slight tension, then locks the drum automatically when a fall begins.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Self-retracting lifeline"
+ },
+ {
+  "id": "r3-miner-02-082",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Safety-monitoring system: a competent person is responsible for recognizing and warning employees of fall hazards.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Safety-monitoring system"
+ },
+ {
+  "id": "r3-miner-02-083",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Warning line system: barrier on a roof warning of an unprotected edge and marking an area where roofing may proceed without guardrail, belt or net.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Warning line system"
+ },
+ {
+  "id": "r3-miner-02-084",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Subpart M does not apply to inspections, investigations or assessments of workplace conditions before construction starts or after all construction work is complete.",
+  "src": "1926.500(a)(1)",
+  "conflict": "",
+  "item": "Subpart M exception"
+ },
+ {
+  "id": "r3-miner-02-085",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Roof: exterior top surface of a building; not floors or formwork temporarily on top of an unfinished building.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Roof"
+ },
+ {
+  "id": "r3-miner-02-086",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Lanyard: flexible rope, wire rope or strap, generally with a connector at each end, linking the belt or harness to a deceleration device, lifeline or anchorage.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Lanyard"
+ },
+ {
+  "id": "r3-miner-02-087",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Failure (Subpart M and L): load refusal, breakage or separation of component parts; load refusal is where ultimate strength is exceeded.",
+  "src": "1926.500(b); 1926.450(b)",
+  "conflict": "",
+  "item": "Failure"
+ },
+ {
+  "id": "r3-miner-02-088",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Lower levels include ground, floors, platforms, ramps, runways, excavations, pits, tanks, material, water and equipment.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Lower levels"
+ },
+ {
+  "id": "r3-miner-02-089",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Equivalent: alternative designs, materials or methods the employer can show give equal or greater safety than those in the standard.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Equivalent"
+ },
+ {
+  "id": "r3-miner-02-090",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Guardrail system: a barrier erected to prevent employees from falling to lower levels.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Guardrail system"
+ },
+ {
+  "id": "r3-miner-02-091",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Low-slope roof: slope 4 in 12 or less; steep roof: slope greater than 4 in 12.",
+  "src": "1926.500(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-092",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Scaffold: any temporary elevated platform, supported or suspended, and its supporting structure (including anchorage points), used for employees, materials or both.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Scaffold"
+ },
+ {
+  "id": "r3-miner-02-093",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Supported scaffold: platforms on outrigger beams, brackets, poles, legs, uprights, posts, frames or similar rigid support. Suspension scaffold: platforms hung by ropes or non-rigid means.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Supported vs suspension"
+ },
+ {
+  "id": "r3-miner-02-094",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Subpart L covers all scaffolds but not crane or derrick suspended personnel platforms; aerial lifts are covered only by 1926.453.",
+  "src": "1926.450(a)",
+  "conflict": "",
+  "item": "Subpart L scope"
+ },
+ {
+  "id": "r3-miner-02-095",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Ladder jack scaffold: platform resting on brackets attached to ladders. Pump jack: platform on vertical poles with movable brackets.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Ladder jack / pump jack"
+ },
+ {
+  "id": "r3-miner-02-096",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Roof bracket scaffold: rooftop supported scaffold with a platform resting on angular-shaped supports.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Roof bracket scaffold"
+ },
+ {
+  "id": "r3-miner-02-097",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Crawling board (chicken ladder): supported scaffold of a plank with cleats for footing on sloped surfaces such as roofs.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Crawling board"
+ },
+ {
+  "id": "r3-miner-02-098",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Top plate bracket scaffold: brackets hook over or attach to the top of a wall; used in residential construction for setting trusses.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Top plate bracket scaffold"
+ },
+ {
+  "id": "r3-miner-02-099",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Maximum intended load: total of all persons, equipment, tools, materials, transmitted and other loads reasonably expected on a scaffold at one time.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Maximum intended load"
+ },
+ {
+  "id": "r3-miner-02-100",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Rated load: manufacturer's specified maximum load for a hoist or for a scaffold or scaffold component.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Rated load"
+ },
+ {
+  "id": "r3-miner-02-101",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Bearer (putlog): horizontal transverse member the platform rests on. Runner (ledger or ribbon): lengthwise horizontal member that may support bearers.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Bearer / runner"
+ },
+ {
+  "id": "r3-miner-02-102",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Cleat (scaffold): structural block at a platform end that keeps it from slipping off supports; also gives footing on crawling boards.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Cleat (scaffold)"
+ },
+ {
+  "id": "r3-miner-02-103",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Exposed power lines: lines accessible to employees and not shielded from contact; extension cords and power tool cords are not included.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Exposed power lines"
+ },
+ {
+  "id": "r3-miner-02-104",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Lean-to scaffold: kept erect by tilting it against a building. Shore scaffold: placed against a building and held by props. Both are prohibited.",
+  "src": "1926.450(b); 1926.451(f)(2)",
+  "conflict": "",
+  "item": "Lean-to / shore scaffold"
+ },
+ {
+  "id": "r3-miner-02-105",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Walkway: part of a scaffold platform used only for access, not as a work level.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Walkway"
+ },
+ {
+  "id": "r3-miner-02-106",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Two-point suspension scaffold (swing stage): platform on stirrups hung by two ropes from overhead supports, able to be raised and lowered.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Swing stage"
+ },
+ {
+  "id": "r3-miner-02-107",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Unstable objects (such as barrels, boxes, loose brick, concrete blocks) are not a safe base for scaffolds, platforms or employees.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Unstable objects"
+ },
+ {
+  "id": "r3-miner-02-108",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Cleat (ladder): crosspiece of rectangular section placed on edge for stepping. Single-cleat ladder: two side rails joined by cleats, rungs or steps.",
+  "src": "1926.1050(b)",
+  "conflict": "",
+  "item": "Cleat / single-cleat ladder"
+ },
+ {
+  "id": "r3-miner-02-109",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Double-cleat ladder: like a single-cleat ladder but with a center rail for simultaneous two-way traffic.",
+  "src": "1926.1050(b)",
+  "conflict": "",
+  "item": "Double-cleat ladder"
+ },
+ {
+  "id": "r3-miner-02-110",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Job-made ladder: built by employees, typically on site, not commercially made.",
+  "src": "1926.1050(b)",
+  "conflict": "",
+  "item": "Job-made ladder"
+ },
+ {
+  "id": "r3-miner-02-111",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Fixed ladder: integral to a structure, cannot be readily moved. Side-step: step sideways off at top. Through: step through the rails at top.",
+  "src": "1926.1050(b)",
+  "conflict": "",
+  "item": "Fixed ladder types"
+ },
+ {
+  "id": "r3-miner-02-112",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Single-rail ladder: portable ladder with rungs, cleats or steps on one rail instead of two.",
+  "src": "1926.1050(b)",
+  "conflict": "",
+  "item": "Single-rail ladder"
+ },
+ {
+  "id": "r3-miner-02-113",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Stairway unprotected side: no stairrail system or wall 36 in or more high; landing or ladder platform edge: no wall or guardrail at least 39 in.",
+  "src": "1926.1050(b)",
+  "conflict": "",
+  "item": "Unprotected stair edge"
+ },
+ {
+  "id": "r3-miner-02-114",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Nosing: part of a tread projecting past the riser face below. Tread depth: front to back, excluding nosing.",
+  "src": "1926.1050(b)",
+  "conflict": "",
+  "item": "Nosing / tread depth"
+ },
+ {
+  "id": "r3-miner-02-115",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Riser height: vertical distance from top of one tread to top of the next higher tread or landing.",
+  "src": "1926.1050(b)",
+  "conflict": "",
+  "item": "Riser height"
+ },
+ {
+  "id": "r3-miner-02-116",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Lower levels (Subpart X) exclude the surface the employee falls from.",
+  "src": "1926.1050(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-117",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Benching: cutting excavation sides into one or more horizontal steps, usually with vertical or near-vertical faces between levels.",
+  "src": "1926.650(b)",
+  "conflict": "",
+  "item": "Benching"
+ },
+ {
+  "id": "r3-miner-02-118",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Cave-in: soil or rock separating from an excavation side, or lost from under a shield, moving suddenly enough to bury or trap a person.",
+  "src": "1926.650(b)",
+  "conflict": "",
+  "item": "Cave-in"
+ },
+ {
+  "id": "r3-miner-02-119",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Kickout: accidental release or failure of a cross brace.",
+  "src": "1926.650(b)",
+  "conflict": "",
+  "item": "Kickout"
+ },
+ {
+  "id": "r3-miner-02-120",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Sheeting: shoring members that retain the earth, supported by other members; closely spaced uprights are often called sheeting.",
+  "src": "1926.650(b)",
+  "conflict": "",
+  "item": "Sheeting"
+ },
+ {
+  "id": "r3-miner-02-121",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Uprights: vertical shoring members against the earth. Wales: horizontal members parallel to the face. Cross braces: horizontal members perpendicular to the sides.",
+  "src": "1926.650(b)",
+  "conflict": "",
+  "item": "Uprights / wales / cross braces"
+ },
+ {
+  "id": "r3-miner-02-122",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Shield (trench box): structure able to withstand cave-in forces to protect employees inside; may be premanufactured or job-built.",
+  "src": "1926.650(b)",
+  "conflict": "",
+  "item": "Shield"
+ },
+ {
+  "id": "r3-miner-02-123",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Tabulated data: tables and charts approved by a registered professional engineer to design and build a protective system.",
+  "src": "1926.650(b)",
+  "conflict": "",
+  "item": "Tabulated data"
+ },
+ {
+  "id": "r3-miner-02-124",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Stable rock: natural solid mineral that can be dug with vertical sides and stays intact while exposed.",
+  "src": "1926.650(b)",
+  "conflict": "",
+  "item": "Stable rock"
+ },
+ {
+  "id": "r3-miner-02-125",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Structural ramp: built of steel or wood, usually for vehicles; soil or rock ramps are not structural ramps.",
+  "src": "1926.650(b)",
+  "conflict": "",
+  "item": "Structural ramp"
+ },
+ {
+  "id": "r3-miner-02-126",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Registered professional engineer: registered in the state where the work is done; any state's PE may approve manufactured protective system designs.",
+  "src": "1926.650(b)",
+  "conflict": "",
+  "item": "Registered PE"
+ },
+ {
+  "id": "r3-miner-02-127",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Hazardous atmosphere (excavation): explosive, flammable, poisonous, corrosive, oxidizing, irritating, oxygen deficient, toxic or otherwise harmful, may cause death, illness or injury.",
+  "src": "1926.650(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-128",
+  "ch": 14,
+  "section": "Excavations (Subpart P)",
+  "fact": "Accepted engineering practices: requirements compatible with standards of practice required by a registered professional engineer.",
+  "src": "1926.650(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-02-129",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos excursion limit: 1.0 fiber per cc averaged over 30 minutes (TWA limit is 0.1 f/cc over 8 hours).",
+  "src": "1926.1101(c)(2)",
+  "conflict": "",
+  "item": "Asbestos excursion limit",
+  "mm": {
+   "item": "Asbestos excursion limit (30 min)",
+   "min": "",
+   "max": "1.0 f/cc"
+  }
+ },
+ {
+  "id": "r3-miner-02-130",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos disturbance: disrupting, crumbling or pulverizing ACM or making visible debris; never more than fits in one glove bag or waste bag 60 x 60 in.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "Asbestos disturbance"
+ },
+ {
+  "id": "r3-miner-02-131",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Intact ACM: has not crumbled, been pulverized or deteriorated so the asbestos is no longer likely bound in its matrix.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "Intact (asbestos)"
+ },
+ {
+  "id": "r3-miner-02-132",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "HEPA filter: traps at least 99.97% of 0.3 micrometer particles.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "HEPA filter"
+ },
+ {
+  "id": "r3-miner-02-133",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Amended water: water with a surfactant (wetting agent) added so it penetrates ACM better.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "Amended water"
+ },
+ {
+  "id": "r3-miner-02-134",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos fiber: particle 5 micrometers or longer with a length-to-diameter ratio of at least 3 to 1.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "Asbestos fiber"
+ },
+ {
+  "id": "r3-miner-02-135",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Aggressive method: sanding, abrading, grinding or any method that breaks, crumbles or disintegrates intact ACM.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "Aggressive method"
+ },
+ {
+  "id": "r3-miner-02-136",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Critical barrier: plastic layers sealed over all openings into the work area, or similar barrier, to keep airborne asbestos from migrating.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "Critical barrier"
+ },
+ {
+  "id": "r3-miner-02-137",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Negative initial exposure assessment: employer shows exposure during an operation is expected to stay consistently below the PELs.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "Negative exposure assessment"
+ },
+ {
+  "id": "r3-miner-02-138",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos removal includes demolition operations; renovation means modifying any existing structure or part of it.",
+  "src": "1926.1101(b)",
+  "conflict": ""
+ }
+]

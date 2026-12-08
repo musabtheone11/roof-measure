@@ -1,0 +1,734 @@
+[
+ {
+  "n": 1,
+  "q": "Plan scale 1/8 in = 1 ft; a 4-1/2 in corridor is how long?",
+  "choices": [
+   "18 ft",
+   "27 ft",
+   "36 ft",
+   "54 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Which CSI division covers cast-in-place concrete, rebar and formwork?",
+  "choices": [
+   "02",
+   "03",
+   "04",
+   "05"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Concrete order: 100x80 ft slab, 5 in thick, 7% waste. Cubic yards?",
+  "choices": [
+   "99",
+   "123",
+   "132",
+   "148"
+  ],
+  "seen_ratio": 0.191,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Why add a waste factor to a neat takeoff?",
+  "choices": [
+   "Cutting loss and spillage",
+   "Convert cu ft to cu yd",
+   "Skip addenda review",
+   "Avoid site visit"
+  ],
+  "seen_ratio": 0.851,
+  "seen": true
+ },
+ {
+  "n": 5,
+  "q": "How many 8x8x16 blocks for an 8 ft high, 40 ft long wall, no openings?",
+  "choices": [
+   "320",
+   "360",
+   "400",
+   "480"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Occupant load: 2,700 sf dining at 15 net, plus 600 sf kitchen at 200 gross.",
+  "choices": [
+   "135",
+   "154",
+   "180",
+   "183"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Trench 3 ft wide, 4 ft deep, 90 ft long: neat cubic yards?",
+  "choices": [
+   "27",
+   "33",
+   "40",
+   "48"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Best drawing for foundation wall height, footing thickness and slab elevation?",
+  "choices": [
+   "Reflected ceiling plan",
+   "Wall section",
+   "Door schedule",
+   "Electrical one-line"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Cubic yards in a 27x20 ft slab, 6 in thick, no waste?",
+  "choices": [
+   "5.0",
+   "10.0",
+   "13.5",
+   "20.0"
+  ],
+  "seen_ratio": 0.893,
+  "seen": true
+ },
+ {
+  "n": 10,
+  "q": "Cubic yards for a 40x60 ft slab, 8 in thick, 8% waste?",
+  "choices": [
+   "55",
+   "59",
+   "64",
+   "74"
+  ],
+  "seen_ratio": 0.816,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Diagonal that proves a 36x48 ft foundation is square?",
+  "choices": [
+   "42 ft",
+   "48 ft",
+   "84 ft",
+   "60 ft"
+  ],
+  "seen_ratio": 0.776,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Roofing squares in plan area of a 40x60 ft gable roof, before slope and waste?",
+  "choices": [
+   "24",
+   "12",
+   "36",
+   "48"
+  ],
+  "seen_ratio": 0.765,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Board feet in twenty 2x10 boards, each 16 ft long?",
+  "choices": [
+   "267",
+   "320",
+   "400",
+   "533"
+  ],
+  "seen_ratio": 0.945,
+  "seen": true
+ },
+ {
+  "n": 14,
+  "q": "Rafter length, 6:12 pitch, 24 ft span, no overhang?",
+  "choices": [
+   "13 ft 5 in",
+   "12 ft 0 in",
+   "16 ft 0 in",
+   "18 ft 0 in"
+  ],
+  "seen_ratio": 0.268,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Loose yards to haul from 80 cy bank soil with 20% swell?",
+  "choices": [
+   "64",
+   "80",
+   "100",
+   "96"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Board feet in 24 pieces of 2x6x16 ft?",
+  "choices": [
+   "192",
+   "256",
+   "320",
+   "384"
+  ],
+  "seen_ratio": 0.909,
+  "seen": true
+ },
+ {
+  "n": 17,
+  "q": "Area of one triangular gable end, 32 ft wide, 8 ft rise?",
+  "choices": [
+   "128 sf",
+   "192 sf",
+   "256 sf",
+   "512 sf"
+  ],
+  "seen_ratio": 0.784,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Sloped roof area of a 28x46 ft house, gable 6:12 factor 1.118?",
+  "choices": [
+   "1,288",
+   "1,440",
+   "1,576",
+   "1,728"
+  ],
+  "seen_ratio": 0.917,
+  "seen": true
+ },
+ {
+  "n": 19,
+  "q": "Net drywall area, 16x14 ft room, 8 ft walls, less one 3x6'8\" door?",
+  "choices": [
+   "428",
+   "459",
+   "480",
+   "501"
+  ],
+  "seen_ratio": 0.843,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Loose cy from a 140x3x3.5 ft trench, clay swell 25%?",
+  "choices": [
+   "43.6",
+   "54.4",
+   "61.2",
+   "68.1"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "How many square feet in one roofing square?",
+  "choices": [
+   "10",
+   "50",
+   "100",
+   "144"
+  ],
+  "seen_ratio": 0.976,
+  "seen": true
+ },
+ {
+  "n": 22,
+  "q": "Squares of shingles, 28x40 ft gable, 6:12 (1.118), plus 10% waste?",
+  "choices": [
+   "11",
+   "13",
+   "14",
+   "16"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Rise from plate to ridge on a 6:12 roof with 16 ft run?",
+  "choices": [
+   "6 ft",
+   "8 ft",
+   "12 ft",
+   "16 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Purchase quantity for 1,800 bf neat plus 10% waste?",
+  "choices": [
+   "1,800",
+   "1,890",
+   "1,980",
+   "2,160"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Studs for a 40 ft wall at 16 in o.c., both ends counted?",
+  "choices": [
+   "30",
+   "31",
+   "32",
+   "40"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Cost of 16 cy ready-mix at $158/cy plus $390 pump fee?",
+  "choices": [
+   "$2,138",
+   "$2,528",
+   "$2,918",
+   "$3,308"
+  ],
+  "seen_ratio": 0.748,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Weight of 2,400 LF of No. 5 rebar at 1.043 lb/ft?",
+  "choices": [
+   "1,603",
+   "2,160",
+   "2,503",
+   "3,605"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Concrete for a 10x12x3 ft equipment mat, no waste?",
+  "choices": [
+   "10.0",
+   "12.0",
+   "13.3",
+   "40.0"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Footing form area: 2 ft wide, 12 in thick, 120 ft long, both sides?",
+  "choices": [
+   "240",
+   "360",
+   "480",
+   "120"
+  ],
+  "seen_ratio": 0.758,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Who approves fabricator structural steel shop drawings?",
+  "choices": [
+   "Ironworker foreman",
+   "Registered design professional of record",
+   "Special inspector",
+   "Ready-mix supplier"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "OSHA fall protection trigger height on steep roofs?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "8 ft",
+   "10 ft"
+  ],
+  "seen_ratio": 0.904,
+  "seen": true
+ },
+ {
+  "n": 32,
+  "q": "On a low-slope roof 50 ft wide or less, which system alone is allowed?",
+  "choices": [
+   "Safety monitor alone",
+   "Warning line alone",
+   "Catch platform no rail",
+   "Controlled zone no monitor"
+  ],
+  "seen_ratio": 0.423,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Minimum warning line distance from edge with no mechanical equipment?",
+  "choices": [
+   "3 ft",
+   "6 ft",
+   "8 ft",
+   "10 ft"
+  ],
+  "seen_ratio": 0.874,
+  "seen": true
+ },
+ {
+  "n": 34,
+  "q": "Warning line distance from edge when equipment works perpendicular to the edge?",
+  "choices": [
+   "6 ft",
+   "8 ft",
+   "10 ft",
+   "12 ft"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 35,
+  "q": "Anchorage load per employee for personal fall arrest?",
+  "choices": [
+   "2,500",
+   "3,000",
+   "4,000",
+   "5,000"
+  ],
+  "seen_ratio": 0.517,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Maximum free fall with a personal fall arrest system?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "8 ft",
+   "10 ft"
+  ],
+  "seen_ratio": 0.909,
+  "seen": true
+ },
+ {
+  "n": 37,
+  "q": "Ladder side rails must extend how far above an upper landing?",
+  "choices": [
+   "2 ft",
+   "3 ft",
+   "4 ft",
+   "5 ft"
+  ],
+  "seen_ratio": 0.837,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Maximum pitch ratio for a non-self-supporting portable ladder?",
+  "choices": [
+   "3:1",
+   "4:1",
+   "5:1",
+   "6:1"
+  ],
+  "seen_ratio": 0.714,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Maximum roof width for a safety monitoring system as sole protection?",
+  "choices": [
+   "25 ft",
+   "40 ft",
+   "50 ft",
+   "75 ft"
+  ],
+  "seen_ratio": 0.809,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Which statement fits OSHA's designated safety monitor requirement?",
+  "choices": [
+   "May roof if within 20 ft of edge",
+   "Same surface, visual contact with workers",
+   "May oversee several roof levels",
+   "Wears harness on 5,000 lb anchor"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Approximate weight of a 28 ft W16x36 beam?",
+  "choices": [
+   "1,008 lb",
+   "448 lb",
+   "1,600 lb",
+   "2,016 lb"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Cubic yards for a 30x40 ft slab, 4 in thick, no waste?",
+  "choices": [
+   "14.8",
+   "11.1",
+   "18.5",
+   "44.4"
+  ],
+  "seen_ratio": 0.865,
+  "seen": true
+ },
+ {
+  "n": 43,
+  "q": "Excavation, 200x3x5 ft trench, cubic yards before swell?",
+  "choices": [
+   "37",
+   "74",
+   "167",
+   "111"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Concrete for a 60x80 ft slab, 8 in thick, no waste?",
+  "choices": [
+   "89",
+   "119",
+   "148",
+   "356"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Footing concrete: 44x30 ft house, 18 in wide, 8 in thick?",
+  "choices": [
+   "3.7",
+   "4.4",
+   "5.5",
+   "7.3"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Concrete order: 40x60 ft garage slab, 4 in, 8% waste?",
+  "choices": [
+   "27",
+   "30",
+   "32",
+   "36"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "8x8x16 blocks for a 50x8 ft wall plus 5% waste?",
+  "choices": [
+   "400",
+   "450",
+   "473",
+   "512"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Actual corridor length: 3-1/2 in on a 1/4 in = 1 ft plan?",
+  "choices": [
+   "7 ft",
+   "10 ft",
+   "28 ft",
+   "14 ft"
+  ],
+  "seen_ratio": 0.328,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Blocks for a 10 ft high, 40 ft long 8x8x16 wall, no openings?",
+  "choices": [
+   "360",
+   "400",
+   "500",
+   "450"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "What does a W16x36 steel beam designation mean?",
+  "choices": [
+   "16 in deep, 36 lb/ft",
+   "16 ft long, 36 in flange",
+   "A36 steel, 16 in flange",
+   "16 in flange, 36 ksi"
+  ],
+  "seen_ratio": 0.93,
+  "seen": true
+ },
+ {
+  "n": 51,
+  "q": "Loose yards from an 80x40x8 ft pit with 20% swell?",
+  "choices": [
+   "759",
+   "948",
+   "1,090",
+   "1,138"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "Pump and concrete cost: 85 cy at $168/cy plus $2,400 pump?",
+  "choices": [
+   "$14,280",
+   "$16,680",
+   "$17,340",
+   "$18,880"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Rebar weight, 30x20 ft slab, #5 at 12 in o.c. each way, 1.043 lb/ft?",
+  "choices": [
+   "652",
+   "1,043",
+   "1,304",
+   "2,086"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "Total weight of eight 32 ft W18x50 beams?",
+  "choices": [
+   "1,600",
+   "6,400",
+   "12,800",
+   "25,600"
+  ],
+  "seen_ratio": 0.756,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "Cubic yards for the 60x80 ft, 8 in slab with 8% waste?",
+  "choices": [
+   "119",
+   "124",
+   "128",
+   "148"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "Actual grid spacing: 3-3/4 in on a 1/8 in = 1 ft drawing?",
+  "choices": [
+   "25 ft",
+   "30 ft",
+   "35 ft",
+   "40 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "Blocks in a 120 ft x 16 ft partition of 8x8x16, no openings?",
+  "choices": [
+   "1,440",
+   "1,920",
+   "2,160",
+   "2,880"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "What does a dashed line on an architectural plan usually show?",
+  "choices": [
+   "Property line",
+   "Hidden or overhead work",
+   "Finished floor elevation",
+   "Column centerline"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "Which drawing shows wall layout, openings and dimensions for framing takeoff?",
+  "choices": [
+   "Floor plan",
+   "Site grading plan",
+   "Electrical single-line",
+   "Door hardware schedule"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "Actual length of a 2-1/2 in partition on a 1/4 in = 1 ft print?",
+  "choices": [
+   "8 ft",
+   "10 ft",
+   "12 ft",
+   "14 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "What does section mark A/S301 mainly indicate?",
+  "choices": [
+   "Street elevation",
+   "Vertical relationships at cut, detailed on S301",
+   "All door types",
+   "Foundation plan"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

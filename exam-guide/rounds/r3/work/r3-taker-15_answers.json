@@ -1,0 +1,297 @@
+{
+ "1": {
+  "answer": "Waterproofing",
+  "basis": "guess",
+  "loc": ""
+ },
+ "2": {
+  "answer": "Saturated air",
+  "basis": "guess",
+  "loc": ""
+ },
+ "3": {
+  "answer": "Vapor migration (diffusion)",
+  "basis": "reasoned",
+  "loc": "5 Vapor and air retarders"
+ },
+ "4": {
+  "answer": "Water vapor",
+  "basis": "reasoned",
+  "loc": "5 Vapor and air retarders"
+ },
+ "5": {
+  "answer": "Vapor pressure",
+  "basis": "reasoned",
+  "loc": "5 Vapor and air retarders"
+ },
+ "6": {
+  "answer": "Condensation",
+  "basis": "sheet",
+  "loc": "5 Vapor and air retarders"
+ },
+ "7": {
+  "answer": "Condensation",
+  "basis": "guess",
+  "loc": ""
+ },
+ "8": {
+  "answer": "Vapor retarder",
+  "basis": "sheet",
+  "loc": "5 Vapor and air retarders"
+ },
+ "9": {
+  "answer": "Permeance",
+  "basis": "reasoned",
+  "loc": "5 Vapor and air retarders (permeance vs permeability)"
+ },
+ "10": {
+  "answer": "Perm",
+  "basis": "reasoned",
+  "loc": "5 Vapor and air retarders (perm classes)"
+ },
+ "11": {
+  "answer": "Dampproofing",
+  "basis": "sheet",
+  "loc": "13 The basics"
+ },
+ "12": {
+  "answer": "Parge coat",
+  "basis": "sheet",
+  "loc": "13 The basics"
+ },
+ "13": {
+  "answer": "Waterproofing",
+  "basis": "sheet",
+  "loc": "13 The basics"
+ },
+ "14": {
+  "answer": "Mastic",
+  "basis": "guess",
+  "loc": ""
+ },
+ "15": {
+  "answer": "Foundation drain",
+  "basis": "sheet",
+  "loc": "13 Book and code facts"
+ },
+ "16": {
+  "answer": "Geotextile",
+  "basis": "guess",
+  "loc": ""
+ },
+ "17": {
+  "answer": "Filter membrane",
+  "basis": "reasoned",
+  "loc": "13 Book and code facts (foundation drain covered with filter membrane)"
+ },
+ "18": {
+  "answer": "Drainage mat (geocomposite)",
+  "basis": "sheet",
+  "loc": "13 The basics"
+ },
+ "19": {
+  "answer": "Gravel / coarse aggregate drain",
+  "basis": "reasoned",
+  "loc": "13 The basics, Book and code facts"
+ },
+ "20": {
+  "answer": "Receiver",
+  "basis": "reasoned",
+  "loc": "11 Counterflashing and reglets"
+ },
+ "21": {
+  "answer": "Counterflashing",
+  "basis": "sheet",
+  "loc": "11 Counterflashing and reglets"
+ },
+ "22": {
+  "answer": "Base flashing",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls"
+ },
+ "23": {
+  "answer": "Cant strip",
+  "basis": "sheet",
+  "loc": "6 Flashing"
+ },
+ "24": {
+  "answer": "Through-wall flashing",
+  "basis": "sheet",
+  "loc": "11 Walls, ridges and through-wall flashing"
+ },
+ "25": {
+  "answer": "Lap",
+  "basis": "guess",
+  "loc": ""
+ },
+ "26": {
+  "answer": "Vented wall",
+  "basis": "guess",
+  "loc": ""
+ },
+ "27": {
+  "answer": "Capillary force",
+  "basis": "guess",
+  "loc": ""
+ },
+ "28": {
+  "answer": "Capillary action",
+  "basis": "guess",
+  "loc": ""
+ },
+ "29": {
+  "answer": "Drip",
+  "basis": "guess",
+  "loc": ""
+ },
+ "30": {
+  "answer": "Dampproof course",
+  "basis": "guess",
+  "loc": ""
+ },
+ "31": {
+  "answer": "Collar",
+  "basis": "sheet",
+  "loc": "6 Penetrations"
+ },
+ "32": {
+  "answer": "Flange",
+  "basis": "reasoned",
+  "loc": "6 Penetrations (pipe flange nailed 3 in o.c.)"
+ },
+ "33": {
+  "answer": "Flashing tab",
+  "basis": "guess",
+  "loc": ""
+ },
+ "34": {
+  "answer": "Plug",
+  "basis": "guess",
+  "loc": ""
+ },
+ "35": {
+  "answer": "Reglet",
+  "basis": "sheet",
+  "loc": "11 Counterflashing and reglets"
+ },
+ "36": {
+  "answer": "Step flashing",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls"
+ },
+ "37": {
+  "answer": "Lap",
+  "basis": "guess",
+  "loc": ""
+ },
+ "38": {
+  "answer": "Cant",
+  "basis": "guess",
+  "loc": ""
+ },
+ "39": {
+  "answer": "Sealant",
+  "basis": "reasoned",
+  "loc": "13 Joints, waterstops and grout"
+ },
+ "40": {
+  "answer": "Joint expansion",
+  "basis": "guess",
+  "loc": ""
+ },
+ "41": {
+  "answer": "Elongation",
+  "basis": "guess",
+  "loc": ""
+ },
+ "42": {
+  "answer": "Polyurethane sealant",
+  "basis": "guess",
+  "loc": ""
+ },
+ "43": {
+  "answer": "Butyl sealant",
+  "basis": "guess",
+  "loc": ""
+ },
+ "44": {
+  "answer": "Caulk",
+  "basis": "reasoned",
+  "loc": "13 Joints (RC&E: caulk is the lower grade)"
+ },
+ "45": {
+  "answer": "Cold joint",
+  "basis": "guess",
+  "loc": ""
+ },
+ "46": {
+  "answer": "Rebar",
+  "basis": "guess",
+  "loc": ""
+ },
+ "47": {
+  "answer": "Waterstop",
+  "basis": "sheet",
+  "loc": "13 Joints, waterstops and grout"
+ },
+ "48": {
+  "answer": "Expansion joint",
+  "basis": "reasoned",
+  "loc": "13 Joints (expansion and control joints)"
+ },
+ "49": {
+  "answer": "Expansion joint cover",
+  "basis": "sheet",
+  "loc": "5/11 expansion joint covers listed"
+ },
+ "50": {
+  "answer": "Control joint",
+  "basis": "reasoned",
+  "loc": "13 Joints (expansion and control joints)"
+ },
+ "51": {
+  "answer": "Expansion joint",
+  "basis": "guess",
+  "loc": ""
+ },
+ "52": {
+  "answer": "Expansion joint",
+  "basis": "guess",
+  "loc": ""
+ },
+ "53": {
+  "answer": "Backer rod",
+  "basis": "guess",
+  "loc": ""
+ },
+ "54": {
+  "answer": "Bead",
+  "basis": "guess",
+  "loc": ""
+ },
+ "55": {
+  "answer": "Joint face",
+  "basis": "guess",
+  "loc": ""
+ },
+ "56": {
+  "answer": "Substrate",
+  "basis": "reasoned",
+  "loc": "13 Systems"
+ },
+ "57": {
+  "answer": "Primer",
+  "basis": "reasoned",
+  "loc": "13 Systems / ch. 6 primers"
+ },
+ "58": {
+  "answer": "Backer rod",
+  "basis": "sheet",
+  "loc": "13 Joints, waterstops and grout"
+ },
+ "59": {
+  "answer": "Condensation",
+  "basis": "guess",
+  "loc": ""
+ }
+}

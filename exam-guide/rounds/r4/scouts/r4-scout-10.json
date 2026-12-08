@@ -1,0 +1,138 @@
+[
+ {
+  "url": "https://bctradesmodules.gov.bc.ca/sites/bctradesmodules.gov.bc.ca/files/module_pdf/I1.pdf",
+  "title": "BC trades module I1 (roofing materials, flashing, vents; search snippet says students are tested)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roofing materials",
+   "flashing",
+   "vents"
+  ],
+  "notes": "Fetch refused by proxy (blocked host); contents and keys NOT verified. Search snippet only."
+ },
+ {
+  "url": "https://www.discountpdh.com/roofing-quiz",
+  "title": "DiscountPDH roofing quiz",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roofing"
+  ],
+  "notes": "Fetch refused by proxy (blocked host); contents and keys NOT verified. Unknown if key is shown."
+ },
+ {
+  "url": "https://constructionmanuals.tpub.com/14044/css/Assignment-2-318.htm",
+  "title": "NAVEDTRA 14044 Roof Framing assignment 2 (tpub)",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roof framing"
+  ],
+  "notes": "Fetch refused by proxy (blocked host); contents and keys NOT verified. Snippet says multiple choice; framing, not coverings. Low value for exam."
+ },
+ {
+  "url": "https://pressbooks.pub/carpentryrefresher/?p=1911",
+  "title": "Carpentry Refresher (Pressbooks) roofing materials review questions",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roofing materials",
+   "underlayment",
+   "nails"
+  ],
+  "notes": "Fetch refused by proxy (blocked host); contents and keys NOT verified. Search snippet says roofing review questions with answers (eave protection, nail head diameter). Other pages of this book (p=1780, 1808, 1792, 1801) were already used in earlier rounds; p=1911 and p=1436, p=1458 not listed in known sources, so likely new."
+ },
+ {
+  "url": "https://pressbooks.pub/carpentryrefresher/?p=1436",
+  "title": "Carpentry Refresher (Pressbooks) page 1436",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roof framing"
+  ],
+  "notes": "Fetch refused by proxy (blocked host); contents and keys NOT verified. Not in known_sources4."
+ },
+ {
+  "url": "https://pressbooks.pub/carpentryrefresher/?p=1458",
+  "title": "Carpentry Refresher (Pressbooks) page 1458",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roof framing"
+  ],
+  "notes": "Fetch refused by proxy (blocked host); contents and keys NOT verified. Not in known_sources4."
+ },
+ {
+  "url": "https://highered.mheducation.com/sites/dl/free/0023079559/1041906/Bonnici_Advanced_Construction_Worksheet_Ch2.pdf",
+  "title": "McGraw-Hill Bonnici Advanced Construction worksheet Ch2 (roofs)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roof framing"
+  ],
+  "notes": "Fetch refused by proxy (blocked host); contents and keys NOT verified. Snippet: worksheet on hip/creeper rafter cuts, probably no key."
+ },
+ {
+  "url": "https://www.docsity.com/en/docs/roofing-materials-and-installation-practices/11666235/",
+  "title": "Docsity Roofing Materials and Installation Practices exam",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roofing materials"
+  ],
+  "notes": "HTTP 403. Docsity usually needs login for full text."
+ },
+ {
+  "url": "https://www.gov.mb.ca/apprenticeship/discover/mbtrades/pubs/2022_roofer_unit_outline_level_3.pdf",
+  "title": "Manitoba roofer level 3 unit outline",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "shingles",
+   "flashing"
+  ],
+  "notes": "Fetch refused by proxy (blocked host); contents and keys NOT verified. Likely an outline, no questions."
+ },
+ {
+  "url": "https://docs.google.com/presentation/d/13gprHzngv_U67jPl1ewkOK0ZewK37JkI9bmt4xfyv7k/htmlpresent",
+  "title": "Goodheart-Willcox roofing lecture slides",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "open?",
+  "key_included": "no",
+  "areas": [
+   "roofing materials",
+   "estimating"
+  ],
+  "notes": "Not fetched. Publisher slides carry a no-public-posting notice; not suitable."
+ }
+]

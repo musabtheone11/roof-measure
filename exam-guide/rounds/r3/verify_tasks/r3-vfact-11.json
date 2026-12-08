@@ -1,0 +1,310 @@
+[
+ {
+  "ref": "r3-miner-01-007",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Plywood: wood structural panel of veneer plies in cross-aligned layers, bonded with waterproof adhesive cured by heat and pressure.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r3-miner-09-019",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "R160 pp. 257 to 258 also define the air retarder terms (air leakage, infiltration, retarder, system, continuity, accessory, leakage rates).",
+  "src": "R160 pp. 257 to 258"
+ },
+ {
+  "ref": "r3-miner-03-123",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Non-entry rescue: entrant wears chest or full body harness with retrieval line; mechanical retrieval device for vertical spaces over 5 ft deep.",
+  "src": "1926.1211(c)(1),(2)"
+ },
+ {
+  "ref": "r3-miner-06-037",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "HVHZ: every roof tile must resist the minimum uplift set by Chapter 16 and RAS 127.",
+  "src": "FBC 1523.6.5.2"
+ },
+ {
+  "ref": "r3-miner-02-121",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Uprights: vertical shoring members against the earth. Wales: horizontal members parallel to the face. Cross braces: horizontal members perpendicular to the sides.",
+  "src": "1926.650(b)"
+ },
+ {
+  "ref": "r3-miner-02-115",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Riser height: vertical distance from top of one tread to top of the next higher tread or landing.",
+  "src": "1926.1050(b)"
+ },
+ {
+  "ref": "r3-miner-02-044",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Attendant: stationed outside one or more permit spaces, assesses status of authorized entrants and performs 1926.1209 duties.",
+  "src": "1926.1202"
+ },
+ {
+  "ref": "r3-miner-12-105",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ deflection: walls with brittle finish L/360, other walls L/180; carports, canopies, marquees over 12 ft span L/180.",
+  "src": "FBC 1616.3.1"
+ },
+ {
+  "ref": "r3-miner-04-019",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "App. C: an anchor installed just before use should be designed by a registered professional engineer experienced in fall protection, or another qualified person.",
+  "src": "1926 Subpart M App. C II(h)(1)(i)"
+ },
+ {
+  "ref": "r3-miner-12-059",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ low-slope flashing and parapet details follow the product approval, maker's published details and RAS 111.",
+  "src": "FBC 1519.8, 1519.10"
+ },
+ {
+  "ref": "r3-miner-02-109",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Double-cleat ladder: like a single-cleat ladder but with a center rail for simultaneous two-way traffic.",
+  "src": "1926.1050(b)"
+ },
+ {
+  "ref": "r3-miner-04-043",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Replace suspension rope also for kinks affecting drum or sheave tracking, torch heat damage, electrical wire contact, or secondary brake engagement after overspeed.",
+  "src": "1926.451(d)(10)(i)-(ii), (v)-(vi)"
+ },
+ {
+  "ref": "r3-miner-04-068",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Fixed ladder climbs of 24 ft or more with cages or wells: ladder sections 50 ft max, offset from each other, landing platforms every 50 ft max.",
+  "src": "1926.1053(a)(19)(iii)"
+ },
+ {
+  "ref": "r3-miner-02-011",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Asbestos competent person: meets 1926.32(f), can identify asbestos hazards and select the control strategy; for Class I and II work, trained to EPA Model Accreditation Plan level.",
+  "src": "1926.1101(b)"
+ },
+ {
+  "ref": "r3-miner-12-073",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ quarry roof slate is tested per TAS 100 and TAS 110.",
+  "src": "FBC 1523.6.5.2.7"
+ },
+ {
+  "ref": "r3-miner-02-069",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Alternate entry procedures allowed only when continuous forced air ventilation alone keeps the space safe, supported by monitoring data and a written certification.",
+  "src": "1926.1203(e)"
+ },
+ {
+  "ref": "r3-miner-03-072",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Bridging terminus point (wall, beam or tandem joists) is established before bridging is installed.",
+  "src": "1926.757(a)(10); 1926.751"
+ },
+ {
+  "ref": "r3-miner-11-042",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Joist tables: wood floor joists for any spacing and board feet per 100 sq ft for studs, joists, rafters, furring (pp. 398 to 399).",
+  "src": "R38 pp. 398 to 399"
+ },
+ {
+  "ref": "r3-miner-02-023",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Class D fire: combustible metals (star symbol); use special extinguishing agents approved by recognized testing laboratories.",
+  "src": "1926.150(c)(1)(x) Table F-1"
+ },
+ {
+  "ref": "r3-miner-02-045",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Authorized entrant: an employee authorized by the entry supervisor to enter a permit space.",
+  "src": "1926.1202"
+ },
+ {
+  "ref": "r3-miner-03-049",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Lift-slab operations are designed and planned by a registered professional engineer experienced in lift-slab construction.",
+  "src": "1926.705(a)"
+ },
+ {
+  "ref": "r3-miner-03-012",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Personnel hoist ropes: at least three for traction hoists, two for drum hoists; rope diameter at least 1/2 in.",
+  "src": "1926.552(c)(14)(i),(ii)"
+ },
+ {
+  "ref": "r3-miner-01-026",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Fireblocking: materials installed to resist free passage of flame to other areas through concealed spaces.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r3-miner-08-012",
+  "kind": "fact",
+  "ch": 8,
+  "claim": "PVC sheets are chemically incompatible with bituminous materials and must be separated from asphalt products.",
+  "src": "R157 p. 217"
+ },
+ {
+  "ref": "r3-miner-03-010",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Personnel hoist tower outside a structure: entrance sides enclosed full height; other sides at least 10 ft at lowest landing.",
+  "src": "1926.552(c)(1)"
+ },
+ {
+  "ref": "r3-miner-03-018",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Overhead hoist: safe working load marked and never exceeded; supporting structure rated equal to the hoist; operator stands clear of the load.",
+  "src": "1926.554(a)(1),(2),(4)"
+ },
+ {
+  "ref": "r3-miner-02-046",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Entry supervisor: qualified person (employer, foreman, crew chief) who checks acceptable entry conditions, authorizes and oversees entry, and terminates it. May also serve as attendant or entrant if trained.",
+  "src": "1926.1202"
+ },
+ {
+  "ref": "r3-miner-10-025",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Preservative-treated wood in enclosed spots that cannot dry is at 19% moisture or less before insulation or finishes cover it.",
+  "src": "FBC 2303.1.9.2"
+ },
+ {
+  "ref": "r3-miner-04-012",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "App. C strength test: weight free falls 7.5 ft from a point 1.5 ft above the anchorage to hang 6 ft below it; rope-grab lifeline above grab 2 ft max.",
+  "src": "1926 Subpart M App. C I(c)(4)-(5)"
+ },
+ {
+  "ref": "r3-miner-03-068",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Solid web members: load not released until at least two bolts per connection are wrench-tight; diagonal bracing needs at least one bolt.",
+  "src": "1926.756(a)(1),(b)"
+ },
+ {
+  "ref": "r3-miner-02-123",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Tabulated data: tables and charts approved by a registered professional engineer to design and build a protective system.",
+  "src": "1926.650(b)"
+ },
+ {
+  "ref": "r3-miner-06-030",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Adhesive for adhesive-set tile systems: TAS 110 and TAS 123; adhesive for tile repair or supplemental attachment: TAS 110 and TAS 123(A).",
+  "src": "FBC 1523.6.5.2.16, 1523.6.5.2.17"
+ },
+ {
+  "ref": "r3-miner-08-008",
+  "kind": "fact",
+  "ch": 8,
+  "claim": "RAS 137 is titled for mechanical attachment of single-ply roof coverings to various substrates, so it covers fastened sheets, not adhered ones.",
+  "src": "R201 RAS 137 (title)"
+ },
+ {
+  "ref": "r3-miner-05-008",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RC&E: the FHA standard is 1 sq ft of vent per 300 sq ft of attic, with a vapor retarder and 40 to 50 percent high vents; otherwise 1/150.",
+  "src": "R116 p. 407"
+ },
+ {
+  "ref": "r3-miner-03-045",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Lifting inserts: tilt-up members 2 times the maximum intended load; other precast members 4 times; lifting hardware 5 times.",
+  "src": "1926.704(b) to (d)"
+ },
+ {
+  "ref": "r3-miner-03-048",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Lift-slab jacking equipment holds at least 2.5 times the lifted load; slab kept within 1/2 in of level; max 14 manual jacks per slab.",
+  "src": "1926.705(d),(g),(j)"
+ },
+ {
+  "ref": "r3-miner-03-108",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Power line work: a job briefing covers hazards, procedures, special precautions, energy-source controls and PPE before each job, at least once per shift.",
+  "src": "1926.952(b),(c)"
+ },
+ {
+  "ref": "r3-miner-02-087",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Failure (Subpart M and L): load refusal, breakage or separation of component parts; load refusal is where ultimate strength is exceeded.",
+  "src": "1926.500(b); 1926.450(b)"
+ },
+ {
+  "ref": "r3-miner-01-005",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Wood structural panel: veneers, wood strands or wafers bonded with waterproof synthetic resins; the code's examples are composite panels, OSB and plywood.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r3-miner-02-014",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "The employer should use the safety and health training programs the Secretary of Labor provides (a recommendation, 'should').",
+  "src": "1926.21(b)(1)"
+ },
+ {
+  "ref": "r3-miner-03-121",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "If the atmosphere can't be brought below 10 percent LFL, entry only if the space is inerted and PPE covers other hazards.",
+  "src": "1926.1204(c)(4) note"
+ },
+ {
+  "ref": "r3-miner-08-016",
+  "kind": "fact",
+  "ch": 7,
+  "claim": "APP gives asphalt a plasticized nature, SBS a rubberized nature; the page is R157 p. 201.",
+  "src": "R157 p. 201"
+ },
+ {
+  "ref": "r3-miner-04-069",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Fixed ladder wells: encircle the ladder, no projections, 27 to 30 in from rung centerline, 30 in clear width, bottom 7 to 8 ft above access.",
+  "src": "1926.1053(a)(21)"
+ },
+ {
+  "ref": "r3-miner-02-062",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "At least one attendant stays outside the permit space for the whole entry; one attendant may cover several spaces if duties can be done for each.",
+  "src": "1926.1204(f)"
+ }
+]

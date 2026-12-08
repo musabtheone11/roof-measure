@@ -1,0 +1,10 @@
+- blocked host: obis.osha.gov
+- blocked host: osha.prod.pace.dol.gov
+- blocked host: careeremployer.com
+- blocked host: osha.com
+- blocked host: oshaoutreachcourses.com
+- blocked host: practicetestgeeks.com
+- blocked host: easynotecards.com
+- blocked host: ysu.edu
+- note: direct curl to osha.gov returns 403; only WebFetch saves PDFs
+- https://www.udemy.com/course/osha-30-hour-construction-practice-test-2026/: ~594 OSHA 30 questions, paywall

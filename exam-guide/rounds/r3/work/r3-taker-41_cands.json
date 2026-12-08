@@ -1,0 +1,1054 @@
+[
+ {
+  "n": 1,
+  "q": "A connector is installing a beam at 30 feet without fall protection. Under OSHA Subpart R, this is allowed only if",
+  "choices": [
+   "the work is performed in a controlled access zone or the connector is not exposed to a fall hazard.",
+   "the area is marked with warning signs",
+   "the connector is wearing a safety harness",
+   "the work is performed at a height of 20 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "For CDZ (Controlled Decking Zone), the maximum area that can be designated is",
+  "choices": [
+   "150 square meters",
+   "250 square meters",
+   "300 square meters",
+   "400 square meters"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "According to OSHA regulations, when is it permissible for workers to perform roofing work without fall protection?",
+  "choices": [
+   "when the roof has a slope of less than 4:12",
+   "when the workers are trained in fall protection",
+   "when the work is done in a controlled access zone",
+   "when the roof is less than 6 feet high"
+  ],
+  "seen_ratio": 0.302,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "What is the minimum required width for a guardrail system on a construction site?",
+  "choices": [
+   "6 inches",
+   "4 inches",
+   "8 inches",
+   "2 inches"
+  ],
+  "seen_ratio": 0.776,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Under OSHA regulations, what is the maximum allowable height for a ladder used in construction without additional fall protection measures?",
+  "choices": [
+   "10 feet",
+   "15 feet",
+   "25 feet",
+   "20 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Tag lines must be used when",
+  "choices": [
+   "There are power lines nearby",
+   "Wind exceeds 5 mph",
+   "Crane radius is under 10 meters",
+   "Rotation or uncontrolled movement is possible"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "In warehouse steel erection, the minimum number of anchor bolts required to secure a steel column is",
+  "choices": [
+   "8",
+   "6",
+   "2",
+   "4"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Which of the following warehouse erection tasks requires fall protection, regardless of height?",
+  "choices": [
+   "Erection of steel structures and elevated platforms.",
+   "Loading and unloading trucks",
+   "Packing and sorting inventory",
+   "Installation of shelving units"
+  ],
+  "seen_ratio": 0.462,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "What is the minimum height at which a safety harness is required for workers on scaffolding?",
+  "choices": [
+   "8 feet",
+   "4 feet",
+   "10 feet",
+   "6 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Which of the following activities requires the use of personal protective equipment (PPE) on a construction site?",
+  "choices": [
+   "Taking inventory",
+   "Cleaning the site",
+   "Operating heavy machinery",
+   "Conducting safety meetings"
+  ],
+  "seen_ratio": 0.783,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "What is the maximum allowable slope for a temporary ramp used for material handling on a construction site?",
+  "choices": [
+   "1:12",
+   "1:8",
+   "1:10",
+   "1:6"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "What is the minimum height at which a worker must use a personal fall arrest system when working on a roof?",
+  "choices": [
+   "20 feet",
+   "10 feet",
+   "15 feet",
+   "5 feet"
+  ],
+  "seen_ratio": 0.502,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Which of the following scenarios requires the use of a safety net according to OSHA regulations?",
+  "choices": [
+   "Working on a flat roof",
+   "Working near an unprotected edge",
+   "Working in a controlled access zone",
+   "Working on scaffolding less than 10 feet high"
+  ],
+  "seen_ratio": 0.524,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "According to OSHA, what is the required angle for a ladder to ensure stability when in use?",
+  "choices": [
+   "60 degrees",
+   "75 degrees",
+   "45 degrees",
+   "90 degrees"
+  ],
+  "seen_ratio": 0.554,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "What PPE must always be worn at a steel erection site?",
+  "choices": [
+   "Regular shoes and a t-shirt",
+   "No PPE required",
+   "Casual clothing and flip-flops",
+   "Hard hat, safety glasses, gloves, steel-toed boots, and high-visibility clothing, FBH"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What is the primary goal of fall protection?",
+  "choices": [
+   "To reduce noise levels",
+   "To increase productivity",
+   "To ensure workers are comfortable",
+   "To eliminate fall hazards and prevent falls"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "According to OSHA, at what height must fall protection be provided in general industry workplaces?",
+  "choices": [
+   "10 feet",
+   "6 feet",
+   "4 feet",
+   "15 feet"
+  ],
+  "seen_ratio": 0.564,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What is the simplest way to eliminate fall risk?",
+  "choices": [
+   "Use personal fall arrest systems",
+   "Provide training",
+   "Install guardrails",
+   "Eliminate the hazard"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What does a personal fall restraint system do?",
+  "choices": [
+   "Stops a fall in progress",
+   "Prevents a worker from reaching an unprotected edge",
+   "Provides comfort during work",
+   "Increases worker productivity"
+  ],
+  "seen_ratio": 0.637,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "What are the three main components of a personal fall arrest system?",
+  "choices": [
+   "Anchor, body wear, and connector",
+   "Helmet, gloves, and boots",
+   "Guardrails, nets, and harness",
+   "Ladder, rope, and pulley"
+  ],
+  "seen_ratio": 0.774,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "What is the minimum weight an anchor point must support?",
+  "choices": [
+   "2000 pounds",
+   "4000 pounds",
+   "5000 pounds",
+   "3000 pounds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Why is a rescue plan critical in a fall protection plan?",
+  "choices": [
+   "To reduce noise levels",
+   "To increase productivity",
+   "To prevent suspension trauma",
+   "To ensure workers are comfortable"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "What does OSHA require workers to be trained on before starting tasks that could expose them to a fall?",
+  "choices": [
+   "How to recognize and minimize fall hazards",
+   "How to use tools",
+   "How to reduce noise levels",
+   "How to increase productivity"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "At what height do you need fall protection according to the safety basics?",
+  "choices": [
+   "4 feet",
+   "5 feet",
+   "6 feet",
+   "7 feet"
+  ],
+  "seen_ratio": 0.597,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "What is the ladder ratio mentioned in the safety basics?",
+  "choices": [
+   "1:2",
+   "1:3",
+   "1:4",
+   "1:5"
+  ],
+  "seen_ratio": 0.426,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "According to the safety basics, how much should the top of the ladder extend above the contact with the roof?",
+  "choices": [
+   "At least 1 foot",
+   "At least 2 feet",
+   "At least 3 feet",
+   "At least 4 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Which organization is responsible for federal and state safety requirements?",
+  "choices": [
+   "NFPA",
+   "OSHA",
+   "AHJ",
+   "NEC"
+  ],
+  "seen_ratio": 0.583,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Who publishes the National Electric Code (NEC)?",
+  "choices": [
+   "OSHA",
+   "AHJ",
+   "NFPA",
+   "NABCEP"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What is the role of the Authority Having Jurisdiction (AHJ)?",
+  "choices": [
+   "To publish the NEC",
+   "To interpret and adopt a version of the NEC",
+   "To enforce OSHA regulations",
+   "To conduct NABCEP exams"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "What is the ability of a wire to carry current called?",
+  "choices": [
+   "Conductivity",
+   "Resistance",
+   "Ampacity",
+   "Voltage"
+  ],
+  "seen_ratio": 0.515,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "How far apart are the rungs (steps) of a ladder typically?",
+  "choices": [
+   "Six inches",
+   "One foot",
+   "Two feet",
+   "Three feet"
+  ],
+  "seen_ratio": 0.224,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "How many steps above the top of the roof should a ladder be?",
+  "choices": [
+   "1 step",
+   "2 steps",
+   "3 steps",
+   "4 steps"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Why is painting a wooden ladder considered unsafe?",
+  "choices": [
+   "It makes the ladder heavier",
+   "It can hide ladder defects",
+   "It makes the ladder slippery",
+   "It reduces the ladder's height"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Why should electrical workers use heavier fiberglass ladders instead of metal ladders?",
+  "choices": [
+   "Metal ladders are more expensive.",
+   "Metal ladders conduct electricity.",
+   "Fiberglass ladders are lighter.",
+   "Fiberglass ladders are easier to carry."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "What is the analogy used to describe electrical voltage in the text?",
+  "choices": [
+   "Hydraulic (water) analogy of pressure",
+   "Magnetic field analogy of force",
+   "Thermal analogy of heat",
+   "Mechanical analogy of motion"
+  ],
+  "seen_ratio": 0.403,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "What happens if there is a small gap in a circuit in a PV system?",
+  "choices": [
+   "The system will shut down immediately.",
+   "An arc where electrons travel through the air can occur.",
+   "The voltage will drop significantly.",
+   "The system will overheat."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "What is an arc flash described as in the text?",
+  "choices": [
+   "A minor electrical fault",
+   "A plasma discharge",
+   "A short circuit",
+   "A power surge"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "What is PPE and what can it include according to the text?",
+  "choices": [
+   "Personal protective equipment; includes arc flash suits, earplugs, goggles, aprons, and PFAS",
+   "Personal protective equipment; includes helmets, gloves, boots, and PFAS",
+   "Personal protective equipment; includes safety vests, masks, gloves, and PFAS",
+   "Personal protective equipment; includes fire extinguishers, first aid kits, and PFAS"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "What are fuses and circuit breakers called in the text?",
+  "choices": [
+   "Overload protection devices",
+   "Overcurrent protection devices",
+   "Overvoltage protection devices",
+   "Overpower protection devices"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "What is the purpose of a fuse in a PV module according to the text?",
+  "choices": [
+   "To increase the voltage",
+   "To decrease the current",
+   "To open the circuit if there is too much current",
+   "To close the circuit if there is too much current"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "What is the number one cause of death in the construction industry?",
+  "choices": [
+   "Electrocution",
+   "Falling",
+   "Being struck by objects",
+   "Exposure to harmful substances"
+  ],
+  "seen_ratio": 0.727,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Which of the following is NOT a type of fall protection mentioned in the document?",
+  "choices": [
+   "Guard rails",
+   "Safety nets",
+   "Personal Fall Arrest System (PFAS)",
+   "Safety harness"
+  ],
+  "seen_ratio": 0.685,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Which industry commonly uses PFAS for fall protection?",
+  "choices": [
+   "Automotive industry",
+   "Residential solar industry",
+   "Manufacturing industry",
+   "Healthcare industry"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "What is the purpose of the item shown in Figure 2.5?",
+  "choices": [
+   "To absorb shock and reduce the impact of a fall",
+   "To anchor a structure",
+   "To measure weight",
+   "To provide illumination"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "According to Figure 2.6, what is the minimum weight that the anchor must hold?",
+  "choices": [
+   "1000 lbs",
+   "3000 lbs",
+   "5000 lbs",
+   "7000 lbs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "What is the most important PPE in the solar industry?",
+  "choices": [
+   "Goggles",
+   "Apron",
+   "Fall protection",
+   "Gloves"
+  ],
+  "seen_ratio": 0.544,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Why is it important to lock the solar system in the off position when performing maintenance?",
+  "choices": [
+   "To save energy",
+   "To prevent electrocution",
+   "To avoid overheating",
+   "To ensure proper functioning"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "What should you do to protect yourself when working in the sun where there is no shade?",
+  "choices": [
+   "Wear heavy clothing",
+   "Use sunscreen, drink plenty of water, and wear a hat",
+   "Work only in the morning",
+   "Take frequent breaks"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "What is the purpose of a lockout-tagout (LOTO) kit?",
+  "choices": [
+   "To store tools",
+   "To lock and tag equipment to prevent accidental operation",
+   "To measure electrical current",
+   "To provide first aid"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "What is the first line of defense when it comes to falls in the workplace?",
+  "choices": [
+   "Control the fall itself once it occurs",
+   "Eliminate the fall hazard completely",
+   "With the fall hazard present, prevent the fall.",
+   "Use personal protective equipment"
+  ],
+  "seen_ratio": 0.531,
+  "seen": false
+ },
+ {
+  "n": 54,
+  "q": "A worker is required to remove a section of guardrail in order to receive materials from a fork truck; which of the following provides the best protections to prevent a fall?",
+  "choices": [
+   "Use a fall restraint system",
+   "Use grab handles",
+   "Use a personal fall arrest system",
+   "Avoid the edge"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 55,
+  "q": "A personal fall arrest system (PFAS) anchorage point must be capable of handling ___ pounds.",
+  "choices": [
+   "5,000",
+   "3,000",
+   "4,000",
+   "2,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 56,
+  "q": "What must your employer train you on regarding fall hazards?",
+  "choices": [
+   "Proper and safe use of any personal fall arrest, positioning, or fall restraint systems",
+   "Methods used to protect you from those hazards",
+   "Applicable OSHA standards",
+   "All of the above"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 57,
+  "q": "What is the second line of defense in the hierarchy of fall hazard control?",
+  "choices": [
+   "Prevent the fall",
+   "Eliminate the fall hazard completely",
+   "Control the fall",
+   "Use personal protective equipment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 58,
+  "q": "What is the third and last resort in the hierarchy of fall hazard control?",
+  "choices": [
+   "Eliminate the fall hazard completely",
+   "Prevent the fall",
+   "Control the fall",
+   "Use personal protective equipment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 59,
+  "q": "What is the height from the upper surface of the top rail to floor level in a standard railing?",
+  "choices": [
+   "Not more than \u00bc\u201d clearance above the floor",
+   "42\u201d (+/\u2212 3\u201d)",
+   "3.5\u201d high",
+   "21\u201d"
+  ],
+  "seen_ratio": 0.511,
+  "seen": false
+ },
+ {
+  "n": 60,
+  "q": "What is the purpose of using fences and barricades in fall hazard controls?",
+  "choices": [
+   "Employer authorizes access",
+   "Prevents unauthorized employee exposure to fall hazard",
+   "All of the above",
+   "Authorized personnel must then be protected from the fall hazards within"
+  ],
+  "seen_ratio": 0.657,
+  "seen": false
+ },
+ {
+  "n": 61,
+  "q": "What is the purpose of using personal fall arrest systems?",
+  "choices": [
+   "Prevent falls by keeping worker from hitting the ground",
+   "Comprised of a body belt or body harness, an anchorage, connectors",
+   "All of the above",
+   "Used as the last resort to control the fall hazard"
+  ],
+  "seen_ratio": 0.667,
+  "seen": false
+ },
+ {
+  "n": 62,
+  "q": "What is the purpose of using positioning devices in fall hazard controls?",
+  "choices": [
+   "Consists of a body belt, safety net, and connecting device",
+   "Prevents falls by guarding workers from reaching fall hazard",
+   "All of the above",
+   "Keeps workers from falling, while allowing their hands to be free to perform work"
+  ],
+  "seen_ratio": 0.42,
+  "seen": false
+ },
+ {
+  "n": 63,
+  "q": "An ironworker is standing 30 feet in the air on a tilt-up concrete wall, throwing out bridging. He is wearing a harness and lanyard but is not tied-off. Is this a fall hazard?",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 64,
+  "q": "To access a landing that is nine feet above the adjacent floor, a worker climbs an unsecured 10-foot ladder that has slip-resistant feet. Does this ladder pose a fall hazard to the worker?",
+  "choices": [
+   "Yes",
+   "No"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 65,
+  "q": "Which of the following is a fall prevention system?",
+  "choices": [
+   "Personal fall arrest system",
+   "Safety net system",
+   "Guardrail",
+   "Top rail"
+  ],
+  "seen_ratio": 0.705,
+  "seen": false
+ },
+ {
+  "n": 66,
+  "q": "How close should safety nets be to the working surface?",
+  "choices": [
+   "As close as possible below the working surface",
+   "At least 10 feet below the working surface",
+   "Safety nets should never be near working surfaces."
+  ],
+  "seen_ratio": 0.741,
+  "seen": false
+ },
+ {
+  "n": 68,
+  "q": "Do you feel confident in recognizing fall hazards ?",
+  "choices": [
+   "Yes, I feel confident to recognize fall hazards",
+   "No, I do not feel confident in recognizing fall hazards",
+   "Yes, I feel confident but I need more training",
+   "No way, falling is scary",
+   "What is a fall hazard ?"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 69,
+  "q": "What is the minimum height at which fall protection is required for construction workers according to OSHA CFR 1926?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 70,
+  "q": "Which of the following is NOT a type of fall protection system mentioned in OSHA CFR 1926?",
+  "choices": [
+   "Guardrail systems",
+   "Safety net systems",
+   "Personal fall arrest systems",
+   "Ladder safety systems"
+  ],
+  "seen_ratio": 0.599,
+  "seen": false
+ },
+ {
+  "n": 71,
+  "q": "According to OSHA CFR 1926, what is the maximum allowable distance between scaffold planks?",
+  "choices": [
+   "1 inch",
+   "2 inches",
+   "3 inches",
+   "4 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 72,
+  "q": "What is the minimum load capacity that scaffolding must support according to OSHA CFR 1926?",
+  "choices": [
+   "2 times the intended load",
+   "3 times the intended load",
+   "4 times the intended load",
+   "5 times the intended load"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 73,
+  "q": "Which of the following is NOT considered personal protective equipment (PPE) under OSHA CFR 1926?",
+  "choices": [
+   "Hard hats",
+   "Safety glasses",
+   "Earplugs",
+   "Work gloves"
+  ],
+  "seen_ratio": 0.743,
+  "seen": false
+ },
+ {
+  "n": 74,
+  "q": "What is the primary purpose of a Material Safety Data Sheet (MSDS) as required by OSHA CFR 1926?",
+  "choices": [
+   "To provide information on the cost of materials",
+   "To provide information on the hazards of chemicals",
+   "To provide information on the availability of materials",
+   "To provide information on the supplier of materials"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 75,
+  "q": "According to OSHA CFR 1926, how often should excavation sites be inspected by a competent person?",
+  "choices": [
+   "Daily",
+   "Weekly",
+   "Monthly",
+   "Annually"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 76,
+  "q": "What is the maximum allowable slope for an excavation less than 20 feet deep in Type B soil according to OSHA CFR 1926?",
+  "choices": [
+   "1:1",
+   "1.5:1",
+   "2:1",
+   "3:1"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 77,
+  "q": "Which of the following is a requirement for electrical safety according to OSHA CFR 1926?",
+  "choices": [
+   "Use of double-insulated tools",
+   "Use of wooden ladders",
+   "Use of rubber gloves",
+   "Use of plastic tools"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 78,
+  "q": "What is the minimum clearance distance from overhead power lines for equipment operating near them according to OSHA CFR 1926?",
+  "choices": [
+   "5 feet",
+   "10 feet",
+   "15 feet",
+   "20 feet"
+  ],
+  "seen_ratio": 0.434,
+  "seen": false
+ },
+ {
+  "n": 79,
+  "q": "Which of the following is NOT a requirement for fall protection training under OSHA CFR 1926?",
+  "choices": [
+   "Recognizing fall hazards",
+   "Correct procedures for erecting fall protection systems",
+   "Proper use of fall protection equipment",
+   "How to repair fall protection equipment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 80,
+  "q": "What is the maximum height for a scaffold without requiring guardrails according to OSHA CFR 1926?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "12 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 81,
+  "q": "Which of the following is NOT a component of a personal fall arrest system as defined by OSHA CFR 1926?",
+  "choices": [
+   "Anchorage",
+   "Body harness",
+   "Lanyard",
+   "Safety net"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 82,
+  "q": "According to OSHA CFR 1926, what is the minimum height at which a guardrail system must be installed on scaffolding?",
+  "choices": [
+   "36 inches",
+   "38 inches",
+   "42 inches",
+   "48 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 83,
+  "q": "What is the primary purpose of hazard communication as required by OSHA CFR 1926?",
+  "choices": [
+   "To ensure that all workers are aware of the hazards they may be exposed to",
+   "To ensure that all workers know the cost of materials",
+   "To ensure that all workers know the supplier of materials",
+   "To ensure that all workers know the availability of materials"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 84,
+  "q": "Which of the following is NOT a requirement for excavation safety according to OSHA CFR 1926?",
+  "choices": [
+   "Protective systems for trenches 5 feet or deeper",
+   "Daily inspections by a competent person",
+   "Use of warning systems for mobile equipment",
+   "Use of wooden shoring for all excavations"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 85,
+  "q": "What is the maximum allowable voltage for electrical equipment used in wet or damp locations according to OSHA CFR 1926?",
+  "choices": [
+   "120 volts",
+   "240 volts",
+   "480 volts",
+   "600 volts"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 86,
+  "q": "Which of the following is NOT a requirement for scaffolding safety according to OSHA CFR 1926?",
+  "choices": [
+   "Proper access to scaffolding",
+   "Use of guardrails",
+   "Use of toeboards",
+   "Use of wooden planks only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 87,
+  "q": "According to OSHA CFR 1926, what is the minimum distance that spoil piles must be kept from the edge of an excavation?",
+  "choices": [
+   "1 foot",
+   "2 feet",
+   "3 feet",
+   "4 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 88,
+  "q": "Which of the following is NOT a requirement for personal protective equipment (PPE) under OSHA CFR 1926?",
+  "choices": [
+   "PPE must be provided at no cost to employees",
+   "PPE must be maintained in a sanitary and reliable condition",
+   "PPE must be used only for specific tasks",
+   "PPE must be properly fitted to each employee"
+  ],
+  "seen_ratio": 0.697,
+  "seen": false
+ },
+ {
+  "n": 89,
+  "q": "What is the minimum height at which a safety net system must be installed below a working surface according to OSHA CFR 1926?",
+  "choices": [
+   "10 feet",
+   "15 feet",
+   "20 feet",
+   "25 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 90,
+  "q": "Which of the following is NOT a requirement for hazard communication under OSHA CFR 1926?",
+  "choices": [
+   "Labels on hazardous chemicals",
+   "Safety Data Sheets (SDS)",
+   "Employee training",
+   "Monthly safety meetings"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 91,
+  "q": "According to OSHA CFR 1926, what is the maximum allowable height for a single section of a portable ladder?",
+  "choices": [
+   "16 feet",
+   "20 feet",
+   "24 feet",
+   "30 feet"
+  ],
+  "seen_ratio": 0.533,
+  "seen": false
+ },
+ {
+  "n": 92,
+  "q": "Which of the following is NOT a requirement for electrical safety according to OSHA CFR 1926?",
+  "choices": [
+   "Grounding of electrical equipment",
+   "Use of GFCI (Ground Fault Circuit Interrupter)",
+   "Use of metal ladders",
+   "Lockout/tagout procedures"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

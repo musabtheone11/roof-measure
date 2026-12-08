@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "r3-taker-30-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Maryland licensing insurance; no Florida book or FBC covers it."
+ },
+ {
+  "ref": "r3-taker-30-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Tennessee licensing threshold; not in Florida books or FBC."
+ },
+ {
+  "ref": "r3-r3-taker-03-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: spot/resistance weld",
+  "note": "No Florida book note covers spot or resistance welding."
+ },
+ {
+  "ref": "r3-r3-taker-20-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: hardware cloth, birdscreen",
+  "note": "HVAC birdscreen topic; no Florida roofing book covers it."
+ },
+ {
+  "ref": "r3-r3-taker-35-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: slip roll",
+  "note": "Shop tool question; not in Florida books or FBC."
+ },
+ {
+  "ref": "r3-r3-taker-32-21",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 Table 1020.3 (up.codes ch10)",
+  "note": "FBC Building Table 1020.3: corridor within a dwelling unit 36 in. Answerable from FBC."
+ },
+ {
+  "ref": "r3-taker-12-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Plumbing DFU values; FBC Plumbing and IPC are not book sources."
+ },
+ {
+  "ref": "r3-r3-taker-04-37",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 2510.3, Table 2507.2 (up.codes)",
+  "note": "FBC Building Table 2507.2 lists C1063 for lathing and furring, cement plaster. In FBC."
+ },
+ {
+  "ref": "r3-r3-taker-11-14",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC_ch23 Table 2304.8(3); R157 tabs p.107",
+  "note": "Table: 24/16 roof, 7/16 or 1/2 in, 24 in span. NRCA 5/8 in at 24 in."
+ },
+ {
+  "ref": "r3-r3-taker-01-14",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs p.290; source_index p.290",
+  "note": "R116 p.290 lists four asphalt types: dead level, flat, steep, special steep.",
+  "corrected_fact": "R116 p. 290: four asphalt types (ASTM D312 Types I to IV): dead level, flat, steep, special steep."
+ },
+ {
+  "ref": "r3-r3-taker-36-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Aircraft fastener; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-36-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Aircraft plastics; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-36-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Aircraft rivet removal; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-07-15",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "R38 explained_study_guide Mensuration pp.853-871",
+  "note": "Walker's mensuration: cubic yards = cubic feet / 27; inches / 12 to feet."
+ },
+ {
+  "ref": "r3-r3-taker-11-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep: functional damage",
+  "note": "Haag forensic term; no Florida book note defines it."
+ },
+ {
+  "ref": "r3-r3-taker-01-39",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.757(e)(4)(ii),(v)",
+  "note": "Bundle on min 3 joists, 4,000 lb max, plus erection plan, bridging row, joists attached."
+ },
+ {
+  "ref": "r3-taker-30-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "California license renewal; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-27-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "UK BS/EN ladder class; OSHA 1926.1053 has no Class 2."
+ },
+ {
+  "ref": "r3-r3-taker-38-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart R grep: erection drawing",
+  "note": "1926.756/.757 use erection drawings but never define shop vs erection drawings."
+ },
+ {
+  "ref": "r3-r3-taker-35-43",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Aircraft shop tool; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-36-50",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Aircraft rivet grip length; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-41-04",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926.502(b)(9)",
+  "note": "No guardrail width rule; rails 1/4 in min diameter or thickness. Key 4 in unsupported."
+ },
+ {
+  "ref": "r3-r3-taker-36-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Aircraft rivet heat treatment; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-19-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Xactimate codes are not in the 11 books."
+ },
+ {
+  "ref": "r3-taker-12-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "FBC Plumbing venting; not a book source."
+ },
+ {
+  "ref": "r3-r3-taker-31-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Home inspector steel floor framing; not in roofing books."
+ },
+ {
+  "ref": "r3-taker-26-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926 cache grep: industrial hygien",
+  "note": "1926 mentions industrial hygienists but never defines industrial hygiene."
+ },
+ {
+  "ref": "r3-r3-taker-19-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Xactimate codes are not in the 11 books."
+ },
+ {
+  "ref": "r3-taker-30-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "CILB licensing is Ch. 489 statute; not a book source."
+ },
+ {
+  "ref": "r3-r3-taker-32-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC ch23 (cache, up.codes) grep: bored",
+  "note": "FBC ch23 has only HVHZ 2319.5 joist hole rule; no 40% stud rule found."
+ },
+ {
+  "ref": "r3-r3-taker-36-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Aircraft composites; not in Florida books."
+ },
+ {
+  "ref": "r3-taker-30-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Georgia license age; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-27-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "UK HSE ladder guidance; 1926.1053 has no time limit."
+ },
+ {
+  "ref": "r3-r3-taker-34-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Home inspector floor deflection; not in roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-36-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Aircraft rivet alloy; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-31-49",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Home inspector duty; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-16-27",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.4.2 (fbc15.txt)",
+  "note": "FBC: standing seam min 1/4:12; nonsoldered lapped without sealant 3:12. Key wrong."
+ },
+ {
+  "ref": "r3-taker-10-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Virginia license classes; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-41-05",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926.1053(a)(18),(a)(19)",
+  "note": "Fixed ladder climb 24 ft or more needs cage, device or lifeline; no 20 ft rule."
+ },
+ {
+  "ref": "r3-taker-12-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "Plumbing air gap; FBC Plumbing not a book source."
+ },
+ {
+  "ref": "r3-r3-taker-33-40",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1807.1.6, Table 1808.8.1",
+  "note": "FBC Building: concrete foundation walls f'c not less than 2,500 psi. Answerable from FBC."
+ },
+ {
+  "ref": "r3-r3-taker-02-33",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "fl_keys fl0163; R158 notes p.128",
+  "note": "Key fl0163: felt, synthetic, self-adhered all serve. R158 list is p.128, not 125-126.",
+  "corrected_fact": "Metal panel underlayment can be felt with slip sheet, synthetic or self-adhered membrane {FL key}; R158 p. 128."
+ },
+ {
+  "ref": "r3-taker-30-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "offscope; grep practice4/src, FBC, 1926 cache",
+  "note": "West Virginia license threshold; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-11-09",
+  "kind": "dispute",
+  "verdict": "reject",
+  "src_checked": "FBC 1511.3 (fbc15.txt)",
+  "note": "Tear-off at 2 existing layers means max 2 total on roof; key 2 fits FBC."
+ }
+]

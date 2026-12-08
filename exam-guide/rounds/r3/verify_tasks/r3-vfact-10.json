@@ -1,0 +1,310 @@
+[
+ {
+  "ref": "r3-miner-01-010",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Live load comes from use and occupancy; it excludes construction and environmental loads such as wind, rain, flood and dead load.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r3-miner-02-113",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Stairway unprotected side: no stairrail system or wall 36 in or more high; landing or ladder platform edge: no wall or guardrail at least 39 in.",
+  "src": "1926.1050(b)"
+ },
+ {
+  "ref": "r3-miner-12-108",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ prefabricated roof units transferring forces to the frame must resist loads in both vertical and both horizontal directions.",
+  "src": "FBC 1616.1.6"
+ },
+ {
+  "ref": "r3-miner-03-042",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Single post shores may not be adjusted to raise formwork after concrete is placed.",
+  "src": "1926.703(b)(9)"
+ },
+ {
+  "ref": "r3-miner-08-002",
+  "kind": "fact",
+  "ch": 8,
+  "claim": "Code defines a single-ply membrane as field applied in one layer of membrane material, homogeneous or composite, rather than multiple layers.",
+  "src": "FBC 1502.1"
+ },
+ {
+  "ref": "r3-miner-05-004",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "Ventilators go in per the vent maker's instructions; FBC 1503.5 sends roof ventilation to Section 1203.2 plus the vent product maker's instructions.",
+  "src": "FBC 1203.2, 1503.5"
+ },
+ {
+  "ref": "r3-miner-02-029",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "CO2 extinguisher maintenance: weigh semiannually. Stored-pressure water: check air pressure gauge monthly. Soda acid, foam, pump tank: discharge and recharge annually.",
+  "src": "1926.150(c)(1)(x) Table F-1"
+ },
+ {
+  "ref": "r3-miner-11-060",
+  "kind": "fact",
+  "ch": 1,
+  "claim": "Walker's slate: p. 504 lists items a complete slate estimate must include; p. 505 slate roofing table.",
+  "src": "R38 pp. 504, 505"
+ },
+ {
+  "ref": "r3-miner-09-018",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "R160: attic ventilation uses one of 2 methods, static (non-mechanical, most common) or mechanical (1.0 cfm per sq ft of attic floor).",
+  "src": "R160 p. 246"
+ },
+ {
+  "ref": "r3-miner-08-026",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "TAS 117: (A) fastener withdrawal resistance, (B) dynamic pull-through of membranes over fastener heads or plates, (C) dynamic pull-off of fastener heads or plates.",
+  "src": "R201 TAS 117(A), (B), (C)-95 (titles)"
+ },
+ {
+  "ref": "r3-miner-12-093",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "RAS 111: parapets under 8 in above the roof are flashed to the outside edge, with metal at least 1 in below the finished exterior.",
+  "src": "RAS 111 sec. 7.5.5"
+ },
+ {
+  "ref": "r3-miner-03-031",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Concrete mixers with 1 cu yd or larger skips need a device to clear the skip and guardrails on each side of the skip.",
+  "src": "1926.702(b)"
+ },
+ {
+  "ref": "r3-miner-12-061",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ edge metal and terminations installed per maker's literature, but meeting at least RAS 111 and Chapter 16.",
+  "src": "FBC 1519.13"
+ },
+ {
+  "ref": "r3-miner-04-001",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Steel banding and plastic banding may never be used as guardrail top rails or midrails (same rule for scaffold guardrails).",
+  "src": "1926.502(b)(8); 1926.451(g)(4)(xiii)"
+ },
+ {
+  "ref": "r3-miner-11-059",
+  "kind": "fact",
+  "ch": 1,
+  "claim": "Skylight side sash cost varies with the number of sash and whether they are stationary or pivoted.",
+  "src": "R38 p. 578"
+ },
+ {
+  "ref": "r3-miner-08-019",
+  "kind": "fact",
+  "ch": 7,
+  "claim": "HVHZ: no roofing material may be fully or partly adhered directly to a nailable deck unless the roof assembly approval says so.",
+  "src": "FBC 1519.5.1"
+ },
+ {
+  "ref": "r3-miner-01-012",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Main windforce-resisting system: structural elements giving support and stability to the whole structure; it usually takes wind from more than one surface.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r3-miner-11-062",
+  "kind": "fact",
+  "ch": 1,
+  "claim": "Walker's roofing tabs: EPDM p. 525, Roll and Sheet Metal Roofing p. 527, Painting Roofs p. 651; roll roofing p. 526.",
+  "src": "R38 tab sheet"
+ },
+ {
+  "ref": "r3-miner-04-029",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "App. D: single-strap positioning device has one end anchored, other to the belt or harness; double-strap (window cleaner's belt) has one end anchored, other hanging free.",
+  "src": "1926 Subpart M App. D I(a)(1)"
+ },
+ {
+  "ref": "r3-miner-12-024",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Moved residential buildings need not meet the current code if sound, same occupancy, not substantially remodeled, egress meets fire code and systems are safe.",
+  "src": "FBC 102.2.2"
+ },
+ {
+  "ref": "r3-miner-06-027",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "RAS 120 eave: mortar is placed to elevate the eave edge of the tile, with weep holes flush with the underlayment.",
+  "src": "RAS 120 sec. 3.07.5"
+ },
+ {
+  "ref": "r3-miner-10-015",
+  "kind": "fact",
+  "ch": 6,
+  "claim": "Code definition: aggregate is crushed stone, crushed slag or water-worn gravel used to surface roof coverings.",
+  "src": "FBC 1502.1"
+ },
+ {
+  "ref": "r3-miner-01-004",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Boundary nailing is the designed pattern at diaphragm boundaries; edge nailing at each panel edge; field nailing is all other sheathing-to-framing nailing.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r3-miner-10-016",
+  "kind": "fact",
+  "ch": 6,
+  "claim": "HVHZ aggregate goes into a flood coat of bitumen applied over a prepared top ply.",
+  "src": "FBC 1519.12"
+ },
+ {
+  "ref": "r3-miner-05-003",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "1/300 exception: where wall or roof framing conflicts, the upper vents may sit more than 3 ft below the ridge or highest point.",
+  "src": "FBC 1203.2 Exc."
+ },
+ {
+  "ref": "r3-miner-06-018",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "HVHZ tile underlayment nails: 12 ga ring shank, 20 rings per inch, head at least 3/8 in diameter.",
+  "src": "FBC 1517.5.1; RAS 118, 119 sec. 2.01 B"
+ },
+ {
+  "ref": "r3-miner-02-016",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Respiratory hazards: first prevent contamination with engineering controls (enclosure, ventilation, substitution of less toxic materials); respirators only when those are not feasible or being installed.",
+  "src": "1910.134(a)(1)"
+ },
+ {
+  "ref": "r3-miner-04-047",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Suspension ropes are shielded from heat-producing processes, and shielded or treated against acids or corrosives used on the scaffold.",
+  "src": "1926.451(f)(11)"
+ },
+ {
+  "ref": "r3-miner-12-106",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ stadium seat sway force: at least 24 plf, applied with gravity loads.",
+  "src": "FBC 1616.2.2"
+ },
+ {
+  "ref": "r3-miner-11-030",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Walker's p. 412 lists the conditions that govern wood truss prices; bowstring bolted roof truss is on the same page.",
+  "src": "R38 p. 412"
+ },
+ {
+  "ref": "r3-miner-03-056",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Connectors must be protected above two stories or 30 ft, whichever is less; between 15 and 30 ft they carry tie-off gear.",
+  "src": "1926.760(b)"
+ },
+ {
+  "ref": "r3-miner-08-022",
+  "kind": "fact",
+  "ch": 7,
+  "claim": "HVHZ membrane flashings are installed per the maker's literature and RAS 111, embedded in hot bitumen or an approved adhesive.",
+  "src": "FBC 1514.2.2, 1514.2.2.1"
+ },
+ {
+  "ref": "r3-miner-06-006",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Statewide tile underlayment follows the underlayment maker's installation instructions or the FRSA/TRI manual, Seventh Edition, unless otherwise noted.",
+  "src": "FBC 1507.3.3"
+ },
+ {
+  "ref": "r3-miner-02-097",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Crawling board (chicken ladder): supported scaffold of a plank with cleats for footing on sloped surfaces such as roofs.",
+  "src": "1926.450(b)"
+ },
+ {
+  "ref": "r3-miner-05-019",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RC&E: where the roof and a wall meet in a horizontal line (front or head wall), install one continuous flashing piece, not step flashing.",
+  "src": "R116 p. 97"
+ },
+ {
+  "ref": "r3-miner-03-001",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Hoist wire rope comes out of service at 6 randomly broken wires in one rope lay, or 3 broken wires in one strand in one lay.",
+  "src": "1926.552(a)(3)(i)"
+ },
+ {
+  "ref": "r3-miner-11-054",
+  "kind": "fact",
+  "ch": 1,
+  "claim": "Painting flat or nearly flat roofs: measure the actual area with no add-on.",
+  "src": "R38 p. 651"
+ },
+ {
+  "ref": "r3-miner-11-044",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Walker's tabs: Estimating p. 1, Drawings p. 11, Symbols p. 19, Definitions p. 49, General Requirements p. 55, Critical Path Scheduling p. 63.",
+  "src": "R38 tab sheet"
+ },
+ {
+  "ref": "r3-miner-01-040",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Naturally durable wood: heartwood (90 percent of each side); decay resistant: redwood, cedar, black locust, black walnut; termite resistant: redwood, Alaska yellow, Eastern and Western red cedar.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r3-miner-12-082",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Tile and fiber cement uplift calculations (moment or uplift based) must be submitted to the building official for review.",
+  "src": "FBC 1523.6.5.2.2.2, 1523.6.5.2.6.2"
+ },
+ {
+  "ref": "r3-miner-12-028",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Swings and playground equipment accessory to a one- or two-family dwelling are exempt from the code, except their electrical service.",
+  "src": "FBC 102.2.6"
+ },
+ {
+  "ref": "r3-miner-01-023",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Photovoltaic module: complete, environmentally protected unit of solar cells and optics, without tracker, that makes DC power in sunlight.",
+  "src": "FBC 1502.1"
+ },
+ {
+  "ref": "r3-miner-11-056",
+  "kind": "fact",
+  "ch": 1,
+  "claim": "Porcelain enamel shingles have a self-cleaning fused finish that will not peel or blister.",
+  "src": "R38 p. 503"
+ },
+ {
+  "ref": "r3-miner-05-021",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RC&E Example 3-8 (p. 62) shows how to figure the length of flashing needed.",
+  "src": "R116 p. 62"
+ }
+]

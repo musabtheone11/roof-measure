@@ -1,0 +1,590 @@
+[
+ {
+  "n": 1,
+  "q": "Which state agency licenses Georgia general contractors?",
+  "choices": [
+   "Dept of Labor",
+   "State Licensing Board for Residential and Commercial GCs",
+   "Dept of Community Affairs",
+   "Dept of Revenue"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Georgia residential scope: work value or pay must exceed what dollar amount?",
+  "choices": [
+   "$1,000",
+   "$2,500",
+   "$5,000",
+   "$10,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Estimate: $18,000 materials, $12,000 labor, $2,000 equipment, 10% overhead on direct cost, no profit. Total?",
+  "choices": [
+   "$32,000",
+   "$33,800",
+   "$35,200",
+   "$36,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "Government occupies finished part of a federal fixed-price job. What does use-and-possession mean for acceptance?",
+  "choices": [
+   "Accepts whole project",
+   "Starts warranty on remaining work",
+   "Not by itself acceptance of occupied work",
+   "Shifts all defects to Government"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Which exams does the Georgia commercial GC exam path use?",
+  "choices": [
+   "Business&Law plus Residential Basic",
+   "Business&Law plus NASCLA Commercial General Building",
+   "Res Light Commercial plus NASCLA",
+   "Residential Basic plus Res Light Commercial"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "What does the Georgia Business & Law exam cost?",
+  "choices": [
+   "$52",
+   "$72",
+   "$60",
+   "$106"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Georgia experience-only path: total active experience for a commercial GC?",
+  "choices": [
+   "1 year",
+   "2 years",
+   "4 years",
+   "6 years"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Which reference may candidates bring to the Georgia open-book Business & Law exam?",
+  "choices": [
+   "Statute printout with notes",
+   "NASCLA book for another state",
+   "Georgia-NASCLA guide with permanent tabs",
+   "Same guide with removable tabs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Minimum age for a Georgia general contractor license?",
+  "choices": [
+   "18",
+   "21",
+   "25",
+   "None"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Georgia GC-Limited Tier license allows projects up to what contract amount?",
+  "choices": [
+   "$250,000",
+   "$500,000",
+   "$1,000,000",
+   "$2,000,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Which agency licenses Florida general contractors?",
+  "choices": [
+   "Dept of Labor",
+   "DBPR through the CILB",
+   "Dept of Revenue",
+   "FL Building Commission"
+  ],
+  "seen_ratio": 0.733,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "How many state exams must a Florida Division I GC pass?",
+  "choices": [
+   "One",
+   "Two",
+   "Three",
+   "Four"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "What are the two main Florida contractor license types?",
+  "choices": [
+   "Class A and B",
+   "Certified and Registered",
+   "Master and Journeyman",
+   "State and Local"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Contract Administration exam: how many scored questions?",
+  "choices": [
+   "40",
+   "60",
+   "80",
+   "120"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Business and Finance exam: how many scored questions?",
+  "choices": [
+   "60",
+   "80",
+   "120",
+   "150"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Time limit to pass all Florida GC exam parts?",
+  "choices": [
+   "1 year",
+   "2 years",
+   "4 years",
+   "6 years"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Penalty for unlicensed contracting under Florida Ch. 489?",
+  "choices": [
+   "Fine only",
+   "First-degree misdemeanor",
+   "Third-degree felony",
+   "Civil citation"
+  ],
+  "seen_ratio": 0.913,
+  "seen": true
+ },
+ {
+  "n": 18,
+  "q": "Days to serve a Notice to Owner under Florida Ch. 713?",
+  "choices": [
+   "10",
+   "30",
+   "45",
+   "90"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Project value requiring a North Carolina GC license?",
+  "choices": [
+   "$10,000",
+   "$20,000",
+   "$40,000",
+   "$100,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Three North Carolina GC license limitation tiers?",
+  "choices": [
+   "A, B, C",
+   "Limited, Intermediate, Unlimited",
+   "Basic, Standard, Premium",
+   "Small, Medium, Large"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Annual continuing education hours for a North Carolina GC?",
+  "choices": [
+   "4",
+   "8",
+   "12",
+   "16"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Minimum project cost requiring a California contractor license?",
+  "choices": [
+   "$500",
+   "$800",
+   "$1,000",
+   "$5,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "California license class for General Building Contractor?",
+  "choices": [
+   "A",
+   "B",
+   "C-10",
+   "D"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "California contractor bond amount?",
+  "choices": [
+   "$5,000",
+   "$15,000",
+   "$25,000",
+   "$100,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Minimum experience for a California contractor license?",
+  "choices": [
+   "1 year",
+   "2 years",
+   "4 years",
+   "6 years"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "How often is a California contractor license renewed?",
+  "choices": [
+   "Yearly",
+   "Every 2 years",
+   "Every 3 years",
+   "Every 5 years"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Minimum project cost requiring an Arizona contractor license?",
+  "choices": [
+   "$500",
+   "$750",
+   "$1,000",
+   "$2,500"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Passing score on Arizona licensing exams?",
+  "choices": [
+   "65%",
+   "70%",
+   "75%",
+   "80%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Years of experience for an Arizona qualifying party?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "How long do Arizona exam results stay valid for application?",
+  "choices": [
+   "6 months",
+   "1 year",
+   "2 years",
+   "3 years"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Number of questions on the Minnesota QB exam?",
+  "choices": [
+   "50",
+   "80",
+   "110",
+   "150"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Minnesota statute chapter governing construction codes and licensing?",
+  "choices": [
+   "300",
+   "326B",
+   "500",
+   "116"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Wait to retake the Minnesota exam after failing?",
+  "choices": [
+   "14 days",
+   "30 days",
+   "60 days",
+   "90 days"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Minimum general liability insurance for a Maryland MHIC license?",
+  "choices": [
+   "$25,000",
+   "$100,000",
+   "$250,000",
+   "$500,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Surety bond for a Maryland applicant not financially solvent?",
+  "choices": [
+   "$10,000",
+   "$20,000",
+   "$30,000",
+   "$50,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Minimum project cost requiring a West Virginia contractor license?",
+  "choices": [
+   "$1,000",
+   "$2,500",
+   "$5,000",
+   "$10,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Fee per West Virginia licensing exam?",
+  "choices": [
+   "$59.95",
+   "$75",
+   "$100",
+   "$150"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "Project cost requiring a Tennessee prime contractor license?",
+  "choices": [
+   "$10,000",
+   "$25,000",
+   "$50,000",
+   "$100,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Minimum general liability insurance for Tennessee licensure?",
+  "choices": [
+   "$50,000",
+   "$100,000",
+   "$500,000",
+   "$1,000,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Is the South Carolina Business and Law exam open book?",
+  "choices": [
+   "Yes",
+   "No",
+   "Only first try",
+   "Only residential"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Maximum job cost for a South Carolina Group 1 contractor?",
+  "choices": [
+   "$5,000",
+   "$30,000",
+   "$100,000",
+   "$500,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Experience a Virginia Class A Qualified Individual needs?",
+  "choices": [
+   "1 year",
+   "3 years",
+   "5 years",
+   "10 years"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Virginia Class A initial application fee?",
+  "choices": [
+   "$100",
+   "$250",
+   "$400",
+   "$750"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Passing score on the Massachusetts CSL exam?",
+  "choices": [
+   "60%",
+   "65%",
+   "70%",
+   "80%"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Cubic-foot limit for an Unrestricted Massachusetts CSL?",
+  "choices": [
+   "10,000",
+   "35,000",
+   "50,000",
+   "100,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Value requiring an Arkansas commercial contractor license?",
+  "choices": [
+   "$10,000",
+   "$25,000",
+   "$50,000",
+   "$100,000"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "Arkansas Business and Law exam fee?",
+  "choices": [
+   "$50",
+   "$75",
+   "$84",
+   "$120"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Reference letters required for an Arkansas application?",
+  "choices": [
+   "One",
+   "Two",
+   "Three",
+   "Five"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "Who administers the Florida State Construction Examination?",
+  "choices": [
+   "Prometric",
+   "Professional Testing Inc.",
+   "PSI",
+   "Pearson VUE"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

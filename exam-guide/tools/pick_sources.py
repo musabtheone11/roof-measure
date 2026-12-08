@@ -6,7 +6,7 @@ Usage: python3 tools/pick_sources.py r1 [--max 60]
 - ranks Florida relevance high > med > low.
 Also writes needs_musab.md from every round's needs/*.md and closed scout sources.
 """
-import json, glob, os, re, sys
+import json, re, glob, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -53,6 +53,16 @@ def main():
     def relevant(s):
         txt = (s['url'] + ' ' + str(s.get('title', '')) + ' ' + ' '.join(s.get('areas') or [])).lower()
         if any(w in txt for w in ('business', 'depreciation', 'accou', 'financ', 'lien', 'payroll', 'aia-a', 'aia a')) and 'roof' not in txt:
+            return False
+        # round 3: these sources were 34% off-scope (aircraft sheet metal, HVAC duct, plumbing, pricing software,
+        # insurance forms, home inspection, other trades and other countries)
+        if re.search(r"\b(faa|airframe|aircraft|a&p|aviation|hvac|ductwork|duct|plumb\w*|xactimate|mitigation form|oir-b1|"
+                     r"inspectors?|nhie|internachi|masonry specialty|structural steel|malaysia\w*|polytechnic|dpor|"
+                     r"electrician|electrical exam|real estate|adjuster|mold|pest|pool|welding)\b", txt):
+            return False
+        # round 4: general contractor, remodeling, framing and tiling sets are mostly off the roofing exam
+        if 'roof' not in txt and (str(s.get('fl_relevance', '')).lower() == 'low' or
+                                  re.search(r"general-contractor|general contractor|remodel|wood-frame|framing|tiling|c20", txt)):
             return False
         return str(s.get('fl_relevance', '')).lower() == 'high' or any(w in txt for w in KW)
     dropped = [s for s in ok if not relevant(s)]

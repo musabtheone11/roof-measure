@@ -9,12 +9,12 @@ d3 = json.load(open(ROOT + '/practice3/merged3.json'))
 rows = [r for r in d['fresh'] + d['retake'] + d3['fresh'] + d3['retake'] if r.get('basis') == 'guess' or r.get('correct') is not True]
 # rounds run in this repo: only A/B misses whose fix a verifier confirmed (rule 6), with the verified source
 import glob as _glob
-# Since round 1 of this repo, confirmed miss fixes are folded into the chapter rules (fold_facts.py), so they are
-# not repeated here as practice rows. Set INCLUDE_ROUNDS = True to list them again.
-INCLUDE_ROUNDS = False
+# Rounds in this repo: questions the guide missed (A/B) become practice rows. The Florida-deck filter below keeps
+# only rows from Florida roofing exam decks (owner rule: their key confirms the fact).
+INCLUDE_ROUNDS = True
 for _p in (sorted(_glob.glob(ROOT + '/rounds/r*/merged.json')) if INCLUDE_ROUNDS else []):
     for _r in json.load(open(_p, encoding='utf-8'))['rows']:
-        if _r.get('fold') and _r.get('miss_class') in ('A', 'B'):
+        if _r.get('miss_class') in ('A', 'B') and _r.get('correct') is not True and _r.get('in_scope') is not False:
             rows.append(_r)
 _txt = lambda v: '; '.join(map(str, v)) if isinstance(v, list) else str(v or '')
 # Owner rule (round 2): nothing goes in unless it comes from the 11 books or a practice test made for the Florida

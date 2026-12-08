@@ -1,0 +1,371 @@
+[
+ {
+  "name": "r3-taker-01",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.brainscape.com/flashcards/membrane-steep-slope-roof-systems-12319466/packs/11729752",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-01.json",
+  "prompt": "You are agent \"r3-taker-01\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-01 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.brainscape.com/flashcards/membrane-steep-slope-roof-systems-12319466/packs/11729752\nTitle: Brainscape Membrane & Steep-Slope Roof Systems\nNotes from the scout: Already listed in known_sources4 (4 mentions). Check how many of 44 cards remain unused before reuse.\nAreas: steel deck, vapor retarders, insulation, ASTM D312 asphalt, EPDM ballast, valleys, drip edge, ice dam\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-02",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.brainscape.com/flashcards/2022-nrca-architectural-metal-flashing-c-18288044/packs/22724045",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-02.json",
+  "prompt": "You are agent \"r3-taker-02\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-02 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.brainscape.com/flashcards/2022-nrca-architectural-metal-flashing-c-18288044/packs/22724045\nTitle: bundle of 2 pages on brainscape.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://www.brainscape.com/flashcards/2022-nrca-architectural-metal-flashing-c-18288044/packs/22724045 ; https://www.brainscape.com/flashcards/nrca-metal-panel-and-spf-roof-systems-20-18286806/packs/22724045. Scout notes: Already used (3 taken in known_sources4). Not re-fetched. / New pack (the 18286932 deck of the same name is already used; this is a different pack id). Answers in page HTML, multip\nAreas: SPF recoat, air leakage, condensation, deck testing, expansion joints, fasteners, metal flashing, metal panel gauges, oil canning, pipe supports, underlayment\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-03",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.brainscape.com/flashcards/nrca-steep-slope-roof-systems-2025-18287163/packs/22724045",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-03.json",
+  "prompt": "You are agent \"r3-taker-03\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-03 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.brainscape.com/flashcards/nrca-steep-slope-roof-systems-2025-18287163/packs/22724045\nTitle: bundle of 2 pages on brainscape.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://www.brainscape.com/flashcards/nrca-steep-slope-roof-systems-2025-18287163/packs/22724045 ; https://www.brainscape.com/flashcards/joints-and-seams-110103d-14523497/packs/21712689. Scout notes: Not listed in sources_master or known_sources4. Answers are in the page HTML, multiple choice with page refs. Newest NRC / Sibling deck of the used Seams, Fasteners, Sealants deck (pack 21712689). Not listed in known_sources4. Cards show answe\nAreas: asphalt shingle underlayment, crickets, fastening, hems, joints, metal shingles, sheet metal seams, slate, tile valleys and drip edge, valleys, wood shake flashing\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-04",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/us-fl-cilb-building",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-04.json",
+  "prompt": "You are agent \"r3-taker-04\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-04 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/us-fl-cilb-building\nTitle: bundle of 3 pages on open-exam-prep.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://open-exam-prep.com/practice/us-fl-cilb-building ; https://open-exam-prep.com/practice/us-fl-cilb-window-door-installation ; https://open-exam-prep.com/study-guides/fl-general-contractor/florida-building-code-and-structural-systems/envelope-roofing-waterproofing. Scout notes: Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 qu / Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 qu / Page FAQ has 8 questions with answers, includes an HVHZ TAS question (field uplift pull test). Not in known sources. Som\nAreas: FBC openings, FL licensing, HVHZ TAS field pull test, NOA, bid estimating, crew hours, roofing FBC Ch 15, stucco, takeoff, vapor retarder, waste factor, waterproofing, wind-borne debris\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-05",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/study-guides/fl-general-contractor/florida-building-code-and-structural-systems/fbc-overview-administration",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-05.json",
+  "prompt": "You are agent \"r3-taker-05\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-05 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/study-guides/fl-general-contractor/florida-building-code-and-structural-systems/fbc-overview-administration\nTitle: bundle of 4 pages on open-exam-prep.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://open-exam-prep.com/study-guides/fl-general-contractor/florida-building-code-and-structural-systems/fbc-overview-administration ; https://open-exam-prep.com/study-guides/fl-plumber/fuel-gas-piping-storm-drainage/storm-drainage-florida-rainfall ; https://open-exam-prep.com/practice/haag-roof-inspector ; https://open-exam-prep.com/practice/internachi-wind-mitigation. Scout notes: FAQ JSON with 8 answered questions, includes HVHZ product approval in Miami-Dade and Broward. Not in known sources. Good / Page FAQ (FAQPage JSON) has 6 scenario questions with full answers on secondary drain discharge, overflow scupper sizing / Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 qu / Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 qu\nAreas: FBC administration, FL wind mitigation form, FPC Chapter 11, HVHZ product approval NOA, hail and wind, inspection, overflow scuppers, permit validity, rainfall rate sizing, roof deck attachment, roof drains, roof-to-wall, secondary drains, secondary water resistance, shingle damage, threshold building\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-06",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/us-tn-contractors-bc-combined",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-06.json",
+  "prompt": "You are agent \"r3-taker-06\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-06 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/us-tn-contractors-bc-combined\nTitle: OEP TN BC combined practice\nNotes from the scout: New. 10 samples with explanations in page HTML; full bank is a JS quiz (fetch quiz JSON). Roofing samples: roof squares, rafter length.\nAreas: roofing/siding/insulation 6%, OSHA 6%, general code 12%, estimating\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-07",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/us-tn-contractors-bc-b-commercial",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-07.json",
+  "prompt": "You are agent \"r3-taker-07\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-07 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/us-tn-contractors-bc-b-commercial\nTitle: OEP TN BC-B commercial practice\nNotes from the scout: New. 10 samples visible; one cites IBC Table 1004.5. Rest in JS quiz.\nAreas: roofing 6%, OSHA 6%, IBC code 12%\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-08",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/us-tn-contractors-bc-b-c",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-08.json",
+  "prompt": "You are agent \"r3-taker-08\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-08 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/us-tn-contractors-bc-b-c\nTitle: OEP TN BC-B,C practice\nNotes from the scout: New. 10 samples visible, none roofing/OSHA; low yield, take last.\nAreas: roofing 6%, OSHA 6%, code 12%\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-09",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/us-tn-contractors-bc-a-b-sm",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-09.json",
+  "prompt": "You are agent \"r3-taker-09\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-09 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/us-tn-contractors-bc-a-b-sm\nTitle: OEP TN BC-A,b(sm) practice\nNotes from the scout: New (only bc-a-residential used before). Highest roofing share of the TN banks. 10 samples visible, rest JS quiz.\nAreas: roofing/siding/insulation 10%, OSHA 8%, general code 8%, carpentry, concrete\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-10",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/us-va-contractors-roofing-contracting",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-10.json",
+  "prompt": "You are agent \"r3-taker-10\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-10 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/us-va-contractors-roofing-contracting\nTitle: OEP Virginia ROC roofing contracting practice\nNotes from the scout: 20 keyed questions in page JSON (17 roofing keyword matches), 100 total. Unused. Virginia law items are out of scope, technical roofing items fit chapters 5 to 11.\nAreas: roof insulation, steel deck, roof covering, state rules\nTake only this part: questions 1 to 45 of this source (skip the others; another taker has them)\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-11",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/us-va-contractors-roofing-contracting",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-11.json",
+  "prompt": "You are agent \"r3-taker-11\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-11 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/us-va-contractors-roofing-contracting\nTitle: OEP Virginia ROC roofing contracting practice\nNotes from the scout: 20 keyed questions in page JSON (17 roofing keyword matches), 100 total. Unused. Virginia law items are out of scope, technical roofing items fit chapters 5 to 11.\nAreas: roof insulation, steel deck, roof covering, state rules\nTake only this part: questions 46 to 90 of this source (skip the others; another taker has them)\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-12",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/fl-plumber",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-12.json",
+  "prompt": "You are agent \"r3-taker-12\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-12 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/fl-plumber\nTitle: OEP FL Plumber practice (2023 FBC Plumbing tables)\nNotes from the scout: 20 keyed questions in page JSON, 15 drainage related, 100 total. Unused. Only storm and roof drain items matter for chapter 12.\nAreas: FBC Plumbing Table 709.1 DFU, building drain sizing, fall per foot, storm drainage\nTake only this part: questions 1 to 45 of this source (skip the others; another taker has them)\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-13",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/fl-plumber",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-13.json",
+  "prompt": "You are agent \"r3-taker-13\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-13 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/fl-plumber\nTitle: OEP FL Plumber practice (2023 FBC Plumbing tables)\nNotes from the scout: 20 keyed questions in page JSON, 15 drainage related, 100 total. Unused. Only storm and roof drain items matter for chapter 12.\nAreas: FBC Plumbing Table 709.1 DFU, building drain sizing, fall per foot, storm drainage\nTake only this part: questions 46 to 90 of this source (skip the others; another taker has them)\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-14",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://brainscape.com/flashcards/moisture-protection-7672652/packs/12644223",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-14.json",
+  "prompt": "You are agent \"r3-taker-14\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-14 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://brainscape.com/flashcards/moisture-protection-7672652/packs/12644223\nTitle: Brainscape Moisture Protection (Day 2 Exam Collection)\nNotes from the scout: 67 cards, not in known lists. Dampproofing vs waterproofing by hydrostatic pressure; joint sealants. Architecture exam deck, IBC-leaning; check vs R161/R200.\nAreas: dampproofing, waterproofing, sealants, vapor\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-15",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://brainscape.com/flashcards/moisture-protection-10348503/packs/16249524",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-15.json",
+  "prompt": "You are agent \"r3-taker-15\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-15 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://brainscape.com/flashcards/moisture-protection-10348503/packs/16249524\nTitle: Brainscape Moisture Protection (Architectural Practice Collection)\nNotes from the scout: Appears to duplicate the 67 card deck above; use only one.\nAreas: dampproofing, waterproofing, sealants\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-16",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://brainscape.com/flashcards/roofing-science-11186726/packs/19842696",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-16.json",
+  "prompt": "You are agent \"r3-taker-16\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-16 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://brainscape.com/flashcards/roofing-science-11186726/packs/19842696\nTitle: Brainscape Roofing Science\nNotes from the scout: Already listed in known_sources4 (4 mentions); 60 cards, likely many unused. Open-ended Q and A.\nAreas: asphalt types, EVT, flash point, coal tar, SPF, single-ply, insulation, drain sump sizing, ethics\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-17",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://wayground.com/admin/quiz/6375bf82356067001f94d023/06-focus-four-fall-hazards",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-17.json",
+  "prompt": "You are agent \"r3-taker-17\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-17 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://wayground.com/admin/quiz/6375bf82356067001f94d023/06-focus-four-fall-hazards\nTitle: 06. Focus Four Fall Hazards Quiz (Wayground)\nNotes from the scout: Header says 51 questions; only 10 appear in fetched HTML, each with an Answer explanation. Rest may be behind sign-up. Quizizz URL redirects here.\nAreas: falls, NIOSH, job hazard analysis, roof fall protection program\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-18",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.osha.gov/sites/default/files/2020-04/Trainers%20Guide.pdf",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-18.json",
+  "prompt": "You are agent \"r3-taker-18\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-18 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.osha.gov/sites/default/files/2020-04/Trainers%20Guide.pdf\nTitle: Susan Harwood Fall Prevention Training Guide (pre/post tests with answer keys, scenarios with key)\nNotes from the scout: Fetch saves a PDF; run pdftotext. Two 15-question tests (pre and post) with keys near the end (around p.53), plus scenario activity with key. Not in known lists, but may overlap the used Falls Test Answer Key (2020-04); compare before extracting.\nAreas: falls, ladders, fall protection, harness, guardrails\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-19",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.brainscape.com/flashcards/roofing-607410/packs/1211368",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-19.json",
+  "prompt": "You are agent \"r3-taker-19\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-19 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.brainscape.com/flashcards/roofing-607410/packs/1211368\nTitle: Brainscape ROOFING (J O, Xactimate collection)\nNotes from the scout: 44 cards, back side visible in HTML; not in known lists\nAreas: roofing terms, estimating\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-20",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.brainscape.com/flashcards/materials-110101j-and-material-allowance-14814917/packs/21712689",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-20.json",
+  "prompt": "You are agent \"r3-taker-20\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-20 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.brainscape.com/flashcards/materials-110101j-and-material-allowance-14814917/packs/21712689\nTitle: bundle of 2 pages on brainscape.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://www.brainscape.com/flashcards/materials-110101j-and-material-allowance-14814917/packs/21712689 ; https://www.brainscape.com/flashcards/moisture-protection-thermal-insulation-6765107/packs/10741922. Scout notes: Same pack, unused. Gauge and metal properties support ch.10/11. / Listed in known_sources4 (2 taken). Many cards unused.\nAreas: dampproofing, insulation, material allowance, metals, sheet metal gauge, waterproofing\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-21",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://brainscape.com/flashcards/moisture-thermal-3652183/packs/5505880",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-21.json",
+  "prompt": "You are agent \"r3-taker-21\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-21 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://brainscape.com/flashcards/moisture-thermal-3652183/packs/5505880\nTitle: bundle of 3 pages on brainscape.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://brainscape.com/flashcards/moisture-thermal-3652183/packs/5505880 ; https://www.brainscape.com/flashcards/first-year-sheet-metal-quizzes-ai-genera-14532941/packs/21712689 ; https://www.brainscape.com/flashcards/hand-tools-110101f-14698392/packs/21712689. Scout notes: Listed in known_sources4 (2 cards taken). Many cards unused. / Same pack. AI generated, verify answers against R95/R160 before use. / Same pack, unused.\nAreas: dampproofing, insulation, sheet metal general, sheet metal hand tools, waterproofing\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-22",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/mi-roofing-contractor",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-22.json",
+  "prompt": "You are agent \"r3-taker-22\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-22 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/mi-roofing-contractor\nTitle: bundle of 3 pages on open-exam-prep.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://open-exam-prep.com/practice/mi-roofing-contractor ; https://open-exam-prep.com/practice/mn-roofing-contractor ; https://open-exam-prep.com/practice/ok-roofing-contractor. Scout notes: Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 qu / Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 qu / Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 qu\nAreas: IRC, fastening, ice barrier, roofing trade, shingle slope, underlayment\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-23",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/osha-10-construction",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-23.json",
+  "prompt": "You are agent \"r3-taker-23\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-23 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/osha-10-construction\nTitle: bundle of 3 pages on open-exam-prep.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://open-exam-prep.com/practice/osha-10-construction ; https://open-exam-prep.com/practice/osha-30 ; https://open-exam-prep.com/practice/us-fl-cilb-rooftop-solar-heating-installation. Scout notes: 10 sample questions on the page, each with an explanation naming the correct answer. Topic mix: fall 15%, electrical 12% / Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 qu / Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 qu\nAreas: FBC wind loads, HazCom, OSHA, PPE, caught-in, electrical, exam format, excavation, fall protection, falls, flashing, roof penetrations, scaffolds, struck-by\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-24",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/us-fl-cilb-structural-carpentry",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-24.json",
+  "prompt": "You are agent \"r3-taker-24\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-24 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/us-fl-cilb-structural-carpentry\nTitle: bundle of 4 pages on open-exam-prep.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://open-exam-prep.com/practice/us-fl-cilb-structural-carpentry ; https://open-exam-prep.com/practice/va-roofing-contractor ; https://open-exam-prep.com/study-guides/fl-general-contractor/construction-project-management-and-scheduling/plan-reading-specifications-math ; https://open-exam-prep.com/study-guides/fl-general-contractor/estimating-bidding-and-building-standards/bidding-procedures-bonding. Scout notes: Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 qu / Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 qu / Basic geometry and conversions behind roof area math. New. Page shows worked examples in body and 3-4 practice questions / Mostly law, few formulas; statutory dates unverified, check against Walker's and F.S. 255.05. New. Page shows worked exa\nAreas: 3-4-5 layout, Little Miller Act, WRB, area, bid bonds, engineered wood, payment bond, percent, performance bond, responsive bidder, roofing trade, square root, unit conversion, volume, wood sheathing\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-25",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/study-guides/fl-general-contractor/estimating-bidding-and-building-standards/quantity-takeoff-estimating",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-25.json",
+  "prompt": "You are agent \"r3-taker-25\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-25 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/study-guides/fl-general-contractor/estimating-bidding-and-building-standards/quantity-takeoff-estimating\nTitle: bundle of 6 pages on open-exam-prep.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://open-exam-prep.com/study-guides/fl-general-contractor/estimating-bidding-and-building-standards/quantity-takeoff-estimating ; https://open-exam-prep.com/study-guides/fl-general-contractor/florida-building-code-and-structural-systems/steel-and-wood-framing ; https://open-exam-prep.com/study-guides/nascla-contractor/nascla-estimating-bidding/nascla-3-2-quantity-takeoff-estimating ; https://open-exam-prep.com/study-guides/nascla-contractor/nascla-estimating-bidding/nascla-3-4-change-orders-allowances-unit-pricing ; https://open-exam-prep.com/practice/us-fl-cilb-mechanical ; https://open-exam-prep.com/practice/us-fl-cilb-solar. Scout notes: Covers pitch multipliers 3:12 to 12:12, board feet, stud count, waste table. Not in known_sources4 or sources_master. Pa / FAQ JSON, 8 answered questions. Unused. Only a few touch roofing or wind; mostly framing. / Same footing question appears twice with different options, so check for duplicate stems. New. Page shows worked example / Worked arithmetic on allowance overrun and unit-price quantity changes. New. Page shows worked examples in body and 3-4 \nAreas: CMU count, HVAC math, NEC, OSHA steel erection, PV roof mounting, allowance overrun, board feet, change order pricing, concrete volume, contingency, fastener corrosion in treated wood, joist count, lumber moisture, pitch multipliers, roofing squares, unit price, units of measure, waste, waste factors, wind connectors\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-26",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.osha.gov/sites/default/files/2021-05/1%20Introduction%20Quiz%20Key.pdf",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-26.json",
+  "prompt": "You are agent \"r3-taker-26\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-26 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.osha.gov/sites/default/files/2021-05/1%20Introduction%20Quiz%20Key.pdf\nTitle: bundle of 2 pages on osha.gov\nNotes from the scout: Take every keyed question from ALL of these pages: https://www.osha.gov/sites/default/files/2021-05/1%20Introduction%20Quiz%20Key.pdf ; https://www.osha.gov/sites/default/files/2018-12/fy15_sh-27662-sh5_Test_Part_1_and_2_for_IH_andE_Final_Quiz_and_Answer_Key.pdf. Scout notes: Appears in known lists already (1%20Introduction%20Quiz). Skip unless the key file itself is unused. / True/false, answer sheet on page 2. Low roofing value; use only hierarchy of controls items.\nAreas: OSHA basics, chronic exposure, fatality statistics, focus four, hierarchy of controls, industrial hygiene\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-27",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.wayground.com/admin/flashcard/684d922a02b0e8dee08a41f6/osha-10-focus-four",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-27.json",
+  "prompt": "You are agent \"r3-taker-27\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-27 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.wayground.com/admin/flashcard/684d922a02b0e8dee08a41f6/osha-10-focus-four\nTitle: bundle of 5 pages on wayground.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://www.wayground.com/admin/flashcard/684d922a02b0e8dee08a41f6/osha-10-focus-four ; https://wayground.com/admin/quiz/5f6a39c3e3bf4b001b3c5d4e/access-equipment-ladders-and-scaffolding-safety ; https://www.wayground.com/admin/quiz/620e04a788aa2f001ee55a82/seaming-quiz ; https://wayground.com/admin/quiz/6555adcfdc015a75e2b58c78/osha-fall-protection-quiz ; https://wayground.com/admin/quiz/65671a3d82039d25babcdb17/flat-roofs-quiz. Scout notes: All 9 backs visible. Different deck from the used 67608c4c... deck; small but new. / May be UK-flavored; cross-check heights vs OSHA / Key in page data. Grade 7 level, easy definitions. / JSON-LD Question/acceptedAnswer in page HTML; fetch with curl\nAreas: GFCI, OSHA fall protection, PFAS, caught-in, flat roofs, guardrail 42 in, ladders, lockout, low-slope, pinch points, scaffolds, seams, sheet metal joining, struck-by\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-28",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://wayground.com/admin/quiz/6579bc0b03b2e12e5a5b5432/working-at-height-quiz",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-28.json",
+  "prompt": "You are agent \"r3-taker-28\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-28 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://wayground.com/admin/quiz/6579bc0b03b2e12e5a5b5432/working-at-height-quiz\nTitle: bundle of 3 pages on wayground.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://wayground.com/admin/quiz/6579bc0b03b2e12e5a5b5432/working-at-height-quiz ; https://wayground.com/admin/quiz/65df5e7abcb8c4eabc146175/scaffolding-safety-quiz ; https://wayground.com/admin/quiz/660d5c89fc4e2032dd87337c/residential-roof-coverings. Scout notes: May be UK-flavored / Search noted one explanation contradicts its answer; cross-check vs eCFR / JSON-LD Question/acceptedAnswer in page HTML; fetch with curl\nAreas: Subpart L, coverings, fall protection, flat roof membranes, ladders, scaffolds, shingles\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-29",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://wayground.com/admin/quiz/67fe6b1c4a44b1a250f276e3/osha-10-fall-protection",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-29.json",
+  "prompt": "You are agent \"r3-taker-29\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-29 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://wayground.com/admin/quiz/67fe6b1c4a44b1a250f276e3/osha-10-fall-protection\nTitle: bundle of 4 pages on wayground.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://wayground.com/admin/quiz/67fe6b1c4a44b1a250f276e3/osha-10-fall-protection ; https://wayground.com/admin/quiz/6914ff774707ccbbdc23e7b7/osha-standards-quiz-main ; https://wayground.com/admin/quiz/697248f205453f7f0754e001/fall-protection-in-construction-quiz ; https://www.wayground.com/admin/flashcard/67f00a996b1cf984360bd22e/sheet-metal. Scout notes: JSON-LD Question/acceptedAnswer in page HTML; fetch with curl / Different from used osha-standards-quiz 66b52068 / Question list present but no acceptedAnswer tags; key may need page data check / 7 cards, includes gauge card.\nAreas: 1926.501, OSHA 1926 Subpart M, OSHA fall protection, OSHA standards citations, fall protection, gauge, sheet metal\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-30",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/ga-general-contractor",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-30.json",
+  "prompt": "You are agent \"r3-taker-30\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-30 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/ga-general-contractor\nTitle: OEP GA general contractor practice\nNotes from the scout: New. 0/10 samples roofing or OSHA. Low yield.\nAreas: GA licensing, OSHA 3%, roofing 2%\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-31",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.studystack.com/flashcard-4059526",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-31.json",
+  "prompt": "You are agent \"r3-taker-31\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-31 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.studystack.com/flashcard-4059526\nTitle: StudyStack Prac exam 3 (home inspection practice)\nNotes from the scout: Keys visible in page table. Mostly foundations and inspection duties. Low value, mine only the few roof cards.\nAreas: home inspection, foundations, drainage, truss roof\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-32",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/icc-building-code-specialist",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-32.json",
+  "prompt": "You are agent \"r3-taker-32\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-32 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/icc-building-code-specialist\nTitle: OEP ICC Building Code Specialist practice\nNotes from the scout: 20 keyed questions in page JSON, only 1 on wind. Unused. IBC/IRC not FBC, low priority.\nAreas: IRC/IBC wind speed, roof fastening\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-33",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/icc-residential",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-33.json",
+  "prompt": "You are agent \"r3-taker-33\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-33 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/icc-residential\nTitle: OEP ICC Residential B1 practice\nNotes from the scout: 20 keyed questions in page JSON, 3 roof related. Unused. IRC-only, low priority.\nAreas: IRC roof sheathing fastening, egress\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-34",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.studystack.com/flashcard-4061316",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-34.json",
+  "prompt": "You are agent \"r3-taker-34\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-34 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.studystack.com/flashcard-4061316\nTitle: StudyStack Prac exam 1 (home inspection practice)\nNotes from the scout: Question/answer pairs in page table. Home inspector content, few roofing cards (flashing purpose, truss uplift). Low value.\nAreas: home inspection, moisture, roof flashing purpose, trusses\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-35",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.studystack.com/flashcard-3034013",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-35.json",
+  "prompt": "You are agent \"r3-taker-35\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-35 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.studystack.com/flashcard-3034013\nTitle: StudyStack Sheet Metal (materials properties)\nNotes from the scout: General metal property terms, shop-class level. Marginal.\nAreas: metal properties, ductility, toughness\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-36",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.studystack.com/flashcard-3539333",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-36.json",
+  "prompt": "You are agent \"r3-taker-36\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-36 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.studystack.com/flashcard-3539333\nTitle: StudyStack Sheet metal (aviation)\nNotes from the scout: Aviation airframe content, not roofing sheet metal. Skip.\nAreas: rivets, bend radius, aircraft sheet metal\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-37",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://www.brainscape.com/flashcards/roof-inspection-9673396/packs/17133504",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-37.json",
+  "prompt": "You are agent \"r3-taker-37\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-37 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://www.brainscape.com/flashcards/roof-inspection-9673396/packs/17133504\nTitle: bundle of 1 pages on brainscape.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://www.brainscape.com/flashcards/roof-inspection-9673396/packs/17133504. Scout notes: Home-inspector content, low priority\nAreas: coverings, roof inspection\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-38",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/practice/us-fl-cilb-structural-masonry",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-38.json",
+  "prompt": "You are agent \"r3-taker-38\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-38 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/practice/us-fl-cilb-structural-masonry\nTitle: bundle of 3 pages on open-exam-prep.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://open-exam-prep.com/practice/us-fl-cilb-structural-masonry ; https://open-exam-prep.com/practice/us-fl-cilb-structural-steel ; https://open-exam-prep.com/study-guides/fl-plumber/building-drains-sewers-special-drainage/florida-water-table-slab-penetrations. Scout notes: Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 qu / Not in known_sources4/sources_master. Keys: page HTML has quiz JSON with correctAnswer (index) and explanation for 20 qu / FAQ JSON, 8 answered questions. Unused but mostly below-grade plumbing, low value for roofing.\nAreas: FL licensing, FPC sleeves, grease interceptors, masonry, steel deck, takeoff tonnage, termite collars\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-39",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://open-exam-prep.com/study-guides/nascla-contractor/nascla-estimating-bidding/nascla-3-1-reading-drawings-specs",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-39.json",
+  "prompt": "You are agent \"r3-taker-39\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-39 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://open-exam-prep.com/study-guides/nascla-contractor/nascla-estimating-bidding/nascla-3-1-reading-drawings-specs\nTitle: bundle of 1 pages on open-exam-prep.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://open-exam-prep.com/study-guides/nascla-contractor/nascla-estimating-bidding/nascla-3-1-reading-drawings-specs. Scout notes: Borderline, not opened by this scout. New. Page shows worked examples in body and 3-4 practice questions; answers sit be\nAreas: plan reading, scales\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-40",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://wayground.com/admin/quiz/64a193bdb63a38001e2de8fe/building-technology-services",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-40.json",
+  "prompt": "You are agent \"r3-taker-40\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-40 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://wayground.com/admin/quiz/64a193bdb63a38001e2de8fe/building-technology-services\nTitle: bundle of 3 pages on wayground.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://wayground.com/admin/quiz/64a193bdb63a38001e2de8fe/building-technology-services ; https://www.wayground.com/admin/quiz/662a887e05d11778acc63d99/sheet-metal-working-basics ; https://www.wayground.com/admin/quiz/67917a81258a3afed1c56f95/quiz-on-sheet-metal-mechanics. Scout notes: 27 of 32 have keys; mostly general building services, low value / Key in page data. / Answers in page data (14 correct fields). Not in known lists.\nAreas: building services, roof drainage, sheet metal basics, sheet metal shop\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ },
+ {
+  "name": "r3-taker-41",
+  "role": "taker",
+  "model": "sonnet",
+  "desc": "https://wayground.com/admin/quiz/68524b9e2f002206b989066f/steel-erection-safety",
+  "timeout_s": 3600,
+  "out": "rounds/r3/results/r3-taker-41.json",
+  "prompt": "You are agent \"r3-taker-41\", role taker, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/taker.md, and follow them exactly. Use <round> = r3 and <name> = r3-taker-41 in every path.\n\nYOUR ASSIGNMENT:\nPrimary source: https://wayground.com/admin/quiz/68524b9e2f002206b989066f/steel-erection-safety\nTitle: bundle of 1 pages on wayground.com\nNotes from the scout: Take every keyed question from ALL of these pages: https://wayground.com/admin/quiz/68524b9e2f002206b989066f/steel-erection-safety. Scout notes: Low roofing relevance\nAreas: OSHA Subpart R\nIf the primary source yields fewer than 40 new questions, use sibling pages of the same site, then up to 8 WebSearch calls for more keyed questions in the same areas.\n"
+ }
+]

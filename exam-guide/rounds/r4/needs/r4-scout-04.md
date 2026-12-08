@@ -1,0 +1,11 @@
+- blocked host: lslbc.louisiana.gov
+- blocked host: prometric.com
+- blocked host: 1examprep.com
+- blocked host: www.stuvia.com
+- blocked host: rocketcert.com
+- blocked host: www.examprep.org
+- blocked host: pels.texas.gov
+- blocked host: www.lulu.com
+- blocked host: nrcawebstorage.blob.core.windows.net
+- blocked host: proprofs.com
+- https://open-exam-prep.com/practice/nc-roofing-contractor: questions 21 to 100 shown in the feed, keys not exposed

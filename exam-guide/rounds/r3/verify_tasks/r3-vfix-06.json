@@ -1,0 +1,394 @@
+[
+ {
+  "ref": "r3-taker-26-30",
+  "kind": "offscope",
+  "question": "If thunder follows lightning in under how long, lightning is a threat?",
+  "key": "30 seconds",
+  "offscope_source": "NWS 30/30 lightning guidance",
+  "claim": "Off-scope: comes from NWS 30/30 lightning guidance",
+  "src": "NWS 30/30 lightning guidance"
+ },
+ {
+  "ref": "r3-r3-taker-03-50",
+  "kind": "offscope",
+  "question": "What is a propiatary connector?",
+  "key": "Produced to replace angle iron frames on medium and tight pressure duct",
+  "offscope_source": "SMACNA HVAC duct / sheet metal apprenticeship shop practice (machine settings, allowances, duct joints), not in the 11 Florida roofing books",
+  "claim": "Off-scope: comes from SMACNA HVAC duct / sheet metal apprenticeship shop practice (machine settings, allowances, duct joints), not in the 11 Florida roofing books",
+  "src": "SMACNA HVAC duct / sheet metal apprenticeship shop practice (machine settings, allowances, duct joints), not in the 11 Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-36-63",
+  "kind": "offscope",
+  "question": "Rivet pitch is the distance between the",
+  "key": "centers of adjacent rivets in the same row",
+  "offscope_source": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "claim": "Off-scope: comes from FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "src": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926"
+ },
+ {
+  "ref": "r3-r3-taker-13-14",
+  "kind": "offscope",
+  "question": "Back-to-back closets with 20 in and 16 in outlet-to-double-tee lengths: conclusion?",
+  "key": "Use an otherwise approved alternative; the 16-inch connection fails the double-tee exception",
+  "offscope_source": "Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books",
+  "claim": "Off-scope: comes from Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books",
+  "src": "Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-38-24",
+  "kind": "offscope",
+  "question": "What is the approximate unit weight of structural steel used for calculating self-weight in takeoffs and tonnage estimates?",
+  "key": "490 lb/ft³",
+  "offscope_source": "FL CILB structural steel specialty exam (AISC 360, RCSC, ASTM A36/A992); not in the Florida roofing books",
+  "claim": "Off-scope: comes from FL CILB structural steel specialty exam (AISC 360, RCSC, ASTM A36/A992); not in the Florida roofing books",
+  "src": "FL CILB structural steel specialty exam (AISC 360, RCSC, ASTM A36/A992); not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-36-18",
+  "kind": "offscope",
+  "question": "When repairing large, flat surfaces with polyester resins, warping of the surface is likely to occur. One method of reducing the amount of warpage is to",
+  "key": "use short strips of fiberglass in the bonded repair",
+  "offscope_source": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "claim": "Off-scope: comes from FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "src": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926"
+ },
+ {
+  "ref": "r3-r3-taker-13-01",
+  "kind": "offscope",
+  "question": "Minimum building drain size serving a water closet, per FPC?",
+  "key": "3 inches for the drain; size the sewer from Table 710.1(1) and apply any additional utility requirements",
+  "offscope_source": "Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books",
+  "claim": "Off-scope: comes from Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books",
+  "src": "Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-35-13",
+  "kind": "offscope",
+  "question": "Define bearing strength.",
+  "key": "ability of a material to resist forces that damage it at the point of an applied load",
+  "offscope_source": "FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC",
+  "claim": "Off-scope: comes from FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC",
+  "src": "FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC"
+ },
+ {
+  "ref": "r3-r3-taker-04-27",
+  "kind": "offscope",
+  "question": "What is glazing tape used for during installation?",
+  "key": "Form a continuous weather seal between the glass and the frame sash or stop",
+  "offscope_source": "Glazing tape: glass and glazing trade, not roofing books",
+  "claim": "Off-scope: comes from Glazing tape: glass and glazing trade, not roofing books",
+  "src": "Glazing tape: glass and glazing trade, not roofing books"
+ },
+ {
+  "ref": "r3-taker-30-05",
+  "kind": "offscope",
+  "question": "Which exams does the Georgia commercial GC exam path use?",
+  "key": "Business & Law plus NASCLA Commercial General Building",
+  "offscope_source": "Georgia licensing exam, not in the Florida roofing books",
+  "claim": "Off-scope: comes from Georgia licensing exam, not in the Florida roofing books",
+  "src": "Georgia licensing exam, not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-03-31",
+  "kind": "offscope",
+  "question": "What is the minimum allowance that the Pittsburgh machine can run?",
+  "key": "15/16”",
+  "offscope_source": "SMACNA HVAC duct / sheet metal apprenticeship shop practice (machine settings, allowances, duct joints), not in the 11 Florida roofing books",
+  "claim": "Off-scope: comes from SMACNA HVAC duct / sheet metal apprenticeship shop practice (machine settings, allowances, duct joints), not in the 11 Florida roofing books",
+  "src": "SMACNA HVAC duct / sheet metal apprenticeship shop practice (machine settings, allowances, duct joints), not in the 11 Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-03-61",
+  "kind": "offscope",
+  "question": "What is the pop rivet code",
+  "key": "The number gives us the diameter first and then the length",
+  "offscope_source": "SMACNA HVAC duct / sheet metal apprenticeship shop practice (machine settings, allowances, duct joints), not in the 11 Florida roofing books",
+  "claim": "Off-scope: comes from SMACNA HVAC duct / sheet metal apprenticeship shop practice (machine settings, allowances, duct joints), not in the 11 Florida roofing books",
+  "src": "SMACNA HVAC duct / sheet metal apprenticeship shop practice (machine settings, allowances, duct joints), not in the 11 Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-11-18",
+  "kind": "offscope",
+  "question": "Minnesota requires ice barrier underlayment at which of the following roof locations?",
+  "key": "Eaves, valleys, and around penetrations",
+  "offscope_source": "Minnesota Residential Code ice barrier locations; FBC 1507.2.8.2 is Reserved, no Florida ice barrier rule",
+  "claim": "Off-scope: comes from Minnesota Residential Code ice barrier locations; FBC 1507.2.8.2 is Reserved, no Florida ice barrier rule",
+  "src": "Minnesota Residential Code ice barrier locations; FBC 1507.2.8.2 is Reserved, no Florida ice barrier rule"
+ },
+ {
+  "ref": "r3-r3-taker-36-64",
+  "kind": "offscope",
+  "question": "Which rivet is used for riveting magnesium alloy structures?",
+  "key": "5056 aluminum",
+  "offscope_source": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "claim": "Off-scope: comes from FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "src": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926"
+ },
+ {
+  "ref": "r3-taker-30-20",
+  "kind": "offscope",
+  "question": "Annual continuing education hours for a North Carolina GC?",
+  "key": "8 hours",
+  "offscope_source": "North Carolina licensing exam, not in the Florida roofing books",
+  "claim": "Off-scope: comes from North Carolina licensing exam, not in the Florida roofing books",
+  "src": "North Carolina licensing exam, not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-04-32",
+  "kind": "offscope",
+  "question": "Minimum clearance of stucco weep screed above unpaved ground?",
+  "key": "4 in",
+  "offscope_source": "Stucco weep screed clearance (ASTM C1063), plaster trade, not in the roofing books",
+  "claim": "Off-scope: comes from Stucco weep screed clearance (ASTM C1063), plaster trade, not in the roofing books",
+  "src": "Stucco weep screed clearance (ASTM C1063), plaster trade, not in the roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-32-24",
+  "kind": "offscope",
+  "question": "Under 2024 IRC Table R403.1(1), what is the minimum footing width for a two-story light-frame",
+  "key": "15 inches",
+  "offscope_source": "IRC residential code (not FBC Building)",
+  "claim": "Off-scope: comes from IRC residential code (not FBC Building)",
+  "src": "IRC residential code (not FBC Building)"
+ },
+ {
+  "ref": "r3-r3-taker-24-31",
+  "kind": "offscope",
+  "question": "Virginia's mechanics' lien law requires roofing contractors to file a memorandum of lien within how many days of the last day of work?",
+  "key": "90 days",
+  "offscope_source": "Virginia DPOR licensing and exam rules, not Florida",
+  "claim": "Off-scope: comes from Virginia DPOR licensing and exam rules, not Florida",
+  "src": "Virginia DPOR licensing and exam rules, not Florida"
+ },
+ {
+  "ref": "r3-r3-taker-25-18",
+  "kind": "offscope",
+  "question": "Most likely problem with an oversized AC system?",
+  "key": "B",
+  "offscope_source": "FL CILB mechanical exam: ACCA/ASHRAE HVAC sizing, not roofing",
+  "claim": "Off-scope: comes from FL CILB mechanical exam: ACCA/ASHRAE HVAC sizing, not roofing",
+  "src": "FL CILB mechanical exam: ACCA/ASHRAE HVAC sizing, not roofing"
+ },
+ {
+  "ref": "r3-r3-taker-40-02",
+  "kind": "offscope",
+  "question": "What is the function of the head of a wall opening?",
+  "key": "Carry the loads of brickwork and transfer it to jambs",
+  "offscope_source": "Malaysian polytechnic Building Technology course (building construction), not in the Florida roofing books",
+  "claim": "Off-scope: comes from Malaysian polytechnic Building Technology course (building construction), not in the Florida roofing books",
+  "src": "Malaysian polytechnic Building Technology course (building construction), not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-36-01",
+  "kind": "offscope",
+  "question": "Superficial scars, scratches, surface abrasion, or rain erosion on fiberglass laminates can generally be repaired by applying",
+  "key": "one or more coats of suitable resin (room-temperature catalyzed) to the surface.",
+  "offscope_source": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "claim": "Off-scope: comes from FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "src": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926"
+ },
+ {
+  "ref": "r3-r3-taker-38-32",
+  "kind": "offscope",
+  "question": "On a structural steel plan, what does the abbreviation \"WT\" designate?",
+  "key": "A structural tee cut or rolled from a W-shape",
+  "offscope_source": "FL CILB structural steel specialty exam (AISC 360, RCSC, ASTM A36/A992); not in the Florida roofing books",
+  "claim": "Off-scope: comes from FL CILB structural steel specialty exam (AISC 360, RCSC, ASTM A36/A992); not in the Florida roofing books",
+  "src": "FL CILB structural steel specialty exam (AISC 360, RCSC, ASTM A36/A992); not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-11-20",
+  "kind": "offscope",
+  "question": "Hail spatter marks on a roof are best described as which type of evidence?",
+  "key": "Cosmetic evidence that confirms a hailstorm occurred",
+  "offscope_source": "Haag hail forensics",
+  "claim": "Off-scope: comes from Haag hail forensics",
+  "src": "Haag hail forensics"
+ },
+ {
+  "ref": "r3-taker-12-42",
+  "kind": "offscope",
+  "question": "Minimum vent size for a water closet on a 3-inch drain?",
+  "key": "1-1/2 inches",
+  "offscope_source": "2024 UPC as adopted in Iowa (plumbing code)",
+  "claim": "Off-scope: comes from 2024 UPC as adopted in Iowa (plumbing code)",
+  "src": "2024 UPC as adopted in Iowa (plumbing code)"
+ },
+ {
+  "ref": "r3-r3-taker-21-51",
+  "kind": "dispute",
+  "question": "Minimum scaffold platform width?",
+  "key": "24 in",
+  "florida_rule": "1926.451(b)(2) platforms at least 18 in wide",
+  "claim": "The key '24 in' is wrong for Florida: 1926.451(b)(2) platforms at least 18 in wide",
+  "src": "1926.451(b)(2) platforms at least 18 in wide"
+ },
+ {
+  "ref": "r3-r3-taker-13-24",
+  "kind": "offscope",
+  "question": "Which table sizes the horizontal offset of a stack in a five-story building?",
+  "key": "As a horizontal building drain according to FPC Table 710.1(1)",
+  "offscope_source": "Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books",
+  "claim": "Off-scope: comes from Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books",
+  "src": "Florida journeyman plumber exam (Florida Plumbing Code or plumbing trade), not in the roofing books"
+ },
+ {
+  "ref": "r3-taker-30-34",
+  "kind": "offscope",
+  "question": "Surety bond for a Maryland applicant not financially solvent?",
+  "key": "$30,000",
+  "offscope_source": "Maryland MHIC licensing exam, not in the Florida roofing books",
+  "claim": "Off-scope: comes from Maryland MHIC licensing exam, not in the Florida roofing books",
+  "src": "Maryland MHIC licensing exam, not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-40-19",
+  "kind": "offscope",
+  "question": "What causes paint to peel?",
+  "key": "Caused by moisture on the wall, poor surface preparation or using an incorrect painting system.",
+  "offscope_source": "Malaysian polytechnic Building Technology course (building construction), not in the Florida roofing books",
+  "claim": "Off-scope: comes from Malaysian polytechnic Building Technology course (building construction), not in the Florida roofing books",
+  "src": "Malaysian polytechnic Building Technology course (building construction), not in the Florida roofing books"
+ },
+ {
+  "ref": "r3-r3-taker-04-15",
+  "kind": "offscope",
+  "question": "What is the qualifying agent's responsibility for a window installation company?",
+  "key": "The qualifying agent is responsible for supervision of all construction operations and code compliance for work performed under the license",
+  "offscope_source": "Qualifying agent duty (Fla. Stat. 489.1195), not in the 11 books",
+  "claim": "Off-scope: comes from Qualifying agent duty (Fla. Stat. 489.1195), not in the 11 books",
+  "src": "Qualifying agent duty (Fla. Stat. 489.1195), not in the 11 books"
+ },
+ {
+  "ref": "r3-r3-taker-35-19",
+  "kind": "offscope",
+  "question": "What is meant by compression stress?",
+  "key": "Strength that resists stress of a crushing force",
+  "offscope_source": "FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC",
+  "claim": "Off-scope: comes from FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC",
+  "src": "FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC"
+ },
+ {
+  "ref": "r3-r3-taker-35-15",
+  "kind": "offscope",
+  "question": "Which principal alloy is in 3000 series aluminum?",
+  "key": "Manganese",
+  "offscope_source": "FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC",
+  "claim": "Off-scope: comes from FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC",
+  "src": "FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC"
+ },
+ {
+  "ref": "r3-taker-12-11",
+  "kind": "offscope",
+  "question": "Minimum diameter of an individual vent for a 3-inch drain, 30 ft long?",
+  "key": "1-1/2 inches",
+  "offscope_source": "FBC Plumbing 2023 / Florida Statutes 489, not in the 11 books or FBC Building",
+  "claim": "Off-scope: comes from FBC Plumbing 2023 / Florida Statutes 489, not in the 11 books or FBC Building",
+  "src": "FBC Plumbing 2023 / Florida Statutes 489, not in the 11 books or FBC Building"
+ },
+ {
+  "ref": "r3-r3-taker-04-36",
+  "kind": "offscope",
+  "question": "What does ASTM C926 cover?",
+  "key": "Application of portland cement-based plaster",
+  "offscope_source": "ASTM C926 scope, plaster trade, ASTM alone is not a source",
+  "claim": "Off-scope: comes from ASTM C926 scope, plaster trade, ASTM alone is not a source",
+  "src": "ASTM C926 scope, plaster trade, ASTM alone is not a source"
+ },
+ {
+  "ref": "r3-r3-taker-05-30",
+  "kind": "offscope",
+  "question": "What is the typical service-life range for a wood shake roof in a temperate climate?",
+  "key": "25 to 40 years",
+  "offscope_source": "InterNACHI roof inspector course (service life, impact class); not in the 11 books",
+  "claim": "Off-scope: comes from InterNACHI roof inspector course (service life, impact class); not in the 11 books",
+  "src": "InterNACHI roof inspector course (service life, impact class); not in the 11 books"
+ },
+ {
+  "ref": "r3-taker-12-34",
+  "kind": "offscope",
+  "question": "Required cleanout intervals on horizontal drainage piping?",
+  "key": "Every 100 feet",
+  "offscope_source": "IPC as adopted in Alabama (plumbing code)",
+  "claim": "Off-scope: comes from IPC as adopted in Alabama (plumbing code)",
+  "src": "IPC as adopted in Alabama (plumbing code)"
+ },
+ {
+  "ref": "r3-r3-taker-19-07",
+  "kind": "offscope",
+  "question": "What does Xactimate code RFG 300S describe?",
+  "key": "Laminated composition shingle roofing without felt",
+  "offscope_source": "Xactimate price list category/selector codes (Verisk), not in the 11 Florida books, FBC or OSHA",
+  "claim": "Off-scope: comes from Xactimate price list category/selector codes (Verisk), not in the 11 Florida books, FBC or OSHA",
+  "src": "Xactimate price list category/selector codes (Verisk), not in the 11 Florida books, FBC or OSHA"
+ },
+ {
+  "ref": "r3-r3-taker-36-51",
+  "kind": "offscope",
+  "question": "Which of the following is one advantage of HI-LOK fasteners?",
+  "key": "inability to be over-torqued",
+  "offscope_source": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "claim": "Off-scope: comes from FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926",
+  "src": "FAA airframe (A&P) written exam content: aircraft rivets, composites, plastics; not in the Florida roofing books, FBC or OSHA 1926"
+ },
+ {
+  "ref": "r3-r3-taker-05-53",
+  "kind": "offscope",
+  "question": "An HVHZ home was permitted on March 15, 1994. Under the OIR-B1-1802, what is the",
+  "key": "Not built to the modern code",
+  "offscope_source": "Florida OIR-B1-1802 mitigation form and InterNACHI course; not in the 11 books",
+  "claim": "Off-scope: comes from Florida OIR-B1-1802 mitigation form and InterNACHI course; not in the 11 books",
+  "src": "Florida OIR-B1-1802 mitigation form and InterNACHI course; not in the 11 books"
+ },
+ {
+  "ref": "r3-r3-taker-35-18",
+  "kind": "offscope",
+  "question": "What is annealing of metal?",
+  "key": "Heating to temperature, soaking, cooling in still air; best condition for cold working",
+  "offscope_source": "FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC",
+  "claim": "Off-scope: comes from FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC",
+  "src": "FAA airframe sheet metal practice (aircraft maintenance handbook), not in the Florida roofing books or FBC"
+ },
+ {
+  "ref": "r3-r3-taker-29-21",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Roll-out: a nonlocking snaphook can slip off a D-ring or lifeline when pressure twists it free; locking snaphooks avoid the risk.",
+  "src": "1926.502 App. C (j)(2)"
+ },
+ {
+  "ref": "r3-r3-taker-25-10",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Each structural steel column must be anchored by at least four anchor rods (anchor bolts).",
+  "src": "1926.755(a)(1)"
+ },
+ {
+  "ref": "r3-taker-12-09",
+  "kind": "offscope",
+  "question": "Supply at 94 psi static: maximum pressure after the regulator?",
+  "key": "80 psi",
+  "offscope_source": "FBC Plumbing 2023 / Florida Statutes 489, not in the 11 books or FBC Building",
+  "claim": "Off-scope: comes from FBC Plumbing 2023 / Florida Statutes 489, not in the 11 books or FBC Building",
+  "src": "FBC Plumbing 2023 / Florida Statutes 489, not in the 11 books or FBC Building"
+ },
+ {
+  "ref": "r3-r3-taker-33-28",
+  "kind": "offscope",
+  "question": "Garage-to-dwelling wall separation, IRC R302.6",
+  "key": "1/2-inch gypsum board or equivalent",
+  "offscope_source": "IRC (FBC Residential), not a Florida roofing book source",
+  "claim": "Off-scope: comes from IRC (FBC Residential), not a Florida roofing book source",
+  "src": "IRC (FBC Residential), not a Florida roofing book source"
+ },
+ {
+  "ref": "r3-r3-taker-40-23",
+  "kind": "offscope",
+  "question": "Which basic tools are commonly used for working sheet metal?",
+  "key": "Stick welder, angle grinder, and basic hand tools",
+  "offscope_source": "DIY sheet-metal welding video quiz, not in the Florida roofing books",
+  "claim": "Off-scope: comes from DIY sheet-metal welding video quiz, not in the Florida roofing books",
+  "src": "DIY sheet-metal welding video quiz, not in the Florida roofing books"
+ }
+]

@@ -1,0 +1,10 @@
+- blocked host: buildrightacademy.us
+- blocked host: www.everyexamprep.com
+- blocked host: practicetestgeeks.com
+- blocked host: careeremployer.com
+- blocked host: quizlet.com
+- blocked host: studylib.net
+- blocked host: business.clicksafety.com
+- blocked host: files.apsafetytraining.com
+- blocked host: static1.squarespace.com
+- https://www.scribd.com/document/161232498/Pre-Test-Answer-Key: Harwood 2007 Focus Four pre-test key, needs login (not opened)

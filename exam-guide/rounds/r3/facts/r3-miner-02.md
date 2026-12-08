@@ -1,0 +1,8 @@
+# r3-miner-02: OSHA definitions and basics (ch. 14)
+
+- 138 facts, all ch. 14. By topic: confined spaces (Subpart AA) 37, fire and extinguishers (Table F-1, 1926.150/.151) 21, scaffolds (1926.450) 16, fall protection (1926.500) 14, OSHA definitions (1926.32 etc.) 11, excavations (1926.650) 12, asbestos and control order (PPE and health) 14, ladders (1926.1050) 9, employer duties (1926.20/.21/.23) 4.
+- Biggest gap: fire classes. The guide never defined Class A (wood, paper, trash with embers), B, C or D, or which extinguisher fits which class. Table F-1 (read from the regulation image on the 1926.150 page) supports r2 misses taker-40-08 (Class A) and r2-taker-46-22 (CO2 for electrical, Class C). The 1926 text has no Class K.
+- Second gap: confined spaces. The guide had about 6 lines. Added attendant, entrant and entry supervisor duties, the air test order (O2, then flammable, then toxic), the 10% LFL limit, the 5 ft mechanical retrieval rule, rescue practice every 12 months, and keeping permits for 1 year.
+- Hierarchy of controls: book support is 1910.134(a)(1) and 1926.55(b), engineering or administrative controls first and PPE last. "Focus Four" is not in any allowed book, so it was not written.
+- Guide citation errors: Table F-1 is cited as 1926.151, but the regulation puts it at 1926.150(c)(1)(x). The "qualified" definition is cited only to 1926.450(b); the general Part 1926 definition is 1926.32(m).
+- No book support found for these r2 misses (left out): scaffold tag colors, the JHA first step, the 65% falls figure, waist-height storage, and first aid for bleeding or shock.

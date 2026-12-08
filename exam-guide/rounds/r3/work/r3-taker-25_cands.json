@@ -1,0 +1,397 @@
+[
+ {
+  "n": 1,
+  "q": "40 joists, 2x10, 18 ft: board feet before waste?",
+  "choices": [
+   "600",
+   "1,200",
+   "1,440",
+   "14,400"
+  ]
+ },
+ {
+  "n": 2,
+  "q": "60x40 ft slab, 6 in thick, 5% waste: cubic yards?",
+  "choices": [
+   "41.25",
+   "44.44",
+   "46.67",
+   "533.33"
+  ]
+ },
+ {
+  "n": 3,
+  "q": "160 ft by 8 ft wall, 1.125 blocks per sq ft, 10% waste: blocks?",
+  "choices": [
+   "1,280",
+   "1,440",
+   "1,500",
+   "1,584"
+  ]
+ },
+ {
+  "n": 4,
+  "q": "15 W14x34 beams, 30 ft each: total tons?",
+  "choices": [
+   "7.65",
+   "15.30",
+   "30.60",
+   "15,300"
+  ]
+ },
+ {
+  "n": 5,
+  "q": "Footing 60 ft x 2 ft x 1 ft: cubic yards before waste?",
+  "choices": [
+   "2.2",
+   "4.4",
+   "12",
+   "120"
+  ]
+ },
+ {
+  "n": 6,
+  "q": "Board feet in a 2x6 stud 8 ft long?",
+  "choices": [
+   "6",
+   "8",
+   "12",
+   "96"
+  ]
+ },
+ {
+  "n": 7,
+  "q": "Unit price $38/CY, estimate 200 CY, actual 250 CY: owner pays?",
+  "choices": [
+   "7,600",
+   "9,500",
+   "1,900",
+   "200"
+  ]
+ },
+ {
+  "n": 8,
+  "q": "Before doing owner-directed extra work, contractor should obtain what?",
+  "choices": [
+   "verbal OK from superintendent",
+   "written signed change order",
+   "new performance bond",
+   "revised allowance"
+  ]
+ },
+ {
+  "n": 9,
+  "q": "Flooring allowance $12/SF, owner picks $18/SF, 500 SF: change order?",
+  "choices": [
+   "$9,000 add",
+   "$3,000 credit",
+   "$3,000 add",
+   "none"
+  ]
+ },
+ {
+  "n": 10,
+  "q": "Anchor bolts minimum per steel column base plate, Subpart R?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "6"
+  ]
+ },
+ {
+  "n": 11,
+  "q": "Fasteners in contact with ACQ treated wood must be which finish?",
+  "choices": [
+   "hot-dip galvanized or stainless",
+   "bright electro-galvanized",
+   "black phosphate",
+   "uncoated spring steel"
+  ]
+ },
+ {
+  "n": 12,
+  "q": "Maximum moisture content of dimension lumber at enclosure, FBC?",
+  "choices": [
+   "12%",
+   "19%",
+   "25%",
+   "30%"
+  ]
+ },
+ {
+  "n": 13,
+  "q": "Bolted joint type relying on clamping force against slip?",
+  "choices": [
+   "snug-tight",
+   "A307 unfinished",
+   "tack-welded pin",
+   "slip-critical"
+  ]
+ },
+ {
+  "n": 14,
+  "q": "1,200 CFM, 20 F rise across coil: sensible heat?",
+  "choices": [
+   "19,440",
+   "25,920",
+   "21,600",
+   "14,400"
+  ]
+ },
+ {
+  "n": 15,
+  "q": "Heat removed by a 5-ton system at rated capacity, BTU/hr?",
+  "choices": [
+   "12,000",
+   "36,000",
+   "60,000",
+   "72,000"
+  ]
+ },
+ {
+  "n": 16,
+  "q": "2,000 CFM removing 30 grains/lb: latent capacity?",
+  "choices": [
+   "40,800",
+   "20,400",
+   "61,200",
+   "13,600"
+  ]
+ },
+ {
+  "n": 17,
+  "q": "1,500 CFM, enthalpy 31.5 to 23.0 BTU/lb: total cooling load?",
+  "choices": [
+   "57,375",
+   "38,250",
+   "51,000",
+   "45,000"
+  ]
+ },
+ {
+  "n": 18,
+  "q": "Most likely problem with an oversized AC system?",
+  "choices": [
+   "long cycles dehumidify",
+   "short cycles, clammy space",
+   "low suction pressure",
+   "damage from long off-periods"
+  ]
+ },
+ {
+  "n": 19,
+  "q": "3-ton AC drawing 3,000 W: EER?",
+  "choices": [
+   "10",
+   "12",
+   "14",
+   "16"
+  ]
+ },
+ {
+  "n": 20,
+  "q": "18,000 BTU/hr sensible load, 55 F supply, 75 F room: CFM?",
+  "choices": [
+   "833",
+   "1,000",
+   "750",
+   "625"
+  ]
+ },
+ {
+  "n": 21,
+  "q": "Dry-bulb 80 F, wet-bulb 67 F: which statement is true?",
+  "choices": [
+   "depression 13 F",
+   "depression 27 F",
+   "RH 100%",
+   "dew point above dry-bulb"
+  ]
+ },
+ {
+  "n": 22,
+  "q": "Trane Ductulator is mostly used with which duct design method?",
+  "choices": [
+   "static regain",
+   "equal friction",
+   "velocity reduction",
+   "constant velocity"
+  ]
+ },
+ {
+  "n": 23,
+  "q": "400 CFM in a 10 in round duct: about what velocity?",
+  "choices": [
+   "735 fpm",
+   "500",
+   "1,200",
+   "300"
+  ]
+ },
+ {
+  "n": 24,
+  "q": "Solar contractor exam content weights?",
+  "choices": [
+   "PV 50, DHW 25, pools 25",
+   "40/30/30",
+   "60/20/20",
+   "50/30/20"
+  ]
+ },
+ {
+  "n": 25,
+  "q": "Correct answers to pass an 80-question exam at 70%?",
+  "choices": [
+   "56",
+   "54",
+   "60",
+   "64"
+  ]
+ },
+ {
+  "n": 26,
+  "q": "Which NEC article governs rooftop PV circuits?",
+  "choices": [
+   "690",
+   "692",
+   "695",
+   "FBC Plumbing"
+  ]
+ },
+ {
+  "n": 27,
+  "q": "Which NEC article covers PV inverter interconnection to utility?",
+  "choices": [
+   "705",
+   "690",
+   "702",
+   "701"
+  ]
+ },
+ {
+  "n": 28,
+  "q": "PV module Isc 9.5 A: current for source-circuit conductor sizing (690.8(A))?",
+  "choices": [
+   "11.875 A",
+   "9.5 A",
+   "14.84 A",
+   "10.45 A"
+  ]
+ },
+ {
+  "n": 29,
+  "q": "Same 9.5 A Isc: minimum conductor ampacity using both 125% factors?",
+  "choices": [
+   "14.84 A",
+   "11.875 A",
+   "9.5 A",
+   "12.5 A"
+  ]
+ },
+ {
+  "n": 30,
+  "q": "Rooftop string 385 V max DC: which protections are triggered?",
+  "choices": [
+   "arc-fault",
+   "rapid shutdown",
+   "ground-fault",
+   "arc-fault and rapid shutdown"
+  ]
+ },
+ {
+  "n": 31,
+  "q": "NEC 690.12 rapid shutdown: voltage limit outside array within 30 seconds?",
+  "choices": [
+   "30 V",
+   "60 V",
+   "15 V",
+   "80 V"
+  ]
+ },
+ {
+  "n": 32,
+  "q": "10 kW array, 5.5 sun hours, 0.80 ratio: daily kWh?",
+  "choices": [
+   "44",
+   "55",
+   "36",
+   "40"
+  ]
+ },
+ {
+  "n": 33,
+  "q": "32 kWh/day home, 5.5 sun hours, 0.80 ratio: array size?",
+  "choices": [
+   "7.27 kW",
+   "5.82 kW",
+   "6.40 kW",
+   "8.00 kW"
+  ]
+ },
+ {
+  "n": 34,
+  "q": "Cost $80,000, 20% margin on price: bid?",
+  "choices": [
+   "96,000",
+   "100,000",
+   "104,000",
+   "88,000"
+  ]
+ },
+ {
+  "n": 35,
+  "q": "Cost $80,000 with 25% markup: margin on selling price?",
+  "choices": [
+   "20%",
+   "25%",
+   "33%",
+   "75%"
+  ]
+ },
+ {
+  "n": 36,
+  "q": "Total cost $600,000, 20% margin on price: bid price?",
+  "choices": []
+ },
+ {
+  "n": 37,
+  "q": "Markup needed for 25% margin on price?",
+  "choices": [
+   "20%",
+   "25%",
+   "30%",
+   "33.33%"
+  ]
+ },
+ {
+  "n": 38,
+  "q": "Written plan dimension conflicts with scaled one: which controls?",
+  "choices": [
+   "scaled",
+   "written",
+   "larger",
+   "stop for RFI"
+  ]
+ },
+ {
+  "n": 39,
+  "q": "CSI MasterFormat division for Concrete?",
+  "choices": [
+   "02",
+   "03",
+   "04",
+   "09"
+  ]
+ },
+ {
+  "n": 40,
+  "q": "Plan scales 23'-2 but written dimension is 23'-6: build to?",
+  "choices": [
+   "23'-2",
+   "23'-6",
+   "23'-4",
+   "architect verbal"
+  ]
+ }
+]

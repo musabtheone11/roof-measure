@@ -1,0 +1,498 @@
+[
+ {
+  "id": "r3-r3-taker-01-14",
+  "ch": 6,
+  "section": "Asphalt (ASTM D312) and coal tar",
+  "fact": "R116 p. 290: four asphalt types (ASTM D312 Types I to IV): dead level, flat, steep, special steep.",
+  "src": "R116 tabs p.290; source_index p.290",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-01-39",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "A decking bundle may sit on steel joists before bridging is complete only if, among other conditions, it is on 3+ joists and weighs 4,000 lb or less.",
+  "src": "1926.757(e)(4)(ii),(v)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": {
+   "item": "Decking bundle weight on joists (lb)",
+   "min": null,
+   "max": 4000
+  }
+ },
+ {
+  "id": "r3-r3-taker-02-02",
+  "ch": 10,
+  "section": "Galvanic action and expansion",
+  "fact": "Besides zinc, aluminum has the highest thermal expansion of roofing metals; see R160 Appendix 1.",
+  "src": "fl_keys fl0388; R160 Appendix 1 p.194",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-02-06",
+  "ch": 5,
+  "section": "Vapor and air retarders",
+  "fact": "Vapor moves by diffusion from high to low vapor pressure; how readily a material passes it is its permeability (per unit thickness) and permeance.",
+  "src": "R160 pp. 212-213 (arch-metal-flashing notes)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-02-17",
+  "ch": 5,
+  "section": "Vapor and air retarders",
+  "fact": "Miami-Dade County is US climate zone 1A {FL key}.",
+  "src": "fl_keys fl0304; R160 p.269 Fig. 4-4",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-02-20",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "A-type edge metal end laps: any of the listed methods works (FL key: all of the above).",
+  "src": "fl_keys fl0460; R160 p.64",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-02-32",
+  "ch": 10,
+  "section": "Galvanic action and expansion",
+  "fact": "R158 p. 169 Fig. 8-1 shows 13 fasteners commonly used with sheet metal {FL key}.",
+  "src": "R158 p. 169 Fig. 8-1 (metal-panel tabs sheet)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-02-33",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Metal panel underlayment can be felt with slip sheet, synthetic or self-adhered membrane {FL key}; R158 p. 128.",
+  "src": "fl_keys fl0163; R158 notes p.128",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-03-20",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "Copper slating nails are the suggested fastener for slate roofing.",
+  "src": "R159, R116",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-05-04",
+  "ch": 15,
+  "section": "PERMITS AND ADMINISTRATION (CH. 1)",
+  "fact": "Threshold building: before the certificate of occupancy the special inspector files a signed and sealed statement of compliance with the enforcement agency.",
+  "src": "FBC 110.8.4.1 (fbc_ch1.txt)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-06-18",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "High-rise building: an occupied floor more than 75 ft above the lowest level of fire department vehicle access.",
+  "src": "FBC 202 High-Rise Building",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-07-06",
+  "ch": 1,
+  "section": "FORMULAS THAT GET ASKED",
+  "fact": "Cubic yards = cubic feet divided by 27. Convert inches to feet first (divide by 12).",
+  "src": "R38 Mensuration pp. 853 to 862 (study guide)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-07-08",
+  "ch": 1,
+  "section": "FORMULAS THAT GET ASKED",
+  "fact": "Cubic yards = cubic feet divided by 27. Convert inches to feet first (divide by 12).",
+  "src": "R38 Mensuration p. 853 to 871 (study notes)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-07-15",
+  "ch": 1,
+  "section": "FORMULAS THAT GET ASKED",
+  "fact": "Cubic yards = cubic feet divided by 27. Convert inches to feet first (divide by 12).",
+  "src": "R38 explained_study_guide Mensuration pp.853-871",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-07-22",
+  "ch": 1,
+  "section": "FORMULAS THAT GET ASKED",
+  "fact": "Cubic yards = cubic feet divided by 27. Convert inches to feet first (divide by 12).",
+  "src": "Walker's Mensuration pp. 853 to 871",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-07-32",
+  "ch": 1,
+  "section": "FORMULAS THAT GET ASKED",
+  "fact": "Cubic yards = cubic feet divided by 27. Convert inches to feet first (divide by 12).",
+  "src": "Walker's pp. 853-862, explained_study_guide",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-07-33",
+  "ch": 1,
+  "section": "FORMULAS THAT GET ASKED",
+  "fact": "Cubic yards = cubic feet divided by 27. Convert inches to feet first (divide by 12).",
+  "src": "R38 Mensuration pp. 853 to 862 (study guide)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-07-34",
+  "ch": 1,
+  "section": "FORMULAS THAT GET ASKED",
+  "fact": "Cubic yards = cubic feet divided by 27. Convert inches to feet first (divide by 12).",
+  "src": "R38 Mensuration pp. 853 to 862 (study guide)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-07-35",
+  "ch": 1,
+  "section": "FORMULAS THAT GET ASKED",
+  "fact": "Cubic yards = cubic feet divided by 27. Convert inches to feet first (divide by 12).",
+  "src": "Walker's Mensuration pp. 853 to 871",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-07-39",
+  "ch": 1,
+  "section": "FORMULAS THAT GET ASKED",
+  "fact": "Cubic yards = cubic feet divided by 27. Convert inches to feet first (divide by 12).",
+  "src": "Walker's pp. 853-862, explained_study_guide",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-07-43",
+  "ch": 1,
+  "section": "FORMULAS THAT GET ASKED",
+  "fact": "Cubic yards = cubic feet divided by 27. Convert inches to feet first (divide by 12).",
+  "src": "R38 Mensuration pp. 853-871 (study guide)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-09-15",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Before excavating, find estimated utility locations, ask utility owners to mark them, then locate exactly by safe means when near.",
+  "src": "1926.651(b)(1)-(3) osha_book_cfr.txt",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-11-02",
+  "ch": 2,
+  "section": "The shingle itself",
+  "fact": "Common 12 x 36 in three-tab shingle is laid at 5 in exposure, giving 80 shingles per square; the maker's instructions govern the actual exposure.",
+  "src": "explained_study_guide RC&E p. 108",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-11-14",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "FBC Table 2304.8(3): roof panels rated 24/16 span 24 in at 7/16 or 1/2 in thick. NRCA wants 5/8 in at 24 in o.c. Use the code figure for code questions.",
+  "src": "FBC_ch23 Table 2304.8(3); R157 tabs p.107",
+  "conflict": "",
+  "origin": "miss",
+  "mm": {
+   "item": "Roof panel thickness, 24/16 rating",
+   "min": "7/16 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-r3-taker-13-26",
+  "ch": 14,
+  "section": "BOOK AND CODE FACTS",
+  "fact": "Permit-space entry: test the air first for oxygen, then combustible (flammable) gases and vapors, then toxic gases and vapors [1926.1204(e)(3); 1926.1203(e)(2)(iii)].",
+  "src": "1926.1203(e)(2)(iii); 1926.1204(e)(3)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-17-08",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "No work on scaffolds covered with snow, ice or other slippery material, except to remove it.",
+  "src": "29 CFR 1926.451(f)(8)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-taker-18-27",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "A harness attachment point sits in the center of the back near shoulder level or above the head; a belt attaches at center of back.",
+  "src": "29 CFR 1926.502(d)(17)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-21-53",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Safety data sheets give each chemical's hazards and handling; employers keep one for each hazardous chemical used [1910.1200(g)].",
+  "src": "1910.1200(g) via 1926.59",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-21-54",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Lockout/tagout protects workers servicing machines from unexpected start up or release of stored energy [1910.147(a)(1)].",
+  "src": "1910.147(a)(1)(i)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-21-58",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Danger signs: red upper panel, black borders, white lower panel. Caution signs: yellow, with black upper panel, borders and lettering [1926.200(b),(c)].",
+  "src": "1926.200(b)(2), (c)(2)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-24-02",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "HVHZ: top plate of stud bearing walls is doubled and lapped at each wall and partition intersection.",
+  "src": "FBC 2318.1.5.1 (fbc_ch23)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-24-04",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "A water-resistive barrier sits behind exterior wall covering to resist liquid water that gets past the cladding.",
+  "src": "FBC 202 Water-Resistive Barrier",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-24-08",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "FBC adopts BCSI for handling, installing and bracing metal plate wood trusses (2314.4.9); spans 60 ft+ need RDP-designed temporary restraint (2303.4.1.3).",
+  "src": "FBC 2314.4.9; 2303.4.1.3 (ch23 cache)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-24-11",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "BCSI (TPI/WTCA guide for handling, installing and bracing metal plate wood trusses) is an FBC-adopted standard (2314.4.9), not an OSHA standard.",
+  "src": "FBC 2314.4.9 (ch23 cache)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-24-20",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: top plate of stud bearing walls is doubled and lapped at each wall and partition intersection.",
+  "src": "FBC 2318.1.5.1 (fbc_ch23)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-25-10",
+  "ch": 14,
+  "section": "Tools, rigging and materials",
+  "fact": "Each structural steel column must be anchored by at least four anchor rods (anchor bolts).",
+  "src": "1926.755(a)(1)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": {
+   "item": "Anchor rods per column",
+   "min": 4,
+   "max": null
+  }
+ },
+ {
+  "id": "r3-r3-taker-25-11",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "Fasteners touching preservative-treated wood: hot-dipped zinc-coated galvanized steel, stainless, silicon bronze or copper; zinc coating per ASTM A153 (FBC 2304.10.5, .5.1).",
+  "src": "fbc_ch23.txt FBC 2304.10.5, 2304.10.5.1",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-25-12",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Preservative-treated wood in enclosed spaces must be 19 percent moisture or less before covering; HVHZ truss lumber max 19 percent.",
+  "src": "FBC 2303.1.9.2; FBC 2319.17.2.2 (HVHZ trusses)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": {
+   "item": "Wood moisture content",
+   "min": null,
+   "max": 19
+  }
+ },
+ {
+  "id": "r3-taker-26-05",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Authorized person: approved or assigned by the employer to perform a specific duty or be at a specific location on the jobsite.",
+  "src": "1926.32(d)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-taker-26-19",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Where eyes or body may meet injurious corrosive materials, quick drenching or flushing facilities must be provided within the work area.",
+  "src": "1926.50(g)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-taker-26-24",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Employee exposure to any substance in 1926.55 Table 1 or 2 must stay within the listed limits; ceiling values may never be exceeded.",
+  "src": "1926.55(a)(1)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-27-08",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Face the ladder when climbing and use at least one hand to grasp it while going up or down.",
+  "src": "1926.1053(b)(20)-(21)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-27-09",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "A competent person inspects ladders for visible defects periodically and after any event that could affect safe use.",
+  "src": "osha_book_cfr.txt 1926.1053(b)(15)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-29-21",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Roll-out: a nonlocking snaphook can disengage from a D-ring or anchor when the keeper is pressed open; locking snaphooks prevent it.",
+  "src": "1926 Subpart M App. C (j)(1)-(2)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-29-22",
+  "ch": 14,
+  "section": "FALL PROTECTION (SUBPART M)",
+  "fact": "Total fall distance = free fall + lanyard stretch or deceleration distance. Keep enough clearance below for all of it.",
+  "src": "1926.502 App. C (l)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-41-01",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Subpart R: connectors over 15 and up to 30 ft need tie-off gear; a CDZ is allowed over 15 up to 30 ft, unsecured decking max 3,000 sq ft.",
+  "src": "1926.760(b)(3),(c),(c)(5) osha cache",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-41-15",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Employer provides PPE wherever hazards exist: hard hats for falling objects, eye protection for flying objects, and fall protection (guardrail, net or personal fall arrest) at 6 ft.",
+  "src": "1926.95(a), .100(a), .102(a)(1), .501(b)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ },
+ {
+  "id": "r3-r3-taker-41-20",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "A personal fall arrest system consists of an anchorage, connectors and a body harness; body belts not allowed for fall arrest (1926.500(b), 502(d)).",
+  "src": "osha_book_cfr.txt 1926.500(b), 1926.502(d)",
+  "conflict": "",
+  "origin": "miss",
+  "mm": null
+ }
+]

@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "r3-r3-taker-40-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R200 index; NFPA 96/FBC Mechanical",
+  "note": "Kitchen hood rule, not in roofing books or FBC Building"
+ },
+ {
+  "ref": "r3-r3-taker-13-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index; FBC Plumbing not a book",
+  "note": "Plumbing DFU theory, not in the books"
+ },
+ {
+  "ref": "r3-r3-taker-13-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "source_index; FBC Plumbing not a book",
+  "note": "Trap seal depth is plumbing code only"
+ },
+ {
+  "ref": "r3-r3-taker-09-42",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 1208.3 Room Area (fbc_ch12)",
+  "note": "FBC Building 1208.3: other habitable rooms at least 70 sq ft; answerable from FBC"
+ },
+ {
+  "ref": "r3-r3-taker-19-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "xactimate codes; not in 11 books",
+  "note": "Xactimate selector codes not in books"
+ },
+ {
+  "ref": "r3-r3-taker-04-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep; none",
+  "note": "Window shim practice not in books"
+ },
+ {
+  "ref": "r3-r3-taker-05-71",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1502/1503 vs FPC 1106.5",
+  "note": "Question cites Florida Plumbing Code sizing, not a book"
+ },
+ {
+  "ref": "r3-r3-taker-32-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2308 RESERVED (up.codes 2023)",
+  "note": "FBC 2023 2308 reserved; stud height table only in IRC/FBC-R"
+ },
+ {
+  "ref": "r3-r3-taker-38-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc cache grep",
+  "note": "Rebar grade not covered in books read"
+ },
+ {
+  "ref": "r3-r3-taker-32-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1011.2 exc.1 (up.codes)",
+  "note": "FBC gives 36 in for <50 occupants, but dwelling wording is IRC-only"
+ },
+ {
+  "ref": "r3-r3-taker-24-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2318.1.5.1 (fbc_ch23)",
+  "note": "HVHZ rule; load rationale not in text",
+  "corrected_fact": "HVHZ: top plate of stud bearing walls is doubled and lapped at each wall and partition intersection."
+ },
+ {
+  "ref": "r3-r3-taker-32-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "fbc cache; IRC R404",
+  "note": "IRC foundation wall rule, not in books"
+ },
+ {
+  "ref": "r3-r3-taker-25-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep; NEC",
+  "note": "NEC PV sizing not in books"
+ },
+ {
+  "ref": "r3-r3-taker-27-08",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.1053(b)(20)-(21)",
+  "note": "Matches text"
+ },
+ {
+  "ref": "r3-r3-taker-19-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "xactimate codes; not in 11 books",
+  "note": "Xactimate selector codes not in books"
+ },
+ {
+  "ref": "r3-r3-taker-32-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC ch10 1031.3.1 not readable",
+  "note": "Not verified in FBC text read; FBC 1031.3.1 may also give 5 sq ft"
+ },
+ {
+  "ref": "r3-r3-taker-19-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "xactimate codes; not in 11 books",
+  "note": "Xactimate selector codes not in books"
+ },
+ {
+  "ref": "r3-r3-taker-36-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep S-glass; none",
+  "note": "Aircraft composites, not in books"
+ },
+ {
+  "ref": "r3-r3-taker-36-04",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep; none",
+  "note": "Aircraft rivet codes, not in books"
+ },
+ {
+  "ref": "r3-r3-taker-19-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "xactimate codes; not in 11 books",
+  "note": "Xactimate selector codes not in books"
+ },
+ {
+  "ref": "r3-r3-taker-24-20",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 2318.1.5.1 (fbc_ch23)",
+  "note": "HVHZ section; 'tying walls together' is gloss",
+  "corrected_fact": "HVHZ: top plate of stud bearing walls is doubled and lapped at each wall and partition intersection."
+ },
+ {
+  "ref": "r3-r3-taker-34-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "fbc cache grep foundation drain",
+  "note": "Pipe hole orientation not in FBC or books"
+ },
+ {
+  "ref": "r3-taker-10-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Virginia 18VAC50-22-30",
+  "note": "Virginia licensing rule, not Florida"
+ },
+ {
+  "ref": "r3-r3-taker-19-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "xactimate codes; not in 11 books",
+  "note": "Xactimate selector codes not in books"
+ },
+ {
+  "ref": "r3-r3-taker-11-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep 40 mph; none",
+  "note": "Haag wind threshold not in books"
+ },
+ {
+  "ref": "r3-taker-30-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "North Carolina licensing",
+  "note": "Other state licensing, not Florida"
+ },
+ {
+  "ref": "r3-r3-taker-05-48",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch1, R200.md grep 2001",
+  "note": "FBC history not stated in books read"
+ },
+ {
+  "ref": "r3-taker-26-24",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.55(a)(1)",
+  "note": "Matches; (C) ceiling values never exceeded"
+ },
+ {
+  "ref": "r3-r3-taker-38-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep; AISC 360",
+  "note": "AISC bolt hole size not in books"
+ },
+ {
+  "ref": "r3-r3-taker-33-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 2308 RESERVED; 2318.1.2 16 in",
+  "note": "FBC 2023 has no 2308 stud table; HVHZ says 16 in o.c."
+ },
+ {
+  "ref": "r3-r3-taker-31-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep; none",
+  "note": "Tree species list not in books"
+ },
+ {
+  "ref": "r3-r3-taker-36-59",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep; none",
+  "note": "Aircraft composite repair, not in books"
+ },
+ {
+  "ref": "r3-r3-taker-03-59",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "smacna-USE-THIS.txt, R95.md grep",
+  "note": "No blind rivet head types in SMACNA notes"
+ },
+ {
+  "ref": "r3-r3-taker-19-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "xactimate codes; not in 11 books",
+  "note": "Xactimate selector codes not in books"
+ },
+ {
+  "ref": "r3-r3-taker-36-67",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep; none",
+  "note": "Aircraft plastic care, not in books"
+ },
+ {
+  "ref": "r3-taker-26-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "osha tabs, R46.md grep routes",
+  "note": "No routes-of-entry rule in 1926 or listed 1910 parts"
+ },
+ {
+  "ref": "r3-r3-taker-34-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep; none",
+  "note": "Stair parts quiz, not in books"
+ },
+ {
+  "ref": "r3-r3-taker-31-14",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC Table 2304.10.2 item 4",
+  "note": "FBC fastening schedule: ceiling joist to parallel rafter (heel joint); in scope"
+ },
+ {
+  "ref": "r3-r3-taker-41-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "osha_book_cfr; 1910.28 not a book part",
+  "note": "General industry 4 ft rule, not in book parts"
+ },
+ {
+  "ref": "r3-r3-taker-36-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep; none",
+  "note": "Aircraft rivet length, not in books"
+ },
+ {
+  "ref": "r3-r3-taker-38-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "fbc cache, practice4 grep grout",
+  "note": "Grout strength per TMS 602 not in books read"
+ },
+ {
+  "ref": "r3-taker-30-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Massachusetts CSL",
+  "note": "Other state licensing, not Florida"
+ },
+ {
+  "ref": "r3-r3-taker-37-31",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.10.1 Slope (fbc15)",
+  "note": "FBC: BUR min 1/4:12, coal-tar 1/8:12; key 3:12 wrong"
+ },
+ {
+  "ref": "r3-r3-taker-05-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "steep-slope, R159.md grep Class 3/4",
+  "note": "Impact class comparison not in books"
+ }
+]

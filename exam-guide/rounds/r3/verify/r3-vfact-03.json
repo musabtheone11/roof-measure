@@ -1,0 +1,319 @@
+[
+ {
+  "ref": "r3-miner-03-075",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.757(c)(3), osha_book_cfr.txt",
+  "note": "Text matches: one employee on joist until bridging installed and anchored."
+ },
+ {
+  "ref": "r3-miner-02-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1205(d), osha_book_cfr.txt",
+  "note": "Permit duration may not exceed time to complete assigned task."
+ },
+ {
+  "ref": "r3-miner-10-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1519.3, fbc15.txt",
+  "note": "D312 asphalt types in all assemblies; Tables 1519.3A/B or product approval."
+ },
+ {
+  "ref": "r3-miner-01-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1513.1 def. Roofing coatings, fbc15.txt",
+  "note": "Definition and no-asbestos rule match."
+ },
+ {
+  "ref": "r3-miner-11-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 tabs sheet lines 19-22",
+  "note": "Waterstops 67, Dampproofing 69, List of Details 75, Glossary 141."
+ },
+ {
+  "ref": "r3-miner-02-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.151(a)(4), osha_book_cfr.txt",
+  "note": "Portable battery lighting with flammable gases or liquids approved for hazardous locations."
+ },
+ {
+  "ref": "r3-miner-12-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1519.5.1.2, 1519.5.1.3, fbc15.txt",
+  "note": "Prefab fastener systems if product approved; spacing per assembly approval."
+ },
+ {
+  "ref": "r3-miner-03-093",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.850(b), osha_book_cfr.txt",
+  "note": "Walls or floor shored or braced when working in damaged structure."
+ },
+ {
+  "ref": "r3-miner-03-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.852(a), osha_book_cfr.txt",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r3-miner-02-063",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1209(c),(d),(j), osha_book_cfr.txt",
+  "note": "All three attendant duties match."
+ },
+ {
+  "ref": "r3-miner-01-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Diaphragm, Blocked, fbc_ch2.txt",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r3-miner-04-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M App. C II(g), App. D II",
+  "note": "Defect list matches; withdraw immediately, tag unusable or destroy."
+ },
+ {
+  "ref": "r3-miner-04-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.451(f)(16), osha_book_cfr.txt",
+  "note": "Max deflection 1/60 of span when loaded."
+ },
+ {
+  "ref": "r3-miner-03-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.951(b)(1),(2), osha_book_cfr.txt",
+  "note": "Two trained persons for field crews of two plus; 4 minutes fixed sites.",
+  "corrected_fact": "Work on lines 50 V or more: at least two first-aid trained persons for field crews of two or more; fixed sites reach each worker within 4 minutes."
+ },
+ {
+  "ref": "r3-miner-01-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Light-Frame Construction, fbc_ch2",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r3-miner-11-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 p. 412, Walker's tabs sheet",
+  "note": "Truss spacing 2 ft; 4 ft to 4 ft 10 in for light loads, no ceiling."
+ },
+ {
+  "ref": "r3-miner-09-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R95 p. 4.12, SMACNA tabs sheet",
+  "note": "Fig. 4-7C: 4 in laps at joints for all figures."
+ },
+ {
+  "ref": "r3-miner-11-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R161 p. 49 sec. 2.6.7, tabs sheet",
+  "note": "EPDM definition matches."
+ },
+ {
+  "ref": "r3-miner-12-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1519.5.4, fbc15.txt",
+  "note": "Other nailable decks governed by roofing assembly product approval."
+ },
+ {
+  "ref": "r3-miner-12-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 110.8.4.1, fbc_ch1.txt",
+  "note": "Signed sealed statement before CO; load-bearing work and shoring match."
+ },
+ {
+  "ref": "r3-miner-05-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 pp. 39-40, 46, RC&E tabs sheet",
+  "note": "Fig. 3-3 and Fig. 3-17 pages match."
+ },
+ {
+  "ref": "r3-miner-05-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 p. 27, RC&E tabs sheet",
+  "note": "Dead load = deck, underlayment, shingles."
+ },
+ {
+  "ref": "r3-miner-01-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Gable, fbc_ch2.txt",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r3-miner-12-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 105.3.8, fbc_ch1.txt",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r3-miner-04-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1060(a)(1)(i)-(v), osha_book_cfr.txt",
+  "note": "Five training areas match."
+ },
+ {
+  "ref": "r3-miner-02-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1202 Hazardous atmosphere def.",
+  "note": "All five causes match."
+ },
+ {
+  "ref": "r3-miner-11-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 pp. 59, 68-69, Walker's tabs sheet",
+  "note": "Project staff, mobilization p. 59; temp utilities to outside services pp. 68-69."
+ },
+ {
+  "ref": "r3-miner-07-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1514.4.2, fbc15.txt",
+  "note": "FBC Plumbing and ASCE 7 Ch. 8; also comply with Section 1611."
+ },
+ {
+  "ref": "r3-miner-03-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.600(a)(6)(iii), osha_book_cfr.txt",
+  "note": "Clearances 4, 10, 16 ft match."
+ },
+ {
+  "ref": "r3-miner-03-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.754(c)(1), osha_book_cfr.txt",
+  "note": "Not attached until decking installed; tripping hazards."
+ },
+ {
+  "ref": "r3-miner-01-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Wood structural panel, OSB",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r3-miner-06-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2.17.4, fbc15.txt",
+  "note": "Adhesive-set tile adhesive dimensional stability values match."
+ },
+ {
+  "ref": "r3-miner-03-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.706(a)(5), osha_book_cfr.txt",
+  "note": "Over 8 ft: stays until bracing per (b) installed."
+ },
+ {
+  "ref": "r3-miner-10-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1509.2, fbc15.txt",
+  "note": "Seven standards match."
+ },
+ {
+  "ref": "r3-miner-03-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.702(a)(1),(2), osha_book_cfr.txt",
+  "note": "Conical or tapered bottoms; entry only if ejection locked and tagged."
+ },
+ {
+  "ref": "r3-miner-06-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FL Test Protocols 2023 TAS 107-20",
+  "note": "Title matches: non-rigid discontinuous, modified from ASTM D3161."
+ },
+ {
+  "ref": "r3-miner-02-135",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1101(b) Aggressive method",
+  "note": "Definition matches."
+ },
+ {
+  "ref": "r3-miner-02-111",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1050(b) Fixed ladder def.",
+  "note": "Definitions match."
+ },
+ {
+  "ref": "r3-miner-02-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1202 Inerting def. and note",
+  "note": "Definition and IDLH oxygen-deficient note match."
+ },
+ {
+  "ref": "r3-miner-04-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1052(a)(4), osha_book_cfr.txt",
+  "note": "Platform; door swing not below 20 in effective platform width.",
+  "corrected_fact": "Where a door or gate opens directly on a stairway, provide a platform; the door swing may not cut the platform's effective width below 20 in."
+ },
+ {
+  "ref": "r3-miner-06-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2.4.2, fbc15.txt",
+  "note": "Text matches."
+ },
+ {
+  "ref": "r3-miner-03-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.760(c)(5),(6), osha_book_cfr.txt",
+  "note": "3,000 sq ft max; two attachments per panel."
+ },
+ {
+  "ref": "r3-miner-12-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 107.2.5, fbc_ch1.txt",
+  "note": "Details for all barrier elements plus manufacturer's instructions."
+ },
+ {
+  "ref": "r3-miner-12-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 105.3.6, fbc_ch1.txt",
+  "note": "Owner occupied, not for sale or lease, personally sign, disclosure statement."
+ },
+ {
+  "ref": "r3-miner-04-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.453(b)(2)(ix), osha_book_cfr.txt",
+  "note": "Upper and lower controls, lower override, plainly marked."
+ }
+]

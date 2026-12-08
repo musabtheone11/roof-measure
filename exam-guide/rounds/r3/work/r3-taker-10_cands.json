@@ -1,0 +1,542 @@
+[
+ {
+  "n": 1,
+  "q": "What surface does Virginia's roofing contractor specialty define its work as forming?",
+  "choices": [
+   "Interior ceiling finish",
+   "Watertight weather-resistant roof and deck surface",
+   "Structural floor diaphragm",
+   "Fire-rated shaft wall"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Besides ROC, which Virginia licenses also cover the roofing function?",
+  "choices": [
+   "CBC, RBC, HIC, CIC",
+   "ELE and HVA",
+   "PTC and DRY",
+   "WWP and PLB"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Is installing polyiso boards above a steel deck inside Virginia's ROC specialty?",
+  "choices": [
+   "No, reserved to INS",
+   "Yes, roof insulation above the deck is included",
+   "No, only HVA",
+   "Yes, only below the deck"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "What does Virginia's ROC specialty expressly include besides the roof covering?",
+  "choices": [
+   "Electrical service",
+   "Dampproofing or waterproofing",
+   "Interior plumbing",
+   "Floor framing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Does the Virginia ROC definition cover waterproofing an elevated outdoor deck?",
+  "choices": [
+   "Decks excluded",
+   "Yes, roofs and decks",
+   "Only tile specialty",
+   "Only flooring specialty"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "An ROC-only firm reroofs a house; may it also swap the HVAC condenser and electrical panel?",
+  "choices": [
+   "Yes, all of it",
+   "Roof only; HVAC and electrical go to proper licensees",
+   "Panel yes, condenser no",
+   "Condenser yes if no refrigerant recovered"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "What license is needed for a painting-only firm to bid a large reroof in Virginia?",
+  "choices": [
+   "PTC is enough",
+   "One that provides roofing: ROC, CBC, RBC, HIC or CIC",
+   "Any with a licensed dumpster",
+   "Only STL"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Is replacing a few rotten sheathing sheets during a tear-off part of ROC work?",
+  "choices": [
+   "Yes, a typical roofing component repair",
+   "No, becomes electrical",
+   "No, separate FRM license",
+   "Only CBC may nail sheathing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Can a Virginia HIC contractor reroof a townhouse without an ROC specialty?",
+  "choices": [
+   "No",
+   "Yes, HIC also provides the roofing function",
+   "Only if made commercial",
+   "No, HIC is interior only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Which Virginia classification covers building a new commercial office building?",
+  "choices": [
+   "ROC alone",
+   "CIC",
+   "CBC",
+   "HIC"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Where is the starter course placed on an asphalt shingle roof?",
+  "choices": [
+   "At the ridge only",
+   "Along the eaves with sealant strip bonding the first course",
+   "Around vents only",
+   "Gable rake only"
+  ],
+  "seen_ratio": 0.83,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "At which roof edges is drip edge installed on asphalt shingle roofs?",
+  "choices": [
+   "Hips and ridges",
+   "Eaves and rakes",
+   "Ridges only",
+   "Valleys only"
+  ],
+  "seen_ratio": 0.836,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "How does drip edge go relative to underlayment at eaves versus rakes?",
+  "choices": [
+   "Over at eaves, under at rakes",
+   "Under at eaves, over at rakes",
+   "Never used with felt",
+   "Order does not matter"
+  ],
+  "seen_ratio": 0.857,
+  "seen": true
+ },
+ {
+  "n": 14,
+  "q": "How many vertical inches does a 4:12 roof rise per 12 inches of run?",
+  "choices": [
+   "4 inches",
+   "12 inches",
+   "4 feet",
+   "1/4 inch"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "What is a self-adhering ice barrier for at shingle eaves?",
+  "choices": [
+   "Replace attic ventilation",
+   "Seal deck against water backed up by ice dams",
+   "Raise color warranty",
+   "Allow omitting drip edge"
+  ],
+  "seen_ratio": 0.923,
+  "seen": true
+ },
+ {
+  "n": 16,
+  "q": "What is the main job of underlayment beneath asphalt shingles?",
+  "choices": [
+   "Only waterproofing for the building life",
+   "Secondary weather barrier and deck protection",
+   "Replace step flashing",
+   "Stiffen trusses"
+  ],
+  "seen_ratio": 0.884,
+  "seen": true
+ },
+ {
+  "n": 17,
+  "q": "How is a closed-cut asphalt shingle valley finished?",
+  "choices": [
+   "Both sides woven",
+   "One side runs through, other cut back near centerline",
+   "Stop 12 inches short, leave open",
+   "Fill with cement"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 18,
+  "q": "What is the standard flashing at a shingle roof-to-sidewall joint?",
+  "choices": [
+   "One continuous L-metal on siding",
+   "Individual step flashings woven into courses, under cladding",
+   "Roofing cement only",
+   "2-inch open gap"
+  ],
+  "seen_ratio": 0.711,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What does kick-out flashing do at the bottom of a roof-to-wall joint?",
+  "choices": [
+   "Hold last course in high wind",
+   "Divert water into gutter and away from cladding",
+   "Replace chimney cricket",
+   "Vent the attic"
+  ],
+  "seen_ratio": 0.866,
+  "seen": true
+ },
+ {
+  "n": 20,
+  "q": "Ice barrier runs to 24 inches inside wall line; 12-inch overhang, 4:12 roof. How far up slope from eave?",
+  "choices": [
+   "24 inches",
+   "12 inches",
+   "About 38 inches",
+   "72 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "How many nails per three-tab shingle in a normal non-high-wind application?",
+  "choices": [
+   "Two in headlap",
+   "Four in nailing zone",
+   "Twelve on tab",
+   "None with cement"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "What changes when manufacturer requires a high-wind pattern for laminate shingles?",
+  "choices": [
+   "Adhesive only",
+   "More nails, often six, in nailing zone",
+   "Nails on exposed surface",
+   "Staples required"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "What is the shingle limitation on a 2:12 roof?",
+  "choices": [
+   "Always forbidden",
+   "Low slope; needs manufacturer low-slope underlayment method",
+   "One layer of 15-lb felt suffices",
+   "Start at ridge downhill"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What is counterflashing's role at a masonry chimney on a shingle roof?",
+  "choices": [
+   "First metal on deck",
+   "Let into masonry over base and step flashing",
+   "Replaces every cricket",
+   "Downhill face only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "What drainage detail suits a wide chimney creating a large uphill valley?",
+  "choices": [
+   "Cricket or saddle",
+   "Plumbing boot across back",
+   "Cement only",
+   "Ridge vent on crown"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "How are hips and ridges of an asphalt shingle roof finished?",
+  "choices": [
+   "Field shingles folded, no fasteners",
+   "Cap shingles, usually two nails, working toward leeward",
+   "Cement only",
+   "Drip edge only"
+  ],
+  "seen_ratio": 0.702,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "What is a built-up roof in ordinary low-slope practice?",
+  "choices": [
+   "Single welded thermoplastic sheet",
+   "Multiple felt plies mopped in bitumen, with flood coat and aggregate or coating",
+   "Wood shingles on battens",
+   "Standing-seam metal"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Which trio are the common single-ply membranes?",
+  "choices": [
+   "EPDM, TPO, PVC",
+   "Type III asphalt, coal tar, gravel",
+   "Three-tab, laminate, luxury",
+   "Copper, zinc, lead-coated copper"
+  ],
+  "seen_ratio": 0.687,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "How are field seams made on TPO and PVC membranes?",
+  "choices": [
+   "Hot-air welding",
+   "Mopped Type III asphalt",
+   "Nails every 6 inches",
+   "1-inch open gap"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "How are EPDM field seams usually made?",
+  "choices": [
+   "Hot-air welding",
+   "Seam tape or contact adhesive",
+   "Torch melting",
+   "Gravel over lap"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Which pairing of mod bit type and application method is correct?",
+  "choices": [
+   "APP torch-applied; SBS mopped, cold or self-adhered",
+   "APP mechanical only; SBS ballasted",
+   "Both TPO-welded",
+   "APP liquid; SBS metal panel"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "What does fully adhered single-ply do versus mechanically attached?",
+  "choices": [
+   "Removes wall flashing need",
+   "Bonds sheet to substrate so wind cannot billow it",
+   "Requires full ballast",
+   "Only above 6:12"
+  ],
+  "seen_ratio": 0.43,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "What must be checked before ballasting an EPDM roof over an existing deck?",
+  "choices": [
+   "Deck and structure can carry ballast dead load",
+   "Stone can replace membrane",
+   "Ballast removes flashing",
+   "No uplift if calm climate"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Why add a cover board over polyiso under single-ply?",
+  "choices": [
+   "Replace insulation R-value",
+   "Protect foam, add hail and traffic resistance, stable substrate",
+   "Finished walking surface",
+   "Vent through laps"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "A roof is 90 by 60 feet. How many squares before waste?",
+  "choices": [
+   "5.4",
+   "15",
+   "54",
+   "540"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "What does a termination bar do at a parapet?",
+  "choices": [
+   "Clamps membrane flashing top edge, sealant above",
+   "Replaces counterflashing always",
+   "Drain on dead-level roof",
+   "Holds ballast"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "What is a cant strip at base of BUR or mod bit wall flashing for?",
+  "choices": [
+   "45-degree transition, avoid sharp bend",
+   "Vent wall cavity",
+   "Replace cover board",
+   "Finished coping"
+  ],
+  "seen_ratio": 0.815,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "What do flood coat and aggregate do on a gravel BUR?",
+  "choices": [
+   "Structural diaphragm",
+   "UV, weather, hail and fire protection of plies",
+   "Vapor retarder under deck",
+   "Attach insulation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "How does standing-seam metal differ from exposed-fastener panels?",
+  "choices": [
+   "Standing-seam hides clips in raised seams; exposed is through-fastened",
+   "Standing-seam is asphalt",
+   "Standing-seam has no flashing",
+   "Exposed never needs sealant washers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "How are through-fastened metal panels attached?",
+  "choices": [
+   "Hidden clips only",
+   "Screws with sealing washers into deck or purlins",
+   "Hot asphalt",
+   "Ballast only"
+  ],
+  "seen_ratio": 0.929,
+  "seen": true
+ },
+ {
+  "n": 41,
+  "q": "What is oil canning on a metal roof?",
+  "choices": [
+   "Purlin collapse",
+   "Waviness in panel flat, appearance issue not leak",
+   "Required factory oil",
+   "Texture proving galvanized"
+  ],
+  "seen_ratio": 0.971,
+  "seen": true
+ },
+ {
+  "n": 42,
+  "q": "Why use floating or sliding clips on long standing-seam runs?",
+  "choices": [
+   "Allow thermal movement without tearing fasteners or buckling",
+   "Glue panels fixed",
+   "Replace eave closures",
+   "Allow ballast"
+  ],
+  "seen_ratio": 0.709,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "What does counterflashing do on a metal roof at masonry wall?",
+  "choices": [
+   "Underlayment under panels",
+   "Covers and sheds water over base flashing or panel end",
+   "Replaces sealant and reglet",
+   "Ridge cap only"
+  ],
+  "seen_ratio": 0.55,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Why keep bare copper flashing off galvanized or Galvalume panels?",
+  "choices": [
+   "Copper too soft to hem",
+   "Galvanic corrosion of the steel",
+   "Copper cannot be soldered",
+   "Codes forbid copper"
+  ],
+  "seen_ratio": 0.723,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "What is a hemmed eave over a continuous cleat used for on architectural metal?",
+  "choices": [
+   "Hold edge against uplift without exposed face nails",
+   "Vent attic",
+   "Replace underlayment",
+   "Only snow guard"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

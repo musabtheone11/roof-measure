@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "r3-r3-taker-31-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-04-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC ch1 / book notes",
+  "note": "Licensing law topic; not in the 11 books or FBC Building."
+ },
+ {
+  "ref": "r3-r3-taker-02-20",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "fl_keys fl0460; R160 p.64",
+  "note": "Key says all of the above; book p.64 silent on lap methods, no contradiction.",
+  "corrected_fact": "A-type edge metal end laps: any of the listed methods works (FL key: all of the above)."
+ },
+ {
+  "ref": "r3-r3-taker-41-54",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart P App. B, B-1.2",
+  "note": "Type B simple slope max 1:1 at 20 ft or less; key 1.5:1 is Type C."
+ },
+ {
+  "ref": "r3-r3-taker-34-05",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 1011.5.2 Exc. (up.codes ch10)",
+  "note": "In scope: FBC Building allows 7 3/4 in max riser in R-3 and R-2 dwelling units."
+ },
+ {
+  "ref": "r3-r3-taker-33-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC ch23 cache; 2319.3.1 HVHZ",
+  "note": "1-1/2 in joist bearing not found in FBC Building text read; HVHZ 2319.3.1 says 3 in."
+ },
+ {
+  "ref": "r3-r3-taker-13-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-40-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-32-09",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 907.2.11.2 (up.codes ch9)",
+  "note": "Same answer in FBC Building 907.2.11.2: sleeping rooms, outside sleeping areas, each story."
+ },
+ {
+  "ref": "r3-r3-taker-24-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-31-29",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 2304.3.1 Bottom Plates",
+  "note": "FBC Building says studs bear fully on a plate or sill; answerable from FBC."
+ },
+ {
+  "ref": "r3-r3-taker-34-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-34-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-04-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-25-16",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-25-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-38-20",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "1926.701(b)(6), 1926.703(b)(10)",
+  "note": "OSHA 1926 defines reshoring: supports partially cured concrete and construction loads. In scope."
+ },
+ {
+  "ref": "r3-r3-taker-02-24",
+  "kind": "fix",
+  "verdict": "conflict",
+  "src_checked": "FBC Table 1510.10; fl_keys fl0151",
+  "note": "FBC: units under 24 in wide need 14 in; 2020 key 14 in, 2024 key 18 in.",
+  "corrected_fact": "FBC Table 1510.10: raised equipment under 24 in wide needs 14 in minimum clearance."
+ },
+ {
+  "ref": "r3-r3-taker-40-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-05-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-41-51",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926.95(a)",
+  "note": "1926.95(a) lists PPE for extremities; gloves are PPE, so key is wrong."
+ },
+ {
+  "ref": "r3-taker-10-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-05-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R116 p.38 notes; steep-slope notes",
+  "note": "Books call slate long-life with tile and metal; no ranking of longest life found."
+ },
+ {
+  "ref": "r3-r3-taker-35-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-taker-30-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-19-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-taker-26-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-03-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R160 pp.51-53 seam list",
+  "note": "R160 only names the Pittsburgh lock; pocket depth shop setting not in books."
+ },
+ {
+  "ref": "r3-r3-taker-05-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-34-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-36-46",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-13-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-16-52",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.8.2 (fbc15 cache)",
+  "note": "FBC 1507.2.8.2 ice barrier is Reserved; 25 F rule is IRC only."
+ },
+ {
+  "ref": "r3-r3-taker-05-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-34-38",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC 2023 2406.4.3 (up.codes ch24)",
+  "note": "FBC Building 2406.4.3: window glazing with bottom edge under 18 in is hazardous."
+ },
+ {
+  "ref": "r3-taker-30-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-taker-26-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart C cache",
+  "note": "Culture-of-safety slogan; no 1926 rule says never work alone."
+ },
+ {
+  "ref": "r3-r3-taker-25-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-05-55",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-16-37",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "R157 p.216 tabs sheet; R161 p.49",
+  "note": "R157 names EPDM ethylene propylene diene terpolymer; key monomer differs from book."
+ },
+ {
+  "ref": "r3-r3-taker-24-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-19-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-r3-taker-05-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ },
+ {
+  "ref": "r3-taker-30-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "not in FBC Bldg/books/OSHA notes searched",
+  "note": "Named non-Florida source; not answerable from the 11 books, FBC or OSHA 1926."
+ }
+]

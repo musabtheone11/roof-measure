@@ -1,0 +1,307 @@
+[
+ {
+  "id": "r3-miner-05-001",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Enclosed rafter spaces, where the ceiling is applied directly under the rafters, need cross ventilation for each separate space, the same as attics.",
+  "src": "FBC 1203.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-002",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Blocking, bridging and insulation must be arranged so they do not block air movement through the ventilated attic or rafter space.",
+  "src": "FBC 1203.2",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-003",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "1/300 exception: where wall or roof framing conflicts, the upper vents may sit more than 3 ft below the ridge or highest point.",
+  "src": "FBC 1203.2 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-004",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Ventilators go in per the vent maker's instructions; FBC 1503.5 sends roof ventilation to Section 1203.2 plus the vent product maker's instructions.",
+  "src": "FBC 1203.2, 1503.5",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-005",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Exterior openings into an attic of an occupied building must keep out birds, squirrels, rodents, snakes and similar creatures.",
+  "src": "FBC 1203.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-006",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Worked: 1,500 sq ft attic. At 1/150 the net free vent area is 10 sq ft (1,440 sq in); at 1/300 it is 5 sq ft (720 sq in).",
+  "src": "FBC 1203.2 (arithmetic)",
+  "conflict": "",
+  "item": "Vent area, 1,500 sq ft attic"
+ },
+ {
+  "id": "r3-miner-05-007",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "Worked 1/300 split: 5 sq ft total, so 40 to 50 percent (2 to 2.5 sq ft) goes in upper vents within 3 ft of the ridge, balance at eaves.",
+  "src": "FBC 1203.2 Exc. (arithmetic)",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-008",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "RC&E: the FHA standard is 1 sq ft of vent per 300 sq ft of attic, with a vapor retarder and 40 to 50 percent high vents; otherwise 1/150.",
+  "src": "R116 p. 407",
+  "conflict": "Guide says RC&E allows 1/300 with a warm-side vapor retarder; RC&E names the FHA and pairs the vapor retarder with the 40 to 50 percent upper-vent condition.",
+  "item": "FHA 1/300 rule (RC&E)"
+ },
+ {
+  "id": "r3-miner-05-009",
+  "ch": 2,
+  "section": "Reroofing and venting",
+  "fact": "NRCA divides roof systems into two categories: low-slope roof systems and steep-slope roof systems (repeated in its reroofing definitions).",
+  "src": "R159 pp. 79 to 80",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-010",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "RC&E: the dead load on a roof is the weight of the roof deck, underlayment and shingles.",
+  "src": "R116 p. 27",
+  "conflict": "Guide says dead load = the roofing itself; RC&E includes the deck and underlayment.",
+  "item": "Dead load (RC&E)"
+ },
+ {
+  "id": "r3-miner-05-011",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "RC&E sheathing tables: Fig. 2-6 support spacing and panel ratings (low-slope table shows panel clips per span), Fig. 2-7 minimum spaces, Fig. 2-8 waferboard spans.",
+  "src": "R116 pp. 28 to 29",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-012",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "RC&E Fig. 2-2 names the roof support components; look there for a framing-part name question.",
+  "src": "R116 p. 25",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-013",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Full-deck D1970 method: install per both the underlayment maker's and the roof covering maker's instructions for deck material, ventilation configuration and climate exposure.",
+  "src": "FBC 1507.1.1.1 item 1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-014",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "Two-layer method: the first course is a half-width strip at the eave, fastened only enough to hold it in place; the full-width sheet follows from the eave.",
+  "src": "FBC 1507.1.1.1 item 3",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-015",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "RC&E lookup: Fig. 3-3 recommended underlayment by covering and slope (pp. 39 to 40); Fig. 3-17 underlayment end-lap requirements (p. 46).",
+  "src": "R116 pp. 39, 40, 46",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-016",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "RC&E overcut allowance uses Equation 3-2; Figs. 3-28 and 3-29 give the percent added to net roof area for overlaps at hips and ridges.",
+  "src": "R116 p. 52",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-017",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E's 4, 5 and 6 in figures are offset patterns, not exposures: 4 in only on 2:12 through 3:12, 5 in sometimes on hips, 6 in on gables.",
+  "src": "R116 p. 81",
+  "conflict": "Guide MIN/MAX and Slope and deck lines call 4 in an exposure allowed only at 2:12 to 3:12; RC&E p. 81 says 4 in pattern (offset).",
+  "item": "4 in pattern slope (RC&E)",
+  "mm": {
+   "item": "4 in offset pattern (RC&E)",
+   "min": "2:12",
+   "max": "3:12"
+  }
+ },
+ {
+  "id": "r3-miner-05-018",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "RC&E Fig. 4-78 gives recommended nail lengths for asphalt shingles (new roof and reroof).",
+  "src": "R116 p. 102",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-019",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "RC&E: where the roof and a wall meet in a horizontal line (front or head wall), install one continuous flashing piece, not step flashing.",
+  "src": "R116 p. 97",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-020",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "RC&E: each chimney cap (counter) flashing piece set in the mortar joints overlaps the base flashing at least 3 in.",
+  "src": "R116 p. 96",
+  "conflict": "Guide MIN/MAX line reads 'Counterflash lap: MIN 4.0 [RC&E p. 96...]'; RC&E p. 96 says at least 3 in.",
+  "item": "Cap over base flashing (RC&E)",
+  "mm": {
+   "item": "Cap flashing over base (RC&E)",
+   "min": "3 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-05-021",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "RC&E Example 3-8 (p. 62) shows how to figure the length of flashing needed.",
+  "src": "R116 p. 62",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-022",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "FBC 2023 1507.8.7 Application, Table 1507.8.7 (exposure and slope) and 1507.8.8 Flashing are Reserved; wood shingle exposure, spacing and valleys follow the maker, CSSB manual or RAS 130.",
+  "src": "FBC 1507.8, 1507.8.7, 1507.8.8",
+  "conflict": "Guide MIN/MAX cites FBC 1507.8 for 1/4 to 3/8 in spacing, 3/4 in edge distance, 1 in above exposure line and a 5 1/2 in exposure table; those FBC 2023 sections are Reserved."
+ },
+ {
+  "id": "r3-miner-05-023",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "FBC 2023 1507.9.5 Interlayment, 1507.9.8 Application, Table 1507.9.8 and 1507.9.9 Flashing are Reserved for shakes; the only shake rules left are 1507.9, 1507.9.3, 1507.9.6, 1507.9.7.1, 1507.9.10.",
+  "src": "FBC 1507.9 to 1507.9.10",
+  "conflict": "Guide MIN/MAX cites FBC 1507.9 for 3/8 to 5/8 in shake spacing, 7 1/2 in exposure and 11 in 26 ga valley flashing; those sections are Reserved (spacing is RC&E p. 155)."
+ },
+ {
+  "id": "r3-miner-05-024",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RAS 130: maximum exposure for wood shingles and shakes comes from RAS 130 Table 1 unless the roof assembly's product approval says otherwise.",
+  "src": "RAS 130 sec. 3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-025",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RAS 130: wood shingles and shakes may go on solid or spaced sheathing; with spaced sheathing the first 36 in above the eave line is solid.",
+  "src": "RAS 130 sec. 3.2",
+  "conflict": "Guide MIN/MAX line labels the 36 in solid eave rule '(shakes)'; RAS 130 applies it to wood shingles and shakes.",
+  "item": "HVHZ solid eave sheathing, wood",
+  "mm": {
+   "item": "Solid sheathing above eave (RAS 130)",
+   "min": "36 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-05-026",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RAS 130 gives separate underlayment rules for wood shingles (sec. 4.1) and shakes (sec. 5.1), each split into solid sheathing and spaced sheathing.",
+  "src": "RAS 130 secs. 4.1, 5.1",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-027",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RC&E: space sheathing boards no more than 2 1/2 in apart so the underlayment does not sag into the attic.",
+  "src": "R116 p. 30",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-028",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RC&E Fig. 6-10 lists the minimum nail length for wood shingles and shakes; Fig. 2-13 shows spaced-over-solid sheathing dimensions.",
+  "src": "R116 pp. 32, 157",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-029",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "Table 1507.7.6 slate headlaps are all minimums: 4 in at 4:12 to under 8:12, 3 in at 8:12 to under 20:12, 2 in at 20:12 up.",
+  "src": "FBC Table 1507.7.6",
+  "conflict": "Guide MIN/MAX line shows 4 in at 4:12 to under 8:12 as a MAX; the table sets it as a minimum headlap.",
+  "item": "Slate headlap, 4:12 to under 8:12",
+  "mm": {
+   "item": "Slate headlap 4:12 to under 8:12",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r3-miner-05-030",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "Slate flashing and counterflashing must be sheet metal; valley and flashing metal is nonferrous or stainless at Table 1503.2 thickness.",
+  "src": "FBC 1507.7.7",
+  "conflict": ""
+ },
+ {
+  "id": "r3-miner-05-031",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "The slate valley width printed in FBC 1507.7.7 is 16 in (381 mm in the metric); the 15 in figure is the code's metric, not RC&E.",
+  "src": "FBC 1507.7.7",
+  "conflict": "Guide MIN/MAX reads 'Slate open valley: MIN 16 in (RC&E 15 in)'; the 15 in comes from FBC's 381 mm, not RC&E."
+ },
+ {
+  "id": "r3-miner-05-032",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "FBC 1507.7.6 sets only the headlap table and two fasteners per slate; the code gives no slate nail-length rule.",
+  "src": "FBC 1507.7.6",
+  "conflict": "Guide cites FBC 1507.7 and 1507.7.6 for nail length = 2 x slate thickness + 1 in; that rule is not in those sections (FL key only)."
+ },
+ {
+  "id": "r3-miner-05-033",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "NRCA reroofing decks: the deck should be continuous, and gaps over 1/4 in covered or filled before the new roof goes on.",
+  "src": "R159 p. 584",
+  "conflict": "",
+  "item": "Deck gap to fill (NRCA reroof)",
+  "mm": {
+   "item": "Deck gap needing fill (NRCA reroof)",
+   "min": "",
+   "max": "1/4 in"
+  }
+ },
+ {
+  "id": "r3-miner-05-034",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "NRCA's slate and tile chapters each list 11 other situations when reroofing should be considered; the metal shingle chapter lists 10.",
+  "src": "R159 pp. 249, 455, 575",
+  "conflict": ""
+ }
+]

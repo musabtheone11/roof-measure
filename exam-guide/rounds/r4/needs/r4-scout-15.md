@@ -1,0 +1,2 @@
+- blocked host: prometric.com (media/786, 788, 789 download failed)
+- No Quizlet, StudyStack or Cram sets for HVHZ, RAS or TAS surfaced in 4 searches.

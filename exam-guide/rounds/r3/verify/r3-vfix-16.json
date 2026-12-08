@@ -1,0 +1,314 @@
+[
+ {
+  "ref": "r3-r3-taker-36-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FAA airframe topic; none in R* notes",
+  "note": "Aircraft fuselage structure; not in any Florida book, FBC or OSHA."
+ },
+ {
+  "ref": "r3-r3-taker-35-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep setback: no hits in practice4/src",
+  "note": "Aircraft bend setback formula; not in R95 or other books."
+ },
+ {
+  "ref": "r3-r3-taker-31-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC ch2 EIFS defs; no backwrap rule found",
+  "note": "No 2.5 in EIFS backwrap rule in FBC Building or the books."
+ },
+ {
+  "ref": "r3-r3-taker-28-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926.1053 ladders; no mobile tower rule",
+  "note": "UK work-at-height item; OSHA 1926 has no such rule."
+ },
+ {
+  "ref": "r3-r3-taker-13-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Plumbing code topic; not in books",
+  "note": "FBC Plumbing is not a book; cleanouts not covered."
+ },
+ {
+  "ref": "r3-r3-taker-03-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep dovetail: no hits in practice4/src",
+  "note": "Duct shop seam; R160 seam list has no dovetail seam."
+ },
+ {
+  "ref": "r3-r3-taker-04-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "CILB rule 61G4-15; not in 11 books",
+  "note": "Licensing experience rules are not a book source."
+ },
+ {
+  "ref": "r3-r3-taker-38-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Structural steel shop drawing; not in books",
+  "note": "AISC/structural steel practice, not in Florida roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-38-17",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Walker's roofing-only notes; no masonry",
+  "note": "CMU mortar bag rule is not in the roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-33-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "IRC slab thickness; not a book",
+  "note": "IRC/FBC Residential are not book sources."
+ },
+ {
+  "ref": "r3-r3-taker-38-08",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "ASTM C90 masonry; not in books",
+  "note": "Masonry unit standard question, outside the roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-35-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep English wheel: none in practice4/src",
+  "note": "Aircraft sheet metal tool, not in the books."
+ },
+ {
+  "ref": "r3-r3-taker-32-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "IRC R502.6; not a book",
+  "note": "IRC is not a book source."
+ },
+ {
+  "ref": "r3-r3-taker-41-02",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926.760(c)(3),(5) osha_book_cfr.txt",
+  "note": "Book: unsecured decking max 3,000 sq ft (914 m2); key 400 m2 wrong.",
+  "corrected_fact": "CDZ: unsecured decking max 3,000 sq ft; zone max 90 ft wide and 90 ft deep from leading edge."
+ },
+ {
+  "ref": "r3-r3-taker-27-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "UK flat roof carpentry; not in books",
+  "note": "Generic UK course question, not answerable from the books."
+ },
+ {
+  "ref": "r3-r3-taker-35-48",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep dimpl/countersunk: none in src",
+  "note": "Aircraft riveting practice, not in the books."
+ },
+ {
+  "ref": "r3-r3-taker-33-21",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "IRC hallway width; not a book",
+  "note": "IRC is not a book source."
+ },
+ {
+  "ref": "r3-r3-taker-03-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep rivet in src: no shank protrusion",
+  "note": "Rivet upset rule not in R95/R160 notes."
+ },
+ {
+  "ref": "r3-r3-taker-24-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Virginia DPOR; not Florida",
+  "note": "Other-state licensing, not a source."
+ },
+ {
+  "ref": "r3-r3-taker-25-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "NEC 690.8; not in books",
+  "note": "NFPA 70 is not a book source."
+ },
+ {
+  "ref": "r3-r3-taker-19-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Xactimate codes; not in books",
+  "note": "Price list codes are not in the books."
+ },
+ {
+  "ref": "r3-r3-taker-41-09",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926.451(g)(1) osha_book_cfr.txt",
+  "note": "Scaffold fall protection required above 10 ft; key 6 ft wrong.",
+  "corrected_fact": "Scaffold fall protection is required for employees more than 10 ft above a lower level."
+ },
+ {
+  "ref": "r3-r3-taker-02-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "fl_keys fl0388; R160 Appendix 1 p.194",
+  "note": "J Williams key: aluminum, highest expansion except zinc. No book text contradicts.",
+  "corrected_fact": "Besides zinc, aluminum has the highest thermal expansion of roofing metals; see R160 Appendix 1."
+ },
+ {
+  "ref": "r3-r3-taker-19-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Xactimate codes; not in books",
+  "note": "Price list codes are not in the books."
+ },
+ {
+  "ref": "r3-r3-taker-40-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Sanitary fittings; plumbing, not a book",
+  "note": "Plumbing fixture selection is not in the books."
+ },
+ {
+  "ref": "r3-r3-taker-19-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Xactimate codes; not in books",
+  "note": "Price list codes are not in the books."
+ },
+ {
+  "ref": "r3-r3-taker-24-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Virginia DPOR; not Florida",
+  "note": "Other-state workers comp rule, not a source."
+ },
+ {
+  "ref": "r3-r3-taker-19-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Xactimate codes; not in books",
+  "note": "Price list codes are not in the books."
+ },
+ {
+  "ref": "r3-r3-taker-05-57",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "OIR-B1-1802 form; not in books",
+  "note": "Insurance mitigation form, not a book source."
+ },
+ {
+  "ref": "r3-r3-taker-01-41",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC ch16 grep; no 20 psf floor deck load",
+  "note": "SDI floor deck construction load not in FBC or books."
+ },
+ {
+  "ref": "r3-r3-taker-11-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Haag forensics; not in books",
+  "note": "Damage forensics not covered by the books."
+ },
+ {
+  "ref": "r3-taker-12-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "UPC Iowa; not a book",
+  "note": "Plumbing code of another state, not a source."
+ },
+ {
+  "ref": "r3-r3-taker-05-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Haag course; not in books",
+  "note": "Haag certification topic, not in the books."
+ },
+ {
+  "ref": "r3-r3-taker-36-40",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FAA composites; not in books",
+  "note": "Aircraft airworthiness topic, not in the books."
+ },
+ {
+  "ref": "r3-r3-taker-05-59",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "OIR-B1-1802 form; not in books",
+  "note": "Insurance form validity, not a book source."
+ },
+ {
+  "ref": "r3-r3-taker-40-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "SMACNA HVAC duct seal class; not R95",
+  "note": "Duct sealing classes are not in R95 architectural manual."
+ },
+ {
+  "ref": "r3-r3-taker-37-48",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep snow in R159/steep-slope: no rule",
+  "note": "Snow-country flashing rule not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-24-29",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Virginia DPOR; not Florida",
+  "note": "Other-state net worth rule, not a source."
+ },
+ {
+  "ref": "r3-r3-taker-09-15",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.651(b)(1)-(3) osha_book_cfr.txt",
+  "note": "Matches 1926.651(b)(1)-(3).",
+  "corrected_fact": "Before excavating, find estimated utility locations, ask utility owners to mark them, then locate exactly by safe means when near."
+ },
+ {
+  "ref": "r3-r3-taker-35-08",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "R157 p.132-133 terms: thermal conductivity k",
+  "note": "Term is in scope via R157 terminology; key wording loose."
+ },
+ {
+  "ref": "r3-r3-taker-03-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R160 p.48 joinery: fasteners most common",
+  "note": "Duct shop item; R160 says fasteners most common, not laps."
+ },
+ {
+  "ref": "r3-r3-taker-19-03",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Xactimate codes; not in books",
+  "note": "Price list codes are not in the books."
+ },
+ {
+  "ref": "r3-r3-taker-19-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Xactimate codes; not in books",
+  "note": "Price list codes are not in the books."
+ },
+ {
+  "ref": "r3-r3-taker-03-60",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "grep burr: no hits in practice4/src",
+  "note": "Rivet burr is shop practice, not in the books."
+ }
+]

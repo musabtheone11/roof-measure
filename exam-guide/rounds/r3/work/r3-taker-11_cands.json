@@ -1,0 +1,614 @@
+[
+ {
+  "n": 1,
+  "q": "According to the Minnesota Residential Code, what is the minimum slope required for asphalt shingles on a residential roof?",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "1:12"
+  ],
+  "seen_ratio": 0.711,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "According to the Minnesota Residential Code, what is the maximum exposure for 3-tab asphalt shingles rated for normal wind conditions?",
+  "choices": [
+   "5 inches",
+   "5-5/8 inches",
+   "6 inches",
+   "4-1/2 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "In Minnesota, ice barrier underlayment is required at eaves. How far up from the eave edge must the ice barrier extend?",
+  "choices": [
+   "At least 24 inches past the interior face of the exterior wall",
+   "At least 12 inches past the interior face of the exterior wall",
+   "At least 36 inches past the interior face of the exterior wall",
+   "To the ridge of the roof"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "OSHA requires fall protection for residential roofing work at what height above a lower level?",
+  "choices": [
+   "6 feet",
+   "4 feet",
+   "10 feet",
+   "8 feet"
+  ],
+  "seen_ratio": 0.424,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Under the Minnesota Residential Code, what is the minimum headlap required for asphalt shingles on roof slopes of 4:12 or greater?",
+  "choices": [
+   "2 inches",
+   "3 inches",
+   "4 inches",
+   "1 inch"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "What is the primary purpose of roof ventilation as required by the Minnesota Residential Code?",
+  "choices": [
+   "To remove excess moisture and heat from the attic space",
+   "To provide fresh air to living spaces below the attic",
+   "To reduce wind uplift pressure on the roof",
+   "To comply with fire code requirements for smoke exhaust"
+  ],
+  "seen_ratio": 0.54,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "According to the Minnesota Residential Code, what is the minimum net free ventilation area ratio for attic spaces?",
+  "choices": [
+   "1/150 of the attic floor area",
+   "1/300 of the attic floor area",
+   "1/100 of the attic floor area",
+   "1/200 of the attic floor area"
+  ],
+  "seen_ratio": 0.545,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What type of underlayment does the Minnesota Residential Code require in valleys?",
+  "choices": [
+   "Ice barrier (self-adhering polymer-modified bitumen)",
+   "Standard #15 asphalt-saturated felt",
+   "Synthetic underlayment only",
+   "No underlayment is required in valleys"
+  ],
+  "seen_ratio": 0.552,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "According to the Minnesota Residential Code, what is the maximum number of asphalt shingle layers allowed on a residential roof before a tear-off is required?",
+  "choices": [
+   "2 layers",
+   "3 layers",
+   "1 layer",
+   "4 layers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "What is the minimum required fastener penetration into roof sheathing for asphalt shingles under the Minnesota Residential Code?",
+  "choices": [
+   "3/4 inch or through the sheathing, whichever is less",
+   "1/2 inch into the sheathing",
+   "1 inch into the sheathing",
+   "Flush with the bottom of the sheathing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Per OSHA regulations, what is the minimum width of a scaffold platform used for roofing work?",
+  "choices": [
+   "18 inches",
+   "12 inches",
+   "24 inches",
+   "20 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Under the Minnesota Residential Code, what is the minimum roof slope for wood shingles?",
+  "choices": [
+   "3:12",
+   "2:12",
+   "4:12",
+   "5:12"
+  ],
+  "seen_ratio": 0.404,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "A roofer in Minnesota discovers deteriorated roof sheathing during a re-roof. What is the proper course of action?",
+  "choices": [
+   "Replace the damaged sheathing before installing new roofing",
+   "Cover the damaged area with additional underlayment",
+   "Install the new roofing over the damaged sheathing",
+   "Notify the homeowner and proceed with installation"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "According to the MN Residential Code 2020, what is the required minimum thickness for plywood roof sheathing when roof trusses are spaced 24 inches on center?",
+  "choices": [
+   "1/2 inch",
+   "3/8 inch",
+   "5/8 inch",
+   "7/16 inch"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "What is the primary function of a drip edge on a residential roof?",
+  "choices": [
+   "To direct water away from the fascia and into the gutter",
+   "To provide ventilation at the eave",
+   "To secure the underlayment at the roof edge",
+   "To prevent animals from entering the attic"
+  ],
+  "seen_ratio": 0.671,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Under OSHA regulations, at what intervals must a personal fall arrest system be inspected?",
+  "choices": [
+   "Before each use",
+   "Weekly",
+   "Monthly",
+   "Annually"
+  ],
+  "seen_ratio": 0.6,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "According to the Minnesota Residential Code, what is the minimum required lap for self-adhering ice barrier sheets?",
+  "choices": [
+   "4 inches",
+   "2 inches",
+   "6 inches",
+   "3 inches"
+  ],
+  "seen_ratio": 0.555,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Minnesota requires ice barrier underlayment at which of the following roof locations?",
+  "choices": [
+   "Eaves, valleys, and around penetrations",
+   "Eaves only",
+   "Valleys only",
+   "Entire roof surface"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What is the primary purpose of marking a 10-foot by 10-foot test square during a hail damage roof inspection?",
+  "choices": [
+   "To measure the total roof area for material ordering",
+   "To verify the shingle manufacturer's warranty terms",
+   "To count functional hail impacts in a representative sample area on ea",
+   "To locate the roof's primary ventilation paths"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Hail spatter marks on a roof are best described as which type of evidence?",
+  "choices": [
+   "Functional damage requiring full roof replacement",
+   "Evidence of long-term ultraviolet weathering",
+   "Proof of manufacturing defect in the shingles",
+   "Cosmetic evidence that confirms a hailstorm occurred"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "On an asphalt shingle roof, what visual sign most reliably indicates that wind has broken the self-seal adhesive strip?",
+  "choices": [
+   "Uniform fading of granule color across the slope",
+   "A dark horizontal crease line across the upper third of a tab",
+   "Cupping of the shingle edges due to moisture",
+   "A network of fine craze cracks on the surface"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "At approximately what wind speed can asphalt shingles begin to lift and crease, breaking their adhesive seals?",
+  "choices": [
+   "Around 40 mph",
+   "Around 90 mph",
+   "Around 130 mph",
+   "Around 15 mph"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Under the UL 2218 impact resistance standard, what is the highest class a roofing product can achieve?",
+  "choices": [
+   "Class 1",
+   "Class 2",
+   "Class 4",
+   "Class A"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "To qualify as a Class 4 product under UL 2218, a shingle must resist cracking when struck twice in the same spot by a steel ball of what diameter?",
+  "choices": [
+   "1.25 inches",
+   "1.50 inches",
+   "1.75 inches",
+   "2.00 inches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "A roof slope is conventionally classified as 'low-slope' when its pitch is less than which ratio?",
+  "choices": [
+   "2:12",
+   "4:12",
+   "6:12",
+   "8:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "OSHA generally requires fall protection for workers exposed to falls of what minimum height in the construction industry?",
+  "choices": [
+   "4 feet",
+   "15 feet",
+   "10 feet",
+   "6 feet"
+  ],
+  "seen_ratio": 0.235,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Which condition is most commonly mistaken for hail damage but is actually a weathering or manufacturing phenomenon?",
+  "choices": [
+   "Shingle blistering",
+   "Wind creasing",
+   "Granule spatter",
+   "Flashing corrosion"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Which underlayment type is a self-adhering membrane installed primarily to protect vulnerable roof areas from ice dams and wind-driven rain?",
+  "choices": [
+   "No. 15 organic felt",
+   "No. 30 saturated felt",
+   "Ice-and-water shield membrane",
+   "Synthetic polypropylene underlayment"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "When setting an extension ladder for roof access, what is the recommended approximate angle against the wall?",
+  "choices": [
+   "45 degrees",
+   "60 degrees",
+   "75 degrees",
+   "90 degrees"
+  ],
+  "seen_ratio": 0.24,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "For a roof inspector to detect a broken self-seal adhesive strip on asphalt shingles, what method is required?",
+  "choices": [
+   "Viewing the roof through binoculars from the ground",
+   "Counting granules in the gutters",
+   "Measuring surface temperature with an infrared camera",
+   "Physically lifting shingle tabs by hand to check the seal"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "In hail damage forensics, what does 'functional damage' to a roofing material specifically mean?",
+  "choices": [
+   "Any cosmetic mark caused by a hailstone",
+   "A bright spatter spot where oxidation was removed",
+   "Damage that reduces the material's ability to shed water or shortens i",
+   "Discoloration of the granule surface"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Which component directs water away from roof penetrations and wall intersections, and is a frequent source of leaks when improperly installed?",
+  "choices": [
+   "Flashing",
+   "Ridge cap",
+   "Drip edge",
+   "Soffit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "What is the most reliable indicator that a wind event, rather than a manufacturing defect, caused a shingle to be missing from the field of the roof?",
+  "choices": [
+   "The shingle below shows no fastener and a clean torn line",
+   "A fine craze-crack pattern around the gap",
+   "Uniform granule loss across the whole slope",
+   "Exposed nail heads and torn shingle material with directional pattern "
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "When inspecting soft metals such as gutters, vents, and flashing for hail, what feature confirms recent impact?",
+  "choices": [
+   "Uniform oxidation across the surface",
+   "A chalky white residue over the entire surface",
+   "Straight scratch marks running in one direction",
+   "Random dents with bright, unoxidized metal exposed at the impact point"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Which statement best describes the difference between roof 'slope' and roof 'pitch' as commonly used in inspection reports?",
+  "choices": [
+   "They are unrelated measurements with no overlap",
+   "Slope expresses rise over a 12-inch run; pitch is sometimes expressed ",
+   "Pitch always uses metric units while slope uses imperial",
+   "Slope measures roof thickness; pitch measures roof color"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "According to OSHA 29 CFR 1926.501, at what height must fall protection be provided for workers performing roofing work?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "8 feet",
+   "10 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "What type of roofing underlayment does the Michigan Residential Code require in areas prone to ice damming?",
+  "choices": [
+   "Single layer of 15-lb felt paper",
+   "Self-adhering polymer-modified bitumen membrane (ice and water shield)",
+   "Double layer of tar paper",
+   "No special underlayment is required in Michigan"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "What is the minimum roof slope for standard asphalt shingle installation without special low-slope provisions?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "What is the standard unit of measurement for ordering roofing materials in the industry?",
+  "choices": [
+   "Bundle",
+   "Square (100 sq ft)",
+   "Pallet",
+   "Roll"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 40,
+  "q": "A Michigan residential roof measures 35 feet by 55 feet. How many squares of roofing material are needed before waste factor?",
+  "choices": [
+   "17.5 squares",
+   "19.25 squares",
+   "21 squares",
+   "22 squares"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 41,
+  "q": "What is the OSHA requirement for ladder placement angle when accessing a roof?",
+  "choices": [
+   "1:2 ratio (1 foot out for every 2 feet of height)",
+   "1:3 ratio (1 foot out for every 3 feet of height)",
+   "1:4 ratio (1 foot out for every 4 feet of height)",
+   "Any angle is acceptable as long as the ladder is stable"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 42,
+  "q": "Which type of asphalt shingle is most commonly installed on new residential roofs today?",
+  "choices": [
+   "Three-tab shingles",
+   "Architectural (laminated/dimensional) shingles",
+   "Luxury/designer shingles",
+   "Strip shingles"
+  ],
+  "seen_ratio": 0.797,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "What is the standard exposure for architectural asphalt shingles?",
+  "choices": [
+   "4 inches",
+   "5 inches",
+   "5-5/8 inches",
+   "7 inches"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 44,
+  "q": "According to the IRC, what is the minimum net free ventilation area for an attic space?",
+  "choices": [
+   "1/100 of the attic floor area",
+   "1/150 of the attic floor area",
+   "1/200 of the attic floor area",
+   "1/300 of the attic floor area"
+  ],
+  "seen_ratio": 0.35,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "What flashing type is used where a sloped roof meets a vertical sidewall?",
+  "choices": [
+   "Valley flashing",
+   "Step flashing",
+   "Base flashing",
+   "Cap flashing"
+  ],
+  "seen_ratio": 0.929,
+  "seen": true
+ },
+ {
+  "n": 46,
+  "q": "What is the standard nailing requirement for asphalt shingles in a normal wind zone?",
+  "choices": [
+   "3 nails per shingle",
+   "4 nails per shingle",
+   "6 nails per shingle",
+   "8 nails per shingle"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 47,
+  "q": "What is the primary function of roof sheathing?",
+  "choices": [
+   "Providing insulation",
+   "Creating a structural deck for roofing materials",
+   "Serving as a vapor barrier",
+   "Providing waterproofing"
+  ],
+  "seen_ratio": 0.923,
+  "seen": true
+ },
+ {
+  "n": 48,
+  "q": "What is the minimum recommended thickness for plywood roof sheathing on 24-inch on-center rafters?",
+  "choices": [
+   "3/8 inch",
+   "1/2 inch",
+   "5/8 inch",
+   "3/4 inch"
+  ],
+  "seen_ratio": 0.663,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "What is the standard exposure for three-tab asphalt shingles?",
+  "choices": [
+   "4 inches",
+   "5 inches",
+   "6 inches",
+   "7 inches"
+  ],
+  "seen_ratio": 0.839,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "What is the minimum roof slope generally recommended for standard asphalt shingles?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.6,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "What type of underlayment is required in ice-dam-prone areas of Virginia?",
+  "choices": [
+   "Standard 15-lb felt only",
+   "No underlayment required",
+   "Ice and water shield (self-adhering membrane)",
+   "Synthetic underlayment only"
+  ],
+  "seen_ratio": 0.847,
+  "seen": false
+ }
+]

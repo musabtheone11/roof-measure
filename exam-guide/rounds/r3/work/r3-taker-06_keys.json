@@ -1,0 +1,296 @@
+{
+ "1": {
+  "idx": 1,
+  "key": 3,
+  "keytext": "60 feet",
+  "expl": "A rectangle is square when opposite sides are equal and both diagonals match. The 3-4-5 triangle scales to 36-48-60, so each diagonal of a 36-foot by 48-foot rectangle must be 60 feet. Equal 60-foot diagonals confirm the corners are 90 degrees before excavation or formwork proceeds."
+ },
+ "2": {
+  "idx": 2,
+  "key": 3,
+  "keytext": "14 feet",
+  "expl": "At 1/4 inch equals 1 foot, each inch on the drawing represents 4 feet. Multiply 3.5 inches by 4 to get 14 feet. Scale conversion is the first step in any plan-reading takeoff."
+ },
+ "3": {
+  "idx": 3,
+  "key": 0,
+  "keytext": "14.8 cubic yards",
+  "expl": "Convert thickness to feet and multiply length times width times thickness: 30 \u00d7 40 \u00d7 (4/12) = 400 cubic feet. Divide by 27 cubic feet per cubic yard: 400 \u00f7 27 = 14.8 cubic yards. Ready-mix is ordered in cubic yards."
+ },
+ "4": {
+  "idx": 4,
+  "key": 0,
+  "keytext": "24 squares",
+  "expl": "Plan-view roof area is 40 \u00d7 60 = 2,400 square feet. One roofing square equals 100 square feet, so 2,400 \u00f7 100 = 24 squares. Slope factor and waste are applied after this base area is known."
+ },
+ "5": {
+  "idx": 6,
+  "key": 3,
+  "keytext": "111 cubic yards",
+  "expl": "Bank volume is 200 \u00d7 3 \u00d7 5 = 3,000 cubic feet. Divide by 27: 3,000 \u00f7 27 = 111 cubic yards. Swell is applied only after this in-place quantity is calculated."
+ },
+ "6": {
+  "idx": 7,
+  "key": 3,
+  "keytext": "96 cubic yards",
+  "expl": "Loose volume equals bank volume times (1 + swell). 80 \u00d7 1.20 = 96 cubic yards. Trucking and stockpile space must be based on the swelled, loose quantity."
+ },
+ "7": {
+  "idx": 9,
+  "key": 3,
+  "keytext": "533 board feet",
+  "expl": "Board feet equal (thickness in inches \u00d7 width in inches \u00d7 length in feet) \u00f7 12, then times the piece count. (2 \u00d7 10 \u00d7 16) \u00f7 12 = 26.67 board feet each, and 26.67 \u00d7 20 = 533 board feet. Framing estimates are priced and ordered in board feet."
+ },
+ "8": {
+  "idx": 10,
+  "key": 0,
+  "keytext": "13 feet 5 inches",
+  "expl": "Run is half the span, or 12 feet. Rise is 6 inches per foot of run, so 6 feet. Rafter length is the hypotenuse: square root of (12\u00b2 + 6\u00b2) = square root of 180 = 13.42 feet, about 13 feet 5 inches. Estimating uses that length before adding overhang or ridge cut."
+ },
+ "9": {
+  "idx": 11,
+  "key": 0,
+  "keytext": "30 occupants",
+  "expl": "Occupant load is floor area divided by the Table 1004.5 factor. 4,500 \u00f7 150 = 30 occupants. That count then drives exits, egress width, and plumbing fixtures on a commercial project."
+ },
+ "10": {
+  "idx": 14,
+  "key": 0,
+  "keytext": "80 cubic yards",
+  "expl": "Net volume is 60 \u00d7 80 \u00d7 (5/12) = 2,000 cubic feet, or 2,000 \u00f7 27 = 74.07 cubic yards. Applying 8 percent waste: 74.07 \u00d7 1.08 = 80.0 cubic yards. Waste covers pump residual, over-excavation, and placement loss on a large slab."
+ },
+ "11": {
+  "idx": 16,
+  "key": 0,
+  "keytext": "Group A-2",
+  "expl": "IBC Section 303.3 classifies assembly uses intended for food and drink consumption\u2014including restaurants, cafeterias, taverns, bars, and nightclubs\u2014as Group A-2. That occupancy group then controls occupant-load factors, exits, and sprinkler thresholds such as 2021 IBC 903.2.1.2."
+ },
+ "12": {
+  "idx": 17,
+  "key": 0,
+  "keytext": "A one- or two-family dwelling and a townhouse not more than three stories above grade plane",
+  "expl": "The IRC applies to detached one- and two-family dwellings and townhouses not more than three stories above grade plane with a separate means of egress. Multi-story apartments, mercantile buildings, and industrial plants are designed to the IBC. The Tennessee BC combined exam tests both codes because the license covers residential and commercial work."
+ },
+ "13": {
+  "idx": 18,
+  "key": 3,
+  "keytext": "42 inches",
+  "expl": "2021 IBC Section 1015.3 requires guards to be not less than 42 inches high, measured from the walking surface or from the line of stair nosings. The 36-inch guard is the 2018 IRC R312.1.2 residential rule, not the IBC commercial rule. Mixing the two codes is a common exam trap on a combined license."
+ },
+ "14": {
+  "idx": 19,
+  "key": 0,
+  "keytext": "16 occupants",
+  "expl": "Divide the gross area by the Table 1004.5 business factor: 2,400 \u00f7 150 = 16 occupants. Occupant load is a calculated design value, not a headcount, and it sets the number of exits and egress width."
+ },
+ "15": {
+  "idx": 20,
+  "key": 0,
+  "keytext": "49 occupants",
+  "expl": "Table 1006.2.1 allows one exit from many occupancies, including Groups A, B, E, F, M, and U, only when the occupant load does not exceed 49 and the common-path limit is met. At 50 occupants a second exit or exit-access doorway is required. Hazardous occupancies have much lower single-exit limits."
+ },
+ "16": {
+  "idx": 21,
+  "key": 0,
+  "keytext": "Maximum 7-inch riser and minimum 11-inch tread",
+  "expl": "IBC 1011.5.2 requires risers to be 7 inches maximum and 4 inches minimum, with rectangular treads 11 inches minimum. The 7-3/4-inch riser and 10-inch tread are 2018 IRC R311.7.5 dwelling-stair limits. OSHA construction stairs allow a 9-1/2-inch riser and are not a substitute for IBC egress stairs."
+ },
+ "17": {
+  "idx": 22,
+  "key": 0,
+  "keytext": "The fire area exceeds 5,000 square feet, the fire area has an occupant load of 100 or more, or the fire area is not on a level of exit discharge serving that occupancy",
+  "expl": "IBC 903.2.1.2 triggers sprinklers for Group A-2 when the fire area exceeds 5,000 square feet, when the fire area occupant load is 100 or more, or when the fire area is not on a level of exit discharge serving that occupancy. The 12,000-square-foot threshold is the A-1/A-3/A-4 area trigger, not A-2."
+ },
+ "18": {
+  "idx": 23,
+  "key": 0,
+  "keytext": "75 feet",
+  "expl": "IBC Section 403 and the Chapter 2 definition treat a building as high-rise when an occupied floor is more than 75 feet above the lowest level of fire department vehicle access. The measurement is height to the occupied floor, not a story count. High-rise status then requires Chapter 4 systems such as sprinklers throughout and a fire command center as applicable."
+ },
+ "19": {
+  "idx": 24,
+  "key": 0,
+  "keytext": "32 inches",
+  "expl": "IBC 1010.1.1 requires a minimum 32-inch clear opening, measured between the face of the door and the stop with the door open 90 degrees. A 36-inch nominal door is commonly used to achieve that clear width after hardware, but 36 inches is not the code minimum. 44 inches is a typical corridor or stair minimum, not the door clear-width minimum."
+ },
+ "20": {
+  "idx": 25,
+  "key": 0,
+  "keytext": "Occupant load is 120, so at least two exits are required and 903.2.1.2 sprinklers are triggered by occupant load",
+  "expl": "Unconcentrated assembly with tables and chairs is 15 net square feet per occupant: 1,800 \u00f7 15 = 120 occupants. Table 1006.2.1 requires a second exit above 49 occupants, and IBC 903.2.1.2 requires A-2 sprinklers when the fire-area occupant load is 100 or more. Both triggers are met."
+ },
+ "21": {
+  "idx": 26,
+  "key": 0,
+  "keytext": "1,200 square feet",
+  "expl": "IBC 505.2.1 limits the aggregate area of mezzanines within a room to one-third of the floor area of that room. One-third of 3,600 is 1,200 square feet. A larger mezzanine is treated as another story and must meet height, area, and egress rules as a story."
+ },
+ "22": {
+  "idx": 27,
+  "key": 0,
+  "keytext": "150 occupants and at least two exits",
+  "expl": "From the 2015 IBC onward, including 2021, mercantile uses 60 gross square feet per occupant (storage/stock/shipping remains 300). 9,000 \u00f7 60 = 150 occupants. Because 150 exceeds the Table 1006.2.1 single-exit limit of 49, at least two exits or exit-access doorways are required. Do not use the pre-2015 30/60 split on a 2021 exam."
+ },
+ "23": {
+  "idx": 29,
+  "key": 0,
+  "keytext": "222 cubic yards",
+  "expl": "Volume is 50 \u00d7 30 \u00d7 4 = 6,000 cubic feet. 6,000 \u00f7 27 = 222 cubic yards of bank measure. Trucking quantities start from this bank volume, then add swell."
+ },
+ "24": {
+  "idx": 30,
+  "key": 3,
+  "keytext": "138 cubic yards",
+  "expl": "Loose volume = 120 \u00d7 1.15 = 138 cubic yards. A 15 percent swell increases the bank quantity by 18 cubic yards, not 15 cubic yards."
+ },
+ "25": {
+  "idx": 32,
+  "key": 0,
+  "keytext": "42 loads",
+  "expl": "Loose volume is 400 \u00d7 1.25 = 500 cubic yards. 500 \u00f7 12 = 41.67, which rounds up to 42 truck loads because a partial load still requires another truck. Earthwork estimates convert bank to loose before dividing by truck capacity."
+ },
+ "26": {
+  "idx": 35,
+  "key": 0,
+  "keytext": "3.1 cubic yards",
+  "expl": "Convert inches to feet: 60 \u00d7 (20/12) \u00d7 (10/12) = 83.33 cubic feet. 83.33 \u00f7 27 = 3.09, about 3.1 cubic yards. Keep width and thickness in feet before dividing by 27."
+ },
+ "27": {
+  "idx": 38,
+  "key": 0,
+  "keytext": "27 cubic feet",
+  "expl": "A cubic yard is 3 feet \u00d7 3 feet \u00d7 3 feet = 27 cubic feet. Every concrete takeoff converts cubic feet to cubic yards by dividing by 27 before the ready-mix order is placed."
+ },
+ "28": {
+  "idx": 42,
+  "key": 3,
+  "keytext": "12.3 cubic yards",
+  "expl": "Volume is 40 \u00d7 25 \u00d7 (4/12) = 333.3 cubic feet. 333.3 \u00f7 27 = 12.3 cubic yards. Always convert thickness to feet before dividing by 27."
+ },
+ "29": {
+  "idx": 56,
+  "key": 3,
+  "keytext": "450 blocks",
+  "expl": "Wall area is 400 square feet. Using 112.5 blocks per 100 square feet (1.125 per square foot) gives 450 blocks. That is the same as 8/12 \u00d7 16/12 = 0.889 square feet per face."
+ },
+ "30": {
+  "idx": 59,
+  "key": 3,
+  "keytext": "Provide a continuous grouted, horizontally reinforced beam at the top of the wall or at floor/roof bearing",
+  "expl": "A bond beam is a lintel or channel block course filled with grout and horizontal reinforcement. It ties the wall together at the top, at intermediate levels, and at bearing points, and it distributes loads from joists, trusses, or floor systems. It is structural, not merely decorative."
+ },
+ "31": {
+  "idx": 61,
+  "key": 3,
+  "keytext": "2,835 bricks",
+  "expl": "Wall area is 400 square feet \u00d7 6.75 = 2,700 bricks net. Waste at 5 percent is 2,700 \u00d7 1.05 = 2,835 bricks. Modular brick with 3/8-inch joints is 6.75 units per square foot; the waste covers cuts, breakage, and bond at openings."
+ },
+ "32": {
+  "idx": 62,
+  "key": 2,
+  "keytext": "990 blocks",
+  "expl": "Gross area is 12 \u00d7 80 = 960 square feet. Subtract 80 square feet of openings to get 880 square feet of masonry. 880 \u00d7 1.125 = 990 blocks. Always deduct openings before converting area to units."
+ },
+ "33": {
+  "idx": 70,
+  "key": 2,
+  "keytext": "15 feet",
+  "expl": "OSHA 1926.760(a)(1) sets a 15-foot fall-protection trigger for steel erection, which is higher than the 6-foot Subpart M trigger used for most other construction. Connectors and deckers have additional rules between 15 and 30 feet, including the controlled decking zone. Do not apply the 6-foot rule blindly on a steel-erection question."
+ },
+ "34": {
+  "idx": 72,
+  "key": 1,
+  "keytext": "18 kips",
+  "expl": "Total load is 1.2 kips/ft \u00d7 30 ft = 36 kips. For a simple span with uniform load, each end takes half: 18 kips. That reaction is what the shear connection, girder, and column must carry. Midspan moment would be wL\u00b2/8, which is not asked here."
+ },
+ "35": {
+  "idx": 78,
+  "key": 1,
+  "keytext": "800 board feet",
+  "expl": "Number of joists is (32 \u00d7 12) \u00f7 16 + 1 = 24 + 1 = 25. Board feet each are (2 \u00d7 12 \u00d7 16) \u00f7 12 = 32. Total 25 \u00d7 32 = 800 board feet. Count spaces, then add one, before converting to board feet."
+ },
+ "36": {
+  "idx": 79,
+  "key": 0,
+  "keytext": "0 to 25",
+  "expl": "IBC Section 803, using ASTM E84 / UL 723, classifies interior wall and ceiling finish as Class A (0\u201325 flame spread), Class B (26\u201375), and Class C (76\u2013200). Exits and many exit-access corridors require Class A or B depending on occupancy and sprinklers (Table 803.13). Class A is the most restrictive flame-spread class."
+ },
+ "37": {
+  "idx": 80,
+  "key": 2,
+  "keytext": "100 square feet",
+  "expl": "A roofing square is 100 square feet of roof area. Shingles, underlayment, and many low-slope membranes are sold and estimated by the square. Convert plan area, then apply slope factor and waste, then divide by 100."
+ },
+ "38": {
+  "idx": 81,
+  "key": 2,
+  "keytext": "Three bundles",
+  "expl": "Standard asphalt shingles are packaged three bundles to the square, so three bundles cover about 100 square feet. Metric or jumbo bundles exist, but the exam default remains three bundles per square unless the product literature says otherwise."
+ },
+ "39": {
+  "idx": 82,
+  "key": 1,
+  "keytext": "24 inches inside the exterior wall line of the building",
+  "expl": "R905.1.2 requires the ice barrier, in areas with a history of ice dams, to run from the eaves to at least 24 inches inside the exterior wall line. Measuring 24 inches up the slope from the drip edge is not enough on a wide soffit, because the 24 inches is measured inside the wall line, onto the warm roof deck."
+ },
+ "40": {
+  "idx": 83,
+  "key": 1,
+  "keytext": "1/150 of the area of the vented space",
+  "expl": "R806.2 requires net free ventilation of 1/150 of the vented space. The 1/300 ratio is allowed only when the code\u2019s exception conditions are both met (balanced high/low vents and the vapor-retarder condition stated in that edition). Unvented attics, if used, must comply with R806.5 instead."
+ },
+ "41": {
+  "idx": 84,
+  "key": 1,
+  "keytext": "Drain incidental water that passes the cladding and keep it off the sheathing, with laps shingled to shed water",
+  "expl": "2018 IRC R703.2 requires a water-resistive barrier over most wood-based sheathing. The WRB is lapped shingle-fashion so water that gets behind the siding drains out, typically to a weep screed or similar. Window and deck flashings are still required, and cladding is still required."
+ },
+ "42": {
+  "idx": 85,
+  "key": 2,
+  "keytext": "29.5 squares",
+  "expl": "Plan area is 40 \u00d7 60 = 2,400 square feet. Multiply by the 6:12 factor 1.118: 2,400 \u00d7 1.118 = 2,683 square feet, or 26.83 squares. Add 10 percent waste: 26.83 \u00d7 1.10 = 29.5 squares. Do not apply waste to the plan area before the slope factor, and do not skip the slope factor."
+ },
+ "43": {
+  "idx": 88,
+  "key": 2,
+  "keytext": "10 inches",
+  "expl": "Fall equals length times slope: 40 feet \u00d7 1/4 inch per foot = 10 inches. That drop must be available between invert elevations. Using 1/8 inch per foot would be 5 inches, which is not permitted on 2-inch pipe."
+ },
+ "44": {
+  "idx": 95,
+  "key": 1,
+  "keytext": "6 feet",
+  "expl": "1926.501(b)(1) requires guardrails, safety nets, or personal fall arrest at 6 feet on unprotected sides and edges. Four feet is the general-industry (1910) trigger. Ten feet is the scaffold trigger in 1926.451. Fifteen feet is the steel-erection trigger in 1926.760. Use the standard that matches the work."
+ },
+ "45": {
+  "idx": 96,
+  "key": 1,
+  "keytext": "42 inches, plus or minus 3 inches",
+  "expl": "1926.502(b)(1) requires the top rail at 42 inches plus or minus 3 inches (39 to 45 inches). Midrails go halfway when there is no 21-inch parapet. The top rail must withstand 200 pounds. Scaffold guardrail heights in 1926.451(g) use a slightly different 38-to-45-inch band for newer supported scaffolds."
+ },
+ "46": {
+  "idx": 97,
+  "key": 1,
+  "keytext": "3 feet above the landing, with the base about one-quarter of the working length from the wall (4:1)",
+  "expl": "1926.1053(b)(1) requires a 3-foot side-rail extension above the upper landing unless the ladder is secured to a grab device. 1926.1053(b)(5)(i) requires a non-self-supporting ladder to be used so the base is about one-quarter of the working length from the top support\u2014a 4:1 angle."
+ },
+ "47": {
+  "idx": 98,
+  "key": 1,
+  "keytext": "10 feet, and 4 times its own weight plus the maximum intended load",
+  "expl": "1926.451(g)(1) requires fall protection more than 10 feet above a lower level. 1926.451(a)(1) requires the scaffold and its components to support their own weight and at least four times the maximum intended load. Suspension scaffolds have a higher factor. Do not apply the 6-foot Subpart M rule to scaffold platforms."
+ },
+ "48": {
+  "idx": 99,
+  "key": 1,
+  "keytext": "A protective system is required at 5 feet or more unless in stable rock or a competent person finds no cave-in potential in a shallower cut; a stair, ladder, or ramp is required at 4 feet so that travel to egress does not exceed 25 feet; spoil is kept at least 2 feet from the edge",
+  "expl": "1926.652(a) requires a protective system at 5 feet or more except in stable rock, or in a shallower excavation where a competent person finds no cave-in potential. 1926.651(c)(2) requires egress at 4 feet with no more than 25 feet of lateral travel. 1926.651(j)(2) keeps spoil at least 2 feet from the edge. Trenches more than 20 feet need a registered professional engineer\u2019s design."
+ },
+ "49": {
+  "idx": 100,
+  "key": 2,
+  "keytext": "26 feet 6 inches",
+  "expl": "Type C simple slopes are 1-1/2:1. Each side therefore needs 8 \u00d7 1.5 = 12 feet of horizontal layback. Top width is the 2.5-foot bottom plus 12 feet plus 12 feet = 26.5 feet. Forgetting one side, or using a 1:1 Type B slope, produces the distractors."
+ }
+}

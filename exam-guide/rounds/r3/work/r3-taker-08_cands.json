@@ -1,0 +1,542 @@
+[
+ {
+  "n": 1,
+  "q": "Plan scale 1/8 in = 1 ft; a partition measures 4.5 in. Actual length?",
+  "choices": [
+   "18 ft",
+   "27 ft",
+   "36 ft",
+   "54 ft"
+  ],
+  "seen_ratio": 0.829,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "What does a centerline through a column grid indicate?",
+  "choices": [
+   "finished fireproofing face",
+   "theoretical center for grid dimensions",
+   "nearest expansion joint",
+   "outside face of masonry"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Slab 27 ft x 20 ft x 6 in, no waste. Cubic yards?",
+  "choices": [
+   "5.0",
+   "10.0",
+   "13.5",
+   "20.0"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "What does W16x36 mean?",
+  "choices": [
+   "16 in deep, 36 lb per ft",
+   "16 ft long, 36 in flange",
+   "A36 steel 16 in flange",
+   "16 in flange, 36 ksi"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Pit 80 x 40 x 8 ft with 20% swell. Loose cubic yards?",
+  "choices": [
+   "759",
+   "948",
+   "1,090",
+   "1,138"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Slab 40 x 60 ft, 8 in thick, 8% waste. Cubic yards to order?",
+  "choices": [
+   "55",
+   "59",
+   "64",
+   "74"
+  ],
+  "seen_ratio": 0.364,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Concrete $168 per cu yd for 85 cu yd plus $2,400 pump. Total cost?",
+  "choices": [
+   "$14,280",
+   "$16,680",
+   "$17,340",
+   "$18,880"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "What is a building section cut mark mainly used for?",
+  "choices": [
+   "street elevation",
+   "vertical relationships and connections at the cut",
+   "door type list",
+   "replacing foundation plan"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Slab 30 x 20 ft, #5 bars 12 in o.c. each way at 1.043 lb/ft. Rebar weight?",
+  "choices": [
+   "652 lb",
+   "1,043 lb",
+   "1,304 lb",
+   "2,086 lb"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Eight W18x50 beams, 32 ft each. Total weight?",
+  "choices": [
+   "1,600 lb",
+   "6,400 lb",
+   "12,800 lb",
+   "25,600 lb"
+  ],
+  "seen_ratio": 0.587,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Which CSI MasterFormat division covers cast-in-place concrete?",
+  "choices": [
+   "Div 02",
+   "Div 03",
+   "Div 04",
+   "Div 05"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Steel takeoff: 18 W21x44 beams at 32 ft and 12 W12x58 columns at 16 ft. Tons?",
+  "choices": [
+   "12.7",
+   "18.2",
+   "22.6",
+   "36.5"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Slab 100 x 80 ft x 5 in with 7% waste. Cubic yards?",
+  "choices": [
+   "99",
+   "123",
+   "132",
+   "148"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Why add a waste factor to a neat takeoff?",
+  "choices": [
+   "cover cutting loss, spillage and placement waste",
+   "convert cu ft to cu yd",
+   "replace reading addenda",
+   "raise bid to skip site visit"
+  ],
+  "seen_ratio": 0.851,
+  "seen": true
+ },
+ {
+  "n": 15,
+  "q": "CMU wall 8 ft high x 40 ft long, 1.125 block per sq ft. Block count?",
+  "choices": [
+   "320",
+   "360",
+   "400",
+   "480"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Footing 2 ft wide, 12 in thick, 120 ft long. Side form area, both sides?",
+  "choices": [
+   "240 sq ft",
+   "360 sq ft",
+   "480 sq ft",
+   "120 sq ft"
+  ],
+  "seen_ratio": 0.613,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Trench 3 ft wide x 4 ft deep x 90 ft long. Cubic yards?",
+  "choices": [
+   "27",
+   "33",
+   "40",
+   "48"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Which view shows foundation wall height, footing thickness and slab elevation together?",
+  "choices": [
+   "reflected ceiling plan",
+   "wall section",
+   "door schedule",
+   "electrical one-line"
+  ],
+  "seen_ratio": 0.823,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Foundation 36 x 48 ft squared with batter boards. Diagonal?",
+  "choices": [
+   "42 ft",
+   "48 ft",
+   "84 ft",
+   "60 ft"
+  ],
+  "seen_ratio": 0.194,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Scale 1/4 in = 1 ft; corridor measures 3.5 in. Actual length?",
+  "choices": [
+   "7 ft",
+   "10 ft",
+   "28 ft",
+   "14 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Slab 30 x 40 ft, 4 in thick, no waste. Cubic yards?",
+  "choices": [
+   "14.8",
+   "11.1",
+   "18.5",
+   "44.4"
+  ],
+  "seen_ratio": 0.58,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Gable roof, 40 x 60 ft building, no overhang. Plan-view roofing squares?",
+  "choices": [
+   "24",
+   "12",
+   "36",
+   "48"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "W16x36 beam 28 ft long. Approximate weight?",
+  "choices": [
+   "1,008 lb",
+   "448 lb",
+   "1,600 lb",
+   "2,016 lb"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Trench 200 x 3 x 5 ft, bank volume. Cubic yards?",
+  "choices": [
+   "37",
+   "74",
+   "167",
+   "111"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Cut of 80 bank cu yd with 20% swell. Loose cubic yards?",
+  "choices": [
+   "64",
+   "80",
+   "100",
+   "96"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "CMU wall 10 ft high x 40 ft long, 1.125 block per sq ft. Block count?",
+  "choices": [
+   "360",
+   "400",
+   "500",
+   "450"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Twenty 2x10 boards 16 ft long. Board feet?",
+  "choices": [
+   "267",
+   "320",
+   "400",
+   "533"
+  ],
+  "seen_ratio": 0.699,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Gable roof, 6:12 pitch, 24 ft span, no overhang. Rafter length plate to ridge?",
+  "choices": [
+   "13 ft 5 in",
+   "12 ft",
+   "16 ft",
+   "18 ft"
+  ],
+  "seen_ratio": 0.421,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Which counties are in the Florida HVHZ?",
+  "choices": [
+   "Miami-Dade, Broward, Palm Beach",
+   "Miami-Dade and Broward only",
+   "all coastal counties",
+   "Monroe, Miami-Dade, Broward, Palm Beach"
+  ],
+  "seen_ratio": 0.827,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Which roofing system uses multiple layers of bitumen and reinforcing fabric?",
+  "choices": [
+   "single-ply",
+   "BUR",
+   "standing seam",
+   "concrete tile"
+  ],
+  "seen_ratio": 0.929,
+  "seen": true
+ },
+ {
+  "n": 31,
+  "q": "What is the main purpose of a roof cricket (saddle)?",
+  "choices": [
+   "attic ventilation",
+   "divert water around chimneys and penetrations",
+   "ridge support",
+   "secure tiles"
+  ],
+  "seen_ratio": 0.97,
+  "seen": true
+ },
+ {
+  "n": 32,
+  "q": "How is underlayment chosen for an HVHZ reroof?",
+  "choices": [
+   "15-lb felt only",
+   "30-lb felt only",
+   "a system allowed by FBC 1518.2 and product approval",
+   "any unlisted synthetic"
+  ],
+  "seen_ratio": 0.62,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "OSHA fall protection height trigger for low-slope roofing work?",
+  "choices": [
+   "4 ft",
+   "6 ft",
+   "10 ft",
+   "15 ft"
+  ],
+  "seen_ratio": 0.883,
+  "seen": true
+ },
+ {
+  "n": 34,
+  "q": "Minimum roof slope for asphalt shingles per FBC?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.92,
+  "seen": true
+ },
+ {
+  "n": 35,
+  "q": "Which single-ply membrane is a thermoset?",
+  "choices": [
+   "TPO",
+   "PVC",
+   "EPDM",
+   "KEE"
+  ],
+  "seen_ratio": 0.941,
+  "seen": true
+ },
+ {
+  "n": 36,
+  "q": "How far must a portable ladder extend above the upper landing?",
+  "choices": [
+   "2 ft",
+   "3 ft",
+   "4 ft",
+   "5 ft"
+  ],
+  "seen_ratio": 0.948,
+  "seen": true
+ },
+ {
+  "n": 37,
+  "q": "Main advantage of modified bitumen over BUR?",
+  "choices": [
+   "lower cost",
+   "no gravel and better cold flexibility",
+   "higher fire rating",
+   "unlimited life"
+  ],
+  "seen_ratio": 0.878,
+  "seen": true
+ },
+ {
+  "n": 38,
+  "q": "Flashing woven course by course where shingles meet a vertical sidewall?",
+  "choices": [
+   "valley",
+   "step",
+   "ridge",
+   "drip edge"
+  ],
+  "seen_ratio": 0.691,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Minimum distance of a warning line from the roof edge on a low-slope roof (1926.501)?",
+  "choices": [
+   "3 ft",
+   "6 ft",
+   "10 ft",
+   "15 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Primary purpose of a roof drain sump?",
+  "choices": [
+   "extra insulation",
+   "low point directing water to the drain",
+   "prevent backflow",
+   "pipe expansion"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Underlayment required in ice-dam areas?",
+  "choices": [
+   "15 lb felt",
+   "ice and water shield",
+   "synthetic non-woven",
+   "house wrap"
+  ],
+  "seen_ratio": 0.927,
+  "seen": true
+ },
+ {
+  "n": 42,
+  "q": "What does SBS modifier provide in modified bitumen?",
+  "choices": [
+   "fire resistance",
+   "flexibility in cold",
+   "faster install",
+   "no flashing needed"
+  ],
+  "seen_ratio": 0.796,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Primary advantage of TPO over EPDM?",
+  "choices": [
+   "cheaper",
+   "heat-welded seams",
+   "no maintenance",
+   "residential only"
+  ],
+  "seen_ratio": 0.892,
+  "seen": true
+ },
+ {
+  "n": 44,
+  "q": "Primary function of roof flashing?",
+  "choices": [
+   "looks",
+   "prevent water entry at joints and transitions",
+   "structure",
+   "insulation"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 45,
+  "q": "Minimum slope for asphalt shingles per manufacturers?",
+  "choices": [
+   "1:12",
+   "2:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.92,
+  "seen": true
+ }
+]

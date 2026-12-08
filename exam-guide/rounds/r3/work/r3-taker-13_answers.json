@@ -1,0 +1,222 @@
+{
+ "1": {
+  "answer": "3 in",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "2": {
+  "answer": "1/8 in per ft",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "3": {
+  "answer": "24 in",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "5": {
+  "answer": "35 DFU",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "6": {
+  "answer": "Sink 2, washer 2, closet 3",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "7": {
+  "answer": "8 DFU",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "8": {
+  "answer": "Fixtures run intermittently, so simultaneous discharge is unlikely",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "9": {
+  "answer": "4 in",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "10": {
+  "answer": "12 in",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "11": {
+  "answer": "10 ft",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "12": {
+  "answer": "At each change over 45 degrees",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "13": {
+  "answer": "Sanitary tee laid horizontal",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "14": {
+  "answer": "Both sides pass",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "15": {
+  "answer": "Long-sweep quarter bend",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "16": {
+  "answer": "Cleanout needed at each turn",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "17": {
+  "answer": "One pipe size larger",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "18": {
+  "answer": "Termites enter along the shrink gap",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "19": {
+  "answer": "Anchor or ballast the tank",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "20": {
+  "answer": "6 mil",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "21": {
+  "answer": "Yes",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "22": {
+  "answer": "30 in downstream; offset needs vent",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "23": {
+  "answer": "48 DFU total, 20 per interval",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "24": {
+  "answer": "Table 710.1(2)",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "28": {
+  "answer": "Oxygen, toxic gases, then flammables",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide Ch14 mentions air testing in trenches only; no confined-space test order."
+ },
+ "33": {
+  "answer": "Above grade, away from the primary, where people notice it",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide: secondary drains required and sized per Plumbing 1106/1107; no discharge location."
+ },
+ "35": {
+  "answer": "At least 4 in high and wide enough for the flow",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide gives 4 in only for HVHZ and defers sizing; no width rule."
+ },
+ "37": {
+  "answer": "+/-2 in water column",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "38": {
+  "answer": "1 in to 4 in",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "39": {
+  "answer": "5 ft",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "40": {
+  "answer": "3 ft above the window or 10 ft away",
+  "basis": "guess",
+  "loc": "",
+  "note": "Guide has no plumbing-code content; guess."
+ },
+ "4": {
+  "answer": "5 in",
+  "basis": "reasoned",
+  "loc": "numbers in the question (210 > 180, < 390)"
+ },
+ "25": {
+  "answer": "5 ft",
+  "basis": "sheet",
+  "loc": "Ch 14 OSHA, excavation facts [1926.652]"
+ },
+ "29": {
+  "answer": "18 in",
+  "basis": "reasoned",
+  "loc": "arithmetic, Ch 1 Math: 72 x 1/4"
+ },
+ "30": {
+  "answer": "1.04%",
+  "basis": "reasoned",
+  "loc": "arithmetic, Ch 1 Math: (1/8 / 12) x 100"
+ },
+ "31": {
+  "answer": "96.73 ft",
+  "basis": "reasoned",
+  "loc": "arithmetic, Ch 1 Math: 160 ft x 1/8 in = 20 in = 1.667 ft; 98.40 - 1.667"
+ },
+ "32": {
+  "answer": "7.50 ft",
+  "basis": "reasoned",
+  "loc": "arithmetic, Ch 1 Math: 104.85 - 97.35"
+ },
+ "34": {
+  "answer": "702 gpm",
+  "basis": "sheet",
+  "loc": "Ch 12 Roof drains, sumps and overflows (Q = 0.0104 x area x rainfall)"
+ },
+ "36": {
+  "answer": "A blocked shared line would fail both systems at once",
+  "basis": "reasoned",
+  "loc": "Ch 12 Roof drains, sumps and overflows: secondary drains cover primary backup [FBC 1503.4.1, 1611.1]"
+ }
+}

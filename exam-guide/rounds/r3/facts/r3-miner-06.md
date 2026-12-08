@@ -1,0 +1,8 @@
+# r3-miner-06 (tile third pass)
+
+- 51 facts: ch 4 = 41, ch 15 = 10. 10 carry a conflict with the guide. Fewer than 80 because chapter 4 already holds almost everything in the local RAS, NRCA and RC&E notes; duplicates were dropped.
+- Guide errors (FBC 2023 text, rounds/cache/fbc15.txt): MINIMUMS cites FBC 1507.3.2 for "2½:12" and "double underlayment 2½ to under 4:12", but 1507.3.2 has no numbers. MINIMUMS cites FBC 1507.3.9 for "valley 11 in each side, 1 in rib", but 1507.3.9 covers wall flashing only. The "FRSA/TRI edition trap" says 1507.3.7 cites the Sixth Edition; the 2023 text says Seventh. The #8/#10 tile screw is cited to FBC 1507.3.6, which names no screw.
+- Smaller fixes: 1507.3.6 "whichever is less"; 1507.3.3 also allows the underlayment maker's instructions; 3/8 in head on HVHZ underlayment nails; RAS 28 ga stainless and 0.024 in aluminum against FBC 1517.6's 26 ga and 0.025 in.
+- New material: the 1523.6.5.2.2 and .3 testing chain (TAS 101 or 102/102(A), optional TAS 108 after TAS 116, Mf moment path against F' force path, calculations go to the building official); 1609.6.3 axis of rotation and tail-clip moment arm; the 1504.2.1.2 wind tunnel trigger; foam dimensional stability; the 1505.2 Class A tile condition; RAS valley and drip edge choices; TAS titles (103 self-adhered, 104 nail-on, 102(A) clipped).
+- misses_r2 tile rows (battens at 7:12, 36 in lapped 19 in, tile 3 times shingle weight, arris, pantile, imbrex, foam advantage): no support found in the allowed books. Only the tile fire row (r2-r2-taker-44-26) is now partly supported, by FBC 1505.2.
+- Biggest gap: the full RAS 118 to 120 and TAS 101/102 text on up.codes needs a login (see needs file), and the NRCA notes have no fastening-by-wind-speed table.

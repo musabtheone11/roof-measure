@@ -1,0 +1,155 @@
+[
+ {
+  "name": "r3-vfact-01",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "45 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-01.json",
+  "prompt": "You are agent \"r3-vfact-01\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-01 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-01.json (45 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-02",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "45 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-02.json",
+  "prompt": "You are agent \"r3-vfact-02\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-02 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-02.json (45 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-03",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "45 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-03.json",
+  "prompt": "You are agent \"r3-vfact-03\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-03 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-03.json (45 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-04",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "45 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-04.json",
+  "prompt": "You are agent \"r3-vfact-04\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-04 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-04.json (45 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-05",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "45 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-05.json",
+  "prompt": "You are agent \"r3-vfact-05\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-05 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-05.json (45 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-06",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "45 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-06.json",
+  "prompt": "You are agent \"r3-vfact-06\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-06 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-06.json (45 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-07",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "45 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-07.json",
+  "prompt": "You are agent \"r3-vfact-07\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-07 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-07.json (45 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-08",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "45 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-08.json",
+  "prompt": "You are agent \"r3-vfact-08\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-08 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-08.json (45 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-09",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "45 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-09.json",
+  "prompt": "You are agent \"r3-vfact-09\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-09 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-09.json (45 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-10",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "44 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-10.json",
+  "prompt": "You are agent \"r3-vfact-10\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-10 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-10.json (44 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-11",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "44 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-11.json",
+  "prompt": "You are agent \"r3-vfact-11\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-11 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-11.json (44 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-12",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "44 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-12.json",
+  "prompt": "You are agent \"r3-vfact-12\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-12 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-12.json (44 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-13",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "44 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-13.json",
+  "prompt": "You are agent \"r3-vfact-13\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-13 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-13.json (44 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-14",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "44 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-14.json",
+  "prompt": "You are agent \"r3-vfact-14\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-14 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-14.json (44 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-15",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "44 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-15.json",
+  "prompt": "You are agent \"r3-vfact-15\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-15 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-15.json (44 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-16",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "44 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-16.json",
+  "prompt": "You are agent \"r3-vfact-16\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-16 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-16.json (44 tasks).\n"
+ },
+ {
+  "name": "r3-vfact-17",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "44 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r3/verify/r3-vfact-17.json",
+  "prompt": "You are agent \"r3-vfact-17\", role verifier, round r3 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r3 and <name> = r3-vfact-17 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r3/verify_tasks/r3-vfact-17.json (44 tasks).\n"
+ }
+]

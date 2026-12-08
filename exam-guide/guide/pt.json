@@ -60,6 +60,12 @@
     "a": "circulated",
     "b": "FL key",
     "id": "R5-04"
+   },
+   {
+    "q": "Which ASTM D312 asphalt types are seldom used for BUR?",
+    "a": "I, II",
+    "b": "FL key",
+    "id": "r2-r2-taker-01-28"
    }
   ],
   "Decks, insulation and vapor retarders": [
@@ -222,7 +228,14 @@
     "id": "fresh3-05-35"
    }
   ],
-  "Thermoplastics: TPO, PVC, KEE": []
+  "Thermoplastics: TPO, PVC, KEE": [
+   {
+    "q": "Which is not a PVC alloy category?",
+    "a": "Polyestene (PYT)",
+    "b": "R157 pp.216, 218",
+    "id": "r2-r2-taker-01-31"
+   }
+  ]
  },
  "11": {
   "Copings, gravel stops and edge metal": [
@@ -249,12 +262,6 @@
     "a": "Seams, roof edges, flashings",
     "b": "FL key",
     "id": "fresh-06-20"
-   },
-   {
-    "q": "Ways to end-lap A-type edge metal?",
-    "a": "all of the above",
-    "b": "FL key",
-    "id": "R6-37"
    },
    {
     "q": "Heavier stainless drip edge for severe weather is listed for which covering?",
@@ -327,7 +334,14 @@
     "id": "fresh-07-41"
    }
   ],
-  "Penetrations, curbs and expansion joints": []
+  "Penetrations, curbs and expansion joints": [
+   {
+    "q": "Where should expansion joints in a roof assembly be located?",
+    "a": "D same location as structural expansion joint",
+    "b": "fl_keys fl0157, fl0371",
+    "id": "r3-r3-taker-02-28"
+   }
+  ]
  },
  "16": {
   "Trusses and framing": [
@@ -362,6 +376,18 @@
     "a": "14 in (2020 deck; 2024 deck keys 18 in)",
     "b": "NRCA",
     "id": "fresh-07-03"
+   },
+   {
+    "q": "On a non-tractor rental, who pays normal wear-and-tear repairs?",
+    "a": "Lessee pays normal wear-and-tear repairs",
+    "b": "FL key",
+    "id": "r2-r2-taker-02-24"
+   },
+   {
+    "q": "What does the equipment charge after acquisition cover per hour?",
+    "a": "Hourly rate covering interest and replacement cost",
+    "b": "FL key",
+    "id": "r2-r2-taker-02-28"
    }
   ],
   "Drawings, scheduling and contracts": [
@@ -370,6 +396,38 @@
     "a": "tensile strength",
     "b": "FL key",
     "id": "R6-23"
+   },
+   {
+    "q": "What does CPM stand for, and what two date sets are figured per activity?",
+    "a": "Critical Path Method; early start-early finish",
+    "b": "R38 pp. 63-64",
+    "id": "r2-r2-taker-02-02"
+   },
+   {
+    "q": "Which drawing type shows true-length verticals and 30-degree horizontals?",
+    "a": "Isometric",
+    "b": "R38 pp. 13-15 drawing types",
+    "id": "r2-r2-taker-02-06"
+   },
+   {
+    "q": "An estimate built new from contract specs and drawings is called what?",
+    "a": "Bid cost estimate",
+    "b": "FL key",
+    "id": "r2-r2-taker-02-16"
+   }
+  ],
+  "Other estimating facts": [
+   {
+    "q": "Which item is not a closing cost after loan approval?",
+    "a": "Interest",
+    "b": "R38 p. 6 Mortgage Loans, closing costs",
+    "id": "r2-r2-taker-02-10"
+   },
+   {
+    "q": "What is the standard tool for resource control and completion dates?",
+    "a": "Critical Path Method",
+    "b": "R38 pp. 63 to 65 CPM",
+    "id": "r2-r2-taker-02-23"
    }
   ]
  },
@@ -442,6 +500,12 @@
     "a": "On end, dry, covered",
     "b": "FL key",
     "id": "fresh3-18-19"
+   },
+   {
+    "q": "Temperature below which manufacturer specs need special attention for membrane roofing?",
+    "a": "40 F",
+    "b": "FL key",
+    "id": "r2-r2-taker-01-02"
    }
   ],
   "Decks": [
@@ -474,6 +538,18 @@
     "a": "1/2 in",
     "b": "FL key",
     "id": "R5-20"
+   },
+   {
+    "q": "Preferred way to install rigid insulation over cementitious wood-fiber decks?",
+    "a": "Mechanically fastened base sheet or separator first",
+    "b": "R157 p. 87",
+    "id": "r1-r1-taker-02-17"
+   },
+   {
+    "q": "Which minor arch spans up to 6 ft and carries 1,000 lb per ft?",
+    "a": "Jack arch",
+    "b": "FL key",
+    "id": "r2-r2-taker-02-33"
    }
   ],
   "Other": [
@@ -494,6 +570,24 @@
     "a": "2.27",
     "b": "FL key",
     "id": "R3-23"
+   },
+   {
+    "q": "What does 2 points above prime mean?",
+    "a": "2% over prime rate",
+    "b": "FL key",
+    "id": "r2-r2-taker-02-11"
+   },
+   {
+    "q": "Which arch has nearly horizontal upper and lower surfaces?",
+    "a": "Jack arch",
+    "b": "FL key",
+    "id": "r2-r2-taker-02-26"
+   },
+   {
+    "q": "What is another name for a major arch?",
+    "a": "Gothic",
+    "b": "FL key",
+    "id": "r2-r2-taker-02-38"
    }
   ],
   "Vapor and air retarders": [
@@ -502,6 +596,18 @@
     "a": "0.05 to 0.70",
     "b": "FL key",
     "id": "R6-21"
+   },
+   {
+    "q": "Vapor retarder materials fall into bitumen and which other category?",
+    "a": "Bitumen and plastic/film",
+    "b": "R157 p. 122 (3.2)",
+    "id": "r2-r2-taker-01-08"
+   },
+   {
+    "q": "By what mechanism does water vapor pass through envelope materials?",
+    "a": "B permeability",
+    "b": "R160 pp. 212-213 (arch-metal-flashing no",
+    "id": "r3-r3-taker-02-06"
    }
   ]
  },
@@ -542,12 +648,6 @@
     "a": "Tested performance, uplift limits, install details, limits of use",
     "b": "FL key",
     "id": "fresh-12-39"
-   },
-   {
-    "q": "Climate zone of Miami-Dade County?",
-    "a": "1A",
-    "b": "FL key",
-    "id": "R2-11"
    },
    {
     "q": "HVHZ: color of line marked on roll goods (1517.4.1)?",
@@ -680,12 +780,6 @@
     "id": "fresh-03-09"
    },
    {
-    "q": "Minimum joint offset for random-width slate?",
-    "a": "3 in",
-    "b": "FL key",
-    "id": "fresh-03-23"
-   },
-   {
     "q": "Table 1507.7.6: at what slope does slate need 3 in headlap?",
     "a": "8:12 (8:12 to under 20:12)",
     "b": "FBC Table 1507.7.6",
@@ -814,6 +908,12 @@
     "a": "cut 6 in off first shingle",
     "b": "FL key",
     "id": "R3-58"
+   },
+   {
+    "q": "Steep to low-slope transition: shingle holdback above transition, inches?",
+    "a": "A. 8",
+    "b": "FL key",
+    "id": "r3-r3-taker-03-19"
    }
   ],
   "Drip edge and eaves": [
@@ -844,6 +944,12 @@
   ],
   "Valleys": [
    {
+    "q": "Minimum roof slope for a woven valley (RC&E)?",
+    "a": "3:12 or steeper",
+    "b": "RC&E",
+    "id": "fresh-03-13"
+   },
+   {
     "q": "Where is a roof most likely to leak?",
     "a": "valley",
     "b": "FL key",
@@ -856,10 +962,10 @@
     "id": "R4-54"
    },
    {
-    "q": "Open valley: shingle clearance for cement along sides?",
-    "a": "3 in",
+    "q": "Tapering a 16-foot open valley: bottom wider than top by how many inches?",
+    "a": "C. 2",
     "b": "FL key",
-    "id": "R6-58"
+    "id": "r3-r3-taker-03-21"
    }
   ],
   "Underlayment and ice dams": [
@@ -1107,12 +1213,6 @@
     "a": "aluminum",
     "b": "FL key",
     "id": "R3-36"
-   },
-   {
-    "q": "Roof metal with highest expansion except zinc?",
-    "a": "aluminum",
-    "b": "FL key",
-    "id": "R4-34"
    }
   ],
   "Other": [
@@ -1121,6 +1221,12 @@
     "a": "4 ft",
     "b": "RC&E",
     "id": "fresh-07-35"
+   },
+   {
+    "q": "Height of mechanical equipment stand supporting 12-inch-wide equipment?",
+    "a": "B 18 inches",
+    "b": "FL key",
+    "id": "r3-r3-taker-02-24"
    }
   ],
   "Panels and metal shingles": [
@@ -1279,16 +1385,15 @@
     "a": "air drying",
     "b": "FL key",
     "id": "R6-78"
+   },
+   {
+    "q": "Solvent-based dampproofing sprayed or brushed goes on in two coats of what thickness each?",
+    "a": "1/16 in",
+    "b": "FL key",
+    "id": "r1-r1-taker-02-10"
    }
   ],
-  "Testing and job rules": [
-   {
-    "q": "Coal-tar plies to resist 20 ft of head?",
-    "a": "4 plies",
-    "b": "FL key",
-    "id": "R5-80"
-   }
-  ]
+  "Testing and job rules": []
  },
  "7": {
   "Mod bit": [
@@ -1309,6 +1414,18 @@
     "a": "45 degrees; face 3.5 to 4 in",
     "b": "FL key",
     "id": "fresh3-07-16"
+   },
+   {
+    "q": "Main advantage of modified bitumen over traditional BUR?",
+    "a": "No need for gravel surfacing and improved flexibility at low temperatures",
+    "b": "FL key",
+    "id": "r1-r1-taker-03-11"
+   },
+   {
+    "q": "Which roll-roofing type is not a reinforcement category?",
+    "a": "Adhesive sheets",
+    "b": "R157 p. 193",
+    "id": "r2-r2-taker-01-03"
    }
   ]
  },

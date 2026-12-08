@@ -1,0 +1,202 @@
+{
+ "1": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "1 Roofing math, Formulas that get asked (board feet W x T x L / 12)"
+ },
+ "2": {
+  "answer": "C",
+  "basis": "guess",
+  "loc": "1 Roofing math: no cu ft to cu yd factor; waste multiplier only"
+ },
+ "3": {
+  "answer": "D",
+  "basis": "reasoned",
+  "loc": "1 Roofing math, waste multiplied at end (x1.10); stem gives 1.125"
+ },
+ "4": {
+  "answer": "A",
+  "basis": "reasoned",
+  "loc": "1 Roofing math, Quick worked ones (lb / 2,000 = tons)"
+ },
+ "5": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "1 Roofing math: no cu yd conversion in guide"
+ },
+ "6": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "1 Roofing math, Formulas (board feet)"
+ },
+ "7": {
+  "answer": "B",
+  "basis": "reasoned",
+  "loc": "16 Bids, contracts: unit-price contracts leave quantity risk with owner, pay actual qty x price"
+ },
+ "8": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "16 Bids, contracts and bonds (written change order before extra work)"
+ },
+ "9": {
+  "answer": "C",
+  "basis": "reasoned",
+  "loc": "16: cash allowance is a budget; extra over it is added by change order; 500 x 6"
+ },
+ "10": {
+  "answer": "C",
+  "basis": "guess",
+  "loc": "14 OSHA: no steel column anchor bolt rule"
+ },
+ "11": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "2 Shingles nails: hot-dipped galvanized or stainless; no treated-wood rule"
+ },
+ "12": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on lumber moisture percent"
+ },
+ "13": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "guide silent on bolted connection types"
+ },
+ "14": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on HVAC formulas"
+ },
+ "15": {
+  "answer": "C",
+  "basis": "guess",
+  "loc": "guide silent on HVAC formulas"
+ },
+ "16": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "guide silent on HVAC formulas"
+ },
+ "17": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "guide silent on HVAC formulas"
+ },
+ "19": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on HVAC formulas"
+ },
+ "20": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "guide silent on HVAC formulas"
+ },
+ "22": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on HVAC formulas"
+ },
+ "18": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on HVAC sizing"
+ },
+ "21": {
+  "answer": "A",
+  "basis": "reasoned",
+  "loc": "arithmetic 80 - 67 = 13; other choices impossible"
+ },
+ "23": {
+  "answer": "A",
+  "basis": "reasoned",
+  "loc": "1 Roofing math: circle area 3.1416 x r^2; 10 in round = 78.5 sq in = 0.545 sq ft; 400 / 0.545"
+ },
+ "24": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "guide silent on solar exam"
+ },
+ "25": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "0 Start here, The exam (pass = 70% = 56)"
+ },
+ "26": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "guide silent on NEC/PV"
+ },
+ "27": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "guide silent on NEC/PV"
+ },
+ "28": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "guide silent on NEC/PV"
+ },
+ "30": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "guide silent on NEC/PV"
+ },
+ "31": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "guide silent on NEC/PV"
+ },
+ "29": {
+  "answer": "A",
+  "basis": "reasoned",
+  "loc": "stem names two 125% factors: 9.5 x 1.25 x 1.25"
+ },
+ "32": {
+  "answer": "A",
+  "basis": "reasoned",
+  "loc": "stem gives kW x sun hours x ratio = 10 x 5.5 x 0.8"
+ },
+ "33": {
+  "answer": "A",
+  "basis": "reasoned",
+  "loc": "inverse of the same product: 32 / (5.5 x 0.8)"
+ },
+ "34": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "1 Roofing math, Price for a margin: cost / (1 - margin)"
+ },
+ "35": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "16 Numbers: 25% markup equals 20% margin"
+ },
+ "36": {
+  "answer": "$750,000",
+  "basis": "sheet",
+  "loc": "16 Numbers: $600,000 at 20% = $750,000"
+ },
+ "37": {
+  "answer": "D",
+  "basis": "sheet",
+  "loc": "1 Roofing math, Markup for a margin: 25% margin needs 33.33%"
+ },
+ "38": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on written vs scaled dimensions"
+ },
+ "39": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide only lists Division 07"
+ },
+ "40": {
+  "answer": "23'-6\"",
+  "basis": "guess",
+  "loc": "guide silent on written vs scaled dimensions"
+ }
+}

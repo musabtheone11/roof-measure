@@ -1,0 +1,464 @@
+[
+ {
+  "n": 1,
+  "q": "What is a key goal of a fall protection system?",
+  "choices": [
+   "Trigger alarms",
+   "Prevent free falls > 6 feet",
+   "Alert supervisors",
+   "Slow the fall"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "What is a fall arrest system designed to do?",
+  "choices": [
+   "Prevent all motion",
+   "Alert OSHA",
+   "Avoid insurance claims",
+   "Stop a fall in progress"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "What are components of a fall arrest system?",
+  "choices": [
+   "Cable ties and rope",
+   "Body harness, anchorage, connector",
+   "Hard hat, vest, cones",
+   "Gloves, boots, helmet"
+  ],
+  "seen_ratio": 0.826,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "What height does OSHA require fall protection?",
+  "choices": [
+   "4 feet",
+   "6 feet",
+   "10 feet",
+   "2 feet"
+  ],
+  "seen_ratio": 0.52,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "What must a qualified employee be trained in?",
+  "choices": [
+   "Tower climbing and fall protection",
+   "Finance skills",
+   "Network security",
+   "Office safety"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Employers must inspect fall protection equipment:",
+  "choices": [
+   "Never",
+   "Annually",
+   "Monthly",
+   "Daily"
+  ],
+  "seen_ratio": 0.667,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Anchorage for fall arrest must support at least:",
+  "choices": [
+   "4,000 pounds",
+   "2,000 pounds",
+   "5,000 pounds",
+   "3,000 pounds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "A fall protection system includes:",
+  "choices": [
+   "Guardrails or controlled zones",
+   "Cones and warning signs",
+   "Foam padding",
+   "Rope only"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "What should you do with defective equipment?",
+  "choices": [
+   "Remove, tag, and report it",
+   "Use once more",
+   "Report it but keep using it",
+   "Hide it"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Positioning equipment must prevent free falls over:",
+  "choices": [
+   "8 feet",
+   "6 feet",
+   "4 feet",
+   "2 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "What is required for pole climbers?",
+  "choices": [
+   "Weekly gaff cut-out test",
+   "Insulated tools",
+   "Only use on trees",
+   "Belt-only systems"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Where should the D ring of a body harness rest?",
+  "choices": [
+   "Over the spine and below shoulder blades",
+   "Near the neck",
+   "On the lower back",
+   "Waist level"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "What makes a lanyard unsafe?",
+  "choices": [
+   "Nylon material",
+   "Exposed core or broken stitches",
+   "Bright color",
+   "Snaphook"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "What is the minimum breaking strength for lanyards?",
+  "choices": [
+   "2,000 lbs",
+   "4,000 lbs",
+   "3,000 lbs",
+   "5,000 lbs"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "What is a tie-back lanyard used for?",
+  "choices": [
+   "Decoration",
+   "Connecting to other lanyards",
+   "Anchoring with its own D ring",
+   "Comfort"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "What are the ABCs of fall arrest?",
+  "choices": [
+   "Anchorage, body harness, connector",
+   "Arcs, belts, connectors",
+   "Anchors, boots, cones",
+   "Anchors, bars, cord"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "A body belt must be removed from service if:",
+  "choices": [
+   "It has cracks or corrosion",
+   "It is made of synthetic material",
+   "It has extra rivets",
+   "It is red"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "What should snaphooks never be connected to?",
+  "choices": [
+   "Approved tie-back D rings",
+   "Beam straps",
+   "Another snaphook",
+   "Compatible anchors"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What is the maximum fall arrest distance?",
+  "choices": [
+   "3 feet",
+   "12 feet",
+   "10 feet",
+   "6 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "What must a fall arrest system prevent?",
+  "choices": [
+   "Minor scrapes",
+   "Employee from falling more than 6 feet and hitting lower level",
+   "Discomfort",
+   "Slips"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "What is roll out?",
+  "choices": [
+   "Snaphook disengagement from anchorage",
+   "Inspection form",
+   "Harness storage style",
+   "A training method"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "What is the total fall distance formula?",
+  "choices": [
+   "D + H + 6",
+   "L + D + 2",
+   "L + D + H + 2",
+   "L + D + H + 3"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "What is the required position when working in an aerial lift?",
+  "choices": [
+   "Sit on the edge",
+   "Use ladders in the lift",
+   "Stand firmly on the floor",
+   "Lean over railing"
+  ],
+  "seen_ratio": 0.613,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "How often must body harnesses and lanyards be inspected?",
+  "choices": [
+   "Every 6 months",
+   "Before each use",
+   "Annually",
+   "Monthly"
+  ],
+  "seen_ratio": 0.952,
+  "seen": true
+ },
+ {
+  "n": 25,
+  "q": "What does the drop test for fall protection equipment assess?",
+  "choices": [
+   "Comfort",
+   "Fit",
+   "Performance under impact",
+   "Color visibility"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Which 29 CFR standard requires employer-provided PPE training (manufacturing plant)?",
+  "choices": [
+   "29 CFR 1926.507",
+   "29 CFR 1910.132",
+   "29 CFR 1926.503",
+   "29 CFR 1926.501"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Which 29 CFR standard requires respiratory protection for airborne contaminants (manufacturing plant)?",
+  "choices": [
+   "29 CFR 1910.134",
+   "29 CFR 1926.501",
+   "29 CFR 1926.503",
+   "29 CFR 1926.507"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Which 29 CFR standard requires hearing protection for high noise (manufacturing plant)?",
+  "choices": [
+   "29 CFR 1926.501",
+   "29 CFR 1926.507",
+   "29 CFR 1926.503",
+   "29 CFR 1910.95"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Which 29 CFR standard requires fire protection on a construction site?",
+  "choices": [
+   "29 CFR 1926.507",
+   "29 CFR 1926.503",
+   "29 CFR 1926.501",
+   "29 CFR 1926.150"
+  ],
+  "seen_ratio": 0.547,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Which 29 CFR standard covers first aid and medical attention on a construction site?",
+  "choices": [
+   "29 CFR 1926.501",
+   "29 CFR 1926.50",
+   "29 CFR 1926.507",
+   "29 CFR 1926.503"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Which 29 CFR standard covers sanitation facilities on a construction site?",
+  "choices": [
+   "29 CFR 1926.503",
+   "29 CFR 1926.507",
+   "29 CFR 1926.501",
+   "29 CFR 1926.51"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "Which 29 CFR standard requires illumination of construction work areas?",
+  "choices": [
+   "29 CFR 1926.501",
+   "29 CFR 1926.503",
+   "29 CFR 1926.507",
+   "29 CFR 1926.56"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Which 29 CFR standard requires ventilation for dust and fumes on construction sites?",
+  "choices": [
+   "29 CFR 1926.507",
+   "29 CFR 1926.57",
+   "29 CFR 1926.503",
+   "29 CFR 1926.501"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Which 29 CFR standard requires hazard communication training (manufacturing plant)?",
+  "choices": [
+   "29 CFR 1926.501",
+   "29 CFR 1910.1200",
+   "29 CFR 1926.507",
+   "29 CFR 1926.503"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Which 29 CFR standard requires construction employers to provide fall protection?",
+  "choices": [
+   "29 CFR 1926.507",
+   "29 CFR 1926.503",
+   "29 CFR 1926.501",
+   "29 CFR 1926.505"
+  ],
+  "seen_ratio": 0.563,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Which 29 CFR standard requires training on recognizing fall hazards in construction?",
+  "choices": [
+   "29 CFR 1926.501",
+   "29 CFR 1926.507",
+   "29 CFR 1926.503",
+   "29 CFR 1926.505"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Which 29 CFR standard requires employer-provided PPE (manufacturing plant)?",
+  "choices": [
+   "29 CFR 1926.501",
+   "29 CFR 1926.507",
+   "29 CFR 1926.503",
+   "29 CFR 1910.132"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "What measurement scale do we generally use to describe the thickness of light sheet metal?",
+  "choices": [
+   "Gauge"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "What is the purpose of \"tabs\" when making a sheet metal project?",
+  "choices": [
+   "To give a place to attach a fastener."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

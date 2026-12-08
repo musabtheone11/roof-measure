@@ -1,0 +1,614 @@
+[
+ {
+  "n": 1,
+  "q": "Plan scale 1/4 in = 1 ft: partition drawn 2-1/2 in. Actual length?",
+  "choices": [
+   "8 ft",
+   "10 ft",
+   "12 ft",
+   "14 ft"
+  ],
+  "seen_ratio": 0.729,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Twenty 2x8 studs, 12 ft each: total board feet?",
+  "choices": [
+   "160",
+   "240",
+   "320",
+   "384"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "40 ft wall, studs 16 in o.c., both ends counted: how many studs?",
+  "choices": [
+   "30",
+   "31",
+   "32",
+   "40"
+  ],
+  "seen_ratio": 0.821,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "40x60 ft slab, 4 in thick, 8% waste: cubic yards to order?",
+  "choices": [
+   "27",
+   "30",
+   "32",
+   "36"
+  ],
+  "seen_ratio": 0.37,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "One roofing square equals what area?",
+  "choices": [
+   "10 sq ft",
+   "50 sq ft",
+   "100 sq ft",
+   "144 sq ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Trench 20x4x3 ft: cubic yards to nearest tenth?",
+  "choices": [
+   "2.7",
+   "6.7",
+   "8.9",
+   "240"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "28x40 ft plan, 6:12 (factor 1.118), 10% waste: squares of shingles?",
+  "choices": [
+   "11",
+   "13",
+   "14",
+   "16"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "6:12 roof, 16 ft run: rise from plate to ridge?",
+  "choices": [
+   "6 ft",
+   "8 ft",
+   "12 ft",
+   "16 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "1,800 board feet neat plus 10% waste: board feet to buy?",
+  "choices": [
+   "1,800",
+   "1,890",
+   "1,980",
+   "2,160"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "14x16 ft room, 8 ft walls, two 3x7 doors, 4x8 sheets: sheets needed?",
+  "choices": [
+   "12",
+   "14",
+   "16",
+   "20"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Plan scale 1/8 in = 1 ft: line drawn 6-1/4 in. Actual length?",
+  "choices": [
+   "25 ft",
+   "50 ft",
+   "75 ft",
+   "100 ft"
+  ],
+  "seen_ratio": 0.783,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "3,000 sq ft business office at 150 gross sq ft per occupant: occupant load?",
+  "choices": [
+   "15",
+   "20",
+   "30",
+   "60"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "Which construction type is a one-story wood-framed small commercial building typically?",
+  "choices": [
+   "Type I-A",
+   "Type II-B",
+   "Type IV-HT",
+   "Type V"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Which occupancy group is a general business office?",
+  "choices": [
+   "A-2",
+   "B",
+   "R-3",
+   "H-1"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Utility locating before excavation: what must you do?",
+  "choices": [
+   "Dig and stop if visible",
+   "Contact the utility-locate system",
+   "Use old as-builts",
+   "Probe with steel bar"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Temporary sediment control at downhill lot limit?",
+  "choices": [
+   "Silt fence",
+   "Vapor retarder",
+   "Ridge vent",
+   "Termite shield"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Which test measures fresh concrete consistency?",
+  "choices": [
+   "Slump test",
+   "Standard Proctor",
+   "Windsor probe",
+   "Schmidt hammer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Purpose of air entrainment in concrete?",
+  "choices": [
+   "Freeze-thaw resistance",
+   "Higher 28-day strength",
+   "Darker color",
+   "Skip curing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Weep holes in veneer walls do what?",
+  "choices": [
+   "Raise mortar strength",
+   "Drain moisture from cavity",
+   "Replace flashing",
+   "Anchor veneer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Mortar type for general above-grade masonry, lower strength than S and M?",
+  "choices": [
+   "Type M",
+   "Type S",
+   "Type N",
+   "Type O only below grade"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "Actual face size of a modular 8 in CMU?",
+  "choices": [
+   "8x16",
+   "7-5/8 x 15-5/8",
+   "7x15",
+   "9x18"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "8 ft high x 40 ft long CMU wall, 8x16 units, no waste: units needed?",
+  "choices": [
+   "320",
+   "360",
+   "400",
+   "480"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "10 ft high x 40 ft long CMU wall, 8x16 units, no waste: blocks needed?",
+  "choices": [
+   "360",
+   "400",
+   "450",
+   "500"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "40x60 ft gable roof plan area: squares before slope and waste?",
+  "choices": [
+   "12",
+   "24",
+   "36",
+   "48"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "6:12 gable, 24 ft span: rafter length plate to ridge, no overhang?",
+  "choices": [
+   "13 ft 5 in",
+   "12 ft",
+   "16 ft",
+   "18 ft"
+  ],
+  "seen_ratio": 0.557,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Why add a waste factor to a takeoff?",
+  "choices": [
+   "Cover cutting and placement loss",
+   "Convert cu ft to cu yd",
+   "Replace addenda",
+   "Skip a site visit"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Which view best shows wall height, footing thickness and slab elevation together?",
+  "choices": [
+   "Reflected ceiling plan",
+   "Building or wall section",
+   "Door schedule",
+   "Electrical one-line"
+  ],
+  "seen_ratio": 0.855,
+  "seen": true
+ },
+ {
+  "n": 28,
+  "q": "Which CSI MasterFormat division covers concrete?",
+  "choices": [
+   "02",
+   "03",
+   "04",
+   "05"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Ready-mix $168/cy for 85 cy plus $2,400 pump lump sum: total?",
+  "choices": [
+   "$14,280",
+   "$16,680",
+   "$17,340",
+   "$18,880"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Trench 3 ft wide, 4 ft deep, 90 ft long: cubic yards?",
+  "choices": [
+   "27",
+   "33",
+   "40",
+   "48"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Footing 2 ft wide, 12 in thick, 120 ft long, formed both sides: side form area?",
+  "choices": [
+   "240 sq ft",
+   "360",
+   "480",
+   "120"
+  ],
+  "seen_ratio": 0.583,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "80 bank cy with 20% swell: loose cubic yards?",
+  "choices": [
+   "64",
+   "80",
+   "100",
+   "96"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Section mark A/S301 is used mainly to do what?",
+  "choices": [
+   "Show street elevation",
+   "Show vertical relationships at the cut",
+   "List doors",
+   "Replace foundation plan"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "A centerline symbol on a column grid indicates what?",
+  "choices": [
+   "Fireproofing face",
+   "Geometric center of column",
+   "Expansion joint",
+   "Masonry face"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Garage-to-dwelling wall: garage side covering at minimum?",
+  "choices": [
+   "1/4 in plywood",
+   "1/2 in gypsum or equivalent",
+   "5/8 Type X always",
+   "Two layers 3/4 panel"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Footings may not bear on which material?",
+  "choices": [
+   "Undisturbed soil",
+   "Compacted structural fill",
+   "Frozen soil",
+   "Solid rock"
+  ],
+  "seen_ratio": 0.341,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "Minimum cover for rebar cast against and exposed to earth?",
+  "choices": [
+   "3/4 in",
+   "1-1/2 in",
+   "2 in",
+   "3 in"
+  ],
+  "seen_ratio": 0.903,
+  "seen": true
+ },
+ {
+  "n": 38,
+  "q": "Best curing condition for concrete strength?",
+  "choices": [
+   "Frozen",
+   "Moist, moderate temperature",
+   "Heater dried",
+   "Pressure washed"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Contraction joint spacing in a 4 in unreinforced slab?",
+  "choices": [
+   "2 to 3 ft",
+   "8 to 12 ft",
+   "30 to 40 ft",
+   "Never"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Nominal diameter of a No. 4 rebar?",
+  "choices": [
+   "1/4 in",
+   "3/8 in",
+   "1/2 in",
+   "5/8 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "Structural fill acceptance is based on what?",
+  "choices": [
+   "Natural moisture",
+   "Percent of max dry density",
+   "Liquid limit",
+   "Compressive strength"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "Minimum habitable room floor area in IRC?",
+  "choices": [
+   "50 sq ft",
+   "70",
+   "100",
+   "120"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "Minimum habitable ceiling height in IRC?",
+  "choices": [
+   "6 ft 8 in",
+   "7 ft",
+   "7 ft 6 in",
+   "8 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "Isolation joint at column and foundation wall allows what?",
+  "choices": [
+   "Stronger slab",
+   "Independent movement without cracking",
+   "Replaces mesh",
+   "Washout"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "Longitudinal footing rebar placement?",
+  "choices": [
+   "Center, no cover",
+   "Top and bottom with cover",
+   "Sticking out sides",
+   "On grade"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Frost protection of footings per IRC?",
+  "choices": [
+   "Stop at sod",
+   "Below frost line or FPSF",
+   "Straw cover",
+   "Pour on frozen ground"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "28x40 ft house, 16x8 in footing perimeter: cubic yards?",
+  "choices": [
+   "3.4",
+   "4.5",
+   "5.4",
+   "8.9"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Two No. 4 bars, 136 ft, 10% lap, 0.668 lb/ft: pounds?",
+  "choices": [
+   "91",
+   "182",
+   "200",
+   "272"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "80x8 ft basement wall, 8 in thick: cubic yards?",
+  "choices": [
+   "13.3",
+   "15.8",
+   "19.8",
+   "47.4"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "Which drawing is primary for a framing takeoff?",
+  "choices": [
+   "Floor plan",
+   "Site grading only",
+   "Electrical one-line",
+   "Door hardware schedule"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "W16x36 beam 28 ft long: approx weight?",
+  "choices": [
+   "1,008 lb",
+   "448",
+   "1,600",
+   "2,016"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

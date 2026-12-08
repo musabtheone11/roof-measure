@@ -1,0 +1,252 @@
+{
+ "1": {
+  "answer": "A non-contact moisture meter",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "3": {
+  "answer": "Percentage",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "4": {
+  "answer": "Galvanic corrosion",
+  "basis": "reasoned",
+  "loc": "Ch10 Galvanic action: dissimilar metals react"
+ },
+ "5": {
+  "answer": "Joist width",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "6": {
+  "answer": "7 3/4 inches",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "10": {
+  "answer": "Roof type and observation method",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "11": {
+  "answer": "Quick valve closing",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "16": {
+  "answer": "2 in 12",
+  "basis": "sheet",
+  "loc": "Ch2 Slope and deck: FBC 1507.2.2 min 2:12"
+ },
+ "17": {
+  "answer": "Settlement",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "19": {
+  "answer": "Girders",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "21": {
+  "answer": "Stains on north roof sheathing",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "22": {
+  "answer": "Poor attic ventilation",
+  "basis": "guess",
+  "loc": "Ch2 Underlayment and ice dams has no cause"
+ },
+ "23": {
+  "answer": "Divert water away from intersections and penetrations",
+  "basis": "reasoned",
+  "loc": "Ch2 flashing: cricket diverts water; flashed areas leak most"
+ },
+ "27": {
+  "answer": "Poor ceiling attachment",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "32": {
+  "answer": "2 inches",
+  "basis": "sheet",
+  "loc": "Ch15 FBC 2113.19 chimney clearance 2 in"
+ },
+ "39": {
+  "answer": "The client",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "42": {
+  "answer": "Soil pressure",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "43": {
+  "answer": "Tight nailing",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "44": {
+  "answer": "80 psi",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "46": {
+  "answer": "4 inches",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "47": {
+  "answer": "Cuts power on ground leak",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "50": {
+  "answer": "Too much water",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "51": {
+  "answer": "Freeze thaw",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "52": {
+  "answer": "Purlin and cripple",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "54": {
+  "answer": "Penetrations and flashings",
+  "basis": "reasoned",
+  "loc": "Ch2 leak points: flashed areas such as vent pipes leak most"
+ },
+ "55": {
+  "answer": "Bearing at ends",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "60": {
+  "answer": "Roof, floor and wall sheathing",
+  "basis": "reasoned",
+  "loc": "Ch2 deck: plywood or OSB panel sheathing"
+ },
+ "61": {
+  "answer": "Header",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "64": {
+  "answer": "GFCI protected",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "66": {
+  "answer": "Block sewer gas",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "72": {
+  "answer": "18 inches",
+  "basis": "reasoned",
+  "loc": "1926.154 Table F-4 lists 18 in at chimney connector"
+ },
+ "75": {
+  "answer": "Cracks at opening tops",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "79": {
+  "answer": "Backflow",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "82": {
+  "answer": "Where decay is suspected",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "83": {
+  "answer": "10 feet",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "84": {
+  "answer": "Bottom half",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "85": {
+  "answer": "Reduce random cracking",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "86": {
+  "answer": "Under 18 inches above floor",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "87": {
+  "answer": "Excess moisture",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "88": {
+  "answer": "1,500 square feet",
+  "basis": "sheet",
+  "loc": "Ch5 crawl space vent 1/150, 1/1,500 with Class I retarder FBC 1203.4"
+ },
+ "90": {
+  "answer": "No gravel behind wall",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "91": {
+  "answer": "Blocked gutters",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "92": {
+  "answer": "Ungrouted blocks",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "93": {
+  "answer": "Poor soil compaction",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "94": {
+  "answer": "Galvanized bolt",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "95": {
+  "answer": "At different supports",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "96": {
+  "answer": "Stucco",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "97": {
+  "answer": "Modified bitumen",
+  "basis": "reasoned",
+  "loc": "Ch2 shingles min 2:12, so 1.5:12 needs low-slope membrane"
+ },
+ "98": {
+  "answer": "Stainless nails",
+  "basis": "guess",
+  "loc": "Ch3 slate nail material not stated"
+ },
+ "99": {
+  "answer": "Parapet wall",
+  "basis": "reasoned",
+  "loc": "Ch5 scuppers along edges, parapet flashing"
+ }
+}

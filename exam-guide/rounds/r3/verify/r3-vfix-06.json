@@ -1,0 +1,311 @@
+[
+ {
+  "ref": "r3-taker-26-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926 search; no lightning rule",
+  "note": "30/30 lightning rule not in 1926 or the books."
+ },
+ {
+  "ref": "r3-r3-taker-03-50",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95/R160 notes; no duct connectors",
+  "note": "HVAC duct connector; not in roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-36-63",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95/R160 notes rivet search",
+  "note": "Rivet pitch definition not in books; aircraft content."
+ },
+ {
+  "ref": "r3-r3-taker-13-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes; plumbing not covered",
+  "note": "Plumbing code question; FBC Plumbing not a book."
+ },
+ {
+  "ref": "r3-r3-taker-38-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 notes; no steel unit weight",
+  "note": "Walker's notes give bolts, not steel 490 lb/cf."
+ },
+ {
+  "ref": "r3-r3-taker-36-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes; no polyester resin repair",
+  "note": "Aircraft composite repair; not in books."
+ },
+ {
+  "ref": "r3-r3-taker-13-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes; plumbing not covered",
+  "note": "FBC Plumbing drain sizing; not a book."
+ },
+ {
+  "ref": "r3-r3-taker-35-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "Aircraft material term; not in books."
+ },
+ {
+  "ref": "r3-r3-taker-04-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes and FBC cache; no glazing tape",
+  "note": "Glazing trade; not in roofing books."
+ },
+ {
+  "ref": "r3-taker-30-05",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, Georgia licensing",
+  "note": "Georgia exam path; not Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-03-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R160 p.51-53 Pittsburgh lock only",
+  "note": "Books name Pittsburgh lock seam, not machine allowance."
+ },
+ {
+  "ref": "r3-r3-taker-03-61",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95/R160 notes rivet search",
+  "note": "Pop rivet code not in books."
+ },
+ {
+  "ref": "r3-r3-taker-11-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.2.8.2 Reserved",
+  "note": "Minnesota rule; FBC ice barrier sections Reserved."
+ },
+ {
+  "ref": "r3-r3-taker-36-64",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "Aircraft rivet alloy; not in books."
+ },
+ {
+  "ref": "r3-taker-30-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, North Carolina CE",
+  "note": "NC licensing rule; not Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-04-32",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC Bldg 2023 2512.1.2 (up.codes)",
+  "note": "FBC Building 2512.1.2 sets weep screed 4 in above earth; in scope."
+ },
+ {
+  "ref": "r3-r3-taker-32-24",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC Bldg 2023 Table 1809.7 (up.codes)",
+  "note": "FBC Table 1809.7 gives 15 in for 2 floors; answerable from FBC."
+ },
+ {
+  "ref": "r3-r3-taker-24-31",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, Virginia lien law",
+  "note": "Virginia lien rule; not Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-25-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "HVAC sizing; not in roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-40-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "General masonry course question; not in books."
+ },
+ {
+  "ref": "r3-r3-taker-36-01",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "Aircraft fiberglass repair; not in books."
+ },
+ {
+  "ref": "r3-r3-taker-38-32",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R38 notes; no WT shape",
+  "note": "WT steel shape not in Walker's roofing notes."
+ },
+ {
+  "ref": "r3-r3-taker-11-20",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157 p.253 hail mention only",
+  "note": "Books mention hail resistance, not hail spatter forensics."
+ },
+ {
+  "ref": "r3-taker-12-42",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "UPC plumbing vent; not a book."
+ },
+ {
+  "ref": "r3-r3-taker-21-51",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926.451(b)(2)",
+  "note": "Scaffold platforms at least 18 in wide; key 24 in wrong."
+ },
+ {
+  "ref": "r3-r3-taker-13-24",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "Florida Plumbing Code stack offset; not a book."
+ },
+ {
+  "ref": "r3-taker-30-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "n/a, Maryland MHIC",
+  "note": "Maryland bond rule; not Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-40-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "Paint peeling; not in roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-04-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "Fla. Stat. 489.1195 is not an allowed source."
+ },
+ {
+  "ref": "r3-r3-taker-35-19",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "Aircraft stress term; not in books."
+ },
+ {
+  "ref": "r3-r3-taker-35-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R95 notes; no alloy series",
+  "note": "Aluminum alloy series not in book notes."
+ },
+ {
+  "ref": "r3-taker-12-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "FBC Plumbing vent sizing; not a book."
+ },
+ {
+  "ref": "r3-r3-taker-04-36",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "FBC Bldg 2023 2512.1, ch2 skim coat",
+  "note": "FBC Building cites ASTM C926 for plaster; marginal but in FBC."
+ },
+ {
+  "ref": "r3-r3-taker-05-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes; no shake service life",
+  "note": "Shake life span not in books; InterNACHI."
+ },
+ {
+  "ref": "r3-taker-12-34",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "IPC cleanout spacing; not a book."
+ },
+ {
+  "ref": "r3-r3-taker-19-07",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "Xactimate codes not in books."
+ },
+ {
+  "ref": "r3-r3-taker-36-51",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "Aircraft fastener; not in books."
+ },
+ {
+  "ref": "r3-r3-taker-05-53",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "OIR mitigation form; not in books."
+ },
+ {
+  "ref": "r3-r3-taker-35-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "Annealing not in book notes."
+ },
+ {
+  "ref": "r3-r3-taker-29-21",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M App. C (j)(1)-(2)",
+  "note": "Supported; roll-out is unintended disengagement of snaphook.",
+  "corrected_fact": "Roll-out: a nonlocking snaphook can disengage from a D-ring or anchor when the keeper is pressed open; locking snaphooks prevent it."
+ },
+ {
+  "ref": "r3-r3-taker-25-10",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.755(a)(1)",
+  "note": "Exact: columns anchored by minimum 4 anchor rods."
+ },
+ {
+  "ref": "r3-taker-12-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "FBC Plumbing pressure regulator; not a book."
+ },
+ {
+  "ref": "r3-r3-taker-33-28",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "IRC R302.6 cited; FBC 406.3 page unread",
+  "note": "Question cites IRC; FBC 406.3 could not be read to check."
+ },
+ {
+  "ref": "r3-r3-taker-40-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "Book notes search",
+  "note": "DIY welding quiz; not in books."
+ }
+]

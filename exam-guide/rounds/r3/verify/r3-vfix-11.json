@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "r3-r3-taker-01-46",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "R157/R159/R38 notes, no deck hole plate",
+  "note": "SDI steel deck plate rule; no Florida book or FBC states it."
+ },
+ {
+  "ref": "r3-r3-taker-31-06",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src grep, no match",
+  "note": "Home inspector topic; not in Florida books, FBC or OSHA."
+ },
+ {
+  "ref": "r3-r3-taker-28-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926.1053 and practice4/src, no storage rule",
+  "note": "No 1926 or Florida book rule on laying timber ladders flat for storage."
+ },
+ {
+  "ref": "r3-r3-taker-41-60",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926.451(g)(4)(ii)",
+  "note": "Scaffold top rail 38 to 45 in; minimum is 38 in, so 42 in key is wrong."
+ },
+ {
+  "ref": "r3-r3-taker-24-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Virginia licensing limit; not Florida."
+ },
+ {
+  "ref": "r3-r3-taker-13-37",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Plumbing code trap arm; FBC Plumbing is not a book."
+ },
+ {
+  "ref": "r3-r3-taker-38-12",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, fbc_ch* grep",
+  "note": "Masonry ASTM grade question; not in roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-11-02",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "explained_study_guide RC&E p. 108",
+  "note": "12 x 36 three-tab at 5 in exposure gives 80 per square."
+ },
+ {
+  "ref": "r3-r3-taker-31-33",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Home inspector EIFS failure question; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-38-25",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Structural steel ASTM spec; not in roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-13-02",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Plumbing drain slope; FBC Plumbing not a book."
+ },
+ {
+  "ref": "r3-taker-26-05",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1926.32(d)",
+  "note": "Matches the definition text."
+ },
+ {
+  "ref": "r3-r3-taker-13-35",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Plumbing DWV test; not a book."
+ },
+ {
+  "ref": "r3-r3-taker-19-23",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Xactimate codes; not in the 11 books."
+ },
+ {
+  "ref": "r3-taker-12-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "IPC plumbing; not a book."
+ },
+ {
+  "ref": "r3-r3-taker-07-35",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Walker's Mensuration pp. 853 to 871",
+  "note": "Cubic yards = cubic feet / 27; inches / 12 to feet."
+ },
+ {
+  "ref": "r3-r3-taker-21-53",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "1910.1200(g) via 1926.59",
+  "note": "SDS rule is in 1910.1200(g); employers keep SDS for each chemical.",
+  "corrected_fact": "Safety data sheets give each chemical's hazards and handling; employers keep one for each hazardous chemical used [1910.1200(g)]."
+ },
+ {
+  "ref": "r3-r3-taker-19-44",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Xactimate codes; not in the 11 books."
+ },
+ {
+  "ref": "r3-r3-taker-32-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "IRC stair tread; IRC is not a book."
+ },
+ {
+  "ref": "r3-r3-taker-38-18",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Concrete forming practice; local Walker's notes lack it."
+ },
+ {
+  "ref": "r3-r3-taker-03-15",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "fl_keys fl0469",
+  "note": "Key says tile drip edge nailed 12 in o.c.; staggering not stated.",
+  "corrected_fact": "Drip edge under clay or concrete tile is nailed 12 in on center {FL key}."
+ },
+ {
+  "ref": "r3-r3-taker-36-27",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "FAA airframe rivets; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-13-38",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Plumbing vent terminal; not a book."
+ },
+ {
+  "ref": "r3-r3-taker-36-11",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "FAA aluminum test; not in Florida books."
+ },
+ {
+  "ref": "r3-taker-12-36",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "IPC plumbing; not a book."
+ },
+ {
+  "ref": "r3-r3-taker-36-47",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "FAA aluminum straightening; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-38-15",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Cement type question; not in roofing books."
+ },
+ {
+  "ref": "r3-taker-26-39",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "1926.651, no color code",
+  "note": "1926.651 has no utility colors; APWA is not a book."
+ },
+ {
+  "ref": "r3-r3-taker-34-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Home inspector concrete; local notes lack it."
+ },
+ {
+  "ref": "r3-r3-taker-07-22",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "Walker's Mensuration pp. 853 to 871",
+  "note": "Cubic yards = cubic feet / 27; inches / 12 to feet."
+ },
+ {
+  "ref": "r3-r3-taker-36-68",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "FAA aircraft forming; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-38-13",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Mortar sand gradation; not in roofing books."
+ },
+ {
+  "ref": "r3-r3-taker-09-28",
+  "kind": "offscope",
+  "verdict": "reject",
+  "src_checked": "Walker's tab map, source_index p.1827",
+  "note": "Walker's chapters follow CSI divisions (Concrete p. 81); in scope."
+ },
+ {
+  "ref": "r3-r3-taker-28-26",
+  "kind": "dispute",
+  "verdict": "confirm",
+  "src_checked": "1926.451(b)(4),(b)(5)",
+  "note": "Platform ends 6 in min over support, 12 in max (18 in over 10 ft); no 4x thickness."
+ },
+ {
+  "ref": "r3-r3-taker-25-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "HVAC load formula; not in roofing books."
+ },
+ {
+  "ref": "r3-taker-30-14",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Business and law exam format; not a book."
+ },
+ {
+  "ref": "r3-r3-taker-34-45",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Deck ledger is residential/home inspector; not in books."
+ },
+ {
+  "ref": "r3-r3-taker-19-09",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Xactimate codes; not in the 11 books."
+ },
+ {
+  "ref": "r3-r3-taker-01-54",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "SDI concrete placement on deck; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-19-22",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Xactimate codes; not in the 11 books."
+ },
+ {
+  "ref": "r3-r3-taker-19-10",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "Xactimate codes; not in the 11 books."
+ },
+ {
+  "ref": "r3-r3-taker-06-18",
+  "kind": "fix",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 High-Rise Building",
+  "note": "Matches: occupied floor over 75 ft above fire vehicle access."
+ },
+ {
+  "ref": "r3-r3-taker-35-47",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "FAA patch shape; not in Florida books."
+ },
+ {
+  "ref": "r3-r3-taker-25-30",
+  "kind": "offscope",
+  "verdict": "confirm",
+  "src_checked": "practice4/src, no match",
+  "note": "NEC solar question; NFPA 70 is not a book."
+ }
+]
