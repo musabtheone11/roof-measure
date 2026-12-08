@@ -1,0 +1,9 @@
+- blocked host: goconqr.com
+- blocked host: practicetestgeeks.com
+- blocked host: rooferscoffeeshop.com
+- blocked host: usa.sika.com
+- blocked host: gaf.com (403)
+- blocked host: holcimelevate.com (403)
+- https://www.certainteed.com/samtest: CertainTeed Master Shingle Applicator online test, needs login or program enrollment
+- Owens Corning University (owenscorning.com/roofing/occn-member-resources): contractor courses, needs login
+- Carlisle Applicator Portal, Firestone, Sika, Tremco, JM training: no public quizzes found, course attendance only

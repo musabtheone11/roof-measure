@@ -1,0 +1,8 @@
+- blocked host: lslbc.louisiana.gov
+- blocked host: www.examprep.org
+- blocked host: www.rocketcert.com
+- blocked host: prometric.com
+- blocked host: www.stuvia.com
+- https://1examprep.com/products/north-carolina-roofing-contractor-exam-online-practice-questions: paid NC roofing question bank, paywall
+- https://1examprep.com/products/louisiana-roofing-sheet-metal-and-siding-contractor-exam-online-practice-questions: paid LA roofing question bank, paywall
+- RCAT Texas roofing exam: practice test sold by RCAT, needs login/purchase; no free Texas keys found

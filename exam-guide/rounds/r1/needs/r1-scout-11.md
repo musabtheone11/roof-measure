@@ -1,0 +1,6 @@
+- blocked host: quizlet.com (captcha challenge, HTTP 403, so its sets are unreadable; I did not try to bypass it)
+- blocked host: cram.com (every deck URL 301-redirects to a retirement notice)
+- blocked host: cram-support.zendesk.com (proxy 403)
+- https://quizlet.com/37151488/metal-roofing-flash-cards/: metal roofing deck, needs login or captcha
+- https://quizlet.com/491791513/roofing-flash-cards/: roofing deck, needs login or captcha
+- https://quizlet.com/897305205/c39-roofing-exam-pt-1-4-flash-cards/: C-39 roofing exam deck, needs login or captcha

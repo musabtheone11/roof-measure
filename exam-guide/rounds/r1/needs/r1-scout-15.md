@@ -1,0 +1,4 @@
+- blocked host: www.docsity.com (403)
+- blocked host: d-drainagesystems-bcplumbingapprl2.pressbooks.tru.ca (proxy refused)
+- blocked host: cdn11.bigcommerce.com (proxy refused)
+- https://brainscape.com/flashcards/wind-mitigation-13163068/packs/21336823: 404 without www, retry in a browser

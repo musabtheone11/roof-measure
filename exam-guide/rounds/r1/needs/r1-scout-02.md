@@ -1,0 +1,3 @@
+- blocked host: the9thfloor.com
+- blocked host: getjobber.com
+- Search found no Quizlet, Brainscape or Wayground C-39 sets beyond decks already in known_sources4 (Brainscape roofing-12959601, ca-hard-copy-practice-exam-1)

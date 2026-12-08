@@ -1,0 +1,5 @@
+- https://rocketcert.com/construction/arizona/cr-42-roofing-license: AZ CR-42 prep bank (590+ questions), needs paid purchase
+- https://1examprep.com/products/arizona-cr-42-roofing-residential-commercial: AZ CR-42 prep course, paid
+- blocked host: www.nvcontractorsboard.com
+- blocked host: test-takers.psiexams.com
+- blocked host: roc.az.gov (403)

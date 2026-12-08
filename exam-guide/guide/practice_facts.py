@@ -7,6 +7,12 @@ import json, re, difflib, collections
 d = json.load(open(ROOT + '/practice2/merged2.json'))
 d3 = json.load(open(ROOT + '/practice3/merged3.json'))
 rows = [r for r in d['fresh'] + d['retake'] + d3['fresh'] + d3['retake'] if r.get('basis') == 'guess' or r.get('correct') is not True]
+# rounds run in this repo: only A/B misses whose fix a verifier confirmed (rule 6), with the verified source
+import glob as _glob
+for _p in sorted(_glob.glob(ROOT + '/rounds/r*/merged.json')):
+    for _r in json.load(open(_p, encoding='utf-8'))['rows']:
+        if _r.get('fold') and _r.get('miss_class') in ('A', 'B'):
+            rows.append(_r)
 for r in rows:
     r['q'] = r.get('q') or ''
     r['key'] = r.get('key') or ''
@@ -189,11 +195,13 @@ def subtopic(ch, r):
 
 out = collections.defaultdict(lambda: collections.defaultdict(list))
 for r in rows:
-    ch = route(r)
+    ch = int(r['fold']['ch']) if r.get('fold') and str(r['fold'].get('ch', '')).isdigit() and 1 <= int(r['fold']['ch']) <= 16 else route(r)
     st = subtopic(ch, r)
     q = r['q'].strip()
     q = re.sub(r'^(RC&E|NRCA|SMACNA|FBC|OSHA|Walker\'s)\s*:\s*', lambda m: m.group(0), q)
     b = book(r)
+    if r.get('fold') and r['fold'].get('src'):
+        b = str(r['fold']['src'])[:40]
     if r.get('id') == 'R2-54':
         b = 'RC&E p. 41 (FBC says 2 in)'
     out[ch][st].append({'q': q, 'a': r['key'].strip(), 'b': b, 'id': r['id']})

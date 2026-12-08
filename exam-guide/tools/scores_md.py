@@ -1,0 +1,43 @@
+"""Rebuild SCORES.md from every rounds/*/merged.json. Usage: python3 tools/scores_md.py"""
+import json, glob, os, re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def runs(r):
+    p = os.path.join(ROOT, 'ruflo_log.md')
+    if not os.path.exists(p):
+        return 0
+    return sum(1 for l in open(p, encoding='utf-8') if re.match(rf'^\| [^|]+ \| {r}-', l) and '| ok |' in l)
+
+
+def main():
+    out = ['# Scores by round', '',
+           'All numbers are on NEW questions only, answered with the guide as it stood at the start of the round (score before fold-in).',
+           'In-scope = answerable from the 11 Florida books, FBC (with HVHZ, RAS, TAS) and OSHA construction; disputed keys (class C, verifier confirmed) are left out.',
+           'Guide-backed = found in the guide and right, no guessing. As graded = a guess counts only when choices were shown and elimination works. Strict = guesses at 25%.', '',
+           '## Earlier rounds (before this repo, different grading)', '',
+           '| Round | Agents | New q | Coverage | Right when covered | As graded |', '|---|---|---|---|---|---|',
+           '| 1 | 4 | 479 | 43% | 92% | 66% |', '| 2 | 22 | 1,108 | 47.5% | 89% | 83% (inflated) |', '| 3 | 20 | 1,002 | 47.3% | 92% | 77% |', '',
+           '## Rounds in this repo', '',
+           '| Round | Agent runs | New q | In-scope | Coverage | Acc. when covered | Guide-backed | In-scope as graded | Strict | All q as graded | Off-scope share | Disputed (C) | Pages |',
+           '|---|---|---|---|---|---|---|---|---|---|---|---|---|']
+    areas = []
+    for p in sorted(glob.glob(os.path.join(ROOT, 'rounds', 'r*', 'merged.json')), key=lambda x: int(re.search(r'/r(\d+)/', x).group(1))):
+        S = json.load(open(p, encoding='utf-8'))['summary']
+        r, s = S['round'], S['in_scope_scores']
+        out.append(f"| {r} | {runs(r)} | {S['new_questions']} | {S['in_scope']} | {s['coverage']}% | {s['acc_when_covered']}% | {s['guide_backed']}% | "
+                   f"**{s['as_graded']}%** | {s['strict']}% | {S['all_questions_as_graded']}% | {S['offscope_share']}% | {S['disputed_C']} | {S.get('pages') or ''} |")
+        areas.append((r, S['by_area'], S.get('in_scope_weighted', {})))
+    for r, ba, wt in areas:
+        out += ['', f'### Round {r} by area (in-scope)', '',
+                f"Blueprint-weighted: as graded {wt.get('as_graded')}%, guide-backed {wt.get('guide_backed')}%, strict {wt.get('strict')}%.", '',
+                '| Area | n | Coverage | Guide-backed | As graded | Strict |', '|---|---|---|---|---|---|']
+        for a, v in sorted(ba.items(), key=lambda kv: kv[1]['as_graded']):
+            out.append(f"| {a} | {v['n']} | {v['coverage']}% | {v['guide_backed']}% | {v['as_graded']}% | {v['strict']}% |")
+    open(os.path.join(ROOT, 'SCORES.md'), 'w', encoding='utf-8').write('\n'.join(out) + '\n')
+    print('SCORES.md rows', len(areas))
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,242 @@
+[
+ {
+  "url": "https://goconqr.com/quiz/20249956/certainteed-self-test-section-2",
+  "title": "CertainTeed Self-Test Section 2 (GoConqr, user made)",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "asphalt shingles"
+  ],
+  "notes": "Host blocked by network. User-made, not official. Sibling sections exist (section 5 id 20250393)."
+ },
+ {
+  "url": "https://www.goconqr.com/quiz/20250393/certainteed-self-test-section-5",
+  "title": "CertainTeed Self-Test Section 5 (GoConqr)",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "asphalt shingles"
+  ],
+  "notes": "Host blocked. Same series as section 2."
+ },
+ {
+  "url": "https://practicetestgeeks.com/free-gaf-roofing-materials-installation-techniques-questions-and-answers",
+  "title": "GAF Roofing Materials & Installation Techniques 1",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "shingles",
+   "underlayment"
+  ],
+  "notes": "Host blocked. Search snippet says questions are AI-written, not real GAF items; treat as unverified."
+ },
+ {
+  "url": "https://practicetestgeeks.com/free-gaf-roof-system-design-inspection-questions-and-answers",
+  "title": "GAF Roof System Design & Inspection 1",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "roof system design"
+  ],
+  "notes": "Host blocked; same AI-written caveat."
+ },
+ {
+  "url": "https://www.rooferscoffeeshop.com/quiz/tpo-roofing-101",
+  "title": "Roofers Coffee Shop TPO Roofing 101 quiz",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "single-ply TPO"
+  ],
+  "notes": "Host blocked. Site also has manufacturer learning-guide quizzes (e.g. making-contractor-rewards-work-for-you)."
+ },
+ {
+  "url": "https://www.rooferscoffeeshop.com/uploads/media/2025/10/owens-corning-lunch-learn-learning-guide.pdf",
+  "title": "Owens Corning Lunch and Learn learning guide",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "shingles",
+   "warranty"
+  ],
+  "notes": "Host blocked. True/false guide; answers not seen. Mostly marketing/warranty content."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/673f8e80d8b16bba4730cd81/shingle-installation",
+  "title": "Wayground Shingle Installation",
+  "type": "quiz",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "asphalt shingles"
+  ],
+  "notes": "Page loads (200) but fetch returned title only. Keys likely in page data; try a browser/JSON fetch. Not manufacturer-official."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/653a6656ccf82c025e0a3ae9/roofing-basics-3-of-3",
+  "title": "Wayground Roofing Basics 3 of 3",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "roofing basics"
+  ],
+  "notes": "Loads, title only. Check page data for keys. Not manufacturer-official."
+ },
+ {
+  "url": "https://www.gaf.com/en-us/document-library/documents/brochures-&-literature/learning-portal-faqs.pdf",
+  "title": "GAF Learning Portal FAQs",
+  "type": "PDF",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "GAF training"
+  ],
+  "notes": "403 Forbidden. No quiz content expected."
+ },
+ {
+  "url": "https://www.gaf.com/en-us/document-library/documents/installation-instructions-&-guides/pro-field-guide-for-steep-slope-roofs-resgn103.pdf",
+  "title": "GAF Steep-Slope Pro Field Guide",
+  "type": "PDF",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "shingle installation",
+   "warranty"
+  ],
+  "notes": "GAF host 403. Mirror: https://inspectapedia.com/roof/SteepSlope_ProField_Guide_Version_10_English-GAF.pdf (not fetched). Source for self-written questions, not a quiz."
+ },
+ {
+  "url": "https://www.holcimelevate.com/content/dam/elevateamericas/migrated-document/Documents/us/recognition/Elevate-Recognition-Programs-2025-Brochure.pdf",
+  "title": "Elevate (Holcim) recognition programs brochure",
+  "type": "PDF",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "program rules"
+  ],
+  "notes": "403. No quiz; Elevate/BPU training is login or in person (bpuonline.com)."
+ },
+ {
+  "url": "https://usa.sika.com/dam/dms/us01/u/usa-roofing-sika-applicator-handbook-en.pdf",
+  "title": "Sika Roofing Applicator Handbook (US)",
+  "type": "PDF",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "PVC welding",
+   "test welds"
+  ],
+  "notes": "Network blocked here. Handbook, no quiz. Sika/Sarnafil tests are course-only."
+ },
+ {
+  "url": "https://www.jm.com/content/dam/jm/global/en/commercial-roofing/Installation-Application_Guides/RS-7870-SBS-Applicator-Guide.pdf",
+  "title": "Johns Manville SBS Roofing Applicator Guide",
+  "type": "PDF",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "mod bit SBS"
+  ],
+  "notes": "Opens (52 MB). Manual, no quiz or key. Fact source only."
+ },
+ {
+  "url": "https://www.carlislesyntec.com/Education/Training",
+  "title": "Carlisle SynTec training opportunities",
+  "type": "other",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "TPO",
+   "EPDM"
+  ],
+  "notes": "Lists seminars only; applicator exam not public."
+ },
+ {
+  "url": "https://www.rooferscoffeeshop.com/post/free-procertification-assessment-for-jmpeak-advantage-members",
+  "title": "JM Peak free ProCertification assessment",
+  "type": "other",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "NRCA ProCertification"
+  ],
+  "notes": "Host blocked. Leads to NRCA ProCert, already covered by open-exam-prep nrca-* pages (used)."
+ },
+ {
+  "url": "https://certainteed.com/master-craftsman-roofing-contractor",
+  "title": "CertainTeed Master Craftsman / ShingleMaster credential",
+  "type": "other",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "credential info"
+  ],
+  "notes": "Program page. Master Shingle Applicator test is online at certainteed.com/samtest, not a public key."
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRC-Exam-Study-Guide.pdf",
+  "title": "2025 IIBEC RRC Exam Study Guide",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roof consulting",
+   "membrane"
+  ],
+  "notes": "Not manufacturer. Not seen in known_sources4 (RRO, RWC, GCK, REWC, REWO are). Candidate sample questions; unfetched."
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRO-Exam-Study-Guide.pdf",
+  "title": "2025 IIBEC RRO Exam Study Guide",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roof observation"
+  ],
+  "notes": "Only the 2024 RRO edition is listed as used; 2025 edition may have new items. Unfetched."
+ }
+]

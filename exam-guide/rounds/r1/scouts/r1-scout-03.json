@@ -1,0 +1,343 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/nv-roofing-contractor",
+  "title": "NV Roofing Contractor practice (open-exam-prep)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "NRS/NAC 624",
+   "steep slope",
+   "low slope",
+   "flashing",
+   "OSHA"
+  ],
+  "notes": "Page JSON holds 20 questions with correctAnswer index and explanation (page says bank is 100); fetch HTML and read the escaped question/options/correctAnswer data. Not in known_sources4; new slug."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-nv-contractors-c15-roofing-siding",
+  "title": "NV C-15 Roofing and Siding practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing",
+   "siding",
+   "OSHA fall protection",
+   "NAC 624"
+  ],
+  "notes": "Page JSON holds 20 questions with correctAnswer index and explanation (page says bank is 100); fetch HTML and read the escaped question/options/correctAnswer data. Not listed in known_sources4 (only c15a was used, 2 taken)."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-nv-contractors-c13-sheet-metal",
+  "title": "NV C-13 Sheet Metal practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "sheet metal",
+   "flashing",
+   "NAC 624.300"
+  ],
+  "notes": "Page JSON holds 20 questions with correctAnswer index and explanation (page says bank is 100); fetch HTML and read the escaped question/options/correctAnswer data. New; useful for ch 11 and 12."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-nv-contractors-c1e-sheet-metal",
+  "title": "NV C-1e Sheet Metal practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "sheet metal",
+   "duct",
+   "flashing"
+  ],
+  "notes": "Page JSON holds 20 questions with correctAnswer index and explanation (page says bank is 100); fetch HTML and read the escaped question/options/correctAnswer data. New; mostly HVAC sheet metal, use for SMACNA-type facts only."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-nv-contractors-management-survey",
+  "title": "NV Management and Law (PSI A-classification bulletin) practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "business",
+   "law",
+   "lien",
+   "contracts",
+   "estimating"
+  ],
+  "notes": "Page JSON holds 20 questions with correctAnswer index and explanation (page says bank is 100); fetch HTML and read the escaped question/options/correctAnswer data. New; for ch 16 business and law."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-nv-contractors-b2-residential-small-commercial-general-building",
+  "title": "NV B-2 Residential/Small Commercial General Building practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "general building",
+   "framing",
+   "roof framing",
+   "math"
+  ],
+  "notes": "Page JSON holds 20 questions with correctAnswer index and explanation (page says bank is 100); fetch HTML and read the escaped question/options/correctAnswer data. New; some roof framing and estimating."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-azroc-cr42-roofing",
+  "title": "AZ ROC CR-42 Roofing practice (full page)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA",
+   "roofing systems",
+   "estimating",
+   "ROC rules"
+  ],
+  "notes": "Page JSON holds 20 questions with correctAnswer index and explanation (page says bank is 100); fetch HTML and read the escaped question/options/correctAnswer data. known_sources4 shows only the sample 10 taken once; remaining of the 20 and the full 100 bank likely unused."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/az-roofing-contractor",
+  "title": "AZ Roofing Contractor practice (full page)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "licensing",
+   "roofing systems",
+   "safety",
+   "estimating"
+  ],
+  "notes": "Page JSON holds 20 questions with correctAnswer index and explanation (page says bank is 100); fetch HTML and read the escaped question/options/correctAnswer data. Listed once (1 taken); most of the 20 unused."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-azroc-c45-sheet-metal",
+  "title": "AZ ROC C-45 Sheet Metal practice",
+  "type": "practice test",
+  "est_count": 19,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "sheet metal",
+   "SMACNA",
+   "duct"
+  ],
+  "notes": "Page JSON holds 20 questions with correctAnswer index and explanation (page says bank is 100); fetch HTML and read the escaped question/options/correctAnswer data. New; mostly HVAC duct, use for SMACNA facts."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-azroc-c40-insulation",
+  "title": "AZ ROC C-40 Insulation practice",
+  "type": "practice test",
+  "est_count": 19,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "insulation",
+   "R-value",
+   "vapor"
+  ],
+  "notes": "Page JSON holds 20 questions with correctAnswer index and explanation (page says bank is 100); fetch HTML and read the escaped question/options/correctAnswer data. New; thermal and vapor facts for ch 5."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/us-azroc-cr66-seal-coating",
+  "title": "AZ ROC CR-66 Seal Coating practice",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "coatings",
+   "paving"
+  ],
+  "notes": "Page JSON holds 20 questions with correctAnswer index and explanation (page says bank is 100); fetch HTML and read the escaped question/options/correctAnswer data. New; mostly pavement, low use. Only coating basics."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/az-roc-licensing-codes/az-roc-licensing-cr42-scope",
+  "title": "AZ study guide 1.1 CR-42 scope and rules",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "licensing",
+   "SRE"
+  ],
+  "notes": "Four FAQ Q&A in page JSON-LD (acceptedAnswer text with explanation). Unused page."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/az-roc-licensing-codes/az-building-codes-ibc-irc",
+  "title": "AZ study guide 1.2 IBC/IRC codes",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "IBC ch 15",
+   "IRC roofing",
+   "wind"
+  ],
+  "notes": "Four FAQ Q&A with keys in JSON-LD. Unused. IBC ch 15 overlaps FBC 1500 series; Florida wins on conflicts."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/az-roc-licensing-codes/contractor-contracts-workmanship-warranties",
+  "title": "AZ study guide 1.3 contracts and warranties",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "contracts",
+   "warranties"
+  ],
+  "notes": "Four FAQ Q&A with keys. Unused. Arizona law, so use only generic business points."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/estimating-plan-reading-geometry/architectural-plan-reading-roof-plans",
+  "title": "AZ study guide plan reading and roof plans",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "plan reading",
+   "roof plans",
+   "details"
+  ],
+  "notes": "Four FAQ Q&A with keys. Unused."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/estimating-plan-reading-geometry/labor-production-bid-assembly-job-costing",
+  "title": "AZ study guide labor, production, bid assembly",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "estimating",
+   "labor",
+   "job costing",
+   "math"
+  ],
+  "notes": "Four FAQ Q&A with worked numbers and keys. Unused. Good for ch 1 and 16."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/az-roofing-contractor/safety-osha-reroofing-repairs/electrical-material-handling-hazcom-respiratory",
+  "title": "AZ study guide electrical, material handling, HazCom, respiratory",
+  "type": "quiz",
+  "est_count": 4,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA",
+   "HazCom",
+   "respirators",
+   "electrical"
+  ],
+  "notes": "Four FAQ Q&A with keys. Unused. OSHA public rules, fine for ch 14."
+ },
+ {
+  "url": "https://open-exam-prep.com/feed/az-roofing-contractor",
+  "title": "AZ roofing question feed",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "mixed"
+  ],
+  "notes": "Card list of questions with options; keys not visible on list page. Individual question pages not opened. Low priority."
+ },
+ {
+  "url": "https://test-takers.psiexams.com/api/content/bulletin/297",
+  "title": "PSI Nevada contractor candidate bulletin",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "exam format",
+   "reference list"
+  ],
+  "notes": "No sample questions seen in search snippet; fetch failed (network)."
+ },
+ {
+  "url": "https://www.nvcontractorsboard.com/licensing/license-examinations/",
+  "title": "NV State Contractors Board examinations page",
+  "type": "forum",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "exam info"
+  ],
+  "notes": "Fetch failed (network). Exam info only, no questions expected."
+ },
+ {
+  "url": "https://roc.az.gov/sites/default/files/2024-09/2024%20Statute%20and%20Rules%20Book.pdf",
+  "title": "AZ ROC Statutes and Rules book",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "AZ law"
+  ],
+  "notes": "HTTP 403. Law text, not questions."
+ },
+ {
+  "url": "https://www.rocketcert.com/books/arizona-cr-42-roofing-bundle-detail",
+  "title": "RocketCert AZ CR-42 bundle (590+ questions)",
+  "type": "practice test",
+  "est_count": 590,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "roofing"
+  ],
+  "notes": "Paid $299 bundle; not used."
+ },
+ {
+  "url": "https://1examprep.com/products/arizona-cr-42-roofing-residential-commercial",
+  "title": "1 Exam Prep AZ CR-42 online course",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "roofing"
+  ],
+  "notes": "Paid course; not used."
+ }
+]

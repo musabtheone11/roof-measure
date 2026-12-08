@@ -1,0 +1,264 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/ca-roofing-contractor",
+  "title": "OpenExamPrep CA C-39 practice quiz",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "BUR",
+   "single-ply",
+   "steep-slope",
+   "metal",
+   "SPF",
+   "estimating",
+   "OSHA",
+   "code"
+  ],
+  "notes": "Quiz JSON in page has options, correctAnswer index and explanation (20 items seen in raw HTML, site says about 100 to 200). Not listed in known_sources4. Mixed trade and CA law items, keep trade only."
+ },
+ {
+  "url": "https://www.cslb.ca.gov/Resources/StudyGuides/C39StudyGuide.pdf",
+  "title": "CSLB official C-39 study guide (3/2026)",
+  "type": "PDF key",
+  "est_count": 3,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "estimating math",
+   "insulation/shingles",
+   "SPF over BUR",
+   "book list"
+  ],
+  "notes": "Only 3 sample questions, keys starred. Useful mostly for the exam outline (low-slope, steep-slope, safety) and book list (NRCA 2019 to 2022 manuals, same series as R157 to R160). Q1 squares math, Q3 SPF over aggregate BUR: remove gravel only. Not in known list."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor/low-slope-systems/built-up-roofing-systems",
+  "title": "CA C-39 study guide: Built-up roofing",
+  "type": "practice test",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "BUR"
+  ],
+  "notes": "Not in known_sources4 (checked by path). Keys are in the page FAQ JSON-LD (acceptedAnswer), about 6 Q and A. California rules (Cal/OSHA, CBC), so use only trade facts that match the Florida books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor/low-slope-systems/single-ply-roofing-systems",
+  "title": "CA C-39 study guide: Single-ply",
+  "type": "practice test",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "single-ply"
+  ],
+  "notes": "Not in known_sources4 (checked by path). Keys are in the page FAQ JSON-LD (acceptedAnswer), about 6 Q and A. California rules (Cal/OSHA, CBC), so use only trade facts that match the Florida books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor/steep-slope-underlayment-flashing/steep-slope-underlayment-membranes",
+  "title": "CA C-39 study guide: Steep-slope underlayment",
+  "type": "practice test",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "steep-slope",
+   "underlayment"
+  ],
+  "notes": "Not in known_sources4 (checked by path). Keys are in the page FAQ JSON-LD (acceptedAnswer), about 6 Q and A. California rules (Cal/OSHA, CBC), so use only trade facts that match the Florida books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor/steep-slope-underlayment-flashing/steep-slope-flashing-details",
+  "title": "CA C-39 study guide: Steep-slope flashing",
+  "type": "practice test",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "flashing"
+  ],
+  "notes": "Not in known_sources4 (checked by path). Keys are in the page FAQ JSON-LD (acceptedAnswer), about 6 Q and A. California rules (Cal/OSHA, CBC), so use only trade facts that match the Florida books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor/steep-slope-underlayment-flashing/attic-and-roof-ventilation",
+  "title": "CA C-39 study guide: Attic and roof ventilation",
+  "type": "practice test",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "ventilation"
+  ],
+  "notes": "Not in known_sources4 (checked by path). Keys are in the page FAQ JSON-LD (acceptedAnswer), about 6 Q and A. California rules (Cal/OSHA, CBC), so use only trade facts that match the Florida books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor/steep-slope-materials-repair/metal-shakes-slate-repairs",
+  "title": "CA C-39 study guide: Metal, shakes, slate",
+  "type": "practice test",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "metal",
+   "wood/slate"
+  ],
+  "notes": "Not in known_sources4 (checked by path). Keys are in the page FAQ JSON-LD (acceptedAnswer), about 6 Q and A. California rules (Cal/OSHA, CBC), so use only trade facts that match the Florida books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor/job-site-preparation/tear-off-overlay-hazardous-materials",
+  "title": "CA C-39 study guide: Tear-off, overlay, hazmat",
+  "type": "practice test",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "tear-off",
+   "hazmat"
+  ],
+  "notes": "Not in known_sources4 (checked by path). Keys are in the page FAQ JSON-LD (acceptedAnswer), about 6 Q and A. California rules (Cal/OSHA, CBC), so use only trade facts that match the Florida books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor/job-site-preparation/site-protection-staging-weatherproofing",
+  "title": "CA C-39 study guide: Site protection and staging",
+  "type": "practice test",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "staging",
+   "safety"
+  ],
+  "notes": "Not in known_sources4 (checked by path). Keys are in the page FAQ JSON-LD (acceptedAnswer), about 6 Q and A. California rules (Cal/OSHA, CBC), so use only trade facts that match the Florida books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor/planning-and-estimating/labor-overhead-bid-pricing",
+  "title": "CA C-39 study guide: Labor, overhead, bid pricing",
+  "type": "practice test",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "estimating",
+   "business"
+  ],
+  "notes": "Not in known_sources4 (checked by path). Keys are in the page FAQ JSON-LD (acceptedAnswer), about 6 Q and A. California rules (Cal/OSHA, CBC), so use only trade facts that match the Florida books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor/planning-and-estimating/planning-codes-specifications",
+  "title": "CA C-39 study guide: Planning, codes, specs",
+  "type": "practice test",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "code"
+  ],
+  "notes": "Not in known_sources4 (checked by path). Keys are in the page FAQ JSON-LD (acceptedAnswer), about 6 Q and A. California rules (Cal/OSHA, CBC), so use only trade facts that match the Florida books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor/planning-and-estimating/roof-system-selection-permits",
+  "title": "CA C-39 study guide: Roof system selection, permits",
+  "type": "practice test",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "code",
+   "system selection"
+  ],
+  "notes": "Not in known_sources4 (checked by path). Keys are in the page FAQ JSON-LD (acceptedAnswer), about 6 Q and A. California rules (Cal/OSHA, CBC), so use only trade facts that match the Florida books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor/cal-osha-roofing-safety/cal-osha-fall-protection",
+  "title": "CA C-39 study guide: Cal/OSHA fall protection",
+  "type": "practice test",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA",
+   "fall protection"
+  ],
+  "notes": "Not in known_sources4 (checked by path). Keys are in the page FAQ JSON-LD (acceptedAnswer), about 6 Q and A. California rules (Cal/OSHA, CBC), so use only trade facts that match the Florida books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor/cal-osha-roofing-safety/heat-illness-hot-asphalt-ppe",
+  "title": "CA C-39 study guide: Heat illness, hot asphalt, PPE",
+  "type": "practice test",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA",
+   "hot asphalt"
+  ],
+  "notes": "Not in known_sources4 (checked by path). Keys are in the page FAQ JSON-LD (acceptedAnswer), about 6 Q and A. California rules (Cal/OSHA, CBC), so use only trade facts that match the Florida books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor/cal-osha-roofing-safety/ladder-scaffold-electrical-safety",
+  "title": "CA C-39 study guide: Ladder, scaffold, electrical safety",
+  "type": "practice test",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA"
+  ],
+  "notes": "Not in known_sources4 (checked by path). Keys are in the page FAQ JSON-LD (acceptedAnswer), about 6 Q and A. California rules (Cal/OSHA, CBC), so use only trade facts that match the Florida books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor/cal-osha-roofing-safety/hazcom-asbestos-lead-silica-programs",
+  "title": "CA C-39 study guide: HazCom, asbestos, lead, silica",
+  "type": "practice test",
+  "est_count": 6,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSHA",
+   "hazmat"
+  ],
+  "notes": "Not in known_sources4 (checked by path). Keys are in the page FAQ JSON-LD (acceptedAnswer), about 6 Q and A. California rules (Cal/OSHA, CBC), so use only trade facts that match the Florida books."
+ },
+ {
+  "url": "https://the9thfloor.com/?p=1559",
+  "title": "The 9th Floor C-39 study guide",
+  "type": "forum",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [],
+  "notes": "blocked host (proxy 403)"
+ },
+ {
+  "url": "https://getjobber.com/academy/roofing-license/california/",
+  "title": "Jobber C-39 license guide",
+  "type": "forum",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [],
+  "notes": "blocked host (proxy 403); license how-to, not questions"
+ }
+]
