@@ -1,0 +1,9 @@
+# fresh3-01: BUR materials (asphalt, coal tar, felts, mopping, EVT, kettles, surfacing)
+
+- Sources: open-exam-prep.com study-guide quizzes not used before (AZ BUR/EVT, AZ kettle safety, AZ coatings, FL 6.3 maintenance, FL 5.x equipment and PPE, IL 9.1 BUR, IL repair, LA BUR, CA repair) and the AZ/MS practice banks; Brainscape decks not used before (Flat Roofing 14671807, Membrane Roofing 3596469) plus unused cards from known decks (Roofing Science, Sammie k, BOMI ch. 6, Final Project, NRCA Membrane 2023); Wayground roofing quizzes (662128da, 5e3852c0); Examzify RRO BUR sample. 8 WebSearch calls.
+- The known BUR decks are nearly used up: almost every visible BUR card was already in bank_all.tsv. Brainscape only shows about 24 cards per deck, so the hidden cards (for example RC&E 179) could not be reached.
+- n = 42, correct = 37, score = 88.1%.
+- Basis: sheet 7 (5 right), reasoned 22 (21 right), guess 13 (11 right). Of the 37 right, 11 were guesses, so on these questions the guide alone was good for about 26 of 42 (62%).
+- Misses: kettle extinguisher is 20-B:C within 25 ft (the guide only has the general OSHA rule of 10B within 50 ft); BUR felt bases include asbestos and polyester; Type IV asphalt covers slopes up to 6:12; BUR patches need cleaning and resurfacing 18 in beyond the defect; re-cover over old BUR (key disputed, since FBC 1511.3 allows one re-cover).
+- Guide error to fix: line 1120 "Mop spreader EVT = 75 cP" is wrong. NRCA says 125 cP for mop application and 75 cP for mechanical spreaders.
+- Guessed right but missing from the guide: asphalt fall-back from overheating, IR survey 1 to 3 hr after sunset, aggregate surfacing adds fire resistance, blister patch plies 6 in then 3 in, Type III asphalt up to 3:12, heat acclimatization 20% a day over 5 days. Also worth adding: the flood coat is about 60 lb per square of asphalt.

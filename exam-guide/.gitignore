@@ -1,0 +1,11 @@
+# build scratch
+out/
+# third-party tab-and-highlight sheets and book notes: local only, never published (repo is public)
+practice4/src/
+rounds/*/src/
+# ruflo runtime state (the text log lives in ruflo_log.md)
+ruflo/.swarm/
+ruflo/.claude-flow/
+ruflo/*.db
+rounds/*/logs/
+__pycache__/

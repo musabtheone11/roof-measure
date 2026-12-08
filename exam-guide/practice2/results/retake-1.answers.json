@@ -1,0 +1,482 @@
+[
+ {
+  "id": "R1-01",
+  "answer": "Bare spots: membrane lost its UV/impact cover (wind scour)",
+  "basis": "reasoned",
+  "loc": "A2"
+ },
+ {
+  "id": "R1-02",
+  "answer": "Cuts heat loss/thermal bridging at joints (energy code)",
+  "basis": "reasoned",
+  "loc": "A2"
+ },
+ {
+  "id": "R1-03",
+  "answer": "Mechanically fasten a base sheet first",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-04",
+  "answer": "Joints leveled/grouted and stripped with 8 in felt (camber); no fasteners into it",
+  "basis": "reasoned",
+  "loc": "A2"
+ },
+ {
+  "id": "R1-05",
+  "answer": "Walkway pads / protective traffic surfacing",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-06",
+  "answer": "8 in min (8 to 12 in) above membrane",
+  "basis": "sheet",
+  "loc": "S6"
+ },
+ {
+  "id": "R1-07",
+  "answer": "EVT + 25 F (kettle heat never above 550 F)",
+  "basis": "sheet",
+  "loc": "S6"
+ },
+ {
+  "id": "R1-08",
+  "answer": "1/8:12",
+  "basis": "sheet",
+  "loc": "S4"
+ },
+ {
+  "id": "R1-09",
+  "answer": "Class A",
+  "basis": "sheet",
+  "loc": "S4"
+ },
+ {
+  "id": "R1-10",
+  "answer": "2:12",
+  "basis": "sheet",
+  "loc": "S4"
+ },
+ {
+  "id": "R1-11",
+  "answer": "2:12",
+  "basis": "sheet",
+  "loc": "S4"
+ },
+ {
+  "id": "R1-12",
+  "answer": "4 in",
+  "basis": "sheet",
+  "loc": "S4"
+ },
+ {
+  "id": "R1-13",
+  "answer": "Pressures increase (D more open/exposed)",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-14",
+  "answer": "25 ft",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-15",
+  "answer": "48 hours",
+  "basis": "sheet",
+  "loc": "S6"
+ },
+ {
+  "id": "R1-16",
+  "answer": "3:12 or less",
+  "basis": "sheet",
+  "loc": "S6"
+ },
+ {
+  "id": "R1-17",
+  "answer": "Smooth up to verge of popcorn",
+  "basis": "sheet",
+  "loc": "A4"
+ },
+ {
+  "id": "R1-18",
+  "answer": "Conduit run inside the roof assembly / on deck (keep 1.5 in below deck)",
+  "basis": "reasoned",
+  "loc": "A2"
+ },
+ {
+  "id": "R1-19",
+  "answer": "Fascia board",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-20",
+  "answer": "Multi-ply bituminous (BUR/mod bit) and single-ply",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-21",
+  "answer": "Replace the deteriorated sheathing before roofing",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-22",
+  "answer": "Keep air/vapor retarder continuous so moist interior air cannot enter insulation",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-23",
+  "answer": "Insulated deck (substrate)",
+  "basis": "reasoned",
+  "loc": "A2"
+ },
+ {
+  "id": "R1-24",
+  "answer": "Keep air/vapor retarder continuous so moist interior air cannot enter insulation",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-25",
+  "answer": "5 ft",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-26",
+  "answer": "Uniform perimeter height (edge/flashing height)",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-27",
+  "answer": "About 8% (432 sq ft roll covers 400 sq ft)",
+  "basis": "reasoned",
+  "loc": "S3"
+ },
+ {
+  "id": "R1-28",
+  "answer": "Sketch the roof plan",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-29",
+  "answer": "10 in per foot (10:12)",
+  "basis": "sheet",
+  "loc": "S2"
+ },
+ {
+  "id": "R1-30",
+  "answer": "About 5 squares (496 sq ft)",
+  "basis": "reasoned",
+  "loc": "S2"
+ },
+ {
+  "id": "R1-31",
+  "answer": "Lead and zinc (galvanized and stainless also)",
+  "basis": "sheet",
+  "loc": "S8"
+ },
+ {
+  "id": "R1-32",
+  "answer": "No mechanical seamer needed; faster install",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-33",
+  "answer": "Structural panels span between supports, no solid deck needed",
+  "basis": "reasoned",
+  "loc": "S8"
+ },
+ {
+  "id": "R1-34",
+  "answer": "Butt joint with cover plate and back-up plate",
+  "basis": "reasoned",
+  "loc": "S8"
+ },
+ {
+  "id": "R1-35",
+  "answer": "Concealed fasteners through top nailing flange per manufacturer",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-36",
+  "answer": "High-temperature self-adhered (polymer-modified) underlayment",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-37",
+  "answer": "Hot filings burn finish/coating and cause rust",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-38",
+  "answer": "Nails, screws or clips per manufacturer",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-39",
+  "answer": "False: they are water-shedding (need solid deck, 3:12)",
+  "basis": "reasoned",
+  "loc": "S8"
+ },
+ {
+  "id": "R1-40",
+  "answer": "ASTM D4601",
+  "basis": "sheet",
+  "loc": "A2"
+ },
+ {
+  "id": "R1-41",
+  "answer": "Until lying flat, wrinkle-free (about 30 min)",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-42",
+  "answer": "Whenever exposed to head injury from falling/flying objects",
+  "basis": "reasoned",
+  "loc": "A4"
+ },
+ {
+  "id": "R1-43",
+  "answer": "3 ft",
+  "basis": "sheet",
+  "loc": "A4"
+ },
+ {
+  "id": "R1-44",
+  "answer": "Burns from hot asphalt",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-45",
+  "answer": "50 ft",
+  "basis": "sheet",
+  "loc": "S9"
+ },
+ {
+  "id": "R1-46",
+  "answer": "5,000 lb",
+  "basis": "sheet",
+  "loc": "S9"
+ },
+ {
+  "id": "R1-47",
+  "answer": "Covers over holes (hold 2x load)",
+  "basis": "sheet",
+  "loc": "A4"
+ },
+ {
+  "id": "R1-48",
+  "answer": "5,000 lb",
+  "basis": "sheet",
+  "loc": "S9"
+ },
+ {
+  "id": "R1-49",
+  "answer": "Low-slope roofs: with warning line, or alone if 50 ft wide or less",
+  "basis": "sheet",
+  "loc": "S9"
+ },
+ {
+  "id": "R1-50",
+  "answer": "Recognize and avoid unsafe conditions; applicable regulations",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-51",
+  "answer": "Free fall 6 ft max, decel 3.5 ft max, no body belts, 5,000 lb anchor",
+  "basis": "sheet",
+  "loc": "S11"
+ },
+ {
+  "id": "R1-52",
+  "answer": "True",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-53",
+  "answer": "1/8 in through the deck (3/4 in into thicker deck)",
+  "basis": "sheet",
+  "loc": "S7"
+ },
+ {
+  "id": "R1-54",
+  "answer": "1.5 in",
+  "basis": "sheet",
+  "loc": "S7"
+ },
+ {
+  "id": "R1-55",
+  "answer": "At flashings",
+  "basis": "reasoned",
+  "loc": "A3"
+ },
+ {
+  "id": "R1-56",
+  "answer": "5.5 in",
+  "basis": "sheet",
+  "loc": "A3"
+ },
+ {
+  "id": "R1-57",
+  "answer": "High-wind install per manufacturer (6 nails, matched starter/accessories)",
+  "basis": "reasoned",
+  "loc": "S7"
+ },
+ {
+  "id": "R1-58",
+  "answer": "4",
+  "basis": "sheet",
+  "loc": "S4"
+ },
+ {
+  "id": "R1-59",
+  "answer": "4:12",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-60",
+  "answer": "3 in",
+  "basis": "sheet",
+  "loc": "S7"
+ },
+ {
+  "id": "R1-61",
+  "answer": "2 in",
+  "basis": "sheet",
+  "loc": "S7"
+ },
+ {
+  "id": "R1-62",
+  "answer": "Apron flashing",
+  "basis": "reasoned",
+  "loc": "A3"
+ },
+ {
+  "id": "R1-63",
+  "answer": "3 layers (RC&E)",
+  "basis": "sheet",
+  "loc": "S7"
+ },
+ {
+  "id": "R1-64",
+  "answer": "Nails miss overlap; lower wind resistance, slippage/blow-off",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-65",
+  "answer": "24 in",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-66",
+  "answer": "About 8 in wide, 4 in on roof and 4 in up wall",
+  "basis": "reasoned",
+  "loc": "S7"
+ },
+ {
+  "id": "R1-67",
+  "answer": "Clean surface and promote tape adhesion",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-68",
+  "answer": "Both surfaces (membrane and substrate)",
+  "basis": "sheet",
+  "loc": "A2"
+ },
+ {
+  "id": "R1-69",
+  "answer": "Membrane roofing (BUR, mod bit or single-ply)",
+  "basis": "reasoned",
+  "loc": "S6"
+ },
+ {
+  "id": "R1-70",
+  "answer": "EPDM",
+  "basis": "sheet",
+  "loc": "S6"
+ },
+ {
+  "id": "R1-71",
+  "answer": "50 F and rising",
+  "basis": "sheet",
+  "loc": "A2"
+ },
+ {
+  "id": "R1-72",
+  "answer": "Loose gravel/aggregate",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-73",
+  "answer": "At every seam T-joint (6 in patch)",
+  "basis": "reasoned",
+  "loc": "A2"
+ },
+ {
+  "id": "R1-74",
+  "answer": "About 18,000 lb (20 sq x 900 lb)",
+  "basis": "reasoned",
+  "loc": "S2"
+ },
+ {
+  "id": "R1-75",
+  "answer": "2/3",
+  "basis": "reasoned",
+  "loc": "A1"
+ },
+ {
+  "id": "R1-76",
+  "answer": "TAS 123",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-77",
+  "answer": "Birds, debris and wind-driven rain get under tile",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R1-78",
+  "answer": "Cant/fillet with reinforcing flashing ply",
+  "basis": "reasoned",
+  "loc": "S6"
+ },
+ {
+  "id": "R1-79",
+  "answer": "Negative side",
+  "basis": "sheet",
+  "loc": "S9"
+ },
+ {
+  "id": "R1-80",
+  "answer": "Bentonite",
+  "basis": "reasoned",
+  "loc": "S9"
+ }
+]

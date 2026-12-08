@@ -1,0 +1,9 @@
+# fresh3-05: single-ply EPDM, seams, ballast, flashings, reroof
+
+- Took 48 new keyed questions (none in bank_all.tsv). Sources: unused cards from the Tim Pulice RC&E and NRCA Membrane 2023 decks, the AECT110 Ch. 33 deck, the A B Insulation Roofing deck, and Roofing Science; new Brainscape decks (BD_Ballast Single ply roofing, Flat Roofing, BOMI CH 4 Roofing System); and open-exam-prep FL 7.2, IL 4.2, 9.3, 10.1, 11.3, 15.3 and AZ repair and reroof pages. Used 5 web searches.
+- Score: 42 of 48 correct = 87.5%. Guide-backed only (sheet plus reasoned): 21 of 48 = 43.8%.
+- Basis: sheet 4 (4 right), reasoned 20 (17 right), guess 24 (21 right). Half the set rests on guesses, so the guide alone does not carry this topic.
+- Wrong: narrow EPDM sheet width 5 ft 6 in (RC&E p. 327); prefab membrane panels 42 in (RC&E p. 268); EPDM sheets up to 50 ft wide; PVC tie-in to asphalt uses aluminum tape; TPO and EPDM are the grease-sensitive sheets; asphalt self-adhered flashing won't bond to TPO.
+- Main gap: the guide says "PVC is sensitive to hydrocarbons (oils)" but never says PVC and KEE resist grease and fats. A reader picks PVC as the grease-sensitive sheet and misses restaurant-roof questions.
+- Facts to add to ch. 8: TPO and EPDM are also asphalt-incompatible; no cant strip under single-ply base flashing (use termination bar or perimeter securement); roll fully adhered sheets with a heavy roller after mating; nonreinforced sheets go with ballasted roofs and polyester scrim with adhered or fastened roofs; CSPE is Hypalon; shrinkage causes tenting at walls; most EPDM leaks start at seams and flashings.
+- Facts to add elsewhere: FM 1-60/1-90/1-120 are wind uplift classes and MH/SH are hail ratings; counterflashing is removable sheet metal; name the steel deck rib types (A narrow, F intermediate, B wide); night infrared shows wet insulation as warm spots.

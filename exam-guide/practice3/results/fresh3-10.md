@@ -1,0 +1,9 @@
+# fresh3-10: architectural sheet metal flashing (edge metal, copings, counterflashing, pitch pans, seams, solder, metals)
+- Took 52 new keyed questions not in bank_all.tsv. Sources: open-exam-prep NRCA ProCertified practice pages (Metal Flashings, Metal Panel, Metal Shingle, Slate, Thermoplastic), CSLB C-43 and NV C-15A practice, LA/MI study guide quizzes; Brainscape decks (2022 NRCA Arch Metal Flashing, Masonry Flashing, Roofing 110201a, Seams/Fasteners 110101k x2, Sheet Metal Red Seal, Metal Nonferrous, Metals, Metal Stainless, home-inspection flashing decks, Roofing Overview).
+- Known decks (SMACNA, NRCA Arch Metal, NRCA Metal Flashings practice) were almost fully mined already: only about 5 new cards in them.
+- Score: 31 of 52 correct = 59.6%. Below the 70% pass line.
+- Basis: sheet 6 (5 right), reasoned 17 (15 right), guess 29 (11 right, mostly absurd-distractor MC items).
+- Flashcard-only items with a silent guide were scored wrong (no 4-choice pick can be simulated).
+- Notable misses: unit skylight curb 4 in on roofs under 3:12 (guide steers to 8 in); masonry weeps 24 in o.c. (guide only has RAS 111 12 in); coping slope called the wash; 60/40 solder = 60 tin; rivet spacing 3 diameters; Monel; Type 430 vs 316 stainless; galvanic separators (tinned steel, moisture-proof paper, asphalt felt); low-slope roofing runs 12 in under the upper roof at a slope change; siding acts as counterflashing.
+- Disputed keys: aluminum expansion 1.4 in (key's own coefficient gives about 1.54 in); metal shingle wall flashing "counterflashing first" (it goes on after the step flashing).
+- Biggest guide gap in this area: metals and fabrication basics (solder grades, rivets, seams, stainless grades, patina coatings) and code items outside FBC 1503 (skylight curbs, FBC Table 1503.2 galvanized thickness).

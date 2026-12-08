@@ -1,0 +1,8 @@
+# fresh3-06: thermoplastic single-ply (TPO, PVC, KEE), attachment, adhesives, wind
+
+- Took: 40 new keyed questions, none in bank_all.tsv. Sources: open-exam-prep NRCA Thermoplastic and NRCA EPDM practice pages (20 samples embedded on each), IL/FL/RI roofing practice samples, FL 7.2 and IL 10.2 quizzes; Brainscape Single ply roofing (BD_Ballast, new deck), Chapter 33, Commercial Roof Types, ARE 335 Roofing, Residential Roofing; River He flat-roof quiz 4; IIBEC 2025 RRC sample Q23.
+- n = 40, correct = 38, score = 95.0%.
+- Basis split: sheet 8 (8 right), reasoned 11 (11 right), guess 21 (19 right). Only 19 of 40 (47.5%) are backed by the guide. The 95% comes mostly from easy 4-choice guesses.
+- Misses: solvent-based bonding adhesive minimum is 40 F. The guide gives only the water-based rule (50 F and rising), so a guide user picks 50 F. Non-reinforced sheets are keyed to loose-laid ballasted systems.
+- Gaps the guide should fill (ch. 8): roll adhered sheets with a 75 to 100 lb roller; probe every cooled weld; thermoplastic pipe boot detail; drain clamping ring; FM 1-29/1-49, 1-60/1-90/1-120 = wind uplift, MH/SH = hail, FM 4474/UL 580 = uplift tests; reinforced vs non-reinforced sheets (polyester scrim); CSPE = Hypalon, a thermoset; TPO = polypropylene + EP rubber, no plasticizers; PVC plasticizer loss makes it brittle and shrink; no cant strip under single-ply base flashing.
+- Source note: thermoplastic decks are thin. The 8 web searches mostly returned pages already in bank_all.tsv. The practice pages embed only 20 of their 100 questions, and the rest load from a script that I did not try to reach.

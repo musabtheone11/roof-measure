@@ -1,0 +1,482 @@
+[
+ {
+  "id": "R3-01",
+  "answer": "Built-up roof (BUR): bitumens plus reinforcement plies",
+  "basis": "sheet",
+  "loc": "A2"
+ },
+ {
+  "id": "R3-02",
+  "answer": "Types I and II",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-03",
+  "answer": "All plies in one operation the same day; avoid phased application",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-04",
+  "answer": "ASTM D4601",
+  "basis": "sheet",
+  "loc": "A2"
+ },
+ {
+  "id": "R3-05",
+  "answer": "Use the EVT (equiviscous temperature) plus or minus 25 F at point of application",
+  "basis": "sheet",
+  "loc": "S6"
+ },
+ {
+  "id": "R3-06",
+  "answer": "Polyisocyanurate",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-07",
+  "answer": "Deck, vapor retarder (if needed), insulation, cover board, membrane, surfacing",
+  "basis": "sheet",
+  "loc": "S6"
+ },
+ {
+  "id": "R3-08",
+  "answer": "Cracks the surface in an alligator-hide pattern from aging/shrinkage",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-09",
+  "answer": "12 in o.c.",
+  "basis": "sheet",
+  "loc": "S4"
+ },
+ {
+  "id": "R3-10",
+  "answer": "Bright (uncoated) steel",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-11",
+  "answer": "Contrasting colored lap line (white)",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-12",
+  "answer": "Per the roof covering's product approval (NOA)",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-13",
+  "answer": "1/8:12 (about 1 percent)",
+  "basis": "sheet",
+  "loc": "S4"
+ },
+ {
+  "id": "R3-14",
+  "answer": "2.5 lb per sq ft",
+  "basis": "reasoned",
+  "loc": "S5"
+ },
+ {
+  "id": "R3-15",
+  "answer": "26 gauge",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-16",
+  "answer": "R-13",
+  "basis": "sheet",
+  "loc": "A2"
+ },
+ {
+  "id": "R3-17",
+  "answer": "2 ft x 4 ft",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-18",
+  "answer": "Permeance (vapor diffusion, high to low vapor pressure)",
+  "basis": "reasoned",
+  "loc": "A2"
+ },
+ {
+  "id": "R3-19",
+  "answer": "1/8 in",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-20",
+  "answer": "Thermal conductance (C)",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-21",
+  "answer": "40 F",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-22",
+  "answer": "Two or more layers, joints offset",
+  "basis": "sheet",
+  "loc": "S6"
+ },
+ {
+  "id": "R3-23",
+  "answer": "2.27",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-24",
+  "answer": "3:12",
+  "basis": "sheet",
+  "loc": "S6"
+ },
+ {
+  "id": "R3-25",
+  "answer": "8 in",
+  "basis": "sheet",
+  "loc": "A2"
+ },
+ {
+  "id": "R3-26",
+  "answer": "500 lin ft x weight per ft; about 2,450 lb",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-27",
+  "answer": "26.4 squares (2,400 x 1.10 = 2,640 sq ft)",
+  "basis": "sheet",
+  "loc": "S3"
+ },
+ {
+  "id": "R3-28",
+  "answer": "About 2,600 sq ft (2,400 x 1.083 = 2,599)",
+  "basis": "sheet",
+  "loc": "S2"
+ },
+ {
+  "id": "R3-29",
+  "answer": "R about 7.14 (R = 1/U)",
+  "basis": "sheet",
+  "loc": "A2"
+ },
+ {
+  "id": "R3-30",
+  "answer": "8.5 in ((20 - 3) / 2)",
+  "basis": "sheet",
+  "loc": "S2"
+ },
+ {
+  "id": "R3-31",
+  "answer": "Cleats",
+  "basis": "reasoned",
+  "loc": "A4"
+ },
+ {
+  "id": "R3-32",
+  "answer": "Aluminum",
+  "basis": "reasoned",
+  "loc": "S8"
+ },
+ {
+  "id": "R3-33",
+  "answer": "Immediately after cutting, with manufacturer touch-up paint",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-34",
+  "answer": "Lead",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-35",
+  "answer": "SMACNA Architectural Sheet Metal Manual",
+  "basis": "reasoned",
+  "loc": "S1"
+ },
+ {
+  "id": "R3-36",
+  "answer": "Aluminum",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-37",
+  "answer": "ANSI/SPRI (ES-1)",
+  "basis": "sheet",
+  "loc": "A1"
+ },
+ {
+  "id": "R3-38",
+  "answer": "SMACNA Architectural Sheet Metal Manual",
+  "basis": "reasoned",
+  "loc": "S1"
+ },
+ {
+  "id": "R3-39",
+  "answer": "3:12",
+  "basis": "sheet",
+  "loc": "S11"
+ },
+ {
+  "id": "R3-40",
+  "answer": "Fire watch (2 hours) and CERTA-trained torch workers; no torching on combustible decks",
+  "basis": "sheet",
+  "loc": "A2"
+ },
+ {
+  "id": "R3-41",
+  "answer": "40 F",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-42",
+  "answer": "39 to 45 in (42 in plus or minus 3)",
+  "basis": "sheet",
+  "loc": "S9"
+ },
+ {
+  "id": "R3-43",
+  "answer": "39 to 45 in",
+  "basis": "reasoned",
+  "loc": "S9"
+ },
+ {
+  "id": "R3-44",
+  "answer": "False",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-45",
+  "answer": "Work in direct sun on hot surfaces that absorb and radiate heat, plus hot materials and exertion",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-46",
+  "answer": "Before each use",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-47",
+  "answer": "Flagged with high-visibility material at 6 ft max intervals",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-48",
+  "answer": "6 ft",
+  "basis": "sheet",
+  "loc": "S11"
+ },
+ {
+  "id": "R3-49",
+  "answer": "3.5 ft",
+  "basis": "sheet",
+  "loc": "S11"
+ },
+ {
+  "id": "R3-50",
+  "answer": "Body belts not allowed; anchor 5,000 lb; free fall 6 ft max; deceleration 3.5 ft max",
+  "basis": "sheet",
+  "loc": "S11"
+ },
+ {
+  "id": "R3-51",
+  "answer": "10 ft",
+  "basis": "sheet",
+  "loc": "S11"
+ },
+ {
+  "id": "R3-52",
+  "answer": "Type 316 stainless steel",
+  "basis": "sheet",
+  "loc": "A3"
+ },
+ {
+  "id": "R3-53",
+  "answer": "2",
+  "basis": "reasoned",
+  "loc": "S4"
+ },
+ {
+  "id": "R3-54",
+  "answer": "Fills gaps under first-course cutouts and seals the eave edge against wind",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-55",
+  "answer": "No set rating; uplift resistance must meet design wind load",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-56",
+  "answer": "Concealed-nail method",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-57",
+  "answer": "3 in",
+  "basis": "sheet",
+  "loc": "S4"
+ },
+ {
+  "id": "R3-58",
+  "answer": "Start with 6 in cut off the first shingle (6 in offset)",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-59",
+  "answer": "Shakes need underlayment plus interlayment and 4:12 min; shingles don't (3:12)",
+  "basis": "sheet",
+  "loc": "S7"
+ },
+ {
+  "id": "R3-60",
+  "answer": "Class H",
+  "basis": "sheet",
+  "loc": "S7"
+ },
+ {
+  "id": "R3-61",
+  "answer": "4 in o.c.",
+  "basis": "sheet",
+  "loc": "S5"
+ },
+ {
+  "id": "R3-62",
+  "answer": "1-3/4 in",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-63",
+  "answer": "Hip and ridge exempt from metal flashing",
+  "basis": "reasoned",
+  "loc": "A1"
+ },
+ {
+  "id": "R3-64",
+  "answer": "24 in",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-65",
+  "answer": "5 in",
+  "basis": "sheet",
+  "loc": "S3"
+ },
+ {
+  "id": "R3-66",
+  "answer": "Uncured is moldable for irregular shapes; cured for straight runs",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-67",
+  "answer": "In the seam under the lap, or over the sheet with a cover strip",
+  "basis": "sheet",
+  "loc": "A2"
+ },
+ {
+  "id": "R3-68",
+  "answer": "Smooth round river gravel, ASTM No. 4 (1-1/2 to 3/4 in) or No. 2",
+  "basis": "sheet",
+  "loc": "A2"
+ },
+ {
+  "id": "R3-69",
+  "answer": "Heat-welded (hot air)",
+  "basis": "sheet",
+  "loc": "S6"
+ },
+ {
+  "id": "R3-70",
+  "answer": "Air intrusion: membrane flutters/billows in wind, causing fatigue",
+  "basis": "reasoned",
+  "loc": "A2"
+ },
+ {
+  "id": "R3-71",
+  "answer": "EPDM",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-72",
+  "answer": "Bonding adhesive on both surfaces, allowed to flash off before mating",
+  "basis": "sheet",
+  "loc": "A2"
+ },
+ {
+  "id": "R3-73",
+  "answer": "Self-adhered polymer-modified bitumen underlayment",
+  "basis": "sheet",
+  "loc": "A3"
+ },
+ {
+  "id": "R3-74",
+  "answer": "Birds/pests and wind-driven rain enter the open ends",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-75",
+  "answer": "No. 15 felt",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-76",
+  "answer": "Asphalt-saturated felt",
+  "basis": "reasoned",
+  "loc": "A3"
+ },
+ {
+  "id": "R3-77",
+  "answer": "60 mil",
+  "basis": "guess",
+  "loc": ""
+ },
+ {
+  "id": "R3-78",
+  "answer": "4 in",
+  "basis": "sheet",
+  "loc": "S9"
+ },
+ {
+  "id": "R3-79",
+  "answer": "85% Proctor",
+  "basis": "sheet",
+  "loc": "S9"
+ },
+ {
+  "id": "R3-80",
+  "answer": "Broom",
+  "basis": "sheet",
+  "loc": "A2"
+ }
+]

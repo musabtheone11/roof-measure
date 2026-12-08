@@ -1,0 +1,9 @@
+# fresh3-03: asphalt shingles (decks, underlayment, ice barriers, nails, patterns, drip edge, valleys, starter, rakes)
+
+- Took 71 new keyed questions, none in bank_all.tsv (dup-checked by keyword and fuzzy match; 4 near-dups dropped). Sources: open-exam-prep.com roofing guide quizzes, IL/FL/AZ/LA/CA/MI shingle, underlayment, deck and flashing pages (48); Brainscape, Brevin Morris RC&E Ch. 2/3/4 decks, Tim Pulice RC&E MC deck, Miguel Camarena Residential Roofing (23). 1 WebSearch used, nothing usable found.
+- Score: 60 / 71 correct = 84.5%.
+- Basis split: sheet 11 (9 right), reasoned 19 (19 right), guess 41 (32 right). Guide-backed (sheet + reasoned) right = 28 / 71 = 39%. The rest of the score comes from eliminating absurd options on open-exam-prep scenario questions.
+- Guess rule: a guess counts correct only when the 4 choices let a test-taker eliminate down to the key. Pure number recall with no guide clue is marked wrong.
+- Misses where the guide pointed the wrong way: ice barrier vs drip edge order under the IRC (guide gives NRCA: drip edge over the sheet); NRCA ice-dam membrane 36 in on slopes under 4:12 (guide only has 24 in); RC&E roll roofing starter 7 in (guide's 9 in is a different strip).
+- Misses with no guide coverage: D3462 tear strength 1,700 g; 24/0 panel span 20 in; reroof exception that lets a bonded ice barrier stay; RC&E valley felt nailed at 24 in; underlayment nails 3/4 in; cut felt 4 in past the rake; start a gable at its most visible end; lead soil-stack sleeve cut flush.
+- Biggest guide gaps (guessed right, but not in the guide): synthetic underlayment pros and cons; staples, overdriving and nail-driving rules; high-wind underlayment and the sealed-roof-deck option; hand-sealing in cold weather; why laminated shingles can't be woven; how to start ridge cap; laminated vs 3-tab definitions; how to replace a single shingle.

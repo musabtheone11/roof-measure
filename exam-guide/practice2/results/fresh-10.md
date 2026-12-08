@@ -1,0 +1,9 @@
+# fresh-10: OSHA topics other than fall protection
+
+- Took 90 new keyed questions (none in old_bank.tsv) from OSHA Harwood grant answer keys (site hazards, HazCom, intro, electrical, PPE, excavation, fire extinguishers), NCDOT hearing quiz, MBCEA rigging answers, Examzify NASCLA OSHA sample, and 3 Brainscape contractor-exam OSHA decks.
+- n = 90; 1 key disputed (85 dBA hearing program trigger; construction rule 1926.52 is 90 dBA), so 89 scored. Correct 88 of 89 = 98.9%.
+- Basis (scored): sheet 9, reasoned 5, guess 75. Sheet-backed correct (sheet + reasoned) = 13 of 89 = 14.6%. The headline score is mostly guesses. The sheet barely covers this area.
+- Only outright miss: oxygen cylinders must be 20 ft from fuel gas, OR behind a 5 ft, 1/2-hour barrier (1926.350(a)(10)). Sheet A4 gives only "5 ft barrier", so it reads as 5 ft.
+- Lines that could mislead: "room over 60 gal of flammables" sits next to the real limits (25 gal per room outside a cabinet, 60 gal per cabinet, 1926.152(b)). Trench "4 ft" lines (ladder, air test) sit next to the 5 ft cave-in rule (1926.652).
+- Biggest gaps to add to A4: 1926.250 storage (hoistway 6 ft, exterior wall 10 ft, brick 7 ft with taper at 4, block taper at 6, lumber 16 ft by hand, 10-bag cross-key); 1926.302 tools (30 psi cleaning air, nailers over 100 psi need muzzle device, trained-only powder-actuated, double-insulated); Subpart F (heater 10 ft from tarps, 12/12/18 in clearances, 25 ft or 1-hr wall at transfer areas, 55-gal drum or 100 ft hose = 2A); excavation (5 ft cave-in, 2 ft spoil, Type A/C, 1-1/2:1, competent person daily); PPE (Z87.1, hard hat Class E/C); noise table (90 dBA 8 hr, 100 dBA 2 hr); rigging (30 degree sling = 50%, 10/5 broken wires).
+- One row (8,660 lb sling) is self-contained arithmetic, marked reasoned with no page.

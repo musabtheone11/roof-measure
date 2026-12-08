@@ -1,0 +1,10 @@
+# fresh-01: built-up roofing (BUR)
+
+- Took 74 new keyed BUR questions from free public pages. Most came from Brainscape decks: the Tim Pulice RC&E deck (cards the old bank missed), Roofing Science (RRO), Allen Ch. 33, the CSLB, TREC, NC and BOMI decks, the FBC 2023 and Test Protocols decks, and the Griffin low-slope deck. One came from the 2024 IIBEC RRO study guide. I checked every one against old_bank.tsv and skipped repeats.
+- n = 74. 1 key disputed (mineral spirits test, key reversed) and dropped, so 73 were scored. Correct = 49, score = 67.1%, below the 70% pass line.
+- Basis split: sheet 16 (13 right), reasoned 19 (16 right), guess 38 (20 right). Half the BUR questions land where the sheet says nothing.
+- Biggest gaps: no D312 table (type names I dead-level / II flat / III steep / IV special steep, softening points, safe heating temps 450 to 475 F, Type I kettle 475 F). No ASTM numbers for coal tar (D450), aggregate (D1863) or glass felt (D2178 Type IV). No RC&E surfacing rates (emulsion 3 gal, aluminum 1 to 2 gal, granules 50 to 60 lb, aggregate max 3:12).
+- Sheet wording that cost points: the test cut is printed "10 x 42" but the key says 42 x 10 in. S6 says "Type V above 1:12", which should be Type IV; it also pushes the reader to Type IV when asked for "steep" asphalt (Type III). The S6 ballast 2:12 line gets mistaken for the surfacing limit. A2 "coatings not broomed" steers away from "brushed" aluminum coating.
+- Other misses: RC&E expansion joint 4 in above the roof (sheet only has the 10 in curb). RC&E 1/2 in plywood at 24 in (sheet: 15/32 at 16 in). Counterflashing ends in a hem. Glass felts are more porous and perforated. Griffin: blisters start from a 3/4 in void; splits come from unanchored insulation.
+- Conflicts seen but skipped as repeats: RC&E card 172 keys "within 15 F of EVT" (NRCA and the sheet say 25 F). RC&E card 167 keys 1/8 in/ft for positive drainage (code says 1/4).
+- Web search budget ran out at about 74 questions, so the 80 target was not reached. The 40 floor was cleared.

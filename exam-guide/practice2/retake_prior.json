@@ -1,0 +1,2397 @@
+{
+"R1-01": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-02": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-03": {
+"t1": false,
+"t2": false,
+"fix": "R157 decks: over cementitious wood fiber, fasten a base sheet first, then adhere board"
+},
+"R1-04": {
+"t1": false,
+"t2": false,
+"fix": "RC&E BUR decks: prestressed concrete gets 2 in of 2,500 psi fill before roofing"
+},
+"R1-05": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-06": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-07": {
+"t1": false,
+"t2": false,
+"fix": "R157: Type IV mop temperature max 470 F (550 F is heating max)"
+},
+"R1-08": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-09": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-10": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-11": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-12": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-13": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-14": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-15": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-16": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-17": {
+"t1": false,
+"t2": false,
+"fix": "SPF texture: smooth, orange peel, coarse orange peel, verge of popcorn OK; popcorn and tree bark not acceptable (R158 SPF)"
+},
+"R1-18": {
+"t1": false,
+"t2": false,
+"fix": "R157: metallic conduit not recommended within roof assembly"
+},
+"R1-19": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-20": {
+"t1": false,
+"t2": false,
+"fix": "R157 ch. 1: water-shedding (steep) vs weatherproof (low slope)"
+},
+"R1-21": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-22": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-23": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-24": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-25": {
+"t1": false,
+"t2": false,
+"fix": "R157 steel deck: side laps at 36 in max when spans exceed 5 ft"
+},
+"R1-26": {
+"t1": false,
+"t2": false,
+"fix": "R157 tapered: four-way slope keeps perimeter thickness uniform"
+},
+"R1-27": {
+"t1": false,
+"t2": false,
+"fix": "Walker's felt: add 20% lap allowance for single layer (check p. 485 wording)"
+},
+"R1-28": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-29": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-30": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-31": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-32": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-33": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-34": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-35": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-36": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-37": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-38": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-39": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-40": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-41": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-42": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-43": {
+"t1": false,
+"t2": true,
+"fix": "Portable ladder rails 3 ft above landing (1926.1053(b)(1)); in addon p.15 only, move into base OSHA table"
+},
+"R1-44": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-45": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-46": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-47": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-48": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-49": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-50": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-51": {
+"t1": true,
+"t2": true,
+"fix": "PFAS inspected for damage before each use (1926.502(d)(21))"
+},
+"R1-52": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-53": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-54": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-55": {
+"t1": false,
+"t2": false,
+"fix": "RC&E valley chapter: valleys are where a roof most likely leaks"
+},
+"R1-56": {
+"t1": false,
+"t2": false,
+"fix": "Wood shingle exposure at 4:12+: No. 1 16 in = 5 in, 18 in = 5 1/2 in, 24 in = 7 1/2 in (FBC Table 1507.8.x; RC&E wood chapter)"
+},
+"R1-57": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-58": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-59": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-60": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-61": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-62": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-63": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-64": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-65": {
+"t1": false,
+"t2": false,
+"fix": "Ice-dam protection 24 in inside the exterior wall line"
+},
+"R1-66": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-67": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-68": {
+"t1": false,
+"t2": false,
+"fix": "Add NRCA: bonding adhesive on both membrane and substrate, let it flash off before mating."
+},
+"R1-69": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-70": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-71": {
+"t1": false,
+"t2": false,
+"fix": "R157 single-ply adhesives: water-based adhesives need 50 F and rising during application and for 48 hours after."
+},
+"R1-72": {
+"t1": true,
+"t2": true,
+"fix": "SPF recover over aggregate BUR: remove loose gravel only (NRCA SPF)"
+},
+"R1-73": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-74": {
+"t1": false,
+"t2": false,
+"fix": "RC&E: clay mission tile ~1,000 to 1,400 lb/sq (2,000 sq ft = 10 to 14 tons)"
+},
+"R1-75": {
+"t1": false,
+"t2": true,
+"fix": "In addon (1518.8.4.2); move to base"
+},
+"R1-76": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-77": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-78": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-79": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R1-80": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-01": {
+"t1": false,
+"t2": true,
+"fix": "EVT = equiviscous temperature (viscosity); in addon, move to base"
+},
+"R2-02": {
+"t1": false,
+"t2": false,
+"fix": "Add NRCA: interply mopping ~25 lb/sq (+/-15%); flood coat 60 lb/sq with 400 lb gravel."
+},
+"R2-03": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-04": {
+"t1": false,
+"t2": true,
+"fix": "In addon (R157 p. 197); move to base"
+},
+"R2-05": {
+"t1": false,
+"t2": false,
+"fix": "RC&E reroof: gypsum decks use Nail-Tite Type A fasteners"
+},
+"R2-06": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-07": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-08": {
+"t1": false,
+"t2": false,
+"fix": "RC&E: Type IV (special steep) asphalt is not self-healing on smooth surfaces"
+},
+"R2-09": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-10": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-11": {
+"t1": false,
+"t2": false,
+"fix": "Miami-Dade = climate zone 1A"
+},
+"R2-12": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-13": {
+"t1": false,
+"t2": true,
+"fix": "Table 1503.2 aluminum 0.024 in (HVHZ accessories 0.025 in); add to base"
+},
+"R2-14": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-15": {
+"t1": false,
+"t2": false,
+"fix": "R160 gutters: galvanized brackets 1/8 x 1 in"
+},
+"R2-16": {
+"t1": false,
+"t2": false,
+"fix": "R160: asphalt shingles R 0.44 (= 1/2.27)"
+},
+"R2-17": {
+"t1": false,
+"t2": true,
+"fix": "In addon (p. 92); move to base"
+},
+"R2-18": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-19": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-20": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-21": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-22": {
+"t1": false,
+"t2": false,
+"fix": "SPF: don't spray unless surface/ambient is at least 5 F above dew point (R158 SPF chapter)"
+},
+"R2-23": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-24": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-25": {
+"t1": false,
+"t2": true,
+"fix": "In addon (p. 173); move to base"
+},
+"R2-26": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-27": {
+"t1": false,
+"t2": false,
+"fix": "RC&E measuring: measure the eaves first"
+},
+"R2-28": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-29": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-30": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-31": {
+"t1": false,
+"t2": false,
+"fix": "Low priority: UL 2218 Class 4 = 2 in steel ball from 20 ft."
+},
+"R2-32": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-33": {
+"t1": false,
+"t2": false,
+"fix": "R158 metal panels: ASTM E1592 = structural test of standing-seam panels by uniform static air pressure."
+},
+"R2-34": {
+"t1": false,
+"t2": false,
+"fix": "Low priority: E1592 structural, E1646 water (static), E283/E1680 air leakage."
+},
+"R2-35": {
+"t1": false,
+"t2": false,
+"fix": "Add Arch Metal App. 1 (p.194): copper ~1.1 in, aluminum ~1.5 in per 100 ft per 100 F."
+},
+"R2-36": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-37": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-38": {
+"t1": false,
+"t2": false,
+"fix": "Same as Arch Metal App. 1 expansion fix (aluminum ~1.5 in per 100 ft per 100 F)."
+},
+"R2-39": {
+"t1": false,
+"t2": false,
+"fix": "Site claim 24 in o.c.; not on xcheck sheets. Check SMACNA counterflashing figures."
+},
+"R2-40": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-41": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-42": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-43": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-44": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-45": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-46": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-47": {
+"t1": false,
+"t2": false,
+"fix": "1926.502(c)(4): safety nets drop-tested with a 400 lb sandbag, 30 in diameter."
+},
+"R2-48": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-49": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-50": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-51": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-52": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-53": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-54": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-55": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-56": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-57": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-58": {
+"t1": false,
+"t2": false,
+"fix": "RC&E: asphalt shingles up to 21:12 (steeper needs special fastening)"
+},
+"R2-59": {
+"t1": false,
+"t2": false,
+"fix": "RC&E nails: 1 1/4 in new roof; 1 1/2 in min over old asphalt"
+},
+"R2-60": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-61": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-62": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-63": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-64": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-65": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-66": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-67": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-68": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-69": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-70": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-71": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-72": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-73": {
+"t1": false,
+"t2": true,
+"fix": "In add-on only (R157 p.224 induction welding); fine for Test 2."
+},
+"R2-74": {
+"t1": false,
+"t2": false,
+"fix": "RC&E tile: eave tile on 4:12 to 6:12 mortar-set gets one nail plus mortar"
+},
+"R2-75": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-76": {
+"t1": false,
+"t2": false,
+"fix": "R159 tile: counter-battens 24 in o.c. with 2 x 2 battens"
+},
+"R2-77": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R2-78": {
+"t1": false,
+"t2": false,
+"fix": "R161: marine plywood = Douglas-fir or western larch"
+},
+"R2-79": {
+"t1": false,
+"t2": false,
+"fix": "R161: waterstops need 2 in min concrete cover"
+},
+"R2-80": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-01": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-02": {
+"t1": false,
+"t2": false,
+"fix": "R157: D312 Types I and II rarely used; III and IV common"
+},
+"R3-03": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-04": {
+"t1": false,
+"t2": false,
+"fix": "Table 1507.10.2: glass fiber base sheet ASTM D4601; tab the table"
+},
+"R3-05": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-06": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-07": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-08": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-09": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-10": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-11": {
+"t1": false,
+"t2": false,
+"fix": "FBC 1517.4.1: roll goods marked with a yellow line"
+},
+"R3-12": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-13": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-14": {
+"t1": false,
+"t2": false,
+"fix": "NRCA drain flashing: lead sheet ~30 in square, 4 lb/sq ft per this key (check R157 drain detail; HVHZ 2.5 psf)."
+},
+"R3-15": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-16": {
+"t1": false,
+"t2": false,
+"fix": "Kraft-faced fiberglass batts: 3-1/2 in = R-13 (Walker's insulation table; find page)."
+},
+"R3-17": {
+"t1": false,
+"t2": false,
+"fix": "R157: faced cellular glass boards 2 x 4 ft"
+},
+"R3-18": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-19": {
+"t1": false,
+"t2": false,
+"fix": "R157: adjacent deck units differ max 1/8 in in elevation"
+},
+"R3-20": {
+"t1": false,
+"t2": false,
+"fix": "Define C (conductance), k (conductivity), R = 1/C, U (assembly)"
+},
+"R3-21": {
+"t1": false,
+"t2": false,
+"fix": "Tab R160 climate design table (Florida cities, Miami-Dade zone 1A)"
+},
+"R3-22": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-23": {
+"t1": false,
+"t2": false,
+"fix": "R160 tables: asphalt shingles C 2.27, R 0.44"
+},
+"R3-24": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-25": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-26": {
+"t1": false,
+"t2": false,
+"fix": "Tab Walker's steel angle weight table"
+},
+"R3-27": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-28": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-29": {
+"t1": false,
+"t2": false,
+"fix": "R = 1/U (U 0.14 -> R 7.14)"
+},
+"R3-30": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-31": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-32": {
+"t1": false,
+"t2": false,
+"fix": "R160: Galvalume (aluminum-zinc) cannot be soldered"
+},
+"R3-33": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-34": {
+"t1": false,
+"t2": false,
+"fix": "R160 copings: galvanized, aluminum, copper, stainless common; zinc not"
+},
+"R3-35": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-36": {
+"t1": false,
+"t2": true,
+"fix": "R160: aluminum, carbon and galvanized steel must not touch treated wood; use 304/316 stainless"
+},
+"R3-37": {
+"t1": false,
+"t2": false,
+"fix": "Low-slope edge metal securement tested/designed per ANSI/SPRI/FM 4435/ES-1 (FBC 1504.5; R160 Arch Metal edge chapter)"
+},
+"R3-38": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-39": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-40": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-41": {
+"t1": false,
+"t2": false,
+"fix": "Low priority: site says APP heat-welding minimum ambient 12 F; not on xcheck sheets."
+},
+"R3-42": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-43": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-44": {
+"t1": false,
+"t2": false,
+"fix": "Subpart M fall protection does not apply to ladders; no tie-off rule for portable ladders (1926.500(a)(2), 1926.1053)"
+},
+"R3-45": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-46": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-47": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-48": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-49": {
+"t1": false,
+"t2": false,
+"fix": "1926.502(d)(16): PFAS free fall 6 ft max, deceleration distance 3.5 ft max, arrest force 1,800 lb with harness."
+},
+"R3-50": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-51": {
+"t1": false,
+"t2": false,
+"fix": "Keep 10 ft from overhead lines up to 50 kV (1926.1408 cranes; ladders/equipment 1926.416, .600)"
+},
+"R3-52": {
+"t1": false,
+"t2": false,
+"fix": "Treated (FRT or preservative) wood shakes/shingles: Type 316 stainless steel fasteners (R159 NRCA Steep-slope, wood chapter)"
+},
+"R3-53": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-54": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-55": {
+"t1": false,
+"t2": false,
+"fix": "RC&E: wood shingles rated to 130 mph wind"
+},
+"R3-56": {
+"t1": false,
+"t2": false,
+"fix": "RC&E roll roofing: blind-nail (concealed) method down to 1:12 with 3 in top lap"
+},
+"R3-57": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-58": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-59": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-60": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-61": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-62": {
+"t1": false,
+"t2": false,
+"fix": "R159 wood fastener table: 5d box 1 3/4 in for taper-split shakes"
+},
+"R3-63": {
+"t1": false,
+"t2": false,
+"fix": "R159 wood: 3 lb lead allowed as flashing metal"
+},
+"R3-64": {
+"t1": false,
+"t2": false,
+"fix": "R159: keep penetrations 18 in min from valley centerline"
+},
+"R3-65": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-66": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-67": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-68": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-69": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-70": {
+"t1": false,
+"t2": false,
+"fix": "R157 single-ply: mechanically attached sheets billow (vertical displacement) between fasteners, pumping air into the system."
+},
+"R3-71": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-72": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-73": {
+"t1": false,
+"t2": false,
+"fix": "Add: ASTM D1970 = self-adhering polymer-modified bitumen underlayment."
+},
+"R3-74": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-75": {
+"t1": false,
+"t2": false,
+"fix": "R159 tile valleys: heavy felt not recommended as valley underlayment"
+},
+"R3-76": {
+"t1": false,
+"t2": true,
+"fix": "Base11 lacks tile underlayment; add-on has RC&E 43 lb base sheet and mod bit under tile; add FBC 1518.2 two-ply for HVHZ."
+},
+"R3-77": {
+"t1": false,
+"t2": false,
+"fix": "R161: self-adhering mod bit sheets typically 60 mils"
+},
+"R3-78": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-79": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R3-80": {
+"t1": false,
+"t2": false,
+"fix": "R157 coatings: brush, roller, squeegee, airless spray common; pressure spray not"
+},
+"R4-01": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-02": {
+"t1": false,
+"t2": false,
+"fix": "RC&E BUR spec: non-nailable deck, No. 15 felts = 4 plies in coal tar"
+},
+"R4-03": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-04": {
+"t1": false,
+"t2": false,
+"fix": "RC&E: expansion joints never in a valley (keep at high points)"
+},
+"R4-05": {
+"t1": false,
+"t2": false,
+"fix": "RC&E D312 types: Type II where roof temperatures stay under 125 F"
+},
+"R4-06": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-07": {
+"t1": false,
+"t2": true,
+"fix": "Already in addon (R157 p. 193 base, ply, cap); move to base"
+},
+"R4-08": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-09": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-10": {
+"t1": false,
+"t2": false,
+"fix": "FBC 1513 definitions: dry-in = first layer of underlayment"
+},
+"R4-11": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-12": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-13": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-14": {
+"t1": false,
+"t2": false,
+"fix": "R157 drains: copper drain flashing sheet 30 in square min"
+},
+"R4-15": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-16": {
+"t1": false,
+"t2": false,
+"fix": "R160 condensation: many low-slope assemblies are self-drying"
+},
+"R4-17": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-18": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-19": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-20": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-21": {
+"t1": false,
+"t2": false,
+"fix": "NRCA: vapor retarder when Jan avg under 40 F and interior RH 45%+"
+},
+"R4-22": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-23": {
+"t1": false,
+"t2": true,
+"fix": "In addon (p. 104); move to base"
+},
+"R4-24": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-25": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-26": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-27": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-28": {
+"t1": false,
+"t2": false,
+"fix": "Walker's: 3/4 in plywood sheet ~71 lb"
+},
+"R4-29": {
+"t1": false,
+"t2": false,
+"fix": "RC&E shake coverage table: 24 in at 7 1/2 in = ~75 sq ft"
+},
+"R4-30": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-31": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-32": {
+"t1": false,
+"t2": false,
+"fix": "R160: raggle = groove in masonry; reglet = insert set into it"
+},
+"R4-33": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-34": {
+"t1": false,
+"t2": false,
+"fix": "R160: zinc and aluminum have the highest thermal expansion"
+},
+"R4-35": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-36": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-37": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-38": {
+"t1": false,
+"t2": false,
+"fix": "Add SMACNA 6.18: copper 16 oz or aluminum 0.032 in minimum."
+},
+"R4-39": {
+"t1": false,
+"t2": false,
+"fix": "Add: CERTA fire watch at least 2 hours after torch work ends (site key; not on xcheck sheets)."
+},
+"R4-40": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-41": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-42": {
+"t1": false,
+"t2": false,
+"fix": "1926.1053(a)(1): portable ladders hold 4x max intended load (3.3x extra-heavy-duty metal/plastic)."
+},
+"R4-43": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-44": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-45": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-46": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-47": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-48": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-49": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-50": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-51": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-52": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-53": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-54": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-55": {
+"t1": false,
+"t2": false,
+"fix": "RC&E wood: 16 and 18 in shingles 3d, 24 in shingles 4d (new roof)"
+},
+"R4-56": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-57": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-58": {
+"t1": false,
+"t2": true,
+"fix": "RC&E p. 37: shingle mats are organic (cellulose felt) or fiberglass; add the word 'cellulose' (now only in addon)."
+},
+"R4-59": {
+"t1": false,
+"t2": true,
+"fix": "NRCA: eave drip edge goes over mechanically attached underlayment; add to base"
+},
+"R4-60": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-61": {
+"t1": true,
+"t2": true,
+"fix": "RC&E roll roofing: end laps 6 in"
+},
+"R4-62": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-63": {
+"t1": false,
+"t2": false,
+"fix": "Add RC&E p.41: drip edge goes under the felt at eaves; only HVHZ RAS 115 puts it over the underlayment."
+},
+"R4-64": {
+"t1": false,
+"t2": false,
+"fix": "D4869: Type I/II ~No. 15, Type III/IV ~No. 30"
+},
+"R4-65": {
+"t1": false,
+"t2": false,
+"fix": "RC&E application methods: diagonal (rakes first), straight-up, racking"
+},
+"R4-66": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-67": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-68": {
+"t1": false,
+"t2": true,
+"fix": "In addon (pp. 215 to 216); move EPDM solvent list to base"
+},
+"R4-69": {
+"t1": false,
+"t2": false,
+"fix": "R158 SPF: sprayed foam forms a seamless, monolithic, self-flashing surface."
+},
+"R4-70": {
+"t1": false,
+"t2": false,
+"fix": "Correct base11 p.6 ASTM line: TPO = D6878 (D6754 is KEE)."
+},
+"R4-71": {
+"t1": false,
+"t2": true,
+"fix": "In addon (pp. 216 to 218); move to base"
+},
+"R4-72": {
+"t1": false,
+"t2": false,
+"fix": "Thermoplastic (TPO/PVC) wrinkle through a seam: cut it out and heat-weld a patch over the area (NRCA Membrane single-ply repair)"
+},
+"R4-73": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-74": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-75": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-76": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-77": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-78": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R4-79": {
+"t1": false,
+"t2": false,
+"fix": "R161: fluid-applied elastomeric waterproofing ASTM C836"
+},
+"R4-80": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-01": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-02": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-03": {
+"t1": false,
+"t2": false,
+"fix": "BUR aggregate surfacing protects the membrane from UV and impact (and adds fire resistance) (R157 BUR surfacing)"
+},
+"R5-04": {
+"t1": false,
+"t2": false,
+"fix": "R157 BUR: circulate bitumen while heating"
+},
+"R5-05": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-06": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-07": {
+"t1": false,
+"t2": false,
+"fix": "Low priority: BUR aggregate (ASTM D1863) moisture limit per this key = 2.0%; verify in R157 aggregate section."
+},
+"R5-08": {
+"t1": false,
+"t2": true,
+"fix": "Table 1503.2: stainless 28 ga, aluminum 0.024 in, copper 16 oz; add to base"
+},
+"R5-09": {
+"t1": false,
+"t2": false,
+"fix": "Table 1515.2 HVHZ: metal shingles 4:12 min (statewide 3:12)"
+},
+"R5-10": {
+"t1": false,
+"t2": false,
+"fix": "FBC 1503.6: cricket where chimney/penetration over 30 in wide (NRCA and RC&E say 24 in)"
+},
+"R5-11": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-12": {
+"t1": false,
+"t2": false,
+"fix": "FBC 1510.2.3 (verify): penthouses and enclosed rooftop structures max one-third of the supporting roof deck area."
+},
+"R5-13": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-14": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-15": {
+"t1": false,
+"t2": false,
+"fix": "Vapor retarder classes: I <=0.1, II 0.1 to 1.0, III 1.0 to 10 perm"
+},
+"R5-16": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-17": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-18": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-19": {
+"t1": false,
+"t2": true,
+"fix": "In addon (p. 92); move rib table to base"
+},
+"R5-20": {
+"t1": false,
+"t2": false,
+"fix": "R157 steel deck: 1/2 in puddle welds"
+},
+"R5-21": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-22": {
+"t1": false,
+"t2": false,
+"fix": "R157: cementitious wood fiber takes twin-lock fasteners with round plates"
+},
+"R5-23": {
+"t1": false,
+"t2": false,
+"fix": "Same as above: Jan avg under 40 F triggers vapor retarder"
+},
+"R5-24": {
+"t1": false,
+"t2": false,
+"fix": "R157: vapor retarders are bituminous or plastic film"
+},
+"R5-25": {
+"t1": false,
+"t2": false,
+"fix": "R157: two-piece tube nails for cementitious wood fiber"
+},
+"R5-26": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-27": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-28": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-29": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-30": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-31": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-32": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-33": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-34": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-35": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-36": {
+"t1": false,
+"t2": false,
+"fix": "Low priority: E1592 = panel structural performance by uniform static pressure."
+},
+"R5-37": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-38": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-39": {
+"t1": false,
+"t2": false,
+"fix": "R157 mod bit: polymer-modified (SBS) base sheets come in at least three weights."
+},
+"R5-40": {
+"t1": false,
+"t2": false,
+"fix": "Add: D6162 SBS combined reinforcement, D6163 SBS glass, D6164 SBS polyester; D6222 APP polyester, D6223 APP combined."
+},
+"R5-41": {
+"t1": false,
+"t2": false,
+"fix": "Add: CERTA = NRCA Certified Roofing Torch Applicator program."
+},
+"R5-42": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-43": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-44": {
+"t1": true,
+"t2": true,
+"fix": "Wire rope top rail: high-visibility flags at 6 ft max (1926.502(b)(9))"
+},
+"R5-45": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-46": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-47": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-48": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-49": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-50": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-51": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-52": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-53": {
+"t1": false,
+"t2": false,
+"fix": "RC&E woven/closed valley: no nails within 6 in of centerline (NRCA metal valley 8 in)"
+},
+"R5-54": {
+"t1": false,
+"t2": false,
+"fix": "RC&E chimney: a flue cap prevents water entering the chimney"
+},
+"R5-55": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-56": {
+"t1": false,
+"t2": false,
+"fix": "R159 transitions: hold shingles back 10 in from low-slope tie-in"
+},
+"R5-57": {
+"t1": false,
+"t2": false,
+"fix": "Add underlayment ASTMs: D226 felt (Type I No.15, Type II No.30), D4869 felt, D1970 self-adhered, D6757 base sheet."
+},
+"R5-58": {
+"t1": false,
+"t2": false,
+"fix": "RC&E: reroof nails at least 1 1/2 in"
+},
+"R5-59": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-60": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-61": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-62": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-63": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-64": {
+"t1": false,
+"t2": false,
+"fix": "RC&E closed-cut valley: no end joints within 10 in of centerline"
+},
+"R5-65": {
+"t1": false,
+"t2": false,
+"fix": "Open valley widens 1/8 in per ft each side (16 ft = 4 in total)"
+},
+"R5-66": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-67": {
+"t1": false,
+"t2": false,
+"fix": "Add: D4637 EPDM comes 45, 60 and 90 mil."
+},
+"R5-68": {
+"t1": false,
+"t2": false,
+"fix": "R157 ballast: No. 4 stone ~1,000 lb/sq; No. 2 stone ~1,300 lb/sq"
+},
+"R5-69": {
+"t1": false,
+"t2": false,
+"fix": "Add: EPDM seam tape 3 in for field seams, 6 in for T-joints and repairs."
+},
+"R5-70": {
+"t1": false,
+"t2": false,
+"fix": "Low priority: hot-air welder range 380 to 1,100 F."
+},
+"R5-71": {
+"t1": false,
+"t2": false,
+"fix": "Add NRCA: thermoplastic hot-air weld at least 1 1/2 in wide."
+},
+"R5-72": {
+"t1": true,
+"t2": true,
+"fix": "Thermoplastic wrinkle at lap: cut out, heat-weld a patch over it"
+},
+"R5-73": {
+"t1": false,
+"t2": false,
+"fix": "Add: clay tile about 7 to 10 psf vs concrete 9 to 12 psf."
+},
+"R5-74": {
+"t1": false,
+"t2": false,
+"fix": "Add NRCA R159: baseline tile attachment = 2 nails per tile through the nail holes."
+},
+"R5-75": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-76": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-77": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-78": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R5-79": {
+"t1": false,
+"t2": false,
+"fix": "R161 dampproofing: solvent-based coats 1/16 in each"
+},
+"R5-80": {
+"t1": false,
+"t2": false,
+"fix": "R161 Table 2 (p. 43): 20 ft head = 4 plies; copy the table rows"
+},
+"R6-01": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-02": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-03": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-04": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-05": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-06": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-07": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-08": {
+"t1": false,
+"t2": false,
+"fix": "FBC 1503.6: cricket/saddle on ridge side of any chimney or penetration over 30 in wide (perpendicular to slope); NRCA/RC&E use 24 in."
+},
+"R6-09": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-10": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-11": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-12": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-13": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-14": {
+"t1": false,
+"t2": false,
+"fix": "R160/SMACNA: outlet tube 1/8 in smaller than downspout inside"
+},
+"R6-15": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-16": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-17": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-18": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-19": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-20": {
+"t1": false,
+"t2": false,
+"fix": "R160: choose vapor retarder by insulation type"
+},
+"R6-21": {
+"t1": false,
+"t2": false,
+"fix": "R160: plastic sheet VR 0.05 to 0.70 perm; Class I <=0.1, Class II 0.1 to 1.0"
+},
+"R6-22": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-23": {
+"t1": false,
+"t2": false,
+"fix": "R157 cover boards: cement board weak in tensile strength"
+},
+"R6-24": {
+"t1": false,
+"t2": true,
+"fix": "List rigid board types in base: polyiso, EPS, XPS, perlite, wood fiber, cellular glass, stone wool"
+},
+"R6-25": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-26": {
+"t1": false,
+"t2": false,
+"fix": "RC&E labor: Spanish clay tile 3 to 4 manhours per square"
+},
+"R6-27": {
+"t1": false,
+"t2": false,
+"fix": "Tab Walker's steel angle weight table"
+},
+"R6-28": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-29": {
+"t1": false,
+"t2": false,
+"fix": "Walker's: hip roof shingle waste 20% (RC&E says 15%); answer from the book named"
+},
+"R6-30": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-31": {
+"t1": false,
+"t2": false,
+"fix": "Zinc weathers to blue-gray patina; copper to green"
+},
+"R6-32": {
+"t1": false,
+"t2": true,
+"fix": "R160 p. 21: aluminized steel's barrier coat leaves cut edges vulnerable; add to base"
+},
+"R6-33": {
+"t1": false,
+"t2": false,
+"fix": "Low priority: E1646 = water penetration of metal roof panels, static pressure."
+},
+"R6-34": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-35": {
+"t1": false,
+"t2": true,
+"fix": "Add to base: treated wood = 304/316 stainless fasteners"
+},
+"R6-36": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-37": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-38": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-39": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-40": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-41": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-42": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-43": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-44": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-45": {
+"t1": false,
+"t2": true,
+"fix": "Base11 lacks it: OSHA 1926.1053 portable ladder 3 ft above upper landing (now in add-on p.15)."
+},
+"R6-46": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-47": {
+"t1": false,
+"t2": false,
+"fix": "Hole covers: support 2x the max intended load, secured, marked HOLE or COVER (1926.502(i)(2) to (4))"
+},
+"R6-48": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-49": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-50": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-51": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-52": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-53": {
+"t1": false,
+"t2": false,
+"fix": "R159: wall cladding covers top of step/apron flashing 2 in min"
+},
+"R6-54": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-55": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-56": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-57": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-58": {
+"t1": false,
+"t2": false,
+"fix": "RC&E open valley: cement band 3 in wide under shingle edges"
+},
+"R6-59": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-60": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-61": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-62": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-63": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-64": {
+"t1": false,
+"t2": false,
+"fix": "RC&E front wall (apron) flashing: 5 in min up the wall"
+},
+"R6-65": {
+"t1": false,
+"t2": false,
+"fix": "Add NRCA R159: 3-tab joints offset 5 to 6 in course to course; laminated per manufacturer."
+},
+"R6-66": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-67": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-68": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-69": {
+"t1": false,
+"t2": false,
+"fix": "R157: 4 thermoplastic categories (PVC, PVC alloys/KEE, TPO, other)"
+},
+"R6-70": {
+"t1": false,
+"t2": false,
+"fix": "R157 ballast: concrete pavers 2,600 psi min"
+},
+"R6-71": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-72": {
+"t1": false,
+"t2": false,
+"fix": "NRCA single-ply: termination bar fastened 12 in o.c.; the 6 in o.c. figure is HVHZ RAS 111/137 only (R157 single-ply flashing details)"
+},
+"R6-73": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-74": {
+"t1": false,
+"t2": false,
+"fix": "C1167 tile types: I high profile (>1:5), II low profile, III flat"
+},
+"R6-75": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-76": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-77": {
+"t1": true,
+"t2": true,
+"fix": ""
+},
+"R6-78": {
+"t1": false,
+"t2": false,
+"fix": "R157 coatings cure by evaporation, chemical reaction or moisture, not air drying"
+},
+"R6-79": {
+"t1": true,
+"t2": true,
+"fix": ""
+}
+}

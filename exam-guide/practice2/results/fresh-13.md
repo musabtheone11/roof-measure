@@ -1,0 +1,9 @@
+# fresh-13: RC&E (Atcheson) focus
+
+- Took 81 new keyed questions from 3 free Brainscape sources: the RC&E chapter decks 1 to 4 (measuring, sheathing, underlayment and flashing, asphalt shingles), the tayswim04 "Roofing Construction & Estimating" deck, and Tony Hito's NC exam roofing deck, which follows RC&E. Questions already in old_bank.tsv were skipped, for example valley leaks, the 6-inch pattern, drip edge order at the eave, 21:12, the cricket and 900 lb tile (the bank has it as 9 to 12 psf).
+- Score: 60 of 81 correct = 74.1%. None disputed.
+- By basis: sheet 13 of 16, reasoned 16 of 20, guess 31 of 45. Only 29 of 81 (36%) came from the sheet or from reasoning on it. The guess rate is probably too high: many of those are common roofer knowledge, not sheet look-ups.
+- Coverage gap: RC&E chapters 2 and 3 (sheathing, underlayment) are almost missing from the sheet. That gap covers the live load of 30 psf, panel gaps of 1/16 in at ends and 1/8 in at sides, sheathing labor of 0.026 hr per sq ft, rake overcut of 0.34 sq ft per lin ft, the first interlayment course (2 x exposure minus overhang), felt overhang of 3/8 in, drip edge nails at 8 to 10 in o.c., and fiberglass felt costing about 65% more.
+- Book conflicts that cost points: slate open valley is 15 in in RC&E vs 16 in in FBC. Concrete tile valley is 11 in each side in RC&E vs 12 in from the 24 in stretch-out in RAS. The most common vapor barrier is polyethylene in RC&E vs bituminous in R157. The single 550 F heat max on the sheet vs a key of 475 F for Type III.
+- Possible sheet misprint: S4 says drip edge goes 1/2 in below the sheathing. The code (FBC 1507.2.9.3, IRC R905.2.8.5) says 1/4 in. Check this in R200.
+- Also missing: the 3-tab pattern rule (6 in for gables, 5 in for hips, 4 in for low slopes), roll roofing laid above 45 F, an 18 in No. 2 wood shingle at 4 1/2 in exposure, a two-ply roll valley of 18 in plus 36 in, and asphalt emulsion at 3 gal per square.

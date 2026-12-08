@@ -1,0 +1,666 @@
+# Pages round 2 already used (count = questions taken). Many decks have more cards than were used.
+
+## BUR
+- 5 taken | Brainscape (tayswim04 GC collection) | Roofing Construction & Estimating deck | https://www.brainscape.com/flashcards/roofing-construction-estimating-13742306/packs/21468872
+- 4 taken | Brainscape (J Williams Roofing pack) | Roofing Constructing and Estimating deck, cards 41-179 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19678881/packs/23095312
+- 3 taken | Brainscape - J Williams Roofing pack | Florida Building Code 2023 deck 2 | https://www.brainscape.com/flashcards/florida-building-code-2023-2-19678892/packs/23095312
+- 3 taken | Brainscape - Tim Pulice Florida Exams pack | Test Protocols, 2023, FBC deck | https://www.brainscape.com/flashcards/test-protocols-2023-florida-building-cod-19593152/packs/22724045
+- 3 taken | Brainscape (Tony Hito) | TONY: NC Contractor Exam, Roofing deck (69 cards) | https://www.brainscape.com/flashcards/roofing-9540407/packs/16850593
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 46 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 63 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 72 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 82 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 88 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 101 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 102 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 103 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 108 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 109 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 110 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 111 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 112 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 113 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 118 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 153 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 166 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 169 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 171 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 173 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 81 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 159 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 133 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack | Roofing Constructing and Estimating, card 125 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape | Roofing Construction & Estimating, card 31 | https://brainscape.com/flashcards/roofing-construction-estimating-13742306/packs/21468872
+- 1 taken | Brainscape | Roofing Construction & Estimating, card 10 | https://brainscape.com/flashcards/roofing-construction-estimating-13742306/packs/21468872
+- 1 taken | Brainscape | Roofing Construction & Estimating, card 15 | https://brainscape.com/flashcards/roofing-construction-estimating-13742306/packs/21468872
+- 1 taken | Brainscape | Roofing Construction & Estimating, card 19 | https://brainscape.com/flashcards/roofing-construction-estimating-13742306/packs/21468872
+- 1 taken | Brainscape | Roofing (TONY: NC Contractor Exam), card 27 | https://www.brainscape.com/flashcards/roofing-9540407/packs/16850593
+- 1 taken | Brainscape | Chapter 33 (AECT110), card 3 | https://brainscape.com/flashcards/chapter-33-9493630/packs/16191543
+- 1 taken | Brainscape | Chapter 33 (AECT110), card 4 | https://brainscape.com/flashcards/chapter-33-9493630/packs/16191543
+- 1 taken | Brainscape | Chapter 33 (AECT110), card 5 | https://brainscape.com/flashcards/chapter-33-9493630/packs/16191543
+- 1 taken | Brainscape | Chapter 33 (AECT110), card 6 | https://brainscape.com/flashcards/chapter-33-9493630/packs/16191543
+- 1 taken | Brainscape | Chapter 33 (AECT110), card 8 | https://brainscape.com/flashcards/chapter-33-9493630/packs/16191543
+- 1 taken | Brainscape | Chapter 33 (AECT110), card 9 | https://brainscape.com/flashcards/chapter-33-9493630/packs/16191543
+
+## Code/HVHZ
+- 9 taken | Brainscape - Tim Pulice Florida Exams pack | Test Protocols, 2023, FBC deck | https://www.brainscape.com/flashcards/test-protocols-2023-florida-building-cod-19593152/packs/22724045
+- 6 taken | Brainscape - J Williams Roofing pack | Florida Building Code 2023 deck 3 | https://www.brainscape.com/flashcards/florida-building-code-2023-3-19678893/packs/23095312
+- 5 taken | Brainscape - Building inspector pack | Chapter 15 Roof Assemblies and Rooftop Structures | https://www.brainscape.com/flashcards/chapter-15-roof-assemblies-and-rooftop-s-12826979/packs/21250645
+- 5 taken | Brainscape - Contractors test pack | Code deck | https://brainscape.com/flashcards/code-1124235/packs/1950350
+- 4 taken | Brainscape | Test Protocols 2023 FBC deck (metal/SPF cards only) | https://www.brainscape.com/flashcards/test-protocols-2023-florida-building-cod-19593152/packs/22724045
+- 4 taken | Brainscape - J Williams Roofing pack | Florida Building Code 2023 deck 2 | https://www.brainscape.com/flashcards/florida-building-code-2023-2-19678892/packs/23095312
+- 3 taken | Brainscape | Tim Pulice FL Exams pack: Test Protocols 2023 deck | https://www.brainscape.com/flashcards/test-protocols-2023-florida-building-cod-19593152/packs/22724045
+- 2 taken | Brainscape | Florida Building Code 2023 deck 2 (metal/SPF cards only) | https://www.brainscape.com/flashcards/florida-building-code-2023-2-19588684/packs/22724045
+- 2 taken | Brainscape - 200 Hour Inspector Course pack | 24 Hour Roof Systems Quiz | https://www.brainscape.com/flashcards/24-hour-roof-systems-quiz-7946348/packs/13155161
+- 2 taken | Brainscape - Tim Pulice Florida Exams pack (same d | Florida Building Code 2023 deck 2 | https://www.brainscape.com/flashcards/florida-building-code-2023-2-19588684/packs/22724045
+- 2 taken | open-exam-prep.com | FL Roofing study guide 9.4 HVHZ quiz | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch9/hvhz-standards-miami-dade-broward
+- 2 taken | open-exam-prep.com | FL Roofing study guide 9.3 quiz | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch9/fbc-general-roofing-requirements
+- 1 taken | Brainscape | Tim Pulice FL Exams pack: Florida Building Code 2023, 2 | https://www.brainscape.com/flashcards/florida-building-code-2023-2-19588684/packs/22724045
+- 1 taken | open-exam-prep.com | LA Roofing study guide 8.4 practice | https://open-exam-prep.com/study-guides/la-roofing-contractor/low-slope-membranes-bur/low-slope-insulation-coverboards
+- 1 taken | Brainscape - Tony Hito NC Contractor Exam pack | Roofing deck (69 cards) | https://www.brainscape.com/flashcards/roofing-9540407/packs/16850593
+- 1 taken | Brainscape - 2020 Building Book pack | FBC Building | https://brainscape.com/flashcards/2020-building-book-15136220/packs/21888650
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack (same d | Florida Building Code 2023 deck 3 | https://www.brainscape.com/flashcards/florida-building-code-2023-3-19592672/packs/22724045
+- 1 taken | Brainscape (Mario Taurian) | CSLB Trade (CA C-39), Roofing deck (35 cards) | https://brainscape.com/flashcards/roofing-12959601/packs/21089569
+
+## Drains/gutters
+- 10 taken | Brainscape | SMACNA Architectural Sheet Metal deck (J Williams pack) | https://www.brainscape.com/flashcards/smacna-architectural-sheet-metal-19600850/packs/22724045
+- 5 taken | Brainscape - J Williams Roofing pack | SMACNA Architectural Sheet Metal deck | https://www.brainscape.com/flashcards/smacna-architectural-sheet-metal-19600850/packs/22724045
+- 3 taken | California CSLB | C-43 Sheet Metal Study Guide sample questions | https://www.cslb.ca.gov/Resources/StudyGuides/C43StudyGuide.pdf
+- 3 taken | Brainscape (Day 2 Exam pack 12644223) | Roof deck | https://brainscape.com/flashcards/roof-7672733/packs/12644223
+- 3 taken | Brainscape - J Williams Roofing pack | Florida Building Code 2023 deck 3 | https://www.brainscape.com/flashcards/florida-building-code-2023-3-19592672/packs/22724045
+- 3 taken | Brainscape - J Williams Roofing pack | Florida Building Code 2023 deck 3 | https://www.brainscape.com/flashcards/florida-building-code-2023-3-19678893/packs/23095312
+- 1 taken | open-exam-prep.com | FL Roofing Contractor study guide 9.2 quiz | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch9/roof-drains-scuppers-gutters
+- 1 taken | open-exam-prep.com | IL Roofing Contractor study guide 9.3 quiz | https://open-exam-prep.com/study-guides/il-roofing-contractor/low-slope-bituminous/low-slope-flashing-edges
+- 1 taken | Brainscape | Roofing 110201a deck (sheet metal apprentice) | https://www.brainscape.com/flashcards/roofing-110201a-18343436/packs/22746182
+- 1 taken | Brainscape - J Williams Roofing pack | Roofing Constructing and Estimating deck | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | Brainscape (sheet metal apprentice pack 22746182) | Roofing 110201a deck | https://www.brainscape.com/flashcards/roofing-110201a-18343436/packs/22746182
+- 1 taken | Brainscape (pack 4562114) | Gutters and Downspouts deck | https://www.brainscape.com/flashcards/2649067/packs/4562114
+- 1 taken | Brainscape - J Williams Roofing pack | Florida Building Code 2023 deck 2 | https://www.brainscape.com/flashcards/florida-building-code-2023-2-19588684/packs/22724045
+- 1 taken | Brainscape - J Williams Roofing pack | Florida Building Code 2023 deck 2 | https://www.brainscape.com/flashcards/florida-building-code-2023-2-19678892/packs/23095312
+- 1 taken | Brainscape (user deck) | Roofing (inspector deck) | https://www.brainscape.com/flashcards/roofing-14385246/packs/21686834
+- 1 taken | Brainscape (user deck) | 25 Things Every Home Inspector Should Know | https://www.brainscape.com/flashcards/25-things-every-home-inspector-should-kn-6986897/packs/11137650
+
+## General
+- 34 taken | Easy Notecards | Walker's Building Estimator's Reference Book, 33rd Ed | https://www.easynotecards.com/print_list/147456
+- 18 taken | Brainscape - TONY: NC Contractor Exam | Carpentry & Building Construction | https://www.brainscape.com/flashcards/carpentry-building-construction-9541506/packs/16850593
+- 10 taken | Open Exam Prep | SPFA SPF Installer sample 10 | https://open-exam-prep.com/practice/spfa-spf-installer
+- 8 taken | Brainscape | NRCA Metal Panel and SPF Roof Systems, 2020 (Florida Exams p | https://www.brainscape.com/flashcards/nrca-metal-panel-and-spf-roof-systems-20-18286932/packs/22724045
+- 8 taken | Brainscape (RC&E chapter decks) | Chapter 2 Roof Sheathing, Decking & Loading | https://www.brainscape.com/flashcards/chapter-2-roof-sheathing-decking-loading-17602389/packs/22544216
+- 7 taken | Brainscape | Jason m RRO collection: Roofing Science deck | https://brainscape.com/flashcards/roofing-science-11186726/packs/19842696
+- 6 taken | Brainscape | Tim Pulice FL Exams pack: Roofing Constructing and Estimatin | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 4 taken | Brainscape | Sammie k: Membrane & Steep-Slope Roof Systems deck | https://www.brainscape.com/flashcards/membrane-steep-slope-roof-systems-12319466/packs/11729752
+- 4 taken | Brainscape | Siyanie Christopher AECT110: Chapter 33 deck | https://brainscape.com/flashcards/chapter-33-9493630/packs/16191543
+- 4 taken | Brainscape (tayswim04 GC collection) | Roofing Construction & Estimating deck | https://www.brainscape.com/flashcards/roofing-construction-estimating-13742306/packs/21468872
+- 3 taken | open-exam-prep.com | AZ Roofing study guide 6.1 practice | https://open-exam-prep.com/study-guides/az-roofing-contractor/insulation-thermal-control-vapor/rigid-roof-insulation-cover-boards
+- 3 taken | open-exam-prep.com | IL Roofing study guide 4.3 practice | https://open-exam-prep.com/study-guides/il-roofing-contractor/prep-deck-substrate/insulation-cover-boards
+- 3 taken | open-exam-prep.com | AZ Roofing study guide 3.1 practice | https://open-exam-prep.com/study-guides/az-roofing-contractor/roof-substrates-surface-preparation/roof-deck-types-structural-requirements
+- 3 taken | open-exam-prep.com | AZ Roofing study guide 6.2 practice | https://open-exam-prep.com/study-guides/az-roofing-contractor/insulation-thermal-control-vapor/vapor-retarders-air-barriers-condensation
+- 3 taken | open-exam-prep.com | AZ Roofing study guide 6.3 practice | https://open-exam-prep.com/study-guides/az-roofing-contractor/insulation-thermal-control-vapor/mechanical-fastening-adhesive-wind-uplift
+- 3 taken | open-exam-prep.com | IL Roofing Contractor study guide 5.3 quiz | https://open-exam-prep.com/study-guides/il-roofing-contractor/prep-underlayment-fasteners/moisture-vapor-ventilation
+- 3 taken | Brainscape | Roofing Science deck | https://brainscape.com/flashcards/roofing-science-11186726/packs/19842696
+- 3 taken | Brainscape | Commercial Roof Types deck | https://www.brainscape.com/flashcards/commercial-roof-types-16307403/packs/22171444
+- 3 taken | Brainscape (Tony Hito) | TONY: NC Contractor Exam, Roofing deck (69 cards) | https://www.brainscape.com/flashcards/roofing-9540407/packs/16850593
+- 2 taken | IIBEC | 2024 IIBEC RRO Study Guide sample questions | https://iibec.org/wp-content/uploads/2024-IIBEC-RRO-Study-Guide.pdf
+- 2 taken | open-exam-prep.com | AZ Roofing study guide 3.2 practice | https://open-exam-prep.com/study-guides/az-roofing-contractor/roof-substrates-surface-preparation/substrate-inspection-fastener-withdrawal
+- 2 taken | Brainscape - J Williams Roofing pack | SMACNA Architectural Sheet Metal deck | https://www.brainscape.com/flashcards/smacna-architectural-sheet-metal-19600850/packs/22724045
+- 2 taken | Brainscape | Roofing Constructing and Estimating deck (metal/coating card | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 2 taken | BASF Insights | Quiz: ASTM D6083 Type II acrylic roof coatings | https://insights.basf.com/home/article/read/quiz-understanding-the-new-astm-type-ii-standard-for-acrylic-roof-coatings
+- 2 taken | Brainscape (Tony Hito NC Contractor Exam) | Roofing deck | https://www.brainscape.com/flashcards/roofing-9540407/packs/16850593
+- 2 taken | Brainscape - Contractors License Questions | Practice Test | https://brainscape.com/flashcards/practice-test-15866170/packs/22015635
+- 2 taken | Examzify | Red Seal Roofer sample PDF (15098) | https://examzify-study-guides.s3.us-east-2.amazonaws.com/red-seal-roofer-practice-exam-1768388437-15098-sample.pdf
+- 2 taken | Brainscape (Brevin Morris) | SC Contractor RC&E Ch. 2 deck | https://www.brainscape.com/flashcards/chapter-2-roof-sheathing-decking-loading-17602389/packs/22544216
+- 1 taken | open-exam-prep.com | LA Roofing study guide 8.4 practice | https://open-exam-prep.com/study-guides/la-roofing-contractor/low-slope-membranes-bur/low-slope-insulation-coverboards
+- 1 taken | open-exam-prep.com | IL Roofing study guide 4.1 practice | https://open-exam-prep.com/study-guides/il-roofing-contractor/prep-deck-substrate/roof-deck-types
+- 1 taken | open-exam-prep.com | CA Roofing study guide 2.3 practice | https://open-exam-prep.com/study-guides/ca-roofing-contractor/job-site-preparation/deck-inspection-structural-repairs
+- 1 taken | Brainscape | SMACNA Architectural Sheet Metal deck (J Williams pack) | https://www.brainscape.com/flashcards/smacna-architectural-sheet-metal-19600850/packs/22724045
+- 1 taken | open-exam-prep.com | AZ Roofing Contractor study guide 6.2 quiz | https://open-exam-prep.com/study-guides/az-roofing-contractor/insulation-thermal-control-vapor/vapor-retarders-air-barriers-condensation
+- 1 taken | open-exam-prep.com | IL Roofing Contractor study guide 8.1 quiz | https://open-exam-prep.com/study-guides/il-roofing-contractor/steep-climate-reroof/attic-ventilation
+- 1 taken | Brainscape | Moisture Protection and Thermal Insulation deck (ARE) | https://www.brainscape.com/flashcards/moisture-protection-thermal-insulation-6765107/packs/10741922
+- 1 taken | IIBEC | 2026 REWO Handbook study guide sample questions | https://iibec.org/wp-content/uploads/2026/05/2026-IIBEC-REWO-Credential-Handbook-Exam-Study-Guide.pdf
+- 1 taken | IIBEC | 2024 GCK Study Guide sample questions | https://iibec.org/wp-content/uploads/2024-IIBEC-GCK-Exam-Study-Guide.pdf
+- 1 taken | Brainscape (RC&E chapter decks) | Chapter 1 Measuring & Calculating Roofs | https://brainscape.com/flashcards/chapter-1-measuring-calculating-roofs-17601970/packs/22544216
+- 1 taken | Brainscape - Contractors License Questions | Gemtrix known questions | https://brainscape.com/flashcards/gemtrix-known-questions-15876676/packs/22015635
+
+## Math/estimating
+- 7 taken | Pressbooks Carpentry Refresher | Topic 2 Gable roof calculations, review key | https://pressbooks.pub/carpentryrefresher/?p=1780
+- 6 taken | Brainscape - TONY: NC Contractor Exam | Carpentry & Building Construction | https://www.brainscape.com/flashcards/carpentry-building-construction-9541506/packs/16850593
+- 6 taken | Brainscape - Lennie Medlin Contractors Exam | Construction Math | https://api.brainscape.com/flashcards/construction-math-5268197/packs/7769912
+- 5 taken | Pressbooks Carpentry Refresher | Ridge boards and hip rafters, review key | https://pressbooks.pub/carpentryrefresher/?p=1808
+- 5 taken | Brainscape (user deck) | Socrative Carpenters Math | https://brainscape.com/flashcards/socrative-carpenters-math-10027606/packs/17204785
+- 4 taken | Brainscape - J Williams Roofing pack | Roofing Constructing and Estimating deck (179 cards; used ca | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19678881/packs/23095312
+- 4 taken | Easy Notecards | Walker's Building Estimator's Reference Book, 33rd Ed | https://www.easynotecards.com/print_list/147456
+- 3 taken | Brainscape (J Williams Roofing pack) | Walker's 33rd deck (cards not in round 1) | https://www.brainscape.com/flashcards/walker-39-s-building-estimator-39-s-refe-19678895/packs/23095312
+- 3 taken | Brainscape (J Williams Roofing pack) | Roofing Constructing and Estimating deck, cards 41-179 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19678881/packs/23095312
+- 3 taken | Pressbooks Carpentry Refresher | Sizing common rafters, review key Q11 | https://pressbooks.pub/carpentryrefresher/?p=1792
+- 3 taken | open-exam-prep.com | MI study guide 7.3 worked problems | https://open-exam-prep.com/study-guides/mi-roofing-contractor/planning-estimating/roof-geometry-slope-factors
+- 2 taken | Brainscape - Tony Hito NC Contractor Exam pack | Roofing deck (69 cards) | https://www.brainscape.com/flashcards/roofing-9540407/packs/16850593
+- 2 taken | Brainscape (RC&E chapter decks) | Chapter 1 Measuring & Calculating Roofs | https://brainscape.com/flashcards/chapter-1-measuring-calculating-roofs-17601970/packs/22544216
+- 2 taken | Brainscape (RC&E chapter decks) | Chapter 3 Underlayment and Flashing | https://www.brainscape.com/flashcards/chapter-3-underlayment-and-flashing-17603322/packs/22544216
+- 2 taken | Brainscape - TONY: NC Contractor Exam | Roofing | https://www.brainscape.com/flashcards/roofing-9540407/packs/16850593
+- 2 taken | Brainscape (user deck) | CA Hard Copy Practice Exam 1 | https://www.brainscape.com/flashcards/ca-hard-copy-practice-exam-1-5547274/packs/8386583
+- 2 taken | Brainscape (user deck) | Construction Math | https://brainscape.com/flashcards/construction-math-17533467/packs/22467706
+- 2 taken | Brainscape (user deck) | Residential Roofing | https://brainscape.com/flashcards/residential-roofing-10284556/packs/18389993
+- 2 taken | Brainscape (SC Contractor pack) | SC Roofing C&E ch. 3 Underlayment and Flashing | https://api.brainscape.com/flashcards/chapter-3-underlayment-and-flashing-17603322/packs/22544216
+- 2 taken | Brainscape (SC Contractor pack) | SC Roofing C&E ch. 2 Sheathing, Decking, Loading | https://api.brainscape.com/flashcards/chapter-2-roof-sheathing-decking-loading-17602389/packs/22544216
+- 2 taken | Pressbooks Carpentry Refresher | Metric gable roofs, review key | https://pressbooks.pub/carpentryrefresher/?p=1801
+- 2 taken | open-exam-prep.com | FL study guide 4.1 worked examples | https://open-exam-prep.com/study-guides/fl-roofing-contractor/roofing-estimating-job-site-management/roofing-estimating-takeoffs
+- 2 taken | open-exam-prep.com | AZ study guide roof geometry worked examples | https://open-exam-prep.com/study-guides/az-roofing-contractor/estimating-plan-reading-geometry/roof-geometry-pitch-slope-calculations
+- 1 taken | Brainscape - A B's Insulation collection | Roofing deck (home inspection MC) | https://brainscape.com/flashcards/roofing-14171651/packs/21478183
+- 1 taken | open-exam-prep.com | IL Roofing Contractor study guide 8.1 quiz | https://open-exam-prep.com/study-guides/il-roofing-contractor/steep-climate-reroof/attic-ventilation
+- 1 taken | IIBEC | 2024 RWC Study Guide sample questions | https://iibec.org/wp-content/uploads/2024-IIBEC-RWC-Study-Guide.pdf
+- 1 taken | open-exam-prep.com | NASCLA study guide 10.1 quiz | https://open-exam-prep.com/study-guides/nascla-contractor/nascla-thermal-moisture/nascla-10-1-waterproofing-dampproofing-below-grade
+- 1 taken | Brainscape (RC&E chapter decks) | Chapter 2 Roof Sheathing, Decking & Loading | https://www.brainscape.com/flashcards/chapter-2-roof-sheathing-decking-loading-17602389/packs/22544216
+- 1 taken | Brainscape - Lennie Medlin Contractors Exam | Plan Reading and Blueprints | https://www.brainscape.com/flashcards/plan-reading-and-blueprints-5268172/packs/7769912
+- 1 taken | Brainscape - Contractors License Questions | Gemtrix known questions | https://brainscape.com/flashcards/gemtrix-known-questions-15876676/packs/22015635
+- 1 taken | Brainscape - Contractors License Questions | Practice Test | https://brainscape.com/flashcards/practice-test-15866170/packs/22015635
+- 1 taken | Brainscape (user deck) | Roofing deck (69 cards) | https://brainscape.com/flashcards/roofing-1095860/packs/1950350
+- 1 taken | Pressbooks Carpentry Refresher | Common rafter and ridge layout, review key | https://pressbooks.pub/carpentryrefresher/?p=1785
+- 1 taken | Pressbooks Carpentry Refresher | Shed roof rafters, review key | https://pressbooks.pub/carpentryrefresher/?p=1799
+- 1 taken | Fatskills | Trades math: roofing estimates, quick check | https://www.fatskills.com/trades-math/chapter/consumer-math-siding-and-roofing-material-estimates-squares-exposure-overlap
+- 1 taken | open-exam-prep.com | LA study guide 3.2 worked examples | https://open-exam-prep.com/study-guides/la-roofing-contractor/roofing-estimating-plan-reading-math/surface-area-calculations-squares
+- 1 taken | North Bennet Street School | Carpentry Math Practice Test 1 (key pp. 8-11) | https://nbss.edu/wp-content/uploads/2024/08/NBSS-Carpentry-Math-Practice-Test-1.pdf
+- 1 taken | estatepass.ai | Contractor practice questions | https://www.estatepass.ai/contractor/questions/a-roofing-crew-can-install-35-squares-per-day-the-project-requires-280-b5a7f3/
+- 1 taken | Brainscape (user deck) | Roofing (home inspector, 165 cards) | https://brainscape.com/flashcards/roofing-14171651/packs/21478183
+- 1 taken | Brainscape (user deck) | Roofing (24 cards) | https://brainscape.com/flashcards/roofing-12959601/packs/21089569
+
+## Metal
+- 16 taken | Brainscape | SMACNA Architectural Sheet Metal deck (J Williams pack) | https://www.brainscape.com/flashcards/smacna-architectural-sheet-metal-19600850/packs/22724045
+- 13 taken | Brainscape - J Williams Roofing pack | SMACNA Architectural Sheet Metal deck | https://www.brainscape.com/flashcards/smacna-architectural-sheet-metal-19600850/packs/22724045
+- 9 taken | Brainscape | Metals deck (building construction) | https://brainscape.com/flashcards/metals-1819915/packs/3343152
+- 9 taken | Brainscape | Roofing 110201a deck (sheet metal apprentice) | https://www.brainscape.com/flashcards/roofing-110201a-18343436/packs/22746182
+- 7 taken | Brainscape | NRCA Metal Panel and SPF Roof Systems, 2020 (Florida Exams p | https://www.brainscape.com/flashcards/nrca-metal-panel-and-spf-roof-systems-20-18286932/packs/22724045
+- 7 taken | Brainscape | Roofing Constructing and Estimating deck (metal/coating card | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 6 taken | Brainscape (sheet metal apprentice pack 22746182) | Roofing 110201a deck | https://www.brainscape.com/flashcards/roofing-110201a-18343436/packs/22746182
+- 6 taken | Brainscape | preformed roofing and siding deck | https://www.brainscape.com/flashcards/3596433/packs/5371652
+- 4 taken | Brainscape (BD_Ballast pack 5371652) | Metal Joining deck | https://www.brainscape.com/flashcards/metal-joining-3515883/packs/5371652
+- 4 taken | Brainscape - Building inspector pack | Chapter 15 Roof Assemblies and Rooftop Structures | https://www.brainscape.com/flashcards/chapter-15-roof-assemblies-and-rooftop-s-12826979/packs/21250645
+- 3 taken | Brainscape - J Williams Roofing pack | Roofing Constructing and Estimating deck | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 3 taken | Brainscape (BD_Ballast pack 5371652) | preformed roofing and siding deck | https://www.brainscape.com/flashcards/3596433/packs/5371652
+- 3 taken | Brainscape | Roofing 110201a (sheet metal apprentice) deck | https://www.brainscape.com/flashcards/roofing-110201a-18343436/packs/22746182
+- 3 taken | Brainscape - Tim Pulice Florida Exams pack | Test Protocols, 2023, FBC deck | https://www.brainscape.com/flashcards/test-protocols-2023-florida-building-cod-19593152/packs/22724045
+- 2 taken | open-exam-prep.com | FL Roofing Contractor study guide 7.4 quiz | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch7/metal-flashing-underlayment
+- 2 taken | open-exam-prep.com | AZ Roofing Contractor study guide 7.4 quiz | https://open-exam-prep.com/study-guides/az-roofing-contractor/roofing-components-flashing-drainage/sheet-metal-fabrication-expansion-joints-area-dividers
+- 2 taken | open-exam-prep.com | AZ Roofing Contractor study guide 7.1 quiz | https://open-exam-prep.com/study-guides/az-roofing-contractor/roofing-components-flashing-drainage/edge-metal-drip-edges-rakes-parapet-copings
+- 2 taken | Brainscape | 24 Hour Roof Systems Quiz deck | https://www.brainscape.com/flashcards/24-hour-roof-systems-quiz-7946348/packs/13155161
+- 2 taken | Brainscape | Construction - Roofing deck | https://brainscape.com/flashcards/construction-roofing-15108813/packs/21879872
+- 2 taken | Brainscape - J Williams Roofing pack | Florida Building Code 2023 deck 2 | https://www.brainscape.com/flashcards/florida-building-code-2023-2-19678892/packs/23095312
+- 2 taken | Brainscape (RC&E chapter decks) | Chapter 3 Underlayment and Flashing | https://www.brainscape.com/flashcards/chapter-3-underlayment-and-flashing-17603322/packs/22544216
+- 2 taken | Brainscape (Tony Hito) | TONY: NC Contractor Exam, Roofing deck (69 cards) | https://www.brainscape.com/flashcards/roofing-9540407/packs/16850593
+- 1 taken | Brainscape | Tim Pulice FL Exams pack: Roofing Constructing and Estimatin | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 1 taken | open-exam-prep.com | FL Roofing Contractor study guide 7.3 quiz | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch7/architectural-structural-metal
+- 1 taken | open-exam-prep.com | IL Roofing Contractor study guide 6.3 quiz | https://open-exam-prep.com/study-guides/il-roofing-contractor/steep-asphalt-shingles/steep-flashing-details
+- 1 taken | open-exam-prep.com | IL Roofing Contractor study guide 9.3 quiz | https://open-exam-prep.com/study-guides/il-roofing-contractor/low-slope-bituminous/low-slope-flashing-edges
+- 1 taken | Brainscape | Roof Flashing deck (home inspection) | https://brainscape.com/flashcards/roof-flashing-17600994/packs/22543831
+- 1 taken | Brainscape | Roofing, Flashings and Chimneys deck (home inspection) | https://www.brainscape.com/flashcards/roofing-flashings-chimneys-976831/packs/1786930
+- 1 taken | Brainscape | Florida Building Code 2023 deck 3 (metal card only) | https://www.brainscape.com/flashcards/florida-building-code-2023-3-19592672/packs/22724045
+- 1 taken | Brainscape | Roofing Science deck | https://brainscape.com/flashcards/roofing-science-11186726/packs/19842696
+- 1 taken | Brainscape | Roofing deck 15835260 | https://brainscape.com/flashcards/roofing-15835260/packs/22058211
+- 1 taken | Brainscape - J Williams Roofing pack | Florida Building Code 2023 deck 3 | https://www.brainscape.com/flashcards/florida-building-code-2023-3-19678893/packs/23095312
+- 1 taken | Brainscape (tayswim04 GC collection) | Roofing Construction & Estimating deck | https://www.brainscape.com/flashcards/roofing-construction-estimating-13742306/packs/21468872
+- 1 taken | Easy Notecards | Walker's Building Estimator's Reference Book, 33rd Ed | https://www.easynotecards.com/print_list/147456
+- 1 taken | Examzify | Red Seal Roofer sample PDF (15098) | https://examzify-study-guides.s3.us-east-2.amazonaws.com/red-seal-roofer-practice-exam-1768388437-15098-sample.pdf
+
+## Mod bit
+- 4 taken | Brainscape | A B Insulation collection: Roofing deck (165 cards) | https://www.brainscape.com/flashcards/roofing-14171651/packs/21478183
+- 3 taken | Brainscape | Siyanie Christopher AECT110: Chapter 33 deck | https://brainscape.com/flashcards/chapter-33-9493630/packs/16191543
+- 2 taken | open-exam-prep.com | AZ Roofing study guide 5.2 practice | https://open-exam-prep.com/study-guides/az-roofing-contractor/low-slope-membrane-systems/modified-bitumen-app-sbs-applications
+- 1 taken | Examzify | IIBEC RRO practice test sample PDF (7f1be) | https://examzify-study-guides.s3.us-east-2.amazonaws.com/iibec-registered-roof-observers-rro-practice-test-1769477523-7f1be-sample.pdf
+- 1 taken | open-exam-prep.com | CA Roofing study guide 3.2 practice | https://open-exam-prep.com/study-guides/ca-roofing-contractor/low-slope-systems/modified-bitumen-membranes
+- 1 taken | open-exam-prep.com | IL Roofing study guide 9.2 practice | https://open-exam-prep.com/study-guides/il-roofing-contractor/low-slope-bituminous/modified-bitumen
+
+## Safety
+- 29 taken | Brainscape | OSHA deck (contractor exam, 156 cards) | https://brainscape.com/flashcards/osha-5267133/packs/7769912
+- 24 taken | Brainscape | Scaffold (user deck) | https://www.brainscape.com/flashcards/scaffold-5267168/packs/7769912
+- 22 taken | Brainscape | 29 CFR 1926 OSHA Construction deck | https://www.brainscape.com/flashcards/29-cfr-1926-osha-construction-18936484/packs/22761650
+- 19 taken | Brainscape | OSHA (187-card deck) | https://brainscape.com/flashcards/osha-16406105/packs/22196551
+- 19 taken | Brainscape | Exam 2 | https://brainscape.com/flashcards/exam-2-11358050/packs/19745108
+- 14 taken | Brainscape | Official scaffold study guide | https://www.brainscape.com/flashcards/official-scaffold-study-guide-6731594/packs/10479092
+- 7 taken | OSHA (Harwood grant) | Site and Mechanical Hazards Quiz Key | https://osha.gov/sites/default/files/2021-05/2%20Site%20and%20Mechanical%20Hazards%20Quiz%20Key.pdf
+- 6 taken | MBCEA (Novi member training) | MBI Rigging Basics Answers | https://assets.noviams.com/novi-file-uploads/mbcea/Members_Area_-_Training/MBI_Rigging_Basics_Answers_R190117-cebaac80.pdf
+- 5 taken | open-exam-prep.com | Red Seal Roofer sample 10 | https://open-exam-prep.com/practice/ca-red-seal-roofer
+- 4 taken | Brainscape | OSHA. (scaffolding deck) | https://brainscape.com/flashcards/osha-1884334/packs/1350534
+- 4 taken | OSHA (Harwood grant) | Chemical Hazard (HazCom) test answer key | https://osha.gov/sites/default/files/2020-04/Chem%20Hazard%20test%20answer%20key.pdf
+- 4 taken | OSHA (Harwood grant SH-16615-07) | PPE quiz, trainer version | https://obis.osha.gov/dte/grant_materials/fy07/sh-16615-07/quiz_ppe_trainer.pdf
+- 4 taken | Examzify | OSHA NASCLA practice exam sample PDF | https://examzify-study-guides.s3.us-east-2.amazonaws.com/osha-national-association-of-state-contractors-licensing-agencies-nascla-practice-exam-1769476762-77166-sample.pdf
+- 3 taken | OSHA (Harwood grant) | Introduction Quiz Key | https://www.osha.gov/sites/default/files/2021-05/1%20Introduction%20Quiz%20Key.pdf
+- 3 taken | OSHA (Harwood grant SH-27662-SH5) | Excavation Safety test key | https://www.osha.gov/sites/default/files/2018-12/fy15_sh-27662-sh5_Excavation_Safety_pre-_post-test_and_answer_key.pdf
+- 3 taken | OSHA (Harwood grant SH-22248-11) | Fire Extinguisher Test + Answer Key | https://obis.osha.gov/dte/grant_materials/fy11/sh-22248-11/Fire_Extinguisher_Test_Answer_Key.pdf
+- 2 taken | NCDOT Safety | Hearing Conservation Quiz | https://connect.ncdot.gov/business/safety/Campaign/Hearing%20Conservation/Hearing_Conservation_Quiz.pdf
+- 2 taken | open-exam-prep.com | NV C-15A Roofing sample 10 | https://open-exam-prep.com/practice/us-nv-contractors-c15a-roofing
+- 1 taken | IIBEC | 2024 RWC Study Guide sample questions | https://iibec.org/wp-content/uploads/2024-IIBEC-RWC-Study-Guide.pdf
+- 1 taken | OSHA (Harwood grant) | Electrical Hazards Quiz Key | https://www.osha.gov/sites/default/files/2021-05/3%20Electrical%20Hazards%20Quiz%20Key.pdf
+- 1 taken | Brainscape | OSHA 30 Construction Fire Prevention deck | https://www.brainscape.com/flashcards/34-osha-30-construction-fire-prevention-14967234/packs/21825823
+- 1 taken | open-exam-prep.com | AZ ROC CR-42 Roofing sample 10 | https://open-exam-prep.com/practice/us-azroc-cr42-roofing
+
+## Shingles
+- 24 taken | Brainscape - J Williams Roofing pack | Roofing Constructing and Estimating deck (179 cards; used ca | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19678881/packs/23095312
+- 14 taken | Brainscape (RC&E chapter decks) | Chapter 3 Underlayment and Flashing | https://www.brainscape.com/flashcards/chapter-3-underlayment-and-flashing-17603322/packs/22544216
+- 12 taken | Brainscape - tayswim04 GC License Test pack | Roofing Construction & Estimating deck | https://brainscape.com/flashcards/roofing-construction-estimating-13742306/packs/21468872
+- 12 taken | Brainscape (Mario Taurian) | CSLB Trade (CA C-39), Roofing deck (35 cards) | https://brainscape.com/flashcards/roofing-12959601/packs/21089569
+- 11 taken | Brainscape - Tony Hito NC Contractor Exam pack | Roofing deck (69 cards) | https://www.brainscape.com/flashcards/roofing-9540407/packs/16850593
+- 11 taken | Brainscape (Tony Hito NC Contractor Exam) | Roofing deck | https://www.brainscape.com/flashcards/roofing-9540407/packs/16850593
+- 10 taken | Brainscape (tayswim04 GC collection) | Roofing Construction & Estimating deck | https://www.brainscape.com/flashcards/roofing-construction-estimating-13742306/packs/21468872
+- 10 taken | Brainscape (Tony Hito) | TONY: NC Contractor Exam, Roofing deck (69 cards) | https://www.brainscape.com/flashcards/roofing-9540407/packs/16850593
+- 9 taken | Brainscape - A B's Insulation collection | Roofing deck (home inspection MC) | https://brainscape.com/flashcards/roofing-14171651/packs/21478183
+- 7 taken | Brainscape (RC&E chapter decks) | Chapter 4 Asphalt Shingles | https://www.brainscape.com/flashcards/chapter-4-asphalt-shingles-17669829/packs/22544216
+- 6 taken | Brainscape - Tim Pulice Florida Exams pack | Test Protocols, 2023, FBC deck | https://www.brainscape.com/flashcards/test-protocols-2023-florida-building-cod-19593152/packs/22724045
+- 5 taken | Brainscape - Sammie k General Commercial pack | Membrane & Steep-Slope Roof Systems deck | https://www.brainscape.com/flashcards/membrane-steep-slope-roof-systems-12319466/packs/11729752
+- 5 taken | Brainscape - Building inspector pack | Chapter 15 Roof Assemblies and Rooftop Structures | https://www.brainscape.com/flashcards/chapter-15-roof-assemblies-and-rooftop-s-12826979/packs/21250645
+- 5 taken | Brainscape - Contractors test pack | Code deck | https://brainscape.com/flashcards/code-1124235/packs/1950350
+- 4 taken | Examzify | Master Craftsman Shingle Applicator's Manual sample PDF | https://examzify-study-guides.s3.us-east-2.amazonaws.com/master-craftsman-shingle-applicators-manual-practice-test-1775616140-85ae0-sample.pdf
+- 4 taken | Brainscape - R Wood Home Roof Inspection pack | Roof Flashing deck | https://brainscape.com/flashcards/roof-flashing-17600994/packs/22543831
+- 3 taken | Brainscape - Miguel Camarena Roofing pack | Residential Roofing deck | https://www.brainscape.com/flashcards/10284556/packs/18389993
+- 3 taken | Brainscape - J Williams Roofing pack | Florida Building Code 2023 deck 2 | https://www.brainscape.com/flashcards/florida-building-code-2023-2-19678892/packs/23095312
+- 3 taken | Brainscape - J Williams Roofing pack | Florida Building Code 2023 deck 3 | https://www.brainscape.com/flashcards/florida-building-code-2023-3-19678893/packs/23095312
+- 3 taken | Brainscape (Brevin Morris) | SC Contractor RC&E Ch. 3 deck | https://www.brainscape.com/flashcards/chapter-3-underlayment-and-flashing-17603322/packs/22544216
+- 2 taken | open-exam-prep.com | IL Roofing Contractor study guide 6.3 quiz | https://open-exam-prep.com/study-guides/il-roofing-contractor/steep-asphalt-shingles/steep-flashing-details
+- 2 taken | Brainscape | Roof Flashing deck (home inspection) | https://brainscape.com/flashcards/roof-flashing-17600994/packs/22543831
+- 2 taken | Brainscape (J Williams Roofing pack) | Roofing Constructing and Estimating deck, cards 41-179 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19678881/packs/23095312
+- 1 taken | Brainscape - Kathy Andrews Home Inspection | Roofing, Flashings & Chimneys deck | https://www.brainscape.com/flashcards/roofing-flashings-chimneys-976831/packs/1786930
+- 1 taken | open-exam-prep.com | AZ Roofing Contractor study guide 7.2 quiz | https://open-exam-prep.com/study-guides/az-roofing-contractor/roofing-components-flashing-drainage/penetrations-step-flashing-counterflashing-valleys
+- 1 taken | Brainscape (user deck) | Chapter 6 deck (BOMI) | https://www.brainscape.com/flashcards/9213202/packs/16163887
+- 1 taken | Brainscape - 200 Hour Inspector Course pack | 24 Hour Roof Systems Quiz | https://www.brainscape.com/flashcards/24-hour-roof-systems-quiz-7946348/packs/13155161
+- 1 taken | Brainscape - Contractors test pack | Roofing deck | https://www.brainscape.com/flashcards/roofing-1095860/packs/1950350
+- 1 taken | Brainscape - Tim Pulice Florida Exams pack (same d | Florida Building Code 2023 deck 3 | https://www.brainscape.com/flashcards/florida-building-code-2023-3-19592672/packs/22724045
+- 1 taken | Brainscape - TONY: NC Contractor Exam | Carpentry & Building Construction | https://www.brainscape.com/flashcards/carpentry-building-construction-9541506/packs/16850593
+- 1 taken | Brainscape (user deck) | Roofing deck (69 cards) | https://brainscape.com/flashcards/roofing-1095860/packs/1950350
+- 1 taken | Brainscape (SC Contractor pack) | SC Roofing C&E ch. 3 Underlayment and Flashing | https://api.brainscape.com/flashcards/chapter-3-underlayment-and-flashing-17603322/packs/22544216
+- 1 taken | Brainscape (user deck) | Roofing (24 cards) | https://brainscape.com/flashcards/roofing-12959601/packs/21089569
+- 1 taken | Brainscape (Brevin Morris) | SC Contractor RC&E Ch. 4 deck | https://www.brainscape.com/flashcards/chapter-4-asphalt-shingles-17669829/packs/22544216
+
+## Single-ply
+- 6 taken | Brainscape | Tim Pulice FL Exams pack: Roofing Constructing and Estimatin | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 4 taken | Brainscape | Siyanie Christopher AECT110: Chapter 33 deck | https://brainscape.com/flashcards/chapter-33-9493630/packs/16191543
+- 2 taken | Brainscape | A B Insulation collection: Roofing deck (165 cards) | https://www.brainscape.com/flashcards/roofing-14171651/packs/21478183
+- 2 taken | open-exam-prep.com | FL Roofing study guide 7.2 attachment quiz | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch7/single-ply-attachment-methods
+- 1 taken | Brainscape | Sammie k: Membrane & Steep-Slope Roof Systems deck | https://www.brainscape.com/flashcards/membrane-steep-slope-roof-systems-12319466/packs/11729752
+- 1 taken | open-exam-prep.com | AZ Roofing study guide 5.3 practice | https://open-exam-prep.com/study-guides/az-roofing-contractor/low-slope-membrane-systems/single-ply-membranes-spf-systems
+- 1 taken | open-exam-prep.com | FL Roofing study guide 7.1 practice | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch7/single-ply-tpo-epdm-pvc
+- 1 taken | open-exam-prep.com | LA Roofing study guide 8.3 practice | https://open-exam-prep.com/study-guides/la-roofing-contractor/low-slope-membranes-bur/single-ply-tpo-pv-epdm
+- 1 taken | open-exam-prep.com | IL Roofing study guide 10.1 practice | https://open-exam-prep.com/study-guides/il-roofing-contractor/low-slope-single-ply/epdm-systems
+- 1 taken | open-exam-prep.com | AZ Roofing Contractor study guide 7.4 quiz | https://open-exam-prep.com/study-guides/az-roofing-contractor/roofing-components-flashing-drainage/sheet-metal-fabrication-expansion-joints-area-dividers
+- 1 taken | Brainscape - J Williams Roofing pack | Florida Building Code 2023 deck 2 | https://www.brainscape.com/flashcards/florida-building-code-2023-2-19678892/packs/23095312
+- 1 taken | Brainscape - 200 Hour Inspector Course pack | 24 Hour Roof Systems Quiz | https://www.brainscape.com/flashcards/24-hour-roof-systems-quiz-7946348/packs/13155161
+- 1 taken | Brainscape (J Williams Roofing pack) | Roofing Constructing and Estimating deck, cards 41-179 | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19678881/packs/23095312
+
+## Tile
+- 11 taken | Brainscape - J Williams Roofing pack | Roofing Constructing and Estimating deck (179 cards) | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19678881/packs/23095312
+- 8 taken | Brainscape - InterNACHI pack (R Wood) | Clay and Concrete - Roof Coverings | https://www.brainscape.com/flashcards/clay-and-concrete-roof-coverings-17981458/packs/22543831
+- 7 taken | Brainscape - Tim Pulice Florida Exams pack | Test Protocols, 2023, FBC deck | https://www.brainscape.com/flashcards/test-protocols-2023-florida-building-cod-19593152/packs/22724045
+- 6 taken | Brainscape - Insulation pack | Roofing (165 cards) | https://brainscape.com/flashcards/roofing-14171651/packs/21478183
+- 6 taken | Brainscape - NHIE 2 collection | Roof Components (94 cards) | https://www.brainscape.com/flashcards/roof-components-10153199/packs/18115181
+- 5 taken | Brainscape - Lamar Goines Home Inspection | Roofing (81 cards) | https://brainscape.com/flashcards/roofing-9833635/packs/17055079
+- 5 taken | Brainscape | 24 Hour Roof Systems Quiz | https://www.brainscape.com/flashcards/24-hour-roof-systems-quiz-7946348/packs/13155161
+- 4 taken | open-exam-prep.com | AU Cert III Roof Tiling sample 10 | https://open-exam-prep.com/practice/au-cert-iii-roof-tiling
+- 3 taken | Brainscape - Leonard Marshall NHIE | Roof Components | https://www.brainscape.com/flashcards/roof-components-9289474/packs/16318842
+- 3 taken | Brainscape - AECT110 | Chapter 34 | https://www.brainscape.com/flashcards/chapter-34-9493795/packs/16191543
+- 3 taken | Brainscape - 2100 Question NHIE collection | National Home Inspection Exam (2,082 cards) | https://www.brainscape.com/flashcards/national-home-inspection-exam-10152478/packs/18117229
+- 3 taken | Brainscape (Tony Hito NC Contractor Exam) | Roofing deck | https://www.brainscape.com/flashcards/roofing-9540407/packs/16850593
+- 3 taken | Brainscape (Mario Taurian) | CSLB Trade (CA C-39), Roofing deck (35 cards) | https://brainscape.com/flashcards/roofing-12959601/packs/21089569
+- 2 taken | Brainscape - J Williams Roofing pack | Florida Building Code 2023 deck 3 | https://www.brainscape.com/flashcards/florida-building-code-2023-3-19678893/packs/23095312
+- 2 taken | Brainscape - Contractors test collection | Roofing (69 cards; same cards in NC Contractor Exam deck) | https://brainscape.com/flashcards/roofing-1095860/packs/1950350
+- 2 taken | Brainscape - Renovation 4th ed | 5 Roofs | https://www.brainscape.com/flashcards/5-roofs-18713556/packs/22838956
+- 2 taken | Brainscape - Miguel Camarena Roofing | Residential Roofing (172 cards) | https://brainscape.com/flashcards/residential-roofing-10284556/packs/18389993
+- 2 taken | Brainscape - Contractors test pack | Code deck | https://brainscape.com/flashcards/code-1124235/packs/1950350
+- 2 taken | open-exam-prep.com | FL Roofing study guide 8.4 tile fastening quiz | https://open-exam-prep.com/study-guides/fl-roofing-contractor/steep-slope-roof-assemblies/tile-fastening-mechanical-mortar-adhesive
+- 2 taken | Brainscape (Tony Hito) | TONY: NC Contractor Exam, Roofing deck (69 cards) | https://www.brainscape.com/flashcards/roofing-9540407/packs/16850593
+- 1 taken | Brainscape - InterNACHI pack (R Wood) | Roof Flashing | https://www.brainscape.com/flashcards/roof-flashing-17600994/packs/22543831
+- 1 taken | Brainscape | Chapter 11 - Roofs | https://www.brainscape.com/flashcards/chapter-11-roofs-5680104/packs/5361446
+- 1 taken | Brainscape - R Wood FHIE | Florida Home Inspection Exam (FHIE) multiple-choice | https://www.brainscape.com/flashcards/florida-home-inspection-exam-fhie-multip-18262974/packs/22724808
+- 1 taken | open-exam-prep.com | FL Roofing study guide 9.4 HVHZ quiz | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch9/hvhz-standards-miami-dade-broward
+- 1 taken | Brainscape (user deck) | Roofing Construction & Estimating (33 cards) | https://brainscape.com/flashcards/roofing-construction-estimating-13742306/packs/21468872
+
+## Waterproofing
+- 16 taken | IIBEC | 2024 RWC Study Guide sample questions | https://iibec.org/wp-content/uploads/2024-IIBEC-RWC-Study-Guide.pdf
+- 10 taken | open-exam-prep.com | AL Special Coatings and Waterproofing sample 10 | https://open-exam-prep.com/practice/us-al-general-contractors-special-coatings-waterproofing
+- 7 taken | Brainscape (user deck) | 30 Hour Foundations Quiz deck | https://www.brainscape.com/flashcards/30-hour-foundations-quiz-7946222/packs/13155161
+- 6 taken | Brainscape (user deck) | MOISTURE + THERMAL deck | https://brainscape.com/flashcards/moisture-thermal-3652183/packs/5505880
+- 6 taken | Brainscape (user deck) | Glencoe 20 deck | https://brainscape.com/flashcards/glencoe-20-8700015/packs/13647760
+- 3 taken | open-exam-prep.com | AZ Roofing study guide plaza decks quiz | https://open-exam-prep.com/study-guides/az-roofing-contractor/low-slope-membrane-systems/waterproofing-plaza-decks-traffic-coatings
+- 3 taken | Brainscape (user deck) | Moisture Protection Types deck | https://brainscape.com/flashcards/moisture-protection-types-3593080/packs/5371652
+- 2 taken | Brainscape - J Williams Roofing pack | NRCA Waterproofing Manual deck | https://www.brainscape.com/flashcards/nrca-waterproofing-manual-19593345/packs/22724045
+- 2 taken | open-exam-prep.com | IL Roofing study guide 11.2 quiz | https://open-exam-prep.com/study-guides/il-roofing-contractor/low-slope-drainage-waterproofing/waterproofing-dampproofing
+- 2 taken | Brainscape - J Williams Roofing pack | Roofing Constructing and Estimating deck | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 2 taken | Brainscape (user deck) | Foundations as Building Enclosure deck | https://www.brainscape.com/flashcards/11051571/packs/19626975
+- 2 taken | Brainscape (user deck) | Selecting Building Envelope Materials deck | https://brainscape.com/flashcards/selecting-building-envelope-materials-an-10621768/packs/18597664
+- 1 taken | IIBEC | 2026 REWO Handbook study guide sample questions | https://iibec.org/wp-content/uploads/2026/05/2026-IIBEC-REWO-Credential-Handbook-Exam-Study-Guide.pdf
+- 1 taken | IIBEC | 2024 GCK Study Guide sample questions | https://iibec.org/wp-content/uploads/2024-IIBEC-GCK-Exam-Study-Guide.pdf
+- 1 taken | IIBEC | 2025 REWC Study Guide sample questions | https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-REWC-Exam-Study-Guide.pdf
+- 1 taken | open-exam-prep.com | NASCLA study guide 10.1 quiz | https://open-exam-prep.com/study-guides/nascla-contractor/nascla-thermal-moisture/nascla-10-1-waterproofing-dampproofing-below-grade
+- 1 taken | open-exam-prep.com | AZ GC study guide waterproofing and sealants quiz | https://open-exam-prep.com/study-guides/az-general-contractor/roofing-waterproofing-finishes/waterproofing-flashing-sealants
+- 1 taken | are-review.blogspot.com | ARE Review dampproofing post | https://are-review.blogspot.com/2011/04/dampproofing.html
+- 1 taken | Brainscape (user deck) | Final Project Moisture Protection deck | https://www.brainscape.com/flashcards/10849681/packs/19347724
+- 1 taken | Brainscape (user deck) | Concrete deck (B - General Commercial) | https://www.brainscape.com/flashcards/concrete-10544922/packs/11729752
+- 1 taken | Brainscape (user deck) | Carpentry and Building Construction deck | https://www.brainscape.com/flashcards/carpentry-and-building-construction-7212507/packs/11729752
+- 1 taken | Brainscape (user deck) | Site deck (ARE PPD) | https://www.brainscape.com/flashcards/10469427/packs/18753900
+- 1 taken | Brainscape (user deck) | lecture 14 deck | https://brainscape.com/flashcards/lecture-14-15580101/packs/21872578
+
+
+# Pages round 3 used
+- 22 taken | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045
+- 19 taken | https://www.brainscape.com/flashcards/flat-roofing-14671807/packs/21760375
+- 18 taken | https://open-exam-prep.com/feed/nrca-tile
+- 15 taken | https://nrcawebstorage.blob.core.windows.net/files/nrca_website/documents/certa/CERTA-Recertification-Teaching-Notes-English.pdf
+- 11 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/low-slope-drainage-waterproofing/low-slope-repair
+- 11 taken | https://brainscape.com/flashcards/chapter-33-9493630/packs/16191543
+- 11 taken | https://www.brainscape.com/flashcards/roof-6146808/packs/9464724
+- 11 taken | https://www.hseblog.com/quizzes/osha-recordkeeping-quiz/
+- 10 taken | https://open-exam-prep.com/study-guides/az-roofing-contractor/low-slope-membrane-systems/built-up-roofing-bur-asphalt-evt
+- 10 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/prep-deck-substrate/tearoff-reroof-prep
+- 9 taken | https://open-exam-prep.com/study-guides/az-roofing-contractor/low-slope-membrane-systems/roof-coatings-restoration-systems
+- 9 taken | https://www.brainscape.com/flashcards/flat-roofs-roll-roofing-roof-coverings-17988119/packs/22543831
+- 9 taken | https://brainscape.com/flashcards/moisture-protection-and-thermal-insulati-1848720/packs/3343152
+- 8 taken | https://brainscape.com/flashcards/roofing-science-11186726/packs/19842696
+- 8 taken | https://wayground.com/admin/quiz/662128da4d2d406c4a31230f/roofing-quiz
+- 8 taken | https://www.brainscape.com/flashcards/chapter-3-underlayment-and-flashing-17603322/packs/22544216
+- 8 taken | https://brainscape.com/flashcards/eagle-tile-5961441/packs/9075288
+- 8 taken | https://open-exam-prep.com/practice/nrca-tile
+- 8 taken | https://www.brainscape.com/flashcards/group-52-window-and-door-installation-se-9751129/packs/17252104
+- 7 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/low-slope-bituminous/bur-systems
+- 7 taken | https://www.brainscape.com/flashcards/chapter-4-asphalt-shingles-17669829/packs/22544216
+- 7 taken | https://brainscape.com/flashcards/single-ply-roofing-3596541/packs/5371652
+- 7 taken | https://www.brainscape.com/flashcards/4-structural-deck-14127912/packs/21576772
+- 7 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/roof-drainage-maintenance-repairs/roof-drainage-design-sizing
+- 7 taken | https://open-exam-prep.com/practice/spfa-spf-installer
+- 7 taken | https://brainscape.com/flashcards/metals-1819915/packs/3343152
+- 7 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/steep-other-coverings/tile-systems
+- 7 taken | https://open-exam-prep.com/practice/us-al-general-contractors-special-coatings-waterproofing
+- 7 taken | https://brainscape.com/flashcards/roof-deck-gardens-11663096/packs/20535960
+- 6 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch5/ppe-hazmat-heat-stress
+- 6 taken | https://open-exam-prep.com/study-guides/az-roofing-contractor/safety-osha-reroofing-repairs/roof-repair-techniques-by-system
+- 6 taken | https://www.brainscape.com/flashcards/wood-shingles-shakes-part-i-roof-coverin-17981754/packs/22543831
+- 6 taken | https://www.brainscape.com/flashcards/roofing-flashings-review-17603470/packs/22543831
+- 6 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/steep-slope-roof-assemblies/wood-shingles-shakes-synthetic-slate
+- 6 taken | https://pressbooks.pub/carpentryrefresher/?p=1917
+- 6 taken | https://www.brainscape.com/flashcards/roofing-14171651/packs/21478183
+- 6 taken | https://open-exam-prep.com/practice/nrca-thermoplastic
+- 6 taken | https://www.brainscape.com/flashcards/3-draining-the-roof-14025734/packs/21576772
+- 6 taken | https://www.brainscape.com/flashcards/3596433/packs/5371652
+- 6 taken | https://www.easynotecards.com/notecard_set/147450
+- 6 taken | https://brainscape.com/flashcards/chap-1-flashcards-14875185/packs/21809633
+- 6 taken | https://brainscape.com/flashcards/ibc-chapter-1-16410655/packs/22196551
+- 5 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch6/bur-modbit-maintenance-repair
+- 5 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/low-slope-membranes-bur/modified-bitumen-sbs-app
+- 5 taken | https://www.brainscape.com/flashcards/roofing-11409850/packs/20153099
+- 5 taken | https://www.brainscape.com/flashcards/slate-roof-roof-coverings-17981044/packs/22543831
+- 5 taken | https://www.brainscape.com/flashcards/single-ply-roofing-3596541/packs/5371652
+- 5 taken | https://open-exam-prep.com/practice/fl-roofing-contractor
+- 5 taken | https://open-exam-prep.com/practice/nrca-epdm
+- 5 taken | https://www.brainscape.com/flashcards/2-roof-as-a-system-14017327/packs/21576772
+- 5 taken | https://open-exam-prep.com/practice/nrca-metal-panel
+- 5 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/steep-slope-roof-assemblies/tile-roof-systems-loading-layout
+- 5 taken | https://wayground.com/admin/quiz/66f84d0aae85dc43d49dd073/roof-tiles-1
+- 5 taken | https://brainscape.com/flashcards/roof-7672733/packs/12644223
+- 5 taken | https://www.osha.gov/sites/default/files/2020-03/Fall%20Protection%20Quiz%20Key_0.pdf
+- 5 taken | https://brainscape.com/flashcards/glencoe-20-8700015/packs/13647760
+- 5 taken | https://brainscape.com/flashcards/unit-5-a-o-sealants-18779265/packs/22853300
+- 5 taken | https://easynotecards.com/print_cards/147437
+- 4 taken | https://open-exam-prep.com/practice/ms-roofing-contractor
+- 4 taken | https://open-exam-prep.com/study-guides/ca-roofing-contractor/low-slope-drainage-coatings/low-slope-inspection-and-repair
+- 4 taken | https://open-exam-prep.com/study-guides/az-roofing-contractor/safety-osha-reroofing-repairs/roof-maintenance-leak-detection-reroofing-rules
+- 4 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/steep-climate-reroof/steep-reroofing
+- 4 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/roof-deck-preparation-substrates-codes/deck-fastening-sheathing-prep
+- 4 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/asphalt-shingles-steep-slope-assemblies/shingle-types-astm-thermal
+- 4 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/asphalt-shingles-steep-slope-assemblies/valley-assemblies-hip-ridge
+- 4 taken | https://open-exam-prep.com/study-guides/ca-roofing-contractor/steep-slope-materials-repair/steep-slope-leak-diagnosis-repair
+- 4 taken | https://open-exam-prep.com/study-guides/mi-roofing-contractor/flashings-penetrations/chimney-crickets-skylights-penetrations
+- 4 taken | https://www.brainscape.com/flashcards/masonry-chimneys-17611044/packs/22543831
+- 4 taken | https://www.brainscape.com/flashcards/roof-to-wall-flashing-17602472/packs/22543831
+- 4 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/steep-other-coverings/slate-roofing
+- 4 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/steep-other-coverings/wood-shingles-shakes
+- 4 taken | https://www.brainscape.com/flashcards/ch-4-roofing-system-8752908/packs/14871837
+- 4 taken | https://riverhehomeinspectionnotes.blogspot.com/2015/12/roofing-inspection-section3-flat_46.html
+- 4 taken | https://open-exam-prep.com/practice/nrca-mod-bit
+- 4 taken | https://www.brainscape.com/flashcards/chapter-1-14007655/packs/21576772
+- 4 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/low-slope-single-ply/spf-roofing
+- 4 taken | https://brainscape.com/flashcards/roofing-14171651/packs/21478183
+- 4 taken | https://open-exam-prep.com/practice/nrca-metal-flashings
+- 4 taken | https://open-exam-prep.com/practice/nrca-metal-shingle
+- 4 taken | https://brainscape.com/flashcards/sheet-metal-red-seal-17432538/packs/22502849
+- 4 taken | https://open-exam-prep.com/study-guides/az-roofing-contractor/steep-slope-roofing-systems/concrete-clay-tile-assemblies
+- 4 taken | https://open-exam-prep.com/practice/au-cert-iii-roof-tiling
+- 4 taken | https://www.brainscape.com/flashcards/5-roofs-18713556/packs/22838956
+- 4 taken | https://riverhehomeinspectionnotes.blogspot.com/2015/12/roofing-inspection-section1-steep_86.html
+- 4 taken | https://www.brainscape.com/flashcards/scaffold-5267168/packs/7769912
+- 4 taken | https://www.brainscape.com/flashcards/official-scaffold-study-guide-6731594/packs/10479092
+- 4 taken | https://www.brainscape.com/flashcards/osha-focus-four-electrocution-hazard-14936290/packs/21825823
+- 4 taken | https://obis.osha.gov/dte/grant_materials/fy11/sh-22248-11/Fire_Extinguisher_Test_Answer_Key.pdf
+- 4 taken | https://www.hseblog.com/quizzes/compressed-gas-cylinder-quiz/
+- 4 taken | https://assets.noviams.com/novi-file-uploads/mbcea/Members_Area_-_Training/MBI_Rigging_Basics_Answers_R190117-cebaac80.pdf
+- 4 taken | https://osha.gov/sites/default/files/2021-05/2%20Site%20and%20Mechanical%20Hazards%20Quiz%20Key.pdf
+- 4 taken | https://www.brainscape.com/flashcards/intro-to-sealants-1-2-5655437/packs/8584260
+- 4 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/roof-drainage-maintenance-repairs/gutters-downspouts-stormwater
+- 3 taken | https://open-exam-prep.com/study-guides/az-roofing-contractor/safety-osha-reroofing-repairs/ladders-scaffolds-kettle-safety-heat-stress
+- 3 taken | https://www.brainscape.com/flashcards/membrane-steep-slope-roof-systems-12319466/packs/11729752
+- 3 taken | https://www.brainscape.com/flashcards/nrca-membrane-roof-systems-2023-18288284/packs/22724045
+- 3 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch6/modified-bitumen-app-sbs
+- 3 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/low-slope-bituminous/low-slope-flashing-edges
+- 3 taken | https://open-exam-prep.com/study-guides/mi-roofing-contractor/low-slope-systems/low-slope-drainage-roof-drains
+- 3 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/prep-underlayment-fasteners/underlayment-ice-water
+- 3 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/prep-underlayment-fasteners/fasteners-attachment
+- 3 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/prep-deck-substrate/roof-deck-types
+- 3 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/steep-climate-reroof/ice-dams-illinois
+- 3 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/steep-slope-roof-assemblies/asphalt-shingles-underlayment-ventilation
+- 3 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/flashing-penetrations-ventilation/edge-metal-flashing-drip-edge
+- 3 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/flashing-penetrations-ventilation/roof-penetrations-plumbing-vents
+- 3 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/hurricane-resistant-roofing-wind-fortified/sealed-roof-deck-systems
+- 3 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/asphalt-shingles-steep-slope-assemblies/underlayment-specifications
+- 3 taken | https://www.brainscape.com/flashcards/chimney-flashings-17602577/packs/22543831
+- 3 taken | https://www.brainscape.com/flashcards/roof-to-roof-flashing-17602358/packs/22543831
+- 3 taken | https://www.brainscape.com/flashcards/roof-vents-and-penetrations-17602629/packs/22543831
+- 3 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch7/single-ply-attachment-methods
+- 3 taken | https://www.brainscape.com/flashcards/commercial-roof-types-16307403/packs/22171444
+- 3 taken | https://www.brainscape.com/flashcards/5-thermal-insulation-14174870/packs/21576772
+- 3 taken | https://brainscape.com/flashcards/thermal-and-moisture-protection-8115289/packs/13586084
+- 3 taken | https://www.brainscape.com/flashcards/roofs-21612907/packs/23761935
+- 3 taken | https://open-exam-prep.com/study-guides/itc-ir-level-1/building-envelope-roof-inspections/roof-moisture-surveys-astm-c1153
+- 3 taken | https://open-exam-prep.com/study-guides/ca-roofing-contractor/low-slope-drainage-coatings/spf-and-roof-coatings
+- 3 taken | https://www.brainscape.com/flashcards/2022-nrca-architectural-metal-flashing-c-18288044/packs/22724045
+- 3 taken | https://www.brainscape.com/flashcards/seams-fasteners-sealants-and-insulation-14876238/packs/21712689
+- 3 taken | https://www.brainscape.com/flashcards/metal-nonferrious-3516718/packs/5371652
+- 3 taken | https://www.brainscape.com/flashcards/metal-stainless-steel-3516305/packs/5371652
+- 3 taken | https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19678881/packs/23095312
+- 3 taken | https://www.wayground.com/admin/quiz/5e720b533ec11e001cf04c92/roofing-terms
+- 3 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/safety-fall-protection/personal-fall-arrest
+- 3 taken | https://open-exam-prep.com/study-guides/osha-510/falls-subpart-m/guardrail-safety-nets
+- 3 taken | https://open-exam-prep.com/study-guides/osha-30-construction/scaffolding-systems-aerial-lifts/scaffold-competent-person-inspection
+- 3 taken | https://www.brainscape.com/flashcards/osha-16406105/packs/22196551
+- 3 taken | https://www.brainscape.com/flashcards/osha-commercial-scaffolds-1884335/packs/1350534
+- 3 taken | https://assets.noviams.com/novi-file-uploads/mbcea/Members_Area_-_Training/Fall_Protection_Basics_Test_Answers_R180612-a109e0cc.pdf
+- 3 taken | https://open-exam-prep.com/study-guides/osha-30-construction/electrical-safety-energy-control/gfci-aegcp-programs
+- 3 taken | https://www.hseblog.com/quizzes/test-your-knowledge-of-tool-safety-mcqs-test/
+- 3 taken | https://www.brainscape.com/flashcards/osha-30-construction-health-hazards-in-c-14939778/packs/21825823
+- 3 taken | https://open-exam-prep.com/study-guides/osha-30-construction/occupational-health-hazards-environment/noise-hearing-conservation
+- 3 taken | https://open-exam-prep.com/study-guides/osha-30-construction/occupational-health-hazards-environment/lead-asbestos-construction
+- 3 taken | https://www.brainscape.com/flashcards/osha-30-construction-personal-protective-14938595/packs/21825823
+- 3 taken | https://open-exam-prep.com/study-guides/osha-30-construction/excavation-trenching-shoring/soil-classification-testing
+- 3 taken | https://open-exam-prep.com/study-guides/osha-30-construction/cranes-derricks-rigging/rigging-slings-signal-person
+- 3 taken | https://open-exam-prep.com/study-guides/osha-30-construction/safety-management-regulatory-framework/osha-act-worker-rights
+- 3 taken | https://www.hseblog.com/quizzes/test-your-hazard-communication-basic-knowledge-hazard-communication-quiz/
+- 3 taken | https://brainscape.com/flashcards/osha-5267133/packs/7769912
+- 3 taken | https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-REWC-Exam-Study-Guide.pdf
+- 3 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch9/membrane-waterproofing-dampproofing
+- 3 taken | https://open-exam-prep.com/practice/act-membranes
+- 3 taken | https://brainscape.com/flashcards/moisture-thermal-3652183/packs/5505880
+- 3 taken | https://brainscape.com/flashcards/selecting-building-envelope-materials-an-10621768/packs/18597664
+- 3 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch9/roof-drains-scuppers-gutters
+- 3 taken | https://open-exam-prep.com/study-guides/co-plumber/storm-drainage/roof-drains-and-secondary-drainage
+- 3 taken | https://brainscape.com/flashcards/storm-drainage-system-16059287/packs/22086544
+- 3 taken | https://www.brainscape.com/flashcards/storm-drainage-18246947/packs/22773326
+- 3 taken | https://brainscape.com/flashcards/141-storm-drainage-1-12401938/packs/21135370
+- 3 taken | https://cdn11.bigcommerce.com/s-die3xeedyr/content/Architect/Course_PDF/Analysis_of_Changes_to_the_FL_BC_7th.pdf
+- 3 taken | https://open-exam-prep.com/study-guides/ca-roofing-contractor/planning-and-estimating/material-estimating-waste-factors
+- 2 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch5/roofing-equipment-safety
+- 2 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/low-slope-membranes-bur/bur-systems-asphalt-pitch
+- 2 taken | https://examzify-study-guides.s3.us-east-2.amazonaws.com/rro-built-up-roofing-bur-roof-surfacing-materials-practice-exam-1769476768-f09a0-sample.pdf
+- 2 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/low-slope-drainage-waterproofing/drainage-ponding
+- 2 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/hurricane-resistant-roofing-wind-fortified/high-wind-fastening-ratings
+- 2 taken | https://open-exam-prep.com/study-guides/mi-roofing-contractor/steep-slope-systems/asphalt-shingle-standards-wind
+- 2 taken | https://open-exam-prep.com/study-guides/mi-roofing-contractor/deck-underlayment/michigan-ice-barrier-mandate
+- 2 taken | https://www.brainscape.com/flashcards/chapter-2-roof-sheathing-decking-loading-17602389/packs/22544216
+- 2 taken | https://www.brainscape.com/flashcards/residential-roofing-10284556/packs/18389993
+- 2 taken | https://www.brainscape.com/flashcards/basic-roof-ventilation-17603836/packs/22543831
+- 2 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/flashing-penetrations-ventilation/attic-ventilation-dynamics-nfva
+- 2 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/metal-tile-slate-steep-slope-systems/slate-synthetic-tile-roofing
+- 2 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/metal-tile-slate-steep-slope-systems/wood-shingles-shakes
+- 2 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/low-slope-single-ply/epdm-systems
+- 2 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/low-slope-single-ply/tpo-pvc-systems
+- 2 taken | https://open-exam-prep.com/practice/ri-roofing-contractor
+- 2 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/safety-ppe-hazards/fire-hot-work
+- 2 taken | https://brainscape.com/flashcards/roofing-systems-13503937/packs/21209816
+- 2 taken | https://open-exam-prep.com/practice/ca-red-seal-roofer
+- 2 taken | https://open-exam-prep.com/practice/us-nv-contractors-c15a-roofing
+- 2 taken | https://brainscape.com/flashcards/roofs-9628187/packs/17077731
+- 2 taken | https://open-exam-prep.com/study-guides/az-roofing-contractor/steep-slope-roofing-systems/metal-roofing-wood-shakes-slate
+- 2 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/steep-other-coverings/steep-metal-roofing
+- 2 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/metal-tile-slate-steep-slope-systems/metal-roofing-systems
+- 2 taken | https://www.brainscape.com/flashcards/roofing-110201a-18343436/packs/22746182
+- 2 taken | https://www.brainscape.com/flashcards/metal-joining-3515883/packs/5371652
+- 2 taken | https://insights.basf.com/home/article/read/quiz-understanding-the-new-astm-type-ii-standard-for-acrylic-roof-coatings
+- 2 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch7/metal-flashing-underlayment
+- 2 taken | https://open-exam-prep.com/practice/us-ca-cslb-c43-sheet-metal
+- 2 taken | https://www.brainscape.com/flashcards/masonry-flashing-3501678/packs/5371652
+- 2 taken | https://open-exam-prep.com/practice/nrca-slate
+- 2 taken | https://www.brainscape.com/flashcards/clay-and-concrete-roof-coverings-17981458/packs/22543831
+- 2 taken | https://open-exam-prep.com/study-guides/ca-roofing-contractor/steep-slope-materials-repair/clay-and-concrete-tile-roofing
+- 2 taken | https://www.brainscape.com/flashcards/roof-components-10153199/packs/18115181
+- 2 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/safety-access-equipment/ladder-safety
+- 2 taken | https://open-exam-prep.com/study-guides/osha-30-construction/scaffolding-systems-aerial-lifts/suspended-scaffolds-rigging
+- 2 taken | https://open-exam-prep.com/study-guides/osha-500/scaffolds-stairways-ladders/supported-scaffolds
+- 2 taken | https://www.brainscape.com/flashcards/osha-1884334/packs/1350534
+- 2 taken | https://www.osha.gov/sites/default/files/2020-03/Ladders%20and%20Lift%20Safety%20Answer%20Key_0.pdf
+- 2 taken | https://www.osha.gov/sites/default/files/2021-05/3%20Electrical%20Hazards%20Quiz%20Key.pdf
+- 2 taken | https://open-exam-prep.com/study-guides/osha-30-construction/electrical-safety-energy-control/power-line-clearances
+- 2 taken | https://open-exam-prep.com/study-guides/osha-30-construction/fire-welding-demolition/fire-protection-prevention-subpart-f
+- 2 taken | https://www.brainscape.com/flashcards/40-osha-30-construction-welding-and-cutt-14968556/packs/21825823
+- 2 taken | https://open-exam-prep.com/study-guides/osha-30-construction/fire-welding-demolition/welding-cutting-hot-work
+- 2 taken | https://www.hseblog.com/quizzes/hot-work-safety-quiz/
+- 2 taken | https://open-exam-prep.com/study-guides/osha-30-construction/occupational-health-hazards-environment/crystalline-silica-table-1
+- 2 taken | https://open-exam-prep.com/study-guides/osha-30-construction/ppe-subpart-e/respiratory-protection-fit-testing
+- 2 taken | https://obis.osha.gov/dte/grant_materials/fy07/sh-16615-07/quiz_ppe_trainer.pdf
+- 2 taken | https://www.brainscape.com/flashcards/osha-30-construction-excavations-part-1-14946661/packs/21825823
+- 2 taken | https://open-exam-prep.com/study-guides/osha-30-construction/excavation-trenching-shoring/sloping-and-benching
+- 2 taken | https://open-exam-prep.com/study-guides/osha-30-construction/excavation-trenching-shoring/excavation-access-inspection
+- 2 taken | https://open-exam-prep.com/study-guides/osha-30-construction/occupational-health-hazards-environment/hazcom-ghs-sds
+- 2 taken | https://www.brainscape.com/flashcards/osha-30-construction-confined-spaces-14968981/packs/21825823
+- 2 taken | https://iibec.org/wp-content/uploads/2024-IIBEC-RWC-Study-Guide.pdf
+- 2 taken | https://www.brainscape.com/flashcards/30-hour-foundations-quiz-7946222/packs/13155161
+- 2 taken | https://www.brainscape.com/flashcards/14369229/packs/21674149
+- 2 taken | https://brainscape.com/flashcards/green-walls-roofs-12859868/packs/21259991
+- 2 taken | https://open-exam-prep.com/study-guides/co-plumber/storm-drainage/rainfall-rates-and-flow-conversion
+- 2 taken | https://brainscape.com/flashcards/3-draining-the-roof-14025734/packs/21576772
+- 2 taken | https://www.brainscape.com/flashcards/25-things-every-home-inspector-should-kn-6986897/packs/11137650
+- 2 taken | https://www.brainscape.com/flashcards/roofing-14385246/packs/21686834
+- 2 taken | https://floridabuilding.org/fbc/commission/FBC_0824/Commission_Education_POC/1293/1293-0-PRESMAT.pdf
+- 2 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/roofing-estimating-job-site-management/subcontractor-management-inspections
+- 2 taken | https://www.brainscape.com/flashcards/chapter-15-roof-assemblies-and-rooftop-s-12826979/packs/21250645
+- 2 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/roofing-estimating-job-site-management/jobsite-operations-scheduling
+- 2 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/roofing-estimating-job-site-management/roofing-estimating-takeoffs
+- 2 taken | https://open-exam-prep.com/study-guides/ca-roofing-contractor/planning-and-estimating/roof-geometry-pitch-calculations
+- 1 taken | https://open-exam-prep.com/practice/az-roofing-contractor
+- 1 taken | https://www.brainscape.com/flashcards/membrane-roofing-3596469/packs/5371652
+- 1 taken | https://www.brainscape.com/flashcards/10849681/packs/19347724
+- 1 taken | https://www.brainscape.com/flashcards/9213202/packs/16163887
+- 1 taken | https://www.wayground.com/admin/quiz/5e3852c019efe2001bb65aef/roofing-materials-and-methods
+- 1 taken | https://open-exam-prep.com/study-guides/ca-roofing-contractor/low-slope-drainage-coatings/low-slope-drainage-and-flashings
+- 1 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/roof-deck-preparation-substrates-codes/re-roofing-lsucc-regulations
+- 1 taken | https://brainscape.com/flashcards/membrane-roofing-3596469/packs/5371652
+- 1 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/steep-asphalt-shingles/asphalt-shingle-installation
+- 1 taken | https://open-exam-prep.com/study-guides/az-roofing-contractor/steep-slope-roofing-systems/asphalt-shingles-high-wind-nailing
+- 1 taken | https://open-exam-prep.com/study-guides/az-roofing-contractor/roofing-components-flashing-drainage/edge-metal-drip-edges-rakes-parapet-copings
+- 1 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/roof-deck-preparation-substrates-codes/deck-substrates-inspection
+- 1 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/asphalt-shingles-steep-slope-assemblies/shingle-application-mechanics
+- 1 taken | https://open-exam-prep.com/study-guides/ca-roofing-contractor/steep-slope-materials-repair/asphalt-shingle-systems
+- 1 taken | https://open-exam-prep.com/study-guides/mi-roofing-contractor/deck-underlayment/asphalt-felt-synthetic-underlayment
+- 1 taken | https://open-exam-prep.com/study-guides/mi-roofing-contractor/deck-underlayment/roof-sheathing-fastening-spans
+- 1 taken | https://open-exam-prep.com/study-guides/mi-roofing-contractor/steep-slope-systems/shingle-installation-fastening-patterns
+- 1 taken | https://open-exam-prep.com/study-guides/mi-roofing-contractor/deck-underlayment/substrate-inspection-re-roofing
+- 1 taken | https://www.brainscape.com/flashcards/valley-flashings-17602229/packs/22543831
+- 1 taken | https://open-exam-prep.com/study-guides/mi-roofing-contractor/ventilation-repair/nfva-calculations-ventilation-codes
+- 1 taken | https://open-exam-prep.com/study-guides/mi-roofing-contractor/ventilation-repair/roof-inspection-repair-roofover
+- 1 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/non-residential-unlimited/industrial-specialty
+- 1 taken | https://open-exam-prep.com/practice/il-roofing-contractor
+- 1 taken | https://www.brainscape.com/flashcards/roofing-15835260/packs/22058211
+- 1 taken | https://www.brainscape.com/flashcards/10284556/packs/18389993
+- 1 taken | https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRC-Exam-Study-Guide.pdf
+- 1 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/low-slope-bituminous/modified-bitumen
+- 1 taken | https://open-exam-prep.com/practice/al-roofing-contractor
+- 1 taken | https://open-exam-prep.com/practice/internachi-roof-inspector
+- 1 taken | https://open-exam-prep.com/study-guides/mi-roofing-contractor/safety-miosha/hoisting-fire-ppe-barricades
+- 1 taken | https://open-exam-prep.com/study-guides/az-roofing-contractor/roof-substrates-surface-preparation/substrate-inspection-fastener-withdrawal
+- 1 taken | https://open-exam-prep.com/study-guides/az-roofing-contractor/insulation-thermal-control-vapor/mechanical-fastening-adhesive-wind-uplift
+- 1 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/prep-deck-substrate/insulation-cover-boards
+- 1 taken | https://open-exam-prep.com/study-guides/az-general-contractor/carpentry-metals-envelope/joists-deck-cold-formed
+- 1 taken | https://open-exam-prep.com/study-guides/az-general-contractor/carpentry-metals-envelope/thermal-moisture
+- 1 taken | https://open-exam-prep.com/study-guides/nascla-contractor/nascla-thermal-moisture/nascla-10-3-roofing-systems-underlayment
+- 1 taken | https://brainscape.com/flashcards/construction-roofing-15108813/packs/21879872
+- 1 taken | https://open-exam-prep.com/study-guides/mi-roofing-contractor/flashings-penetrations/eave-rake-drip-edge-flashings
+- 1 taken | https://www.brainscape.com/flashcards/seams-fasteners-sealants-and-insulation-14865974/packs/21810844
+- 1 taken | https://www.brainscape.com/flashcards/roofing-overview-11857413/packs/20893881
+- 1 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/steep-slope-roof-assemblies/tile-fastening-mechanical-mortar-adhesive
+- 1 taken | https://brainscape.com/flashcards/roofing-7290723/packs/11843039
+- 1 taken | https://riverhehomeinspectionnotes.blogspot.com/2015/12/roofing-inspection-section1-steep_68.html
+- 1 taken | https://www.brainscape.com/flashcards/shingles-roofing-tile-3596342/packs/5371652
+- 1 taken | https://api.brainscape.com/flashcards/roofs-6495337/packs/10200840
+- 1 taken | https://www.brainscape.com/flashcards/a2-a3-roof-materials-15637342/packs/21620859
+- 1 taken | https://www.brainscape.com/flashcards/chapter-34-9493795/packs/16191543
+- 1 taken | https://brainscape.com/flashcards/roofing-9833635/packs/17055079
+- 1 taken | https://www.brainscape.com/flashcards/roof-flashing-17600994/packs/22543831
+- 1 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/metal-tile-slate-steep-slope-systems/tile-roofing-assemblies
+- 1 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/safety-fall-protection/fall-protection-hierarchy
+- 1 taken | https://open-exam-prep.com/study-guides/mi-roofing-contractor/safety-miosha/fall-protection-standards
+- 1 taken | https://open-exam-prep.com/study-guides/mi-roofing-contractor/safety-miosha/guardrails-warning-lines-caz
+- 1 taken | https://open-exam-prep.com/study-guides/osha-30-construction/fall-protection-systems/pfas-clearance-calc
+- 1 taken | https://open-exam-prep.com/study-guides/osha-10-construction/fall-protection/fall-hazards-and-the-six-foot-rule
+- 1 taken | https://open-exam-prep.com/study-guides/osha-30-construction/fall-protection-systems/fall-hazards-subpart-m
+- 1 taken | https://open-exam-prep.com/study-guides/osha-500/scaffolds-stairways-ladders/ladders-setup-use
+- 1 taken | https://www.brainscape.com/flashcards/midterm-exam-6645625/packs/10479092
+- 1 taken | https://open-exam-prep.com/study-guides/osha-510/scaffolds-subpart-l/scaffold-access-protection
+- 1 taken | https://open-exam-prep.com/study-guides/osha-30-construction/scaffolding-systems-aerial-lifts/scaffold-classifications-subpart-l
+- 1 taken | https://open-exam-prep.com/study-guides/osha-30-construction/scaffolding-systems-aerial-lifts/aerial-lifts-mewps
+- 1 taken | https://open-exam-prep.com/study-guides/osha-30-construction/fall-protection-systems/caz-safety-monitoring
+- 1 taken | https://open-exam-prep.com/study-guides/osha-510/scaffolds-subpart-l/scaffold-types-roles
+- 1 taken | https://open-exam-prep.com/study-guides/osha-500/scaffolds-stairways-ladders/suspended-scaffolds
+- 1 taken | https://open-exam-prep.com/study-guides/osha-500/fall-protection-subpart-m/pfas-arrest-systems
+- 1 taken | https://open-exam-prep.com/study-guides/osha-510/falls-subpart-m/fall-protection-triggers
+- 1 taken | https://open-exam-prep.com/study-guides/il-roofing-contractor/safety-access-equipment/scaffolding-roof-brackets
+- 1 taken | https://open-exam-prep.com/study-guides/osha-510/falls-subpart-m/fall-protection-training-plans
+- 1 taken | https://www.brainscape.com/flashcards/29-cfr-1926-osha-construction-18936484/packs/22761650
+- 1 taken | https://www.brainscape.com/flashcards/osha-standards-18000683/packs/22653183
+- 1 taken | https://www.brainscape.com/flashcards/osha-5267133/packs/7769912
+- 1 taken | https://obis.osha.gov/dte/grant_materials/fy11/sh-22298-11/TEST_Answer_Key.pdf
+- 1 taken | https://www.brainscape.com/flashcards/osha-30-construction-introduction-to-nfp-14977174/packs/21825823
+- 1 taken | https://open-exam-prep.com/study-guides/osha-30-construction/electrical-safety-energy-control/electrical-hazards-subpart-k
+- 1 taken | https://www.brainscape.com/flashcards/34-osha-30-construction-fire-prevention-14967234/packs/21825823
+- 1 taken | https://connect.ncdot.gov/business/safety/Campaign/Hearing%20Conservation/Hearing_Conservation_Quiz.pdf
+- 1 taken | https://open-exam-prep.com/study-guides/osha-30-construction/ppe-subpart-e/hearing-hand-foot-body-protection
+- 1 taken | https://open-exam-prep.com/study-guides/osha-30-construction/occupational-health-hazards-environment/thermal-stress-biological-hazards
+- 1 taken | https://open-exam-prep.com/study-guides/osha-30-construction/ppe-subpart-e/ppe-program-hazard-assessment-payment
+- 1 taken | https://open-exam-prep.com/study-guides/osha-30-construction/ergonomics-material-handling-tools/vibration-power-tool-safety
+- 1 taken | https://brainscape.com/flashcards/osha-16406105/packs/22196551
+- 1 taken | https://open-exam-prep.com/study-guides/nascla-contractor/nascla-thermal-moisture/nascla-10-4-flashing-sealants-air-barriers
+- 1 taken | https://www.brainscape.com/flashcards/moisture-protection-thermal-insulation-6765107/packs/10741922
+- 1 taken | https://brainscape.com/flashcards/moisture-protection-types-3593080/packs/5371652
+- 1 taken | https://brainscape.com/flashcards/joint-design-5669909/packs/8584260
+- 1 taken | https://open-exam-prep.com/study-guides/al-plumber/storm-roof-drainage/secondary-roof-drains-subsoil
+- 1 taken | https://open-exam-prep.com/study-guides/co-plumber/storm-drainage/storm-materials-traps-and-conductors
+- 1 taken | https://open-exam-prep.com/study-guides/co-plumber/storm-drainage/storm-drainage-scope-and-prohibited-connections
+- 1 taken | https://open-exam-prep.com/study-guides/co-plumber/storm-drainage/sizing-conductors-leaders-and-storm-drains
+- 1 taken | https://open-exam-prep.com/study-guides/al-plumber/storm-roof-drainage/storm-drain-sizing
+- 1 taken | https://brainscape.com/flashcards/gutters-2126758/packs/3828117
+- 1 taken | https://www.brainscape.com/flashcards/2649067/packs/4562114
+- 1 taken | https://wayground.com/admin/quiz/652de7e8345f1f052fc6ccc6/roofing-basics-1-of-3
+- 1 taken | https://www.wayground.com/admin/quiz/6781015521a09c7d07a94852/rainwater-systems-quiz
+- 1 taken | https://cdn11.bigcommerce.com/s-die3xeedyr/content/Architect/Course_PDF/Florida_Building_Code_8th_Edition.pdf
+- 1 taken | https://brainscape.com/flashcards/code-1124235/packs/1950350
+- 1 taken | https://brainscape.com/flashcards/ibc-15507162/packs/21984280
+- 1 taken | https://www.brainscape.com/flashcards/24-hour-roof-systems-quiz-7946348/packs/13155161
+- 1 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch6/bur-application-techniques
+- 1 taken | https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch6/bur-system-design-substrates
+- 1 taken | https://open-exam-prep.com/study-guides/az-roofing-contractor/roofing-components-flashing-drainage/roof-drains-scuppers-overflow-gutters
+- 1 taken | https://open-exam-prep.com/study-guides/az-roofing-contractor/safety-osha-reroofing-repairs/osha-fall-protection-subpart-m
+- 1 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/osha-safety-environmental-controls/ppe-tools-hazardous-materials
+- 1 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/osha-safety-environmental-controls/ladder-scaffolding-safety
+- 1 taken | https://open-exam-prep.com/study-guides/la-roofing-contractor/roofing-estimating-plan-reading-math/architectural-plans-symbols-pitch
+- 1 taken | https://open-exam-prep.com/study-guides/az-roofing-contractor/roof-substrates-surface-preparation/tear-off-hazardous-materials-remediation
+- 1 taken | https://open-exam-prep.com/study-guides/az-roofing-contractor/estimating-plan-reading-geometry/material-takeoffs-square-counting-waste

@@ -1,0 +1,9 @@
+# fresh-03: asphalt shingles and steep-slope (underlayment, ice dams, nailing, valleys, flashing, venting, wood, slate)
+
+- Took 83 new keyed questions from free pages. Main source: the rest of the J Williams RC&E deck on Brainscape (cards 41 to 179; round 1 only used about 40). Other sources: Brainscape decks by tayswim04 (RC&E), Tony Hito (NC contractor), Sammie k (NRCA steep), Miguel Camarena, R Wood, A B's and Kathy Andrews (home inspection), plus the Examzify CertainTeed shingle sample. Each one was checked against old_bank.tsv.
+- n scored = 82 (1 disputed), correct = 72, score = 87.8%.
+- Basis split: sheet 18 (15 right), reasoned 21 (18 right), guess 43 (39 right).
+- The raw score is inflated. 43 of 82 were not on the sheet at all, and most guesses were right only from background knowledge. On sheet plus reasoned alone the sheet got 33 of 39 (85%). If guesses count at 25%, the expected score is about 44 of 82 (53%), below the 70% pass line for this topic.
+- Gaps (sheet silent): shake and shingle exposures for 16 in, No. 2 and taper-sawn; penny sizes for shakes and slate; slate nail length rule; roll roofing (temperature, nails, exposure, concealed-nail strips, two-ply valley widths); ice-dam and ice-barrier basics; ridge cap nailing; kickout flashing; siding clearance.
+- Wrong from the sheet: wood shingle spacing (sheet's 3/8 to 5/8 in is for shakes; shingles take 1/4 in); spaced sheathing (o.c. equals exposure, not just a 2 1/2 in gap rule); slate open valley 15 in (sheet prints 16 in); RC&E 3-tab nails 5 3/8 in above the butt; NRCA drip edge goes over a self-adhered eave sheet; step flashing runs exposure plus 3 in.
+- Disputed: NC deck key says drip edge goes 1/4 in below the sheathing. That is the IRC number; FBC 1507.2.9.3 and the sheet say 1/2 in. Dropped from scoring.

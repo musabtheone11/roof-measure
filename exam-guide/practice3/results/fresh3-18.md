@@ -1,0 +1,9 @@
+# fresh3-18: mixed full-length trade practice (FL exam mix)
+
+- Took: 82 new keyed questions from open-exam-prep.com study-guide quizzes not listed in known_sources.md (FL roofing ch5, ch6, ch9, estimating and steep-slope pages: 28; LA 20, AZ 14, CA 10, IL 9 roofing guides; 1 Red Seal sample). 0 WebSearch calls used (sitemap plus curl). Checked each against bank_all.tsv and dropped 14 repeats.
+- Score: 81 / 82 correct = 98.8%.
+- Basis: sheet 21 (21 right), reasoned 30 (29 right), guess 31 (31 right on the options a test-taker would pick). Guide-backed: 50 / 51. Guess picks were easy because these quiz keys are usually the longest, most specific choice. So the 98.8% overstates how well the guide covers these questions.
+- Areas: Shingles 16, Safety 12, Math 12, Tile 9, BUR 7, General/SPF/coatings 6, Drains 6, Metal 4, Single-ply 4, Mod bit 3, Waterproofing 2, Code 1.
+- Only miss: crane or boom clearance from power lines of unknown voltage is 20 ft under 1926.1408. The guide gives only 10 ft for lines up to 50 kV.
+- Gaps the guide should fill (31 guesses): IR survey timing; ASTM D3617 12 x 12 in test cut (the guide has only 42 x 10 in); 45-degree cant strip; kettle rules (IFC 303: 20 ft, attendant, 40-B:C within 25 ft); heat acclimatization 20 percent per day; FPC gutter and leader sizing (gpm = 0.0104 x rate x area); secondary drains piped on their own; D3462 tear strength 1,700 g; hand-sealing shingles; ridge cap start direction; not mixing exhaust vent types; cap fasteners for synthetic underlayment; tile over 12:12 (2 fasteners plus clips); oversize screws for backed-out panel fasteners; ANSI ladder duty ratings; swing fall.
+- Disputed keys: an extinguisher of 20-B:C within 25 ft of a kettle (IFC 303.5 says 40-B:C); secondary drains sized on a 15-minute rate (FBC and FPC use the 100-year, 1-hour rate).

@@ -1,0 +1,9 @@
+# fresh3-07: Modified bitumen (SBS/APP, torching, cold process, laps, flashings, CERTA)
+
+- What I took: 41 new keyed questions, none in bank_all.tsv. Sources: open-exam-prep mod bit and hot-work study-guide quizzes (FL, LA, IL, CA, MI) and practice samples (NRCA Mod Bit, AL, RI, NV C-15A, InterNACHI, Red Seal). Also 6 Brainscape decks (A B Insulation, Roofing Systems, Flat Roofing, Roofing Science, Tim Pulice RC&E, BOMI Ch. 6) and 16 items from the answer key in NRCA's CERTA Recertification Teaching Notes (new source, free PDF).
+- Score: 32 of 41 correct = 78.0%. Supported by the guide (sheet + reasoned): 18 of 41 = 43.9%.
+- Basis split: sheet 4 (3 correct), reasoned 20 (15 correct), guess 17 (14 correct). Areas: Mod bit 27, Safety 12, Single-ply 1, General 1.
+- Disputed keys (2): the BOMI key says modifiers make the sheet "waterproof", but NRCA says they improve temperature performance. A CERTA item keys "install a thermal barrier over plywood, then torch", but the guide and R157 p. 212 say never torch on a wood deck.
+- Notable misses: CERTA extinguisher rule (two 4A60BC within 10 ft of each lit torch; the guide says one); detail torch 105k Btu max over a sealed backer ply (the guide has no flashing torch rules); bitumen self-adhered flashing won't bond to TPO; self-adhered mod bit cap headlap 6 in at 1:12 to 2:12; mod bit UV protection includes foil facings; RC&E plastic-bitumen composite max width 3 ft 7 in.
+- Gaps the guide should fill: a CERTA block (daily checklist, foreman reviews hazards with the owner, inspect and clean penetrations, lit torch only on a stand and never left alone, no flame where you can't see its path, torch-and-flop, phone for 911). Also: SBS = styrene-butadiene-styrene, cant strip 45 degrees with a 3.5 to 4 in face, blister patch 6 in then 3 in, and membrane under the drain clamping ring.
+- Many guesses were right only because the scenario answer was common sense. Without those, guide-supported accuracy is 44%.
