@@ -100,12 +100,30 @@ _BUSINESS = re.compile(r'contractors-manual|business|finance|lien|payroll|tax-|s
                        r'dispute|contract-requirements|financial|entity|continuing-education|environmental', re.I)
 
 
+_BANKS = None
+
+
+def _approved_banks():
+    """Extra Florida roofing trade exam banks the builder approved after checking them (rounds/fl_banks.json)."""
+    global _BANKS
+    if _BANKS is None:
+        import json, os
+        p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'rounds', 'fl_banks.json')
+        try:
+            _BANKS = tuple(b['url'].lower() for b in json.load(open(p, encoding='utf-8')) if b.get('approved'))
+        except (OSError, ValueError):
+            _BANKS = ()
+    return _BANKS
+
+
 def is_fl_deck(url='', label=''):
     u = (url or '').lower()
     s = (label or '').lower()
     if _BUSINESS.search(u) or 'contractors manual' in s:
         return False
     if any(p in u for p in FL_PACKS) or 'fl-roofing-contractor' in u:
+        return True
+    if u and any(u.startswith(b) for b in _approved_banks()):
         return True
     if not u and ('j williams' in s or 'pulice' in s):
         return True

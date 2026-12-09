@@ -1,0 +1,271 @@
+[
+ {
+  "id": "r4-miner-01-001",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Equipment platform: unoccupied elevated platform used only for mechanical or industrial process equipment, including its walkways, stairways, alternating tread devices and access ladders.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Equipment platform"
+ },
+ {
+  "id": "r4-miner-01-002",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "Interlayment (code): felt or nonbituminous saturated felt at least 18 in wide, shingled between each course of a wood-shake roof covering.",
+  "src": "FBC 202; FBC 1502.1",
+  "conflict": "",
+  "item": "Interlayment (code)"
+ },
+ {
+  "id": "r4-miner-01-003",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Fiberboard (code): fibrous homogeneous panel of lignocellulosic fibers, usually wood or cane, density more than 10 pcf and less than 31 pcf.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Fiberboard",
+  "mm": {
+   "item": "Fiberboard density",
+   "min": "over 10 pcf",
+   "max": "under 31 pcf"
+  }
+ },
+ {
+  "id": "r4-miner-01-004",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Hardboard: fibrous-felted lignocellulosic panel consolidated in a hot press to 31 pcf or more, the density line above fiberboard.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Hardboard"
+ },
+ {
+  "id": "r4-miner-01-005",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Perlite concrete (code): lightweight insulating concrete about 30 pcf dry; perlite is volcanic rock that heat expands into a glassy cellular material.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Perlite insulating concrete"
+ },
+ {
+  "id": "r4-miner-01-006",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Vermiculite concrete (code): portland cement slurry with expanded micaceous vermiculite aggregate, about 30 pcf dry.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Vermiculite insulating concrete"
+ },
+ {
+  "id": "r4-miner-01-007",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Lightweight aggregate concrete (code): aggregate of expanded clay, shale, slag or slate or sintered fly ash, weighing 85 to 115 pcf.",
+  "src": "FBC 202",
+  "conflict": "Guide gives only NRCA lightweight structural concrete, 95 to 120 pcf [R157 p. 100]; the code definition says 85 to 115 pcf.",
+  "item": "Lightweight aggregate concrete",
+  "mm": {
+   "item": "Lightweight aggregate concrete (code)",
+   "min": "85 pcf",
+   "max": "115 pcf"
+  }
+ },
+ {
+  "id": "r4-miner-01-008",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Mineral board: rigid felted insulation board of mineral fiber or cellular beads of expanded aggregate, formed into flat rectangular units.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Mineral board"
+ },
+ {
+  "id": "r4-miner-01-009",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Mineral fiber: insulation of fibers made from rock, slag or glass. Mineral wool: fibers formed from melted igneous rock or furnace slag.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Mineral fiber, mineral wool"
+ },
+ {
+  "id": "r4-miner-01-010",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Glass fiberboard: rigid roof insulation of inorganic glass fibers and binder, top surface faced with asphalt and kraft reinforced with glass fiber.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Glass fiberboard"
+ },
+ {
+  "id": "r4-miner-01-011",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Foam plastic insulation (code): plastic expanded by a foaming agent into open or closed cells for insulation, density less than 20 pcf.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Foam plastic insulation",
+  "mm": {
+   "item": "Foam plastic insulation density",
+   "min": "",
+   "max": "under 20 pcf"
+  }
+ },
+ {
+  "id": "r4-miner-01-012",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Insulating sheathing: rigid panel or board insulation whose core is at least R-2, for walls, floors, roofs or foundations.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Insulating sheathing",
+  "mm": {
+   "item": "Insulating sheathing core",
+   "min": "R-2",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-01-013",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Draftstopping goes in attics, mansards, overhangs and other concealed roof spaces of all R-1 buildings and R-2 with three or more dwelling units.",
+  "src": "FBC 718.4.2",
+  "conflict": "",
+  "item": "Draftstopping, R-1 and R-2"
+ },
+ {
+  "id": "r4-miner-01-014",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "R-2 four stories or less: attic divided by draftstops into 3,000 sq ft max or above every two dwelling units, whichever is smaller.",
+  "src": "FBC 718.4.2",
+  "conflict": "",
+  "item": "Draftstop area, R-2 up to 4 stories",
+  "mm": {
+   "item": "R-2 attic draftstop area",
+   "min": "",
+   "max": "3,000 sq ft or two dwelling units"
+  }
+ },
+ {
+  "id": "r4-miner-01-015",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Other groups: draftstop attics and concealed roof spaces so no horizontal area exceeds 3,000 sq ft. Not required when fully sprinklered per 903.3.1.1.",
+  "src": "FBC 718.4.3",
+  "conflict": "",
+  "item": "Draftstop area, other groups",
+  "mm": {
+   "item": "Attic draftstop area (other groups)",
+   "min": "",
+   "max": "3,000 sq ft"
+  }
+ },
+ {
+  "id": "r4-miner-01-016",
+  "ch": 15,
+  "section": "Fire classification and fire walls",
+  "fact": "Doors in attic draftstop partitions are self-closing with automatic latches; ventilation of concealed roof spaces must still meet 1203.2.",
+  "src": "FBC 718.4, 718.4.1.1",
+  "conflict": "",
+  "item": "Draftstop openings"
+ },
+ {
+  "id": "r4-miner-01-017",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Cripple wall: framed stud wall from the top of the foundation up to the underside of the floor framing of the lowest occupied floor.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Cripple wall"
+ },
+ {
+  "id": "r4-miner-01-018",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Cross-laminated timber: at least three layers of sawn or structural composite lumber, adjacent layers cross oriented and bonded with structural adhesive.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Cross-laminated timber"
+ },
+ {
+  "id": "r4-miner-01-019",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Glued-laminated timber (glulam): stress-rated engineered timber of laminations with grain roughly parallel lengthwise, bonded together with adhesives.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Glued-laminated timber"
+ },
+ {
+  "id": "r4-miner-01-020",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Weather-exposed surfaces exclude ceilings and roof soffits enclosed by walls, fascia, bulkheads or beams reaching at least 12 in below them.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Weather-exposed surfaces"
+ },
+ {
+  "id": "r4-miner-01-021",
+  "ch": 11,
+  "section": "Edge metal and gravel stops",
+  "fact": "Metal profile (HVHZ): includes eave and gable drip, gravel stop, raised edge and fascia systems; composite or nonmetallic flashing needs product approval.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "Metal profile (HVHZ)"
+ },
+ {
+  "id": "r4-miner-01-022",
+  "ch": 9,
+  "section": "Roof coatings",
+  "fact": "HVHZ: liquids applied to the membrane to add UV or fire resistance, reflectivity or other performance; they must not contain asbestos.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "Roofing coatings, adhesives, mastics (HVHZ)"
+ },
+ {
+  "id": "r4-miner-01-023",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ roofing assembly: interacting roofing components, including the roof deck, any vapor retarder, insulation and the roof covering.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "Roofing assembly (HVHZ)"
+ },
+ {
+  "id": "r4-miner-01-024",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Moment (HVHZ definition): a quantity for the effect of a force applied at one point relative to a specific point or axis; used in tile uplift checks.",
+  "src": "FBC 1513.1",
+  "conflict": "",
+  "item": "Moment (HVHZ)"
+ },
+ {
+  "id": "r4-miner-01-025",
+  "ch": 5,
+  "section": "Vapor and air retarders",
+  "fact": "NRCA calls 'air barrier' a misnomer because no building can stop all air leakage, so its manuals use the term air retarder.",
+  "src": "R157 p. 114",
+  "conflict": "",
+  "item": "Air barrier vs air retarder"
+ },
+ {
+  "id": "r4-miner-01-026",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "RAS 111 membrane base flashing: continuous termination bar, fasteners 6 in o.c., set no more than 1-1/2 in below the flashing's top edge.",
+  "src": "RAS 111 sec. 9.2",
+  "conflict": "",
+  "item": "Termination bar placement",
+  "mm": {
+   "item": "Termination bar below flashing top edge",
+   "min": "",
+   "max": "1-1/2 in"
+  }
+ }
+]

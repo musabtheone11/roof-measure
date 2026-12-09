@@ -1,0 +1,359 @@
+[
+ {
+  "url": "https://www.osha.gov/sites/default/files/2018-12/fy15_sh-27625-sh5_FallPreventionWorkerInstructorWorkbook.pdf",
+  "title": "Fall Prevention Worker Training Instructor Workbook (Harwood SH-27625-SH5)",
+  "type": "PDF key",
+  "est_count": 56,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "fall protection",
+   "Subpart M",
+   "ladders",
+   "scaffolds",
+   "guardrails",
+   "PFAS"
+  ],
+  "notes": "Large file; pdftotext works. Questions have the answers written out inline (instructor version, e.g. six feet trigger). Not in known_sources. Use as an answer-in-text key, check each against 1926 Subpart M."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/falls_ig.pdf",
+  "title": "OSHA Construction Focus Four: Fall Hazards instructor guide (April 2011)",
+  "type": "PDF key",
+  "est_count": 80,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "falls",
+   "ladders",
+   "scaffolds",
+   "guardrail",
+   "PFAS",
+   "holes and openings"
+  ],
+  "notes": "OSHA 10/30 outreach lesson. Lesson test and answers are in the appendices; slide questions carry answers. Public domain. Text extracts with pdftotext."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/caught_iorb_ig.pdf",
+  "title": "OSHA Construction Focus Four: Caught-In or -Between Hazards instructor guide",
+  "type": "PDF key",
+  "est_count": 60,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "caught-in",
+   "trenching",
+   "excavation",
+   "machinery",
+   "collapse"
+  ],
+  "notes": "Appendix C answers for hazard recognition and lesson test. Public domain. pdftotext works."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2022-01/Electrical Hazards in Construction Student Workbook.pdf",
+  "title": "Electrical Hazards in Construction Student Workbook (Harwood)",
+  "type": "PDF key",
+  "est_count": 70,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "electrical",
+   "GFCI",
+   "power lines",
+   "grounding",
+   "lockout",
+   "ladders near lines"
+  ],
+  "notes": "4.6 MB, text extracts. Exercises show answers or reference tables. Covers power line clearance, cords, GFCI. Not in known_sources (the separate '3 Electrical Hazards Quiz Key' was used)."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2020-03/Ladders%20and%20Lift%20Safety%20Quiz_0.pdf",
+  "title": "Ladders and Lift Safety L1 quiz (Harwood SH-31237-SH7), the quiz itself",
+  "type": "practice test",
+  "est_count": 15,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "ladders",
+   "lifts",
+   "duty ratings",
+   "3 ft extension",
+   "nonconductive rails"
+  ],
+  "notes": "The key file 'Ladders and Lift Safety Answer Key_0.pdf' is already taken (2 cards). Quiz holds 15 questions incl. matching, so more than 2 can be keyed from the key file. Check unused keyed items."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2018-11/fy14_sh-26315-sh4_FallPreventionExamEnglish.pdf",
+  "title": "Fall Protection, Ladder and Scaffold Safety Exam (8 q, SH-26315-SH4)",
+  "type": "practice test",
+  "est_count": 8,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "fall protection 6 ft",
+   "scaffold 10 ft",
+   "competent person",
+   "ladders"
+  ],
+  "notes": "Quiz only. Answer sheet is the r4-used fy15_sh-27683 'Answers' file (same questions, 8 taken), so little new."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2018-12/fy15_sh-27643-sh5_FallProtectoinPre-Posttest-answerkeys.pdf",
+  "title": "Fall Protection pre/post test and answer keys (SH-27643-SH5)",
+  "type": "PDF key",
+  "est_count": 28,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "fall protection",
+   "ladders",
+   "scaffold rails",
+   "aerial lift harness",
+   "roof 6 ft"
+  ],
+  "notes": "Verbal pre-questions plus post-test with answer keys; not in known_sources. pdftotext works. Some questions are opinion style, so use only keyed ones."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2019-04/Fall%20Hazards%20Pre_post%20test%20English.pdf",
+  "title": "Fall Hazards pre/post test English (SH-31220-SH7 style)",
+  "type": "practice test",
+  "est_count": 15,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "falls",
+   "ladders",
+   "guardrails",
+   "harness"
+  ],
+  "notes": "15 questions, no key in the file. Key not found; same series as 'Falls Test Answer Key' (r1 used, 30 q), so check for overlap before use."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2020-04/Falls%20Pre%20Test.pdf",
+  "title": "Falls Pre-Student Evaluation (SH-31220-SH7)",
+  "type": "practice test",
+  "est_count": 20,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "OSH Act",
+   "falls 6 ft",
+   "ladder inspection",
+   "guardrails",
+   "struck-by",
+   "scaffolds"
+  ],
+  "notes": "20 questions, quiz only. The 'Falls Test Answer Key.pdf' (r1 used) probably matches it. Cross-check."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2018-12/fy15_sh-27618-sh5_AnswerKeyPreTest-FallProtectionforGeneralIndustry.pdf",
+  "title": "Pre-Test Answer Key, Fall Protection in General Industry (SH-27618-SH5)",
+  "type": "PDF key",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "fall protection",
+   "general industry 4 ft",
+   "1910 Subpart D"
+  ],
+  "notes": "10 true/false and MC with key. General industry (1910), so low value for roofing; post-test key was used (11 cards)."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2018-12/fy06_46j6-ht13_english_quiz.doc",
+  "title": "Harwood Focus Four Training quiz (FY06, 24 q)",
+  "type": "quiz",
+  "est_count": 24,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "Focus Four",
+   "toe boards",
+   "PFAS inspection",
+   "welded frame scaffolds",
+   "guardrail strength",
+   "overhead lines",
+   "LOTO"
+  ],
+  "notes": "Quiz only, no key. Questions can be keyed against 1926 Subparts L, M, K. Low value without key."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2018-12/fy16_sh-29672-sh6_Quiz.pdf",
+  "title": "Slips/Trips/Falls Safety Training quiz (SH-29672-SH6)",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "housekeeping",
+   "slips",
+   "trips"
+  ],
+  "notes": "General slip/trip quiz. Low value."
+ },
+ {
+  "url": "https://www.brainscape.com/flashcards/test-questions-9149890/packs/16026132",
+  "title": "Test Questions flashcards (OSHA 30 Collection, user deck)",
+  "type": "flashcards",
+  "est_count": 57,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "falls",
+   "struck-by",
+   "caught-in",
+   "ladders",
+   "stairways",
+   "scaffolds",
+   "excavation",
+   "fire",
+   "PPE",
+   "recordkeeping"
+  ],
+  "notes": "57 cards; first about 24 show answers free, the rest are blurred. Cards cover Subparts L, X, P, M. Not in known_sources. User-made, so verify each against CFR."
+ },
+ {
+  "url": "https://wayground.com/admin/quiz/66570a709840643b5945ba11",
+  "title": "OSHA10/30 FINAL EXAM (30 q, Wayground)",
+  "type": "quiz",
+  "est_count": 30,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "unknown",
+  "areas": [
+   "OSHA 10/30 general",
+   "falls",
+   "electrical"
+  ],
+  "notes": "Page loads, only title returned by fetch. Keys are normally in page data; needs a browser-style read. New (not in known_sources). The r2 'OSHA 10 Exam' 50 q is a different quiz."
+ },
+ {
+  "url": "https://www.wayground.com/admin/quiz/66b3e2804f408b91232ee36e/construction-industry-safety-quiz",
+  "title": "Construction Industry Safety Quiz (15 q, Wayground)",
+  "type": "quiz",
+  "est_count": 15,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "unknown",
+  "areas": [
+   "construction safety"
+  ],
+  "notes": "Same as above: title only through fetch; keys unconfirmed."
+ },
+ {
+  "url": "https://www.360training.com/blog/osha-10-practice-test",
+  "title": "360training OSHA 10 practice test (15 q, 2026)",
+  "type": "practice test",
+  "est_count": 15,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "OSH Act",
+   "falls",
+   "ladders",
+   "struck-by",
+   "silica",
+   "PPE"
+  ],
+  "notes": "Keys with short explanations visible after each set of 5. Page was posted June 2026; sources_master lists a 360training OSHA 30 page and a match for this URL, so check whether used before reuse."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2021-07/Walking%20and%20Working%20Surfaces%20-%20Pre%20Test_0.pdf",
+  "title": "Walking and Working Surfaces pre-test (10 q)",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "walking working surfaces",
+   "1910 Subpart D"
+  ],
+  "notes": "General industry. Low value."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2022-01/Post-test_0.pdf",
+  "title": "Electrical Safety in Construction post-test (8 q)",
+  "type": "quiz",
+  "est_count": 8,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "electrical",
+   "shock types",
+   "construction"
+  ],
+  "notes": "8 questions, no key. Low value without key."
+ },
+ {
+  "url": "https://www.osha.gov/sites/default/files/2026-06/FallProtectionPostTestInstructorManual.pdf",
+  "title": "Fall Prevention/Fall Protection Post Test (25 q, SH05121-SH9, rev 2026)",
+  "type": "practice test",
+  "est_count": 25,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "fall protection",
+   "guardrail top rail height",
+   "PFAS",
+   "training"
+  ],
+  "notes": "25 questions; file named instructor manual but extracted text shows no marked key. Could be keyed against 1926.502 (guardrail 42 in)."
+ },
+ {
+  "url": "https://ysu.edu/sites/default/files/eohs/OSHA-10-Practice.pdf",
+  "title": "YSU OSHA 10 practice set",
+  "type": "PDF",
+  "est_count": 25,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "scaffold load",
+   "ladders"
+  ],
+  "notes": "Host ysu.edu refused by proxy."
+ },
+ {
+  "url": "https://www.hseblog.com/quizzes/osha-10-construction-quiz/",
+  "title": "HSE Blog OSHA 10 Construction quiz (25 q)",
+  "type": "quiz",
+  "est_count": 25,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "OSHA 10 construction"
+  ],
+  "notes": "Host refused by proxy (already used for recordkeeping quiz in known_sources, but this is a different page)."
+ },
+ {
+  "url": "https://obis.osha.gov/dte/grant_materials/fy11/sh-22224-11/4_Fall_Protection_Test_Key.pdf",
+  "title": "Fall Protection Test Key (SH-22224-11)",
+  "type": "PDF key",
+  "est_count": 15,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "fall protection"
+  ],
+  "notes": "obis.osha.gov refused by proxy; try the www.osha.gov harwoodgrants mirror."
+ }
+]

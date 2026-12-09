@@ -1,0 +1,155 @@
+[
+ {
+  "ref": "r4-r4-taker-01-13",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "NRCA: single-layer mechanically attached underlayment side laps are 2 in minimum (FBC code lap for single layer at 4:12 and up is 4 in).",
+  "src": "FL key",
+  "question": "Side lap for single-layer mechanically attached underlayment (NRCA)?",
+  "key": "B 2 in"
+ },
+ {
+  "ref": "r4-r4-taker-02-49",
+  "kind": "dispute",
+  "question": "Ladder rung centerline clearance to nearest object behind fixed ladder?",
+  "key": "15 in",
+  "florida_rule": "1926.1053(a)(13): 7 in clearance behind fixed ladder rungs; 15 in is the side clearance from ladder centerline (a)(17)",
+  "claim": "The key '15 in' is wrong for Florida: 1926.1053(a)(13): 7 in clearance behind fixed ladder rungs; 15 in is the side clearance from ladder centerline (a)(17)",
+  "src": "1926.1053(a)(13): 7 in clearance behind fixed ladder rungs; 15 in is the side clearance from ladder centerline (a)(17)"
+ },
+ {
+  "ref": "r4-r4-taker-01-30",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "Wood shingles take 2 fasteners each (NRCA key); fasteners go about 3/4 in from edges.",
+  "src": "FL key",
+  "question": "Fasteners per wood shingle?",
+  "key": "B 2"
+ },
+ {
+  "ref": "r4-r4-taker-02-07",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Bricklayers' square scaffolds are medium duty: 50 psf applied uniformly over the span, three tiers max.",
+  "src": "1926 Subpart L App. A (e)",
+  "question": "Bricklayers' square scaffold design load?",
+  "key": "50 psf"
+ },
+ {
+  "ref": "r4-r4-taker-02-10",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Subpart E nets: 17,500 ft-lb minimum impact resistance, certified by maker, labeled proof test; mesh 6 in by 6 in max.",
+  "src": "1926.105(d)",
+  "question": "Safety net drop-test impact energy rating?",
+  "key": "17,500 ft-lb"
+ },
+ {
+  "ref": "r4-r4-taker-01-27",
+  "kind": "fix",
+  "ch": 4,
+  "claim": "NRCA tile counter-batten spacing key: 24 in.",
+  "src": "FL key",
+  "question": "Counter-batten spacing for tile?",
+  "key": "D 24 in"
+ },
+ {
+  "ref": "r4-r4-taker-01-44",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "HVHZ asphalt shingle starter course cold adhesive strip is 8 in wide (RAS 115 key).",
+  "src": "FL key",
+  "question": "HVHZ starter course cold adhesive strip width?",
+  "key": "B 8 in"
+ },
+ {
+  "ref": "r4-r4-taker-01-42",
+  "kind": "fix",
+  "ch": 12,
+  "claim": "Downspout/leader discharge key: at least 1 ft from the building (FBC 1503.7 area).",
+  "src": "FL key",
+  "question": "Downspout discharge distance from building?",
+  "key": "A 1 ft"
+ },
+ {
+  "ref": "r4-r4-taker-01-20",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "NRCA: hip and ridge cap fasteners must extend at least 1/8 in through the roof deck underside.",
+  "src": "FL key",
+  "question": "Hip and ridge cover fastener extension?",
+  "key": "A 1/8 in"
+ },
+ {
+  "ref": "r4-r4-taker-01-29",
+  "kind": "fix",
+  "ch": 2,
+  "claim": "Wall cladding laps down over the wall flashing metal at least 2 in (NRCA key).",
+  "src": "FL key",
+  "question": "Wall cladding overlap past flashing metal?",
+  "key": "A 2 in"
+ },
+ {
+  "ref": "r4-r4-taker-01-22",
+  "kind": "fix",
+  "ch": 3,
+  "claim": "22 x 12 in slate at 3 in head lap gives 126 slates per square (NRCA Fig. 4-2 key).",
+  "src": "FL key",
+  "question": "Slates per square for 22 x 12 slate?",
+  "key": "D 126"
+ },
+ {
+  "ref": "r4-r4-taker-02-21",
+  "kind": "dispute",
+  "question": "Scaffold plank overlap over a support?",
+  "key": "6 to 12 in",
+  "florida_rule": "1926.451(b)(7): overlapped planks overlap at least 12 in over supports; the key's 6 to 12 in is the overhang rule (b)(4)",
+  "claim": "The key '6 to 12 in' is wrong for Florida: 1926.451(b)(7): overlapped planks overlap at least 12 in over supports; the key's 6 to 12 in is the overhang rule (b)(4)",
+  "src": "1926.451(b)(7): overlapped planks overlap at least 12 in over supports; the key's 6 to 12 in is the overhang rule (b)(4)"
+ },
+ {
+  "ref": "r4-r4-taker-02-42",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A competent person makes daily excavation inspections before work starts, and again as conditions change through the shift.",
+  "src": "1926.651(k)(1)",
+  "question": "Excavation inspection frequency?",
+  "key": "daily"
+ },
+ {
+  "ref": "r4-r4-taker-02-30",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "A controlled decking zone is marked by control lines rigged 39 in minimum to 45 in maximum high, flagged every 6 ft; CDZ is over 15 up to 30 ft.",
+  "src": "1926.502(g)(3); 1926.760(c)",
+  "question": "Controlled decking zone control line height range top?",
+  "key": "45 in"
+ },
+ {
+  "ref": "r4-r4-taker-02-02",
+  "kind": "dispute",
+  "question": "Temporary stairway landing minimum width?",
+  "key": "30 in",
+  "florida_rule": "1926.1052(a)(1): landings at least 30 in deep and 22 in wide; the key gives the depth for a width question",
+  "claim": "The key '30 in' is wrong for Florida: 1926.1052(a)(1): landings at least 30 in deep and 22 in wide; the key gives the depth for a width question",
+  "src": "1926.1052(a)(1): landings at least 30 in deep and 22 in wide; the key gives the depth for a width question"
+ },
+ {
+  "ref": "r4-r4-taker-01-34",
+  "kind": "fix",
+  "ch": 15,
+  "claim": "Class B roof covering is effective against moderate fire exposure; Class A severe, Class C light (FBC 1505.1 to 1505.3).",
+  "src": "FBC 1505.3",
+  "question": "Roof class effective against moderate fire exposure?",
+  "key": "B Class B"
+ },
+ {
+  "ref": "r4-r4-taker-02-24",
+  "kind": "fix",
+  "ch": 14,
+  "claim": "Control lines for a controlled access zone must have a minimum breaking strength of 200 lb, flagged every 6 ft.",
+  "src": "1926.502(g)(3)(iii)",
+  "question": "Controlled access zone rope minimum breaking strength?",
+  "key": "200 lb"
+ }
+]

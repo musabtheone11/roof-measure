@@ -1,0 +1,320 @@
+[
+ {
+  "ref": "r4-miner-03-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.604(a)(1) osha_book_cfr",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-09-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 2222.4.5 (up.codes ch22)",
+  "note": "Safety factor not less than 2.5 for bending stress."
+ },
+ {
+  "ref": "r4-miner-03-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.702(f)(2) osha_book_cfr",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-01-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Mineral Board (fbc_ch2)",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r4-miner-09-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2222.4.3 and Exception (up.codes ch22)",
+  "note": "Matches; diaphragm fill product approval must allow lighter deck, min 26 ga."
+ },
+ {
+  "ref": "r4-miner-03-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.552(a)(3)(iv) osha_book_cfr",
+  "note": "Diameter reductions match; measured from nominal diameter."
+ },
+ {
+  "ref": "r4-miner-03-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.552(a)(1) osha_book_cfr",
+  "note": "Text says professional engineer competent in the field."
+ },
+ {
+  "ref": "r4-miner-13-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2304.2, 2301.3 (fbc_ch23)",
+  "note": "Matches both sections."
+ },
+ {
+  "ref": "r4-miner-03-147",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1213 osha_book_cfr",
+  "note": "Also the Secretary's designee."
+ },
+ {
+  "ref": "r4-miner-02-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1202 definitions osha_book_cfr",
+  "note": "Definition matches; rescue practice use is 1926.1211."
+ },
+ {
+  "ref": "r4-miner-03-099",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.751 definitions osha_book_cfr",
+  "note": "Matches; body belt or harness rigged for support."
+ },
+ {
+  "ref": "r4-miner-02-082",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.151(a)(1) osha_book_cfr",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-12-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1626.2.9, 1626.3.9 (fbc_ch16)",
+  "note": "Matches both sections."
+ },
+ {
+  "ref": "r4-miner-03-072",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.757(d)(6)(ii),(v) osha_book_cfr",
+  "note": "Applies where bolted diagonal erection bridging is required.",
+  "corrected_fact": "Where bolted diagonal erection bridging is required, attachments may not protrude above the top chord; the erection drawing is the sole guide to its placement."
+ },
+ {
+  "ref": "r4-miner-12-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1626.2.1, 1626.3.1 (fbc_ch16)",
+  "note": "Matches; Risk Category IV uses large missile above 30 ft too."
+ },
+ {
+  "ref": "r4-miner-13-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2319.5.2 (fbc_ch23)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-03-077",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.752(c)(1),(2) osha_book_cfr",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-12-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Concrete types (fbc_ch2)",
+  "note": "Weights match; 30 pcf is cellular insulating concrete."
+ },
+ {
+  "ref": "r4-miner-03-138",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1206(a)-(p) osha_book_cfr",
+  "note": "Listed items all present; list also has more items."
+ },
+ {
+  "ref": "r4-miner-03-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.703(b)(7) osha_book_cfr",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-11-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1403.2 Exception 1 (up.codes ch14)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-03-073",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.757(a)(1)(i) osha_book_cfr",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-03-148",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1423(g)(3) osha_book_cfr",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-03-062",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.706(a)(5),(b) osha_book_cfr",
+  "note": "Matches; bracing per paragraph (b)."
+ },
+ {
+  "ref": "r4-miner-06-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1609.6.3 La definition (fbc_ch16)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-02-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) definitions osha_book_cfr",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r4-miner-06-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1609.6.2 Exception (fbc_ch16)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-02-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1101(b) Homogeneous area",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r4-miner-12-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1616.1.2 (fbc_ch16)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-03-136",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1204(e)(1)(iii) osha_book_cfr",
+  "note": "Matches; alerts entrants and attendants."
+ },
+ {
+  "ref": "r4-miner-03-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.602(a)(1) osha_book_cfr",
+  "note": "Matches; list also includes ag and industrial tractors."
+ },
+ {
+  "ref": "r4-miner-13-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2318.1.7, 2318.3.4 (fbc_ch23)",
+  "note": "Studs rule excludes end-jointed lumber.",
+  "corrected_fact": "HVHZ: studs other than end-jointed lumber spliced only at lateral support; column and post design dimensions never reduced by notching, cutting or boring."
+ },
+ {
+  "ref": "r4-miner-03-149",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1423(f),(h) osha_book_cfr",
+  "note": "Tower crane erect/climb/dismantle is 15 ft; (f) is non-tower assembly.",
+  "corrected_fact": "Crane fall protection: tower crane work other than erecting/dismantling over 6 ft; assembly/disassembly and tower erecting/dismantling over 15 ft."
+ },
+ {
+  "ref": "r4-miner-06-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2 (fbc15)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-01-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 718.4, 718.4.1.1 (fbc_ch7)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-02-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.500(b) definitions osha_book_cfr",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r4-miner-09-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2222.4.2 (up.codes ch22)",
+  "note": "Matches item on perimeters and discontinuities."
+ },
+ {
+  "ref": "r4-miner-13-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2319.17.1.3 (fbc_ch23)",
+  "note": "Matches; screws are #6 x 1 1/4 in."
+ },
+ {
+  "ref": "r4-miner-06-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2.6.3 (fbc15)",
+  "note": "Matches; calculations go to building official."
+ },
+ {
+  "ref": "r4-miner-13-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2319.4 (fbc_ch23)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-10-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Mineral Fiber, Mineral Wool (fbc_ch2)",
+  "note": "Matches; wool also includes other inorganic materials."
+ },
+ {
+  "ref": "r4-miner-03-124",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.955(b)(1),(c) osha_book_cfr",
+  "note": "Matches; conductive ladders allowed in some high-voltage work."
+ },
+ {
+  "ref": "r4-miner-03-142",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1210(d),(e) osha_book_cfr",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-04-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.452(j)(1) osha_book_cfr",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-04-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M App C II(h)(8)",
+  "note": "Matches; prusik only in emergencies."
+ }
+]

@@ -1,0 +1,222 @@
+{
+ "1": {
+  "answer": "C near water",
+  "basis": "reasoned",
+  "loc": "14 Tools/PPE: wet or conductive locations need 12 V or GFCI (1926.405a2iiG)"
+ },
+ "2": {
+  "answer": "C tag out of service, notify maintenance",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: worn or frayed cords prohibited; tag and remove damaged cords"
+ },
+ "3": {
+  "answer": "B fiberglass",
+  "basis": "guess",
+  "loc": "14 Ladders: nonconductive rails named, no material"
+ },
+ "4": {
+  "answer": "A True",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "5": {
+  "answer": "D body weight",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "6": {
+  "answer": "D all of the above",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "7": {
+  "answer": "A reported and repaired",
+  "basis": "guess",
+  "loc": "guide silent on knockouts; live parts guarded (14 Book and code facts)"
+ },
+ "8": {
+  "answer": "D qualified person repairing an extension cord",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: hard service cord No. 12 or larger may be spliced; ground prong must be intact"
+ },
+ "9": {
+  "answer": "C heavy duty cords for temporary needs",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: extension cords hard or extra-hard usage, continuous lengths"
+ },
+ "10": {
+  "answer": "A True",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "11": {
+  "answer": "C Section 11(c)",
+  "basis": "sheet",
+  "loc": "14 Records and reporting: Section 11(c) bars retaliation"
+ },
+ "12": {
+  "answer": "A 1926 and 1910",
+  "basis": "reasoned",
+  "loc": "14 header: R46 is 1926 and 1904; 1910 general industry mentioned in Tools"
+ },
+ "13": {
+  "answer": "D imminent danger",
+  "basis": "sheet",
+  "loc": "14 Records and reporting: imminent danger definition"
+ },
+ "14": {
+  "answer": "B protect safety and health of workers",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "15": {
+  "answer": "True",
+  "basis": "reasoned",
+  "loc": "14 Fall protection: after a fall or near miss, investigate and change plan"
+ },
+ "16": {
+  "answer": "False",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "17": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "18": {
+  "answer": "False",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "19": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "guide covers rescue only for PFAS and permit spaces"
+ },
+ "20": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Book and code facts: canceled entry permits kept at least 1 year"
+ },
+ "21": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: permit space rescue needs retrieval system or designated rescue service"
+ },
+ "22": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "23": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Book and code facts: competent person inspects before work and as needed, not weekly"
+ },
+ "24": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Book and code facts: wales are horizontal"
+ },
+ "25": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Book and code facts: trench definition deeper than wide"
+ },
+ "26": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "MINIMUMS: spoil pile setback MIN 2 ft"
+ },
+ "27": {
+  "answer": "D warning lines",
+  "basis": "sheet",
+  "loc": "14 Book and code facts: fall protection means guardrails, nets, PFAS"
+ },
+ "31": {
+  "answer": "True",
+  "basis": "reasoned",
+  "loc": "14 Book and code facts: welding galvanized vaporizes zinc, metal fume fever"
+ },
+ "32": {
+  "answer": "D data sheets within 48 hrs",
+  "basis": "sheet",
+  "loc": "14 Book and code facts: SDS readily accessible every shift"
+ },
+ "33": {
+  "answer": "C tetanus vaccination",
+  "basis": "guess",
+  "loc": "14 PPE: respirator fit test and training; no vaccine"
+ },
+ "34": {
+  "answer": "C kinetic",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "35": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "MINIMUMS: stairway or ladder at break of 19 in"
+ },
+ "37": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "MINIMUMS: platform width with door swing MIN 20 in"
+ },
+ "38": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Ladders: base out 1/4 of working length"
+ },
+ "43": {
+  "answer": "C fiberglass extension",
+  "basis": "guess",
+  "loc": "14 Ladders: nonconductive rails; 10 ft from lines; material not named"
+ },
+ "44": {
+  "answer": "D 375 lb",
+  "basis": "guess",
+  "loc": "guide gives Type 1A only"
+ },
+ "45": {
+  "answer": "D all of these",
+  "basis": "reasoned",
+  "loc": "14 Ladders: never load past rated capacity; PFAS 310 lb worker plus tools"
+ },
+ "48": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Ladders: carry nothing that could unbalance you, one hand on ladder"
+ },
+ "49": {
+  "answer": "B stabilization and positioning",
+  "basis": "reasoned",
+  "loc": "14 Scaffolds: aerial lifts outriggers on pads, brakes set"
+ },
+ "50": {
+  "answer": "False",
+  "basis": "sheet",
+  "loc": "14 Scaffolds: crawling board needs PFAS, guardrail or grabline"
+ },
+ "51": {
+  "answer": "A 1926",
+  "basis": "sheet",
+  "loc": "14 header: 29 CFR 1926 construction"
+ },
+ "53": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Fall protection: trigger 6 ft applies to roof edge"
+ },
+ "54": {
+  "answer": "A trained, watch overhead lines, load limit",
+  "basis": "reasoned",
+  "loc": "14 Scaffolds: only authorized operators; keep 10 ft from lines"
+ },
+ "55": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "guide silent"
+ }
+}

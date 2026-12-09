@@ -1,0 +1,7 @@
+# r4-miner-13: Walker's / RC&E estimating, framing and trusses
+
+- 51 facts: ch. 1 = 7, ch. 16 = 44 (42 of them in Framing and trusses).
+- Walker's (R38) and RC&E (R116) notes are almost used up: nearly every fact on both tab sheets, plus explained_study_guide sections 9, 10, 21 and 22, is already in the guide. New from them: the RC&E p. 6 measuring order (eaves first, one direction, hook the tape for hips and valleys), which gives book support to the FL key "first dimension measured = eaves". Also Eq. 1-1, the p. 18 allowance factors, the roll roofing overrun figures 5-16 to 5-21, and page pointers (pp. 413, 417; Walker's pp. 5 to 8 and 49).
+- Biggest gap filled: HVHZ wood framing in FBC 2317 to 2319 (stud size, spacing and notching, sill and masonry anchor bolts, top plate lap, corners, balloon framing, header bearing, uplift caps on plates, hanger bearing, ceiling stripping under trusses, delegated truss engineer). Also general FBC 2303 and 2304 rules: altering trusses, truss drawing seal, trusses without a diaphragm, chimney clearance, T&G decking with tongues up, load path ties, shrinkage limit, gable endwall continuity.
+- misses_r3 General and Math rows: most are general construction (concrete cubic yards, CMU counts, rebar, MasterFormat, IRC, stucco). Neither book's notes cover them, so I found no book support and wrote no entries for them. The FBC 2318 rows give partial support for the "studs on sills" and "double top plate" misses.
+- I found no guide errors. No conflicts.

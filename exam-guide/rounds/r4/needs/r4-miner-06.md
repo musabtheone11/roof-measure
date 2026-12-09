@@ -1,0 +1,1 @@
+- https://up.codes/viewer/florida/fl-test-protocols-2023/chapter/roof_app_std_no-120-20_/roofing-application-standard-ras-no-120-20-mortar-and-adhesive-set-tile-applicat: RAS 118, 119, 120 body text (RAS 120 Table 1 underlayment by pitch, batten, eave closure, mortar paddy and foam details) and TAS 101/102 procedures, needs login (only the table of contents is public)

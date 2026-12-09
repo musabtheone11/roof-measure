@@ -1,234 +1,476 @@
 [
  {
-  "url": "https://open-exam-prep.com/feed/ca-roofing-contractor",
-  "title": "OEP CA C-39 question feed (35 per-question permalinks ?q=ca-roofing-contractor-001 to 035)",
+  "url": "https://open-exam-prep.com/practice/fl-roofing-contractor",
+  "title": "Free Practice Questions for FL Roofing Contractor | OpenExamPrep",
   "type": "practice test",
-  "est_count": 35,
-  "fl_relevance": "low",
-  "access": "open",
-  "key_included": "no",
-  "areas": [
-   "CA licensing law",
-   "bonds",
-   "liens",
-   "home improvement contracts",
-   "shingle materials",
-   "geometry"
-  ],
-  "notes": "Feed page shows stems and options only. Keys and explanations are on /practice/ca-roofing-contractor?q=<id> (36 explanation blocks per page). Feed URL not in known lists (only r1 scouts). Mostly California law, so low Florida value; use only materials and math items."
- },
- {
-  "url": "https://open-exam-prep.com/practice/ca-roofing-contractor?q=ca-roofing-contractor-030",
-  "title": "OEP CA C-39 per-question page with explanation",
-  "type": "practice test",
-  "est_count": 35,
-  "fl_relevance": "med",
+  "est_count": 0,
+  "fl_relevance": "high",
   "access": "open",
   "key_included": "yes",
   "areas": [
-   "materials",
-   "geometry",
+   "licensing",
+   "FBC",
+   "HVHZ",
    "BUR",
    "single-ply",
-   "OSHA"
+   "OSHA",
+   "estimating"
   ],
-  "notes": "Same page family as the r1 practice URL. Ids 001 to 035 each load one question with explanation. Check which ids r1 to r4 took before fetching, since the main practice page lists only about 20."
+  "notes": "Page claims 293 questions (Business-Practices 124, Roofing-Systems 43, Materials-Methods 33, State-Law 31, Building-Codes 21, Estimating-Plans 21, Safety-Osha 20) but the HTML only embeds the first 20 (ids fl-roofing-contractor-001 to 020) with correctAnswer and explanations. All 20 already in fl_keys.tsv (120 rows carry this url, so earlier rounds saw more). The other 273 did not load without the page app; ?topic= and ?page= return the same 20. Unused visible: 0. Trade wording: 'Florida Certified Roofing Contractor (CCC) Exam practice questions'. 124 are business, so trade value is the other 169. In fl_keys: yes."
  },
  {
-  "url": "https://open-exam-prep.com/practice/ca-roofing-contractor",
-  "title": "OEP CA C-39 practice quiz (main page)",
-  "type": "practice test",
-  "est_count": 100,
-  "fl_relevance": "med",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "BUR",
-   "single-ply",
-   "steep-slope",
-   "metal",
-   "SPF",
-   "estimating",
-   "CA law"
-  ],
-  "notes": "Already used in r1. Page shows 20 question ids per load, the site claims about 100 trade questions. Unused ids beyond those taken may remain."
- },
- {
-  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor",
-  "title": "OEP CA C-39 study-guide index (47 chapter pages)",
-  "type": "flashcards",
-  "est_count": 150,
-  "fl_relevance": "med",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "all C-39 chapters"
-  ],
-  "notes": "All 47 subpages are already in sources_master.md, known_sources4.md or r1 to r4 scouts. No unused chapter page remains. Many are only 3 to 6 questions each, so extra cards on listed pages may still be unused."
- },
- {
-  "url": "https://open-exam-prep.com/exams/trades/roofing-contractor",
-  "title": "OEP roofing contractor family hub (19 state exams, about 2300 questions)",
-  "type": "practice test",
-  "est_count": 2300,
-  "fl_relevance": "med",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "roofing systems",
-   "safety",
-   "code",
-   "estimating",
-   "state law"
-  ],
-  "notes": "Hub reached (200). Child exams were scouted in r1 to r4. Only worth a re-check for exams not in sources_master.md, such as ma-roofing-contractor items beyond those taken."
- },
- {
-  "url": "https://www.cslb.ca.gov/Resources/StudyGuides/C39StudyGuide.pdf",
-  "title": "CSLB official C-39 study guide (sample questions)",
-  "type": "PDF key",
-  "est_count": 3,
-  "fl_relevance": "med",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "estimating math",
-   "insulation",
-   "shingles",
-   "SPF over BUR"
-  ],
-  "notes": "Already used r1 (and Spanish copy r2). Only a few sample items, nothing new."
- },
- {
-  "url": "https://cslb.ca.gov/Resources/StudyGuides/LawStudyGuide.pdf",
-  "title": "CSLB Law and Business study guide",
-  "type": "PDF key",
-  "est_count": 10,
-  "fl_relevance": "low",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "CA law and business"
-  ],
-  "notes": "Listed in r2 and r3 scouts. California law only, so low use for the Florida guide."
- },
- {
-  "url": "https://iibec.org/wp-content/uploads/2024-IIBEC-RRO-Study-Guide.pdf",
-  "title": "IIBEC RRO study guide (sample questions with answers)",
-  "type": "PDF key",
-  "est_count": 30,
-  "fl_relevance": "med",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "NRCA membrane",
-   "flashing",
-   "observation"
-  ],
-  "notes": "In known_sources4.md, so likely taken. Not re-opened this round."
- },
- {
-  "url": "https://www.contractorsischool.com/contractors-license/roofing-contractors-license-c39",
-  "title": "Contractors iSchool C-39 page",
-  "type": "practice test",
-  "est_count": 0,
-  "fl_relevance": "low",
-  "access": "blocked",
-  "key_included": "no",
-  "areas": [
-   "C-39 prep course"
-  ],
-  "notes": "Proxy 403, not retried. Likely a paid course page."
- },
- {
-  "url": "https://www.stuvia.com/doc/10245719/c-39-roofing-trade-practice-test-exam-questions-and-verified-answers",
-  "title": "Stuvia C-39 Roofing Trade practice test",
-  "type": "PDF key",
-  "est_count": 0,
-  "fl_relevance": "med",
-  "access": "blocked",
-  "key_included": "no",
-  "areas": [
-   "C-39 trade"
-  ],
-  "notes": "Proxy 403 and Stuvia is a paid document market. Not retried."
- },
- {
-  "url": "https://the9thfloor.com/?p=1559",
-  "title": "The 9th Floor C-39 study guide",
-  "type": "study guide",
-  "est_count": 0,
-  "fl_relevance": "low",
-  "access": "blocked",
-  "key_included": "no",
-  "areas": [
-   "C-39"
-  ],
-  "notes": "Proxy 403, listed in r1 to r3 scouts, not retried."
- },
- {
-  "url": "https://buildersbook.com/c-39-roofing-contractor-exam-quickpass-flash-cards-online-access-key.html",
-  "title": "QuickPass C-39 flash cards (370+)",
-  "type": "flashcards",
-  "est_count": 370,
-  "fl_relevance": "low",
-  "access": "paywall",
-  "key_included": "yes",
-  "areas": [
-   "C-39"
-  ],
-  "notes": "Paid access key. Listed r2 to r4. Skip."
- },
- {
-  "url": "https://rocketcert.com/books/california-c-39-roofing-exam-prep-detail",
-  "title": "RocketCert C-39 prep",
-  "type": "practice test",
-  "est_count": 0,
-  "fl_relevance": "low",
-  "access": "paywall",
-  "key_included": "no",
-  "areas": [
-   "C-39"
-  ],
-  "notes": "Paid course. Skip."
- },
- {
-  "url": "https://getjobber.com/academy/roofing-license/california/",
-  "title": "Jobber California roofing license guide",
-  "type": "study guide",
-  "est_count": 0,
-  "fl_relevance": "low",
-  "access": "blocked",
-  "key_included": "no",
-  "areas": [
-   "licensing overview"
-  ],
-  "notes": "Proxy 403. No questions, and it conflicts with CSLB on open-book. Skip."
- },
- {
-  "url": "https://ccpia.org/quizzes/quiz-2",
-  "title": "CCPIA quiz 2",
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor",
+  "title": "Free Florida Roofing Contractor Study Guide: Exam Prep | OpenExamPrep",
   "type": "quiz",
-  "est_count": 10,
-  "fl_relevance": "low",
-  "access": "blocked",
-  "key_included": "no",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
   "areas": [
-   "pipe/concrete, unclear"
+   "index of 34 chapter subpages"
   ],
-  "notes": "Proxy refused, not retried. Probably not roofing."
+  "notes": "Index page lists 34 subpages (ch1 3, chapter-2 3, ch3 5, ch5 3, ch6 4, ch7 4, ch9 4, introduction 1, estimating 3, steep-slope 4). Each subpage embeds 3 quiz blocks (2 on four pages) with options, answer index and explanation, 98 total. Sitemap.xml lists only the 3 index URLs (practice, books, study-guides), not the subpages. /books/fl-roofing-contractor is a menu page with no questions. Trade wording: title 'Free Florida Roofing Contractor Study Guide'. Index url in fl_keys: no (it holds no questions)."
  },
  {
-  "url": "https://wbdg.org/node/399",
-  "title": "WBDG roofing page",
-  "type": "study guide",
-  "est_count": 0,
-  "fl_relevance": "med",
-  "access": "blocked",
-  "key_included": "no",
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch1/continuing-education-renewal-discipline",
+  "title": "Continuing Education | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 3,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
   "areas": [
-   "roofing design"
+   "continuing education renewal discipline"
   ],
-  "notes": "Proxy refused, not retried. Not a question source."
+  "notes": "Page quiz has 3 keyed questions. fl_keys rows for this url: 0. In fl_keys: NO. REJECT for trade: business, finance or law chapter, not trade knowledge. Title wording 'Continuing Education | Free Florida Roofing Contractor Guide | OpenExamPrep' says Florida Roofing Contractor but the topic is not in the 11 books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch1/dbpr-cilb-statute-489",
+  "title": "DBPR, CILB & FL | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 3,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "dbpr cilb statute 489"
+  ],
+  "notes": "Page quiz has 3 keyed questions. fl_keys rows for this url: 0. In fl_keys: NO. REJECT for trade: business, finance or law chapter, not trade knowledge. Title wording 'DBPR, CILB & FL | Free Florida Roofing Contractor Guide | OpenExamPrep' says Florida Roofing Contractor but the topic is not in the 11 books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch1/entity-financial-stability-credit",
+  "title": "Entity Selection | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 3,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "entity financial stability credit"
+  ],
+  "notes": "Page quiz has 3 keyed questions. fl_keys rows for this url: 0. In fl_keys: NO. REJECT for trade: business, finance or law chapter, not trade knowledge. Title wording 'Entity Selection | Free Florida Roofing Contractor Guide | OpenExamPrep' says Florida Roofing Contractor but the topic is not in the 11 books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch3/environmental-compliance-npdes",
+  "title": "Environmental | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 2,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "environmental compliance npdes"
+  ],
+  "notes": "Page quiz has 2 keyed questions. fl_keys rows for this url: 0. In fl_keys: NO. REJECT for trade: business, finance or law chapter, not trade knowledge. Title wording 'Environmental | Free Florida Roofing Contractor Guide | OpenExamPrep' says Florida Roofing Contractor but the topic is not in the 11 books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch3/financial-statements-ratios",
+  "title": "Contractor Financial | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 3,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "financial statements ratios"
+  ],
+  "notes": "Page quiz has 3 keyed questions. fl_keys rows for this url: 0. In fl_keys: NO. REJECT for trade: business, finance or law chapter, not trade knowledge. Title wording 'Contractor Financial | Free Florida Roofing Contractor Guide | OpenExamPrep' says Florida Roofing Contractor but the topic is not in the 11 books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch3/human-resources-employment-law",
+  "title": "Managing Human Resources & Employment Law \u2014 Free Study Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 2,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "human resources employment law"
+  ],
+  "notes": "Page quiz has 2 keyed questions. fl_keys rows for this url: 0. In fl_keys: NO. REJECT for trade: business, finance or law chapter, not trade knowledge. Title wording 'Managing Human Resources & Employment Law \u2014 Free Study Guide | OpenExamPrep' says Florida Roofing Contractor but the topic is not in the 11 books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch3/insurance-workers-comp-risk",
+  "title": "Insurance, Workers' | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 3,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "insurance workers comp risk"
+  ],
+  "notes": "Page quiz has 3 keyed questions. fl_keys rows for this url: 0. In fl_keys: NO. REJECT for trade: business, finance or law chapter, not trade knowledge. Title wording 'Insurance, Workers' | Free Florida Roofing Contractor Guide | OpenExamPrep' says Florida Roofing Contractor but the topic is not in the 11 books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch3/tax-compliance-payroll",
+  "title": "Federal, State & Local | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 3,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "tax compliance payroll"
+  ],
+  "notes": "Page quiz has 3 keyed questions. fl_keys rows for this url: 0. In fl_keys: NO. REJECT for trade: business, finance or law chapter, not trade knowledge. Title wording 'Federal, State & Local | Free Florida Roofing Contractor Guide | OpenExamPrep' says Florida Roofing Contractor but the topic is not in the 11 books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch5/osha-fall-protection",
+  "title": "OSHA 1926 Subpart M | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "osha fall protection"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 3. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'OSHA 1926 Subpart M | Free Florida Roofing Contractor Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch5/ppe-hazmat-heat-stress",
+  "title": "Personal Protective | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "ppe hazmat heat stress"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 6. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Personal Protective | Free Florida Roofing Contractor Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch5/roofing-equipment-safety",
+  "title": "Roofing Equipment | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing equipment safety"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 2. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Roofing Equipment | Free Florida Roofing Contractor Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch6/bur-application-techniques",
+  "title": "BUR Application | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "bur application techniques"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 1. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'BUR Application | Free Florida Roofing Contractor Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch6/bur-modbit-maintenance-repair",
+  "title": "BUR & Mod Bit Maintenance, Repairs & Test Cuts | Free Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "bur modbit maintenance repair"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 5. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'BUR & Mod Bit Maintenance, Repairs & Test Cuts | Free Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch6/bur-system-design-substrates",
+  "title": "Built-Up Roof System | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "bur system design substrates"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 2. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Built-Up Roof System | Free Florida Roofing Contractor Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch6/modified-bitumen-app-sbs",
+  "title": "Modified Bitumen Systems & Flashings \u2014 Free Study Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "modified bitumen app sbs"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 3. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Modified Bitumen Systems & Flashings \u2014 Free Study Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch7/architectural-structural-metal",
+  "title": "Architectural & Structural Metal Roofing Systems | Free Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "architectural structural metal"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 1. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Architectural & Structural Metal Roofing Systems | Free Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch7/metal-flashing-underlayment",
+  "title": "Metal Roof Flashing | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "metal flashing underlayment"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 7. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Metal Roof Flashing | Free Florida Roofing Contractor Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch7/single-ply-attachment-methods",
+  "title": "Single-Ply Attachment | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "single ply attachment methods"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 5. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Single-Ply Attachment | Free Florida Roofing Contractor Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch7/single-ply-tpo-epdm-pvc",
+  "title": "Single-Ply Membranes: TPO, EPDM & PVC Systems | Free Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "single ply tpo epdm pvc"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 1. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Single-Ply Membranes: TPO, EPDM & PVC Systems | Free Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch9/fbc-general-roofing-requirements",
+  "title": "FL Building Code General Roofing Requirements | Free Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "fbc general roofing requirements"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 7. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'FL Building Code General Roofing Requirements | Free Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch9/hvhz-standards-miami-dade-broward",
+  "title": "High-Velocity Hurricane Zone Standards \u2014 Free Study Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "hvhz standards miami dade broward"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 8. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'High-Velocity Hurricane Zone Standards \u2014 Free Study Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch9/membrane-waterproofing-dampproofing",
+  "title": "Below-Grade | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "membrane waterproofing dampproofing"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 9. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Below-Grade | Free Florida Roofing Contractor Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/ch9/roof-drains-scuppers-gutters",
+  "title": "Roof Drains, Scuppers | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roof drains scuppers gutters"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 6. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Roof Drains, Scuppers | Free Florida Roofing Contractor Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/chapter-2/construction-lien-law-fs713",
+  "title": "FL Construction Lien Law & Notice to Owner Rules | Free Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 3,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "construction lien law fs713"
+  ],
+  "notes": "Page quiz has 3 keyed questions. fl_keys rows for this url: 0. In fl_keys: NO. REJECT for trade: business, finance or law chapter, not trade knowledge. Title wording 'FL Construction Lien Law & Notice to Owner Rules | Free Guide | OpenExamPrep' says Florida Roofing Contractor but the topic is not in the 11 books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/chapter-2/dispute-resolution-defects-warranties",
+  "title": "Dispute Resolution | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 3,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "dispute resolution defects warranties"
+  ],
+  "notes": "Page quiz has 3 keyed questions. fl_keys rows for this url: 0. In fl_keys: NO. REJECT for trade: business, finance or law chapter, not trade knowledge. Title wording 'Dispute Resolution | Free Florida Roofing Contractor Guide | OpenExamPrep' says Florida Roofing Contractor but the topic is not in the 11 books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/chapter-2/roofing-contract-requirements",
+  "title": "Roofing Contract | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 3,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing contract requirements"
+  ],
+  "notes": "Page quiz has 3 keyed questions. fl_keys rows for this url: 0. In fl_keys: NO. REJECT for trade: business, finance or law chapter, not trade knowledge. Title wording 'Roofing Contract | Free Florida Roofing Contractor Guide | OpenExamPrep' says Florida Roofing Contractor but the topic is not in the 11 books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/introduction-exam-overview/current-exam-facts",
+  "title": "Current Exam Facts | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 2,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "current exam facts"
+  ],
+  "notes": "Page quiz has 2 keyed questions. fl_keys rows for this url: 2. In fl_keys: yes. REJECT for trade: business, finance or law chapter, not trade knowledge. Title wording 'Current Exam Facts | Free Florida Roofing Contractor Guide | OpenExamPrep' says Florida Roofing Contractor but the topic is not in the 11 books."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/roofing-estimating-job-site-management/jobsite-operations-scheduling",
+  "title": "Job Site Operations, Scheduling & Quality Control | Free Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "jobsite operations scheduling"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 2. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Job Site Operations, Scheduling & Quality Control | Free Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/roofing-estimating-job-site-management/roofing-estimating-takeoffs",
+  "title": "Roofing Estimating | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing estimating takeoffs"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 4. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Roofing Estimating | Free Florida Roofing Contractor Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/roofing-estimating-job-site-management/subcontractor-management-inspections",
+  "title": "Subcontractor | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "subcontractor management inspections"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 2. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Subcontractor | Free Florida Roofing Contractor Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/steep-slope-roof-assemblies/asphalt-shingles-underlayment-ventilation",
+  "title": "Asphalt Shingle | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "asphalt shingles underlayment ventilation"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 3. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Asphalt Shingle | Free Florida Roofing Contractor Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/steep-slope-roof-assemblies/tile-fastening-mechanical-mortar-adhesive",
+  "title": "Tile Roof Fastening | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "tile fastening mechanical mortar adhesive"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 3. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Tile Roof Fastening | Free Florida Roofing Contractor Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/steep-slope-roof-assemblies/tile-roof-systems-loading-layout",
+  "title": "Concrete & Clay Tile | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "tile roof systems loading layout"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 5. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Concrete & Clay Tile | Free Florida Roofing Contractor Guide | OpenExamPrep' on the fl-roofing-contractor path."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor/steep-slope-roof-assemblies/wood-shingles-shakes-synthetic-slate",
+  "title": "Wood Shingles, Wood | Free Florida Roofing Contractor Guide | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "wood shingles shakes synthetic slate"
+  ],
+  "notes": "Page quiz has 3 keyed questions (options, answer index, explanation in page data). fl_keys rows for this url: 6. In fl_keys: yes. Likely all 3 used (question wording is paraphrased in keys so exact text match failed; none in r4 results). Trade wording: 'Wood Shingles, Wood | Free Florida Roofing Contractor Guide | OpenExamPrep' on the fl-roofing-contractor path."
  }
 ]

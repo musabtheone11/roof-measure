@@ -1,0 +1,237 @@
+{
+ "1": {
+  "answer": "True, over 20 ft",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Tools, rigging and materials"
+ },
+ "2": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Tools, rigging and materials (book and code facts)"
+ },
+ "3": {
+  "answer": "4/12",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection (steep over 4:12)"
+ },
+ "4": {
+  "answer": "False, ladder base out 1/4 of length (4:1)",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Ladders and stairs"
+ },
+ "5": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection, anchor 5,000 lb"
+ },
+ "9": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Min/max, stair rails 4 risers or 30 in"
+ },
+ "10": {
+  "answer": "False",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Fall protection: 6 ft trigger, residential presumed feasible"
+ },
+ "11": {
+  "answer": "6 feet",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection trigger"
+ },
+ "12": {
+  "answer": "10 feet",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Min/max scaffolds 10 ft"
+ },
+ "14": {
+  "answer": "Employer",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Ladders: designated competent persons in employer programs"
+ },
+ "15": {
+  "answer": "Body Harness",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection, body harness definition"
+ },
+ "16": {
+  "answer": "5000",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Min/max anchor"
+ },
+ "17": {
+  "answer": "75 degrees, 3 feet",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Ladders: 4:1 base, 3 ft above, tested at 75.5 deg"
+ },
+ "18": {
+  "answer": "All of the above",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Scaffolds: 10 ft guardrails, access, base plates"
+ },
+ "19": {
+  "answer": "Improving worker health and safety protection",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, not stated"
+ },
+ "20": {
+  "answer": "Providing skill training",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, not stated"
+ },
+ "21": {
+  "answer": "All of the above",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, Records: inspections, complaints partly"
+ },
+ "22": {
+  "answer": "Review current injury logs",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Records and reporting, 1904.35"
+ },
+ "23": {
+  "answer": "Allow inspectors into the workplace",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Records: refusal of entry goes to compulsory process"
+ },
+ "24": {
+  "answer": "Without advance notice",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Records: inspections normally no advance notice"
+ },
+ "25": {
+  "answer": "Post annual injury and illness summary",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Records: 300A posted Feb 1 to Apr 30"
+ },
+ "27": {
+  "answer": "Roofs",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Fall protection 6 ft; scaffolds 10 ft, steel 15 ft"
+ },
+ "28": {
+  "answer": "All of the above",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, not stated"
+ },
+ "29": {
+  "answer": "All of the above",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Ladders: 3 ft above, training, one hand on ladder"
+ },
+ "31": {
+  "answer": "Outriggers",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, Scaffolds: aerial lift outriggers on pads"
+ },
+ "32": {
+  "answer": "Flat roof with 40 inch parapet",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Book and code facts: wall 39 in counts as protected"
+ },
+ "33": {
+  "answer": "Within 8 hours",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Records: death within 8 hours"
+ },
+ "34": {
+  "answer": "Current",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, not stated"
+ },
+ "35": {
+  "answer": "Conductor",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, not stated"
+ },
+ "36": {
+  "answer": "Insulators",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, not stated (insulators mentioned only for wiring)"
+ },
+ "37": {
+  "answer": "Resistance",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Math: Ohm's law amps = volts / ohms"
+ },
+ "38": {
+  "answer": "Electrocution",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, not stated"
+ },
+ "39": {
+  "answer": "The electrical circuit",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, not stated"
+ },
+ "40": {
+  "answer": "About 100 milliamps",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, not stated"
+ },
+ "41": {
+  "answer": "Current amount, path through body, duration",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, not stated"
+ },
+ "42": {
+  "answer": "Voltage",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Math: Ohm's law"
+ },
+ "43": {
+  "answer": "Amperage (amps)",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Math: Ohm's law amps"
+ },
+ "44": {
+  "answer": "Circuit breaker or fuse",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, GFCI: lower than overcurrent device; fuses"
+ },
+ "45": {
+  "answer": "Arc",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, not stated"
+ },
+ "46": {
+  "answer": "Contact with overhead power lines",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, power lines listed, causes not ranked"
+ },
+ "47": {
+  "answer": "10 feet",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Min/max power lines 10 ft"
+ },
+ "48": {
+  "answer": "Nonconductive (fiberglass) ladders",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Ladders: nonconductive side rails near energized equipment"
+ },
+ "49": {
+  "answer": "The conductor",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, not stated"
+ },
+ "50": {
+  "answer": "Equipment grounding conductor",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, AEGCP grounding conductor"
+ },
+ "51": {
+  "answer": "GFCI",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Tools, rigging and materials: GFCI or AEGCP"
+ },
+ "52": {
+  "answer": "The ground prong",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Tools: site cords need intact ground prong"
+ },
+ "53": {
+  "answer": "Hard or extra-hard usage cords",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Book and code facts: cords for hard or extra-hard usage"
+ }
+}

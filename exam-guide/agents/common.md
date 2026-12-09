@@ -26,6 +26,12 @@ contractor exam confirms it.
   sheets, eTools and training guides, the OSH Act, other 1910 parts, 40 CFR, other states, home inspector standards,
   any other answer key. Such facts are never written, even if true.
 
+## Test banks (owner's rule from round 4, binding)
+Only question banks made for the Florida Certified Roofing Contractor TRADE KNOWLEDGE exam count: the two Brainscape
+packs and the Open Exam Prep fl-roofing-contractor pages above, plus any bank listed with "approved": true in
+`rounds/fl_banks.json`. Not counted: other states, OSHA 10/30 courses, generic roofing or manufacturer quizzes, home
+inspector, business and finance or law exams. Takers take questions only from these banks; scouts look only for them.
+
 Book-derived notes you may read (local only, never quote them at length): `practice4/src/` (R*.md gap notes per book,
 tabs-and-highlights sheets per book, explained_study_guide.txt, source_index.txt).
 

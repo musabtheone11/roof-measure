@@ -121,3 +121,11 @@ Keys that disagree with the Florida books or FBC. Not counted as misses. Florida
 | r3-r3-taker-41-54 | What is the maximum allowable slope for an excavation less than 20 feet deep in Type B soil according to OSHA CFR 1926? | 1.5:1 | 1926 Subpart P App. B Table B-1: Type B simple slope is 1:1 (45 deg); 1.5:1 is Type C. | Wayground |
 | r3-r3-taker-41-60 | According to OSHA CFR 1926, what is the minimum height at which a guardrail system must be installed on scaffolding? | 42 inches | 1926.451(g)(4)(ii): scaffold top rail 38 to 45 in; 42 in is inside the range, not the minimum. | Wayground |
 | r3-r3-taker-41-67 | What is the minimum height at which a safety net system must be installed below a working surface according to OSHA CFR 1926? | 10 feet | 1926.502(c)(1): nets as close as practicable, 30 ft max below; 1926.105(a): required over 25 ft. Key 10 ft wrong. | Wayground |
+
+## Round r4 (3 keys, verifier confirmed)
+
+| Id | Question | Key says | Florida rule | Source |
+|---|---|---|---|---|
+| r4-r4-taker-02-02 | Temporary stairway landing minimum width? | 30 in | 1926.1052(a)(1): landings at least 30 in deep and 22 in wide; the key gives the depth for a width question | Brainscape Tim Pulice Florida Exams pack |
+| r4-r4-taker-02-21 | Scaffold plank overlap over a support? | 6 to 12 in | 1926.451(b)(7): overlapped planks overlap at least 12 in over supports; the key's 6 to 12 in is the overhang rule (b)(4) | Brainscape Tim Pulice Florida Exams pack |
+| r4-r4-taker-02-49 | Ladder rung centerline clearance to nearest object behind fixed ladder? | 15 in | 1926.1053(a)(13): 7 in clearance behind fixed ladder rungs; 15 in is the side clearance from ladder centerline (a)(17) | Brainscape Tim Pulice Florida Exams pack |

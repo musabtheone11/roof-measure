@@ -1,0 +1,227 @@
+{
+ "1": {
+  "answer": "Felt mat saturated with asphalt, mineral granule surface",
+  "basis": "reasoned",
+  "loc": "2 The shingle itself (organic felt; saturant soaks the felt mat; granules)"
+ },
+ "2": {
+  "answer": "Glass-fiber mat coated with asphalt and granules",
+  "basis": "guess",
+  "loc": "2 The shingle itself (only names fiberglass as a type)"
+ },
+ "3": {
+  "answer": "4:12 or steeper (NRCA normal application; code minimum 2:12)",
+  "basis": "sheet",
+  "loc": "2 Slope and deck"
+ },
+ "4": {
+  "answer": "3 bundles per square; strips per bundle not stated",
+  "basis": "guess",
+  "loc": "2 / 1 (3 bundles per square only)"
+ },
+ "5": {
+  "answer": "5 inches",
+  "basis": "sheet",
+  "loc": "2 Laying it out (12 x 36 in shingle at 5 in exposure)"
+ },
+ "6": {
+  "answer": "7 inches",
+  "basis": "sheet",
+  "loc": "2 Laying it out (exposure and head lap)"
+ },
+ "7": {
+  "answer": "2 inches",
+  "basis": "sheet",
+  "loc": "2 Laying it out (exposure and head lap)"
+ },
+ "8": {
+  "answer": "4 nails per strip, about 5/8 in above the cutouts",
+  "basis": "sheet",
+  "loc": "2 Nails and fastening (NRCA nail line)"
+ },
+ "9": {
+  "answer": "Secondary barrier that dries in the deck until the covering goes on",
+  "basis": "reasoned",
+  "loc": "2 Underlayment (Purpose; capping in)"
+ },
+ "10": {
+  "answer": "2 in side (horizontal) lap, 4 in end lap",
+  "basis": "sheet",
+  "loc": "2 Underlayment (NRCA laps)"
+ },
+ "11": {
+  "answer": "6 inches over the ridge",
+  "basis": "sheet",
+  "loc": "2 Underlayment (RC&E laps)"
+ },
+ "13": {
+  "answer": "Under the felt at eaves, nails 8 to 10 in o.c. (RC&E); FBC puts it over the underlayment",
+  "basis": "sheet",
+  "loc": "2 Drip edge: four books"
+ },
+ "14": {
+  "answer": "Guide gives starter course cut 3 in, no mention of inverting",
+  "basis": "guess",
+  "loc": "2 Laying it out (Starter)"
+ },
+ "15": {
+  "answer": "Closed-cut valley stops 2 in short of centerline; no 12 in rule stated",
+  "basis": "guess",
+  "loc": "2 Valleys"
+ },
+ "16": {
+  "answer": "17 in exposure with 19 in selvage on double coverage",
+  "basis": "sheet",
+  "loc": "2 Laying it out (double coverage)"
+ },
+ "17": {
+  "answer": "36 inches",
+  "basis": "sheet",
+  "loc": "2 Laying it out (36 in sheet)"
+ },
+ "18": {
+  "answer": "90 lb mineral-surfaced roll roofing",
+  "basis": "reasoned",
+  "loc": "2 Valleys (90 lb mineral-surfaced roll roofing)"
+ },
+ "19": {
+  "answer": "75 lb, guessed",
+  "basis": "guess",
+  "loc": "2 (silent)"
+ },
+ "20": {
+  "answer": "Guide silent for roll gauge; 26 to 29 ga appears for valley metal",
+  "basis": "guess",
+  "loc": "2 Valleys (RC&E valley metals 26 or 29 ga)"
+ },
+ "21": {
+  "answer": "Guide has no list of panel types",
+  "basis": "guess",
+  "loc": "10 Panels (silent)"
+ },
+ "22": {
+  "answer": "Guide silent",
+  "basis": "guess",
+  "loc": "10 Panels (silent)"
+ },
+ "23": {
+  "answer": "Guide silent",
+  "basis": "guess",
+  "loc": "10 Panels (silent)"
+ },
+ "24": {
+  "answer": "Guide silent on cohesive failure",
+  "basis": "guess",
+  "loc": "13 Joints, waterstops and grout (silent)"
+ },
+ "25": {
+  "answer": "Guide silent on adhesive failure",
+  "basis": "guess",
+  "loc": "13 Joints (silent)"
+ },
+ "26": {
+  "answer": "Backer rod sets sealant depth; ratio not stated",
+  "basis": "guess",
+  "loc": "13 Joints, waterstops and grout"
+ },
+ "27": {
+  "answer": "Not stated",
+  "basis": "guess",
+  "loc": "13 Joints (silent)"
+ },
+ "28": {
+  "answer": "To handle thermal movement of the building",
+  "basis": "reasoned",
+  "loc": "5 Inspection / 11 expansion joints: design weighs thermal movement"
+ },
+ "29": {
+  "answer": "Joint opens in cold, closes in heat (own knowledge)",
+  "basis": "guess",
+  "loc": "13 (silent)"
+ },
+ "30": {
+  "answer": "Sealant stiffer in cold (own knowledge)",
+  "basis": "guess",
+  "loc": "13 (silent)"
+ },
+ "31": {
+  "answer": "Sealant softer in heat (own knowledge)",
+  "basis": "guess",
+  "loc": "13 (silent)"
+ },
+ "32": {
+  "answer": "Sets sealant depth and stops three-sided adhesion",
+  "basis": "sheet",
+  "loc": "13 Joints, waterstops and grout"
+ },
+ "34": {
+  "answer": "Over 4 times the base width",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (ties)"
+ },
+ "35": {
+  "answer": "Falls, collapse or overload, falling objects, electrical contact",
+  "basis": "reasoned",
+  "loc": "14 Scaffolds (training hazards; 4x load; power lines)"
+ },
+ "36": {
+  "answer": "Fabricated frame, tube and coupler, horse, mobile",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (design, horse, mobile)"
+ },
+ "37": {
+  "answer": "Over 125 ft",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (Design: engineer)"
+ },
+ "38": {
+  "answer": "3 ft",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (power lines)"
+ },
+ "39": {
+  "answer": "10 ft",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (power lines)"
+ },
+ "40": {
+  "answer": "Over 10 ft",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (fall protection)"
+ },
+ "41": {
+  "answer": "Light 25 psf, medium 50, heavy 75",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (duty ratings)"
+ },
+ "42": {
+  "answer": "Guide gives no jack extension limit",
+  "basis": "guess",
+  "loc": "14 Scaffolds (screw jacks only for leveling)"
+ },
+ "43": {
+  "answer": "Base plates and mud sills; no size stated",
+  "basis": "guess",
+  "loc": "14 Scaffolds (base plates)"
+ },
+ "44": {
+  "answer": "38 to 45 in top rail",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (Top rail)"
+ },
+ "45": {
+  "answer": "Scaffold holds at least 4 times its load, so plank rated for one quarter of break strength",
+  "basis": "reasoned",
+  "loc": "14 Scaffolds (strength 4x load)"
+ },
+ "46": {
+  "answer": "14 in max from work face",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (platform)"
+ },
+ "47": {
+  "answer": "No, except large area scaffolds meeting conditions",
+  "basis": "sheet",
+  "loc": "14 Scaffolds (no ladders on platforms)"
+ }
+}

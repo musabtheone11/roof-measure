@@ -1,0 +1,207 @@
+{
+ "1": {
+  "answer": "A",
+  "basis": "guess",
+  "loc": "guide silent; elimination: B is a change order, C and D arbitrary"
+ },
+ "2": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "guide silent on observer duties; elimination"
+ },
+ "3": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "4": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "9 SPF and coatings, SPF basics: spray at least 5 F above dew point"
+ },
+ "5": {
+  "answer": "C",
+  "basis": "guess",
+  "loc": "9 Roof coatings: wet mils vs dry film mentioned; gauge not named"
+ },
+ "7": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "2/3 treated wood fasteners: hot-dipped galvanized listed for treated wood; fire-retardant not covered"
+ },
+ "8": {
+  "answer": "B,C",
+  "basis": "reasoned",
+  "loc": "5 Decks: precast and channel slabs nonnailable; steel and LWIC left"
+ },
+ "9": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "guide silent; other choices assume approval or escalate to owner"
+ },
+ "10": {
+  "answer": "D",
+  "basis": "sheet",
+  "loc": "16 Bids: addenda come before bids, change orders after signing"
+ },
+ "11": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "8 Single-ply: thermoplastics (TPO) are heat-welded, hot-air welds"
+ },
+ "12": {
+  "answer": "C",
+  "basis": "sheet",
+  "loc": "6 BUR, Asphalt: EVT plus or minus 25 F at point of application"
+ },
+ "13": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "7 Mod bit: SBS blisters from voids in interply mopping"
+ },
+ "14": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "9 SPF: guide says only NRCA uses 6 texture terms, none listed"
+ },
+ "15": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "14 / 1 ladders: base 1/4 of working height from wall"
+ },
+ "16": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on observer role; elimination"
+ },
+ "17": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "guide silent on steel deck openings"
+ },
+ "18": {
+  "answer": "D",
+  "basis": "reasoned",
+  "loc": "1 Math: 1 square = 100 sq ft; 7/8 of 85 = 74.375 sq = 7,438 sq ft"
+ },
+ "19": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "2 Nails and fastening: NRCA 1/8 in through decks thinner than 3/4 in"
+ },
+ "22": {
+  "answer": "D",
+  "basis": "guess",
+  "loc": "guide silent; weather stoppages tie to time"
+ },
+ "23": {
+  "answer": "D",
+  "basis": "reasoned",
+  "loc": "6 BUR: Type III max slope 1:12, so steeper needs Type IV"
+ },
+ "24": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on observer reports"
+ },
+ "26": {
+  "answer": "C",
+  "basis": "guess",
+  "loc": "5 Insulation: guide has only HVHZ hot-set panels 4 ft max, no adhered board size"
+ },
+ "27": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "3 Slate: FBC Table 1507.7.6 head lap 3 in at 8:12 to under 20:12"
+ },
+ "28": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide silent on observer duties"
+ },
+ "29": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "13 Systems: bentonite almost entirely below grade; others need substrate"
+ },
+ "31": {
+  "answer": "B,D",
+  "basis": "guess",
+  "loc": "13 Systems: elastomeric traffic coating for pedestrians; second pick not in guide"
+ },
+ "32": {
+  "answer": "B,D",
+  "basis": "reasoned",
+  "loc": "13 Plaza: XPS does not soak water, so polyiso (A) out; gypsum (C) out; composite left"
+ },
+ "33": {
+  "answer": "A,B",
+  "basis": "guess",
+  "loc": "13 Systems: crystalline = negative side; second concern not stated"
+ },
+ "35": {
+  "answer": "C",
+  "basis": "reasoned",
+  "loc": "13 Joints: waterstops not placed too close to wall edge [R161 p. 66]"
+ },
+ "36": {
+  "answer": "B",
+  "basis": "reasoned",
+  "loc": "13 Basics: emulsion dampproofing only without hydrostatic pressure; parging and siloxane not waterproofing"
+ },
+ "37": {
+  "answer": "A,C",
+  "basis": "reasoned",
+  "loc": "13 Book facts: FBC 1805.3.1 under-slab list has HDPE and PVC sheets"
+ },
+ "38": {
+  "answer": "B,C",
+  "basis": "reasoned",
+  "loc": "13 Plaza: membrane goes between slab and topping; crystalline and top-applied cannot work"
+ },
+ "39": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "guide has no C920 sealant classes"
+ },
+ "40": {
+  "answer": "B",
+  "basis": "sheet",
+  "loc": "13 Traps: plaza slope NRCA 1/8:12 vs C981 1/4 in per ft"
+ },
+ "41": {
+  "answer": "A",
+  "basis": "sheet",
+  "loc": "13 Systems: bentonite geocomposite works on green concrete with moving cracks"
+ },
+ "42": {
+  "answer": "B",
+  "basis": "reasoned",
+  "loc": "arithmetic: 360 in x 6.2e-6 x 100 F = 0.2232 in; /0.5 = 0.446, round to 1/2 in"
+ },
+ "43": {
+  "answer": "B",
+  "basis": "reasoned",
+  "loc": "arithmetic: 1/2 in over 1 in = 50% movement; only B states 50%"
+ },
+ "44": {
+  "answer": "A,D",
+  "basis": "guess",
+  "loc": "guide silent on vegetated roof perimeters"
+ },
+ "45": {
+  "answer": "B",
+  "basis": "guess",
+  "loc": "13 Basics: groundwater table used as water level; definition not stated, others obviously wrong"
+ },
+ "46": {
+  "answer": "C",
+  "basis": "reasoned",
+  "loc": "14 Below-grade: under 19.5% oxygen is hazardous, so safe range starts at 19.5%"
+ },
+ "48": {
+  "answer": "B,D",
+  "basis": "guess",
+  "loc": "guide silent on garage investigations"
+ }
+}

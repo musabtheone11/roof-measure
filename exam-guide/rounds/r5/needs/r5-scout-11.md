@@ -1,0 +1,2 @@
+- blocked host: quizlet.com (403 on all deck URLs)
+- cram.com: retired, redirects to support notice

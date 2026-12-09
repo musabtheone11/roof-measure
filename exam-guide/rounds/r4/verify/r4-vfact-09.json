@@ -1,0 +1,313 @@
+[
+ {
+  "ref": "r4-miner-10-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R158 p.394 Structural Support (metal-panel notes)",
+  "note": "Notes: attachment points no more than 12 in o.c. under concentrated, moving loads."
+ },
+ {
+  "ref": "r4-miner-03-119",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.953(i)",
+  "note": "Calibrated, minimum accuracy plus or minus 10 percent."
+ },
+ {
+  "ref": "r4-miner-05-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 p.63 drip edge (steep-slope notes)",
+  "note": "About 12 in o.c., slightly staggered; closer spacing may be needed."
+ },
+ {
+  "ref": "r4-miner-03-113",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.859(a),(e)",
+  "note": "Both paragraphs match."
+ },
+ {
+  "ref": "r4-miner-11-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1405.4 (up.codes ch.14)",
+  "note": "Projecting flanges on both sides and ends of copings, under sills, above projecting trim."
+ },
+ {
+  "ref": "r4-miner-04-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.452(j)(5),(6)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-02-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) Chimney hoist",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r4-miner-03-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.757(e)(5)",
+  "note": "Rule is about the edge of the construction load.",
+  "corrected_fact": "The edge of a construction load on joists is placed within 1 ft of the bearing surface of the joist end."
+ },
+ {
+  "ref": "r4-miner-05-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 p.81 (RC&E tabs sheet)",
+  "note": "Notes support 2 to 3 in 12 limit; 'side-lap offset' wording not in notes.",
+  "corrected_fact": "RC&E's 4 in shingle pattern is used only on low-slope roofs from 2 through 3 in 12."
+ },
+ {
+  "ref": "r4-miner-13-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 p.6 (RC&E highlights)",
+  "note": "Eaves first, one direction only, then width."
+ },
+ {
+  "ref": "r4-miner-11-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1405.4.1 (up.codes ch.14)",
+  "note": "Avoided or protected with caps, drips or other approved means."
+ },
+ {
+  "ref": "r4-miner-03-133",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1203(h)(1),(2)",
+  "note": "Host gives location, hazards, precautions; controlling contractor passes on."
+ },
+ {
+  "ref": "r4-miner-02-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1050(b) Spiral stairway",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r4-miner-06-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1511.5 (fbc15.txt)",
+  "note": "Tested and installed per Section 1507."
+ },
+ {
+  "ref": "r4-miner-07-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1804.4 (up.codes ch.18)",
+  "note": "Swales and impervious surfaces within 10 ft: 2 percent min."
+ },
+ {
+  "ref": "r4-miner-10-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 p.193 (membrane tabs sheet)",
+  "note": "Base sheets, ply sheets, mineral-surfaced cap sheet."
+ },
+ {
+  "ref": "r4-miner-03-118",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.952(d),(e)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-09-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 2222.5 (up.codes ch.22)",
+  "note": "Roofing and siding only over solid wood sheathing or equivalent backing."
+ },
+ {
+  "ref": "r4-miner-11-050",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.651(c)(1)(ii)-(v)",
+  "note": "Cleats on bottom or attached to prevent tripping.",
+  "corrected_fact": "Ramp members connected, uniform thickness, cleats on bottom or set to prevent tripping; ramps used as steps get top cleats."
+ },
+ {
+  "ref": "r4-miner-12-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC ch.2 definition Mineral Board",
+  "note": "Matches definition (rigid felted thermal insulation board)."
+ },
+ {
+  "ref": "r4-miner-01-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 718.4.2 (fbc_ch7.txt)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-02-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1202 Entry employer",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r4-miner-13-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2319.3.2.1 (fbc_ch23.txt)",
+  "note": "Plate 2x4 min, durable or treated; 300 lb per ft uplift limit."
+ },
+ {
+  "ref": "r4-miner-02-070",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.150(a)(1)",
+  "note": "No delay in providing necessary equipment."
+ },
+ {
+  "ref": "r4-miner-02-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1202 Isolate or isolation",
+  "note": "Matches; list also has linkages and barriers."
+ },
+ {
+  "ref": "r4-miner-04-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpt M App. C I(b)(3),(5),(8)",
+  "note": "Matches; appendix is non-mandatory ('should')."
+ },
+ {
+  "ref": "r4-miner-06-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.3.3, 1507.3.3.1 (fbc15.txt)",
+  "note": "1507.3 defers slope and underlayment to FRSA/TRI 7th ed; no double layer rule."
+ },
+ {
+  "ref": "r4-miner-03-098",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.751 Post; Column",
+  "note": "Matches definitions."
+ },
+ {
+  "ref": "r4-miner-13-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 p.6 (RC&E highlights)",
+  "note": "Hook tape at building corner, run to ridge."
+ },
+ {
+  "ref": "r4-miner-02-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) Double pole scaffold",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r4-miner-12-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 110.8.4.4 (fbc_ch1.txt)",
+  "note": "Statement: to best of knowledge, comply with codes and fire-safety standards."
+ },
+ {
+  "ref": "r4-miner-12-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1625.2 (fbc_ch16.txt)",
+  "note": "Matches; deflection also limited per 1616.3."
+ },
+ {
+  "ref": "r4-miner-05-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 p.96 (RC&E tabs sheet)",
+  "note": "Cap flashing overlaps base at least 3 in."
+ },
+ {
+  "ref": "r4-miner-03-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.705(b),(c),(e)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-12-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1626.1 Exceptions (fbc_ch16.txt)",
+  "note": "Both exceptions present."
+ },
+ {
+  "ref": "r4-miner-03-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.703(b)(10)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-03-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.757(d)(3)",
+  "note": "Matches; all rows bolted diagonal bridging too."
+ },
+ {
+  "ref": "r4-miner-05-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1518.7.1 (fbc15.txt)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-03-134",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1203(h)(5)(i),(iii)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-01-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC ch.2 Weather-Exposed Surfaces",
+  "note": "Exception 1 matches."
+ },
+ {
+  "ref": "r4-miner-02-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.500(b) Failure",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r4-miner-02-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1202 Controlling contractor",
+  "note": "Matches definition text."
+ },
+ {
+  "ref": "r4-miner-03-116",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.950(b)(2)(i)-(iii)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-06-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.3.9 (fbc15.txt)",
+  "note": "Only roof to vertical surface flashing; no valley dimensions in 1507.3."
+ }
+]

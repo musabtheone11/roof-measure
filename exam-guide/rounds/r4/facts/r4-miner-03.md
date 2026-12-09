@@ -1,0 +1,8 @@
+# r4-miner-03 (chapter 14, OSHA subparts N, O, Q, R, T, V, AA)
+
+- 149 facts, all ch 14, all from the cached 29 CFR 1926 text (rounds/cache/osha_book_cfr.txt): R 35, O 25, Q 23, AA 20, N 16, T 15, V 13, M/CC 2.
+- The guide already covers the main numbers in these subparts: hoistway bars, CDZ, decking bundle 4,000 lb, chute 48 in, 25% floor openings, lift-slab 2.5x, LAZ wall height plus 4 ft, permit-space roles. These facts fill the remaining paragraphs.
+- Biggest gaps: Subpart R joist bridging by span (midspan row, third points over 60 ft, all bridging over 100 ft, 144 ft joist limit, 1,000 lb bridging bundle, loads within 1 ft of bearing). Q shoring and reshoring, slip forms and lift-slab details. O pile driving, site clearing canopy, barge lifering. AA permit contents, multi-employer coordination and rescue service selection. V enclosed spaces (10% instrument accuracy, hourly flame test).
+- misses_r3 row r3-taker-18-07 (fall restraint anchorage, key 5,000 lb): no general 1926 restraint anchorage number exists. The book gives crane restraint anchorage as twice the maximum load (1926.1423(g)(3)), and steel erection restraint uses 1926.502 fall arrest components (1926.760(d)(2)). Both added.
+- misses_r3 Safety rows checked with no book support (not added): NIOSH acronym, PASS, fire triangle, Focus Four, hard hat class voltages, 30/30 lightning, one-section ladder length. The gaff fact (row 29-11) is from Subpart V App. F gaff lengths only; there is no weekly cut-out test in the book.
+- No guide errors found in these subparts. Dropped one fact (600(a)(6)(ii)) because the guide already has it.

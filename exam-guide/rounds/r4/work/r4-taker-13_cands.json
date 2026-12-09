@@ -1,530 +1,177 @@
 [
  {
   "n": 1,
-  "q": "When was the OSH Act passed?",
-  "choices": [
-   "1970",
-   "1940",
-   "1950",
-   "1980"
-  ],
+  "q": "According to OSHA statistics, _____ of deaths in construction are from struck by accidents",
+  "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 2,
-  "q": "Which CFR parts hold the OSHA construction standards?",
-  "choices": [
-   "1926 and 1910",
-   "1910 and 1940",
-   "1917 and 1926",
-   "1940 and 1970"
-  ],
-  "seen_ratio": 0.862,
-  "seen": true
- },
- {
-  "n": 3,
-  "q": "Which OSHA inspection type applies when death or serious harm is imminent?",
-  "choices": [
-   "Imminent Danger",
-   "Complaint",
-   "Programmed",
-   "Referral"
-  ],
+  "q": "Air pressurized above 30 psi can drive oils and other particles through your skin. This is an example of a _____ hazard.",
+  "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
+  "n": 3,
+  "q": "What is the leading cause of on-the-job deaths in the construction industry?",
+  "choices": [],
+  "seen_ratio": 0.809,
+  "seen": false
+ },
+ {
   "n": 4,
-  "q": "Which four hazards are the focus of a focused inspection?",
-  "choices": [
-   "Falls, Struck Bys, Electrocution, Caught in Between",
-   "Falls, Compliance, Electrocution, Struck Bys",
-   "Compliance, Electrocution, Struck Bys, Caught in Between",
-   "Falls, Compliance, Caught in Between, Electrocution"
-  ],
-  "seen_ratio": 0.552,
+  "q": "What are the three elements that a fire needs to burn?",
+  "choices": [],
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 5,
-  "q": "Impact force of 36 times body weight happens in a fall of how far?",
-  "choices": [
-   "Six feet",
-   "Ten feet",
-   "Twelve feet",
-   "One foot"
-  ],
+  "q": "About 36% of confined space deaths are caused by whom?",
+  "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 6,
-  "q": "Leading edge workers 6 ft above a lower level are protected by which methods?",
-  "choices": [
-   "All of the above",
-   "Guardrails",
-   "Personal fall arrest",
-   "Safety nets/hole covers"
-  ],
+  "q": "Which plan covers private sector workers in Illinois?",
+  "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 7,
-  "q": "What is the leading cause of death in construction?",
-  "choices": [
-   "Falls",
-   "Electrocution",
-   "Cancer",
-   "Struck bys"
-  ],
-  "seen_ratio": 0.864,
-  "seen": true
+  "q": "What are the four levels of confined space training required by OSHA?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
  },
  {
   "n": 8,
-  "q": "True or false: check extension cords weekly for damage.",
-  "choices": [
-   "True",
-   "False"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 9,
-  "q": "Which kind of person is authorized to take prompt corrective action on hazards?",
-  "choices": [
-   "Competent",
-   "Qualified",
-   "Certified",
-   "Union"
-  ],
-  "seen_ratio": 0.755,
-  "seen": false
- },
- {
-  "n": 10,
-  "q": "Most PPE must meet standards set by which body?",
-  "choices": [
-   "ANSI",
-   "OSHA",
-   "ASME",
-   "ASTM"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 11,
-  "q": "Which plan covers private sector workers in Illinois?",
-  "choices": [
-   "Federal OSHA",
-   "Illinois State Plan",
-   "Midwest OSHA",
-   "Local union practice"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 12,
-  "q": "Which respirator type filters the air you breathe in?",
-  "choices": [
-   "Air purifying",
-   "Supplied air",
-   "SCBA",
-   "SCUBA"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 13,
-  "q": "What three elements does a fire need?",
-  "choices": [
-   "Fuel, oxygen, heat",
-   "Fuel, oxygen, water",
-   "Oxygen, heat, water",
-   "Fuel, heat, water"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 14,
-  "q": "An extension ladder should lean at about what angle?",
-  "choices": [
-   "75",
-   "30",
-   "45",
-   "95"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 15,
-  "q": "Four chemicals have different PELs. Which is most harmful?",
-  "choices": [
-   "1 ppm",
-   "10 ppm",
-   "20 ppm",
-   "1,000 ppm"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 16,
-  "q": "Which sling angle puts the most tension on a sling?",
-  "choices": [
-   "5 degrees",
-   "30 degrees",
-   "45 degrees",
-   "60 degrees"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 17,
-  "q": "A guardrail system must withstand how much force?",
-  "choices": [
-   "200 pounds",
-   "100 pounds",
-   "300 pounds",
-   "400 pounds"
-  ],
-  "seen_ratio": 0.854,
-  "seen": true
- },
- {
-  "n": 18,
-  "q": "A flash point is a what?",
-  "choices": [
-   "Temperature",
-   "Concentration",
-   "Spark",
-   "Time period"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 19,
-  "q": "About 36% of confined space deaths are who?",
-  "choices": [
-   "Would-be rescuers",
-   "Painters",
-   "Fire fighters",
-   "Farm workers"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 20,
-  "q": "Which four confined space roles does OSHA training list?",
-  "choices": [
-   "Entrant, Attendant, Entry Supervisor, Rescue Team",
-   "Attendant, Entry Supervisor, Entry Manager, Observer",
-   "Attendant, Entrant, Entry Supervisor, Observer",
-   "Entrant, Attendant, Entry Supervisor, Back-up Team"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 21,
-  "q": "True or false: hardhats are the only PPE required on construction sites.",
-  "choices": [
-   "True",
-   "False"
-  ],
-  "seen_ratio": 0.724,
-  "seen": false
- },
- {
-  "n": 22,
-  "q": "Why should materials on a construction site be stored properly?",
-  "choices": [],
-  "seen_ratio": 0.595,
-  "seen": false
- },
- {
-  "n": 23,
-  "q": "What describes a struck-by hazard?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 24,
-  "q": "What vehicle traffic exposes workers in a work zone?",
-  "choices": [],
-  "seen_ratio": 0.593,
-  "seen": false
- },
- {
-  "n": 25,
-  "q": "To keep lifted materials from slipping: secure tightly, lift evenly, both, or neither?",
-  "choices": [
-   "Tightly secure",
-   "Lift evenly",
-   "Both",
-   "Neither"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 26,
-  "q": "When must all rigging used to lift materials be inspected?",
-  "choices": [],
-  "seen_ratio": 0.862,
-  "seen": true
- },
- {
-  "n": 27,
-  "q": "True or false: hardhats are not required on interior construction jobs.",
-  "choices": [
-   "True",
-   "False"
-  ],
-  "seen_ratio": 0.452,
-  "seen": false
- },
- {
-  "n": 28,
-  "q": "True or false: struck-by hazards cause only minor injuries.",
-  "choices": [
-   "True",
-   "False"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 29,
-  "q": "True or false: grinding or striking materials can create flying object hazards.",
-  "choices": [
-   "True",
-   "False"
-  ],
-  "seen_ratio": 0.9,
-  "seen": true
- },
- {
-  "n": 30,
-  "q": "True or false: store materials properly so they do not slip.",
-  "choices": [
-   "True",
-   "False"
-  ],
-  "seen_ratio": 0.213,
-  "seen": false
- },
- {
-  "n": 31,
-  "q": "True or false: all traffic on construction sites can create struck-by hazards.",
-  "choices": [
-   "True",
-   "False"
-  ],
-  "seen_ratio": 0.899,
-  "seen": true
- },
- {
-  "n": 32,
-  "q": "OSHA statistics: what share of construction deaths are struck-by?",
-  "choices": [],
-  "seen_ratio": 0.744,
-  "seen": false
- },
- {
-  "n": 33,
-  "q": "Struck-by hazards exist whenever a worker could ___ or be hit by an object.",
-  "choices": [],
-  "seen_ratio": 0.891,
-  "seen": true
- },
- {
-  "n": 34,
-  "q": "Air pressurized above 30 psi driving particles through skin is what hazard?",
-  "choices": [],
-  "seen_ratio": 0.853,
-  "seen": true
- },
- {
-  "n": 35,
-  "q": "What does OSHA stand for?",
-  "choices": [],
-  "seen_ratio": 0.894,
-  "seen": true
- },
- {
-  "n": 36,
   "q": "What is a confined space?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 37,
-  "q": "What is the purpose of OSHA?",
-  "choices": [],
-  "seen_ratio": 0.857,
-  "seen": true
- },
- {
-  "n": 38,
-  "q": "What should you do on seeing a safety hazard at work?",
+  "n": 9,
+  "q": "What is an example of a hazard in the workplace?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 39,
-  "q": "What is PPE?",
+  "n": 10,
+  "q": "What should you do if you see a safety hazard at work?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 40,
-  "q": "What is the role of the Attendant in confined space work?",
-  "choices": [],
-  "seen_ratio": 0.443,
-  "seen": false
- },
- {
-  "n": 41,
-  "q": "What is the purpose of a rescue team in a confined space?",
+  "n": 11,
+  "q": "Why is training important for workers?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 42,
+  "n": 12,
+  "q": "What is the role of an Attendant in confined space training?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "What is the purpose of a rescue team in confined space situations?",
+  "choices": [],
+  "seen_ratio": 0.634,
+  "seen": false
+ },
+ {
+  "n": 14,
   "q": "What is the first step in fire safety?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 43,
-  "q": "What is the maximum free fall distance allowed for a personal fall arrest system?",
+  "n": 15,
+  "q": "When was the OSH act passed",
   "choices": [
-   "6 feet",
-   "10 feet",
-   "4 feet",
-   "8 feet"
-  ],
-  "seen_ratio": 0.836,
-  "seen": false
- },
- {
-  "n": 44,
-  "q": "What anchorage strength must a personal fall arrest anchor support per person, in pounds?",
-  "choices": [
-   "5,000",
-   "10,000",
-   "1,000",
-   "50,000"
+   "1950",
+   "1980",
+   "1940",
+   "1970"
   ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 45,
-  "q": "What are the key components of a personal fall arrest system?",
+  "n": 16,
+  "q": "In which part of the C.F.R. are the OSHA Construction Standards found?",
   "choices": [
-   "Full-body harness, lanyard or lifeline, anchor point",
-   "Hard hat, goggles, boots",
-   "Gloves, vest, ear plugs",
-   "Harness, glasses, steel-toe shoes"
+   "1910 and 1940",
+   "1917 and 1926",
+   "1940 and 1970",
+   "1926 and 1910"
   ],
-  "seen_ratio": 0.913,
-  "seen": true
- },
- {
-  "n": 46,
-  "q": "Which three fall protection systems does OSHA allow in construction?",
-  "choices": [
-   "Guardrail, safety net, personal fall arrest",
-   "Safety net and PFAS only",
-   "Guardrails only",
-   "None required"
-  ],
-  "seen_ratio": 0.602,
+  "seen_ratio": 0.64,
   "seen": false
  },
  {
-  "n": 47,
-  "q": "What must be erected along the edge of an overhead walking or working surface to stop falling objects?",
+  "n": 17,
+  "q": "What type of OSHA inspection is conducted when immediate death or serious harm is likely?",
   "choices": [
-   "Toe boards",
-   "Safety nets",
-   "Warning signs",
-   "Guard dogs"
+   "Referral",
+   "Imminent Danger",
+   "Programmed",
+   "Complaint"
   ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 48,
-  "q": "Are safety glasses and face shields required for compressed air, cutting, grinding or chipping work?",
+  "n": 18,
+  "q": "Name four hazards that are relevant to a focused inspection?",
   "choices": [
-   "Safe practice",
-   "Unsafe practice",
-   "Optional",
-   "Unnecessary"
+   "Falls, Compliance, Electrocution, Struck Bys",
+   "Falls, Struck Bys. Electrocution,  Caught in Between",
+   "Falls, Compliance, Caught in Between, Electrocution",
+   "Compliance, Electrocution, Struck Bys, Caught in Between"
   ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 49,
-  "q": "What must employers provide to protect employees from head injuries?",
+  "n": 19,
+  "q": "Thirty-six times a workers' weight is the approximate impact force of a worker falling how far?",
   "choices": [
-   "Hard hats",
-   "Gloves",
-   "Safety shoes",
-   "Earplugs"
+   "One foot",
+   "Ten feet",
+   "Six feet",
+   "Twelve feet"
   ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 50,
-  "q": "Which class of hard hat gives high-voltage electrical protection?",
+  "n": 20,
+  "q": "Each employee who is constructing a leading edge 6 feet above a lower level shall be protected from falling by use of these:",
   "choices": [
-   "Class E",
-   "Class A",
-   "Class B",
-   "Class C"
-  ],
-  "seen_ratio": 0.774,
-  "seen": false
- },
- {
-  "n": 51,
-  "q": "What footwear protects against heavy objects or puncture?",
-  "choices": [
-   "Safety-toe footwear",
-   "Slip-resistant footwear",
-   "Sandals",
-   "Heels"
+   "Guardrails",
+   "Safety nets/ hole covers",
+   "All of the above",
+   "Safety harness/Personal fall arrest"
   ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 52,
-  "q": "True or false: a particulate mask is adequate protection when spraying paint.",
+  "n": 21,
+  "q": "Check extension cords at the beginning of each week for damage.",
   "choices": [
    "True",
    "False"
@@ -533,205 +180,1385 @@
   "seen": false
  },
  {
-  "n": 53,
-  "q": "What does OSHA require employers to provide based on workplace hazards?",
+  "n": 22,
+  "q": "A ___________ person has the authorization of the employer to take prompt corrective measures to eliminate hazards.",
   "choices": [
-   "PPE",
-   "Health insurance",
-   "Paid leave",
-   "Free meals"
+   "Certified",
+   "Competent",
+   "Qualified",
+   "Union"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "To be acceptable, most PPE must meet the standards set by:",
+  "choices": [
+   "ANSI",
+   "ASME",
+   "ASTM",
+   "OSHA"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Which type of respirator filters the air that you inhale?",
+  "choices": [
+   "Suppiled Air",
+   "Air Purifying",
+   "S.C.B.A.",
+   "S.C,U,B.A."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Lean an extension ladder at about a ___ degree angle for safe usage.",
+  "choices": [
+   "45",
+   "75",
+   "30",
+   "95"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Four chemicals cause respiratory problems. Each has a different P.E.L. Which is the most harmful?",
+  "choices": [
+   "P.E.L. 20 P.P.M.",
+   "P.E.L. 10 P.P.M.",
+   "P.E.L. 1,000 P.P.M.",
+   "P.E.L. 1 P.P.M."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Which sling angle would cause the most tension and strain on a sling?",
+  "choices": [
+   "45 degrees",
+   "W60 degrees",
+   "30 degrees",
+   "5 degrees"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "A guardrail system must withstand _________ of force.",
+  "choices": [
+   "100 pounds",
+   "200 pounds",
+   "300 pounds",
+   "400 pounds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "A flash point is a __________.",
+  "choices": [
+   "Temperature",
+   "Time period",
+   "Concentration",
+   "Spark"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What is the minimum distance that excavated materials, tools, and other supplies be kept back from the excavation’s edge?",
+  "choices": [
+   "1 foot",
+   "2 feet",
+   "25 feet",
+   "7.5 feet"
+  ],
+  "seen_ratio": 0.573,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "At what depth must a ladder, ramp, steps, or runway be present for quick worker exit:",
+  "choices": [
+   "10 feet",
+   "It is never required",
+   "5 feet",
+   "4 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "What is the greatest hazard facing a worker while working in a trench:",
+  "choices": [
+   "Hazardous atmospheres",
+   "Falls",
+   "Falling Objects",
+   "Cave ins"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 33,
+  "q": "Unless made in entirely stable rock, at what depth is a protective system required for a trench:",
+  "choices": [
+   "A protective system is never required in trenches",
+   "Both a and b",
+   "5 feet deep and greater",
+   "Any depth if the competent person says so."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 34,
+  "q": "Who trains employees that work on scaffolds?",
+  "choices": [
+   "Employees do not need training",
+   "Employer-designated competent person",
+   "Fellow employees who have experience",
+   "Employees are responsible for their own training"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 35,
+  "q": "Scaffolds must be designed by a ___.",
+  "choices": [
+   "Experienced scaffold worker",
+   "Competent person",
+   "Qualified person",
+   "Construction site manager"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 36,
+  "q": "Which of the following is NOT an example of proper access?",
+  "choices": [
+   "Ladders",
+   "Walkways",
+   "Crossbraces",
+   "Stair towers"
+  ],
+  "seen_ratio": 0.759,
+  "seen": false
+ },
+ {
+  "n": 37,
+  "q": "When portable ladders are used for access to an upper landing surface, how many feet above the upper landing must the side rails extend?",
+  "choices": [
+   "2 feet",
+   "5 feet",
+   "4 feet",
+   "3 feet"
+  ],
+  "seen_ratio": 0.782,
+  "seen": false
+ },
+ {
+  "n": 38,
+  "q": "You can use metal ladder around power lines or exposed energized electrical equipment.",
+  "choices": [
+   "False – you should never use a metal ladder in this circumstance.",
+   "True – but only if there isn’t any other option to get the work done."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 39,
+  "q": "Handrails must be able to withstand, without failure, how many pounds of weight applied within 2 inches of the top edge in any downward or outward direction?",
+  "choices": [
+   "200 pounds",
+   "250 pounds",
+   "175 pounds",
+   "300 pounds"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
+  "q": "Stairways that have four or more risers MUST have a stair rail.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 41,
+  "q": "A non-self-supporting ladder should be set up at ___ (horizontal distance/working length of ladder).",
+  "choices": [
+   "30 degree angle",
+   "1:4 angle",
+   "90 degree angle",
+   "1:2 angle"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "What is the correct order of atmospheric testing?",
+  "choices": [
+   "toxics, oxygen, flammables, other",
+   "flammables, toxics, oxygen, other",
+   "oxygen, toxics, flammables, other",
+   "oxygen, flammables, toxics, other"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 43,
+  "q": "A space that meets the definition of a confined space and contains other recognized serious safety and health hazards is what?",
+  "choices": [
+   "a non-permit-required confined space",
+   "not a confined space",
+   "a confined space",
+   "a permit-required confined space"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "What are common hazards with welding?",
+  "choices": [
+   "Fires",
+   "All of the above",
+   "Burns",
+   "Electric shock"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "How many feet away do you store combustibles from welding cylinders?",
+  "choices": [
+   "20",
+   "30",
+   "5",
+   "10"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "Use proper PPE, follow proper procedures, use engineering controls and identify hazards when welding.",
+  "choices": [
+   "False",
+   "True"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "A personal fall arrest system (PFAS) anchorage point must be capable of handling ___ pounds.",
+  "choices": [
+   "4000",
+   "2000",
+   "5000",
+   "3000"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 48,
+  "q": "A worker is required to remove a section of guardrail to receive materials from a fork truck; which of the following provides the best protections to prevent a fall?",
+  "choices": [
+   "use grab handles",
+   "Avoid the edge",
+   "use a fall restraint system",
+   "Use a personal fall arrest system"
+  ],
+  "seen_ratio": 0.973,
+  "seen": true
+ },
+ {
+  "n": 49,
+  "q": "What is the first line of defense regarding falls in the workplace?",
+  "choices": [
+   "Use PPE",
+   "With the fall hazard present, prevent the fall.",
+   "Control the fall itself once it occurs",
+   "Eliminate the fall hazard completely"
+  ],
+  "seen_ratio": 0.849,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "A ___ must design scaffolds.",
+  "choices": [
+   "qualified person",
+   "construction site manager",
+   "competent person",
+   "experienced scaffold worker"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 51,
+  "q": "When portable ladders are used to access an upper landing surface, how many feet above the upper landing must the side rails extend?",
+  "choices": [
+   "5ft",
+   "3ft",
+   "4ft",
+   "2ft"
+  ],
+  "seen_ratio": 0.757,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "You can use a metal ladder or exposed energized electrical equipment around power lines.",
+  "choices": [
+   "false - you should never use a metal ladder in this circumstance.",
+   "true - but only if there isn’t any other option to get the work done."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "Nearly 45% of crane accidents are the result of the boom or crane making contact with __.",
+  "choices": [
+   "energized power lines",
+   "work zone barriccades",
+   "workers on the ground",
+   "other crane"
   ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 54,
-  "q": "Where does PPE sit in the hierarchy of controls?",
+  "q": "At what depth must a ladder, ramp, steps, or runway be present for quick worker exit?",
   "choices": [
-   "Last line of defense",
-   "First line of defense",
-   "Eliminates hazards",
-   "Creates barriers"
+   "4 feet",
+   "10 feet",
+   "5 feet",
+   "it is never required"
   ],
-  "seen_ratio": 0.579,
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 55,
-  "q": "Which control is highest in the hierarchy of controls?",
+  "q": "What is the greatest hazard facing a worker while working in a trench?",
   "choices": [
-   "Elimination/substitution",
-   "PPE",
-   "Administrative controls",
-   "Engineering controls"
+   "falls",
+   "falling objects",
+   "hazardous atmosphere",
+   "cave-ins"
   ],
-  "seen_ratio": 0.85,
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 56,
-  "q": "When is respiratory protection required?",
+  "q": "Unless made in entirely stable rock, at what depth is a protective system required for a trench?",
   "choices": [
-   "Exposure to harmful airborne contaminants",
-   "Handling sharp objects",
-   "Loud machinery",
-   "Working outdoors"
+   "d.A protective system is never required in trenches",
+   "b.5 feet deep and greater",
+   "a.Any depth if the competent person says so.",
+   "c.Both a and b"
   ],
-  "seen_ratio": 0.607,
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 57,
-  "q": "What are steel-toed boots with slip-resistant soles used for?",
+  "q": "Who is responsible for providing PPE?",
   "choices": [
-   "Protect feet from falling objects",
-   "Prevent chemical burns to hands",
-   "Protect eyes from light",
-   "Protect ears"
+   "The employee",
+   "Workers compensation",
+   "OSHA",
+   "The employer"
   ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 58,
-  "q": "Which gloves protect hands from corrosive chemicals?",
+  "q": "Safety controls must meet the following order of priority:",
   "choices": [
-   "Chemical-resistant",
-   "Leather palm",
-   "Heat-resistant",
-   "Anti-vibration"
+   "c.Stop work, PPE, engineering, and substitution",
+   "b.Workaround, stop work, PPE, and engineering",
+   "d.Substitution, engineering, administrative, and PPE",
+   "a.Substitution, PPE, workaround, and administrative"
   ],
-  "seen_ratio": 0.535,
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 59,
-  "q": "When should a worker use a fall protection harness?",
+  "q": "Which type of hard hat would provide the most protection from electrical hazards?",
   "choices": [
-   "Working at heights without guardrails",
-   "Operating heavy machinery",
-   "Handling hazardous materials",
-   "Walking on slippery surfaces"
+   "Class C",
+   "Class G",
+   "Class E",
+   "Class A"
   ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 60,
-  "q": "Why fit test a respirator?",
+  "q": "The need for hearing protection is triggered at which decibel level?",
   "choices": [
-   "Verify a proper seal on the face",
-   "Match color code",
-   "Check material defects",
-   "Weigh it"
+   "When it exceeds 80 decibels",
+   "When it exceeds 90 decibels",
+   "When it exceeds 110 decibels",
+   "When it exceeds 100 decib"
   ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 61,
-  "q": "What is needed for proper care of PPE?",
+  "q": "Arc flash/arc blast can reach maximum temperatures up to 350˚F?",
   "choices": [
-   "Training/records; cleaning/storage; inspection/replacement (all)",
-   "Training, records, supervision only",
-   "Cleaning, drying, storage only",
-   "Inspection and replacement only"
+   "False",
+   "True"
   ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 62,
-  "q": "What is a pinch point?",
-  "choices": [],
-  "seen_ratio": 1.0,
-  "seen": true
- },
- {
-  "n": 63,
-  "q": "Fall protection is required in construction at what height above the ground?",
-  "choices": [],
-  "seen_ratio": 0.808,
+  "q": "Which gauge of wire will carry the most current?",
+  "choices": [
+   "14 gauge",
+   "10 gauge",
+   "00 gauge",
+   "12 gauge"
+  ],
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
+  "n": 63,
+  "q": "What does GFCI stand for?",
+  "choices": [
+   "Ground Fault Circuit Interrupter",
+   "Ground Floor Connection Intersector",
+   "Ground Flexible Conduit Insulator",
+   "Ground Flow Current Interceptor"
+  ],
+  "seen_ratio": 0.851,
+  "seen": true
+ },
+ {
   "n": 64,
-  "q": "What height must a guardrail top rail be?",
-  "choices": [],
+  "q": "Who is responsible for ensuring that overhead power lines are de-energized?",
+  "choices": [
+   "municipal",
+   "employee",
+   "employer",
+   "power company"
+  ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 65,
-  "q": "What does GFCI stand for?",
-  "choices": [],
-  "seen_ratio": 0.851,
-  "seen": true
+  "q": "How long must a fire watch continue?",
+  "choices": [
+   "30 minutes",
+   "60 minutes",
+   "45 minutes",
+   "20 minutes"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
  },
  {
   "n": 66,
-  "q": "What system protects workers around hazardous electrical energy?",
-  "choices": [],
+  "q": "What are the A,B, and C of fall hazards",
+  "choices": [
+   "Composure",
+   "Anchorage"
+  ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 67,
-  "q": "Which is not a caught-in-between hazard: crushing, trench cave-in, building collapse, or equipment hitting overhead powerline?",
+  "q": "What is the Hierarchy of fall control hazards?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 68,
-  "q": "What minimum distance should a crane keep from power lines?",
-  "choices": [],
-  "seen_ratio": 0.556,
+  "q": "3 MAIN CATEGORIES OF RESPIRATORY HAZARD",
+  "choices": [
+   "Oxygen Deficiency",
+   "Toxic Respiratory Chemials"
+  ],
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 69,
-  "q": "What must be done to a power line before crane work near it?",
-  "choices": [],
+  "q": "How far above the surface of the building being worked on, should the siderails of a ladder be?",
+  "choices": [
+   "2 feet",
+   "6 feet",
+   "1.5 feet",
+   "3 feet"
+  ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 70,
-  "q": "What is a crane load chart for?",
-  "choices": [],
+  "q": "What type of ladder must you use when having 25 or more employees using as the only means of access to the work area?",
+  "choices": [
+   "Platform Ladder",
+   "Fixed ladder",
+   "Two or more ladders"
+  ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 71,
-  "q": "What should be done if a crane is found unlevel during operation?",
-  "choices": [],
+  "q": "Personal fall arrest system or guardrails are required on scaffolding at what height?",
+  "choices": [
+   "6'",
+   "10'",
+   "20'",
+   "4'"
+  ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 72,
-  "q": "What is an example of a rolling object hazard?",
+  "q": "The four main hazards associated with scaffolding are falls from heights, scaffold collapse or plank failure, struck-by falling objects, and (              )",
   "choices": [
-   "Worker hit by a rolling vehicle",
-   "Struck by swinging beam",
-   "Caught in machinery",
-   "Electrocuted"
+   "Caught in between",
+   "eye injuries",
+   "Hand injuries",
+   "electrocution"
   ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 73,
-  "q": "What should be ensured about rigging devices?",
+  "q": "The three types of scaffolds include:  Aerial lifts, suspended, and (                 )",
   "choices": [
-   "Safely attached",
-   "Colorful",
-   "Lightweight",
-   "Expensive"
+   "Skyclimber",
+   "Overhead",
+   "Supported",
+   "Ladder jack"
+  ],
+  "seen_ratio": 0.748,
+  "seen": false
+ },
+ {
+  "n": 74,
+  "q": "When guardrails are the primary method of fall protection, the top rail should be at a minimum height of ( ) inches",
+  "choices": [
+   "36\"",
+   "Top rail height doesn't matter",
+   "24\"",
+   "38\""
   ],
   "seen_ratio": 0.0,
   "seen": false
+ },
+ {
+  "n": 75,
+  "q": "Use of screens or panels for materials stacked higher than the toeboards is an effective method used to prevent falling objects",
+  "choices": [
+   "true",
+   "false"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 76,
+  "q": "Unless otherwise noted, scaffolding should not be used within (    ) feet of energized power lines",
+  "choices": [
+   "10'",
+   "50'",
+   "3'",
+   "20'"
+  ],
+  "seen_ratio": 0.966,
+  "seen": true
+ },
+ {
+  "n": 77,
+  "q": "In general, scaffolding should be no more than (  ) inches from the face of work",
+  "choices": [
+   "24\"",
+   "14\"",
+   "10\"",
+   "8\""
+  ],
+  "seen_ratio": 0.965,
+  "seen": true
+ },
+ {
+  "n": 78,
+  "q": "Scaffolds higher than a (    ) ratio must be anchored to prevent tipping",
+  "choices": [
+   "3:1",
+   "5:1",
+   "4:1",
+   "2:1"
+  ],
+  "seen_ratio": 0.635,
+  "seen": false
+ },
+ {
+  "n": 79,
+  "q": "Caught in or between hazards are reltaed with excavations (trenches); therefore, the hazard considered to be the greatest risk is:",
+  "choices": [
+   "Equipment falling into trenches",
+   "Severing of underground utilities",
+   "Cave-ins"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 80,
+  "q": "One who is capable of identifying existing and predicatble hazards in teh surroundings and who has authorization to take prompt and corrective measures to eliminate them is a/n ________.",
+  "choices": [
+   "Competent person",
+   "Qualified person",
+   "OSHA compliance officer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 81,
+  "q": "To protect against caught in or between hazards, a worker should not only avoid wearing loose clothing or jewelry, but also a worker should avoid?",
+  "choices": [
+   "Working with equipment/machinery that has not been locked out",
+   "Using equipment/machinery that is guarded",
+   "Operating equipment/machinery while wearing a seatbelt."
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 82,
+  "q": "Providing worker training on the safe use of the equipment being operated is teh responsibility of the?",
+  "choices": [
+   "State OSHA consultation",
+   "Worker",
+   "Employer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 83,
+  "q": "Workers should nto work in an unprotect trench that is 5' deep or more. The type of protection installed may be sloping or benching, trench box or shield and _____?",
+  "choices": [
+   "Shoring",
+   "Steadying",
+   "Stabilizing"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 84,
+  "q": "To prevent being pinned between equipment or other objects, workers should avoid?",
+  "choices": [
+   "Placing themselves between moving vehicles and an immovable structure, vehicle, or stacked materials",
+   "Using a trench box or shield during excavation work",
+   "Removing a safety guard when a told such as a circular saw or power drill is being used."
+  ],
+  "seen_ratio": 0.571,
+  "seen": false
+ },
+ {
+  "n": 85,
+  "q": "Workers should wear a _______ if required, to avoid being thrown from a vehicle and crushed as the vehicle tips over.",
+  "choices": [
+   "Hard hat",
+   "Safety Guard",
+   "Seatbelt"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 86,
+  "q": "Make sure all loads carried by equipment are stable and _____?",
+  "choices": [
+   "Immovable",
+   "Stacked",
+   "Secured"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 87,
+  "q": "All hand held power tools should have guards and ______ on them.",
+  "choices": [
+   "warning lights",
+   "yellow tape",
+   "Safety switches"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 88,
+  "q": "Which procedure helps to ensure equipment doesn't accidentally reenergize when it's being repaired or worked on?",
+  "choices": [
+   "Safety Guards",
+   "Lockout/Tagout",
+   "Trench boxes"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 89,
+  "q": "Exposed wires or terminals are _________",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 90,
+  "q": "A Lock out/Tag out system is used to ___________",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 91,
+  "q": "When the insulation on a cord is damaged, you should _____ it from service immediately",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 92,
+  "q": "When working near vehicles and equipment, you must:  - Never place yourself between a vehicle and an immovable object such as a building  - Make eye contact with the operator before crossing the path of the vehicle  - Always watch for operators who may not be watching you",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 93,
+  "q": "Caught -in- between hazards are related with excavations (trenches); therefore, the hazard considered to be the greatest risk is:",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 94,
+  "q": "One who is capable of identifying existing and predictable hazards in the surroundings and who has authorization to take prompt and corrective measures to eliminate them is a/n ________.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 95,
+  "q": "Before using a ladder, inspect it for which of the following? Cracks in the frame, Oil, grease or other substances on the rungs, Broken or missing rungs, All answers are correct",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 96,
+  "q": "When inspecting a harness before use, what should you look for? Cuts/Abrasions, Other visible damage, Burns, All of the above",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 97,
+  "q": "Extension ladders must extend __________ over the landing for safe access.",
+  "choices": [],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 98,
+  "q": "When working at a height of 6 above the lower level you must use __________.",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 99,
+  "q": "What hardhat is best used for electrical work?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 100,
+  "q": "What are the two boot types that are ideal for construction? Rubber toe boots, Aluminum toe boots, Leather toe boots, Steel-toe boots, Composite toe boots",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 101,
+  "q": "Which eye protection type protects the worker's eyes from both airborne particles and splashes from liquid materials? Options: Safety goggles, Safety glasses, Sunglasses, Face shield",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 102,
+  "q": "If required to wear a respirator, you must first have a:",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 103,
+  "q": "Which of the following is not considered PPE? Safety glasses, Face mask, Sport Shoes, Helmet",
+  "choices": [],
+  "seen_ratio": 0.593,
+  "seen": false
+ },
+ {
+  "n": 104,
+  "q": "What is the order of priority for safety controls?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 105,
+  "q": "The types of materials that can cause eye injury include: Dust, Vapors, Metals, All of the above",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 106,
+  "q": "Which of the following is considered approved eye protection? Contact lenses, Reading glasses, Sunglasses, Safety glasses, goggles, or face shields that meet ANSI Z87.1 standards",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 107,
+  "q": "In which year was the Occupational Safety and Health Administration established?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 108,
+  "q": "Which of the following is NOT a true statement about personal protective equipment (PPE)?PPE eliminate all job site hazardsPPE should be comfortable to wearPPE should be routinely inspectedPPE must be provided by all employers",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 109,
+  "q": "What are common sources of crystalline silica in construction and building materials?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 110,
+  "q": "How can toxic materials enter the body through the skin?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 111,
+  "q": "What type of workplace hazards are heavy, frequent, or awkward lifting, awkward grips, poorly designed tools or workstations, and repetitive and intensive work associated with?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 112,
+  "q": "What is confined space?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 113,
+  "q": "In general, fall protection must be provided to construction workers who are working on surfaces with unprotected sides and edges which are _____ above the lower level",
+  "choices": [
+   "4 Feet",
+   "3 Feet",
+   "6 Feet"
+  ],
+  "seen_ratio": 0.852,
+  "seen": true
+ },
+ {
+  "n": 114,
+  "q": "What are the ways an employer can protect workers from falls?",
+  "choices": [
+   "Guardrails, safety net systems and safety belts",
+   "Guardrails and safety nets",
+   "Guardrails, safety net systems and personal fall arrest systems."
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 115,
+  "q": "For workers on scaffolds, fall protection must be provided if they are working _____ above a lower level.",
+  "choices": [
+   "6 Feet",
+   "10 Feet",
+   "4 Feet"
+  ],
+  "seen_ratio": 0.99,
+  "seen": true
+ },
+ {
+  "n": 116,
+  "q": "Guardrails are often used by employers to protect workers from falls. How high must the top guardrail (the top rail) be above the working surface?",
+  "choices": [
+   "42 inches, plus or minus 3 inches",
+   "24 inches, plus or minus 3 inches",
+   "60 inches, plus or minus 3 inches"
+  ],
+  "seen_ratio": 0.932,
+  "seen": true
+ },
+ {
+  "n": 117,
+  "q": "A personal fall arrest system consists of:",
+  "choices": [
+   "An anchorage and body belt",
+   "An anchorage, lanyard and connects, and a body belt",
+   "An anchorage, lanyard and connectors, and a full body harness"
+  ],
+  "seen_ratio": 0.943,
+  "seen": true
+ },
+ {
+  "n": 118,
+  "q": "The top of a ladder must extend at least _____ above the surface you are climbing onto?",
+  "choices": [
+   "4 Feet",
+   "3 Feet",
+   "5 Feet"
+  ],
+  "seen_ratio": 0.988,
+  "seen": true
+ },
+ {
+  "n": 119,
+  "q": "When working over dangerous equipment and machinery, fall protection must be provided _______.",
+  "choices": [
+   "at 10 feet",
+   "a regardless of distance",
+   "at 6 feet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 120,
+  "q": "Personal fall arrest systems must be inspected for damage ______ each use.",
+  "choices": [
+   "during",
+   "before",
+   "after"
+  ],
+  "seen_ratio": 0.65,
+  "seen": false
+ },
+ {
+  "n": 121,
+  "q": "Webbing used for lifeline, lanyard and harness ropes and straps must be made of ______ fibers.",
+  "choices": [
+   "natural",
+   "glow in the dark",
+   "synthetic"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 122,
+  "q": "Competent persons are not necessary when scaffolds are being moved.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 123,
+  "q": "Not every walking or working surface can be a potential fall hazard.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 124,
+  "q": "Safety nets must absorb the force of a 400 pound bag of sand dropping onto the net. This is referred to as a \"_____\"/",
+  "choices": [
+   "stop test",
+   "drop test",
+   "flop test"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 125,
+  "q": "Falls, struck by object, caught in or between, and electrocution are referred to by OSHA as _________.",
+  "choices": [
+   "BIG FOUR Hazards",
+   "TOP FOUR Hazards",
+   "FOCUS FOUR Hazards"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 126,
+  "q": "Overreaching is a factor that contributes to falls or fatalities involving ladder usae.",
+  "choices": [
+   "False",
+   "True"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 127,
+  "q": "In construction, falls to a lower lever are a major cause of fatalities.",
+  "choices": [
+   "False",
+   "True"
+  ],
+  "seen_ratio": 0.377,
+  "seen": false
+ },
+ {
+  "n": 128,
+  "q": "More ______ are killed from falls than in any other construction occupation.",
+  "choices": [
+   "Scaffold Workers",
+   "Roofers",
+   "Ironworkers"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 129,
+  "q": "Scaffold accidents are usually attributed to factors like the planking or support giving way, or to a lack of guardrails or fall protection.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 130,
+  "q": "Employees may file a complaint with OSHA if unsafe working conditions are not corrected.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 131,
+  "q": "Employers are required to keep worksites free from:",
+  "choices": [
+   "Combustible liquids",
+   "All of the above",
+   "Scrap lumber with protruding nails",
+   "Waste and trash"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 132,
+  "q": "Employers need to have a rescue procedures in place in the event of a fall.",
+  "choices": [
+   "True",
+   "False"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 133,
+  "q": "What are the OSHA Focus 4 hazards in construction?",
+  "choices": [
+   "Falls, Struck-by, Caught-in/between, Electrocution",
+   "Noise, Vibration, Radiation, Temperature",
+   "Electrical, Chemical, Biological, Ergonomic",
+   "Fire, Explosion, Toxic Substances, Confined Spaces"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 134,
+  "q": "Which of the following is the leading cause of fatalities in the construction industry according to OSHA?",
+  "choices": [
+   "Electrocution",
+   "Falls",
+   "Struck-by incidents",
+   "Caught-in/between incidents"
+  ],
+  "seen_ratio": 0.96,
+  "seen": true
+ },
+ {
+  "n": 135,
+  "q": "What is the primary focus of OSHA's Fall Protection standards?",
+  "choices": [
+   "Preventing falls from heights",
+   "Ensuring proper use of personal protective equipment (PPE)",
+   "Controlling hazardous substances",
+   "Reducing noise levels on construction sites"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 136,
+  "q": "Which of the following is an example of a \"Struck-by\" hazard?",
+  "choices": [
+   "A worker being caught in machinery",
+   "A worker being hit by a falling object",
+   "A worker being electrocuted by a live wire",
+   "A worker falling from a scaffold"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 137,
+  "q": "What type of hazard does being caught in or between equipment or objects represent?",
+  "choices": [
+   "Struck-by hazard",
+   "Fall hazard",
+   "Electrocution hazard",
+   "Caught-in/between hazard"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 138,
+  "q": "Which of the following is a common cause of electrocution on construction sites?",
+  "choices": [
+   "Contact with overhead power lines",
+   "Slips and trips",
+   "Falling from heights",
+   "Improper use of ladders"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 139,
+  "q": "What is the minimum height at which fall protection is required in the construction industry according to OSHA?",
+  "choices": [
+   "10 feet",
+   "4 feet",
+   "8 feet",
+   "6 feet"
+  ],
+  "seen_ratio": 0.911,
+  "seen": true
+ },
+ {
+  "n": 140,
+  "q": "Which of the following is NOT a method of fall protection?",
+  "choices": [
+   "Safety nets",
+   "Guardrails",
+   "Personal fall arrest systems",
+   "Respirators"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 141,
+  "q": "What should be done to prevent struck-by hazards from falling objects?",
+  "choices": [
+   "Installing toe boards and screens",
+   "Use of hard hats",
+   "Properly securing tools and materials",
+   "All of the above"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 142,
+  "q": "Which of the following is a key component of a personal fall arrest system?",
+  "choices": [
+   "Ear plugs",
+   "Safety glasses",
+   "Harness",
+   "Gloves"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 143,
+  "q": "Which of the following is a key element in a fall prevention plan?",
+  "choices": [
+   "Implementing noise control measures",
+   "Wearing high-visibility vests",
+   "Regular safety training",
+   "Using ear protection"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 144,
+  "q": "What is the purpose of a guardrail system in construction?",
+  "choices": [
+   "To protect against chemical exposure",
+   "To reduce noise levels",
+   "To prevent falls from heights",
+   "To provide respiratory protection"
+  ],
+  "seen_ratio": 0.868,
+  "seen": true
+ },
+ {
+  "n": 145,
+  "q": "Which of the following is a common cause of caught-in/between incidents?",
+  "choices": [
+   "Slips and trips",
+   "Working near moving machinery",
+   "Improper lifting techniques",
+   "Exposure to loud noises"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 146,
+  "q": "Which of the following is NOT considered a struck-by hazard?",
+  "choices": [
+   "Being struck by a falling object",
+   "Being hit by flying debris",
+   "Being caught in a machine",
+   "Being hit by a moving vehicle"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 147,
+  "q": "What is the primary purpose of safety nets in construction?",
+  "choices": [
+   "To catch falling workers",
+   "To protect against chemical spills",
+   "To provide shade",
+   "To reduce noise levels"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 148,
+  "q": "Which of the following is a common cause of falls in the construction industry?",
+  "choices": [
+   "Exposure to loud noises",
+   "Improper use of ladders",
+   "Contact with hazardous chemicals",
+   "Inadequate lighting"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 149,
+  "q": "What is the primary purpose of using personal protective equipment (PPE) in construction?",
+  "choices": [
+   "To comply with fashion trends",
+   "To enhance worker comfort",
+   "To increase productivity",
+   "To protect workers from hazards"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 150,
+  "q": "Which of the following is a key component of a safety training program?",
+  "choices": [
+   "Distributing promotional materials",
+   "Regular drills and exercises",
+   "Providing snacks",
+   "Offering entertainment"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 151,
+  "q": "What is the main function of a toe board in construction?",
+  "choices": [
+   "To provide a resting place for workers",
+   "To prevent tools and materials from falling",
+   "To enhance the aesthetic of the site",
+   "To support scaffolding structures"
+  ],
+  "seen_ratio": 1.0,
+  "seen": true
  }
 ]

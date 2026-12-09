@@ -1,0 +1,298 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/icc-building-plans-examiner",
+  "title": "ICC B3 Building Plans Examiner practice (OpenExamPrep)",
+  "type": "practice test",
+  "est_count": 188,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "IBC admin",
+   "occupancy",
+   "egress",
+   "roof/ceiling 4%"
+  ],
+  "notes": "Page text shows about 10 sample questions with explanations; full 188 load by script, not confirmed. IBC only, no FBC ch.15, HVHZ, drains or wind. Not in known lists."
+ },
+ {
+  "url": "https://open-exam-prep.com/flashcards/icc-building-plans-examiner",
+  "title": "ICC B3 flashcards (OpenExamPrep)",
+  "type": "flashcards",
+  "est_count": 60,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "IBC",
+   "roof covering fire class (ASTM E108/UL 790)",
+   "fire barriers"
+  ],
+  "notes": "Cards show answers in page text (roof/ceiling topic only 2 cards). IBC based, low value for FBC ch.15."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/icc-commercial",
+  "title": "ICC Commercial B2 practice (OpenExamPrep)",
+  "type": "practice test",
+  "est_count": 155,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "IBC planning",
+   "occupancy"
+  ],
+  "notes": "No roof, HVHZ or drain content in page text. Not in known lists."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/icc-cbo",
+  "title": "ICC CBO practice (OpenExamPrep)",
+  "type": "practice test",
+  "est_count": null,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "code administration",
+   "IBC"
+  ],
+  "notes": "Sample only; no roofing content."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/icc-combination-commercial-inspector",
+  "title": "ICC C5 practice (OpenExamPrep)",
+  "type": "practice test",
+  "est_count": null,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "IBC",
+   "IPC",
+   "IMC"
+  ],
+  "notes": "Mentions roof construction rating only. Low value."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/icc-combination-residential-inspector",
+  "title": "ICC R5 practice (OpenExamPrep)",
+  "type": "practice test",
+  "est_count": null,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "IRC"
+  ],
+  "notes": "IRC only, not allowed as source."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/icc-permit-technician",
+  "title": "ICC PT practice (OpenExamPrep)",
+  "type": "practice test",
+  "est_count": null,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "permit administration"
+  ],
+  "notes": "No roofing content."
+ },
+ {
+  "url": "https://www.iccsafe.org/wp-content/uploads/DBPR_EIB.pdf",
+  "title": "DBPR Examination Information Bulletin (ICC/Pronto)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "Florida Roofing Inspector outline: HVHZ 18%, drainage 6%, rooftop structures 8%"
+  ],
+  "notes": "Outline only, no questions. Useful to weight HVHZ and roof drainage topics. Uses 2014 FBC references."
+ },
+ {
+  "url": "https://floridabuilding.org/fbc/thecode/2023_Code_Development/Analysis_of_Changes/Analysis_of_Changes_8th_Ed-2023_Test_Protocols_HVHZ_Final.pdf",
+  "title": "Analysis of Changes 8th Ed Test Protocols HVHZ",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "TAS 100, 103, 104, 110 changes"
+  ],
+  "notes": "Change summary, not questions. Reads as a FBC supplement; could seed fact checks against R201 but is not a practice source."
+ },
+ {
+  "url": "https://quizlet.com/813362629/florida-roofing-trade-knowledge-test-prep-gcs-flash-cards/",
+  "title": "Florida Roofing Trade Knowledge Test Prep (GCS)",
+  "type": "flashcards",
+  "est_count": null,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "FL roofing trade"
+  ],
+  "notes": "HTTP 403 to automated fetch."
+ },
+ {
+  "url": "https://quizlet.com/564369005/roofing-practice-exam-1-flash-cards/",
+  "title": "Roofing Practice Exam #1",
+  "type": "flashcards",
+  "est_count": null,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roofing"
+  ],
+  "notes": "HTTP 403."
+ },
+ {
+  "url": "https://quizlet.com/320868558/florida-building-code-good-flash-cards/",
+  "title": "Florida Building Code (Good) flashcards",
+  "type": "flashcards",
+  "est_count": null,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "HVHZ roof systems, tile fire class, insulation over anchor sheet"
+  ],
+  "notes": "HTTP 403. Search snippet says it covers HVHZ roofing; worth a manual look."
+ },
+ {
+  "url": "https://quizlet.com/579880412/study-session-15-flash-cards/",
+  "title": "Study Session 15 (storm drainage)",
+  "type": "flashcards",
+  "est_count": null,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "secondary drainage"
+  ],
+  "notes": "HTTP 403."
+ },
+ {
+  "url": "https://quizlet.com/1060665287/fortified-roofing-flash-cards/",
+  "title": "Fortified roofing flashcards",
+  "type": "flashcards",
+  "est_count": null,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "wind uplift zones"
+  ],
+  "notes": "HTTP 403."
+ },
+ {
+  "url": "https://www.docsity.com/en/docs/florida-roofing-trade-knowledge-exam-2025-practice-questions-and-answers/16990237/",
+  "title": "Florida Roofing Trade Knowledge Exam 2025 Q&A",
+  "type": "PDF key",
+  "est_count": null,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "FL roofing",
+   "HVHZ re-cover"
+  ],
+  "notes": "HTTP 403; likely paid anyway."
+ },
+ {
+  "url": "https://www.docsity.com/en/docs/florida-roofing-contractor-exam-2026-practice-questions-and-answers/20098589/",
+  "title": "Florida Roofing Contractor Exam 2026 Q&A",
+  "type": "PDF key",
+  "est_count": null,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "FL roofing"
+  ],
+  "notes": "HTTP 403."
+ },
+ {
+  "url": "https://www.docsity.com/en/docs/florida-roofing-trade-knowledge-test-prep-gcs-questions-and-answers-or-verified-and-wel/18683621/",
+  "title": "FL Roofing Trade Knowledge Test Prep GCS",
+  "type": "PDF key",
+  "est_count": null,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "FL roofing"
+  ],
+  "notes": "HTTP 403."
+ },
+ {
+  "url": "https://www.preppool.com/test-prep/florida-roofing-contractor-license-exam-practice-test/",
+  "title": "PrepPool Florida roofing practice test",
+  "type": "practice test",
+  "est_count": null,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "FL roofing"
+  ],
+  "notes": "Proxy refused host."
+ },
+ {
+  "url": "https://contractorpracticeexam.com/roofing-construction-estimating-revised-free-practice-test/",
+  "title": "Roofing Construction & Estimating free practice test",
+  "type": "practice test",
+  "est_count": null,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "RC&E"
+  ],
+  "notes": "Proxy refused host."
+ },
+ {
+  "url": "https://www.slideshare.net/slideshow/the-high-velocity-hurricane-zone-roof-drainage-requirements/14346342",
+  "title": "HVHZ Roof Drainage Requirements slides",
+  "type": "video",
+  "est_count": null,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "HVHZ drainage"
+  ],
+  "notes": "Proxy refused host; slides, not a quiz, and older code."
+ },
+ {
+  "url": "https://1examprep.com/products/florida-roofing-inspector-icc-fr-exam-online-practice-questions",
+  "title": "ICC FR Florida Roofing Inspector practice",
+  "type": "practice test",
+  "est_count": null,
+  "fl_relevance": "high",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "FBC ch.15, HVHZ, drains"
+  ],
+  "notes": "Paid; host blocked."
+ },
+ {
+  "url": "https://www.voltexam.com/questions/plumber/storm-drainage",
+  "title": "VoltExam storm drainage questions",
+  "type": "practice test",
+  "est_count": null,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "IPC storm drainage"
+  ],
+  "notes": "Proxy refused host; IPC, not Florida."
+ }
+]

@@ -1,0 +1,11 @@
+[
+ {
+  "name": "r4-vfix-01",
+  "role": "verifier",
+  "model": "opus",
+  "desc": "17 claims",
+  "timeout_s": 3600,
+  "out": "rounds/r4/verify/r4-vfix-01.json",
+  "prompt": "You are agent \"r4-vfix-01\", role verifier, round r4 of the Florida roofing exam guide project. First read agents/common.md, then agents/verifier.md, and follow them exactly. Use <round> = r4 and <name> = r4-vfix-01 in every path.\n\nYOUR ASSIGNMENT:\nYour task list: rounds/r4/verify_tasks/r4-vfix-01.json (17 tasks).\n"
+ }
+]

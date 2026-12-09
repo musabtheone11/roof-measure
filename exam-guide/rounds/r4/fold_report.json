@@ -1,0 +1,87 @@
+{
+ "counts": {
+  "bullet": 13,
+  "dup": 1,
+  "minmax_row": 2
+ },
+ "placed": [
+  {
+   "id": "r4-r4-taker-01-13",
+   "ch": 2,
+   "section": "Underlayment",
+   "fact": "NRCA: single-layer mechanically attached underlayment side laps are 2 in minimum (FBC code lap for single layer at 4:12 and up is 4 in)."
+  },
+  {
+   "id": "r4-r4-taker-01-20",
+   "ch": 2,
+   "section": "Nails and fastening",
+   "fact": "NRCA: hip and ridge nails extend at least 1/8 in through the underside of wood panel decks under 3/4 in thick."
+  },
+  {
+   "id": "r4-r4-taker-01-22",
+   "ch": 3,
+   "section": "Slate",
+   "fact": "22 x 12 in slate at 3 in head lap gives 126 slates per square (NRCA Fig. 4-2 key)."
+  },
+  {
+   "id": "r4-r4-taker-01-27",
+   "ch": 4,
+   "section": "Battens",
+   "fact": "Tile counter-battens (nominal 2 x 2) are spaced 24 in o.c. (FL key)."
+  },
+  {
+   "id": "r4-r4-taker-01-29",
+   "ch": 2,
+   "section": "Flashing at walls, chimneys and penetrations",
+   "fact": "Wall cladding laps down over the wall flashing metal at least 2 in (NRCA key)."
+  },
+  {
+   "id": "r4-r4-taker-01-30",
+   "ch": 3,
+   "section": "Wood shingles vs shakes",
+   "fact": "Each wood shingle gets at least 2 fasteners, stainless ring-shank nails penetrating 3/4 in into the sheathing (FBC 1507.8.6)."
+  },
+  {
+   "id": "r4-r4-taker-01-42",
+   "ch": 12,
+   "section": "Code",
+   "fact": "Downspout/leader discharge key: at least 1 ft from the building (FBC 1503.7 area)."
+  },
+  {
+   "id": "r4-r4-taker-01-44",
+   "ch": 2,
+   "section": "Nails and fastening",
+   "fact": "HVHZ asphalt shingle starter course cold adhesive strip is 8 in wide (RAS 115 key)."
+  },
+  {
+   "id": "r4-r4-taker-02-07",
+   "ch": 14,
+   "section": "Scaffolds (Subpart L)",
+   "fact": "Bricklayers' square scaffolds: 50 psf max intended load, squares 8 ft apart light duty, 5 ft medium duty; three tiers max (1926.452(e)(4))."
+  },
+  {
+   "id": "r4-r4-taker-02-10",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Subpart E nets: 17,500 ft-lb minimum impact resistance, certified by maker, labeled proof test; mesh 6 in by 6 in max."
+  },
+  {
+   "id": "r4-r4-taker-02-24",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "Control lines for a controlled access zone must have a minimum breaking strength of 200 lb, flagged every 6 ft."
+  },
+  {
+   "id": "r4-r4-taker-02-30",
+   "ch": 14,
+   "section": "Fall protection (Subpart M)",
+   "fact": "CDZ control lines hang 39 in min to 45 in max (Subpart R App. D); a CDZ is over 15 up to 30 ft (1926.760(c))."
+  },
+  {
+   "id": "r4-r4-taker-02-42",
+   "ch": 14,
+   "section": "Book and code facts",
+   "fact": "A competent person makes daily excavation inspections before work starts, and again as conditions change through the shift."
+  }
+ ]
+}

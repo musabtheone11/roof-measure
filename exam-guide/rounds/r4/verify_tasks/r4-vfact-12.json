@@ -1,0 +1,310 @@
+[
+ {
+  "ref": "r4-miner-09-020",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "HVHZ aluminum bolts and fasteners: aluminum, stainless steel, hot-dip or electro-galvanized steel; double cadmium plated steel bolts also allowed.",
+  "src": "FBC 2003.8.1.1"
+ },
+ {
+  "ref": "r4-miner-03-012",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Base-mounted drum hoists used with derricks follow the crane rule 1926.1436(e), not 1926.553.",
+  "src": "1926.553(c)"
+ },
+ {
+  "ref": "r4-miner-07-014",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "NRCA steep-slope manual prints an Eave with Gutter detail in each covering chapter, for example p. 105 (asphalt shingles); use it as the gutter tab.",
+  "src": "R159 p. 105"
+ },
+ {
+  "ref": "r4-miner-02-038",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Faces or sides: the vertical or inclined earth surfaces formed by excavation work.",
+  "src": "1926.650(b)"
+ },
+ {
+  "ref": "r4-miner-13-017",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Where wall framing is not continuous from sill to roof, secure it for a continuous load path; metal ties at least 0.0329 in base metal, galvanized or corrosion resistant.",
+  "src": "FBC 2304.10.6"
+ },
+ {
+  "ref": "r4-miner-12-009",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Impact test pass: all three specimens reject impacts without penetration, then survive cyclic pressure with no crack longer than 5 in and 1/16 in wide passing air.",
+  "src": "FBC 1626.2.8, 1626.3.8"
+ },
+ {
+  "ref": "r4-miner-02-057",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Thermal system insulation ACM: TSI containing more than 1 percent asbestos.",
+  "src": "1926.1101(b)"
+ },
+ {
+  "ref": "r4-miner-03-084",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Controlled load lowering uses the hoist drive motor, not the load hoist brake, to lower the load.",
+  "src": "1926.751"
+ },
+ {
+  "ref": "r4-miner-04-030",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Aerial lift welding follows AWS standards: B3.0-41, D8.4-61, D10.9-69 and D2.0-69.",
+  "src": "1926.453(b)(5)"
+ },
+ {
+  "ref": "r4-miner-10-003",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Roof bays susceptible to ponding must be checked for ponding instability (water deflects the roof, which collects more water) per ASCE 7 Section 8.4.",
+  "src": "FBC 1611.2"
+ },
+ {
+  "ref": "r4-miner-01-009",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Mineral fiber: insulation of fibers made from rock, slag or glass. Mineral wool: fibers formed from melted igneous rock or furnace slag.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r4-miner-02-066",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "PPE use, selection and maintenance rules are in Subpart E; the employer must require PPE wherever hazardous exposure exists.",
+  "src": "1926.28(a), (b)"
+ },
+ {
+  "ref": "r4-miner-03-004",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Personnel hoist towers inside a structure are enclosed on all four sides for the full height.",
+  "src": "1926.552(c)(2)"
+ },
+ {
+  "ref": "r4-miner-05-008",
+  "kind": "fact",
+  "ch": 2,
+  "claim": "RC&E: spaced board sheathing is usually square-edged 1 x 4s and wider for wood shingles; 1 x 4s, 1 x 6s and wider for shakes.",
+  "src": "R116 p. 30"
+ },
+ {
+  "ref": "r4-miner-11-035",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Window and door flashing extends to the surface of the exterior wall finish or to the water-resistive barrier for drainage.",
+  "src": "FBC 1405.4 item 1"
+ },
+ {
+  "ref": "r4-miner-01-025",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "NRCA calls 'air barrier' a misnomer because no building can stop all air leakage, so its manuals use the term air retarder.",
+  "src": "R157 p. 114"
+ },
+ {
+  "ref": "r4-miner-09-022",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "FBC Table 1507.4.3(1) lists galvanized steel roofing only as ASTM A653 G-90 (G-60 Group U); it gives no 0.013 in thickness.",
+  "src": "FBC Table 1507.4.3(1)"
+ },
+ {
+  "ref": "r4-miner-04-017",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Suspension scaffold with non-drum hoist: rope long enough to lower the scaffold to the level below without the rope end passing through the hoist, or end stopped.",
+  "src": "1926.451(d)(6)"
+ },
+ {
+  "ref": "r4-miner-01-011",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Foam plastic insulation (code): plastic expanded by a foaming agent into open or closed cells for insulation, density less than 20 pcf.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r4-miner-08-006",
+  "kind": "fact",
+  "ch": 8,
+  "claim": "FBC 1504.4 sends ballasted low-slope (under 2:12) single-ply covered by 1507.12 and 1507.13 to ANSI/SPRI RP-4 design.",
+  "src": "FBC 1504.4"
+ },
+ {
+  "ref": "r4-miner-02-058",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Asbestos decontamination area: enclosed area next to the regulated area with an equipment room, shower area and clean room.",
+  "src": "1926.1101(b)"
+ },
+ {
+  "ref": "r4-miner-10-004",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Foam plastic must be separated from the building interior by an approved thermal barrier: 1/2 in gypsum wallboard, heavy timber, or a material passing NFPA 275.",
+  "src": "FBC 2603.4"
+ },
+ {
+  "ref": "r4-miner-10-017",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "NRCA treats any continuous, air-impermeable roof membrane (built-up, mod bit or single-ply) as an air retarder.",
+  "src": "R157 p. 117"
+ },
+ {
+  "ref": "r4-miner-03-030",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Tractor seat belts are still required when backhoes, breakers or similar attachments are used.",
+  "src": "1926.602(b)(1)"
+ },
+ {
+  "ref": "r4-miner-12-019",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ buildings are designed to ASCE 7 Chapters 26 through 31; Risk Category III and IV also for tornado loads per ASCE 7 Chapter 32.",
+  "src": "FBC 1620.1, 1620.7"
+ },
+ {
+  "ref": "r4-miner-06-033",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "RAS 118 and 120 valley single-ply option is Drawing 4, valley metal stripped in.",
+  "src": "RAS 120 sec. 3.03 B, Drawing 4"
+ },
+ {
+  "ref": "r4-miner-13-006",
+  "kind": "fact",
+  "ch": 1,
+  "claim": "RC&E tab Estimating Production Rates is p. 413; estimating with published prices is p. 417.",
+  "src": "R116 pp. 413, 417"
+ },
+ {
+  "ref": "r4-miner-07-001",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "The ES-1 edge-system wind rule for low-slope roofs excludes gutters and counterflashing; gutters that hold the membrane edge are tested to SPRI GT-1 instead.",
+  "src": "FBC 1504.5, 1504.5.1"
+ },
+ {
+  "ref": "r4-miner-12-001",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ envelope parts (exterior walls, roof, outside doors, skylights, glazing, glass block) must pass impact tests or be covered by a protection device that passes.",
+  "src": "FBC 1626.1"
+ },
+ {
+  "ref": "r4-miner-03-143",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Temporary prohibited condition: suspend or cancel the permit and fully reassess before reentry; otherwise cancel.",
+  "src": "1926.1205(e)(2),(3)"
+ },
+ {
+  "ref": "r4-miner-04-015",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "App. C: maximum arresting force is never evaluated with a free fall over 6 ft; a few extra feet of free fall sharply raise the force.",
+  "src": "1926 Subpart M App. C II(k)"
+ },
+ {
+  "ref": "r4-miner-02-033",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Extension trestle ladder: self-supporting portable ladder, adjustable in length, a trestle base plus vertically adjustable extension section that locks together.",
+  "src": "1926.1050(b)"
+ },
+ {
+  "ref": "r4-miner-01-006",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Vermiculite concrete (code): portland cement slurry with expanded micaceous vermiculite aggregate, about 30 pcf dry.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r4-miner-06-011",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "HVHZ tile underlayments are tested per TAS 103 (self-adhered) and TAS 104 (nail-on), unless the applicable RAS lists otherwise.",
+  "src": "FBC 1523.6.5.2.1; R201 TAS 103-20, 104-20 titles"
+ },
+ {
+  "ref": "r4-miner-12-021",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "HVHZ screen enclosures: shape factor 1.3 on walls inward and outward, 0.7 on the roof upward and downward.",
+  "src": "FBC 1622.1.2"
+ },
+ {
+  "ref": "r4-miner-04-008",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "App. C force test, systems with a connection link or lanyard: the 220 lb weight free falls a distance equal to the connection distance.",
+  "src": "1926 Subpart M App. C I(d)(3)(ii)(A)"
+ },
+ {
+  "ref": "r4-miner-03-140",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Attendant warns unauthorized persons away, tells entrants out, and informs entrants and supervisor if they entered.",
+  "src": "1926.1209(h)"
+ },
+ {
+  "ref": "r4-miner-02-062",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Pressure vessels and boilers: current valid certification by an insurance company or regulatory authority is acceptable evidence of safe installation and testing.",
+  "src": "1926.29(a), (b)"
+ },
+ {
+  "ref": "r4-miner-06-020",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "Tile fastened only by a nail or screw along its side: the axis of rotation must be found by testing.",
+  "src": "FBC 1609.6.3"
+ },
+ {
+  "ref": "r4-miner-01-014",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "R-2 four stories or less: attic divided by draftstops into 3,000 sq ft max or above every two dwelling units, whichever is smaller.",
+  "src": "FBC 718.4.2"
+ },
+ {
+  "ref": "r4-miner-06-015",
+  "kind": "fact",
+  "ch": 4,
+  "claim": "RAS 120 tile fasteners: at least 1/2 in through the deck or 1 in into lumber at least 1 in thick; RAS 120 text names no batten.",
+  "src": "RAS 120 sec. 2.01 A.2"
+ },
+ {
+  "ref": "r4-miner-02-031",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Roof: exterior top surface of a building; excludes floors or formwork that are temporarily the top surface during construction.",
+  "src": "1926.500(b)"
+ },
+ {
+  "ref": "r4-miner-13-020",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Trusses installed without a diaphragm on top or bottom chord need a project-specific member restraint and bracing design by a registered design professional (Group U excepted).",
+  "src": "FBC 2303.4.1.2.1"
+ },
+ {
+  "ref": "r4-miner-11-022",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Vegetative and landscaped roof material weight is dead load, computed both fully saturated and fully dry (soil and drainage layer); use the worse case.",
+  "src": "FBC 1606.5"
+ }
+]

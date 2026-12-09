@@ -1,0 +1,319 @@
+[
+ {
+  "ref": "r4-miner-11-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1403.2 (up.codes ch14)",
+  "note": "Matches 1403.2: flashing, WRB behind veneer, drainage to exterior."
+ },
+ {
+  "ref": "r4-miner-11-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1805.1.1 (up.codes ch18)",
+  "note": "Matches; applies when grade is below basement floor for 25%+ of perimeter."
+ },
+ {
+  "ref": "r4-miner-08-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1521.14 (fbc15.txt)",
+  "note": "Matches 1521.14 text for bonded new roof over existing surface."
+ },
+ {
+  "ref": "r4-miner-02-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) definitions",
+  "note": "Matches the continuous run scaffold definition."
+ },
+ {
+  "ref": "r4-miner-03-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.703(c)(3)",
+  "note": "Matches: scaffolds or work platforms where employees work or pass."
+ },
+ {
+  "ref": "r4-miner-01-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 202 Insulating Sheathing",
+  "note": "Matches definition: core at least R-2, walls, floors, roofs, foundations."
+ },
+ {
+  "ref": "r4-miner-09-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 2222.4.2 (up.codes ch22)",
+  "note": "Matches minimum attachment spacing in 2222.4.2."
+ },
+ {
+  "ref": "r4-miner-13-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs sheet p.18; explained_study_guide",
+  "note": "Tabs sheet lists p.18 allowance factors and total net roof area."
+ },
+ {
+  "ref": "r4-miner-11-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1805.1.3 (up.codes ch18)",
+  "note": "Matches the five design considerations listed."
+ },
+ {
+  "ref": "r4-miner-02-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) definitions",
+  "note": "Matches interior hung scaffold definition."
+ },
+ {
+  "ref": "r4-miner-03-079",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.753(c)(1)(iv)",
+  "note": "Matches: operator may stop and refuse loads when safety in doubt."
+ },
+ {
+  "ref": "r4-miner-09-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 2222.4.2 (up.codes ch22)",
+  "note": "Matches edge fastener spacing parallel to span, 12 in max."
+ },
+ {
+  "ref": "r4-miner-13-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 2318.1.2 (fbc_ch23.txt)",
+  "note": "Matches; exception requires rational analysis by registered engineer or architect."
+ },
+ {
+  "ref": "r4-miner-09-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 2222.4.6 (up.codes ch22)",
+  "note": "Matches: Chapter 16 rational analysis, not less than UL 580 Class 90."
+ },
+ {
+  "ref": "r4-miner-11-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1804.4 (up.codes ch18)",
+  "note": "Matches the 1804.4 obstruction alternative."
+ },
+ {
+  "ref": "r4-miner-04-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.451(e)(9)(i)",
+  "note": "Matches competent person determination based on site and scaffold type."
+ },
+ {
+  "ref": "r4-miner-07-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 202 Exterior Wall Covering",
+  "note": "Definition lists trim, cornices, soffits, fascias, gutters and leaders."
+ },
+ {
+  "ref": "r4-miner-02-042",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1202 definitions",
+  "note": "Matches lower flammable/explosive limit definition."
+ },
+ {
+  "ref": "r4-miner-09-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 2003.8.3.4 (up.codes ch20)",
+  "note": "Matches; spacing limits stated for nails at wood studs."
+ },
+ {
+  "ref": "r4-miner-03-132",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1203(g)(3),(4)",
+  "note": "Matches certification and exit/reevaluate rules."
+ },
+ {
+  "ref": "r4-miner-03-095",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.760(d)(3)",
+  "note": "Matches: guardrail criteria of 1926.502."
+ },
+ {
+  "ref": "r4-miner-02-077",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.151(d)(6)",
+  "note": "Matches indoor storage clearance rule."
+ },
+ {
+  "ref": "r4-miner-03-115",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.950(d)",
+  "note": "Matches the existing conditions list."
+ },
+ {
+  "ref": "r4-miner-12-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1626.2.5 (fbc_ch16.txt)",
+  "note": "Second impact is within 5 in radius circle centered 6 in from supports.",
+  "corrected_fact": "Large missile test: two impacts per specimen, one within a 5 in radius of the center, one within a 5 in radius circle in a corner centered 6 in from supports."
+ },
+ {
+  "ref": "r4-miner-02-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.500(b) definitions",
+  "note": "Matches dangerous equipment definition."
+ },
+ {
+  "ref": "r4-miner-11-048",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart P App. B (c)(3)(iii)",
+  "note": "Matches surcharge load slope reduction rule."
+ },
+ {
+  "ref": "r4-miner-12-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 105.3.7 (fbc_ch1.txt)",
+  "note": "Matches; manufacturers may complete buildings under clear signed contract."
+ },
+ {
+  "ref": "r4-miner-03-112",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.858(a),(d); 1926.855(b)",
+  "note": "858(a) requires 855(b) planking, which is at least 2 x 10 in."
+ },
+ {
+  "ref": "r4-miner-10-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1520.1 (fbc15.txt)",
+  "note": "Matches 1520.1."
+ },
+ {
+  "ref": "r4-miner-03-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.600(a)(7)",
+  "note": "Matches derail and/or bumper blocks rule."
+ },
+ {
+  "ref": "r4-miner-03-125",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.958(b)(1)",
+  "note": "Matches; plus allowance for sag, swing and equipment movement."
+ },
+ {
+  "ref": "r4-miner-02-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.26",
+  "note": "Matches; text also lists corridors and shops."
+ },
+ {
+  "ref": "r4-miner-03-086",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.754(e)(1)(iv); (e)(5)(ii)",
+  "note": "Matches both paragraphs."
+ },
+ {
+  "ref": "r4-miner-03-130",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1203(e)(2)(iii)-(v)",
+  "note": "Matches; testing order oxygen, flammables, toxics."
+ },
+ {
+  "ref": "r4-miner-03-064",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.700(b)(1)",
+  "note": "Matches bull float definition."
+ },
+ {
+  "ref": "r4-miner-03-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.603(a)(11)",
+  "note": "Matches steam line controls rule."
+ },
+ {
+  "ref": "r4-miner-02-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.500(b) definitions",
+  "note": "Matches; includes deceleration device slide and SRL extension."
+ },
+ {
+  "ref": "r4-miner-13-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 tabs sheet pp.5-8",
+  "note": "Tabs sheet lists these topics on pp. 5, 6, 7, 8."
+ },
+ {
+  "ref": "r4-miner-07-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1503.4.1 (fbc15.txt)",
+  "note": "Matches 1503.4.1 conditions."
+ },
+ {
+  "ref": "r4-miner-11-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1607.13.2.2 (fbc_ch16.txt)",
+  "note": "Matches; reduction per Section 1607.11."
+ },
+ {
+  "ref": "r4-miner-03-137",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1204(d)(5)",
+  "note": "Matches lighting equipment requirement."
+ },
+ {
+  "ref": "r4-miner-03-078",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.752(b)",
+  "note": "Matches; based on ASTM test of field-cured samples."
+ },
+ {
+  "ref": "r4-miner-05-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 Table 1507.7.6 (fbc15.txt)",
+  "note": "1507.7.6 says minimum headlap per table; values match."
+ },
+ {
+  "ref": "r4-miner-02-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) definitions",
+  "note": "Matches multi-point adjustable suspension scaffold definition."
+ },
+ {
+  "ref": "r4-miner-11-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2023 1805.1 (up.codes ch18)",
+  "note": "1805.1 says crawl space ventilation complies with 1203.4.",
+  "corrected_fact": "Crawl space ventilation is governed by Section 1203.4, referenced from the dampproofing and waterproofing section 1805.1."
+ }
+]

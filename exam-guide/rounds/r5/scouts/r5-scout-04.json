@@ -1,267 +1,138 @@
 [
  {
-  "url": "https://open-exam-prep.com/practice/nc-roofing-contractor",
-  "title": "OEP NC Roofing Contractor practice (100 claimed)",
+  "url": "https://open-exam-prep.com/practice/fl-roofing-contractor",
+  "title": "All Practice Exams (Florida Roofing Contractor, 293 claimed)",
   "type": "practice test",
   "est_count": 20,
-  "fl_relevance": "med",
+  "fl_relevance": "high",
   "access": "open",
   "key_included": "yes",
   "areas": [
-   "roofing systems",
-   "materials",
-   "OSHA",
-   "hot asphalt safety"
-  ],
-  "notes": "ALREADY USED (r1 and known_sources4). Page HTML shows only 20 questions with keys; the other ~80 are not in page data. No new cards expected."
- },
- {
-  "url": "https://open-exam-prep.com/practice/la-roofing-contractor",
-  "title": "OEP LA Roofing Contractor practice (139 claimed)",
-  "type": "practice test",
-  "est_count": 20,
-  "fl_relevance": "med",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "hurricane and wind",
-   "fasteners",
-   "underlayment",
-   "OSHA",
-   "licensing"
-  ],
-  "notes": "ALREADY USED (r1). Only 20 questions with keys in page data. Several LA answers (e.g. commercial roofing under GC licensing) conflict with the LSLBC bulletin, so low trust."
- },
- {
-  "url": "https://open-exam-prep.com/study-guides/la-roofing-contractor",
-  "title": "OEP LA Roofing study guide (39 topic pages)",
-  "type": "quiz",
-  "est_count": 117,
-  "fl_relevance": "med",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
+   "licensing",
+   "FBC",
+   "HVHZ",
+   "BUR",
+   "single-ply",
    "shingles",
-   "low-slope",
-   "metal",
    "tile",
-   "flashing",
-   "wind",
-   "OSHA",
-   "estimating",
-   "LA law"
-  ],
-  "notes": "All 39 topic URLs are already listed in known_sources4/sources_master (checked by diff). Each page has about 3 questions. Only an unused per-page question is new; pick topic pages with few 'taken' entries (BUR asphalt pitch, modified bit SBS/APP, valley assemblies, deck substrates)."
- },
- {
-  "url": "https://www.brainscape.com/flashcards/roofing-9540407/packs/16850593",
-  "title": "Brainscape TONY: NC Contractor Exam, Roofing (69 cards)",
-  "type": "flashcards",
-  "est_count": 69,
-  "fl_relevance": "med",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "roofing materials",
-   "roofing terms",
-   "installation"
-  ],
-  "notes": "ALREADY heavily used (about 35 cards taken across rounds). First cards load in the page; remaining cards are the unused ones. Same deck also at brainscape.com/flashcards/roofing-1095860/packs/1950350."
- },
- {
-  "url": "https://www.brainscape.com/flashcards/carpentry-building-construction-9541506/packs/16850593",
-  "title": "Brainscape TONY: NC Contractor Exam, Carpentry and Building Construction",
-  "type": "flashcards",
-  "est_count": 60,
-  "fl_relevance": "low",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "framing",
-   "sheathing",
-   "building construction"
-  ],
-  "notes": "Used (about 25 taken). Useful only for deck and sheathing facts (chapter 5)."
- },
- {
-  "url": "https://open-exam-prep.com/practice/la-general-contractor",
-  "title": "OEP LA General Contractor practice",
-  "type": "practice test",
-  "est_count": 20,
-  "fl_relevance": "low",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "LA law",
-   "building",
+   "metal",
    "OSHA"
   ],
-  "notes": "Already listed. Low roofing value; LA business law only."
+  "notes": "FL TRADE: page and feed title 'Florida Roofing Contractor' / 'Florida Certified Roofing Contractor (CCC) Exam'. Page data holds only 20 questions with correctAnswer (checked); ?q=fl-roofing-contractor-021..100 return the same 20. All 20 already in fl_keys.tsv (checked 008 cricket and 010 fall-protection too). No unused cards."
  },
  {
-  "url": "https://open-exam-prep.com/practice/nc-general-contractor",
-  "title": "OEP NC General Contractor practice",
-  "type": "practice test",
-  "est_count": 20,
-  "fl_relevance": "low",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "NC law",
-   "OSHA",
-   "estimating",
-   "building code"
-  ],
-  "notes": "Already listed. Page open, keys visible, no roofing content to speak of."
- },
- {
-  "url": "https://open-exam-prep.com/cheat-sheet/nc-general-contractor",
-  "title": "OEP NC General Contractor cheat sheet",
-  "type": "study sheet",
-  "est_count": 0,
-  "fl_relevance": "low",
+  "url": "https://open-exam-prep.com/feed/fl-roofing-contractor",
+  "title": "Florida Roofing Contractor Feed | OpenExamPrep",
+  "type": "quiz",
+  "est_count": 34,
+  "fl_relevance": "high",
   "access": "open",
   "key_included": "no",
   "areas": [
-   "NC license classes",
-   "exam format"
+   "licensing",
+   "FBC",
+   "roofing systems",
+   "OSHA"
   ],
-  "notes": "NEW URL but only exam format facts (open book, 70% pass), no questions. Not useful for the guide."
+  "notes": "FL TRADE: title 'Florida Roofing Contractor Feed'. Lists ids fl-roofing-contractor-001..034 plus 'Loading more'; options shown, no key in fetched text. 21-034 point to ?q= URLs that serve only the 20 practice questions. Nothing new."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/fl-roofing-contractor",
+  "title": "Free Study Guide, Florida Roofing Contractor (34 topics)",
+  "type": "quiz",
+  "est_count": 102,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "all trade chapters",
+   "business",
+   "law"
+  ],
+  "notes": "FL TRADE: title 'Florida Roofing Contractor' study guide. All 34 topic URLs are already in sources_master.md, known_sources4.md or fl_keys.tsv (diffed). No unused topic pages. Business/law ones (ch1 to ch3, lien, contract) are not trade deck."
  },
  {
   "url": "https://open-exam-prep.com/blog/free-roofing-contractor-practice-test-by-state-2026",
-  "title": "OEP free roofing contractor practice test by state 2026",
-  "type": "practice test",
+  "title": "Free Roofing Contractor Practice Test by State 2026: 1,900+ Questions",
+  "type": "forum",
   "est_count": 0,
   "fl_relevance": "low",
   "access": "open",
   "key_included": "no",
   "areas": [
-   "state index"
+   "index"
   ],
-  "notes": "Index of state pages (Open page, no keyed questions). Confirms no Texas roofing page exists on OEP (practice/tx-roofing-contractor and study-guides/tx-roofing-contractor return 404)."
+  "notes": "Index page. Its 10 sample questions with answers are national, not Florida. Florida row only links to the practice and study-guide pages above."
  },
  {
-  "url": "https://open-exam-prep.com/practice/exams/trades/roofing-contractor",
-  "title": "OEP roofing contractor hub (2300+ claimed)",
-  "type": "practice test",
-  "est_count": 10,
-  "fl_relevance": "med",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "generic roofing"
-  ],
-  "notes": "Already listed. Hub for generic roofing; no Texas-specific content."
- },
- {
-  "url": "https://www.brainscape.com/flashcards/24-hour-roof-systems-quiz-7946348/packs/13155161",
-  "title": "Brainscape 24 Hour Roof Systems Quiz (TREC-style)",
-  "type": "flashcards",
-  "est_count": 20,
-  "fl_relevance": "low",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "roof systems terms"
-  ],
-  "notes": "Already listed (3 hits in known). Real-estate (TREC) roof systems, not RCAT or roofing contractor."
- },
- {
-  "url": "https://1examprep.com/products/north-carolina-roofing-contractor-exam-online-practice-questions",
-  "title": "1ExamPrep NC Roofing Contractor online practice",
-  "type": "practice test",
-  "est_count": 0,
-  "fl_relevance": "med",
-  "access": "paywall",
-  "key_included": "no",
-  "areas": [
-   "NC roofing"
-  ],
-  "notes": "Paid ($97.99). Listed before. Needs owner decision, no free keys."
- },
- {
-  "url": "https://1examprep.com/products/louisiana-roofing-sheet-metal-and-siding-contractor-exam-online-practice-questions",
-  "title": "1ExamPrep LA Roofing, Sheet Metal and Siding online practice",
-  "type": "practice test",
-  "est_count": 0,
-  "fl_relevance": "med",
-  "access": "paywall",
-  "key_included": "no",
-  "areas": [
-   "LA roofing",
-   "sheet metal"
-  ],
-  "notes": "Paid ($79.99). Listed before."
- },
- {
-  "url": "https://1examprep.com/products/louisiana-residential-roofing-contractor-exam-online-practice-questions",
-  "title": "1ExamPrep LA Residential Roofing practice",
-  "type": "practice test",
-  "est_count": 0,
-  "fl_relevance": "med",
-  "access": "paywall",
-  "key_included": "no",
-  "areas": [
-   "LA residential roofing"
-  ],
-  "notes": "Paid. NEW URL (not in known lists) but no free keys."
- },
- {
-  "url": "https://www.stuvia.com/doc/11771051/louisiana-la-7-803-residential-roofing-exam-comprehensive-practice-question-bank-200-realistic-questions-with-verified-answers-and-rationales20252026-edition-instant-pdf-download",
-  "title": "Stuvia LA 7-803 Residential Roofing Q&A (200)",
+  "url": "https://examzify-study-guides.s3.us-east-2.amazonaws.com/florida-roofing-trade-knowledge-practice-test-1773413694-669eb-sample.pdf",
+  "title": "florida roofing trade knowledge practice test sample (Examzify)",
   "type": "PDF key",
-  "est_count": 200,
-  "fl_relevance": "low",
-  "access": "paywall",
-  "key_included": "yes",
-  "areas": [
-   "LA residential roofing"
-  ],
-  "notes": "Paid, user-sold, unverified keys. Not a test made for the Florida exam. Do not use."
- },
- {
-  "url": "https://www.stuvia.com/doc/11840017/north-carolina-general-contractor-practice-questions-en-answers-2026-latest-study-guide-complete-licensing-exam-prep",
-  "title": "Stuvia NC General Contractor Q&A",
-  "type": "PDF key",
-  "est_count": 51,
-  "fl_relevance": "low",
-  "access": "paywall",
-  "key_included": "yes",
-  "areas": [
-   "NC GC"
-  ],
-  "notes": "Paid, general contractor only. Do not use."
- },
- {
-  "url": "https://examzify-study-guides.s3.us-east-2.amazonaws.com/north-carolina-building-contractor-license-practice-exam-1769994487-8b8f2-sample.pdf",
-  "title": "Examzify NC Building Contractor sample PDF",
-  "type": "PDF key",
-  "est_count": 10,
-  "fl_relevance": "low",
-  "access": "blocked",
-  "key_included": "yes",
-  "areas": [
-   "NC building contractor"
-  ],
-  "notes": "curl returned 403 from this network. Building contractor, not roofing. TREC roof systems Examzify PDFs (c91bf, dee13) also 403."
- },
- {
-  "url": "https://www.roofingcontractor.com/quiz",
-  "title": "Roofing Contractor magazine quiz",
-  "type": "quiz",
   "est_count": 0,
-  "fl_relevance": "med",
+  "fl_relevance": "high",
   "access": "blocked",
   "key_included": "no",
   "areas": [
-   "roofing trade"
+   "unknown"
   ],
-  "notes": "Did not connect from this network. Already listed in known."
+  "notes": "Title says 'Florida Roofing Trade Knowledge Practice Test', a true trade bank. HTTP 403 from host; unread. Full set is on Examzify, paid."
  },
  {
-  "url": "https://lslbc.louisiana.gov/wp-content/uploads/cib/cib_com_roofing_sheet_metal.pdf",
-  "title": "LSLBC candidate bulletin, Roofing and Sheet Metal, Siding",
+  "url": "https://goldcoastschools.com/online/contractor/exam-simulators/roofing-exam-simulator",
+  "title": "Roofing Contractor Exam Simulator (Gold Coast Schools)",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "trade knowledge"
+  ],
+  "notes": "Per search snippet: trade knowledge simulator $69.95. Proxy refused the host, so no free sample was seen. Paywall."
+ },
+ {
+  "url": "https://1examprep.com/products/florida-state-roofing-contractors-cram-course",
+  "title": "Florida Roofing Contractor Exam - Online Practice Questions (1 Exam Prep)",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "trade knowledge",
+   "business"
+  ],
+  "notes": "Title says Florida Roofing Contractor Exam. About $79.99 per search snippet. Host refused by proxy; no free sample seen."
+ },
+ {
+  "url": "https://rocketcert.com/books/florida-roofing-exam-prep-detail",
+  "title": "Florida Roofing Online Exam Prep (RocketCert)",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "trade knowledge"
+  ],
+  "notes": "Paid, no-pass-no-pay per snippet. Host refused by proxy. Also /books/florida-roofing-bundle-detail."
+ },
+ {
+  "url": "https://www.lulu.com/shop/mike-yu/florida-construction-license-exam-roofing-practice-review-questions/paperback/product-95kpj4j.html",
+  "title": "Florida Construction License Exam - Roofing Practice Review Questions (Mike Yu)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "trade knowledge"
+  ],
+  "notes": "Paperback for sale, not opened."
+ },
+ {
+  "url": "https://www2.myfloridalicense.com/servop/testing/documents/const_cib.pdf",
+  "title": "Candidate Information Booklet, Construction Licensure Examinations (DBPR)",
   "type": "PDF key",
   "est_count": 0,
   "fl_relevance": "med",
@@ -271,32 +142,32 @@
    "exam format",
    "reference list"
   ],
-  "notes": "Already used earlier (listed). Host lslbc.louisiana.gov did not connect in this round. Bulletin has content outline only, no questions. Siblings cib_res_building.pdf, cib_com_sheet_metal.pdf, cib_com_metal_buildings.pdf not yet listed but outline-only."
+  "notes": "Official bulletin (vendor Professional Testing, Inc., not Pearson VUE per search). Host refused. Bulletins list references, not answer keys."
  },
  {
-  "url": "https://test-takers.psiexams.com/api/content/bulletin/454",
-  "title": "PSI NC candidate bulletin (454)",
+  "url": "https://provexam.com/wp-content/uploads/2026/06/Florida-Contractor-Examinations-CIB-2026.06.24.pdf",
+  "title": "Florida Contractor Examinations CIB 2026.06.24 (Prov)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "exam format"
+  ],
+  "notes": "Host refused. Bulletin only; no answer key expected."
+ },
+ {
+  "url": "https://prometric.com/media/789/download",
+  "title": "Prometric roofing exam outline (50 questions, open book)",
   "type": "PDF key",
   "est_count": 0,
   "fl_relevance": "low",
   "access": "blocked",
   "key_included": "no",
   "areas": [
-   "NC exam format"
+   "outline"
   ],
-  "notes": "Host did not connect. Bulletin only, no questions. 451 already listed."
- },
- {
-  "url": "https://www.examprep.org/contractors-license/seminars/north-carolina/north-carolina-roofing",
-  "title": "American Contractors Exam Services NC roofing",
-  "type": "forum",
-  "est_count": 0,
-  "fl_relevance": "low",
-  "access": "blocked",
-  "key_included": "no",
-  "areas": [
-   "NC reference books"
-  ],
-  "notes": "Did not connect; search snippet says no NC roofing prep course exists. Book list only."
+  "notes": "Rejected: older outline dated 2012, not the 11-book Florida trade exam. Not opened."
  }
 ]

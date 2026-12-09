@@ -1,0 +1,230 @@
+[
+ {
+  "id": "r4-miner-05-001",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "RC&E chimney cap (counter) flashing set in mortar joints overlaps the base flashing at least 3 in.",
+  "src": "R116 p. 96",
+  "conflict": "MIN/MAX line reads 'Counterflash lap: MIN 4.0 [RC&E p. 96; ...]'; RC&E p. 96 says 3 in, and the body text already says 3 in",
+  "item": "Cap flashing over base (RC&E)",
+  "mm": {
+   "item": "Cap flashing over base (RC&E)",
+   "min": "3 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-05-002",
+  "ch": 2,
+  "section": "Flashing at walls, chimneys and penetrations",
+  "fact": "NRCA: install a cricket on the upslope side of penetrations 24 in wide or wider; backer flashing is generally for 24 in or less.",
+  "src": "R159 pp. 69, 92, 470, 588",
+  "conflict": "MIN/MAX line says NRCA cricket 'over 24 in'; NRCA says 24 in or wider (RC&E is 'over 2 ft')",
+  "item": "Cricket width (NRCA)",
+  "mm": {
+   "item": "Cricket width (NRCA)",
+   "min": "24 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-05-003",
+  "ch": 2,
+  "section": "Laying it out",
+  "fact": "RC&E's 4 in pattern is a side-lap offset pattern used only on low slopes from 2:12 through 3:12, not a 4 in exposure.",
+  "src": "R116 p. 81",
+  "conflict": "MIN/MAX line reads '4 in exposure (low slope): MIN 2:12 MAX 3:12'; it is an offset pattern",
+  "item": "4 in offset pattern"
+ },
+ {
+  "id": "r4-miner-05-004",
+  "ch": 2,
+  "section": "Drip edge: four books, four answers",
+  "fact": "NRCA fastens drip edge about 12 in o.c., slightly staggered, and says spacing may need to be closer in high-wind regions.",
+  "src": "R159 p. 63",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-05-005",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "NRCA recommends OSB decks at least 1/2 in nominal (15/32 in) for 16 in rafter spacing and 5/8 in for 24 in spacing.",
+  "src": "R159 p. 31",
+  "conflict": "",
+  "item": "OSB deck thickness (NRCA)",
+  "mm": {
+   "item": "OSB deck thickness (NRCA)",
+   "min": "15/32 in at 16 in o.c.; 5/8 in at 24 in o.c.",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-05-006",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "Walker's: nail plywood roof sheathing 6 in o.c. along panel edges and 12 in o.c. at intermediate supports.",
+  "src": "R38 p. 439",
+  "conflict": "",
+  "item": "Plywood sheathing nails (Walker's)",
+  "mm": {
+   "item": "Plywood sheathing nail spacing (Walker's)",
+   "min": "",
+   "max": "6 in edges, 12 in intermediate"
+  }
+ },
+ {
+  "id": "r4-miner-05-007",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "Walker's: 6d common nails for sheathing panels 1/2 in thick or less; 8d for thicker panels.",
+  "src": "R38 p. 439",
+  "conflict": "",
+  "item": "Sheathing nail size (Walker's)"
+ },
+ {
+  "id": "r4-miner-05-008",
+  "ch": 2,
+  "section": "Slope and deck",
+  "fact": "RC&E: spaced board sheathing is usually square-edged 1 x 4s and wider for wood shingles; 1 x 4s, 1 x 6s and wider for shakes.",
+  "src": "R116 p. 30",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-05-009",
+  "ch": 2,
+  "section": "Nails and fastening",
+  "fact": "HVHZ: shingle starter course, eaves, rakes, valleys, gable ends and intersections set in an 8 in wide bed of approved cold adhesive or roofing cement.",
+  "src": "FBC 1518.7.3.3",
+  "conflict": "guide cites only RAS 115 sec. 6.1 and says flashing cement; code also allows cold adhesive",
+  "item": "HVHZ adhesive bed width",
+  "mm": {
+   "item": "HVHZ shingle adhesive bed width",
+   "min": "8 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-05-010",
+  "ch": 2,
+  "section": "Underlayment",
+  "fact": "HVHZ shingle underlayment is applied by the methods in the product approval; where the roof underside appearance is preserved, see 1519.5.2.",
+  "src": "FBC 1518.7.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-05-011",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "Wood shingle spacing, nail edge distance, nail height above exposure line and exposure tables are Reserved in FBC 2023 (1507.8.6, 1507.8.7, Table 1507.8.7).",
+  "src": "FBC 1507.8.6, 1507.8.7",
+  "conflict": "MIN/MAX block cites FBC 1507.8 for 1/4 to 3/8 in spacing, 3/4 in edge, 1 in above exposure line and 5 1/2 in exposure; those sections are Reserved"
+ },
+ {
+  "id": "r4-miner-05-012",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "Wood shake application, Table 1507.9.8 exposure and slope, and 1507.9.9 flashing are Reserved in FBC 2023; exposure follows RAS 130 Table 1 or product approval.",
+  "src": "FBC 1507.9.8, 1507.9.9; RAS 130 sec. 3.1",
+  "conflict": "MIN/MAX block cites 'FBC table' for 7 1/2 in shake exposure and FBC 1507.9 for 11 in 26 ga shake valley flashing"
+ },
+ {
+  "id": "r4-miner-05-013",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RC&E: space shakes 3/8 to 5/8 in apart for wet expansion; offset adjacent shingle or shake courses at least 1 1/2 in.",
+  "src": "R116 p. 155",
+  "conflict": "MIN/MAX cites FBC 1507.9 for shake spacing; source is RC&E p. 155",
+  "item": "Wood shake spacing",
+  "mm": {
+   "item": "Wood shake spacing (RC&E)",
+   "min": "3/8 in",
+   "max": "5/8 in"
+  }
+ },
+ {
+  "id": "r4-miner-05-014",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RC&E wood shingle valley metal: at least 10 in each side of center below 6:12, at least 7 in at 6:12 and steeper; shakes at least 10 in.",
+  "src": "R116 p. 68",
+  "conflict": "MIN/MAX reads 'MIN 10 in shingles; 11 in shakes, 26 ga [FBC 1507.8, 1507.9]'; FBC sections are Reserved",
+  "item": "Wood valley metal each side",
+  "mm": {
+   "item": "Wood valley metal each side of center (RC&E)",
+   "min": "10 in under 6:12; 7 in at 6:12+; shakes 10 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-05-015",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "FBC 1502.1 interlayment: felt or nonbituminous saturated felt at least 18 in wide, shingled between each course of a wood shake roof.",
+  "src": "FBC 1502.1; R116 p. 56",
+  "conflict": "MIN/MAX cites R159 for 18 in interlayment; the R159 highlights do not give it, FBC 1502.1 and RC&E p. 56 do",
+  "item": "Interlayment width",
+  "mm": {
+   "item": "Interlayment width",
+   "min": "18 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-05-016",
+  "ch": 3,
+  "section": "Wood shingles vs shakes",
+  "fact": "RAS 130: with spaced sheathing, the first 36 in above the eave line is solid for both wood shingles and shakes.",
+  "src": "RAS 130 sec. 3.2",
+  "conflict": "MIN/MAX line labels the 36 in solid eave sheathing as shakes only",
+  "item": "HVHZ solid eave sheathing",
+  "mm": {
+   "item": "HVHZ solid eave sheathing (shingles and shakes)",
+   "min": "36 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-05-017",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "Slate headlap in Table 1507.7.6 is a minimum at every slope: 4 in (4:12 to under 8:12), 3 in (8:12 to under 20:12), 2 in (20:12+).",
+  "src": "FBC Table 1507.7.6",
+  "conflict": "MIN/MAX line prints the 4 in headlap as 'MAX 4 in at 4:12 to under 8:12'; it is a minimum",
+  "item": "Slate headlap 4:12 to <8:12",
+  "mm": {
+   "item": "Slate headlap 4:12 to under 8:12",
+   "min": "4 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-05-018",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "FBC slate valley flashing at least 16 in wide (printed 381 mm); valley and flashing metal nonferrous or stainless at Table 1503.2 thickness.",
+  "src": "FBC 1507.7.7",
+  "conflict": "MIN/MAX says 'MIN 16 in (RC&E 15 in)'; the 15 in is the code's 381 mm metric, not an RC&E figure",
+  "item": "Slate valley flashing width",
+  "mm": {
+   "item": "Slate valley flashing width",
+   "min": "16 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-05-019",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "FBC: slate flashing and counterflashing shall be made with sheet metal.",
+  "src": "FBC 1507.7.7",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-05-020",
+  "ch": 3,
+  "section": "Slate",
+  "fact": "NRCA: a square of slate at the standard 3 in head lap weighs 700 to 8,000 lb depending on slate thickness.",
+  "src": "R159 p. 548",
+  "conflict": "MIN/MAX cites RC&E only; NRCA p. 548 is the direct source"
+ }
+]

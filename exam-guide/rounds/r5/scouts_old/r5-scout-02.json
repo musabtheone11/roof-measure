@@ -1,0 +1,234 @@
+[
+ {
+  "url": "https://open-exam-prep.com/feed/ca-roofing-contractor",
+  "title": "OEP CA C-39 question feed (35 per-question permalinks ?q=ca-roofing-contractor-001 to 035)",
+  "type": "practice test",
+  "est_count": 35,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "CA licensing law",
+   "bonds",
+   "liens",
+   "home improvement contracts",
+   "shingle materials",
+   "geometry"
+  ],
+  "notes": "Feed page shows stems and options only. Keys and explanations are on /practice/ca-roofing-contractor?q=<id> (36 explanation blocks per page). Feed URL not in known lists (only r1 scouts). Mostly California law, so low Florida value; use only materials and math items."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/ca-roofing-contractor?q=ca-roofing-contractor-030",
+  "title": "OEP CA C-39 per-question page with explanation",
+  "type": "practice test",
+  "est_count": 35,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "materials",
+   "geometry",
+   "BUR",
+   "single-ply",
+   "OSHA"
+  ],
+  "notes": "Same page family as the r1 practice URL. Ids 001 to 035 each load one question with explanation. Check which ids r1 to r4 took before fetching, since the main practice page lists only about 20."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/ca-roofing-contractor",
+  "title": "OEP CA C-39 practice quiz (main page)",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "BUR",
+   "single-ply",
+   "steep-slope",
+   "metal",
+   "SPF",
+   "estimating",
+   "CA law"
+  ],
+  "notes": "Already used in r1. Page shows 20 question ids per load, the site claims about 100 trade questions. Unused ids beyond those taken may remain."
+ },
+ {
+  "url": "https://open-exam-prep.com/study-guides/ca-roofing-contractor",
+  "title": "OEP CA C-39 study-guide index (47 chapter pages)",
+  "type": "flashcards",
+  "est_count": 150,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "all C-39 chapters"
+  ],
+  "notes": "All 47 subpages are already in sources_master.md, known_sources4.md or r1 to r4 scouts. No unused chapter page remains. Many are only 3 to 6 questions each, so extra cards on listed pages may still be unused."
+ },
+ {
+  "url": "https://open-exam-prep.com/exams/trades/roofing-contractor",
+  "title": "OEP roofing contractor family hub (19 state exams, about 2300 questions)",
+  "type": "practice test",
+  "est_count": 2300,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roofing systems",
+   "safety",
+   "code",
+   "estimating",
+   "state law"
+  ],
+  "notes": "Hub reached (200). Child exams were scouted in r1 to r4. Only worth a re-check for exams not in sources_master.md, such as ma-roofing-contractor items beyond those taken."
+ },
+ {
+  "url": "https://www.cslb.ca.gov/Resources/StudyGuides/C39StudyGuide.pdf",
+  "title": "CSLB official C-39 study guide (sample questions)",
+  "type": "PDF key",
+  "est_count": 3,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "estimating math",
+   "insulation",
+   "shingles",
+   "SPF over BUR"
+  ],
+  "notes": "Already used r1 (and Spanish copy r2). Only a few sample items, nothing new."
+ },
+ {
+  "url": "https://cslb.ca.gov/Resources/StudyGuides/LawStudyGuide.pdf",
+  "title": "CSLB Law and Business study guide",
+  "type": "PDF key",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "CA law and business"
+  ],
+  "notes": "Listed in r2 and r3 scouts. California law only, so low use for the Florida guide."
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2024-IIBEC-RRO-Study-Guide.pdf",
+  "title": "IIBEC RRO study guide (sample questions with answers)",
+  "type": "PDF key",
+  "est_count": 30,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "NRCA membrane",
+   "flashing",
+   "observation"
+  ],
+  "notes": "In known_sources4.md, so likely taken. Not re-opened this round."
+ },
+ {
+  "url": "https://www.contractorsischool.com/contractors-license/roofing-contractors-license-c39",
+  "title": "Contractors iSchool C-39 page",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "C-39 prep course"
+  ],
+  "notes": "Proxy 403, not retried. Likely a paid course page."
+ },
+ {
+  "url": "https://www.stuvia.com/doc/10245719/c-39-roofing-trade-practice-test-exam-questions-and-verified-answers",
+  "title": "Stuvia C-39 Roofing Trade practice test",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "C-39 trade"
+  ],
+  "notes": "Proxy 403 and Stuvia is a paid document market. Not retried."
+ },
+ {
+  "url": "https://the9thfloor.com/?p=1559",
+  "title": "The 9th Floor C-39 study guide",
+  "type": "study guide",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "C-39"
+  ],
+  "notes": "Proxy 403, listed in r1 to r3 scouts, not retried."
+ },
+ {
+  "url": "https://buildersbook.com/c-39-roofing-contractor-exam-quickpass-flash-cards-online-access-key.html",
+  "title": "QuickPass C-39 flash cards (370+)",
+  "type": "flashcards",
+  "est_count": 370,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "yes",
+  "areas": [
+   "C-39"
+  ],
+  "notes": "Paid access key. Listed r2 to r4. Skip."
+ },
+ {
+  "url": "https://rocketcert.com/books/california-c-39-roofing-exam-prep-detail",
+  "title": "RocketCert C-39 prep",
+  "type": "practice test",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "paywall",
+  "key_included": "no",
+  "areas": [
+   "C-39"
+  ],
+  "notes": "Paid course. Skip."
+ },
+ {
+  "url": "https://getjobber.com/academy/roofing-license/california/",
+  "title": "Jobber California roofing license guide",
+  "type": "study guide",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "licensing overview"
+  ],
+  "notes": "Proxy 403. No questions, and it conflicts with CSLB on open-book. Skip."
+ },
+ {
+  "url": "https://ccpia.org/quizzes/quiz-2",
+  "title": "CCPIA quiz 2",
+  "type": "quiz",
+  "est_count": 10,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "pipe/concrete, unclear"
+  ],
+  "notes": "Proxy refused, not retried. Probably not roofing."
+ },
+ {
+  "url": "https://wbdg.org/node/399",
+  "title": "WBDG roofing page",
+  "type": "study guide",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "roofing design"
+  ],
+  "notes": "Proxy refused, not retried. Not a question source."
+ }
+]

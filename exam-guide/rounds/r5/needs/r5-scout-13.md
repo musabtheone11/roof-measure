@@ -1,0 +1,3 @@
+- blocked host: tradesecrets.alberta.ca (proxy refused)
+- blocked host: www.constructioncanada.net (proxy refused)
+- blocked host: www.buildingenclosureonline.com (proxy refused)

@@ -1,0 +1,7 @@
+# r4-miner-04: OSHA Subparts M, L, X completeness pass
+
+- Facts: 34, all chapter 14 (Subpart M and App. C/D 16, Subpart L 14, Subpart X 3, PPE and health 1).
+- Paragraph-by-paragraph check of 1926.501, .502, .503, App. C and D, .451 to .454, .1051 to .1053 and .1060 against guide ch. 14: every numeric limit in those sections is already in the guide. The gaps left are rules without numbers and a few appendix test details.
+- Biggest gaps added: CAZ control line 200 lb breaking strength, hole covers may be color coded (manhole and grate exemption), rope end must not pass through a non-drum hoist, the 4 conditions for ladders on large area scaffolds, no job-made ladders under step or trestle ladder scaffolds, aerial lift basket ban on planks and ladders, ladder surfaces free of snag hazards.
+- Small guide imprecisions (logged in "conflict"): PFAS strength is "whichever is less" of 6 ft or the allowed free fall; fall training record may be signed by the employer; prusik two-and-two knot is also allowed in an emergency.
+- misses_r3 safety rows: most test non-book content (Focus Four, NFPA, UK HSE, JHA). Book support added for "3 points of contact" (1926 says face the ladder plus one hand, a trap), job-made ladder rules (17-37) and the 1926.57 ventilation row (29-32). Confined space test order, willful penalties and fall restraint are already in the guide. There is no 1926 rule for a restraint anchorage of 5,000 lb or a maximum ladder section length of 24 ft, so nothing was added for those rows.

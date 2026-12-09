@@ -1,0 +1,281 @@
+[
+ {
+  "url": "https://open-exam-prep.com/practice/nrca-asphalt-shingle",
+  "title": "OEP NRCA ProCertified Asphalt Shingle Installer practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "shingles",
+   "underlayment",
+   "valleys"
+  ],
+  "notes": "Hub says 100 questions; listed as used in r2 (20 taken). Keys via page quiz data/explanations. ~80 unused."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nrca-tile",
+  "title": "OEP NRCA ProCertified Tile Installer practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "tile",
+   "underlayment",
+   "HVHZ"
+  ],
+  "notes": "Hub says 100; r1/r4 took about 36 total (10 + feed 18 + 8). Check feed page for the rest."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nrca-slate",
+  "title": "OEP NRCA ProCertified Slate Systems Installer practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "slate",
+   "steep-slope"
+  ],
+  "notes": "Hub says 100; listed in known sources, count taken unclear. Keys in quiz data."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nrca-metal-flashings",
+  "title": "OEP NRCA ProCertified Metal Flashings Installer practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "edge metal",
+   "flashing"
+  ],
+  "notes": "Hub says 100; about 14 taken so far."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nrca-metal-panel",
+  "title": "OEP NRCA ProCertified Metal Panel Installer practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "high",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "metal panel"
+  ],
+  "notes": "Hub says 100; 5 taken so far."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nrca-metal-shingle",
+  "title": "OEP NRCA ProCertified Metal Shingle Installer practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "metal shingle"
+  ],
+  "notes": "Hub says 100; 4 taken so far."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nrca-mod-bit",
+  "title": "OEP NRCA ProCertified Modified Bitumen Installer practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "mod bit"
+  ],
+  "notes": "Hub says 100; 4 taken so far."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nrca-epdm",
+  "title": "OEP NRCA ProCertified EPDM Installer practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "EPDM",
+   "single-ply"
+  ],
+  "notes": "Hub says 100; 5 taken so far."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nrca-thermoplastic",
+  "title": "OEP NRCA ProCertified Thermoplastic Installer practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "TPO",
+   "PVC",
+   "single-ply"
+  ],
+  "notes": "Hub says 100; 6 taken so far."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/nrca-foreman",
+  "title": "OEP NRCA ProCertified Roofing Foreman practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "safety",
+   "QC",
+   "job planning"
+  ],
+  "notes": "Hub says 100; 20 taken in r2. NRCA's own foreman exam has 100 questions; OEP says its items are original practice items, not recalled."
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-RRC-Handbook-Exam-Study-Guide.pdf",
+  "title": "2025 IIBEC RRC Handbook and Exam Study Guide",
+  "type": "PDF key",
+  "est_count": 25,
+  "fl_relevance": "med",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "roof consulting",
+   "membranes",
+   "insulation"
+  ],
+  "notes": "Linked from iibec.org/rrc. Not opened (WebFetch redirect/curl problems). The 2026 edition and 2025 Exam Study Guide were used in r1/r4, so questions likely overlap; diff before use."
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2025/10/2025-IIBEC-GCK-Exam-Study-Guide.pdf",
+  "title": "2025 IIBEC GCK Exam Study Guide",
+  "type": "PDF key",
+  "est_count": 15,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "consulting practice",
+   "contracts",
+   "ethics"
+  ],
+  "notes": "2025 version; r4 used the 2024 GCK file (1 taken). Not opened."
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2026/02/RRC-Overview.pdf",
+  "title": "IIBEC RRC Overview 2026",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "credential overview"
+  ],
+  "notes": "Overview only, probably no questions."
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2026/01/2025-CBECxP-Study-Guide.pdf",
+  "title": "2025 IIBEC CBECxP Study Guide (sample questions and answers)",
+  "type": "PDF key",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "building enclosure commissioning",
+   "air barrier",
+   "envelope"
+  ],
+  "notes": "Fetch tool hit 'too many redirects'; may need a browser-style fetch. Low Florida relevance; envelope topics only."
+ },
+ {
+  "url": "https://iibec.org/wp-content/uploads/2026/08/CBECxP-Exam-Study-Guide.pdf",
+  "title": "CBECxP Exam Study Guide (2026 upload)",
+  "type": "PDF key",
+  "est_count": 20,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "yes",
+  "areas": [
+   "building enclosure commissioning"
+  ],
+  "notes": "Not opened."
+ },
+ {
+  "url": "https://open-exam-prep.com/practice/csi-cdt",
+  "title": "OEP CSI Construction Documents Technologist (CDT) practice",
+  "type": "practice test",
+  "est_count": 100,
+  "fl_relevance": "low",
+  "access": "open",
+  "key_included": "no",
+  "areas": [
+   "specifications",
+   "contract documents",
+   "MasterFormat"
+  ],
+  "notes": "CDT is a CSI credential, not IIBEC. Page showed 10 sample questions with explanations but no marked key. Low value."
+ },
+ {
+  "url": "https://examzify-study-guides.s3.us-east-2.amazonaws.com/construction-document-technologist-cdt-practice-exam-1769474622-0560f-sample.pdf",
+  "title": "Examzify CDT practice exam sample",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "CDT"
+  ],
+  "notes": "403 Forbidden."
+ },
+ {
+  "url": "https://nrcawebstorage.blob.core.windows.net/files/nrca_website/documents/procert/foreman-example-questions.pdf",
+  "title": "NRCA Roofing Foreman example questions",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "unknown",
+  "areas": [
+   "foreman"
+  ],
+  "notes": "Proxy 403 for the blob host this round."
+ },
+ {
+  "url": "https://nrca.net/procertification/roofing-foreman/resources",
+  "title": "NRCA ProCertification resources (foreman, installer, service tech)",
+  "type": "quiz",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "unknown",
+  "areas": [
+   "ProCert"
+  ],
+  "notes": "nrca.net proxy refused."
+ },
+ {
+  "url": "https://prometric.com/media/371/download",
+  "title": "Prometric NRCA candidate handbook PDFs (370/371/372)",
+  "type": "PDF key",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "unknown",
+  "areas": [
+   "ProCert"
+  ],
+  "notes": "prometric.com proxy 403."
+ }
+]

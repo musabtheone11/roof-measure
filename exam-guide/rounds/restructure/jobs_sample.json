@@ -1,0 +1,11 @@
+[
+ {
+  "name": "rs-ch02",
+  "role": "restructurer",
+  "model": "opus",
+  "desc": "restructure ch02",
+  "timeout_s": 3000,
+  "out": "rounds/restructure/out/ch02.json",
+  "prompt": "You are agent \"rs-ch02\", role restructurer, round restructure of the Florida roofing exam guide project. First read agents/common.md, then agents/restructurer.md, and follow them exactly. Use <round> = restructure and <name> = rs-ch02 in every path.\n\nYOUR ASSIGNMENT:\nPart: ch02. Input rounds/restructure/in/ch02.md, output rounds/restructure/out/ch02.md. When done also write rounds/restructure/out/ch02.json as {\"in_items\": N, \"out_rows\": M} so the runner knows you finished.\n"
+ }
+]

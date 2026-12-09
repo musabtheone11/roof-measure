@@ -1,0 +1,317 @@
+[
+ {
+  "ref": "r4-miner-11-025",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Exterior wall envelope must include flashing, a water-resistive barrier behind the veneer, and a way to drain water that gets in to the outside.",
+  "src": "FBC 1403.2"
+ },
+ {
+  "ref": "r4-miner-11-008",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Basement counted as a story above grade: the foundation drain goes only around the part of the perimeter where the floor is below ground.",
+  "src": "FBC 1805.1.1"
+ },
+ {
+  "ref": "r4-miner-08-010",
+  "kind": "fact",
+  "ch": 7,
+  "claim": "HVHZ bonded recover over an existing roof: surface free of loose gravel, dirt and silt, dry, and every blister cut and repaired first.",
+  "src": "FBC 1521.14"
+ },
+ {
+  "ref": "r4-miner-02-012",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Continuous run (run) scaffold: two-point or multi-point adjustable suspension scaffold built of interconnected braced members forming one continuous scaffold.",
+  "src": "1926.450(b)"
+ },
+ {
+  "ref": "r4-miner-03-052",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Vertical slip forms need scaffolds or work platforms wherever workers work or pass.",
+  "src": "1926.703(c)(3)"
+ },
+ {
+  "ref": "r4-miner-01-012",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "Insulating sheathing: rigid panel or board insulation whose core is at least R-2, for walls, floors, roofs or foundations.",
+  "src": "FBC 202"
+ },
+ {
+  "ref": "r4-miner-09-001",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "HVHZ steel deck and panels: one fastener near every sheet corner; along each support max 8 in o.c. at sheet ends, 12 in o.c. elsewhere.",
+  "src": "FBC 2222.4.2"
+ },
+ {
+  "ref": "r4-miner-13-004",
+  "kind": "fact",
+  "ch": 1,
+  "claim": "RC&E: total material = net roof area plus allowance factors (waste, laps, overcut, starter); examples of allowance factors and total net roof area are on p. 18.",
+  "src": "R116 p. 18"
+ },
+ {
+  "ref": "r4-miner-11-012",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Groundwater control design must consider soil permeability, inflow rate, pump rated capacity, pump head and disposal area capacity.",
+  "src": "FBC 1805.1.3"
+ },
+ {
+  "ref": "r4-miner-02-007",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Interior hung scaffold: suspension scaffold hung from the ceiling or roof structure by fixed-length supports.",
+  "src": "1926.450(b)"
+ },
+ {
+  "ref": "r4-miner-03-079",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Crane operator in steel erection may stop and refuse to handle loads whenever safety is in doubt.",
+  "src": "1926.753(c)(1)(iv)"
+ },
+ {
+  "ref": "r4-miner-09-002",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "HVHZ steel sheets: side-lap edge fasteners parallel to the span max 12 in o.c. where no continuous interlock exists.",
+  "src": "FBC 2222.4.2"
+ },
+ {
+  "ref": "r4-miner-13-027",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "HVHZ studs spaced no more than 16 in on center unless engineered as columns and beams.",
+  "src": "FBC 2318.1.2"
+ },
+ {
+  "ref": "r4-miner-09-009",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "HVHZ roof decking uplift per Chapter 16 rational analysis, but never less than UL 580 Class 90.",
+  "src": "FBC 2222.4.6"
+ },
+ {
+  "ref": "r4-miner-11-002",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "If obstructions or lot lines block 10 ft of run, slope 5% to an approved alternative way of diverting water from the foundation.",
+  "src": "FBC 1804.4"
+ },
+ {
+  "ref": "r4-miner-04-019",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Access for scaffold erectors and dismantlers: a competent person decides if safe access is feasible or a greater hazard, based on site conditions and scaffold type.",
+  "src": "1926.451(e)(9)(i)"
+ },
+ {
+  "ref": "r4-miner-07-012",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "The code definition of exterior wall covering includes trim, cornices, soffits, fascias, gutters and leaders.",
+  "src": "FBC 202 Exterior Wall Covering"
+ },
+ {
+  "ref": "r4-miner-02-042",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Lower flammable (explosive) limit: the minimum concentration of a substance in air an ignition source needs to cause flame or explosion.",
+  "src": "1926.1202"
+ },
+ {
+  "ref": "r4-miner-09-021",
+  "kind": "fact",
+  "ch": 10,
+  "claim": "HVHZ aluminum residential siding: aluminum nails at least 0.120 in diameter, 2 in into studs, max 24 in o.c. horizontally and 8 in vertically.",
+  "src": "FBC 2003.8.3.4"
+ },
+ {
+  "ref": "r4-miner-03-132",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Reclassifying permit to non-permit space requires all hazards eliminated, documented by dated, signed certification; hazards arising mean exit and reevaluate.",
+  "src": "1926.1203(g)(3),(4)"
+ },
+ {
+  "ref": "r4-miner-03-095",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Perimeter safety cables must meet the guardrail criteria of 1926.502.",
+  "src": "1926.760(d)(3)"
+ },
+ {
+  "ref": "r4-miner-02-077",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Indoor storage: keep clearance around lights and heating units to prevent igniting combustible materials.",
+  "src": "1926.151(d)(6)"
+ },
+ {
+  "ref": "r4-miner-03-115",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Before work, determine line conditions: nominal and switching voltages, induced voltage, grounds, circuit locations, pole condition, environment.",
+  "src": "1926.950(d)"
+ },
+ {
+  "ref": "r4-miner-12-006",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Large missile test: two impacts per specimen, one within a 5 in radius of the center, one at a corner 6 in from supporting members.",
+  "src": "FBC 1626.2.5"
+ },
+ {
+  "ref": "r4-miner-02-025",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Dangerous equipment: equipment such as pickling tanks, degreasers, machinery or electrical units hazardous to anyone falling onto or into it.",
+  "src": "1926.500(b)"
+ },
+ {
+  "ref": "r4-miner-11-048",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Surcharge loads (stored material, equipment, traffic) near a slope: a competent person decides how much flatter than maximum the slope must be.",
+  "src": "1926 Subpart P App. B (c)(3)(iii)"
+ },
+ {
+  "ref": "r4-miner-12-029",
+  "kind": "fact",
+  "ch": 15,
+  "claim": "Manufactured buildings approved before a new code edition may be finished under a signed contract, but construction must start within 6 months of contract signing.",
+  "src": "FBC 105.3.7"
+ },
+ {
+  "ref": "r4-miner-03-112",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Razing steel framing after arches are removed: workers use 2 x 10 in planking; members are never overstressed.",
+  "src": "1926.858(a),(d)"
+ },
+ {
+  "ref": "r4-miner-10-015",
+  "kind": "fact",
+  "ch": 5,
+  "claim": "HVHZ: all roof insulation needs product approval as a roofing component and is tested for physical properties per TAS 110.",
+  "src": "FBC 1520.1"
+ },
+ {
+  "ref": "r4-miner-03-021",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Spur railroad tracks need derails or bumper blocks where a rolling car could reach other cars, a building, or work areas.",
+  "src": "1926.600(a)(7)"
+ },
+ {
+  "ref": "r4-miner-03-125",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Materials stored near energized lines in unrestricted areas: 10 ft up to 50 kV, plus 4 in per 10 kV over 50.",
+  "src": "1926.958(b)(1)"
+ },
+ {
+  "ref": "r4-miner-02-064",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Construction areas, aisles, stairs, ramps, runways, offices and storage areas with work in progress must be lit, naturally or artificially.",
+  "src": "1926.26"
+ },
+ {
+  "ref": "r4-miner-03-086",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Metal decking bundles are landed so they can be unbanded without dislodging; panels placed with full support on structural members.",
+  "src": "1926.754(e)(1)(iv); (e)(5)(ii)"
+ },
+ {
+  "ref": "r4-miner-03-130",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Alternate entry: atmosphere tested for oxygen, flammables, toxics; no hazardous atmosphere while occupied; ventilation runs until all exit.",
+  "src": "1926.1203(e)(2)(iii)-(v)"
+ },
+ {
+  "ref": "r4-miner-03-064",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Bull float: a tool used to spread out and smooth concrete.",
+  "src": "1926.700(b)(1)"
+ },
+ {
+  "ref": "r4-miner-03-035",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Pile driving steam controls: two shutoff valves, one a quick-acting lever within the hammer operator's reach.",
+  "src": "1926.603(a)(11)"
+ },
+ {
+  "ref": "r4-miner-02-030",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Free fall distance: vertical drop of the harness attachment point before the system starts arresting; excludes deceleration distance and lanyard stretch.",
+  "src": "1926.500(b)"
+ },
+ {
+  "ref": "r4-miner-13-008",
+  "kind": "fact",
+  "ch": 16,
+  "claim": "Walker's p. 5 covers The Cost of Money; p. 6 lists the main sources of money; p. 7 Selling the Lender; p. 8 short-term loans.",
+  "src": "R38 pp. 5 to 8"
+ },
+ {
+  "ref": "r4-miner-07-002",
+  "kind": "fact",
+  "ch": 12,
+  "claim": "Secondary overflow drains or scuppers are triggered only where roof drains are required and the perimeter rises above the roof so water would be trapped.",
+  "src": "FBC 1503.4.1"
+ },
+ {
+  "ref": "r4-miner-11-023",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Occupiable roofs such as vegetative roofs and roof gardens may reduce uniform live loads per Section 1607.11.",
+  "src": "FBC 1607.13.2.2"
+ },
+ {
+  "ref": "r4-miner-03-137",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Permit space lighting must meet 1926.56 and be approved for the gases, vapors or dusts present.",
+  "src": "1926.1204(d)(5)"
+ },
+ {
+  "ref": "r4-miner-03-078",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Steel erector may not erect until written notice that footing concrete reached 75 percent of design strength or enough for loads.",
+  "src": "1926.752(b)"
+ },
+ {
+  "ref": "r4-miner-05-017",
+  "kind": "fact",
+  "ch": 3,
+  "claim": "Slate headlap in Table 1507.7.6 is a minimum at every slope: 4 in (4:12 to under 8:12), 3 in (8:12 to under 20:12), 2 in (20:12+).",
+  "src": "FBC Table 1507.7.6"
+ },
+ {
+  "ref": "r4-miner-02-010",
+  "kind": "fact",
+  "ch": 14,
+  "claim": "Multi-point adjustable suspension scaffold: platform hung by more than two ropes, raised and lowered to work levels; includes chimney hoists.",
+  "src": "1926.450(b)"
+ },
+ {
+  "ref": "r4-miner-11-007",
+  "kind": "fact",
+  "ch": 13,
+  "claim": "Crawl space ventilation for below-grade spaces is governed by Section 1203.4, referenced from the dampproofing and waterproofing section.",
+  "src": "FBC 1805.1"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "r4-miner-07-001",
+  "ch": 12,
+  "section": "Code",
+  "fact": "The ES-1 edge-system wind rule for low-slope roofs excludes gutters and counterflashing; gutters that hold the membrane edge are tested to SPRI GT-1 instead.",
+  "src": "FBC 1504.5, 1504.5.1",
+  "conflict": "",
+  "item": "Gutters vs ES-1 edge testing"
+ },
+ {
+  "id": "r4-miner-07-002",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Secondary overflow drains or scuppers are triggered only where roof drains are required and the perimeter rises above the roof so water would be trapped.",
+  "src": "FBC 1503.4.1",
+  "conflict": "",
+  "item": "Secondary drainage trigger"
+ },
+ {
+  "id": "r4-miner-07-003",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "Ponding: water deflects the roof, and the deflection holds more water. The code calls that extra depth the ponding head; susceptible bays get an instability check.",
+  "src": "FBC 1611.1, 1611.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-07-004",
+  "ch": 15,
+  "section": "Rooftop structures and loads",
+  "fact": "Roofs carrying ballasted photovoltaic systems must be checked for ponding per FBC 1611 and for deflection per 1604.3.6.",
+  "src": "FBC 1607.13.4.5",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-07-005",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "NRCA: columns and bearing walls are points of minimum deflection, so they are high points; drains belong at low points of maximum deck deflection.",
+  "src": "R157 p. 84",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-07-006",
+  "ch": 12,
+  "section": "Roof drains, sumps and overflows",
+  "fact": "NRCA sizes the drain sump at no less than the drain bowl diameter plus 24 in so the drain flashing can be installed correctly.",
+  "src": "R157 p. 324",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-07-007",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "NRCA: lightweight insulating concrete is a fill, usually placed to add slope to drain, or a topping over form deck, structural concrete or wood deck.",
+  "src": "R157 p. 88",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-07-008",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "Tapered insulation can supply required slope in new construction, in reroofing, and wherever the deck itself does not slope enough to drain.",
+  "src": "R157 p. 172",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-07-009",
+  "ch": 13,
+  "section": "Book and code facts",
+  "fact": "Ground next to the foundation slopes away at least 5 percent (1 in 20) for 10 ft; if a lot line blocks it, 5 percent to an approved diversion.",
+  "src": "FBC 1804.4",
+  "conflict": "Guide states only 6 in fall in the first 10 ft; same rule, the code words it as 5 percent."
+ },
+ {
+  "id": "r4-miner-07-010",
+  "ch": 13,
+  "section": "Book and code facts",
+  "fact": "Swales within 10 ft of the foundation slope at least 2 percent; impervious surfaces within 10 ft slope at least 2 percent away from the building.",
+  "src": "FBC 1804.4",
+  "conflict": "",
+  "item": "Swale and paving slope near foundation",
+  "mm": {
+   "item": "Swale or impervious surface slope within 10 ft",
+   "min": "2 percent",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-07-011",
+  "ch": 13,
+  "section": "Book and code facts",
+  "fact": "Foundation drainage discharge: no dedicated drainage system is needed where the site is well-drained gravel or sand-gravel soil.",
+  "src": "FBC 1805.4.3 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-07-012",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "The code definition of exterior wall covering includes trim, cornices, soffits, fascias, gutters and leaders.",
+  "src": "FBC 202 Exterior Wall Covering",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-07-013",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Ordinary repairs exempt from permit never include adding, altering, replacing or relocating a drain leader, sewer, drainage or similar piping.",
+  "src": "FBC 105.2.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-07-014",
+  "ch": 12,
+  "section": "SMACNA gutters and downspouts",
+  "fact": "NRCA steep-slope manual prints an Eave with Gutter detail in each covering chapter, for example p. 105 (asphalt shingles); use it as the gutter tab.",
+  "src": "R159 p. 105",
+  "conflict": ""
+ }
+]

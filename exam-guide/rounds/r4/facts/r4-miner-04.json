@@ -1,0 +1,286 @@
+[
+ {
+  "id": "r4-miner-04-001",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Warning line rule's sister: a CAZ control line (rope, wire or tape) needs a minimum breaking strength of 200 lb.",
+  "src": "1926.502(g)(3)(iii)",
+  "conflict": "",
+  "item": "CAZ control line strength",
+  "mm": {
+   "item": "CAZ control line breaking strength",
+   "min": "200 lb",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-04-002",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Hole covers may be color coded instead of marked HOLE or COVER; the marking rule does not apply to cast iron manhole covers or steel street grates.",
+  "src": "1926.502(i)(4) and Note",
+  "conflict": "Guide says covers are marked HOLE or COVER only; omits color coding and the manhole exemption."
+ },
+ {
+  "id": "r4-miner-04-003",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Toeboards used as falling object protection run along the overhead edge for a distance sufficient to protect employees below.",
+  "src": "1926.502(j)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-004",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Fall training record: name of trainee, training dates, and signature of the trainer or the employer. Training by another employer: record the date it was judged adequate.",
+  "src": "1926.503(b)(1)",
+  "conflict": "Guide lists name, dates and trainer signature; omits employer signature option and the prior-training date rule."
+ },
+ {
+  "id": "r4-miner-04-005",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "PFAS strength (d)(16)(v): withstand twice the impact energy of a 6 ft free fall, or of the system's allowed free fall, whichever is less.",
+  "src": "1926.502(d)(16)(v)",
+  "conflict": "Guide says 2x the impact of a 6 ft fall; omits 'whichever is less'."
+ },
+ {
+  "id": "r4-miner-04-006",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "App. C strength test weight is 300 lb plus or minus 5 lb; any weight that detaches from the belt or harness fails the test.",
+  "src": "1926 Subpart M App. C I(c)(1),(7)",
+  "conflict": "",
+  "item": "PFAS strength test weight",
+  "mm": {
+   "item": "App. C strength test weight",
+   "min": "295 lb",
+   "max": "305 lb"
+  }
+ },
+ {
+  "id": "r4-miner-04-007",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "App. C test conditions: load instruments respond at 500 Hz; use the supplied lanyard or the least elastic one; system need not work after the test.",
+  "src": "1926 Subpart M App. C I(b)(3),(5),(8)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-008",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "App. C force test, systems with a connection link or lanyard: the 220 lb weight free falls a distance equal to the connection distance.",
+  "src": "1926 Subpart M App. C I(d)(3)(ii)(A)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-009",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "App. C rope grab test: unless the device is marked for one lifeline type, test it on several lifeline diameters and materials.",
+  "src": "1926 Subpart M App. C I(e)(2)(ii)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-010",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "App. C: any substitution or change of PFAS components must be evaluated or tested by a competent person before the modified system is used.",
+  "src": "1926 Subpart M App. C II(c)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-011",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "App. C: get supplier test data before buying a PFAS; some systems may rely on data from tests of similar systems instead of individual tests.",
+  "src": "1926 Subpart M App. C II(b)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-012",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "App. C training: application limits, anchoring and tie-off, estimating free fall, deceleration and total fall distance, methods of use, inspection and storage.",
+  "src": "1926 Subpart M App. C II(d)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-013",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "App. C: plan anchorage points before the building is built so they can be used later for window cleaning and maintenance.",
+  "src": "1926 Subpart M App. C II(h)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-014",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "App. C emergency sliding hitch (prusik): two-and-two or three-and-three (preferred) may be used; one-and-one never.",
+  "src": "1926 Subpart M App. C II(h)(8)",
+  "conflict": "Guide gives three-and-three preferred and never one-and-one; omits two-and-two as allowed."
+ },
+ {
+  "id": "r4-miner-04-015",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "App. C: maximum arresting force is never evaluated with a free fall over 6 ft; a few extra feet of free fall sharply raise the force.",
+  "src": "1926 Subpart M App. C II(k)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-016",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "App. D positioning test: weight hoisted exactly 4 ft above rest and dropped; after the test any damage must be readily apparent.",
+  "src": "1926 Subpart M App. D I(a)(5),(7)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-017",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Suspension scaffold with non-drum hoist: rope long enough to lower the scaffold to the level below without the rope end passing through the hoist, or end stopped.",
+  "src": "1926.451(d)(6)",
+  "conflict": "Guide gives only the 4 wraps rule for winding drum hoists."
+ },
+ {
+  "id": "r4-miner-04-018",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Steps and rungs of scaffold ladder and stairway type access must line up vertically between rest platforms.",
+  "src": "1926.451(e)(7)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-019",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Access for scaffold erectors and dismantlers: a competent person decides if safe access is feasible or a greater hazard, based on site conditions and scaffold type.",
+  "src": "1926.451(e)(9)(i)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-020",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Ladder on a large area scaffold: secure scaffold against ladder side thrust, secure platform units, both legs on one platform, legs secured from slipping.",
+  "src": "1926.451(f)(15)(i)-(iv)",
+  "conflict": "Guide says ladders allowed on large area scaffolds 'meeting conditions' without listing them."
+ },
+ {
+  "id": "r4-miner-04-021",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Outrigger scaffold beams shaped as an I-beam or channel are placed with the web vertical.",
+  "src": "1926.452(i)(2)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-022",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Pump jack brackets, braces and accessories are made of metal plates and angles.",
+  "src": "1926.452(j)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-023",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Pump jack workbench may serve as the guardrail toprail only if it meets the scaffold guardrail criteria; it is never a platform.",
+  "src": "1926.452(j)(3),(4)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-024",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Pump jack wood poles: straight grained, no shakes or large loose or dead knots; two continuous lengths joined with the seam parallel to the bracket.",
+  "src": "1926.452(j)(5),(6)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-025",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Ladders holding ladder jack, step, platform or trestle ladder scaffolds must be placed, fastened or fitted to prevent slipping.",
+  "src": "1926.452(k)(4), (n)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-026",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Job-made ladders may not support step, platform or trestle ladder scaffolds (same ban as ladder jack scaffolds).",
+  "src": "1926.452(n)(2); 1926.452(k)(2)",
+  "conflict": "Guide states the ban only for ladder jack scaffolds."
+ },
+ {
+  "id": "r4-miner-04-027",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Aerial lift basket: never sit or climb on the basket edge, or use planks, ladders or other devices for a work position.",
+  "src": "1926.453(b)(2)(iv)",
+  "conflict": "Guide says stand on the basket floor; omits the planks and ladders ban."
+ },
+ {
+  "id": "r4-miner-04-028",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Aerial lifts bought before Jan 22, 1973 not meeting ANSI A92.2-1969 could not be used after Jan 1, 1976 unless modified to conform.",
+  "src": "1926.453(a)(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-029",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Aerial lift electrical tests follow ANSI A92.2-1969 section 5; d.c. voltage tests approved by the maker may replace a.c. tests.",
+  "src": "1926.453(b)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-030",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Aerial lift welding follows AWS standards: B3.0-41, D8.4-61, D10.9-69 and D2.0-69.",
+  "src": "1926.453(b)(5)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-031",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Ladder components must be surfaced to prevent punctures, lacerations and snagging of clothing.",
+  "src": "1926.1053(a)(11)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-032",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "All 1926.1053 ladder construction and use rules apply to job-made ladders too, including uniform rung spacing and snag-free surfaces.",
+  "src": "1926.1053(a), (b) intro; (a)(3), (a)(11)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-033",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "[TRAP] 1926 requires facing the ladder and at least one hand on it while climbing; '3 points of contact' is not in the 1926 text.",
+  "src": "1926.1053(b)(20),(21)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-04-034",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "1926.57 Ventilation: where dusts, fumes, mists, vapors or gases occur, keep them within 1926.55(a) limits; ventilation used as a control follows 1926.57.",
+  "src": "1926.57(a)",
+  "conflict": ""
+ }
+]

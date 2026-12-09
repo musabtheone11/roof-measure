@@ -1,0 +1,8 @@
+# r4-miner-12 (code and HVHZ, fourth pass)
+
+- 46 facts: ch 15 = 36, ch 5 = 9, ch 13 = 1. No guide conflicts found.
+- I checked FBC 1501 to 1525 (rounds/cache/fbc15.txt) section by section, plus FBC ch. 1 and the ch. 2 roofing definitions, against guide.txt. The guide already holds nearly every testable line of 1512 to 1525, the statewide 1503 to 1511 text and the R201 RAS/TAS notes (RAS 111, 113, 115, 117 to 120, 127, 128, 130, 133, 150). I did not re-add them.
+- Biggest gap filled: HVHZ FBC 1620.7 to 1626, which the guide never cites. Covers the impact tests (large missile 9 lb 2x4 at 50 ft/s up to 30 ft, small missile 2 g ball at 130 ft/s), which roofs are deemed to comply (19/32 in plywood or 1 in decking), the impact exemptions (soffit and ridge vents, roof hatches, sheds of 720 sq ft or less), the 1625 load and fatigue tests (80% and 90% recovery), screen enclosure shape factors and tornado loads.
+- Also added: FBC 202 insulation and LWIC definitions (glass fiberboard, fiberboard 10 to 31 pcf, mineral board, insulating sheathing R-2, cellular and perlite concrete about 30 pcf), exterior elevated flooring, and a few ch. 1 threshold building and moved-building items.
+- misses_r3 Code/HVHZ rows: almost all are IRC, IBC, OIR-B1-1802, plumbing or other-state questions, so they have no allowed source. Hurricane clips, high-rise 75 ft, ACQ fasteners and 19% moisture are already in the guide. I found no cached FBC chapter 8 or 6 text for flame spread Class A 0 to 25 or construction types, so I added nothing for those.
+- Still missing: the body text of TAS 100, 103, 105, 106, 124, 125 and 126 beyond the titles and sections the guide already cites. It is not in practice4/src, and other miners logged up.codes as needing a login. I made no web calls.

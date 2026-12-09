@@ -1,212 +1,252 @@
 {
- "2": {
-  "answer": "C",
+ "1": {
+  "answer": "1/4:12",
   "basis": "sheet",
   "loc": "9 SPF basics"
  },
- "5": {
-  "answer": "C",
+ "2": {
+  "answer": "2/3 of the tile free of mortar/adhesive",
   "basis": "sheet",
-  "loc": "4 Fastening / Mortar set (2/3 free of mortar or adhesive)"
+  "loc": "4 Mortar set / HVHZ tile"
  },
- "6": {
-  "answer": "A",
+ "3": {
+  "answer": "2 to 72 hours after foam",
   "basis": "sheet",
   "loc": "9 Coating timing"
  },
+ "4": {
+  "answer": "3/4 in into the deck or through it",
+  "basis": "sheet",
+  "loc": "2 Nails and fastening"
+ },
+ "5": {
+  "answer": "2 layers",
+  "basis": "sheet",
+  "loc": "2 Underlayment"
+ },
+ "6": {
+  "answer": "33 ft",
+  "basis": "sheet",
+  "loc": "2 Slope and deck HVHZ"
+ },
  "7": {
-  "answer": "A",
-  "basis": "sheet",
-  "loc": "6 Felts and plies"
- },
- "8": {
-  "answer": "A",
-  "basis": "sheet",
-  "loc": "2 Nails and fastening"
- },
- "12": {
-  "answer": "C",
-  "basis": "sheet",
-  "loc": "7 Standards and slope"
- },
- "13": {
-  "answer": "B",
-  "basis": "sheet",
-  "loc": "3 Wood shingles vs shakes"
- },
- "14": {
-  "answer": "B",
-  "basis": "sheet",
-  "loc": "15 Book and code facts (roll goods line)"
- },
- "15": {
-  "answer": "C",
-  "basis": "sheet",
-  "loc": "10 Slopes"
- },
- "16": {
-  "answer": "B",
-  "basis": "reasoned",
-  "loc": "4 Laps, valleys and flashing (0.024 in aluminum tile flashing, RAS)"
- },
- "17": {
-  "answer": "C",
-  "basis": "reasoned",
-  "loc": "2 Nails and fastening (allowed: galvanized, stainless, aluminum, copper)"
- },
- "18": {
-  "answer": "A",
-  "basis": "sheet",
-  "loc": "2 Drip edge"
- },
- "19": {
-  "answer": "C",
-  "basis": "sheet",
-  "loc": "2 Drip edge"
- },
- "20": {
-  "answer": "B",
-  "basis": "guess",
-  "loc": "15 HVHZ code rules (no drying-process fact found)"
- },
- "21": {
-  "answer": "A",
-  "basis": "sheet",
-  "loc": "3 Fiber-cement shingles"
- },
- "23": {
-  "answer": "C",
-  "basis": "sheet",
-  "loc": "3 Slate"
- },
- "25": {
-  "answer": "D",
-  "basis": "guess",
-  "loc": "15 Permits and administration (A and C stated true; B, D not in guide)"
- },
- "26": {
-  "answer": "B",
-  "basis": "sheet",
-  "loc": "2 Underlayment (NRCA felt 2 in side lap)"
- },
- "27": {
-  "answer": "A",
-  "basis": "sheet",
-  "loc": "2 Nails and fastening"
- },
- "29": {
-  "answer": "A",
-  "basis": "sheet",
-  "loc": "2 Valleys"
- },
- "30": {
-  "answer": "A",
-  "basis": "sheet",
-  "loc": "2 Drip edge"
- },
- "33": {
-  "answer": "B",
-  "basis": "sheet",
-  "loc": "2 Valleys (nails 8 in from center)"
- },
- "34": {
-  "answer": "B",
-  "basis": "sheet",
-  "loc": "3 Wood shingles vs shakes (3 lb lead exception)"
- },
- "35": {
-  "answer": "B",
-  "basis": "sheet",
-  "loc": "2 Valleys (36 in underlayment)"
- },
- "36": {
-  "answer": "A",
-  "basis": "reasoned",
-  "loc": "2 Nails and fastening (NRCA 1/8 in through decks under 3/4 in)"
- },
- "39": {
-  "answer": "A",
-  "basis": "sheet",
-  "loc": "2 Flashing at walls, chimneys (NRCA cricket 24 in)"
- },
- "41": {
-  "answer": "B",
-  "basis": "reasoned",
-  "loc": "2 Drip edge (nails 12 in o.c.)"
- },
- "42": {
-  "answer": "C",
+  "answer": "4:12",
   "basis": "sheet",
   "loc": "10 Metal shingles"
  },
- "43": {
-  "answer": "D",
+ "8": {
+  "answer": "0.024 in",
   "basis": "sheet",
-  "loc": "3 Wood shingles vs shakes (1 1/2 in joint offset)"
+  "loc": "11 flashing metal minimums"
+ },
+ "9": {
+  "answer": "plastic (code list is galvanized, stainless, aluminum, copper)",
+  "basis": "reasoned",
+  "loc": "2 Nails and fastening"
+ },
+ "10": {
+  "answer": "3 in",
+  "basis": "sheet",
+  "loc": "2 Drip edge"
+ },
+ "11": {
+  "answer": "4 in",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls"
+ },
+ "12": {
+  "answer": "4:12",
+  "basis": "sheet",
+  "loc": "3 Slate"
+ },
+ "13": {
+  "answer": "4 in (code, single layer); NRCA figure not in guide",
+  "basis": "guess",
+  "loc": "2 Underlayment"
+ },
+ "14": {
+  "answer": "California-cut",
+  "basis": "sheet",
+  "loc": "2 Valleys"
+ },
+ "15": {
+  "answer": "2 in",
+  "basis": "sheet",
+  "loc": "2 Valleys"
+ },
+ "16": {
+  "answer": "over the drip edge",
+  "basis": "sheet",
+  "loc": "2 Drip edge"
+ },
+ "17": {
+  "answer": "24 in",
+  "basis": "sheet",
+  "loc": "8 / 12 pipe and curb clearances"
+ },
+ "18": {
+  "answer": "3 lb lead",
+  "basis": "sheet",
+  "loc": "3 Wood shingles flashing"
+ },
+ "19": {
+  "answer": "36 in",
+  "basis": "sheet",
+  "loc": "2 Valleys"
+ },
+ "20": {
+  "answer": "1/8 in",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "21": {
+  "answer": "24 in",
+  "basis": "sheet",
+  "loc": "2 / 4 cricket"
+ },
+ "22": {
+  "answer": "not stated in guide; guess 126",
+  "basis": "guess",
+  "loc": "3 Slate"
+ },
+ "23": {
+  "answer": "1 1/2 in",
+  "basis": "reasoned",
+  "loc": "3 Wood shingles joint offset 1 1/2 in"
+ },
+ "24": {
+  "answer": "10 in",
+  "basis": "sheet",
+  "loc": "2 Flashing, steep to low"
+ },
+ "25": {
+  "answer": "24 in",
+  "basis": "sheet",
+  "loc": "2/3 valley metal wood"
+ },
+ "26": {
+  "answer": "apron",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls"
+ },
+ "27": {
+  "answer": "not stated; guess 24 in",
+  "basis": "guess",
+  "loc": "4 Battens"
+ },
+ "28": {
+  "answer": "Type I",
+  "basis": "sheet",
+  "loc": "4 Tile materials"
+ },
+ "29": {
+  "answer": "2 in",
+  "basis": "guess",
+  "loc": "guide silent"
+ },
+ "30": {
+  "answer": "2",
+  "basis": "guess",
+  "loc": "3 Slate code 2 per slate, same as wood; weak"
+ },
+ "31": {
+  "answer": "3 in",
+  "basis": "sheet",
+  "loc": "3 Slate head lap table"
+ },
+ "32": {
+  "answer": "ASTM D312",
+  "basis": "sheet",
+  "loc": "6 Asphalt D312"
+ },
+ "33": {
+  "answer": "2 in min to 4 in max above roof",
+  "basis": "sheet",
+  "loc": "12 Overflow scuppers"
+ },
+ "34": {
+  "answer": "Class B",
+  "basis": "guess",
+  "loc": "guide only lists A, B, C"
+ },
+ "35": {
+  "answer": "Aluminum",
+  "basis": "sheet",
+  "loc": "15 / FL key Class A"
+ },
+ "36": {
+  "answer": "3:12 (two-layer method applies below 4:12)",
+  "basis": "reasoned",
+  "loc": "2 Underlayment"
+ },
+ "37": {
+  "answer": "26 ga",
+  "basis": "sheet",
+  "loc": "11 flashing metal minimums"
+ },
+ "38": {
+  "answer": "16 oz",
+  "basis": "sheet",
+  "loc": "10 / 2 copper minimum"
+ },
+ "39": {
+  "answer": "coating manufacturer's representative (not building official)",
+  "basis": "sheet",
+  "loc": "9 SPF HVHZ"
+ },
+ "40": {
+  "answer": "UL 790 and ASTM E108",
+  "basis": "sheet",
+  "loc": "15 Code fire class"
+ },
+ "41": {
+  "answer": "Schedule 40",
+  "basis": "sheet",
+  "loc": "12 Code"
+ },
+ "42": {
+  "answer": "not stated; guess 1 ft",
+  "basis": "guess",
+  "loc": "12 silent"
+ },
+ "43": {
+  "answer": "18 in",
+  "basis": "sheet",
+  "loc": "15 definitions ridge vent"
  },
  "44": {
-  "answer": "C",
+  "answer": "8 in",
+  "basis": "guess",
+  "loc": "2 HVHZ 8 in strips of flashing cement; not same item"
+ },
+ "45": {
+  "answer": "45 ft",
   "basis": "sheet",
-  "loc": "10 The metals (zinc)"
+  "loc": "10 HVHZ panels"
  },
  "46": {
-  "answer": "D",
+  "answer": "1 in",
   "basis": "sheet",
-  "loc": "3 Slate (copper slating nails)"
+  "loc": "9 SPF basics"
+ },
+ "47": {
+  "answer": "32 ft",
+  "basis": "sheet",
+  "loc": "10 HVHZ panels"
+ },
+ "48": {
+  "answer": "2 in",
+  "basis": "sheet",
+  "loc": "4 Laps, valleys and flashing"
+ },
+ "49": {
+  "answer": "12 in",
+  "basis": "sheet",
+  "loc": "3 HVHZ wood shingles"
  },
  "50": {
-  "answer": "D",
+  "answer": "36 in",
   "basis": "sheet",
-  "loc": "3 Wood shingles vs shakes (24 in valley metal)"
- },
- "51": {
-  "answer": "B",
-  "basis": "sheet",
-  "loc": "2 Flashing at walls (apron)"
- },
- "52": {
-  "answer": "D",
-  "basis": "guess",
-  "loc": "4 Battens (no counter-batten spacing in guide)"
- },
- "53": {
-  "answer": "A",
-  "basis": "sheet",
-  "loc": "4 Tile materials (rise-to-width over 1:5 = Type I)"
- },
- "54": {
-  "answer": "A",
-  "basis": "sheet",
-  "loc": "4 Underlayment (heavy felt not recommended in tile valley)"
- },
- "55": {
-  "answer": "B",
-  "basis": "reasoned",
-  "loc": "10 The metals (0.024 aluminum; zinc 0.027)"
- },
- "56": {
-  "answer": "A",
-  "basis": "guess",
-  "loc": "2 Flashing at walls (cladding overlap not in guide)"
- },
- "57": {
-  "answer": "A",
-  "basis": "reasoned",
-  "loc": "4 Fastening (nail spec 11 ga)"
- },
- "58": {
-  "answer": "B",
-  "basis": "reasoned",
-  "loc": "3 Wood shingles vs shakes (at least 2 fasteners per piece)"
- },
- "59": {
-  "answer": "D",
-  "basis": "sheet",
-  "loc": "2 Underlayment (D4869 Type IV = No. 30)"
- },
- "60": {
-  "answer": "D",
-  "basis": "sheet",
-  "loc": "2 Nails and fastening (D7158 Class H = 150 mph)"
+  "loc": "3 HVHZ wood shingles"
  }
 }

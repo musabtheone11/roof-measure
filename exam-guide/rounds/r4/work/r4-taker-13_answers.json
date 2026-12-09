@@ -1,0 +1,252 @@
+{
+ "1": {
+  "answer": "unknown (I'd say about 10 percent)",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "2": {
+  "answer": "Struck by",
+  "basis": "guess",
+  "loc": "ch14 PPE and health: guide only gives 30 psi cleaning limit"
+ },
+ "3": {
+  "answer": "Falls",
+  "basis": "guess",
+  "loc": "ch14: guide never names leading cause"
+ },
+ "4": {
+  "answer": "1926 and 1910",
+  "basis": "guess",
+  "loc": "ch14: R46 = 1926; 1910 parts cited as general industry; 1917 never appears"
+ },
+ "5": {
+  "answer": "Imminent Danger",
+  "basis": "sheet",
+  "loc": "ch14 Records/enforcement: imminent danger definition"
+ },
+ "6": {
+  "answer": "Falls, Struck Bys, Electrocution, Caught in Between",
+  "basis": "guess",
+  "loc": "ch14: 'Compliance' is not a hazard; guide has no Focus Four list"
+ },
+ "7": {
+  "answer": "Six feet",
+  "basis": "guess",
+  "loc": "ch14 Fall protection: free fall 6 ft max, 6 ft trigger; no 36x statement"
+ },
+ "8": {
+  "answer": "All of the above",
+  "basis": "sheet",
+  "loc": "ch14 Fall protection (Subpart M): guardrail, net or PFAS at 6 ft"
+ },
+ "9": {
+  "answer": "True",
+  "basis": "guess",
+  "loc": "ch14: guide has no cord inspection interval"
+ },
+ "10": {
+  "answer": "Competent",
+  "basis": "sheet",
+  "loc": "ch14 PPE and health: competent vs qualified"
+ },
+ "11": {
+  "answer": "ANSI",
+  "basis": "reasoned",
+  "loc": "ch14 Book and code facts: hard hat Z89.1, eye Z87.1, toe Z41.1 are ANSI"
+ },
+ "12": {
+  "answer": "75",
+  "basis": "sheet",
+  "loc": "ch14 Ladders: base out 1/4 of length (4:1), tested at 75.5 degrees"
+ },
+ "13": {
+  "answer": "P.E.L. 1 P.P.M.",
+  "basis": "reasoned",
+  "loc": "ch14: lower exposure limit = more hazardous (lead 50 ug, asbestos 0.1 f/cc)"
+ },
+ "14": {
+  "answer": "5 degrees",
+  "basis": "reasoned",
+  "loc": "ch14 Fall protection App. C: sag 5 degrees gives 6:1 force; smaller angle, more force"
+ },
+ "15": {
+  "answer": "200 pounds",
+  "basis": "sheet",
+  "loc": "ch14 MIN/MAX: guardrail strength 200 lb"
+ },
+ "16": {
+  "answer": "2 feet",
+  "basis": "reasoned",
+  "loc": "ch14 Tools/rigging: equipment 2 ft from excavation edge; assumed same for materials"
+ },
+ "17": {
+  "answer": "4 feet",
+  "basis": "sheet",
+  "loc": "ch14: trench 4 ft or deeper needs ladder within 25 ft"
+ },
+ "18": {
+  "answer": "5 feet deep and greater",
+  "basis": "guess",
+  "loc": "ch14: guide gives 4 ft ladder and 6 ft guardrail but no protective-system depth"
+ },
+ "19": {
+  "answer": "Employer-designated competent person",
+  "basis": "reasoned",
+  "loc": "ch14 Scaffolds: training by qualified/competent persons; qualified not offered"
+ },
+ "20": {
+  "answer": "Crossbraces",
+  "basis": "sheet",
+  "loc": "ch14 Scaffolds access: never cross braces"
+ },
+ "21": {
+  "answer": "3 feet",
+  "basis": "sheet",
+  "loc": "ch14 Ladders: 3 ft above landing"
+ },
+ "22": {
+  "answer": "False \u2013 you should never use a metal ladder in this circumstance.",
+  "basis": "reasoned",
+  "loc": "ch14 Ladders: nonconductive rails near energized equipment"
+ },
+ "23": {
+  "answer": "200 pounds",
+  "basis": "sheet",
+  "loc": "ch14 Ladders and stairs: rails hold 200 lb within 2 in of top"
+ },
+ "24": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "ch14 Ladders and stairs: rail at 4+ risers"
+ },
+ "25": {
+  "answer": "1:4 angle",
+  "basis": "sheet",
+  "loc": "ch14 Ladders: base out 1/4 of working length"
+ },
+ "26": {
+  "answer": "With the fall hazard present, prevent the fall.",
+  "basis": "reasoned",
+  "loc": "ch14 Fall protection: prevent falls before arresting them"
+ },
+ "27": {
+  "answer": "energized power lines",
+  "basis": "guess",
+  "loc": "ch14: crane power line clearances; no 45% stat"
+ },
+ "28": {
+  "answer": "The employer",
+  "basis": "sheet",
+  "loc": "ch14 PPE: employer paid, 1926.95"
+ },
+ "29": {
+  "answer": "d.Substitution, engineering, administrative, and PPE",
+  "basis": "reasoned",
+  "loc": "ch14 PPE: substitution/engineering first, PPE only if controls fail"
+ },
+ "30": {
+  "answer": "Class E",
+  "basis": "sheet",
+  "loc": "ch14 PPE and health: Class E high voltage"
+ },
+ "31": {
+  "answer": "When it exceeds 90 decibels",
+  "basis": "sheet",
+  "loc": "ch14 PPE and health: 90 dBA 8 hr"
+ },
+ "32": {
+  "answer": "60 minutes",
+  "basis": "guess",
+  "loc": "ch14 Fire and hot work: guide says 2 hours (CERTA), OSHA 'sufficient time'"
+ },
+ "33": {
+  "answer": "3 feet",
+  "basis": "sheet",
+  "loc": "ch14 Ladders: 3 ft above landing"
+ },
+ "34": {
+  "answer": "10'",
+  "basis": "sheet",
+  "loc": "ch14 Scaffolds: fall protection over 10 ft"
+ },
+ "35": {
+  "answer": "Supported",
+  "basis": "reasoned",
+  "loc": "ch14 Scaffolds: guide names supported and suspension scaffolds; aerial lifts separate"
+ },
+ "36": {
+  "answer": "38\"",
+  "basis": "reasoned",
+  "loc": "ch14 Scaffolds: top rail 38 to 45 in; guardrail 39-45"
+ },
+ "37": {
+  "answer": "4:1",
+  "basis": "sheet",
+  "loc": "ch14 Scaffolds: ties when height over 4x base"
+ },
+ "38": {
+  "answer": "Guardrail, safety net or personal fall arrest system",
+  "basis": "sheet",
+  "loc": "ch14 Fall protection: trigger 6 ft"
+ },
+ "39": {
+  "answer": "Fit test (and training)",
+  "basis": "sheet",
+  "loc": "ch14 PPE Book and code facts: respirator fit test, training"
+ },
+ "40": {
+  "answer": "Sport Shoes",
+  "basis": "reasoned",
+  "loc": "ch14 PPE: everyday footwear not required PPE"
+ },
+ "41": {
+  "answer": "Engineering and administrative controls first, PPE last",
+  "basis": "sheet",
+  "loc": "ch14 PPE: controls first, PPE only if they fail"
+ },
+ "42": {
+  "answer": "Safety glasses, goggles or face shields meeting ANSI Z87.1",
+  "basis": "sheet",
+  "loc": "ch14 PPE and health: eye protection Z87.1"
+ },
+ "43": {
+  "answer": "a regardless of distance",
+  "basis": "reasoned",
+  "loc": "ch14 Book and code facts: dangerous equipment, guards under 6 ft, guardrail/PFAS at 6 ft or more"
+ },
+ "44": {
+  "answer": "before",
+  "basis": "sheet",
+  "loc": "ch14 Fall protection: inspect before each use"
+ },
+ "45": {
+  "answer": "synthetic",
+  "basis": "sheet",
+  "loc": "ch14 Fall protection: lanyards and lifelines synthetic fiber"
+ },
+ "46": {
+  "answer": "drop test",
+  "basis": "sheet",
+  "loc": "ch14 Fall protection: net drop test 400 lb bag"
+ },
+ "47": {
+  "answer": "FOCUS FOUR Hazards",
+  "basis": "guess",
+  "loc": "ch14: guide has no term for the four hazards"
+ },
+ "48": {
+  "answer": "Roofers",
+  "basis": "guess",
+  "loc": "none"
+ },
+ "49": {
+  "answer": "All of the above",
+  "basis": "reasoned",
+  "loc": "ch14 Ladders/stairs: scrap lumber with nails, waste containers, combustible scrap"
+ },
+ "50": {
+  "answer": "True",
+  "basis": "sheet",
+  "loc": "ch14 Fall protection: employer must plan prompt rescue"
+ }
+}

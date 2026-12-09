@@ -1,0 +1,506 @@
+[
+ {
+  "n": 1,
+  "q": "Which two standards address fire rating of a Class 1 modified bitumen roof assembly for FM insured warehouse?",
+  "choices": [
+   "FM 1-28",
+   "FM 1-52",
+   "FM 4450",
+   "FM 4470"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 2,
+  "q": "Which standards organization's document is used to calculate uplift for edge metal attachment?",
+  "choices": [
+   "SMACNA",
+   "ASTM",
+   "ANSI/SPRI",
+   "NRCA"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Which two roof assembly components does ASHRAE 90.1 regulate?",
+  "choices": [
+   "Insulation",
+   "Ballast",
+   "Air barrier",
+   "Metal deck"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "What two primary functions does aggregate surfacing serve on a gravel-surfaced BUR?",
+  "choices": [
+   "Splitting resistance",
+   "Impact resistance",
+   "UV resistance",
+   "Water resistance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 5,
+  "q": "Tile Roof Institute recommended attachment for 18 in S-tile at 3:12 in hot humid climate over plywood?",
+  "choices": [
+   "One steel nail 5/16 in head",
+   "Two copper nails 3/8 in head",
+   "One galvanized screw",
+   "Mortar patty"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "What are two purposes of gypsum cover boards on a roof?",
+  "choices": [
+   "Prevent crushing of insulation",
+   "Improve water resistance",
+   "Improve fire resistance",
+   "Reduce fasteners"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "SPF coating at 69 percent solids, 15 mil dry film: what wet mil thickness is needed?",
+  "choices": [
+   "10 mils",
+   "18 mils",
+   "22 mils",
+   "25 mils"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Standing seam metal roof panels fixed at the ridge for thermal movement: which location is fixed?",
+  "choices": [
+   "Eave",
+   "Hip",
+   "Lap joints",
+   "Valley"
+  ],
+  "seen_ratio": 0.419,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "What two ways is ANSI/SPRI/FM 4435/ES-1 used in perimeter edge system design?",
+  "choices": [
+   "Determine loads on metal and nailers",
+   "Determine fastener type",
+   "Field test procedures",
+   "Laboratory test procedure"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "SPF roof blisters with elongated cells between two lifts: what caused them?",
+  "choices": [
+   "Tree-bark texture lower lift",
+   "Off-ratio foam upper lift",
+   "UV degraded lower lift",
+   "Popcorn texture upper lift"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Which two features belong in flashing at new plumbing vents in an existing BUR?",
+  "choices": [
+   "Cant strip",
+   "Metal flashing",
+   "Wood curb",
+   "Membrane stripping sheet"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Per NRCA, how wide should a roof drain sump be on low-slope roof?",
+  "choices": [
+   "10 times insulation thickness",
+   "Drain bowl plus 24 in",
+   "36 in minimum",
+   "48 in minimum"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Per ASCE 7-10, a building meeting both open and partially enclosed definitions is classified how?",
+  "choices": [
+   "Open",
+   "Enclosed",
+   "Partially enclosed",
+   "Not required"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Indoor pool BUR assembly with 6 mil poly vapor retarder: which two concerns go to the architect?",
+  "choices": [
+   "Hygrothermal analysis",
+   "No vapor barrier",
+   "Different vapor barrier type",
+   "Mechanically fastened membrane less thermal bridging"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "Re-coating a 5-year-old roof in California: which factor affects cool roof requirement design?",
+  "choices": [
+   "Color of existing roof",
+   "U-value of assembly",
+   "CRRC coating rating",
+   "Building height"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Per RCI Rooftop Quality Assurance, which two statements are multi-ply BUR quality control guidelines?",
+  "choices": [
+   "Bitumen within EVT range at felt",
+   "Sidelaps not bucking water",
+   "Insulation loosely attached",
+   "Substrate 90 percent dry"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "In fastener withdrawal testing, which two conditions call for additional pull tests?",
+  "choices": [
+   "Steel deck changes orientation",
+   "Pullout values vary significantly",
+   "Water infiltration occurred",
+   "Roof slope changes direction"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "Which two nondestructive techniques suit a moisture investigation of an existing roof?",
+  "choices": [
+   "Capacitance meter",
+   "Core sampling",
+   "Electrical resistance probe",
+   "Infrared thermography"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Best single noninvasive moisture survey for metal panel roofs with batt and PVC over foil-faced iso?",
+  "choices": [
+   "Electrical impedance",
+   "Infrared",
+   "Capacitance",
+   "Electric field vector mapping"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Displaced gravel in the flood coat of a BUR with pea gravel means what?",
+  "choices": [
+   "Nearing end of life",
+   "Differential movement",
+   "Creep",
+   "Wind scour"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Dripping at interior roof drains in late winter in Duluth warehouse with humid storage: probable cause?",
+  "choices": [
+   "Seam flaws",
+   "Snow blowing in",
+   "Condensation in assembly",
+   "Aging membrane seepage"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 106,
+  "q": "Minimum ambient temperature margin above dew point when installing SPF?",
+  "choices": [
+   "2 F",
+   "5 F",
+   "7 F",
+   "10 F"
+  ],
+  "seen_ratio": 0.596,
+  "seen": false
+ },
+ {
+  "n": 107,
+  "q": "Which instrument measures coating thickness during application on a metal roof?",
+  "choices": [
+   "Optical comparator",
+   "Psychrometer",
+   "Wet-mil gauge",
+   "Loupe"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 109,
+  "q": "Which nail must be used for fire- and pressure-treated wood shakes?",
+  "choices": [
+   "Copper",
+   "316 stainless",
+   "Electro-galvanized",
+   "Hot-dipped galvanized"
+  ],
+  "seen_ratio": 0.29,
+  "seen": false
+ },
+ {
+  "n": 110,
+  "q": "Which two deck types are considered nailable?",
+  "choices": [
+   "Precast concrete",
+   "Steel deck",
+   "Lightweight insulating concrete",
+   "Channel slabs"
+  ],
+  "seen_ratio": 0.786,
+  "seen": false
+ },
+ {
+  "n": 113,
+  "q": "Which seaming method is appropriate for TPO membranes?",
+  "choices": [
+   "Hot-air welding",
+   "Solvent welding",
+   "Liquid adhesive",
+   "Mastic"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 114,
+  "q": "How do you find proper roofing asphalt temperature at point of application?",
+  "choices": [
+   "Flash point",
+   "Finish blowing temperature",
+   "EVT",
+   "Kettle gauge"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 115,
+  "q": "Which could cause blistering on an SBS roof?",
+  "choices": [
+   "Voids in interply moppings",
+   "Excess asphalt",
+   "Wrong asphalt type",
+   "Bad underlayment install"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 116,
+  "q": "Which surface textures are acceptable for SPF?",
+  "choices": [
+   "Smooth, orange peel, coarse, popcorn",
+   "Smooth, orange peel, coarse, treebark",
+   "Smooth, orange peel, popcorn, verge of popcorn",
+   "Smooth, orange peel, coarse, verge of popcorn"
+  ],
+  "seen_ratio": 0.75,
+  "seen": false
+ },
+ {
+  "n": 117,
+  "q": "Per OSHA, how far from the wall should a ladder base be placed?",
+  "choices": [
+   "One-fifth working height",
+   "One-fourth",
+   "One-third",
+   "One-half"
+  ],
+  "seen_ratio": 0.583,
+  "seen": false
+ },
+ {
+  "n": 119,
+  "q": "Steel deck was cut for a pipe opening 8 to 13 in. What should be done?",
+  "choices": [
+   "Remove pipe and repair",
+   "Plate on top",
+   "Plate on underside",
+   "Document and contact designer of record"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 120,
+  "q": "An 85 square roof has one-eighth left to finish. What area is done?",
+  "choices": [
+   "10 squares",
+   "70 squares",
+   "1,063 sq ft",
+   "7,438 sq ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 121,
+  "q": "Minimum depth asphalt shingle nails must penetrate through plywood deck?",
+  "choices": [
+   "1/8 in",
+   "1/4 in",
+   "1/2 in",
+   "3/4 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 125,
+  "q": "Preferred ASTM D312 asphalt type for BUR on slope greater than 1:12?",
+  "choices": [
+   "Type I",
+   "Type II",
+   "Type III",
+   "Type IV"
+  ],
+  "seen_ratio": 0.689,
+  "seen": false
+ },
+ {
+  "n": 128,
+  "q": "NRCA maximum board size of polyiso insulation in adhered application?",
+  "choices": [
+   "2x4 ft",
+   "3x4 ft",
+   "4x4 ft",
+   "4x8 ft"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 129,
+  "q": "Recommended head lap for 12x24 in slate at 10:12 pitch?",
+  "choices": [
+   "2 in",
+   "3 in",
+   "4 in",
+   "6 in"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 102,
+  "q": "When is a construction change directive appropriate?",
+  "choices": [
+   "Agreement on change order terms cannot be reached in time",
+   "Parties agreed on cost and time after unforeseen condition",
+   "Change exceeds 10 percent of contract",
+   "Observer submits non-compliance statement"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 104,
+  "q": "Who controls delivery, storage and handling of project materials?",
+  "choices": [
+   "Designer of record",
+   "Roof observer",
+   "Owner",
+   "Contractor"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 111,
+  "q": "Observer sees 1/2 in wood fiber cover board where spec says 3/4 in perlite. What to do?",
+  "choices": [
+   "Assume approved",
+   "Assume wrong material",
+   "Call owner",
+   "Notify contractor, record deviation, contact designer"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 112,
+  "q": "How is a specification changed before bids are submitted?",
+  "choices": [
+   "Change order",
+   "Change directive",
+   "Purchase order",
+   "Addendum"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 118,
+  "q": "Which task would a roof observer be involved in?",
+  "choices": [
+   "Direct means and methods",
+   "Document and quantify unforeseen conditions",
+   "Accept substitutions",
+   "Enforce schedule"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 130,
+  "q": "Observer sees material stored improperly daily. What action is appropriate?",
+  "choices": [
+   "Record in field report, report to contractor and design authority",
+   "Tell contractor and let correct",
+   "Tell owner",
+   "Help contractor fix"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

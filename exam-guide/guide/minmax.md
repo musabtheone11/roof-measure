@@ -89,6 +89,10 @@
 | 4 in offset pattern (RC&E) | 2:12 | 3:12 | R116 p. 81 |
 | Cap flashing over base (RC&E) | 3 in | – | R116 p. 96 |
 | Roof panel thickness, 24/16 rating | 7/16 in | – | FBC_ch23 Table 2304.8(3); R157 tabs p.107 |
+| OSB deck thickness (NRCA) | 15/32 in at 16 in o.c.; 5/8 in at 24 in o.c. | – | R159 p. 31 |
+| Plywood sheathing nail spacing (Walker's) | – | 6 in edges, 12 in intermediate | R38 p. 439 |
+| HVHZ shingle adhesive bed width | 8 in | – | FBC 1518.7.3.3 |
+| Heavy-gauge valley flashing piece | – | 10 ft | R116 p. 67 |
 
 @@ 3
 | Wood shingle slope | 3:12 | – | RC&E p. 160 |
@@ -119,6 +123,7 @@
 | Wood shingle nail penetration | 3/4 in | – | FBC 1507.8.6.1, 1507.9.7.1 |
 | Slate headlap 4:12 to under 8:12 | 4 in | – | FBC Table 1507.7.6 |
 | Deck gap needing fill (NRCA reroof) | – | 1/4 in | R159 p. 584 |
+| Wood shake spacing (RC&E) | 3/8 in | 5/8 in | R116 p. 155 |
 
 @@ 4
 | Slope (code) | **2½:12** | – | FBC 1507.3.2 |
@@ -214,6 +219,15 @@
 | End joint offset, 2 in decking / 3-4 in decking | 24 in / 48 in | – | FBC 2304.9.4.3, 2304.9.5.3 |
 | FRT moisture, lumber / panels | – | 19% / 15% | FBC 2303.2.8 |
 | Treated wood moisture before covering | – | 19% | FBC 2303.1.9.2 |
+| Fiberboard density | over 10 pcf | under 31 pcf | FBC 202 |
+| Lightweight aggregate concrete (code) | 85 pcf | 115 pcf | FBC 202 |
+| Foam plastic insulation density | – | under 20 pcf | FBC 202 |
+| Insulating sheathing core | R-2 | – | FBC 202 |
+| Steel deck attachment points (moving loads) | – | 12 in o.c. | R158 p. 394 |
+| Gypsum wallboard thermal barrier | 1/2 in | – | FBC 2603.4 |
+| Masonry or concrete cover each face of foam (no thermal barrier) | 1 in | – | FBC 2603.4.1.1 |
+| Foam plastic smoke-developed index | – | 450 | FBC 2603.3 |
+| HVHZ adhered insulation panel dimension | – | 4 ft | FBC 1520.5.2 |
 
 @@ 6
 | Slope | 1/4:12 (coal tar 1/8:12) | – | FBC 1507.10 |
@@ -244,6 +258,7 @@
 | Slope | 1/4:12 | – | FBC 1507.11 |
 | Oxygen from fuel gas | 20 ft (or a 5 ft wall, 1/2-hour rated) | – | 1926.350 |
 | Torching on combustible decks | – | never, even with a thermal barrier | R157 p. 212 |
+| HVHZ membrane base flashing height | 8 in | – | RAS 111 sec. 9.3, 9.5 |
 
 @@ 8
 | EPDM thickness | 45 mil | 90 mil | R157 |
@@ -265,6 +280,8 @@
 | Crack width needing protection course | 1/4 in | – | R116 p. 324 |
 | Single-ply design slope | 1/4:12 | – | FBC 1507.12.1 |
 | Single-ply relax before application | 30 min | – | R157 p. 220 |
+| Termination bar below flashing top edge (HVHZ) | – | 1-1/2 in | RAS 111 sec. 9.2 |
+| HVHZ termination bar thickness | 1/8 in | – | RAS 111 sec. 10.1 |
 
 @@ 9
 | Slope | 1/4:12 | – | FBC 1507.14 |
@@ -319,6 +336,19 @@
 | HVHZ structural metal roof panel | 24 ga | – | R200 2222.4.3 |
 | Metal shingle slope (statewide) | 3:12 (25%) | – | FBC 1507.5.2 |
 | Copper metal-sheet roofing | 16 oz/sq ft (12 oz high-yield) | – | FBC Table 1507.4.3(1) |
+| HVHZ steel sheet fasteners at sheet ends | – | 8 in o.c. | FBC 2222.4.2 |
+| HVHZ steel side-lap fasteners | – | 12 in o.c. | FBC 2222.4.2 |
+| HVHZ steel deck lateral fastening | 400 plf | – | FBC 2222.4.2 |
+| HVHZ steel perimeter fasteners | – | 8 in o.c. | FBC 2222.4.2 |
+| HVHZ deck gauge with diaphragm fill | 26 ga | – | FBC 2222.4.3 |
+| HVHZ structural roof panel deflection | – | L/180 | FBC 2222.4.4.1, 2222.4.4.2 |
+| HVHZ panel bending safety factor | 2.5 | – | FBC 2222.4.5 |
+| HVHZ roof deck uplift rating | UL 580 Class 90 | – | FBC 2222.4.6 |
+| HVHZ steel under 20 ga coating | G90 | – | FBC 2222.6.1, 2222.6.2 |
+| HVHZ aluminum side-lap fasteners | – | 12 in o.c. | FBC 2003.8.2.3 |
+| HVHZ aluminum fastener head or washer | 1/2 in dia. | – | FBC 2003.8.2.4 |
+| HVHZ aluminum end-lap fastener from sheet end | 1 in | 2 in | FBC 2003.8.2.5 |
+| HVHZ nonstructural aluminum sheet | 0.032 in | – | FBC 2003.8.3.1, 2003.8.3.2 |
 
 @@ 11
 | Gravel stop flange | 3 in, set back 1/2 in | – | R160 |
@@ -422,6 +452,12 @@
 | Gravel under / over drain pipe | 2 in / 6 in | – | FBC 1805.4.2 |
 | Butyl waterproofing substrate temperature | 40 F | – | R161 p. 49 |
 | Waterproofing base flashing above topping | 4 in | – | R161 p. 20 |
+| Swale or impervious surface slope within 10 ft | 2 percent | – | FBC 1804.4 |
+| Reduced grade slope (exception) | 2% | – | FBC 1804.4 Exception |
+| Foundation drain fines passing No. 4 sieve | – | 10% | FBC 1805.4.2 |
+| Compacted fill dry density (12 in or less) | 90% | – | FBC 1804.6 Exception |
+| Wall wind-driven rain test pressure / time | 6.24 psf / 2 hr | – | FBC 1403.2 Exception 2 |
+| Wall covering clearance to grade | 6 in | – | FBC 1403.8 |
 
 @@ 14
 | Fall protection trigger | 6 ft (scaffolds 10 ft) | – | 1926.501, .451 |
@@ -607,6 +643,12 @@
 | Report remaining ACM after work | – | 10 days | 1926.1101(k)(3)(iii) |
 | Decking bundle weight on joists (lb) | – | 4000 | 1926.757(e)(4)(ii),(v) |
 | Anchor rods per column | 4 | – | 1926.755(a)(1) |
+| Pile hammer hose chain | 1/4 in | – | 1926.603(a)(9) |
+| Steel joist length | – | 144 ft | 1926.751 |
+| Joist bridging bundle weight | – | 1,000 lb | 1926.757(e)(3) |
+| CAZ control line breaking strength | 200 lb | – | 1926.502(g)(3)(iii) |
+| App. C strength test weight | 295 lb | 305 lb | 1926 Subpart M App. C I(c)(1),(7) |
+| Bricklayers' square design load | 50 | 50 | 1926 Subpart L App. A (e); 1926.452(e)(4) |
 
 @@ 15
 | Penthouse height | – | 18 ft (28 ft for tanks or elevators) | FBC 1510.2 |
@@ -682,6 +724,15 @@
 | Substantial damage cost | 50% of market value | – | FBC 202 |
 | RAS 111 sill flashing nail spacing | – | 12 in o.c. | RAS 111 sec. 8.1.3 |
 | Partition horizontal load (over 6 ft tall) | 5 psf | – | FBC 1607.15 |
+| R-2 attic draftstop area | – | 3,000 sq ft or two dwelling units | FBC 718.4.2 |
+| Attic draftstop area (other groups) | – | 3,000 sq ft | FBC 718.4.3 |
+| HVHZ shed exempt from impact | – | 720 sq ft | FBC 1626.1 Exc. |
+| HVHZ large missile zone height | – | 30 ft | FBC 1626.2.1, 1626.3.1 |
+| Impact test crack after cycling | – | 5 in long x 1/16 in wide | FBC 1626.2.8, 1626.3.8 |
+| Impact-deemed roof plywood | 19/32 in | – | FBC 1626.4 |
+| HVHZ load test recovery | 80% | – | FBC 1625.2 |
+| HVHZ fatigue test recovery | 90% | – | FBC 1625.4 |
+| Manufactured building start after contract | – | 6 months | FBC 105.3.7 |
 
 @@ 16
 | Retainage | 5% | 10% | Walker's p. 3 |
@@ -711,4 +762,20 @@
 | Truss bracing lumber | 2 x 4 x 10 ft | – | R38 p. 419 |
 | Insulating decking nail penetration into supports | 1 1/2 in | – | R38 p. 440 |
 | Wood moisture content | – | 19 | FBC 2303.1.9.2; FBC 2319.17.2.2 (HVHZ trusses) |
+| Stud bottom plate thickness | 2 in nominal (1 1/2 in actual) | – | FBC 2304.3.1 |
+| Floors on wood bearing walls | – | 2 floors plus roof | FBC 2304.3.3 |
+| Framing to chimney / flue opening | 2 in / 6 in | – | FBC 2304.5 |
+| Load path metal tie thickness | 0.0329 in | – | FBC 2304.10.6 |
+| HVHZ unbraced stud wall height | – | 8 ft 6 in | FBC 2317.1.2, 2318.1 |
+| HVHZ stud size ext / int bearing | 2 x 6 / 2 x 4 | – | FBC 2318.1.1 |
+| HVHZ stud spacing | – | 16 in o.c. | FBC 2318.1.2 |
+| HVHZ bearing wall offset | – | joist depth | FBC 2318.1.3.2 |
+| HVHZ sill bolt spacing / embed | 7 in embed | 2 ft o.c. | FBC 2318.1.4.1 |
+| HVHZ uplift on sill plate anchorage | – | 500 lb per ft | FBC 2318.1.3.3 |
+| HVHZ top plate joint lap | 4 ft | – | FBC 2318.1.5.2 |
+| HVHZ studs at a corner | 3 | – | FBC 2318.1.6 |
+| HVHZ stud notch (75% load or less) | – | 1/3 depth | FBC 2318.1.9.1, 2318.1.9.2 |
+| HVHZ header bearing | 2 in nominal | – | FBC 2318.1.11.1, 2318.1.11.2 |
+| HVHZ uplift on rafter bearing plate | – | 300 lb per ft | FBC 2319.3.2.1 |
+| HVHZ ceiling stripping spacing | 1 x 3 | 24 in o.c. | FBC 2319.17.1.3 |
 

@@ -1,0 +1,7 @@
+# r4-miner-11: waterproofing (ch. 13), fourth pass
+- 51 facts: ch 13 = 45, ch 14 = 5, ch 10 = 1. Sources: FBC 2023 Ch. 14, 16, 18 (up.codes and cache), 1519.16, 29 CFR 1926 Subpart P, R116 tabs.
+- R161 local notes (R161.md, tabs sheet, source_index, explained guide) are already fully in guide ch. 13; nothing new could be mined from them. The R161 glossary (p. 141) is not in any local note, so the r3 class A glossary misses (feint, tag, passing, filleting, high/medium-range sealants, damp course, protection board, five dampproofing types) still have no readable book source.
+- Biggest gap filled: FBC Ch. 14 wall moisture (new topic): WRB 1404.2, flashing 1405.4 (AAMA 711/714, pan flashing, weeps in first course), vapor retarders (zones 1 and 2: Class III only, interior side). Answers r3 misses on wall vapor retarder, sill pan flashing, weep holes and window flashing.
+- Also FBC 1804.4 grading (5%, swales 2%, impervious 2%, 2% exception), 1805 remaining details, 1606.5 vegetative roof dead load (saturated and dry).
+- Guide errors: (1) WRB cited as FBC 1402.2/1404.4; 2023 numbering is 1404.2 (WRB) and 1405.4 (flashing). (2) Guide says RC&E calls caulk the lower grade; R116 p. 355 highlight reads "a sealant is a lower grade". 
+- Source-rule flags: guide ch. 13 cites "NRCA Vegetative Roof Systems Manual via roofingcontractor" (not an allowed source) and ASTM C981 1/4 in per ft in the TRAP line (ASTM alone is not a source).

@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "r4-miner-12-037",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Glass Fiberboard (fbc_ch2.txt)",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r4-miner-03-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.601(b)(5)",
+  "note": "Matches; defogging or defrosting devices required."
+ },
+ {
+  "ref": "r4-miner-06-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1519.3A",
+  "note": "Type IV special steep, all tile systems: mop 450, mechanical 475, both plus or minus 25 F."
+ },
+ {
+  "ref": "r4-miner-11-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1805.1.2.1 (up.codes ch18)",
+  "note": "Text and Group R-3 FEMA TB 11 exception match."
+ },
+ {
+  "ref": "r4-miner-10-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2603.4, 2603.4.1; 1507.14.4",
+  "note": "Matches; 2603.4 exceptions are 2603.4.1 and 2603.9.",
+  "corrected_fact": "Foam plastic, including SPF, is separated from the interior by an approved thermal barrier such as 1/2 in gypsum wallboard unless 2603.4.1 or 2603.9 applies."
+ },
+ {
+  "ref": "r4-miner-12-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1626.4 (fbc_ch16.txt)",
+  "note": "Three deemed-to-comply items match."
+ },
+ {
+  "ref": "r4-miner-03-053",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.703(d)(1)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.602(a)(2)(i)",
+  "note": "J386-1969 and J333a-1970 match."
+ },
+ {
+  "ref": "r4-miner-09-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2222.4.2 item 4 (up.codes ch22)",
+  "note": "Lateral movement resistance not less than 400 plf."
+ },
+ {
+  "ref": "r4-miner-12-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1621.1, 1621.2 (fbc_ch16.txt)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-02-054",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1101(b) definitions",
+  "note": "Matches; code says develop controls for occupational health hazards."
+ },
+ {
+  "ref": "r4-miner-12-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1626.2.3, 1626.2.4",
+  "note": "9 lb 2x4 at 50 fps; 80 fps Risk Category IV essential facility."
+ },
+ {
+  "ref": "r4-miner-11-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1805.2.1, 1805.3.1, 1805.3.2 (up.codes)",
+  "note": "Each says joints lapped and sealed per manufacturer's instructions."
+ },
+ {
+  "ref": "r4-miner-01-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1513.1 ROOFING ASSEMBLY",
+  "note": "Matches; vapor retarder if present."
+ },
+ {
+  "ref": "r4-miner-03-144",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1211(a)(3)(i)-(iii)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-13-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2304.3.1 Bottom Plates",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.600(a)(4)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-05-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p. 155",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.601(b)(13)(i),(ii)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-12-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1626.4 last item",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.555(a)(4),(6)",
+  "note": "Matches; signs per subpart G."
+ },
+ {
+  "ref": "r4-miner-05-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R159 tabs sheet pp. 68-69, 92, 588",
+  "note": "Cricket 24 in or wider; backer generally 24 in or less."
+ },
+ {
+  "ref": "r4-miner-03-085",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.754(d)(2),(3)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-092",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.758(f)",
+  "note": "Matches; steel or cold-formed joists, fully bolted and/or welded."
+ },
+ {
+  "ref": "r4-miner-02-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) Vertical pickup",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-12-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 (fbc_ch2.txt)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-13-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2318.1.1 Minimum Size",
+  "note": "Matches; or interior load resisting walls; engineer or architect analysis."
+ },
+ {
+  "ref": "r4-miner-13-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet tab list",
+  "note": "All four page numbers match."
+ },
+ {
+  "ref": "r4-miner-03-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.705(h)",
+  "note": "Matches; also stops on jacking system malfunction."
+ },
+ {
+  "ref": "r4-miner-05-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "Walker's tabs sheet p. 439",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-145",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1211(a)(4),(5)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-02-039",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1202 Early-warning system",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.552(c)(10)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-141",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1209(i) and Note to (d)",
+  "note": "Matches; entry also needs program to allow attendant rescue."
+ },
+ {
+  "ref": "r4-miner-02-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.23",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-06-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R201 TAS 135-95 title (up.codes TOC)",
+  "note": "Title matches."
+ },
+ {
+  "ref": "r4-miner-06-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2; TAS 112 App. A title (up.codes)",
+  "note": "Code says all approved roof tile makers; App. A: testing frequency and sampling method.",
+  "corrected_fact": "HVHZ approved roof tile makers send a quarterly TAS 112 Appendix A test report (testing frequency and sampling method) to the certification agency."
+ },
+ {
+  "ref": "r4-miner-12-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Mark; Manufacturer's Designation",
+  "note": "Both match."
+ },
+ {
+  "ref": "r4-miner-04-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M App. C I(c)(1),(7)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-02-073",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.150(d)(1)(ii)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-04-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.502(d)(16)(v)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-06-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 119-20 sec. 2.01 A.2 (TP tabs sheet)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-060",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.705(l)",
+  "note": "Matches; or equivalent securing method."
+ },
+ {
+  "ref": "r4-miner-03-114",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.860",
+  "note": "Matches."
+ }
+]

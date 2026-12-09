@@ -1,0 +1,8 @@
+# r4-miner-01 (glossary and roofing terms, misses_r3 follow-up)
+
+- 26 facts: ch3 1, ch4 1, ch5 10, ch9 1, ch11 2, ch15 8, ch16 3. All from FBC 202, 718.4, 1502.1, 1513.1, RAS 111 or R157 notes.
+- The guide already holds nearly every glossary term in the notes and in FBC 202, 1502.1 and 1513.1: roof assembly, system, covering, deck, recover, replacement, repair, section, ballast, gable, attic, rafters, ridge board, lookout, purlin, collar ties, the HVHZ definitions, NRCA deck, retarder and coating terms, and the RC&E terms. Few gaps were left.
+- Main gaps filled: insulation and deck material definitions (fiberboard 10 to 31 pcf, hardboard, perlite and vermiculite concrete 30 pcf, lightweight aggregate concrete 85 to 115 pcf, mineral board, glass fiberboard, foam plastic under 20 pcf, insulating sheathing R-2), attic draftstopping (mansards, 3,000 sq ft), equipment platform, interlayment (code), HVHZ metal profile, coatings and adhesives, roofing assembly and moment, and the termination bar 1-1/2 in from the top edge.
+- One difference: the code gives lightweight aggregate concrete as 85 to 115 pcf, while the guide gives only NRCA's 95 to 120 pcf for lightweight structural concrete.
+- No book support found for gambrel, mansard (as a shape), shed roof, knee wall or ridge board/collar tie shapes beyond what the guide has. The 11 books' local notes do not define them, so they are left out.
+- misses_r3 class A/B rows in these areas (roll roofing categories, B-deck 36 in cover, puddle weld 12 in o.c., step flashing 2 in cover, 16 in 5/2 shingles, BUR 3 to 5 plies, top lap, kickout, pan flashing, alligatoring) have no support in the cached FBC or local book notes. Most of the rest are IRC, IBC, concrete or AIA items, which are off-scope.

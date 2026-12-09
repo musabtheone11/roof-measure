@@ -1,0 +1,345 @@
+[
+ {
+  "id": "r4-miner-06-001",
+  "ch": 4,
+  "section": "MINIMUMS AND MAXIMUMS",
+  "fact": "FBC 1507.3.2 (Deck Slope) sets no slope number; clay and concrete tile follow the FRSA/TRI High Wind manual, 7th ed., where Vasd is per 1609.3.1.",
+  "src": "FBC 1507.3.2",
+  "conflict": "MIN/MAX lists 'Slope (code): MIN 2½:12 [FBC 1507.3.2]'; that number is not in FBC 2023 text",
+  "item": "Code tile slope"
+ },
+ {
+  "id": "r4-miner-06-002",
+  "ch": 4,
+  "section": "MINIMUMS AND MAXIMUMS",
+  "fact": "FBC 2023 has no double underlayment rule for 2½:12 to under 4:12; 1507.3.3.1 sends tile slope and underlayment to the FRSA/TRI manual, 7th ed.",
+  "src": "FBC 1507.3.3.1",
+  "conflict": "MIN/MAX lists 'Double underlayment MIN 2½:12, MAX under 4:12 [FBC 1507.3.2]'",
+  "item": "Tile double underlayment"
+ },
+ {
+  "id": "r4-miner-06-003",
+  "ch": 4,
+  "section": "MINIMUMS AND MAXIMUMS",
+  "fact": "FBC 1507.3.9 covers only flashing and counterflashing where the roof meets vertical surfaces; it gives no valley metal width or rib.",
+  "src": "FBC 1507.3.9",
+  "conflict": "MIN/MAX lists 'Valley metal each side of center MIN 11 in, with a 1 in rib [FBC 1507.3.9]'",
+  "item": "Code tile valley metal"
+ },
+ {
+  "id": "r4-miner-06-004",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "FBC 1507.1.1.2: underlayment for concrete and clay tile follows Section 1507.3.3 (maker's instructions or FRSA/TRI 7th ed.), not Table 1507.1.1.1.",
+  "src": "FBC 1507.1.1.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-005",
+  "ch": 4,
+  "section": "Slope and deck",
+  "fact": "Spaced sheathing under tile is allowed only if the covering is designed and tested per 1609.6.2 for structural spaced sheathing boards.",
+  "src": "FBC 1507.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-006",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Trap: statewide, clay or concrete tile and slate are Class A without testing only on noncombustible decks; HVHZ 1516.2.1 exception has no deck condition.",
+  "src": "FBC 1505.2 Exc.; FBC 1516.2.1 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-007",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Statewide 1505.2: 16 oz per sq ft copper sheets are Class A even over combustible decks; tile and slate need noncombustible decks.",
+  "src": "FBC 1505.2 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-008",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "HVHZ: every roof tile is tested per TAS 100 (wind and wind-driven rain); concrete tile physical properties per TAS 112, clay per ASTM C1167.",
+  "src": "FBC 1523.6.5.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-009",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "HVHZ: tile products are labeled on the underside with the FBC insignia, product approval number or 'Florida Building Code, Building Product Approved', plus maker's initials or logo.",
+  "src": "FBC 1523.5.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-010",
+  "ch": 4,
+  "section": "Tile materials and weights",
+  "fact": "Concrete tile makers in HVHZ send a quarterly TAS 112 Appendix A test report (testing frequency and sampling) to the certification agency.",
+  "src": "FBC 1523.6.5.2; R201 TAS 112-95 App. A title",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-011",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "HVHZ tile underlayments are tested per TAS 103 (self-adhered) and TAS 104 (nail-on), unless the applicable RAS lists otherwise.",
+  "src": "FBC 1523.6.5.2.1; R201 TAS 103-20, 104-20 titles",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-012",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "HVHZ 1518.2 sets labels and slope 2:12+ only; tile underlayment attachment is sent to 1518.8, which requires install per RAS 118, 119 or 120.",
+  "src": "FBC 1518.2, 1518.8.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-013",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "HVHZ hot-mopped tile underlayment uses ASTM D312 Type IV asphalt: mop at 450 ± 25 F, mechanical spreader at 475 ± 25 F.",
+  "src": "FBC Table 1519.3A",
+  "conflict": "",
+  "item": "Type IV mop temp, tile"
+ },
+ {
+  "id": "r4-miner-06-014",
+  "ch": 4,
+  "section": "Underlayment",
+  "fact": "RAS 120 underlayment nails: 12 ga minimum; RAS 118 and 119 add ring shank, 20 rings per inch, 3/16 in through the deck or 1 in into lumber.",
+  "src": "RAS 118, 119, 120 sec. 2.01 B",
+  "conflict": "",
+  "mm": {
+   "item": "RAS 120 underlayment nail gauge",
+   "min": "12 ga",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-06-015",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "RAS 120 tile fasteners: at least 1/2 in through the deck or 1 in into lumber at least 1 in thick; RAS 120 text names no batten.",
+  "src": "RAS 120 sec. 2.01 A.2",
+  "conflict": "Guide says 1/2 in through the deck or batten for RAS 118 to 120; batten wording is RAS 118 and 119 only"
+ },
+ {
+  "id": "r4-miner-06-016",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "RAS 119 (horizontal battens) tile fasteners: at least 1/2 in through the deck or batten, whichever is less.",
+  "src": "RAS 119 sec. 2.01 A.2",
+  "conflict": "",
+  "mm": {
+   "item": "RAS 119 tile fastener penetration",
+   "min": "1/2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-06-017",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "RAS 118 covers mechanically fastened tile on direct deck and counter battens only; RAS 119 on direct deck and horizontal battens only, with preformed metals having edge returns.",
+  "src": "R201 RAS 118-20, 119-20 titles",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-018",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Rigid tile wind load equation 16-18 uses Kd, the wind directionality factor from ASCE 7 Chapter 26, and qh from ASCE 7 Section 26.10.2.",
+  "src": "FBC 1609.6.3",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-019",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile uplift point: 0.76 L from the tile head, at the middle of the exposed width; La is the arm from the rotation axis to that point.",
+  "src": "FBC 1609.6.3",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-020",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Tile fastened only by a nail or screw along its side: the axis of rotation must be found by testing.",
+  "src": "FBC 1609.6.3",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-021",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Where tornado design is required, tornado loads on rigid tile are figured with the 1609.6.3 method; the deck resists the greater of wind or tornado pressure.",
+  "src": "FBC 1609.6.1, 1609.6.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-022",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "1609.6.2 exception: only air permeable rigid tile over a deck designed per 1609.6.1 may use the 1609.6.3 moment method instead of plain cladding pressures.",
+  "src": "FBC 1609.6.2 Exc.",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-023",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "HVHZ permit Method 1 (moment based, RAS 127): zone pressure × lambda − Mg = Mr; product approval Mf must equal or exceed Mr in every zone.",
+  "src": "FBC 1525 Section E",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-024",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "HVHZ permit Method 3 (uplift based, RAS 127): zone pressure × L × w, minus tile weight × cos of slope = Fr; approval F' must be at least Fr.",
+  "src": "FBC 1525 Section E",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-025",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "HVHZ permit Method 2 simplified tile table: required Mr by slope 2:12 to 7:12 and mean height 15 to 40 ft; Broward County, Exposure C only.",
+  "src": "FBC 1525 Section E",
+  "conflict": "",
+  "item": "Method 2 tile table range"
+ },
+ {
+  "id": "r4-miner-06-026",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "Method 2 table required Mr: 2:12 to 4:12 run about 46 to 58; 5:12 to 7:12 about 39 to 46; values rise with roof height.",
+  "src": "FBC 1525 Section E",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-027",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "HVHZ tile calcs: design pressures for Zones 1, 2, 3 come from the RAS 127 table or a PE's ASCE 7 analysis.",
+  "src": "FBC 1525 Section E",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-028",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "HVHZ permit for clay or concrete tile needs form Sections A, B, D and E plus attachments 1 to 7 (fire listing to testing documents).",
+  "src": "FBC 1525",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-029",
+  "ch": 4,
+  "section": "Fastening",
+  "fact": "TAS 106 field test covers both bonding of mortar or adhesive set tile and mechanically attached rigid discontinuous systems.",
+  "src": "R201 TAS 106 title; FBC 1512.4.2.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-030",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "RAS 113 job-site mortar is an alternate means of adhering tile, used only where mean roof height is 24 ft or less.",
+  "src": "RAS 113 sec. 1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-031",
+  "ch": 4,
+  "section": "Mortar set",
+  "fact": "HVHZ roofing adhesives and mastics are tested per TAS 110 and TAS 121 and need an independent listing agency QC program with unannounced visits.",
+  "src": "FBC 1523.6.5.2.12, 1523.6.5.2.12.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-032",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "RAS 119 lists tile installation in sec. 3.11 and a second valley choice in sec. 3.12, after the preformed closed valley of sec. 3.04.",
+  "src": "RAS 119 sec. 3.04, 3.11, 3.12",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-033",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "RAS 118 and 120 valley single-ply option is Drawing 4, valley metal stripped in.",
+  "src": "RAS 120 sec. 3.03 B, Drawing 4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-034",
+  "ch": 4,
+  "section": "Laps, valleys and flashing",
+  "fact": "RAS 120 drip edge: choose two-ply (Drawing 2) or single-ply underlayment detail; over two-ply, metal set in 3/16 in D4586 bead, nailed 4 in o.c.",
+  "src": "RAS 120 sec. 3.02 A to C",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-035",
+  "ch": 15,
+  "section": "Reroofing (1511)",
+  "fact": "Building official may allow salvaged slate, clay or concrete tile on additions and new construction if tested and installed per Section 1507.",
+  "src": "FBC 1511.5",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-036",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ inspection: absence of the roofing contractor's people at the site is not by itself cause to fail an inspection.",
+  "src": "FBC 1512.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-037",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ fiber cement tile systems not TAS 108 tested base approval on F' from TAS 102 or 102(A), calculated per RAS 115 (uplift based).",
+  "src": "FBC 1523.6.5.2.6.3",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-038",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 100-23 tests wind and wind-driven rain of discontinuous roofs; TAS 100(a)-23 does soffit and ridge ventilation strips.",
+  "src": "R201 TAS 100-23, 100(a)-23 titles",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-039",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 108-95 = wind tunnel testing of air permeable rigid discontinuous roofs; TAS 116-95 = air permeability testing of rigid discontinuous roofs.",
+  "src": "R201 TAS 108-95, 116-95 titles",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-040",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 135-95 covers fiberglass reinforced tile, shingles or panels and fiber cement shingles, shakes or panels.",
+  "src": "R201 TAS 135-95 title",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-06-041",
+  "ch": 15,
+  "section": "RAS and TAS by number",
+  "fact": "TAS 102(a)-95 is for mechanically attached rigid systems held by a clip; non-clip mechanical attachment uses TAS 102-95.",
+  "src": "R201 TAS 102-95, 102(a)-95 titles",
+  "conflict": ""
+ }
+]

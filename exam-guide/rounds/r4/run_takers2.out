@@ -1,0 +1,18 @@
+[r4-taker-06] try 1 failed (exit 0); retry in 20s
+23:55:17 r4-taker-02: ok (1/16)
+23:55:17 r4-taker-11: skipped (2/16)
+23:55:43 r4-taker-07: ok (3/16)
+23:56:14 r4-taker-03: ok (4/16)
+23:56:22 r4-taker-09: ok (5/16)
+23:56:25 r4-taker-04: ok (6/16)
+23:56:43 r4-taker-08: ok (7/16)
+23:56:46 r4-taker-01: ok (8/16)
+23:57:03 r4-taker-10: ok (9/16)
+23:57:23 r4-taker-05: ok (10/16)
+23:57:23 r4-taker-12: ok (11/16)
+23:58:20 r4-taker-06: ok (12/16)
+23:58:25 r4-taker-15: ok (13/16)
+23:58:46 r4-taker-13: ok (14/16)
+23:58:56 r4-taker-14: ok (15/16)
+23:59:17 r4-taker-16: ok (16/16)
+SUMMARY {"ok": 15, "skipped": 1, "failed": 0}

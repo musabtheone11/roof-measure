@@ -1,0 +1,428 @@
+[
+ {
+  "id": "r4-miner-12-001",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ envelope parts (exterior walls, roof, outside doors, skylights, glazing, glass block) must pass impact tests or be covered by a protection device that passes.",
+  "src": "FBC 1626.1",
+  "conflict": "",
+  "item": "HVHZ impact rule"
+ },
+ {
+  "id": "r4-miner-12-002",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ impact exceptions include soffits, soffit vents and ridge vents, roof-mounted HVAC openings and roof hatch openings.",
+  "src": "FBC 1626.1 Exc.",
+  "conflict": "",
+  "item": "Impact test exemptions"
+ },
+ {
+  "id": "r4-miner-12-003",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ impact exceptions: storage sheds not for habitation of 720 sq ft or less, and screen room, porch or canopy roofs that do not breach the envelope.",
+  "src": "FBC 1626.1 Exc.",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ shed exempt from impact",
+   "min": "",
+   "max": "720 sq ft"
+  }
+ },
+ {
+  "id": "r4-miner-12-004",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ large missile test covers assemblies up to and including 30 ft above grade; small missile test covers those above 30 ft. Three specimens, per TAS 201 and TAS 203.",
+  "src": "FBC 1626.2.1, 1626.3.1",
+  "conflict": "",
+  "item": "Large vs small missile",
+  "mm": {
+   "item": "HVHZ large missile zone height",
+   "min": "",
+   "max": "30 ft"
+  }
+ },
+ {
+  "id": "r4-miner-12-005",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ large missile: a 9 lb 2x4 timber hitting at 50 ft per second, or 80 ft per second for Risk Category IV essential facilities.",
+  "src": "FBC 1626.2.3, 1626.2.4",
+  "conflict": "",
+  "item": "Large missile"
+ },
+ {
+  "id": "r4-miner-12-006",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Large missile test: two impacts per specimen, one within a 5 in radius of the center, one at a corner 6 in from supporting members.",
+  "src": "FBC 1626.2.5",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-007",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ small missile: 2 gram solid steel balls, 5/16 in diameter, at 130 ft per second; 30 impacts per specimen in three groups of 10.",
+  "src": "FBC 1626.3.3 to 1626.3.5",
+  "conflict": "",
+  "item": "Small missile"
+ },
+ {
+  "id": "r4-miner-12-008",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Risk Category IV essential facilities above 30 ft still take the large missile test, at 50 ft per second, not the small missile test.",
+  "src": "FBC 1626.3.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-009",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Impact test pass: all three specimens reject impacts without penetration, then survive cyclic pressure with no crack longer than 5 in and 1/16 in wide passing air.",
+  "src": "FBC 1626.2.8, 1626.3.8",
+  "conflict": "",
+  "mm": {
+   "item": "Impact test crack after cycling",
+   "min": "",
+   "max": "5 in long x 1/16 in wide"
+  }
+ },
+ {
+  "id": "r4-miner-12-010",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "If only one of three impact specimens fails, one retest with another three specimens is permitted.",
+  "src": "FBC 1626.2.9, 1626.3.9",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-011",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Glazing that survives missile impacts then gets the Table 1626 cyclic wind pressure loading; shutters must not deform into the glazing they protect.",
+  "src": "FBC 1626.2.6, 1626.2.6.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-012",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Roofs deemed to pass HVHZ impact: Ch. 22 or 23 framing, 19/32 in CD Exposure 1 plywood or 1 in nominal wood decking, approved Ch. 15 roof system.",
+  "src": "FBC 1626.4",
+  "conflict": "",
+  "item": "Roofs deemed impact resistant",
+  "mm": {
+   "item": "Impact-deemed roof plywood",
+   "min": "19/32 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-12-013",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Also deemed to pass impact: frame walls and roofs sheathed with at least 24 ga rib-deck material, 8 in concrete masonry walls, solid concrete 2 in thick.",
+  "src": "FBC 1626.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-014",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ louvers within 30 ft of grade meet AMCA 540 or the TAS 201 large missile test, or get an impact-resistant cover per TAS 201, 202 and 203.",
+  "src": "FBC 1626.5.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-015",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ: when compliance is in doubt or an alternate method is claimed, the building official may require testing by an approved agency at the owner's expense.",
+  "src": "FBC 1625.1",
+  "conflict": "",
+  "item": "HVHZ load tests"
+ },
+ {
+  "id": "r4-miner-12-016",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ load test with no standard method: carry dead load plus twice the live load for 24 hours, recovering at least 80 percent (or 100 percent after half load).",
+  "src": "FBC 1625.2",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ load test recovery",
+   "min": "80%",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-12-017",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ fatigue load test (Table 1625.4) for cladding or roof framing that cannot be analyzed: no failure or distress, at least 90 percent recovery over maximum deflection.",
+  "src": "FBC 1625.4",
+  "conflict": "",
+  "mm": {
+   "item": "HVHZ fatigue test recovery",
+   "min": "90%",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-12-018",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "Shutters not designed airtight must survive the Table 1625.4 fatigue loads after the missile test without detaching from their mountings.",
+  "src": "FBC 1626.2.6.2, 1626.3.6.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-019",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ buildings are designed to ASCE 7 Chapters 26 through 31; Risk Category III and IV also for tornado loads per ASCE 7 Chapter 32.",
+  "src": "FBC 1620.1, 1620.7",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-020",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ overturning moment and uplift are computed per ASCE 7 and satisfied by its load combinations.",
+  "src": "FBC 1621.1, 1621.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-021",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ screen enclosures: shape factor 1.3 on walls inward and outward, 0.7 on the roof upward and downward.",
+  "src": "FBC 1622.1.2",
+  "conflict": "",
+  "item": "Screen enclosure loads"
+ },
+ {
+  "id": "r4-miner-12-022",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ vinyl or acrylic windbreaker panels must be removable, with a decal saying remove when wind exceeds 75 mph.",
+  "src": "FBC 1622.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-023",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ design must allow relief of stresses from expansion, contraction and other volume changes; balcony and deck live loads follow ASCE 7.",
+  "src": "FBC 1616.4, 1616.5",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-024",
+  "ch": 15,
+  "section": "HVHZ code rules",
+  "fact": "HVHZ structures must carry dead, live, wind and other loads both during construction and after completion without exceeding allowable stresses.",
+  "src": "FBC 1616.1.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-025",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Threshold building: the engineer or architect of record prepares a structural inspection plan, submitted before the building permit is issued.",
+  "src": "FBC 110.8.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-026",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Threshold building signed and sealed plans must state they comply with the minimum building codes and applicable fire-safety standards.",
+  "src": "FBC 110.8.4.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-027",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Threshold building: an alternate structural product or system must be submitted to the enforcement agency for review and added to the permit documents.",
+  "src": "FBC 110.8.4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-028",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Moved residential building: foundation cost is excluded when judging whether it was substantially remodeled.",
+  "src": "FBC 102.2.3",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-029",
+  "ch": 15,
+  "section": "Permits and administration (Ch. 1)",
+  "fact": "Manufactured buildings approved before a new code edition may be finished under a signed contract, but construction must start within 6 months of contract signing.",
+  "src": "FBC 105.3.7",
+  "conflict": "",
+  "mm": {
+   "item": "Manufactured building start after contract",
+   "min": "",
+   "max": "6 months"
+  }
+ },
+ {
+  "id": "r4-miner-12-030",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Mark: maker's identification on a product naming the manufacturer and the product's function. Manufacturer's designation: maker's identification that it meets a standard.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Mark vs designation"
+ },
+ {
+  "id": "r4-miner-12-031",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Existing structure: one erected before adoption of the code, or one for which a legal building permit has been issued.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-032",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Deferred submittal: parts of the design not submitted with the application, to be submitted to the building official within a specified period.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-033",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Coastal high-hazard area: flood hazard area from offshore to the inland limit of a primary dune, subject to high-velocity waves; FIRM Zone V, VO, VE or V1-30.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-034",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Corrosion resistance: a material's ability to withstand deterioration of its surface or properties when exposed to its environment.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-035",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Metal roof panel or shingle manufacturer: the party that forms raw material into metal roof panels or shingles.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-036",
+  "ch": 15,
+  "section": "Book and code facts",
+  "fact": "Particleboard: panel of cellulosic particles (not fibers), usually wood, bonded with synthetic resin under heat and pressure.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-037",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Glass fiberboard (code): rigid fibrous glass roof insulation bonded with a binder, top faced with asphalt and kraft reinforced with glass fiber.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Glass fiberboard"
+ },
+ {
+  "id": "r4-miner-12-038",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Fiberboard (code): homogeneous panel of lignocellulosic fibers, usually wood or cane, density more than 10 pcf and less than 31 pcf.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Fiberboard density",
+  "mm": {
+   "item": "Fiberboard density",
+   "min": "over 10 pcf",
+   "max": "under 31 pcf"
+  }
+ },
+ {
+  "id": "r4-miner-12-039",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Mineral board (code): rigid felted insulation board of felted mineral fiber or cellular beads of expanded aggregate.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-040",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Mineral wool (code): synthetic vitreous fiber made by melting mostly igneous rock or furnace slag and forming the melt into fibers.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-041",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Insulating sheathing (code): rigid panel or board insulation with a core thermal resistance of at least R-2.",
+  "src": "FBC 202",
+  "conflict": "",
+  "mm": {
+   "item": "Insulating sheathing core R",
+   "min": "R-2",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-12-042",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Cellular concrete (code): lightweight insulating concrete of preformed foam mixed with Portland cement slurry, dry weight about 30 pcf.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "LWIC types (code)"
+ },
+ {
+  "id": "r4-miner-12-043",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Perlite concrete (code): lightweight insulating concrete of perlite aggregate, about 30 pcf dry; perlite is volcanic rock expanded by heat into cellular glass.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-044",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Vermiculite concrete (code): lightweight insulating concrete of expanded micaceous vermiculite ore mixed into Portland cement slurry.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-045",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Lightweight aggregate structural concrete weighs 85 to 115 pcf; sand-lightweight 105 to 120 pcf, far heavier than 30 pcf insulating concrete.",
+  "src": "FBC 202",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-12-046",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "Exterior elevated flooring system: pavers or deck panels on pedestals over a roof; pedestals attached or independent; not part of the roof assembly.",
+  "src": "FBC 202",
+  "conflict": "",
+  "item": "Elevated flooring system"
+ }
+]

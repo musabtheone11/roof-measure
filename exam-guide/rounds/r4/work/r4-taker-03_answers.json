@@ -1,0 +1,222 @@
+{
+ "1": {
+  "answer": "6 ft (construction trigger; the guide has no 4 ft figure)",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, Fall protection"
+ },
+ "2": {
+  "answer": "Construction 6 ft; the guide gives no general industry or maritime figure",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, Fall protection"
+ },
+ "3": {
+  "answer": "When working over dangerous equipment (tanks, degreasers, machinery)",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection, Book and code facts"
+ },
+ "4": {
+  "answer": "Falls from roof edges and leading edges (own knowledge, guide has no ranking)",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, Fall protection"
+ },
+ "5": {
+  "answer": "Train workers on fall hazards; fall protection plan (guide has no full list)",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, Fall protection"
+ },
+ "6": {
+  "answer": "When changes or new systems make training obsolete, or a worker shows lack of skill or knowledge",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection, Book and code facts"
+ },
+ "7": {
+  "answer": "Ladders (guess; guide has no ranking)",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, Ladders and stairs"
+ },
+ "8": {
+  "answer": "Roofs (guess; guide has no ranking)",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, Fall protection"
+ },
+ "10": {
+  "answer": "No, excavation edges 6 ft deep need guardrails, fences or barricades",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection, Book and code facts"
+ },
+ "11": {
+  "answer": "6 ft",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection, Book and code facts"
+ },
+ "12": {
+  "answer": "Prevent falls with guardrails first, then arrest them (net, PFAS); guide has no elimination/PPE/admin ladder",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Fall protection: preferred order"
+ },
+ "13": {
+  "answer": "Guardrails first, then safety nets, then personal fall arrest",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Fall protection: steep roof options, preferred order"
+ },
+ "15": {
+  "answer": "About 21 in (midway between top rail and walking level)",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Fall protection: midrail"
+ },
+ "16": {
+  "answer": "19 in",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection: midrail"
+ },
+ "19": {
+  "answer": "Every 6 ft",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection: guardrail"
+ },
+ "21": {
+  "answer": "5,000 lb",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection: safety nets"
+ },
+ "22": {
+  "answer": "Weekly",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection: safety nets"
+ },
+ "23": {
+  "answer": "400 lb bag",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection: safety nets"
+ },
+ "24": {
+  "answer": "Over 10 ft",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Minimums and maximums: scaffold fall protection"
+ },
+ "26": {
+  "answer": "Low slope, 4:12 or less (guess; guide does not limit restraint by slope)",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, Fall protection"
+ },
+ "27": {
+  "answer": "Connecting devices linking the harness to a deceleration device or anchorage (guide does not call lanyards deceleration devices)",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Book and code facts: lanyard definition"
+ },
+ "28": {
+  "answer": "6 ft free fall max, 3.5 ft deceleration distance",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Minimums and maximums"
+ },
+ "29": {
+  "answer": "5,000 lb per worker (3,000 lb only for self-retracting lifelines limiting fall to 2 ft)",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection: personal fall arrest"
+ },
+ "30": {
+  "answer": "5,000 lb per worker",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection: personal fall arrest"
+ },
+ "31": {
+  "answer": "1,800 lb with a harness",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection: personal fall arrest"
+ },
+ "32": {
+  "answer": "5,000 lb (D-rings, snaphooks)",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection"
+ },
+ "33": {
+  "answer": "Work positioning only, never fall arrest",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection, Book and code facts: body belts"
+ },
+ "34": {
+  "answer": "Center of back near shoulders, or above the head",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection: personal fall arrest"
+ },
+ "35": {
+  "answer": "5,000 lb",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection: lanyards and lifelines"
+ },
+ "36": {
+  "answer": "24 ft climb (ladder safety device, self-retracting lifeline or cage)",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Ladders and stairs: fixed ladders"
+ },
+ "37": {
+  "answer": "Base out 1/4 of working height, 1 ft per 4 ft",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Ladders and stairs: angle"
+ },
+ "38": {
+  "answer": "Face the ladder and keep at least one hand on it; carry nothing that unbalances you",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Ladders and stairs: climbing"
+ },
+ "39": {
+  "answer": "Guess 300 lb; guide only says Type 1A holds 3.3 times load",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, Ladders and stairs: strength"
+ },
+ "40": {
+  "answer": "Guess 250 lb; guide has no Type I rating",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, Ladders and stairs: strength"
+ },
+ "42": {
+  "answer": "At least 6 in (6 to 12 in overhang)",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Scaffolds: planks"
+ },
+ "43": {
+  "answer": "6 times",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Minimums and maximums: scaffold strength"
+ },
+ "44": {
+  "answer": "4 times the tipping moment at rated hoist load",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Scaffolds: suspended"
+ },
+ "45": {
+  "answer": "10 ft",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Minimums and maximums: scaffold fall protection"
+ },
+ "47": {
+  "answer": "2 ft above or below the access point",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Scaffolds: access"
+ },
+ "48": {
+  "answer": "Climbing cross braces",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Scaffolds: access"
+ },
+ "49": {
+  "answer": "2 ft (self-retracting lifeline rated 3,000 lb)",
+  "basis": "sheet",
+  "loc": "14 Safety: OSHA, Fall protection: self-retracting lifelines"
+ },
+ "50": {
+  "answer": "No, lanyards must be synthetic fiber",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Fall protection: lanyards and lifelines"
+ },
+ "51": {
+  "answer": "Shock absorbing lanyard (guess; guide does not rank lanyard types)",
+  "basis": "guess",
+  "loc": "14 Safety: OSHA, Fall protection"
+ },
+ "52": {
+  "answer": "1/4 of working height out (2.5 ft for a 10 ft ladder), reasoned",
+  "basis": "reasoned",
+  "loc": "14 Safety: OSHA, Ladders and stairs: angle"
+ }
+}

@@ -1,0 +1,317 @@
+[
+ {
+  "ref": "r4-miner-04-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M App. C II(h)(1)",
+  "note": "Matches App. C tie-off planning text."
+ },
+ {
+  "ref": "r4-miner-06-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1525 Sec. E, Where to Obtain Information",
+  "note": "Zones 1-3 pressures: RAS 127 table or PE ASCE 7 analysis."
+ },
+ {
+  "ref": "r4-miner-03-128",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1203(b)(2)",
+  "note": "Inform authorized reps and controlling contractor, other than posting."
+ },
+ {
+  "ref": "r4-miner-03-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.703(b)(5),(6)",
+  "note": "Matches sills and firm-contact text."
+ },
+ {
+  "ref": "r4-miner-04-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.451(f)(15)(i)-(iv)",
+  "note": "Matches; (i) applies when ladder leans on a non-scaffold structure."
+ },
+ {
+  "ref": "r4-miner-13-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2303.5.1, 2303.6 (fbc_ch23 cache)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.552(a)(2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-10-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2603.4.1.1 (fbc_ch26 cache)",
+  "note": "Wall, floor or roof; 1 in each face. Matches."
+ },
+ {
+  "ref": "r4-miner-06-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1512.4.1 (fbc15 cache)",
+  "note": "Lack of contractor personnel alone not cause to fail."
+ },
+ {
+  "ref": "r4-miner-09-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2003.8.3.1, 2003.8.3.2 (up.codes ch20)",
+  "note": "Matches HVHZ nonstructural aluminum text."
+ },
+ {
+  "ref": "r4-miner-03-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.602(c)(1)(iii)",
+  "note": "Share carried by any one truck not over its capacity."
+ },
+ {
+  "ref": "r4-miner-06-023",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1525 Section E Method 1 (fbc15 cache)",
+  "note": "Matches form: Zone x lambda - Mg = Mr; Mf >= Mr."
+ },
+ {
+  "ref": "r4-miner-08-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 111 sec. 9.2 (R201 tabs sheet)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-02-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1050(b) definitions",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-07-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1805.4.3 Exception (up.codes ch18)",
+  "note": "Well-drained gravel or sand/gravel mixture soils."
+ },
+ {
+  "ref": "r4-miner-09-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1405.4 (up.codes ch14)",
+  "note": "Matches projecting-flange sentence."
+ },
+ {
+  "ref": "r4-miner-04-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.453(a)(1)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-02-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1202 definitions",
+  "note": "Matches ventilate/ventilation definition."
+ },
+ {
+  "ref": "r4-miner-01-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Concrete, Perlite (fbc_ch2 cache)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-11-044",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R116 tabs sheet p. 355",
+  "note": "Sheet reads 'A sealant is a lower grade.'"
+ },
+ {
+  "ref": "r4-miner-11-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1804.4 (up.codes ch18)",
+  "note": "Except per 1010.1.4, 1012.3, 1012.6.1 (egress sections)."
+ },
+ {
+  "ref": "r4-miner-03-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.602(c)(1)(iv),(v)",
+  "note": "Matches; overhead guards per ANSI B56.1-1969 para 421."
+ },
+ {
+  "ref": "r4-miner-02-056",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1101(b) definitions",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-06-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.1.1.2, 1507.3.3 (fbc15 cache)",
+  "note": "Matches; FRSA/TRI named by FBC 1507.3.3 itself."
+ },
+ {
+  "ref": "r4-miner-03-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.757(d)(1)(i)-(iii)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-06-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 119 3.04, 3.11, 3.12 (R201 tabs)",
+  "note": "Matches section order."
+ },
+ {
+  "ref": "r4-miner-02-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) definitions",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-13-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2303.4.5 (fbc_ch23 cache)",
+  "note": "Written concurrence and approval of RDP."
+ },
+ {
+  "ref": "r4-miner-04-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.502(g)(3)(iii)",
+  "note": "Matches, 200 lb."
+ },
+ {
+  "ref": "r4-miner-13-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2318.1.3.2 (fbc_ch23 cache)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-02-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.450(b) definitions",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-01-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 111 sec. 9.2 (R201 tabs sheet)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-12-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 (fbc_ch2 cache)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-11-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1405.4 (up.codes ch14)",
+  "note": "Locations match code list."
+ },
+ {
+  "ref": "r4-miner-02-052",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1101(b) definitions",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-12-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Fiberboard (fbc_ch2 cache)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-02-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.151(a)(4)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-045",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.703(a)(1)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-11-029",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1405.3 (up.codes ch14)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.552(c)(17)(iv)(E)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-074",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.757(a)(8)(i)",
+  "note": "Matches; excludes joists pre-assembled into panels."
+ },
+ {
+  "ref": "r4-miner-06-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 120 sec. 3.02 A-C (R201 tabs)",
+  "note": "Matches; 1-1/4 in roofing nails."
+ },
+ {
+  "ref": "r4-miner-03-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.553(a)(3)(ii),(iii)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-13-040",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2318.1.11.1, .2 (fbc_ch23 cache)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-10-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2603.3 Exceptions (fbc_ch26 cache)",
+  "note": "Matches."
+ }
+]

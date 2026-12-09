@@ -1,0 +1,314 @@
+[
+ {
+  "ref": "r4-miner-09-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2003.8.1.1 Fasteners",
+  "note": "Matches HVHZ aluminum fastener text."
+ },
+ {
+  "ref": "r4-miner-03-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.553(c) eCFR",
+  "note": "Text says base-mounted drum hoists with derricks conform to 1926.1436(e)."
+ },
+ {
+  "ref": "r4-miner-07-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "steep-slope tabs p.105 and later chapters",
+  "note": "Tabs sheet lists Eave with Gutter figure p.105 and in later chapters."
+ },
+ {
+  "ref": "r4-miner-02-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.650(b) definitions",
+  "note": "Matches definition."
+ },
+ {
+  "ref": "r4-miner-13-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2304.10.6 (fbc_ch23)",
+  "note": "Text says foundation sill to roof; 0.0329 in galvanized or approved corrosion resistant.",
+  "corrected_fact": "Where wall framing is not continuous from foundation sill to roof, secure it for a continuous load path; ties at least 0.0329 in base metal, galvanized or corrosion resistant."
+ },
+ {
+  "ref": "r4-miner-12-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1626.2.8, 1626.3.8 (fbc_ch16)",
+  "note": "Matches; 1626.3.8 is small missile version."
+ },
+ {
+  "ref": "r4-miner-02-057",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1101(b) TSI and ACM definitions",
+  "note": "TSI is ACM on pipes, boilers, ducts etc. against heat loss or gain; ACM is over 1 percent.",
+  "corrected_fact": "Thermal system insulation ACM: asbestos-containing (over 1 percent) material on pipes, fittings, boilers, tanks or ducts to prevent heat loss or gain."
+ },
+ {
+  "ref": "r4-miner-03-084",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.751 definitions",
+  "note": "Matches definition of controlled load lowering."
+ },
+ {
+  "ref": "r4-miner-04-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.453(b)(5)(i)-(iv)",
+  "note": "All four AWS standards listed."
+ },
+ {
+  "ref": "r4-miner-10-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1611.2 (fbc_ch16)",
+  "note": "Section confirms; parenthetical explanation is not FBC text, keep it short.",
+  "corrected_fact": "Susceptible roof bays must be evaluated for ponding instability per ASCE 7 Section 8.4."
+ },
+ {
+  "ref": "r4-miner-01-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Mineral Fiber, Mineral Wool",
+  "note": "Matches both definitions."
+ },
+ {
+  "ref": "r4-miner-02-066",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.28(a),(b)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.552(c)(2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-05-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs sheet p.30",
+  "note": "Spaced board sheathing note matches."
+ },
+ {
+  "ref": "r4-miner-11-035",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1405.4 item 1",
+  "note": "Matches; flashing to wall finish surface or WRB for drainage."
+ },
+ {
+  "ref": "r4-miner-01-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p.114 sec 3.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-09-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1507.4.3(1) (fbc15)",
+  "note": "Galvanized ASTM A653 G-90; Group U G-60; no thickness given."
+ },
+ {
+  "ref": "r4-miner-04-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.451(d)(6)",
+  "note": "Matches non-drum hoist rope rule."
+ },
+ {
+  "ref": "r4-miner-01-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Foam Plastic Insulation",
+  "note": "Matches; definition also allows acoustical purposes."
+ },
+ {
+  "ref": "r4-miner-08-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1504.4 (fbc15)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-02-058",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1101(b) Decontamination area",
+  "note": "Matches asbestos definition."
+ },
+ {
+  "ref": "r4-miner-10-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2603.4 (fbc_ch26)",
+  "note": "Matches; exceptions 2603.4.1 and 2603.9; NFPA 275 two tests."
+ },
+ {
+  "ref": "r4-miner-10-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p.117",
+  "note": "Matches NRCA recommendation."
+ },
+ {
+  "ref": "r4-miner-03-030",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.602(b)(1)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-12-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1620.1, 1620.7 (fbc_ch16)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-06-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 118/120 sec 3.03 B, tabs sheet",
+  "note": "Single-ply valley per Drawing 4; RAS 120 Drawing 4 titled Valley Metal Stripped In."
+ },
+ {
+  "ref": "r4-miner-13-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs index and p.417",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-07-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1504.5, 1504.5.1 (fbc15)",
+  "note": "Matches; gutters tested to SPRI GT-1 methods G-1 and G-2."
+ },
+ {
+  "ref": "r4-miner-12-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1626.1 (fbc_ch16)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-143",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1205(e)(2),(3)",
+  "note": "Matches; (e)(2) applies when condition is temporary and creates no new hazard."
+ },
+ {
+  "ref": "r4-miner-04-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M App. C II(k)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-02-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1050(b)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-01-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Vermiculite (concrete)",
+  "note": "Matches, approx 30 pcf dry."
+ },
+ {
+  "ref": "r4-miner-06-011",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2.1 (fbc15)",
+  "note": "Code says TAS 103 and TAS 104; self-adhered/nail-on labels not checked in code text."
+ },
+ {
+  "ref": "r4-miner-12-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1622.1.2 (fbc_ch16)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-04-008",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpart M App. C I(d)(3)",
+  "note": "Matches; 220 lb weight from (d)(3)(i)."
+ },
+ {
+  "ref": "r4-miner-03-140",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1209(h)",
+  "note": "Second duty tells unauthorized persons who entered to exit, not entrants.",
+  "corrected_fact": "Attendant warns unauthorized persons away, tells any who entered to exit, and informs entrants and entry supervisor."
+ },
+ {
+  "ref": "r4-miner-02-062",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.29(a),(b)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-06-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1609.6.3 (fbc_ch16)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-01-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 718.4.2 (fbc_ch7)",
+  "note": "Matches R-2 four-story exception."
+ },
+ {
+  "ref": "r4-miner-06-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 120 sec 2.01 A.2, tabs sheet",
+  "note": "Matches; RAS 118 and 119 say deck or batten."
+ },
+ {
+  "ref": "r4-miner-02-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.500(b)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-13-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2303.4.1.2.1 (fbc_ch23)",
+  "note": "Matches; PITMR and PITMDB design."
+ },
+ {
+  "ref": "r4-miner-11-022",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1606.5 (fbc_ch16)",
+  "note": "Matches."
+ }
+]

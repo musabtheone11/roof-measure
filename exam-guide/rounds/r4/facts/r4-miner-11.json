@@ -1,0 +1,462 @@
+[
+ {
+  "id": "r4-miner-11-001",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Ground next to the foundation slopes away at least 5% (1 in 20) for at least 10 ft measured perpendicular to the wall.",
+  "src": "FBC 1804.4",
+  "conflict": "Guide states it as 6 in fall in the first 10 ft; same result, but the code words it as a 5% slope.",
+  "item": "Grade slope at foundation",
+  "mm": {
+   "item": "Grade slope away from foundation (10 ft)",
+   "min": "5%",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-11-002",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "If obstructions or lot lines block 10 ft of run, slope 5% to an approved alternative way of diverting water from the foundation.",
+  "src": "FBC 1804.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-003",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Swales used to divert water within 10 ft of the foundation slope at least 2%.",
+  "src": "FBC 1804.4",
+  "conflict": "",
+  "item": "Swale slope near foundation",
+  "mm": {
+   "item": "Swale slope within 10 ft of foundation",
+   "min": "2%",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-11-004",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Impervious surfaces within 10 ft of the foundation slope at least 2% away from the building, except where egress sections allow otherwise.",
+  "src": "FBC 1804.4",
+  "conflict": "",
+  "item": "Impervious surface slope",
+  "mm": {
+   "item": "Impervious surface slope within 10 ft",
+   "min": "2%",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-11-005",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Exception: where climate or soil warrants, ground slope away from the foundation may drop to not less than 2% (1 in 48).",
+  "src": "FBC 1804.4 Exception",
+  "conflict": "",
+  "mm": {
+   "item": "Reduced grade slope (exception)",
+   "min": "2%",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-11-006",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Final grade next to the foundation must allow for extra settlement of the backfill.",
+  "src": "FBC 1804.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-007",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Crawl space ventilation for below-grade spaces is governed by Section 1203.4, referenced from the dampproofing and waterproofing section.",
+  "src": "FBC 1805.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-008",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Basement counted as a story above grade: the foundation drain goes only around the part of the perimeter where the floor is below ground.",
+  "src": "FBC 1805.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-009",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Basement story above grade case: groundwater investigation (1803.5.4), waterproofing (1805.3) and floor base course (1805.4.1) do not apply.",
+  "src": "FBC 1805.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-010",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Crawl spaces (under-floor spaces) are exempt from the groundwater investigation, dampproofing, waterproofing and subsoil drainage rules.",
+  "src": "FBC 1805.1.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-011",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Flood hazard areas: crawl space ground must be at or above outside finished grade on at least one side; R-3 meeting FEMA TB 11 excepted.",
+  "src": "FBC 1805.1.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-012",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Groundwater control design must consider soil permeability, inflow rate, pump rated capacity, pump head and disposal area capacity.",
+  "src": "FBC 1805.1.3",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-013",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Dampproofing applies where the 1803.5.4 groundwater investigation shows hydrostatic pressure will not occur.",
+  "src": "FBC 1805.2, 1803.5.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-014",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Groundwater investigation applies when the lowest floor is below the finished ground next to the foundation; skipped if 1805 waterproofing is provided.",
+  "src": "FBC 1803.5.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-015",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Floor dampproofing between floor and base course is not required where a separate floor is built above a concrete slab.",
+  "src": "FBC 1805.2.1",
+  "conflict": "Guide gives the floor dampproofing location but not this exception."
+ },
+ {
+  "id": "r4-miner-11-016",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Walls to be waterproofed get the same surface prep as dampproofed walls: form-tie holes sealed, masonry parged 3/8 in and coved.",
+  "src": "FBC 1805.3.2.1, 1805.2.2.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-017",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "A subsoil drainage system designed per 1805.1.3 counts as adequate for lowering the groundwater table.",
+  "src": "FBC 1805.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-018",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Foundation drain: gravel or crushed stone with no more than 10% passing a No. 4 sieve; drain bottom no higher than bottom of floor base.",
+  "src": "FBC 1805.4.2",
+  "conflict": "",
+  "item": "Foundation drain fines",
+  "mm": {
+   "item": "Foundation drain fines passing No. 4 sieve",
+   "min": "",
+   "max": "10%"
+  }
+ },
+ {
+  "id": "r4-miner-11-019",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Drain tile or perforated pipe: tops of joints or perforations are protected with approved filter membrane.",
+  "src": "FBC 1805.4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-020",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Sites in well-drained gravel or sand-gravel soils need no dedicated drainage system for floor base and perimeter drain discharge.",
+  "src": "FBC 1805.4.3 Exception",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-021",
+  "ch": 13,
+  "section": "The basics",
+  "fact": "Compacted fill 12 in deep or less under shallow foundations needs no geotechnical report if dry density is at least 90% of ASTM D1557 maximum.",
+  "src": "FBC 1804.6 Exception",
+  "conflict": "",
+  "item": "Compacted fill density",
+  "mm": {
+   "item": "Compacted fill dry density (12 in or less)",
+   "min": "90%",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-11-022",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "Vegetative and landscaped roof material weight is dead load, computed both fully saturated and fully dry (soil and drainage layer); use the worse case.",
+  "src": "FBC 1606.5",
+  "conflict": "Guide only says vegetative roofs must meet 1606.5, not what it requires."
+ },
+ {
+  "id": "r4-miner-11-023",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "Occupiable roofs such as vegetative roofs and roof gardens may reduce uniform live loads per Section 1607.11.",
+  "src": "FBC 1607.13.2.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-024",
+  "ch": 13,
+  "section": "Plaza decks and horizontal work",
+  "fact": "HVHZ waterproofing in lieu of roofing: flood test comes after the membrane and before any above-membrane parts, wearing surface or overburden.",
+  "src": "FBC 1519.16.6.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-025",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Exterior wall envelope must include flashing, a water-resistive barrier behind the veneer, and a way to drain water that gets in to the outside.",
+  "src": "FBC 1403.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-026",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "A weather-resistant exterior wall envelope is not required over concrete or masonry walls designed per Chapters 19 and 21.",
+  "src": "FBC 1403.2 Exception 1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-027",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "ASTM E331 wind-driven rain test option: sample at least 4 x 8 ft, at least 6.24 psf, at least 2 hours, with opening, control joint, eave and sill.",
+  "src": "FBC 1403.2 Exception 2",
+  "conflict": "",
+  "item": "E331 wall test pressure",
+  "mm": {
+   "item": "Wall wind-driven rain test pressure / time",
+   "min": "6.24 psf / 2 hr",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-11-028",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Water-resistive barrier: at least one layer on studs or sheathing, continuous behind veneer; No. 15 felt ASTM D226 Type I or ASTM E2556 Type I or II.",
+  "src": "FBC 1404.2",
+  "conflict": "Guide cites FBC 1402.2 and 1404.4 for the WRB; in FBC 2023, 1402 is definitions and 1404.4 is masonry. WRB is 1404.2, flashing 1405.4.",
+  "item": "Wall WRB"
+ },
+ {
+  "id": "r4-miner-11-029",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Wall vapor retarder goes on the interior side of frame walls per Tables 1405.3(2) and (3), or an approved hygrothermal design.",
+  "src": "FBC 1405.3",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-030",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Climate zones 1 and 2: Class I and Class II wall vapor retarders are not permitted; only Class III is permitted.",
+  "src": "FBC Table 1405.3(2)",
+  "conflict": "",
+  "item": "Vapor retarder, zones 1-2"
+ },
+ {
+  "id": "r4-miner-11-031",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Vapor retarder materials: Class I sheet polyethylene or unperforated foil; Class II kraft-faced batts or vapor retarder paint; Class III latex or enamel paint.",
+  "src": "FBC Table 1405.3(1)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-032",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Class I and II vapor retarder limits do not apply to basement walls or the below-grade portion of any wall.",
+  "src": "FBC 1405.3.1 Exceptions",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-033",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Wall flashing must keep moisture out of the wall or redirect it outside: at windows, doors, penetrations, roof intersections, chimneys, decks, balconies, built-in gutters.",
+  "src": "FBC 1405.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-034",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Self-adhered membrane flashing in walls must meet AAMA 711; fluid-applied membrane flashing at wall openings must meet AAMA 714.",
+  "src": "FBC 1405.4",
+  "conflict": "",
+  "item": "Wall flashing standards"
+ },
+ {
+  "id": "r4-miner-11-035",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Window and door flashing extends to the surface of the exterior wall finish or to the water-resistive barrier for drainage.",
+  "src": "FBC 1405.4 item 1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-036",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "No maker flashing details: install pan flashing at window and door sills, sealed or sloped to drain out, plus flashing at head and sides.",
+  "src": "FBC 1405.4 item 1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-037",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Flashing with projecting flanges goes on both sides and ends of copings, under sills, and continuously above projecting trim.",
+  "src": "FBC 1405.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-038",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Flashing is required at chimney or masonry intersections with frame or stucco walls, with projecting lips on both sides under stucco copings.",
+  "src": "FBC 1405.4 item 2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-039",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Wall pockets or crevices where moisture can collect are avoided or protected with caps, drips or other approved means.",
+  "src": "FBC 1405.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-040",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Anchored veneer flashing and weep holes go in the first masonry course above finished grade, and at floors, shelf angles and lintels.",
+  "src": "FBC 1405.4.2",
+  "conflict": "",
+  "item": "Veneer weep holes"
+ },
+ {
+  "id": "r4-miner-11-041",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Clearance between exterior wall covering and final earth grade, for termite inspection: at least 6 in.",
+  "src": "FBC 1403.8",
+  "conflict": "",
+  "item": "Wall covering to grade",
+  "mm": {
+   "item": "Wall covering clearance to grade",
+   "min": "6 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-11-042",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Through-wall flashing and fenestration flashing are not counted as part of the water-resistive barrier for the NFPA 285 rule.",
+  "src": "FBC 1403.5",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-043",
+  "ch": 13,
+  "section": "Wall moisture: flashing, WRB and vapor retarders (FBC Ch. 14)",
+  "fact": "Exterior walls in flood hazard areas, below the 1612 elevation, use flood-damage-resistant materials.",
+  "src": "FBC 1403.6",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-044",
+  "ch": 13,
+  "section": "Joints, waterstops and grout",
+  "fact": "RC&E tabs sheet reads 'A sealant is a lower grade' (p. 355); check the book's exact sentence before answering grade questions.",
+  "src": "R116 p. 355",
+  "conflict": "Guide says RC&E calls caulk the lower grade, not sealant; the book highlight says sealant."
+ },
+ {
+  "id": "r4-miner-11-045",
+  "ch": 13,
+  "section": "Joints, waterstops and grout",
+  "fact": "Joints in waterproofed or dampproofed floor and wall membranes are lapped and sealed per the maker's installation instructions.",
+  "src": "FBC 1805.2.1, 1805.3.1, 1805.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-046",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "Cold-rolled and lead-coated copper sheet: 0.0216 in nominal = 16 oz per sq ft; copper shingles and high-yield copper 0.0162 in = 12 oz.",
+  "src": "FBC Table 1405.2 note d",
+  "conflict": "Guide has 0.0216 in for 16 oz copper only as an FL key.",
+  "item": "16 oz copper thickness"
+ },
+ {
+  "id": "r4-miner-11-047",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Sidewalks, pavements and similar structures may not be undermined unless a support system or other protection guards workers.",
+  "src": "1926.651(i)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-048",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Surcharge loads (stored material, equipment, traffic) near a slope: a competent person decides how much flatter than maximum the slope must be.",
+  "src": "1926 Subpart P App. B (c)(3)(iii)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-049",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Excavation that blocks natural drainage needs diversion ditches or dikes; heavy-rain runoff triggers a competent person inspection.",
+  "src": "1926.651(h)(3)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-050",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Excavation ramps of 2 or more members are connected together, members of uniform thickness, cleats on the bottom; step-substitute ramps get cleats on top.",
+  "src": "1926.651(c)(1)(ii)-(v)",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-11-051",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Tabulated data or PE designs for sloping or protective systems: one copy, naming the approving PE, kept at the jobsite during construction.",
+  "src": "1926.652(b)(3)(iii), (c)(4)(iii)",
+  "conflict": ""
+ }
+]

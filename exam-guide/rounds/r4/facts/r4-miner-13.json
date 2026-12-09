@@ -1,0 +1,540 @@
+[
+ {
+  "id": "r4-miner-13-001",
+  "ch": 1,
+  "section": "Step by step: footprint → roof area → waste → what you buy",
+  "fact": "RC&E field measuring: start with the length of the eaves; on a roof you only measure in one direction, then measure the width.",
+  "src": "R116 p. 6",
+  "conflict": "",
+  "item": "First roof dimension measured"
+ },
+ {
+  "id": "r4-miner-13-002",
+  "ch": 1,
+  "section": "Step by step: footprint → roof area → waste → what you buy",
+  "fact": "RC&E: measure hips and valleys by hooking the tape at a building corner and running it to the ridge.",
+  "src": "R116 p. 6",
+  "conflict": "",
+  "item": "Measuring hips and valleys"
+ },
+ {
+  "id": "r4-miner-13-003",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "RC&E Equation 1-1: level (flat) roof area = length times width; Example 1-1 on p. 7 works it.",
+  "src": "R116 p. 7",
+  "conflict": "",
+  "item": "Level roof area (Eq. 1-1)"
+ },
+ {
+  "id": "r4-miner-13-004",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "RC&E: total material = net roof area plus allowance factors (waste, laps, overcut, starter); examples of allowance factors and total net roof area are on p. 18.",
+  "src": "R116 p. 18",
+  "conflict": "",
+  "item": "Allowance factors"
+ },
+ {
+  "id": "r4-miner-13-005",
+  "ch": 1,
+  "section": "Formulas that get asked",
+  "fact": "RC&E estimating mineral-surfaced roll roofing starts p. 134; Figs. 5-16 to 5-21 give the total percentage to add for material overrun.",
+  "src": "R116 pp. 134, 137 to 139",
+  "conflict": "",
+  "item": "Roll roofing overrun"
+ },
+ {
+  "id": "r4-miner-13-006",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "RC&E tab Estimating Production Rates is p. 413; estimating with published prices is p. 417.",
+  "src": "R116 pp. 413, 417",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-13-007",
+  "ch": 1,
+  "section": "Book and code facts",
+  "fact": "RC&E tabs for estimating: Estimating (wood) p. 167, Estimating BUR Systems p. 311, Estimating Production Rates p. 413, Appendix slope factors p. 429.",
+  "src": "R116 tab sheet",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-13-008",
+  "ch": 16,
+  "section": "Numbers",
+  "fact": "Walker's p. 5 covers The Cost of Money; p. 6 lists the main sources of money; p. 7 Selling the Lender; p. 8 short-term loans.",
+  "src": "R38 pp. 5 to 8",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-13-009",
+  "ch": 16,
+  "section": "Bids, contracts and bonds",
+  "fact": "Walker's p. 49 heading Insurance, Taxes and Bonds holds the Contractor's Equipment Floater and the Installation Floater.",
+  "src": "R38 p. 49",
+  "conflict": "",
+  "item": "Equipment floater page"
+ },
+ {
+  "id": "r4-miner-13-010",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Member size calculations use net (actual) dimensions, not nominal sizes; chapter 23 dimensions are nominal unless marked actual.",
+  "src": "FBC 2304.2, 2301.3",
+  "conflict": "",
+  "item": "Size calcs: actual not nominal"
+ },
+ {
+  "id": "r4-miner-13-011",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Studs need full bearing on a plate or sill at least 2 in nominal (1 1/2 in actual) thick and at least as wide as the studs.",
+  "src": "FBC 2304.3.1",
+  "conflict": "",
+  "item": "Stud bottom plate",
+  "mm": {
+   "item": "Stud bottom plate thickness",
+   "min": "2 in nominal (1 1/2 in actual)",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-13-012",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Load-bearing walls need headers, double joists, trusses or other approved assemblies over window and door openings.",
+  "src": "FBC 2304.3.2",
+  "conflict": "",
+  "item": "Framing over openings"
+ },
+ {
+  "id": "r4-miner-13-013",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Wood walls and bearing partitions may support no more than two floors and a roof unless a shrinkage analysis satisfies the building official.",
+  "src": "FBC 2304.3.3",
+  "conflict": "",
+  "item": "Wood wall shrinkage limit",
+  "mm": {
+   "item": "Floors on wood bearing walls",
+   "min": "",
+   "max": "2 floors plus roof"
+  }
+ },
+ {
+  "id": "r4-miner-13-014",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Gable endwalls are structurally continuous between lateral supports; beside cathedral ceilings, continuous from the uppermost floor to the ceiling or roof diaphragm.",
+  "src": "FBC 2304.3.4.1, 2304.3.4.2",
+  "conflict": "",
+  "item": "Gable endwall continuity"
+ },
+ {
+  "id": "r4-miner-13-015",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Combustible framing stays at least 2 in from flues, chimneys and fireplaces, and 6 in from flue openings.",
+  "src": "FBC 2304.5",
+  "conflict": "",
+  "item": "Framing clearance at chimneys",
+  "mm": {
+   "item": "Framing to chimney / flue opening",
+   "min": "2 in / 6 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-13-016",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Tongue-and-groove lumber decking on sloped or pitched roofs goes tongues up, pattern faces down.",
+  "src": "FBC 2304.9.1",
+  "conflict": "",
+  "item": "T&G decking on slopes"
+ },
+ {
+  "id": "r4-miner-13-017",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Where wall framing is not continuous from sill to roof, secure it for a continuous load path; metal ties at least 0.0329 in base metal, galvanized or corrosion resistant.",
+  "src": "FBC 2304.10.6",
+  "conflict": "",
+  "item": "Load path ties",
+  "mm": {
+   "item": "Load path metal tie thickness",
+   "min": "0.0329 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-13-018",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Truss members may not be cut, notched, drilled, spliced or altered without written approval of a registered design professional.",
+  "src": "FBC 2303.4.5",
+  "conflict": "",
+  "item": "Altering trusses"
+ },
+ {
+  "id": "r4-miner-13-019",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Where required, each truss design drawing bears the truss designer's seal; a combined cover and truss index sheet may be the only sealed sheet.",
+  "src": "FBC 2303.4.1.4.1",
+  "conflict": "",
+  "item": "Truss drawing seal"
+ },
+ {
+  "id": "r4-miner-13-020",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Trusses installed without a diaphragm on top or bottom chord need a project-specific member restraint and bracing design by a registered design professional (Group U excepted).",
+  "src": "FBC 2303.4.1.2.1",
+  "conflict": "",
+  "item": "Trusses without diaphragm"
+ },
+ {
+  "id": "r4-miner-13-021",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Truss design drawings also list joint and support locations, number of plies if more than one, and required permanent member restraint and bracing method.",
+  "src": "FBC 2303.4.1.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-13-022",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "Joist hanger allowable loads come from ASTM D7147; nails and staples conform to ASTM F1667.",
+  "src": "FBC 2303.5.1, 2303.6",
+  "conflict": "",
+  "item": "Joist hanger standard"
+ },
+ {
+  "id": "r4-miner-13-023",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: joists, rafters, trusses and beams at least No. 2 grade Southern Pine, Douglas Fir-Larch, Hem-Fir or Spruce-Pine-Fir, sized by AF&PA span tables.",
+  "src": "FBC 2317.1.1",
+  "conflict": "",
+  "item": "HVHZ framing lumber grade"
+ },
+ {
+  "id": "r4-miner-13-024",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: studs in exterior and bearing walls at least stud grade; unbraced wall height max 8 ft 6 in including plates unless engineered.",
+  "src": "FBC 2317.1.2, 2318.1",
+  "conflict": "",
+  "item": "HVHZ unbraced stud wall height",
+  "mm": {
+   "item": "HVHZ unbraced stud wall height",
+   "min": "",
+   "max": "8 ft 6 in"
+  }
+ },
+ {
+  "id": "r4-miner-13-025",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ designer must show size, spacing, species and grade of all load-supporting members on the design drawings.",
+  "src": "FBC 2317.1.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-13-026",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ studs: at least nominal 2 x 6 in exterior walls and 2 x 4 in interior bearing walls unless engineered.",
+  "src": "FBC 2318.1.1",
+  "conflict": "",
+  "item": "HVHZ minimum stud size",
+  "mm": {
+   "item": "HVHZ stud size ext / int bearing",
+   "min": "2 x 6 / 2 x 4",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-13-027",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ studs spaced no more than 16 in on center unless engineered as columns and beams.",
+  "src": "FBC 2318.1.2",
+  "conflict": "",
+  "item": "HVHZ stud spacing",
+  "mm": {
+   "item": "HVHZ stud spacing",
+   "min": "",
+   "max": "16 in o.c."
+  }
+ },
+ {
+  "id": "r4-miner-13-028",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: studs in exterior and bearing walls set with the long dimension perpendicular to the wall and supported by plates, sills, girders or framing directly over supports.",
+  "src": "FBC 2318.1.3.1, 2318.1.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-13-029",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: a bearing stud wall over perpendicular joists may sit off its support by no more than the joist depth unless the joists are designed for it.",
+  "src": "FBC 2318.1.3.2",
+  "conflict": "",
+  "item": "Bearing wall offset",
+  "mm": {
+   "item": "HVHZ bearing wall offset",
+   "min": "",
+   "max": "joist depth"
+  }
+ },
+ {
+  "id": "r4-miner-13-030",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ sills on masonry or concrete: durable or treated, 1/2 in bolts with oversized washers max 2 ft apart, embedded at least 7 in.",
+  "src": "FBC 2318.1.4.1",
+  "conflict": "",
+  "item": "HVHZ sill anchor bolts",
+  "mm": {
+   "item": "HVHZ sill bolt spacing / embed",
+   "min": "7 in embed",
+   "max": "2 ft o.c."
+  }
+ },
+ {
+  "id": "r4-miner-13-031",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: base plates at a slab edge sit in a recess 3/4 in deep and the plate's width.",
+  "src": "FBC 2318.1.4.1",
+  "conflict": "",
+  "item": "Base plate recess"
+ },
+ {
+  "id": "r4-miner-13-032",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ stud walls may anchor to a bolted sill plate only where net wind uplift is up to 500 lb per ft; otherwise anchor past the plate.",
+  "src": "FBC 2318.1.3.3",
+  "conflict": "",
+  "item": "Sill anchorage uplift limit",
+  "mm": {
+   "item": "HVHZ uplift on sill plate anchorage",
+   "min": "",
+   "max": "500 lb per ft"
+  }
+ },
+ {
+  "id": "r4-miner-13-033",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ top plate joints are lapped at least 4 ft.",
+  "src": "FBC 2318.1.5.2",
+  "conflict": "",
+  "item": "Top plate lap",
+  "mm": {
+   "item": "HVHZ top plate joint lap",
+   "min": "4 ft",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-13-034",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: corners of stud walls and partitions framed solid with at least three studs.",
+  "src": "FBC 2318.1.6",
+  "conflict": "",
+  "item": "Wall corners",
+  "mm": {
+   "item": "HVHZ studs at a corner",
+   "min": "3",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-13-035",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: studs spliced only where lateral support is provided; columns and posts never reduced by notching, cutting or boring.",
+  "src": "FBC 2318.1.7, 2318.3.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-13-036",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ framing types allowed: platform, balloon, plank and beam, or pole, alone or combined.",
+  "src": "FBC 2318.1.8.1",
+  "conflict": "",
+  "item": "Framing types"
+ },
+ {
+  "id": "r4-miner-13-037",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: two-story exterior stud walls and gable endwalls are balloon framed, studs continuous; platform framing allowed with an extra floor-connector inspection.",
+  "src": "FBC 2318.1.8.2",
+  "conflict": "",
+  "item": "Balloon framing"
+ },
+ {
+  "id": "r4-miner-13-038",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ studs carrying over 75% of capacity may not be notched or cut; at 75% or less they may be notched to one-third depth.",
+  "src": "FBC 2318.1.9.1, 2318.1.9.2",
+  "conflict": "",
+  "item": "Stud notching",
+  "mm": {
+   "item": "HVHZ stud notch (75% load or less)",
+   "min": "",
+   "max": "1/3 depth"
+  }
+ },
+ {
+  "id": "r4-miner-13-039",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: where pipes cut a plate, put a 1 x 1/8 in metal tie on each side, nailed with two 16d or three 8d nails each end.",
+  "src": "FBC 2318.1.10.3",
+  "conflict": "",
+  "item": "Cut plate tie"
+ },
+ {
+  "id": "r4-miner-13-040",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: headers in bearing walls designed by rational analysis; headers or lintels over stud openings need at least nominal 2 in bearing.",
+  "src": "FBC 2318.1.11.1, 2318.1.11.2",
+  "conflict": "",
+  "item": "Header bearing",
+  "mm": {
+   "item": "HVHZ header bearing",
+   "min": "2 in nominal",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-13-041",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ studs joining masonry or concrete walls: 1/2 in anchor bolts with oversized washers max 4 ft apart, embedded at least 5 in.",
+  "src": "FBC 2318.1.12",
+  "conflict": "",
+  "item": "Studs at masonry walls",
+  "mm": {
+   "item": "HVHZ stud-to-masonry bolts",
+   "min": "5 in embed",
+   "max": "4 ft o.c."
+  }
+ },
+ {
+  "id": "r4-miner-13-042",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ joists or rafters on a strap-anchored wood plate (2 x 4 min, durable or treated): net uplift on the plate limited to 300 lb per ft.",
+  "src": "FBC 2319.3.2.1",
+  "conflict": "",
+  "item": "Uplift on bearing plate",
+  "mm": {
+   "item": "HVHZ uplift on rafter bearing plate",
+   "min": "",
+   "max": "300 lb per ft"
+  }
+ },
+ {
+  "id": "r4-miner-13-043",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: joists may butt into a header beam on an approved metal hanger giving at least 3 in bearing; hangers need product approval.",
+  "src": "FBC 2319.3.3, 2319.3.4",
+  "conflict": "",
+  "item": "Joist hanger bearing",
+  "mm": {
+   "item": "HVHZ hanger bearing",
+   "min": "3 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-13-044",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: horizontal members are not spliced between supports unless the splice is designed or approved end-jointed lumber is used.",
+  "src": "FBC 2319.4",
+  "conflict": "",
+  "item": "Splicing joists"
+ },
+ {
+  "id": "r4-miner-13-045",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: pipes too large for allowed holes need a furred ceiling, headers or beams, or a change in joist direction.",
+  "src": "FBC 2319.5.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-13-046",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ: headers at floor or roof openings are carried on approved metal hangers, ledgers or other approved members.",
+  "src": "FBC 2319.6.3",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-13-047",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ pitched roofs: ceiling joists nailed to the rafters where practicable and designed for all loads, including lateral thrust.",
+  "src": "FBC 2319.9.1",
+  "conflict": "",
+  "item": "Ceiling joists to rafters"
+ },
+ {
+  "id": "r4-miner-13-048",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ trussed rafters are designed by a registered engineer or architect by rational analysis.",
+  "src": "FBC 2319.17.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-13-049",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ truss ceiling bracing: 1 x 4 members nailed with 8d commons to the top of the bottom chord; a drywall ceiling is not a ceiling diaphragm.",
+  "src": "FBC 2319.17.1.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-13-050",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ ceiling stripping under trusses: at least 1 x 3 at max 24 in, two 8d per crossing; or 7/8 in hat channels with two #6 screws.",
+  "src": "FBC 2319.17.1.3",
+  "conflict": "",
+  "item": "Ceiling stripping",
+  "mm": {
+   "item": "HVHZ ceiling stripping spacing",
+   "min": "1 x 3",
+   "max": "24 in o.c."
+  }
+ },
+ {
+  "id": "r4-miner-13-051",
+  "ch": 16,
+  "section": "Framing and trusses",
+  "fact": "HVHZ prefabricated trusses: designed by a delegated engineer to TPI; shop drawings go to the building official and must match the engineer of record's framing plans.",
+  "src": "FBC 2319.17.2.1.1",
+  "conflict": "",
+  "item": "Delegated truss engineer"
+ }
+]

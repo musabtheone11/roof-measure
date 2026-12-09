@@ -1,0 +1,6 @@
+# r4-miner-09 (metal and sheet metal, 4th pass)
+- 32 facts: ch 10 = 23, ch 11 = 8, ch 2 = 1. Fewer than the 80 target: chapters 10 and 11 already hold nearly every numeric item in R160, R95, R158 and their highlight sheets.
+- New material comes from FBC 2023 book text: 2222 (HVHZ cold-formed steel: fastener spacing 8/12 in, 400 plf, 26 ga floor with diaphragm fill, L/180 roof panels, safety factor 2.5, UL 580 Class 90, G90 under 20 ga), 2003.8 (HVHZ aluminum: 1/2 in washers, end-lap fasteners 1 to 2 in, no-flux welding), 1405.4 (coping and wall flashing, AAMA 711/714, veneer weeps).
+- Guide errors: ch 10 MIN/MAX "galvanized MIN 0.013 in" (Table 1507.4.3(1) gives no thickness); ch 11 MIN/MAX "flashing MIN 0.019 in [Table 1503.2]" (no such entry, thinnest is 0.0179 in); HVHZ aluminum box "laps 12 in" is really side-lap fasteners 12 in o.c.; ch 15 "HVHZ deflection L/240 [2222.4.4.1]" is siding only, roof panels L/180.
+- misses_r3 metal rows are mostly shop/HVAC/aviation sheet metal (class D); only "cold-formed steel is galvanized" found book support (FBC 2222.6.1). Coping sealant and 1 in coping overlap (NRCA) and 12 in equipment stand height have no local book text.
+- RAS 133 and RAS 111 full text on up.codes needs login (noted in needs).

@@ -1,399 +1,371 @@
 [
  {
   "n": 1,
-  "q": "Minimum slope for asphalt shingles per this deck?",
+  "q": "Minimum recommended slope for asphalt shingle roofs?",
   "choices": [],
-  "seen_ratio": 0.832,
-  "seen": false
+  "seen_ratio": 0.948,
+  "seen": true
  },
  {
   "n": 2,
-  "q": "How far should a downspout extension discharge from the foundation?",
+  "q": "How far should downspouts discharge away from the foundation?",
   "choices": [],
-  "seen_ratio": 0.56,
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 3,
-  "q": "Minimum drainage slope for a flat roof?",
+  "q": "Deck guardrail height, residential vs commercial?",
   "choices": [],
-  "seen_ratio": 0.763,
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 4,
-  "q": "Typical asphalt shingle service life?",
+  "q": "Minimum slope for drainage on a flat roof?",
   "choices": [],
-  "seen_ratio": 0.0,
+  "seen_ratio": 0.796,
   "seen": false
  },
  {
   "n": 5,
-  "q": "What is a cap flashing?",
+  "q": "Typical lifespan of an asphalt shingle roof?",
   "choices": [],
-  "seen_ratio": 0.0,
+  "seen_ratio": 0.6,
   "seen": false
  },
  {
   "n": 6,
-  "q": "What is a cap sheet?",
+  "q": "What is algaestat?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 7,
-  "q": "Class A fire rating means what?",
+  "q": "What is cap flashing?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 8,
-  "q": "Class C fire rating means what?",
+  "q": "What is a cap sheet?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 9,
-  "q": "What is a cricket?",
+  "q": "What does a Class A roof fire rating mean?",
   "choices": [],
-  "seen_ratio": 0.0,
+  "seen_ratio": 0.725,
   "seen": false
  },
  {
   "n": 10,
-  "q": "What is cutback?",
+  "q": "What does a Class C roof fire rating mean?",
   "choices": [],
-  "seen_ratio": 0.0,
+  "seen_ratio": 0.747,
   "seen": false
  },
  {
   "n": 11,
-  "q": "Dead-level asphalt softening point and ASTM type?",
+  "q": "What is a cricket on a chimney?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 12,
-  "q": "What is delamination?",
+  "q": "What is a cutback in roofing?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 13,
-  "q": "What is a drip edge?",
+  "q": "Softening point of dead-level asphalt (ASTM D312 Type I)?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 14,
-  "q": "What are eaves flashings?",
+  "q": "What is delamination in a roof membrane?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 15,
-  "q": "How many bundles make one roofing square?",
+  "q": "What is a drip edge for?",
   "choices": [],
-  "seen_ratio": 0.762,
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 16,
-  "q": "What is a gravel stop?",
+  "q": "What are eaves flashings?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 17,
-  "q": "Typical gravel size for built-up roofs?",
+  "q": "What is a gravel stop?",
   "choices": [],
-  "seen_ratio": 0.667,
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 18,
+  "q": "Typical gravel size for BUR aggregate surfacing?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "What is the heel of a rafter?",
+  "choices": [],
+  "seen_ratio": 0.815,
+  "seen": false
+ },
+ {
+  "n": 20,
   "q": "What is an ice dam?",
   "choices": [],
   "seen_ratio": 0.85,
   "seen": true
  },
  {
-  "n": 19,
-  "q": "What is a hip?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 20,
-  "q": "What is a mansard roof?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
   "n": 21,
-  "q": "What is a gambrel roof?",
+  "q": "What is lap cement used for?",
   "choices": [],
-  "seen_ratio": 0.683,
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 22,
-  "q": "What is mopping?",
+  "q": "How does a mansard roof differ from a gambrel roof?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 23,
-  "q": "What is nesting in reroofing?",
+  "q": "What is a gambrel roof?",
+  "choices": [],
+  "seen_ratio": 0.683,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What is a hip roof?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 24,
-  "q": "What is an open valley?",
-  "choices": [],
-  "seen_ratio": 1.0,
-  "seen": true
- },
- {
   "n": 25,
-  "q": "What is run in roof geometry?",
+  "q": "What is mopping?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 26,
-  "q": "What is a saturant?",
+  "q": "What is nesting in reroofing?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 27,
-  "q": "What is selvage on roll roofing?",
+  "q": "What is an open valley?",
   "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
+  "seen_ratio": 1.0,
+  "seen": true
  },
  {
   "n": 28,
-  "q": "What is a shed roof?",
+  "q": "What is the run of a roof?",
   "choices": [],
-  "seen_ratio": 0.85,
+  "seen_ratio": 0.863,
   "seen": true
  },
  {
   "n": 29,
-  "q": "What is single coverage?",
+  "q": "What is a saturant?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 30,
-  "q": "How is roof slope expressed?",
-  "choices": [],
-  "seen_ratio": 0.889,
-  "seen": true
- },
- {
-  "n": 31,
-  "q": "A sloped roof has slope greater than what?",
+  "q": "What is selvage on roll roofing?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
+  "n": 31,
+  "q": "What is a shed roof?",
+  "choices": [],
+  "seen_ratio": 0.85,
+  "seen": true
+ },
+ {
   "n": 32,
-  "q": "A flat roof has slope less than what?",
+  "q": "What is single coverage asphalt roofing?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 33,
-  "q": "What is pitch?",
+  "q": "What is considered a sloped roof by this deck?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 34,
-  "q": "What is ponding?",
+  "q": "What slope is a flat roof in this deck?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 35,
-  "q": "What is racking when applying shingles?",
+  "q": "What is organic felt made from?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 36,
-  "q": "What is the rake?",
+  "q": "How is roof pitch expressed?",
   "choices": [],
-  "seen_ratio": 0.0,
+  "seen_ratio": 0.778,
   "seen": false
  },
  {
   "n": 37,
-  "q": "What is a ridge?",
+  "q": "What is ponding?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 38,
-  "q": "What is rise?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 39,
-  "q": "What is a soffit?",
-  "choices": [],
-  "seen_ratio": 1.0,
-  "seen": true
- },
- {
-  "n": 40,
-  "q": "Steep slope shingle application starts above what slope?",
-  "choices": [],
-  "seen_ratio": 0.549,
-  "seen": false
- },
- {
-  "n": 41,
-  "q": "What is step flashing?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 42,
-  "q": "What is telegraphing?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 43,
-  "q": "What is top lap?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 44,
-  "q": "What is underlayment?",
-  "choices": [],
-  "seen_ratio": 1.0,
-  "seen": true
- },
- {
-  "n": 45,
-  "q": "What is back nailing?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 46,
-  "q": "What is an area divider?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 47,
-  "q": "Minimum skip sheathing size for wood shingles and shakes?",
-  "choices": [],
-  "seen_ratio": 0.739,
-  "seen": false
- },
- {
-  "n": 48,
-  "q": "What is lap cement?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 49,
-  "q": "What is a butt edge?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 50,
-  "q": "What is a free tab shingle?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 51,
-  "q": "What is an algaestat?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 52,
-  "q": "What are granules on roofing?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 53,
-  "q": "What is a scuttle hole?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 54,
-  "q": "Residential deck guardrail height?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 55,
   "q": "What is a purlin?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 56,
+  "n": 39,
+  "q": "What is racking in shingle application?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 40,
   "q": "What is a ridge board?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 57,
-  "q": "What is glass fiber felt?",
+  "n": 41,
+  "q": "What is rise?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 42,
+  "q": "What is a soffit?",
+  "choices": [],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 43,
+  "q": "What is step flashing?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 44,
+  "q": "What is telegraphing?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 45,
+  "q": "What is top lap?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 46,
+  "q": "What is back nailing?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "What is an area divider?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 48,
+  "q": "Minimum skip sheathing size for wood shingles and shakes?",
+  "choices": [],
+  "seen_ratio": 0.739,
+  "seen": false
+ },
+ {
+  "n": 49,
+  "q": "What is a truss?",
+  "choices": [],
+  "seen_ratio": 0.857,
+  "seen": true
+ },
+ {
+  "n": 50,
+  "q": "What is underlayment?",
+  "choices": [],
+  "seen_ratio": 1.0,
+  "seen": true
+ },
+ {
+  "n": 51,
+  "q": "How many bundles in a square of shingles?",
+  "choices": [],
+  "seen_ratio": 0.667,
+  "seen": false
+ },
+ {
+  "n": 52,
+  "q": "What is a free tab shingle?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 53,
+  "q": "What is a plate?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false

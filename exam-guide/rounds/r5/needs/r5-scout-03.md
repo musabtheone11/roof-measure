@@ -1,3 +1,6 @@
-- https://www.stuvia.com (NV CMS, AZ SRE sets): paid, unverified
-- https://rocketcert.com, https://1examprep.com, Amazon ExamREVIEW CR-42: paid prep, needs purchase
-- open-exam-prep.com/study-guides/az-roc-sre: 404
+- blocked host: quizlet.com (403 captcha)
+- blocked host: cram.com (proxy 403)
+- blocked host: licensefixschool.com, contractorpracticeexam.com, flroofprep.com (proxy 403)
+- https://quizlet.com/813362629/florida-roofing-trade-knowledge-test-prep-gcs-flash-cards/: Florida roofing trade deck (117 to 466 terms), needs browser
+- https://www.docsity.com/en/docs/florida-roofing-trade-knowledge-exam-2025-practice-questions-and-answers/16990237/: Florida roofing Q and A with NRCA pages, needs login
+- Brainscape Roofing Trade - Florida (Ben Lincoln, pack 23262875): open, but answers are book locators only, no keys; full 208 cards need the app

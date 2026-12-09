@@ -1,236 +1,156 @@
 [
  {
-  "url": "https://open-exam-prep.com/study-guides/nv-roofing-contractor",
-  "title": "NV Roofing Contractor study-guide landing (10 sample Qs with explanations)",
-  "type": "practice test",
-  "est_count": 10,
-  "fl_relevance": "med",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "OSHA",
-   "steep roofing",
-   "low-slope BUR",
-   "sheet metal flashing",
-   "substrates"
-  ],
-  "notes": "Not in known sources (the /practice/ page is). 10 samples may overlap /practice/nv-roofing-contractor; compare stems before use. Bank says 100+ but loads by JS."
- },
- {
-  "url": "https://open-exam-prep.com/study-guides/us-nv-contractors-c15a-roofing",
-  "title": "NV C-15A study-guide landing (10 sample Qs, explanations)",
-  "type": "practice test",
-  "est_count": 10,
-  "fl_relevance": "med",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "steep roofing",
-   "substrates",
-   "BUR",
-   "elastomeric",
-   "safety",
-   "repairs"
-  ],
-  "notes": "Not listed (practice page is). Likely same bank as /practice/ page; check for different 10 samples."
- },
- {
-  "url": "https://open-exam-prep.com/study-guides/us-nv-contractors-c15-roofing-siding",
-  "title": "NV C-15 roofing and siding landing (10 sample Qs, explanations)",
-  "type": "practice test",
-  "est_count": 10,
-  "fl_relevance": "med",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "OSHA fall protection",
-   "steep roof",
-   "skylight covers",
-   "IBC shingle deck",
-   "squares math"
-  ],
-  "notes": "Study-guide URL is a practice landing; may overlap the already used /practice/ page."
- },
- {
-  "url": "https://open-exam-prep.com/feed/nv-roofing-contractor",
-  "title": "NV Roofing Contractor question feed",
-  "type": "quiz",
-  "est_count": 46,
-  "fl_relevance": "med",
+  "url": "https://www.brainscape.com/flashcards/roofing-trade-exam-florida-20041840/packs/23262875",
+  "title": "Brainscape Roofing Trade Exam - Florida (Ben Lincoln)",
+  "type": "flashcards",
+  "est_count": 208,
+  "fl_relevance": "high",
   "access": "open",
   "key_included": "no",
   "areas": [
-   "NV licensing",
-   "OSHA",
-   "shingle/underlayment",
-   "flashing",
-   "elastomeric",
-   "BUR"
+   "book locators for NRCA Membrane, FBC ch 16, RC&E"
   ],
-  "notes": "Stems and options only, no keys on feed. Each question links to its own page that may carry the answer; unverified. Good for finding unused stems."
+  "notes": "Title wording: pack 'Roofing Trade - Florida', deck 'Roofing Trade Exam - Florida'. NOT in fl_banks.json approved list and not in known_sources4. Page shows only first 24 of 208 cards (rest need app/login). Every answer is a book locator (e.g. 'NRCA Membrane - Ch. 7'), no factual answer, so no question/key pairs. Useful only as a topic-to-book tab map; unused cards: none usable. Needs owner decision before it counts as a bank."
  },
  {
-  "url": "https://open-exam-prep.com/feed/us-nv-contractors-c15a-roofing",
-  "title": "NV C-15A question feed",
-  "type": "quiz",
-  "est_count": 45,
-  "fl_relevance": "med",
+  "url": "https://www.brainscape.com/flashcards/roofing-trade-v2-20096371/packs/23262875",
+  "title": "Brainscape Roofing Trade v2 (Ben Lincoln, Roofing Trade - Florida pack)",
+  "type": "flashcards",
+  "est_count": 116,
+  "fl_relevance": "high",
   "access": "open",
   "key_included": "no",
   "areas": [
-   "OSHA",
-   "IBC 2018 underlayment",
-   "drip edge",
-   "flashing",
-   "fasteners",
-   "squares math"
+   "book locators"
   ],
-  "notes": "Stems only. Per-question links may give keys; unverified."
+  "notes": "Title wording: inside the 'Roofing Trade - Florida' pack. Same first 24 cards as the 208-card deck, answers are book locators only. No Q/key pairs. Unused: none usable."
  },
  {
-  "url": "https://open-exam-prep.com/feed/az-roofing-contractor",
-  "title": "AZ Roofing Contractor question feed (35 stubs, IDs -001 to -035)",
-  "type": "quiz",
-  "est_count": 35,
-  "fl_relevance": "med",
-  "access": "open",
+  "url": "https://quizlet.com/813362629/florida-roofing-trade-knowledge-test-prep-gcs-flash-cards/",
+  "title": "Florida Roofing Trade Knowledge Test Prep (GCS) (Quizlet)",
+  "type": "flashcards",
+  "est_count": 117,
+  "fl_relevance": "high",
+  "access": "blocked",
   "key_included": "no",
   "areas": [
-   "state law",
-   "materials",
-   "roofing systems",
-   "OSHA",
-   "estimating"
+   "NRCA steep-slope, waterproofing, FBC HVHZ re-cover, OSHA"
   ],
-  "notes": "Stems and options only. Per-question pages may carry keys; unverified."
+  "notes": "Title wording: 'Florida Roofing Trade Knowledge'. Search snippet says 466 terms, listing says 117; cites NRCA and FBC pages. quizlet.com returns 403 captcha, not retried. Needs a browser export by the owner."
  },
  {
-  "url": "https://open-exam-prep.com/practice/az-roofing-contractor",
-  "title": "AZ Roofing Contractor practice (120 questions advertised)",
-  "type": "practice test",
-  "est_count": 120,
+  "url": "https://quizlet.com/564369005/roofing-practice-exam-1-flash-cards/",
+  "title": "Roofing Practice Exam #1 (Quizlet)",
+  "type": "flashcards",
+  "est_count": 0,
   "fl_relevance": "med",
-  "access": "open",
-  "key_included": "yes",
+  "access": "blocked",
+  "key_included": "no",
   "areas": [
-   "steep/low-slope",
-   "BUR",
-   "components",
-   "safety",
-   "estimating",
-   "repairs"
+   "HVHZ test protocols, NRCA, OSHA"
   ],
-  "notes": "Only 10 visible; known_sources4 shows 1 taken. ~110 cards unused but load by JS, so need the page JSON or per-question URLs from the feed."
+  "notes": "Title has no 'Florida'; snippet cites FBC HVHZ protocols. Weak title evidence, would need owner approval. 403."
  },
  {
-  "url": "https://open-exam-prep.com/practice/az-general-contractor",
-  "title": "AZ General Contractor practice (150 advertised)",
-  "type": "practice test",
-  "est_count": 10,
+  "url": "https://quizlet.com/575631622/roofing-practice-exam-2-flash-cards/",
+  "title": "Roofing Practice Exam #2 (Quizlet)",
+  "type": "flashcards",
+  "est_count": 0,
+  "fl_relevance": "med",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "HVHZ, RC&E, NRCA"
+  ],
+  "notes": "Same as #1: no 'Florida' in title. 403."
+ },
+ {
+  "url": "https://quizlet.com/1184624245/roofing-exam-flash-cards/",
+  "title": "ROOFING EXAM (Quizlet)",
+  "type": "flashcards",
+  "est_count": 0,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [],
+  "notes": "Title not Florida. 403."
+ },
+ {
+  "url": "https://www.cram.com/flashcards/contractor-exam-3047257",
+  "title": "Contractor Exam (Cram)",
+  "type": "flashcards",
+  "est_count": 343,
+  "fl_relevance": "low",
+  "access": "blocked",
+  "key_included": "no",
+  "areas": [
+   "general roofing"
+  ],
+  "notes": "Title not Florida roofing, old deck. cram.com proxy 403."
+ },
+ {
+  "url": "https://www.brainscape.com/packs/roofing-18731196",
+  "title": "Brainscape Roofing (Mayra Cristina Aceves Mosqueda)",
+  "type": "flashcards",
+  "est_count": 0,
   "fl_relevance": "low",
   "access": "open",
   "key_included": "yes",
   "areas": [
-   "ROC licensing",
-   "SRE",
-   "fees",
-   "qualifying party"
+   "generic roofing"
   ],
-  "notes": "Mostly licensing law, low Florida relevance. Not previously used."
+  "notes": "Title has no Florida, rejected as generic roofing."
  },
  {
-  "url": "https://open-exam-prep.com/study-guides/az-general-contractor/the-exams/sre-exam",
-  "title": "AZ SRE exam article with 4 quiz Qs",
-  "type": "study guide",
-  "est_count": 4,
-  "fl_relevance": "low",
-  "access": "open",
+  "url": "https://www.licensefixschool.com/blog/licenses-by-trade/roofing/florida-roofing-license-practice-test",
+  "title": "Florida Roofing License Practice Test (LicenseFix School)",
+  "type": "quiz",
+  "est_count": 7,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "yes",
+  "areas": [
+   "trade knowledge"
+  ],
+  "notes": "Title wording 'Florida Roofing License Practice Test', 7 questions per snippet. Host refused by proxy (403)."
+ },
+ {
+  "url": "https://contractorpracticeexam.com/florida-roofing-free-practice-exam/",
+  "title": "Ace The Florida Roofing License: Free Practice Exam (contractorpracticeexam.com)",
+  "type": "practice test",
+  "est_count": 80,
+  "fl_relevance": "high",
+  "access": "blocked",
+  "key_included": "unknown",
+  "areas": [
+   "trade knowledge"
+  ],
+  "notes": "Title says Florida Roofing. Host refused by proxy. Also /florida-roofing-practice-test/."
+ },
+ {
+  "url": "https://flroofprep.com/",
+  "title": "Florida Roofing Contractor Exam Prep (FL Roof Prep)",
+  "type": "practice test",
+  "est_count": 361,
+  "fl_relevance": "high",
+  "access": "paywall",
   "key_included": "no",
   "areas": [
-   "SRE",
-   "ROC rules"
+   "9 content areas"
   ],
-  "notes": "Keys appear only in prose. Arizona law, not an allowed source for Florida facts."
+  "notes": "First 5 free only; host refused by proxy."
  },
  {
-  "url": "https://open-exam-prep.com/study-guides/az-general-contractor/roofing-waterproofing-finishes/roofing-systems",
-  "title": "AZ GC study guide roofing systems chapter",
-  "type": "study guide",
-  "est_count": null,
-  "fl_relevance": "med",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "roofing systems"
-  ],
-  "notes": "Not listed in known sources; sibling waterproofing-flashing-sealants page was used. Not opened by me, probably has end-of-section quiz."
- },
- {
-  "url": "https://open-exam-prep.com/practice/us-nv-contractors-management-survey",
-  "title": "NV Contractor Management Survey practice (100 advertised)",
-  "type": "practice test",
-  "est_count": 10,
-  "fl_relevance": "low",
-  "access": "open",
-  "key_included": "yes",
-  "areas": [
-   "NRS 624",
-   "business",
-   "finance"
-  ],
-  "notes": "Already tracked as a Nevada page but business law only; Florida relevance low."
- },
- {
-  "url": "https://www.stuvia.com/doc/11434849/nevada-cms-contractor-exam-study-guide-questions-and-well-graded-solutions-with-rationales-updated",
-  "title": "Stuvia Nevada CMS and AZ SRE Q&A sets",
+  "url": "https://www.docsity.com/en/docs/florida-roofing-trade-knowledge-exam-2025-practice-questions-and-answers/16990237/",
+  "title": "Florida Roofing Trade Knowledge Exam 2025 Practice Questions (Docsity)",
   "type": "PDF key",
-  "est_count": 300,
-  "fl_relevance": "low",
-  "access": "paywall",
-  "key_included": "no",
-  "areas": [
-   "NV CMS",
-   "AZ SRE"
-  ],
-  "notes": "Paid, seller-written, unverified. Not used."
- },
- {
-  "url": "https://rocketcert.com/construction/arizona/cr-42-roofing-license",
-  "title": "RocketCert AZ CR-42 prep",
-  "type": "practice test",
-  "est_count": null,
-  "fl_relevance": "low",
-  "access": "paywall",
-  "key_included": "no",
-  "areas": [
-   "CR-42"
-  ],
-  "notes": "Paid prep."
- },
- {
-  "url": "https://1examprep.com/products/nevada-roofing-contractor-c-15a-exam-online-exam-prep",
-  "title": "1 Exam Prep NV C-15A",
-  "type": "practice test",
-  "est_count": null,
-  "fl_relevance": "low",
-  "access": "paywall",
-  "key_included": "no",
-  "areas": [
-   "C-15A"
-  ],
-  "notes": "Paid prep."
- },
- {
-  "url": "https://www.amazon.com/dp/B0D57F4LY8",
-  "title": "ExamREVIEW Arizona CR-42 Practice Review Questions",
-  "type": "practice test",
-  "est_count": null,
-  "fl_relevance": "low",
-  "access": "paywall",
+  "est_count": 0,
+  "fl_relevance": "high",
+  "access": "login",
   "key_included": "yes",
   "areas": [
-   "CR-42"
+   "trade knowledge"
   ],
-  "notes": "Book for sale, $34.77."
+  "notes": "403 to fetcher, user upload, login/paywall."
  }
 ]

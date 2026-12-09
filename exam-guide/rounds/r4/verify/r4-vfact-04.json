@@ -1,0 +1,319 @@
+[
+ {
+  "ref": "r4-miner-11-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.3.2.1, 1805.2.2.1",
+  "note": "Waterproofing prep follows 1805.2.2.1: tie holes sealed, masonry parged 3/8 in, coved at footing."
+ },
+ {
+  "ref": "r4-miner-03-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.603(a)(9)",
+  "note": "Steam hose; air hammer hoses get the same protection. Matches."
+ },
+ {
+  "ref": "r4-miner-01-004",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch2.txt FBC 202 Hardboard",
+  "note": "Hot press, density not less than 31 pcf. Matches."
+ },
+ {
+  "ref": "r4-miner-10-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch23.txt FBC 2303.1.6, 2303.1.6.2",
+  "note": "ASTM C208; roof insulation protected with approved roof covering."
+ },
+ {
+  "ref": "r4-miner-04-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.57(a)",
+  "note": "Matches text: limits of 1926.55(a); ventilation control installed per this section."
+ },
+ {
+  "ref": "r4-miner-12-002",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch16.txt FBC 1626.1 Exception",
+  "note": "Listed: soffits, soffit and ridge vents, HVAC openings, roof hatch openings."
+ },
+ {
+  "ref": "r4-miner-11-010",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.1.2",
+  "note": "Exemption is conditional on under-floor grade and drainage, not blanket.",
+  "corrected_fact": "Under-floor ground not below footing bottoms, raised to outside grade or drained if water is high; then 1803.5.4, 1805.2, 1805.3, 1805.4 do not apply."
+ },
+ {
+  "ref": "r4-miner-02-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.500(b) definitions",
+  "note": "Matches; also includes electrical installation in the wall."
+ },
+ {
+  "ref": "r4-miner-13-034",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch23.txt FBC 2318.1.6",
+  "note": "Not less than three studs. Matches."
+ },
+ {
+  "ref": "r4-miner-02-006",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.450(b) definitions",
+  "note": "Exact match."
+ },
+ {
+  "ref": "r4-miner-13-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch23.txt FBC 2318.1.5.2",
+  "note": "Lapped not less than 4 ft. Matches."
+ },
+ {
+  "ref": "r4-miner-01-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch2.txt FBC 202 Fiberboard",
+  "note": "Less than 31 pcf, more than 10 pcf. Matches."
+ },
+ {
+  "ref": "r4-miner-02-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.1202 definitions",
+  "note": "Matches; injurious fluid by volume, pressure or temperature."
+ },
+ {
+  "ref": "r4-miner-01-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch2.txt FBC 202 Structural Glued-Lam Timber",
+  "note": "Code term is structural glued-laminated timber. Content matches.",
+  "corrected_fact": "Structural glued-laminated timber: stress-rated engineered product of wood laminations, grain roughly parallel lengthwise, bonded with adhesives."
+ },
+ {
+  "ref": "r4-miner-12-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch2.txt FBC 202 Insulating Sheathing",
+  "note": "Core thermal resistance not less than R-2. Matches."
+ },
+ {
+  "ref": "r4-miner-02-067",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.20(e)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-04-032",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.1053(a),(b),(a)(3),(a)(11)",
+  "note": "(a) and (b) say including job-made ladders; spacing and snag rules present."
+ },
+ {
+  "ref": "r4-miner-03-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.552(c)(5)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-01-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc15.txt FBC 1513.1 MOMENT",
+  "note": "Definition matches; tile use is context (Mr, Mf)."
+ },
+ {
+  "ref": "r4-miner-13-047",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch23.txt FBC 2319.9.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-11-015",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1805.2.1 Exception",
+  "note": "Exception: no floor dampproofing where separate floor above concrete slab."
+ },
+ {
+  "ref": "r4-miner-05-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc15.txt 1507.9.8/.9; R201.md RAS 130 3.1",
+  "note": "Both Reserved; 1507.9 allows RAS 130; Table 1 max exposure unless approval."
+ },
+ {
+  "ref": "r4-miner-03-091",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.756(a)(2)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-02-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.500(b) Lower levels",
+  "note": "Matches 1926.500 list (also roofs, runways, structures)."
+ },
+ {
+  "ref": "r4-miner-12-014",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch16.txt FBC 1626.5.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.705(m),(n)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-13-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch23.txt FBC 2304.9.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-03-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.604(a)(2)(i),(ii)",
+  "note": "Rear: at least 1/4 in mesh, openings max 1 in. Matches."
+ },
+ {
+  "ref": "r4-miner-02-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.650(b) definitions",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-05-020",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "steep-slope-2025.txt p. 548",
+  "note": "Matches: 700 to 8,000 lb per square at 3 in head lap."
+ },
+ {
+  "ref": "r4-miner-06-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc15.txt 1525 Method 2 table",
+  "note": "Table values are negative (-39.4 to -57.9); ranges match."
+ },
+ {
+  "ref": "r4-miner-03-129",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.1203(c)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-06-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc15.txt FBC 1507.3.1",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-12-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch2.txt FBC 202 Particleboard",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-07-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 1804.4",
+  "note": "5 percent for 10 ft; obstruction: slope to approved diversion. Matches."
+ },
+ {
+  "ref": "r4-miner-13-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RC&E tabs p. 7; explained_study_guide l.554",
+  "note": "Eq. 1-1 level roof area = length x width, Example 1-1 p. 7."
+ },
+ {
+  "ref": "r4-miner-09-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "up.codes FBC 2023 2222.6.1, 2222.6.2",
+  "note": "Less than 20 gauge galvanized G90; damage spot-treated compatibly."
+ },
+ {
+  "ref": "r4-miner-02-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.1203(g)(3)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-02-059",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.32(j)",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-01-017",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc_ch2.txt FBC 202 Cripple Wall",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-06-025",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "fbc15.txt 1525 Method 2 table",
+  "note": "Slopes 2:12 to 7:12, heights 15 to 40 ft; Broward Exposure C only."
+ },
+ {
+  "ref": "r4-miner-02-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.450(b) definitions",
+  "note": "Matches."
+ },
+ {
+  "ref": "r4-miner-02-068",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.20(d)(2)",
+  "note": "Matches in substance."
+ },
+ {
+  "ref": "r4-miner-10-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "NRCA membrane tabs p. 198",
+  "note": "Matches; BUR base sheets, back-nailing, base flashings."
+ },
+ {
+  "ref": "r4-miner-03-036",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "osha cfr 1926.603(c)(5)",
+  "note": "Matches."
+ }
+]

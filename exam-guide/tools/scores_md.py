@@ -17,6 +17,10 @@ NOTES = {
            '165 re-cited to a book, 24 kept on Florida deck keys (FL key). Practice rows cut to Florida decks (199). '
            'The R2 guide (150 pages) is the cleaned one. Rounds 1 and 2 were scored on guides that still held '
            'non-book facts.'),
+    'r4': ('From round 4 the owner allowed only Florida Certified Roofing Contractor trade exam banks: the R4 score '
+           'counts only the Brainscape Pulice/J Williams trade decks and Open Exam Prep fl-roofing-contractor (107 '
+           'questions; 609 rows from other banks set aside in rounds/r4/results_offbank). Florida-deck-only scores on '
+           'earlier rounds: R1 87.8%, R2 79.5%, R3 83.8% as graded.'),
 }
 
 

@@ -6,7 +6,7 @@ Sources that need your login or are blocked, and decisions only you can make. Ag
 
 - The GitHub repo musabtheone11/roof-measure is PUBLIC. The exam guide (with your name on the cover) is committed under exam-guide/ on branch claude/ecstatic-ride-slqrhl. The 1 Exam Prep tab-and-highlight sheets and book notes (practice4/src/) are kept out of git on purpose (third-party text). Keep the zip as their backup, or move exam-guide/ to a private repo.
 - Network: youtube.com and reddit.com were refused by the environment service, so YouTube practice videos and Reddit posts were not used.
-- 1 Exam Prep on Litmos (needs your login): not used.
+- 1 Exam Prep on Litmos (needs your login): not used. You picked it (Dec 9) as the place for more book text. I cannot log in or type passwords. Options: download the course PDFs or notes and upload them here or put them in your Google Drive, and I will read them through the Drive connector.
 
 ## Login or paywall sources
 

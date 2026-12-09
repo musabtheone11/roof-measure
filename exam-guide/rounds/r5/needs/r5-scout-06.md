@@ -1,0 +1,8 @@
+- blocked host: ysu.edu
+- blocked host: www.hseblog.com (OSHA 10 construction quiz page)
+- blocked host: obis.osha.gov
+- blocked host: knowt.com
+- blocked host: www.deq.nc.gov
+- blocked host: secure.utah.gov
+- blocked host: webarchive.library.unt.edu
+- note: direct curl to osha.gov returns 403; the web-fetch agent can read the PDFs (save to tool-results, then pdftotext)

@@ -6,3 +6,4 @@
 - blocked host: ccpia.org
 - blocked host: wbdg.org
 - https://buildersbook.com/c-39-roofing-contractor-exam-quickpass-flash-cards-online-access-key.html: 370+ C-39 flash cards, needs paid key
+- https://open-exam-prep.com/practice/fl-roofing-contractor: 273 of 293 questions not in page HTML (only first 20 embedded), loaded by the page app, may need login

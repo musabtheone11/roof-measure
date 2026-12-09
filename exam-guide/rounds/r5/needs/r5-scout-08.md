@@ -1,0 +1,5 @@
+- blocked host: nrca.net
+- blocked host: nrcawebstorage.blob.core.windows.net
+- blocked host: prometric.com
+- blocked host: csiresources.org
+- IIBEC CDT does not exist; CDT is CSI. IIBEC iibec.org PDFs fail with redirects under curl.

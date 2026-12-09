@@ -1,0 +1,227 @@
+{
+ "2": {
+  "answer": "1 ft from the wall",
+  "basis": "sheet",
+  "loc": "15 Code; 12 Gutters and drains (FBC 1503.7)"
+ },
+ "3": {
+  "answer": "42 in top rail, plus or minus 3 in (39 to 45)",
+  "basis": "reasoned",
+  "loc": "14 Safety: Fall protection, guardrail top rail 39-45 in"
+ },
+ "4": {
+  "answer": "1/4:12 (2 percent)",
+  "basis": "sheet",
+  "loc": "5 Drainage and slope"
+ },
+ "5": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": "not in guide"
+ },
+ "6": {
+  "answer": "Unknown, probably algae-prevention treatment",
+  "basis": "guess",
+  "loc": "not in guide"
+ },
+ "7": {
+  "answer": "Flashing on the wall that laps over the base flashing",
+  "basis": "reasoned",
+  "loc": "11 Counterflashing; 2 cap flashing over base min 3 in"
+ },
+ "8": {
+  "answer": "Top granule-surfaced sheet of a BUR membrane or flashing",
+  "basis": "sheet",
+  "loc": "6 What BUR is, reinforcement"
+ },
+ "9": {
+  "answer": "Severe fire exposure",
+  "basis": "sheet",
+  "loc": "15 Fire classification"
+ },
+ "10": {
+  "answer": "Light fire exposure",
+  "basis": "sheet",
+  "loc": "15 Fire classification"
+ },
+ "11": {
+  "answer": "Saddle on the high side of a chimney that diverts water around it",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls, chimneys"
+ },
+ "12": {
+  "answer": "Asphalt thinned with solvent for cold use",
+  "basis": "sheet",
+  "loc": "6 Asphalt and coal tar"
+ },
+ "13": {
+  "answer": "135 to 151 F",
+  "basis": "sheet",
+  "loc": "6 Asphalt (ASTM D312), Type I dead-level"
+ },
+ "14": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": "not in guide"
+ },
+ "15": {
+  "answer": "Edge metal at the eave and rake that sheds water clear",
+  "basis": "guess",
+  "loc": "2 Drip edge gives sizes, not purpose"
+ },
+ "16": {
+  "answer": "Extra underlayment layer at the eave against ice-dam water backup",
+  "basis": "reasoned",
+  "loc": "2 Valleys / ice-dam sheet at eaves; 10 SMACNA eave ice-dam membrane"
+ },
+ "17": {
+  "answer": "Edge metal flange that keeps gravel and bitumen from running off a BUR edge",
+  "basis": "sheet",
+  "loc": "11 Edge metal and gravel stops"
+ },
+ "18": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": "not in guide"
+ },
+ "19": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": "not in guide"
+ },
+ "21": {
+  "answer": "Cement that bonds overlapping roll roofing laps",
+  "basis": "reasoned",
+  "loc": "2 roof cements: flashing cement and lap cement; roll roofing selvage cement"
+ },
+ "22": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": "not in guide"
+ },
+ "23": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": "not in guide"
+ },
+ "24": {
+  "answer": "Roof with four sloping planes",
+  "basis": "reasoned",
+  "loc": "1 Hip roof area: 2 end triangles + 2 trapezoids"
+ },
+ "25": {
+  "answer": "Applying hot asphalt with a mop",
+  "basis": "reasoned",
+  "loc": "4 and 6 hot mop, interply mopping"
+ },
+ "26": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": "guide has nesting only for steel deck"
+ },
+ "29": {
+  "answer": "Asphalt that soaks the felt mat",
+  "basis": "sheet",
+  "loc": "2 Shingle itself, saturant"
+ },
+ "30": {
+  "answer": "Unsurfaced lap edge of roll roofing",
+  "basis": "sheet",
+  "loc": "2 roll roofing selvage"
+ },
+ "32": {
+  "answer": "One layer of roofing over the deck",
+  "basis": "reasoned",
+  "loc": "2 single vs double coverage (19 in selvage gives two layers)"
+ },
+ "33": {
+  "answer": "Over 4:12",
+  "basis": "reasoned",
+  "loc": "2 OSHA steep roof = over 4:12"
+ },
+ "34": {
+  "answer": "Under 2:12",
+  "basis": "reasoned",
+  "loc": "1/2 FBC steep slope = 2:12 or greater"
+ },
+ "35": {
+  "answer": "Unknown, probably cellulose",
+  "basis": "guess",
+  "loc": "not in guide"
+ },
+ "36": {
+  "answer": "Rise divided by span",
+  "basis": "sheet",
+  "loc": "1 Slope, pitch"
+ },
+ "37": {
+  "answer": "Water left on the roof after rain, not drained within 24 to 48 hours",
+  "basis": "reasoned",
+  "loc": "5 Drainage (RAS 109, NRCA 48 hours)"
+ },
+ "38": {
+  "answer": "Horizontal framing member that supports the deck",
+  "basis": "reasoned",
+  "loc": "5 Decks: joists or purlins carry the deck"
+ },
+ "39": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": "not in guide"
+ },
+ "40": {
+  "answer": "Board at the peak that receives the top ends of the rafters",
+  "basis": "sheet",
+  "loc": "16 Framing"
+ },
+ "41": {
+  "answer": "Total vertical height gained over the run",
+  "basis": "reasoned",
+  "loc": "1 Total rise = run x unit rise"
+ },
+ "43": {
+  "answer": "Flashing for a roof meeting a side wall, one piece per course",
+  "basis": "sheet",
+  "loc": "2 Flashing at walls (step flashing)"
+ },
+ "44": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": "not in guide"
+ },
+ "45": {
+  "answer": "Part of a shingle covered by the next course",
+  "basis": "sheet",
+  "loc": "2 Exposure and head lap (7 in top lap)"
+ },
+ "46": {
+  "answer": "Nailing plies to wood nailers so they do not slide",
+  "basis": "sheet",
+  "loc": "6 Back nailing"
+ },
+ "47": {
+  "answer": "Raised divider flashed 8 in above roof, relieves thermal movement",
+  "basis": "reasoned",
+  "loc": "11 Penetrations, expansion joints, dividers"
+ },
+ "48": {
+  "answer": "1x4 boards",
+  "basis": "sheet",
+  "loc": "3 Wood shingles spaced sheathing"
+ },
+ "51": {
+  "answer": "3 for standard shingles (4 for wood shingles)",
+  "basis": "reasoned",
+  "loc": "1 step 5 Bundles; wood shingles 4 per square"
+ },
+ "52": {
+  "answer": "Shingle with self-seal strips absent, so tabs unbonded",
+  "basis": "reasoned",
+  "loc": "2 self-seal strips"
+ },
+ "53": {
+  "answer": "Unknown",
+  "basis": "guess",
+  "loc": "not in guide"
+ }
+}

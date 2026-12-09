@@ -6,3 +6,19 @@
 - blocked host: roofpredict-v2.pages.dev
 - https://examzify-study-guides.s3.us-east-2.amazonaws.com/florida-roofing-trade-knowledge-practice-test-1773413694-669eb-sample.pdf: FL roofing trade sample with keys, 403 denied
 - https://www.lulu.com/shop/mike-yu/florida-construction-license-exam-roofing-practice-review-questions/paperback/product-95kpj4j.html: paid book, needs purchase
+- https://www.brainscape.com/flashcards/code-of-federal-regulations-osha-29-cfr-18284538/packs/22724045: 163 cards beyond the public view, need login (I did not use ?page= to get around it)
+- https://www.brainscape.com/flashcards/florida-building-code-2023-1-19563003/packs/22724045: 10 cards beyond the public view, need login (I did not use ?page= to get around it)
+- https://www.brainscape.com/flashcards/florida-building-code-2023-2-19588684/packs/22724045: 10 cards beyond the public view, need login (I did not use ?page= to get around it)
+- https://www.brainscape.com/flashcards/florida-building-code-2023-3-19592672/packs/22724045: 10 cards beyond the public view, need login (I did not use ?page= to get around it)
+- https://www.brainscape.com/flashcards/test-protocols-2023-florida-building-cod-19593152/packs/22724045: 15 cards beyond the public view, need login (I did not use ?page= to get around it)
+- https://www.brainscape.com/flashcards/nrca-membrane-roof-systems-2023-18288284/packs/22724045: 35 cards beyond the public view, need login (I did not use ?page= to get around it)
+- https://www.brainscape.com/flashcards/nrca-steep-slope-roof-systems-2025-18287163/packs/22724045: 20 cards beyond the public view, need login (I did not use ?page= to get around it)
+- https://www.brainscape.com/flashcards/nrca-steep-slope-roof-systems-2021-18287405/packs/22724045: 20 cards beyond the public view, need login (I did not use ?page= to get around it)
+- https://www.brainscape.com/flashcards/nrca-metal-panel-and-spf-roof-systems-20-18286806/packs/22724045: 0 cards beyond the public view, need login (I did not use ?page= to get around it)
+- https://www.brainscape.com/flashcards/nrca-metal-panel-and-spf-roof-systems-20-18286932/packs/22724045: 0 cards beyond the public view, need login (I did not use ?page= to get around it)
+- https://www.brainscape.com/flashcards/2022-nrca-architectural-metal-flashing-c-18288044/packs/22724045: 15 cards beyond the public view, need login (I did not use ?page= to get around it)
+- https://www.brainscape.com/flashcards/nrca-waterproofing-manual-19593345/packs/22724045: 4 cards beyond the public view, need login (I did not use ?page= to get around it)
+- https://www.brainscape.com/flashcards/smacna-architectural-sheet-metal-19600850/packs/22724045: 17 cards beyond the public view, need login (I did not use ?page= to get around it)
+- https://www.brainscape.com/flashcards/roofing-constructing-and-estimating-19611813/packs/22724045: 155 cards beyond the public view, need login (I did not use ?page= to get around it)
+- https://www.brainscape.com/flashcards/walker-39-s-building-estimator-39-s-refe-19601388/packs/22724045: 30 cards beyond the public view, need login (I did not use ?page= to get around it)
+- J Williams pack 23095312 has 10 trade decks, all copies of Pulice decks; same cards behind login

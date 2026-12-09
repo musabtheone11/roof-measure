@@ -1,1 +1,6 @@
 - blocked host: www.osha.gov (CloudFront 403 on fy15_sh-27662-sh5 electrical pre/post test PDF)
+- blocked host: obis.osha.gov (proxy CONNECT 403)
+- blocked host: workforce.libretexts.org
+- blocked host: emcis.mines.edu
+- blocked host: www.ecmag.com
+- blocked host: practicetestgeeks.com

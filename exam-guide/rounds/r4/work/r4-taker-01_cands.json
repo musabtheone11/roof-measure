@@ -1,506 +1,252 @@
 [
  {
+  "n": 1,
+  "q": "Minimum drainage slope for spray polyurethane foam roofs?",
+  "choices": []
+ },
+ {
   "n": 2,
-  "q": "Minimum design slope for sprayed polyurethane foam roof?",
-  "choices": [
-   "1/4:10",
-   "1/2:10",
-   "1/4:12",
-   "1/2:12"
-  ],
-  "seen_ratio": 0.571,
-  "seen": false
+  "q": "Adhesive-set tile: fraction of tile area that must be free of adhesive?",
+  "choices": []
+ },
+ {
+  "n": 3,
+  "q": "Time window for applying liquid protective coating after spray foam?",
+  "choices": []
+ },
+ {
+  "n": 4,
+  "q": "Minimum shingle fastener penetration into the roof sheathing?",
+  "choices": []
  },
  {
   "n": 5,
-  "q": "Adhesive-set roof tile: portion of tile area that must stay free of adhesive?",
-  "choices": [
-   "1/4",
-   "1/2",
-   "2/3",
-   "3/4"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  "q": "Underlayment layers needed for asphalt shingles on 2:12 to 4:12 slope?",
+  "choices": []
  },
  {
   "n": 6,
-  "q": "Hours after foam application within which protective liquid coating goes on?",
-  "choices": [
-   "2 to 72",
-   "2 to 48",
-   "24 to 48",
-   "24 to 72"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  "q": "Maximum mean roof height for wood shingle roofs?",
+  "choices": []
  },
  {
   "n": 7,
-  "q": "Standard for built-up roofing asphalt-coated glass fiber base sheets?",
-  "choices": [
-   "ASTM D4601",
-   "ASTM D1863",
-   "ASTM D450 Type I or II",
-   "ASTM D3909"
-  ],
-  "seen_ratio": 0.823,
-  "seen": false
+  "q": "Minimum slope for metal shingles in HVHZ?",
+  "choices": []
  },
  {
   "n": 8,
-  "q": "Shingle fasteners must penetrate how far into the sheathing, inches?",
-  "choices": [
-   ".75",
-   "1",
-   "1.5",
-   "1.75"
-  ],
-  "seen_ratio": 0.551,
-  "seen": false
+  "q": "Minimum thickness of aluminum flashing?",
+  "choices": []
+ },
+ {
+  "n": 9,
+  "q": "Which material may asphalt shingle nails not be made of?",
+  "choices": []
+ },
+ {
+  "n": 10,
+  "q": "Drip edge lap length?",
+  "choices": []
+ },
+ {
+  "n": 11,
+  "q": "Minimum end lap of base flashing?",
+  "choices": []
  },
  {
   "n": 12,
-  "q": "Minimum design slope for modified bitumen membrane roofs?",
-  "choices": [
-   "1/4:10",
-   "1/2:10",
-   "1/4:12",
-   "1/2:12"
-  ],
-  "seen_ratio": 0.844,
-  "seen": false
+  "q": "Minimum slope for slate roofing?",
+  "choices": []
  },
  {
   "n": 13,
-  "q": "Maximum roof mean height for wood shingles, feet?",
-  "choices": [
-   "20",
-   "33",
-   "48",
-   "52"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  "q": "Side lap for single-layer mechanically attached underlayment (NRCA)?",
+  "choices": []
  },
  {
   "n": 14,
-  "q": "Color of the line marked on roll goods?",
-  "choices": [
-   "Pink",
-   "Yellow",
-   "Blue",
-   "Red"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  "q": "Which valley type is not a basic valley type?",
+  "choices": []
  },
  {
   "n": 15,
-  "q": "Minimum slope for metal shingles in the HVHZ?",
-  "choices": [
-   "5:12",
-   "6:12",
-   "4:12",
-   "7:12"
-  ],
-  "seen_ratio": 0.766,
-  "seen": false
+  "q": "Closed-cut valley: how far shingles stop short of the centerline?",
+  "choices": []
  },
  {
   "n": 16,
-  "q": "Minimum thickness of aluminum flashing, inches?",
-  "choices": [
-   "0.24",
-   "0.024",
-   "0.026",
-   "0.032"
-  ],
-  "seen_ratio": 0.356,
-  "seen": false
+  "q": "Underlayment relative to drip edge at eaves?",
+  "choices": []
  },
  {
   "n": 17,
-  "q": "Which nail material may NOT be used for asphalt shingles?",
-  "choices": [
-   "Stainless steel",
-   "Aluminum",
-   "Plastic",
-   "Copper"
-  ],
-  "seen_ratio": 0.692,
-  "seen": false
+  "q": "Clearance between walls and curbs for roof penetrations?",
+  "choices": []
  },
  {
   "n": 18,
-  "q": "Minimum overlap of drip edge pieces, inches?",
-  "choices": [
-   "3",
-   "4",
-   "6",
-   "10"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  "q": "Metal not allowed as flashing for wood shake roofs?",
+  "choices": []
  },
  {
   "n": 19,
-  "q": "Drip edge mechanical fastening spacing on center, inches?",
-  "choices": [
-   "6",
-   "8",
-   "12",
-   "18"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  "q": "Width of centered valley underlayment strip?",
+  "choices": []
  },
  {
   "n": 20,
-  "q": "Per FBC, which layer is the drying process?",
-  "choices": [
-   "First 2",
-   "First",
-   "Top 3",
-   "Initial layer"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  "q": "Hip and ridge cover fastener extension?",
+  "choices": []
  },
  {
   "n": 21,
-  "q": "Fiber-cement shingles with adhesive at head or side lap are defined as?",
-  "choices": [
-   "Sealed",
-   "Approved",
-   "Resistant",
-   "Acceptance"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  "q": "Roof width threshold requiring a cricket (NRCA)?",
+  "choices": []
+ },
+ {
+  "n": 22,
+  "q": "Slates per square for 22 x 12 slate?",
+  "choices": []
  },
  {
   "n": 23,
-  "q": "Minimum slate roof rise and run?",
-  "choices": [
-   "2:12",
-   "3:12",
-   "4:12",
-   "6:12"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  "q": "Shake starter course offset when two layers used?",
+  "choices": []
+ },
+ {
+  "n": 24,
+  "q": "Asphalt shingle setback above steep-to-low slope transition?",
+  "choices": []
  },
  {
   "n": 25,
-  "q": "Which statement about FBC Chapter 1 permits is NOT true?",
-  "choices": [
-   "Work may proceed before permit in some cases",
-   "Owner asbestos removal permit without training under conditions",
-   "Workers comp proof required with permit",
-   "Licensed architect can do privatized structural inspections for municipalities"
-  ],
-  "seen_ratio": 0.68,
-  "seen": false
+  "q": "Valley metal width for wood shakes?",
+  "choices": []
  },
  {
   "n": 26,
-  "q": "Mechanically attached single-layer shingle underlayment: minimum side lap, inches?",
-  "choices": [
-   "1",
-   "2",
-   "3 1/2",
-   "4"
-  ],
-  "seen_ratio": 0.653,
-  "seen": false
+  "q": "Flashing used at a headwall transition?",
+  "choices": []
  },
  {
   "n": 27,
-  "q": "Minimum roofing nails per full-length three-tab strip shingle?",
-  "choices": [
-   "4",
-   "6",
-   "8",
-   "32"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  "q": "Counter-batten spacing for tile?",
+  "choices": []
+ },
+ {
+  "n": 28,
+  "q": "Tile type with rise-to-width ratio above 1:5?",
+  "choices": []
  },
  {
   "n": 29,
-  "q": "Closed-cut valley: shingles cut short of the valley centerline by how many inches?",
-  "choices": [
-   "2",
-   "4",
-   "6",
-   "5"
-  ],
-  "seen_ratio": 0.821,
-  "seen": false
+  "q": "Wall cladding overlap past flashing metal?",
+  "choices": []
  },
  {
   "n": 30,
-  "q": "Drip edge at eaves goes where relative to mechanically attached underlayment?",
-  "choices": [
-   "Over",
-   "Under",
-   "With bull membrane",
-   "Fasteners every 6 in"
-  ],
-  "seen_ratio": 0.459,
-  "seen": false
+  "q": "Fasteners per wood shingle?",
+  "choices": []
+ },
+ {
+  "n": 31,
+  "q": "Slate headlap at 16:12 pitch?",
+  "choices": []
+ },
+ {
+  "n": 32,
+  "q": "Standard asphalt used in roofing must comply with which ASTM?",
+  "choices": []
  },
  {
   "n": 33,
-  "q": "Keep asphalt shingle fasteners back from valley center at least how many inches?",
-  "choices": [
-   "6",
-   "8",
-   "10",
-   "12"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  "q": "Overflow scupper height above roof deck?",
+  "choices": []
  },
  {
   "n": 34,
-  "q": "Which metal is NOT used for flashing in wood shake or shingle systems?",
-  "choices": [
-   "26-gauge prefinished galvanized steel",
-   "3-pound lead",
-   "26-gauge stainless steel",
-   "16-ounce copper"
-  ],
-  "seen_ratio": 0.687,
-  "seen": false
+  "q": "Roof class effective against moderate fire exposure?",
+  "choices": []
  },
  {
   "n": 35,
-  "q": "Width of polymer-modified underlayment centered under asphalt shingle valley field underlayment, inches?",
-  "choices": [
-   "19",
-   "36",
-   "18",
-   "6"
-  ],
-  "seen_ratio": 0.579,
-  "seen": false
+  "q": "Which material is NOT Class A roofing?",
+  "choices": []
  },
  {
   "n": 36,
-  "q": "Cover fasteners on hip and ridge shingles over thin decks extend how far through underside?",
-  "choices": [
-   "1/8",
-   "3/4",
-   "1/2",
-   "1/4"
-  ],
-  "seen_ratio": 0.578,
-  "seen": false
+  "q": "Slope needing two underlayment layers for asphalt shingles (3:12 or less)?",
+  "choices": []
+ },
+ {
+  "n": 37,
+  "q": "Galvanized steel gauge for open valley flashing?",
+  "choices": []
+ },
+ {
+  "n": 38,
+  "q": "Copper weight per square foot for roof covering?",
+  "choices": []
  },
  {
   "n": 39,
-  "q": "Chimney or curb width above which a cricket is recommended, inches?",
-  "choices": [
-   "24",
-   "18",
-   "16",
-   "12"
-  ],
-  "seen_ratio": 0.705,
-  "seen": false
+  "q": "Who inspects after spray polyurethane foam completion in HVHZ?",
+  "choices": []
+ },
+ {
+  "n": 40,
+  "q": "Fire rating standards for roof assemblies?",
+  "choices": []
  },
  {
   "n": 41,
-  "q": "Drip edge nailing spacing on tile roofs, inches on center?",
-  "choices": [
-   "6",
-   "12",
-   "10",
-   "8"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  "q": "Minimum gutter pipe schedule?",
+  "choices": []
  },
  {
   "n": 42,
-  "q": "Metal shingle systems may be secured using which fasteners?",
-  "choices": [
-   "Staples, screws or nails",
-   "Staples, nails or clips and tabs",
-   "Screws, nails or clips and tabs",
-   "Staples, screws or clips and tabs"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  "q": "Downspout discharge distance from building?",
+  "choices": []
  },
  {
   "n": 43,
-  "q": "Starter shakes in two layers: minimum joint offset between adjacent courses, inches?",
-  "choices": [
-   "3/4",
-   "1",
-   "1 1/4",
-   "1 1/2"
-  ],
-  "seen_ratio": 0.713,
-  "seen": false
+  "q": "Maximum distance of ridge vent from ridge?",
+  "choices": []
  },
  {
   "n": 44,
-  "q": "Which metal is self-healing and weathers to a blue-gray patina?",
-  "choices": [
-   "Stainless steel",
-   "Aluminum",
-   "Zinc",
-   "Copper"
-  ],
-  "seen_ratio": 0.844,
-  "seen": false
+  "q": "HVHZ starter course cold adhesive strip width?",
+  "choices": []
+ },
+ {
+  "n": 45,
+  "q": "Maximum steel metal panel continuous length (RAS 133)?",
+  "choices": []
  },
  {
   "n": 46,
-  "q": "Suggested nail type for slate roofing?",
-  "choices": [
-   "Galvanized",
-   "Stainless steel",
-   "Electroplated",
-   "Copper slating"
-  ],
-  "seen_ratio": 0.675,
-  "seen": false
+  "q": "Minimum thickness of spray polyurethane foam (RAS 109)?",
+  "choices": []
+ },
+ {
+  "n": 47,
+  "q": "Maximum aluminum or copper metal panel length?",
+  "choices": []
+ },
+ {
+  "n": 48,
+  "q": "Top of wall-abutment flashing above tile?",
+  "choices": []
+ },
+ {
+  "n": 49,
+  "q": "Wood shingle valley end laps?",
+  "choices": []
  },
  {
   "n": 50,
-  "q": "Recommended minimum width of valley metal with wood shakes, inches?",
-  "choices": [
-   "12",
-   "14",
-   "18",
-   "24"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 51,
-  "q": "Which flashing joins a roof area to a head wall?",
-  "choices": [
-   "Step",
-   "Apron",
-   "Backer",
-   "Counter"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 52,
-  "q": "Maximum counter-batten spacing with 2x2 battens on tile roofs, inches?",
-  "choices": [
-   "12",
-   "16",
-   "18",
-   "24"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 53,
-  "q": "Which tile type has rise-to-width ratio greater than 1:5?",
-  "choices": [
-   "I",
-   "II",
-   "III",
-   "IV"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 54,
-  "q": "What is NOT recommended as valley underlayment under tile?",
-  "choices": [
-   "Heavy weight felt",
-   "Full-width polymer-modified bitumen",
-   "Base sheet",
-   "Self-adhering polymer-modified sheet"
-  ],
-  "seen_ratio": 0.762,
-  "seen": false
- },
- {
-  "n": 55,
-  "q": "Minimum nominal thickness recommended for which metal shingle is 0.024 inch?",
-  "choices": [
-   "Asphalt",
-   "Aluminum",
-   "Copper",
-   "Zinc"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 56,
-  "q": "Cladding must extend over top edge of counterflashed wall flashing at least how many inches?",
-  "choices": [
-   "2",
-   "4",
-   "6",
-   "8"
-  ],
-  "seen_ratio": 0.598,
-  "seen": false
- },
- {
-  "n": 57,
-  "q": "Most common method of fastening tile?",
-  "choices": [
-   "Nailing",
-   "Screwing",
-   "Clipping",
-   "Wire ties and strapping"
-  ],
-  "seen_ratio": 0.725,
-  "seen": false
- },
- {
-  "n": 58,
-  "q": "Fasteners per wood shingle, placed 3/4 to 1 inch from side edges?",
-  "choices": [
-   "1",
-   "2",
-   "3",
-   "4"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 59,
-  "q": "No. 30 asphalt felt is commonly designated which ASTM D4869 type?",
-  "choices": [
-   "I",
-   "II",
-   "III",
-   "IV"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 60,
-  "q": "ASTM D7158 class passing basic wind speed up to 150 mph?",
-  "choices": [
-   "D",
-   "F",
-   "G",
-   "H"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  "q": "Solid-spaced courses above eave for wood shingles?",
+  "choices": []
  }
 ]

@@ -7,21 +7,17 @@
    "outdoors",
    "near water",
    "near other electrical equipment"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  ]
  },
  {
   "n": 2,
-  "q": "Drill cord is damaged, insulation missing. What do you do?",
+  "q": "Drill cord is damaged with insulation missing. What should you do?",
   "choices": [
-   "wrap tape around it",
-   "check if drill works",
+   "tape the spot",
+   "check whether it still works",
    "tag out of service and notify maintenance",
    "keep cord off floor"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  ]
  },
  {
   "n": 3,
@@ -31,9 +27,7 @@
    "fiberglass",
    "aluminum",
    "step stool"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  ]
  },
  {
   "n": 4,
@@ -41,69 +35,57 @@
   "choices": [
    "True",
    "False"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  ]
  },
  {
   "n": 5,
-  "q": "Shock effects depend on all EXCEPT which?",
+  "q": "Shock effects depend on all of these EXCEPT?",
   "choices": [
    "current",
    "path",
    "duration",
    "body weight"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  ]
  },
  {
   "n": 6,
   "q": "Injuries from electricity can include which?",
   "choices": [
-   "shock or electrocution",
+   "shock with or without electrocution",
    "falls",
    "burns",
    "all of the above"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  ]
  },
  {
   "n": 7,
-  "q": "Open knockouts on outlet boxes:",
+  "q": "Open knockouts on outlet boxes should be handled how?",
   "choices": [
-   "must be reported and repaired soon",
+   "reported and repaired as soon as possible",
    "permitted by OSHA",
-   "common, replacing is costly",
-   "pose no hazard"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+   "common, so ignored",
+   "no hazard"
+  ]
  },
  {
   "n": 8,
-  "q": "Which is acceptable under OSHA?",
+  "q": "Which is acceptable under OSHA electrical rules?",
   "choices": [
-   "unqualified person resetting breakers",
-   "plugging extension cord into another cord",
-   "removing a ground pin",
+   "unqualified worker resetting breakers",
+   "extension cord plugged into another cord",
+   "removing a ground pin for two-prong outlet",
    "qualified person repairing an extension cord"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  ]
  },
  {
   "n": 9,
-  "q": "Flexible cords can be used:",
+  "q": "Flexible cords may be used in the workplace when?",
   "choices": [
-   "instead of permanent wiring",
+   "replacing permanent wiring",
    "run behind walls",
-   "if heavy or extra heavy duty for temporary use",
-   "if splices are taped"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+   "heavy duty cords for temporary needs",
+   "splices taped"
+  ]
  },
  {
   "n": 10,
@@ -111,299 +93,306 @@
   "choices": [
    "True",
    "False"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  ]
  },
  {
   "n": 11,
-  "q": "A stairway or ladder is required at a break in elevation of more than 15 in.",
+  "q": "Which protects workers who seek safety help from punishment?",
   "choices": [
-   "True",
-   "False"
-  ],
-  "seen_ratio": 0.812,
-  "seen": false
+   "company policies",
+   "OSHA 1904",
+   "Section 11(c)",
+   "General Duty Clause"
+  ]
  },
  {
   "n": 12,
-  "q": "Handrails must withstand at least 200 lb in any direction.",
+  "q": "OSHA construction and general industry standards are which parts?",
   "choices": [
-   "True",
-   "False"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+   "1926 and 1910",
+   "1915 and 1917",
+   "501 through 1000",
+   "none"
+  ]
  },
  {
   "n": 13,
-  "q": "Door opening onto stairs needs a platform 24 in beyond the door swing.",
+  "q": "Which OSHA inspection type covers likely imminent death or serious harm?",
   "choices": [
-   "True",
-   "False"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+   "complaint",
+   "programmed",
+   "referral",
+   "imminent danger"
+  ]
  },
  {
   "n": 14,
-  "q": "Portable ladder base set out 1/4 of the working length.",
+  "q": "What is OSHA's mission?",
   "choices": [
-   "True",
-   "False"
-  ],
-  "seen_ratio": 0.839,
-  "seen": false
+   "protect general public",
+   "protect safety and health of America's workers",
+   "ensure minimum wage",
+   "ensure workers compensation"
+  ]
  },
  {
   "n": 15,
-  "q": "Portable ladder side rails extend at least 3 ft above the upper landing.",
+  "q": "Investigations should seek root cause and meaningful corrective actions.",
   "choices": [
    "True",
    "False"
-  ],
-  "seen_ratio": 0.899,
-  "seen": true
+  ]
  },
  {
   "n": 16,
-  "q": "Falls are the leading cause of construction deaths.",
+  "q": "Leading questions are fine when the interviewee clearly does not know the answer.",
   "choices": [
    "True",
    "False"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  ]
  },
  {
   "n": 17,
-  "q": "Anchorage points must support at least 5,000 lb.",
+  "q": "All incidents should be investigated.",
   "choices": [
    "True",
    "False"
-  ],
-  "seen_ratio": 0.87,
-  "seen": true
+  ]
  },
  {
   "n": 18,
-  "q": "Top rails must be between 36 and 47 in high.",
+  "q": "Only the safety manager should conduct accident investigations.",
   "choices": [
    "True",
    "False"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  ]
  },
  {
   "n": 19,
-  "q": "Is a GFCI required even if the extension cord is in good condition?",
+  "q": "Employer must evaluate whether prospective rescuers can respond in time.",
   "choices": [
    "True",
    "False"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  ]
  },
  {
   "n": 20,
-  "q": "Which is NOT a result of good housekeeping?",
+  "q": "Permit-required confined space entry records must be kept one year.",
   "choices": [
-   "fewer trip hazards",
-   "pest control",
-   "reminds you to clean your house",
-   "lower fire risk"
-  ],
-  "seen_ratio": 0.913,
-  "seen": true
+   "True",
+   "False"
+  ]
  },
  {
   "n": 21,
-  "q": "OSHA allows electricians to splice and repair extension cords in residential work.",
+  "q": "Calling 911 is an effective rescue system for IDLH confined spaces.",
   "choices": [
    "True",
    "False"
-  ],
-  "seen_ratio": 0.929,
-  "seen": true
+  ]
  },
  {
   "n": 22,
-  "q": "Scaffold fall protection is required above how many feet?",
+  "q": "About half of permit-space fatalities are would-be rescuers.",
   "choices": [
-   "6",
-   "8",
-   "10",
-   "12"
-  ],
-  "seen_ratio": 1.0,
-  "seen": true
+   "True",
+   "False"
+  ]
  },
  {
   "n": 23,
-  "q": "Class C hard hats are rated at how many volts?",
+  "q": "Excavations over 5 ft must be inspected weekly by a manager.",
   "choices": [
-   "0",
-   "200",
-   "2,000",
-   "20,000"
-  ],
-  "seen_ratio": 1.0,
-  "seen": true
+   "True",
+   "False"
+  ]
  },
  {
   "n": 24,
-  "q": "Wall openings above 6 ft wider than how many inches need guarding?",
+  "q": "A wale is a vertical member of a shoring system.",
   "choices": [
-   "18",
-   "24",
-   "32",
-   "36"
-  ],
-  "seen_ratio": 0.767,
-  "seen": false
+   "True",
+   "False"
+  ]
  },
  {
   "n": 25,
-  "q": "Eye protection is only required for the person creating the hazard.",
+  "q": "A trench is narrower than it is deep.",
   "choices": [
    "True",
    "False"
-  ],
-  "seen_ratio": 1.0,
-  "seen": true
+  ]
  },
  {
   "n": 26,
-  "q": "Residential construction is exempt from OSHA fall protection standards.",
+  "q": "Spoil piles must be kept 18 inches from the excavation edge.",
   "choices": [
    "True",
    "False"
-  ],
-  "seen_ratio": 1.0,
-  "seen": true
+  ]
  },
  {
   "n": 27,
-  "q": "Top brace on a ladder jack scaffold can be made of what?",
+  "q": "Three conventional fall prevention systems exclude which?",
   "choices": [
-   "wood",
-   "fiberglass",
-   "metal",
-   "rope"
-  ],
-  "seen_ratio": 0.965,
-  "seen": true
+   "nets",
+   "guardrails",
+   "personal fall arrest",
+   "warning lines"
+  ]
  },
  {
-  "n": 28,
-  "q": "A competent person:",
+  "n": 31,
+  "q": "Fumes form from volatilized metal.",
   "choices": [
-   "can recognize hazards",
-   "finished high school",
-   "has authority to correct problems",
-   "a and b",
-   "a and c"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+   "True",
+   "False"
+  ]
  },
  {
-  "n": 29,
-  "q": "Portable ladder side rails must extend how far above the upper landing?",
+  "n": 32,
+  "q": "HazCom requires all EXCEPT which?",
   "choices": [
-   "2 rungs",
-   "3 ft",
-   "1.6 ft",
-   "6 ft"
-  ],
-  "seen_ratio": 0.95,
-  "seen": true
+   "train on chemical hazards",
+   "provide PPE",
+   "keep other employers' data sheets if exposed",
+   "data sheets within 48 hours of exposure"
+  ]
  },
  {
-  "n": 30,
+  "n": 33,
+  "q": "Employers must provide all for respirators EXCEPT which?",
+  "choices": [
+   "written program",
+   "site-specific procedures",
+   "tetanus vaccination",
+   "training in use"
+  ]
+ },
+ {
+  "n": 34,
+  "q": "Construction health hazards include all EXCEPT which?",
+  "choices": [
+   "chemical",
+   "biological",
+   "kinetic",
+   "ergonomic"
+  ]
+ },
+ {
+  "n": 35,
+  "q": "A stairway or ladder is required for elevation breaks over 15 inches.",
+  "choices": [
+   "True",
+   "False"
+  ]
+ },
+ {
+  "n": 37,
+  "q": "Door onto a stairway needs a platform 24 in beyond door swing.",
+  "choices": [
+   "True",
+   "False"
+  ]
+ },
+ {
+  "n": 38,
+  "q": "Portable ladder base distance from top support is 1/4 working length.",
+  "choices": [
+   "True",
+   "False"
+  ]
+ },
+ {
+  "n": 43,
   "q": "Best ladder for conduit work near utility power lines?",
   "choices": [
    "aluminum extension",
    "telescoping",
    "fiberglass extension",
    "orchard"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  ]
  },
  {
-  "n": 31,
-  "q": "Employers need not train each employee who uses ladders.",
+  "n": 44,
+  "q": "Match ladder duty ratings: which load does Type IAA carry?",
   "choices": [
-   "True",
-   "False"
-  ],
-  "seen_ratio": 0.864,
-  "seen": true
+   "200 lb",
+   "250 lb",
+   "300 lb",
+   "375 lb"
+  ]
  },
  {
-  "n": 32,
-  "q": "Extension ladder to a 24 ft wall: base distance from the wall?",
+  "n": 45,
+  "q": "Which loads count when choosing a ladder duty rating?",
   "choices": [
-   "3 ft",
-   "4 ft",
-   "6 ft",
-   "8 ft"
-  ],
-  "seen_ratio": 0.816,
-  "seen": false
+   "body weight with clothing",
+   "PPE and tool belt",
+   "tools and equipment carried",
+   "all of these"
+  ]
  },
  {
-  "n": 33,
+  "n": 48,
   "q": "A worker may carry a solar module up a ladder on a one-story house.",
   "choices": [
    "True",
    "False"
-  ],
-  "seen_ratio": 0.773,
-  "seen": false
+  ]
  },
  {
-  "n": 34,
-  "q": "Workers on crawling boards need no additional fall protection.",
+  "n": 49,
+  "q": "Scissor lift injuries mostly come from operators not addressing what?",
+  "choices": [
+   "speed",
+   "stabilization and positioning",
+   "temperature",
+   "none"
+  ]
+ },
+ {
+  "n": 50,
+  "q": "Crawling board users need no added fall protection on steep roofs.",
   "choices": [
    "True",
    "False"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  ]
  },
  {
-  "n": 35,
-  "q": "Which 29 CFR part covers construction?",
+  "n": 51,
+  "q": "Which CFR part covers the construction industry?",
   "choices": [
    "1926",
    "1930",
    "1690",
    "1906"
-  ],
-  "seen_ratio": 0.84,
-  "seen": false
+  ]
  },
  {
-  "n": 36,
-  "q": "A roof worker unloading a ladder hoist needs no fall protection if not working.",
+  "n": 53,
+  "q": "Roof worker unloading a ladder hoist needs no fall protection.",
   "choices": [
    "True",
    "False"
-  ],
-  "seen_ratio": 0.662,
-  "seen": false
+  ]
  },
  {
-  "n": 37,
-  "q": "A job hazard analysis should precede work or follow site changes.",
+  "n": 54,
+  "q": "Aerial boom lift operators must do which?",
+  "choices": [
+   "be trained, watch overhead lines, respect load limit",
+   "skip harness",
+   "ignore wires",
+   "exceed load"
+  ]
+ },
+ {
+  "n": 55,
+  "q": "A job hazard analysis is done before work or when site conditions change.",
   "choices": [
    "True",
    "False"
-  ],
-  "seen_ratio": 0.0,
-  "seen": false
+  ]
  }
 ]

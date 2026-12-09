@@ -1,7 +1,7 @@
 [
  {
   "n": 1,
-  "q": "What is a stack or vent terminal?",
+  "q": "What does a stack or vent terminal do?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
@@ -15,332 +15,402 @@
  },
  {
   "n": 3,
-  "q": "What is flashing, as defined for pipe penetrations?",
+  "q": "Name three metals permitted for roof flashing (OBC list).",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 4,
-  "q": "Name three permitted metals for roof flashing.",
+  "q": "On a shingled roof, where does flashing go relative to shingles upslope and downslope?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 5,
-  "q": "On a sloped shingle roof, where does flashing go on the upslope and downslope sides?",
+  "q": "What fastens flashing to the roof under the shingles?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 6,
-  "q": "What secures flashing to the roof under shingles?",
+  "q": "Vent terminal 2 m above roof needs what to resist high winds?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 7,
-  "q": "A vent terminal rising 2 m above the roof needs what to resist wind?",
+  "q": "Minimum size of shingle roof flashing (metric)?",
   "choices": [],
-  "seen_ratio": 0.0,
+  "seen_ratio": 0.578,
   "seen": false
  },
  {
   "n": 8,
-  "q": "Minimum size of shingle roof flashing for a pipe?",
-  "choices": [],
-  "seen_ratio": 0.614,
-  "seen": false
- },
- {
-  "n": 9,
   "q": "Ways to protect a vent terminal against frost?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
+  "n": 9,
+  "q": "The minimum height of any stack terminal above roof is what?",
+  "choices": [],
+  "seen_ratio": 0.637,
+  "seen": false
+ },
+ {
   "n": 10,
-  "q": "The flashing used must be approved by what?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 11,
-  "q": "Minimum height of a stack terminal above the roof?",
-  "choices": [],
-  "seen_ratio": 0.78,
-  "seen": false
- },
- {
-  "n": 12,
-  "q": "Who installs the stack flashing?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 13,
   "q": "Flashing installation must not do what to the stack terminal?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 14,
-  "q": "On a flat roof, where does pipe flashing sit relative to roofing plies?",
+  "n": 11,
+  "q": "On a flat roof, flashing is set between layers of roofing that then do what?",
   "choices": [],
   "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "At 80 F, how far should a stack and vent dome be compressed before sealing to pipe?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 13,
+  "q": "What is counter-flashing and what does it protect?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "Which metal is not recommended for flashing in coastal areas?",
+  "choices": [
+   "galvanized steel",
+   "copper",
+   "aluminum",
+   "lead"
+  ],
+  "seen_ratio": 0.597,
   "seen": false
  },
  {
   "n": 15,
-  "q": "Stack and vent installed at 80F: how much should the dome be compressed before sealing?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 16,
-  "q": "What is counter-flashing?",
-  "choices": [],
-  "seen_ratio": 0.0,
+  "q": "How far must edge metal extend below sheathing and onto the deck?",
+  "choices": [
+   "1/4 in below, 2 in up",
+   "1 in below, 4 in up",
+   "1/2 in below, 1 in up",
+   "none"
+  ],
+  "seen_ratio": 0.672,
   "seen": false
  },
  {
   "n": 17,
-  "q": "Main types of roof flashing locations?",
-  "choices": [],
-  "seen_ratio": 0.0,
+  "q": "At rakes, does drip edge go over or under the underlayment?",
+  "choices": [
+   "over the underlayment",
+   "under the underlayment"
+  ],
+  "seen_ratio": 0.685,
   "seen": false
  },
  {
   "n": 18,
-  "q": "What is drip edge flashing for?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 19,
-  "q": "How does underlayment relate to drip edge at eaves?",
-  "choices": [],
-  "seen_ratio": 0.796,
+  "q": "Minimum width of metal in an open valley for asphalt shingles?",
+  "choices": [
+   "12 in",
+   "18 in",
+   "24 in",
+   "36 in"
+  ],
+  "seen_ratio": 0.769,
   "seen": false
  },
  {
   "n": 20,
-  "q": "How does underlayment relate to drip edge at rakes?",
+  "q": "In a closed-cut valley, how far is the top layer cut back from the centerline?",
   "choices": [],
-  "seen_ratio": 0.796,
+  "seen_ratio": 0.676,
   "seen": false
  },
  {
   "n": 21,
-  "q": "Defining feature of an open valley?",
-  "choices": [],
+  "q": "Nails in valley shingles must be no closer than what to valley centerline?",
+  "choices": [
+   "2 in",
+   "4 in",
+   "6 in",
+   "12 in"
+  ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 22,
-  "q": "Minimum width of metal flashing in an open valley?",
-  "choices": [],
-  "seen_ratio": 0.651,
+  "q": "Which material is not used for valley flashing?",
+  "choices": [
+   "copper",
+   "aluminum",
+   "plywood",
+   "galvanized steel"
+  ],
+  "seen_ratio": 0.83,
   "seen": false
  },
  {
   "n": 23,
-  "q": "Height of the center rib in metal valley flashing?",
+  "q": "Name the two roof-to-wall flashings.",
   "choices": [],
-  "seen_ratio": 0.98,
-  "seen": true
+  "seen_ratio": 0.0,
+  "seen": false
  },
  {
   "n": 24,
-  "q": "What defines a closed-cut valley?",
-  "choices": [],
+  "q": "Siding clearance above base flashing at a roof-wall joint?",
+  "choices": [
+   "1 to 2 in",
+   "3 in",
+   "4 in",
+   "none"
+  ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 25,
-  "q": "How close to the valley centerline may nails go?",
-  "choices": [],
-  "seen_ratio": 0.6,
+  "q": "Minimum size of base flashing up a vertical sidewall?",
+  "choices": [
+   "2 by 2 in",
+   "3 by 3 in",
+   "4 by 4 in",
+   "6 by 6 in"
+  ],
+  "seen_ratio": 0.771,
   "seen": false
  },
  {
   "n": 26,
-  "q": "Lower-slope material extension under conventional covering at slope change?",
-  "choices": [],
-  "seen_ratio": 0.0,
+  "q": "Which flashing is used on tile roofs instead of step flashing?",
+  "choices": [
+   "pan flashing",
+   "kickout",
+   "apron",
+   "cricket"
+  ],
+  "seen_ratio": 0.453,
   "seen": false
  },
  {
   "n": 27,
-  "q": "Two primary flashings at a roof-wall interface?",
+  "q": "What does kickout flashing do?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 28,
-  "q": "Which metal is malleable and used for masonry flashing?",
-  "choices": [],
-  "seen_ratio": 0.706,
-  "seen": false
- },
- {
-  "n": 29,
-  "q": "Minimum height and width of base flashing on a vertical wall?",
-  "choices": [],
-  "seen_ratio": 0.417,
-  "seen": false
- },
- {
-  "n": 30,
-  "q": "Flashing installed before tiles are laid?",
+  "q": "Which flashing covers step flashing at a masonry wall?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 31,
-  "q": "Purpose of kickout flashing?",
+  "n": 29,
+  "q": "How deep is masonry counterflashing inserted into the joint?",
+  "choices": [
+   "1/4 in",
+   "1 in",
+   "3 in",
+   "none"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "What is a cricket for?",
   "choices": [],
-  "seen_ratio": 1.0,
-  "seen": true
+  "seen_ratio": 0.833,
+  "seen": false
+ },
+ {
+  "n": 31,
+  "q": "Chimney width where a cricket is recommended?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
  },
  {
   "n": 32,
-  "q": "Flashing where a roof meets a vertical sidewall?",
-  "choices": [],
-  "seen_ratio": 0.907,
-  "seen": true
- },
- {
-  "n": 33,
-  "q": "Primary purpose of counter-flashing?",
-  "choices": [],
-  "seen_ratio": 0.716,
+  "q": "Flashing on the downslope side of a chimney or dormer headwall?",
+  "choices": [
+   "apron",
+   "step",
+   "backer",
+   "cricket"
+  ],
+  "seen_ratio": 0.701,
   "seen": false
  },
  {
   "n": 34,
-  "q": "Where is apron flashing installed?",
-  "choices": [],
-  "seen_ratio": 0.885,
-  "seen": true
+  "q": "Chimney must be how high above roof penetration and above anything within 10 ft?",
+  "choices": [
+   "2 ft and 3 ft",
+   "3 ft and 2 ft",
+   "1 ft and 2 ft",
+   "none"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
  },
  {
   "n": 35,
-  "q": "Purpose of cricket flashing?",
-  "choices": [],
-  "seen_ratio": 0.889,
-  "seen": true
+  "q": "What is the minimum asphalt shingle slope in Florida Building Code (HVHZ aside)?",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "6:12"
+  ],
+  "seen_ratio": 0.421,
+  "seen": false
  },
  {
   "n": 36,
-  "q": "When is backer flashing used instead of a cricket?",
-  "choices": [],
-  "seen_ratio": 1.0,
-  "seen": true
+  "q": "Extension of lower-slope material under upper roof at a slope change?",
+  "choices": [
+   "6 in",
+   "12 in",
+   "24 in",
+   "none"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
  },
  {
   "n": 37,
-  "q": "Best practice for counter-flashing depth into masonry joint?",
-  "choices": [],
+  "q": "Which metal does not accept solder?",
+  "choices": [
+   "copper",
+   "lead",
+   "galvanized",
+   "Galvalume"
+  ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 38,
-  "q": "Which material is not normally used for flashings?",
-  "choices": [],
-  "seen_ratio": 0.99,
-  "seen": true
- },
- {
-  "n": 39,
-  "q": "What is the flashing along the roof's peak called?",
-  "choices": [],
-  "seen_ratio": 0.707,
+  "q": "Which hidden anchorage secures sheet metal?",
+  "choices": [
+   "cleats",
+   "nails",
+   "rivets",
+   "clips"
+  ],
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 40,
-  "q": "What does a closed valley mean for valley flashing?",
-  "choices": [],
-  "seen_ratio": 0.906,
-  "seen": true
+  "n": 39,
+  "q": "Metal counterflashing at a wall is set in a reglet inset in what?",
+  "choices": [
+   "raggle",
+   "kerf",
+   "hem",
+   "none"
+  ],
+  "seen_ratio": 0.508,
+  "seen": false
  },
  {
   "n": 41,
-  "q": "On most tile roofs, what replaces step flashing against a wall?",
-  "choices": [],
-  "seen_ratio": 0.633,
+  "q": "Which metal has the highest expansion coefficient except zinc?",
+  "choices": [
+   "steel",
+   "aluminum",
+   "copper",
+   "stainless"
+  ],
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 42,
-  "q": "Flashing at the bottom of a roof where it meets a wall?",
-  "choices": [],
+  "q": "Metals that must not contact treated wood?",
+  "choices": [
+   "aluminum",
+   "stainless",
+   "none",
+   "all"
+  ],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 43,
-  "q": "Flashing that covers the step flashing is called?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 44,
-  "q": "Apron flashing is common at the downslope side of a chimney: true or false?",
+  "q": "Fasteners for treated wood contact?",
   "choices": [
-   "True",
-   "False"
+   "galvanized",
+   "304 or 316 stainless",
+   "aluminum",
+   "none"
   ],
-  "seen_ratio": 0.676,
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 45,
-  "q": "Flashing around a plumbing vent pipe?",
-  "choices": [],
-  "seen_ratio": 0.878,
-  "seen": true
- },
- {
-  "n": 46,
-  "q": "What is cap flashing?",
-  "choices": [],
-  "seen_ratio": 0.0,
+  "q": "Outlet tube versus downspout inside size?",
+  "choices": [
+   "1/8 in less",
+   "1/8 in more",
+   "same",
+   "none"
+  ],
+  "seen_ratio": 0.809,
   "seen": false
  },
  {
   "n": 47,
-  "q": "What is a gravel stop?",
+  "q": "Asphalt ridge cap extends how far down each side?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 48,
-  "q": "What is an area divider?",
+  "q": "Ridge flashing metal under caps goes where?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 49,
-  "q": "What is eaves flashing?",
+  "q": "Pitch at or below which low-slope systems are used?",
+  "choices": [
+   "2:12",
+   "3:12",
+   "4:12",
+   "none"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 50,
+  "q": "What does the cricket do at the back of a chimney wider than 30 in?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false

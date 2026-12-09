@@ -1,0 +1,749 @@
+[
+ {
+  "id": "r4-miner-02-001",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Carpenters' bracket scaffold: supported scaffold whose platform sits on brackets attached to building or structural walls.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Carpenters' bracket scaffold"
+ },
+ {
+  "id": "r4-miner-02-002",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Double pole (independent pole) scaffold: platform on bearers and ledgers carried by a double row of uprights, independent of the structure except ties and braces.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Double pole scaffold"
+ },
+ {
+  "id": "r4-miner-02-003",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Single-pole scaffold: bearers rest outside on runners fixed to one row of posts, and inside on or in the building wall.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Single-pole scaffold"
+ },
+ {
+  "id": "r4-miner-02-004",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Tube and coupler scaffold: supported or suspended scaffold of tubing, with coupling devices joining uprights, braces, bearers and runners.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Tube and coupler scaffold"
+ },
+ {
+  "id": "r4-miner-02-005",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "System scaffold: posts with fixed connection points that accept runners, bearers and diagonals at predetermined levels.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "System scaffold"
+ },
+ {
+  "id": "r4-miner-02-006",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Needle beam scaffold: a platform suspended from needle beams.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Needle beam scaffold"
+ },
+ {
+  "id": "r4-miner-02-007",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Interior hung scaffold: suspension scaffold hung from the ceiling or roof structure by fixed-length supports.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Interior hung scaffold"
+ },
+ {
+  "id": "r4-miner-02-008",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Step, platform and trestle ladder scaffold: platform resting directly on the rungs of step ladders or trestle ladders.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Ladder scaffold (step/trestle)"
+ },
+ {
+  "id": "r4-miner-02-009",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Single-point adjustable suspension scaffold: platform hung by one rope from an overhead support, with means to move it to work levels.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Single-point adjustable scaffold"
+ },
+ {
+  "id": "r4-miner-02-010",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Multi-point adjustable suspension scaffold: platform hung by more than two ropes, raised and lowered to work levels; includes chimney hoists.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Multi-point adjustable scaffold"
+ },
+ {
+  "id": "r4-miner-02-011",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Chimney hoist: multi-point adjustable suspension scaffold used for access to work inside chimneys.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Chimney hoist"
+ },
+ {
+  "id": "r4-miner-02-012",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Continuous run (run) scaffold: two-point or multi-point adjustable suspension scaffold built of interconnected braced members forming one continuous scaffold.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Continuous run scaffold"
+ },
+ {
+  "id": "r4-miner-02-013",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Masons' and stonesetters' multi-point adjustable suspension scaffolds are continuous run suspension scaffolds designed for masonry or stonesetting work.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Masons' suspension scaffold"
+ },
+ {
+  "id": "r4-miner-02-014",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Tank builders' scaffold: supported scaffold on brackets attached directly, or through devices, to a cylindrical tank.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Tank builders' scaffold"
+ },
+ {
+  "id": "r4-miner-02-015",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Vertical pickup: rope that supports the horizontal rope in a catenary scaffold.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Vertical pickup"
+ },
+ {
+  "id": "r4-miner-02-016",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Eye or eye splice: a loop, with or without a thimble, at the end of a wire rope.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Eye splice"
+ },
+ {
+  "id": "r4-miner-02-017",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Fabricated decking and planking: manufactured platforms of wood (laminated or solid sawn), metal or other materials.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Fabricated decking and planking"
+ },
+ {
+  "id": "r4-miner-02-018",
+  "ch": 14,
+  "section": "Scaffolds (Subpart L)",
+  "fact": "Power operated hoist: a hoist powered by anything other than human energy.",
+  "src": "1926.450(b)",
+  "conflict": "",
+  "item": "Power operated hoist"
+ },
+ {
+  "id": "r4-miner-02-019",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Overhand bricklaying: laying masonry with the jointed wall face on the far side from the mason, who leans over the wall; includes mason tending.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Overhand bricklaying"
+ },
+ {
+  "id": "r4-miner-02-020",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Mechanical equipment (roofing): all motor or human propelled wheeled equipment used for roofing work, except wheelbarrows and mopcarts.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Mechanical equipment"
+ },
+ {
+  "id": "r4-miner-02-021",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Roofing work: hoisting, storing, applying and removing roofing materials and equipment, including insulation, sheet metal and vapor barrier work, not roof deck construction.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Roofing work"
+ },
+ {
+  "id": "r4-miner-02-022",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Failure: load refusal, breakage or separation of component parts; load refusal is the point where ultimate strength is exceeded.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Failure"
+ },
+ {
+  "id": "r4-miner-02-023",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Infeasible: impossible to do the work with guardrails, safety nets or personal fall arrest, or technologically impossible to use any of them.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Infeasible"
+ },
+ {
+  "id": "r4-miner-02-024",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Equivalent: alternative design, material or method the employer can show gives equal or greater safety than the one the standard specifies.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Equivalent"
+ },
+ {
+  "id": "r4-miner-02-025",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Dangerous equipment: equipment such as pickling tanks, degreasers, machinery or electrical units hazardous to anyone falling onto or into it.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Dangerous equipment"
+ },
+ {
+  "id": "r4-miner-02-026",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Lower levels: areas an employee can fall to, such as ground, floors, platforms, ramps, excavations, pits, tanks, water, equipment or material.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Lower levels"
+ },
+ {
+  "id": "r4-miner-02-027",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Walking/working surface: any horizontal or vertical surface a worker walks or works on; excludes ladders, vehicles and trailers.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Walking/working surface"
+ },
+ {
+  "id": "r4-miner-02-028",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Buckle: any device that holds the body belt or body harness closed around the body.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Buckle"
+ },
+ {
+  "id": "r4-miner-02-029",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Connector couples parts of a fall arrest or positioning system; may be separate (carabiner) or integral (buckle, sewn D-ring, spliced snaphook).",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Connector"
+ },
+ {
+  "id": "r4-miner-02-030",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Free fall distance: vertical drop of the harness attachment point before the system starts arresting; excludes deceleration distance and lanyard stretch.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Free fall distance"
+ },
+ {
+  "id": "r4-miner-02-031",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Roof: exterior top surface of a building; excludes floors or formwork that are temporarily the top surface during construction.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Roof"
+ },
+ {
+  "id": "r4-miner-02-032",
+  "ch": 14,
+  "section": "Fall protection (Subpart M)",
+  "fact": "Work area: the portion of a walking/working surface where job duties are being performed.",
+  "src": "1926.500(b)",
+  "conflict": "",
+  "item": "Work area"
+ },
+ {
+  "id": "r4-miner-02-033",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Extension trestle ladder: self-supporting portable ladder, adjustable in length, a trestle base plus vertically adjustable extension section that locks together.",
+  "src": "1926.1050(b)",
+  "conflict": "",
+  "item": "Extension trestle ladder"
+ },
+ {
+  "id": "r4-miner-02-034",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Individual-rung/step ladder: no side or center rail; rungs or steps mounted directly to the side or wall of the structure.",
+  "src": "1926.1050(b)",
+  "conflict": "",
+  "item": "Individual-rung ladder"
+ },
+ {
+  "id": "r4-miner-02-035",
+  "ch": 14,
+  "section": "Ladders and stairs (Subpart X)",
+  "fact": "Spiral stairway: steps attached to a vertical pole, winding upward within a cylindrical space.",
+  "src": "1926.1050(b)",
+  "conflict": "",
+  "item": "Spiral stairway"
+ },
+ {
+  "id": "r4-miner-02-036",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Aluminum hydraulic shoring: pre-engineered system of aluminum hydraulic crossbraces with vertical uprights or horizontal walers that supports excavation sidewalls.",
+  "src": "1926.650(b)",
+  "conflict": "",
+  "item": "Aluminum hydraulic shoring"
+ },
+ {
+  "id": "r4-miner-02-037",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Bell-bottom pier hole: shaft or footing excavation whose bottom is enlarged beyond the cross section above into a bell shape.",
+  "src": "1926.650(b)",
+  "conflict": "",
+  "item": "Bell-bottom pier hole"
+ },
+ {
+  "id": "r4-miner-02-038",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Faces or sides: the vertical or inclined earth surfaces formed by excavation work.",
+  "src": "1926.650(b)",
+  "conflict": "",
+  "item": "Faces or sides"
+ },
+ {
+  "id": "r4-miner-02-039",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Confined space early-warning system: alerts entrants and attendants that engulfment may be developing, such as remote-sensor alarms or lookouts with communication.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Early-warning system"
+ },
+ {
+  "id": "r4-miner-02-040",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Isolation: fully protecting entrants from released energy and material, by blanking, removing line sections, double block and bleed, or lockout/tagout.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Isolation"
+ },
+ {
+  "id": "r4-miner-02-041",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Line breaking: intentionally opening a pipe, line or duct that carries or carried flammable, corrosive or toxic material, inert gas, or injurious fluid.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Line breaking"
+ },
+ {
+  "id": "r4-miner-02-042",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Lower flammable (explosive) limit: the minimum concentration of a substance in air an ignition source needs to cause flame or explosion.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Lower flammable limit"
+ },
+ {
+  "id": "r4-miner-02-043",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Testing identifies and evaluates permit space hazards before entry; monitoring checks for changes periodically or continuously after entry.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Testing vs monitoring"
+ },
+ {
+  "id": "r4-miner-02-044",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Permit space program: the employer's overall program for controlling permit space hazards, protecting employees and regulating entry.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Permit space program"
+ },
+ {
+  "id": "r4-miner-02-045",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Representative permit space: a mock-up with openings of similar size, configuration and access as the real space, used for rescue practice.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Representative permit space"
+ },
+ {
+  "id": "r4-miner-02-046",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Serious physical damage: impairment making a body part useless or much less efficient, permanent or temporary, including loss of consciousness or disorientation.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Serious physical damage"
+ },
+ {
+  "id": "r4-miner-02-047",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Confined space ventilation means controlling a hazardous atmosphere with continuous forced-air mechanical systems meeting 1926.57.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Ventilate (confined space)"
+ },
+ {
+  "id": "r4-miner-02-048",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Entry employer: any employer that decides an employee it directs will enter a permit space.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Entry employer"
+ },
+ {
+  "id": "r4-miner-02-049",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "A controlling contractor that owns or manages the property is both the controlling employer and the host employer.",
+  "src": "1926.1202",
+  "conflict": "",
+  "item": "Controlling plus host employer"
+ },
+ {
+  "id": "r4-miner-02-050",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "If hazards arise in a reclassified non-permit space, every employee in it must exit; the employer reevaluates whether it is a permit space.",
+  "src": "1926.1203(g)(4)",
+  "conflict": "",
+  "item": "Hazard in reclassified space"
+ },
+ {
+  "id": "r4-miner-02-051",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Reclassifying a permit space as non-permit: entry employer certifies, with date, location and signature, why all hazards are eliminated or isolated.",
+  "src": "1926.1203(g)(3)",
+  "conflict": "",
+  "item": "Reclassification certification"
+ },
+ {
+  "id": "r4-miner-02-052",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos clean room: uncontaminated room for storing street clothing and clean materials and equipment.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "Clean room (asbestos)"
+ },
+ {
+  "id": "r4-miner-02-053",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos homogeneous area: surfacing material or thermal system insulation of uniform color and texture.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "Homogeneous area"
+ },
+ {
+  "id": "r4-miner-02-054",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Industrial hygienist: professional qualified by education, training and experience to anticipate, recognize, evaluate and control workplace health hazards.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "Industrial hygienist"
+ },
+ {
+  "id": "r4-miner-02-055",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Certified Industrial Hygienist (CIH): certified in industrial hygiene by the American Board of Industrial Hygiene.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "CIH"
+ },
+ {
+  "id": "r4-miner-02-056",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Building/facility owner (asbestos rule): legal entity, including a lessee, controlling management and recordkeeping for the building.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "Building/facility owner"
+ },
+ {
+  "id": "r4-miner-02-057",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Thermal system insulation ACM: TSI containing more than 1 percent asbestos.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "TSI ACM"
+ },
+ {
+  "id": "r4-miner-02-058",
+  "ch": 14,
+  "section": "PPE and health",
+  "fact": "Asbestos decontamination area: enclosed area next to the regulated area with an equipment room, shower area and clean room.",
+  "src": "1926.1101(b)",
+  "conflict": "",
+  "item": "Decontamination area"
+ },
+ {
+  "id": "r4-miner-02-059",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Employee (1926.32): laborer means one doing manual labor needing physical strength; mechanic means a worker skilled with tools.",
+  "src": "1926.32(j)",
+  "conflict": "",
+  "item": "Laborer and mechanic"
+ },
+ {
+  "id": "r4-miner-02-060",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "In Part 1926, ANSI means American National Standards Institute and SAE means Society of Automotive Engineers.",
+  "src": "1926.32(b), (p)",
+  "conflict": "",
+  "item": "ANSI and SAE"
+ },
+ {
+  "id": "r4-miner-02-061",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Administration means OSHA; Secretary means the Secretary of Labor.",
+  "src": "1926.32(e), (o)",
+  "conflict": "",
+  "item": "Administration, Secretary"
+ },
+ {
+  "id": "r4-miner-02-062",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Pressure vessels and boilers: current valid certification by an insurance company or regulatory authority is acceptable evidence of safe installation and testing.",
+  "src": "1926.29(a), (b)",
+  "conflict": "",
+  "item": "Pressure vessel certification"
+ },
+ {
+  "id": "r4-miner-02-063",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Housekeeping: form and scrap lumber with protruding nails and other debris kept cleared from work areas, passageways and stairs.",
+  "src": "1926.25(a)",
+  "conflict": "",
+  "item": "Scrap lumber with nails"
+ },
+ {
+  "id": "r4-miner-02-064",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Construction areas, aisles, stairs, ramps, runways, offices and storage areas with work in progress must be lit, naturally or artificially.",
+  "src": "1926.26",
+  "conflict": "",
+  "item": "Illumination duty"
+ },
+ {
+  "id": "r4-miner-02-065",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Regulations on first aid, medical attention and emergency facilities are in Subpart D.",
+  "src": "1926.23",
+  "conflict": "",
+  "item": "First aid subpart"
+ },
+ {
+  "id": "r4-miner-02-066",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "PPE use, selection and maintenance rules are in Subpart E; the employer must require PPE wherever hazardous exposure exists.",
+  "src": "1926.28(a), (b)",
+  "conflict": "",
+  "item": "PPE duty"
+ },
+ {
+  "id": "r4-miner-02-067",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "A standard protecting a larger class than employees applies under Part 1926 only to employees and their workplaces.",
+  "src": "1926.20(e)",
+  "conflict": "",
+  "item": "Standard scope"
+ },
+ {
+  "id": "r4-miner-02-068",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "A general standard still applies to any industry where none of the industry's particular standards covers the condition.",
+  "src": "1926.20(d)(2)",
+  "conflict": "",
+  "item": "General standard fallback"
+ },
+ {
+  "id": "r4-miner-02-069",
+  "ch": 14,
+  "section": "Book and code facts",
+  "fact": "Training duty: the Secretary sets up programs to train employers and employees in recognizing, avoiding and preventing unsafe conditions.",
+  "src": "1926.21(a)",
+  "conflict": "",
+  "item": "Secretary training programs"
+ },
+ {
+  "id": "r4-miner-02-070",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Fire protection: as fire hazards occur, there must be no delay in providing the needed firefighting equipment.",
+  "src": "1926.150(a)(1)",
+  "conflict": "",
+  "item": "No delay rule"
+ },
+ {
+  "id": "r4-miner-02-071",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Underground water mains planned for the project are installed, completed and made available as soon as practicable.",
+  "src": "1926.150(b)(2)",
+  "conflict": "",
+  "item": "Water mains"
+ },
+ {
+  "id": "r4-miner-02-072",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "If fire hose connections don't fit local fire department equipment, the contractor provides adapters or equivalent.",
+  "src": "1926.150(c)(2)(ii)",
+  "conflict": "",
+  "item": "Hose adapters"
+ },
+ {
+  "id": "r4-miner-02-073",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Only properly authorized persons may operate sprinkler control valves during demolition or alterations.",
+  "src": "1926.150(d)(1)(ii)",
+  "conflict": "",
+  "item": "Sprinkler valves"
+ },
+ {
+  "id": "r4-miner-02-074",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Fire extinguishers used to meet Subpart F must be listed or approved by a nationally recognized testing laboratory.",
+  "src": "1926.150(c)(1)(ix)",
+  "conflict": "",
+  "item": "Listed extinguishers"
+ },
+ {
+  "id": "r4-miner-02-075",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Standpipes: Siamese fire department connections outside at street level, conspicuously marked, and at least one standard hose outlet per floor.",
+  "src": "1926.150(d)(2)",
+  "conflict": "",
+  "item": "Standpipe connections"
+ },
+ {
+  "id": "r4-miner-02-076",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Indoor storage: aisle space must fit the widest vehicle that may be used inside for firefighting; piles stable and accessible.",
+  "src": "1926.151(d)(4)",
+  "conflict": "",
+  "item": "Aisle width indoors"
+ },
+ {
+  "id": "r4-miner-02-077",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Indoor storage: keep clearance around lights and heating units to prevent igniting combustible materials.",
+  "src": "1926.151(d)(6)",
+  "conflict": "",
+  "item": "Clearance at lights, heaters"
+ },
+ {
+  "id": "r4-miner-02-078",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Indoor storage may not obstruct or adversely affect means of exit; temporary buildings may not adversely affect exits either.",
+  "src": "1926.151(d)(1), (b)(1)",
+  "conflict": "",
+  "item": "Storage and exits"
+ },
+ {
+  "id": "r4-miner-02-079",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Open yard storage piles: solid wherever possible, in orderly regular piles.",
+  "src": "1926.151(c)(5)",
+  "conflict": "",
+  "item": "Pile method"
+ },
+ {
+  "id": "r4-miner-02-080",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Portable battery lighting used with flammable gases or liquids must be approved for hazardous locations.",
+  "src": "1926.151(a)(4)",
+  "conflict": "",
+  "item": "Battery lights"
+ },
+ {
+  "id": "r4-miner-02-081",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Nozzles of air, inert gas or steam lines cleaning tanks with flammable vapors are bonded to the tank shell; never attach or detach bonds in hazardous concentrations.",
+  "src": "1926.151(a)(5)",
+  "conflict": "",
+  "item": "Nozzle bonding"
+ },
+ {
+  "id": "r4-miner-02-082",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "Jobsite electrical wiring and equipment for light, heat or power must follow Subpart K.",
+  "src": "1926.151(a)(1)",
+  "conflict": "",
+  "item": "Wiring per Subpart K"
+ },
+ {
+  "id": "r4-miner-02-083",
+  "ch": 14,
+  "section": "Fire and hot work (Subpart F)",
+  "fact": "The 10B extinguisher rule (within 50 ft of over 5 gal liquid or 5 lb gas) does not apply to integral fuel tanks of motor vehicles.",
+  "src": "1926.150(c)(1)(vi)",
+  "conflict": "",
+  "item": "10B vehicle tank exception"
+ }
+]

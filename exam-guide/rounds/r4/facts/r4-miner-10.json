@@ -1,0 +1,223 @@
+[
+ {
+  "id": "r4-miner-10-001",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "Steel deck under roofing: NRCA recommends deck attachment points no more than 12 in on center where the deck carries concentrated, moving loads.",
+  "src": "R158 p. 394",
+  "conflict": "Ch. 5 gives puddle weld size only; spacing appears only in ch. 10",
+  "item": "Steel deck attachment spacing",
+  "mm": {
+   "item": "Steel deck attachment points (moving loads)",
+   "min": "",
+   "max": "12 in o.c."
+  }
+ },
+ {
+  "id": "r4-miner-10-002",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "Code rain load R = 5.2 x (ds + dh + dp) psf with depths in inches, so each inch of water on the roof weighs 5.2 psf.",
+  "src": "FBC 1611.1",
+  "conflict": "Ch. 5 states 'Ponding load: 1 in of water = 5.2 psf' with no source",
+  "item": "Ponding water load"
+ },
+ {
+  "id": "r4-miner-10-003",
+  "ch": 5,
+  "section": "Drainage and slope",
+  "fact": "Roof bays susceptible to ponding must be checked for ponding instability (water deflects the roof, which collects more water) per ASCE 7 Section 8.4.",
+  "src": "FBC 1611.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-10-004",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Foam plastic must be separated from the building interior by an approved thermal barrier: 1/2 in gypsum wallboard, heavy timber, or a material passing NFPA 275.",
+  "src": "FBC 2603.4",
+  "conflict": "",
+  "item": "Thermal barrier over foam",
+  "mm": {
+   "item": "Gypsum wallboard thermal barrier",
+   "min": "1/2 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-10-005",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "No thermal barrier needed for foam in a Class A, B or C roof assembly over 0.47 in exterior-glue wood structural panels with supported edges, or if the assembly passes NFPA 276/UL 1256.",
+  "src": "FBC 2603.4.1.5",
+  "conflict": "Ch. 5 lacks it; 0.47 in appears only in ch. 15 minimums"
+ },
+ {
+  "id": "r4-miner-10-006",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "No thermal barrier is required for foam plastic in a masonry or concrete roof system when each face of the foam is covered by at least 1 in of masonry or concrete.",
+  "src": "FBC 2603.4.1.1",
+  "conflict": "",
+  "mm": {
+   "item": "Masonry or concrete cover each face of foam (no thermal barrier)",
+   "min": "1 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-10-007",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Foam plastic insulation: flame spread index 75 max and smoke-developed index 450 max, tested per ASTM E84 or UL 723 at the maximum thickness used.",
+  "src": "FBC 2603.3",
+  "conflict": "Guide gives flame spread 75 (ch. 15) but not the 450 smoke index",
+  "item": "Foam plastic surface burning",
+  "mm": {
+   "item": "Foam plastic smoke-developed index",
+   "min": "",
+   "max": "450"
+  }
+ },
+ {
+  "id": "r4-miner-10-008",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Foam roof insulation in a Class A, B or C roof-covering assembly that passes NFPA 276 or UL 1256 has no limit on smoke-developed index.",
+  "src": "FBC 2603.3 Exceptions",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-10-009",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Foam plastic insulation may be part of a roof-covering assembly only if the assembly is Class A, B or C when tested to ASTM E108 or UL 790.",
+  "src": "FBC 2603.6",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-10-010",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Code definition: foam plastic insulation is plastic expanded by a foaming agent into open or closed cells, with density under 20 pcf.",
+  "src": "FBC 202 Foam plastic insulation",
+  "conflict": "",
+  "item": "Foam plastic insulation density",
+  "mm": {
+   "item": "Foam plastic insulation density",
+   "min": "",
+   "max": "under 20 pcf"
+  }
+ },
+ {
+  "id": "r4-miner-10-011",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Mineral fiber = insulation of fibers made from rock, slag or glass, with or without binders; mineral wool = melted igneous rock or furnace slag formed into fibers.",
+  "src": "FBC 202 Mineral fiber, Mineral wool",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-10-012",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Mineral board: rigid felted thermal insulation board of felted mineral fiber or cellular beads of expanded aggregate, formed into flat rectangular units.",
+  "src": "FBC 202 Mineral board",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-10-013",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "Fiberboard must conform to ASTM C208; where used as roof insulation in any construction type it must be protected by an approved roof covering.",
+  "src": "FBC 2303.1.6, 2303.1.6.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-10-014",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "HVHZ: insulation set in hot asphalt or in cold adhesive may have no panel dimension over 4 ft, so adhered boards are 4 x 4 ft maximum.",
+  "src": "FBC 1520.5.2",
+  "conflict": "Guide says 'hot-set panels 4 ft max' and omits cold adhesive",
+  "item": "Adhered insulation panel size",
+  "mm": {
+   "item": "HVHZ adhered insulation panel dimension",
+   "min": "",
+   "max": "4 ft"
+  }
+ },
+ {
+  "id": "r4-miner-10-015",
+  "ch": 5,
+  "section": "Insulation",
+  "fact": "HVHZ: all roof insulation needs product approval as a roofing component and is tested for physical properties per TAS 110.",
+  "src": "FBC 1520.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-10-016",
+  "ch": 5,
+  "section": "Decks",
+  "fact": "HVHZ concrete decks: clean, dry and fully primed with D41 or D43 at 1 gal per square; no hot asphalt or cold adhesive until the primer has fully dried.",
+  "src": "FBC 1519.6",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-10-017",
+  "ch": 5,
+  "section": "Vapor and air retarders",
+  "fact": "NRCA treats any continuous, air-impermeable roof membrane (built-up, mod bit or single-ply) as an air retarder.",
+  "src": "R157 p. 117",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-10-018",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "Roll-roofing used as BUR reinforcement falls into three categories: base sheets, ply sheets and mineral-surfaced cap sheets.",
+  "src": "R157 p. 193",
+  "conflict": "",
+  "item": "Three roll-roofing categories"
+ },
+ {
+  "id": "r4-miner-10-019",
+  "ch": 6,
+  "section": "Felts and plies",
+  "fact": "Base sheets on nailable decks, back-nailing and base flashings use large-head annular-threaded, barbed or ring-shank nails, or specifically approved mechanical fasteners.",
+  "src": "R157 p. 198",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-10-020",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "Foam plastic, including SPF, is separated from the interior by an approved thermal barrier such as 1/2 in gypsum wallboard unless a 2603.4.1 exception applies.",
+  "src": "FBC 2603.4, 1507.14.4",
+  "conflict": "Ch. 9 practice answer rests on FL key only; book source is FBC 2603.4"
+ },
+ {
+  "id": "r4-miner-10-021",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "SPF over a steel deck: NRCA recommends deck attachment points no more than 12 in on center under concentrated, moving loads.",
+  "src": "R158 p. 394",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-10-022",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "HVHZ PUF systems must also comply with all of Section 1521 (reroofing).",
+  "src": "FBC 1521.18.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-10-023",
+  "ch": 9,
+  "section": "SPF basics",
+  "fact": "Foam plastic insulation containers delivered to the job carry an approved agency label with maker's name, product listing and identification.",
+  "src": "FBC 2603.2",
+  "conflict": ""
+ }
+]

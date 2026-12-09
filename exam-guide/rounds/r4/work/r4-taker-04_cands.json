@@ -1,0 +1,362 @@
+[
+ {
+  "n": 1,
+  "q": "Gable roof 36 ft span, 9 ft rise: pitch and slope?",
+  "choices": [
+   "1/2 pitch, 9:12",
+   "1/3 pitch, 3:12",
+   "1/4 pitch, 4.5:12",
+   "1/4 pitch, 6:12"
+  ],
+  "seen_ratio": 0.867,
+  "seen": true
+ },
+ {
+  "n": 2,
+  "q": "Hip roof 40x60 ft, 2 ft overhangs, 8:12, multiplier 1.202: actual roof area?",
+  "choices": [
+   "3,384.8 sq ft",
+   "2,884.8",
+   "3,125.2",
+   "3,654.1"
+  ],
+  "seen_ratio": 0.797,
+  "seen": false
+ },
+ {
+  "n": 3,
+  "q": "Why is the hip/valley unit run 16.97 in instead of 12 in?",
+  "choices": [
+   "Larger dead load",
+   "40% code increase",
+   "Hypotenuse of 12x12 triangle in plan",
+   "Thermal allowance"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 4,
+  "q": "2,850 sq ft net, 15% waste, 3 bundles per square: bundles to order?",
+  "choices": [
+   "86",
+   "99",
+   "92",
+   "105"
+  ],
+  "seen_ratio": 0.915,
+  "seen": true
+ },
+ {
+  "n": 5,
+  "q": "32 squares three-tab, 6 nails per shingle, 80 shingles per square, 215 nails per lb: pounds of nails?",
+  "choices": [
+   "38",
+   "52",
+   "45",
+   "72"
+  ],
+  "seen_ratio": 0.711,
+  "seen": false
+ },
+ {
+  "n": 6,
+  "q": "Going from 3 in to 4 in headlap on concrete tile changes counts how?",
+  "choices": [
+   "Lower exposure, count up 8 to 10%",
+   "Higher exposure, count down 15%",
+   "No effect",
+   "Lower dead load"
+  ],
+  "seen_ratio": 0.589,
+  "seen": false
+ },
+ {
+  "n": 7,
+  "q": "Fastening schedule for 15/32 in wood structural panel roof sheathing?",
+  "choices": [
+   "6d, 12/18 in",
+   "8d box, 4/8 in",
+   "8d common, 6 in edge, 12 in field",
+   "16d sinkers, 8/16 in"
+  ],
+  "seen_ratio": 0.714,
+  "seen": false
+ },
+ {
+  "n": 8,
+  "q": "Why leave a 1/8 in gap at wood panel edges and ends?",
+  "choices": [
+   "Condensation drainage",
+   "Allow expansion, prevent buckling",
+   "Ventilation",
+   "Mastic penetration"
+  ],
+  "seen_ratio": 0.765,
+  "seen": false
+ },
+ {
+  "n": 9,
+  "q": "Converting cedar shake over spaced 1x4 sheathing to tile: proper deck prep?",
+  "choices": [
+   "Solid panels over skip boards, fastened to framing",
+   "Self-adhered mod bit over gaps",
+   "Battens over skip sheathing unchanged",
+   "EPS strips with felt"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 10,
+  "q": "Which mod-bit polymer is rubber-like with high elastic recovery and low-temperature flexibility?",
+  "choices": [
+   "APP",
+   "PVC",
+   "EPDM",
+   "SBS"
+  ],
+  "seen_ratio": 0.771,
+  "seen": false
+ },
+ {
+  "n": 11,
+  "q": "Minimum fire watch after the last torch is off (CERTA)?",
+  "choices": [
+   "2 hours",
+   "30 min",
+   "1 hour",
+   "4 hours"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 12,
+  "q": "Bleed-out width that shows a properly welded mod-bit side lap?",
+  "choices": [
+   "Zero",
+   "1/16 to 1/8 in",
+   "1/8 to 3/8 in",
+   "1/2 to 3/4 in"
+  ],
+  "seen_ratio": 0.85,
+  "seen": true
+ },
+ {
+  "n": 13,
+  "q": "Maximum single SPF pass thickness and risk of exceeding it?",
+  "choices": [
+   "2.0 in, scorching/fissures",
+   "4.0 in, blow-off",
+   "0.25 in, no cross-linking",
+   "3.5 in, moisture"
+  ],
+  "seen_ratio": 0.786,
+  "seen": false
+ },
+ {
+  "n": 14,
+  "q": "20 mil DFT acrylic at 50% solids: wet film and spread rate?",
+  "choices": [
+   "20 mils, 1.25 gal/sq",
+   "30 mils, 1.88",
+   "40 mils, 2.50",
+   "50 mils, 3.12"
+  ],
+  "seen_ratio": 0.816,
+  "seen": false
+ },
+ {
+  "n": 15,
+  "q": "Roof with standing water 72 hours: best coating chemistry?",
+  "choices": [
+   "Water-based acrylic",
+   "Asphalt clay emulsion",
+   "PVAc latex",
+   "Moisture-cure silicone"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 16,
+  "q": "Overflow drain inlet or scupper invert height above the primary low-point drain?",
+  "choices": [
+   "Flush",
+   "2 in above",
+   "6 in above",
+   "At coping top"
+  ],
+  "seen_ratio": 0.314,
+  "seen": false
+ },
+ {
+  "n": 17,
+  "q": "Minimum base flashing height at a BUR or mod-bit parapet, and the transition?",
+  "choices": [
+   "8 in with 45 degree cant",
+   "4 in square corner",
+   "18 in open top",
+   "12 in on backer rod"
+  ],
+  "seen_ratio": 0.552,
+  "seen": false
+ },
+ {
+  "n": 18,
+  "q": "Pitch pocket around irregular penetration: clearance and fill?",
+  "choices": [
+   "0.5 in, gravel",
+   "6 in, hot asphalt",
+   "1 in, silicone over fiberglass",
+   "2 in, non-shrink grout with sealant crown"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 19,
+  "q": "When to run IR thermography for wet insulation, and why?",
+  "choices": [
+   "Solar noon",
+   "1 to 3 hours after sunset, wet insulation holds heat",
+   "In rain",
+   "Before sunrise"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 20,
+  "q": "Blister repair patch extensions beyond the cut, first and second ply?",
+  "choices": [
+   "1 in; 2 in",
+   "12 in; 6 in smaller",
+   "6 in; 3 in more",
+   "2 in; flush"
+  ],
+  "seen_ratio": 0.763,
+  "seen": false
+ },
+ {
+  "n": 21,
+  "q": "After how long is standing water ponding, and what load per inch of depth?",
+  "choices": [
+   "Over 48 hours, 5.2 psf",
+   "12 hours, 1.5",
+   "7 days, 15",
+   "24 hours, none"
+  ],
+  "seen_ratio": 0.545,
+  "seen": false
+ },
+ {
+  "n": 22,
+  "q": "1-1/4 in galvanized roofing nails over 1/2 in plywood: minimum penetration?",
+  "choices": [
+   "3/4 in into deck or 1/8 in through",
+   "1/2 in, not through",
+   "Countersunk 1/16 in",
+   "1-1/2 in into rafters"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 23,
+  "q": "Underlayment for asphalt shingles on a 3:12 roof?",
+  "choices": [
+   "One #15 felt layer",
+   "Double layer or ASTM D1970 membrane",
+   "Shingles prohibited",
+   "Single synthetic layer"
+  ],
+  "seen_ratio": 0.848,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "Laminated shingles over 21:12 or above 110 mph: fastening?",
+  "choices": [
+   "8 nails plus staples",
+   "4 nails above seal strip",
+   "6 nails plus hand-sealed tabs",
+   "Stainless screws"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "Concrete tile field headlap and eave closure feature per TRI/WSRCA?",
+  "choices": [
+   "1.5 in, airtight silicone",
+   "2 in, optional",
+   "5 in, screened vents",
+   "3 in, 1/4 in weep holes"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 26,
+  "q": "Horizontal battens on barrel tile at 3.5:12: how to prevent water damming?",
+  "choices": [
+   "1/2 in risers, counterbattens or notches",
+   "Bond with SBS cement",
+   "Drywall screws",
+   "Remove underlayment"
+  ],
+  "seen_ratio": 0.742,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "Why use foam adhesive for tile in high-wind zones?",
+  "choices": [
+   "Softens in heat",
+   "Welds to rafters",
+   "Fewer penetrations, uplift above 150 mph",
+   "Skip bird stops"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 28,
+  "q": "Ceiling stain 2 ft inside a wall on 6:12 roof: where to start the search?",
+  "choices": [
+   "Directly above stain",
+   "Ridge vents",
+   "Uphill, tracing rafter to highest wet point",
+   "Gutter"
+  ],
+  "seen_ratio": 0.844,
+  "seen": false
+ },
+ {
+  "n": 29,
+  "q": "Replacing one shingle mid-field: what releases it?",
+  "choices": [
+   "Cut it in half",
+   "Drill fasteners",
+   "Pry ridge cap",
+   "Remove nails in course above"
+  ],
+  "seen_ratio": 0.694,
+  "seen": false
+ },
+ {
+  "n": 30,
+  "q": "Tile roof leaks, all tiles intact: likely cause?",
+  "choices": [
+   "Wrong profile",
+   "Failed underlayment, valley or batten",
+   "Ridge headlap",
+   "Expansion joints"
+  ],
+  "seen_ratio": 0.0,
+  "seen": false
+ }
+]

@@ -19,9 +19,11 @@ Guide-backed = found in the guide and right, no guessing. As graded = a guess co
 | r1 | 160 | 2689 | 2330 | 70.1% | 97.5% | 68.3% | **77.9%** | 75.8% | 71.8% | 12.3% | 28 | 139 |
 | r2 | 132 | 2188 | 1762 | 69.9% | 96.8% | 67.6% | **76.7%** | 75.1% | 68.2% | 17.3% | 49 | 150 |
 | r3 | 108 | 1821 | 1232 | 61.5% | 99.2% | 61.0% | **68.8%** | 70.7% | 52.4% | 30.8% | 28 | 144 |
+| r4 | 58 | 107 | 104 | 88.5% | 96.7% | 85.6% | **85.6%** | 88.5% | 83.2% | 0.0% | 3 |  |
 
 Pages = the guide built at the end of that round (the next round answers from it).
 - r2: After round 2 the owner set the book-only rule: nothing stays unless it comes from the 11 books or a Florida roofing exam deck confirms it. Checkers re-verified 482 flagged guide lines: 291 claims removed, 165 re-cited to a book, 24 kept on Florida deck keys (FL key). Practice rows cut to Florida decks (199). The R2 guide (150 pages) is the cleaned one. Rounds 1 and 2 were scored on guides that still held non-book facts.
+- r4: From round 4 the owner allowed only Florida Certified Roofing Contractor trade exam banks: the R4 score counts only the Brainscape Pulice/J Williams trade decks and Open Exam Prep fl-roofing-contractor (107 questions; 609 rows from other banks set aside in rounds/r4/results_offbank). Florida-deck-only scores on earlier rounds: R1 87.8%, R2 79.5%, R3 83.8% as graded.
 
 ### Round r1 by area (in-scope)
 
@@ -79,3 +81,19 @@ Blueprint-weighted: as graded 74.5%, guide-backed 68.2%, strict 76.1%. Miss clas
 | Mod bit | 6 | 83.3% | 83.3% | 83.3% | 87.5% |
 | Safety | 322 | 81.1% | 81.1% | 88.2% | 85.8% |
 | Single-ply | 17 | 76.5% | 76.5% | 88.2% | 82.4% |
+
+### Round r4 by area (in-scope)
+
+Blueprint-weighted: as graded 85.3%, guide-backed 85.3%, strict 88.4%. Miss classes: {'A': 15, 'C': 3}. Off-scope labels audited: 0, rejected (moved back in scope): 0.
+
+| Area | n | Coverage | Guide-backed | As graded | Strict |
+|---|---|---|---|---|---|
+| Drains/gutters | 4 | 50.0% | 50.0% | 50.0% | 62.5% |
+| Shingles | 23 | 73.9% | 73.9% | 73.9% | 80.4% |
+| Tile | 6 | 83.3% | 83.3% | 83.3% | 87.5% |
+| Code/HVHZ | 9 | 88.9% | 88.9% | 88.9% | 91.7% |
+| Safety | 46 | 95.7% | 89.1% | 89.1% | 90.2% |
+| BUR | 1 | 100.0% | 100.0% | 100.0% | 100.0% |
+| General | 1 | 100.0% | 100.0% | 100.0% | 100.0% |
+| Metal | 13 | 100.0% | 100.0% | 100.0% | 100.0% |
+| Single-ply | 1 | 100.0% | 100.0% | 100.0% | 100.0% |

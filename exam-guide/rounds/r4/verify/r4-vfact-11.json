@@ -1,0 +1,310 @@
+[
+ {
+  "ref": "r4-miner-03-071",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.757(e)(2),(4)",
+  "note": "Matches; (e)(4) decking-bundle exception has conditions."
+ },
+ {
+  "ref": "r4-miner-03-083",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.753(e)(4),(6)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-12-033",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Coastal High-Hazard Area (up.codes cache)",
+  "note": "Matches; it lies within the special flood hazard area."
+ },
+ {
+  "ref": "r4-miner-02-061",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.32(e),(o)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-06-009",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.5.1",
+  "note": "Matches; applies to shingles, tile and metal panels/clips."
+ },
+ {
+  "ref": "r4-miner-03-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.703(b)(3)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-04-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpt M App. D I(a)(5),(7)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-11-028",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1404.2 (up.codes ch 14)",
+  "note": "Matches; list also allows ASTM E331 and other approved materials."
+ },
+ {
+  "ref": "r4-miner-10-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2603.3",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-03-105",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.853",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-03-111",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.857(c),(e)",
+  "note": "Matches; dump openings kept closed when not removing material."
+ },
+ {
+  "ref": "r4-miner-03-087",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.754(e)(2)(i),(ii)",
+  "note": "Matches; exceptions for design constraints or large openings."
+ },
+ {
+  "ref": "r4-miner-04-026",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.452(k)(2), 1926.452(n)(2)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-02-046",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.1202 Definitions",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-12-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 110.8.4, 110.8.4.2",
+  "note": "Matches; applies to every threshold building."
+ },
+ {
+  "ref": "r4-miner-06-041",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R201 TAS 102-95, 102(a)-95 titles (up.codes)",
+  "note": "Titles match."
+ },
+ {
+  "ref": "r4-miner-07-013",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 105.2.2",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-06-038",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R201 TAS 100-23, 100(a)-23 titles (up.codes)",
+  "note": "Titles match."
+ },
+ {
+  "ref": "r4-miner-11-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC Table 1405.3(1) (up.codes ch 14)",
+  "note": "Matches; code says nonperforated aluminum foil."
+ },
+ {
+  "ref": "r4-miner-11-049",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.651(h)(3)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-11-027",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1403.2 Exception 2 (up.codes ch 14)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-08-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p.210-211; R157.md",
+  "note": "Matches book notes."
+ },
+ {
+  "ref": "r4-miner-05-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.7.7",
+  "note": "Matches; code prints 381 mm."
+ },
+ {
+  "ref": "r4-miner-04-012",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926 Subpt M App. C II(d)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-13-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2303.4.1.4.1 and exception",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-10-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1519.6",
+  "note": "Matches; ASTM D41 or D43, decks nonnailable."
+ },
+ {
+  "ref": "r4-miner-05-007",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R38 Walker's tabs p.439",
+  "note": "Matches book notes."
+ },
+ {
+  "ref": "r4-miner-08-005",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "R157 tabs p.221",
+  "note": "Matches book notes."
+ },
+ {
+  "ref": "r4-miner-05-016",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "RAS 130 sec 3.2 (R201 tabs)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-03-065",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.751 Steel joist definition",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-03-107",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.854(f)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-11-019",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1805.4.2 (up.codes ch 18)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-06-031",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1523.6.5.2.12, .12.1",
+  "note": "Matches; covers coatings too."
+ },
+ {
+  "ref": "r4-miner-03-109",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.855(a),(d)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-13-024",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 2317.1.2, 2318.1",
+  "note": "Matches; over 8 ft 6 in needs rational analysis by engineer/architect."
+ },
+ {
+  "ref": "r4-miner-11-043",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1403.6 (up.codes ch 14)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-04-018",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.451(e)(7)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-06-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1507.3.2",
+  "note": "FBC text matches; slope numbers not in this section."
+ },
+ {
+  "ref": "r4-miner-06-021",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 1609.6.1, 1609.6.3.1",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-01-001",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "FBC 202 Equipment Platform",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-03-051",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.703(c)(5),(7)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-03-080",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.753(c)(3),(4)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-04-003",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.502(j)(1)",
+  "note": "Matches text."
+ },
+ {
+  "ref": "r4-miner-03-108",
+  "kind": "fact",
+  "verdict": "confirm",
+  "src_checked": "1926.854(h)",
+  "note": "Matches text; (i) is about walls retaining debris."
+ }
+]

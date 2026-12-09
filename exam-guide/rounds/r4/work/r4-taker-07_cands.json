@@ -1,91 +1,91 @@
 [
  {
   "n": 1,
-  "q": "What are organic shingles made of?",
+  "q": "What is an organic shingle made of?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 2,
-  "q": "What are fiberglass shingles made of?",
+  "q": "What is a fiberglass shingle made of?",
   "choices": [],
-  "seen_ratio": 0.5,
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 3,
-  "q": "What minimum roof slope do these asphalt shingles require?",
+  "q": "What minimum roof slope do these composition shingles call for?",
   "choices": [],
-  "seen_ratio": 0.727,
+  "seen_ratio": 0.626,
   "seen": false
  },
  {
   "n": 4,
-  "q": "How many strips per bundle and bundles per square?",
+  "q": "How many strips are in a bundle, and how many bundles make a square?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 5,
-  "q": "How much of each strip is exposed to the weather?",
+  "q": "How much of each three-tab strip shingle is exposed to the weather?",
   "choices": [],
-  "seen_ratio": 0.0,
+  "seen_ratio": 0.508,
   "seen": false
  },
  {
   "n": 6,
-  "q": "What does top lap mean for shingles, and how many inches?",
+  "q": "What is the top lap of a strip shingle, in inches?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 7,
-  "q": "What is head lap, and how many inches?",
+  "q": "What is the head lap of a shingle?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 8,
-  "q": "How many nails per three-tab strip, and where placed?",
+  "q": "How many nails go in a three-tab strip and where?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 9,
-  "q": "What is one purpose of felt underlayment under shingles?",
+  "q": "What is the purpose of roofing felt underlayment?",
   "choices": [],
-  "seen_ratio": 0.772,
+  "seen_ratio": 0.764,
   "seen": false
  },
  {
   "n": 10,
-  "q": "Underlayment start at eave: what top lap and end lap?",
+  "q": "Underlayment starting at the eave: what top lap at horizontal joints and side lap at end joints?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 11,
-  "q": "How far does underlayment lap over hips and ridges each side?",
+  "q": "How far does underlayment lap over hips and ridges on each side?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 12,
-  "q": "What is a drip edge for?",
+  "q": "What is the purpose of a drip edge?",
   "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
+  "seen_ratio": 0.938,
+  "seen": true
  },
  {
   "n": 13,
-  "q": "Where is drip edge installed relative to underlayment, and nail spacing?",
+  "q": "Where is drip edge installed relative to underlayment at eaves and rakes, and nail spacing?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
@@ -99,224 +99,231 @@
  },
  {
   "n": 15,
-  "q": "Closed valley: how far must shingles extend past the centerline?",
+  "q": "How far must closed-valley shingles extend past the valley centerline?",
   "choices": [],
-  "seen_ratio": 0.65,
+  "seen_ratio": 0.797,
   "seen": false
  },
  {
   "n": 16,
-  "q": "Surfaced selvage-edge roll roofing: how much of the width is mineral surfaced?",
+  "q": "How much of a surfaced selvage-edge roll is mineral covered?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 17,
-  "q": "Rolled roofing width, and weight per square of mineral and fiberglass rolls?",
+  "q": "What width are rolled roofing rolls?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 18,
-  "q": "What gauge are manufactured sheet metal roofing rolls?",
+  "q": "How much does mineral-surfaced rolled roofing weigh per square?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 19,
-  "q": "What are the three basic sheet metal panel types?",
+  "q": "How much does fiberglass rolled roofing weigh per square?",
   "choices": [],
-  "seen_ratio": 0.75,
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 20,
-  "q": "What is surface coverage width of corrugated metal roofing panels?",
+  "q": "What gauge range are manufactured sheet metal roofing rolls?",
   "choices": [],
-  "seen_ratio": 0.0,
+  "seen_ratio": 0.467,
   "seen": false
  },
  {
   "n": 21,
-  "q": "What is surface coverage width of double-rib metal roofing panels?",
+  "q": "What are the three basic types of sheet metal roofing panels?",
   "choices": [],
-  "seen_ratio": 0.0,
+  "seen_ratio": 0.61,
   "seen": false
  },
  {
   "n": 22,
-  "q": "What causes cohesive failure in a sealant joint?",
-  "choices": [],
-  "seen_ratio": 0.903,
-  "seen": true
- },
- {
-  "n": 23,
-  "q": "What causes adhesive failure in a sealant joint?",
-  "choices": [],
-  "seen_ratio": 0.946,
-  "seen": true
- },
- {
-  "n": 24,
-  "q": "What is correct sealant depth relative to joint width?",
-  "choices": [],
-  "seen_ratio": 0.857,
-  "seen": true
- },
- {
-  "n": 25,
-  "q": "Minimum and maximum sealant joint width, and width to depth ratio?",
+  "q": "What surface width do corrugated metal roofing panels cover?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
+  "n": 23,
+  "q": "What surface width do double-rib metal panels cover?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 24,
+  "q": "What is a cohesive failure in a sealant joint, and what often causes it?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 25,
+  "q": "What is an adhesive failure in a sealant joint?",
+  "choices": [],
+  "seen_ratio": 0.848,
+  "seen": false
+ },
+ {
   "n": 26,
+  "q": "What is the correct sealant depth relative to joint width?",
+  "choices": [],
+  "seen_ratio": 0.844,
+  "seen": false
+ },
+ {
+  "n": 27,
+  "q": "What are the minimum and maximum joint widths and width to depth ratio?",
+  "choices": [],
+  "seen_ratio": 0.716,
+  "seen": false
+ },
+ {
+  "n": 28,
   "q": "Why are sealant joints designed?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 27,
-  "q": "What do sealed joints do in cold and in heat?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 28,
-  "q": "How does cold weather affect placing sealant?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
   "n": 29,
-  "q": "How does hot weather affect placing sealant?",
+  "q": "What do sealed joints do in cold and in hot temperatures?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 30,
-  "q": "What is backer rod and what does it do?",
+  "q": "How does cold weather affect sealant at placement?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 31,
+  "q": "How does hot weather affect sealant at placement?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 32,
+  "q": "What is the purpose of backer rod in a joint?",
+  "choices": [],
+  "seen_ratio": 0.764,
+  "seen": false
+ },
+ {
+  "n": 33,
   "q": "What is a sealant's movement capability?",
   "choices": [],
   "seen_ratio": 0.867,
   "seen": true
  },
  {
-  "n": 32,
-  "q": "At what height-to-base ratio must a scaffold be tied and braced?",
+  "n": 34,
+  "q": "At what height ratio must a scaffold be tied to the structure and braced?",
   "choices": [],
-  "seen_ratio": 0.748,
+  "seen_ratio": 0.614,
   "seen": false
  },
  {
-  "n": 33,
+  "n": 35,
   "q": "What are the four common scaffold hazards?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
-  "n": 34,
-  "q": "What are the four scaffold types listed?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
-  "n": 35,
-  "q": "Scaffold height above which an engineer must design it?",
-  "choices": [],
-  "seen_ratio": 0.0,
-  "seen": false
- },
- {
   "n": 36,
-  "q": "Scaffold clearance from insulated lines under 300 volts, and from other lines?",
+  "q": "What four types of scaffolds does the deck list?",
   "choices": [],
-  "seen_ratio": 0.803,
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 37,
-  "q": "Scaffold height above which guardrails are required?",
+  "q": "At what height must an engineer design a scaffold?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 38,
-  "q": "Light, medium and heavy duty scaffold loads in psf?",
+  "q": "What distance from insulated power lines under 300 volts must a scaffold keep?",
   "choices": [],
-  "seen_ratio": 0.712,
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 39,
-  "q": "What strength must scaffold legs be rated?",
+  "q": "What distance from uninsulated or over 300 volt power lines must a scaffold keep?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 40,
-  "q": "How far may a scaffold jack be extended?",
+  "q": "At what scaffold height are guardrails required?",
   "choices": [],
-  "seen_ratio": 0.0,
+  "seen_ratio": 0.51,
   "seen": false
  },
  {
   "n": 41,
-  "q": "What size base pad is needed under a scaffold leg?",
+  "q": "What are the light, medium and heavy duty scaffold load ratings?",
   "choices": [],
-  "seen_ratio": 0.0,
+  "seen_ratio": 0.701,
   "seen": false
  },
  {
   "n": 42,
-  "q": "Cross brace as midrail: at what heights for light and heavy trade scaffolds?",
+  "q": "How far may a scaffold screw jack be extended?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 43,
-  "q": "What is the guardrail height on a scaffold?",
+  "q": "What size pad (base plate or mudsill) is given under a scaffold leg?",
   "choices": [],
-  "seen_ratio": 0.479,
+  "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 44,
-  "q": "What safety factor applies to scaffold plank rating versus break strength?",
+  "q": "What guardrail height does the deck give for scaffolds?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 45,
-  "q": "How close must a scaffold be to the building face?",
+  "q": "What safety factor do scaffold planks need against break strength?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false
  },
  {
   "n": 46,
-  "q": "May a ladder be used on a scaffold?",
+  "q": "How far may the scaffold face be from the building, per the deck?",
+  "choices": [],
+  "seen_ratio": 0.0,
+  "seen": false
+ },
+ {
+  "n": 47,
+  "q": "May you use a ladder on top of a scaffold platform?",
   "choices": [],
   "seen_ratio": 0.0,
   "seen": false

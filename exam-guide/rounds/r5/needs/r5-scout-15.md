@@ -1,0 +1,5 @@
+- blocked host: contractorpracticeexam.com, preppool.com, slideshare.net, studylib.net, voltexam.com, engineeringplans.com, ibcode.com, 1examprep.com, rooferscoffeeshop.com, davie-fl.gov, www2.myfloridalicense.com
+- blocked (HTTP 403): quizlet.com, docsity.com
+- https://quizlet.com/320868558/florida-building-code-good-flash-cards/: FBC HVHZ roofing flashcards, needs manual browser access
+- https://www.docsity.com/en/docs/florida-roofing-contractor-exam-2026-practice-questions-and-answers/20098589/: FL roofing Q&A, 403 or paid
+- https://1examprep.com/products/florida-roofing-inspector-icc-fr-exam-online-practice-questions: ICC FR bank, paywall

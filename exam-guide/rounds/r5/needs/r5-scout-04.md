@@ -6,3 +6,13 @@
 - https://1examprep.com/products/north-carolina-roofing-contractor-exam-online-practice-questions: NC roofing practice questions, needs payment ($97.99)
 - https://1examprep.com/products/louisiana-roofing-sheet-metal-and-siding-contractor-exam-online-practice-questions: LA roofing practice questions, needs payment ($79.99)
 - Texas: no state roofing exam bank found; open-exam-prep.com has no tx-roofing-contractor page (404). RCAT study material is behind its licensing portal login.
+- blocked host: goldcoastschools.com
+- blocked host: 1examprep.com
+- blocked host: rocketcert.com
+- blocked host: www2.myfloridalicense.com
+- blocked host: provexam.com
+- blocked host: www.contractortrainingcenter.com, www.floridacontractorexamprep.com, www.cornerstonecontractorschool.com
+- https://goldcoastschools.com/online/contractor/exam-simulators/roofing-exam-simulator: Florida roofing trade knowledge simulator ($69.95), needs payment
+- https://1examprep.com/products/florida-state-roofing-contractors-cram-course: Florida roofing practice questions (about $79.99), needs payment
+- https://rocketcert.com/books/florida-roofing-exam-prep-detail: Florida roofing prep, needs payment
+- https://www.lulu.com/shop/mike-yu/florida-construction-license-exam-roofing-practice-review-questions/paperback/product-95kpj4j.html: paperback roofing review questions, needs purchase

@@ -1,0 +1,347 @@
+[
+ {
+  "id": "r4-miner-09-001",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ steel deck and panels: one fastener near every sheet corner; along each support max 8 in o.c. at sheet ends, 12 in o.c. elsewhere.",
+  "src": "FBC 2222.4.2",
+  "conflict": "",
+  "item": "HVHZ steel sheet fastening",
+  "mm": {
+   "item": "HVHZ steel sheet fasteners at sheet ends",
+   "min": "",
+   "max": "8 in o.c."
+  }
+ },
+ {
+  "id": "r4-miner-09-002",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ steel sheets: side-lap edge fasteners parallel to the span max 12 in o.c. where no continuous interlock exists.",
+  "src": "FBC 2222.4.2",
+  "conflict": "",
+  "item": "HVHZ steel side-lap fasteners",
+  "mm": {
+   "item": "HVHZ steel side-lap fasteners",
+   "min": "",
+   "max": "12 in o.c."
+  }
+ },
+ {
+  "id": "r4-miner-09-003",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ steel deck fastening must resist lateral movement of at least 400 pounds per lineal foot.",
+  "src": "FBC 2222.4.2",
+  "conflict": "",
+  "item": "HVHZ steel lateral resistance",
+  "mm": {
+   "item": "HVHZ steel deck lateral fastening",
+   "min": "400 plf",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-09-004",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ steel deck: poured lightweight concrete fill counts as a continuous interlock between panels.",
+  "src": "FBC 2222.4.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-09-005",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ steel deck and panels: fasteners at all perimeters and discontinuities spaced no more than 8 in o.c.",
+  "src": "FBC 2222.4.2",
+  "conflict": "",
+  "item": "HVHZ perimeter fasteners",
+  "mm": {
+   "item": "HVHZ steel perimeter fasteners",
+   "min": "",
+   "max": "8 in o.c."
+  }
+ },
+ {
+  "id": "r4-miner-09-006",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ metal siding and roof panels min 24 ga; with an approved diaphragm fill a lighter deck is allowed, never below 26 ga, with sealed calculations.",
+  "src": "FBC 2222.4.3",
+  "conflict": "Guide gives 24 ga only, no 26 ga diaphragm exception.",
+  "item": "HVHZ 26 ga floor with fill",
+  "mm": {
+   "item": "HVHZ deck gauge with diaphragm fill",
+   "min": "26 ga",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-09-007",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ deflection: structural metal siding L/240; structural metal roof panels L/180.",
+  "src": "FBC 2222.4.4.1, 2222.4.4.2",
+  "conflict": "Guide ch. 15 line cites 2222.4.4.1 as L/240 for HVHZ without saying it is siding; roof panels are L/180.",
+  "item": "HVHZ roof panel deflection",
+  "mm": {
+   "item": "HVHZ structural roof panel deflection",
+   "min": "",
+   "max": "L/180"
+  }
+ },
+ {
+  "id": "r4-miner-09-008",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ metal siding and roof panels: bending stress designed with a safety factor of at least 2.5.",
+  "src": "FBC 2222.4.5",
+  "conflict": "",
+  "item": "HVHZ panel safety factor",
+  "mm": {
+   "item": "HVHZ panel bending safety factor",
+   "min": "2.5",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-09-009",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ roof decking uplift per Chapter 16 rational analysis, but never less than UL 580 Class 90.",
+  "src": "FBC 2222.4.6",
+  "conflict": "",
+  "item": "HVHZ deck uplift class",
+  "mm": {
+   "item": "HVHZ roof deck uplift rating",
+   "min": "UL 580 Class 90",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-09-010",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ metal siding and roof panels should be continuous over two or more spans where possible.",
+  "src": "FBC 2222.4.8",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-09-011",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ nonstructural steel sheets (roofing and siding, not self-supporting) go only over solid wood sheathing or equivalent backing.",
+  "src": "FBC 2222.5",
+  "conflict": "",
+  "item": "HVHZ nonstructural steel backing"
+ },
+ {
+  "id": "r4-miner-09-012",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "HVHZ steel sheets thinner than 20 gauge must be galvanized to at least G90; damaged coating is spot-treated with a compatible material.",
+  "src": "FBC 2222.6.1, 2222.6.2",
+  "conflict": "",
+  "item": "HVHZ thin steel coating",
+  "mm": {
+   "item": "HVHZ steel under 20 ga coating",
+   "min": "G90",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-09-013",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ cold-formed steel connections: welding, riveting, bolting or approved fasteners with positive attachment; fasteners of compatible material.",
+  "src": "FBC 2222.3.2",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-09-014",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ: poured fill on steel decks has no structural or diaphragm value unless designed for it and moisture-stable.",
+  "src": "FBC 2222.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-09-015",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ aluminum roof decking or siding: attached to supports max 8 in o.c.; sheets fastened to each other at side laps max 12 in o.c.",
+  "src": "FBC 2003.8.2.3",
+  "conflict": "Guide HVHZ box says 'laps 12 in'; code sets side-lap fastener spacing at 12 in o.c. max, not a 12 in lap width.",
+  "item": "HVHZ aluminum side-lap fasteners",
+  "mm": {
+   "item": "HVHZ aluminum side-lap fasteners",
+   "min": "",
+   "max": "12 in o.c."
+  }
+ },
+ {
+  "id": "r4-miner-09-016",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ aluminum decking fasteners need a head or washer at least 1/2 in in diameter.",
+  "src": "FBC 2003.8.2.4",
+  "conflict": "",
+  "item": "HVHZ aluminum washer size",
+  "mm": {
+   "item": "HVHZ aluminum fastener head or washer",
+   "min": "1/2 in dia.",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-09-017",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ aluminum decking: end-lap fasteners placed 1 in to 2 in from the end of the overlapping sheets.",
+  "src": "FBC 2003.8.2.5",
+  "conflict": "",
+  "item": "HVHZ aluminum end-lap fasteners",
+  "mm": {
+   "item": "HVHZ aluminum end-lap fastener from sheet end",
+   "min": "1 in",
+   "max": "2 in"
+  }
+ },
+ {
+  "id": "r4-miner-09-018",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ nonstructural aluminum sheets: minimum 0.032 in thick and backed with cladding per Chapters 23 and 24.",
+  "src": "FBC 2003.8.3.1, 2003.8.3.2",
+  "conflict": "",
+  "item": "HVHZ nonstructural aluminum",
+  "mm": {
+   "item": "HVHZ nonstructural aluminum sheet",
+   "min": "0.032 in",
+   "max": ""
+  }
+ },
+ {
+  "id": "r4-miner-09-019",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "HVHZ structural aluminum: welded by inert-gas-shielded arc or resistance welding only; no process needing welding flux; certified welders.",
+  "src": "FBC 2003.8.1.3, 2003.8.1.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-09-020",
+  "ch": 10,
+  "section": "The metals",
+  "fact": "HVHZ aluminum bolts and fasteners: aluminum, stainless steel, hot-dip or electro-galvanized steel; double cadmium plated steel bolts also allowed.",
+  "src": "FBC 2003.8.1.1",
+  "conflict": "",
+  "item": "Aluminum structure fasteners"
+ },
+ {
+  "id": "r4-miner-09-021",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "HVHZ aluminum residential siding: aluminum nails at least 0.120 in diameter, 2 in into studs, max 24 in o.c. horizontally and 8 in vertically.",
+  "src": "FBC 2003.8.3.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-09-022",
+  "ch": 10,
+  "section": "Minimums and maximums",
+  "fact": "FBC Table 1507.4.3(1) lists galvanized steel roofing only as ASTM A653 G-90 (G-60 Group U); it gives no 0.013 in thickness.",
+  "src": "FBC Table 1507.4.3(1)",
+  "conflict": "MIN/MAX list says 'Galvanized steel panels: MIN 0.013 in, G-90'; the body text of the same chapter says FBC lists no thickness."
+ },
+ {
+  "id": "r4-miner-09-023",
+  "ch": 10,
+  "section": "Panels",
+  "fact": "Metal roof panels must be factory or field made per the maker's product approval specifications and limitations of use.",
+  "src": "FBC 1507.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-09-024",
+  "ch": 11,
+  "section": "Minimums and maximums",
+  "fact": "FBC Table 1503.2 has no 0.019 in entry; thinnest listed metal flashing is 0.0179 in (26 ga galvanized or Galvalume); aluminum 0.024 in.",
+  "src": "FBC Table 1503.2",
+  "conflict": "MIN/MAX list says 'Corrosion-resistant metal flashing thickness: MIN 0.019 in [Table 1503.2]'; this contradicts the table and the guide's own later note."
+ },
+ {
+  "id": "r4-miner-09-025",
+  "ch": 11,
+  "section": "Copings",
+  "fact": "Wall flashing with projecting flanges goes on both sides and the ends of copings, under sills and continuously above projecting trim.",
+  "src": "FBC 1405.4",
+  "conflict": "",
+  "item": "Coping flashing flanges"
+ },
+ {
+  "id": "r4-miner-09-026",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "Corrosion-resistant wall flashing locations include wall and roof intersections, built-in gutters, and under and at the ends of masonry, wood or metal copings and sills.",
+  "src": "FBC 1405.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-09-027",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "Where a chimney or masonry meets a frame or stucco wall, flash with projecting lips on both sides under stucco copings.",
+  "src": "FBC 1405.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-09-028",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "Self-adhered membranes used as wall flashing must meet AAMA 711; fluid-applied membrane flashing at wall openings must meet AAMA 714.",
+  "src": "FBC 1405.4",
+  "conflict": "",
+  "item": "Wall flashing standards"
+ },
+ {
+  "id": "r4-miner-09-029",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "Masonry veneer flashing and weep holes go in the first course above finished grade and at floors, shelf angles and lintels.",
+  "src": "FBC 1405.4.2",
+  "conflict": "",
+  "item": "Veneer flashing and weeps"
+ },
+ {
+  "id": "r4-miner-09-030",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "Exterior wall pockets or crevices that hold moisture are avoided or protected with caps or drips.",
+  "src": "FBC 1405.4.1",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-09-031",
+  "ch": 11,
+  "section": "Walls, ridges and through-wall flashing",
+  "fact": "No flashing instructions at a window or door: install sill pan flashing, sealed or sloped to drain out, plus head and side flashing.",
+  "src": "FBC 1405.4",
+  "conflict": ""
+ },
+ {
+  "id": "r4-miner-09-032",
+  "ch": 2,
+  "section": "Valleys",
+  "fact": "RC&E: do not fabricate heavy-gauge metal valley flashing pieces longer than 10 ft.",
+  "src": "R116 p. 67",
+  "conflict": "",
+  "item": "Heavy-gauge valley piece length",
+  "mm": {
+   "item": "Heavy-gauge valley flashing piece",
+   "min": "",
+   "max": "10 ft"
+  }
+ }
+]
